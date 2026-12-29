@@ -14,8 +14,7 @@ const answer={day,path,fingerprint:'abc-3',attemptId:'a1',at:now,outcome:'correc
 const attempt={signature:'v1-signature',selected:{a:'A'},answerActivity:{a:{day,at:now}},deadline:now+60000,finished:false,penalty:1/3,at:0,submitReason:'submitted',completedAt:null};
 const master={id:'old-norcet',signature:'old-v1',start:now,lastSeen:now+60000,answers:{a:'B'},marked:{},answerActivity:{a:{day,at:now}},timing:{version:1,partial:false,questionMs:{a:1500},sectionMs:{0:1500}}};
 const flexible={...master,id:'flex-norcet',mode:'flexible',pausedAt:now+60000,pausedMs:0,clockRevision:1};
-function ssc(id,mode='strict'){
- const profile=S.profiles[0];
+function ssc(id,mode='strict',profile=S.profiles[0]){
  const questionOrder=Array.from({length:profile.questions},(_,i)=>({id:'ssc:fixture-'+i,text:'Synthetic question '+i,options:['a','b','c','d'],answer:0,rationale:'Synthetic rationale '+i,source:{kind:'original',reference:'Synthetic only'},chapterId:'arithmetic',topicId:'number-system',difficulty:'easy'}));
  return {schema:1,family:'ssc',id,profileId:profile.id,mockId:'fixture-mock',mockTitle:'Fixture',title:'Fixture',mockVersion:1,mode,profileSnapshot:JSON.parse(J(profile)),startedAt:now,revision:3,updatedAt:now,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null,lastIndex:0,questionOrder,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null};
 }
@@ -113,3 +112,14 @@ assert.equal(JSON.parse(corrupt.getItem(sscAttempts)).length,2);
 const stale=store(),stalePlan=B.plan(decoded,stale);stale.setItem('nursing-theme','light');assert.throws(()=>B.apply(stalePlan,stale));assert.deepEqual(stale.dump(),{'nursing-theme':'light'});
 const quota=store(),quotaPlan=B.plan(decoded,quota),put=quota.setItem;let writes=0;quota.setItem=(...a)=>{if(++writes===2)throw Error('Quota exceeded');put(...a)};assert.throws(()=>B.apply(quotaPlan,quota));assert.deepEqual(quota.dump(),{});
 console.log('Study backup v2: all supported Nursing and SSC data, legacy compatibility, immutable conflicts, partial recovery, hostile input, preview and rollback passed.');
+
+// Grouped-session MTS snapshot round-trip: qualifying and merit marks remain distinct.
+const mtsProfile=S.profiles.find(p=>p.id==='mts-2025-cbe'),mtsStrict=ssc('mts-strict-fixture','strict',mtsProfile),mtsFlex=ssc('mts-flex-fixture','flexible',mtsProfile);
+S.choose(mtsStrict,1,1,now);S.choose(mtsStrict,20,0,now);S.choose(mtsStrict,40,0,now+45*60000);S.choose(mtsStrict,41,1,now+45*60000);S.finish(mtsStrict,now+45*60000+1000);
+S.choose(mtsFlex,20,0,now);S.choose(mtsFlex,41,1,now);S.pause(mtsFlex,now+1000);
+const mtsStorage=store({[sscAttempts]:J([mtsStrict,mtsFlex,complete])}),mtsFile=B.decode(J(B.snapshot(mtsStorage,sourceOrigin,new Date(now)))),mtsDest=store();
+B.apply(B.plan(mtsFile,mtsDest),mtsDest);assert.equal(mtsDest.getItem(sscAttempts),mtsStorage.getItem(sscAttempts));
+const restored=S.load(mtsDest);assert.equal(restored.length,3);assert.equal(restored[0].result.score,2);assert.equal(restored[0].result.qualifying[1].score,3);assert.equal(S.attemptWindow(restored[1],now+60000).elapsedMs,1000);assert.equal(S.attemptWindow(restored[1],now+60000).paused,true);
+const tampered=structuredClone(mtsStrict);tampered.profileSnapshot.timedWindows[0].private='not allowed';assert.throws(()=>B.decode(withEntry({key:sscAttempts,value:J([tampered])})));
+const wrongMts=structuredClone(mtsStrict);wrongMts.profileSnapshot.subjectPenalties[0]=1;assert.throws(()=>B.decode(withEntry({key:sscAttempts,value:J([wrongMts])})));
+console.log('MTS grouped-session backup round-trip and tampered snapshot rejection passed.');

@@ -278,8 +278,12 @@ def build(site, guides_path=None):
         need(safe_id(mock["id"]) and safe_id(mock["seriesId"]) and safe_id(mock["profileId"]),
              "Invalid published SSC mock route")
         href = workspace("../../", mocks=1, series=mock["seriesId"], mock=mock["id"])
+        if mock.get("timedWindows"):
+            marking = "Session I: no negative marking; Session II: −1 incorrect"
+        else:
+            marking = f'−{mock["penalty"]} incorrect'
         rows.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(mock["title"])}</strong><span>{mock["questions"]} questions · {mock["minutes"]} minutes · '
-                    f'+{e(mock["correctMarks"])} correct, −{e(mock["penalty"])} incorrect</span></a></li>')
+                    f'+{e(mock["correctMarks"])} correct, {e(marking)}</span></a></li>')
     mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
                  f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
                  'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'

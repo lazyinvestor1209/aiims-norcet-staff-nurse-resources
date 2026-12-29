@@ -170,7 +170,7 @@
    const host=n('section','','ssc-mock-series');host.dataset.sscSeries=route.series;
    const tests=route.seriesMocks||[],first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
    const title=first?.seriesTitle||'SSC mock series';
-   const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' minutes · +'+p.mark+' correct / −'+p.penalty+' incorrect',{kicker:'SSC PREPARATION',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
+   const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' minutes · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:'SSC PREPARATION',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
    top.classList.add('exam-page-heading','ssc-mock-series-heading');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
    top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));

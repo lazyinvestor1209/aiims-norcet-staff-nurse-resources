@@ -29,7 +29,7 @@ function validateManifest(m,profiles){
  }
  for(const mck of mocks){
   need(mck&&safeId(mck.id)&&!mockIds.has(mck.id)&&nonempty(mck.title)&&Number.isSafeInteger(mck.version)&&mck.version>=1,'Invalid SSC mock manifest identity');mockIds.add(mck.id);
-  const p=byId(profiles,mck.profileId);need(p&&mck.seriesId===p.id&&nonempty(mck.seriesTitle)&&nonempty(mck.stage)&&mck.questions===p.questions&&mck.minutes===p.minutes&&mck.correctMarks===p.mark&&mck.penalty===p.penalty&&mck.seriesHref==='./exams.html?exam=ssc&mocks=1&series='+p.id,'Invalid SSC mock profile');
+  const p=byId(profiles,mck.profileId);need(p&&mck.seriesId===p.id&&nonempty(mck.seriesTitle)&&nonempty(mck.stage)&&mck.questions===p.questions&&mck.minutes===p.minutes&&mck.correctMarks===p.mark&&mck.penalty===p.penalty&&(p.timedWindows?JSON.stringify(mck.timedWindows)===JSON.stringify(p.timedWindows)&&JSON.stringify(mck.subjectPenalties)===JSON.stringify(p.subjectPenalties):mck.timedWindows===undefined&&mck.subjectPenalties===undefined)&&mck.seriesHref==='./exams.html?exam=ssc&mocks=1&series='+p.id,'Invalid SSC mock profile');
   const ids=arr(mck.questionIds,'Missing SSC mock IDs'),sections=arr(mck.sections,'Missing SSC mock sections');
   need(ids.length===p.questions&&sections.length===p.subjects.length,'Invalid SSC mock size');claimIds(ids);
   sections.forEach((ref,i)=>{need(ref.subject===p.subjects[i]&&shard(ref)===p.counts[i],'Invalid SSC fixed section descriptor')});

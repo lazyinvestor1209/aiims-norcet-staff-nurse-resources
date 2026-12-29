@@ -258,12 +258,25 @@ for(const q of reviewed.questions){assert.equal(q.optionRationales.length,4);ass
 for(const p of S.profiles){
  const chapters=p.subjects.map(id=>({id,name:id,subject:id,topics:[{id:'fixture',name:'Test fixture'}]}));
  let pos=0;const questions=p.counts.flatMap((n,i)=>Array.from({length:n},(_,k)=>{const j=pos++,optionRationales=['synthetic correct','synthetic wrong B','synthetic wrong C','synthetic wrong D'];return {id:'ssc:q-'+j,chapterId:p.subjects[i],topicId:'fixture',text:'Synthetic fixture only '+j,objective:'Synthetic objective '+j,difficulty:k<Math.round(n*.4)?'easy':k<2*Math.round(n*.4)?'medium':'difficult',options:['a','b','c','d'],answer:0,rationale:optionRationales.map((r,l)=>'ABCD'[l]+'. '+(l===0?'Correct.':'Incorrect.')+' '+r).join('\n\n'),optionRationales,reviewed:true,source:{kind:'original',reference:'synthetic fixture'},examProfiles:[p.id],purpose:'mock',mockId:'fixture'}}));
- const mock={id:'fixture',title:'Fixture',profileId:p.id,version:1,questionIds:questions.map(q=>q.id),seriesId:p.id,seriesTitle:'Fixture series',stage:'Fixture stage',questions:p.questions,minutes:p.minutes,correctMarks:p.mark,penalty:p.penalty,seriesHref:'./exams.html?exam=ssc&mocks=1&series='+p.id};
+ const mock={id:'fixture',title:'Fixture',profileId:p.id,version:1,questionIds:questions.map(q=>q.id),seriesId:p.id,seriesTitle:'Fixture series',stage:'Fixture stage',questions:p.questions,minutes:p.minutes,correctMarks:p.mark,penalty:p.penalty,...(p.timedWindows?{timedWindows:p.timedWindows,subjectPenalties:p.subjectPenalties}:{}),seriesHref:'./exams.html?exam=ssc&mocks=1&series='+p.id};
  const d={...empty,chapters,questions,mocks:[mock],questionCount:questions.length,practiceQuestionCount:0,mockQuestionCount:questions.length};S.validate(d);
  const a=S.makeAttempt(d,mock.id,1000);S.choose(a,0,0,1001);S.choose(a,1,1,1002);
- assert.throws(()=>S.choose(a,p.counts[0],0,1002),/closed/);
- assert.equal(S.canUse(a,0,1000+p.mins[0]*60000),false);assert.equal(S.canUse(a,p.counts[0],1000+p.mins[0]*60000),true);
- assert.equal(S.finish(a).score,p.mark-p.penalty);questions[0].options[0]='changed';assert.equal(a.questionOrder[0].options[0],'a');
+ const firstWindow=S.windows(p)[0],boundary=S.windowCount(p,firstWindow),transition=1000+firstWindow.minutes*60000;
+ assert.throws(()=>S.choose(a,boundary,0,1002),/closed/);
+ assert.equal(S.canUse(a,0,transition),false);assert.equal(S.canUse(a,boundary,transition),true);
+ if(p.timedWindows){
+  assert.equal(boundary,40);assert.equal(S.canUse(a,20,transition-1),false); // elapsed clock cannot roll backward after transition
+  const strict=S.makeAttempt(d,mock.id,1000);assert.equal(S.canUse(strict,20,1000),true);assert.equal(S.canUse(strict,39,1000+45*60000-1),true);
+  S.choose(strict,0,0,1001);S.choose(strict,1,1,1002);S.choose(strict,20,0,1003);S.choose(strict,21,1,1004);
+  assert.equal(S.canUse(strict,39,transition),false);assert.equal(S.canUse(strict,40,transition),true);assert.equal(S.canUse(strict,89,transition),true);
+  S.choose(strict,40,0,transition);S.choose(strict,41,1,transition+1);S.choose(strict,65,0,transition+2);S.choose(strict,66,1,transition+3);
+  const sr=S.finish(strict,transition+4);assert.equal(sr.score,4);assert.deepEqual(sr.sections.map(r=>r.score),[3,3,2,2]);assert.equal(sr.qualifying.reduce((n,r)=>n+r.score,0),6);assert.equal(sr.blank,82);
+  const flex=S.makeAttempt(d,mock.id,1000,'flexible');S.choose(flex,0,0,1001);S.choose(flex,1,1,1001);S.choose(flex,40,0,1001);S.choose(flex,41,1,1001);S.pause(flex,2000);assert.equal(S.attemptWindow(flex,100000).elapsedMs,1000);S.resume(flex,100000);assert.equal(S.finish(flex,100001).score,5);
+  const invalid=structuredClone(d);invalid.mocks[0].penalty=1;assert.throws(()=>S.validate(invalid),/pattern/);
+  invalid.mocks[0].penalty=null;invalid.mocks[0].timedWindows[0].subjects.reverse();assert.throws(()=>S.validate(invalid),/pattern/);
+  const corrupt=structuredClone(strict);corrupt.profileSnapshot.subjectPenalties[0]=1;assert.throws(()=>S.attemptWindow(corrupt),/grouped/);
+  assert.equal(S.finish(a,transition).score,0);
+ }else assert.equal(S.finish(a).score,p.mark-p.penalty);questions[0].options[0]='changed';assert.equal(a.questionOrder[0].options[0],'a');
  let value='';const storage={getItem:k=>{assert.equal(k,S.storageKey);return value},setItem:(k,v)=>{assert.equal(k,S.storageKey);value=v}};S.save(storage,a);assert.equal(S.load(storage)[0].mockId,mock.id);
  const bad=structuredClone(d);bad.questions[1].text=bad.questions[0].text;assert.throws(()=>S.validate(bad),/duplicate/);bad.questions[1].text='Unique';bad.questions[1].reviewed=false;assert.throws(()=>S.validate(bad),/Unreviewed/);
 }

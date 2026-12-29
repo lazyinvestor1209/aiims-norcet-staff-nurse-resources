@@ -17,6 +17,18 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
  invalid(x=>{x.practiceQuestionCount++},/totals/);invalid(x=>{x.chapters.find(c=>c.practiceCount).topics[0].practiceCount++},/counts/);
  invalid(x=>{const a=x.chapters.filter(c=>c.practiceCount>0);a[1].practiceIds[0]=a[0].practiceIds[0]},/Duplicate/);
  invalid(x=>{x.mocks[0].sections.reverse()},/section/);invalid(x=>{x.mocks[0].questionIds[0]=selected.practiceIds[0]},/Duplicate/);
+ const grouped=m.mocks.find(x=>x.profileId==='mts-2025-cbe');
+ if(grouped){
+  assert.deepEqual(grouped.sections.map(x=>[x.subject,x.count]),[['quant',20],['reasoning',20],['general-awareness',25],['english',25]]);
+  const f2=fixture(),md=await f2.loader.manifest(),d2=await f2.loader.mock(md,grouped.id);
+  assert.equal(f2.requests.length,5);assert.deepEqual(d2.mocks,[v1.mocks.find(x=>x.id===grouped.id)]);
+  assert.deepEqual(S.makeAttempt(d2,grouped.id,1000,'strict').questionOrder,S.makeAttempt(v1,grouped.id,1000,'strict').questionOrder);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).penalty=1},/profile/);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).subjectPenalties[0]=1},/profile/);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).timedWindows[0].minutes=30},/profile/);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).timedWindows[0].subjects.reverse()},/profile/);
+ }
+ invalid(x=>{x.mocks[0].subjectPenalties=[.5,.5,.5,.5]},/profile/);
  const last=target.sections.at(-1).path.split('/').at(-1),bytes=fs.readFileSync(path.join(dir,last));
  const bad=fixture();const badMeta=await bad.loader.manifest();const corrupt=Buffer.from(bytes);corrupt[0]^=1;bad.overrides.set(last,corrupt);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/digest mismatch/);bad.overrides.set(last,null);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/unavailable/);bad.overrides.delete(last);assert.equal((await bad.loader.mock(badMeta,target.id)).questions.length,target.questions);
  const modified=fixture(),modifiedMeta=clone(m),first=modifiedMeta.mocks[0].sections[0],old=first.path.split('/').at(-1),rows=JSON.parse(fs.readFileSync(path.join(dir,old),'utf8'));rows[0].mockId='wrong-owner';const changed=Buffer.from(JSON.stringify(rows)+'\n'),digest=SHA(changed),name=digest+'.json';first.path='./ssc-data/v2/'+name;first.sha256=digest;first.byteCount=changed.length;modified.overrides.set(name,changed);await assert.rejects(()=>modified.loader.mock(modifiedMeta,target.id),/membership mismatch/);

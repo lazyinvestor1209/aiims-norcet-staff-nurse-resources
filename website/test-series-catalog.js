@@ -14,6 +14,7 @@
    // Active, scoreable records only. Historical/held versions are never counted.
    const active=records?new Set(records.filter(r=>r.profile===pattern.id&&r.scoreable===pattern.questions&&typeof r.path==='string').map(r=>r.path)).size:null;
    return {...pattern,family:row.f.id,familyName:row.f.name,count:active,status:active===null?'unavailable':active?'available':'upcoming',href:active?'./master-series.html':null};
+   if(g.groupedMarking!== (Array.isArray(test.timedWindows)&&Array.isArray(test.subjectPenalties)?JSON.stringify([test.timedWindows,test.subjectPenalties]):null))g.groupedMarking=null;
   });
  }
  function publishedRows(row){
@@ -23,7 +24,7 @@
   for(const test of row.catalog?.mocks||[]){
    if(!test||typeof test.id!=='string'||typeof test.title!=='string')continue;
    const key=typeof test.seriesId==='string'&&test.seriesId?test.seriesId:test.id;
-   if(!groups.has(key))groups.set(key,{id:key,family:row.f.id,familyName:row.f.name,title:typeof test.seriesTitle==='string'?test.seriesTitle:test.title,stage:typeof test.stage==='string'?test.stage:'Full mock',items:new Set(),questions:finite(test.questions),minutes:finite(test.minutes),correctMarks:finite(test.correctMarks),penalty:typeof test.penalty==='number'&&test.penalty>=0?test.penalty:null,href:null});
+   if(!groups.has(key))groups.set(key,{id:key,family:row.f.id,familyName:row.f.name,title:typeof test.seriesTitle==='string'?test.seriesTitle:test.title,stage:typeof test.stage==='string'?test.stage:'Full mock',items:new Set(),questions:finite(test.questions),minutes:finite(test.minutes),correctMarks:finite(test.correctMarks),penalty:typeof test.penalty==='number'&&test.penalty>=0?test.penalty:null,groupedMarking:Array.isArray(test.timedWindows)&&Array.isArray(test.subjectPenalties)?JSON.stringify([test.timedWindows,test.subjectPenalties]):null,href:null});
    const g=groups.get(key);g.items.add(test.id);
    // Only an explicitly provided local relative path can open a published series.
    // Never accept external, protocol-relative, javascript: or traversal URLs.
@@ -87,7 +88,7 @@
    if(finite(item.minutes)!==null)facts.append(metric(String(item.minutes)+' min','duration'));
    if(finite(item.questions)!==null&&finite(item.correctMarks)!==null)facts.append(metric(String(item.questions*item.correctMarks),'max marks'));
    a.append(facts);
-   if(finite(item.correctMarks)!==null&&typeof item.penalty==='number')a.append(n('p','+'+item.correctMarks+' correct · '+(item.penalty===0?'No negative marking':'−'+formatPenalty(item.penalty)+' wrong'),'ts-marking muted'));
+   if(finite(item.correctMarks)!==null&&item.groupedMarking)a.append(n('p','+'+item.correctMarks+' correct · Session I: no penalty · Session II: −1 wrong','ts-marking muted'));else if(finite(item.correctMarks)!==null&&typeof item.penalty==='number')a.append(n('p','+'+item.correctMarks+' correct · '+(item.penalty===0?'No negative marking':'−'+formatPenalty(item.penalty)+' wrong'),'ts-marking muted'));
    const actions=n('div','','ts-actions');
    if(item.status==='available'&&item.href)actions.append(link('Open series ›',item.href,'ts-open'));
    else if(item.status==='available')actions.append(n('span','Details will be available here.','muted'));
