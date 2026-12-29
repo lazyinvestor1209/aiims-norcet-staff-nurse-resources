@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m02-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-place-value",
+    "objective": "Compare positive terminating decimals by aligning tenths and hundredths including trailing zero",
+    "difficulty": "easy",
+    "text": "Among the four positive decimal values below, which has the least value?",
+    "options": [
+      "0.45",
+      "0.405",
+      "0.504",
+      "0.54"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "0.45=0.450, which has 5 hundredths after four tenths; 0.405 has zero hundredths.",
+      "Write all with three decimal places: 0.405, 0.450, 0.504, 0.540. Compare from left to right; 0.405<0.450<0.504<0.540.",
+      "Five tenths is larger than the four tenths in 0.405.",
+      "0.54=0.540, larger than 0.405."
+    ],
+    "rationale": "A. Incorrect. 0.45=0.450, which has 5 hundredths after four tenths; 0.405 has zero hundredths.\n\nB. Correct. Write all with three decimal places: 0.405, 0.450, 0.504, 0.540. Compare from left to right; 0.405<0.450<0.504<0.540.\n\nC. Incorrect. Five tenths is larger than the four tenths in 0.405.\n\nD. Incorrect. 0.54=0.540, larger than 0.405.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Apply the sign rule when multiplying two negative integers",
+    "difficulty": "easy",
+    "text": "What is (−7) × (−6)?",
+    "options": [
+      "−42",
+      "13",
+      "−13",
+      "42"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This uses the sign rule for one positive and one negative factor; both factors here are negative.",
+      "Adding magnitudes 7+6 gives 13; multiplication is required.",
+      "Adding the two negative integers gives −13, not their product.",
+      "The product of two negative numbers is positive. Multiply their magnitudes: 7×6=42."
+    ],
+    "rationale": "A. Incorrect. This uses the sign rule for one positive and one negative factor; both factors here are negative.\n\nB. Incorrect. Adding magnitudes 7+6 gives 13; multiplication is required.\n\nC. Incorrect. Adding the two negative integers gives −13, not their product.\n\nD. Correct. The product of two negative numbers is positive. Multiply their magnitudes: 7×6=42.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-place-value",
+    "objective": "Find the numerical place-value contribution of a nonzero thousandths digit",
+    "difficulty": "easy",
+    "text": "In the number 18.247, what is the value represented by the digit 7?",
+    "options": [
+      "0.7",
+      "0.007",
+      "0.07",
+      "7"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This would place 7 in tenths, the first decimal position.",
+      "The first digit after the decimal is tenths, the second hundredths and the third thousandths. Hence 7×1/1000=0.007.",
+      "This would place 7 in hundredths; it is in the third decimal position.",
+      "This is the face value, not the place value."
+    ],
+    "rationale": "A. Incorrect. This would place 7 in tenths, the first decimal position.\n\nB. Correct. The first digit after the decimal is tenths, the second hundredths and the third thousandths. Hence 7×1/1000=0.007.\n\nC. Incorrect. This would place 7 in hundredths; it is in the third decimal position.\n\nD. Incorrect. This is the face value, not the place value.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q04",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Convert a decimal metric length into centimetres by multiplying by one hundred",
+    "difficulty": "easy",
+    "text": "A ribbon is 2.35 metres long. How many centimetres is it?",
+    "options": [
+      "23.5 cm",
+      "2,350 cm",
+      "235 cm",
+      "0.0235 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This multiplies by 10, corresponding to decimetres per metre.",
+      "This multiplies by 1,000, the millimetres per metre.",
+      "1 m=100 cm. Multiply 2.35×100=235 cm; the decimal shifts two places right.",
+      "This divides by 100 instead of multiplying; the centimetre is the smaller unit."
+    ],
+    "rationale": "A. Incorrect. This multiplies by 10, corresponding to decimetres per metre.\n\nB. Incorrect. This multiplies by 1,000, the millimetres per metre.\n\nC. Correct. 1 m=100 cm. Multiply 2.35×100=235 cm; the decimal shifts two places right.\n\nD. Incorrect. This divides by 100 instead of multiplying; the centimetre is the smaller unit.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q05",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Recover rectangle breadth from the known perimeter and length",
+    "difficulty": "easy",
+    "text": "A rectangle has perimeter 54 cm and length 16 cm. What is its breadth?",
+    "options": [
+      "11 cm",
+      "38 cm",
+      "27 cm",
+      "22 cm"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Perimeter=2×(length+breadth). Half of 54 is 27 cm, so breadth=27−16=11 cm. Check 2×(16+11)=54.",
+      "54−16 subtracts only one length from the entire perimeter and still includes three sides.",
+      "This is half the perimeter, equal to length plus breadth, not breadth alone.",
+      "Subtracting two lengths gives 54−32=22 cm, which equals both breadths together."
+    ],
+    "rationale": "A. Correct. Perimeter=2×(length+breadth). Half of 54 is 27 cm, so breadth=27−16=11 cm. Check 2×(16+11)=54.\n\nB. Incorrect. 54−16 subtracts only one length from the entire perimeter and still includes three sides.\n\nC. Incorrect. This is half the perimeter, equal to length plus breadth, not breadth alone.\n\nD. Incorrect. Subtracting two lengths gives 54−32=22 cm, which equals both breadths together.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q06",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Convert a positive mixed number to an improper fraction by expressing the whole part over the common denominator",
+    "difficulty": "easy",
+    "text": "Write 2 3/5 as an improper fraction.",
+    "options": [
+      "5/5",
+      "6/5",
+      "13/10",
+      "13/5"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This incorrectly adds 2+3 as though the two whole units had denominator 5.",
+      "This multiplies 2×3 and ignores that two wholes correspond to ten fifths.",
+      "The numerator 13 is right but the denominator must remain 5, not double.",
+      "Two whole units equal 2×5/5=10/5. Add 3/5: (10+3)/5=13/5."
+    ],
+    "rationale": "A. Incorrect. This incorrectly adds 2+3 as though the two whole units had denominator 5.\n\nB. Incorrect. This multiplies 2×3 and ignores that two wholes correspond to ten fifths.\n\nC. Incorrect. The numerator 13 is right but the denominator must remain 5, not double.\n\nD. Correct. Two whole units equal 2×5/5=10/5. Add 3/5: (10+3)/5=13/5.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Calculate uncomplicated simple interest directly on one fixed principal for a whole number of years",
+    "difficulty": "easy",
+    "text": "What simple interest is earned on ₹2,500 at 6% per year for 3 years?",
+    "options": [
+      "₹450",
+      "₹150",
+      "₹2,950",
+      "₹4,500"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Simple interest=principal×annual rate×years/100. Substitute 2,500×6×3/100=25×18=₹450.",
+      "2,500×6/100=₹150 is interest for just one year, not three.",
+      "This is the maturity amount (2,500+450), rather than interest alone.",
+      "This is ten times the interest; percentage 6 means 6 per 100, not 6 per 10."
+    ],
+    "rationale": "A. Correct. Simple interest=principal×annual rate×years/100. Substitute 2,500×6×3/100=25×18=₹450.\n\nB. Incorrect. 2,500×6/100=₹150 is interest for just one year, not three.\n\nC. Incorrect. This is the maturity amount (2,500+450), rather than interest alone.\n\nD. Incorrect. This is ten times the interest; percentage 6 means 6 per 100, not 6 per 10.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate average speed for a single journey after expressing a given duration in fractional hours",
+    "difficulty": "easy",
+    "text": "A cyclist covers 18 km in 45 minutes. What is the average speed in km/h?",
+    "options": [
+      "24 km/h",
+      "13.5 km/h",
+      "18 km/h",
+      "0.4 km/h"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Speed=distance/time. Convert 45 minutes to 45/60=3/4 hour. Then 18÷(3/4)=18×4/3=24 km/h.",
+      "18×3/4=13.5 multiplies by the time; speed requires dividing distance by time.",
+      "This would be correct for a one-hour journey, not 45 minutes.",
+      "18÷45=0.4 gives kilometres per minute. Multiply by 60 to convert to kilometres per hour."
+    ],
+    "rationale": "A. Correct. Speed=distance/time. Convert 45 minutes to 45/60=3/4 hour. Then 18÷(3/4)=18×4/3=24 km/h.\n\nB. Incorrect. 18×3/4=13.5 multiplies by the time; speed requires dividing distance by time.\n\nC. Incorrect. This would be correct for a one-hour journey, not 45 minutes.\n\nD. Incorrect. 18÷45=0.4 gives kilometres per minute. Multiply by 60 to convert to kilometres per hour.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q09",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Find the greatest number of identical complete groups possible from three different object counts with no leftovers",
+    "difficulty": "medium",
+    "text": "A teacher has 36 pencils, 48 erasers and 60 rulers. What is the greatest number of identical packs that can be made using all items?",
+    "options": [
+      "6",
+      "12",
+      "24",
+      "3"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Six divides all three counts, but 12 also divides them and is greater.",
+      "The number of packs must divide all three counts. Prime factors: 36=2²×3², 48=2⁴×3 and 60=2²×3×5. Common factors with lowest powers give HCF=2²×3=12. Dividing gives 36/12=3 pencils, 48/12=4 erasers, 60/12=5 rulers per pack, none left.",
+      "24 does not divide 36 or 60 exactly, so equal packs would leave items.",
+      "Three divides all counts but is smaller than the maximum 12."
+    ],
+    "rationale": "A. Incorrect. Six divides all three counts, but 12 also divides them and is greater.\n\nB. Correct. The number of packs must divide all three counts. Prime factors: 36=2²×3², 48=2⁴×3 and 60=2²×3×5. Common factors with lowest powers give HCF=2²×3=12. Dividing gives 36/12=3 pencils, 48/12=4 erasers, 60/12=5 rulers per pack, none left.\n\nC. Incorrect. 24 does not divide 36 or 60 exactly, so equal packs would leave items.\n\nD. Incorrect. Three divides all counts but is smaller than the maximum 12.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Recover cost price from selling price expressed as a known fractional loss on cost",
+    "difficulty": "medium",
+    "text": "An article was sold for ₹680 at a loss of 15% of its cost price. Find its cost price.",
+    "options": [
+      "₹800",
+      "₹782",
+      "₹578",
+      "₹695"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Selling price=(100−15)% of cost=85% of cost. Cost=680×100/85=₹800. Check: loss=800−680=120, and 120/800×100=15%.",
+      "680×1.15=782 applies 15% to the selling price, not the original cost.",
+      "680×0.85=578 deducts a further 15% from the selling price.",
+      "Adding the number 15 as rupees ignores that percentage is a fraction of cost."
+    ],
+    "rationale": "A. Correct. Selling price=(100−15)% of cost=85% of cost. Cost=680×100/85=₹800. Check: loss=800−680=120, and 120/800×100=15%.\n\nB. Incorrect. 680×1.15=782 applies 15% to the selling price, not the original cost.\n\nC. Incorrect. 680×0.85=578 deducts a further 15% from the selling price.\n\nD. Incorrect. Adding the number 15 as rupees ignores that percentage is a fraction of cost.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Compare fraction of a common task done by two workers over different specified durations",
+    "difficulty": "medium",
+    "text": "A completes a job alone in 12 days and B in 18 days. A works for 3 days and B works separately for 6 days on two identical jobs. By what fraction of a full job does B's completed work exceed A's?",
+    "options": [
+      "1/6",
+      "1/12",
+      "7/12",
+      "1/3"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "1/6 is not the difference between 1/3 and 1/4; use denominator 12.",
+      "A completes 3/12=1/4; B completes 6/18=1/3. Difference=1/3−1/4=(4−3)/12=1/12.",
+      "This is their sum, 1/3+1/4, not the excess.",
+      "This is B's completed fraction alone, without subtracting A's."
+    ],
+    "rationale": "A. Incorrect. 1/6 is not the difference between 1/3 and 1/4; use denominator 12.\n\nB. Correct. A completes 3/12=1/4; B completes 6/18=1/3. Difference=1/3−1/4=(4−3)/12=1/12.\n\nC. Incorrect. This is their sum, 1/3+1/4, not the excess.\n\nD. Incorrect. This is B's completed fraction alone, without subtracting A's.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q12",
+    "chapterId": "quant-mensuration",
+    "topicId": "area-units",
+    "objective": "Find number of square tiles needed to cover a rectangular floor after converting both dimensions to centimetres",
+    "difficulty": "medium",
+    "text": "A floor is 3 m long and 2.4 m wide. It is to be covered exactly with square tiles of side 30 cm, without gaps or trimming. How many tiles are needed?",
+    "options": [
+      "18",
+      "24",
+      "80",
+      "800"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "10+8=18 adds the row and column counts; tile count is their product.",
+      "This does not cover the 10 rows of 8 tiles. Each direction must be counted separately.",
+      "Convert 3 m=300 cm and 2.4 m=240 cm. Tiles along length=300/30=10; along width=240/30=8. Total=10×8=80 tiles. Area check: 300×240/(30×30)=80.",
+      "This is ten times the actual count; 300/30=10 and 240/30=8, not 80."
+    ],
+    "rationale": "A. Incorrect. 10+8=18 adds the row and column counts; tile count is their product.\n\nB. Incorrect. This does not cover the 10 rows of 8 tiles. Each direction must be counted separately.\n\nC. Correct. Convert 3 m=300 cm and 2.4 m=240 cm. Tiles along length=300/30=10; along width=240/30=8. Total=10×8=80 tiles. Area check: 300×240/(30×30)=80.\n\nD. Incorrect. This is ten times the actual count; 300/30=10 and 240/30=8, not 80.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q13",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Compare combined totals of two disjoint groups from explicitly labelled bar heights",
+    "difficulty": "medium",
+    "text": "A bar chart shows books borrowed: Monday 26, Tuesday 38, Wednesday 31, Thursday 24. How many more books were borrowed on Tuesday and Wednesday together than on Monday and Thursday together?",
+    "options": [
+      "9",
+      "7",
+      "19",
+      "119"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "9 is not the difference of the two group totals; compare 69 and 50.",
+      "38−31=7 compares Tuesday with Wednesday instead of the specified two groups.",
+      "Tuesday+Wednesday=38+31=69. Monday+Thursday=26+24=50. Difference=69−50=19 books.",
+      "This is the four-day total, 69+50, not the difference."
+    ],
+    "rationale": "A. Incorrect. 9 is not the difference of the two group totals; compare 69 and 50.\n\nB. Incorrect. 38−31=7 compares Tuesday with Wednesday instead of the specified two groups.\n\nC. Correct. Tuesday+Wednesday=38+31=69. Monday+Thursday=26+24=50. Difference=69−50=19 books.\n\nD. Incorrect. This is the four-day total, 69+50, not the difference.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Scale two fixed recipe ingredient amounts to a specified number of servings and combine their weights",
+    "difficulty": "medium",
+    "text": "Six servings of a snack need 180 g flour and 120 g oats. With the same recipe, what combined weight of these two ingredients is needed for 15 servings?",
+    "options": [
+      "450 g",
+      "300 g",
+      "2,700 g",
+      "750 g"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is only the flour for 15 servings; oats must be added.",
+      "This is the combined weight for the original six servings.",
+      "180×15=2,700 treats 180 g as the amount per serving instead of six servings and excludes oats.",
+      "Scale factor=15/6=2.5. Flour=180×2.5=450 g; oats=120×2.5=300 g. Total=450+300=750 g."
+    ],
+    "rationale": "A. Incorrect. This is only the flour for 15 servings; oats must be added.\n\nB. Incorrect. This is the combined weight for the original six servings.\n\nC. Incorrect. 180×15=2,700 treats 180 g as the amount per serving instead of six servings and excludes oats.\n\nD. Correct. Scale factor=15/6=2.5. Flour=180×2.5=450 g; oats=120×2.5=300 g. Total=450+300=750 g.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q15",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Find the larger complementary angle when the ratio between the two is given",
+    "difficulty": "medium",
+    "text": "Two complementary angles are in the ratio 2:3. What is the larger angle?",
+    "options": [
+      "36°",
+      "108°",
+      "54°",
+      "60°"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is the smaller angle (2×18°), not the larger.",
+      "This would be the larger angle if their sum were 180° (supplementary).",
+      "Complementary angles sum to 90°. Total ratio parts=2+3=5; one part=90/5=18°. Larger=3×18=54°, smaller=36°.",
+      "A 60° angle leaves 30°, producing ratio 1:2 rather than 2:3."
+    ],
+    "rationale": "A. Incorrect. This is the smaller angle (2×18°), not the larger.\n\nB. Incorrect. This would be the larger angle if their sum were 180° (supplementary).\n\nC. Correct. Complementary angles sum to 90°. Total ratio parts=2+3=5; one part=90/5=18°. Larger=3×18=54°, smaller=36°.\n\nD. Incorrect. A 60° angle leaves 30°, producing ratio 1:2 rather than 2:3.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Recover the whole from a known percentage complement rather than the stated occupied portion",
+    "difficulty": "medium",
+    "text": "A hall has 28% of its seats occupied. If 180 seats are empty, how many seats are in the hall?",
+    "options": [
+      "230.4",
+      "250",
+      "129.6",
+      "180"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "180×1.28=230.4 adds 28% of the empty count; the 28% was of all seats.",
+      "Empty percentage=100−28=72%. Thus 72/100×total=180. Total=180×100/72=250. Check: occupied=70, empty=180.",
+      "180×0.72=129.6 applies the empty percentage to the empty count again.",
+      "This counts only empty seats and omits occupied seats."
+    ],
+    "rationale": "A. Incorrect. 180×1.28=230.4 adds 28% of the empty count; the 28% was of all seats.\n\nB. Correct. Empty percentage=100−28=72%. Thus 72/100×total=180. Total=180×100/72=250. Check: occupied=70, empty=180.\n\nC. Incorrect. 180×0.72=129.6 applies the empty percentage to the empty count again.\n\nD. Incorrect. This counts only empty seats and omits occupied seats.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate an overall journey average speed from multiple unequal distance segments and an explicit stop",
+    "difficulty": "difficult",
+    "text": "A bus travels 36 km at 36 km/h, halts for 15 minutes, then travels 24 km at 48 km/h. What is its average speed for the entire elapsed journey?",
+    "options": [
+      "40 km/h",
+      "42 km/h",
+      "34 2/7 km/h",
+      "48 km/h"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "60÷(1+1/2)=40 excludes the stated halt.",
+      "(36+48)/2=42 averages speeds equally, ignoring unequal durations and halt.",
+      "Driving times: 36/36=1 hour and 24/48=1/2 hour. Stop=15/60=1/4 hour. Total time=1+1/2+1/4=7/4 hours; distance=36+24=60 km. Average=60÷(7/4)=240/7=34 2/7 km/h.",
+      "This is only the final-leg speed."
+    ],
+    "rationale": "A. Incorrect. 60÷(1+1/2)=40 excludes the stated halt.\n\nB. Incorrect. (36+48)/2=42 averages speeds equally, ignoring unequal durations and halt.\n\nC. Correct. Driving times: 36/36=1 hour and 24/48=1/2 hour. Stop=15/60=1/4 hour. Total time=1+1/2+1/4=7/4 hours; distance=36+24=60 km. Average=60÷(7/4)=240/7=34 2/7 km/h.\n\nD. Incorrect. This is only the final-leg speed.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Allocate remaining money by ratio after setting aside a fixed reserve and subtract a person's fixed payment",
+    "difficulty": "difficult",
+    "text": "A committee has ₹3,900. It first keeps ₹600 for supplies and shares the remaining sum between P and Q in the ratio 4:7. P then spends ₹250 of the share. How much remains with P?",
+    "options": [
+      "₹1,200",
+      "₹2,100",
+      "₹1,450",
+      "₹950"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is P's share before the stated expense.",
+      "This is Q's share (7×300), not P's remainder.",
+      "This adds ₹250 to the original share rather than subtracting it.",
+      "Shareable amount=3,900−600=3,300. Total parts=4+7=11; one part=3,300/11=300. P receives 4×300=1,200. After spending 250, P has 1,200−250=₹950."
+    ],
+    "rationale": "A. Incorrect. This is P's share before the stated expense.\n\nB. Incorrect. This is Q's share (7×300), not P's remainder.\n\nC. Incorrect. This adds ₹250 to the original share rather than subtracting it.\n\nD. Correct. Shareable amount=3,900−600=3,300. Total parts=4+7=11; one part=3,300/11=300. P receives 4×300=1,200. After spending 250, P has 1,200−250=₹950.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q19",
+    "chapterId": "quant-mensuration",
+    "topicId": "rectangular-surfaces",
+    "objective": "Find surface area of a uniform exterior walkway by extending both rectangular dimensions on both sides",
+    "difficulty": "difficult",
+    "text": "A rectangular garden is 16 m long and 10 m wide. A uniform 2 m wide path surrounds it outside on all four sides. Find the area of the path alone.",
+    "options": [
+      "120 m²",
+      "104 m²",
+      "56 m²",
+      "280 m²"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Outer length=16+2+2=20 m; outer width=10+2+2=14 m. Outer area=20×14=280 m². Garden area=16×10=160 m². Path=280−160=120 m².",
+      "2×(16+10)×2=104 counts the straight strips but omits the four 2×2 corner squares.",
+      "(16+2)(10+2)−160=216−160=56 includes only one width allowance along each dimension.",
+      "This includes the garden as well as the path; subtract 160."
+    ],
+    "rationale": "A. Correct. Outer length=16+2+2=20 m; outer width=10+2+2=14 m. Outer area=20×14=280 m². Garden area=16×10=160 m². Path=280−160=120 m².\n\nB. Incorrect. 2×(16+10)×2=104 counts the straight strips but omits the four 2×2 corner squares.\n\nC. Incorrect. (16+2)(10+2)−160=216−160=56 includes only one width allowance along each dimension.\n\nD. Incorrect. This includes the garden as well as the path; subtract 160.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-q20",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Recover an original quantity from two sequential consumption fractions of the changing remaining stock",
+    "difficulty": "difficult",
+    "text": "A container of rice is first reduced by one quarter of its original amount. Then two fifths of what remains are used. If 27 kg remains, how much rice was originally in the container?",
+    "options": [
+      "45 kg",
+      "36 kg",
+      "77 1/7 kg",
+      "60 kg"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "27÷(3/5)=45 reverses only the second use, giving stock after the first use.",
+      "27÷(3/4)=36 reverses only the first fractional reduction.",
+      "Treating both fractions as parts of the original would leave 1−1/4−2/5=7/20; then 27÷(7/20)=540/7=77 1/7 kg. The second fraction actually applies to the remaining amount.",
+      "After first use, 3/4 of original remains. After second use, 3/5 of that remains. Combined remaining fraction=(3/4)×(3/5)=9/20. Original=27÷(9/20)=27×20/9=60 kg."
+    ],
+    "rationale": "A. Incorrect. 27÷(3/5)=45 reverses only the second use, giving stock after the first use.\n\nB. Incorrect. 27÷(3/4)=36 reverses only the first fractional reduction.\n\nC. Incorrect. Treating both fractions as parts of the original would leave 1−1/4−2/5=7/20; then 27÷(7/20)=540/7=77 1/7 kg. The second fraction actually applies to the remaining amount.\n\nD. Correct. After first use, 3/4 of original remains. After second use, 3/5 of that remains. Combined remaining fraction=(3/4)×(3/5)=9/20. Original=27÷(9/20)=27×20/9=60 kg.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  }
+]

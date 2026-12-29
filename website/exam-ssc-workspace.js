@@ -63,7 +63,7 @@
   const questionCount=ready?amount(row.questions):'Unavailable';
   const chapterCount=ready?amount(row.chapters):'Unavailable';
   const countLabel=ready&&sourceEmpty?'0 published tests · Coming soon':ready?mockCount+' published tests':'Catalog unavailable';
-  const statusCopy=sourceEmpty?'SSC questions and mock tests are coming soon.':ready?(counts.practice+' original practice questions available. '+(counts.mock?counts.mock+' additional mock questions. ':'')+'Full mock tests '+(Number.isSafeInteger(row.mocks)&&row.mocks>0?'are available.':'are not yet published.')):'SSC study resources could not be loaded. Try again later.';
+  const statusCopy=sourceEmpty?'SSC questions and mock tests are coming soon.':ready?(number(counts.practice)+' original practice questions available. '+(counts.mock?number(counts.mock)+' additional mock questions. ':'')+'Full mock tests '+(Number.isSafeInteger(row.mocks)&&row.mocks>0?'are available.':'are not yet published.')):'SSC study resources could not be loaded. Try again later.';
   surface.replaceChildren();surface.classList.add('ssc-workspace');surface.dataset.family='ssc';
   // Opt the ordinary study/discovery pages into the shared heading, stats
   // and action styles. Keep the practice and active mock readers untouched.

@@ -1529,8 +1529,8 @@ def verify_exam_switcher(browser):
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
             expect(page.locator(".hero-mock-series")).to_contain_text(f"{len(manifest['mocks'])} published tests")
-            expect(page.locator(".ssc-hero-description")).to_contain_text(f"{manifest['practiceQuestionCount']:,} original practice questions")
-            expect(page.locator(".ssc-hero-description")).to_contain_text(f"{manifest['mockQuestionCount']:,} additional mock questions")
+            expect(page.locator(".ssc-hero-description")).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['practiceQuestionCount'])+" original practice questions")
+            expect(page.locator(".ssc-hero-description")).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['mockQuestionCount'])+" additional mock questions")
             expect(page.locator(".ssc-hero-description")).to_contain_text("Full mock tests are available.")
             # The SSC mock card must sit below the title with a normal-width text column.
             geometry=page.evaluate("""()=>{const hero=document.querySelector('.ssc-hero'),heading=hero.querySelector('h1'),mock=hero.querySelector('.hero-mock-series'),copy=mock.querySelector('.ssc-mock-copy'),arrow=mock.querySelector('.ssc-mock-arrow'),side=hero.querySelector('.studio-hero-side'),r=e=>{const b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {heading:r(heading),hero:r(hero),mock:r(mock),copy:r(copy),arrow:r(arrow),side:r(side),children:mock.children.length,columns:getComputedStyle(mock).gridTemplateColumns}}""")
@@ -2036,8 +2036,8 @@ def verify_ssc_v2_network_and_offline(browser):
                 elif 'mocks=1' in query:
                     expect(page.locator('.ts-result')).to_contain_text('available series',timeout=30000)
                 elif query == 'exam=ssc':
-                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['practiceQuestionCount'])+' original practice questions available.',timeout=30000)
-                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['mockQuestionCount'])+' additional mock questions.',timeout=30000)
+                    expect(page.locator('#exam-main')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['practiceQuestionCount'])+' original practice questions available.',timeout=30000)
+                    expect(page.locator('#exam-main')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['mockQuestionCount'])+' additional mock questions.',timeout=30000)
                 elif 'exam=ssc' in query:
                     expect(page.locator('#exam-main')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['questionCount']),timeout=30000)
                 else:

@@ -17,7 +17,7 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
  invalid(x=>{x.practiceQuestionCount++},/totals/);invalid(x=>{x.chapters.find(c=>c.practiceCount).topics[0].practiceCount++},/counts/);
  invalid(x=>{const a=x.chapters.filter(c=>c.practiceCount>0);a[1].practiceIds[0]=a[0].practiceIds[0]},/Duplicate/);
  invalid(x=>{x.mocks[0].sections.reverse()},/section/);invalid(x=>{x.mocks[0].questionIds[0]=selected.practiceIds[0]},/Duplicate/);
- const grouped=m.mocks.find(x=>x.profileId==='mts-2025-cbe');assert.ok(grouped,'Reviewed MTS profile is required');
+ const grouped=m.mocks.find(x=>x.id==='mts-2025-cbe-mock-01');assert.ok(grouped,'Reviewed MTS profile is required');
  {
   assert.deepEqual(grouped.sections.map(x=>[x.subject,x.count]),[['quant',20],['reasoning',20],['general-awareness',25],['english',25]]);
   const f2=fixture(),md=await f2.loader.manifest(),d2=await f2.loader.mock(md,grouped.id);
@@ -27,6 +27,12 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
   invalid(x=>{x.mocks.find(z=>z.id===grouped.id).subjectPenalties[0]=1},/profile/);
   invalid(x=>{x.mocks.find(z=>z.id===grouped.id).timedWindows[0].minutes=30},/profile/);
   invalid(x=>{x.mocks.find(z=>z.id===grouped.id).timedWindows[0].subjects.reverse()},/profile/);
+ }
+ const secondMTS=m.mocks.find(x=>x.id==='mts-2025-cbe-mock-02'),thirdCHSL=m.mocks.find(x=>x.id==='chsl-2026-tier1-mock-03');assert.ok(secondMTS&&thirdCHSL,'Both newly reviewed profiles must be published in candidate');
+ for(const target of [secondMTS,thirdCHSL]){
+  const next=fixture(),meta=await next.loader.manifest(),data=await next.loader.mock(meta,target.id);
+  assert.equal(next.requests.length,1+target.sections.length);assert.deepEqual(data.mocks,[v1.mocks.find(x=>x.id===target.id)]);
+  assert.deepEqual(S.makeAttempt(data,target.id,1000,'strict').questionOrder,S.makeAttempt(v1,target.id,1000,'strict').questionOrder);
  }
  invalid(x=>{x.mocks[0].subjectPenalties=[.5,.5,.5,.5]},/profile/);
  const last=target.sections.at(-1).path.split('/').at(-1),bytes=fs.readFileSync(path.join(dir,last));
