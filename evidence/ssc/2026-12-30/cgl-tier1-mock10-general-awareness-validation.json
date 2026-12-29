@@ -1,0 +1,26 @@
+{
+  "draft": true,
+  "bank": "evidence/ssc/2026-12-30/cgl-tier1-mock10-general-awareness.json",
+  "scope": "evidence-only, no active index",
+  "count": 25,
+  "answerKeys": "BDACABDCBDABCDBADCABCDBAC",
+  "difficultyCounts": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "answerCounts": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6
+  },
+  "optionRationales": 100,
+  "baseline": {
+    "ref": "e8132876b09b2f53d724438f9fcdae1ad28b7bd9",
+    "questionCount": 2010,
+    "normalizedStemObjectiveDuplicates": 0
+  },
+  "semanticReview": "Author compared all canonical GA learning objectives and nearby numerical objectives: no unresolved repeat; independent review pending.",
+  "sourcePolicy": "Private primary source conceptual evidence, no textbook text copied, not PYQ; public projection requires separate source/link policy review."
+}
