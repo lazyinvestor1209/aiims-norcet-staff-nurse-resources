@@ -871,6 +871,8 @@ def verify_master_series(page, inventory):
         original_attempt=exam.evaluate("p=>localStorage.getItem('nursing-master-series-v1:active:'+p)",rec["path"])
         expect(card).to_have_class(re.compile("exam-clickable-card"))
         expect(card.get_by_role("button",name="Open Mock Test")).to_have_class(re.compile("exam-card-primary-link"))
+        # Programmatic focus of an article/containing workspace must not swallow the card action.
+        card.evaluate("el=>{el.tabIndex=-1}")
         if exam.viewport_size["width"]<600: card.locator(".exam-series-card-title").tap()
         else: card.locator(".exam-series-card-title").click()
         expect(exam.locator("dialog.exam-instructions[open]")).to_be_visible()

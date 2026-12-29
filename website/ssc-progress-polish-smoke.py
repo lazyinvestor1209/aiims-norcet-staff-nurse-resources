@@ -175,6 +175,7 @@ try:
                 expect(card.locator("a")).to_have_count(1)
                 expect(card.locator("[tabindex],button")).to_have_count(0)
                 assert card.locator("a").get_attribute("href")==target
+                card.evaluate("el=>{el.tabIndex=-1}")
                 if width<600: card.locator("h2").tap()
                 else: card.locator("h2").click()
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
@@ -192,6 +193,7 @@ try:
                 assert primary.get_attribute("aria-describedby")
                 target=primary.get_attribute("href")
                 assert "series="+series_id in target
+                cgl.evaluate("el=>{el.closest('main').tabIndex=-1}")
                 if width<600: cgl.locator("h2").tap()
                 else: cgl.locator("h2").click()
                 expect(page.locator(".ssc-mock-series")).to_be_visible(timeout=30000)

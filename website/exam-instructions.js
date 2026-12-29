@@ -52,7 +52,10 @@
   card.classList.add('exam-clickable-card');primary.classList.add('exam-card-primary-link');
   card.addEventListener('click',event=>{
    if(primary.disabled||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
-   if(event.target?.closest?.('a,button,input,select,textarea,label,summary,[role="button"],[role="link"],[contenteditable],[tabindex],video,audio'))return;
+   const interactive=event.target?.closest?.('a,button,input,select,textarea,label,summary,[role="button"],[role="link"],[contenteditable],[tabindex],video,audio');
+   // A deep-linked paper or its surrounding workspace may be programmatically
+   // focusable. Only controls nested inside this card suppress its primary action.
+   if(interactive&&interactive!==card&&card.contains(interactive))return;
    const selection=window.getSelection?.();
    if(selection&&!selection.isCollapsed&&selection.rangeCount&&selection.getRangeAt(0).intersectsNode(card))return;
    primary.click();
