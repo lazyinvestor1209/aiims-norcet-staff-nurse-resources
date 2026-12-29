@@ -1,0 +1,104 @@
+{
+  "status": "CANDIDATE ONLY – INDEPENDENT REVIEW REQUIRED",
+  "baseCommit": "48db37c26c432a84f965f13c36d0a1f913bb37bb",
+  "comparison": "620 exact main records, 100 M05 records at review/ssc-cgl-tier1-mock05-20261229; all 31 question files read. #901 arithmetic PR only changes explanations, no stems; no overlapping open GA practice claims reported.",
+  "syllabus": "CGL 2026 notice §13.10.2 pp30–31 verified official https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Prior CHSL 2025 official syllabus §13.10.4.1 p22 also confirms relevant subjects https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2025.pdf?mode=light#page=22; 2026 CHSL PDF not verified, no 2026 profile claimed.",
+  "sourceNotes": "Every question contains official original-source citation and independently authored scenario/options/explanations. No NCERT text, PDF, diagram or question copied. Source locators from official search results; reviewer must check content, source anchors and correctness.",
+  "audit": {
+    "corpusRows": 720,
+    "rows": 20,
+    "exactIDHits": [],
+    "exactNormalizedStemHits": [],
+    "exactNormalizedObjectiveHits": [],
+    "uniqueOptions": true,
+    "allRationales": true,
+    "answerCounts": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "difficulty": [
+      8,
+      8,
+      4
+    ],
+    "reviewedFalse": true,
+    "arithmeticIndependent": {
+      "q8": 35,
+      "q9": 120,
+      "q10": 1260,
+      "q19Minutes": 70,
+      "q19LocalTimeMinutes": 30
+    }
+  },
+  "topicAdditions": [
+    {
+      "chapterId": "ga-economy",
+      "topicId": "economic-sectors"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "public-private-sectors"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "stock-flow"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "gdp-welfare"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "demand-supply"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "capital-formation"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "price-indices"
+    },
+    {
+      "chapterId": "ga-geography",
+      "topicId": "india-location"
+    },
+    {
+      "chapterId": "ga-geography",
+      "topicId": "indian-rivers"
+    },
+    {
+      "chapterId": "ga-geography",
+      "topicId": "peninsular-plateau"
+    },
+    {
+      "chapterId": "ga-geography",
+      "topicId": "longitude-time"
+    },
+    {
+      "chapterId": "ga-geography",
+      "topicId": "physical-divisions"
+    }
+  ],
+  "sourceLocators": {
+    "sector": "NCERT Understanding Economic Development, Ch 2 p20 (classification by activity): https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=3",
+    "ownership": "NCERT Understanding Economic Development, Ch 2 p33 (public/private ownership): https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=16",
+    "stock": "NCERT Introductory Macroeconomics, Ch 2 p12 (stock, flow and net investment): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=4",
+    "tax": "NCERT Introductory Macroeconomics, Ch 5 p68 (direct and indirect taxes): https://ncert.nic.in/textbook/pdf/leec105.pdf#page=3",
+    "organised": "NCERT Understanding Economic Development, Ch 2 pp30–31 (organised/unorganised sector): https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=13",
+    "external": "NCERT Introductory Macroeconomics, Ch 2 p31, §2.5 externalities: https://ncert.nic.in/textbook/pdf/leec102.pdf#page=23",
+    "demand": "NCERT Introductory Microeconomics, Ch 2 p25, §§2.4.4–2.4.5 (complements/curve shifts): https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=18",
+    "deflator": "NCERT Introductory Macroeconomics, Ch 2 p29, §2.4 (GDP deflator): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=21",
+    "nnp": "NCERT Introductory Macroeconomics, Ch 2 p25, §2.3 (net national product at factor cost): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=17",
+    "ist": "NCERT Contemporary India-I, Ch 1 p2 (standard meridian): https://ncert.nic.in/textbook/pdf/iess101.pdf#page=2",
+    "soil": "NCERT Resources and Development, Ch 1 p7 (black and alluvial soils): https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=7",
+    "god": "NCERT Journey of a River, Ch 2 p1 (Godavari source): https://ncert.nic.in/textbook/pdf/eeev102.pdf#page=1",
+    "himal": "NCERT Contemporary India-I, Ch 2 p10 (Himalayan duns and Purvachal): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=4",
+    "plateau": "NCERT Contemporary India-I, Ch 2 p12 (Peninsular Plateau and Ghats): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6",
+    "time": "NCERT Practical Work in Geography-I, chapter on latitude, longitude and time (Hindi edition), p28 (4 minutes per degree; east ahead): https://ncert.nic.in/textbook/pdf/khgy303.pdf#page=5",
+    "geol": "NCERT India Physical Environment, Ch 2 p3 (Himalayan and Peninsular landforms/geological contrast): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3"
+  },
+  "semanticReview": "Author checked all current and M05 GA learning objectives and nearest lexical matches. Adjacent concepts retained only where the target skill differs, e.g. prior GNP from foreign income vs NNP at factor cost; Narmada mouth vs Godavari headwater; prior elapsed time across midnight vs longitude-derived local solar time. Independent reviewer still required."
+}
