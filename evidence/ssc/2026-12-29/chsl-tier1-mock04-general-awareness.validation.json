@@ -1,0 +1,58 @@
+{
+  "status": "AUTHOR_CHECK_PASS_PEER_REVIEW_PENDING",
+  "profile": "chsl-2026-tier1",
+  "mockId": "chsl-2026-tier1-mock-04",
+  "questionCount": 25,
+  "optionRationales": 100,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "answerDistribution": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6
+  },
+  "answerKey": "CADBBDACBDCBADABCDABDBACC",
+  "baseCommit": "0409f523a1b4e6ba2c66c7b087d98b5a4908f013",
+  "comparison": {
+    "activeCatalog": 1420,
+    "cpoReviewed": "47dec2462fbe78ddf28ce28cbdec6982a673b504",
+    "cglM08Reviewed": "0fc8589b4a5963d9287346bd3abe3137907e65f1",
+    "totalCompared": 1620,
+    "normalizedDuplicateMatches": 0,
+    "semanticReview": "Compared all 430 GA objectives from active/held banks and relevant cross-domain objectives. Harappan brick ratios distinct from weights, Lothal dock or Harappa excavator; Harishena authorship distinct from Ravikirti ruler and Kalhana authorship; Art30 establishment rights distinct from Art29 identity conservation; Article148(4) further office restriction distinct from removal safeguards; Panchayat election/remainder Article243E distinct from Article243D reservation; Tyndall scattering separate from reflection/refraction, isobars separate from isotope weighted mass, empirical/molecular formula distinct from reaction stoichiometry, lift apparent force equations separate from mass-invariant gravity or torque, humidity cooling/condensation and rewarming calculation distinct from parcel lapse rate. Coauthor Quant objectives received, no overlap."
+  },
+  "newTaxonomy": [
+    {
+      "chapterId": "ga-neighbours",
+      "topicId": "national-capitals",
+      "label": "Neighbouring National Capitals"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "human-capital",
+      "label": "Human Capital"
+    },
+    {
+      "chapterId": "ga-economy",
+      "topicId": "consumer-budget",
+      "label": "Consumer Budget and Choice"
+    },
+    {
+      "chapterId": "ga-science",
+      "topicId": "physics-motion",
+      "label": "Motion and Forces"
+    },
+    {
+      "chapterId": "ga-science",
+      "topicId": "chemistry-stoichiometry",
+      "label": "Chemical Formulae and Stoichiometry"
+    }
+  ],
+  "sourceNotes": "SSC CHSL 2026 official MPR mirror §13.10 pp21–22 (existing reviewed official pattern/locator; direct PDF access unavailable through web tool this turn). Item-specific primary institutional or textbook citations checked via official pages or indexed PDF excerpts. Original content, not official PYQ. Hard computations G22 12/36/3, G23 60kg/2m/s², G24 C4H8O2, G25 RH 100%/50%, independently author-solved.",
+  "independentReview": "pending",
+  "catalogMutation": false
+}
