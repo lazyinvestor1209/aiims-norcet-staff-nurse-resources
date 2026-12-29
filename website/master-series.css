@@ -186,8 +186,8 @@ main[data-screen=exam]+.series-footer{display:none}
 .top .brand{display:flex;align-items:center;gap:7px;text-align:left;min-width:0}
 .top .brand img{width:36px;height:36px;flex:0 0 36px}
 .brand-lockup{display:grid;gap:2px;min-width:0;line-height:1.12}
-.top .brand-accent{display:inline-block;margin-inline-start:.06em;color:var(--ds-action)}
-html[data-theme=dark] .top .brand-accent{color:var(--ds-action)}
+.top .brand-accent{display:inline-block;margin-inline-start:.06em;color:var(--sarkaripe-brand-blue,#635bff)}
+html[data-theme=dark] .top .brand-accent{color:var(--sarkaripe-brand-blue,#635bff)}
 .theme-slot{min-width:0;flex:0 1 auto;display:flex;align-items:center;justify-content:flex-end}
 .theme-slot .theme-preset-control select{min-height:44px;min-width:92px;max-width:135px}
 @media(max-width:650px){
@@ -210,8 +210,8 @@ html[data-theme=dark] .top .brand-accent{color:var(--ds-action)}
  * screen and explicit Save and leave action. No saved attempt state is changed. */
 .studio-react .master-series-page .master-topbar{z-index:50}
 .studio-react .master-series-page .master-topbar .brand{font-size:18px;text-decoration:none;line-height:1.1}
-.studio-react .master-series-page .master-topbar .brand-accent{display:inline-block;margin-inline-start:.06em;color:var(--ds-action)}
-html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:var(--ds-action)}
+.studio-react .master-series-page .master-topbar .brand-accent{display:inline-block;margin-inline-start:.06em;color:var(--sarkaripe-brand-blue,#635bff)}
+html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:var(--sarkaripe-brand-blue,#635bff)}
 .studio-react .master-series-page .master-topbar .brand small{font-size:9px;letter-spacing:.12em}
 .master-series-page .master-find{text-decoration:none;min-width:136px}
 .master-skip{position:fixed;top:8px;left:8px;z-index:100;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);transform:translateY(-180%)}

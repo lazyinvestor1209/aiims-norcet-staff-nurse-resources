@@ -1,10 +1,17 @@
+/* Shared SarkariPe brand colors are independent of exam and theme action colors. */
+:root { --sarkaripe-brand-blue:#635bff; }
+:root[data-theme="dark"] { --sarkaripe-brand-blue:#8abaff; }
+@media(prefers-color-scheme:dark) {
+  :root:not([data-theme]) { --sarkaripe-brand-blue:#8abaff; }
+}
+.brand-accent { color:var(--sarkaripe-brand-blue); }
 /* Shared community footer. No change to global navigation, theme, or exam controls. */
 footer.sarkaripe-footer {
   display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
   gap:4px 16px; border-top:1px solid var(--border,rgba(15,23,42,.12)); font-size:12px;
 }
 footer.sarkaripe-footer .footer-brand-line { line-height:1.5; }
-footer.sarkaripe-footer .footer-wordmark .brand-accent { color:var(--ds-action,var(--sarkaripe-brand-blue,#635bff)); }
+footer.sarkaripe-footer .footer-wordmark .brand-accent { color:var(--sarkaripe-brand-blue); }
 footer.sarkaripe-footer .site-policy-links, .site-community-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 14px; }
 footer.sarkaripe-footer a, .site-community-links a, #home .home-community-links a {
   display:inline-flex; align-items:center; gap:5px; min-height:44px; text-decoration:none;

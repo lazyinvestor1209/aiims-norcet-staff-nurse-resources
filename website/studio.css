@@ -9,7 +9,7 @@ body{background-image:none}
 .studio-react .topbar-inner.studio-topbar-inner{height:var(--studio-top);min-height:var(--studio-top);max-width:none;display:flex;gap:16px;align-items:center;padding:0 24px;margin:0}
 .studio-react .brand{display:flex;gap:10px;align-items:center;white-space:nowrap;color:var(--ink);font-size:16px;letter-spacing:-.045em;flex:none}
 .studio-react .brand-mark{height:40px;width:40px;display:grid;place-items:center;background:var(--studio-hero);color:#fff;border-radius:12px}
-.studio-react .brand-accent{color:var(--ink)}
+.studio-react .brand-accent{color:var(--sarkaripe-brand-blue,#635bff)}
 .studio-react .brand small{display:block;font-size:9px;line-height:1.05;letter-spacing:.2em;color:var(--muted);margin-top:3px}
 .studio-react .studio-rail-toggle,.studio-react .studio-find{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:10px;box-shadow:none;padding:0 12px;cursor:pointer}
 .studio-react .studio-rail-toggle{width:44px;padding:0;flex:none}
@@ -593,11 +593,9 @@ html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wr
 #home .hero-mock-series:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
 /* Scalable SarkariPe identity: parent wordmark and a separate exam context. */
-:root{--sarkaripe-brand-blue:var(--ds-action,var(--theme-action,#635bff))}
-:root[data-theme="dark"]{--sarkaripe-brand-blue:var(--ds-action,var(--theme-action,#a7ceff))}
 .topbar .brand .brand-mark,.studio-react .brand-mark{background:none;box-shadow:none;display:grid;place-items:center;flex:none;padding:0;overflow:hidden}
 .topbar .brand-mark img{width:100%;height:100%;display:block;object-fit:contain}
-.topbar .brand .brand-accent,.studio-react .brand-accent,.footer-wordmark .brand-accent,.policy-brand .brand-accent{color:var(--sarkaripe-brand-blue)}
+.topbar .brand .brand-accent,.studio-react .brand-accent,.footer-wordmark .brand-accent,.policy-brand .brand-accent{color:var(--sarkaripe-brand-blue,#635bff)}
 .footer-context{font-weight:600;color:var(--muted)}
 .policy-brand{display:inline-flex;align-items:center;gap:7px;min-height:44px}
 .policy-brand img{display:block;flex:none;width:32px;height:32px}

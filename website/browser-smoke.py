@@ -283,7 +283,8 @@ def verify_compact_challenges(page):
     expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
     brand=page.locator(".topbar .brand")
     assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
-    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta'),'::before').backgroundColor")
+    assert brand.locator(".brand-accent").evaluate("e=>e.textContent==='Pe' && getComputedStyle(e).color===(document.documentElement.dataset.theme==='dark'?'rgb(138, 186, 255)':'rgb(99, 91, 255)')"), "Pe uses the fixed brand color, not the theme action color"
+    assert page.locator("footer .footer-wordmark .brand-accent").evaluate("e=>e.textContent==='Pe' && getComputedStyle(e).color===(document.documentElement.dataset.theme==='dark'?'rgb(138, 186, 255)':'rgb(99, 91, 255)')")
     primary=page.locator("#home .hero-actions .cta")
     assert primary.evaluate("e=>{const s=getComputedStyle(e,'::before');return e.getBoundingClientRect().height>=44&&getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'&&s.top==='6px'&&s.bottom==='6px'}")
     daily=page.locator("#daily-study")
