@@ -13,7 +13,7 @@ on:
     - cron: '30 7 * * *'
     - cron: '30 12 * * *'
     # One-time test, date-bound in Python; remove after both results.
-    - cron: '*/5 2-4 29 12 *'
+    - cron: '30 3 29 12 *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -122,7 +122,7 @@ jobs:
         run: /usr/bin/python3 social_carousel/recovery_event.py
 
   cron-test-gate:
-    if: github.event_name == 'schedule' && github.event.schedule == '*/5 2-4 29 12 *' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources'
+    if: ((github.event_name == 'schedule' && github.event.schedule == '30 3 29 12 *') || (github.event_name == 'issue_comment' && github.event.issue.number == 894 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER' && github.event.comment.body == 'recover-automatic-carousel-test-nursing 2026-12-29 sarkaripe-dual-01')) && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions:
@@ -143,7 +143,7 @@ jobs:
 
   publish:
     needs: [preview, recovery-gate, cron-test-gate]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (github.event.schedule != '*/5 2-4 29 12 *' || (needs.cron-test-gate.result == 'success' && needs.cron-test-gate.outputs.ready == 'true')) && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (github.event.schedule != '30 3 29 12 *' || (needs.cron-test-gate.result == 'success' && needs.cron-test-gate.outputs.ready == 'true')) && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && ((needs.cron-test-gate.result == 'success' && needs.cron-test-gate.outputs.ready == 'true') || (needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once'))) && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
@@ -166,7 +166,7 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_CRON: ${{ github.event.schedule }}
-          CRON_TEST_READ_TOKEN: ${{ github.event.schedule == '*/5 2-4 29 12 *' && github.token || '' }}
+          CRON_TEST_READ_TOKEN: ${{ (github.event.schedule == '30 3 29 12 *' || github.event.issue.number == 894) && github.token || '' }}
           IG_GEMINI_ENABLED: ${{ vars.IG_GEMINI_ENABLED }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: /usr/bin/python3 social_carousel/publisher.py

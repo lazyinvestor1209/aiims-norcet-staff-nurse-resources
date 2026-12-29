@@ -494,6 +494,8 @@ def authorized_carousel(now):
         if os.environ.get("IG_CRON")==TEST_CRON:return authorize_test("nursing",now)
         return slot_for(now,os.environ.get("IG_CRON",""))
     if event=="issue_comment":
+        from temporary_cron_test import is_backup_event, authorize as authorize_test
+        if is_backup_event("nursing"):return authorize_test("nursing",now)
         mode,h=event_mode(now)
         if mode=="manual_once":
             # Validator pins date/window, owner, fresh immutable comment and run attempt.
@@ -562,7 +564,7 @@ def main():
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
         if slot=="2026-12-29-cron-test-nursing":
-            entry.update(trigger="extra_cron_test",github_run_id=os.environ["GITHUB_RUN_ID"])
+            entry.update(trigger="extra_cron_recovery" if os.environ.get("GITHUB_EVENT_NAME")=="issue_comment" else "extra_cron_test",github_run_id=os.environ["GITHUB_RUN_ID"])
         if slot=="manual-carousel-2026-12-29":
             entry["manual_once"]=True
             entry["manual_date"]="2026-12-29"
