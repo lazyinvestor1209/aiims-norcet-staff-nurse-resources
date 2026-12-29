@@ -492,6 +492,9 @@ def authorized_carousel(now):
     if event=="schedule": return slot_for(now,os.environ.get("IG_CRON",""))
     if event=="issue_comment":
         mode,h=event_mode(now)
+        if mode=="manual_once":
+            # Validator pins date/window, owner, fresh immutable comment and run attempt.
+            return "manual-carousel-2026-12-29", 13
         if mode!="recover": raise RuntimeError("Probe cannot publish.")
         return slot_for(now,next((c for c,hh in CRONS.items() if hh==h),None))
     raise RuntimeError("Live carousel requires schedule or fresh owner recovery.")
@@ -555,6 +558,9 @@ def main():
         if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
+        if slot=="manual-carousel-2026-12-29":
+            entry["manual_once"]=True
+            entry["manual_date"]="2026-12-29"
         state.data["slots"][slot]=entry
         if chosen: remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")

@@ -35,10 +35,15 @@ def validate(payload, now, environ):
             or type(comment.get("id")) is not int or comment["id"] <= 0):
         raise ValueError("Recovery event authorization rejected.")
     body = comment.get("body")
-    match = re.fullmatch(r"(probe|recover) ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|13|18)", body) if isinstance(body, str) else None
-    if match is None:
-        raise ValueError("Recovery command rejected.")
-    mode, date_text, hour_text = match.groups()
+    # One-time owner-requested standalone carousel; never occupies a nominal slot.
+    manual = body == "manual-carousel 2026-12-29"
+    if manual:
+        mode, date_text, hour_text = "manual_once", "2026-12-29", "13"
+    else:
+        match = re.fullmatch(r"(probe|recover) ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|13|18)", body) if isinstance(body, str) else None
+        if match is None:
+            raise ValueError("Recovery command rejected.")
+        mode, date_text, hour_text = match.groups()
     try:
         day = dt.date.fromisoformat(date_text)
         hour = int(hour_text)
@@ -55,8 +60,9 @@ def validate(payload, now, environ):
     except (TypeError, ValueError):
         raise ValueError("Recovery comment timestamp rejected.") from None
     local = now.astimezone(TZ)
-    start = dt.datetime.combine(day, dt.time(hour), tzinfo=TZ)
-    if local.date() != day or not 0 <= (local-start).total_seconds() <= (45 if hour==6 else 90)*60 or not 0 <= elapsed <= 10*60:
+    start = dt.datetime.combine(day, dt.time(7,25) if manual else dt.time(hour), tzinfo=TZ)
+    window = 125*60 if manual else (45 if hour==6 else 90)*60
+    if local.date() != day or not 0 <= (local-start).total_seconds() <= window or not 0 <= elapsed <= 10*60:
         raise ValueError("Recovery event outside authorized time window.")
     return mode, hour
 

@@ -121,7 +121,7 @@ jobs:
 
   publish:
     needs: [preview, recovery-gate]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && needs.recovery-gate.outputs.mode == 'recover' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
