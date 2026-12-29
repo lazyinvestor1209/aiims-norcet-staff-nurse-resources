@@ -1537,6 +1537,7 @@ def verify_exam_switcher(browser):
             expect(cards).to_have_count(19)
             assert cards.evaluate_all("els=>new Set(els.map(e=>new URL(e.href).searchParams.get('chapter'))).size===19 && els.every(e=>new URL(e.href).searchParams.get('exam')==='ssc')")
             assert page.locator("#library .study-area-panel").evaluate_all("els=>els.every(e=>e.open)")
+            assert page.locator("#library .study-area-panel>summary").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().right-e.querySelector(\".group-count\").getBoundingClientRect().right<=55)"), "Study-area counts should align to the right"
             assert page.evaluate("""()=>{const h=document.querySelector('.ssc-library-heading'),copy=h.firstElementChild,b=h.getBoundingClientRect(),c=copy.getBoundingClientRect();return c.left-b.left>=6}"""), "SSC chapter heading needs a readable gutter"
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"), "SSC chapter library overflow"
             assert page.locator("#library .ssc-library-grid").evaluate_all("els=>els.every(e=>{const n=getComputedStyle(e).gridTemplateColumns.split(' ').length;return n===(innerWidth<=700?1:2)})"), "SSC chapter grid does not match Nursing breakpoints"
@@ -2486,6 +2487,7 @@ try:
         assert __import__("urllib.parse",fromlist=["parse_qs"]).parse_qs(__import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(page.url).query)["library"]==["1"]
         expect(cards).to_have_count(count,timeout=30000)
         expect(page.locator("#library #library-overview")).to_be_visible()
+        expect(page.locator("#library .library-deck-title")).to_have_text("Staff Nurse chapter library")
         totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
         kinds=("mcq","mock","pyq","imported","embedded")
         expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds)))
