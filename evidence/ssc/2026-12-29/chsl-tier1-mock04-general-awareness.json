@@ -455,19 +455,19 @@
     "difficulty": "medium",
     "text": "Suppose output and taxable household income fall in a recession. The proportional income tax rate stays unchanged, so household tax payments also fall without a new government decision. Why does this operate as an automatic stabiliser?",
     "options": [
-      "Disposable income falls less than gross income, moderating the fall in consumer spending",
+      "Disposable income falls by a smaller absolute amount than gross income, moderating the fall in consumer spending",
       "The unchanged rate means total tax income cannot change",
       "Tax payments rise as household income falls, reinforcing the downturn",
       "It requires Parliament to approve an entirely new tax rule each time income changes"
     ],
     "answer": 0,
     "optionRationales": [
-      "An unchanged proportional tax rate applies to a smaller income base. Lower tax payments cushion the decrease in disposable income and can moderate the decline in spending.",
+      "An unchanged proportional tax rate applies to a smaller income base. Lower tax payments cushion the decrease in disposable income: its absolute fall is smaller than the fall in gross income, although the percentage changes can be equal. This can moderate the decline in spending.",
       "An unchanged tax rate does not imply fixed tax revenue. Revenue changes when taxable income changes.",
       "With proportional income tax, lower taxable income leads to lower payments, not higher payments at the same rate.",
       "The adjustment occurs under an existing tax rule without a fresh decision. That is why it is automatic rather than discretionary."
     ],
-    "rationale": "A. Correct. An unchanged proportional tax rate applies to a smaller income base. Lower tax payments cushion the decrease in disposable income and can moderate the decline in spending.\n\nB. Incorrect. An unchanged tax rate does not imply fixed tax revenue. Revenue changes when taxable income changes.\n\nC. Incorrect. With proportional income tax, lower taxable income leads to lower payments, not higher payments at the same rate.\n\nD. Incorrect. The adjustment occurs under an existing tax rule without a fresh decision. That is why it is automatic rather than discretionary.",
+    "rationale": "A. Correct. An unchanged proportional tax rate applies to a smaller income base. Lower tax payments cushion the decrease in disposable income: its absolute fall is smaller than the fall in gross income, although the percentage changes can be equal. This can moderate the decline in spending.\n\nB. Incorrect. An unchanged tax rate does not imply fixed tax revenue. Revenue changes when taxable income changes.\n\nC. Incorrect. With proportional income tax, lower taxable income leads to lower payments, not higher payments at the same rate.\n\nD. Incorrect. The adjustment occurs under an existing tax rule without a fresh decision. That is why it is automatic rather than discretionary.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -695,7 +695,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Introductory Microeconomics, consumer budget equations and slope, printed p17 PDF p10: https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=10. Author source and solution review complete; independent review pending."
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Introductory Microeconomics, consumer budget equations and slope, printed pp16–17 PDF pp9–10: https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=9 and https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=10. Author source and solution review complete; independent review pending."
     },
     "examProfiles": [
       "chsl-2026-tier1"
@@ -773,7 +773,7 @@
     "topicId": "atmospheric-processes",
     "objective": "Calculate relative humidity after saturation by cooling and rewarming without evaporating condensate",
     "difficulty": "difficult",
-    "text": "An air parcel initially has relative humidity 45% and saturation vapour pressure 40 hPa. At constant total pressure it cools until the saturation vapour pressure is 15 hPa; excess vapour condenses and the liquid is removed. It is then warmed without gaining or losing water vapour until saturation vapour pressure becomes 30 hPa. Assuming equilibrium, what are its relative humidities just after condensation and after warming?",
+    "text": "An air parcel initially has relative humidity 45% and saturation vapour pressure 40 hPa. At constant total pressure it cools until the saturation vapour pressure is 15 hPa; excess vapour condenses and the liquid is removed. It is then warmed at the same total pressure without gaining or losing water vapour until saturation vapour pressure becomes 30 hPa. Assuming equilibrium, what are its relative humidities just after condensation and after warming?",
     "options": [
       "120% and 60%",
       "100% and 60%",
