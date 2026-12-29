@@ -51,8 +51,9 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
    no media or ledger writes. Success marker: EXAMS_ACCOUNT_VERIFIED.
 4. Run **verify-gemini** for slots 6, 10, 14, 18 as needed; requires live approved Gemini draft. An exact-main push with [exams-gemini-check] in the commit message also performs a read-only slot-6 verification without an Instagram token. Fixed EXAMS_GEMINI_DRAFT/REVIEW/FINAL categories report safe HTTP, schema, numeric, review and layout failures. At most four API calls across primary, alternate and review; no raw responses/credentials.
    **preview** creates reviewed-bank artifacts without credentials. Inspect before enabling.
-5. `EXAMS_IG_PUBLISH_ENABLED=true` enables scheduled publishing only, `false` pauses.
-   No manual live publish mode. `EXAMS_GEMINI_ENABLED=false` disables AI, not reviewed fallback.
+5. EXAMS_IG_PUBLISH_ENABLED=true enables scheduled and approved owner-gated recovery publishing, false pauses.
+   Native schedule remains unchanged. The owner may recover only the exact same nominal slot, within 90 minutes, by creating the fixed command `exams-recover YYYY-MM-DD HH` (HH is 06, 10, 14 or 18) on locked issue #886. Fresh, unchanged owner comment and first run only; native and recovery share the same ledger key and concurrency. No recovery of an expired slot.
+   One exceptional owner command `exams-publish-now 2026-12-29` on that issue may publish one extra six-slide carousel between 07:25 and 09:30 IST that day, under a dedicated one-time ledger key. It expires permanently after that window; it does not replace or advance a nominal slot. Workflow dispatch remains preview/verification only. `EXAMS_GEMINI_ENABLED=false` disables AI, not reviewed fallback.
 6. Exact-current-main, account identity and quota checked before drafting, repeated before
    reservation and again before publishing intent. Single separate concurrency group,
    separate ledger and media refs; never auto-retry ambiguous or unverified publication.
