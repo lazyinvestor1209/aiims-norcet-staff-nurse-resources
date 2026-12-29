@@ -1,5 +1,6 @@
 """Inspect native public study pages in the packaged candidate (no deployment)."""
 from functools import partial
+import json
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
@@ -58,6 +59,50 @@ def check_page(page, width, route, canonical):
             assert card.evaluate("(el)=>getComputedStyle(el).transform") != "none", route
 
 
+def check_mobile_lab(browser, base):
+    # Cold mobile lab observations, not Google field Core Web Vitals or a
+    # claim about actual 4G connections. Capture measured values from Chromium.
+    for target, canonical in (
+        ("/nursing/nursing-foundations/", ORIGIN + "/nursing/nursing-foundations/"),
+        ("/ssc/", ORIGIN + "/ssc/"),
+        ("/index.html?exam=nursing", ORIGIN + "/?exam=nursing"),
+        ("/exams.html?exam=all", ORIGIN + "/exams?exam=all"),
+    ):
+        context = browser.new_context(viewport={"width":360, "height":800}, is_mobile=True, has_touch=True)
+        context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
+        page = context.new_page()
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.add_init_script("""(() => {
+          window.__lab = {cls:0,lcp:null};
+          new PerformanceObserver(list => {
+            for (const e of list.getEntries()) if (!e.hadRecentInput) window.__lab.cls += e.value;
+          }).observe({type:'layout-shift',buffered:true});
+          new PerformanceObserver(list => {
+            for (const e of list.getEntries()) window.__lab.lcp = e.startTime;
+          }).observe({type:'largest-contentful-paint',buffered:true});
+        })()""")
+        cdp = context.new_cdp_session(page)
+        cdp.send("Network.enable")
+        cdp.send("Network.setCacheDisabled", {"cacheDisabled":True})
+        cdp.send("Network.emulateNetworkConditions", {"offline":False,"latency":150,
+            "downloadThroughput":200000,"uploadThroughput":93750,"connectionType":"cellular4g"})
+        response = page.goto(base+target, wait_until="load", timeout=90000)
+        assert response and response.status == 200, target
+        page.wait_for_function("!document.documentElement.dataset.workspaceBoot && document.querySelector('main')", timeout=30000)
+        page.locator("h1:visible").first.wait_for(state="visible", timeout=30000)
+        assert page.locator("h1:visible").count() == 1, target
+        assert page.locator("link[rel=canonical]").count() == 1, target
+        assert page.locator("link[rel=canonical]").get_attribute("href") == canonical, target
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), target
+        page.wait_for_timeout(1000)
+        measured = page.evaluate("""() => ({...window.__lab, load:performance.getEntriesByType('navigation')[0].loadEventEnd})""")
+        print("360px simulated 4G lab", target, json.dumps(measured), flush=True)
+        assert not errors, (target, errors)
+        assert measured["cls"] <= 0.1, (target, measured)
+        context.close()
+
+
 def main():
     locs = [node.text for node in ET.parse(ROOT/"sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     ss = [url for url in locs if url.startswith(ORIGIN + "/ssc/")]
@@ -107,6 +152,7 @@ def main():
                     assert link.get_attribute("href") == href and link.bounding_box()["height"] >= 44
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 context.close()
+            check_mobile_lab(browser, base)
             browser.close()
     finally:
         server.shutdown()
