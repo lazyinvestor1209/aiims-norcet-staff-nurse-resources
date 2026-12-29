@@ -307,7 +307,10 @@ class ExamsTests(unittest.TestCase):
         self.assertNotIn("verify-existing-token",wf)
         self.assertEqual(wf.count("secrets.EXAMS_IG_ACCESS_TOKEN"),2)
         self.assertNotIn("secrets[",wf)
-        self.assertNotIn("issue_comment:",wf)
+        self.assertIn("issue_comment:",wf)
+        self.assertIn("github.event.issue.number == 886",wf)
+        self.assertIn("needs.owner-gate.result == 'success'",wf)
+        self.assertIn("needs: [owner-gate]",wf)
         self.assertNotIn("pull_request_target:",wf)
         self.assertNotIn("secrets.IG_ACCESS_TOKEN",wf) # exact selected secret through indexed access
         self.assertEqual(wf.count("secrets.EXAMS_GEMINI_API_KEY"),2)
