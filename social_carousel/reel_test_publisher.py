@@ -4,6 +4,7 @@ Source and renderer are pinned/reviewed. Only the owner issue event can reach
 the live code. Shared ledger reserves identity and intent before one publish
 call. Uncertain outcomes retain evidence; never automatically retry.
 """
+import nursing_brand as nursing
 import argparse
 import datetime as dt
 from fractions import Fraction
@@ -217,9 +218,9 @@ def verified_reel_permalink(meta,user,media_id):
     url=parse.urlsplit(link)
     owner=result.get("owner",{}).get("id")
     username=result.get("username")
-    owner_ok=(str(owner)==user or isinstance(username,str) and username.lower()==ACCOUNT)
+    owner_ok=(str(owner)==user or isinstance(username,str) and username.lower()==nursing.current_username())
     if owner is not None and str(owner)!=user: owner_ok=False
-    if username is not None and (not isinstance(username,str) or username.lower()!=ACCOUNT): owner_ok=False
+    if username is not None and (not isinstance(username,str) or username.lower()!=nursing.current_username()): owner_ok=False
     if (str(result.get("id",""))!=media_id or result.get("media_type")!="VIDEO"
             or result.get("media_product_type","REELS")!="REELS" or not owner_ok
             or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com")

@@ -128,18 +128,29 @@ class TestPublisher(unittest.TestCase):
             path.write_text(SAMPLE.replace("https://example.gov.in/test.pdf","https://example.com/test"))
             self.assertEqual(extract(path,root),[])
     def test_account_guard(self):
-        api=Meta("fake-secret",user_id="123")
-        self.assertEqual(api.base,"https://graph.facebook.com/v25.0/")
-        correct={"username":"sarkaripe.nursing","id":"123"}
-        with patch.object(api,"call",return_value=correct) as call:
-            self.assertEqual(api.verify(),"123")
-            call.assert_called_once_with("123",{"fields":"id,username"})
-        for wrong in ({"username":"wrong","id":"123"},{"username":"sarkaripe.nursing","id":"456"},
-                      {"username":None,"id":"123"}):
-            with patch.object(api,"call",return_value=wrong) as call:
-                with self.assertRaisesRegex(RuntimeError,"Token is not for"):
-                    api.verify()
-                call.assert_called_once_with("123",{"fields":"id,username"})
+        import nursing_brand as nursing
+        account_id=nursing.ACCOUNT_ID
+        for name in (nursing.LEGACY_USERNAME,nursing.NEW_USERNAME):
+            with patch.object(nursing,"_verified_username",None):
+                api=Meta("fake-secret",user_id=account_id)
+                self.assertEqual(api.base,"https://graph.facebook.com/v25.0/")
+                correct={"username":name,"id":account_id}
+                with patch.object(api,"call",return_value=correct) as call:
+                    self.assertEqual(api.verify(),account_id)
+                    self.assertEqual(nursing.handle(),"@"+name)
+                    call.assert_called_once_with(account_id,{"fields":"id,username"})
+                for wrong in ({"username":"wrong","id":account_id},
+                              {"username":name,"id":"456"},
+                              {"username":None,"id":account_id}):
+                    with patch.object(api,"call",return_value=wrong) as call:
+                        with self.assertRaisesRegex(RuntimeError,"Token is not for"):
+                            api.verify()
+                        call.assert_called_once_with(account_id,{"fields":"id,username"})
+                other=nursing.NEW_USERNAME if name==nursing.LEGACY_USERNAME else nursing.LEGACY_USERNAME
+                with patch.object(api,"call",return_value={"id":account_id,"username":other}):
+                    with self.assertRaisesRegex(RuntimeError,"username changed mid-run"):
+                        api.verify()
+                self.assertEqual(nursing.handle(),"@"+name)
         with self.assertRaises(RuntimeError): Meta("","v23.0")
         with self.assertRaises(RuntimeError): Meta("fake-secret",user_id="not-an-id")
     def test_explicit_nursing_id_required_before_network_and_media(self):
@@ -147,7 +158,7 @@ class TestPublisher(unittest.TestCase):
         context={"GITHUB_REF":"refs/heads/main","GITHUB_EVENT_NAME":"workflow_dispatch",
                  "GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources",
                  "IG_ACCESS_TOKEN":"synthetic-token"}
-        for bad in ("","not-numeric","0","123 ","１２３","1/2"):
+        for bad in ("","not-numeric","0","123 ","１２３","1/2","123","17841476010893269"):
             with patch.dict(os.environ,{**context,"IG_USER_ID":bad},clear=True),patch("publisher.request.build_opener") as network:
                 with self.assertRaisesRegex(RuntimeError,"IG_USER_ID"):
                     connected_meta()
@@ -164,11 +175,12 @@ class TestPublisher(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError,"IG_USER_ID"):api.verify()
             call.assert_not_called()
     def test_live_wrong_account_stops_before_carousel_render(self):
-        api=Meta("fake-secret",user_id="123")
-        with patch.dict(os.environ,{"GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources"}),patch.object(sys,"argv",["publisher.py"]),patch("publisher.authorized_carousel",return_value=("2026-12-29-06",6)),patch("publisher.load_bank",return_value=[]),patch("publisher.check_carousel_checkout"),patch("publisher.State") as state,patch("publisher.test_confirmed",return_value=True),patch("publisher.unresolved_publication",return_value=False),patch("publisher.existing_slot",return_value=None),patch("publisher.connected_meta",return_value=api),patch.object(api,"call",return_value={"id":"123","username":"wrong"}) as call,patch("publisher.prepare_slot") as render,patch("publisher.TemporaryMedia") as media:
+        from nursing_brand import ACCOUNT_ID
+        api=Meta("fake-secret",user_id=ACCOUNT_ID)
+        with patch.dict(os.environ,{"GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources"}),patch.object(sys,"argv",["publisher.py"]),patch("publisher.authorized_carousel",return_value=("2026-12-29-06",6)),patch("publisher.load_bank",return_value=[]),patch("publisher.check_carousel_checkout"),patch("publisher.State") as state,patch("publisher.test_confirmed",return_value=True),patch("publisher.unresolved_publication",return_value=False),patch("publisher.existing_slot",return_value=None),patch("publisher.connected_meta",return_value=api),patch.object(api,"call",return_value={"id":ACCOUNT_ID,"username":"wrong"}) as call,patch("publisher.prepare_slot") as render,patch("publisher.TemporaryMedia") as media:
             with self.assertRaisesRegex(RuntimeError,"Token is not for"):
                 main()
-            call.assert_called_once_with("123",{"fields":"id,username"})
+            call.assert_called_once_with(ACCOUNT_ID,{"fields":"id,username"})
             render.assert_not_called();media.assert_not_called()
             state.return_value.save.assert_not_called()
     def test_recheck_rejects_account_change_before_quota(self):

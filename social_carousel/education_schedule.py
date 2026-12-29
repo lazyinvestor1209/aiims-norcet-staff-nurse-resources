@@ -5,6 +5,7 @@ schematics, not exam images, and all revision cards are source-linked teaching.
 from pathlib import Path
 from PIL import ImageDraw
 import approved_template as theme
+import nursing_brand as nursing
 from concept_lessons import LESSONS, render_lesson, lesson_caption, _fitted
 from question_bank import normalized_stem
 from education_visual_reserve import VISUAL_ADDITIONS, draw_extra
@@ -109,9 +110,9 @@ def _revision_caption(lesson):
             "Five key concepts with practical nursing examples and short memory cues. "
             f"Comment one key point about {lesson['topic']} that you will remember. Save the full lesson for revision.\n\n"
             f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-            "Free nursing practice: https://sarkaripe.pages.dev/ (link in bio)\n"
+            f"Free nursing practice: {nursing.URL} (link in bio). Follow {nursing.handle()}.\n"
             "Telegram: https://t.me/sarkaripenursing\n"
-            "#NORCET #StaffNurse #NursingRevision #SarkariPeNursing")
+            "#NORCET #StaffNurse #NursingRevision " + nursing.HASHTAG)
 
 # The visual concepts are separate original lessons, not recycled questions.
 VISUAL_LESSONS=(
@@ -208,9 +209,9 @@ def _visual_caption(lesson):
             "Five illustrated teaching cards with simple labels and memory cues. "
             f"Comment which detail about {lesson['topic']} helps you remember the concept. Original educational schematics, not exam images or diagnostic illustrations.\n\n"
             f"Educational source: {lesson['source_name']}\n{links}\n\n"
-            "Free nursing practice: https://sarkaripe.pages.dev/ (link in bio)\n"
+            f"Free nursing practice: {nursing.URL} (link in bio). Follow {nursing.handle()}.\n"
             "Telegram: https://t.me/sarkaripenursing\n"
-            "#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing")
+            "#NORCET #StaffNurse #NursingConcepts " + nursing.HASHTAG)
 
 def _eligible_pair(q,ledger,bank,near_duplicate,historical_stems,allow_slot=None):
     from verified_pyq import ROWS

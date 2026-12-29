@@ -5,6 +5,7 @@ approved brand primitives. Each lesson has a stable ID and an authoritative
 source. The final generic promotion is appended by the caller.
 """
 import approved_template as theme
+import nursing_brand as nursing
 from PIL import ImageDraw
 
 # Each tuple contains title, two or three linked visual nodes, explanation,
@@ -211,6 +212,6 @@ def lesson_caption(lesson):
             "Five simple visual steps to understand this topic. No quiz today in this lesson. "
             f"Comment one key point about {lesson['topic']} you learned. Save it for revision and share with a study friend.\n\n"
             f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-            "Free practice and mock tests: https://sarkaripe.pages.dev/ (link in bio)\n"
+            f"Free practice and mock tests: {nursing.URL} (link in bio). Follow {nursing.handle()}.\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"
-            "#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing")
+            "#NORCET #StaffNurse #NursingConcepts " + nursing.HASHTAG)

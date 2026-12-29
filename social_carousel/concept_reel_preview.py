@@ -2,6 +2,7 @@
 import argparse, datetime as dt, hashlib, json, math, subprocess, wave
 from array import array
 from pathlib import Path
+import nursing_brand as nursing
 from PIL import ImageDraw
 import reel_preview as design
 from publisher import fresh_state
@@ -166,8 +167,8 @@ def concept_caption(lesson):
     return (f"Nursing concept revision | {lesson['topic']}\n\n"
              +"\n".join(f"{i+1}. {card[0]}: {card[2]}" for i,card in enumerate(lesson["cards"]))
              +f"\n\nEducational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-             +f"Comment one key point about {lesson['topic']} you will remember. Save and share with a study friend. Follow @sarkaripe.nursing. Free practice: sarkaripe.pages.dev (link in bio).\n"
-             +"#NORCET #NursingConcepts #StaffNurse #SarkariPeNursing\n")
+             +f"Comment one key point about {lesson['topic']} you will remember. Save and share with a study friend. Follow {nursing.handle()}. Free practice: {nursing.URL} (link in bio).\n"
+             +"#NORCET #NursingConcepts #StaffNurse " + nursing.HASHTAG + "\n")
 
 
 def render_concept_reel(output,root=ROOT,ledger=None,day=None,lesson=None,draft=None):

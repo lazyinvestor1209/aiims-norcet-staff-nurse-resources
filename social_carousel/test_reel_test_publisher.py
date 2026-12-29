@@ -97,6 +97,20 @@ class SourceAndMetaTests(unittest.TestCase):
         self.assertEqual(p.verified_reel_permalink(meta,"9","123"),good["permalink"])
         self.assertEqual(meta.call.call_count,2)
 
+    def test_verified_reel_accepts_renamed_same_account(self):
+        import nursing_brand as nursing
+        id=nursing.ACCOUNT_ID
+        good={"id":"123","media_type":"VIDEO","media_product_type":"REELS",
+              "owner":{"id":id},"username":nursing.NEW_USERNAME,
+              "permalink":"https://www.instagram.com/reel/AB_c-9/"}
+        with patch.object(nursing,"_verified_username",nursing.NEW_USERNAME):
+            meta=Mock();meta.call.return_value=good
+            self.assertEqual(p.verified_reel_permalink(meta,id,"123"),good["permalink"])
+            for changed in ({"username":nursing.LEGACY_USERNAME},{"owner":{"id":"456"}}):
+                meta.call.return_value={**good,**changed}
+                with self.assertRaises(RuntimeError):
+                    p.verified_reel_permalink(meta,id,"123")
+
 class StateStub:
     def __init__(self):
         self.data=fresh_state()
