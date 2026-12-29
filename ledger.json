@@ -31,6 +31,27 @@
       "trigger": "launch_now",
       "verified_at": "2026-12-28T19:21:19.602378+00:00"
     },
+    "2026-12-29-1000": {
+      "asset_sha256": {
+        "cover.jpg": "32f7860e6f22d32bb0907deb1666e6562fa14eb7eb6b4c78af02128a640de972",
+        "reel.mp4": "4646740d0e5c5f2a16ec368dd24c256a5da6ace516665be10b25b4fd8f2c00b6"
+      },
+      "kind": "concept_reel",
+      "questions": [
+        "math-percent-84"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Percentage": [
+          "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2825-09-2024%29-shift-2.pdf"
+        ]
+      },
+      "topics": [
+        "Percentage"
+      ],
+      "trigger": "owner_recovery"
+    },
     "2026-12-29-cron-test-exams": {
       "creation_id": "17891028210533697",
       "github_run_id": "52443842675",
@@ -101,7 +122,8 @@
     "gk-history-6",
     "reason-analogy-20",
     "reason-analogy-89",
-    "reason-analogy-29"
+    "reason-analogy-29",
+    "math-percent-84"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -112,7 +134,8 @@
     "048e599e57f7bec52bb3d1e1c41c903170d44d0584632c84f4ef7cbd806f6264",
     "515b64f223b5cc3ed1d24a586cf991b7a4050a2eca9845e53dd2ef420d40e02d",
     "9c78180bcdc88ac7c01fb072b7913a9be265545e0207af85657e23850afff634",
-    "328911f7935ef731a56e58903152d46844a9a3f6bf58d60ad7c2743fae6c8ab7"
+    "328911f7935ef731a56e58903152d46844a9a3f6bf58d60ad7c2743fae6c8ab7",
+    "2930e94a8ad57eb07d46dfb7d546819a914d9e709422c37db39c6d2105f4a6ae"
   ],
   "version": 1
 }
