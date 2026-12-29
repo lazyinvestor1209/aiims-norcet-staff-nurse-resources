@@ -23,7 +23,7 @@ seed = """async () => {
   localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:p,stem:'Source mark'}]));
   localStorage.setItem('nursing-study-streak-day-v1:'+day,'1');
   localStorage.setItem('nursing-study-answer-v1:'+JSON.stringify([day,p,'abc-3']),JSON.stringify({day,path:p,fingerprint:'abc-3',at:now,attemptId:'fixture',outcome:'correct'}));
-  localStorage.setItem('nursing-master-series-v1:flex:active:'+m,JSON.stringify({id:'flex-fixture',signature:'archive-v1',mode:'flexible',start:now,lastSeen:now+1000,pausedAt:now+1000,pausedMs:0,answers:{},marked:{}}));
+  localStorage.setItem('nursing-master-series-v1:flex:active:'+published.path,JSON.stringify({id:'flex-fixture',signature:published.signature,mode:'flexible',start:now,lastSeen:now+1000,pausedAt:now+1000,pausedMs:0,answers:{},marked:{},timing:{version:1,partial:false,questionMs:{},sectionMs:{}}}));
   localStorage.setItem('sarkaripe-exam:ssc:practice:v1',JSON.stringify([{id:'ssc:practice-fixture',day,answer:0,correct:true,chapterId:'arithmetic',topicId:'number-system'}]));
   localStorage.setItem('sarkaripe-theme-preset-v1','mint');
   localStorage.setItem('nursing-theme','light');
@@ -62,6 +62,13 @@ try:
             expect(dst.locator("#backup-status")).to_contain_text("Invalid or unsupported")
             expect(dst.locator("#backup-preview")).to_be_hidden()
             assert dst.evaluate("Object.fromEntries(Object.entries(localStorage))")==dest_before
+            active_key=next(k for k in exported if k.startswith("nursing-master-series-v1:flex:active:"))
+            damaged=json.loads(exported[active_key]);damaged["timing"]={"version":1,"questionMs":{}}
+            malformed=dict(payload,entries=[{"key":active_key,"value":json.dumps(damaged)}])
+            dst.locator("#backup-file").set_input_files({"name":"malformed-timing.json","mimeType":"application/json","buffer":json.dumps(malformed).encode()})
+            expect(dst.locator("#backup-status")).to_contain_text("unsupported format")
+            expect(dst.locator("#backup-preview")).to_be_hidden()
+            assert dst.evaluate("Object.fromEntries(Object.entries(localStorage))")==dest_before
             dst.locator("#backup-file").set_input_files(file)
             expect(dst.locator("#backup-preview")).to_be_visible()
             expect(dst.locator("#backup-status")).to_contain_text("Preview only")
@@ -79,6 +86,7 @@ try:
             assert dst.evaluate("SarkariPeSSCData.historyStatus(localStorage).valid")==2
             assert src.evaluate("Object.fromEntries(Object.entries(localStorage))")==before
             assert dst.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+            assert not bad_requests,bad_requests
             # Read back real consumer screens using synthetic restored snapshots;
             # no real student records and no answer submissions.
             if width==1440:
@@ -103,7 +111,18 @@ try:
                 expect(dst.locator("#results")).to_contain_text("Individual answer review is unavailable")
                 expect(dst.locator("#results .answer-review")).to_have_count(0)
                 assert dst.evaluate("k=>localStorage.getItem(k)","nursing-master-series-v1:history:"+saved_paper)==exported["nursing-master-series-v1:history:"+saved_paper]
-            assert not bad_requests,bad_requests
+                dst.get_by_role("button",name="Back to mock series").click()
+                card=dst.locator(".card[data-paper]").filter(has=dst.locator(".latest-score"))
+                card.get_by_role("button",name="Resume paused practice").click()
+                expect(dst.get_by_text("Practice paused",exact=True)).to_be_visible(timeout=30000)
+                dst.get_by_role("button",name="Resume timer").click()
+                expect(dst.locator("#exam .palette button").first).to_be_visible(timeout=30000)
+                dst.get_by_role("button",name="Next",exact=True).click()
+                resumed=dst.evaluate("k=>JSON.parse(localStorage.getItem(k))",active_key)
+                assert resumed["id"]=="flex-fixture" and resumed["current"]==1 and "pausedAt" not in resumed
+                assert resumed["answers"]=={} and resumed["timing"]["questionMs"]
+                assert isinstance(resumed["timing"]["sectionMs"],dict)
+                assert src.evaluate("Object.fromEntries(Object.entries(localStorage))")==before
             context.close()
         browser.close()
     print("Study backup v2: old/new isolated origins, desktop and 390/320 mobile, consent, history, no uploads, exact source preserved.")
