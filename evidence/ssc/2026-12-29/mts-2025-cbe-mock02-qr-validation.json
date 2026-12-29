@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "status": "author-verified; independent peer review required",
+  "baseCommit": "ec17fd4d36ad841d39ee14287fd40a4073907110",
+  "baseCatalogCount": 1230,
+  "officialPattern": "SSC MTS 2025 notice §14.5, §14.6.1–2, pp19–21; Session I 40 questions, 45 minutes, +3/0 marking",
+  "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21",
+  "sections": [
+    {
+      "section": "quant",
+      "count": 20,
+      "difficulty": [
+        8,
+        8,
+        4
+      ],
+      "answerDistribution": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "answerKey": "BDBCADAABABCCDCBCDAD",
+      "optionRationales": 80,
+      "sha256": "fef2ca6da6c3b2d1a36653c94fab438949ab48d4cdb9ff682e9877481451020f"
+    },
+    {
+      "section": "reasoning",
+      "count": 20,
+      "difficulty": [
+        8,
+        8,
+        4
+      ],
+      "answerDistribution": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "answerKey": "DACACCBDABBDBADBCDAC",
+      "optionRationales": 80,
+      "sha256": "b63fe4cd91b3de22ca6dbb92bec3ceaadb059f52b87a4885424e9a0ed2f1f5cf"
+    }
+  ],
+  "normalization": "NFKC lowercase Unicode letters/numbers only",
+  "duplicateChecks": {
+    "canonical1230AndIntra40": {
+      "id": 0,
+      "text": 0,
+      "objective": 0,
+      "rationale": 0
+    },
+    "crossCandidate": "Pending exact Session II and concurrent CHSL M03 final cross-check; planned Q/R objectives coordinated with aggregate lead."
+  },
+  "taxonomyChanges": 0,
+  "publication": "Evidence only; no catalog/manifest/main changes."
+}

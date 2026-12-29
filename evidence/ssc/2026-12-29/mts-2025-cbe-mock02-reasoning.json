@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m02-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a person in an occupation to the usual workplace rather than tools or products",
+    "difficulty": "easy",
+    "text": "A baker commonly works in a bakery. In the same way, where does a librarian commonly work?",
+    "options": [
+      "Book",
+      "Pen",
+      "Kitchen",
+      "Library"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A book is an item handled at the workplace, not the workplace.",
+      "A pen is a tool, not a librarian's work setting.",
+      "A kitchen is a workplace for food preparation, not the usual workplace of a librarian.",
+      "The relationship is worker to usual place of work. A librarian manages a library."
+    ],
+    "rationale": "A. Incorrect. A book is an item handled at the workplace, not the workplace.\n\nB. Incorrect. A pen is a tool, not a librarian's work setting.\n\nC. Incorrect. A kitchen is a workplace for food preparation, not the usual workplace of a librarian.\n\nD. Correct. The relationship is worker to usual place of work. A librarian manages a library.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Extend a sequence by alternating multiplication and division by fixed positive integers",
+    "difficulty": "easy",
+    "text": "Find the next number: 8, 24, 12, 36, 18, ?",
+    "options": [
+      "54",
+      "9",
+      "45",
+      "36"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The given rule alternates ×3, ÷2: 8×3=24; 24÷2=12; 12×3=36; 36÷2=18. Next is 18×3=54.",
+      "This divides 18 by 2 again, rather than alternating with ×3.",
+      "This adds 27 to 18; the earlier increases are multiplication by 3, not constant addition.",
+      "Doubling 18 is not the multiplication rule."
+    ],
+    "rationale": "A. Correct. The given rule alternates ×3, ÷2: 8×3=24; 24÷2=12; 12×3=36; 36÷2=18. Next is 18×3=54.\n\nB. Incorrect. This divides 18 by 2 again, rather than alternating with ×3.\n\nC. Incorrect. This adds 27 to 18; the earlier increases are multiplication by 3, not constant addition.\n\nD. Incorrect. Doubling 18 is not the multiplication rule.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word by retaining letters at odd numbered positions only",
+    "difficulty": "easy",
+    "text": "A code retains the 1st, 3rd and 5th letters of every five-letter word in that order. TRAIN becomes TAN. How is PLANT coded?",
+    "options": [
+      "PLN",
+      "LAT",
+      "PAT",
+      "TAP"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "These are positions 1,2,4, not 1,3,5.",
+      "This starts from position 2, which must be omitted.",
+      "Number PLANT as P1,L2,A3,N4,T5. Retain P,A,T to form PAT.",
+      "These are the retained letters in reverse order."
+    ],
+    "rationale": "A. Incorrect. These are positions 1,2,4, not 1,3,5.\n\nB. Incorrect. This starts from position 2, which must be omitted.\n\nC. Correct. Number PLANT as P1,L2,A3,N4,T5. Retain P,A,T to form PAT.\n\nD. Incorrect. These are the retained letters in reverse order.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Count positions that differ between two equal-length symbol strings including separated mismatches",
+    "difficulty": "easy",
+    "text": "Compare labels PX7M4 and PY7N4 from left to right. How many positions contain different characters?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "P matches P at position 1; X differs from Y at 2; 7 matches at 3; M differs from N at 4; 4 matches at 5. Two positions differ.",
+      "This counts only one of the two mismatches at positions 2 and 4.",
+      "Three positions match, not differ.",
+      "Five is total positions, not the count of different positions."
+    ],
+    "rationale": "A. Correct. P matches P at position 1; X differs from Y at 2; 7 matches at 3; M differs from N at 4; 4 matches at 5. Two positions differ.\n\nB. Incorrect. This counts only one of the two mismatches at positions 2 and 4.\n\nC. Incorrect. Three positions match, not differ.\n\nD. Incorrect. Five is total positions, not the count of different positions.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Determine physical direction from a compass whose pointer labels are deliberately shifted one quarter-turn",
+    "difficulty": "easy",
+    "text": "A faulty compass display labels actual north as E, actual east as S, actual south as W, and actual west as N. If the display says S, which actual direction is being indicated?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "That is the label shown, not the true bearing.",
+      "Actual north is labelled E, not S.",
+      "The stated mapping says actual east is labelled S. To decode the display, reverse that mapping.",
+      "Actual west is labelled N."
+    ],
+    "rationale": "A. Incorrect. That is the label shown, not the true bearing.\n\nB. Incorrect. Actual north is labelled E, not S.\n\nC. Correct. The stated mapping says actual east is labelled S. To decode the display, reverse that mapping.\n\nD. Incorrect. Actual west is labelled N.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify parent's biological sister through a father-sibling relation",
+    "difficulty": "easy",
+    "text": "Nila's father has a biological sister named Preeti. What is Preeti's relationship to Nila?",
+    "options": [
+      "Maternal aunt",
+      "Sister",
+      "Paternal aunt",
+      "Grandmother"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A maternal aunt is a mother's sister, not a father's sister.",
+      "Preeti is the father's sibling, one generation above Nila.",
+      "Preeti is Nila's father's sister, which is her paternal aunt.",
+      "A grandmother is a parent's mother, not a parent's sister."
+    ],
+    "rationale": "A. Incorrect. A maternal aunt is a mother's sister, not a father's sister.\n\nB. Incorrect. Preeti is the father's sibling, one generation above Nila.\n\nC. Correct. Preeti is Nila's father's sister, which is her paternal aunt.\n\nD. Incorrect. A grandmother is a parent's mother, not a parent's sister.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Identify the immediately preceding calendar date across a year boundary",
+    "difficulty": "easy",
+    "text": "What was the date immediately before 1 January 2026?",
+    "options": [
+      "30 December 2025",
+      "31 December 2025",
+      "31 December 2026",
+      "1 December 2025"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "December has 31 days, so December 30 is two days before January 1.",
+      "January 1 is the first day of the new year. December has 31 days, so the immediately preceding date is December 31 of the previous year, 2025.",
+      "This occurs at the end of the new year, not before it begins.",
+      "This is the first day of the previous month rather than its last day."
+    ],
+    "rationale": "A. Incorrect. December has 31 days, so December 30 is two days before January 1.\n\nB. Correct. January 1 is the first day of the new year. December has 31 days, so the immediately preceding date is December 31 of the previous year, 2025.\n\nC. Incorrect. This occurs at the end of the new year, not before it begins.\n\nD. Incorrect. This is the first day of the previous month rather than its last day.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Identify a solid object having exactly one circular flat face and one pointed vertex",
+    "difficulty": "easy",
+    "text": "Which ordinary solid has exactly one circular flat face and one pointed vertex?",
+    "options": [
+      "Cylinder",
+      "Sphere",
+      "Cube",
+      "Cone"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A cylinder has two circular bases and no pointed vertex.",
+      "A sphere has no flat face or pointed vertex.",
+      "A cube has six square faces and eight vertices, not one circular face.",
+      "An ordinary circular cone has one circular base and a pointed apex, joined by its curved surface."
+    ],
+    "rationale": "A. Incorrect. A cylinder has two circular bases and no pointed vertex.\n\nB. Incorrect. A sphere has no flat face or pointed vertex.\n\nC. Incorrect. A cube has six square faces and eight vertices, not one circular face.\n\nD. Correct. An ordinary circular cone has one circular base and a pointed apex, joined by its curved surface.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify the one five-letter word that contains a specified three-letter word as consecutive interior letters",
+    "difficulty": "medium",
+    "text": "Which of these words contains the letters A, R, T consecutively in that order, with one letter before A and one letter after T?",
+    "options": [
+      "PARTY",
+      "START",
+      "TRAIL",
+      "CHART"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "P-A-R-T-Y has A,R,T at positions 2,3,4, with one letter on each side.",
+      "S-T-A-R-T contains ART at positions 3,4,5, leaving no letter after T.",
+      "T-R-A-I-L does not contain ART in consecutive order.",
+      "C-H-A-R-T has ART at positions 3,4,5, leaving no character after T."
+    ],
+    "rationale": "A. Correct. P-A-R-T-Y has A,R,T at positions 2,3,4, with one letter on each side.\n\nB. Incorrect. S-T-A-R-T contains ART at positions 3,4,5, leaving no letter after T.\n\nC. Incorrect. T-R-A-I-L does not contain ART in consecutive order.\n\nD. Incorrect. C-H-A-R-T has ART at positions 3,4,5, leaving no character after T.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Find the duration between two 12-hour clock readings spanning a transition from morning to afternoon",
+    "difficulty": "medium",
+    "text": "A library opens at 11:35 am and closes for lunch at 1:20 pm. How long is it open before lunch?",
+    "options": [
+      "1 hour 15 minutes",
+      "1 hour 45 minutes",
+      "2 hours 15 minutes",
+      "2 hours 45 minutes"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is 75 minutes; it undercounts the given elapsed time by 30 minutes.",
+      "From 11:35 to 12:00 is 25 minutes. From 12:00 to 1:20 is 80 minutes. Total=105 minutes=1 hour 45 minutes.",
+      "This would be 135 minutes, 30 minutes too long.",
+      "This is 165 minutes, an extra hour beyond the actual time."
+    ],
+    "rationale": "A. Incorrect. This is 75 minutes; it undercounts the given elapsed time by 30 minutes.\n\nB. Correct. From 11:35 to 12:00 is 25 minutes. From 12:00 to 1:20 is 80 minutes. Total=105 minutes=1 hour 45 minutes.\n\nC. Incorrect. This would be 135 minutes, 30 minutes too long.\n\nD. Incorrect. This is 165 minutes, an extra hour beyond the actual time.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply product of the digits plus their sum as an explicitly stated two-digit coding rule",
+    "difficulty": "medium",
+    "text": "Under a rule, multiply the two digits of a number and then add their sum. Thus 23 gives (2×3)+(2+3)=11. What does 45 give?",
+    "options": [
+      "20",
+      "29",
+      "9",
+      "45"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is the digit product alone.",
+      "Product=4×5=20; sum=4+5=9; rule result=20+9=29.",
+      "This is the digit sum alone.",
+      "This is the original number, not the rule's output."
+    ],
+    "rationale": "A. Incorrect. This is the digit product alone.\n\nB. Correct. Product=4×5=20; sum=4+5=9; rule result=20+9=29.\n\nC. Incorrect. This is the digit sum alone.\n\nD. Incorrect. This is the original number, not the rule's output.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Track a person's changed front rank after specified departures ahead and behind and a new arrival ahead",
+    "difficulty": "medium",
+    "text": "In a queue, K is initially 8th from the front. Two people ahead of K leave, one new person joins ahead of K, and one person behind K leaves. After these changes, what is K's rank from the front?",
+    "options": [
+      "6th",
+      "8th",
+      "5th",
+      "7th"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is the number of people now ahead of K, not K's own rank.",
+      "This is K's original rank, ignoring the net reduction of one person ahead.",
+      "This wrongly counts the person behind leaving and also confuses people ahead with rank.",
+      "Initially 7 people are ahead. Two leave, so 5 remain ahead; one joins ahead, so 6 are ahead. K is 6+1=7th. The departure behind K does not affect front rank."
+    ],
+    "rationale": "A. Incorrect. This is the number of people now ahead of K, not K's own rank.\n\nB. Incorrect. This is K's original rank, ignoring the net reduction of one person ahead.\n\nC. Incorrect. This wrongly counts the person behind leaving and also confuses people ahead with rank.\n\nD. Correct. Initially 7 people are ahead. Two leave, so 5 remain ahead; one joins ahead, so 6 are ahead. K is 6+1=7th. The departure behind K does not affect front rank.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Infer an existential exclusion from a stated particular nonmembership and universal inclusion of its complementary group",
+    "difficulty": "medium",
+    "text": "Some books on a shelf are not novels. Every mystery story on the shelf is a novel. Which conclusion must follow?",
+    "options": [
+      "No book on the shelf is a mystery story.",
+      "Some books on the shelf are not mystery stories.",
+      "All novels are mystery stories.",
+      "Some non-novels are mystery stories."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Other books could be mystery stories and hence novels.",
+      "Every mystery story is a novel, so a non-novel cannot be a mystery story. Since at least one book is not a novel, at least one book is not a mystery story.",
+      "The statement only says mystery stories are novels, not the reverse.",
+      "This contradicts the fact that every mystery story is a novel."
+    ],
+    "rationale": "A. Incorrect. Other books could be mystery stories and hence novels.\n\nB. Correct. Every mystery story is a novel, so a non-novel cannot be a mystery story. Since at least one book is not a novel, at least one book is not a mystery story.\n\nC. Incorrect. The statement only says mystery stories are novels, not the reverse.\n\nD. Incorrect. This contradicts the fact that every mystery story is a novel.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Calculate unused capacity after filling only whole containers with fixed capacity and disposing of none",
+    "difficulty": "medium",
+    "text": "A tray holds exactly 8 cups. A shop has 53 cups and fills as many whole trays as possible, then puts the remaining cups into a final tray. How many empty places are in the final tray?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "53÷8 gives 6 whole trays (48 cups) and 5 remaining cups. The final tray holds 8, so 8−5=3 places are empty.",
+      "This is the number of cups in the final tray, not the unused places.",
+      "This is the number of full trays, not the number of empty places.",
+      "This is the total number of trays, including the partially filled one."
+    ],
+    "rationale": "A. Correct. 53÷8 gives 6 whole trays (48 cups) and 5 remaining cups. The final tray holds 8, so 8−5=3 places are empty.\n\nB. Incorrect. This is the number of cups in the final tray, not the unused places.\n\nC. Incorrect. This is the number of full trays, not the number of empty places.\n\nD. Incorrect. This is the total number of trays, including the partially filled one.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Complete a three-by-three pattern where column value is the sum of two preceding entries in each row",
+    "difficulty": "medium",
+    "text": "In each row of a 3-column grid, the third entry is the sum of the first and second entries: row 1: 2, 5, 7; row 2: 4, 3, 7; row 3: 6, ?, 11. What fills the blank?",
+    "options": [
+      "17",
+      "6",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Adding 6+11 does not recover the missing addend; subtract instead.",
+      "6+6=12, not 11.",
+      "6+4=10, not 11.",
+      "In row 3, 6+?=11; subtract 6 from 11 to obtain 5. This matches the given row-sum rule."
+    ],
+    "rationale": "A. Incorrect. Adding 6+11 does not recover the missing addend; subtract instead.\n\nB. Incorrect. 6+6=12, not 11.\n\nC. Incorrect. 6+4=10, not 11.\n\nD. Correct. In row 3, 6+?=11; subtract 6 from 11 to obtain 5. This matches the given row-sum rule.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Apply threshold filtering followed by minimum empty weight as the stated final criterion",
+    "difficulty": "medium",
+    "text": "A school needs a bag that holds at least 12 kg and costs at most ₹500. Among eligible bags choose the lightest empty bag. A: holds 10 kg, costs ₹350, empty weight 0.4 kg; B: holds 15 kg, costs ₹480, empty weight 0.8 kg; C: holds 12 kg, costs ₹450, empty weight 0.6 kg; D: holds 13 kg, costs ₹520, empty weight 0.5 kg. Which bag wins?",
+    "options": [
+      "Bag A",
+      "Bag C",
+      "Bag B",
+      "Bag D"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A is lightest overall but holds only 10 kg, below minimum 12 kg.",
+      "Eligibility first: B and C meet both limits. Compare empty weights 0.8 and 0.6 kg; C is lighter.",
+      "B is eligible but heavier than C (0.8 kg versus 0.6 kg).",
+      "D holds enough but costs ₹520, above the ₹500 limit."
+    ],
+    "rationale": "A. Incorrect. A is lightest overall but holds only 10 kg, below minimum 12 kg.\n\nB. Correct. Eligibility first: B and C meet both limits. Compare empty weights 0.8 and 0.6 kg; C is lighter.\n\nC. Incorrect. B is eligible but heavier than C (0.8 kg versus 0.6 kg).\n\nD. Incorrect. D holds enough but costs ₹520, above the ₹500 limit.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Detect that a weekday assignment is impossible under fixed position and nonconsecutive constraints",
+    "difficulty": "difficult",
+    "text": "Four lessons A,B,C,D occupy Monday through Thursday, one daily. A is on Tuesday; D is before A; B and C are not on consecutive days. Which conclusion about C is correct?",
+    "options": [
+      "Wednesday",
+      "Thursday",
+      "No valid schedule",
+      "Monday"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "B then has Thursday, so the nonconsecutive rule is violated.",
+      "B then has Wednesday, again consecutive.",
+      "D must be Monday. B and C therefore occupy Wednesday and Thursday, which are consecutive; the requirements cannot all hold.",
+      "Monday is already forced to D by D before Tuesday A."
+    ],
+    "rationale": "A. Incorrect. B then has Thursday, so the nonconsecutive rule is violated.\n\nB. Incorrect. B then has Wednesday, again consecutive.\n\nC. Correct. D must be Monday. B and C therefore occupy Wednesday and Thursday, which are consecutive; the requirements cannot all hold.\n\nD. Incorrect. Monday is already forced to D by D before Tuesday A.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Identify a unique weekday by intersecting two individually ambiguous restrictions",
+    "difficulty": "difficult",
+    "text": "A parcel arrived on Monday, Wednesday or Friday. Which statements are sufficient to identify the exact arrival day? I: It arrived before Friday. II: It did not arrive on Monday.",
+    "options": [
+      "I alone",
+      "II alone",
+      "Either alone",
+      "Both together, neither alone"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Monday and Wednesday both satisfy I, so it cannot identify the day uniquely.",
+      "Wednesday and Friday both satisfy II.",
+      "Neither alone identifies a single day.",
+      "I permits Monday or Wednesday. II permits Wednesday or Friday. Their intersection is only Wednesday. Each alone leaves two days, so both are required."
+    ],
+    "rationale": "A. Incorrect. Monday and Wednesday both satisfy I, so it cannot identify the day uniquely.\n\nB. Incorrect. Wednesday and Friday both satisfy II.\n\nC. Incorrect. Neither alone identifies a single day.\n\nD. Correct. I permits Monday or Wednesday. II permits Wednesday or Friday. Their intersection is only Wednesday. Each alone leaves two days, so both are required.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count painted unit cubes on exactly one face of a rectangular block painted on all six outer faces",
+    "difficulty": "difficult",
+    "text": "A solid block made of unit cubes has dimensions 4×3×3 cubes. All six outside faces are painted. How many small cubes are painted on exactly one face?",
+    "options": [
+      "10",
+      "8",
+      "36",
+      "24"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "For a face of size a×b, cubes with exactly one painted face exclude its boundary: (a−2)(b−2). There are four 4×3 faces: each gives (4−2)(3−2)=2, total 8. Two 3×3 faces give 1 each, total 2. Sum=10.",
+      "This counts only the four 4×3 faces and omits the two centre cubes on the 3×3 faces.",
+      "4×3×3=36 counts every unit cube, including unpainted and edge/corner cubes.",
+      "24 is not the count of exactly one painted face; count face interiors only, not edge or corner cubes."
+    ],
+    "rationale": "A. Correct. For a face of size a×b, cubes with exactly one painted face exclude its boundary: (a−2)(b−2). There are four 4×3 faces: each gives (4−2)(3−2)=2, total 8. Two 3×3 faces give 1 each, total 2. Sum=10.\n\nB. Incorrect. This counts only the four 4×3 faces and omits the two centre cubes on the 3×3 faces.\n\nC. Incorrect. 4×3×3=36 counts every unit cube, including unpainted and edge/corner cubes.\n\nD. Incorrect. 24 is not the count of exactly one painted face; count face interiors only, not edge or corner cubes.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Determine earliest common event time for three periodic duties with distinct starting offsets",
+    "difficulty": "difficult",
+    "text": "Three guards check a gate on fixed schedules. First: every 6 minutes starting at 9:00. Second: every 8 minutes starting at 9:04. Third: every 10 minutes starting at 9:06. What is the first time all three checks coincide?",
+    "options": [
+      "9:12",
+      "9:24",
+      "9:36",
+      "9:46"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The first two coincide then, but the third checks at 9:06 and 9:16, not 9:12.",
+      "Only the first checks at 9:24; second checks at 9:20 and 9:28; third checks at 9:16 and 9:26.",
+      "First and second coincide at 9:12, then every LCM(6,8)=24 minutes, so next at 9:36. Third checks at 9:06, 9:16, 9:26, 9:36. 9:12 is not a third-guard time; 9:36 is, hence the earliest.",
+      "The third checks at 9:46, but the first and second do not; their earlier common check 9:36 meets all three."
+    ],
+    "rationale": "A. Incorrect. The first two coincide then, but the third checks at 9:06 and 9:16, not 9:12.\n\nB. Incorrect. Only the first checks at 9:24; second checks at 9:20 and 9:28; third checks at 9:16 and 9:26.\n\nC. Correct. First and second coincide at 9:12, then every LCM(6,8)=24 minutes, so next at 9:36. Third checks at 9:06, 9:16, 9:26, 9:36. 9:12 is not a third-guard time; 9:36 is, hence the earliest.\n\nD. Incorrect. The third checks at 9:46, but the first and second do not; their earlier common check 9:36 meets all three.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  }
+]
