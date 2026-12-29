@@ -2718,7 +2718,9 @@ def verify_progress_filter_loading(browser):
             page=ctx.new_page()
             page.goto(base+"?progress=1&chapter=Respiratory-System",wait_until="domcontentloaded")
             page.wait_for_function("window.__progressMetricsHeld===true")
-            expect(page.locator("#progress-page")).to_be_visible()
+            expect(page.locator("#progress-page")).to_be_attached()
+            expect(page.locator("#progress-page")).to_be_hidden()
+            expect(page.locator("#workspace-startup .workspace-startup-indicator")).to_be_visible()
             expect(page.locator("#progress-list")).to_have_attribute("aria-busy","true")
             expect(page.locator("#progress-status")).to_have_text("Loading study checklist…")
             for control in ("#progress-filter-toggle","#progress-chapter","#progress-kind","#progress-search","#progress-filter","#clear-progress","#reset-progress"):
@@ -2821,7 +2823,7 @@ def verify_chsl_m04_mock(browser):
 
 def verify_stable_workspace_paint(browser):
     probe = """(() => {
-      const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[], loadingFrames:0, loadingLabels:[], firstLoading:null, lastLoading:null, firstReady:null};
+      const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[], loadingFrames:0, loadingLabels:[], badPendingFrames:[], firstLoading:null, lastLoading:null, firstReady:null};
       const visible = el => {
         if(!el || !el.getClientRects().length) return false;
         for(let n=el;n;n=n.parentElement){
@@ -2844,7 +2846,9 @@ def verify_stable_workspace_paint(browser):
               result.loadingFrames++;
               if(result.firstLoading===null)result.firstLoading=performance.now();
               result.lastLoading=performance.now();
-              const label=[shell.querySelector('.workspace-startup-family')?.textContent,shell.querySelector('.workspace-startup-title')?.textContent,panel.textContent,getComputedStyle(shell).backgroundColor];
+              const icon=panel.querySelector('.workspace-startup-indicator'),message=panel.querySelector('.workspace-startup-message'),rect=icon?.getBoundingClientRect();
+              if(!visible(icon)||!rect||Math.abs(rect.x+rect.width/2-innerWidth/2)>1||Math.abs(rect.y+rect.height/2-innerHeight/2)>1||!message||getComputedStyle(message).clipPath==='none'||panel.children.length!==2||[...document.querySelectorAll('body>.topbar,body>main,body>footer')].some(visible))result.badPendingFrames.push('Not an isolated centered loading icon');
+              const label=[panel.textContent,getComputedStyle(shell).backgroundColor];
               if(!result.loadingLabels.some(x=>JSON.stringify(x)===JSON.stringify(label)))result.loadingLabels.push(label);
             }
           }else if(result.guardSeen&&result.firstReady===null)result.firstReady=performance.now();
@@ -2878,8 +2882,9 @@ def verify_stable_workspace_paint(browser):
                     assert not report['wrongFrames'], f"Transient old workspace links rendered: {report}"
                     assert report['loadingFrames']>0 and report['firstLoading']<report['firstReady'], report
                     assert report['lastLoading']-report['firstLoading']>=250, report
+                    assert not report['badPendingFrames'], report
                     backgrounds=page.evaluate("()=>({preset:document.documentElement.dataset.themePreset})")
-                    assert backgrounds['preset']==preset and report['loadingLabels']==[[family,title,'Loading '+title.lower()+'…','rgb(17, 27, 45)' if preset=='midnight' else 'rgb(239, 247, 243)']],report
+                    assert backgrounds['preset']==preset and report['loadingLabels']==[['Loading study resources…','rgb(17, 27, 45)' if preset=='midnight' else 'rgb(239, 247, 243)']],report
                     expect(page.locator('#workspace-startup')).to_have_count(0)
                     print(f"Workspace startup {family}/{title} {width}px {preset}: visible at {report['firstLoading']:.0f}ms, mounted at {report['firstReady']:.0f}ms under delayed script.",flush=True)
                 page.goto(base+route)
@@ -2912,10 +2917,105 @@ def verify_stable_workspace_paint(browser):
     print("Stable workspace paint: delayed Nursing/SSC scripts, sidebar clicks, refresh, mobile/desktop, actual loading frames, dark/mint themes, all-exams/master-series and failed/disabled JavaScript passed.",flush=True)
 
 
+
+def verify_centered_route_data_gate(browser):
+    # Hold actual asynchronous inventory/shard requests after scripts are ready.
+    # Each case is isolated, and no live test attempt or synthetic learner data
+    # is created. The DOM behind the loading icon must remain inaccessible.
+    cases = [
+        ("?exam=nursing", "metrics", "#daily-study .daily-progress-label"),
+        ("?exam=nursing&library=1", "metrics", "#chapters .chapter"),
+        ("?exam=nursing&progress=1", "metrics", "#progress-filter-toggle"),
+        ("?exam=nursing&metrics=1", "metrics", "#metrics-totals"),
+        ("?exam=nursing&resume=1", "metrics", "#resume-page"),
+        ("master-series.html", "metrics", "#catalog .series-overview"),
+        ("exams.html?exam=all", "metrics", "#home .exam-family-grid"),
+        ("exams.html?exam=ssc", "manifest", "#home.ssc-workspace"),
+        ("exams.html?exam=ssc&library=1", "manifest", "#library.ssc-workspace .chapter"),
+        ("exams.html?exam=ssc&progress=1", "manifest", "#progress-page.ssc-workspace .ssc-progress-overview"),
+        ("exams.html?exam=ssc&metrics=1", "manifest", "#metrics.ssc-workspace"),
+        ("exams.html?exam=ssc&saved=1", "manifest", "#saved-page.ssc-workspace"),
+        ("exams.html?exam=ssc&resume=1", "manifest", "#resume-page.ssc-workspace"),
+        ("exams.html?exam=all&mocks=1", "metrics", "#exam-main .ts-filters"),
+        ("exams.html?exam=ssc&mocks=1", "manifest", "#exam-main .ts-card[data-series-id='cgl-2026-tier1'] .ts-open"),
+        ("exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01", "shard", "#ssc-mock-reader"),
+    ]
+    for width,height in [(1440,900),(390,844)]:
+        for route, kind, ready in cases:
+            with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as ctx:
+                ctx.add_init_script("""(() => {
+                  const mode=KIND,original=fetch.bind(window);let release;
+                  const gate=new Promise(resolve=>release=resolve);
+                  window.__releaseRouteData=()=>release();
+                  window.__routeDataRequests=0;
+                  window.fetch=(input,init)=>{
+                    const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
+                    const manifest=path.endsWith('/ssc-data/v2/manifest.json');
+                    const matches=mode==='metrics'?path.endsWith('/study-metrics.json'):mode==='manifest'?manifest:path.includes('/ssc-data/v2/')&&!manifest;
+                    if(!matches)return original(input,init);
+                    window.__routeDataRequests++;
+                    return gate.then(()=>original(input,init));
+                  };
+                })()""".replace("KIND",json.dumps(kind),1))
+                page=ctx.new_page()
+                page.goto(base+route,wait_until="domcontentloaded")
+                page.wait_for_function("window.__routeDataRequests>0",timeout=30000)
+                expect(page.locator("html")).to_have_attribute("data-workspace-boot","pending")
+                expect(page.locator("#workspace-startup [role=status]")).to_have_count(1)
+                icon=page.locator("#workspace-startup .workspace-startup-indicator")
+                expect(icon).to_have_count(1)
+                expect(icon).to_be_visible()
+                geom=icon.evaluate("""e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return [r.x+r.width/2,r.y+r.height/2,innerWidth/2,innerHeight/2,s.animationName]}""")
+                assert abs(geom[0]-geom[2])<=1 and abs(geom[1]-geom[3])<=1 and geom[4]=="none", (route,geom)
+                expect(page.locator("#workspace-startup .workspace-startup-title")).to_have_count(0)
+                assert page.locator("#workspace-startup .workspace-startup-message").evaluate("e=>getComputedStyle(e).clipPath!=='none'")
+                expect(page.locator("body > .topbar")).to_be_hidden()
+                expect(page.locator("body > main")).to_be_hidden()
+                expect(page.locator("body > footer")).to_be_hidden()
+                # A visible route heading is forbidden until the real data settles.
+                expect(page.locator("h1:visible, h2:visible")).to_have_count(0)
+                page.evaluate("window.__releaseRouteData()")
+                expect(page.locator("#workspace-startup")).to_have_count(0,timeout=30000)
+                expect(page.locator(ready).first).to_be_visible(timeout=30000)
+                if ready=="#progress-filter-toggle":
+                    expect(page.locator("#progress-filter")).to_be_enabled()
+                    expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
+                    expect(page.locator(".completion-chapter").first).to_be_visible()
+                if "ts-open" in ready:
+                    expect(page.locator(ready)).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
+                if kind=="metrics":
+                    assert page.evaluate("window.__routeDataRequests")==1, route
+                if kind=="shard":
+                    expect(page.get_by_role("button",name="Start test",exact=True)).to_be_visible()
+                    assert page.evaluate("localStorage.getItem('sarkaripe-exam:ssc:attempts:v1')===null")
+                no_overflow(page)
+                print(f"Centered data-loading gate {width}px {route}: isolated icon, correct ready route, actual pending requests released.",flush=True)
+    # A genuinely slow fetch does not produce an indefinite spinner. Accelerate
+    # only the startup timeout, not question/session timers or unrelated work.
+    with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True) as ctx:
+        ctx.add_init_script("""(()=>{
+          const oldSetTimeout=window.setTimeout.bind(window);
+          window.setTimeout=(fn,ms,...args)=>oldSetTimeout(fn,ms===20000&&String(fn).includes('showStartupDelay')?350:ms,...args);
+          const fetcher=window.fetch.bind(window);let release;
+          const held=new Promise(resolve=>release=resolve);window.__finishSlowRoute=release;
+          window.fetch=(input,init)=>new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname.endsWith('/ssc-data/v2/manifest.json')?held.then(()=>fetcher(input,init)):fetcher(input,init);
+        })()""")
+        page=ctx.new_page()
+        page.goto(base+"exams.html?exam=ssc&metrics=1",wait_until="domcontentloaded")
+        expect(page.locator("#workspace-startup [role=alert]")).to_be_visible(timeout=10000)
+        expect(page.get_by_role("button",name="Try again",exact=True)).to_be_visible()
+        expect(page.locator("body > main")).to_be_hidden()
+        page.evaluate("window.__finishSlowRoute()")
+        expect(page.locator("#workspace-startup")).to_have_count(0,timeout=30000)
+        expect(page.locator("#metrics.ssc-workspace")).to_be_visible(timeout=30000)
+    print("Centered loader: slow route states, nested SSC question shards, reduced motion and actionable timeout all passed.",flush=True)
+
+
 try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         verify_stable_workspace_paint(browser)
+        verify_centered_route_data_gate(browser)
         verify_progress_filter_loading(browser)
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
