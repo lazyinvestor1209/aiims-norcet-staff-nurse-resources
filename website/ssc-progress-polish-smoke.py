@@ -24,15 +24,17 @@ def route(**params):
 def no_overflow(page):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), page.url
 
-def header(page, title):
+def header(page, title, kicker_visible):
     box = page.locator(".ssc-workspace .exam-page-heading")
     expect(box).to_have_count(1)
     expect(box.get_by_role("heading", name=title, exact=True)).to_be_visible()
     result = box.evaluate("""e=>{
       const h=e.querySelector('h1'),k=e.querySelector('.kicker'),r=e.getBoundingClientRect(),p=h.getBoundingClientRect(),a=k.getBoundingClientRect();
-      return {left:p.left-r.left,kicker:a.left-r.left,padding:parseFloat(getComputedStyle(e).paddingLeft)}
+      return {left:p.left-r.left,kicker:a.left-r.left,kickerVisible:getComputedStyle(k).display!=='none'&&a.width>0&&a.height>0,padding:parseFloat(getComputedStyle(e).paddingLeft)}
     }""")
-    assert result["left"] >= 8 and result["kicker"] >= 8 and result["padding"] >= 8, (page.url,result)
+    assert result["left"] >= 8 and result["padding"] >= 8, (page.url,result)
+    assert result["kickerVisible"] == kicker_visible, (page.url,result,kicker_visible)
+    if kicker_visible: assert result["kicker"] >= 8 and abs(result["left"]-result["kicker"]) <= 2, (page.url,result)
     return box, result
 
 def stat_values(box):
@@ -100,11 +102,13 @@ try:
                 visit(page,route(library=1),"Chapters")
                 library=page.locator(".exam-library-heading")
                 gutter=library.evaluate("e=>e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left")
+                kicker_visible=library.locator(".kicker").is_visible()
+                assert gutter >= 8, (width,gutter)
                 expected=seed(page)
                 assert expected["activity"]==7 and expected["unique"]==2 and expected["score"]==-1.5, expected
                 snapshot=state_snapshot(page)
                 visit(page,route(progress=1),"My progress")
-                progress,geometry=header(page,"My progress")
+                progress,geometry=header(page,"My progress",kicker_visible)
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
                 counts=expected["counts"]
                 overview=page.evaluate("c=>Object.fromEntries([['Available questions',c.total],['Practice questions',c.practice],['Mock questions',c.mock],['Practice chapters',c.practiceChapters],['Full mocks',c.mocks]].map(([label,value])=>[label,value.toLocaleString('en-IN')]))",counts)
@@ -115,12 +119,12 @@ try:
                 library_action=shared_action(progress.get_by_role("link",name="Library",exact=True))
                 for query,title in [({"metrics":1},"Study metrics"),({"saved":1},"Saved questions"),({"resume":1},"Resume study")]:
                     visit(page,route(**query),title)
-                    top,g=header(page,title)
+                    top,g=header(page,title,kicker_visible)
                     assert abs(g["left"]-gutter)<=2,(width,title,g)
                     shared_action(top.get_by_role("link",name="Library",exact=True))
                     no_overflow(page)
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
-                series,geometry=header(page,mocks[0]["seriesTitle"])
+                series,geometry=header(page,mocks[0]["seriesTitle"],kicker_visible)
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
                 compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
                 expect(series).to_contain_text("100 questions · 60 minutes · +2 correct / −0.5 incorrect")

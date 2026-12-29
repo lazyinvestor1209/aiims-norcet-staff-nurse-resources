@@ -49,7 +49,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Build candidate catalog and metrics
         run: python website/build-site-data.py
-      - name: Browser integration at desktop and mobile widths
-        run: python website/browser-smoke.py
       - name: SSC shared progress, series and button layout at desktop and phone widths
         run: python website/ssc-progress-polish-smoke.py
+      - name: Browser integration at desktop and mobile widths
+        run: python website/browser-smoke.py
