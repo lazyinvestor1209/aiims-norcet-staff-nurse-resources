@@ -150,10 +150,11 @@
       "github_run_id": "52443834305",
       "image_concept_id": "visual-blood-components-v1",
       "media_commit": "e570ba831e640cd34ddec0d60dd5d512980555d5",
+      "media_id": "18086012738721799",
       "media_ref": "refs/heads/sarkaripe-social-media/2026-12-29-cron-test-nursing",
       "permalink_verified": false,
       "questions": [],
-      "status": "publishing",
+      "status": "published",
       "stems": [],
       "topic": "Four components of blood",
       "trigger": "extra_cron_recovery"
