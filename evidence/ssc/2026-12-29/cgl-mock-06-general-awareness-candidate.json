@@ -567,7 +567,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Mahabalipuram https://whc.unesco.org/pg.cfm?cid=31&id_site=249. Candidate pending independent review."
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Mahabalipuram https://whc.unesco.org/pg.cfm?cid=31&id_site=249; UNESCO ICOMOS assessment https://whc.unesco.org/document/153038#page=1. Candidate pending independent review."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -579,7 +579,7 @@
     "id": "ssc:cgl-t1-m06-g19",
     "chapterId": "ga-science",
     "topicId": "electricity",
-    "objective": "Apply Joule law with current squared and time conversion",
+    "objective": "Apply Joule heating law using the square of current and a stated duration in seconds",
     "difficulty": "medium",
     "text": "A 5-ohm resistor carries a steady current of 2 A for 30 seconds. How much heat is produced in the resistor?",
     "options": [
@@ -727,7 +727,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Electricity p187 eq11.18 https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=17. Candidate pending independent review."
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Electricity pp186–187 eq11.18 https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=16. Candidate pending independent review."
     },
     "examProfiles": [
       "cgl-2026-tier1"

@@ -26,5 +26,29 @@
     "g23": "Rp=1/(1/6+1/3)=2; I=12/(2+4)=2",
     "g25": "50000×0.1²−50000×0.1³=450"
   },
-  "status": "PENDING INDEPENDENT REVIEW"
+  "status": "PENDING INDEPENDENT REVIEW",
+  "peerReviewCorrections": {
+    "g19": "Objective now accurately states duration in seconds; no conversion required.",
+    "g23": "NCERT equation locator pp186–187, PDF page16.",
+    "g18": "Supplemental UNESCO ICOMOS assessment reference."
+  },
+  "proposedNewChapterTopicIds": [
+    "ga-history|modern-india",
+    "ga-polity|rights",
+    "ga-science|plant-physiology",
+    "ga-science|human-physiology",
+    "ga-culture|architecture",
+    "ga-geography|river-systems",
+    "ga-economy|market-structure",
+    "ga-economy|banking",
+    "ga-geography|physiography",
+    "ga-polity|legislature",
+    "ga-science|genetics",
+    "ga-science|electricity",
+    "ga-economy|demand",
+    "ga-economy|macroeconomics",
+    "ga-science|ecology"
+  ],
+  "affectedRows": 21,
+  "integrationNote": "Integrator must explicitly declare proposed chapter/topic pairs before catalog integration; no catalog mutation in this evidence branch. No stems, options, answers or rationales changed."
 }
