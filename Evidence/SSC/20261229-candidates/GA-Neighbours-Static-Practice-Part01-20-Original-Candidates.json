@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 20,
+  "chapters": [
+    {
+      "id": "ga-neighbours",
+      "name": "India and Neighbouring Countries",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "national-languages",
+          "name": "National Languages"
+        },
+        {
+          "id": "island-geography",
+          "name": "Island Geography"
+        },
+        {
+          "id": "national-symbols",
+          "name": "National Symbols"
+        },
+        {
+          "id": "shared-natural-heritage",
+          "name": "Shared Natural Heritage"
+        },
+        {
+          "id": "indian-land-boundaries",
+          "name": "Indian Land Boundaries"
+        },
+        {
+          "id": "neighbouring-heritage",
+          "name": "Neighbouring Heritage"
+        },
+        {
+          "id": "regional-cultural-relations",
+          "name": "Regional Cultural Relations"
+        },
+        {
+          "id": "historical-bilateral-treaties",
+          "name": "Historical Bilateral Treaties"
+        }
+      ]
+    },
+    {
+      "id": "ga-static",
+      "name": "Static General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "national-symbols",
+          "name": "National Symbols"
+        },
+        {
+          "id": "national-observances",
+          "name": "National Observances"
+        },
+        {
+          "id": "sports-awards",
+          "name": "Sports Awards"
+        },
+        {
+          "id": "international-organisations",
+          "name": "International Organisations"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:ga-neighbours-p01-001",
+      "chapterId": "ga-neighbours",
+      "topicId": "national-languages",
+      "objective": "Identify Bhutan's constitutionally named national language",
+      "difficulty": "easy",
+      "text": "Which language is designated as Bhutan's national language in Article 1 of its Constitution?",
+      "options": [
+        "Bengali",
+        "Dzongkha",
+        "English",
+        "Hindi"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Bengali is not the language named in this provision of Bhutan's Constitution.",
+        "Article 1 explicitly identifies Dzongkha as the national language of Bhutan.",
+        "English may be used in Bhutan, but it is not the national language named in Article 1.",
+        "Hindi is not the language specified by the Bhutanese constitutional provision."
+      ],
+      "rationale": "A. Incorrect. Bengali is not the language named in this provision of Bhutan's Constitution.\n\nB. Correct. Article 1 explicitly identifies Dzongkha as the national language of Bhutan.\n\nC. Incorrect. English may be used in Bhutan, but it is not the national language named in Article 1.\n\nD. Incorrect. Hindi is not the language specified by the Bhutanese constitutional provision.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://dlgdm.gov.bt/storage/upload-documents/2021/9/20/Constitution-of-bhutan-2008.pdf#page=9. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-002",
+      "chapterId": "ga-neighbours",
+      "topicId": "island-geography",
+      "objective": "Classify Maldives territory as extending on both sides of the Equator",
+      "difficulty": "easy",
+      "text": "Which of these neighbouring countries has island territory extending on both sides of the Equator?",
+      "options": [
+        "Maldives",
+        "Sri Lanka",
+        "Bangladesh",
+        "Nepal"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Its island chain extends from about 7° north to slightly south of 0°, so it crosses the Equator.",
+        "Sri Lanka lies north of the Equator.",
+        "Bangladesh lies entirely north of the Equator.",
+        "Nepal is a landlocked Himalayan country wholly north of the Equator."
+      ],
+      "rationale": "A. Correct. Its island chain extends from about 7° north to slightly south of 0°, so it crosses the Equator.\n\nB. Incorrect. Sri Lanka lies north of the Equator.\n\nC. Incorrect. Bangladesh lies entirely north of the Equator.\n\nD. Incorrect. Nepal is a landlocked Himalayan country wholly north of the Equator.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.atollsofmaldives.gov.mv/. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-003",
+      "chapterId": "ga-neighbours",
+      "topicId": "national-symbols",
+      "objective": "Recognise Nepal's distinctive constitutionally defined flag shape",
+      "difficulty": "easy",
+      "text": "Which shape describes Nepal's national flag?",
+      "options": [
+        "A circular flag",
+        "An ordinary rectangle with four equal right angles",
+        "Two triangular pennants joined vertically",
+        "A single triangular pennant"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The flag is not circular.",
+        "Nepal's flag is not the usual rectangular national flag shape.",
+        "Article 8 of Nepal's Constitution describes the flag as two adjacent triangular figures, creating its distinctive double-pennant outline.",
+        "The constitutional design uses two joined triangular figures, not one triangular flag."
+      ],
+      "rationale": "A. Incorrect. The flag is not circular.\n\nB. Incorrect. Nepal's flag is not the usual rectangular national flag shape.\n\nC. Correct. Article 8 of Nepal's Constitution describes the flag as two adjacent triangular figures, creating its distinctive double-pennant outline.\n\nD. Incorrect. The constitutional design uses two joined triangular figures, not one triangular flag.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://nic.gov.np/files/new_files/constitution-of-nepal.pdf#page=9. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-004",
+      "chapterId": "ga-neighbours",
+      "topicId": "national-languages",
+      "objective": "Distinguish Sri Lanka's two official languages from its link language",
+      "difficulty": "easy",
+      "text": "Under Article 18 of Sri Lanka's Constitution, which two languages have official-language status?",
+      "options": [
+        "English and Sinhala",
+        "English and Tamil",
+        "Sinhala and Hindi",
+        "Sinhala and Tamil"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Sinhala has official status, but English is separately designated as the link language.",
+        "Tamil has official status, but English is the link language rather than the other official language.",
+        "Sinhala is one of the official languages; Hindi is not the other listed language.",
+        "The Constitution identifies Sinhala and Tamil as official languages and English as the link language."
+      ],
+      "rationale": "A. Incorrect. Sinhala has official status, but English is separately designated as the link language.\n\nB. Incorrect. Tamil has official status, but English is the link language rather than the other official language.\n\nC. Incorrect. Sinhala is one of the official languages; Hindi is not the other listed language.\n\nD. Correct. The Constitution identifies Sinhala and Tamil as official languages and English as the link language.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://elections.gov.lk/web/wp-content/uploads/publication/constitution/constitution-en.pdf#page=28 ; https://www.parliament.lk/uploads/documents/paperspresented/1758090892063607.pdf#page=4. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-005",
+      "chapterId": "ga-neighbours",
+      "topicId": "shared-natural-heritage",
+      "objective": "Recognise transboundary Sundarbans mangrove ecosystem of India and Bangladesh",
+      "difficulty": "medium",
+      "text": "A conservation team is studying a vast mangrove region in the delta of the Ganga and Brahmaputra rivers, extending across India and Bangladesh. Which region are they studying?",
+      "options": [
+        "Sundarbans",
+        "Chilika",
+        "Rann of Kutch",
+        "Keoladeo"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The Sundarbans is an extensive tidal mangrove region straddling India and Bangladesh.",
+        "Chilika is a coastal lagoon in Odisha, not a shared Indian-Bangladeshi mangrove delta.",
+        "The Rann of Kutch is a salt-marsh landscape in western India and adjoining Pakistan, not this eastern delta.",
+        "Keoladeo is a wetland in Rajasthan, not the transboundary mangrove region described."
+      ],
+      "rationale": "A. Correct. The Sundarbans is an extensive tidal mangrove region straddling India and Bangladesh.\n\nB. Incorrect. Chilika is a coastal lagoon in Odisha, not a shared Indian-Bangladeshi mangrove delta.\n\nC. Incorrect. The Rann of Kutch is a salt-marsh landscape in western India and adjoining Pakistan, not this eastern delta.\n\nD. Incorrect. Keoladeo is a wetland in Rajasthan, not the transboundary mangrove region described.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.unesco.org/en/articles/sundarbans?hub=70318. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-006",
+      "chapterId": "ga-neighbours",
+      "topicId": "indian-land-boundaries",
+      "objective": "Recognise Indian state bordering Nepal Bhutan and China",
+      "difficulty": "medium",
+      "text": "Which Indian state shares international land boundaries with Nepal, Bhutan and China?",
+      "options": [
+        "Mizoram",
+        "Sikkim",
+        "Tripura",
+        "Meghalaya"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Mizoram borders Bangladesh and Myanmar, not this set of three countries.",
+        "Sikkim borders Nepal to the west, Bhutan to the east and China's Tibet Autonomous Region to the north.",
+        "Tripura borders Bangladesh, not all three countries named.",
+        "Meghalaya shares an international border with Bangladesh, not the three listed countries."
+      ],
+      "rationale": "A. Incorrect. Mizoram borders Bangladesh and Myanmar, not this set of three countries.\n\nB. Correct. Sikkim borders Nepal to the west, Bhutan to the east and China's Tibet Autonomous Region to the north.\n\nC. Incorrect. Tripura borders Bangladesh, not all three countries named.\n\nD. Incorrect. Meghalaya shares an international border with Bangladesh, not the three listed countries.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.ipr.sikkim.gov.in/Home/AboutSikkim ; https://mha.gov.in/files/annual_reports_documents/AnnualReport_27122024.pdf#page=37. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-007",
+      "chapterId": "ga-neighbours",
+      "topicId": "neighbouring-heritage",
+      "objective": "Associate Myanmar's Bagan heritage landscape with Ayeyarwady River",
+      "difficulty": "medium",
+      "text": "The Buddhist heritage landscape of Bagan in Myanmar developed near a large river in the country's central plain. Which river is it?",
+      "options": [
+        "Ganges",
+        "Indus",
+        "Mekong",
+        "Ayeyarwady"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The Ganges is not the river on whose bend Bagan developed.",
+        "The Indus flows mainly through Pakistan and is not Bagan's river.",
+        "The Mekong flows through parts of mainland Southeast Asia, but Bagan is located beside a different river.",
+        "UNESCO locates Bagan on a bend of the Ayeyarwady, also known as the Irrawaddy, in central Myanmar."
+      ],
+      "rationale": "A. Incorrect. The Ganges is not the river on whose bend Bagan developed.\n\nB. Incorrect. The Indus flows mainly through Pakistan and is not Bagan's river.\n\nC. Incorrect. The Mekong flows through parts of mainland Southeast Asia, but Bagan is located beside a different river.\n\nD. Correct. UNESCO locates Bagan on a bend of the Ayeyarwady, also known as the Irrawaddy, in central Myanmar.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://whc.unesco.org/en/list/1588/. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-008",
+      "chapterId": "ga-neighbours",
+      "topicId": "regional-cultural-relations",
+      "objective": "Identify Bangladesh as initiator of International Mother Language Day",
+      "difficulty": "medium",
+      "text": "Which of India's neighbouring countries initiated the observance that UNESCO approved in 1999 as International Mother Language Day?",
+      "options": [
+        "Bhutan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Maldives"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Bhutan was not the initiator identified in UNESCO's account.",
+        "Sri Lanka was not the country that proposed this observance.",
+        "UNESCO identifies Bangladesh as the initiator; the observance was approved in 1999 and is held annually on 21 February.",
+        "The Maldives was not the initiating country named by UNESCO."
+      ],
+      "rationale": "A. Incorrect. Bhutan was not the initiator identified in UNESCO's account.\n\nB. Incorrect. Sri Lanka was not the country that proposed this observance.\n\nC. Correct. UNESCO identifies Bangladesh as the initiator; the observance was approved in 1999 and is held annually on 21 February.\n\nD. Incorrect. The Maldives was not the initiating country named by UNESCO.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.unesco.org/en/days/mother-language?hub=67252. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-009",
+      "chapterId": "ga-neighbours",
+      "topicId": "historical-bilateral-treaties",
+      "objective": "Identify reciprocal residence and commerce principle stated in original 1950 India Nepal treaty",
+      "difficulty": "difficult",
+      "text": "As a historical reading of the original India-Nepal Treaty of Peace and Friendship signed in 1950, what was the subject of Article 7?",
+      "options": [
+        "Reciprocal privileges concerning residence, property, trade and movement",
+        "A common parliament for both countries",
+        "A requirement to adopt a single national language",
+        "The permanent abolition of all customs duties between both countries"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Article 7 sets out a reciprocal arrangement for privileges concerning matters such as residence, property, commerce and movement. This describes the treaty text, not current individual eligibility.",
+        "Article 7 does not establish a shared parliament.",
+        "It does not require the two countries to adopt a single language.",
+        "The article refers to certain reciprocal privileges, not a permanent cancellation of every customs duty."
+      ],
+      "rationale": "A. Correct. Article 7 sets out a reciprocal arrangement for privileges concerning matters such as residence, property, commerce and movement. This describes the treaty text, not current individual eligibility.\n\nB. Incorrect. Article 7 does not establish a shared parliament.\n\nC. Incorrect. It does not require the two countries to adopt a single language.\n\nD. Incorrect. The article refers to certain reciprocal privileges, not a permanent cancellation of every customs duty.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.mea.gov.in/Portal/LegalTreatiesDoc/NP50B1226.pdf#page=3. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-neighbours-p01-010",
+      "chapterId": "ga-neighbours",
+      "topicId": "island-geography",
+      "objective": "Identify southernmost Lakshadweep island nearest northern Maldives",
+      "difficulty": "difficult",
+      "text": "A map shows India's southernmost inhabited Lakshadweep island, with Thuraakunu Island of the Maldives to its south. Which Indian island is being described?",
+      "options": [
+        "Kavaratti",
+        "Agatti",
+        "Andrott",
+        "Minicoy"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Kavaratti is in Lakshadweep, but it is not its southernmost inhabited island.",
+        "Agatti is part of the archipelago farther north.",
+        "Andrott is in Lakshadweep, but not the southernmost inhabited island nearest this Maldivian island.",
+        "The Lakshadweep administration identifies Minicoy as its southernmost island, and Thuraakunu as the closest land to its south. Minicoy has an established resident community."
+      ],
+      "rationale": "A. Incorrect. Kavaratti is in Lakshadweep, but it is not its southernmost inhabited island.\n\nB. Incorrect. Agatti is part of the archipelago farther north.\n\nC. Incorrect. Andrott is in Lakshadweep, but not the southernmost inhabited island nearest this Maldivian island.\n\nD. Correct. The Lakshadweep administration identifies Minicoy as its southernmost island, and Thuraakunu as the closest land to its south. Minicoy has an established resident community.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://lakshadweep.gov.in/islands/minicoy/. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-001",
+      "chapterId": "ga-static",
+      "topicId": "national-symbols",
+      "objective": "Identify India's officially declared national aquatic animal",
+      "difficulty": "easy",
+      "text": "Which animal did the Government of India designate as the national aquatic animal?",
+      "options": [
+        "Gharial",
+        "Olive ridley turtle",
+        "Gangetic dolphin",
+        "Blue whale"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The gharial is a river reptile, but it was not the species named in this declaration.",
+        "The olive ridley is a marine turtle, not the animal designated in the national aquatic animal declaration.",
+        "The Ministry of Environment & Forests issued the formal declaration on 10 May 2010, following a 2009 recommendation and 2010 wildlife-board approval.",
+        "The blue whale is a marine mammal, not the species named in India's declaration."
+      ],
+      "rationale": "A. Incorrect. The gharial is a river reptile, but it was not the species named in this declaration.\n\nB. Incorrect. The olive ridley is a marine turtle, not the animal designated in the national aquatic animal declaration.\n\nC. Correct. The Ministry of Environment & Forests issued the formal declaration on 10 May 2010, following a 2009 recommendation and 2010 wildlife-board approval.\n\nD. Incorrect. The blue whale is a marine mammal, not the species named in India's declaration.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://moef.gov.in/uploads/2018/04/dolphin-eng_0.pdf#page=1. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-002",
+      "chapterId": "ga-static",
+      "topicId": "national-observances",
+      "objective": "Recognise National Voters' Day as ECI foundation day observance",
+      "difficulty": "easy",
+      "text": "On which date does India observe National Voters' Day, commemorating the founding of the Election Commission of India?",
+      "options": [
+        "26 January",
+        "25 January",
+        "15 August",
+        "2 October"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "26 January is Republic Day, not National Voters' Day.",
+        "National Voters' Day is held on 25 January, the date the Election Commission of India was established in 1950.",
+        "15 August is Independence Day, not the date of this observance.",
+        "2 October marks Gandhi Jayanti, not National Voters' Day."
+      ],
+      "rationale": "A. Incorrect. 26 January is Republic Day, not National Voters' Day.\n\nB. Correct. National Voters' Day is held on 25 January, the date the Election Commission of India was established in 1950.\n\nC. Incorrect. 15 August is Independence Day, not the date of this observance.\n\nD. Incorrect. 2 October marks Gandhi Jayanti, not National Voters' Day.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218351&lang=2&reg=3. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-003",
+      "chapterId": "ga-static",
+      "topicId": "sports-awards",
+      "objective": "Recognise Dronacharya Award as recognition for outstanding coaches",
+      "difficulty": "easy",
+      "text": "Which Indian national sports award specifically recognises outstanding coaches for their contribution to athlete development?",
+      "options": [
+        "Arjuna Award",
+        "Major Dhyan Chand Khel Ratna Award",
+        "Bharat Ratna",
+        "Dronacharya Award"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The Arjuna Award primarily recognises achievements of sportspersons, not the dedicated coaching honour.",
+        "The Khel Ratna honours outstanding sporting performances, rather than being the award specifically for coaches.",
+        "Bharat Ratna is a civilian honour, not the dedicated national sports coaching award.",
+        "The Dronacharya Award was instituted to recognise eminent coaches who help athletes and teams achieve outstanding sporting results."
+      ],
+      "rationale": "A. Incorrect. The Arjuna Award primarily recognises achievements of sportspersons, not the dedicated coaching honour.\n\nB. Incorrect. The Khel Ratna honours outstanding sporting performances, rather than being the award specifically for coaches.\n\nC. Incorrect. Bharat Ratna is a civilian honour, not the dedicated national sports coaching award.\n\nD. Correct. The Dronacharya Award was instituted to recognise eminent coaches who help athletes and teams achieve outstanding sporting results.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://yas.gov.in/sites/default/files/Annual%20Report%202023-24_compressed%20%281%29.pdf#page=120. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-004",
+      "chapterId": "ga-static",
+      "topicId": "international-organisations",
+      "objective": "Identify official seat of International Court of Justice",
+      "difficulty": "easy",
+      "text": "In which city is the official seat of the International Court of Justice, the principal judicial organ of the United Nations?",
+      "options": [
+        "The Hague",
+        "Vienna",
+        "Rome",
+        "Brussels"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The Court's statute places its seat at The Hague, in the Netherlands.",
+        "Vienna hosts international organisations, but it is not the specified seat of this Court.",
+        "Rome is not the ICJ's statutory seat.",
+        "Brussels is not the city named as the Court's official seat."
+      ],
+      "rationale": "A. Correct. The Court's statute places its seat at The Hague, in the Netherlands.\n\nB. Incorrect. Vienna hosts international organisations, but it is not the specified seat of this Court.\n\nC. Incorrect. Rome is not the ICJ's statutory seat.\n\nD. Incorrect. Brussels is not the city named as the Court's official seat.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.un.org/en/about-us/un-charter/statute-of-the-international-court-of-justice ; https://api.icj-cij.org/sites/default/files/documents/handbook-of-the-court-en.pdf#page=24. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-005",
+      "chapterId": "ga-static",
+      "topicId": "national-symbols",
+      "objective": "Apply Indian national flag length-to-height ratio to specific dimension",
+      "difficulty": "medium",
+      "text": "Under the Flag Code of India, if an Indian national flag has a length of 90 cm, what should its height be to maintain the prescribed proportions?",
+      "options": [
+        "60 cm",
+        "45 cm",
+        "90 cm",
+        "135 cm"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The prescribed length-to-height ratio is 3:2. With length 90 cm, height=90×2/3=60 cm.",
+        "45 cm would create a 2:1 ratio rather than 3:2.",
+        "90 cm would make the flag square, not the prescribed rectangle.",
+        "135 cm would make the height larger than the length, reversing the intended proportions."
+      ],
+      "rationale": "A. Correct. The prescribed length-to-height ratio is 3:2. With length 90 cm, height=90×2/3=60 cm.\n\nB. Incorrect. 45 cm would create a 2:1 ratio rather than 3:2.\n\nC. Incorrect. 90 cm would make the flag square, not the prescribed rectangle.\n\nD. Incorrect. 135 cm would make the height larger than the length, reversing the intended proportions.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.mha.gov.in/sites/default/files/FAQ_18072023.pdf#page=1. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-006",
+      "chapterId": "ga-static",
+      "topicId": "sports",
+      "objective": "Recognise field hockey penalty spot distance measured from inner goal-line edge",
+      "difficulty": "medium",
+      "text": "Under the international rules for standard outdoor field hockey, what is the distance from the inner edge of the goal-line to the centre of the penalty spot?",
+      "options": [
+        "5 m",
+        "7 m",
+        "6.4 m",
+        "11 m"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "5 m is not the specified goal-line-to-penalty-spot distance.",
+        "7 m is not the distance prescribed for this field marking.",
+        "The FIH rules specify 6.40 metres from the inner edge of the goal-line to the centre of the penalty spot.",
+        "11 m is not the field hockey penalty-spot distance."
+      ],
+      "rationale": "A. Incorrect. 5 m is not the specified goal-line-to-penalty-spot distance.\n\nB. Incorrect. 7 m is not the distance prescribed for this field marking.\n\nC. Correct. The FIH rules specify 6.40 metres from the inner edge of the goal-line to the centre of the penalty spot.\n\nD. Incorrect. 11 m is not the field hockey penalty-spot distance.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.fih.hockey/static-assets/pdf/2026_09_14_fih_rules_of_hockey_2027_clean.pdf#page=16. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-007",
+      "chapterId": "ga-static",
+      "topicId": "sports",
+      "objective": "Recognise equipment count for both ordinary cricket wickets",
+      "difficulty": "medium",
+      "text": "Before a standard cricket match, both wickets are assembled in their usual form with bails in place. How many stumps and bails are used in total across both ends?",
+      "options": [
+        "3 stumps and 2 bails",
+        "6 stumps and 4 bails",
+        "6 stumps and 2 bails",
+        "4 stumps and 6 bails"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "These are the components of just one ordinary wicket, not both ends.",
+        "Each ordinary wicket has three stumps and two bails. Two wickets therefore require six stumps and four bails.",
+        "Six stumps is correct for both ends, but two bails would equip only one wicket.",
+        "The number of stumps and bails is reversed or otherwise incorrect for two standard wickets."
+      ],
+      "rationale": "A. Incorrect. These are the components of just one ordinary wicket, not both ends.\n\nB. Correct. Each ordinary wicket has three stumps and two bails. Two wickets therefore require six stumps and four bails.\n\nC. Incorrect. Six stumps is correct for both ends, but two bails would equip only one wicket.\n\nD. Incorrect. The number of stumps and bails is reversed or otherwise incorrect for two standard wickets.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://lawsofcricket.lords.org/laws-of-cricket/appendices/appendix-d-law-8-the-wickets ; https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf#page=14. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-008",
+      "chapterId": "ga-static",
+      "topicId": "sports",
+      "objective": "Apply two-point winning margin in ordinary tennis seven-point tie-break",
+      "difficulty": "medium",
+      "text": "In an ordinary tennis tie-break played to at least seven points, the score is 6–6. One player wins each of the next two points. What is the resulting winning score for that player?",
+      "options": [
+        "7–6",
+        "6–6",
+        "7–7",
+        "8–6"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "A 7–6 lead is only one point, so it does not end an ordinary tie-break.",
+        "6–6 is the starting score, before the two extra points.",
+        "7–7 would result if each player won one of the next two points, which is not what happened.",
+        "The same player wins both points, reaching 8–6. This meets the minimum seven-point target and two-point margin."
+      ],
+      "rationale": "A. Incorrect. A 7–6 lead is only one point, so it does not end an ordinary tie-break.\n\nB. Incorrect. 6–6 is the starting score, before the two extra points.\n\nC. Incorrect. 7–7 would result if each player won one of the next two points, which is not what happened.\n\nD. Correct. The same player wins both points, reaching 8–6. This meets the minimum seven-point target and two-point margin.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf#page=8. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-009",
+      "chapterId": "ga-static",
+      "topicId": "national-symbols",
+      "objective": "Distinguish omitted lotus base from retained features in adapted State Emblem of India",
+      "difficulty": "difficult",
+      "text": "India's State Emblem is adapted from the Sarnath Lion Capital. Which feature of the original capital was omitted from the official emblem?",
+      "options": [
+        "The Dharma Chakra",
+        "The bull motif",
+        "The bell-shaped lotus base",
+        "The galloping horse motif"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The Dharma Chakra remains part of the emblem's abacus design.",
+        "The bull is a retained motif of the adopted profile.",
+        "The bell-shaped lotus supporting the original Lion Capital was omitted in the official adaptation.",
+        "The galloping horse remains visible in the adopted abacus design."
+      ],
+      "rationale": "A. Incorrect. The Dharma Chakra remains part of the emblem's abacus design.\n\nB. Incorrect. The bull is a retained motif of the adopted profile.\n\nC. Correct. The bell-shaped lotus supporting the original Lion Capital was omitted in the official adaptation.\n\nD. Incorrect. The galloping horse remains visible in the adopted abacus design.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.thc.nic.in/Central%20Governmental%20Acts/State%20Emblem%20of%20India%20%28Prohibition%20of%20Improper%20Use%29%20Act%2C%202005..pdf#page=5. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-static-p01-010",
+      "chapterId": "ga-static",
+      "topicId": "sports",
+      "objective": "Apply prohibition on castling through an attacked crossing square in standard chess",
+      "difficulty": "difficult",
+      "text": "In standard chess, neither the king nor the rook intended for kingside castling has moved. The path is empty, and the king's starting and final squares are not under attack. However, the square the king must cross is attacked by an opposing piece. Is kingside castling legal in this position?",
+      "options": [
+        "Yes, because both the first and final squares are safe",
+        "No, because the king would cross an attacked square",
+        "Yes, but only if the rook is moved before the king",
+        "No, and the player must castle on the other side instead"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Safety of the starting and final squares alone is insufficient; the crossing square must also be safe.",
+        "FIDE's standard chess rules prevent castling when the king must cross a square attacked by an opposing piece.",
+        "Moving the rook first does not remove the rule preventing castling through an attacked square.",
+        "Castling on the specified side is illegal here, but the player is not forced to castle elsewhere and may choose another legal move."
+      ],
+      "rationale": "A. Incorrect. Safety of the starting and final squares alone is insufficient; the crossing square must also be safe.\n\nB. Correct. FIDE's standard chess rules prevent castling when the king must cross a square attacked by an opposing piece.\n\nC. Incorrect. Moving the rook first does not remove the rule preventing castling through an attacked square.\n\nD. Incorrect. Castling on the specified side is illegal here, but the player is not forced to castle elsewhere and may choose another legal move.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://handbook.fide.com/chapter/E012023 Article 3.8.2.2. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    }
+  ]
+}
