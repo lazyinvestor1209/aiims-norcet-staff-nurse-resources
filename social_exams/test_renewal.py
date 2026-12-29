@@ -66,7 +66,7 @@ class RenewalTests(unittest.TestCase):
             self.assertEqual(len({q.id for q in qs}),3)
             self.assertTrue(all(eligible(q) and q.difficulty=="Easy" and len(set(q.options))==4 for q in qs))
             self.assertEqual(len(publish.renderer_for(6)(qs)),6)
-            self.assertEqual(publish.renderer_for(10)(qs[:1]).seconds,48)
+            self.assertEqual(publish.renderer_for(10)(qs[:1]).seconds,56)
             self.assertEqual(publish.renderer_for(18)(qs[:2]).seconds,51)
 
     def test_revision_labels_and_history_compatibility(self):

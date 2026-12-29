@@ -166,7 +166,7 @@ def concept_caption(lesson):
     return (f"Nursing concept revision | {lesson['topic']}\n\n"
              +"\n".join(f"{i+1}. {card[0]}: {card[2]}" for i,card in enumerate(lesson["cards"]))
              +f"\n\nEducational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-             +"Save and share with a study friend. Follow @sarkaripe.nursing. Free practice: sarkaripe.pages.dev (link in bio).\n"
+             +f"Comment one key point about {lesson['topic']} you will remember. Save and share with a study friend. Follow @sarkaripe.nursing. Free practice: sarkaripe.pages.dev (link in bio).\n"
              +"#NORCET #NursingConcepts #StaffNurse #SarkariPeNursing\n")
 
 
@@ -207,7 +207,7 @@ def render_concept_reel(output,root=ROOT,ledger=None,day=None,lesson=None,draft=
                 frame=stills[active].copy()
                 rr(ImageDraw.Draw(frame),(round(marker-38),878,round(marker+38),888),5,BLUE)
                 proc.stdin.write(frame.tobytes())
-        raw=design.cta_frame(base).tobytes()
+        raw=design.cta_frame(base,f"Comment one key point about {lesson['topic']}.").tobytes()
         for _ in range(MOTION_FPS*5):proc.stdin.write(raw)
         proc.stdin.close()
         if proc.wait()!=0:raise RuntimeError("FFmpeg failed.")

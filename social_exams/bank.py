@@ -5,6 +5,7 @@ from datetime import date as Date
 from hashlib import sha256
 import random
 import re
+from math_steps import percentage, average, ratio, profit, work
 
 @dataclass(frozen=True)
 class Question:
@@ -18,6 +19,7 @@ class Question:
     difficulty: str = "Easy"
     topic: str = ""
     revision_of: str = ""
+    calculation: tuple = ()
 
     @property
     def correct(self):
@@ -27,13 +29,18 @@ class Question:
     def fingerprint(self):
         return sha256(re.sub(r"\W+", " ", self.stem.lower()).strip().encode()).hexdigest()
 
-def make(id, subject, stem, correct, wrong, explanation, tip, difficulty="Easy"):
+def make(id, subject, stem, correct, wrong, explanation, tip, difficulty="Easy", *, calculation=None):
     opts = [str(correct), *map(str, wrong)]
     if len(set(opts)) != 4 or not stem.endswith("?"):
         raise ValueError("Invalid reviewed original.")
     random.Random(id).shuffle(opts)
+    if subject=="Quantitative aptitude":
+        if calculation is None or calculation.answer!=str(correct) or len(calculation.steps)!=4:
+            raise ValueError("A checked step-by-step arithmetic calculation is required.")
+    elif calculation is not None:
+        raise ValueError("Calculation supplied for a non-quantitative question.")
     return Question(id, subject, stem, tuple(opts), "ABCD"[opts.index(str(correct))],
-                    explanation, tip, difficulty)
+                    explanation, tip, difficulty, calculation=calculation.steps if calculation else ())
 
 # Stable, simple, independently answerable science and general-knowledge facts.
 # No current-affairs claim, exam year or copied paper. Each tuple is one fact.
@@ -134,18 +141,18 @@ def additions():
         total=(a+b)*scale; first=a*scale
         rows.append(make(f"math-ratio-{i}","Quantitative aptitude",f"A total of {total} is divided in the ratio {a}:{b}. What is the first share?",first,
             [first+2,first+4,first+6],f"Add the ratio parts: {a} + {b} = {a+b}. Each part is {total} divided by {a+b}, which is {scale}. Multiply by {a} to get {first}.",
-            "Individual share = total × share parts ÷ all parts."))
+            "Individual share = total × share parts ÷ all parts.",calculation=ratio(total,a,b)))
         cost=100+20*i
         pct=(5,10,15,20,25)[i%5]
         sale=cost+cost*pct//100
         rows.append(make(f"math-profit-{i}","Quantitative aptitude",f"An item costs ₹{cost} and sells for ₹{sale}. What is the profit percentage?",f"{pct}%",
             [f"{pct+j}%" for j in (5,10,15)],f"Profit = {sale} − {cost} = {sale-cost}. Divide profit by cost price and multiply by 100. This gives {pct}%.",
-            "Profit percentage is calculated on the cost price."))
+            "Profit percentage is calculated on the cost price.",calculation=profit(cost,sale)))
         # Keep the total working days positive and exact.
         days=2*(i+2)
         rows.append(make(f"math-work-{i}","Quantitative aptitude",f"Two workers each take {days} days to finish a job alone. How many days do they take together?",days//2,
             [days//2+j for j in (1,2,3)],f"Both work at the same speed. Together they complete twice as much work per day. Divide {days} by 2 to get {days//2} days.",
-            "Two equal workers halve the time."))
+            "Two equal workers halve the time.",calculation=work(2,days)))
         n=i+2; mult=2+i%6; other=n+3
         rows.append(make(f"reason-analogy-{i}","Reasoning",f"If {n} is related to {n*mult} by multiplication, then {other} is related to which number using the same rule?",other*mult,
             [other*mult+j for j in (2,4,6)],f"Divide {n*mult} by {n} to find the multiplier {mult}. Apply the same rule: {other} × {mult} = {other*mult}.",
@@ -170,11 +177,11 @@ def bank():
         ans = n*pct//100
         rows.append(make(f"math-percent-{i}", "Quantitative aptitude", f"What is {pct}% of {n}?", ans,
             [ans+5,ans+10,ans+15], f"Percent means out of 100. Multiply {n} by {pct}, then divide by 100. That gives {ans}.",
-            "Percentage of a value = value × percentage ÷ 100."))
+            "Percentage of a value = value × percentage ÷ 100.",calculation=percentage(n,pct)))
         a,b = i+12, 2*i+20
         rows.append(make(f"math-average-{i}", "Quantitative aptitude", f"What is the average of {a} and {b}?", f"{(a+b)/2:g}",
             [f"{(a+b)/2+j:g}" for j in (3,6,9)], f"Add the two numbers: {a} + {b} = {a+b}. Divide the total by 2 to get {(a+b)/2:g}.",
-            "Average = total ÷ number of values.", "Medium" if i%4==0 else "Easy"))
+            "Average = total ÷ number of values.", "Medium" if i%4==0 else "Easy",calculation=average(a,b)))
         start,step = i+4, i%9+3
         seq=[start+j*step for j in range(4)]
         ans=start+4*step
@@ -202,7 +209,12 @@ SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}
 CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18}
 def subject_for(hour,day):
     if hour not in SLOTS: raise ValueError("Unknown Exams slot.")
-    return SUBJECTS[(day.toordinal()+list(SLOTS).index(hour))%4]
+    # Randomly shuffle each four-day cycle, then rotate within it. All
+    # subjects appear daily and at each time once per cycle; retries stay stable.
+    cycle,offset=divmod(day.toordinal(),len(SUBJECTS))
+    order=list(SUBJECTS)
+    random.Random(f"exams-subject-v5:{cycle}").shuffle(order)
+    return order[(offset+list(SLOTS).index(hour))%len(SUBJECTS)]
 
 REVISION_COOLDOWN=14
 
@@ -264,5 +276,9 @@ def choose(hour,day,used,prior_stems=(),history=None):
             groups[topic]=unused+[replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id)
                                   for q in old[:count-len(unused)]]
     if not groups: raise RuntimeError("No new or cooldown-eligible reviewed topic questions.")
-    topic=min(groups,key=lambda t:(consumed[t]/TOPICS[t][1],-TOPICS[t][1],t))
+    # Randomize equally underserved important topics with their vetted
+    # editorial weights. A slot/date remains deterministic across retries.
+    least=min(consumed[t]/TOPICS[t][1] for t in groups)
+    candidates=[t for t in groups if consumed[t]/TOPICS[t][1]==least]
+    topic=rng.choices(candidates,weights=[TOPICS[t][1] for t in candidates],k=1)[0]
     return groups[topic]

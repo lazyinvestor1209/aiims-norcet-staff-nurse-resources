@@ -31,7 +31,7 @@ class ManualExamsTests(unittest.TestCase):
                         self.assertTrue(all(im.size==(1080,1350) for im in media))
                     else:
                         self.assertEqual(media.kind,m.KINDS[command])
-                        self.assertIn(media.seconds,(48,51))
+                        self.assertIn(media.seconds,(56,51))
                         self.assertTrue(all(im.size==(1080,1920) for im in media.frames))
                     self.assertIn("sarkaripe",caption.lower())
                     if command=="visual":self.assertIn(questions[0].topic,m.DIAGRAMS)
