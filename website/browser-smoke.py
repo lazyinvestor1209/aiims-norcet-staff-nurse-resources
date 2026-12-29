@@ -4637,7 +4637,7 @@ try:
             native_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
             expect(native_page.locator("h1")).to_have_text("Free NORCET mock tests")
             expect(native_page.locator("a[href*='master-series.html?paper=']")).to_have_count(native_inventory["masterSeries"]["banks"])
-            expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")
+            expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://justmockai.com/norcet/mock-tests/")
             no_overflow(native_page)
             native_page.goto(base+"master-series.html",wait_until="domcontentloaded")
             expect(native_page.locator(".rank-preview")).to_have_count(0)

@@ -20,6 +20,7 @@ class NursingBrandTest(unittest.TestCase):
         self.assertEqual([call.args[2] for call in txt.call_args_list],["Sarkari","Pe"])
         self.assertIn("SarkariPe",theme.LOGO_SVG)
         self.assertEqual(theme.BRAND,"#245EA7")
+        self.assertEqual((theme.DOMAIN,nursing.DOMAIN,nursing.URL),("justmockai.com","justmockai.com","https://justmockai.com/"))
 
     def test_current_website_logo_and_violet_wordmark_fit(self):
         self.assertEqual((nursing.NAVY,nursing.VIOLET,nursing.VIOLET_DARK),("#163B66","#6D28D9","#C4B5FD"))

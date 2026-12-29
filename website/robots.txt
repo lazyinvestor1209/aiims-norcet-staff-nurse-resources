@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.justmockai.com/sitemap.xml
+Sitemap: https://justmockai.com/sitemap.xml

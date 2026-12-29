@@ -157,7 +157,7 @@ class PublicIndexPolicyTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Unexpected public-index"):
                 verify_header_config(headers.replace("  Cache-Control: public, max-age=31536000, immutable", "  ! X-Robots-Tag"))
             (site/"robots.txt").write_text("Sitemap: https://sarkaripe.pages.dev/sitemap.xml\n")
-            with self.assertRaisesRegex(ValueError, "www sitemap"):
+            with self.assertRaisesRegex(ValueError, "apex sitemap"):
                 validate_public_index_policy(site)
             (site/"robots.txt").write_bytes((root/"website"/"robots.txt").read_bytes())
             (site/"404.html").write_text("<html><head></head></html>")
@@ -197,7 +197,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.6-centered-ready-justmockai-ssc-first-www",
+                for ref in ("exam-registry.js?v=1.7-centered-ready-justmockai-ssc-first-apex",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -330,8 +330,8 @@ function boot(serving, path, entry, expected, noindex, schema) {
   assert.equal(nodes.get('robots')?.content, noindex ? 'noindex, follow' : undefined);
   assert.equal(nodes.has('schema'), schema);
 }
-const origin='https://www.justmockai.com';
-for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
+const origin='https://justmockai.com';
+for (const serving of [origin,'https://www.justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
 boot(serving,'/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
 boot(serving,'/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
 boot(serving,'/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
@@ -343,7 +343,7 @@ boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-
 boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01&attempt=private-attempt','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 }
-for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev']) {
+for (const serving of [origin,'https://www.justmockai.com','https://sarkaripe.pages.dev']) {
   let destination;
   global.document={head:null,documentElement:{dataset:{}}};
   global.location={href:serving+'/?exam=ssc&mocks=1&series=series-1&mock=mock-1&attempt=existing-attempt',replace(value){destination=new URL(value)}};

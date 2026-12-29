@@ -37,7 +37,7 @@ class BrandTests(unittest.TestCase):
     def test_scheduled_and_manual_render_both_verified_names(self):
         def check_caption(cap,name):
             self.assertIn("@"+name,cap)
-            self.assertIn("www.justmockai.com",cap)
+            self.assertIn("justmockai.com",cap)
             self.assertIn("JustMockAI",cap)
             self.assertNotIn("sarkaripe.pages.dev",cap)
             self.assertNotIn("#SarkariPe",cap)
