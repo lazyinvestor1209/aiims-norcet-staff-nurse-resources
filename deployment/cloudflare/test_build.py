@@ -9,6 +9,10 @@ from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG
 from seo import add_seo_metadata, Head, ORIGIN
 import re
 import subprocess
+import importlib.util
+import hashlib
+from xml.etree import ElementTree as ET
+from html import unescape
 
 
 class PackagingTest(unittest.TestCase):
@@ -33,8 +37,12 @@ class PackagingTest(unittest.TestCase):
             landing.parent.mkdir(parents=True)
             landing.write_text("<h1>Nursing Foundations</h1>", encoding="utf-8")
             (site / "nursing" / ".generated-chapter-landings").write_text("internal marker")
+            ssc_landing = site / "ssc" / "chapters" / "quant-arithmetic" / "index.html"
+            ssc_landing.parent.mkdir(parents=True)
+            ssc_landing.write_text("<h1>Arithmetic</h1>", encoding="utf-8")
+            (site / "ssc" / ".generated-ssc-landings").write_text("internal marker")
             count, size = package(site, output, "candidate")
-            self.assertEqual(count, len(REQUIRED) + 5)
+            self.assertEqual(count, len(REQUIRED) + 6)
             self.assertGreater(size, 0)
             for name in REQUIRED:
                 self.assertEqual((site / name).read_bytes(), (output / name).read_bytes())
@@ -47,8 +55,14 @@ class PackagingTest(unittest.TestCase):
                       "study-directory", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
             chapter_ids = ["anatomy-and-physiology","biochemistry-and-pathology","cardiovascular-system","child-health-nursing","communicable-and-tropical-diseases","community-health-nursing","emergency-and-critical-care-nursing","endocrine-system","eye-and-ent-nursing","fluids-electrolytes-and-acid-base","gastrointestinal-system","general-knowledge-and-aptitude","geriatric-nursing","gynecological-and-reproductive-nursing","hematology-and-blood-disorders","hepatobiliary-and-pancreatic-system","immunology-allergy-and-rheumatology","infection-control-and-microbiology","integumentary-system-and-burns","mental-health-nursing","musculoskeletal-system","neonatal-nursing","nervous-system","neurological-system","nursing-foundations","nursing-management-and-education","nursing-research-and-statistics","nutrition-and-dietetics","obstetric-and-midwifery-nursing","oncology-and-palliative-care","perioperative-nursing","pharmacology","professional-ethics-law-and-informatics","psychology-and-sociology","renal-and-urinary-system","respiratory-system"]
             public += tuple("nursing/" + chapter + "/" for chapter in chapter_ids)
+            root = Path(__file__).resolve().parents[2]
+            guides = json.loads((root/"deployment/ssc/chapter-landing-guides.json").read_text())["chapters"]
+            public += ("ssc/", "ssc/mock-tests/") + tuple("ssc/chapters/" + chapter + "/" for chapter in guides)
             self.assertTrue((output / "nursing/nursing-foundations/index.html").is_file())
             self.assertFalse((output / "nursing/.generated-chapter-landings").exists())
+            self.assertTrue((output / "ssc/chapters/quant-arithmetic/index.html").is_file())
+            self.assertFalse((output / "ssc/.generated-ssc-landings").exists())
+            self.assertNotIn("https://sarkaripe.pages.dev/ssc/*\n  ! X-Robots-Tag", headers)
             for path in public:
                 self.assertIn("https://sarkaripe.pages.dev/" + path +
                               "\n  ! X-Robots-Tag\n", headers)
@@ -170,8 +184,92 @@ boot('/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
 boot('/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
 boot('/?saved=1','nursing',origin+'/?exam=nursing',true,false);
 boot('/exams?exam=ssc','shared',origin+'/exams?exam=ssc',true,false);
+boot('/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origin+'/exams?exam=ssc&library=1',true,false);
+boot('/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,false);
+boot('/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 boot('/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
 ''', str(script)], check=True)
+
+
+
+class SscLandingTest(unittest.TestCase):
+    def test_reviewed_examples_inventory_metadata_and_idempotence(self):
+        root = Path(__file__).resolve().parents[2]
+        builder_path = root/"website/build-ssc-landings.py"
+        spec = importlib.util.spec_from_file_location("ssc_landings", builder_path)
+        builder = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(builder)
+        source = root/"content/ssc"
+        index = json.loads((source/"source-index.json").read_text(encoding="utf-8"))
+        guides_path = root/"deployment/ssc/chapter-landing-guides.json"
+        guides = json.loads(guides_path.read_text(encoding="utf-8"))["chapters"]
+        def read(ref):
+            raw = (source/ref["path"]).read_bytes()
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), ref["sha256"])
+            return json.loads(raw)
+        qs = [q for ref in index["questionBatches"] for q in read(ref)]
+        mocks = [read(ref) for ref in index["mockManifests"]]
+        expectations = index["expectedCounts"]
+        data = {"schema": 1, "exam": "ssc", "chapters": index["chapters"],
+                "questions": qs, "mocks": mocks, **{k:v for k,v in expectations.items() if k != "mockCount"}}
+        by_id = {q["id"]:q for q in qs}
+        paths = builder.public_paths([c["id"] for c in index["chapters"]])
+        self.assertEqual(len(paths), 21)
+        with tempfile.TemporaryDirectory() as temp:
+            site = Path(temp)
+            (site/"ssc-catalog.json").write_text(json.dumps(data), encoding="utf-8")
+            for name in ("sitemap.xml", "exams.html", "editorial.html", "contact.html",
+                         "about.html", "privacy.html", "terms.html", "study-directory.html", "seo-share.png"):
+                (site/name).write_bytes((root/"website"/name).read_bytes())
+            builder.build(site, guides_path)
+            first = {p.relative_to(site).as_posix(): p.read_bytes() for p in (site/"ssc").rglob("*.html")}
+            self.assertEqual(len(first), len(paths))
+            builder.build(site, guides_path)
+            self.assertEqual(first, {p.relative_to(site).as_posix(): p.read_bytes()
+                                     for p in (site/"ssc").rglob("*.html")})
+            all_html = "".join(x.decode() for x in first.values())
+            self.assertEqual(all_html.count('class="study-example"'), 57)
+            self.assertNotIn("source-cache", all_html)
+            self.assertNotIn("github.com/", all_html)
+            for chapter in guides:
+                html = first[f"ssc/chapters/{chapter}/index.html"].decode()
+                self.assertEqual(html.count('class="study-example"'), 3)
+                for qid in guides[chapter]["sampleIds"]:
+                    q = by_id[qid]
+                    self.assertEqual(q["chapterId"], chapter)
+                    self.assertTrue(q["reviewed"])
+                    self.assertEqual(q["source"]["kind"], "original")
+                    self.assertIn(q["text"], unescape(html))
+                    self.assertIn("ABCD"[q["answer"]]+". "+q["options"][q["answer"]], unescape(html))
+                    for option in q["options"] + q["optionRationales"]:
+                        self.assertIn(option, unescape(html))
+            self.assertEqual(first["ssc/mock-tests/index.html"].decode().count("mocks=1&amp;series="), len(mocks))
+            # Decoration checks the exact production URLs without requiring
+            # copies of the other site's public pages in this isolated fixture.
+            namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+            xml = ET.parse(site/"sitemap.xml")
+            current = {element.text for element in xml.iter(namespace+"loc")}
+            self.assertTrue({ORIGIN+path for path in paths}.issubset(current))
+            self.assertEqual({u for u in current if u.startswith(ORIGIN+"/ssc/")}, {ORIGIN+path for path in paths})
+            (site/"sitemap.xml").write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+                ''.join(f'<url><loc>{ORIGIN+path}</loc></url>' for path in paths)+'</urlset>', encoding="utf-8")
+            add_seo_metadata(site)
+            decorated = {p.relative_to(site).as_posix(): p.read_bytes() for p in (site/"ssc").rglob("*.html")}
+            add_seo_metadata(site)
+            self.assertEqual(decorated, {p.relative_to(site).as_posix(): p.read_bytes()
+                                        for p in (site/"ssc").rglob("*.html")})
+            for path in paths:
+                content = (site/(path.lstrip("/")+"index.html")).read_text()
+                parsed = Head()
+                parsed.feed(content)
+                self.assertEqual(parsed.canonicals, [ORIGIN+path])
+                self.assertEqual(parsed.meta["og:url"], ORIGIN+path)
+                self.assertNotIn("noindex", parsed.meta.get("robots", ""))
+                blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', content)
+                self.assertEqual(len(blocks), 1)
+                graph = json.loads(blocks[0])["@graph"]
+                self.assertEqual(graph[2]["@type"], "CollectionPage")
+                self.assertEqual("BreadcrumbList" in [row["@type"] for row in graph], path != "/ssc/")
 
 
 if __name__ == "__main__":

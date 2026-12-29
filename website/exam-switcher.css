@@ -138,7 +138,7 @@
 
 /* Shared exam-family library shell: reuse the existing Nursing card/panel skin.
    Opt in via exam-library-view/heading/deck/grid; no exam-specific selector. */
-html.studio-react .exam-workspace-page #library.exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading,html.studio-react .exam-workspace-page :is(#progress-page,#metrics).exam-standard-view>.exam-page-heading{margin:0 0 8px;padding:8px var(--panel-gutter,12px);border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:var(--paper);min-width:0}
+html.studio-react .exam-workspace-page #library.exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading,html.studio-react .exam-workspace-page :is(#progress-page,#metrics,#saved-page,#resume-page).exam-standard-view>.exam-page-heading{margin:0 0 8px;padding:8px var(--panel-gutter,12px);border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:var(--paper);min-width:0}
 html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading h1,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading h1{font-size:clamp(25px,2.9vw,34px);line-height:1.12;margin:0;letter-spacing:-.045em}
 html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading p,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading p{margin:4px 0 0;font-size:12px;line-height:1.35}
 html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading .kicker,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading .kicker{margin:0 0 4px}
@@ -154,7 +154,7 @@ html.studio-react .exam-workspace-page #library .exam-library-grid .chapter smal
 html.studio-react .exam-workspace-page #library .exam-library-grid .chapter-icon svg{width:17px;height:17px}
 html.studio-react .exam-workspace-page #library .exam-library-grid .chapter-arrow{display:inline-block;flex:none}
 @media(max-width:700px){
- html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading,html.studio-react .exam-workspace-page :is(#progress-page,#metrics).exam-standard-view>.exam-page-heading{padding:8px var(--panel-gutter,10px)}
+ html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading,html.studio-react .exam-workspace-page :is(#progress-page,#metrics,#saved-page,#resume-page).exam-standard-view>.exam-page-heading{padding:8px var(--panel-gutter,10px)}
  html.studio-react .exam-workspace-page #library #library-overview .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
  html.studio-react .exam-workspace-page #library .exam-library-grid{grid-template-columns:minmax(0,1fr)}
  html.studio-react .exam-workspace-page #library .exam-library-grid .chapter{min-height:48px;padding:.55rem .65rem}
