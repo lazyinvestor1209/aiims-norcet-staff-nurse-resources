@@ -739,23 +739,23 @@
     "id": "ssc:chsl-t1-m05-e24",
     "chapterId": "english-comprehension",
     "topicId": "interpretation",
-    "objective": "Infer why a training manual identifies a composite illustration as fictional rather than presenting it as documentary evidence about a real person",
+    "objective": "Explain the role of a structural analogy in an argument about coherence between individually accurate statements",
     "difficulty": "difficult",
-    "text": "Read the passage: A library's training manual follows a visitor named Kavya through several difficulties with the catalogue. A note explains that Kavya is invented; the difficulties were drawn from recurring questions asked by different visitors. The note also says that no single visitor experienced the entire sequence. Why does the writer include this note?",
+    "text": "Read the passage: A writing tutor compares a paragraph to a chain. Each metal link may be strong, yet separate links do not form a chain. In the same way, a series of accurate sentences may fail as a paragraph if the reader cannot see how one idea leads to another. Why does the tutor use the chain comparison?",
     "options": [
-      "To establish that all the difficulties were recorded during one visitor's appointment.",
-      "To indicate that the difficulties have no basis in visitors' real questions.",
-      "To distinguish a useful illustrative story from a factual account of one actual visitor's experience.",
-      "To show that every difficulty occurred equally often among all visitors."
+      "To suggest that a text is coherent whenever its individual statements are long enough.",
+      "To argue that factual accuracy becomes unnecessary when sentences are connected.",
+      "To illustrate why individually accurate statements still need clear logical connections to form a coherent paragraph.",
+      "To explain the physical strength of different kinds of metal chains."
     ],
     "answer": 2,
     "optionRationales": [
-      "The note explicitly says that the sequence combines problems from different visitors, not one appointment.",
-      "The note explains that the difficulties were drawn from recurring real questions. Only the fictional character and combined sequence are invented.",
-      "The writer combines difficulties that different visitors encountered into one accessible story. Disclosing that the character is fictional makes the illustration useful without presenting the combined events as a real individual's history.",
-      "The manual says that the questions recurred, but it provides no numerical frequency for each difficulty. The note does not establish equal occurrence."
+      "The passage compares the connection between ideas with links in a chain. It does not discuss sentence length or suggest that length ensures coherence.",
+      "The comparison begins with individually accurate statements. It adds the requirement of connection rather than removing the need for accuracy.",
+      "The links correspond to the statements, while the connections between the links correspond to the relationships between ideas. The example shows that accurate sentences by themselves are insufficient for a readable argument.",
+      "The chain is an illustration used to discuss writing. The author provides no information about metals or physical strength."
     ],
-    "rationale": "A. Incorrect. The note explicitly says that the sequence combines problems from different visitors, not one appointment.\n\nB. Incorrect. The note explains that the difficulties were drawn from recurring real questions. Only the fictional character and combined sequence are invented.\n\nC. Correct. The writer combines difficulties that different visitors encountered into one accessible story. Disclosing that the character is fictional makes the illustration useful without presenting the combined events as a real individual's history.\n\nD. Incorrect. The manual says that the questions recurred, but it provides no numerical frequency for each difficulty. The note does not establish equal occurrence.",
+    "rationale": "A. Incorrect. The passage compares the connection between ideas with links in a chain. It does not discuss sentence length or suggest that length ensures coherence.\n\nB. Incorrect. The comparison begins with individually accurate statements. It adds the requirement of connection rather than removing the need for accuracy.\n\nC. Correct. The links correspond to the statements, while the connections between the links correspond to the relationships between ideas. The example shows that accurate sentences by themselves are insufficient for a readable argument.\n\nD. Incorrect. The chain is an illustration used to discuss writing. The author provides no information about metals or physical strength.",
     "reviewed": false,
     "source": {
       "kind": "original",
