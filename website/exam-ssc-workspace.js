@@ -199,7 +199,7 @@
     const groups=new Map();
     for(const c of row.catalog.chapters){const count=chapterCountFor(c);if(!count)continue;if(!groups.has(c.subject))groups.set(c.subject,[]);groups.get(c.subject).push({chapter:c,count})}
     for(const [subject,chapters] of groups){
-     const area=n('details','','study-area-panel');area.open=true;const summary=n('summary');summary.append(n('span',names[subject]||subject),n('span',chapters.length+' '+(chapters.length===1?'chapter':'chapters'),'group-count'));
+     const area=n('details','','chapter-group study-panel study-area-panel');area.open=true;const summary=n('summary');summary.append(n('span',names[subject]||subject),n('span',chapters.length+' '+(chapters.length===1?'chapter':'chapters'),'group-count'));
      const grid=n('div','','chapter-grid ssc-library-grid');for(const {chapter:c,count} of chapters){const item=card(c.name,count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library');item.classList.remove('exam-family-card');grid.append(item)}
      area.append(summary,grid);host.append(area)
     }

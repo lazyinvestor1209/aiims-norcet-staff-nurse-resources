@@ -1537,6 +1537,12 @@ def verify_exam_switcher(browser):
             expect(cards).to_have_count(19)
             assert cards.evaluate_all("els=>new Set(els.map(e=>new URL(e.href).searchParams.get('chapter'))).size===19 && els.every(e=>new URL(e.href).searchParams.get('exam')==='ssc')")
             assert page.locator("#library .study-area-panel").evaluate_all("els=>els.every(e=>e.open)")
+            assert page.locator("#library .study-area-panel>summary").evaluate_all("els=>els.every(e=>getComputedStyle(e,'::after').content!=='none')"), "Study groups need the shared disclosure indicator"
+            first_group=page.locator("#library .study-area-panel").first
+            first_group.locator("summary").click()
+            assert not first_group.evaluate("e=>e.open")
+            first_group.locator("summary").click()
+            assert first_group.evaluate("e=>e.open")
             assert page.locator("#library .study-area-panel>summary").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().right-e.querySelector(\".group-count\").getBoundingClientRect().right<=55)"), "Study-area counts should align to the right"
             assert page.evaluate("""()=>{const h=document.querySelector('.ssc-library-heading'),copy=h.firstElementChild,b=h.getBoundingClientRect(),c=copy.getBoundingClientRect();return c.left-b.left>=6}"""), "SSC chapter heading needs a readable gutter"
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"), "SSC chapter library overflow"
