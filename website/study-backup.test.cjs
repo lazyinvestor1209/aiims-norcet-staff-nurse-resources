@@ -12,7 +12,7 @@ const history={id:'completed-nursing-test',path,mode:'timed',score:1,percentage:
 const timing={path,fingerprint:'abc-3',attemptId:'a1',mode:'timed',outcome:'correct',completedAt:now,durationMs:1234};
 const answer={day,path,fingerprint:'abc-3',attemptId:'a1',at:now,outcome:'correct'};
 const attempt={signature:'v1-signature',selected:{a:'A'},answerActivity:{a:{day,at:now}},deadline:now+60000,finished:false,penalty:1/3,at:0,submitReason:'submitted',completedAt:null};
-const master={id:'old-norcet',signature:'old-v1',start:now,lastSeen:now+60000,answers:{a:'B'},marked:{},answerActivity:{a:{day,at:now}},timing:{version:1,questionMs:{a:1500}}};
+const master={id:'old-norcet',signature:'old-v1',start:now,lastSeen:now+60000,answers:{a:'B'},marked:{},answerActivity:{a:{day,at:now}},timing:{version:1,partial:false,questionMs:{a:1500},sectionMs:{0:1500}}};
 const flexible={...master,id:'flex-norcet',mode:'flexible',pausedAt:now+60000,pausedMs:0,clockRevision:1};
 function ssc(id,mode='strict'){
  const profile=S.profiles[0];
@@ -78,6 +78,8 @@ for(const e of [
  {key:prefix+'history:'+paper,value:J([{...master,finishedAt:now,outcome:{}}])},
  {key:prefix+'history:'+paper,value:J([{id:'bad',finishedAt:now,outcome:{score:'oops',total:160}}])},
  {key:prefix+'active:'+paper,value:J({...master,finishedAt:now,outcome:{}})},
+ {key:prefix+'active:'+paper,value:J({...master,timing:{version:1,questionMs:{a:1}}})},
+ {key:prefix+'active:'+paper,value:J({...master,timing:{}})},
  {key:'nursing-attempt-v1:'+path,value:J({...attempt,penalty:9})},
  {key:'nursing-attempt-v1:'+path,value:J({...attempt,at:-1})},
  {key:'nursing-attempt-v1:'+path,value:J({...attempt,selected:{a:'Z'}})},
