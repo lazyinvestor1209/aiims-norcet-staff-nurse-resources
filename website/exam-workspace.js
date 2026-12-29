@@ -16,10 +16,18 @@
  function icon(kind){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','19');svg.setAttribute('height','19');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.8');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');if(kind==='more'){for(const cx of [12,19,5]){const circle=document.createElementNS(svg.namespaceURI,'circle');circle.setAttribute('cx',cx);circle.setAttribute('cy','12');circle.setAttribute('r','1');svg.append(circle)}return svg}for(const d of glyphs[kind]||glyphs.library){const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',d);svg.append(path)}return svg}
  function link(text,url,cls=''){const a=n('a',text,cls);a.href=url;return a}
  function label(value){const span=n('span',value,'study-tag');span.dataset.kind='theory';return span}
- function heading(title,detail){const h=n('div','','section-heading personal-heading'),copy=n('div');copy.append(n('p',selected?selected.name.toUpperCase():'SARKARIPE EXAMS','kicker'),n('h1',title));if(detail)copy.append(n('p',detail));h.append(copy);return h}
- function card(title,detail,url=null,kind='library'){const article=n('article','','chapter-card exam-family-card'),body=n(url?'a':'div','','chapter');if(url)body.href=url;const symbol=n('span','','chapter-icon');symbol.append(icon(kind));const copy=n('div');copy.append(n('strong',title),n('small',detail));body.append(symbol,copy);if(url)body.append(n('span','›','chapter-arrow'));article.append(body);return article}
+ function heading(title,detail,{kicker=selected?selected.name.toUpperCase():'SARKARIPE EXAMS',action=null}={}){const h=n('div','','section-heading personal-heading'),copy=n('div');copy.append(n('p',kicker,'kicker'),n('h1',title));if(detail)copy.append(n('p',detail));h.append(copy);if(action)h.append(action);return h}
+ function card(title,detail,url=null,kind='library',{familyCard=true}={}){const article=n('article','',familyCard?'chapter-card exam-family-card':'chapter-card'),body=n(url?'a':'div','','chapter');if(url)body.href=url;const symbol=n('span','','chapter-icon');symbol.append(icon(kind));const copy=n('div');copy.append(n('strong',title),n('small',detail));body.append(symbol,copy);if(url)body.append(n('span','›','chapter-arrow'));article.append(body);return article}
+ // Shared collapsible chapter deck; callers supply reviewed chapter links/counts only.
+ function studyArea(title,chapters,{gridClass='',open=true}={}){
+  const area=n('details','','chapter-group study-panel study-area-panel');area.open=open;
+  const summary=n('summary');summary.append(n('span',title),n('span',chapters.length+' '+(chapters.length===1?'chapter':'chapters'),'group-count'));
+  const grid=n('div','','chapter-grid exam-library-grid'+(gridClass?' '+gridClass:''));
+  for(const c of chapters)grid.append(card(c.title,c.detail,c.url,c.kind||'library',{familyCard:false}));
+  area.append(summary,grid);return area;
+ }
  function stats(items){const box=n('div','','stats exam-overview-stats');for(const [title,value,sub] of items){const item=n('div','','stat');item.append(n('span',title),n('strong',value));if(sub)item.append(n('small',sub));box.append(item)}return box}
- function panel(title,body){const box=n('details','','study-panel exam-shared-panel'),head=n('summary');box.open=true;head.append(n('h2',title));const wrap=n('div','','study-panel-body');wrap.append(body);box.append(head,wrap);return box}
+ function panel(title,body,{open=true,count,variant='exam-shared-panel',titleTag='h2'}={}){const box=n('details','','study-panel '+variant),head=n('summary');box.open=open;head.append(n(titleTag,title));if(count!==undefined)head.append(n('small',count,'panel-count'));const wrap=n('div','','study-panel-body');wrap.append(body);box.append(head,wrap);return box}
  function empty(message){return n('p',message,'empty-state')}
  function frame(){
   document.getElementById('exam-brand-context').textContent=selected?selected.name.toUpperCase():'EXAMS';
@@ -266,20 +274,20 @@
   if(view==='saved'||view==='resume')surface.classList.add('personal-page');
   main.replaceChildren(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
   // An exact saved SSC attempt is opened from its existing local snapshot. No catalog fetch can block resume.
-  if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=new URLSearchParams(location.search);if(params.has('attempt')){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&route.attemptId&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
+  if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=new URLSearchParams(location.search);if(params.has('attempt')){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&route.attemptId&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
   const rows=await Promise.all(list.map(inventory));if(!surface.isConnected)return;loading.remove();
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
    let backing=null;try{backing=window.localStorage}catch{}
    const route=window.SarkariPeSSC.mockRoute?.(rows[0],new URLSearchParams(location.search),backing);
-   if(route&&!route.invalid&&window.SarkariPeSSC.render(surface,rows[0],view,{E,n,link,card,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;
+   if(route&&!route.invalid&&window.SarkariPeSSC.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;
    if(window.SarkariPeTestCatalog?.render(surface,rows)){
     if(route?.invalid){const message=empty('This test or saved attempt is unavailable. Choose an available series or open Resume study.');message.setAttribute('role','status');surface.prepend(message,link('Resume study',E.href('ssc','resume'),'panel-text-link'))}
     return;
    }
   }
   if(view==='mocks'&&window.SarkariPeTestCatalog?.render(surface,rows))return;
-  if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,stats,empty,manifestList,number,labels,resultPeriods}))return;
+  if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods}))return;
   if(home){
    if(id==='all'){
     surface.append(familyCards(rows));

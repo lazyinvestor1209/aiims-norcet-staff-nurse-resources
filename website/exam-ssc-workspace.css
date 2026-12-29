@@ -163,27 +163,3 @@ html[data-exam=ssc] .ssc-mock-pagination button{min-height:44px;font-size:12px}
 @media(prefers-reduced-motion:no-preference){html[data-exam=ssc] .ssc-mock-number::before,html[data-exam=ssc] .ssc-mock-series-card,html[data-exam=ssc] .ssc-mock-attempt-card{transition:background-color 150ms,border-color 150ms,transform 150ms}html[data-exam=ssc] .ssc-mock-number:not(:disabled):active::before{transform:scale(.97)}}
 @media(max-width:900px){html[data-exam=ssc] .ssc-mock-layout{grid-template-columns:minmax(0,1fr)}html[data-exam=ssc] .ssc-mock-palette{max-height:250px}}
 @media(max-width:400px){html[data-exam=ssc] .ssc-mock-header,html[data-exam=ssc] .ssc-mock-question-pane,html[data-exam=ssc] .ssc-mock-palette-pane{padding:8px}html[data-exam=ssc] .ssc-mock-clocks{gap:6px}html[data-exam=ssc] .ssc-mock-clock>strong{font-size:14px;min-width:68px}html[data-exam=ssc] .ssc-mock-controls .ssc-practice-action{flex:1 0 100%}html[data-exam=ssc] .ssc-mock-review-card{padding:8px}}
-
-/* SSC Library uses the existing Nursing library skin. Its heading remains
-   aligned with the padded panel and its five real inventory counts. */
-html[data-exam=ssc] .exam-workspace-page #library.ssc-library-view>.ssc-library-heading,html[data-exam=ssc] .exam-workspace-page .ssc-library-view>.ssc-library-heading{margin:0 0 8px;padding:8px var(--panel-gutter,12px);border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:var(--paper);min-width:0}
-html[data-exam=ssc] .ssc-library-view .ssc-library-heading h1{font-size:clamp(25px,2.9vw,34px);line-height:1.12;margin:0;letter-spacing:-.045em}
-html[data-exam=ssc] .ssc-library-view .ssc-library-heading p{margin:4px 0 0;font-size:12px;line-height:1.35}
-html[data-exam=ssc] .ssc-library-view .ssc-library-heading .kicker{margin:0 0 4px}
-html[data-exam=ssc] #library #library-overview>.study-panel-body{padding:0}
-html[data-exam=ssc] #library #library-overview .stats{grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));border-bottom:0}
-html[data-exam=ssc] #library #library-overview .stats>.stat{grid-column:auto;min-width:0;overflow-wrap:anywhere}
-html[data-exam=ssc] #library #chapters.ssc-chapter-deck{grid-template-columns:minmax(0,1fr)}
-html[data-exam=ssc] #library .ssc-chapter-deck .study-area-panel>summary{grid-template-columns:minmax(0,1fr) auto 12px}
-html[data-exam=ssc] #library .ssc-chapter-deck .study-area-panel>summary>span:first-child{min-width:0;overflow-wrap:anywhere}
-html[data-exam=ssc] #library .ssc-library-grid .chapter{min-height:56px;gap:8px;padding:.65rem .75rem}
-html[data-exam=ssc] #library .ssc-library-grid .chapter>div{flex:1;min-width:0}
-html[data-exam=ssc] #library .ssc-library-grid .chapter small{display:block;color:var(--muted);font-size:12px;line-height:1.35;overflow-wrap:anywhere}
-html[data-exam=ssc] #library .ssc-library-grid .chapter-icon svg{width:17px;height:17px}
-html[data-exam=ssc] #library .ssc-library-grid .chapter-arrow{display:inline-block;flex:none}
-@media(max-width:700px){
- html[data-exam=ssc] .exam-workspace-page .ssc-library-view>.ssc-library-heading{padding:8px var(--panel-gutter,10px)}
- html[data-exam=ssc] #library #library-overview .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
- html[data-exam=ssc] #library .ssc-library-grid{grid-template-columns:minmax(0,1fr)}
- html[data-exam=ssc] #library .ssc-library-grid .chapter{min-height:48px;padding:.55rem .65rem}
-}

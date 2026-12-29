@@ -135,3 +135,27 @@
 @media(hover:none),(pointer:coarse){.exam-workspace-page .exam-chooser-grid .exam-family-card:has(.exam-family-action:active){background:var(--ds-action-subtle);border-color:var(--ds-action-border,var(--ds-action));transform:none}}
 .exam-workspace-page .exam-chooser-grid .exam-family-card:has(.exam-family-action:focus-visible){border-color:var(--ds-action-border,var(--ds-action))}
 @media(prefers-reduced-motion:reduce){.exam-workspace-page .exam-chooser-grid .exam-family-card{transform:none;transition:none}}
+
+/* Shared exam-family library shell: reuse the existing Nursing card/panel skin.
+   Opt in via exam-library-view/heading/deck/grid; no exam-specific selector. */
+html.studio-react .exam-workspace-page #library.exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading{margin:0 0 8px;padding:8px var(--panel-gutter,12px);border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:var(--paper);min-width:0}
+html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading h1{font-size:clamp(25px,2.9vw,34px);line-height:1.12;margin:0;letter-spacing:-.045em}
+html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading p{margin:4px 0 0;font-size:12px;line-height:1.35}
+html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading .kicker{margin:0 0 4px}
+html.studio-react .exam-workspace-page #library #library-overview>.study-panel-body{padding:0}
+html.studio-react .exam-workspace-page #library #library-overview .stats{grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));border-bottom:0}
+html.studio-react .exam-workspace-page #library #library-overview .stats>.stat{grid-column:auto;min-width:0;overflow-wrap:anywhere}
+html.studio-react .exam-workspace-page #library #chapters.exam-library-deck{grid-template-columns:minmax(0,1fr)}
+html.studio-react .exam-workspace-page #library .exam-library-deck .study-area-panel>summary{grid-template-columns:minmax(0,1fr) auto 12px}
+html.studio-react .exam-workspace-page #library .exam-library-deck .study-area-panel>summary>span:first-child{min-width:0;overflow-wrap:anywhere}
+html.studio-react .exam-workspace-page #library .exam-library-grid .chapter{min-height:56px;gap:8px;padding:.65rem .75rem}
+html.studio-react .exam-workspace-page #library .exam-library-grid .chapter>div{flex:1;min-width:0}
+html.studio-react .exam-workspace-page #library .exam-library-grid .chapter small{display:block;color:var(--muted);font-size:12px;line-height:1.35;overflow-wrap:anywhere}
+html.studio-react .exam-workspace-page #library .exam-library-grid .chapter-icon svg{width:17px;height:17px}
+html.studio-react .exam-workspace-page #library .exam-library-grid .chapter-arrow{display:inline-block;flex:none}
+@media(max-width:700px){
+ html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading{padding:8px var(--panel-gutter,10px)}
+ html.studio-react .exam-workspace-page #library #library-overview .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html.studio-react .exam-workspace-page #library .exam-library-grid{grid-template-columns:minmax(0,1fr)}
+ html.studio-react .exam-workspace-page #library .exam-library-grid .chapter{min-height:48px;padding:.55rem .65rem}
+}
