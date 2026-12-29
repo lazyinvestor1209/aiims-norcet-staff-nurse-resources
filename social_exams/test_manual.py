@@ -35,6 +35,7 @@ class ManualExamsTests(unittest.TestCase):
                         self.assertTrue(all(im.size==(1080,1920) for im in media.frames))
                     self.assertIn("@sarkaripe.exams",caption)
                     self.assertIn("justmockai.com",caption)
+                    self.assertNotIn("www.justmockai.com",caption)
                     self.assertIn("#JustMockAI",caption)
                     if command=="visual":self.assertIn(questions[0].topic,m.DIAGRAMS)
                     used.extend(q.id for q in questions);stems.extend(q.fingerprint for q in questions)

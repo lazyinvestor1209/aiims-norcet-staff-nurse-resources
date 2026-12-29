@@ -32,6 +32,13 @@ class NursingBrandTest(unittest.TestCase):
                          [("JustMock",nursing.NAVY),("AI",nursing.VIOLET)])
 
     def test_actual_nursing_card_reel_header_footer_and_captions(self):
+        def check_caption(cap,handle):
+            self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
+            self.assertNotIn("www.justmockai.com",cap)
+        fixture="@"+nursing.LEGACY_USERNAME+" "+nursing.URL
+        check_caption(fixture,"@"+nursing.LEGACY_USERNAME)
+        with self.assertRaises(AssertionError):
+            check_caption(fixture.replace("justmockai.com","www.justmockai.com"),"@"+nursing.LEGACY_USERNAME)
         for username in (None,nursing.NEW_USERNAME):
             with self.subTest(username=username),patch.object(nursing,"_verified_username",username):
                 handle="@"+(username or nursing.LEGACY_USERNAME)
@@ -44,28 +51,30 @@ class NursingBrandTest(unittest.TestCase):
                 words=[call.args[2] for call in txt.call_args_list]
                 self.assertIn("JustMock",words);self.assertIn("AI",words)
                 self.assertIn(handle,words);self.assertIn(nursing.DOMAIN,words)
+                self.assertFalse(any("www.justmockai.com" in str(word) for word in words))
                 base=reel.background();rd=ImageDraw.Draw(base)
                 with patch.object(reel,"tx",wraps=reel.tx) as txt:
                     reel.header(base,rd,"NURSING QUIZ")
                     reel.footer(rd)
                 words=[call.args[2] for call in txt.call_args_list]
                 self.assertIn(handle,words);self.assertIn(nursing.DOMAIN,words)
+                self.assertFalse(any("www.justmockai.com" in str(word) for word in words))
                 for lesson in LESSONS:
                     cap=lesson_caption(lesson)
-                    self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
+                    check_caption(cap,handle)
                     self.assertIn(nursing.HASHTAG,cap);self.assertLessEqual(len(cap),2200)
                 for lesson in LESSONS:
                     if lesson["id"] in REVISION_EXAMPLES:
                         cap=_revision_caption(lesson)
-                        self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
+                        check_caption(cap,handle)
                 for lesson in VISUAL_LESSONS:
                     cap=_visual_caption(lesson)
-                    self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
+                    check_caption(cap,handle)
                 q=SimpleNamespace(subject="Nursing",difficulty="Easy",exam="NORCET-style",label="Original")
                 cap=caption([q],"")
-                self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
+                check_caption(cap,handle)
                 self.assertIn(nursing.HASHTAG,cap)
                 for lesson in REEL_LESSONS:
                     cap=concept_caption(lesson)
-                    self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
+                    check_caption(cap,handle)
                     self.assertIn(nursing.HASHTAG,cap);self.assertLessEqual(len(cap),2200)

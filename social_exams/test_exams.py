@@ -190,6 +190,7 @@ class ExamsTests(unittest.TestCase):
                 cap=caption(questions,hour,DAY)
                 self.assertIn("@sarkaripe.exams",cap)
                 self.assertIn("justmockai.com",cap)
+                self.assertNotIn("www.justmockai.com",cap)
                 self.assertIn("#JustMockAI",cap)
                 self.assertNotIn("sarkaripe.pages.dev",cap)
                 self.assertNotIn("nursing",cap.lower())

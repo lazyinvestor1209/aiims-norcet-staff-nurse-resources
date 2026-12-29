@@ -38,11 +38,18 @@ class BrandTests(unittest.TestCase):
         def check_caption(cap,name):
             self.assertIn("@"+name,cap)
             self.assertIn("justmockai.com",cap)
+            self.assertNotIn("www.justmockai.com",cap)
             self.assertIn("JustMockAI",cap)
             self.assertNotIn("sarkaripe.pages.dev",cap)
             self.assertNotIn("#SarkariPe",cap)
             other=b.RENAMED_ACCOUNT if name==b.LEGACY_ACCOUNT else b.LEGACY_ACCOUNT
             self.assertNotIn("@"+other,cap)
+        # A substring alone also matches the old www address. Prove the guard
+        # accepts the apex form and rejects the old form before real render tests.
+        fixture=f"@{b.LEGACY_ACCOUNT} JustMockAI https://justmockai.com/"
+        check_caption(fixture,b.LEGACY_ACCOUNT)
+        with self.assertRaises(AssertionError):
+            check_caption(fixture.replace("justmockai.com","www.justmockai.com"),b.LEGACY_ACCOUNT)
         for name in (b.LEGACY_ACCOUNT,b.RENAMED_ACCOUNT):
             printed=[];colors=[];actual_tx=b.t.tx
             def capture(*args,**kwargs):
@@ -69,6 +76,7 @@ class BrandTests(unittest.TestCase):
                         images=manual_content.renderer(command)(qs)
                         self.assertTrue(images)
                 for value in ("JustMock","AI","@"+name,b.DOMAIN):self.assertIn(value,printed)
+                self.assertFalse(any("www.justmockai.com" in str(word) for word in printed))
                 self.assertNotIn("Sarkari",printed);self.assertNotIn("Pe",printed)
                 self.assertIn(("JustMock",b.WORDMARK_NAVY),colors)
                 self.assertIn(("AI",b.AI_VIOLET),colors)
