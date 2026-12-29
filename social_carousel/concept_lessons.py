@@ -209,7 +209,7 @@ def render_lesson(lesson):
 def lesson_caption(lesson):
     return (f"🩺 Nursing concept revision | {lesson['topic']}\n\n"
             "Five simple visual steps to understand this topic. No quiz today in this lesson. "
-            "Save it for revision and share it with a study friend.\n\n"
+            f"Comment one key point about {lesson['topic']} you learned. Save it for revision and share with a study friend.\n\n"
             f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
             "Free practice and mock tests: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"

@@ -12,7 +12,7 @@ from priority import TOPICS,eligible
 from reels import timed_plan,concept_plan,QUESTION_SECONDS,ANSWER_SECONDS,CHALLENGE_SECONDS,PROMO_SECONDS
 from ai import prepare,CHECKS
 from gemini_mcq import Unavailable, PRIMARY,LITE,LITE_REVIEW
-from render import render, caption
+from render import render, mcq_carousel, caption
 
 DAY=dt.date(2026,12,28)
 
@@ -178,7 +178,7 @@ class ExamsTests(unittest.TestCase):
         self.assertFalse(used.intersection(q.id for q in choose(6,DAY,used)))
         # Exhaustion of the initial bank now triggers a checked numerical/grammar variant.
         all_ids={q.id for q in rows}
-        renewable=choose(6,DAY,all_ids)
+        renewable=choose(next(h for h in SLOTS if subject_for(h,DAY)=="Quantitative aptitude"),DAY,all_ids)
         self.assertTrue(all(q.id.startswith("renew-") for q in renewable))
         self.assertFalse(all_ids.intersection(q.id for q in renewable))
     def test_every_slot_has_readable_six_card_preview(self):
@@ -196,7 +196,7 @@ class ExamsTests(unittest.TestCase):
         from collections import Counter
         used=set(); subjects=Counter()
         for offset in range(8):
-            day=DAY+dt.timedelta(days=offset)
+            day=DAY-dt.timedelta(days=DAY.toordinal()%4)+dt.timedelta(days=offset)
             seen=set()
             for h,kind in SLOTS.items():
                 qs=choose(h,day,used)
@@ -212,20 +212,20 @@ class ExamsTests(unittest.TestCase):
     def test_6_slide_sequence_challenge_unanswered(self):
         with patch("render.question",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.answer",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.promo",return_value="promo"):
             a,b,c=self.questions
-            self.assertEqual(render(self.questions),[(a.id,1,1),(a.id,1,2),(b.id,2,3),(b.id,2,4),(c.id,3,5),"promo"])
+            self.assertEqual(mcq_carousel(self.questions),[(a.id,1,1),(a.id,1,2),(b.id,2,3),(b.id,2,4),(c.id,3,5),"promo"])
     def test_reel_timelines_and_challenge(self):
         with patch("reels.question_frame",side_effect=lambda q,remaining=None,challenge=False:(q.id,remaining,challenge)),patch("reels.answer_frame",side_effect=lambda q:("answer",q.id)),patch("reels.promo_frame",return_value="promo"):
             qs=choose(18,DAY,set())
             plan=timed_plan(qs)
             self.assertEqual(plan.seconds,51)
-            self.assertEqual(plan.durations,[1]*25+[12,10,4])
-            self.assertEqual([r[1] for r in plan.frames[:25]],list(range(25,0,-1)))
+            self.assertEqual(plan.durations,[1]*15+[17,15,4])
+            self.assertEqual([r[1] for r in plan.frames[:15]],list(range(15,0,-1)))
             self.assertEqual(plan.frames[-3],("answer",qs[0].id))
             self.assertEqual(plan.frames[-2],(qs[1].id,None,True))
             self.assertEqual(plan.frames[-1],"promo")
         with patch("reels.concept_frame",return_value="concept"),patch("reels.promo_frame",return_value="promo"):
             plan=concept_plan(choose(10,DAY,set()))
-            self.assertEqual(plan.durations,[10,12,13,9,4]);self.assertEqual(plan.seconds,48)
+            self.assertEqual(plan.durations,[11,12,17,12,4]);self.assertEqual(plan.seconds,56)
     def test_reel_render_fit_and_original_audio_metadata(self):
         for h in (10,18):
             qs=choose(h,DAY,set());plan=p.renderer_for(h)(qs)
@@ -233,7 +233,7 @@ class ExamsTests(unittest.TestCase):
         from reels import reel_caption
         qs=choose(18,DAY,set());caption=reel_caption(qs,"mcq_reel")
         self.assertNotIn(qs[1].stem,caption)
-        self.assertIn("25 seconds",caption)
+        self.assertIn("15 seconds",caption)
     def test_reel_container_requires_finished_and_exact_account(self):
         api=Mock();api.call.side_effect=[{"id":"111"},{"status_code":"FINISHED"}]
         u={"reel.mp4":"https://example/video","cover.jpg":"https://example/cover"}

@@ -33,6 +33,9 @@ def check_page(page, width, route, canonical):
     for link in page.locator(".public-study-card>a").all():
         box = link.bounding_box()
         assert box and box["height"] >= 44 and box["x"] >= 0 and box["x"]+box["width"] <= width+1, (route, box)
+    if canonical == ORIGIN + "/about":
+        assert page.locator('main a[href="ssc/"]').count() == 1
+        assert page.locator('main a[href="ssc/mock-tests/"]').count() == 1
     detail = page.locator(".study-example details").first
     if detail.count():
         assert not detail.get_attribute("open"), route
@@ -82,6 +85,25 @@ def main():
                     path = urlsplit(canonical).path
                     target = path if path.endswith("/") else path + ".html"
                     check_page(page, width, base + target, canonical)
+                response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
+                    link = page.locator(f'#exam-main a[href="{href}"]')
+                    assert link.count() == 1 and link.is_visible() and link.inner_text() == label, href
+                context.close()
+                # Verify the same public links in the actual interactive All exams home without modifying state.
+                context = browser.new_context(viewport={"width": width, "height": 900})
+                context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base)
+                              else route.abort())
+                page = context.new_page()
+                response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                nav = page.get_by_role("navigation", name="SSC public study resources")
+                nav.wait_for(state="visible", timeout=30000)
+                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
+                    link = nav.get_by_role("link", name=label, exact=True)
+                    assert link.get_attribute("href") == href and link.bounding_box()["height"] >= 44
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 context.close()
             browser.close()
     finally:

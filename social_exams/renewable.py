@@ -6,6 +6,7 @@ from dataclasses import replace
 from random import Random
 from hashlib import sha256
 from bank import make
+from math_steps import percentage, average, ratio, profit, work
 
 TOPIC_KEYS={"Percentage":"percent","Averages":"average","Ratio and proportion":"ratio",
             "Profit and loss":"profit","Time and work":"work","Number series":"series",
@@ -38,23 +39,23 @@ ACTIONS=(
 )
 TIMES=("every morning","every afternoon","every evening","each day","on Mondays","on weekends")
 
-def _question(topic,key,params,stem,answer,wrong,explanation,tip):
+def _question(topic,key,params,stem,answer,wrong,explanation,tip,calculation=None):
     subject="Quantitative aptitude" if key in MATH else "Reasoning" if key in REASON else "English"
     identity=sha256(repr(params).encode()).hexdigest()[:24]
-    return replace(make("renew-"+key+"-"+identity,subject,stem,answer,wrong,explanation,tip),topic=topic)
+    return replace(make("renew-"+key+"-"+identity,subject,stem,answer,wrong,explanation,tip,calculation=calculation),topic=topic)
 
 def variant(topic,rng):
     key=TOPIC_KEYS[topic]
-    def q(params,stem,answer,wrong,exp,tip):return _question(topic,key,params,stem,answer,wrong,exp,tip)
+    def q(params,stem,answer,wrong,exp,tip,calculation=None):return _question(topic,key,params,stem,answer,wrong,exp,tip,calculation)
     if key=="percent":
         n=rng.randrange(1,900)*100; pct=rng.choice((5,10,20,25,40,50,60,75,80))
         a=n*pct//100
         return q((n,pct),f"A shop has {n} items. What is {pct}% of that total?",a,[a+5,a+10,a+20],
-                 f"Multiply {n} by {pct}, then divide by 100. The result is {a}.","Percentage = value × percent ÷ 100.")
+                 f"Multiply {n} by {pct}, then divide by 100. The result is {a}.","Percentage = value × percent ÷ 100.",percentage(n,pct,"items"))
     if key=="average":
         a,b=sorted(rng.sample(range(10,300),2)); c=(a+b)/2
         return q((a,b),f"Two students score {a} and {b} points. What is their average score?",f"{c:g}",
-                 [f"{c+i:g}" for i in (2,4,6)],f"Add {a} and {b} to get {a+b}. Divide by 2 to get {c:g}.","Average = total ÷ number of values.")
+                 [f"{c+i:g}" for i in (2,4,6)],f"Add {a} and {b} to get {a+b}. Divide by 2 to get {c:g}.","Average = total ÷ number of values.",average(a,b,"points"))
     if key=="ratio":
         from math import gcd
         a,b=rng.sample(range(1,10),2)
@@ -62,18 +63,18 @@ def variant(topic,rng):
         scale=rng.randrange(2,201); total=(a+b)*scale; result=a*scale
         return q((a,b,scale),f"Two people share ₹{total} in the ratio {a}:{b}. How much does the first person receive?",result,
                  [result+3,result+6,result+9],f"Add {a} and {b} to get {a+b} parts. Divide {total} by {a+b} to get {scale} per part. Multiply by {a} to get {result}.",
-                 "First share = total × first ratio part ÷ all parts.")
+                 "First share = total × first ratio part ÷ all parts.",ratio(total,a,b,"₹"))
     if key=="profit":
         cost=rng.randrange(1,201)*100; pct=rng.choice((5,10,15,20,25,30,40,50))
         gain=cost*pct//100; sale=cost+gain
         return q((cost,pct),f"A trader buys an item for ₹{cost} and sells it for ₹{sale}. What is the profit percentage?",f"{pct}%",
                  [f"{pct+i}%" for i in (5,10,15)],f"The profit is {sale} minus {cost}, or {gain}. Divide {gain} by {cost} and multiply by 100 to get {pct}%.",
-                 "Profit percentage uses the cost price, not the selling price.")
+                 "Profit percentage uses the cost price, not the selling price.",profit(cost,sale))
     if key=="work":
         workers=rng.randrange(2,11); days=rng.randrange(2,121); alone=workers*days
         return q((workers,days),f"{workers} workers work at the same rate. Each could finish a job alone in {alone} days. How many days together?",days,
                  [days+i for i in (1,2,3)],f"Together they work {workers} times as fast as one worker. Divide {alone} by {workers} to get {days} days.",
-                 "For equal workers, divide one worker's time by the worker count.")
+                 "For equal workers, divide one worker's time by the worker count.",work(workers,alone))
     if key=="series":
         start=rng.randrange(1,500); step=rng.randrange(2,20); seq=[start+i*step for i in range(4)]; result=start+4*step
         return q((start,step),"Find the next number: "+", ".join(map(str,seq))+", ...?",result,

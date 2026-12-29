@@ -62,7 +62,7 @@ function mountMock(host,data,mockId,storage,options={}){
  function noteSaved(){lastPersistedElapsed=Number.isFinite(attempt?.elapsedMs)?attempt.elapsedMs:0;lastPersistedIndex=Number.isInteger(attempt?.lastIndex)?attempt.lastIndex:0}
  const protectedSave=()=>{try{S.save(storage,attempt);const stored=S.load(storage).find(a=>a.id===attempt.id);if(!stored)throw Error('Saved attempt unavailable');if(stored.completedAt!==null&&attempt.completedAt===null){attempt=stored;showResult();return false}if(stored.completedAt!==null&&stored.result)attempt=stored;noteSaved();return true}catch(error){const unavailable=typeof error?.message==='string'&&/saved mock history is unavailable|existing data was kept/i.test(error.message),changed=typeof error?.message==='string'&&/another tab|changed|invalid saved|corrupt/i.test(error.message);fail(unavailable?'Saved mock history is unavailable. Existing data was kept. Reopen Resume study before continuing.':changed?'This saved attempt has changed or could not be safely restored. Reopen it from test history before continuing.':'Your test could not be saved on this device. Free some browser storage or allow local storage, then reopen your saved attempt.');return false}};
  const clearTimer=()=>{if(timer!==null){g.clearInterval(timer);timer=null}};
- function stop(){clearTimer();if(listeners){document.removeEventListener('visibilitychange',onVisibility);g.removeEventListener('pagehide',onLeave);listeners=false}}
+ function stop(){g.SarkariPeExamInstructions?.endSession?.();clearTimer();if(listeners){document.removeEventListener('visibilitychange',onVisibility);g.removeEventListener('pagehide',onLeave);listeners=false}}
  function fail(message){blocked=true;stop();examUI=null;const messageNode=el('p',message,'ssc-mock-error');messageNode.setAttribute('role','alert');host.replaceChildren(el('h2','Test unavailable'),messageNode,backLink())}
  function backLink(label='← Back to series'){const a=el('a',label,'panel-text-link ssc-mock-back');a.href=seriesHref;return a}
  function action(label,fn,secondary=false){const b=button(label,fn);b.className='ssc-practice-action'+(secondary?' ssc-practice-secondary':'');return b}
@@ -73,7 +73,9 @@ function mountMock(host,data,mockId,storage,options={}){
   return Number.isFinite(w?.elapsedMs)&&w.elapsedMs>lastPersistedElapsed&&(force||w.elapsedMs-lastPersistedElapsed>=CLOCK_SAVE_INTERVAL_MS)
  }
  function onVisibility(){if(host.isConnected&&attempt&&attempt.completedAt===null)tick(true)}
- function onLeave(){if(attempt&&attempt.completedAt===null&&!blocked){try{const now=Date.now(),w=S.attemptWindow(attempt,now);if(w.expired){S.finish(attempt,now);S.save(storage,attempt);noteSaved()}else if(clockNeedsSave(w,true)||attempt.lastIndex!==lastPersistedIndex){S.save(storage,attempt);noteSaved()}}catch{/* On unload, leave stored data intact if another tab changed it. */}}stop()}
+ function onLeave(){if(host.isConnected&&attempt&&attempt.completedAt===null&&!blocked){try{const now=Date.now(),w=S.attemptWindow(attempt,now);if(w.expired){S.finish(attempt,now);S.save(storage,attempt);noteSaved()}else if(clockNeedsSave(w,true)||attempt.lastIndex!==lastPersistedIndex){S.save(storage,attempt);noteSaved()}}catch{/* On unload, leave stored data intact if another tab changed it. */}}stop()}
+ // The shared workspace re-mounts the saved reader on persisted pageshow.
+ // Dispose the previous reader here instead of retaining stale attempt listeners.
  function attach(){if(!listeners){document.addEventListener('visibilitychange',onVisibility);g.addEventListener('pagehide',onLeave);listeners=true}}
  function attemptLink(a){return g.SarkariPeExams.href('ssc','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})}
  function checkAttempt(a){
@@ -129,6 +131,7 @@ function mountMock(host,data,mockId,storage,options={}){
  function displayExam(initial,forceClock=false){
   clearTimer();if(!attempt||blocked)return;let w;try{w=initial||S.attemptWindow(attempt,Date.now())}catch{fail('The saved timer could not be restored.');return}
   if(w.expired||attempt.completedAt!==null){showResult();return}
+  g.SarkariPeExamInstructions?.beginSession?.();if(w.paused)g.SarkariPeExamInstructions?.stopCamera?.();
   const oldUI=examUI,sectionChanged=Boolean(oldUI&&oldUI.section!==w.section);
   if(index<w.first||index>=w.last)index=w.first;
   attempt.lastIndex=index;
@@ -139,18 +142,20 @@ function mountMock(host,data,mockId,storage,options={}){
   const overall=makeClock('Total remaining','ssc-mock-timer'),sectionTime=strict?makeClock('Section remaining','ssc-mock-section-timer'):null;header.append(clockGroup);shell.append(header);
   if(sectionChanged){const announcement=el('p','Section '+(w.section+1)+' opened: '+subjectName(p.subjects[w.section])+'.','muted ssc-mock-section-status');announcement.setAttribute('role','status');shell.append(announcement)}
   const body=el('div','','ssc-mock-layout'),question=el('section','','ssc-mock-question-pane'),aside=el('aside','','ssc-mock-palette-pane');
-  const guest=g.SarkariPeExamInstructions?.guest?.();if(guest)aside.append(guest);
+  const guest=g.SarkariPeExamInstructions?.guest?.(!w.paused);if(guest)aside.append(guest);
+  const focusControls=g.SarkariPeExamInstructions?.focusControls?.();if(focusControls)header.append(focusControls);
   const sectionStatus=el('p',strict?'Only the current timed section is available. Earlier sections stay locked.':'Navigate freely; pause and resume explicitly.','muted ssc-mock-section-status');
-  aside.append(el('h3','Question navigator'),sectionStatus);
-  const legend=el('div','','ssc-mock-legend');for(const [name,state] of [['Unanswered','blank'],['Answered','answered'],['Marked','marked']]){const item=el('span',name);item.dataset.state=state;legend.append(item)}aside.append(legend);
+  const paletteDetails=g.SarkariPeExamInstructions?.paletteDisclosure?.('Question navigator')||el('details');if(!paletteDetails.children.length){paletteDetails.open=true;paletteDetails.append(el('summary','Question navigator'))}paletteDetails.append(sectionStatus);
+  const legend=el('div','','ssc-mock-legend');for(const [name,state] of [['Unanswered','blank'],['Answered','answered'],['Marked','marked']]){const item=el('span',name);item.dataset.state=state;legend.append(item)}paletteDetails.append(legend);
   const palette=el('nav','','ssc-mock-palette');palette.setAttribute('aria-label',strict?'Current section questions':'All questions');
   const paletteButtons=new Map();
   for(let j=w.first;j<w.last;j++){const b=button(String(j+1),()=>go(j));b.className='ssc-mock-number';b.dataset.questionIndex=String(j);paletteButtons.set(j,b);palette.append(b)}
-  const totals=el('p','','muted ssc-mock-palette-total');aside.append(totals,palette);
+  const totals=el('p','','muted ssc-mock-palette-total');paletteDetails.append(totals,palette);aside.append(paletteDetails);
   const controls=el('div','','ssc-mock-controls');let pauseControl=null;
   if(!strict){const pause=action(w.paused?'Resume timer':'Pause timer',()=>{try{const now=Date.now(),current=S.attemptWindow(attempt,now);if(current.expired){showResult();return}if(current.paused)S.resume(attempt,now);else S.pause(attempt,now);if(protectedSave())displayExam()}catch{fail('Could not update the saved timer.')}},true);pauseControl=pause;controls.append(pause)}
   controls.append(action('Save and leave',saveAndLeave,true),action('Submit test',()=>{if(g.confirm('Submit this test now? Answers and explanations will become available.'))showResult()}));aside.append(controls);
   if(w.paused){const notice=el('p','Paused. Resume the timer to answer or navigate.','ssc-mock-pause-note');notice.setAttribute('role','status');shell.append(notice)}
+  body.classList.add('exam-simulator-columns');g.SarkariPeExamInstructions?.decorateSimulator?.(shell,header,question,aside);
   body.append(question,aside);shell.append(body);host.replaceChildren(shell);examUI={section:w.section,paused:w.paused,window:w,overall,sectionTime,question,paletteButtons,totals,shell};
   paintQuestion(!oldUI||sectionChanged?'scroll':false);if(oldUI&&oldUI.paused!==w.paused)pauseControl?.focus({preventScroll:true});updateTimers(w);if((attempt.lastIndex!==lastPersistedIndex||clockNeedsSave(w,forceClock))&&!protectedSave())return;timer=g.setInterval(tick,1000);
  }

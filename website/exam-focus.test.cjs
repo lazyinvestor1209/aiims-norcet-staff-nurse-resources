@@ -1,0 +1,80 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path');
+const source=fs.readFileSync(path.join(__dirname,'exam-instructions.js'),'utf8');
+function fixture(getUserMedia){
+ const nodes=[],dl={},wl={};
+ const element=(tag)=>{const el={tag,children:[],dataset:{},attrs:{},listeners:{},isConnected:true,hidden:false,textContent:'',append(...v){this.children.push(...v)},setAttribute(k,v){this.attrs[k]=v},getAttribute(k){return this.attrs[k]??null},focus(){this.focused=true},classList:{add(c){el.className=((el.className||'')+' '+c).trim()}},addEventListener(k,fn){this.listeners[k]=fn}};nodes.push(el);return el};
+ const document={body:element('body'),documentElement:element('html'),createElement:element,createElementNS:(_,tag)=>element(tag),addEventListener:(k,v)=>dl[k]=v,fullscreenEnabled:true,fullscreenElement:null,hidden:false};
+ document.documentElement.requestFullscreen=async()=>{document.fullscreenElement=document.documentElement;dl.fullscreenchange?.()};
+ document.exitFullscreen=async()=>{document.fullscreenElement=null;dl.fullscreenchange?.()};
+ const window={isSecureContext:true,addEventListener:(k,v)=>wl[k]=v};
+ vm.runInNewContext(source,{window,document,navigator:{mediaDevices:{getUserMedia}},Promise});
+ return {api:window.SarkariPeExamInstructions,document,dl,wl,nodes};
+}
+function find(el,cls){if(el.className===cls)return el;for(const child of el.children||[]){const match=find(child,cls);if(match)return match}return null}
+test('focus starts on each active mock only, and exit focus restores layout',async()=>{
+ const {api,document}=fixture(()=>{throw Error('no camera request expected')});assert.equal(document.body.dataset.mockFocus,undefined);
+ api.beginSession();const controls=api.focusControls();assert.equal(document.body.dataset.mockFocus,'true');
+ const focus=find(controls,'exam-focus-toggle');assert.equal(focus.textContent,'Exit focus');focus.listeners.click();assert.equal(document.body.dataset.mockFocus,'false');
+ // Re-rendering an existing session must preserve the learner's choice.
+ api.beginSession();assert.equal(find(api.focusControls(),'exam-focus-toggle').textContent,'Enter focus');
+ api.endSession();assert.equal(document.body.dataset.mockFocus,undefined);api.beginSession();assert.equal(document.body.dataset.mockFocus,'true');api.endSession();
+});
+test('fullscreen is optional, starts only on click and exits at end',async()=>{
+ const {api,document}=fixture();api.beginSession();const controls=api.focusControls();assert.equal(document.fullscreenElement,null);
+ await find(controls,'exam-fullscreen-toggle').listeners.click();assert.equal(document.fullscreenElement,document.documentElement);api.endSession();assert.equal(document.fullscreenElement,null);
+});
+test('camera is opt-in, video-only, survives redraw, and all tracks stop on exit',async()=>{
+ let calls=0,stopped=0,constraints;const stream={getTracks:()=>[{stop(){stopped++}},{stop(){stopped++}}]};
+ const {api,document}=fixture(async value=>{calls++;constraints=value;return stream});api.beginSession();
+ const guest=api.guest(true),camera=find(guest,'exam-camera-toggle'),video=find(guest,'exam-camera-preview');
+ assert.equal(calls,0);assert.equal(video.hidden,true);assert.equal(find(guest,'exam-guest-avatar').children[0].tag,'svg');
+ await camera.listeners.click();assert.equal(calls,1);assert.equal(constraints.audio,false);assert.equal(constraints.video,true);assert.equal(video.srcObject,stream);assert.equal(video.hidden,false);
+ assert.equal(api.guest(true),guest);assert.equal(calls,1);
+ api.endSession();assert.equal(stopped,2);assert.equal(video.srcObject,null);assert.equal(video.hidden,true);assert.equal(document.body.dataset.mockFocus,undefined);
+});
+test('late camera permission after leave is discarded; denial does not prevent test',async()=>{
+ let grant,stopped=0;const {api}=fixture(()=>new Promise(resolve=>grant=resolve));api.beginSession();const guest=api.guest(true),camera=find(guest,'exam-camera-toggle'),pending=camera.listeners.click();api.endSession();grant({getTracks:()=>[{stop(){stopped++}}]});await pending;assert.equal(stopped,1);
+ const denied=fixture(async()=>{throw Error('denied')});denied.api.beginSession();const b=denied.api.guest(true);await find(b,'exam-camera-toggle').listeners.click();assert.equal(find(b,'exam-camera-preview').hidden,true);assert.match(find(b,'exam-camera-status').textContent,/permission denied/);assert.equal(denied.document.body.dataset.mockFocus,'true');
+});
+test('pause, visibility change and pagehide shut off camera without touching timers',async()=>{
+ let stopped=0;const {api,document,dl,wl}=fixture(async()=>({getTracks:()=>[{stop(){stopped++}}]}));api.beginSession();const guest=api.guest(true),camera=find(guest,'exam-camera-toggle');await camera.listeners.click();api.stopCamera();assert.equal(stopped,1);assert.equal(document.body.dataset.mockFocus,'true');
+ await camera.listeners.click();document.hidden=true;dl.visibilitychange();assert.equal(stopped,2);document.hidden=false;await camera.listeners.click();wl.pagehide();assert.equal(stopped,3);assert.equal(document.body.dataset.mockFocus,undefined);
+});
+
+test('cached-page return retains usable focus controls but turns camera off',async()=>{
+ let stopped=0;const {api,document,wl}=fixture(async()=>({getTracks:()=>[{stop(){stopped++}}]}));api.beginSession();const guest=api.guest(true),camera=find(guest,'exam-camera-toggle');await camera.listeners.click();const controls=api.focusControls();wl.pagehide({persisted:true});
+ assert.equal(stopped,1);assert.equal(document.body.dataset.mockFocus,'true');assert.equal(find(guest,'exam-camera-preview').hidden,true);
+ const focus=find(controls,'exam-focus-toggle');focus.listeners.click();assert.equal(document.body.dataset.mockFocus,'false');api.endSession();
+});
+
+test('exit focus during pending native fullscreen cancels the late result',async()=>{
+ const {api,document}=fixture();let finish;
+ document.documentElement.requestFullscreen=()=>new Promise(resolve=>{finish=()=>{document.fullscreenElement=document.documentElement;resolve()}});
+ api.beginSession();const controls=api.focusControls(),pending=find(controls,'exam-fullscreen-toggle').listeners.click();find(controls,'exam-focus-toggle').listeners.click();finish();await pending;
+ assert.equal(document.fullscreenElement,null);assert.equal(document.body.dataset.mockFocus,'false');api.endSession();
+});
+
+test('common card frame, grid and palette shell work for both families without mode logic',()=>{
+ const {api,document}=fixture();
+ for(const [title,headingTag,className] of [['NORCET mock','h3','card'],['SSC CGL mock','h2','ssc-mock-series-card']]){
+  const {card,actions}=api.seriesCard({title,meta:'100 questions · 90 min',state:'Not started',headingTag,className});
+  assert.match(card.className,/exam-series-card/);assert.equal(find(card,'exam-series-card-title').tag,headingTag);
+  assert.equal(find(card,'exam-series-card-title').textContent,title);assert.match(actions.className,/exam-series-card-actions/);
+  const grid=api.seriesGrid('base-grid');grid.append(card);assert.match(grid.className,/exam-series-grid/);
+ }
+ const shell=document.createElement('section'),header=document.createElement('header'),question=document.createElement('section'),palette=document.createElement('aside');
+ api.decorateSimulator(shell,header,question,palette);assert.match(shell.className,/exam-simulator-shell/);assert.match(question.className,/exam-simulator-question/);assert.match(palette.className,/exam-simulator-palette/);assert.equal(palette.attrs['aria-label'],'Question navigation and submission');
+ const disclosure=api.paletteDisclosure('Question navigation');assert.equal(disclosure.open,true);assert.equal(disclosure.children[0].tag,'summary');
+});
+test('Escape exits site focus without submission or timer mutation',()=>{
+ const {api,document,dl}=fixture();api.beginSession();const controls=api.focusControls();let prevented=false;
+ dl.keydown({key:'Escape',preventDefault(){prevented=true}});assert.equal(document.body.dataset.mockFocus,'false');assert.ok(prevented);assert.ok(find(controls,'exam-focus-toggle').focused);
+ api.endSession();
+});
+test('camera denial retains the default avatar and practice-only privacy notice',async()=>{
+ const {api}=fixture(async()=>{throw Error('denied')});api.beginSession();
+ const guest=api.guest(true),avatar=find(guest,'exam-guest-avatar'),button=find(guest,'exam-camera-toggle');
+ await button.listeners.click();assert.equal(avatar.children[0].tag,'svg');assert.match(find(guest,'exam-camera-note').textContent,/Practice only/);
+ assert.match(find(guest,'exam-camera-note').textContent,/Nothing is recorded or uploaded/);api.endSession();
+});

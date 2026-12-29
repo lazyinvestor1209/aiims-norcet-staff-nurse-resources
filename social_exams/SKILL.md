@@ -4,20 +4,19 @@ Target only **@sarkaripe.exams**. Do not modify Nursing automation, templates, c
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
 ## Owner-approved daily schedule (IST)
-- 06:00: Six-slide MCQ carousel, one high-priority topic.
-- 10:00: 48-second concept Reel, simple English concept (10s), rule/formula (12s),
-  worked example (13s), quick trick (9s), promotion (4s).
-- 14:00: Six-slide MCQ carousel from a different subject/topic.
-- 18:00: 51-second MCQ Reel. One question and visible countdown (25s), answer with
-  simple-English explanation (12s), a distinct unanswered question asking viewers to
-  comment A/B/C/D (10s), promotion (4s).
-- No 22:30 post. All four SSC CGL Tier-I sections rotate through the four slots over
-  successive dates, so each day includes Quantitative Aptitude, Reasoning, English and
+- 06:00: Six-slide MCQ carousel, one high-priority topic; occasional reviewed quantitative formula carousel instead.
+- 10:00: 56-second concept Reel: simple English concept (11s), rule/formula (12s),
+  worked example with every arithmetic step where relevant (17s), memory cue (12s), promotion and specific comment prompt (4s).
+- 14:00: Six-slide MCQ carousel, or occasional reviewed formula carousel, from a different subject/topic.
+- 18:00: 51-second MCQ Reel. One question and visible countdown (15s), answer with
+  simple-English explanation and visible numerical steps (17s), a distinct unanswered question asking viewers to
+  comment A/B/C/D (15s), promotion with explicit comment prompt (4s).
+- No 22:30 post. All four SSC CGL Tier-I sections rotate through the four slots in a seeded randomized four-day cycle, so each day includes Quantitative Aptitude, Reasoning, English and
   General Awareness. Subject/topic choices use the historically observed topic sources
   in priority.py and editorial weights, not fabricated official frequencies.
-- Each carousel has exactly three easy MCQs from one chapter/topic: question, answer,
+- An MCQ carousel has exactly three easy MCQs from one chapter/topic: question, answer,
   question, answer, unanswered comment question, website promotion. Reserve Q IDs
-  across formats; never repeat a published question. Select the least-used weighted topic with enough eligible questions. Formula and grammar rules generate fresh parameter combinations. When a vetted fact or vocabulary corpus is exhausted, explicitly labelled spaced revision may revisit an anchor after at least 14 days. The immutable original ID and dated revision ID stay distinct; fresh stems remain deduplicated.
+  across formats; never repeat a published question. Select randomly among equally least-used eligible topics using vetted editorial weights. Formula and grammar rules generate fresh parameter combinations. When a vetted fact or vocabulary corpus is exhausted, explicitly labelled spaced revision may revisit an anchor after at least 14 days. The immutable original ID and dated revision ID stay distinct; fresh stems remain deduplicated.
 - GitHub UTC cron is 00:30, 04:30, 08:30, 12:30. Allow schedule delay up to 90 minutes,
   no rerun publication, and recognize existing legacy :30 slot entries on migration.
 
@@ -33,10 +32,10 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
   concept rules/shortcuts are reviewed static teaching anchors. Render only from approved
   templates. Missing/quota-limited/rejected Gemini or unsuitable draft uses the original
   reviewed bank, never Nursing's credentials. Live verify-gemini requires actual AI success.
-- 1,005 eligible original practice items across 16 observed topics are the initial bank, not the long-term limit. Renewable checked exercises generate new parameter combinations at runtime; factual/vocabulary revision is labelled, never counted as a fresh fact. Replenish authoritative source cards regularly for genuinely new GK and vocabulary facts. The five-year inventory simulation exercises 7,308 slots and 16,443 question slots with no API calls; this is not an uptime guarantee. Keep the current subject rotation and honest provenance.
+- 1,005 eligible original practice items across 16 observed topics are the initial bank, not the long-term limit. Renewable checked exercises generate new parameter combinations at runtime; factual/vocabulary revision is labelled, never counted as a fresh fact. Replenish authoritative source cards regularly for genuinely new GK and vocabulary facts. The five-year inventory simulation exercises 7,308 slots and 16,443 question slots with no API calls; this is not an uptime guarantee. Keep the randomized balanced subject rotation and honest provenance.
 - Approved slide 6 makes sarkaripe.pages.dev prominent, offers a daily study streak and
-  accurately labels free SSC MCQs, full mocks, daily practice, accuracy and practice
-  history as coming soon until actual availability is verified. No unverified claims,
+  advertises verified available free SSC MCQs, full mocks, daily practice, accuracy and practice
+  history without hard-coded question counts. No unverified claims,
   fake counts or misleading links. Update wording only after verified feature launch.
 - Reels use original procedural soft mallet backing; the timed MCQ adds dry per-second
   ticks and a reveal chime, no external or copyrighted audio. Challenge answer never
@@ -63,3 +62,23 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
 
 Actions jobs: verify-account, verify-gemini, preview-and-test, publish. Reconcile any ambiguous
 ledger state manually before enabling more posts. Reverify credential access after changes.
+
+## Durable content quality rules
+- For every quantitative MCQ, the reviewed source parameters produce the correct key
+  and four explicit arithmetic lines: formula, substitution, intermediate operations
+  and final result with units when applicable. These immutable steps are drawn into
+  the actual answer card, quiz Reel and concept worked example; Gemini may rewrite
+  prose but cannot alter the calculation. No invented shortcuts or hidden calculation.
+- Randomize among important syllabus/past-pattern topics while retaining one subject
+  per slot and all four per day. Gemini drafts and independently reviews the selected
+  evidence-bound content; never ask it to select unverified facts.
+- Occasionally a scheduled quantitative carousel teaches a formula instead of
+  MCQs: definition, valid use case, exact worked examples from the selected reviewed
+  questions, common mistake, and brand/engagement finale. The five permanent manual
+  issue commands remain exact formats: a manual `mcq` never becomes a formula carousel.
+- Every final card/frame asks for a specific response: the unanswered question's
+  A/B/C/D choice for MCQs; the first formula step or a named-topic rule for concept,
+  visual and formula lessons. Captions ask the same specific response. Keep the
+  question and all options large, strongly contrasting and within mobile-safe zones.
+- Do not change publishing schedule, credentials, owner gates, ledgers, question
+  identities, recovery controls, duplicate prevention, brand colours or audio source.

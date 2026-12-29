@@ -19,6 +19,26 @@
   return {modeLabel:'Timed chapter practice',questions,minutes,correctMarks:1,penalty,flexible:true,rules:['All questions in this bank are available. Navigate freely, skip questions and change answers before you submit.','Choose one answer per question. You may clear it or bookmark a question for later revision.','Saving and exiting keeps your attempt, but the timer continues.','Submit manually or let the timer end; the test then shows your score, answers and explanations.'],disclaimer:'This is a timed practice bank with your selected duration and marking settings, not an official exam simulation.'};
  }
  function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+ // Shared paper card frame; exam-specific engines supply real metadata, status,
+ // controls, and historical results without exposing their score/timer logic.
+ function seriesCard({title,meta='',state='',running=false,headingTag='h3',className='',actionsClass=''}={}){
+  const card=node('article',undefined,(className+' exam-series-card').trim());
+  const head=node('div',undefined,'card-heading exam-series-card-heading');
+  head.append(node(headingTag,title,'exam-series-card-title'));
+  if(state)head.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));
+  card.append(head);if(meta)card.append(node('p',meta,'card-meta exam-series-card-meta'));
+  const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());
+  return {card,actions};
+ }
+ function seriesGrid(className=''){return node('div',undefined,(className+' exam-series-grid').trim())}
+ function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
+ // Decorate the existing engine-owned nodes; no moving or serializing learner
+ // state. The caller retains its original DOM IDs, ordering and event handlers.
+ function decorateSimulator(shell,header,question,palette){
+  shell?.classList.add('exam-simulator-shell');header?.classList.add('exam-simulator-header');
+  question?.classList.add('exam-simulator-question');palette?.classList.add('exam-simulator-palette');
+  if(palette&&!palette.getAttribute('aria-label'))palette.setAttribute('aria-label','Question navigation and submission');
+ }
  function open(config){
   if(document.querySelector('dialog.exam-instructions[open]'))return;
   const trigger=document.activeElement,dialog=node('dialog',undefined,'exam-instructions'),panel=node('div',undefined,'exam-instructions-panel');
@@ -62,8 +82,104 @@
   dialog.addEventListener('close',()=>{dialog.remove();if(!started&&trigger?.isConnected)trigger.focus({preventScroll:true})},{once:true});
   dialog.showModal();render();
  }
- function guest(){
-  const box=node('div',undefined,'exam-guest'),avatar=node('span',undefined,'exam-guest-avatar');avatar.setAttribute('aria-hidden','true');avatar.textContent='G';const label=node('div');label.append(node('strong','Guest'),node('small','Practice session'));box.append(avatar,label);return box;
+ // One session owns the preview. No audio, recording, upload, storage or recognition.
+ let session=null;
+ function stopCamera(){
+  if(!session)return;
+  const state=session;state.cameraVersion++;
+  if(state.stream){state.stream.getTracks().forEach(track=>track.stop());state.stream=null}
+  if(state.video){state.video.srcObject=null;state.video.hidden=true}
+  if(state.cameraButton){state.cameraButton.disabled=false;state.cameraButton.textContent='Enable camera preview'}
+  if(state.cameraStatus)state.cameraStatus.textContent='Camera preview off.';
  }
- window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,SSC_CGL_TIER1});
+ function beginSession(){
+  if(session)return;
+  session={cameraVersion:0,stream:null,fullscreenOwned:false,fullscreenVersion:0,fullscreenPending:false};
+  document.body.dataset.mockSession='active';document.body.dataset.mockFocus='true';
+ }
+ function syncControls(){
+  if(!session)return;
+  const active=document.body.dataset.mockFocus==='true';
+  if(session.focusButton){session.focusButton.textContent=active?'Exit focus':'Enter focus';session.focusButton.setAttribute('aria-pressed',String(active))}
+  if(session.fullButton){session.fullButton.textContent=document.fullscreenElement?'Exit fullscreen':'Fullscreen';session.fullButton.disabled=session.fullscreenPending}
+ }
+ function exitFullscreen(){
+  if(!session)return;session.fullscreenVersion++;const owned=session.fullscreenOwned;session.fullscreenOwned=false;if(owned&&document.fullscreenElement){try{Promise.resolve(document.exitFullscreen()).catch(()=>{})}catch{}}
+ }
+ function endSession(){
+  if(!session)return;
+  stopCamera();exitFullscreen();session=null;
+  delete document.body.dataset.mockSession;delete document.body.dataset.mockFocus;
+ }
+ function toggleFocus(enabled){
+  if(!session)return;document.body.dataset.mockFocus=String(enabled);
+  if(!enabled){stopCamera();exitFullscreen()}
+  syncControls();
+ }
+ function focusControls(){
+  beginSession();
+  const box=node('div',undefined,'exam-focus-controls');
+  const focus=node('button',undefined,'exam-focus-toggle');focus.type='button';
+  focus.addEventListener('click',()=>{
+   if(!session)return;
+   toggleFocus(document.body.dataset.mockFocus!=='true');
+  });
+  session.focusButton=focus;box.append(focus);
+  if(document.fullscreenEnabled&&document.documentElement.requestFullscreen){
+   const full=node('button','Fullscreen','exam-fullscreen-toggle');full.type='button';
+   full.addEventListener('click',async()=>{
+    if(!session||session.fullscreenPending)return;const state=session,request=++state.fullscreenVersion;state.fullscreenPending=true;syncControls();
+    try{
+     if(document.fullscreenElement){await document.exitFullscreen();state.fullscreenOwned=false}
+     else{state.fullscreenOwned=true;await document.documentElement.requestFullscreen();if(session!==state||request!==state.fullscreenVersion){if(document.fullscreenElement===document.documentElement)await document.exitFullscreen();return}}
+    }catch{state.fullscreenOwned=false}
+    finally{state.fullscreenPending=false;syncControls()}
+   });session.fullButton=full;box.append(full);
+  }
+  syncControls();return box;
+ }
+ function guest(withCamera=false){
+  // Preserve the same local preview while the question or section is re-rendered.
+  if(withCamera&&session?.guestBox)return session.guestBox;
+  const box=node('div',undefined,'exam-guest'),avatar=node('span',undefined,'exam-guest-avatar');
+  avatar.setAttribute('aria-hidden','true');
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.7');svg.setAttribute('stroke-linecap','round');svg.setAttribute('aria-hidden','true');
+  for(const [tag,attrs] of [['circle',{cx:'12',cy:'8',r:'3.4'}],['path',{d:'M5.5 20v-1a6.5 6.5 0 0 1 13 0v1'}]]){
+   const shape=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))shape.setAttribute(k,v);svg.append(shape);
+  }
+  avatar.append(svg);const label=node('div');label.append(node('strong','Guest'),node('small','Practice session'));box.append(avatar,label);
+  if(!withCamera||!session||!navigator.mediaDevices?.getUserMedia||!window.isSecureContext){
+   if(session)box.append(node('small','Practice only. Optional camera preview is off or unavailable. Nothing is recorded or uploaded.','exam-camera-note exam-camera-static-note'));
+   return box;
+  }
+  const state=session;state.guestBox=box;
+  const video=node('video',undefined,'exam-camera-preview');video.autoplay=true;video.muted=true;video.playsInline=true;video.hidden=true;video.setAttribute('aria-label','Your local optional camera preview');state.video=video;
+  const controls=node('div',undefined,'exam-camera-controls'),camera=node('button','Enable camera preview','exam-camera-toggle');camera.type='button';state.cameraButton=camera;
+  const note=node('small','Practice only. Optional local preview; camera is off unless enabled. Nothing is recorded or uploaded.','exam-camera-note');
+  const status=node('small',undefined,'exam-camera-status');status.setAttribute('role','status');state.cameraStatus=status;
+  camera.addEventListener('click',async()=>{
+   if(session!==state)return;
+   if(state.stream){stopCamera();status.textContent='Camera preview off.';return}
+   const request=++state.cameraVersion;camera.disabled=true;status.textContent='Waiting for camera permission.';
+   let stream;
+   try{
+    stream=await navigator.mediaDevices.getUserMedia({video:true,audio:false});
+    if(session!==state||request!==state.cameraVersion||!box.isConnected||document.hidden){stream.getTracks().forEach(track=>track.stop());return}
+    state.stream=stream;video.srcObject=stream;video.hidden=false;camera.textContent='Disable camera preview';status.textContent='Camera preview on.';
+   }catch{
+    if(session===state&&request===state.cameraVersion){stopCamera();status.textContent='Camera unavailable or permission denied. You can continue the test.'}
+   }finally{if(session===state&&request===state.cameraVersion)camera.disabled=false}
+  });
+  controls.append(camera,note,status);box.append(video,controls);
+  return box;
+ }
+ document.addEventListener('keydown',event=>{
+  if(event.key!=='Escape'||event.defaultPrevented||!session||document.body.dataset.mockFocus!=='true'||document.fullscreenElement||document.querySelector?.('dialog[open]'))return;
+  event.preventDefault();toggleFocus(false);session.focusButton?.focus?.();
+ });
+ document.addEventListener('fullscreenchange',syncControls);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
+ window.addEventListener('pagehide',event=>{if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
+ window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
 })();

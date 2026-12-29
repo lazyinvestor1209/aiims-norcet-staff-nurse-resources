@@ -55,3 +55,17 @@ The original scheduled 07 and 20 MCQ Reels use **only explicitly classified Easy
 ## Nursing account configuration (mandatory)
 
 Set repository Actions variable `IG_USER_ID` to the numeric Instagram Graph account ID for `@sarkaripe.nursing`, and use the existing `IG_ACCESS_TOKEN` secret. Nursing live and read-only account verification use direct identity and quota reads, never discovery. Verify before content generation/render, again before state reservation, and again before durable publish intent. Missing configuration, incorrect account or unavailable quota fails closed; token or asset permission revocation still requires reauthorization. Keep values out of source/logs. Do not apply these Nursing settings to the separate Exams publisher.
+
+## Permanent viewer engagement and teaching rules
+- Keep the approved schedule, six-slide sky-blue visual identity, NORCET / Staff Nurse
+  audience labels, existing source and deduplication gates, and verified account.
+- Every carousel and Reel ends with an explicit, readable viewer response: MCQ
+  carousels ask for Q3 A/B/C/D; quizzes ask for A/B/C/D; concepts, visual lessons and
+  revisions ask viewers to comment one specific takeaway about the named topic.
+  The final promotional card/frame also keeps the free SarkariPe study CTA and brand.
+- Teach in simple English using source-reviewed clinical concepts and practical
+  examples. Retain five actual teaching cards in a 50-second concept Reel (9 seconds
+  each plus 5-second finale), and a full 15-second MCQ answer-guess countdown in the
+  approved daily quiz. Do not add filler or change the publishing timetable.
+- Keep questions and all options visibly readable on mobile, large opaque contrasting
+  panels, no overlay collisions, and never reveal an unanswered challenge early.
