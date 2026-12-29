@@ -1,0 +1,42 @@
+{
+  "status": "AUTHOR_CHECK_PASS_PEER_REVIEW_PENDING",
+  "profile": "chsl-2026-tier1",
+  "mockId": "chsl-2026-tier1-mock-03",
+  "questionCount": 25,
+  "optionRationales": 100,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "answerDistribution": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 7
+  },
+  "answerKey": "DABCDBADCBADCBDACDBACDABC",
+  "baseCommit": "ec17fd4d36ad841d39ee14287fd40a4073907110",
+  "comparison": {
+    "activeCatalog": 1230,
+    "concurrentMtsMock02GeneralAwareness": 25,
+    "concurrentMtsBlob": "6d65a160e91b2da0ace0e6d39478e0825b50cbc0",
+    "normalizedDuplicateMatches": 0,
+    "semanticReview": "Reviewed all existing General Awareness objectives plus 25 MTS M02 GA items; shared topics have distinct facts or calculation objectives. No equivalent question identified."
+  },
+  "newTaxonomy": [
+    {
+      "chapterId": "ga-science",
+      "topicId": "chemistry-solutions",
+      "name": "Solutions and Concentration"
+    },
+    {
+      "chapterId": "ga-science",
+      "topicId": "physics-gravitation",
+      "name": "Gravitation"
+    }
+  ],
+  "sourceNotes": "Official SSC CHSL 2026 syllabus scope based on previously verified MPR notice; direct PDF fetch currently unavailable through web tool. Item-specific official/primary sources verified through direct authoritative institutional pages or indexed primary PDF excerpts. All stems, answer alternatives and explanations original; no PYQ claim. For integration only after independent peer review.",
+  "independentReview": "pending",
+  "catalogMutation": false
+}
