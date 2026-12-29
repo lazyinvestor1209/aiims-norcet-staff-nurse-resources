@@ -1,3 +1,4 @@
+import {CONTRACTS,contractDigest,CONTRACT_VERSION} from "./contract.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
@@ -26,4 +27,13 @@ test("Worker configuration has one Cron, no public hostname, free SQLite object"
   assert.match(toml,/crons = \["\*\/5 \* \* \* \*"\]/);
   assert.match(toml,/new_sqlite_classes = \["RecoveryCoordinator"\]/);
   assert.doesNotMatch(toml,/RECOVERY_ARMED\s*=/);
+});
+
+test("versioned publisher recovery contracts match exact reviewed ledger/key/write-ahead logic",async()=>{
+  assert.equal(CONTRACT_VERSION,1);
+  for(const [path,contract] of Object.entries(CONTRACTS)){
+    const source=file(path).toString("utf8");
+    assert.equal(await contractDigest(path,source),contract.digest,path+" recovery contract drift");
+    assert.equal(await contractDigest(path,source+"\n\ndef unrelated_content_renderer():\n    return 'new content'\n"),contract.digest,path+" unrelated content");
+  }
 });

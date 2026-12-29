@@ -6,15 +6,16 @@ const CRON="*/5 * * * *";
 const INTERNAL="https://recovery.internal/run";
 const result=(slot,status,extra={})=>({route:slot.route.id,slot:slot.nominalKey,status,...extra});
 const stopped=error=>error instanceof Closed?error.code:"internal-error";
-async function snapshot(github,slot,clock) {
+async function snapshot(github,slot,clock,prior=null) {
   if(!isDue(slot,clock()))throw new Closed("outside-fallback-window");
   await github.identity();
   const [main,state]=await Promise.all([github.ref("main"),github.ref(slot.route.branch)]);
+  if(prior&&(main!==prior.main||state!==prior.state))throw new Closed("state-changed");
   const ledger=await github.ledger(slot.route.branch,state);
   const status=slotStatus(ledger,slot);
   if(status!=="missing")throw new Closed(status);
   const [,,,ids]=await Promise.all([github.variables(slot.route),github.issue(slot.route.issue),github.comments(slot),
-    github.assertNoPrimary(slot,main,clock())]);
+    github.assertNoPrimary(slot,main,clock(),prior?.ids??null)]);
   return {main,state,ids};
 }
 async function claim(storage,slot,clock) {
@@ -35,7 +36,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
     const first=await snapshot(github,slot,clock);
     if(!armed)return result(slot,"audit-would-recover");
     // Re-read independent live state before taking an atomic, durable claim.
-    const second=await snapshot(github,slot,clock);
+    const second=await snapshot(github,slot,clock,first);
     if(first.main!==second.main||first.state!==second.state)throw new Closed("state-changed");
     if(!isDue(slot,clock()))throw new Closed("outside-fallback-window");
     if(!await claim(storage,slot,clock))return result(slot,"already-claimed");
@@ -49,7 +50,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
     if(main!==second.main||state!==second.state)throw new Closed("state-changed");
     if(!isDue(slot,clock()))throw new Closed("outside-fallback-window");
     postAttempted=true;
-    const commentId=await github.postRecovery(slot);
+    const commentId=await github.postRecovery(slot,clock);
     await storage.put("claim",{key:slot.recoveryKey,status:"sent",commentId,at:new Date(clock()).toISOString()});
     await storage.sync();
     return result(slot,"recovery-comment-confirmed",{commentId});

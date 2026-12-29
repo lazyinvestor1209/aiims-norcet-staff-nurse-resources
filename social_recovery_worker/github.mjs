@@ -1,3 +1,4 @@
+import {CONTRACTS,contractPaths,contractDigest} from "./contract.mjs";
 import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha} from "./registry.mjs";
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
@@ -14,9 +15,9 @@ export class GitHub {
     if(typeof token!=="string" || !token.trim() || /\s/.test(token)) fail("token-not-configured");
     this.token=token; this.fetcher=fetcher; this.calls=0;
   }
-  async request(path,{method="GET",body,raw=false}={}) {
+  async request(path,{method="GET",body,raw=false,plain=false}={}) {
     if (typeof path!=="string" || !path.startsWith("/") || path.startsWith("//")) fail("invalid-path");
-    if(++this.calls>45)fail("github-request-budget");
+    if(++this.calls>48)fail("github-request-budget");
     const controller=new AbortController();
     const timer=setTimeout(()=>controller.abort(),12_000);
     try {
@@ -41,7 +42,7 @@ export class GitHub {
         text+=dec.decode(value,{stream:true});
       }
       text+=dec.decode();
-      return {value:JSON.parse(text),next:/rel="next"/.test(response.headers.get("link")??"")};
+      return {value:plain?text:JSON.parse(text),next:/rel="next"/.test(response.headers.get("link")??"")};
     } catch(e) {
       if(e instanceof Closed) throw e;
       fail(method==="POST"?"comment-response-unconfirmed":"github-read-unavailable");
@@ -65,14 +66,16 @@ export class GitHub {
     const value=await this.get(repoPath+"/contents/"+path+"?ref="+head);
     if(!object(value)||value.type!=="file"||value.path!==path||value.sha!==expected) fail("reviewed-interface-drift");
   }
-  async workflow(route,head) {
-    const [workflow]=await Promise.all([
-      this.get(repoPath+"/actions/workflows/"+enc(route.workflow)),
-      this.pin(".github/workflows/"+route.workflow,route.workflowSha,head),
-      this.pin(route.gate,route.gateSha,head),
-    ]);
+  async workflow(route,head,reviewedId=null) {
+    const tasks=[this.get(repoPath+"/actions/workflows/"+enc(route.workflow))];
+    // When the immutable main SHA is unchanged, reuse the exact source pin
+    // verification; still re-read mutable workflow activation and ID.
+    if(reviewedId===null)tasks.push(this.pin(".github/workflows/"+route.workflow,route.workflowSha,head),
+      this.pin(route.gate,route.gateSha,head));
+    const [workflow]=await Promise.all(tasks);
     if(!object(workflow)||workflow.path!==".github/workflows/"+route.workflow||
-       workflow.state!=="active"||!Number.isSafeInteger(workflow.id)||workflow.id<=0)
+       workflow.state!=="active"||!Number.isSafeInteger(workflow.id)||workflow.id<=0||
+       (reviewedId!==null&&workflow.id!==reviewedId))
       fail("workflow-inactive-or-mismatched");
     return workflow.id;
   }
@@ -102,7 +105,9 @@ export class GitHub {
       fail("locked-issue-unavailable");
   }
   async comments(slot) {
-    const since=new Date(slot.nominal-60_000).toISOString();
+    // Include every same-IST-day exact owner comment. The legacy Nursing
+    // recovery gate can accept a comment created before the nominal hour.
+    const since=new Date(slot.nominal-slot.hour*60*60_000).toISOString();
     const {value,next}=await this.request(repoPath+"/issues/"+slot.route.issue+"/comments?per_page=100&since="+enc(since));
     if(next||!Array.isArray(value)||value.length>=100)fail("comment-history-incomplete");
     for(const c of value) {
@@ -136,10 +141,20 @@ export class GitHub {
     }
     return result;
   }
+  async verifyContracts(account,head) {
+    await Promise.all(contractPaths(account).map(async path=>{
+      const source=await this.get(repoPath+"/contents/"+path+"?ref="+head,{raw:true,plain:true});
+      try{if(await contractDigest(path,source)!==CONTRACTS[path].digest)fail("reviewed-contract-drift");}
+      catch(e){fail("reviewed-contract-drift");}
+    }));
+  }
   async assertNoPrimary(slot,head,now,ids=null) {
+    if(!ids)await this.verifyContracts(slot.route.account,head);
     const siblings=ROUTES.filter(r=>r.account===slot.route.account);
     const history=await Promise.all(siblings.map(async route=>{
-      const id=ids?ids[route.id]:await this.workflow(route,head);
+      const previous=ids?ids[route.id]:null;
+      if(ids&&!Number.isSafeInteger(previous))fail("workflow-id-invalid");
+      const id=await this.workflow(route,head,previous);
       if(!Number.isSafeInteger(id))fail("workflow-id-invalid");
       return {route,id,runs:await this.runs(route,id,now)};
     }));
@@ -158,14 +173,17 @@ export class GitHub {
     }
     return Object.fromEntries(history.map(h=>[h.route.id,h.id]));
   }
-  async postRecovery(slot) {
-    if(this.calls>43)fail("github-request-budget");
+  async postRecovery(slot,clock=Date.now) {
+    if(this.calls>46)fail("github-request-budget");
     const {value}=await this.request(repoPath+"/issues/"+slot.route.issue+"/comments",
       {method:"POST",body:{body:slot.command}});
+    const stamp=ts(value?.created_at), observed=clock();
     if(!object(value)||!Number.isSafeInteger(value.id)||value.id<=0||value.body!==slot.command||
        value.user?.id!==OWNER_ID||value.user?.login!==OWNER||value.author_association!=="OWNER"||
        value.issue_url!==API+repoPath+"/issues/"+slot.route.issue||
-       !Number.isFinite(ts(value.created_at))||value.created_at!==value.updated_at)
+       !Number.isFinite(stamp)||stamp<slot.nominal||stamp>slot.cutoff+12_000||
+       stamp>slot.nominal+slot.publishWindow*60_000||stamp>observed+2000||observed-stamp>10*60_000||
+       value.created_at!==value.updated_at)
       fail("comment-response-unconfirmed");
     // Exact readback; a failed readback is ambiguous and must never retry POST.
     const confirmed=await this.get(repoPath+"/issues/comments/"+value.id);

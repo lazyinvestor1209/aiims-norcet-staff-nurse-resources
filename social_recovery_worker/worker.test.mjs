@@ -1,3 +1,5 @@
+import {readFileSync} from "node:fs";
+import {CONTRACTS} from "./contract.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker,{RecoveryCoordinator,runRecovery} from "./worker.mjs";
@@ -35,7 +37,7 @@ function fake(slot) {
     IG_REEL_PUBLISH_ENABLED:"true",EXAMS_IG_USER_ID:"20",EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
     ledger:ledgerFor(slot.route.account),repo:{id:REPO_ID,full_name:REPO,owner:person,default_branch:"main",archived:false,fork:false,disabled:false},
     owner:person,mainCount:0,issueLocked:true,drift:false,pinMismatch:false,failPost:false,failReadback:false,
-    jobs:{total_count:1,jobs:[{name:"publish",status:"completed",conclusion:"skipped"}]}};
+    jobs:{total_count:1,jobs:[{name:"publish",status:"completed",conclusion:"skipped"}]},commentStamp:null,commentTruncated:false,workflowReads:0};
   if(slot.route.account==="nursing"&&slot.hour===6) delete ctx.ledger.slots[DAY+"-06"];
   const workflowId=route=>100+ROUTES.indexOf(route);
   const routeByWorkflow=name=>ROUTES.find(r=>r.workflow===name);
@@ -48,8 +50,9 @@ function fake(slot) {
       assert.equal(path,"/repos/"+REPO+"/issues/"+slot.route.issue+"/comments");
       const body=JSON.parse(init.body);
       assert.deepEqual(body,{body:slot.command});
+      const stamp=ctx.commentStamp??new Date(at(slot.hour)).toISOString();
       const c={id:9001,body:body.body,user:person,author_association:"OWNER",issue_url:BASE+"/issues/"+slot.route.issue,
-        created_at:new Date(at(slot.hour)).toISOString(),updated_at:new Date(at(slot.hour)).toISOString()};
+        created_at:stamp,updated_at:stamp};
       ctx.posts.push(c);ctx.comments.push(c);
       return ctx.failPost?json({},500):json(c,201);
     }
@@ -68,6 +71,11 @@ function fake(slot) {
     }
     if(tail.startsWith("/contents/")) {
       const name=tail.slice("/contents/".length);
+      if(Object.hasOwn(CONTRACTS,name)){
+        assert.equal(u.searchParams.get("ref"),main);
+        const source=readFileSync(new URL("../"+name,import.meta.url),"utf8");
+        return new Response(ctx.contractDrift?source.replace('state.data["slots"]','state.data["changed"]'):source,{status:200});
+      }
       const route=ROUTES.find(r=>name===".github/workflows/"+r.workflow||name===r.gate);
       assert.ok(route);assert.equal(u.searchParams.get("ref"),main);
       return json({type:"file",path:name,sha:ctx.pinMismatch?"e".repeat(40):name===route.gate?route.gateSha:route.workflowSha});
@@ -80,11 +88,15 @@ function fake(slot) {
         const runs=ctx.runs[route.id]??[];
         return json({total_count:ctx.truncated?101:runs.length,workflow_runs:runs});
       }
-      return json({id:workflowId(route),path:".github/workflows/"+route.workflow,state:"active"});
+      ctx.workflowReads++;
+      return json({id:workflowId(route),path:".github/workflows/"+route.workflow,state:ctx.inactiveAfter&&ctx.workflowReads>=ctx.inactiveAfter?"disabled_manually":"active"});
     }
     if(/^\/actions\/runs\/\d+\/jobs$/.test(tail))return json(ctx.jobs);
     if(tail==="/issues/"+slot.route.issue)return json({number:slot.route.issue,locked:ctx.issueLocked,state:"open",repository_url:BASE});
-    if(tail==="/issues/"+slot.route.issue+"/comments")return json(ctx.comments);
+    if(tail==="/issues/"+slot.route.issue+"/comments") {
+      const since=Date.parse(u.searchParams.get("since"));ctx.lastCommentSince=since;
+      return json(ctx.comments.filter(c=>Date.parse(c.updated_at)>=since),200,ctx.commentTruncated?{link:'<?page=2>; rel="next"'}:{});
+    }
     if(tail==="/issues/comments/9001")return ctx.failReadback?json({},404):json(ctx.comments.find(c=>c.id===9001));
     assert.fail("unexpected GET "+tail);
   };
@@ -169,6 +181,7 @@ test("missing owner, disabled, changed workflow, locked issue and pause all fail
     [c=>c.owner={id:1,login:"other"},"owner-or-repository-mismatch"],
     [c=>c.repo.disabled=true,"owner-or-repository-mismatch"],
     [c=>c.pinMismatch=true,"reviewed-interface-drift"],
+    [c=>c.contractDrift=true,"reviewed-contract-drift"],
     [c=>c.issueLocked=false,"locked-issue-unavailable"],
     [c=>c.vars.EXAMS_IG_PUBLISH_ENABLED="false","publisher-paused-or-unconfigured"],
     [c=>delete c.vars.EXAMS_IG_USER_ID,"publisher-paused-or-unconfigured"],
@@ -190,6 +203,12 @@ test("skipped primary publish job or terminal failed primary with clean ledger a
   for(const conclusion of ["success","failure"]){
     const ctx=fake(s);ctx.runs[s.route.id]=[workflowRun(ctx,s.route,"completed",conclusion)];
     assert.equal((await run(s,ctx)).status,"recovery-comment-confirmed");assert.equal(ctx.posts.length,1);
+  }
+  for(const [id,h] of [["nursing-carousel",13],["nursing-reel",20]]){
+    const ns=due(id,h),nc=fake(ns);nc.runs[ns.route.id]=[workflowRun(nc,ns.route,"completed","success")];
+    assert.equal((await run(ns,nc)).status,"recovery-comment-confirmed");
+    assert.equal(nc.posts.length,1);assert.ok(nc.reads.length+nc.posts.length<=48);
+    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py")).length,4,"pins read once across two account routes");
   }
 });
 test("previous recovery or edited owner comment prevents another comment",async()=>{
@@ -214,5 +233,27 @@ test("unknown POST result or missing exact readback is not retried",async()=>{
     assert.equal((await storage.get("claim")).status,"uncertain");
     assert.equal((await run(s,ctx,{storage})).status,"already-claimed");
     assert.equal(ctx.posts.length,1);
+  }
+});
+
+test("same-day pre-nominal owner recovery and truncated comment history fail closed",async()=>{
+  const s=due("nursing-carousel",13),ctx=fake(s),stamp=new Date(at(13,0)-5*60_000).toISOString();
+  ctx.comments.push({id:13,body:s.command,user:person,author_association:"OWNER",created_at:stamp,updated_at:stamp});
+  assert.equal((await run(s,ctx)).status,"owner-recovery-already-requested");
+  assert.equal(ctx.lastCommentSince,Date.parse(DAY+"T00:00:00+05:30"));assert.equal(ctx.posts.length,0);
+  const missing=fake(s);missing.commentTruncated=true;
+  assert.equal((await run(s,missing)).status,"comment-history-incomplete");assert.equal(missing.posts.length,0);
+});
+test("workflow disabled after initial pin verification blocks POST",async()=>{
+  const s=due("exams",10),ctx=fake(s);ctx.inactiveAfter=2;
+  assert.equal((await run(s,ctx)).status,"workflow-inactive-or-mismatched");assert.equal(ctx.posts.length,0);
+});
+test("out-of-window or future POST creation timestamp stays uncertain and never retries",async()=>{
+  const s=due("exams",10);
+  for(const stamp of [at(10,0)-60_000,at(10,18),at(10,12)]){
+    const ctx=fake(s),storage=new MemoryStorage();ctx.commentStamp=new Date(stamp).toISOString();
+    assert.equal((await run(s,ctx,{storage})).status,"comment-outcome-unknown");
+    assert.equal((await storage.get("claim")).status,"uncertain");
+    assert.equal((await run(s,ctx,{storage})).status,"already-claimed");assert.equal(ctx.posts.length,1);
   }
 });
