@@ -5,9 +5,9 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 from build import package, REQUIRED
-from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG
+from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG, brand, HTML_FILES
 from seo import add_seo_metadata, Head, ORIGIN
-from trust import add_trust_footer, NOTICE, LINK
+from trust import add_trust_footer, NOTICE, LINK, apply_trust_footers
 import re
 import subprocess
 import importlib.util
@@ -88,6 +88,56 @@ class PackagingTest(unittest.TestCase):
             (site / REQUIRED[-1]).unlink()
             with self.assertRaisesRegex(RuntimeError, "Missing required"):
                 package(site, output, "candidate")
+
+
+class StartupPackagingTest(unittest.TestCase):
+    def test_branded_interactive_entry_startup_assets_and_trust(self):
+        """Package actual entry HTML, apply production branding/trust, and
+        preserve the early loading hook before deferred workspace scripts."""
+        source = Path(__file__).resolve().parents[2] / "website"
+        entries = ("index.html", "exams.html", "master-series.html")
+        assets = ("exam-registry.js", "studio.css", "brand.css", "favicon.svg",
+                  "app.js", "progress.js", "study-ui.js", "learning-insights.js",
+                  "study-backup.js")
+        with tempfile.TemporaryDirectory() as temp:
+            site, output = Path(temp) / "website", Path(temp) / "out"
+            output.mkdir()
+            for name in REQUIRED:
+                p = site / name
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(json.dumps({"sourceCommit": "candidate"}) if
+                             p.suffix == ".json" else "source fixture", encoding="utf-8")
+            for name in set(entries + HTML_FILES + assets) - {"404.html"}:
+                (site/name).write_bytes((source/name).read_bytes())
+            package(site, output, "candidate")
+            apply_trust_footers(output)
+            with patch.dict("os.environ", {"CF_PAGES": "1", "CF_PAGES_BRANCH": "main"}):
+                brand(output)
+                add_search_console_verification(output)
+            for name in ("exam-registry.js", "studio.css", "brand.css"):
+                self.assertEqual((output/name).read_bytes(), (source/name).read_bytes())
+            for name in entries:
+                html = (output/name).read_text(encoding="utf-8")
+                # Mount must be the first executable body element, not a deferred
+                # script after the old navigation/main has already been parsed.
+                self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
+                self.assertEqual(html.count("mountStartup()"), 1, name)
+                for ref in ("exam-registry.js?v=1.5-visible-loading-justmockai",
+                            "studio.css?v=18.9-visible-loading-justmockai",
+                            "brand.css?v=1-justmockai", "favicon.svg?v=3-justmockai"):
+                    self.assertIn(ref, html, name)
+                self.assertIn('JustMock<span class="brand-accent">AI</span>', html, name)
+                self.assertNotIn('Sarkari<span class="brand-accent">Pe</span>', html, name)
+                self.assertEqual(html.count(NOTICE), 1, name)
+                self.assertEqual(html.count(LINK), 1, name)
+                if name != "master-series.html":
+                    self.assertEqual(html.count(SEARCH_CONSOLE_TAG), 1, name)
+            headers=(output/"_headers").read_text(encoding="utf-8")
+            self.assertIn("frame-ancestors 'none'; object-src 'none'; base-uri 'self'", headers)
+            self.assertIn("X-Frame-Options: DENY", headers)
+            self.assertIn("camera=(self), fullscreen=(self), microphone=(), geolocation=()", headers)
+            self.assertTrue(headers.startswith("/*\n"))
+            self.assertIn("  X-Robots-Tag: noindex\n", headers)
 
 
 class TrustFooterTest(unittest.TestCase):
