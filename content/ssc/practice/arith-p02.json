@@ -13,11 +13,11 @@
       "7.2 m/s"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. This is ten times too high.\n\nB. Incorrect. Multiplying by 0.36 is not the conversion factor.\n\nC. Correct. Multiply by 5/18: 7.2×5/18=2.\n\nD. Incorrect. This leaves the value unchanged despite changing units.",
+    "rationale": "A. Incorrect. This is ten times too high.\n\nB. Incorrect. Multiplying by 0.36 is not the conversion factor.\n\nC. Correct. Formula: speed in m/s = speed in km/h × 1000/3600. One kilometre = 1000 metres and one hour = 3600 seconds. Substitute 7.2: 7.2 × 1000/3600 = 7200/3600 = 2 m/s. Quick check: 1000/3600 = 5/18, so multiplying by 5/18 also gives 2 m/s.\n\nD. Incorrect. This leaves the value unchanged despite changing units.",
     "optionRationales": [
       "This is ten times too high.",
       "Multiplying by 0.36 is not the conversion factor.",
-      "Multiply by 5/18: 7.2×5/18=2.",
+      "Formula: speed in m/s = speed in km/h × 1000/3600. One kilometre = 1000 metres and one hour = 3600 seconds. Substitute 7.2: 7.2 × 1000/3600 = 7200/3600 = 2 m/s. Quick check: 1000/3600 = 5/18, so multiplying by 5/18 also gives 2 m/s.",
       "This leaves the value unchanged despite changing units."
     ],
     "reviewed": true,
@@ -47,12 +47,12 @@
       "2:15 p.m."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This omits one hour.\n\nB. Incorrect. This adds only 25 minutes after the two hours.\n\nC. Incorrect. This adds only 15 minutes after the two hours.\n\nD. Correct. 11:40 plus 2 h is 1:40 p.m.; another 35 min gives 2:15 p.m.",
+    "rationale": "A. Incorrect. This omits one hour.\n\nB. Incorrect. This adds only 25 minutes after the two hours.\n\nC. Incorrect. This adds only 15 minutes after the two hours.\n\nD. Correct. Add the journey time to the departure time. 11:40 a.m. plus 2 hours = 1:40 p.m. Add the remaining 35 minutes: 20 minutes takes us to 2:00 p.m., and 15 more minutes takes us to 2:15 p.m.",
     "optionRationales": [
       "This omits one hour.",
       "This adds only 25 minutes after the two hours.",
       "This adds only 15 minutes after the two hours.",
-      "11:40 plus 2 h is 1:40 p.m.; another 35 min gives 2:15 p.m."
+      "Add the journey time to the departure time. 11:40 a.m. plus 2 hours = 1:40 p.m. Add the remaining 35 minutes: 20 minutes takes us to 2:00 p.m., and 15 more minutes takes us to 2:15 p.m."
     ],
     "reviewed": true,
     "source": {
@@ -81,10 +81,10 @@
       "560 L"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Adding rate and time cannot give capacity.\n\nB. Correct. Volume equals rate multiplied by time: 14×25=350 L.\n\nC. Incorrect. This assumes a rate of 10 L/min.\n\nD. Incorrect. This uses 40 minutes rather than 25.",
+    "rationale": "A. Incorrect. Adding rate and time cannot give capacity.\n\nB. Correct. Formula: volume = flow rate × time. Substitute 14 L/min and 25 min: 14 × 25 = (10 × 25) + (4 × 25) = 250 + 100 = 350 litres. The minutes cancel, leaving litres.\n\nC. Incorrect. This assumes a rate of 10 L/min.\n\nD. Incorrect. This uses 40 minutes rather than 25.",
     "optionRationales": [
       "Adding rate and time cannot give capacity.",
-      "Volume equals rate multiplied by time: 14×25=350 L.",
+      "Formula: volume = flow rate × time. Substitute 14 L/min and 25 min: 14 × 25 = (10 × 25) + (4 × 25) = 250 + 100 = 350 litres. The minutes cancel, leaving litres.",
       "This assumes a rate of 10 L/min.",
       "This uses 40 minutes rather than 25."
     ],
@@ -115,10 +115,10 @@
       "48 km/h"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Difference applies when moving in the same direction.\n\nB. Correct. Their separation decreases at the sum: 32+48=80 km/h.\n\nC. Incorrect. The mean is not the closing rate.\n\nD. Incorrect. This ignores the slower vehicle's movement.",
+    "rationale": "A. Incorrect. Difference applies when moving in the same direction.\n\nB. Correct. Formula: closing speed for two vehicles moving toward each other = speed of first vehicle + speed of second vehicle. In one hour the first covers 32 km and the second covers 48 km toward it. Their gap shrinks by 32 + 48 = 80 km in one hour, so the closing speed is 80 km/h.\n\nC. Incorrect. The mean is not the closing rate.\n\nD. Incorrect. This ignores the slower vehicle's movement.",
     "optionRationales": [
       "Difference applies when moving in the same direction.",
-      "Their separation decreases at the sum: 32+48=80 km/h.",
+      "Formula: closing speed for two vehicles moving toward each other = speed of first vehicle + speed of second vehicle. In one hour the first covers 32 km and the second covers 48 km toward it. Their gap shrinks by 32 + 48 = 80 km in one hour, so the closing speed is 80 km/h.",
       "The mean is not the closing rate.",
       "This ignores the slower vehicle's movement."
     ],
@@ -149,12 +149,12 @@
       "24 days"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. The denominator is not the total days.\n\nB. Incorrect. Doubling assumes half the work was done.\n\nC. Incorrect. Multiplying by the fraction gives a shorter time, not a whole task.\n\nD. Correct. If 5/12 takes 10 days, the whole takes 10×12/5=24 days.",
+    "rationale": "A. Incorrect. The denominator is not the total days.\n\nB. Incorrect. Doubling assumes half the work was done.\n\nC. Incorrect. Multiplying by the fraction gives a shorter time, not a whole task.\n\nD. Correct. At a constant rate, time is proportional to the amount of work. Five twelfths of the task takes 10 days. One twelfth takes 10 ÷ 5 = 2 days. The entire task has 12 twelfths, so 12 × 2 = 24 days. Formula check: total time = partial time ÷ fraction completed = 10 ÷ (5/12) = 24 days.",
     "optionRationales": [
       "The denominator is not the total days.",
       "Doubling assumes half the work was done.",
       "Multiplying by the fraction gives a shorter time, not a whole task.",
-      "If 5/12 takes 10 days, the whole takes 10×12/5=24 days."
+      "At a constant rate, time is proportional to the amount of work. Five twelfths of the task takes 10 days. One twelfth takes 10 ÷ 5 = 2 days. The entire task has 12 twelfths, so 12 × 2 = 24 days. Formula check: total time = partial time ÷ fraction completed = 10 ÷ (5/12) = 24 days."
     ],
     "reviewed": true,
     "source": {
@@ -183,9 +183,9 @@
       "15 minutes"
     ],
     "answer": 0,
-    "rationale": "A. Correct. There are 40 minutes to 17:00 and another 5 to 17:05.\n\nB. Incorrect. This adds an extra 10 minutes.\n\nC. Incorrect. 85 minutes is 1 hour 25 minutes and would make arrival 17:45. From 16:20 to 17:05 is only 45 minutes.\n\nD. Incorrect. This ignores the hour boundary.",
+    "rationale": "A. Correct. Find the difference between the scheduled and actual times. From 16:20 to 17:00 is 60 − 20 = 40 minutes. From 17:00 to 17:05 is 5 minutes. Total delay = 40 + 5 = 45 minutes.\n\nB. Incorrect. This adds an extra 10 minutes.\n\nC. Incorrect. 85 minutes is 1 hour 25 minutes and would make arrival 17:45. From 16:20 to 17:05 is only 45 minutes.\n\nD. Incorrect. This ignores the hour boundary.",
     "optionRationales": [
-      "There are 40 minutes to 17:00 and another 5 to 17:05.",
+      "Find the difference between the scheduled and actual times. From 16:20 to 17:00 is 60 − 20 = 40 minutes. From 17:00 to 17:05 is 5 minutes. Total delay = 40 + 5 = 45 minutes.",
       "This adds an extra 10 minutes.",
       "85 minutes is 1 hour 25 minutes and would make arrival 17:45. From 16:20 to 17:05 is only 45 minutes.",
       "This ignores the hour boundary."
@@ -217,11 +217,11 @@
       "45 minutes"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. This is the time for one-third of the tank.\n\nB. Incorrect. Dividing by two-thirds reverses the proportion.\n\nC. Correct. At the same rate two-thirds of the volume takes 45×2/3=30 min.\n\nD. Incorrect. 45 minutes is for a full tank.",
+    "rationale": "A. Incorrect. This is the time for one-third of the tank.\n\nB. Incorrect. Dividing by two-thirds reverses the proportion.\n\nC. Correct. Formula: time = volume ÷ constant flow rate. A full tank takes 45 minutes, so one third of the tank takes 45 ÷ 3 = 15 minutes. Two thirds takes 2 × 15 = 30 minutes. No water enters during this time.\n\nD. Incorrect. 45 minutes is for a full tank.",
     "optionRationales": [
       "This is the time for one-third of the tank.",
       "Dividing by two-thirds reverses the proportion.",
-      "At the same rate two-thirds of the volume takes 45×2/3=30 min.",
+      "Formula: time = volume ÷ constant flow rate. A full tank takes 45 minutes, so one third of the tank takes 45 ÷ 3 = 15 minutes. Two thirds takes 2 × 15 = 30 minutes. No water enters during this time.",
       "45 minutes is for a full tank."
     ],
     "reviewed": true,
@@ -251,9 +251,9 @@
       "15 days"
     ],
     "answer": 0,
-    "rationale": "A. Correct. 2A=1/12+1/20−1/15=1/15, so A=1/30 task/day.\n\nB. Incorrect. If A takes 24 days, A=1/24 task/day; AB=1/12 implies B=1/24, AC=1/20 implies C=1/120; then B+C=1/20, not the given 1/15. So 24 is impossible.\n\nC. Incorrect. This is C's rate inverse, not A's.\n\nD. Incorrect. Fifteen days is B and C's joint completion time, not A's individual time.",
+    "rationale": "A. Correct. Let a, b and c be the fractions of one task A, B and C complete per day. Then a + b = 1/12, b + c = 1/15 and a + c = 1/20. Add the first and third equations, then subtract the second: 2a = 1/12 + 1/20 − 1/15. Use denominator 60: 2a = (5 + 3 − 4)/60 = 4/60 = 1/15. Divide by 2: a = 1/30 task per day. Time for one whole task = 1 ÷ (1/30) = 30 days.\n\nB. Incorrect. If A takes 24 days, A=1/24 task/day; AB=1/12 implies B=1/24, AC=1/20 implies C=1/120; then B+C=1/20, not the given 1/15. So 24 is impossible.\n\nC. Incorrect. This is C's rate inverse, not A's.\n\nD. Incorrect. Fifteen days is B and C's joint completion time, not A's individual time.",
     "optionRationales": [
-      "2A=1/12+1/20−1/15=1/15, so A=1/30 task/day.",
+      "Let a, b and c be the fractions of one task A, B and C complete per day. Then a + b = 1/12, b + c = 1/15 and a + c = 1/20. Add the first and third equations, then subtract the second: 2a = 1/12 + 1/20 − 1/15. Use denominator 60: 2a = (5 + 3 − 4)/60 = 4/60 = 1/15. Divide by 2: a = 1/30 task per day. Time for one whole task = 1 ÷ (1/30) = 30 days.",
       "If A takes 24 days, A=1/24 task/day; AB=1/12 implies B=1/24, AC=1/20 implies C=1/120; then B+C=1/20, not the given 1/15. So 24 is impossible.",
       "This is C's rate inverse, not A's.",
       "Fifteen days is B and C's joint completion time, not A's individual time."
@@ -285,11 +285,11 @@
       "175 m"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. This includes the train length.\n\nB. Incorrect. This adds the train length rather than subtracting.\n\nC. Correct. 45 km/h=12.5 m/s; total distance 350 m; subtract train length 125=225 m.\n\nD. Incorrect. This corresponds to only 24 seconds total travel.",
+    "rationale": "A. Incorrect. This includes the train length.\n\nB. Incorrect. This adds the train length rather than subtracting.\n\nC. Correct. For a train to clear the platform, it must travel its own length plus the platform length. First convert speed: 45 km/h = 45 × 1000/3600 m/s = 45 × 5/18 = 12.5 m/s. Formula: distance = speed × time = 12.5 × 28 = 350 m. The platform length = total distance − train length = 350 − 125 = 225 m.\n\nD. Incorrect. This corresponds to only 24 seconds total travel.",
     "optionRationales": [
       "This includes the train length.",
       "This adds the train length rather than subtracting.",
-      "45 km/h=12.5 m/s; total distance 350 m; subtract train length 125=225 m.",
+      "For a train to clear the platform, it must travel its own length plus the platform length. First convert speed: 45 km/h = 45 × 1000/3600 m/s = 45 × 5/18 = 12.5 m/s. Formula: distance = speed × time = 12.5 × 28 = 350 m. The platform length = total distance − train length = 350 − 125 = 225 m.",
       "This corresponds to only 24 seconds total travel."
     ],
     "reviewed": true,
@@ -319,10 +319,10 @@
       "₹2,400"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. This is B's share.\n\nB. Correct. Their contributions are 12:18=2:3; A gets 9000×2/5=3600.\n\nC. Incorrect. Their contributions are not equal.\n\nD. Incorrect. ₹2,400 is 4/15 of total pay. A completes 12 of 30 work units = 2/5, so earns ₹3,600.",
+    "rationale": "A. Incorrect. This is B's share.\n\nB. Correct. Let A complete 3 work units per day and B complete 2 work units per day. Work = daily rate × number of days. A completes 3 × 4 = 12 units; B completes 2 × 9 = 18 units. Total work = 12 + 18 = 30 units. A's share is 12/30 = 2/5 of ₹9,000. Calculate ₹9,000 ÷ 5 = ₹1,800, then × 2 = ₹3,600.\n\nC. Incorrect. Their contributions are not equal.\n\nD. Incorrect. ₹2,400 is 4/15 of total pay. A completes 12 of 30 work units = 2/5, so earns ₹3,600.",
     "optionRationales": [
       "This is B's share.",
-      "Their contributions are 12:18=2:3; A gets 9000×2/5=3600.",
+      "Let A complete 3 work units per day and B complete 2 work units per day. Work = daily rate × number of days. A completes 3 × 4 = 12 units; B completes 2 × 9 = 18 units. Total work = 12 + 18 = 30 units. A's share is 12/30 = 2/5 of ₹9,000. Calculate ₹9,000 ÷ 5 = ₹1,800, then × 2 = ₹3,600.",
       "Their contributions are not equal.",
       "₹2,400 is 4/15 of total pay. A completes 12 of 30 work units = 2/5, so earns ₹3,600."
     ],
@@ -353,12 +353,12 @@
       "13 km/h"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Half the difference gives the current speed.\n\nB. Incorrect. This is the downstream speed.\n\nC. Incorrect. This is the upstream speed.\n\nD. Correct. Downstream 16, upstream 10; their mean is still-water speed 13.",
+    "rationale": "A. Incorrect. Half the difference gives the current speed.\n\nB. Incorrect. This is the downstream speed.\n\nC. Incorrect. This is the upstream speed.\n\nD. Correct. Formula: speed = distance ÷ time. Downstream speed = 48 ÷ 3 = 16 km/h; upstream speed = 30 ÷ 3 = 10 km/h. Downstream = boat speed + current speed; upstream = boat speed − current speed. Adding cancels the current: twice the boat speed = 16 + 10 = 26 km/h. Divide by 2: still-water speed = 13 km/h.",
     "optionRationales": [
       "Half the difference gives the current speed.",
       "This is the downstream speed.",
       "This is the upstream speed.",
-      "Downstream 16, upstream 10; their mean is still-water speed 13."
+      "Formula: speed = distance ÷ time. Downstream speed = 48 ÷ 3 = 16 km/h; upstream speed = 30 ÷ 3 = 10 km/h. Downstream = boat speed + current speed; upstream = boat speed − current speed. Adding cancels the current: twice the boat speed = 16 + 10 = 26 km/h. Divide by 2: still-water speed = 13 km/h."
     ],
     "reviewed": true,
     "source": {
@@ -387,12 +387,12 @@
       "360 L"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This is just the gain of half the tank.\n\nB. Incorrect. This uses summed instead of net flow and does not account for half.\n\nC. Incorrect. This assumes 180 L represents one-quarter of the tank.\n\nD. Correct. Net rate 10 L/min; gained volume 180 L is half the tank, so capacity 360 L.",
+    "rationale": "A. Incorrect. This is just the gain of half the tank.\n\nB. Incorrect. This uses summed instead of net flow and does not account for half.\n\nC. Incorrect. This assumes 180 L represents one-quarter of the tank.\n\nD. Correct. Net filling rate = inlet rate − outlet rate = 16 − 6 = 10 L/min. Volume gained = net rate × time = 10 × 18 = 180 L. The level rises by 3/4 − 1/4 = 2/4 = 1/2 of the tank. If half the tank holds 180 L, full capacity = 180 ÷ (1/2) = 360 L.",
     "optionRationales": [
       "This is just the gain of half the tank.",
       "This uses summed instead of net flow and does not account for half.",
       "This assumes 180 L represents one-quarter of the tank.",
-      "Net rate 10 L/min; gained volume 180 L is half the tank, so capacity 360 L."
+      "Net filling rate = inlet rate − outlet rate = 16 − 6 = 10 L/min. Volume gained = net rate × time = 10 × 18 = 180 L. The level rises by 3/4 − 1/4 = 2/4 = 1/2 of the tank. If half the tank holds 180 L, full capacity = 180 ÷ (1/2) = 360 L."
     ],
     "reviewed": true,
     "source": {
@@ -421,10 +421,10 @@
       "120 m"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. This is the distance B travels after the head start.\n\nB. Correct. B travels 5 m/s, so in A's 25 s B covers 125 m; head start 200−125=75 m.\n\nC. Incorrect. A 50 m start leaves 150 m, taking 30 s.\n\nD. Incorrect. A 120 m start leaves only 80 m, taking 16 s.",
+    "rationale": "A. Incorrect. This is the distance B travels after the head start.\n\nB. Correct. Formula: speed = distance ÷ time. B's speed = 200 ÷ 40 = 5 m/s. A takes 25 seconds to finish, so B must also finish in 25 seconds. B covers 5 × 25 = 125 m in that time. Required head start = race length − distance B can cover = 200 − 125 = 75 m.\n\nC. Incorrect. A 50 m start leaves 150 m, taking 30 s.\n\nD. Incorrect. A 120 m start leaves only 80 m, taking 16 s.",
     "optionRationales": [
       "This is the distance B travels after the head start.",
-      "B travels 5 m/s, so in A's 25 s B covers 125 m; head start 200−125=75 m.",
+      "Formula: speed = distance ÷ time. B's speed = 200 ÷ 40 = 5 m/s. A takes 25 seconds to finish, so B must also finish in 25 seconds. B covers 5 × 25 = 125 m in that time. Required head start = race length − distance B can cover = 200 − 125 = 75 m.",
       "A 50 m start leaves 150 m, taking 30 s.",
       "A 120 m start leaves only 80 m, taking 16 s."
     ],
@@ -455,11 +455,11 @@
       "9"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Seven can provide only 168 hours.\n\nB. Incorrect. Six provide only 144 hours.\n\nC. Correct. Each can work 24 h; 174/24=7.25, so eight are necessary.\n\nD. Incorrect. Nine would suffice but is not the minimum.",
+    "rationale": "A. Incorrect. Seven can provide only 168 hours.\n\nB. Incorrect. Six provide only 144 hours.\n\nC. Correct. One worker can work at most 6 × 4 = 24 hours in four days. Formula: required workers = total worker-hours ÷ hours available per worker = 174 ÷ 24 = 7.25. Because workers must be counted as whole people, round UP to 8, not down. Check: 7 × 24 = 168 hours (too few); 8 × 24 = 192 hours (enough).\n\nD. Incorrect. Nine would suffice but is not the minimum.",
     "optionRationales": [
       "Seven can provide only 168 hours.",
       "Six provide only 144 hours.",
-      "Each can work 24 h; 174/24=7.25, so eight are necessary.",
+      "One worker can work at most 6 × 4 = 24 hours in four days. Formula: required workers = total worker-hours ÷ hours available per worker = 174 ÷ 24 = 7.25. Because workers must be counted as whole people, round UP to 8, not down. Check: 7 × 24 = 168 hours (too few); 8 × 24 = 192 hours (enough).",
       "Nine would suffice but is not the minimum."
     ],
     "reviewed": true,
@@ -489,9 +489,9 @@
       "48 km/h"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Equal time means average speed (32+56)/2=44 km/h.\n\nB. Incorrect. The harmonic mean applies to equal distances, not equal times.\n\nC. Incorrect. 88 is the sum, not the mean.\n\nD. Incorrect. 48 km/h over 1.5 hours would require 72 km. The actual distance is 32×0.75 + 56×0.75 = 66 km, so the average is 44 km/h.",
+    "rationale": "A. Correct. Formula: average speed = total distance ÷ total time. Each 45-minute period equals 45/60 = 0.75 h. First distance = 32 × 0.75 = 24 km; second = 56 × 0.75 = 42 km. Total distance = 24 + 42 = 66 km; total time = 0.75 + 0.75 = 1.5 h. Average = 66 ÷ 1.5 = 44 km/h. Quick trick: only when the travel times are equal, the simple mean (32 + 56)/2 gives the same result.\n\nB. Incorrect. The harmonic mean applies to equal distances, not equal times.\n\nC. Incorrect. 88 is the sum, not the mean.\n\nD. Incorrect. 48 km/h over 1.5 hours would require 72 km. The actual distance is 32×0.75 + 56×0.75 = 66 km, so the average is 44 km/h.",
     "optionRationales": [
-      "Equal time means average speed (32+56)/2=44 km/h.",
+      "Formula: average speed = total distance ÷ total time. Each 45-minute period equals 45/60 = 0.75 h. First distance = 32 × 0.75 = 24 km; second = 56 × 0.75 = 42 km. Total distance = 24 + 42 = 66 km; total time = 0.75 + 0.75 = 1.5 h. Average = 66 ÷ 1.5 = 44 km/h. Quick trick: only when the travel times are equal, the simple mean (32 + 56)/2 gives the same result.",
       "The harmonic mean applies to equal distances, not equal times.",
       "88 is the sum, not the mean.",
       "48 km/h over 1.5 hours would require 72 km. The actual distance is 32×0.75 + 56×0.75 = 66 km, so the average is 44 km/h."
@@ -523,11 +523,11 @@
       "10 hours"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 16 assumes leak persists throughout.\n\nB. Incorrect. 8 ignores the leak completely.\n\nC. Correct. Until half full net rate=1/8−1/16=1/16, taking 8 h; last half at 1/8 takes 4 h; total12.\n\nD. Incorrect. The final half takes 4 hours. A total of 10 would allow only 6 hours for the first half, but its net rate is 1/16 tank/hour and it requires 8 hours.",
+    "rationale": "A. Incorrect. 16 assumes leak persists throughout.\n\nB. Incorrect. 8 ignores the leak completely.\n\nC. Correct. Work in fractions of the full tank. Before the valve closes, net rate = inlet rate − leak rate = 1/8 − 1/16 = 2/16 − 1/16 = 1/16 tank/hour. Time = fraction to fill ÷ rate, so the first half takes (1/2) ÷ (1/16) = (1/2) × 16 = 8 hours. After the valve closes, only the inlet works at 1/8 tank/hour. The second half takes (1/2) ÷ (1/8) = 4 hours. Add both stages: 8 + 4 = 12 hours.\n\nD. Incorrect. The final half takes 4 hours. A total of 10 would allow only 6 hours for the first half, but its net rate is 1/16 tank/hour and it requires 8 hours.",
     "optionRationales": [
       "16 assumes leak persists throughout.",
       "8 ignores the leak completely.",
-      "Until half full net rate=1/8−1/16=1/16, taking 8 h; last half at 1/8 takes 4 h; total12.",
+      "Work in fractions of the full tank. Before the valve closes, net rate = inlet rate − leak rate = 1/8 − 1/16 = 2/16 − 1/16 = 1/16 tank/hour. Time = fraction to fill ÷ rate, so the first half takes (1/2) ÷ (1/16) = (1/2) × 16 = 8 hours. After the valve closes, only the inlet works at 1/8 tank/hour. The second half takes (1/2) ÷ (1/8) = 4 hours. Add both stages: 8 + 4 = 12 hours.",
       "The final half takes 4 hours. A total of 10 would allow only 6 hours for the first half, but its net rate is 1/16 tank/hour and it requires 8 hours."
     ],
     "reviewed": true,
@@ -557,9 +557,9 @@
       "80 km/h"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Planned 2 h; used 0.5+1=1.5 h; remaining 50 km in 0.5 h needs 100 km/h.\n\nB. Incorrect. At 75 the last leg takes 40 min, too late.\n\nC. Incorrect. At 60 the last leg takes 50 min, too late.\n\nD. Incorrect. At 80 it takes 37.5 min, too late.",
+    "rationale": "A. Correct. Formula: time = distance ÷ speed. Original planned time = 120 ÷ 60 = 2 hours. First leg takes 30 ÷ 60 = 0.5 h; second leg takes 40 ÷ 40 = 1 h. Time already used = 0.5 + 1 = 1.5 h; time left = 2 − 1.5 = 0.5 h. Distance left = 120 − 30 − 40 = 50 km. Required speed = 50 ÷ 0.5 = 100 km/h.\n\nB. Incorrect. At 75 the last leg takes 40 min, too late.\n\nC. Incorrect. At 60 the last leg takes 50 min, too late.\n\nD. Incorrect. At 80 it takes 37.5 min, too late.",
     "optionRationales": [
-      "Planned 2 h; used 0.5+1=1.5 h; remaining 50 km in 0.5 h needs 100 km/h.",
+      "Formula: time = distance ÷ speed. Original planned time = 120 ÷ 60 = 2 hours. First leg takes 30 ÷ 60 = 0.5 h; second leg takes 40 ÷ 40 = 1 h. Time already used = 0.5 + 1 = 1.5 h; time left = 2 − 1.5 = 0.5 h. Distance left = 120 − 30 − 40 = 50 km. Required speed = 50 ÷ 0.5 = 100 km/h.",
       "At 75 the last leg takes 40 min, too late.",
       "At 60 the last leg takes 50 min, too late.",
       "At 80 it takes 37.5 min, too late."
@@ -591,10 +591,10 @@
       "Day 7"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Day4 capacity95 is insufficient for190.\n\nB. Correct. The 160 new units plus 30 rework require190 processing units; two days at95, finish day5.\n\nC. Incorrect. Day 6 is later than necessary: on days 4 and 5, 2×95=190 processing units complete 160 new units and 30 reworks.\n\nD. Incorrect. Day 7 adds two unnecessary days; total remaining work190 is finished by end of day5.",
+    "rationale": "A. Incorrect. Day4 capacity95 is insufficient for190.\n\nB. Correct. After three days, 100 × 3 = 300 units have been processed once, but 30 still need rework. This leaves 300 − 30 = 270 usable units. Of the 460 required, 460 − 300 = 160 have not been processed at all. Remaining processing = 160 new units + 30 units of rework = 190 processing units. At 95 per day, 190 ÷ 95 = 2 more days. They are day 4 and day 5, so the earliest completion is the end of day 5.\n\nC. Incorrect. Day 6 is later than necessary: on days 4 and 5, 2×95=190 processing units complete 160 new units and 30 reworks.\n\nD. Incorrect. Day 7 adds two unnecessary days; total remaining work190 is finished by end of day5.",
     "optionRationales": [
       "Day4 capacity95 is insufficient for190.",
-      "The 160 new units plus 30 rework require190 processing units; two days at95, finish day5.",
+      "After three days, 100 × 3 = 300 units have been processed once, but 30 still need rework. This leaves 300 − 30 = 270 usable units. Of the 460 required, 460 − 300 = 160 have not been processed at all. Remaining processing = 160 new units + 30 units of rework = 190 processing units. At 95 per day, 190 ÷ 95 = 2 more days. They are day 4 and day 5, so the earliest completion is the end of day 5.",
       "Day 6 is later than necessary: on days 4 and 5, 2×95=190 processing units complete 160 new units and 30 reworks.",
       "Day 7 adds two unnecessary days; total remaining work190 is finished by end of day5."
     ],
@@ -625,12 +625,12 @@
       "55 minutes"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. If B had left only 30 minutes later, A would have travelled for 2 h 15 min by the meeting, not 2 h 40 min.\n\nB. Incorrect. Adding 40 min to B's 1 h 45 min gives A 2 h 25 min, too little.\n\nC. Incorrect. Adding 45 min gives A 2 h 30 min, not the required 2 h 40 min.\n\nD. Correct. B travels 144 km after meeting, which is A's distance to meeting. A took 144/54=8/3 h. B's pre-meeting distance 126 km took 126/72=7/4 h. Difference 11/12 h=55 min.",
+    "rationale": "A. Incorrect. If B had left only 30 minutes later, A would have travelled for 2 h 15 min by the meeting, not 2 h 40 min.\n\nB. Incorrect. Adding 40 min to B's 1 h 45 min gives A 2 h 25 min, too little.\n\nC. Incorrect. Adding 45 min gives A 2 h 30 min, not the required 2 h 40 min.\n\nD. Correct. Formula: distance = speed × time. After meeting A, B travels for 2 hours at 72 km/h to A's origin, so A's distance to the meeting point was 72 × 2 = 144 km. A travelled at 54 km/h, taking 144 ÷ 54 = 8/3 h = 2 h 40 min. B's distance before meeting was 270 − 144 = 126 km. B took 126 ÷ 72 = 7/4 h = 1 h 45 min. Both arrive at the same meeting instant, so B left later by 2 h 40 min − 1 h 45 min = 55 minutes.",
     "optionRationales": [
       "If B had left only 30 minutes later, A would have travelled for 2 h 15 min by the meeting, not 2 h 40 min.",
       "Adding 40 min to B's 1 h 45 min gives A 2 h 25 min, too little.",
       "Adding 45 min gives A 2 h 30 min, not the required 2 h 40 min.",
-      "B travels 144 km after meeting, which is A's distance to meeting. A took 144/54=8/3 h. B's pre-meeting distance 126 km took 126/72=7/4 h. Difference 11/12 h=55 min."
+      "Formula: distance = speed × time. After meeting A, B travels for 2 hours at 72 km/h to A's origin, so A's distance to the meeting point was 72 × 2 = 144 km. A travelled at 54 km/h, taking 144 ÷ 54 = 8/3 h = 2 h 40 min. B's distance before meeting was 270 − 144 = 126 km. B took 126 ÷ 72 = 7/4 h = 1 h 45 min. Both arrive at the same meeting instant, so B left later by 2 h 40 min − 1 h 45 min = 55 minutes."
     ],
     "reviewed": true,
     "source": {
@@ -660,7 +660,7 @@
     ],
     "answer": 0,
     "optionRationales": [
-      "The cumulative distance does not change, so 0 km was added over 15 minutes.",
+      "On a cumulative distance–time graph, the vertical value represents all distance covered up to that time. The graph starts and ends this interval at 12 km. Added distance = final cumulative distance − initial cumulative distance = 12 − 12 = 0 km. The interval is 10:20 − 10:05 = 15 minutes = 0.25 h. Average speed during this interval = 0 ÷ 0.25 = 0 km/h. No additional distance was covered.",
       "The 12 km was already covered before the horizontal segment, not during it.",
       "The slope is zero, so the speed is zero, not the graph's height of 12 km.",
       "The cumulative distance remaining at 12 km does not show a return to the starting point. A return would require further travel."
@@ -671,7 +671,7 @@
       "cgl-2026-tier2-paper1-session1",
       "chsl-2026-tier2-session1"
     ],
-    "rationale": "A. Correct. The cumulative distance does not change, so 0 km was added over 15 minutes.\n\nB. Incorrect. The 12 km was already covered before the horizontal segment, not during it.\n\nC. Incorrect. The slope is zero, so the speed is zero, not the graph's height of 12 km.\n\nD. Incorrect. The cumulative distance remaining at 12 km does not show a return to the starting point. A return would require further travel.",
+    "rationale": "A. Correct. On a cumulative distance–time graph, the vertical value represents all distance covered up to that time. The graph starts and ends this interval at 12 km. Added distance = final cumulative distance − initial cumulative distance = 12 − 12 = 0 km. The interval is 10:20 − 10:05 = 15 minutes = 0.25 h. Average speed during this interval = 0 ÷ 0.25 = 0 km/h. No additional distance was covered.\n\nB. Incorrect. The 12 km was already covered before the horizontal segment, not during it.\n\nC. Incorrect. The slope is zero, so the speed is zero, not the graph's height of 12 km.\n\nD. Incorrect. The cumulative distance remaining at 12 km does not show a return to the starting point. A return would require further travel.",
     "reviewed": true,
     "source": {
       "kind": "original",
