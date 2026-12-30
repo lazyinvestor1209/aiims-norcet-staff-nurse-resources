@@ -134,7 +134,7 @@ def verify_chapter_folders(page):
     for folder in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
         link=destinations.locator(f"[data-study-section='{folder}']")
         expect(link).to_be_visible()
-        assert link.evaluate("(a,f)=>new URL(a.href).searchParams.get('doc').endsWith('/'+f+'/')",folder)
+        assert link.evaluate("(a,f)=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)).endsWith('/'+f+'/')",folder)
     topics=page.locator(".chapter-topic-disclosure")
     expect(topics).to_have_attribute("open","")
     filter_button=topics.locator(".compact-index .inline-search-toggle")
@@ -145,7 +145,7 @@ def verify_chapter_folders(page):
         extra=topics.locator(f".chapter-topic-shortcuts [data-study-section='{folder}']")
         if extra.count():
             expect(extra).to_be_visible()
-            assert extra.evaluate("(a,f)=>new URL(a.href).searchParams.get('doc').endsWith('/'+f+'/')",folder)
+            assert extra.evaluate("(a,f)=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)).endsWith('/'+f+'/')",folder)
     expect(page.locator(".index-resource-group").first).to_be_visible()
     expect(page.locator(".index-resource-group[open]")).to_have_count(0)
     expect(page.locator("#original-index")).not_to_have_attribute("open","")
@@ -160,7 +160,7 @@ def verify_chapter_folders(page):
         expect(page.locator(".index-resource-group[open]")).to_have_count(1)
         expect(group.locator(".index-link-list")).to_be_visible()
         assert group.locator(".index-link-list a[href]").evaluate_all("""(els,k)=>els.every(a=>{
-            const path=new URL(a.href).searchParams.get('doc');
+            const path=SarkariPeStudyRoutes.sourceFromURL(new URL(a.href));
             if(!path)return true;
             const type=getResourceMeta(path).type;
             const folder=path.split('/')[2];
@@ -259,7 +259,7 @@ def verify_compact_theory_card(page):
     notes=page.locator("#reader-theory-notes")
     expect(notes).not_to_have_attribute("open","")
     notes.locator(":scope > summary").click()
-    card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="Day-01-Complete-Respiratory-Anatomy-Physiology.md"]'))
+    card=page.locator("#content .tracked-resource-card[data-resource-kind=theory]").filter(has=page.locator('a[href*="/day-01-complete-respiratory-anatomy-physiology-"]'))
     expect(card).to_have_count(1)
     expect(card.locator(".resource-question-count [data-role=theory-count]")).to_have_text("1 theory topic")
     expect(card.locator(".file-card [data-role=type][data-kind=theory]")).to_have_count(0)
@@ -370,6 +370,7 @@ def verify_compact_challenges(page):
 
 def verify_daily_palette(page):
     cards=page.locator("#daily-study .daily-action")
+    assert cards.evaluate_all("""els=>els.every(a=>{const u=new URL(a.href),source=SarkariPeStudyRoutes.sourceFromURL(u),kind=a.dataset.actionKind;if(kind==='revision'&&a.getAttribute('href')==='./?saved=1')return u.href===new URL('./?saved=1',document.baseURI).href&&u.search==='?saved=1'&&!u.hash&&source===null&&a.textContent.includes('No revision due today');return !u.pathname.includes('&')&&!!SarkariPeStudyRoutes.nativeRoute(u.pathname)&&u.searchParams.size===1&&!u.hash&&u.searchParams.get('session')===({continue:'remaining',quick:'quick',revision:'review',mistakes:'mistakes'})[kind]&&source?.startsWith('Chapters/')})""")
     verify_ambient_cards(page,"#daily-study .daily-action",cards.count())
     for theme in ("light","dark"):
         previous=page.evaluate("SarkariPeThemes.get().preference")
@@ -3195,6 +3196,8 @@ try:
         expect(personal.locator("#marks .saved-practice-link")).to_be_visible()
         expect(personal.locator("#marks .mark-row button")).to_be_visible()
         assert personal.locator("#marks .saved-practice-link").get_attribute("href").endswith("&session=saved")
+        assert personal.locator("#marks .saved-practice-link").evaluate("""a=>{const u=new URL(a.href);return u.searchParams.get('session')==='saved'&&u.searchParams.get('question')===document.querySelector('#marks .saved-stem').textContent&&SarkariPeStudyRoutes.sourceFromURL(u)==='Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md'&&!u.pathname.includes('&')}""")
+        assert personal.locator("#marks .saved-stem").evaluate("""a=>{const u=new URL(a.href);return u.searchParams.get('question')===a.textContent&&SarkariPeStudyRoutes.sourceFromURL(u)==='Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md'&&!u.pathname.includes('&')}""")
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         personal.evaluate("localStorage.removeItem('nursing-marks-v1')")
         personal.evaluate("localStorage.setItem('nursing-last','Chapters/Respiratory-System/README.md')")
@@ -3206,7 +3209,7 @@ try:
         expect(personal.locator("#recent .resource-question-count")).to_have_count(0)
         assert personal.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         expect(personal.locator("#recent .recent-card").first).to_be_visible(timeout=30000)
-        assert "Respiratory-System" in personal.locator("#recent .recent-card").first.get_attribute("href")
+        assert personal.locator("#recent .recent-card").first.evaluate("a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)).startsWith(\'Chapters/Respiratory-System/\')")
         expect(personal.locator("#recent .recent-card .recent-continue").first).to_have_text("→")
         expect(personal.locator("#recent .resume-scope-meta:visible")).to_have_count(0)
         assert "Study collection" not in personal.locator("#recent").inner_text()
@@ -3280,8 +3283,8 @@ try:
         assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
         assert page.locator(".topbar .brand .brand-accent").evaluate("e=>parseFloat(getComputedStyle(e).marginInlineStart)>0 && e.textContent==='AI'")
         page.locator(".studio-search-box input").fill("respiratory")
-        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
-        expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/overview/readme-']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/folders/mcqs-']")).to_be_visible()
         expect(page.locator(".studio-search-results a").last).to_have_attribute("href","./?library=1&q=respiratory")
         page.keyboard.press("Escape")
         expect(page.locator(".studio-search-dialog")).to_be_hidden()
@@ -3479,19 +3482,20 @@ try:
         hrefs = cards.evaluate_all("(items) => items.map(a => a.href)")
         assert len(set(hrefs)) == count
         inventory_at_start=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
-        chapter_ids=cards.evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('doc').split('/')[1])")
+        chapter_ids=cards.evaluate_all("els=>els.map(e=>SarkariPeStudyRoutes.sourceFromURL(new URL(e.href)).split('/')[1])")
         assert set(chapter_ids)=={c["id"] for c in inventory_at_start["chapters"]}
         assert len(chapter_ids)==len(set(chapter_ids))
         if "Nervous-System" in chapter_ids and "Neurological-System" in chapter_ids:
-            expect(page.locator('.chapter[href*="Nervous-System%2FREADME.md"]')).to_contain_text("legacy")
-            expect(page.locator('.chapter[href*="Neurological-System%2FREADME.md"]')).to_have_count(1)
+            expect(page.locator('.chapter[href*="/nursing/nervous-system/study/overview/readme-"]')).to_contain_text("legacy")
+            expect(page.locator('.chapter[href*="/nursing/neurological-system/study/overview/readme-"]')).to_have_count(1)
         assert page.evaluate("()=>completeLibrary('',{chapters:[{id:'Future-Chapter',name:'Future Chapter'}]}).map(c=>c.id).join(',')")=="Future-Chapter"
         print(f"V11.5 all {count} inventory chapters reachable with original identities.",flush=True)
         catalog_at_start=json.loads((site/"site-catalog.json").read_text(encoding="utf-8"))
         from urllib.parse import parse_qs, urlsplit
-        shortcuts=page.locator(".chapter-links a").evaluate_all("(links) => links.map(a => a.href)")
+        shortcuts=page.locator(".chapter-links a").evaluate_all("(links) => links.map(a => SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)))")
         for href in shortcuts:
-            target=parse_qs(urlsplit(href).query)["doc"][0].rstrip("/")
+            assert href, "Unresolved native chapter shortcut"
+            target=href.rstrip("/")
             assert target in catalog_at_start["directories"], f"Missing navigation target: {target}"
         print(f"All {len(shortcuts)} chapter resource shortcuts match real repository folders.",flush=True)
         no_overflow(page)
@@ -3596,7 +3600,7 @@ try:
         assert icon.inner_text() in ("☆","★") and icon.bounding_box()["width"]>=44
         expect(respiratory.locator(".unified-pyq-filters")).to_be_hidden()
         respiratory.locator(".unified-pyq-resources > summary").click()
-        expect(respiratory.locator('.unified-pyq-resources a[href$="README.md"]')).to_have_count(0)
+        expect(respiratory.locator('.unified-pyq-resources a[href*="/readme-"]')).to_have_count(0)
         print("Respiratory compact PYQ card height:",first.bounding_box()["height"],flush=True)
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
         pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
@@ -3629,7 +3633,7 @@ try:
         expect(unified.locator('.unified-pyq-card:not([data-mode="interactive"])')).to_have_count(0)
         archive=unified.locator(".unified-pyq-resources")
         archive.locator(":scope > summary").click()
-        expect(archive.locator('a[href*="03C-Respiration-Reported-Evidence.md"]')).to_be_visible()
+        expect(archive.locator('a[href*="/03c-respiration-reported-evidence-"]')).to_be_visible()
         archive.locator(":scope > summary").click()
         search.fill("")
         exams=unified.get_by_role("combobox",name="Exam")
@@ -3667,7 +3671,7 @@ try:
         ready(page)
         expect(page.locator(".pyq-card").first).to_be_visible()
         expect(page.locator(".unified-pyq-document-link")).to_be_visible()
-        assert page.locator(".unified-pyq-document-link").evaluate("(a,p)=>new URL(a.href).searchParams.get('doc')===p",pyq_folder)
+        assert page.locator(".unified-pyq-document-link").evaluate("(a,p)=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href))===p",pyq_folder)
         print("Unified chapter PYQ study, national filter, legacy source cards and original-path progress passed.",flush=True)
         # A chapter overview uses Assets/... relative to its own directory.
         page.goto(base + "?" + urlencode({"doc":"Chapters/Respiratory-System/README.md"}))
@@ -3678,7 +3682,7 @@ try:
         page.goto(base+"?"+urlencode({"doc":mixed_prefix}))
         ready(page)
         for name in mixed_names:
-            expect(page.locator(".file-card[href*='"+name+"']")).to_have_count(0)
+            expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",mixed_prefix+name)+"']")).to_have_count(0)
         mixed_notes=page.locator("#reader-theory-notes")
         if mixed_notes.count():
             expect(mixed_notes).not_to_have_attribute("open","")
@@ -3728,7 +3732,7 @@ try:
             page.evaluate("([p,k,b,v])=>{for(const r of readQuestionTimings(p,k))if(!b.includes(questionTimingKey(r)))localStorage.removeItem(questionTimingKey(r));if(v===null)localStorage.removeItem(routineKey);else localStorage.setItem(routineKey,v)}",[item_path,item_key,saved_timing,saved_routine])
         mcq.locator(".unified-mcq-resources > summary").click()
         for name in mixed_names:
-            expect(page.locator(".file-card[href*='"+name+"']")).to_be_visible()
+            expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",mixed_prefix+name)+"']")).to_be_visible()
         page.goto(base+"?"+urlencode({"doc":mixed_prefix+mixed_names[0]}))
         ready(page)
         expect(page.locator("#reader-kind")).to_have_text("MCQ practice · includes theory notes")
@@ -3757,13 +3761,13 @@ try:
             expect(page.locator("#original-index")).not_to_have_attribute("open","")
             group=page.locator(".index-resource-group")
             group.locator(":scope > summary").click()
-            assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
+            assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=SarkariPeStudyRoutes.sourceFromURL(new URL(a.href));return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
             no_overflow(page)
         map_path="Chapters/Anatomy-and-Physiology/Concepts/Anatomy-and-Physiology-Topic-Coverage-Map.md"
         page.goto(base+"?"+urlencode({"doc":map_path}))
         ready(page)
-        assert page.evaluate("new URL(location.href).searchParams.get(\'doc\')")=="Chapters/Anatomy-and-Physiology/Concepts/"
-        expect(page.locator(".file-card[href*=Topic-Coverage-Map]")).to_have_count(0)
+        assert page.evaluate("SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)")=="Chapters/Anatomy-and-Physiology/Concepts/"
+        expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",map_path)+"']")).to_have_count(0)
         expect(page.locator("#original-index")).to_have_count(0)
         expect(page.locator("#reader-concept-videos")).to_be_visible()
         no_overflow(page)
@@ -3775,13 +3779,13 @@ try:
         ready(page)
         expect(page.locator("#topics-to-study")).to_be_visible()
         expect(page.locator("#original-index")).to_have_count(0)
-        expect(page.locator("#source")).to_have_attribute("href",__import__("re").compile("Topic-Coverage-Map.md$"))
-        assert page.evaluate("isEditorialCoverageMap(new URL(location.href).searchParams.get(\'doc\')) && !isEditorialCoverageMap(new URL(location.href).searchParams.get(\'doc\'),{type:\'Mixed theory and MCQ practice\',slots:1})")
+        assert page.locator("#source").evaluate("a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)).endsWith(\'Topic-Coverage-Map.md\')&&new URL(a.href).searchParams.get(\'source\')===\'1\'")
+        assert page.evaluate("isEditorialCoverageMap(SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)) && !isEditorialCoverageMap(SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document),{type:\'Mixed theory and MCQ practice\',slots:1})")
         allocation_path="Chapters/Nursing-Foundations/Concepts/05-IPC-Cross-Chapter-Allocation.md"
         page.goto(base+"?"+urlencode({"doc":allocation_path}))
         ready(page)
-        assert page.evaluate("new URL(location.href).searchParams.get('doc')")=="Chapters/Nursing-Foundations/Concepts/"
-        expect(page.locator(".file-card[href*=Cross-Chapter-Allocation]")).to_have_count(0)
+        assert page.evaluate("SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)")=="Chapters/Nursing-Foundations/Concepts/"
+        expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",allocation_path)+"']")).to_have_count(0)
         assert page.evaluate("p=>!isEditorialCoverageMap(p,{type:'Study guide',slots:1})",allocation_path)
         page.goto(base+"?"+urlencode({"doc":allocation_path,"source":"1"}))
         ready(page)
@@ -3789,7 +3793,7 @@ try:
         candidate_path="Chapters/Endocrine-System/Batch-01-Candidate-Checkpoint.md"
         page.goto(base+"?"+urlencode({"doc":candidate_path}))
         ready(page)
-        assert page.evaluate("new URL(location.href).searchParams.get('doc')")=="Chapters/Endocrine-System/README.md"
+        assert page.evaluate("SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)")=="Chapters/Endocrine-System/README.md"
         assert page.evaluate("p=>isEditorialCoverageMap(p)&&!isLearnerHiddenDoc(p,{slots:1,type:'Topic MCQs'})",candidate_path)
         page.goto(base+"?"+urlencode({"doc":candidate_path,"source":"1"}))
         ready(page)
@@ -3797,20 +3801,20 @@ try:
         archive_path="Chapters/Biochemistry-and-Pathology/Previous-Year-Questions/Biochemistry-and-Pathology-Past-Paper-Research-Register.md"
         page.goto(base+"?"+urlencode({"doc":archive_path}))
         ready(page)
-        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)",archive_path)
+        assert page.evaluate("p=>SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)===p&&isArchivalEvidenceDoc(p)&&!isEditorialCoverageMap(p)",archive_path)
         page.goto(base+"?"+urlencode({"doc":"Chapters/Biochemistry-and-Pathology/Previous-Year-Questions/"}))
         ready(page)
         expect(page.locator("#unified-pyq .unified-pyq-card[data-source-path='"+archive_path+"']")).to_have_count(0)
         page.locator("#unified-pyq .unified-pyq-resources > summary").click()
-        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_have_count(0)
+        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="/biochemistry-and-pathology-past-paper-research-register-"]')).to_have_count(0)
         audit_path="Chapters/Nursing-Foundations/Concepts/Individual-Topic-Coverage-Audit.md"
         page.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
         ready(page)
-        expect(page.locator(".file-card[href*=Individual-Topic-Coverage-Audit]")).to_have_count(0)
+        expect(page.locator(".file-card[href='"+page.evaluate("p=>SarkariPeStudyRoutes.nativeHref(p)",audit_path)+"']")).to_have_count(0)
         assert page.evaluate("p=>isArchivalEvidenceDoc(p)&&!isLearnerHiddenDoc(p,{slots:1,type:'Theory'})",audit_path)
         page.goto(base+"?"+urlencode({"doc":audit_path}))
         ready(page)
-        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p",audit_path)
+        assert page.evaluate("p=>SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)===p",audit_path)
         # Three reviewed zero-slot editorial notes are excluded from learner
         # navigation but their direct original source routes remain readable.
         for evidence_path,phrase in (
@@ -3821,11 +3825,11 @@ try:
             folder=evidence_path.rsplit("/",1)[0]+"/"
             page.goto(base+"?"+urlencode({"doc":folder}))
             ready(page)
-            assert evidence_path not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>new URL(a.href).searchParams.get('doc'))")
+            assert evidence_path not in page.locator(".file-card[href]").evaluate_all("els=>els.map(a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)))")
             assert page.evaluate("p=>{const m=getResourceMeta(p);return m.slots===0&&m.type==='Research and evidence notes'&&isArchivalEvidenceDoc(p,m)&&!isLearnerHiddenDoc(p,{...m,slots:1})&&!isLearnerHiddenDoc(p,{...m,type:'Theory'})}",evidence_path)
             page.goto(base+"?"+urlencode({"doc":evidence_path}))
             ready(page)
-            assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p",evidence_path)
+            assert page.evaluate("p=>SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)===p",evidence_path)
             expect(page.locator("#content")).to_contain_text(phrase)
         theory_path="Chapters/Nursing-Foundations/Concepts/01A-Nursing-Process-and-Care-Planning.md"
         page.goto(base+"?"+urlencode({"doc":theory_path}))
@@ -3840,12 +3844,12 @@ try:
         guide_path="Chapters/Nursing-Management-and-Education/Concepts/04-Quality-Improvement-and-Audit.md"
         page.goto(base+"?"+urlencode({"doc":guide_path}))
         ready(page)
-        assert page.evaluate("p=>new URL(location.href).searchParams.get('doc')===p&&!isLearnerHiddenDoc(p)",guide_path)
+        assert page.evaluate("p=>SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)===p&&!isLearnerHiddenDoc(p)",guide_path)
         expect(page.locator("#content")).to_contain_text("Quality improvement")
         page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Revision/"}))
         ready(page)
         expect(page.locator(".file-card").first).to_be_visible()
-        assert page.locator(".file-card").evaluate_all("(els)=>els.every(a=>new URL(a.href).searchParams.get('doc').includes('/Revision/'))")
+        assert page.locator(".file-card").evaluate_all("(els)=>els.every(a=>SarkariPeStudyRoutes.sourceFromURL(new URL(a.href)).includes('/Revision/'))")
         no_overflow(page)
         page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/README.md"}))
         ready(page)
@@ -3924,10 +3928,10 @@ try:
         expect(page.locator(".original-explanation")).to_be_visible()
         expect(page.locator(".quiz-option.correct-choice")).to_contain_text("Correct answer")
         assert page.locator(".learn-feedback").evaluate("(e)=>getComputedStyle(e).animationName")=="learning-check"
-        assert page.locator(".explanation-body").text_content().strip()==page.evaluate("""async()=>{const q=parseBank(await read(new URLSearchParams(location.search).get('doc'))).items[0];const h=document.createElement('div');h.innerHTML=DOMPurify.sanitize(marked.parse(q.explanation,{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return h.textContent.trim()}""")
+        assert page.locator(".explanation-body").text_content().strip()==page.evaluate("""async()=>{const q=parseBank(await read(SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document))).items[0];const h=document.createElement('div');h.innerHTML=DOMPurify.sanitize(marked.parse(q.explanation,{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return h.textContent.trim()}""")
         page.get_by_role("button",name="Next question").click()
         expect(page.locator(".original-explanation")).to_have_count(0)
-        key=page.evaluate("""async()=>parseBank(await read(new URLSearchParams(location.search).get('doc'))).items[1].key""")
+        key=page.evaluate("""async()=>parseBank(await read(SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document))).items[1].key""")
         wrong=next(letter for letter in "ABCD" if letter!=key)
         page.locator(f"input[name=learn-choice][value={wrong}]").check()
         page.get_by_role("button",name="Check answer").click()
@@ -4001,7 +4005,7 @@ try:
         expect(page.locator(".review-card").first.locator(".review-option.correct-choice")).to_contain_text("Your answer")
         # Compare the review's explanation with the exact parsed GitHub source block.
         original = page.evaluate("""async () => {
-            const md = await read(new URLSearchParams(location.search).get('doc'));
+            const md = await read(SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document));
             const q = parseBank(md).items[0], holder = document.createElement('div');
             holder.innerHTML=DOMPurify.sanitize(marked.parse(q.explanation,{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});
             return holder.textContent.trim();
@@ -4061,7 +4065,7 @@ try:
         page.once("dialog",lambda dialog:dialog.accept())
         page.get_by_role("button",name="Start timed practice").click()
         acknowledge_exam_instructions(page)
-        keys=page.evaluate("""async()=>parseBank(await read(new URLSearchParams(location.search).get('doc'))).items.map(q=>q.key)""")
+        keys=page.evaluate("""async()=>parseBank(await read(SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document))).items.map(q=>q.key)""")
         for i,key in enumerate(keys):
             page.locator(f".quiz-option input[value={key}]").check()
             assert page.locator(".original-explanation").count()==0
@@ -4093,6 +4097,7 @@ try:
         page.reload()
         page.locator("#saved-panel > summary").click()
         expect(page.locator("#marks .saved-question-copy > a").first).to_contain_text("voice box")
+        assert page.locator("#marks .saved-question-copy > a").first.evaluate("""a=>{const u=new URL(a.href);return u.searchParams.get('question')===a.textContent&&SarkariPeStudyRoutes.sourceFromURL(u)?.includes('Respiratory-System/')&&!u.pathname.includes('&')}""")
         page.locator("#marks .saved-question-copy > a").first.click()
         ready(page)
         page.goto(base+"?exam=nursing")
@@ -4708,7 +4713,7 @@ try:
                 mobile.locator("#unified-pyq").get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
                 expect(mobile.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
                 mobile.locator("#unified-pyq .unified-pyq-resources > summary").click()
-                expect(mobile.locator('#unified-pyq .unified-pyq-resources a[href*="03C-Respiration-Reported-Evidence.md"]')).to_be_visible()
+                expect(mobile.locator('#unified-pyq .unified-pyq-resources a[href*="/03c-respiration-reported-evidence-"]')).to_be_visible()
                 no_overflow(mobile)
             if width == 320:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/01-Nursing-Process-Reported-Evidence.md"}))
@@ -4762,6 +4767,7 @@ try:
         # Native editorial excerpts and catalog use exact active source records.
         native_inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
         native_samples=json.loads((site.parent/"deployment/chapter-landing-examples.json").read_text(encoding="utf-8"))["examples"]
+        native_route_by_source={source:route for route,source in json.loads((site/"native-nursing-study-routes.json").read_text(encoding="utf-8"))["routes"].items()}
         assert set(native_samples)=={c["id"] for c in native_inventory["chapters"] if c["id"]!="General-Knowledge-and-Aptitude"}
         for width,height in [(1440,900),(390,844)]:
             native_ctx=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
@@ -4774,7 +4780,7 @@ try:
                 native_page.locator(".study-example summary").click()
                 expect(native_page.locator(".study-example details p").first).to_have_text(item["answer"]+". "+item["options"]["ABCD".index(item["answer"])])
                 expect(native_page.locator(".study-example details p").nth(1)).to_have_text(item["why"])
-                expect(native_page.locator(".study-example").get_by_role("link",name="Practise the full question bank",exact=True)).to_have_attribute("href","../../?doc="+quote(item["path"],safe=""))
+                expect(native_page.locator(".study-example").get_by_role("link",name="Practise the full question bank",exact=True)).to_have_attribute("href","../../"+native_route_by_source[item["path"]].lstrip("/"))
                 expect(native_page.locator(".study-example").get_by_role("link",name=item["source"],exact=True)).to_have_attribute("href",item["url"])
                 no_overflow(native_page)
             native_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
@@ -4956,6 +4962,17 @@ try:
             expect(audit_page.locator("#content")).to_be_hidden()
             expect(audit_page.locator(".question-stem")).to_contain_text(fixture["stem"])
             assert audit_page.evaluate("(p)=>JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)).selected['7-6']==='B'",legacy_path)
+            # The new native launch reads the same exact saved source identity.
+            native_saved=audit_page.evaluate("""({p,stem})=>new URL(SarkariPeStudyRoutes.nativeHref(p,'&question='+encodeURIComponent(stem)+'&session=saved'),document.baseURI).href""",{"p":legacy_path,"stem":fixture["stem"]})
+            assert "/nursing/" in native_saved and "/study/" in native_saved and "doc=" not in native_saved
+            audit_page.goto(native_saved,wait_until="domcontentloaded")
+            # Saved-question learning deliberately hides the source context, just as on the legacy URL.
+            expect(audit_page.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
+            expect(audit_page.locator("#practice[data-view=practice][data-learning=true]")).to_be_visible()
+            expect(audit_page.locator("#content")).to_be_hidden()
+            expect(audit_page.locator(".question-stem")).to_contain_text(fixture["stem"])
+            assert audit_page.evaluate("({p,f})=>SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)===p&&localStorage.getItem(routineKey)===f.history&&localStorage.getItem(completionKey)===f.completion&&localStorage.getItem('nursing-marks-v1')===f.marks&&JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)).selected['7-6']==='B'",{"p":legacy_path,"f":fixture})
+            expect(audit_page.locator('meta[name="robots"]')).to_have_attribute("content",re.compile("noindex"))
             no_overflow(audit_page)
             print(f"Informatics versioned bank history, saved attempt, bookmark, revision and inventory passed at {width}x{height}.",flush=True)
             # Psychology difficulty-only successor: exact 120 keys, isolated learner history.

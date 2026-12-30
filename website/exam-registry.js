@@ -20,7 +20,7 @@
   return m&&publicChapters.has(m[1])?'/nursing/'+m[1].toLowerCase()+'/':null;
  }
  function viewOf(params,hash=''){
-  if(params.get('doc'))return 'reader';
+  if(params.get('doc')||params.has('study'))return 'reader';
   for(const key of ['progress','metrics','library','saved','resume','mocks'])if(params.get(key)==='1')return key;
   if(hash==='#library')return 'library';
   if(hash==='#bookmarks')return 'saved';
@@ -61,12 +61,13 @@
  }
  function masterPublicHref(record){const id=masterPublicId(record);return id?'./norcet/mock-tests/'+id+'/':'./norcet/mock-tests/';}
  function resolve(url,preference='all'){
+  const study=global.SarkariPeStudyRoutes;if(study?.nativeNamespace(url.pathname))return {id:'nursing',view:'reader',explicit:null,legacy:false,native:{view:'reader',path:study.nativeRoute(url.pathname)}};
   const nursingMock=nativeNorcetMock(url.pathname);
   if(nursingMock)return {id:'nursing',view:'mocks',explicit:null,legacy:false,native:nursingMock};
   const native=nativeSSC(url.pathname);if(native)return {id:'ssc',view:native.view,explicit:null,legacy:false,native};
-  const p=url.searchParams,path=url.pathname,doc=p.get('doc'),explicit=valid(p.get('exam'))?p.get('exam'):null;
+  const p=url.searchParams,path=url.pathname,doc=global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc'),explicit=valid(p.get('exam'))?p.get('exam'):null;
   const master=/\/master-series(?:\.html)?\/?$/.test(path);
-  const view=master?'mocks':viewOf(p,url.hash);
+  const view=master?'mocks':doc?'reader':viewOf(p,url.hash);
   // Legacy resource URLs identify their owner, even if a different family is selected.
   if(master||doc)return {id:'nursing',view,explicit:null,legacy:true};
   if(explicit)return {id:explicit,view:explicit==='all'&&view==='library'?'home':view,explicit,legacy:false};
@@ -97,17 +98,17 @@
   if(selection.native){
    // The generated native SSC/NORCET document owns its exact title, description and canonical.
    // Query variants are not separately indexable; never change preview HTTP guards.
-   if(selection.native.paperId||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+   if(selection.native.view==='reader'||selection.native.paperId||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
   const pending=selection.id==='ssc'&&!family('ssc')?.available;
   const privateView=privateViews.includes(selection.view);
   let canonical=new URL(selection.id==='nursing'?'/':'/exams',origin);
-  const chapterLanding=selection.view==='reader'?overviewCanonical(p.get('doc')):null;
+  const chapterLanding=selection.view==='reader'?overviewCanonical(global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc')):null;
   const privateReader=selection.view==='reader'&&!chapterLanding;
   if(chapterLanding)canonical=new URL(chapterLanding,origin);
-  else if(selection.view==='reader'){canonical.searchParams.set('doc',p.get('doc'));}
+  else if(selection.view==='reader'){canonical.searchParams.set('doc',global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc'));}
   else{
    if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
    else if(selection.id==='ssc'&&selection.view==='mocks'&&!['series','mock','attempt'].some(key=>p.has(key)))canonical=new URL('/ssc/mock-tests/',origin);

@@ -40,6 +40,7 @@ ALLOWED = frozenset([
   "ssc-source-v2.js",
   "studio.css",
   "studio.js",
+  "study-routes.js",
   "study-streak.css",
   "study-streak.js",
   "study-ui.js",
@@ -177,14 +178,39 @@ def native_norcet_entries(root):
     return entries
 
 
+def native_nursing_reader_entries(root):
+    manifest=root/"native-nursing-study-routes.json"
+    if not manifest.exists():
+        return ()
+    doc=json.loads(manifest.read_text(encoding="utf-8"))
+    if doc.get("schema")!=1 or not isinstance(doc.get("routes"),dict) or len(doc["routes"])>4096:
+        raise ValueError("Invalid Nursing reader cache inventory")
+    entries=[]
+    for route,source in sorted(doc["routes"].items()):
+        if not re.fullmatch(r"/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/",route) or not isinstance(source,str) or not source.startswith("Chapters/"):
+            raise ValueError("Invalid Nursing reader cache identity")
+        entry=route.lstrip("/")+"index.html"
+        path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):
+            raise ValueError("Unsafe Nursing reader cache entry")
+        if AssetTags(path.read_text(encoding="utf-8")).bases!=["../"*(len(Path(entry).parts)-1)]:
+            raise ValueError("Unexpected Nursing reader cache entry base")
+        entries.append(entry)
+    actual={p.relative_to(root).as_posix() for p in (root/"nursing").glob("*/study/*/*/index.html")}
+    if actual!=set(entries):
+        raise ValueError("Unexpected Nursing reader cache entries")
+    return tuple(entries)
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}
     rewritten = {}
     seen = set()
+    cached = {}
     for entry in (*ENTRIES, *native):
         html = (root / entry).read_text(encoding="utf-8")
         replacements = []
@@ -192,14 +218,16 @@ def fingerprint_assets(root, allowed=ALLOWED):
             name = _candidate(ref, allowed)
             if name is None:
                 continue
-            source = root / name
-            if not source.is_file() or source.is_symlink():
-                raise ValueError("Missing or unsafe eligible asset: " + name)
-            raw = source.read_bytes()
-            verify_movable(name, raw)
-            digest = hashlib.sha256(raw).hexdigest()
-            relative = f"{NAMESPACE}/{digest}/{name}"
-            planned[relative] = raw
+            if name not in cached:
+                source = root / name
+                if not source.is_file() or source.is_symlink():
+                    raise ValueError("Missing or unsafe eligible asset: " + name)
+                raw = source.read_bytes()
+                verify_movable(name, raw)
+                relative = f"{NAMESPACE}/{hashlib.sha256(raw).hexdigest()}/{name}"
+                planned[relative] = raw
+                cached[name] = relative
+            relative = cached[name]
             seen.add(name)
             if ref.startswith("./" + NAMESPACE + "/") and ref != "./" + relative:
                 raise ValueError("Changed bytes in previously fingerprinted output; rebuild from clean package")

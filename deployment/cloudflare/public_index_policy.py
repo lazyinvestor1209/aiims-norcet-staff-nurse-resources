@@ -126,6 +126,22 @@ def validate_public_index_policy(site):
             raise ValueError("Missing generated chapter namespace: " + prefix)
         actual_chapters.update(p.relative_to(site).as_posix()
                                for p in path.rglob("*") if p.is_file())
+    native_manifest=site/'native-nursing-study-routes.json'
+    if native_manifest.exists():
+        manifest=json.loads(native_manifest.read_text(encoding='utf-8'))
+        if manifest.get('schema')!=1 or not isinstance(manifest.get('routes'),dict):
+            raise ValueError('Invalid native reader inventory')
+        for route,source in manifest['routes'].items():
+            if not re.fullmatch(r'/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/',route) or not isinstance(source,str) or not source.startswith('Chapters/'):
+                raise ValueError('Invalid native reader identity')
+            path=site/(route.lstrip('/')+'index.html'); head=Head();head.feed(path.read_text(encoding='utf-8'))
+            chapter=route.split('/')[2]; guide='/nursing/'+chapter+'/'
+            canonical=PRIMARY_ORIGIN+(guide if guide.lstrip('/')+'index.html' in expected_chapters else '/study-directory')
+            if head.canonicals!=[canonical] or 'noindex' not in head.meta.get('robots','').lower() or head.meta.get('nursing-native-source')!=source or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError('Native reader must remain bound and noindex: '+route)
+            packaged=path.relative_to(site).as_posix()
+            if packaged not in actual_chapters: raise ValueError('Native reader missing from package inventory')
+            actual_chapters.remove(packaged)
     if actual_chapters != expected_chapters:
         raise ValueError("Packaged chapter inventory differs from public sitemap")
     for p in expected_chapters:

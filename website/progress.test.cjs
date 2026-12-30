@@ -161,8 +161,8 @@ const {noteVideoId,noteVideoTarget}=require('./progress.js');
 assert.equal(noteVideoId('https://youtu.be/kSAEfbEuA_8?t=23'),'kSAEfbEuA_8');
 assert.equal(noteVideoId('https://www.youtube.com/shorts/kSAEfbEuA_8'),'kSAEfbEuA_8');
 assert.equal(noteVideoId('https://youtube.com.evil.example/watch?v=kSAEfbEuA_8'),null);
-assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FPrevious-Year-Questions%2F#reader-video-kSAEfbEuA_8');
-assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FMCQs%2F#reader-video-kSAEfbEuA_8');
+assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),require('./study-routes.js').nativeHref('Chapters/Nursing-Foundations/Previous-Year-Questions/','#reader-video-kSAEfbEuA_8'));
+assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),require('./study-routes.js').nativeHref('Chapters/Nursing-Foundations/MCQs/','#reader-video-kSAEfbEuA_8'));
 assert.equal(noteVideoTarget({...shortRecall,kind:'theory'},'Nursing-Foundations'),'#reader-video-kSAEfbEuA_8');
 assert.equal(noteVideoTarget({id:'invalid',kind:'mcq'},'Nursing-Foundations'),null);
 

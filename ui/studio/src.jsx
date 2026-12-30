@@ -10,8 +10,8 @@ const extra=[mockSeries,['saved-link','./?saved=1','Saved',Bookmark],['resume','
 // Only link implemented categories. Future exams are added here without changing the main navigation.
 const examCategories=[{id:'nursing',name:'Nursing',href:'./',label:'NORCET · STAFF NURSE'},{id:'ssc',name:'SSC',href:null}];
 const params=new URLSearchParams(location.search);
-const legacyLibrary=!params.get('doc')&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library',legacySaved=!params.get('doc')&&params.get('progress')!=='1'&&params.get('metrics')!=='1'&&!params.has('library')&&!params.has('resume')&&location.hash==='#bookmarks';
-const current=params.get('doc')?'Study':params.get('library')==='1'||legacyLibrary?'Library':params.get('progress')==='1'?'My progress':params.get('metrics')==='1'?'Metrics':params.get('saved')==='1'||legacySaved?'Saved questions':params.get('resume')==='1'?'Resume study':'Home';
+const legacyLibrary=!(window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||params.get('doc'))&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library',legacySaved=!(window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||params.get('doc'))&&params.get('progress')!=='1'&&params.get('metrics')!=='1'&&!params.has('library')&&!params.has('resume')&&location.hash==='#bookmarks';
+const current=window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||params.get('doc')?'Study':params.get('library')==='1'||legacyLibrary?'Library':params.get('progress')==='1'?'My progress':params.get('metrics')==='1'?'Metrics':params.get('saved')==='1'||legacySaved?'Saved questions':params.get('resume')==='1'?'Resume study':'Home';
 const activeNavId=current==='Study'||current==='Library'?'library-link':current==='My progress'?'progress-link':current==='Metrics'?'metrics-link':current==='Saved questions'?'saved-link':current==='Resume study'?'resume':'home-link';
 function NavLink({item}){const [id,href,label,Icon]=item;return <a id={id} href={href} title={label} aria-current={id===activeNavId?'page':undefined}><Icon size={19} strokeWidth={1.8} aria-hidden="true"/><span>{label}</span></a>}
 function QuickFind({close}){
@@ -22,7 +22,7 @@ function QuickFind({close}){
  const chapters=term.length>=2?inventory.chapters.filter(c=>(c.name||c.id).toLowerCase().includes(term)||c.id.toLowerCase().replace(/-/g,' ').includes(term)).slice(0,6):[];
  const chapterSections=[['MCQs','MCQs/',ListChecks],['Concepts','Concepts/',BookOpen],['Mock tests','Mock-Tests/',ChartNoAxesCombined],['PYQs','Previous-Year-Questions/',History]];
  const direct=chapters.length===1&&inventory.directories?chapterSections.filter(([,folder])=>Object.hasOwn(inventory.directories,'Chapters/'+chapters[0].id+'/'+folder.slice(0,-1))):[];
- const chapterRoute=(id,folder)=>'./?doc='+encodeURIComponent('Chapters/'+id+'/'+folder);
+ const chapterRoute=(id,folder)=>window.SarkariPeStudyRoutes.nativeHref('Chapters/'+id+'/'+folder);
  const findChapter='./?library=1&q='+encodeURIComponent(query.trim());
  return <motion.div className="studio-search-body" initial={reduce?false:{opacity:0,y:-7}} animate={{opacity:1,y:0}} transition={{duration:.18}}>
    <form className="studio-search-box" onSubmit={e=>{e.preventDefault();if(query.trim())location.href=findChapter}}><input autoFocus value={query} onChange={e=>setQuery(e.target.value)} placeholder="Find a chapter or page" aria-label="Find chapters or navigate" inputMode="search" enterKeyHint="search"/><button type="button" onClick={close} aria-label="Close search"><X size={18} aria-hidden="true"/></button></form>

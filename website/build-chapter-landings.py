@@ -4,6 +4,8 @@ The Markdown and compiled banks retain their historical identifiers. These pages
 are real public HTML, not per-question doorway pages or duplicate answer banks.
 """
 from html import escape
+from importlib import import_module
+native_routes = import_module('build-nursing-study-routes')
 from pathlib import Path
 from urllib.parse import quote, urlsplit, parse_qs
 from html.parser import HTMLParser
@@ -68,9 +70,7 @@ def slug(chapter):
 
 
 def doc_href(path):
-    # Legacy interactive source identities continue to work; clean public URLs
-    # belong to the static overview pages. No raw file URL is exposed.
-    return ROUTE_PREFIX + "?doc=" + quote(path, safe="")
+    return ROUTE_PREFIX + native_routes.native_path(path).lstrip('/')
 
 
 class OverviewParser(HTMLParser):
@@ -100,6 +100,7 @@ def build(site):
     metrics = json.loads((site / "study-metrics.json").read_text(encoding="utf-8"))
     catalog = json.loads((site / "site-catalog.json").read_text(encoding="utf-8"))
     directories = catalog["directories"]
+    planned_native = native_routes.plan_routes(site, catalog)
     chapters = metrics["chapters"]
     example_catalog = json.loads((site.parent/"deployment/chapter-landing-examples.json").read_text(encoding="utf-8"))
     assert example_catalog["schema"] == 1
@@ -355,6 +356,11 @@ def build(site):
                     if not url.path.startswith("../../"):
                         raise ValueError("Invalid static link: " + href)
                     relative = url.path[6:]
+                    # Reader aliases are generated immediately after these guides.
+                    if '/'+relative in planned_native:
+                        if not exists(planned_native['/'+relative]):
+                            raise ValueError('Unpublished reader destination: '+href)
+                        continue
                     target = (site / relative).resolve()
                     if not target.is_relative_to(site.resolve()):
                         raise ValueError("Invalid static link: " + href)

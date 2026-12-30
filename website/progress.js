@@ -354,7 +354,7 @@ function noteVideoId(href){try{
 function noteVideoTarget(v,chapter){
  if(!v||!validVideoId(v.id)||!chapter)return null;
  const anchor='#reader-video-'+v.id,folder={mcq:'MCQs',pyq:'Previous-Year-Questions'}[v.kind];
- return v.kind==='theory'?anchor:folder?'./?doc='+encodeURIComponent('Chapters/'+chapter+'/'+folder+'/')+anchor:null;
+ return v.kind==='theory'?anchor:folder?(typeof module!=='undefined'&&module.exports?require('./study-routes.js'):window.SarkariPeStudyRoutes).nativeHref('Chapters/'+chapter+'/'+folder+'/',anchor):null;
 }
 function relocateCataloguedNoteLinks(p,chapter,catalog){
  const content=document.getElementById('content');if(!content)return;
@@ -366,7 +366,7 @@ function relocateCataloguedNoteLinks(p,chapter,catalog){
   const id=noteVideoId(link.href),target=noteVideoTarget(byId.get(id),chapter);
   if(!target)continue;
   // Retain the original source link in the DOM and the unmodified source Markdown.
-  link.dataset.originalVideoUrl=link.href;link.href=target;link.removeAttribute('target');link.removeAttribute('rel');
+  link.dataset.originalVideoUrl=link.href;link.href=target.startsWith('#')?location.href.split('#')[0]+target:target;link.removeAttribute('target');link.removeAttribute('rel');
   if(target.startsWith('#'))link.addEventListener('click',()=>{const panel=document.getElementById('reader-concept-videos');if(panel)panel.open=true});
  }
 }
