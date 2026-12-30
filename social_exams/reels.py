@@ -14,18 +14,19 @@ import wave
 from PIL import Image, ImageDraw
 import approved_template as t
 from render import (NAVY, IVORY, AMBER, AMBER_DARK, MINT, GREEN, WHITE, LINE, MUTED,
-                    fit, calculation_panel)
+                    fit, calculation_panel, published_ssc_counts, revealed_answer_notes)
 from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, wordmark_width, WORDMARK_NAVY
 from priority import eligible
+from bank import quiz_pair_distinct
 
 W,H=1080,1920
 FPS=30
-MCQ_SECONDS=51
+MCQ_SECONDS=53
 CONCEPT_SECONDS=56
 QUESTION_SECONDS=15
-ANSWER_SECONDS=17
+ANSWER_SECONDS=15
 CHALLENGE_SECONDS=15
-PROMO_SECONDS=4
+PROMO_SECONDS=8
 RATE=44100
 # Every topic is a historically supported category in priority.py. These
 # original beginner-friendly rules are not claimed to be official PYQs.
@@ -81,7 +82,7 @@ def base(q=None, section=""):
     return im,d
 
 def question_frame(q,remaining=None,challenge=False):
-    im,d=base(q,"YOUR TURN — COMMENT BELOW" if challenge else "QUICK MCQ")
+    im,d=base(q,"YOUR TURN — COMMENT A/B/C/D" if challenge else "QUICK MCQ")
     fit(d,64,520,q.stem,872,248,(56,51,46,41,37),NAVY,True,1.18)
     for i,opt in enumerate(q.options):
         y=796+i*120
@@ -89,17 +90,15 @@ def question_frame(q,remaining=None,challenge=False):
         t.rr(d,(85,y+22,150,y+80),12,"#ECEDE7")
         t.tx(d,(117,y+51),"ABCD"[i],32,NAVY,True,"mm")
         fit(d,172,y+23,opt,748,75,(37,34,31,28),NAVY,True,1.12)
+    seconds=CHALLENGE_SECONDS if challenge else QUESTION_SECONDS
+    if remaining is None or not 1<=remaining<=seconds:raise ValueError("Invalid countdown.")
+    t.rr(d,(64,1320,944,1502),22,NAVY)
+    t.tx(d,(96,1354),"TIME LEFT",25,WHITE,True)
+    t.tx(d,(96,1391),f"00:{remaining:02d}",53,AMBER,True)
     if challenge:
-        t.rr(d,(64,1320,944,1499),22,NAVY)
-        t.tx(d,(95,1362),"Comment A, B, C or D!",40,WHITE,True)
-        t.tx(d,(95,1427),"Try it before reading the comments.",26,"#DCEAF1")
-    else:
-        if remaining is None or not 1<=remaining<=QUESTION_SECONDS:raise ValueError("Invalid countdown.")
-        t.rr(d,(64,1320,944,1502),22,NAVY)
-        t.tx(d,(96,1354),"TIME LEFT",25,WHITE,True)
-        t.tx(d,(96,1391),f"00:{remaining:02d}",53,AMBER,True)
-        t.rr(d,(340,1412,908,1433),10,"#4B5F6B")
-        t.rr(d,(340,1412,340+max(15,round(568*remaining/QUESTION_SECONDS)),1433),10,AMBER)
+        fit(d,340,1354,"Comment A, B, C or D!",568,51,(32,30,27),WHITE,True,1.15)
+    t.rr(d,(340,1412,908,1433),10,"#4B5F6B")
+    t.rr(d,(340,1412,340+max(15,round(568*remaining/seconds)),1433),10,AMBER)
     return im
 
 def answer_frame(q):
@@ -130,28 +129,38 @@ def concept_frame(q,section,headline,copy,extra=None,worked=False):
         fit(d,90,1390,extra,828,139,(38,34,31,28),GREEN,True,1.23)
     return im
 
-def promo_frame(prompt="Comment Q2: A, B, C or D!"):
+def promo_frame(prompt="Comment Q2: A, B, C or D!",save_tip=False):
     im,d=base()
-    t.rr(d,(64,382,944,874),22,WHITE,LINE,2)
-    paste_logo(im,397,424,130)
-    t.tx(d,(504,578),"VISIT",32,AMBER_DARK,True,"mt")
-    width=wordmark_width(d,82); wordmark(d,(1008-width)/2,638,82)
-    t.tx(d,(504,756),"Your free exam preparation hub",30,NAVY,True,"mt")
-    t.rr(d,(64,917,944,1050),22,WORDMARK_NAVY)
-    t.tx(d,(504,952),DOMAIN,45,WHITE,True,"mt")
-    t.rr(d,(64,1092,944,1260),18,MINT)
-    t.tx(d,(90,1122),"Start your daily study streak",35,NAVY,True)
-    fit(d,90,1184,prompt,820,66,(33,30,28,26),GREEN,True,1.16)
-    t.rr(d,(64,1291,944,1518),18,WHITE,LINE,2)
-    t.tx(d,(90,1324),"FREE SSC PRACTICE & MOCK TESTS",25,AMBER_DARK,True)
-    fit(d,90,1374,"MCQs • Mock tests • Daily practice • Accuracy & history",820,113,(36,33,30),NAVY,True,1.23)
+    t.rr(d,(64,302,944,653),22,WHITE,LINE,2)
+    paste_logo(im,448,326,112)
+    width=wordmark_width(d,78); wordmark(d,(1008-width)/2,461,78)
+    t.tx(d,(504,564),"FREE SSC EXAM PREPARATION",30,NAVY,True,"mt")
+    t.rr(d,(64,677,944,783),22,WORDMARK_NAVY)
+    t.tx(d,(504,706),DOMAIN,45,WHITE,True,"mt")
+    t.tx(d,(504,814),current_handle(),35,NAVY,True,"mt")
+    counts=published_ssc_counts()
+    t.rr(d,(64,883,944,1005),20,MINT)
+    count_label=f"{counts[0]:,} SSC questions  ·  {counts[1]} full mocks" if counts else "Free MCQs & full mock tests"
+    fit(d,92,918,count_label,820,63,(40,36,33),GREEN,True,1.18)
+    for i,(ico,label) in enumerate([("book","Free full mock tests"),("calendar","Daily study streak · weekly activity"),("chart","Accuracy · performance · mock history")]):
+        y=1025+i*82
+        t.rr(d,(64,y,944,y+69),16,WHITE,LINE,2)
+        t.icon(d,85,y+16,ico,34,WORDMARK_NAVY,3)
+        fit(d,140,y+15,label,770,42,(33,30,27),NAVY,True,1.15)
+    t.rr(d,(64,1293,944,1548),22,NAVY)
+    fit(d,93,1320,prompt,822,65,(34,31,29),WHITE,True,1.16)
+    fit(d,93,1399,"Save this for your next revision.",822,62,(34,31,29),AMBER,True,1.16)
+    fit(d,93,1467,"Follow for free daily practice.",822,60,(34,31,29),WHITE,True,1.16)
     return im
 
 def timed_plan(qs):
-    if len(qs)!=2 or qs[0].id==qs[1].id or qs[0].topic!=qs[1].topic:raise ValueError("Expected two distinct same-topic MCQs.")
+    if len(qs)!=2 or not quiz_pair_distinct(qs[0],qs[1]):
+        raise ValueError("Expected two distinct reviewed MCQs from different topics in the same subject.")
     frames=[question_frame(qs[0],n) for n in range(QUESTION_SECONDS,0,-1)]
-    frames.extend([answer_frame(qs[0]),question_frame(qs[1],challenge=True),promo_frame()])
-    return Plan("mcq_reel",frames,[1]*QUESTION_SECONDS+[ANSWER_SECONDS,CHALLENGE_SECONDS,PROMO_SECONDS])
+    frames.append(answer_frame(qs[0]))
+    frames.extend(question_frame(qs[1],n,challenge=True) for n in range(CHALLENGE_SECONDS,0,-1))
+    frames.append(promo_frame(save_tip=True))
+    return Plan("mcq_reel",frames,[1]*QUESTION_SECONDS+[ANSWER_SECONDS]+[1]*CHALLENGE_SECONDS+[PROMO_SECONDS])
 
 def concept_plan(qs):
     if len(qs)!=1:raise ValueError("Expected one reviewed concept example.")
@@ -178,8 +187,10 @@ def synth_audio(path,seconds,timed):
         for k,midi in enumerate(chords[i%len(chords)]):
             add(at+k*.47,1.5,440*2**((midi-69)/12),.055,2.4,.12)
     if timed:
-        for second in range(QUESTION_SECONDS): add(second+.03,.075,1120,.17,48,.15)
-        for second in range(QUESTION_SECONDS-3,QUESTION_SECONDS):add(second+.53,.07,1120,.13,52,.12)
+        for start,length in ((0,QUESTION_SECONDS),(QUESTION_SECONDS+ANSWER_SECONDS,CHALLENGE_SECONDS)):
+            for second in range(start,start+length): add(second+.03,.075,1120,.17,48,.15)
+            for second in range(start+length-3,start+length):add(second+.53,.07,1120,.13,52,.12)
+        # Only Q1 gets a reveal chime. Q2 remains an unanswered challenge.
         add(QUESTION_SECONDS,.45,784,.115,9,.18)
     peak=max(abs(s) for s in samples);scale=min(1,.72/max(peak,.001))
     pcm=array("h",(round(v*scale*32767*min(1,(len(samples)-i)/(RATE*.30))) for i,v in enumerate(samples)))
@@ -225,6 +236,7 @@ def verify_video(folder,wanted):
     return {p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (path,cover)}
 
 def reel_caption(qs,kind):
-    what=(f"Learn the concept, rule, worked example and memory trick. Comment one {qs[0].topic.lower()} rule you will remember." if kind=="concept_reel" else f"You have {QUESTION_SECONDS} seconds to solve the first question. Read the explanation, then comment A, B, C or D for the second question.")
+    what=(f"Learn the concept, rule, worked example and memory trick. Comment one {qs[0].topic.lower()} rule you will remember." if kind=="concept_reel" else f"You have {QUESTION_SECONDS} seconds to solve the first question. Read the explanation, then use {CHALLENGE_SECONDS} seconds for your turn: comment A, B, C or D for the second question. Save this for your next revision.")
     provenance="Spaced revision" if any(q.revision_of for q in qs) else "Original practice"
-    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what} Follow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"
+    notes=revealed_answer_notes(qs[:1])
+    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what}\n\n{notes}\n\nFollow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"

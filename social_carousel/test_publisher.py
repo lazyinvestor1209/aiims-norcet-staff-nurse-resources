@@ -239,7 +239,9 @@ class TestPublisher(unittest.TestCase):
         with patch.object(api,"call",return_value=result):
             self.assertEqual(api.verified_permalink("123"),"https://www.instagram.com/p/abc/")
     def test_stale_stats(self):
-        self.assertIsNotNone(stats_for(dt.date(2026,12,28)))
+        self.assertIsNotNone(stats_for(dt.date(2026,12,30)))
+        self.assertIsNone(stats_for(dt.date(2026,12,29)))
+        self.assertIsNotNone(stats_for(dt.date(2027,1,6)))
         self.assertIsNone(stats_for(dt.date(2027,1,10)))
     def test_empty_bank_fails_closed(self):
         with self.assertRaises(RuntimeError): choose([],fresh_state(),6,dt.date(2026,12,28))
@@ -321,7 +323,7 @@ class TestPublisher(unittest.TestCase):
             children=call.call_args_list[-1].args[1]["children"]
             self.assertEqual(children,"1,2,3,4,5,6")
         from publisher import theme, write_media
-        for st in (stats_for(dt.date(2026,12,28)),None):
+        for st in (stats_for(dt.date(2026,12,30)),None):
             self.assertEqual(theme.promo(6,st).size,(1080,1350))
         with TemporaryDirectory() as temp:
             with self.assertRaises(RuntimeError): write_media([],Path(temp))
