@@ -424,6 +424,49 @@
       "topic": "How hormone signals work",
       "trigger": "recover"
     },
+    "reel-2026-12-30-manual-nursing-8206665636": {
+      "asset_sha256": {
+        "cover.jpg": "82ba27d7639e0769868b923b3462305fd2c1c2ab90e6212d22f4d8e108324b84",
+        "reel.mp4": "d14d82a7289f676ca998f9c2d8299bf8c45e6c1f2bcf95c2cae1895a0b19c50f"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Nervous System\n\nWhich is the innermost layer of the meninges that lies directly on the brain and spinal cord?\nCorrect answer: D. Pia mater. The pia mater is the innermost meningeal layer. It is a thin covering that rests directly on the brain and spinal cord surface, unlike the outer dura mater and middle arachnoid mater.\n\nComment A, B, C or D before the answer reveal. Save this reel and share with a study friend. Follow @justmockai.nursing for more. Free nursing practice: https://www.justmockai.com/ (link in bio).\nReference: https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html. Original exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #JustMockAINursing",
+      "content_mode": "daily_reel",
+      "content_type": "quiz",
+      "eligible_reel_candidates_remaining": 46,
+      "evidence": [
+        {
+          "answer_reveal_seconds": 15,
+          "difficulty": "Easy",
+          "duration_seconds": 27,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv",
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:neuro-pia"
+        }
+      ],
+      "github_run_id": "52658382487",
+      "local_date": "2026-12-30",
+      "nominal_slot": false,
+      "owner_comment_id": 8206665636,
+      "permalink_verified": false,
+      "publishing_source": "manual_comment",
+      "question_generation": {
+        "draft_model": "gemini-3.8-flash",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.5-flash-lite",
+        "source_stem_hash": "4bcafd45bd75a473f4f4c9aa5fe51cba57ececbba7cee564074140b0311e4896"
+      },
+      "questions": [
+        "fact:neuro-pia"
+      ],
+      "status": "reserved",
+      "stems": [
+        "20e9174e3d1bde64572bec801d23c3f84365dea8eba14e3d9d48cdbe72277205"
+      ],
+      "trigger": "manual"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
@@ -468,7 +511,8 @@
     "DSSSB-NO-20190829-S2-172-ADAPT",
     "f710faaf5ae6d21ff649355f6096dd15f0b45d0afa900ac5e0367d42258469c8",
     "fact:neuro-ventricle",
-    "fact:neuro-cns"
+    "fact:neuro-cns",
+    "fact:neuro-pia"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -479,6 +523,8 @@
     "the central nervous system consists of which two structures",
     "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
     "what is the name for the connected fluid filled spaces located inside the brain",
+    "which is the innermost layer of the meninges that lies directly on the brain and spinal cord",
+    "which meningeal layer is closely attached to the surface of the brain",
     "which pair makes up the central nervous system",
     "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
     "which term describes the fluid filled interconnected cavities inside the brain",
@@ -496,7 +542,9 @@
     "84879af3ae523c61a93c8668d00d886df7fa57325ae200d5835913b48879d93f",
     "d89734053a158711eed1ffdfe5e5f05953cdbc866f5edb3a2324ddced213447a",
     "bf2273100c2253fbaa3578870fbb58e05a34c46b457dece9ccdb13646b94d160",
-    "4624e7a2aaec2bd826cc98f43c011b202ef1369f1b6b46751670ac8e2de6b75b"
+    "4624e7a2aaec2bd826cc98f43c011b202ef1369f1b6b46751670ac8e2de6b75b",
+    "20e9174e3d1bde64572bec801d23c3f84365dea8eba14e3d9d48cdbe72277205",
+    "4bcafd45bd75a473f4f4c9aa5fe51cba57ececbba7cee564074140b0311e4896"
   ],
   "version": 1
 }
