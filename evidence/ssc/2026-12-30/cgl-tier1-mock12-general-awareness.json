@@ -67,27 +67,27 @@
     "id": "ssc:cgl-t1-m12-g03",
     "chapterId": "ga-geography",
     "topicId": "indian-soils",
-    "objective": "Recognise regur soil as fine moisture-retaining Deccan cotton soil",
+    "objective": "Recognise arid soil from saline sandy profile and restrictive calcium-rich kankar horizon",
     "difficulty": "easy",
-    "text": "Which Indian soil is typically associated with Deccan basaltic areas, fine clay particles, strong water retention and cotton cultivation?",
+    "text": "A soil survey in a dry part of western India finds sandy soil, little organic matter, salt accumulation and calcium-rich nodules forming a layer below the surface. Which broad Indian soil group is most consistent with these observations?",
     "options": [
+      "Forest soil",
+      "Alluvial soil",
       "Laterite soil",
-      "Sandy desert soil",
-      "Mountain forest soil",
-      "Black soil"
+      "Arid soil"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Laterite forms through substantial weathering and leaching, not the characteristic black cotton soil described.\n\nB. Incorrect. Sandy desert soil generally drains rapidly. It does not have the fine clay and strong moisture retention specified.\n\nC. Incorrect. Mountain forest soils occur under different climatic and topographic conditions, not the typical Deccan cotton soil profile.\n\nD. Correct. Black soil, also called regur, occurs extensively in the Deccan Trap region. Its fine clay texture holds moisture and favours cotton cultivation.",
+    "rationale": "A. Incorrect. Forest soils develop under mountain and forest conditions. Their varying texture is not identified by this characteristic combination of dry climate, salinity and calcium-rich lower layer.\n\nB. Incorrect. Alluvial soils are deposited mainly by rivers and other flowing water. The combination of rapid evaporation, accumulated salts and calcium-rich lower layer is more characteristic of arid soil.\n\nC. Incorrect. Laterite soils form where intense weathering and leaching remove many soluble substances; that differs from the dry environment and salt accumulation in the survey.\n\nD. Correct. Arid soils often develop in regions with little rainfall and high evaporation. They are commonly sandy, low in decomposed organic matter and may be saline. Calcium-rich nodules can form a kankar horizon that limits water infiltration.",
     "optionRationales": [
-      "Laterite forms through substantial weathering and leaching, not the characteristic black cotton soil described.",
-      "Sandy desert soil generally drains rapidly. It does not have the fine clay and strong moisture retention specified.",
-      "Mountain forest soils occur under different climatic and topographic conditions, not the typical Deccan cotton soil profile.",
-      "Black soil, also called regur, occurs extensively in the Deccan Trap region. Its fine clay texture holds moisture and favours cotton cultivation."
+      "Forest soils develop under mountain and forest conditions. Their varying texture is not identified by this characteristic combination of dry climate, salinity and calcium-rich lower layer.",
+      "Alluvial soils are deposited mainly by rivers and other flowing water. The combination of rapid evaporation, accumulated salts and calcium-rich lower layer is more characteristic of arid soil.",
+      "Laterite soils form where intense weathering and leaching remove many soluble substances; that differs from the dry environment and salt accumulation in the survey.",
+      "Arid soils often develop in regions with little rainfall and high evaporation. They are commonly sandy, low in decomposed organic matter and may be saline. Calcium-rich nodules can form a kankar horizon that limits water infiltration."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Resources and Development https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=7. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Resources and Development, Arid Soils, p9 https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=9. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -195,27 +195,27 @@
     "id": "ssc:cgl-t1-m12-g07",
     "chapterId": "ga-history",
     "topicId": "modern-india",
-    "objective": "Associate Rani Lakshmibai with the kingdom of Jhansi",
+    "objective": "Associate Ishwar Chandra Vidyasagar's Bengal widow-remarriage campaign with the 1856 law",
     "difficulty": "easy",
-    "text": "Which princely state is particularly associated with Rani Lakshmibai during the uprising of 1857?",
+    "text": "Which Bengali social reformer led a prominent campaign drawing on traditional texts to support widow remarriage, contributing to the law permitting it in 1856?",
     "options": [
-      "Awadh",
-      "Satara",
-      "Mysore",
-      "Jhansi"
+      "Swami Vivekananda",
+      "Jyotirao Phule",
+      "Raja Rammohun Roy",
+      "Ishwar Chandra Vidyasagar"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Awadh is associated with Begum Hazrat Mahal during the uprising, not Rani Lakshmibai's kingdom.\n\nB. Incorrect. Satara was another princely state and was not the kingdom ruled by Rani Lakshmibai.\n\nC. Incorrect. Mysore was in southern India; the Rani's kingdom was Jhansi.\n\nD. Correct. Rani Lakshmibai is historically associated with the kingdom of Jhansi in Bundelkhand.",
+    "rationale": "A. Incorrect. Vivekananda was born after 1856 and became a major religious reformer later in the nineteenth century. He could not have led the campaign before that law.\n\nB. Incorrect. Phule was an important social reformer in western India, especially in education and opposition to caste discrimination. The question concerns the specific Bengali campaign that helped secure the 1856 widow-remarriage law.\n\nC. Incorrect. Rammohun Roy advocated social reform and opposed sati, but died in 1833, before the particular campaign leading to the 1856 law.\n\nD. Correct. Vidyasagar argued for widow remarriage, using interpretations of traditional texts to challenge opposition in Bengal. The British administration enacted a law permitting widow remarriage in 1856.",
     "optionRationales": [
-      "Awadh is associated with Begum Hazrat Mahal during the uprising, not Rani Lakshmibai's kingdom.",
-      "Satara was another princely state and was not the kingdom ruled by Rani Lakshmibai.",
-      "Mysore was in southern India; the Rani's kingdom was Jhansi.",
-      "Rani Lakshmibai is historically associated with the kingdom of Jhansi in Bundelkhand."
+      "Vivekananda was born after 1856 and became a major religious reformer later in the nineteenth century. He could not have led the campaign before that law.",
+      "Phule was an important social reformer in western India, especially in education and opposition to caste discrimination. The question concerns the specific Bengali campaign that helped secure the 1856 widow-remarriage law.",
+      "Rammohun Roy advocated social reform and opposed sati, but died in 1833, before the particular campaign leading to the 1856 law.",
+      "Vidyasagar argued for widow remarriage, using interpretations of traditional texts to challenge opposition in Bengal. The British administration enacted a law permitting widow remarriage in 1856."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Colonial Era in India https://www.ncert.nic.in/textbook/pdf/hees104.pdf#page=29. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Women, Caste and Reform, Widow Remarriage Movement, physical p4 https://ncert.nic.in/textbook/pdf/hess207.pdf#page=4. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -247,7 +247,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. PIB Sports Ministry, 9 December 2026 https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347383&lang=1&reg=3. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. PIB Sports Ministry, 9 December 2026 https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347383&lang=1&reg=3. PIB post-event confirmation https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -290,28 +290,28 @@
   {
     "id": "ssc:cgl-t1-m12-g10",
     "chapterId": "ga-science",
-    "topicId": "physics-optics",
-    "objective": "Compare light travel times through equal-distance media using absolute refractive index",
+    "topicId": "physics-motion",
+    "objective": "Solve vertical motion to a lower level using signed displacement, positive elapsed-time root and final velocity",
     "difficulty": "difficult",
-    "text": "Light travels 0.60 m through each of two transparent materials along equal straight paths. Their absolute refractive indices are 1.5 and 2.0. Taking the vacuum speed as 3.0 × 10⁸ m/s, what is the extra time spent in the second material?",
+    "text": "A ball is thrown vertically upwards from a terrace 25 m above a level courtyard with an initial speed of 20 m/s. Ignore air resistance and take gravitational acceleration as 10 m/s² downwards. How long after release does the ball reach the courtyard, and what is its velocity at that moment?",
     "options": [
-      "0.5 × 10⁻⁹ s",
-      "2.0 × 10⁻⁹ s",
-      "7.0 × 10⁻⁹ s",
-      "1.0 × 10⁻⁹ s"
+      "1 s; 10 m/s upwards",
+      "4 s; 20 m/s downwards",
+      "5 s; 30 m/s upwards",
+      "5 s; 30 m/s downwards"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 0.5 is the difference in refractive indices, not directly the time in nanoseconds. Multiplying by 0.60/(3.0 × 10⁸) gives the actual difference of 1 nanosecond.\n\nB. Incorrect. 2.0 × 10⁻⁹ s is the time to travel 0.60 m in vacuum. The question asks for the extra difference between two materials, which is half that value.\n\nC. Incorrect. 7.0 × 10⁻⁹ s is t₁ + t₂. The extra time is the difference, not the sum.\n\nD. Correct. Use n = c/v, so v = c/n. Travel time t = distance/v = distance × n/c. For material 1, t₁ = 0.60 × 1.5/(3.0 × 10⁸) = 3.0 × 10⁻⁹ s. For material 2, t₂ = 0.60 × 2.0/(3.0 × 10⁸) = 4.0 × 10⁻⁹ s. Extra time = t₂ − t₁ = 1.0 × 10⁻⁹ s. The higher refractive index gives lower speed and longer travel time.",
+    "rationale": "A. Incorrect. At t = 1 s, the velocity is indeed 20 − 10 × 1 = 10 m/s upwards. However, the displacement from the terrace at that time is 20 × 1 − 5 × 1² = 15 m upwards, not 25 m downwards.\n\nB. Incorrect. At t = 4 s the displacement is 20 × 4 − 5 × 4² = 80 − 80 = 0 m. The ball has returned to terrace height with a velocity of −20 m/s; it has not yet reached the lower courtyard.\n\nC. Incorrect. The time is 5 s, but upwards is the wrong direction. In an upward-positive coordinate system, v = 20 − 10 × 5 = −30 m/s, and the negative sign means downwards.\n\nD. Correct. Take upwards as positive and the terrace as the starting point. Initial velocity u = +20 m/s, acceleration a = −10 m/s², displacement s = −25 m. Use s = ut + ½at². Substituting: −25 = 20t − 5t². Rearrange: 5t² − 20t − 25 = 0. Divide by 5: t² − 4t − 5 = 0. Factor: (t − 5)(t + 1) = 0. The roots are 5 s and −1 s; discard the negative elapsed time. Use v = u + at = 20 − 10 × 5 = −30 m/s. So the ball reaches the courtyard after 5 s, moving downwards at 30 m/s. A useful check is that it first returns to terrace level at t = 4 s, so the ground time must exceed 4 s.",
     "optionRationales": [
-      "0.5 is the difference in refractive indices, not directly the time in nanoseconds. Multiplying by 0.60/(3.0 × 10⁸) gives the actual difference of 1 nanosecond.",
-      "2.0 × 10⁻⁹ s is the time to travel 0.60 m in vacuum. The question asks for the extra difference between two materials, which is half that value.",
-      "7.0 × 10⁻⁹ s is t₁ + t₂. The extra time is the difference, not the sum.",
-      "Use n = c/v, so v = c/n. Travel time t = distance/v = distance × n/c. For material 1, t₁ = 0.60 × 1.5/(3.0 × 10⁸) = 3.0 × 10⁻⁹ s. For material 2, t₂ = 0.60 × 2.0/(3.0 × 10⁸) = 4.0 × 10⁻⁹ s. Extra time = t₂ − t₁ = 1.0 × 10⁻⁹ s. The higher refractive index gives lower speed and longer travel time."
+      "At t = 1 s, the velocity is indeed 20 − 10 × 1 = 10 m/s upwards. However, the displacement from the terrace at that time is 20 × 1 − 5 × 1² = 15 m upwards, not 25 m downwards.",
+      "At t = 4 s the displacement is 20 × 4 − 5 × 4² = 80 − 80 = 0 m. The ball has returned to terrace height with a velocity of −20 m/s; it has not yet reached the lower courtyard.",
+      "The time is 5 s, but upwards is the wrong direction. In an upward-positive coordinate system, v = 20 − 10 × 5 = −30 m/s, and the negative sign means downwards.",
+      "Take upwards as positive and the terrace as the starting point. Initial velocity u = +20 m/s, acceleration a = −10 m/s², displacement s = −25 m. Use s = ut + ½at². Substituting: −25 = 20t − 5t². Rearrange: 5t² − 20t − 25 = 0. Divide by 5: t² − 4t − 5 = 0. Factor: (t − 5)(t + 1) = 0. The roots are 5 s and −1 s; discard the negative elapsed time. Use v = u + at = 20 − 10 × 5 = −30 m/s. So the ball reaches the courtyard after 5 s, moving downwards at 30 m/s. A useful check is that it first returns to terrace level at t = 4 s, so the ground time must exceed 4 s."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Light: Reflection and Refraction https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=16. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Gravitation, motion under gravity equations (9.10–9.12), physical p5 https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=5. Independently composed scenario. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -375,7 +375,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT North East India, Manipur https://www.ncert.nic.in/cncl/resources/continuing_education/ncert/new/north_east_india.pdf#page=57. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT North East India, Manipur https://www.ncert.nic.in/cncl/resources/continuing_education/ncert/new/north_east_india.pdf#page=57. IGNOU, Bhakti Traditions, physical p9 https://egyankosh.ac.in/bitstream/123456789/62890/1/Block-8.pdf#page=9. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -439,7 +439,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Government Budget and Economy https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=15. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Government Budget and Economy https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=8 (government expenditure at unchanged taxes) and https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=13 (automatic stabilisers versus deliberate policy). Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -450,28 +450,28 @@
   {
     "id": "ssc:cgl-t1-m12-g15",
     "chapterId": "ga-science",
-    "topicId": "plant-physiology",
-    "objective": "Infer plasmolysis in plant cells in a hypertonic external solution",
+    "topicId": "plant-reproduction",
+    "objective": "Apply vegetative propagation principle to potato eyes and Bryophyllum leaf-margin buds",
     "difficulty": "medium",
-    "text": "An intact plant cell is placed in a concentrated solution that draws water out across its cell membrane. What change best describes early plasmolysis?",
+    "text": "A gardener wishes to grow new plants without seeds. She has potato pieces with visible eyes and Bryophyllum leaves with tiny buds along the margins. Which explanation connects the two suitable plant materials?",
     "options": [
-      "The rigid cell wall alone expands while all water stays inside",
-      "The cytoplasm gains water and pushes more firmly against the wall",
-      "The cell adds an extra chromosome set immediately",
-      "The cell contents shrink and the membrane pulls away from the cell wall"
+      "Both produce new plants only after pollen fertilises an ovule",
+      "Both need a newly formed seed inside every piece before a shoot can grow",
+      "The potato uses root hairs and Bryophyllum uses pollen grains to produce new plants",
+      "Both have buds in vegetative structures that can develop into new plants under suitable conditions"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. The phenomenon requires net water loss, not water staying within the cell. The rigid wall does not spontaneously expand to cause it.\n\nB. Incorrect. Gaining water and pressing against the wall describes increased turgor, the opposite effect.\n\nC. Incorrect. Osmosis changes water content, not chromosome-set number.\n\nD. Correct. The outside solution draws water out through osmosis. The internal cell volume falls and the membrane can pull away from the rigid wall. That separation is plasmolysis.",
+    "rationale": "A. Incorrect. This describes a route involving sexual reproduction. Potato eyes and Bryophyllum leaf-margin buds can grow without pollen fertilising an ovule.\n\nB. Incorrect. Neither method depends on a new seed forming first. They use an existing part of the plant containing a bud.\n\nC. Incorrect. Root hairs absorb water and dissolved minerals. Pollen participates in sexual reproduction. Neither explains the buds described in the potato tuber and Bryophyllum leaf.\n\nD. Correct. A potato tuber is a modified stem with buds in its eyes. Bryophyllum can develop vegetative buds along the margins of its leaves. Under suitable growing conditions these buds can generate shoots and new plants without seed production.",
     "optionRationales": [
-      "The phenomenon requires net water loss, not water staying within the cell. The rigid wall does not spontaneously expand to cause it.",
-      "Gaining water and pressing against the wall describes increased turgor, the opposite effect.",
-      "Osmosis changes water content, not chromosome-set number.",
-      "The outside solution draws water out through osmosis. The internal cell volume falls and the membrane can pull away from the rigid wall. That separation is plasmolysis."
+      "This describes a route involving sexual reproduction. Potato eyes and Bryophyllum leaf-margin buds can grow without pollen fertilising an ovule.",
+      "Neither method depends on a new seed forming first. They use an existing part of the plant containing a bud.",
+      "Root hairs absorb water and dissolved minerals. Pollen participates in sexual reproduction. Neither explains the buds described in the potato tuber and Bryophyllum leaf.",
+      "A potato tuber is a modified stem with buds in its eyes. Bryophyllum can develop vegetative buds along the margins of its leaves. Under suitable growing conditions these buds can generate shoots and new plants without seed production."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Cell wall and plasmolysis https://www.ncert.nic.in/textbook/pdf/iesc102.pdf#page=6. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Reproduction in Plants, vegetative propagation, physical p2 https://ncert.nic.in/textbook/pdf/gesc108.pdf#page=2; NCERT science kit microscopy, card 137 Potato and Bryophyllum physical p173 https://ncert.nic.in/division/dek/pdf/SSSK_with_Microscope.pdf#page=173. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
@@ -791,7 +791,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Science Class X environmental concept of biomagnification https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science/jeep115.pdf#page=1; independently composed scenario, no exercise copied. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Our Environment, biological magnification, physical p5 https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=5; independently composed scenario, no exercise copied. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
