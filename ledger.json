@@ -454,7 +454,8 @@
       "media_ref": "refs/heads/sarkaripe-social-media/reel-2026-12-30-manual-nursing-8206665636",
       "nominal_slot": false,
       "owner_comment_id": 8206665636,
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/Dhjhclhq7-7/",
+      "permalink_verified": true,
       "publishing_source": "manual_comment",
       "question_generation": {
         "draft_model": "gemini-3.8-flash",
