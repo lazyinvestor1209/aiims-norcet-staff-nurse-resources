@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:gd-2026-m01-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Identify the relationship between a tool's measuring surface and the material marked by it",
+    "difficulty": "easy",
+    "text": "Chalk is to blackboard as marker pen intended for a dry-erase board is to what?",
+    "options": [
+      "Paper notebook",
+      "Whiteboard",
+      "Glass bottle",
+      "Wooden ruler"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A notebook can be written in, but the question asks for the counterpart to the intended board surface.\n\nB. Correct. Chalk is normally used on a blackboard; a dry-erase marker is designed to write on a whiteboard.\n\nC. Incorrect. A glass bottle is not the designated board surface in the relationship.\n\nD. Incorrect. A ruler is a measuring tool, not a writing board.",
+    "optionRationales": [
+      "A notebook can be written in, but the question asks for the counterpart to the intended board surface.",
+      "Chalk is normally used on a blackboard; a dry-erase marker is designed to write on a whiteboard.",
+      "A glass bottle is not the designated board surface in the relationship.",
+      "A ruler is a measuring tool, not a writing board."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Complete an alternating outline-and-solid shape sequence while preserving shape pairings",
+    "difficulty": "easy",
+    "text": "Complete the pattern: △ ▲ ○ ● □ ?",
+    "options": [
+      "◇",
+      "○",
+      "■",
+      "▲"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This changes the square family to diamond before completing its pair.\n\nB. Incorrect. This returns to a circle, whose filled partner has already appeared.\n\nC. Correct. Each outline is immediately followed by its filled version: triangle, circle, then square. The filled square completes the last pair.\n\nD. Incorrect. This repeats the filled triangle instead of completing the square pair.",
+    "optionRationales": [
+      "This changes the square family to diamond before completing its pair.",
+      "This returns to a circle, whose filled partner has already appeared.",
+      "Each outline is immediately followed by its filled version: triangle, circle, then square. The filled square completes the last pair.",
+      "This repeats the filled triangle instead of completing the square pair."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Distinguish a number ending in a zero from numbers ending in five under a shared last-digit pattern",
+    "difficulty": "easy",
+    "text": "Which number differs from the others by its units digit?",
+    "options": [
+      "35",
+      "65",
+      "85",
+      "90"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 35 ends in 5, like 65 and 85.\n\nB. Incorrect. 65 ends in 5, like 35 and 85.\n\nC. Incorrect. 85 ends in 5, like 35 and 65.\n\nD. Correct. 90 ends in 0; all three other numbers end in 5.",
+    "optionRationales": [
+      "35 ends in 5, like 65 and 85.",
+      "65 ends in 5, like 35 and 85.",
+      "85 ends in 5, like 35 and 65.",
+      "90 ends in 0; all three other numbers end in 5."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Classify a symbol pair by filled-status mismatch rather than shape identity",
+    "difficulty": "easy",
+    "text": "Three pairs have both shapes filled or both unfilled. Which pair does not?",
+    "options": [
+      "■ ◇",
+      "△ ○",
+      "◆ ●",
+      "□ ◇"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The square is filled, but the diamond is unfilled. Only this pair mixes the two fill styles.\n\nB. Incorrect. Both shapes are outlines, so their fill styles match.\n\nC. Incorrect. Both shapes are filled, so their fill styles match.\n\nD. Incorrect. Both shapes are outlines, so their fill styles match.",
+    "optionRationales": [
+      "The square is filled, but the diamond is unfilled. Only this pair mixes the two fill styles.",
+      "Both shapes are outlines, so their fill styles match.",
+      "Both shapes are filled, so their fill styles match.",
+      "Both shapes are outlines, so their fill styles match."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a series by moving each consecutive alphabet letter to a repeated sandwich around a fixed anchor",
+    "difficulty": "easy",
+    "text": "Complete: AQA, BQB, CQC, ?",
+    "options": [
+      "DQQ",
+      "QDQ",
+      "DQD",
+      "EQE"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The outside letters must both be D, not D and Q.\n\nB. Incorrect. The fixed Q belongs in the middle, not at both ends.\n\nC. Correct. The outer letters advance A, B, C, D while Q stays in the middle. Thus DQD is next.\n\nD. Incorrect. E skips D, which is the next alphabet letter.",
+    "optionRationales": [
+      "The outside letters must both be D, not D and Q.",
+      "The fixed Q belongs in the middle, not at both ends.",
+      "The outer letters advance A, B, C, D while Q stays in the middle. Thus DQD is next.",
+      "E skips D, which is the next alphabet letter."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify opposite orientation between two adjacent arrow shafts on the same axis",
+    "difficulty": "easy",
+    "text": "Which pair of arrows points directly away from the central gap, rather than towards it or in parallel?",
+    "options": [
+      "→ ←",
+      "↑ ↑",
+      "→ →",
+      "← →"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The left arrow points right and the right arrow points left, so both point toward the gap.\n\nB. Incorrect. Both point up, parallel to each other.\n\nC. Incorrect. Both point right, so the left arrow points toward the gap.\n\nD. Correct. The left arrow points left; the right arrow points right. Each points away from the gap.",
+    "optionRationales": [
+      "The left arrow points right and the right arrow points left, so both point toward the gap.",
+      "Both point up, parallel to each other.",
+      "Both point right, so the left arrow points toward the gap.",
+      "The left arrow points left; the right arrow points right. Each points away from the gap."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Identify the missing concentric ring count when each frame contains one more ring than preceding frame",
+    "difficulty": "easy",
+    "text": "Three pictures show one, two and three concentric circles (circles with the same centre), respectively. The number of circles increases by one each time. What should picture 4 show?",
+    "options": [
+      "Three circles with separate centres",
+      "Four concentric circles",
+      "Five concentric circles",
+      "Four circles arranged in a straight row"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Three does not increase the previous count, and the centres must coincide.\n\nB. Correct. Three plus one is four. All four circles must share the same centre to preserve the pattern.\n\nC. Incorrect. Five adds two circles rather than one.\n\nD. Incorrect. The count is correct, but the circles must be concentric rather than having separate centres.",
+    "optionRationales": [
+      "Three does not increase the previous count, and the centres must coincide.",
+      "Three plus one is four. All four circles must share the same centre to preserve the pattern.",
+      "Five adds two circles rather than one.",
+      "The count is correct, but the circles must be concentric rather than having separate centres."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Recognise a code using the alphabetical extremes of letters within a word rather than position in the word",
+    "difficulty": "medium",
+    "text": "A code writes only the alphabetically earliest letter of a word, followed by its alphabetically latest letter. What is the code for CLOVER?",
+    "options": [
+      "CR",
+      "CV",
+      "CL",
+      "ER"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. R is later than most letters but V comes after R.\n\nB. Correct. The letters are C, L, O, V, E, R. C is earliest and V is latest in the alphabet, so the result is CV.\n\nC. Incorrect. L is the second letter in the word, not the alphabetically latest.\n\nD. Incorrect. E comes after C and R comes before V, so neither is the correct extreme.",
+    "optionRationales": [
+      "R is later than most letters but V comes after R.",
+      "The letters are C, L, O, V, E, R. C is earliest and V is latest in the alphabet, so the result is CV.",
+      "L is the second letter in the word, not the alphabetically latest.",
+      "E comes after C and R comes before V, so neither is the correct extreme."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a series using differences that switch between an increasing positive increment and a fixed negative increment",
+    "difficulty": "medium",
+    "text": "Complete the series: 10, 14, 12, 18, 16, 24, ?",
+    "options": [
+      "30",
+      "26",
+      "32",
+      "22"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The next step is a decrease, not an increase of six.\n\nB. Incorrect. This adds two, but each downward step subtracts two.\n\nC. Incorrect. This adds eight again, rather than performing the repeating downward step.\n\nD. Correct. The differences alternate +4, −2, +6, −2, +8. The next difference is −2, giving 24 − 2 = 22.",
+    "optionRationales": [
+      "The next step is a decrease, not an increase of six.",
+      "This adds two, but each downward step subtracts two.",
+      "This adds eight again, rather than performing the repeating downward step.",
+      "The differences alternate +4, −2, +6, −2, +8. The next difference is −2, giving 24 − 2 = 22."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Apply a nested-shape analogy in which the outer and inner shapes exchange roles",
+    "difficulty": "easy",
+    "text": "A triangle inside a circle is changed into a circle inside a triangle. Apply the same rule to a square inside a diamond.",
+    "options": [
+      "A diamond inside a square",
+      "A square inside a diamond",
+      "A triangle inside a square",
+      "A circle inside a diamond"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The outer and inner shapes exchange roles. The original outer diamond becomes the inner shape and the original inner square becomes the outer shape.\n\nB. Incorrect. This is the unchanged original arrangement.\n\nC. Incorrect. This introduces a triangle that was not in the original pair.\n\nD. Incorrect. This introduces a circle instead of exchanging the original shapes.",
+    "optionRationales": [
+      "The outer and inner shapes exchange roles. The original outer diamond becomes the inner shape and the original inner square becomes the outer shape.",
+      "This is the unchanged original arrangement.",
+      "This introduces a triangle that was not in the original pair.",
+      "This introduces a circle instead of exchanging the original shapes."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Read a relative diagonal direction of a position from a second labelled position on a compass grid",
+    "difficulty": "easy",
+    "text": "On a map, the top is north. The post office is immediately upper-right of the library. In which direction is the library from the post office?",
+    "options": [
+      "South-west",
+      "North-east",
+      "North-west",
+      "South-east"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The library is below and to the left of the post office, which means south-west.\n\nB. Incorrect. North-east describes the post office from the library, not the library from the post office.\n\nC. Incorrect. North-west would mean above and left, but the library is below.\n\nD. Incorrect. South-east would mean below and right, but the library is left.",
+    "optionRationales": [
+      "The library is below and to the left of the post office, which means south-west.",
+      "North-east describes the post office from the library, not the library from the post office.",
+      "North-west would mean above and left, but the library is below.",
+      "South-east would mean below and right, but the library is left."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Compare a row of paired shapes by position of repeated identical shape types after one shape changes",
+    "difficulty": "medium",
+    "text": "The row is ○ △ □ ○ △. If each triangle becomes a square and each original square becomes a circle simultaneously, what is the new row?",
+    "options": [
+      "○ □ □ ○ □",
+      "○ ○ ○ ○ ○",
+      "○ □ ○ ○ □",
+      "□ ○ ○ □ ○"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This leaves the original square in position 3 unchanged despite the instruction.\n\nB. Incorrect. New squares made from triangles do not change again; substitutions happen simultaneously.\n\nC. Correct. The original triangles in positions 2 and 5 become squares. The original square in position 3 becomes a circle. The circles remain unchanged.\n\nD. Incorrect. This changes the original circles incorrectly. Only original triangles and squares change.",
+    "optionRationales": [
+      "This leaves the original square in position 3 unchanged despite the instruction.",
+      "New squares made from triangles do not change again; substitutions happen simultaneously.",
+      "The original triangles in positions 2 and 5 become squares. The original square in position 3 becomes a circle. The circles remain unchanged.",
+      "This changes the original circles incorrectly. Only original triangles and squares change."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply a two-digit mapping using the difference of the two place values",
+    "difficulty": "medium",
+    "text": "For this code, the value of the tens place minus the units value gives the output. Thus 62 gives 58. What does 47 give?",
+    "options": [
+      "37",
+      "33",
+      "43",
+      "47"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This subtracts 3 instead of the units value 7.\n\nB. Correct. The tens place contributes 40 and the units place contributes 7. The difference is 40 − 7 = 33.\n\nC. Incorrect. This is 40 + 3, not the required subtraction.\n\nD. Incorrect. This is the original number, not the difference of its place values.",
+    "optionRationales": [
+      "This subtracts 3 instead of the units value 7.",
+      "The tens place contributes 40 and the units place contributes 7. The difference is 40 − 7 = 33.",
+      "This is 40 + 3, not the required subtraction.",
+      "This is the original number, not the difference of its place values."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Determine the order and directions of two arrows after a card half-turn",
+    "difficulty": "easy",
+    "text": "A square card shows two arrows, ↑ on the left and → on the right. Rotate the entire card by 180°. Which pair appears from left to right?",
+    "options": [
+      "↓ ←",
+      "↑ →",
+      "← ↓",
+      "→ ↑"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Individual directions are reversed, but the left and right positions must also exchange.\n\nB. Incorrect. This leaves both position and direction unchanged.\n\nC. Correct. The original right arrow moves to the left and reverses to ←. The original left arrow moves to the right and reverses to ↓.\n\nD. Incorrect. The positions are exchanged but neither direction has reversed.",
+    "optionRationales": [
+      "Individual directions are reversed, but the left and right positions must also exchange.",
+      "This leaves both position and direction unchanged.",
+      "The original right arrow moves to the left and reverses to ←. The original left arrow moves to the right and reverses to ↓.",
+      "The positions are exchanged but neither direction has reversed."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify a word formed by deleting an internal letter only while retaining both endpoints",
+    "difficulty": "easy",
+    "text": "Delete exactly one interior letter from PLANE without rearranging any remaining letters. Which result is possible?",
+    "options": [
+      "PLAN",
+      "LANE",
+      "PALE",
+      "PLNE"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Removing E deletes the final letter, not an interior letter.\n\nB. Incorrect. Removing P deletes the initial letter, not an interior letter.\n\nC. Incorrect. PALE changes the order of the original L and A.\n\nD. Correct. Remove A, the third letter. P, L, N and E remain in their original order, making PLNE.",
+    "optionRationales": [
+      "Removing E deletes the final letter, not an interior letter.",
+      "Removing P deletes the initial letter, not an interior letter.",
+      "PALE changes the order of the original L and A.",
+      "Remove A, the third letter. P, L, N and E remain in their original order, making PLNE."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Find a point reflected across a fold line separating five evenly spaced points",
+    "difficulty": "medium",
+    "text": "A strip has five equally spaced labelled points A B C D E. Fold along the line through C so that E meets A. A small mark was made on D before folding. Which point now coincides with that mark on D?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "E"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. D is one step to the right of C; its reflected point is one step to the left of C, namely B.\n\nB. Incorrect. A is two steps left of C and meets E, which is two steps right.\n\nC. Incorrect. C lies on the fold and coincides with itself, not D.\n\nD. Incorrect. E is at the far edge and meets A. It is not at the position of D's reflection.",
+    "optionRationales": [
+      "D is one step to the right of C; its reflected point is one step to the left of C, namely B.",
+      "A is two steps left of C and meets E, which is two steps right.",
+      "C lies on the fold and coincides with itself, not D.",
+      "E is at the far edge and meets A. It is not at the position of D's reflection."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Recognise a figure composed of two equal circles touching at one point versus separate or overlapping circles",
+    "difficulty": "easy",
+    "text": "Which description represents two equal circles touching externally at exactly one point?",
+    "options": [
+      "One circle lies inside the other without contact.",
+      "Two circles cross at two points.",
+      "The circles meet at one point and their interiors do not overlap.",
+      "The two circles have a gap between them."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. There is no contact at all; one circle lies inside the other.\n\nB. Incorrect. Two crossing boundaries create two intersection points and overlapping interiors.\n\nC. Correct. External tangency means the boundaries share one point, with no interior overlap.\n\nD. Incorrect. A gap means their boundaries do not meet.",
+    "optionRationales": [
+      "There is no contact at all; one circle lies inside the other.",
+      "Two crossing boundaries create two intersection points and overlapping interiors.",
+      "External tangency means the boundaries share one point, with no interior overlap.",
+      "A gap means their boundaries do not meet."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Infer which comparison is impossible after distributing a fixed quantity under a strict difference constraint",
+    "difficulty": "medium",
+    "text": "Two boxes contain 18 counters together. The first box contains strictly more counters than the second. Both boxes contain at least one counter. Which counts cannot occur?",
+    "options": [
+      "11 and 7",
+      "12 and 6",
+      "17 and 1",
+      "9 and 9"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The total is 18 and 11 > 7, so this arrangement is possible.\n\nB. Incorrect. The total is 18 and 12 > 6, so this arrangement is possible.\n\nC. Incorrect. The total is 18 and 17 > 1, with both positive, so this arrangement is possible.\n\nD. Correct. Although 9 + 9 = 18, the first count is not greater than the second. This arrangement is impossible.",
+    "optionRationales": [
+      "The total is 18 and 11 > 7, so this arrangement is possible.",
+      "The total is 18 and 12 > 6, so this arrangement is possible.",
+      "The total is 18 and 17 > 1, with both positive, so this arrangement is possible.",
+      "Although 9 + 9 = 18, the first count is not greater than the second. This arrangement is impossible."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Complete a three-by-three pattern by preserving shape identity across columns and cycling fill states across rows",
+    "difficulty": "difficult",
+    "text": "Each cell contains one shape in one of three styles: outline, striped or filled. The rows are [outline triangle, striped circle, filled square]; [filled triangle, outline circle, striped square]; [striped triangle, filled circle, ?]. Each row and column uses each style once and each column keeps its shape. What completes the grid?",
+    "options": [
+      "Striped square",
+      "Outline square",
+      "Filled triangle",
+      "Outline circle"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The final row already has a striped triangle, and the third column already has a striped square.\n\nB. Correct. The third column uses square shapes only. Both the final row and third column lack the outline style, so an outline square satisfies both rules.\n\nC. Incorrect. The third column needs a square, and the final row already contains a filled circle.\n\nD. Incorrect. The outline style is correct, but the third column requires square shapes, not circles.",
+    "optionRationales": [
+      "The final row already has a striped triangle, and the third column already has a striped square.",
+      "The third column uses square shapes only. Both the final row and third column lack the outline style, so an outline square satisfies both rules.",
+      "The third column needs a square, and the final row already contains a filled circle.",
+      "The outline style is correct, but the third column requires square shapes, not circles."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Track multiple physical corner marks through two successive distinct card rotations before comparing overlap",
+    "difficulty": "difficult",
+    "text": "Card X marks the top-left and bottom-right corners of a square. Card Y marks the top-left and top-right corners. Rotate Y clockwise by 90°, then turn Y through another 180°. Align the cards without flipping. Which marked corner is shared?",
+    "options": [
+      "Top-left only",
+      "Bottom-right only",
+      "Top-left and bottom-right",
+      "None"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After 90° clockwise, Y's original top-left becomes top-right and original top-right becomes bottom-right. Another 180° sends these to bottom-left and top-left. X shares only top-left.\n\nB. Incorrect. Bottom-right is marked on X, but after the second rotation neither mark on Y is at bottom-right.\n\nC. Incorrect. Only top-left is common; Y has no mark at bottom-right.\n\nD. Incorrect. Top-left is marked on both cards, so the overlap is not empty.",
+    "optionRationales": [
+      "After 90° clockwise, Y's original top-left becomes top-right and original top-right becomes bottom-right. Another 180° sends these to bottom-left and top-left. X shares only top-left.",
+      "Bottom-right is marked on X, but after the second rotation neither mark on Y is at bottom-right.",
+      "Only top-left is common; Y has no mark at bottom-right.",
+      "Top-left is marked on both cards, so the overlap is not empty."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11.1, p16, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=16. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  }
+]
