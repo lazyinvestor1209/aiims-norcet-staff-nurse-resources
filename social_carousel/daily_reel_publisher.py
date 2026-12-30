@@ -17,7 +17,8 @@ import shutil
 import subprocess
 import tempfile
 
-from PIL import Image
+from PIL import Image,ImageChops,ImageStat
+from io import BytesIO
 from publisher import (ROOT,State,run_git,connected_meta,test_confirmed,historical_stems,
                        near_duplicate,remember_questions,unresolved_publication,verify_nursing_account)
 from question_bank import load_bank,normalized_stem
@@ -27,7 +28,7 @@ from reel_test_publisher import (check_mp4_layout,check_checkout,verify_public_m
                                  build_reel,verified_reel_permalink,MAX_VIDEO,MAX_COVER,FILES)
 from daily_reel_event import REPOSITORY,TZ,FIRST_DAY,event_trigger
 
-AUDIO_DESCRIPTOR="Original programmed soft tonal mallet/piano harmony, crisp accelerating ticks, short bright reveal/outro; no sampled music, noise or rain"
+AUDIO_DESCRIPTOR="Original programmed soft tonal mallet/piano harmony, two crisp accelerating countdowns, one bright answer reveal and gentle promotional outro; no sampled music, noise or rain"
 PRIOR_TEST="reel-test-2026-12-28"
 
 def source_blob(root):
@@ -37,7 +38,7 @@ def source_blob(root):
     data=path.read_bytes()
     return sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
 
-def eligible_facts(root,ledger,bank,allow_pair_slot=None):
+def eligible_facts(root,ledger,bank,allow_pair_slot=None,allow_medium=False):
     """Independent guard, not just a claim from the renderer."""
     compiled=load_facts(root)
     history=historical_stems(ledger,bank)
@@ -56,7 +57,7 @@ def eligible_facts(root,ledger,bank,allow_pair_slot=None):
     for q in compiled:
         if (not q.id.startswith("fact:") or q.path!=REL.as_posix()
                 or q.label!="NORCET-style practice" or q.exam!="NORCET-style practice"
-                or q.difficulty!="Easy" or by_id.get(q.id)!=q
+                or q.difficulty not in (("Easy","Medium") if allow_medium else ("Easy",)) or by_id.get(q.id)!=q
                 or len(q.evidence)!=1 or q.evidence[0] not in SOURCES.values()
                 or not q.evidence[0].startswith(("https://training.seer.cancer.gov/","https://www.cdc.gov/"))
                 or q.id in used_ids or q.stem_hash in used_stems or q.id in held_ids or q.stem_hash in held_hashes
@@ -65,7 +66,7 @@ def eligible_facts(root,ledger,bank,allow_pair_slot=None):
         items.append(q)
     return items
 
-def verify_daily_assets(folder,seconds=27):
+def verify_daily_assets(folder,seconds=53):
     video,cover=(folder/name for name in FILES)
     if any(p.is_symlink() or not p.is_file() for p in (video,cover)):
         raise RuntimeError("Daily Reel output files missing or unsafe.")
@@ -93,8 +94,44 @@ def verify_daily_assets(folder,seconds=27):
         raise RuntimeError("Daily Reel failed exact duration/codec checks.") from None
     return {name:sha256((folder/name).read_bytes()).hexdigest() for name in FILES}
 
-def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slot=None,draft=None):
+def verify_mcq_frames(folder,q,second,day):
+    """Sample encoded boundary frames, compare to actual approved compositions.
+    Codec checks alone cannot ensure the second stage hasn't become a reveal.
+    """
+    from daily_reel_preview import (question_frame,answer_frame,daily_promo,design)
+    base=design.background()
+    expected=[
+        (0.5,question_frame(base,q,15)),(14.5,question_frame(base,q,1)),
+        (15.5,answer_frame(base,q)),(29.5,answer_frame(base,q)),
+        (30.5,question_frame(base,second,15,second=True)),
+        (44.5,question_frame(base,second,1,second=True)),
+        (45.5,daily_promo(base,day)),(52.5,daily_promo(base,day))]
+    region=(86,386,994,1455)
+    def delta(left,right,box=region):
+        return sum(ImageStat.Stat(ImageChops.difference(left.crop(box),right.crop(box))).mean)/3
+    with Image.open(folder/"cover.jpg") as cover:
+        if delta(cover.convert("RGB"),expected[0][1])>8:
+            raise RuntimeError("Daily Reel cover is not the unanswered first question.")
+    for at,frame in expected:
+        try:
+            result=subprocess.run(["ffmpeg","-v","error","-ss",str(at),"-i",str(folder/"reel.mp4"),
+                "-frames:v","1","-f","image2pipe","-vcodec","png","-"],check=True,
+                stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,timeout=30)
+            with Image.open(BytesIO(result.stdout)) as img: actual=img.convert("RGB")
+        except (OSError,ValueError,subprocess.SubprocessError):
+            raise RuntimeError("Daily Reel boundary frame could not be decoded.") from None
+        if actual.size!=frame.size or delta(actual,frame)>8:
+            raise RuntimeError(f"Daily Reel boundary at {at} seconds has unexpected content.")
+        # Countdown number is a small region: test the region directly on the
+        # four sampled question frames, not just a full-image average.
+        if at in (0.5,14.5,30.5,44.5) and delta(actual,frame,(820,1346,972,1439))>12:
+            raise RuntimeError(f"Daily Reel countdown at {at} seconds is incorrect.")
+
+def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slot=None,draft=None,expected_second_id=None,day=None):
+    from daily_reel_preview import (distinct_second,public_second_evidence,evidence_for,daily_caption,
+        SECONDS,ANSWER_SECONDS,SECOND_START,SECOND_QUESTION_SECONDS,PROMO_SECONDS)
     eligible={q.id:q for q in eligible_facts(root,ledger,bank,allow_pair_slot)}
+    second_pool={q.id:q for q in eligible_facts(root,ledger,bank,allow_medium=True)}
     e=json.loads((folder/"evidence.json").read_text(encoding="utf-8"))
     anchor=eligible.get(e.get("id"))
     q=anchor
@@ -114,16 +151,34 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
             or e.get("subject")!=q.subject or e.get("difficulty")!=q.difficulty
             or tuple(e.get("references",[]))!=q.evidence
             or e.get("question_seconds")!=15 or e.get("answer_reveal_seconds")!=15
-            or e.get("answer_seconds")!=7 or e.get("duration_seconds")!=27 or e.get("audio")!=AUDIO_DESCRIPTOR):
+            or e.get("answer_seconds")!=ANSWER_SECONDS or e.get("duration_seconds")!=SECONDS
+            or e.get("second_question_start_seconds")!=SECOND_START
+            or e.get("second_question_seconds")!=SECOND_QUESTION_SECONDS
+            or e.get("promo_seconds")!=PROMO_SECONDS or e.get("second_answer_revealed") is not False
+            or e.get("audio")!=AUDIO_DESCRIPTOR):
         raise RuntimeError("Daily Reel evidence does not match eligible reviewed fact or approved timing.")
+    unanswered=e.get("second_question")
+    second_matches=[item for item in second_pool.values() if isinstance(unanswered,dict) and item.stem_hash==unanswered.get("stem_hash")]
+    second=second_matches[0] if len(second_matches)==1 else None
+    if (second is None or (expected_second_id is not None and second.id!=expected_second_id)
+            or not distinct_second(anchor,second) or not distinct_second(q,second)
+            or unanswered!=public_second_evidence(second)):
+        raise RuntimeError("Daily Reel evidence has an unsafe or duplicate second question.")
+    expected=evidence_for(root,q,second)
+    if draft is not None:expected["source_stem_hash"]=anchor.stem_hash
+    if e!=expected:
+        raise RuntimeError("Daily Reel evidence contains unexpected metadata.")
     caption=(folder/"caption.txt").read_text(encoding="utf-8").strip()
-    if (not caption or len(caption)>2200 or nursing.handle() not in caption
-            or nursing.URL not in caption or "Original exam-pattern practice, not an official PYQ." not in caption
-            or "Comment A, B, C or D" not in caption
+    if (not caption or len(caption)>2200 or caption!=daily_caption(q,second).strip()
+            or nursing.handle() not in caption or nursing.URL not in caption
+            or "Original exam-pattern practice, not an official PYQ." not in caption
+            or "comment A, B, C or D" not in caption
             or any(ref not in caption for ref in q.evidence)):
         raise RuntimeError("Daily Reel caption/source verification failed.")
-    hashes=verify_daily_assets(folder)
-    return q,caption,hashes,len(eligible)-1
+    hashes=verify_daily_assets(folder,seconds=SECONDS)
+    if day is None:raise RuntimeError("Daily Reel verification requires a nominal preview day.")
+    verify_mcq_frames(folder,q,second,day)
+    return [q,second],caption,hashes,len(set(second_pool)-{q.id,second.id})
 
 class TemporaryDailyReelMedia:
     """Host only the approved current nominal Reel MP4 and cover."""
@@ -271,7 +326,7 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
                   "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],"duration_seconds":50}]}
         return [],caption,hashes,metadata
     if hour not in (7,20): raise RuntimeError("Unknown Reel slot.")
-    from daily_reel_preview import select_daily_question,render_daily_reel
+    from daily_reel_preview import select_daily_question,select_second_question,render_daily_reel,distinct_second,SECONDS
     parent_key=None;parent=None
     if hour==7:
         parent_key,parent,selected=paired_parent(ledger,day,bank)
@@ -281,19 +336,33 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     if selected.difficulty!="Easy" or allowed.get(selected.id)!=selected:
         if not allowed: print("DAILY_REEL_RESERVE_LOW: 0 eligible reviewed facts; no publication.",flush=True)
         raise RuntimeError("Selected Reel question is not explicitly Easy, unreviewed, used, or held for another morning.")
+    second=select_second_question(root,ledger,day,selected)
+    unused={q.id:q for q in eligible_facts(root,ledger,bank,allow_medium=True)}
+    if unused.get(second.id)!=second or not distinct_second(selected,second):
+        raise RuntimeError("Second Reel question is not independently eligible or distinct.")
     draft,origin=gemini_draft(selected,ledger,bank,required=require_gemini) if gemini else (None,{"origin":"verified-bank","reason":"preview"})
-    render_daily_reel(folder,root=root,ledger=ledger,day=day,question=selected,draft=draft)
-    q,caption,hashes,remaining=verify_daily_preview(root,folder,ledger,bank,expected_id=selected.id,allow_pair_slot=parent_key,draft=draft)
+    if draft is not None and not distinct_second(draft,second):
+        if require_gemini:raise RuntimeError("Gemini review disclosed or overlapped the second question.")
+        draft=None;origin={"origin":"verified-bank","reason":"second question cross-clue"}
+    render_daily_reel(folder,root=root,ledger=ledger,day=day,question=selected,draft=draft,second=second)
+    questions,caption,hashes,remaining=verify_daily_preview(root,folder,ledger,bank,expected_id=selected.id,allow_pair_slot=parent_key,draft=draft,expected_second_id=second.id,day=day)
+    if len(questions)!=2 or questions[0]!=(draft or selected) or questions[1]!=second:
+        raise RuntimeError("Daily Reel verifier did not return both exact eligible questions.")
+    q,second=questions
     metadata={"content_mode":"paired_mcq_reel" if hour==7 else "daily_reel",
-              "questions":[q.id],"stems":[q.stem_hash],"eligible_reel_candidates_remaining":remaining,
+              "questions":[q.id,second.id],"stems":[q.stem_hash,second.stem_hash],"eligible_reel_candidates_remaining":remaining,
               "evidence":[{"path":q.path,"source_blob":source_blob(root),"source_locator":q.id,
                            "links":list(q.evidence),"difficulty":q.difficulty,"answer_reveal_seconds":15,
-                           "duration_seconds":27}]}
+                           "duration_seconds":SECONDS},
+                          {"source_blob":source_blob(root),"source_locator":second.id,
+                           "difficulty":second.difficulty,"question_start_seconds":30,
+                           "question_seconds":15,"answer_revealed":False}]}
     metadata["question_generation"]=origin
+    metadata["second_question_generation"]={"origin":"verified-bank","answer_revealed":False}
     if parent_key:
         metadata.update(parent_slot=parent_key,paired_concept_id=parent["concept_id"])
     if remaining<7: print(f"DAILY_REEL_RESERVE_LOW: {remaining} unused reviewed candidate facts after selection; replenish.",flush=True)
-    return [q],caption,hashes,metadata
+    return questions,caption,hashes,metadata
 
 def publish_daily(root):
     trigger=require_trigger()

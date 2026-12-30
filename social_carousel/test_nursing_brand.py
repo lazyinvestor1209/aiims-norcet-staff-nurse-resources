@@ -2,8 +2,8 @@
 import unittest
 from unittest.mock import patch
 from PIL import Image, ImageDraw
-from types import SimpleNamespace
-from publisher import caption
+from fact_bank import load_facts
+from publisher import ROOT,caption
 import approved_template as theme
 import nursing_brand as nursing
 import reel_preview as reel
@@ -60,8 +60,9 @@ class NursingBrandTest(unittest.TestCase):
                 for lesson in VISUAL_LESSONS:
                     cap=_visual_caption(lesson)
                     self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
-                q=SimpleNamespace(subject="Nursing",difficulty="Easy",exam="NORCET-style",label="Original")
+                q=next(row for row in load_facts(ROOT) if row.id=="fact:neuro-cns")
                 cap=caption([q],"")
+                self.assertIn(q.explanation,cap);self.assertIn(q.tip,cap)
                 self.assertIn(handle,cap);self.assertIn(nursing.URL,cap)
                 self.assertIn(nursing.HASHTAG,cap)
                 for lesson in REEL_LESSONS:

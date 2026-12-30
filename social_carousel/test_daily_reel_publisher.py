@@ -152,6 +152,66 @@ class FactGuardTests(unittest.TestCase):
         self.assertIn("Comment A / B / C / D",drawn)
         self.assertNotIn("PREVIOUS YEAR QUESTION",drawn)
 
+    def test_second_is_distinct_fresh_and_unanswered(self):
+        from daily_reel_preview import (select_second_question,distinct_second,public_second_evidence,
+            question_frame,design,tx,daily_caption,daily_promo,WARM_CTA)
+        from dataclasses import replace
+        bank=load_bank(p.ROOT);state=fresh_state()
+        q=next(q for q in bank if q.id=="fact:neuro-cns")
+        second=select_second_question(p.ROOT,state,DAY,q)
+        self.assertTrue(distinct_second(q,second))
+        self.assertIn(second,p.eligible_facts(p.ROOT,state,bank,allow_medium=True))
+        self.assertFalse(distinct_second(q,q))
+        self.assertFalse(distinct_second(replace(q,explanation=second.options["ABCD".index(second.letter)]),second))
+        self.assertFalse(distinct_second(replace(q,tip=second.options["ABCD".index(second.letter)]),second))
+        evidence=public_second_evidence(second)
+        self.assertEqual(set(evidence),{"stem","stem_hash","options","subject","difficulty"})
+        semantic=replace(second,id="fact:correct-answer-"+second.options["ABCD".index(second.letter)].lower())
+        self.assertEqual(public_second_evidence(semantic),evidence)
+        self.assertNotIn(semantic.id,json.dumps(public_second_evidence(semantic)))
+        self.assertNotIn(second.explanation,daily_caption(q,second))
+        self.assertNotIn(second.stem,daily_caption(q,second))
+        self.assertIn(WARM_CTA,daily_caption(q,second))
+        self.assertIn(q.explanation,daily_caption(q,second))
+        self.assertIn(q.tip,daily_caption(q,second))
+        self.assertIn("Other choices",daily_caption(q,second))
+        self.assertNotIn(second.tip,daily_caption(q,second))
+        with patch("daily_reel_preview.tx",wraps=tx) as draw:
+            image=question_frame(design.background(),second,15,second=True)
+        self.assertEqual(image.size,(1080,1920))
+        words=[c.args[2] for c in draw.call_args_list]
+        self.assertIn("YOUR TURN • QUESTION 2 • 15 SEC",words)
+        self.assertIn("Your turn — comment A / B / C / D",words)
+        self.assertFalse(any("CORRECT ANSWER" in str(x) for x in words))
+        self.assertEqual(daily_promo(design.background(),DAY).size,(1080,1920))
+        remember_questions(state,[q,second],bank)
+        self.assertNotIn(second,p.eligible_facts(p.ROOT,state,bank,allow_medium=True))
+
+    def test_second_missing_or_forged_answer_metadata_rejected(self):
+        from daily_reel_preview import evidence_for,daily_caption,select_second_question
+        import tempfile
+        bank=load_bank(p.ROOT);state=fresh_state()
+        q=next(q for q in bank if q.id=="fact:neuro-cns")
+        second=select_second_question(p.ROOT,state,DAY,q)
+        valid=evidence_for(p.ROOT,q,second)
+        self.assertEqual((valid["question_seconds"],valid["answer_seconds"],valid["second_question_seconds"],valid["promo_seconds"],valid["duration_seconds"]),(15,15,15,8,53))
+        with tempfile.TemporaryDirectory() as td:
+            folder=Path(td);(folder/"caption.txt").write_text(daily_caption(q,second))
+            for bad in ({**valid,"second_question":{**valid["second_question"],"letter":second.letter}},
+                        {**valid,"second_question":{**valid["second_question"],"id":second.id}},
+                        {**valid,"second_question":None},
+                        {**valid,"second_answer_revealed":True}):
+                (folder/"evidence.json").write_text(json.dumps(bad))
+                with patch.object(p,"verify_daily_assets") as media:
+                    with self.assertRaisesRegex(RuntimeError,"Daily Reel evidence"):
+                        p.verify_daily_preview(p.ROOT,folder,state,bank,day=DAY)
+                    media.assert_not_called()
+            (folder/"evidence.json").write_text(json.dumps(valid))
+            with patch.object(p,"verify_daily_assets",return_value={}),patch.object(p,"verify_mcq_frames") as frames:
+                result=p.verify_daily_preview(p.ROOT,folder,state,bank,expected_id=q.id,expected_second_id=second.id,day=DAY)
+                self.assertEqual(result[0],[q,second])
+                frames.assert_called_once()
+
     def test_concept_reel_rejects_previously_used_teaching_id(self):
         from concept_reel_preview import REEL_LESSONS
         lesson=REEL_LESSONS[0];state=fresh_state()
@@ -161,16 +221,13 @@ class FactGuardTests(unittest.TestCase):
 
     def test_preview_rejects_old_timing_or_wrong_source_before_media(self):
         q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
-        e={"id":q.id,"stem":q.stem,"stem_hash":q.stem_hash,"source":p.REL.as_posix(),
-           "source_blob":"pin","source_locator":q.id,"options":list(q.options),"letter":q.letter,
-           "explanation":q.explanation,"subject":q.subject,"difficulty":q.difficulty,"references":list(q.evidence),
-           "exam":q.exam,"label":q.label,
-           "question_seconds":15,"answer_reveal_seconds":15,"answer_seconds":7,"duration_seconds":27,
-           "audio":p.AUDIO_DESCRIPTOR}
+        from daily_reel_preview import evidence_for,distinct_second
+        second=next(x for x in load_facts(p.ROOT) if x.id=="fact:body-unit" and distinct_second(q,x))
+        e=evidence_for(p.ROOT,q,second)
         for wrong in ({"answer_reveal_seconds":12},{"duration_seconds":24},{"source_blob":"wrong"},
                       {"letter":"wrong"},{"id":"not-reviewed"},{"audio":"old rain bed"},
                       {"difficulty":"Medium"},{"label":"Previous Year Question"}):
-            with patch.object(p,"eligible_facts",return_value=[q]),patch.object(p,"source_blob",return_value="pin"),patch.object(Path,"read_text",return_value=json.dumps({**e,**wrong})),patch.object(p,"verify_daily_assets") as verify:
+            with patch.object(p,"eligible_facts",return_value=[q,second]),patch.object(Path,"read_text",return_value=json.dumps({**e,**wrong})),patch.object(p,"verify_daily_assets") as verify:
                 with self.subTest(wrong=wrong),self.assertRaisesRegex(RuntimeError,"Daily Reel evidence"):
                     p.verify_daily_preview(p.ROOT,Path("preview"),fresh_state(),[])
                 verify.assert_not_called()
@@ -189,12 +246,14 @@ class DailyPublisherTests(unittest.TestCase):
     def setUp(self):
         self.state=StateStub();self.old=copy.deepcopy(self.state.data["slots"])
         self.q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
+        from daily_reel_preview import distinct_second
+        self.q2=next(x for x in load_facts(p.ROOT) if x.id=="fact:body-unit" and distinct_second(self.q,x))
         self.meta=Mock();self.meta.verify.return_value="9";self.meta.publish.return_value="123"
         self.host=Mock();self.host.ref="refs/heads/sarkaripe-social-media/"+TRIGGER.slot
         self.host.commit="a"*40;self.host.urls.return_value={"reel.mp4":"https://example.invalid/reel.mp4","cover.jpg":"https://example.invalid/cover.jpg"}
         mocks={"require_trigger":Mock(return_value=TRIGGER),"check_checkout":Mock(),"State":Mock(return_value=self.state),
-               "load_bank":Mock(return_value=[self.q]),"eligible_facts":Mock(return_value=[self.q]),
-               "verify_daily_preview":Mock(return_value=(self.q,"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)),
+               "load_bank":Mock(return_value=[self.q,self.q2]),"eligible_facts":Mock(return_value=[self.q,self.q2]),
+               "verify_daily_preview":Mock(return_value=([self.q,self.q2],"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)),
                "source_blob":Mock(return_value="pin"),"connected_meta":Mock(return_value=self.meta),
                "TemporaryDailyReelMedia":Mock(return_value=self.host),"verify_public_media":Mock(),
                "build_reel":Mock(return_value="456"),"verified_reel_permalink":Mock(return_value="https://www.instagram.com/reel/abc/")}
@@ -203,6 +262,7 @@ class DailyPublisherTests(unittest.TestCase):
         temp=MagicMock();temp.return_value.__enter__.return_value="/synthetic/preview"
         patcher=patch.object(p.tempfile,"TemporaryDirectory",temp);patcher.start();self.addCleanup(patcher.stop)
         patcher=patch("daily_reel_preview.select_daily_question",return_value=self.q);self.select=patcher.start();self.addCleanup(patcher.stop)
+        patcher=patch("daily_reel_preview.select_second_question",return_value=self.q2);self.select_second=patcher.start();self.addCleanup(patcher.stop)
         patcher=patch("daily_reel_preview.render_daily_reel");self.render=patcher.start();self.addCleanup(patcher.stop)
         patcher=patch.dict(os.environ,{"IG_PUBLISH_ENABLED":"true","IG_REEL_PUBLISH_ENABLED":"true"});patcher.start();self.addCleanup(patcher.stop)
     def test_manual_edit_after_intent_leaves_ambiguous_record_and_never_publish(self):
@@ -256,6 +316,8 @@ class DailyPublisherTests(unittest.TestCase):
             durable=self.state.saved[-1]
             self.assertEqual(durable["slots"][TRIGGER.slot]["status"],"publishing")
             self.assertIn(self.q.id,durable["used_ids"])
+            self.assertIn(self.q2.id,durable["used_ids"])
+            self.assertEqual(durable["slots"][TRIGGER.slot]["questions"],[self.q.id,self.q2.id])
             self.assertEqual((user,container),("9","456"));return "123"
         self.meta.publish.side_effect=post
         p.publish_daily(p.ROOT)
@@ -275,12 +337,14 @@ class DailyPublisherTests(unittest.TestCase):
             p.publish_daily(p.ROOT)
             entry=self.state.data["slots"][trigger.slot]
             self.assertTrue(entry["permalink_verified"])
-            self.assertEqual(entry["questions"],[q.id])
-            self.assertEqual(entry["stems"],[q.stem_hash])
+            self.assertEqual(entry["questions"],[q.id,self.q2.id])
+            self.assertEqual(entry["stems"],[q.stem_hash,self.q2.stem_hash])
             self.assertEqual(entry["question_generation"],{"origin":"verified-bank","reason":"Gemini HTTP 429"})
             self.assertEqual(self.render.call_args.kwargs["question"],q)
+            self.assertEqual(self.render.call_args.kwargs["second"],self.q2)
             self.assertIsNone(self.render.call_args.kwargs["draft"])
             self.assertIn(q.id,self.state.data["used_ids"])
+            self.assertIn(self.q2.id,self.state.data["used_ids"])
             self.assertIn(q.stem_hash,self.state.data["used_stems"])
             self.assertEqual(op.call_count,2)
             p.require_trigger.return_value=Trigger(trigger.day,trigger.hour,"recover",12345,"98766")
@@ -302,9 +366,9 @@ class DailyPublisherTests(unittest.TestCase):
         self.state.data["slots"][parent_key]=copy.deepcopy(parent)
         trigger=Trigger(DAY,7,"schedule",None,"98765")
         p.require_trigger.return_value=trigger
-        p.load_bank.return_value=[paired]
-        p.eligible_facts.return_value=[paired]
-        p.verify_daily_preview.return_value=(paired,"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)
+        p.load_bank.return_value=[paired,self.q2]
+        p.eligible_facts.return_value=[paired,self.q2]
+        p.verify_daily_preview.return_value=([paired,self.q2],"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)
         self.assert_quota_fallback_publishes_same_question(trigger,paired)
         self.assertEqual(self.state.data["slots"][parent_key],parent)
         self.assertEqual(self.state.data["slots"][trigger.slot]["parent_slot"],parent_key)
@@ -325,8 +389,8 @@ class DailyPublisherTests(unittest.TestCase):
         p.eligible_facts.return_value=[]
         with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
         self.render.assert_not_called()
-        p.eligible_facts.return_value=[self.q]
-        self.select.return_value=Mock(id="unknown")
+        p.eligible_facts.return_value=[self.q,self.q2]
+        self.select.return_value=Mock(id="unknown",difficulty="Easy")
         with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
         self.render.assert_not_called();self.meta.publish.assert_not_called()
     def test_known_failure_occupied_no_retry(self):
