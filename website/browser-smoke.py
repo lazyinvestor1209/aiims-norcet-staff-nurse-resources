@@ -298,11 +298,11 @@ def verify_compact_challenges(page):
     expect(telegram).to_be_visible()
     assert telegram.bounding_box()["height"]>=44
     expect(page.locator("footer a[href='https://t.me/sarkaripenursing']")).to_be_visible()
-    instagram=page.locator("#home .home-community-links a[href='https://instagram.com/sarkaripe.nursing']")
+    instagram=page.locator("#home .home-community-links a[href='https://instagram.com/justmockai.nursing']")
     expect(instagram).to_be_visible()
     assert instagram.bounding_box()["height"]>=44
     expect(instagram.locator("svg")).to_have_attribute("aria-hidden","true")
-    expect(page.locator("footer a[href='https://instagram.com/sarkaripe.nursing']")).to_be_visible()
+    expect(page.locator("footer a[href='https://instagram.com/justmockai.nursing']")).to_be_visible()
     expect(page.locator("footer .site-community-links a")).to_have_count(2)
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
