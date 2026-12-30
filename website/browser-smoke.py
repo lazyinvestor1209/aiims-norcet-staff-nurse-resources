@@ -3098,6 +3098,34 @@ def verify_centered_route_data_gate(browser):
                     assert page.evaluate("localStorage.getItem('sarkaripe-exam:ssc:attempts:v1')===null")
                 no_overflow(page)
                 print(f"Centered data-loading gate {width}px {route}: isolated icon, correct ready route, actual pending requests released.",flush=True)
+    # A returning learner's detailed inventory is optional on the Home surface.
+    # Store one authentic published question fingerprint in an isolated browser.
+    # Hold the detailed fetch indefinitely without touching the local routine.
+    for width,height in [(390,844),(1440,900)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as ctx:
+            data=ctx.request.get(base+"study-metrics.json").json()
+            bank=next(row for c in data["chapters"] for row in c["records"] if row.get("questionKeys") and row.get("category")=="mcq")
+            ctx.add_init_script("""(()=>{
+              const fixture=FIXTURE,p=fixture.path,k=fixture.questionKeys[0],now=new Date(),day=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+              const routine=JSON.stringify({goal:50,days:{[day]:{[p]:[k]}},banks:{[p]:{questions:{[k]:{right:false,due:day}},total:fixture.questionKeys.length,last:day}},outcomes:{[day]:{[p]:{[k]:'incorrect'}}}});
+              localStorage.setItem('nursing-routine-v1',routine);window.__routineBefore=routine;
+              let release;const hold=new Promise(r=>release=r),original=fetch.bind(window);window.__releaseDetailedHome=release;window.__detailRequests=0;
+              window.fetch=(input,init)=>{const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
+                if(!path.endsWith('/study-metrics.json'))return original(input,init);window.__detailRequests++;return hold.then(()=>original(input,init))};
+            })()""".replace("FIXTURE",json.dumps({"path":bank["path"],"questionKeys":bank["questionKeys"]}),1))
+            page=ctx.new_page()
+            page.goto(base+"?exam=nursing",wait_until="domcontentloaded")
+            expect(page.locator("#workspace-startup")).to_have_count(0,timeout=15000)
+            expect(page.locator("#daily-study .daily-progress-label")).to_contain_text("1 / 50")
+            expect(page.get_by_text("Loading your personal practice recommendations…",exact=True)).to_be_visible()
+            page.wait_for_function("window.__detailRequests>0",timeout=10000)
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')===window.__routineBefore")
+            page.evaluate("window.__releaseDetailedHome()")
+            expect(page.get_by_text("Loading your personal practice recommendations…",exact=True)).to_have_count(0,timeout=30000)
+            expect(page.locator('#daily-study [data-action-kind="revision"]')).to_contain_text("Revise questions due")
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')===window.__routineBefore")
+            no_overflow(page)
+            print(f"Returning Home {width}px: authentic routine, visible shell before detailed data, exact revision after load, unchanged bytes.",flush=True)
     # A genuinely slow fetch does not produce an indefinite spinner. Accelerate
     # only the startup timeout, not question/session timers or unrelated work.
     with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True) as ctx:

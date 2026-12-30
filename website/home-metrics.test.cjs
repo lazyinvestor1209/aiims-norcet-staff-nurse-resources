@@ -6,11 +6,11 @@ const registry=fs.readFileSync(path.join(__dirname,'exam-registry.js'),'utf8');
 const base={schema:1,sourceCommit:'fixture',totals:{mcq:3},resources:{},chapters:[],masterSeries:{records:[]}};
 const full={...base,chapters:[{id:'test',records:[{questionKeys:['a','b','c']}]}]};
 const summary={...base,homeSummary:true,chapters:[{id:'test',records:[{}]}]};
-function fixture({returning=false,failed=false,invalid=false,delay=false,url=null,entry='nursing',saved={},storageDenied=false,ready='loading'}={}){
- const requests=[],redirects=[];let hasActivity=returning,release;
+function fixture({returning=false,failed=false,invalid=false,delay=false,delayFull=false,failedFull=false,url=null,entry='nursing',saved={},storageDenied=false,ready='loading'}={}){
+ const requests=[],redirects=[];let hasActivity=returning,release,releaseFull,fullAttempts=0;
  const store=new Map(Object.entries(saved));
  const ctx=vm.createContext({studyInventory:null,loadRoutine:()=>({banks:hasActivity?{test:{}}:{},days:{},outcomes:{}}),loadCompletion:()=>({}),
-  fetch:async url=>{requests.push(url);if(url.includes('home')&&delay)await new Promise(r=>release=r);return {ok:!(failed&&url.includes('home')),json:async()=>url.includes('home')?(invalid?{}:summary):full}}});
+  fetch:async url=>{requests.push(url);if(url.includes('home')&&delay)await new Promise(r=>release=r);if(!url.includes('home')&&delayFull)await new Promise(r=>releaseFull=r);return {ok:!(failed&&url.includes('home'))&&!(!url.includes('home')&&failedFull&&++fullAttempts===1),json:async()=>url.includes('home')?(invalid?{}:summary):full}}});
  if(url){
   Object.assign(ctx,{URL,URLSearchParams,document:{head:null,readyState:ready,documentElement:{dataset:{}}},location:{href:'https://example.com'+url,replace:value=>redirects.push(value)},
    localStorage:{getItem:key=>{if(storageDenied)throw Error('Storage denied');return store.get(key)??null},setItem:(key,value)=>store.set(key,value),key:i=>[...store.keys()][i],get length(){return store.size}}});
@@ -18,7 +18,7 @@ function fixture({returning=false,failed=false,invalid=false,delay=false,url=nul
   vm.runInContext('SarkariPeExams.boot('+JSON.stringify(entry)+')',ctx);
  }
  vm.runInContext(source,ctx);
- return {ctx,requests,redirects,call:name=>vm.runInContext(name+'()',ctx),activate:()=>{hasActivity=true},release:()=>release()};
+ return {ctx,requests,redirects,call:name=>vm.runInContext(name+'()',ctx),activate:()=>{hasActivity=true},release:()=>release(),releaseFull:()=>releaseFull()};
 }
 (async()=>{
  const normal=fixture();
@@ -67,6 +67,13 @@ function fixture({returning=false,failed=false,invalid=false,delay=false,url=nul
  assert.equal(await earlyConcurrent.call('getHomeMetrics'),full);
  earlyConcurrent.release();
  assert.deepEqual(earlyConcurrent.requests,['./study-home-metrics.json','./study-metrics.json']);
+ const slowReturning=fixture({returning:true,delayFull:true});
+ const overview=await slowReturning.call('getHomeDisplayMetrics');assert.equal(overview,summary);assert.deepEqual(slowReturning.requests,['./study-home-metrics.json']);
+ const personal=slowReturning.call('getMetrics');assert.deepEqual(slowReturning.requests,['./study-home-metrics.json','./study-metrics.json']);
+ assert.equal(await slowReturning.call('getHomeDisplayMetrics'),summary,'pending full load cannot block Home');slowReturning.releaseFull();assert.equal(await personal,full);assert.equal(await slowReturning.call('getHomeDisplayMetrics'),full);
+ const recover=fixture({returning:true,failedFull:true});assert.equal(await recover.call('getMetrics'),null);assert.equal(await recover.call('getMetrics'),full,'failed full request can be retried');
+ const deadline=fixture();Object.assign(deadline.ctx,{setTimeout,clearTimeout});await assert.rejects(vm.runInContext('inventoryDeadline(new Promise(()=>{}),10)',deadline.ctx),/timed out/);
+ const unavailable=fixture({returning:true,failed:true});assert.equal(await unavailable.call('getHomeDisplayMetrics'),null);assert.deepEqual(unavailable.requests,['./study-home-metrics.json']);
  const later=fixture({url:'/?exam=nursing',saved:{'nursing-routine-v1':'{}'}});
  assert.equal(await later.call('getHomeMetrics'),summary);
  assert.deepEqual(later.requests,['./study-home-metrics.json']);

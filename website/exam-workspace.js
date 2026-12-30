@@ -71,8 +71,8 @@
  }
  async function inventory(f){
   if(f.adapter==='legacy-nursing'){
-   const data=await(id==='all'&&view==='home'?getHomeMetrics():getMetrics());if(!data)return {f,loaded:false,questions:null,chapters:null,mocks:null};
-   const records=completionRecords(data),routine=loadRoutine(),completion=completionSummary(records,loadCompletion(),routine),performance=performanceStudyStats(routine);
+   const homeOnly=id==='all'&&view==='home',data=await(homeOnly?getHomeDisplayMetrics():getMetrics());if(!data)return {f,loaded:false,questions:null,chapters:null,mocks:null};
+   const records=homeOnly?[]:completionRecords(data),routine=loadRoutine(),completion=homeOnly?null:completionSummary(records,loadCompletion(),routine),performance=performanceStudyStats(routine);
    return {f,loaded:true,data,records,completion,performance,routine,questions:count(data.missionGoal?.distinctParserKeys),chapters:count(data.chapters?.length),mocks:count((data.masterSeries?.records||[]).filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160).length)};
   }
   // An absent manifest is deliberate. Never substitute another family's inventory.
