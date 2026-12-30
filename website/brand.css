@@ -10,3 +10,17 @@
 .utility-brand:focus-visible{outline:2px solid var(--justmock-brand-accent);outline-offset:3px}
 .footer-wordmark .brand-accent{display:inline-block;margin-inline-start:.06em}
 :root[data-theme="dark"] .utility-brand{color:var(--ink,#eff5ff)}
+
+/* Visual parity: keep the approved brand lockup across interactive shells. */
+.studio-react .master-series-page .master-topbar .brand{font-weight:750}
+/* Public trust and guide pages retain the same responsive, keyboard-friendly header. */
+.policy-header>div{flex-wrap:wrap}
+.policy-header .policy-brand{min-width:0}
+.policy-header .policy-navlink{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.policy-header a:focus-visible,.policy-footer a:focus-visible,.policy-article a:focus-visible{
+  outline:2px solid var(--justmock-brand-accent);outline-offset:3px;border-radius:4px
+}
+@media(max-width:360px){
+  .policy-header>div{gap:4px 10px}
+  .policy-header .policy-navlink{padding-inline:9px}
+}
