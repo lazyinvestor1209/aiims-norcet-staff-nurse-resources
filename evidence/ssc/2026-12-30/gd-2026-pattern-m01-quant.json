@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:gd-2026-m01-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-place-value",
+    "objective": "Express a decimal number in expanded form including an internal zero",
+    "difficulty": "easy",
+    "text": "Which expanded form equals 305.07?",
+    "options": [
+      "300+50+0.7",
+      "300+5+0.07",
+      "300+0.5+0.07",
+      "30+5+0.7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 300+50+0.7=350.7, not 305.07.\n\nB. Correct. 3 hundreds=300, 0 tens, 5 units=5, 0 tenths, 7 hundredths=0.07. Their sum is 305.07.\n\nC. Incorrect. 300+0.5+0.07=300.57; five is in the units place, not tenths.\n\nD. Incorrect. 30+5+0.7=35.7; both the hundreds and hundredths places are wrong.",
+    "optionRationales": [
+      "300+50+0.7=350.7, not 305.07.",
+      "3 hundreds=300, 0 tens, 5 units=5, 0 tenths, 7 hundredths=0.07. Their sum is 305.07.",
+      "300+0.5+0.07=300.57; five is in the units place, not tenths.",
+      "30+5+0.7=35.7; both the hundreds and hundredths places are wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Find a common denominator expression for three fractions without adding their values",
+    "difficulty": "easy",
+    "text": "Which expression writes 1/6, 1/9 and 1/12 separately with the same denominator?",
+    "options": [
+      "6/36, 4/36, 3/36",
+      "5/36, 3/36, 4/36",
+      "6/36, 9/36, 12/36",
+      "1/36, 1/36, 1/36"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 36 is divisible by 6, 9 and 12. Multiply numerator and denominator by 6, 4 and 3 respectively: 6/36, 4/36, 3/36.\n\nB. Incorrect. 5/36 is not equal to 1/6 because 1/6=6/36.\n\nC. Incorrect. 9/36=1/4 rather than 1/9 and 12/36=1/3 rather than 1/12.\n\nD. Incorrect. Replacing each denominator by 36 without scaling its numerator changes all original fractions.",
+    "optionRationales": [
+      "36 is divisible by 6, 9 and 12. Multiply numerator and denominator by 6, 4 and 3 respectively: 6/36, 4/36, 3/36.",
+      "5/36 is not equal to 1/6 because 1/6=6/36.",
+      "9/36=1/4 rather than 1/9 and 12/36=1/3 rather than 1/12.",
+      "Replacing each denominator by 36 without scaling its numerator changes all original fractions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Evaluate an integer expression by distributing multiplication across subtraction",
+    "difficulty": "easy",
+    "text": "Calculate 17×19−17×9.",
+    "options": [
+      "1700",
+      "153",
+      "323",
+      "170"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This is ten times the result; the difference of multipliers is 10, not 100.\n\nB. Incorrect. 153 is 17×9 only, not the difference.\n\nC. Incorrect. 323 is 17×19 only; the second product must be subtracted.\n\nD. Correct. Factor out 17: 17×(19−9)=17×10=170.",
+    "optionRationales": [
+      "This is ten times the result; the difference of multipliers is 10, not 100.",
+      "153 is 17×9 only, not the difference.",
+      "323 is 17×19 only; the second product must be subtracted.",
+      "Factor out 17: 17×(19−9)=17×10=170."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q04",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Identify an integer that is divisible by twelve by combining divisibility by three and four",
+    "difficulty": "easy",
+    "text": "Which number is divisible by 12?",
+    "options": [
+      "218",
+      "246",
+      "276",
+      "290"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 218 is not divisible by 4 because 18 is not divisible by 4, and its digit sum 11 is not divisible by 3.\n\nB. Incorrect. 246 has digit sum 12, so it is divisible by 3, but its final two digits 46 are not divisible by 4.\n\nC. Correct. 12=3×4 and 3 and 4 share no common factor except 1. The digit sum 2+7+6=15 is divisible by 3, and 76 is divisible by 4. Hence 276÷12=23.\n\nD. Incorrect. 290 has digit sum 11, not divisible by 3, and 90 is not divisible by 4.",
+    "optionRationales": [
+      "218 is not divisible by 4 because 18 is not divisible by 4, and its digit sum 11 is not divisible by 3.",
+      "246 has digit sum 12, so it is divisible by 3, but its final two digits 46 are not divisible by 4.",
+      "12=3×4 and 3 and 4 share no common factor except 1. The digit sum 2+7+6=15 is divisible by 3, and 76 is divisible by 4. Hence 276÷12=23.",
+      "290 has digit sum 11, not divisible by 3, and 90 is not divisible by 4."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Simplify the ratio of two remaining ingredients when a third ingredient is removed without changing either amount",
+    "difficulty": "easy",
+    "text": "A mixture has rice, lentils and barley in the ratio 6:3:1. If the barley is removed without changing the other amounts, what is the ratio of rice to lentils?",
+    "options": [
+      "6:1",
+      "3:2",
+      "1:2",
+      "2:1"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 6:1 compares rice to barley, which is removed.\n\nB. Incorrect. 3:2 does not equal the original rice-to-lentils ratio 6:3.\n\nC. Incorrect. 1:2 reverses the rice-to-lentils ratio.\n\nD. Correct. Removing barley does not change rice or lentils. Their ratio 6:3 simplifies by dividing both by 3, giving 2:1.",
+    "optionRationales": [
+      "6:1 compares rice to barley, which is removed.",
+      "3:2 does not equal the original rice-to-lentils ratio 6:3.",
+      "1:2 reverses the rice-to-lentils ratio.",
+      "Removing barley does not change rice or lentils. Their ratio 6:3 simplifies by dividing both by 3, giving 2:1."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Convert the interval between two fractional capacity marks into a percentage of total capacity",
+    "difficulty": "easy",
+    "text": "A water tank is marked at quarters of its capacity. What percentage of full capacity lies between the 1/4 mark and the 3/4 mark?",
+    "options": [
+      "50%",
+      "25%",
+      "75%",
+      "100%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The interval is 3/4−1/4=2/4=1/2. Convert to percentage: 1/2×100=50%.\n\nB. Incorrect. 25% is the distance between neighboring quarter marks; the given interval covers two such steps.\n\nC. Incorrect. 75% measures the height of the upper mark from zero, not the interval.\n\nD. Incorrect. 100% refers to the entire tank capacity, not the space between the two marks.",
+    "optionRationales": [
+      "The interval is 3/4−1/4=2/4=1/2. Convert to percentage: 1/2×100=50%.",
+      "25% is the distance between neighboring quarter marks; the given interval covers two such steps.",
+      "75% measures the height of the upper mark from zero, not the interval.",
+      "100% refers to the entire tank capacity, not the space between the two marks."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Recover a selling receipt solely from a loss amount stated in rupees rather than a percentage",
+    "difficulty": "easy",
+    "text": "A vendor pays ₹480 for a box of supplies and sells it at a loss of ₹35. What is the selling price?",
+    "options": [
+      "₹515",
+      "₹35",
+      "₹445",
+      "₹480"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹515=480+35 would be a profit, not a loss.\n\nB. Incorrect. ₹35 is the loss, not the final selling price.\n\nC. Correct. Selling price=cost price−loss=480−35=₹445.\n\nD. Incorrect. ₹480 would mean neither profit nor loss.",
+    "optionRationales": [
+      "₹515=480+35 would be a profit, not a loss.",
+      "₹35 is the loss, not the final selling price.",
+      "Selling price=cost price−loss=480−35=₹445.",
+      "₹480 would mean neither profit nor loss."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Determine how much a payment reduces principal after a stated portion is allocated to interest",
+    "difficulty": "easy",
+    "text": "A borrower pays ₹1,250 toward an outstanding loan. The statement specifies ₹250 goes toward interest and the rest reduces principal. By how much does the principal decrease?",
+    "options": [
+      "₹1,250",
+      "₹1,000",
+      "₹250",
+      "₹1,500"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This incorrectly treats the interest portion as principal repayment.\n\nB. Correct. Subtract the interest allocation from the total payment: 1,250−250=₹1,000 toward principal.\n\nC. Incorrect. ₹250 is the interest paid, not the principal reduction.\n\nD. Incorrect. This adds the interest amount instead of separating it from the payment.",
+    "optionRationales": [
+      "This incorrectly treats the interest portion as principal repayment.",
+      "Subtract the interest allocation from the total payment: 1,250−250=₹1,000 toward principal.",
+      "₹250 is the interest paid, not the principal reduction.",
+      "This adds the interest amount instead of separating it from the payment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recover the difference between two observations using their average and one stated observation",
+    "difficulty": "easy",
+    "text": "The average weight of two identical-size parcels is 16 kg. One weighs 13 kg. How much heavier is the other parcel than the first?",
+    "options": [
+      "3 kg",
+      "19 kg",
+      "16 kg",
+      "6 kg"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 3 kg is the gap between the first weight and the average, not the gap between both weights.\n\nB. Incorrect. 19 kg is the second parcel's weight, not the difference.\n\nC. Incorrect. 16 kg is their average weight.\n\nD. Correct. Total weight=2×16=32 kg. Other parcel=32−13=19 kg. Difference=19−13=6 kg.",
+    "optionRationales": [
+      "3 kg is the gap between the first weight and the average, not the gap between both weights.",
+      "19 kg is the second parcel's weight, not the difference.",
+      "16 kg is their average weight.",
+      "Total weight=2×16=32 kg. Other parcel=32−13=19 kg. Difference=19−13=6 kg."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Convert a journey duration in minutes and seconds into seconds before applying a per-second speed",
+    "difficulty": "easy",
+    "text": "A runner maintains 4 metres per second for 2 minutes 15 seconds. How far does the runner travel?",
+    "options": [
+      "540 m",
+      "480 m",
+      "860 m",
+      "60 m"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 2 minutes=120 seconds. Total duration=120+15=135 seconds. Distance=speed×time=4×135=540 m.\n\nB. Incorrect. 480 m uses only the 120 seconds and ignores the extra 15 seconds.\n\nC. Incorrect. 860 m treats 2 minutes 15 seconds as 215 seconds, but one minute has 60 seconds.\n\nD. Incorrect. 60 m uses only the final 15 seconds.",
+    "optionRationales": [
+      "2 minutes=120 seconds. Total duration=120+15=135 seconds. Distance=speed×time=4×135=540 m.",
+      "480 m uses only the 120 seconds and ignores the extra 15 seconds.",
+      "860 m treats 2 minutes 15 seconds as 215 seconds, but one minute has 60 seconds.",
+      "60 m uses only the final 15 seconds."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find the output shortfall when a target quantity is compared with a constant daily production schedule",
+    "difficulty": "easy",
+    "text": "A worker makes 18 items each day for 6 days. The target is 120 items. How many more items are needed?",
+    "options": [
+      "12",
+      "18",
+      "102",
+      "108"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Production=18×6=108 items. Shortfall=120−108=12 items.\n\nB. Incorrect. 18 is one day's production, not the shortfall.\n\nC. Incorrect. 102 subtracts one day of work from 120, ignoring five other days.\n\nD. Incorrect. 108 is the total produced, not the additional number required.",
+    "optionRationales": [
+      "Production=18×6=108 items. Shortfall=120−108=12 items.",
+      "18 is one day's production, not the shortfall.",
+      "102 subtracts one day of work from 120, ignoring five other days.",
+      "108 is the total produced, not the additional number required."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q12",
+    "chapterId": "quant-mensuration",
+    "topicId": "volume-units",
+    "objective": "Convert litres and cubic centimetres to a common unit and express a remaining container volume",
+    "difficulty": "easy",
+    "text": "A measuring jug contains 2 L. If 300 cm³ is poured out, how many cubic centimetres remain? Use 1 L=1,000 cm³.",
+    "options": [
+      "300",
+      "2,300",
+      "1,700",
+      "700"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 300 cm³ is the quantity removed, not the amount remaining.\n\nB. Incorrect. 2,300 cm³ adds the removed quantity instead of subtracting it.\n\nC. Correct. 2 L=2×1,000=2,000 cm³. Remaining volume=2,000−300=1,700 cm³.\n\nD. Incorrect. 700 cm³ would be the amount left if the initial volume were one litre rather than two.",
+    "optionRationales": [
+      "300 cm³ is the quantity removed, not the amount remaining.",
+      "2,300 cm³ adds the removed quantity instead of subtracting it.",
+      "2 L=2×1,000=2,000 cm³. Remaining volume=2,000−300=1,700 cm³.",
+      "700 cm³ would be the amount left if the initial volume were one litre rather than two."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q13",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Divide one terminating decimal by another by shifting both decimal points equally",
+    "difficulty": "medium",
+    "text": "Evaluate 3.36 ÷ 0.12.",
+    "options": [
+      "2.8",
+      "28",
+      "0.28",
+      "280"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 2.8×0.12=0.336, only one tenth of 3.36.\n\nB. Correct. Multiply both dividend and divisor by 100 to remove the decimal in the divisor: 3.36÷0.12=336÷12=28.\n\nC. Incorrect. 0.28×0.12=0.0336, one hundredth of 3.36.\n\nD. Incorrect. 280×0.12=33.6, ten times the required dividend.",
+    "optionRationales": [
+      "2.8×0.12=0.336, only one tenth of 3.36.",
+      "Multiply both dividend and divisor by 100 to remove the decimal in the divisor: 3.36÷0.12=336÷12=28.",
+      "0.28×0.12=0.0336, one hundredth of 3.36.",
+      "280×0.12=33.6, ten times the required dividend."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Compute a percentage from the remaining unspent amount after one stated share is spent as a percentage",
+    "difficulty": "medium",
+    "text": "A person has ₹2,400 and spends 35% of it. They then donate ₹300 from the unspent amount. What percentage of the original ₹2,400 is now left?",
+    "options": [
+      "65%",
+      "52.5%",
+      "12.5%",
+      "47.5%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 65% is the amount remaining after the first expenditure, before the donation.\n\nB. Correct. First spending=2,400×35/100=₹840. Remaining after spending=₹1,560. After donation=1,560−300=₹1,260. Percentage left=1,260÷2,400×100=52.5%.\n\nC. Incorrect. 12.5% is the donation alone as a percentage of the original amount, not the final remaining amount.\n\nD. Incorrect. 47.5% is the total portion spent and donated together, not what remains.",
+    "optionRationales": [
+      "65% is the amount remaining after the first expenditure, before the donation.",
+      "First spending=2,400×35/100=₹840. Remaining after spending=₹1,560. After donation=1,560−300=₹1,260. Percentage left=1,260÷2,400×100=52.5%.",
+      "12.5% is the donation alone as a percentage of the original amount, not the final remaining amount.",
+      "47.5% is the total portion spent and donated together, not what remains."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Infer the ratio of two invested principals when both different interest amounts and different investment durations are specified",
+    "difficulty": "medium",
+    "text": "Under simple interest at the same annual rate, investment A earns ₹360 in 2 years and investment B earns ₹600 in 3 years. What is the ratio of their principals, A:B?",
+    "options": [
+      "3:5",
+      "5:9",
+      "9:10",
+      "10:9"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3:5 is the ratio of interest amounts 360:600, ignoring the different durations.\n\nB. Incorrect. 5:9 does not follow from the interest earned per year.\n\nC. Correct. At the same rate, principal is proportional to interest divided by time. A contributes 360÷2=180 rate-units and B contributes 600÷3=200. Ratio=180:200=9:10.\n\nD. Incorrect. 10:9 reverses the required principal ratio A:B.",
+    "optionRationales": [
+      "3:5 is the ratio of interest amounts 360:600, ignoring the different durations.",
+      "5:9 does not follow from the interest earned per year.",
+      "At the same rate, principal is proportional to interest divided by time. A contributes 360÷2=180 rate-units and B contributes 600÷3=200. Ratio=180:200=9:10.",
+      "10:9 reverses the required principal ratio A:B."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q16",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Recover the equal-area square side from the length and breadth of a rectangular plot",
+    "difficulty": "medium",
+    "text": "A rectangular plot is 18 m long and 8 m wide. A square plot has exactly the same area. What is the length of one side of the square?",
+    "options": [
+      "13 m",
+      "26 m",
+      "144 m",
+      "12 m"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 13 is the arithmetic mean of the rectangle’s length and width, which does not give an equal-area square (13²=169 m²).\n\nB. Incorrect. 26 is half the rectangle’s perimeter, not the square edge.\n\nC. Incorrect. 144 is the common area in square metres, not the side length in metres.\n\nD. Correct. Rectangle area=18×8=144 m². If the square side is s, s²=144. Since length is positive, s=√144=12 m.",
+    "optionRationales": [
+      "13 is the arithmetic mean of the rectangle’s length and width, which does not give an equal-area square (13²=169 m²).",
+      "26 is half the rectangle’s perimeter, not the square edge.",
+      "144 is the common area in square metres, not the side length in metres.",
+      "Rectangle area=18×8=144 m². If the square side is s, s²=144. Since length is positive, s=√144=12 m."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recover the mean after applying the same proportional calibration and fixed offset to every recorded observation",
+    "difficulty": "medium",
+    "text": "Three temperature readings from a faulty instrument have mean 24 units. The correct value of every individual reading equals twice that reading minus 5 units. What is the mean of the three corrected readings?",
+    "options": [
+      "48",
+      "38",
+      "43",
+      "19"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 48=2×24 accounts for the multiplier but ignores the deduction of 5 from each reading.\n\nB. Incorrect. 38 subtracts 10 after doubling the mean. The rule subtracts 5 after doubling each reading, not before.\n\nC. Correct. The original total=3×24=72. Corrected total=2×72−3×5=144−15=129. Corrected mean=129÷3=43 units. Shortcut: 2×24−5=43.\n\nD. Incorrect. 19 subtracts 5 but omits the doubling.",
+    "optionRationales": [
+      "48=2×24 accounts for the multiplier but ignores the deduction of 5 from each reading.",
+      "38 subtracts 10 after doubling the mean. The rule subtracts 5 after doubling each reading, not before.",
+      "The original total=3×24=72. Corrected total=2×72−3×5=144−15=129. Corrected mean=129÷3=43 units. Shortcut: 2×24−5=43.",
+      "19 subtracts 5 but omits the doubling."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q18",
+    "chapterId": "quant-mensuration",
+    "topicId": "rectangular-surfaces",
+    "objective": "Recover the area of a rectangular sheet after cutting an internal rectangular window and account for both sides if painting both",
+    "difficulty": "medium",
+    "text": "A rectangular board measures 80 cm by 50 cm. A rectangular opening 20 cm by 15 cm is cut completely through it. Ignoring the thin edges, what is the total area of the remaining front and back surfaces?",
+    "options": [
+      "7,400 cm²",
+      "3,700 cm²",
+      "8,000 cm²",
+      "7,700 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. One full face=80×50=4,000 cm²; opening=20×15=300 cm². Remaining one face=3,700 cm². Both faces=2×3,700=7,400 cm².\n\nB. Incorrect. This counts only the front face, not both front and back.\n\nC. Incorrect. This doubles the original 4,000 cm² but does not subtract the opening.\n\nD. Incorrect. This subtracts the opening from only one face (8,000−300), but it passes through both faces.",
+    "optionRationales": [
+      "One full face=80×50=4,000 cm²; opening=20×15=300 cm². Remaining one face=3,700 cm². Both faces=2×3,700=7,400 cm².",
+      "This counts only the front face, not both front and back.",
+      "This doubles the original 4,000 cm² but does not subtract the opening.",
+      "This subtracts the opening from only one face (8,000−300), but it passes through both faces."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compare interest costs when a lender demands a fixed upfront fee and another demands only a higher annual simple-interest rate",
+    "difficulty": "difficult",
+    "text": "For a ₹20,000 loan over 9 months, lender A charges 8% annual simple interest plus a fixed ₹250 processing fee. Lender B charges 10% annual simple interest with no fee. Ignoring other charges, how much less does the cheaper loan cost?",
+    "options": [
+      "₹300",
+      "₹50",
+      "₹250",
+      "₹150"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹300 is the difference in interest before A’s fee is counted.\n\nB. Correct. Time=9/12=0.75 year. A interest=20,000×8/100×0.75=₹1,200; total cost=₹1,450. B interest=20,000×10/100×0.75=₹1,500. A is cheaper by ₹50.\n\nC. Incorrect. ₹250 is the fee, not the difference between full loan costs.\n\nD. Incorrect. ₹150 is not the difference after calculating both actual interest amounts and including the fee.",
+    "optionRationales": [
+      "₹300 is the difference in interest before A’s fee is counted.",
+      "Time=9/12=0.75 year. A interest=20,000×8/100×0.75=₹1,200; total cost=₹1,450. B interest=20,000×10/100×0.75=₹1,500. A is cheaper by ₹50.",
+      "₹250 is the fee, not the difference between full loan costs.",
+      "₹150 is not the difference after calculating both actual interest amounts and including the fee."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  },
+  {
+    "id": "ssc:gd-2026-m01-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find work completion after a single fixed partial-work inspection rejection and a revised remaining production rate",
+    "difficulty": "difficult",
+    "text": "A workshop must deliver 300 acceptable units. It produces 30 units daily for 5 days, but inspection rejects 20 of those units. It then produces 34 acceptable units daily, with no further rejects. How many days in total does the workshop need?",
+    "options": [
+      "9",
+      "8",
+      "11",
+      "10"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. After five days, 130 units are acceptable. Four more days produce 136, so only 266 units would be acceptable, still 34 short.\n\nB. Incorrect. Three more days make 102 acceptable units; total accepted is only 232.\n\nC. Incorrect. Six extra days would give 204 new units, beyond the required 170; only five are needed.\n\nD. Correct. First output=30×5=150; accepted=150−20=130. Remaining=300−130=170. Extra days=170÷34=5. Total time=5+5=10 days.",
+    "optionRationales": [
+      "After five days, 130 units are acceptable. Four more days produce 136, so only 266 units would be acceptable, still 34 short.",
+      "Three more days make 102 acceptable units; total accepted is only 232.",
+      "Six extra days would give 204 new units, beyond the required 170; only five are needed.",
+      "First output=30×5=150; accepted=150−20=130. Remaining=300−130=170. Extra days=170÷34=5. Total time=5+5=10 days."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original preparation question, not PYQ. Syllabus scope: SSC GD Constable 2026 notice §12.1.11 Elementary Mathematics, p16–17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=17. Author checked; independent review pending."
+    },
+    "examProfiles": [
+      "gd-2026-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "gd-2026-cbe-mock-01"
+  }
+]
