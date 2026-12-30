@@ -238,7 +238,94 @@ def indexed_bank():
     from priority import eligible
     return {q.id:q for q in bank() if eligible(q) and q.difficulty=="Easy"}
 
+@lru_cache(maxsize=1)
+def reel_bank():
+    from priority import eligible
+    return {q.id:q for q in bank() if eligible(q) and q.difficulty in ("Easy","Medium")}
+
+def _quiz_words(text):
+    return re.sub(r"\W+"," ",text.casefold()).strip()
+
+@lru_cache(maxsize=4096)
+def _quiz_revealed(q):
+    return " "+_quiz_words(" ".join((q.topic,q.stem,*q.options,q.explanation,q.tip,*q.calculation)))+" "
+
+def quiz_pair_distinct(first,second):
+    if (first.id==second.id or first.fingerprint==second.fingerprint
+            or first.topic==second.topic or first.subject!=second.subject):
+        return False
+    # Even an answer printed in Q1's options or worked calculation can
+    # compromise the unanswered challenge. Recheck after Gemini rewording.
+    answer=_quiz_words(second.correct)
+    return bool(answer) and (" "+answer+" ") not in _quiz_revealed(first)
+
+def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=None):
+    """Fresh-first distinct topic pair. Scheduled only: labelled cooldown revision.
+    Manual quiz never revisits an anchor. No changes to the original source IDs.
+    """
+    from collections import Counter
+    from priority import TOPICS
+    from renewable import candidates, variant, KEY_TOPICS
+    base=reel_bank()
+    rng=random.Random("exams-quiz-pair-v1:"+str(manual_key or f"{day.isoformat()}-{hour}"))
+    used=set(used);prior=set(prior_stems);history=history or {}
+    subject=None if manual_key else subject_for(hour,day)
+    consumed=Counter()
+    for qid in used:
+        original=original_id(qid)
+        if original in base:consumed[base[original].topic]+=1
+        elif original.startswith("renew-"):
+            topic=KEY_TOPICS.get(original.split("-")[1])
+            if topic:consumed[topic]+=1
+    # Prefer Easy; occasionally permit a reviewed Medium Q1 when available.
+    medium_first=rng.randrange(5)==0
+    groups={}
+    for topic,(section,weight,_) in TOPICS.items():
+        if subject is not None and section!=subject:continue
+        fresh=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in prior]
+        if not any(q.difficulty=="Easy" for q in fresh):
+            if manual_key:
+                from renewable import TOPIC_KEYS
+                generated=[variant(topic,rng) for _ in range(18)] if topic in TOPIC_KEYS else []
+            else:
+                generated=candidates(topic,day,hour)
+            fresh.extend(q for q in generated if q.id not in used and q.fingerprint not in prior)
+        rng.shuffle(fresh)
+        # Limit pair combinations without biasing a particular answer position.
+        pool=[];seen_id=set();seen_stem=set()
+        for difficulty in ("Easy","Medium"):
+            selected=[q for q in fresh if q.difficulty==difficulty]
+            for q in selected:
+                if q.id not in seen_id and q.fingerprint not in seen_stem:
+                    pool.append(q);seen_id.add(q.id);seen_stem.add(q.fingerprint)
+                    if sum(x.difficulty==difficulty for x in pool)>=4:break
+        if not manual_key and not pool:
+            old=[q for q in base.values() if q.topic==topic and q.id in history
+                 and (day-history[q.id]).days>=REVISION_COOLDOWN
+                 and "revision--"+q.id+"--"+day.isoformat() not in used]
+            old.sort(key=lambda q:(history[q.id],q.id))
+            pool=[replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id) for q in old[:4]]
+        if pool:groups[topic]=pool
+    # Two different topics teach different objectives and prevent the reveal
+    # from directly supplying Q2's answer. Both are from one actual exam subject.
+    pairs=[]
+    for topic,items in groups.items():
+        for other,others in groups.items():
+            if other==topic or TOPICS[topic][0]!=TOPICS[other][0]:continue
+            for a in items:
+                for b in others:
+                    if not quiz_pair_distinct(a,b):continue
+                    score=(int(bool(a.revision_of))+int(bool(b.revision_of)),int(b.difficulty!="Easy"),
+                           int((a.difficulty=="Medium")!=medium_first),
+                           consumed[topic]/TOPICS[topic][1]+consumed[other]/TOPICS[other][1])
+                    pairs.append((score,a,b))
+    if not pairs:raise RuntimeError("No distinct fresh or explicitly cooldown-eligible reviewed quiz pair.")
+    least=min(x[0] for x in pairs)
+    _,a,b=rng.choice([x for x in pairs if x[0]==least])
+    return [a,b]
+
 def choose(hour,day,used,prior_stems=(),history=None):
+    if SLOTS[hour]=="mcq_reel":return choose_quiz_pair(day,used,prior_stems,history,hour=hour)
     from collections import Counter
     from priority import TOPICS
     from renewable import candidates, KEY_TOPICS

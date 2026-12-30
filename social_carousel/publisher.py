@@ -352,15 +352,25 @@ def choose(bank,ledger,h,day,initial=None,verified=False,reserved=()):
     return chosen,slides
 
 def caption(questions,slot):
+    from nursing_copy import answered_question,does_not_disclose,MAX_CAPTION
     subjects=" / ".join(dict.fromkeys(q.subject for q in questions))
     provenance="\n".join(f"Q{i} ({q.difficulty}): {q.exam}" + (" (independent source-based adaptation)" if q.label.endswith('Source-based') else " (recall-based adaptation)" if q.label.endswith('Recall-based') else " (original exam-pattern practice; not a PYQ)") for i,q in enumerate(questions,1))
-    return (f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
-            "Two MCQs with answers, plus an easy bonus challenge! Swipe to revise, then solve Q3.\n\n"+provenance+
-            "\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
-            f"💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow {nursing.handle()}.\n"
-            f"Practise more for FREE: {nursing.URL} (link in bio)\n"
-            "Telegram: https://t.me/sarkaripenursing\n\n"
-            "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
+    lead=(f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
+          "Two MCQs with answers, plus an easy bonus challenge! Swipe to revise, then solve Q3.\n\n")
+    tail=(provenance+"\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
+          +f"💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Save this for your next revision; follow {nursing.handle()} for free daily nursing practice.\n"
+          +f"Practise more for FREE: {nursing.URL} (link in bio)\n"
+          +"Telegram: https://t.me/sarkaripenursing\n\n"
+          +"#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
+    # Include full reviewed Q1/Q2 explanations. Optional details may be omitted
+    # only in whole blocks to preserve clinical meaning, caption bounds and Q3.
+    for contrast,tip,links in ((True,True,True),(False,True,True),(False,True,False),(False,False,False)):
+        blocks=[answered_question(q,i,include_sources=links,contrast=contrast,tip=tip) for i,q in enumerate(questions[:2],1)]
+        if len(questions)>2:
+            blocks=[block for block in blocks if does_not_disclose(block,questions[2])]
+        result=lead+("\n\n".join(blocks)+"\n\n" if blocks else "")+tail
+        if len(result)<=MAX_CAPTION:return result
+    raise RuntimeError("Full reviewed MCQ caption exceeds Instagram limit.")
 
 def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
     """Offline validation of retained historical quiz/PYQ/image templates; never scheduled."""

@@ -208,10 +208,13 @@ def render_lesson(lesson):
     return slides
 
 def lesson_caption(lesson):
-    return (f"🩺 Nursing concept revision | {lesson['topic']}\n\n"
-            "Five simple visual steps to understand this topic. No quiz today in this lesson. "
-            f"Comment one key point about {lesson['topic']} you learned. Save it for revision and share with a study friend.\n\n"
-            f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-            f"Free practice and mock tests: {nursing.URL} (link in bio). Follow {nursing.handle()}.\n"
-            "Telegram: https://t.me/sarkaripenursing\n\n"
-            "#NORCET #StaffNurse #NursingConcepts " + nursing.HASHTAG)
+    from nursing_copy import with_teaching_points
+    lead=(f"🩺 Nursing concept revision | {lesson['topic']}\n\n"
+          "Five simple visual steps to understand this topic. No quiz today in this lesson. "
+          f"Comment one key point about {lesson['topic']} you learned.")
+    tail=(f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
+          f"Save this for your next revision; follow {nursing.handle()} for free daily nursing practice.\n"
+          f"Free practice and mock tests: {nursing.URL} (link in bio).\n"
+          "Telegram: https://t.me/sarkaripenursing\n\n"
+          "#NORCET #StaffNurse #NursingConcepts " + nursing.HASHTAG)
+    return with_teaching_points(lead,lesson,tail)

@@ -8,7 +8,7 @@ from unittest.mock import Mock
 from urllib.error import HTTPError
 import publish
 from ai import ExamsGemini, Diagnostic, prepare, CHECKS, PRIMARY, LITE, LITE_REVIEW
-from bank import bank, choose, SLOTS, REVISION_COOLDOWN, original_id, history_dates, subject_for
+from bank import bank, choose, SLOTS, REVISION_COOLDOWN, original_id, history_dates, subject_for, indexed_bank, choose_quiz_pair, quiz_pair_distinct
 from renewable import candidates, TOPIC_KEYS
 from priority import eligible
 
@@ -67,7 +67,24 @@ class RenewalTests(unittest.TestCase):
             self.assertTrue(all(eligible(q) and q.difficulty=="Easy" and len(set(q.options))==4 for q in qs))
             self.assertEqual(len(publish.renderer_for(6)(qs)),6)
             self.assertEqual(publish.renderer_for(10)(qs[:1]).seconds,56)
-            self.assertEqual(publish.renderer_for(18)(qs[:2]).seconds,51)
+            other=next(q for q in indexed_bank().values() if quiz_pair_distinct(qs[0],q))
+            self.assertEqual(publish.renderer_for(18)([qs[0],other]).seconds,53)
+
+    def test_quiz_pair_fresh_preference_and_difficulty(self):
+        used=set();stems=set();medium=0
+        for offset in range(60):
+            day=self.day+dt.timedelta(days=offset)
+            qs=choose(18,day,used,stems)
+            self.assertEqual(qs,choose(18,day,used,stems))
+            self.assertNotEqual(qs[0].topic,qs[1].topic)
+            self.assertEqual(qs[0].subject,qs[1].subject)
+            self.assertTrue(quiz_pair_distinct(qs[0],qs[1]))
+            self.assertFalse(any(q.revision_of for q in qs))
+            self.assertTrue(all(q.id not in used and q.fingerprint not in stems for q in qs))
+            medium+=sum(q.difficulty=="Medium" for q in qs)
+            used.update(q.id for q in qs);stems.update(q.fingerprint for q in qs)
+        self.assertGreater(medium,0)
+        self.assertLess(medium,20)
 
     def test_revision_labels_and_history_compatibility(self):
         from render import caption
@@ -92,11 +109,12 @@ class RenewalTests(unittest.TestCase):
             for hour,kind in SLOTS.items():
                 qs=choose(hour,day,used,stems,seen)
                 self.assertEqual(len(qs),{"carousel":3,"concept_reel":1,"mcq_reel":2}[kind])
-                self.assertEqual(len({q.topic for q in qs}),1)
+                self.assertEqual(len({q.topic for q in qs}),2 if kind=="mcq_reel" else 1)
+                self.assertEqual(len({q.subject for q in qs}),1)
                 self.assertNotIn(qs[0].subject,subjects);subjects.add(qs[0].subject)
                 for q in qs:
                     self.assertNotIn(q.id,used)
-                    self.assertTrue(eligible(q) and q.difficulty=="Easy")
+                    self.assertTrue(eligible(q) and q.difficulty in (("Easy","Medium") if kind=="mcq_reel" else ("Easy",)))
                     if q.revision_of:
                         self.assertGreaterEqual((day-seen[q.revision_of]).days,REVISION_COOLDOWN)
                         revision+=1
