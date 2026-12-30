@@ -452,7 +452,8 @@ def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
     if day.toordinal()%3==0:
         # A corrupt source/asset must fail closed. Only genuine exhaustion may
         # fall back to non-image reviewed practice.
-        items=load_images(root)
+        items=[candidate for candidate in load_images(root)
+               if candidate.question.id not in protected and candidate.question.stem_hash not in hashes]
         # Rotate the initial reviewed subject as well as the date; the original
         # selector still checks every exact used ID, stem and asset pin.
         if items:
@@ -493,7 +494,7 @@ def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
         with_links=cap+"\nSources:\n"+links
         if len(with_links)<=MAX_CAPTION and does_not_disclose(with_links,challenge): cap=with_links
         early=" ".join(" ".join((q.stem,*q.options,q.explanation,q.tip,q.subject)) for q in (q1,q2))
-        if len(cap)<=MAX_CAPTION and does_not_disclose(cap,challenge) and does_not_disclose(early,challenge): break
+        if len(cap)<=MAX_CAPTION and does_not_disclose(cap,challenge) and does_not_disclose(early,challenge) and does_not_disclose(challenge.subject,challenge): break
         practice=[q for q in practice if q.id!=challenge.id]
     else:
         raise RuntimeError("No distinct non-disclosed original MCQ challenge with a readable caption.")
@@ -504,7 +505,12 @@ def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
     if item: metadata.update(image_id=item.question.id,image_asset=item.asset.as_posix(),image_asset_blob=item.asset_blob)
     if len(slides)!=theme.SLIDE_COUNT or any(im.size!=(1080,1350) for im in slides):
         raise RuntimeError("Invalid reviewed MCQ carousel dimensions.")
-    return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
+    # Public preview evidence is intentionally separate from private ledger
+    # metadata. The unanswered item's semantic ID, options/key, rationale and
+    # source path can disclose its answer even without the letter.
+    public_evidence=[q.__dict__ for q in chosen[:2]]
+    public_evidence.append({"role":"unanswered-challenge","stem_hash":chosen[2].stem_hash})
+    return chosen,slides,cap,metadata,public_evidence
 
 
 def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False,standalone=False):

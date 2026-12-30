@@ -4,6 +4,7 @@ from datetime import date,timedelta
 from unittest.mock import patch
 from collections import Counter
 from copy import deepcopy
+from dataclasses import replace
 from publisher import prepare_scheduled_mcq_carousel,load_bank,fresh_state, prepare_legacy_slot as prepare_slot, remember_questions, near_duplicate, historical_stems
 from image_questions import image_topic,load_images, choose_image, render_image_question, validate_svg
 from verified_pyq import load_verified, full_posts, verified_evidence
@@ -47,6 +48,9 @@ class SlotContentTests(unittest.TestCase):
         self.assertTrue(does_not_disclose(meta["topic"],chosen[0]))
         self.assertTrue(does_not_disclose(cap,chosen[2]))
         self.assertTrue(all(q.id not in future_pair_ids(state) for q in chosen))
+        self.assertTrue(does_not_disclose(chosen[2].subject,chosen[2]))
+        self.assertEqual(evidence[:2],[q.__dict__ for q in chosen[:2]])
+        self.assertEqual(evidence[2],{"role":"unanswered-challenge","stem_hash":chosen[2].stem_hash})
         self.assertIn("Comment your answer to Q3",cap)
         self.assertLessEqual(len(cap),2200)
         state["slots"][day.isoformat()+"-13"]=meta
@@ -61,6 +65,24 @@ class SlotContentTests(unittest.TestCase):
         with patch("publisher.load_images",side_effect=RuntimeError("Unapproved source identity")):
             with self.assertRaisesRegex(RuntimeError,"Unapproved source identity"):
                 prepare_scheduled_mcq_carousel(bank,state,day,ROOT)
+        # An image may be absent from the ordinary question bank: exact
+        # reserved identity and hash must still block its selection.
+        candidates=load_images(ROOT)[:2]
+        held=fresh_state()
+        held["slots"]["held-id"]={"paired_question_id":candidates[0].question.id}
+        held["slots"]["held-hash"]={"paired_stem_hash":candidates[1].question.stem_hash}
+        with patch("publisher.load_images",return_value=candidates):
+            result=prepare_scheduled_mcq_carousel(bank,held,day,ROOT)
+            self.assertEqual(result[3]["content_mode"],"practice")
+            self.assertTrue({x.question.id for x in candidates}.isdisjoint(result[3]["questions"]))
+        # A direct answer in the Q3 subject/header is a disclosure even
+        # when neither the earlier explanations nor caption mention it.
+        q3=chosen[2]
+        leaked=replace(q3,subject=q3.options["ABCD".index(q3.letter)])
+        with patch("publisher.choose",side_effect=[([*chosen[:2],leaked],slides),(chosen,slides)]) as pick:
+            checked=prepare_scheduled_mcq_carousel(bank,fresh_state(),day,ROOT)
+            self.assertEqual(pick.call_count,2)
+            self.assertEqual(checked[0][2],q3)
         for item in load_images(ROOT):
             self.assertTrue(does_not_disclose(image_topic(item),item.question))
 
