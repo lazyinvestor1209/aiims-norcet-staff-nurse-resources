@@ -1,0 +1,102 @@
+{
+  "candidate": "evidence/nursing/2026-12-30/norcet-mains-mock013-fresh32-candidate.md",
+  "reviewed": false,
+  "active": false,
+  "sourceBaseline": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "existingActiveMockStems": 1760,
+  "previousApprovedCandidateM012": 160,
+  "currentProvisionalReuseM013": 128,
+  "priorMockAndProvisionalStems": 2048,
+  "exactNormalizedMockAndProvisionalStemCollisions": 0,
+  "exactNormalizedCandidateStems": 32,
+  "difficulty": {
+    "Easy": 12,
+    "Medium": 12,
+    "Difficult": 8
+  },
+  "keys": {
+    "C": 8,
+    "A": 8,
+    "D": 8,
+    "B": 8
+  },
+  "blocks": [
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "C": 2,
+        "A": 2,
+        "D": 2,
+        "B": 2
+      }
+    },
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "B": 2,
+        "C": 2,
+        "A": 2,
+        "D": 2
+      }
+    },
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "D": 2,
+        "A": 2,
+        "B": 2,
+        "C": 2
+      }
+    },
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "B": 2,
+        "D": 2,
+        "A": 2,
+        "C": 2
+      }
+    }
+  ],
+  "chapters": [
+    "Cardiovascular-System",
+    "Child-Health-Nursing",
+    "Communicable-and-Tropical-Diseases",
+    "Endocrine-System",
+    "Eye-and-ENT-Nursing",
+    "Fluids-Electrolytes-and-Acid-Base",
+    "Gynecological-and-Reproductive-Nursing",
+    "Hematology-and-Blood-Disorders",
+    "Infection-Control-and-Microbiology",
+    "Mental-Health-Nursing",
+    "Musculoskeletal-System",
+    "Neonatal-Nursing",
+    "Nervous-System",
+    "Neurological-System",
+    "Nursing-Management-and-Education",
+    "Oncology-and-Palliative-Care",
+    "Renal-and-Urinary-System",
+    "Respiratory-System"
+  ],
+  "questionCount": 32,
+  "optionRationales": 128,
+  "distinctSources": 32,
+  "reviewGate": "Independent clinical and source verification, active chapter practice corpus semantic and exact deduplication and final M013 reuse candidate check. No reviewed=true or release until passed.",
+  "revision": 1
+}
