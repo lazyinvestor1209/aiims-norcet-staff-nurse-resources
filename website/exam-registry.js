@@ -137,6 +137,22 @@
   const retry=d.createElement('button');retry.type='button';retry.className='studio-action';retry.textContent='Try again';retry.onclick=()=>global.location.reload();
   panel.replaceChildren(message,retry);
  }
+ // Discover the small public inventory while the parser proceeds to styles
+ // and deferred scripts, only on the final Home shell. The presence of any
+ // saved answer ledger, routine or completion record conservatively opts out.
+ // The real loader still rechecks exact learner state before installing data.
+ let earlyHomeInventory=null;
+ function startHomeInventory(entry,selection){
+  if(earlyHomeInventory||selection.view!=='home'||global.document.readyState!=='loading'||typeof global.fetch!=='function')return;
+  if(!((entry==='nursing'&&selection.id==='nursing')||(entry==='shared'&&selection.id==='all')))return;
+  try{
+   const store=global.localStorage;
+   if(store.getItem('nursing-routine-v1')!==null||store.getItem('nursing-completion-v1')!==null)return;
+   for(let i=0;i<store.length;i++)if(store.key(i)?.startsWith('nursing-study-answer-v1:'))return;
+   // Attach the failure handler now, before deferred consumers are installed.
+   earlyHomeInventory=global.fetch('./study-home-metrics.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  }catch{} // Storage unavailable: leave the existing on-demand path untouched.
+ }
  function boot(entry){
   const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;
   holdStartup();
@@ -162,7 +178,7 @@
     if(p.has('build'))destination.searchParams.set('build',p.get('build'));
    }
    global.location.replace(destination.href);
-  }
+  }else startHomeInventory(entry,selection);
   return selection;
  }
  function mountSwitcher(id){
@@ -189,5 +205,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,displayOrder,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);
