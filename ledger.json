@@ -248,6 +248,30 @@
       "stems": [],
       "topic": "How the ear hears"
     },
+    "2026-12-30-18": {
+      "caption": "\ud83e\ude7a Evening nursing revision | Preventing patient falls\n\nFive key concepts with practical nursing examples and short memory cues. Comment one key point about Preventing patient falls that you will remember.\n\n1. Assess individual risk: Check each person's fall risk, rather than judging risk by age alone. Remember: Individual risks need individual care.\n2. Recognize common risks: Weakness, sedating medicines and unfamiliar surroundings may increase fall risk. Remember: Look beyond mobility alone.\n3. Make a personal plan: Select prevention measures that match the patient's actual risks. Remember: Match the plan to the risks.\n4. Make help accessible: Keep help accessible and follow the person's care plan for mobility support. Remember: Help should be within reach.\n5. Reassess and communicate: Review the plan when condition or medicines change, and communicate with the patient and team. Remember: Recheck when risks change.\n\nEducational source: AHRQ\nhttps://www.ahrq.gov/sites/default/files/publications2/files/fallpxtoolkit-update.pdf#page=47\n\nSave this for your next revision; follow @justmockai.nursing for free daily nursing practice.\nFree nursing practice: https://www.justmockai.com/ (link in bio).\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingRevision #JustMockAINursing",
+      "concept_id": "concept-fall-risk-tailored-plan-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite"
+      },
+      "content_mode": "revision",
+      "evidence": [
+        {
+          "links": [
+            "https://www.ahrq.gov/sites/default/files/publications2/files/fallpxtoolkit-update.pdf#page=47"
+          ],
+          "source": "AHRQ"
+        }
+      ],
+      "permalink_verified": false,
+      "questions": [],
+      "revision_id": "concept-fall-risk-tailored-plan-v1",
+      "status": "reserved",
+      "stems": [],
+      "topic": "Preventing patient falls"
+    },
     "manual-carousel-2026-12-29": {
       "caption": "\ud83e\ude7a Nursing visual concept | Layers of the skin\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NCI SEER\nhttps://training.seer.cancer.gov/melanoma/anatomy/layers.html\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
       "concept_id": "visual-skin-layers-v1",
