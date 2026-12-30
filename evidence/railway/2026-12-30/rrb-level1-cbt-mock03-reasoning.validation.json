@@ -22,5 +22,6 @@
     "https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31"
   ],
   "notes": "Exact normalized comparisons retain symbol-sensitive option equality; checked semantic objectives including replacement of blocked-cell route overlap.",
-  "sha256": "02c5d79455acba4f2cc455a93ebb28ffc571414a0d2b12058fa0839fbd811c45"
+  "sha256": "d0167cd0329bfea92234cdebb01e12629742dff8dc394994a752cb53de774850",
+  "revision": "Peer semantic holds R06 endpoint repetition and R19 repeated +2 wrap replaced with distinct three-arm junction classification and varying multiplication/fixed subtraction series; other28 exact. Independent final pending."
 }

@@ -257,23 +257,23 @@
   {
     "id": "rrb:level1-cbt-m03-r06",
     "chapterId": "reasoning-logical",
-    "topicId": "visual-discrimination",
-    "objective": "Recognise a row with three distinct initial symbols and a final repetition of the first",
+    "topicId": "figural-classification",
+    "objective": "Identify a line-junction symbol with exactly three arms meeting at a single point",
     "difficulty": "easy",
-    "text": "Which row begins with three different symbols and ends by repeating the first symbol?",
+    "text": "Which symbol shows exactly three straight arms meeting at one common junction?",
     "options": [
-      "● ● ■ ●",
-      "▲ ■ ▲ ▲",
-      "○ ▲ ■ ○",
-      "■ ○ ▲ ○"
+      "┐",
+      "┼",
+      "┬",
+      "—"
     ],
     "optionRationales": [
-      "The first two symbols are the same, so the first three are not different.",
-      "The first and third symbols are both ▲, violating distinctness.",
-      "The first three ○, ▲, ■ are different, and the last ○ repeats the first.",
-      "The first three are different, but the last ○ repeats the second symbol rather than the first."
+      "┐ has two arms that meet at a corner, not three.",
+      "┼ has four arms meeting at the central point.",
+      "┬ has a horizontal arm to the left, one to the right and a vertical arm down. All three meet at one point.",
+      "— is a single straight segment without a three-arm junction."
     ],
-    "rationale": "A. Incorrect. The first two symbols are the same, so the first three are not different.\n\nB. Incorrect. The first and third symbols are both ▲, violating distinctness.\n\nC. Correct. The first three ○, ▲, ■ are different, and the last ○ repeats the first.\n\nD. Incorrect. The first three are different, but the last ○ repeats the second symbol rather than the first.",
+    "rationale": "A. Incorrect. ┐ has two arms that meet at a corner, not three.\n\nB. Incorrect. ┼ has four arms meeting at the central point.\n\nC. Correct. ┬ has a horizontal arm to the left, one to the right and a vertical arm down. All three meet at one point.\n\nD. Incorrect. — is a single straight segment without a three-arm junction.",
     "answer": 2,
     "reviewed": false,
     "source": {
@@ -288,20 +288,20 @@
     "section": "reasoning",
     "translations": {
       "hi": {
-        "text": "किस क्रम के पहले तीन चिह्न अलग-अलग हैं और अंतिम चिह्न पहले चिह्न की पुनरावृत्ति है?",
+        "text": "किस चिह्न में ठीक तीन सीधी भुजाएँ एक साझा जोड़-बिंदु पर मिलती हैं?",
         "options": [
-          "● ● ■ ●",
-          "▲ ■ ▲ ▲",
-          "○ ▲ ■ ○",
-          "■ ○ ▲ ○"
+          "┐",
+          "┼",
+          "┬",
+          "—"
         ],
         "optionRationales": [
-          "पहले दो चिह्न समान हैं, इसलिए पहले तीन अलग नहीं हैं।",
-          "पहला और तीसरा दोनों ▲ हैं, इसलिए अलग-अलग होने का नियम टूटता है।",
-          "पहले तीन ○, ▲, ■ अलग हैं और अंतिम ○ पहले चिह्न की पुनरावृत्ति है।",
-          "पहले तीन अलग हैं, लेकिन अंतिम ○ दूसरे चिह्न को दोहराता है, पहले को नहीं।"
+          "┐ में दो भुजाएँ कोने पर मिलती हैं, तीन नहीं।",
+          "┼ में चार भुजाएँ केंद्रीय बिंदु पर मिलती हैं।",
+          "┬ की एक क्षैतिज भुजा बाएँ, एक दाएँ और एक ऊर्ध्व भुजा नीचे है। तीनों एक बिंदु पर मिलती हैं।",
+          "— एक सीधा रेखाखंड है; इसमें तीन भुजाओं वाला जोड़ नहीं है।"
         ],
-        "rationale": "A. गलत। पहले दो चिह्न समान हैं, इसलिए पहले तीन अलग नहीं हैं।\n\nB. गलत। पहला और तीसरा दोनों ▲ हैं, इसलिए अलग-अलग होने का नियम टूटता है।\n\nC. सही। पहले तीन ○, ▲, ■ अलग हैं और अंतिम ○ पहले चिह्न की पुनरावृत्ति है।\n\nD. गलत। पहले तीन अलग हैं, लेकिन अंतिम ○ दूसरे चिह्न को दोहराता है, पहले को नहीं।"
+        "rationale": "A. गलत। ┐ में दो भुजाएँ कोने पर मिलती हैं, तीन नहीं।\n\nB. गलत। ┼ में चार भुजाएँ केंद्रीय बिंदु पर मिलती हैं।\n\nC. सही। ┬ की एक क्षैतिज भुजा बाएँ, एक दाएँ और एक ऊर्ध्व भुजा नीचे है। तीनों एक बिंदु पर मिलती हैं।\n\nD. गलत। — एक सीधा रेखाखंड है; इसमें तीन भुजाओं वाला जोड़ नहीं है।"
       }
     }
   },
@@ -921,22 +921,22 @@
     "id": "rrb:level1-cbt-m03-r19",
     "chapterId": "reasoning-logical",
     "topicId": "number-series",
-    "objective": "Continue a two-digit label series by advancing each digit independently two steps with wraparound at nine",
+    "objective": "Continue a number series alternating increasing even multipliers with a fixed subtraction",
     "difficulty": "medium",
-    "text": "In the label sequence 57, 79, 91, 13, ?, each digit advances two places independently in the cycle 0,1,...,9,0. What is the next label?",
+    "text": "Complete the series: 9, 18, 6, 24, 12, 72, ?. The multiplication steps use successive even multipliers and every alternate step subtracts the same number.",
     "options": [
-      "25",
-      "33",
-      "37",
-      "35"
+      "24",
+      "54",
+      "84",
+      "60"
     ],
     "optionRationales": [
-      "The first digit must advance from 1 to 3, not 2.",
-      "The second digit must advance from 3 to 5, not stay 3.",
-      "The second digit advances by 2 from 3, giving 5 rather than 7.",
-      "The first digit advances 1→3 and the second advances 3→5, so the next label is 35."
+      "24 would divide 72 by 3, although this step is a subtraction.",
+      "54 subtracts 18, but the earlier subtraction steps both subtract 12.",
+      "84 adds 12; the alternate operation is subtraction, not addition.",
+      "9×2=18, 18−12=6, 6×4=24, 24−12=12, 12×6=72. The next step is 72−12=60."
     ],
-    "rationale": "A. Incorrect. The first digit must advance from 1 to 3, not 2.\n\nB. Incorrect. The second digit must advance from 3 to 5, not stay 3.\n\nC. Incorrect. The second digit advances by 2 from 3, giving 5 rather than 7.\n\nD. Correct. The first digit advances 1→3 and the second advances 3→5, so the next label is 35.",
+    "rationale": "A. Incorrect. 24 would divide 72 by 3, although this step is a subtraction.\n\nB. Incorrect. 54 subtracts 18, but the earlier subtraction steps both subtract 12.\n\nC. Incorrect. 84 adds 12; the alternate operation is subtraction, not addition.\n\nD. Correct. 9×2=18, 18−12=6, 6×4=24, 24−12=12, 12×6=72. The next step is 72−12=60.",
     "answer": 3,
     "reviewed": false,
     "source": {
@@ -951,20 +951,20 @@
     "section": "reasoning",
     "translations": {
       "hi": {
-        "text": "लेबल श्रृंखला 57, 79, 91, 13, ? में हर अंक अलग-अलग 0,1,...,9,0 के चक्र में दो स्थान आगे बढ़ता है। अगला लेबल क्या है?",
+        "text": "श्रृंखला पूरी करें: 9, 18, 6, 24, 12, 72, ?। गुणा वाले चरणों में क्रमागत सम गुणक हैं और हर वैकल्पिक चरण में वही संख्या घटती है।",
         "options": [
-          "25",
-          "33",
-          "37",
-          "35"
+          "24",
+          "54",
+          "84",
+          "60"
         ],
         "optionRationales": [
-          "पहला अंक 1 से 3 होना चाहिए, 2 नहीं।",
-          "दूसरा अंक 3 से 5 होना चाहिए, 3 पर नहीं रहना।",
-          "दूसरा अंक 3 से 2 आगे बढ़कर 5 होगा, 7 नहीं।",
-          "पहला अंक 1→3 और दूसरा 3→5 होता है; अगला लेबल 35 है।"
+          "24 के लिए 72 को 3 से भाग देना पड़ेगा, जबकि इस चरण में घटाना है।",
+          "54 में 18 घटता है, लेकिन पहले दोनों घटाव में 12 घटा है।",
+          "84 के लिए 12 जुड़ता है; वैकल्पिक क्रिया घटाव है, जोड़ नहीं।",
+          "9×2=18, 18−12=6, 6×4=24, 24−12=12, 12×6=72। अगला चरण 72−12=60 है।"
         ],
-        "rationale": "A. गलत। पहला अंक 1 से 3 होना चाहिए, 2 नहीं।\n\nB. गलत। दूसरा अंक 3 से 5 होना चाहिए, 3 पर नहीं रहना।\n\nC. गलत। दूसरा अंक 3 से 2 आगे बढ़कर 5 होगा, 7 नहीं।\n\nD. सही। पहला अंक 1→3 और दूसरा 3→5 होता है; अगला लेबल 35 है।"
+        "rationale": "A. गलत। 24 के लिए 72 को 3 से भाग देना पड़ेगा, जबकि इस चरण में घटाना है।\n\nB. गलत। 54 में 18 घटता है, लेकिन पहले दोनों घटाव में 12 घटा है।\n\nC. गलत। 84 के लिए 12 जुड़ता है; वैकल्पिक क्रिया घटाव है, जोड़ नहीं।\n\nD. सही। 9×2=18, 18−12=6, 6×4=24, 24−12=12, 12×6=72। अगला चरण 72−12=60 है।"
       }
     }
   },
