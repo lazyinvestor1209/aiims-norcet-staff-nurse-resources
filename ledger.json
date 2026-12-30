@@ -208,6 +208,8 @@
     },
     "2026-12-30-1400": {
       "kind": "carousel",
+      "media_commit": "5d9cc94156c485214c250b9ee232bfdebcaf49cf",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-1400",
       "questions": [
         "en-020",
         "en-agreement-16",
