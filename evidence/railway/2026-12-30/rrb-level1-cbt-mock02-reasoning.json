@@ -53,23 +53,23 @@
   {
     "id": "rrb:level1-cbt-m02-r02",
     "chapterId": "reasoning-logical",
-    "topicId": "number-series",
-    "objective": "Continue a descending sequence of consecutive integer squares",
+    "topicId": "letter-series",
+    "objective": "Continue a growing letter series by prefixing the next alphabet letter while preserving the previous string",
     "difficulty": "easy",
-    "text": "Find the next term: 64, 49, 36, 25, 16, ?",
+    "text": "Which group comes next: K, LK, MLK, NMLK, ?",
     "options": [
-      "12",
-      "8",
-      "4",
-      "9"
+      "NMLKO",
+      "PNMLK",
+      "ONMKL",
+      "ONMLK"
     ],
     "optionRationales": [
-      "12 is not the square of the next integer after 4 in descending order.",
-      "8 is twice 4, not the next square.",
-      "4 is 2² and skips the square of 3.",
-      "The terms are 8², 7², 6², 5², 4², so next is 3² = 9."
+      "The new letter must be prefixed, not appended at the end.",
+      "The next alphabet letter after N is O, not P.",
+      "O is the correct new initial letter, but the old string NMLK must be kept without swapping its last letters.",
+      "Prefix the next alphabet letter to the preceding group: NMLK becomes ONMLK."
     ],
-    "rationale": "A. Incorrect. 12 is not the square of the next integer after 4 in descending order.\n\nB. Incorrect. 8 is twice 4, not the next square.\n\nC. Incorrect. 4 is 2² and skips the square of 3.\n\nD. Correct. The terms are 8², 7², 6², 5², 4², so next is 3² = 9.",
+    "rationale": "A. Incorrect. The new letter must be prefixed, not appended at the end.\n\nB. Incorrect. The next alphabet letter after N is O, not P.\n\nC. Incorrect. O is the correct new initial letter, but the old string NMLK must be kept without swapping its last letters.\n\nD. Correct. Prefix the next alphabet letter to the preceding group: NMLK becomes ONMLK.",
     "answer": 3,
     "reviewed": false,
     "source": {
@@ -84,20 +84,20 @@
     "section": "reasoning",
     "translations": {
       "hi": {
-        "text": "अगला पद ज्ञात करें: 64, 49, 36, 25, 16, ?",
+        "text": "श्रृंखला K, LK, MLK, NMLK, ? में अगला अक्षर-समूह क्या होगा?",
         "options": [
-          "12",
-          "8",
-          "4",
-          "9"
+          "NMLKO",
+          "PNMLK",
+          "ONMKL",
+          "ONMLK"
         ],
         "optionRationales": [
-          "घटते क्रम में 4 के बाद अगली पूर्ण संख्या का वर्ग 12 नहीं है।",
-          "8, 4 का दोगुना है, अगला वर्ग नहीं।",
-          "4 = 2² है; इससे 3 का वर्ग छूट जाता है।",
-          "पद 8², 7², 6², 5², 4² हैं, इसलिए अगला 3² = 9 है।"
+          "नया अक्षर शुरू में जोड़ना है, अंत में नहीं।",
+          "वर्णमाला में N के बाद O आता है, P नहीं।",
+          "O सही नया शुरुआती अक्षर है लेकिन पुराने समूह NMLK के अंतिम अक्षर बिना बदलने के रखने हैं।",
+          "पिछले समूह के शुरू में वर्णमाला का अगला अक्षर जोड़ें: NMLK से ONMLK बनता है।"
         ],
-        "rationale": "A. गलत। घटते क्रम में 4 के बाद अगली पूर्ण संख्या का वर्ग 12 नहीं है।\n\nB. गलत। 8, 4 का दोगुना है, अगला वर्ग नहीं।\n\nC. गलत। 4 = 2² है; इससे 3 का वर्ग छूट जाता है।\n\nD. सही। पद 8², 7², 6², 5², 4² हैं, इसलिए अगला 3² = 9 है।"
+        "rationale": "A. गलत। नया अक्षर शुरू में जोड़ना है, अंत में नहीं।\n\nB. गलत। वर्णमाला में N के बाद O आता है, P नहीं।\n\nC. गलत। O सही नया शुरुआती अक्षर है लेकिन पुराने समूह NMLK के अंतिम अक्षर बिना बदलने के रखने हैं।\n\nD. सही। पिछले समूह के शुरू में वर्णमाला का अगला अक्षर जोड़ें: NMLK से ONMLK बनता है।"
       }
     }
   },
@@ -109,18 +109,18 @@
     "difficulty": "easy",
     "text": "Which item is different by its ordinary function?",
     "options": [
-      "Empty book cover",
+      "Blank, unprinted book cover",
       "Printed newspaper",
       "Printed timetable",
       "Printed recipe"
     ],
     "optionRationales": [
-      "An empty book cover protects pages. The other three contain written information.",
+      "A blank, unprinted cover protects pages and carries no written information. The other three contain written information.",
       "A printed newspaper carries information, as do a timetable and a recipe.",
       "A printed timetable conveys scheduled times, so belongs with the informative items.",
       "A printed recipe carries instructions, so it belongs with the informative items."
     ],
-    "rationale": "A. Correct. An empty book cover protects pages. The other three contain written information.\n\nB. Incorrect. A printed newspaper carries information, as do a timetable and a recipe.\n\nC. Incorrect. A printed timetable conveys scheduled times, so belongs with the informative items.\n\nD. Incorrect. A printed recipe carries instructions, so it belongs with the informative items.",
+    "rationale": "A. Correct. A blank, unprinted cover protects pages and carries no written information. The other three contain written information.\n\nB. Incorrect. A printed newspaper carries information, as do a timetable and a recipe.\n\nC. Incorrect. A printed timetable conveys scheduled times, so belongs with the informative items.\n\nD. Incorrect. A printed recipe carries instructions, so it belongs with the informative items.",
     "answer": 0,
     "reviewed": false,
     "source": {
@@ -137,18 +137,18 @@
       "hi": {
         "text": "सामान्य उपयोग के आधार पर कौन-सी वस्तु अलग है?",
         "options": [
-          "खाली पुस्तक का आवरण",
+          "खाली, बिना छपाई वाला पुस्तक का आवरण",
           "छपा समाचारपत्र",
           "छपी समय-सारणी",
           "छपी विधि (रेसिपी)"
         ],
         "optionRationales": [
-          "खाली आवरण पन्नों की रक्षा करता है। बाकी तीन में लिखित जानकारी होती है।",
+          "खाली, बिना छपाई वाला आवरण पन्नों की रक्षा करता है और उस पर लिखित जानकारी नहीं है। बाकी तीन में लिखित जानकारी होती है।",
           "छपे समाचारपत्र में जानकारी होती है, जैसे समय-सारणी और विधि में।",
           "छपी समय-सारणी निर्धारित समय बताती है, इसलिए यह जानकारी वाली वस्तुओं में आती है।",
           "छपी विधि में निर्देश होते हैं, अतः यह भी जानकारी वाली वस्तु है।"
         ],
-        "rationale": "A. सही। खाली आवरण पन्नों की रक्षा करता है। बाकी तीन में लिखित जानकारी होती है।\n\nB. गलत। छपे समाचारपत्र में जानकारी होती है, जैसे समय-सारणी और विधि में।\n\nC. गलत। छपी समय-सारणी निर्धारित समय बताती है, इसलिए यह जानकारी वाली वस्तुओं में आती है।\n\nD. गलत। छपी विधि में निर्देश होते हैं, अतः यह भी जानकारी वाली वस्तु है।"
+        "rationale": "A. सही। खाली, बिना छपाई वाला आवरण पन्नों की रक्षा करता है और उस पर लिखित जानकारी नहीं है। बाकी तीन में लिखित जानकारी होती है।\n\nB. गलत। छपे समाचारपत्र में जानकारी होती है, जैसे समय-सारणी और विधि में।\n\nC. गलत। छपी समय-सारणी निर्धारित समय बताती है, इसलिए यह जानकारी वाली वस्तुओं में आती है।\n\nD. गलत। छपी विधि में निर्देश होते हैं, अतः यह भी जानकारी वाली वस्तु है।"
       }
     }
   },
@@ -904,7 +904,7 @@
         "options": [
           "वे सगी बहनें हैं।",
           "एक दूसरी की सगी बेटी है।",
-          "वे दो भाइयों की पत्नियाँ हैं।",
+          "उनका विवाह दो भाइयों से हुआ है।",
           "वे माँ और बेटी हैं।"
         ],
         "optionRationales": [
@@ -1188,10 +1188,10 @@
     "optionRationales": [
       "485 would not result from moving 7 to the front.",
       "724 is only the rotated label; it omits the required addition of 11.",
-      "753 does not preserve the first two original digits after the rotation.",
+      "Moving the last digit to the front gives 724; 724+11=735, not 753.",
       "735 is obtained by 247→724→735."
     ],
-    "rationale": "A. Incorrect. 485 would not result from moving 7 to the front.\n\nB. Incorrect. 724 is only the rotated label; it omits the required addition of 11.\n\nC. Incorrect. 753 does not preserve the first two original digits after the rotation.\n\nD. Correct. 735 is obtained by 247→724→735.",
+    "rationale": "A. Incorrect. 485 would not result from moving 7 to the front.\n\nB. Incorrect. 724 is only the rotated label; it omits the required addition of 11.\n\nC. Incorrect. Moving the last digit to the front gives 724; 724+11=735, not 753.\n\nD. Correct. 735 is obtained by 247→724→735.",
     "answer": 3,
     "reviewed": false,
     "source": {
@@ -1216,10 +1216,10 @@
         "optionRationales": [
           "7 को आगे लाने पर 485 नहीं बनता।",
           "724 केवल घुमाया हुआ लेबल है; इसमें आवश्यक 11 नहीं जोड़ा गया।",
-          "753 में घुमाव के बाद पहले दो मूल अंक सही क्रम में नहीं हैं।",
+          "अंतिम अंक को आगे लाने पर 724 बनता है; 724+11=735, 753 नहीं।",
           "247→724→735, इसलिए 735 मिलता है।"
         ],
-        "rationale": "A. गलत। 7 को आगे लाने पर 485 नहीं बनता।\n\nB. गलत। 724 केवल घुमाया हुआ लेबल है; इसमें आवश्यक 11 नहीं जोड़ा गया।\n\nC. गलत। 753 में घुमाव के बाद पहले दो मूल अंक सही क्रम में नहीं हैं।\n\nD. सही। 247→724→735, इसलिए 735 मिलता है।"
+        "rationale": "A. गलत। 7 को आगे लाने पर 485 नहीं बनता।\n\nB. गलत। 724 केवल घुमाया हुआ लेबल है; इसमें आवश्यक 11 नहीं जोड़ा गया।\n\nC. गलत। अंतिम अंक को आगे लाने पर 724 बनता है; 724+11=735, 753 नहीं।\n\nD. सही। 247→724→735, इसलिए 735 मिलता है।"
       }
     }
   },
