@@ -230,7 +230,7 @@ def render(questions):
     if formula_mode(questions):return formula_carousel(questions)
     return mcq_carousel(questions)
 
-def caption(questions,hour,day=None):
+def caption(questions,hour,day=None,*,forced_mode=None):
     # Historical callers also use this helper to inspect revision provenance
     # of a short Reel selection. Route that shape safely instead of assuming
     # a third question exists or revealing an unmarked second answer.
@@ -240,13 +240,16 @@ def caption(questions,hour,day=None):
     if len(questions)!=3:raise ValueError("Expected one concept, two Reel questions, or three carousel questions.")
     from datetime import date
     day=day or date.today()
+    if forced_mode not in (None,"formula","mcq"):raise ValueError("Invalid carousel caption format.")
+    formula=forced_mode=="formula" or (forced_mode is None and formula_mode(questions))
+    if formula and (not all(q.calculation and q.topic==questions[0].topic for q in questions) or questions[0].topic not in FORMULAS):raise ValueError("Formula caption requires reviewed calculations.")
     revision=any(q.revision_of for q in questions)
     provenance="Spaced revision" if revision else "Original practice"
     lead=(f"Learn the {questions[0].topic.lower()} formula, when to use it and three worked calculations. Comment: which step comes first? "
-          if formula_mode(questions) else
+          if formula else
           "Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3: A, B, C or D. ")
     return (f"SSC CGL-style {subject_for(hour,day).lower()} | Past-exam topics • {provenance}\n\n"
-        +lead+"\n\n"+revealed_answer_notes(questions if formula_mode(questions) else questions[:2],None if formula_mode(questions) else questions[2])+"\n\n"+
+        +lead+"\n\n"+revealed_answer_notes(questions if formula else questions[:2],None if formula else questions[2])+"\n\n"+
         f"Save this for your next revision. Follow {current_handle()} for more. Visit {DOMAIN} to explore the free {NAME} study workspace.\n\n"
         f"{provenance}, not an official previous-year paper. The topics are selected from reported past patterns and the SSC syllabus. "
         "Independent exam preparation.\n"

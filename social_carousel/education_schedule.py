@@ -90,7 +90,7 @@ def _revision(lesson):
     if len(examples)!=5 or len(lesson["cards"])!=5: raise ValueError("Revision requires five cards.")
     for page,((title,nodes,explain,tip),example) in enumerate(zip(lesson["cards"],examples),1):
         im=theme.bg(); d=ImageDraw.Draw(im); theme.header(im,d,lesson["subject"])
-        theme.exam_label(d,"DETAILED REVISION")
+        theme.exam_label(d,lesson["topic"])
         theme.tx(d,(1016,207),f"KEY POINT {page:02}",22,theme.MUTED,True,'rt')
         _fitted(d,64,274,title,(53,49,45,41),952,142,theme.INK,True)
         theme.rr(d,(64,432,1016,690),26,theme.WHITE,theme.BORDER,2)
@@ -195,7 +195,7 @@ def _visual(lesson):
     if len(lesson["cards"])!=5: raise ValueError("Visual lesson requires five cards.")
     for page,(title,focus,explain,tip) in enumerate(lesson["cards"],1):
         im=theme.bg();d=ImageDraw.Draw(im);theme.header(im,d,lesson["subject"])
-        theme.exam_label(d,"VISUAL CONCEPT")
+        theme.exam_label(d,lesson["topic"])
         theme.tx(d,(1016,207),f"LOOK {page:02}",22,theme.MUTED,True,'rt')
         _fitted(d,64,274,title,(53,49,45,41),952,142,theme.INK,True)
         _visual_diagram(d,lesson["diagram"],focus)

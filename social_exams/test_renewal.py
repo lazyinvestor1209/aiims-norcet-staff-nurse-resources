@@ -8,7 +8,7 @@ from unittest.mock import Mock
 from urllib.error import HTTPError
 import publish
 from ai import ExamsGemini, Diagnostic, prepare, CHECKS, PRIMARY, LITE, LITE_REVIEW
-from bank import bank, choose, SLOTS, REVISION_COOLDOWN, original_id, history_dates, subject_for, indexed_bank, choose_quiz_pair, quiz_pair_distinct
+from bank import bank, choose, SLOTS, slots_for, format_for, REVISION_COOLDOWN, original_id, history_dates, subject_for, indexed_bank, choose_quiz_pair, quiz_pair_distinct, SUBJECTS
 from renewable import candidates, TOPIC_KEYS
 from priority import eligible
 
@@ -65,10 +65,10 @@ class RenewalTests(unittest.TestCase):
             self.assertEqual(len(qs),3)
             self.assertEqual(len({q.id for q in qs}),3)
             self.assertTrue(all(eligible(q) and q.difficulty=="Easy" and len(set(q.options))==4 for q in qs))
-            self.assertEqual(len(publish.renderer_for(6)(qs)),6)
-            self.assertEqual(publish.renderer_for(10)(qs[:1]).seconds,56)
+            self.assertEqual(len(publish.renderer_for(6,self.day)(qs)),6)
+            self.assertEqual(publish.renderer_for(10,self.day)(qs[:1]).seconds,56)
             other=next(q for q in indexed_bank().values() if quiz_pair_distinct(qs[0],q))
-            self.assertEqual(publish.renderer_for(18)([qs[0],other]).seconds,53)
+            self.assertEqual(publish.renderer_for(18,self.day)([qs[0],other]).seconds,53)
 
     def test_quiz_pair_fresh_preference_and_difficulty(self):
         used=set();stems=set();medium=0
@@ -100,18 +100,20 @@ class RenewalTests(unittest.TestCase):
             choose(hour,self.day,initial,history={qid:self.day for qid in initial})
 
     def test_five_years_without_provider_or_new_bank_files(self):
-        # Model all four daily slots for 1,827 days, including leap day.
+        # Model historical four-slot days and the new six-slot plan for 1,827 days.
         # No API calls, rendering or publication: exercise inventory, not uptime.
-        used=set();stems=set();seen={};revision=0;generated=0
+        used=set();stems=set();seen={};revision=0;generated=0;question_slots=0;slot_count=0
         for offset in range(1827):
             day=self.day+dt.timedelta(days=offset)
             subjects=set()
-            for hour,kind in SLOTS.items():
+            for hour,kind in slots_for(day).items():
+                fmt=format_for(hour,day)
                 qs=choose(hour,day,used,stems,seen)
-                self.assertEqual(len(qs),{"carousel":3,"concept_reel":1,"mcq_reel":2}[kind])
+                expected=2 if fmt=="concept_carousel" else {"carousel":3,"concept_reel":1,"mcq_reel":2}[kind]
+                self.assertEqual(len(qs),expected);question_slots+=expected;slot_count+=1
                 self.assertEqual(len({q.topic for q in qs}),2 if kind=="mcq_reel" else 1)
                 self.assertEqual(len({q.subject for q in qs}),1)
-                self.assertNotIn(qs[0].subject,subjects);subjects.add(qs[0].subject)
+                subjects.add(qs[0].subject)
                 for q in qs:
                     self.assertNotIn(q.id,used)
                     self.assertTrue(eligible(q) and q.difficulty in (("Easy","Medium") if kind=="mcq_reel" else ("Easy",)))
@@ -122,9 +124,11 @@ class RenewalTests(unittest.TestCase):
                         self.assertNotIn(q.fingerprint,stems)
                     if q.id.startswith("renew-"):generated+=1
                     used.add(q.id);stems.add(q.fingerprint);seen[original_id(q.id)]=day
-        self.assertEqual(len(used),16443)
+            self.assertEqual(subjects,set(SUBJECTS))
+        self.assertEqual(len(used),question_slots)
+        self.assertEqual(slot_count,4*2+6*1825)
         self.assertGreater(generated,7000)
         self.assertGreater(revision,0)
-        print(f"EXAMS_5_YEAR_SIMULATION_OK slots=7308 question_slots={len(used)} fresh_rule_variants={generated} spaced_revision_slots={revision}",flush=True)
+        print(f"EXAMS_5_YEAR_SIMULATION_OK slots={slot_count} question_slots={len(used)} fresh_rule_variants={generated} spaced_revision_slots={revision}",flush=True)
 
 if __name__=="__main__": unittest.main()

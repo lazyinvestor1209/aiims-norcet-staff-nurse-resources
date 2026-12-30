@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 # The production entrypoint configures the shared Nursing template import path.
 import publish
-from bank import bank, indexed_bank, choose, SLOTS, subject_for, SUBJECTS
+from bank import bank, indexed_bank, choose, SLOTS, NEW_SLOTS, SCHEDULE_CUTOVER, slots_for, format_for, subject_for, SUBJECTS
 from renewable import variant, TOPIC_KEYS
 from priority import TOPICS
 import render
@@ -146,9 +146,10 @@ class SocialContentTests(unittest.TestCase):
         day=dt.date(2026,12,29)
         for i in range(28):
             d=day+dt.timedelta(days=i)
-            for hour in SLOTS:
+            for hour,kind in slots_for(d).items():
                 qs=choose(hour,d,set())
-                kind=publish.SLOTS[hour]
+                fmt=format_for(hour,d)
+                cap=publish.caption_for(qs,hour,d)
                 if kind=="mcq_reel":
                     cap=reels.reel_caption(qs,kind)
                     self.assertNotIn(qs[1].explanation,cap)
@@ -159,9 +160,8 @@ class SocialContentTests(unittest.TestCase):
                     cap=reels.reel_caption(qs,kind)
                     revealed=qs
                 else:
-                    cap=render.caption(qs,hour,d)
-                    revealed=qs if render.formula_mode(qs) else qs[:2]
-                if kind=="carousel" and not render.formula_mode(qs):
+                    revealed=qs if fmt in ("concept_carousel","formula_carousel") or fmt=="carousel" and render.formula_mode(qs) else qs[:2]
+                if kind=="carousel" and (fmt=="mcq_carousel" or fmt=="carousel" and not render.formula_mode(qs)):
                     notes=render.revealed_answer_notes(revealed,qs[2])
                     self.assertTrue(render.does_not_disclose(notes,qs[2]))
                     self.assertNotIn('Q3 answer:',cap)
@@ -178,6 +178,31 @@ class SocialContentTests(unittest.TestCase):
             cap=manual_content.manual_caption(qs,command)
             self.assertLessEqual(len(cap),2200)
 
+    def test_new_schedule_exact_four_reels_and_two_distinct_carousels(self):
+        found=set()
+        for offset in range(32):
+            day=SCHEDULE_CUTOVER+dt.timedelta(days=offset)
+            formats={h:format_for(h,day) for h in slots_for(day)}
+            self.assertEqual([h for h,k in slots_for(day).items() if k!="carousel"],[6,18,20,22])
+            self.assertIn(formats[10],("concept_carousel","formula_carousel"))
+            self.assertEqual(formats[14],"mcq_carousel")
+            self.assertEqual(set(subject_for(h,day) for h in (6,10,14,18)),set(SUBJECTS))
+            self.assertIn(subject_for(20,day),("Quantitative aptitude","Reasoning"))
+            for h in (10,14):
+                fmt=formats[h]
+                if fmt in found:continue
+                qs=choose(h,day,set())
+                images=publish.renderer_for(h,day)(qs)
+                self.assertEqual(len(images),6)
+                self.assertTrue(all(im.size==(1080,1350) for im in images))
+                cap=publish.caption_for(qs,h,day)
+                if h==10:self.assertNotIn("Comment your answer to Question 3",cap)
+                else:
+                    self.assertIn("Comment your answer to Question 3",cap)
+                    self.assertNotIn("Q3 answer:",cap)
+                found.add(fmt)
+        self.assertEqual(found,{"concept_carousel","formula_carousel","mcq_carousel"})
+
     def test_short_historical_caption_inputs_do_not_reveal_second(self):
         day=dt.date(2026,12,29);qs=choose(18,day,set())
         cap=render.caption(qs,18,day)
@@ -189,8 +214,8 @@ class SocialContentTests(unittest.TestCase):
 
     def test_bonus_caption_cross_clue_does_not_cut_checked_explanations(self):
         from dataclasses import replace
-        qs=next(choose(6,dt.date(2026,12,29)+dt.timedelta(days=i),set()) for i in range(4)
-                if not render.formula_mode(choose(6,dt.date(2026,12,29)+dt.timedelta(days=i),set())))
+        qs=next(choose(6,dt.date(2026,12,25)+dt.timedelta(days=i),set()) for i in range(4)
+                if not render.formula_mode(choose(6,dt.date(2026,12,25)+dt.timedelta(days=i),set())))
         first,second,bonus=qs
         # A synthetic phrase allows isolated coverage without changing real content.
         bonus=replace(bonus,options=("Unique mock clue","One","Two","Three"),answer="A")
@@ -204,7 +229,7 @@ class SocialContentTests(unittest.TestCase):
         self.assertIn("Unique mock clue",render.revealed_answer_notes([first,second]))
 
     def test_randomized_rotation_balanced_and_retry_deterministic(self):
-        day=dt.date(2026,12,29)
+        day=dt.date(2026,11,28)
         day-=dt.timedelta(days=day.toordinal()%4)
         sequences=[]
         for cycle in range(8):
