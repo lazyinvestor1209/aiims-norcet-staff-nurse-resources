@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m10-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Distinguish divisibility by five from ten using the units digit",
+    "difficulty": "easy",
+    "text": "Which number is divisible by 5 but not divisible by 10?",
+    "options": [
+      "2,735",
+      "2,730",
+      "2,732",
+      "2,738"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A multiple of 5 ends in 0 or 5. A multiple of 10 ends only in 0. The last digit of 2,735 is 5, so only the first rule is satisfied.\n\nB. Incorrect. This ends in 0. It is divisible by both 5 and 10.\n\nC. Incorrect. The last digit is 2, so this is not divisible by 5.\n\nD. Incorrect. The last digit is 8, so this is not divisible by 5.",
+    "optionRationales": [
+      "A multiple of 5 ends in 0 or 5. A multiple of 10 ends only in 0. The last digit of 2,735 is 5, so only the first rule is satisfied.",
+      "This ends in 0. It is divisible by both 5 and 10.",
+      "The last digit is 2, so this is not divisible by 5.",
+      "The last digit is 8, so this is not divisible by 5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q02",
+    "chapterId": "quant-algebra",
+    "topicId": "integer-exponents",
+    "objective": "Recognise the zero exponent for a nonzero base",
+    "difficulty": "easy",
+    "text": "For any nonzero number x, what is x⁰?",
+    "options": [
+      "x",
+      "−1",
+      "1",
+      "0"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This is x¹, not x⁰.\n\nB. Incorrect. A zero exponent gives positive 1 regardless of the sign of the nonzero base.\n\nC. Correct. The quotient rule gives x³/x³=x³⁻³=x⁰. Since x is nonzero, a number divided by itself equals 1.\n\nD. Incorrect. Zero is the exponent, not the value of the power.",
+    "optionRationales": [
+      "This is x¹, not x⁰.",
+      "A zero exponent gives positive 1 regardless of the sign of the nonzero base.",
+      "The quotient rule gives x³/x³=x³⁻³=x⁰. Since x is nonzero, a number divided by itself equals 1.",
+      "Zero is the exponent, not the value of the power."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q03",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Derive the hypotenuse directly from two perpendicular legs",
+    "difficulty": "easy",
+    "text": "The two perpendicular sides of a right triangle are 9 cm and 40 cm. Find its hypotenuse.",
+    "options": [
+      "√409 cm",
+      "49 cm",
+      "31 cm",
+      "41 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The correct squared sum is 1681, not 409.\n\nB. Incorrect. This simply adds the legs, which is not the Pythagorean relation.\n\nC. Incorrect. This subtracts the legs, rather than adding their squares.\n\nD. Correct. By Pythagoras, h²=9²+40²=81+1600=1681. Taking the positive square root gives h=41 cm.",
+    "optionRationales": [
+      "The correct squared sum is 1681, not 409.",
+      "This simply adds the legs, which is not the Pythagorean relation.",
+      "This subtracts the legs, rather than adding their squares.",
+      "By Pythagoras, h²=9²+40²=81+1600=1681. Taking the positive square root gives h=41 cm."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q04",
+    "chapterId": "quant-mensuration",
+    "topicId": "spheres",
+    "objective": "Calculate a sphere volume directly from its radius",
+    "difficulty": "easy",
+    "text": "A solid sphere has radius 6 cm. What is its volume in terms of π?",
+    "options": [
+      "144π cm³",
+      "288π cm³",
+      "216π cm³",
+      "48π cm³"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This equals 4πr², the surface area expressed with the wrong unit.\n\nB. Correct. The volume of a sphere is (4/3)πr³. Substitute r=6: (4/3)π×216=288π cm³.\n\nC. Incorrect. This is πr³; the required factor 4/3 has been omitted.\n\nD. Incorrect. This is far too small because it does not use the cube of radius correctly.",
+    "optionRationales": [
+      "This equals 4πr², the surface area expressed with the wrong unit.",
+      "The volume of a sphere is (4/3)πr³. Substitute r=6: (4/3)π×216=288π cm³.",
+      "This is πr³; the required factor 4/3 has been omitted.",
+      "This is far too small because it does not use the cube of radius correctly."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q05",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Find the sum of the interior angles of a convex polygon without requiring regularity",
+    "difficulty": "easy",
+    "text": "What is the sum of the interior angles of a convex nine-sided polygon?",
+    "options": [
+      "1440°",
+      "360°",
+      "1260°",
+      "1620°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This counts eight triangles, one too many.\n\nB. Incorrect. 360° is the sum of exterior turning angles, not the sum of all interior angles.\n\nC. Correct. A convex polygon with n sides can be divided from one vertex into n−2 triangles. For nine sides there are seven triangles, each summing to 180°. Thus 7×180°=1260°.\n\nD. Incorrect. This incorrectly counts nine triangles instead of seven.",
+    "optionRationales": [
+      "This counts eight triangles, one too many.",
+      "360° is the sum of exterior turning angles, not the sum of all interior angles.",
+      "A convex polygon with n sides can be divided from one vertex into n−2 triangles. For nine sides there are seven triangles, each summing to 180°. Thus 7×180°=1260°.",
+      "This incorrectly counts nine triangles instead of seven."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q06",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Recall cosine of sixty degrees as the shorter adjacent leg over hypotenuse",
+    "difficulty": "easy",
+    "text": "What is cos 60°?",
+    "options": [
+      "1/2",
+      "1",
+      "√3/2",
+      "√3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Bisect an equilateral triangle of side 2. At the 60° angle the adjacent shorter leg is 1 and the hypotenuse is 2. Cosine = adjacent/hypotenuse=1/2.\n\nB. Incorrect. Cosine equals 1 at 0°, not 60°.\n\nC. Incorrect. √3/2 is sin 60°, not cos 60°.\n\nD. Incorrect. √3 is tan 60°; cosine cannot exceed 1.",
+    "optionRationales": [
+      "Bisect an equilateral triangle of side 2. At the 60° angle the adjacent shorter leg is 1 and the hypotenuse is 2. Cosine = adjacent/hypotenuse=1/2.",
+      "Cosine equals 1 at 0°, not 60°.",
+      "√3/2 is sin 60°, not cos 60°.",
+      "√3 is tan 60°; cosine cannot exceed 1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Determine the scale factor between two equivalent measurements of a ratio",
+    "difficulty": "easy",
+    "text": "The ratio 7:11 is multiplied by a positive factor to become 35:55. What is that factor?",
+    "options": [
+      "7",
+      "11",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Seven is the first original term, not the common multiplier.\n\nB. Incorrect. Eleven is the second original term, not the multiplier.\n\nC. Incorrect. Multiplying both original terms by 4 would produce 28:44, not 35:55.\n\nD. Correct. Divide corresponding terms: 35÷7=5 and 55÷11=5. Both are multiplied by the same factor 5.",
+    "optionRationales": [
+      "Seven is the first original term, not the common multiplier.",
+      "Eleven is the second original term, not the multiplier.",
+      "Multiplying both original terms by 4 would produce 28:44, not 35:55.",
+      "Divide corresponding terms: 35÷7=5 and 55÷11=5. Both are multiplied by the same factor 5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Find the percentage represented by a signed decrease relative to the previous level",
+    "difficulty": "easy",
+    "text": "A town's daily water use falls from 900 litres to 810 litres. By what percentage did it fall?",
+    "options": [
+      "11.11%",
+      "10%",
+      "9%",
+      "90%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Dividing 90 by the smaller final quantity gives about 11.11%, which uses the wrong base.\n\nB. Correct. Decrease=900−810=90 litres. Percentage decrease=(90/900)×100=10%. The original 900 litres is the reference.\n\nC. Incorrect. 90 litres equals 10% of 900, not 9%.\n\nD. Incorrect. 810/900=90% is the amount remaining, not the decrease.",
+    "optionRationales": [
+      "Dividing 90 by the smaller final quantity gives about 11.11%, which uses the wrong base.",
+      "Decrease=900−810=90 litres. Percentage decrease=(90/900)×100=10%. The original 900 litres is the reference.",
+      "90 litres equals 10% of 900, not 9%.",
+      "810/900=90% is the amount remaining, not the decrease."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q09",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "histograms",
+    "objective": "Read the width of a histogram class from its stated two endpoints",
+    "difficulty": "easy",
+    "text": "A histogram has a class covering values from 12 to 19 (upper boundary excluded). What is the class width?",
+    "options": [
+      "8",
+      "31",
+      "7",
+      "19"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Counting integer endpoints inclusively gives 8, but width measures the interval length.\n\nB. Incorrect. This adds the two endpoints rather than subtracting them.\n\nC. Correct. The class width equals the upper boundary minus the lower boundary. Here 19−12=7.\n\nD. Incorrect. 19 is the upper boundary alone.",
+    "optionRationales": [
+      "Counting integer endpoints inclusively gives 8, but width measures the interval length.",
+      "This adds the two endpoints rather than subtracting them.",
+      "The class width equals the upper boundary minus the lower boundary. Here 19−12=7.",
+      "19 is the upper boundary alone."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q10",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Identify a proper fraction's complement as the remaining part of a whole",
+    "difficulty": "easy",
+    "text": "Of a full container, 5/12 is filled. What fraction is empty?",
+    "options": [
+      "5/12",
+      "1/12",
+      "7/12",
+      "12/7"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This is the fraction already filled.\n\nB. Incorrect. A numerator of 1 would mean only one twelfth empty, but 7 of the 12 parts are empty.\n\nC. Correct. A whole equals 12/12. Subtract the filled fraction: 12/12−5/12=7/12.\n\nD. Incorrect. This is the reciprocal of the correct fraction and exceeds one whole.",
+    "optionRationales": [
+      "This is the fraction already filled.",
+      "A numerator of 1 would mean only one twelfth empty, but 7 of the 12 parts are empty.",
+      "A whole equals 12/12. Subtract the filled fraction: 12/12−5/12=7/12.",
+      "This is the reciprocal of the correct fraction and exceeds one whole."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Determine total profit when a fixed overhead is shared between two distinct sale receipts",
+    "difficulty": "medium",
+    "text": "A trader buys two items for ₹350 and ₹450. Transport for both costs ₹80. Their selling prices are ₹510 and ₹470. What is the total profit?",
+    "options": [
+      "₹100",
+      "₹120",
+      "₹80",
+      "₹180"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Total cost=(350+450)+80=880. Total revenue=510+470=980. Profit=980−880=₹100.\n\nB. Incorrect. This does not account correctly for the combined costs and receipts.\n\nC. Incorrect. ₹80 is the transport cost, not the net profit.\n\nD. Incorrect. This ignores transport: 980−800=180.",
+    "optionRationales": [
+      "Total cost=(350+450)+80=880. Total revenue=510+470=980. Profit=980−880=₹100.",
+      "This does not account correctly for the combined costs and receipts.",
+      "₹80 is the transport cost, not the net profit.",
+      "This ignores transport: 980−800=180."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Infer two excluded observations' combined mean from a larger and smaller aggregate",
+    "difficulty": "medium",
+    "text": "The mean of 8 numbers is 24. If two numbers are removed, the mean of the remaining 6 is 21. What is the mean of the two removed numbers?",
+    "options": [
+      "30",
+      "33",
+      "66",
+      "3"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This is not obtained by weighing the original and remaining groups by their sizes.\n\nB. Correct. Original total=8×24=192. Remaining total=6×21=126. Removed sum=192−126=66. The mean of two removed values is 66÷2=33.\n\nC. Incorrect. 66 is the combined sum. Divide it by the number of removed observations, 2.\n\nD. Incorrect. 24−21=3 is the difference between group means, not the removed mean.",
+    "optionRationales": [
+      "This is not obtained by weighing the original and remaining groups by their sizes.",
+      "Original total=8×24=192. Remaining total=6×21=126. Removed sum=192−126=66. The mean of two removed values is 66÷2=33.",
+      "66 is the combined sum. Divide it by the number of removed observations, 2.",
+      "24−21=3 is the difference between group means, not the removed mean."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find total worker-hours when identical workers complete separate fractions of an assignment",
+    "difficulty": "medium",
+    "text": "At constant efficiency, 6 workers finish 3/8 of a job in 5 hours. How many worker-hours are required for the whole job?",
+    "options": [
+      "30",
+      "48",
+      "18",
+      "80"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 30 worker-hours are needed for only the given 3/8, not the whole.\n\nB. Incorrect. This multiplies 6 by 8 and omits the actual hours and completed fraction.\n\nC. Incorrect. This is not a valid rescaling of worker-hours by the completed fraction.\n\nD. Correct. Worker-hours used=6×5=30. This is 3/8 of the total. The total=30÷(3/8)=30×8/3=80 worker-hours.",
+    "optionRationales": [
+      "30 worker-hours are needed for only the given 3/8, not the whole.",
+      "This multiplies 6 by 8 and omits the actual hours and completed fraction.",
+      "This is not a valid rescaling of worker-hours by the completed fraction.",
+      "Worker-hours used=6×5=30. This is 3/8 of the total. The total=30÷(3/8)=30×8/3=80 worker-hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q14",
+    "chapterId": "quant-number-system",
+    "topicId": "remainders",
+    "objective": "Find remainder of a product from two known residues without recovering factors",
+    "difficulty": "medium",
+    "text": "Two positive integers leave remainders 5 and 6 when divided by 11. What remainder does their product leave when divided by 11?",
+    "options": [
+      "0",
+      "2",
+      "8",
+      "30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Neither residue is 0, and 30 is not divisible by 11.\n\nB. Incorrect. 2 is the quotient when 30 is divided by 11, not its remainder.\n\nC. Correct. Write the integers as 11a+5 and 11b+6. In their product every term except 5×6 is a multiple of 11. 30=2×11+8, so the remainder is 8.\n\nD. Incorrect. 30 is the product of the residues, not yet reduced modulo 11. A remainder must be below 11.",
+    "optionRationales": [
+      "Neither residue is 0, and 30 is not divisible by 11.",
+      "2 is the quotient when 30 is divided by 11, not its remainder.",
+      "Write the integers as 11a+5 and 11b+6. In their product every term except 5×6 is a multiple of 11. 30=2×11+8, so the remainder is 8.",
+      "30 is the product of the residues, not yet reduced modulo 11. A remainder must be below 11."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Recover proportional scale constants from a stated linear combination of two unknowns",
+    "difficulty": "medium",
+    "text": "Let a=3b and 2a−b=25. Find a+b.",
+    "options": [
+      "20",
+      "25",
+      "15",
+      "5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Substitute a=3b into the second equation: 2×3b−b=25, so 5b=25 and b=5. Then a=15. Their sum is 15+5=20.\n\nB. Incorrect. 25 is the given expression 2a−b, not their sum.\n\nC. Incorrect. 15 is a alone; the question asks for a+b.\n\nD. Incorrect. 5 is b alone.",
+    "optionRationales": [
+      "Substitute a=3b into the second equation: 2×3b−b=25, so 5b=25 and b=5. Then a=15. Their sum is 15+5=20.",
+      "25 is the given expression 2a−b, not their sum.",
+      "15 is a alone; the question asks for a+b.",
+      "5 is b alone."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q16",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Find the perimeter of a right triangle bounded by a rhombus side and two half-diagonals from its area and one diagonal",
+    "difficulty": "medium",
+    "text": "A rhombus has area 96 cm². One of its diagonals is 16 cm. Find the perimeter of the right triangle formed by two adjacent half-diagonals and one side of the rhombus.",
+    "options": [
+      "20 cm",
+      "28 cm",
+      "32 cm",
+      "24 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 20 omits part of the perimeter or uses the wrong diagonal lengths.\n\nB. Incorrect. 28 equals the sum of whole diagonal lengths, 16+12; the triangle uses halves and a side.\n\nC. Incorrect. 32 counts too much by using a full diagonal instead of its half.\n\nD. Correct. Rhombus area=½d₁d₂, so 96=½×16×d₂ and d₂=12. The diagonals bisect at right angles; the half-lengths are 8 and 6. The rhombus side is √(8²+6²)=10. Perimeter of that right triangle=8+6+10=24 cm.",
+    "optionRationales": [
+      "20 omits part of the perimeter or uses the wrong diagonal lengths.",
+      "28 equals the sum of whole diagonal lengths, 16+12; the triangle uses halves and a side.",
+      "32 counts too much by using a full diagonal instead of its half.",
+      "Rhombus area=½d₁d₂, so 96=½×16×d₂ and d₂=12. The diagonals bisect at right angles; the half-lengths are 8 and 6. The rhombus side is √(8²+6²)=10. Perimeter of that right triangle=8+6+10=24 cm."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "prisms",
+    "objective": "Find a right prism volume from the perimeter and known side of an isosceles triangular base",
+    "difficulty": "medium",
+    "text": "A right triangular prism has length 14 cm. Its triangular end has two equal sides of 10 cm each and perimeter 32 cm. What is the prism volume?",
+    "options": [
+      "1344 cm³",
+      "1680 cm³",
+      "672 cm³",
+      "840 cm³"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This doubles the correct triangular area by missing the ½ factor.\n\nB. Incorrect. This multiplies an inappropriate product of slant side and base by the prism length.\n\nC. Correct. The base of the triangular end=32−20=12. Its altitude bisects the base into 6 and 6. Altitude=√(10²−6²)=8. Triangular area=½×12×8=48. Volume=48×14=672 cm³.\n\nD. Incorrect. This would use an incorrect perpendicular altitude of 10; the 10 cm side is sloping.",
+    "optionRationales": [
+      "This doubles the correct triangular area by missing the ½ factor.",
+      "This multiplies an inappropriate product of slant side and base by the prism length.",
+      "The base of the triangular end=32−20=12. Its altitude bisects the base into 6 and 6. Altitude=√(10²−6²)=8. Triangular area=½×12×8=48. Volume=48×14=672 cm³.",
+      "This would use an incorrect perpendicular altitude of 10; the 10 cm side is sloping."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Determine a symmetric fourth-power sine-cosine sum from their product",
+    "difficulty": "medium",
+    "text": "For an acute angle θ, sin θ cos θ=2/5. Find sin⁴ θ+cos⁴ θ.",
+    "options": [
+      "1",
+      "17/25",
+      "21/25",
+      "4/25"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 1 is (a+b)²; it includes the cross term 2ab.\n\nB. Correct. Let a=sin²θ and b=cos²θ. Since a+b=1 and ab=(sinθcosθ)²=4/25, a²+b²=(a+b)²−2ab=1−8/25=17/25.\n\nC. Incorrect. This subtracts only ab rather than twice ab.\n\nD. Incorrect. 4/25 is ab, not the sum of squares.",
+    "optionRationales": [
+      "1 is (a+b)²; it includes the cross term 2ab.",
+      "Let a=sin²θ and b=cos²θ. Since a+b=1 and ab=(sinθcosθ)²=4/25, a²+b²=(a+b)²−2ab=1−8/25=17/25.",
+      "This subtracts only ab rather than twice ab.",
+      "4/25 is ab, not the sum of squares."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Derive simultaneous category count bounds from an approximate pie sector using known total",
+    "difficulty": "medium",
+    "text": "A pie chart's sector is labelled 19% after rounding the exact proportion to the nearest whole percent (half rounds upward). There are 240 records. Which is the largest possible number of records in that sector?",
+    "options": [
+      "46",
+      "47",
+      "48",
+      "45"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. An exact percentage rounds to 19% if it is at least 18.5% and below 19.5%. Multiplying by 240 gives 44.4 ≤ count < 46.8. The possible integers are 45 and 46, and the largest is 46.\n\nB. Incorrect. 47/240×100≈19.58%, which rounds to 20%.\n\nC. Incorrect. 48/240×100=20%, not 19%.\n\nD. Incorrect. 45 is possible, but it is not the largest possible count.",
+    "optionRationales": [
+      "An exact percentage rounds to 19% if it is at least 18.5% and below 19.5%. Multiplying by 240 gives 44.4 ≤ count < 46.8. The possible integers are 45 and 46, and the largest is 46.",
+      "47/240×100≈19.58%, which rounds to 20%.",
+      "48/240×100=20%, not 19%.",
+      "45 is possible, but it is not the largest possible count."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Compute total fill time from a periodic maintenance cycle with non-overlapping filling and leaking",
+    "difficulty": "medium",
+    "text": "A pipe fills 1/6 of a tank per hour when open. Each cycle is 2 hours of filling followed by 1 hour during which it is closed and a leak empties 1/12 of the tank. Starting empty, how many hours until the tank first becomes full?",
+    "options": [
+      "10 hours",
+      "9 hours",
+      "10.5 hours",
+      "12 hours"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. After 10 hours there has been only one hour of fourth-cycle filling. The fraction is 3/4+1/6=11/12, below full.\n\nB. Incorrect. After three complete cycles the tank is only 3/4 full.\n\nC. Correct. A full 3-hour cycle adds 2×(1/6)−1/12=1/4. After 3 cycles (9 hours), the tank is 3/4 full. It needs another 1/4÷(1/6)=1.5 hours of filling. It first fills at 9+1.5=10.5 hours.\n\nD. Incorrect. Four complete cycles would last 12 hours, but the tank reaches full capacity during the fourth filling stage before its leak stage.",
+    "optionRationales": [
+      "After 10 hours there has been only one hour of fourth-cycle filling. The fraction is 3/4+1/6=11/12, below full.",
+      "After three complete cycles the tank is only 3/4 full.",
+      "A full 3-hour cycle adds 2×(1/6)−1/12=1/4. After 3 cycles (9 hours), the tank is 3/4 full. It needs another 1/4÷(1/6)=1.5 hours of filling. It first fills at 9+1.5=10.5 hours.",
+      "Four complete cycles would last 12 hours, but the tank reaches full capacity during the fourth filling stage before its leak stage."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q21",
+    "chapterId": "quant-number-system",
+    "topicId": "repeating-decimals",
+    "objective": "Solve a linear equation with separately converted mixed and pure recurring decimal coefficients",
+    "difficulty": "difficult",
+    "text": "Find x satisfying (0.2777…)x − 0.3333… = 0.151515…. In the first decimal only 7 repeats; in the last decimal 15 repeats.",
+    "options": [
+      "5/18",
+      "96/55",
+      "16/33",
+      "48/55"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 5/18 is the coefficient multiplying x, not x itself.\n\nB. Correct. Let a=0.2777…. Then 10a=2.777… and 100a=27.777…. Subtract:90a=25, so a=5/18. The second decimal equals 1/3. Let b=0.151515…; 100b−b=15, so b=15/99=5/33. The equation becomes (5/18)x=1/3+5/33=11/33+5/33=16/33. Multiply by 18/5: x=288/165=96/55.\n\nC. Incorrect. 16/33 is the right-hand sum, before dividing by 5/18.\n\nD. Incorrect. 48/55 is half the correct result and fails substitution into the equation.",
+    "optionRationales": [
+      "5/18 is the coefficient multiplying x, not x itself.",
+      "Let a=0.2777…. Then 10a=2.777… and 100a=27.777…. Subtract:90a=25, so a=5/18. The second decimal equals 1/3. Let b=0.151515…; 100b−b=15, so b=15/99=5/33. The equation becomes (5/18)x=1/3+5/33=11/33+5/33=16/33. Multiply by 18/5: x=288/165=96/55.",
+      "16/33 is the right-hand sum, before dividing by 5/18.",
+      "48/55 is half the correct result and fails substitution into the equation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q22",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Calculate the product of remaining positive divisors by removing two complementary factor pairs",
+    "difficulty": "difficult",
+    "text": "What is the product of all positive divisors of 72 except the four divisors 1, 8, 9 and 72? Express the answer as a power of 72.",
+    "options": [
+      "72⁶",
+      "72²",
+      "72⁵",
+      "72⁴"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 72⁶ is the product of all 12 divisors before removing the specified four.\n\nB. Incorrect. This divides by four powers of 72, treating each deleted factor as though equal to 72.\n\nC. Incorrect. 72⁵ removes only one complementary pair although both pairs must be removed.\n\nD. Correct. Prime-factor form is 72=2³×3². Number of divisors=(3+1)(2+1)=12. Each complementary pair multiplies to 72, with six pairs in total because 72 is not a square. The product of all divisors is 72⁶. Removing the pairs 1×72 and 8×9 divides the product by 72², leaving 72⁴.",
+    "optionRationales": [
+      "72⁶ is the product of all 12 divisors before removing the specified four.",
+      "This divides by four powers of 72, treating each deleted factor as though equal to 72.",
+      "72⁵ removes only one complementary pair although both pairs must be removed.",
+      "Prime-factor form is 72=2³×3². Number of divisors=(3+1)(2+1)=12. Each complementary pair multiplies to 72, with six pairs in total because 72 is not a square. The product of all divisors is 72⁶. Removing the pairs 1×72 and 8×9 divides the product by 72², leaving 72⁴."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q23",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Calculate the area of a quadrilateral formed by two tangents and two radii using the tangent angle bisector",
+    "difficulty": "difficult",
+    "text": "Two tangents PA and PB to a circle with centre O and radius 6 cm meet at external point P with angle APB=60°. Find the area of quadrilateral PAOB in terms of √3.",
+    "options": [
+      "36√3 cm²",
+      "72√3 cm²",
+      "36 cm²",
+      "18√3 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Radii OA and OB are perpendicular to the tangents. The right triangles OAP and OBP are congruent (same hypotenuse OP and equal radii), so OP bisects the 60° angle at P. In triangle OAP, angle APO=30°, opposite leg OA=6 and adjacent leg PA. Tan30°=1/√3=6/PA, hence PA=6√3. Each right-triangle area=½×6×6√3=18√3. Their union PAOB has area 2×18√3=36√3 cm².\n\nB. Incorrect. 72√3 doubles the quadrilateral's correct area, counting all four legs as independent bases.\n\nC. Incorrect. 36 omits the factor √3 in the tangent length.\n\nD. Incorrect. 18√3 is the area of one of the two congruent right triangles, not the whole quadrilateral.",
+    "optionRationales": [
+      "Radii OA and OB are perpendicular to the tangents. The right triangles OAP and OBP are congruent (same hypotenuse OP and equal radii), so OP bisects the 60° angle at P. In triangle OAP, angle APO=30°, opposite leg OA=6 and adjacent leg PA. Tan30°=1/√3=6/PA, hence PA=6√3. Each right-triangle area=½×6×6√3=18√3. Their union PAOB has area 2×18√3=36√3 cm².",
+      "72√3 doubles the quadrilateral's correct area, counting all four legs as independent bases.",
+      "36 omits the factor √3 in the tangent length.",
+      "18√3 is the area of one of the two congruent right triangles, not the whole quadrilateral."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Derive exposed area of a hemisphere nested on a solid hemisphere of larger radius by subtracting the covered disk",
+    "difficulty": "difficult",
+    "text": "A solid hemisphere of radius 7 cm has its flat circular face facing upward. A smaller solid hemisphere of radius 3 cm rests centrally on that face, flat face down. Find the total exposed surface area of the combined solid in terms of π.",
+    "options": [
+      "165π cm²",
+      "156π cm²",
+      "174π cm²",
+      "147π cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 165π counts the covered 9π disk once as if exposed.\n\nB. Correct. The larger curved face is 2π×7²=98π. Its exposed flat annulus is π(7²−3²)=40π. The smaller curved face is 2π×3²=18π. The shared disk is hidden. Add 98π+40π+18π=156π cm².\n\nC. Incorrect. This includes two copies of the hidden disk area 9π that should be excluded from the sum of total surfaces.\n\nD. Incorrect. 147π is the total area of the larger hemisphere alone, and ignores the added exposed surface.",
+    "optionRationales": [
+      "165π counts the covered 9π disk once as if exposed.",
+      "The larger curved face is 2π×7²=98π. Its exposed flat annulus is π(7²−3²)=40π. The smaller curved face is 2π×3²=18π. The shared disk is hidden. Add 98π+40π+18π=156π cm².",
+      "This includes two copies of the hidden disk area 9π that should be excluded from the sum of total surfaces.",
+      "147π is the total area of the larger hemisphere alone, and ignores the added exposed surface."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-q25",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-distances",
+    "objective": "Determine horizontal tower distance by subtracting two elevation relationships from vertically aligned observer positions",
+    "difficulty": "difficult",
+    "text": "A vertical tower stands on level ground. At a ground point P the angle of elevation is 30°. At a platform directly above P, 12 m higher, the angle of elevation of its top is 15°. Find the horizontal distance from P to the tower. Use tan 30°=1/√3 and tan 15°=2−√3.",
+    "options": [
+      "12√3 m",
+      "12/(2−√3) m",
+      "6+6√3 m",
+      "18+12√3 m"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This would use only the first angle and assume tower height is 12 m, which is not given.\n\nB. Incorrect. This would use 12 m as the vertical rise at the upper point, but it is the difference of the two rises.\n\nC. Incorrect. This does not solve the exact equation formed by subtracting the two tangents.\n\nD. Correct. Let horizontal distance d. The tower height is d/√3, and the rise measured from the platform is d/√3−12, so d/√3−12=d(2−√3). Rearranging d(1/√3−2+√3)=12. Since 1/√3+√3=4/√3, d=12/(4/√3−2)=12√3/(4−2√3). Rationalising gives 6√3(2+√3)/(4−3)=18+12√3 m.",
+    "optionRationales": [
+      "This would use only the first angle and assume tower height is 12 m, which is not given.",
+      "This would use 12 m as the vertical rise at the upper point, but it is the difference of the two rises.",
+      "This does not solve the exact equation formed by subtracting the two tangents.",
+      "Let horizontal distance d. The tower height is d/√3, and the rise measured from the platform is d/√3−12, so d/√3−12=d(2−√3). Rearranging d(1/√3−2+√3)=12. Since 1/√3+√3=4/√3, d=12/(4/√3−2)=12√3/(4−2√3). Rationalising gives 6√3(2+√3)/(4−3)=18+12√3 m."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  }
+]
