@@ -207,3 +207,15 @@ assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equa
  assert.equal(reads,2);assert.equal(ordinary,2);assert(seen.every(([snap,checked])=>snap!==first&&snap===seen[0][0]&&checked===2));assert.equal(Object.keys(first.routine.banks[p].questions).length,1);
  refreshProgressEntries(new Map([[{isConnected:true},{usesSnapshot:false,fn:()=>{}}]]),read);assert.equal(reads,2);
 }
+
+// Enumerate the public resource index once, retaining exact chapter-prefix and ordering semantics.
+{
+ let enumerations=0;const extra='Chapters/XY/Concepts/Other.md',nested='Chapters/X/Nested/Concepts/Deep.md';
+ const indexed=new Proxy({...data.resources,[extra]:{type:'Theory',title:'Other'},[nested]:{type:'Theory',title:'Deep'},'Other/X/Concepts/Ignore.md':{type:'Theory',title:'Ignore'}},{ownKeys(target){enumerations++;return Reflect.ownKeys(target)}});
+ const input={chapters:[...data.chapters,{id:'XY',records:[]},{id:'X/Nested',records:[]}],resources:indexed};
+ const result=completionRecords(input);assert.equal(enumerations,1);
+ assert.deepEqual(result.filter(r=>r.chapter==='X').map(r=>r.path),[t,nested,p,m]);
+ assert.deepEqual(result.filter(r=>r.chapter==='XY').map(r=>r.path),[extra]);
+ assert.deepEqual(result.filter(r=>r.chapter==='X/Nested').map(r=>r.path),[nested]);
+ assert.equal(result.some(r=>r.path===draft||r.path.startsWith('Other/')),false);
+}
