@@ -373,6 +373,24 @@ for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.
     assert.equal(E.routeParams(u).get('chapter'),chapter);if(chapter)assert.equal(E.routeParams(u).get('topic'),'triangle-midsegments');
   }
 }
+const project='https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/';
+for (const [suffix,view,chapter] of [['ssc/','home',null],['ssc/mock-tests/','mocks',null],['ssc/chapters/quant-geometry/index.html','library','quant-geometry']]) {
+  const u=new URL(suffix+'?topic=triangle-midsegments',project);
+  const r=E.resolve(u,'nursing');
+  assert.equal(r.id,'ssc');assert.equal(r.view,view);
+  assert.equal(r.native.path,'/'+suffix.replace(/index[.]html$/,''));
+  const p=E.routeParams(u);
+  assert.equal(p.get('chapter'),chapter);if(chapter)assert.equal(p.get('topic'),'triangle-midsegments');
+}
+assert.equal(E.resolve(new URL('/unknown/ssc/',project),'nursing').native,undefined);
+let projectDestination;
+global.document={head:null,documentElement:{dataset:{}}};
+global.location={href:project+'?exam=ssc&mocks=1&series=series-1&mock=mock-1&attempt=existing-attempt',replace(value){projectDestination=new URL(value)}};
+E.boot('nursing');
+assert.equal(projectDestination.pathname,'/aiims-norcet-staff-nurse-resources/exams.html');
+assert.equal(E.routeParams(projectDestination).get('series'),'series-1');
+assert.equal(E.routeParams(projectDestination).get('mock'),'mock-1');
+assert.equal(E.routeParams(projectDestination).get('attempt'),'existing-attempt');
 ''', str(script)], check=True)
 
 

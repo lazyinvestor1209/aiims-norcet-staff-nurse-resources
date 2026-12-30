@@ -29,7 +29,11 @@
  function nativeSSC(path){
   // Recognize directory and historical index.html spellings, retaining the
   // clean canonical path rather than creating a second public route.
-  const canonical=path.endsWith('/index.html')?path.slice(0,-'index.html'.length):path;
+  // The retained GitHub Pages project deployment uses this exact prefix;
+  // its generated base points there, but canonical identity is still at root.
+  const project='/aiims-norcet-staff-nurse-resources/';
+  const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
+  const canonical=relative.endsWith('/index.html')?relative.slice(0,-'index.html'.length):relative;
   if(canonical==='/ssc/')return {view:'home',path:canonical};
   if(canonical==='/ssc/mock-tests/')return {view:'mocks',path:canonical};
   const match=/^\/ssc\/chapters\/([a-z0-9]+(?:-[a-z0-9]+)*)\/$/.exec(canonical);
