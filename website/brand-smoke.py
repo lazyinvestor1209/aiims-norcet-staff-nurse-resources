@@ -129,7 +129,7 @@ try:
                 page.goto(base+"exams.html?exam=all",wait_until="domcontentloaded")
                 expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2,timeout=30000)
                 assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
-                for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("ssc/index.html",".policy-brand"),("nursing/nursing-foundations/index.html",".policy-brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
+                for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".policy-brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
                     page.goto(base+url,wait_until="load")
                     check_brand(page,selector)
                 for mode in ("light","dark"):

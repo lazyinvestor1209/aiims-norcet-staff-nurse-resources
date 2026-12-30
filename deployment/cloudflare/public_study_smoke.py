@@ -256,23 +256,91 @@ def main():
                     check_page(page, width, base + target, canonical)
                 response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
-                    link = page.locator(f'#exam-main a[href="{href}"]')
-                    assert link.count() == 1 and link.is_visible() and link.inner_text() == label, href
+                # The single meaningful CTA goes directly to the canonical
+                # real SSC Home, with no duplicate directory shortcuts.
+                open_ssc=page.get_by_role("link", name="Open SSC workspace", exact=True)
+                assert open_ssc.is_visible() and open_ssc.get_attribute("href")=="./ssc/"
+                assert page.locator('#exam-main a[href="./ssc/"]').count()==1
+                assert page.locator('#exam-main a[href="./ssc/mock-tests/"]').count()==0
+                response = page.goto(base + "/study-directory.html", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                brand = page.get_by_role("link", name="JustMockAI Nursing home", exact=True)
+                assert brand.is_visible() and brand.get_attribute("href") == "./?exam=nursing"
                 context.close()
-                # Verify the same public links in the actual interactive All exams home without modifying state.
+                # Verify actual interactive home and exam-filter controls without modifying study state.
                 context = browser.new_context(viewport={"width": width, "height": 900})
                 context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base)
                               else route.abort())
                 page = context.new_page()
                 response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                nav = page.get_by_role("navigation", name="SSC public study resources")
-                nav.wait_for(state="visible", timeout=30000)
-                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
-                    link = nav.get_by_role("link", name=label, exact=True)
-                    assert link.get_attribute("href") == href and link.bounding_box()["height"] >= 44
+                page.get_by_role("link", name="Open SSC ›", exact=True).wait_for(state="visible", timeout=30000)
+                assert page.get_by_role("link", name="Open SSC ›", exact=True).get_attribute("href")=="./ssc/"
+                assert page.locator('#exam-main a[href="./ssc/"]').count()==1
+                assert page.locator('#exam-main a[href="./ssc/mock-tests/"]').count()==0
+                assert page.get_by_role("link", name="Open Nursing ›", exact=True).is_visible()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                response = page.goto(base + "/exams.html?exam=all&mocks=1", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                filters = page.get_by_role("group", name="Filter by exam")
+                filters.wait_for(state="visible", timeout=30000)
+                for name in ("All exams", "SSC", "Nursing"):
+                    control = filters.get_by_role("button", name=name, exact=True)
+                    assert control.is_visible() and control.bounding_box()["height"] >= 44
+                    assert control.locator('svg[aria-hidden="true"][focusable="false"]').count() == 1
+                filters.get_by_role("button", name="Nursing", exact=True).click()
+                assert filters.get_by_role("button", name="Nursing", exact=True).get_attribute("aria-pressed") == "true"
+                assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0
+                assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() >= 1
+                ssc = filters.get_by_role("button", name="SSC", exact=True)
+                ssc.press("Enter")
+                assert ssc.get_attribute("aria-pressed") == "true"
+                assert page.locator('.ts-card img[src="./exam-icon-ssc.svg?v=2-violet-book-check"]').count() >= 1
+                assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() == 0
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                # Native chapter URL renders the exact shared practice reader,
+                # retaining the visible source guide and canonical after JS.
+                chapter=base+"/ssc/chapters/quant-geometry/"
+                page.goto(chapter,wait_until="domcontentloaded")
+                reader=page.locator("#ssc-question-reader")
+                reader.locator("button",has_text="Check answer").wait_for(state="visible",timeout=30000)
+                assert page.url == chapter
+                assert page.locator("link[rel=canonical]").get_attribute("href") == ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==0
+                assert page.locator("h1:visible").count()==1
+                assert page.locator("#ssc-native-guide .study-example").count()==3
+                assert page.locator("#ssc-native-guide").is_visible()
+                assert page.locator("#exam-navigation [aria-current=page]").inner_text()=="Library"
+                assert "Triangle ABC has AB=8 cm" in reader.inner_text()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),width
+                # Record a synthetic answer in the isolated browser context,
+                # then open a legacy query bookmark and verify history/identity.
+                reader.get_by_role("radio",name="D. Angle A").check()
+                reader.get_by_role("button",name="Check answer").click()
+                reader.get_by_text("Correct",exact=True).wait_for(state="visible")
+                legacy=base+"/exams.html?exam=ssc&library=1&chapter=quant-geometry"
+                page.goto(legacy,wait_until="domcontentloaded")
+                page.locator("#ssc-question-reader .ssc-prior-practice").wait_for(state="visible",timeout=30000)
+                assert page.url==legacy
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # The legacy UI also points back to the canonical chapter.
+                chooser=page.locator(".ssc-topic-chooser")
+                chooser.locator("summary").click()
+                topic=chooser.get_by_role("link",name="Triangle Midsegments",exact=False)
+                topic.click()
+                page.locator("#ssc-question-reader").get_by_text("In triangle ABC",exact=False).wait_for(state="visible",timeout=30000)
+                assert page.url.startswith(chapter+"?topic=triangle-midsegments")
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # Historical native index.html alias loads the identical real
+                # chapter/topic; it remains nonindexable with clean canonical.
+                alias=chapter+"index.html?topic=triangle-midsegments"
+                page.goto(alias,wait_until="domcontentloaded")
+                page.locator("#ssc-question-reader").get_by_text("In triangle ABC",exact=False).wait_for(state="visible",timeout=30000)
+                assert page.url==alias
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
                 context.close()
             check_fresh_home_inventory(browser, base)
             check_mobile_lab(browser, base)

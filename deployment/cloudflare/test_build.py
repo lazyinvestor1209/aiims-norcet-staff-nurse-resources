@@ -210,7 +210,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.7-early-home-inventory",
+                for ref in (("exam-registry.js?v=1.8-native-ssc-routes" if name=="exams.html" else "exam-registry.js?v=1.7-early-home-inventory"),
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -349,7 +349,7 @@ boot(serving,'/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
 boot(serving,'/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
 boot(serving,'/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
 boot(serving,'/?saved=1','nursing',origin+'/?exam=nursing',true,false);
-boot(serving,'/exams?exam=ssc','shared',origin+'/exams?exam=ssc',true,false);
+boot(serving,'/exams?exam=ssc','shared',origin+'/ssc/',true,false);
 boot(serving,'/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origin+'/exams?exam=ssc&library=1',true,false);
 boot(serving,'/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
@@ -362,8 +362,16 @@ for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.
   global.location={href:serving+'/?exam=ssc&mocks=1&series=series-1&mock=mock-1&attempt=existing-attempt',replace(value){destination=new URL(value)}};
   E.boot('nursing');
   assert.equal(destination.origin,serving);
+  assert.equal(destination.pathname,'/exams.html');
+  assert.equal(E.routeParams(destination).get('mock'),'mock-1');
+  assert.equal(E.routeParams(destination).get('attempt'),'existing-attempt');
   assert.equal(destination.searchParams.get('attempt'),'existing-attempt');
   assert.equal(destination.searchParams.get('series'),'series-1');
+  for (const [path,view,chapter] of [['/ssc/index.html','home',null],['/ssc/mock-tests/index.html','mocks',null],['/ssc/chapters/quant-geometry/index.html','library','quant-geometry']]) {
+    const u=new URL(serving+path+'?topic=triangle-midsegments');
+    const r=E.resolve(u,'nursing');assert.equal(r.id,'ssc');assert.equal(r.view,view);assert.equal(r.native.path,path.replace(/index[.]html$/,''));
+    assert.equal(E.routeParams(u).get('chapter'),chapter);if(chapter)assert.equal(E.routeParams(u).get('topic'),'triangle-midsegments');
+  }
 }
 ''', str(script)], check=True)
 
@@ -437,7 +445,7 @@ class SscLandingTest(unittest.TestCase):
             for href in ("https://www.rrbcdg.gov.in/", "https://www.ibps.in/",
                          "https://sbi.co.in/web/careers", "https://uppbpb.gov.in/"):
                 self.assertIn(f'href="{href}" rel="noopener noreferrer"', home_html)
-            self.assertIn('href="chapters/quant-data-interpretation/"', home_html)
+            self.assertIn('href="./ssc/chapters/quant-data-interpretation/"', home_html)
             self.assertNotIn("NEET mock test", home_html)
             self.assertNotIn("JEE mock test", home_html)
             self.assertIn("Session I: no negative marking; Session II: −1 incorrect", mock_html)

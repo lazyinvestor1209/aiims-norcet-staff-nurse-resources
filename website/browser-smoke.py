@@ -1629,9 +1629,9 @@ def verify_exam_switcher(browser):
             expect(page.locator("#library .study-area-panel")).to_have_count(expected_study_areas)
             cards=page.locator("#library .ssc-library-grid .chapter")
             expect(cards).to_have_count(len(expected_chapter_ids))
-            actual_chapter_ids=cards.evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('chapter'))")
+            actual_chapter_ids=cards.evaluate_all("els=>els.map(e=>window.SarkariPeExams.routeParams(new URL(e.href)).get('chapter'))")
             assert len(actual_chapter_ids)==len(set(actual_chapter_ids)) and set(actual_chapter_ids)==expected_chapter_ids, "Library must expose each published practice chapter exactly once"
-            assert cards.evaluate_all("els=>els.every(e=>new URL(e.href).searchParams.get('exam')==='ssc')")
+            assert cards.evaluate_all("""els=>els.every(e=>{const u=new URL(e.href);return u.origin===location.origin&&!u.search&&!u.hash&&/^\\/ssc\\/chapters\\/[a-z0-9-]+\\/$/.test(u.pathname)&&window.SarkariPeExams.routeParams(u).get('exam')==='ssc'})""")
             assert page.locator("#library .study-area-panel").evaluate_all("els=>els.every(e=>e.open)")
             assert page.locator("#library .study-area-panel>summary").evaluate_all("els=>els.every(e=>getComputedStyle(e,'::after').content!=='none')"), "Study groups need the shared disclosure indicator"
             first_group=page.locator("#library .study-area-panel").first
