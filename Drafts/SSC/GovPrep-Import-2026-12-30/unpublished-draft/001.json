@@ -1,0 +1,362 @@
+[
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-Q-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "How many trailing zeros occur in the decimal representation of 75 factorial (75!)?",
+      "options": [
+        "15",
+        "17",
+        "18",
+        "19"
+      ],
+      "answer": 2,
+      "explanation": "Each trailing zero requires a factor of 10. Factors of 5 are fewer than factors of 2; floor(75/5)+floor(75/25)=15+3=18."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-Q-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A conical pile has radius 3 m and perpendicular height 4 m. What is its volume?",
+      "options": [
+        "12π m³",
+        "24π m³",
+        "36π m³",
+        "48π m³"
+      ],
+      "answer": 0,
+      "explanation": "Volume=(1/3)π×9×4=12π."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-Q-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "An item marked ₹2,000 is sold after successive discounts of 15% and 20%. What is the total discount amount?",
+      "options": [
+        "₹600",
+        "₹640",
+        "₹700",
+        "₹720"
+      ],
+      "answer": 1,
+      "explanation": "Selling price=2,000×0.85×0.8=1,360; discount=640."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-R-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A rectangular sheet is folded once horizontally and once vertically. A hole is punched away from all creases and edges through all layers. How many holes appear when fully unfolded?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Two folds create four layers; an interior punch makes four separate holes."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-R-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "medium",
+      "text": "An archive uses four-digit shelf codes. The first two digits identify a room and the final two identify a shelf within that room. Which pair identifies different shelves in the same room?",
+      "options": [
+        "1204 and 1304",
+        "0712 and 0719",
+        "0505 and 0605",
+        "2210 and 2210"
+      ],
+      "answer": 1,
+      "explanation": "0712 and 0719 share room 07 but identify shelves 12 and 19."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-R-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "Define a ⊙ b = a²−b. Evaluate (3 ⊙ 4) ⊙ 6.",
+      "options": [
+        "9",
+        "13",
+        "19",
+        "25"
+      ],
+      "answer": 2,
+      "explanation": "3⊙4=9−4=5; 5⊙6=25−6=19."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-E-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete: 'The committee abstained ___ voting on the disputed proposal.'",
+      "options": [
+        "to",
+        "from",
+        "with",
+        "at"
+      ],
+      "answer": 1,
+      "explanation": "Abstain from means refrain from an activity."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-E-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "text": "In 'The clerk gave the form a perfunctory inspection before filing it', what does perfunctory mean?",
+      "options": [
+        "Done with little care or interest",
+        "Highly imaginative",
+        "Unusually thorough",
+        "Deliberately delayed"
+      ],
+      "answer": 0,
+      "explanation": "Perfunctory describes an action done routinely with minimal effort, care or interest."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-E-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: 'The library extended weekend hours after counting visitors turned away at closing time. Attendance rose during the added hours.' What evidence prompted the initial change?",
+      "options": [
+        "Book prices fell",
+        "Visitors were turned away at closing time",
+        "Staff requested shorter shifts",
+        "The building was renovated"
+      ],
+      "answer": 1,
+      "explanation": "The passage explicitly identifies counts of visitors turned away."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-G-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which cellular organelle contains digestive enzymes that break down worn-out cellular components?",
+      "options": [
+        "Lysosome",
+        "Centrosome",
+        "Nucleolus",
+        "Ribosome"
+      ],
+      "answer": 0,
+      "explanation": "Lysosomes contain hydrolytic enzymes that digest cellular material."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-G-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "A country exports goods worth ₹900 crore and imports goods worth ₹1,100 crore. What is its merchandise trade balance?",
+      "options": [
+        "₹200 crore surplus",
+        "₹200 crore deficit",
+        "₹2,000 crore surplus",
+        "Zero"
+      ],
+      "answer": 1,
+      "explanation": "Exports minus imports equals −₹200 crore."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN03-G-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Which constitutional amendment lowered the voting age for Lok Sabha and State Legislative Assembly elections from 21 to 18 years?",
+      "options": [
+        "42nd",
+        "44th",
+        "61st",
+        "73rd"
+      ],
+      "answer": 2,
+      "explanation": "The 61st Constitutional Amendment amended Article 326 to lower the voting age to 18."
+    },
+    "category": "unpublished-draft",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

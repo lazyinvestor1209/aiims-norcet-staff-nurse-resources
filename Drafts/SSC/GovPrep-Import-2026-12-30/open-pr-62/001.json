@@ -1,0 +1,299 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-5-1",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Partnership",
+      "text": "Leela and Renu invest ₹12,000 and ₹18,000 respectively for the same period. They divide ₹7,500 in proportion to their investments. How much does Renu receive?",
+      "options": [
+        "₹3,000",
+        "₹4,500",
+        "₹5,000",
+        "₹5,500"
+      ],
+      "answer": 1,
+      "explanation": "The capital ratio is 2 to 3. Renu receives 3 of the 5 equal shares, so her share is ₹7,500 × 3/5 = ₹4,500.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-5-2",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Compound interest",
+      "text": "An amount invested at a fixed annual rate, compounded yearly, grows to ₹6,600 after one year and ₹7,260 after two years. Find the original investment.",
+      "options": [
+        "₹5,940",
+        "₹6,050",
+        "₹6,000",
+        "₹6,160"
+      ],
+      "answer": 2,
+      "explanation": "The annual growth factor is 7,260 ÷ 6,600 = 1.1. Divide the first year's balance by 1.1 to get ₹6,000.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-5-3",
+      "subject": "Quantitative Aptitude",
+      "chapter": "Arithmetic",
+      "topic": "Mixture and alligation",
+      "text": "A 60-litre drum contains milk and water in the ratio 4 to 1. A vendor removes 15 litres of the well-mixed liquid and replaces it with water. After stirring, the vendor again removes 15 litres and replaces it with pure milk. What is the final ratio of milk to water?",
+      "options": [
+        "7 : 3",
+        "3 : 2",
+        "13 : 7",
+        "4 : 1"
+      ],
+      "answer": 0,
+      "explanation": "Initially there are 48 litres of milk. Each withdrawal leaves three quarters of the milk, so 48 × 3/4 × 3/4 = 27 litres remain before the last refill. Adding 15 litres of milk gives 42 litres of milk and 18 of water. The ratio is 7 to 3.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-5-1",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Drawing inferences",
+      "text": "Every parcel placed in the express bin has a blue label. Parcel K has no blue label. Which conclusion must follow?",
+      "options": [
+        "K is fragile.",
+        "K is in the express bin.",
+        "K has already been delivered.",
+        "K is outside the express bin."
+      ],
+      "answer": 3,
+      "explanation": "A blue label is necessary for every parcel in the bin. Its absence rules out that bin. Nothing is stated about delivery or fragility.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-5-2",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Critical reasoning",
+      "text": "A library claims its new evening hours attracted more individual readers because monthly visits rose by 20%. Which fact most weakens that conclusion?",
+      "options": [
+        "Staff began working in shifts.",
+        "The same group of readers made more repeat visits, and the number of distinct readers fell.",
+        "The library bought new titles.",
+        "The library kept its morning hours unchanged."
+      ],
+      "answer": 1,
+      "explanation": "The claim concerns distinct people. Repeat visits can raise the visit count even while fewer people use the library.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-5-3",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Problem solving",
+      "text": "Five speakers J, K, L, M and N each speak once. K speaks immediately after J. Exactly two speakers come between L and M, with L earlier. N speaks before J. Who speaks third?",
+      "options": [
+        "J",
+        "K",
+        "L",
+        "N"
+      ],
+      "answer": 0,
+      "explanation": "L and M can occupy positions 1 and 4 or 2 and 5. The first choice leaves only 2 and 3 for J and K, forcing N to be last. The second gives N, L, J, K, M.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-5-1",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Synonyms",
+      "text": "Choose the closest meaning of ‘brief’ in ‘The chairperson gave a brief introduction.’",
+      "options": [
+        "Formal",
+        "Detailed",
+        "Short",
+        "Unexpected"
+      ],
+      "answer": 2,
+      "explanation": "Here ‘brief’ describes length. A brief introduction takes little time.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-5-2",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Homonyms",
+      "text": "In ‘The crane stood motionless beside the marsh’, which sentence uses ‘crane’ as a noun with a different meaning?",
+      "options": [
+        "A crane lifted the steel beam.",
+        "A crane spread its wings.",
+        "The crane waded through the reeds.",
+        "A crane nested near the pond."
+      ],
+      "answer": 0,
+      "explanation": "The crane near the marsh is a bird. The machine that lifts a beam is also called a crane.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-5-3",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Vocabulary",
+      "text": "The witness was forthcoming about dates but circumspect when asked to name the people involved. What does ‘circumspect’ suggest here?",
+      "options": [
+        "Unable to recall any details",
+        "Eager to give a full account",
+        "Certain that the names were false",
+        "Careful about what to disclose"
+      ],
+      "answer": 3,
+      "explanation": "The contrast with ‘forthcoming’ signals restraint. ‘Circumspect’ means cautious about possible consequences, without implying a failure of memory.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "open-pr-62",
+    "sourceCommit": "f73c8c6979c0326538dfbbfa8a8f59257792f7c2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

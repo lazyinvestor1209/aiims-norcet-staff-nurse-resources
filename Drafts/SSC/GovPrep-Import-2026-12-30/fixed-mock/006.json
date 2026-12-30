@@ -1,0 +1,1895 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-14",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Neighbouring countries",
+      "text": "Which country is bordered by Bangladesh to its west, China to its northeast, and Thailand to its southeast, among other neighbours?",
+      "options": [
+        "Pakistan",
+        "Myanmar",
+        "Nepal",
+        "Bhutan"
+      ],
+      "answer": 1,
+      "explanation": "Myanmar shares these land borders, as well as borders with India and Laos.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-15",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Neighbouring countries",
+      "text": "The Indian states of Assam, Tripura, Meghalaya, Mizoram and West Bengal share an international land boundary with which same country?",
+      "options": [
+        "Bangladesh",
+        "Myanmar",
+        "Nepal",
+        "Bhutan"
+      ],
+      "answer": 0,
+      "explanation": "All five listed Indian states border Bangladesh.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-1-1",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which classical dance is especially associated with Assam’s monasteries called satras?",
+      "options": [
+        "Mohiniyattam",
+        "Kathakali",
+        "Kuchipudi",
+        "Sattriya"
+      ],
+      "answer": 3,
+      "explanation": "Sattriya developed in the Vaishnava satras of Assam.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2c2f2bd1",
+      "localization_status": "verified",
+      "text": "कौन-सा शास्त्रीय नृत्य विशेष रूप से असम के सत्र कहलाने वाले मठों से जुड़ा है?",
+      "options": [
+        "मोहिनीअट्टम",
+        "कथकली",
+        "कुचिपुड़ी",
+        "सत्रिया"
+      ],
+      "explanation": "सत्रिया नृत्य असम के वैष्णव सत्रों में विकसित हुआ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-1-2",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Current affairs",
+      "text": "Which theme marked the 11th International Day of Yoga in 2025?",
+      "options": [
+        "Yoga for Wellness",
+        "Yoga for Humanity",
+        "Yoga for One Earth, One Health",
+        "Yoga for Self and Society"
+      ],
+      "answer": 2,
+      "explanation": "The 2025 theme linked individual well-being to the health of the planet.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium",
+      "factDate": "2025-06-21",
+      "source": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=154688&id=154688&lang=2&reg=48",
+      "sourceReviewed": "2026-12-24"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b76bc4a0",
+      "localization_status": "verified",
+      "text": "2025 में 11वें अंतरराष्ट्रीय योग दिवस की थीम क्या थी?",
+      "options": [
+        "स्वास्थ्य के लिए योग (Yoga for Wellness)",
+        "मानवता के लिए योग (Yoga for Humanity)",
+        "एक पृथ्वी, एक स्वास्थ्य के लिए योग (Yoga for One Earth, One Health)",
+        "स्वयं और समाज के लिए योग (Yoga for Self and Society)"
+      ],
+      "explanation": "2025 की थीम ने व्यक्ति के स्वास्थ्य को पृथ्वी के स्वास्थ्य से जोड़ा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-1-3",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which pair correctly matches both musical instruments with their families?",
+      "options": [
+        "Santoor – wind, veena – percussion",
+        "Tabla – wind, flute – percussion",
+        "Shehnai – strings, sarod – wind",
+        "Pakhawaj – percussion, sarangi – bowed strings"
+      ],
+      "answer": 3,
+      "explanation": "The pakhawaj has two drumheads and the sarangi is played with a bow.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4ba14b38",
+      "localization_status": "verified",
+      "text": "कौन-सा जोड़ा दोनों वाद्ययंत्रों को उनकी श्रेणियों से सही मिलाता है?",
+      "options": [
+        "संतूर – सुषिर, वीणा – ताल वाद्य",
+        "तबला – सुषिर, बाँसुरी – ताल वाद्य",
+        "शहनाई – तंत्री, सरोद – सुषिर",
+        "पखावज – ताल वाद्य, सारंगी – गज से बजने वाला तंत्री वाद्य"
+      ],
+      "explanation": "पखावज में दो झिल्लीदार मुख होते हैं और सारंगी गज से बजाई जाती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-2-1",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "The Sun Temple at Konark is in which state?",
+      "options": [
+        "Bihar",
+        "Odisha",
+        "Rajasthan",
+        "Gujarat"
+      ],
+      "answer": 1,
+      "explanation": "Konark lies on the coast of Odisha near Puri.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2a4b7cb7",
+      "localization_status": "verified",
+      "text": "कोणार्क का सूर्य मंदिर किस राज्य में है?",
+      "options": [
+        "बिहार",
+        "ओडिशा",
+        "राजस्थान",
+        "गुजरात"
+      ],
+      "explanation": "कोणार्क ओडिशा के तट पर पुरी के निकट है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-2-2",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Current affairs",
+      "text": "Which country is the 2025 Nobel laureate in Literature, László Krasznahorkai, from?",
+      "options": [
+        "Austria",
+        "Norway",
+        "Hungary",
+        "Poland"
+      ],
+      "answer": 2,
+      "explanation": "The Swedish Academy announced the Hungarian author as the 2025 laureate.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium",
+      "factDate": "2025-10-09",
+      "source": "https://www.nobelprize.org/uploads/2025/10/Enpress25.pdf",
+      "sourceReviewed": "2026-12-24"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9eb21de",
+      "localization_status": "verified",
+      "text": "2025 के साहित्य के नोबेल पुरस्कार विजेता लास्लो क्रास्नाहोरकाई किस देश से हैं?",
+      "options": [
+        "ऑस्ट्रिया",
+        "नॉर्वे",
+        "हंगरी",
+        "पोलैंड"
+      ],
+      "explanation": "स्वीडिश अकादमी ने हंगरी के लेखक को 2025 का विजेता घोषित किया।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-2-3",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which is the correct north-to-south order of these heritage sites?",
+      "options": [
+        "Sanchi, Hampi, Ajanta, Mahabalipuram",
+        "Sanchi, Ajanta, Hampi, Mahabalipuram",
+        "Ajanta, Sanchi, Hampi, Mahabalipuram",
+        "Sanchi, Ajanta, Mahabalipuram, Hampi"
+      ],
+      "answer": 1,
+      "explanation": "Their approximate latitudes are 23.5°, 20.5°, 15.3° and 12.6° N respectively.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fe2b5f5",
+      "localization_status": "verified",
+      "text": "इन विरासत स्थलों का उत्तर से दक्षिण की ओर सही क्रम क्या है?",
+      "options": [
+        "साँची, हम्पी, अजंता, महाबलीपुरम",
+        "साँची, अजंता, हम्पी, महाबलीपुरम",
+        "अजंता, साँची, हम्पी, महाबलीपुरम",
+        "साँची, अजंता, महाबलीपुरम, हम्पी"
+      ],
+      "explanation": "इनके अनुमानित उत्तरी अक्षांश क्रमशः 23.5°, 20.5°, 15.3° और 12.6° हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-3-1",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which sport uses the terms love and deuce in game scoring?",
+      "options": [
+        "Cricket",
+        "Hockey",
+        "Tennis",
+        "Football"
+      ],
+      "answer": 2,
+      "explanation": "In tennis love denotes zero and deuce is a tie at 40–40.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5b29b1bf",
+      "localization_status": "verified",
+      "text": "किस खेल में अंक गणना के लिए लव और ड्यूस शब्दों का उपयोग होता है?",
+      "options": [
+        "क्रिकेट",
+        "हॉकी",
+        "टेनिस",
+        "फुटबॉल"
+      ],
+      "explanation": "टेनिस में लव शून्य है और 40–40 की बराबरी ड्यूस है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-3-2",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "The Hornbill Festival at Kisama celebrates the cultures of which state?",
+      "options": [
+        "Meghalaya",
+        "Nagaland",
+        "Tripura",
+        "Sikkim"
+      ],
+      "answer": 1,
+      "explanation": "Kisama Heritage Village near Kohima hosts the festival.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "94da9c60",
+      "localization_status": "verified",
+      "text": "किसामा में आयोजित हॉर्नबिल महोत्सव किस राज्य की संस्कृतियों का उत्सव है?",
+      "options": [
+        "मेघालय",
+        "नागालैंड",
+        "त्रिपुरा",
+        "सिक्किम"
+      ],
+      "explanation": "कोहिमा के पास किसामा हेरिटेज विलेज में यह महोत्सव होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-3-3",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Current affairs",
+      "text": "In the 2025 NISAR mission, which radar bands were provided by NASA and ISRO respectively?",
+      "options": [
+        "S and L",
+        "C and X",
+        "L and S",
+        "X and C"
+      ],
+      "answer": 2,
+      "explanation": "NASA supplied the L-band radar and ISRO the S-band radar for the joint satellite.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard",
+      "factDate": "2025-07-30",
+      "source": "https://www.isro.gov.in/Mission_GSLVF16_NISAR.html",
+      "sourceReviewed": "2026-12-24"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c0525b30",
+      "localization_status": "verified",
+      "text": "2025 के NISAR मिशन में NASA और ISRO ने क्रमशः कौन-से रडार बैंड प्रदान किए?",
+      "options": [
+        "S और L",
+        "C और X",
+        "L और S",
+        "X और C"
+      ],
+      "explanation": "NASA ने L-बैंड रडार और ISRO ने संयुक्त उपग्रह के लिए S-बैंड रडार दिया।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-4-1",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which city is home to the Gateway of India overlooking the Arabian Sea?",
+      "options": [
+        "Kochi",
+        "Panaji",
+        "Mumbai",
+        "Chennai"
+      ],
+      "answer": 2,
+      "explanation": "The monument stands at Apollo Bunder in Mumbai.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4f37083f",
+      "localization_status": "verified",
+      "text": "अरब सागर के सामने स्थित गेटवे ऑफ इंडिया किस शहर में है?",
+      "options": [
+        "कोच्चि",
+        "पणजी",
+        "मुंबई",
+        "चेन्नई"
+      ],
+      "explanation": "यह स्मारक मुंबई के अपोलो बंदर में स्थित है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-4-2",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which combination correctly matches a painting tradition and its state?",
+      "options": [
+        "Kalamkari – Himachal Pradesh",
+        "Madhubani – Bihar",
+        "Warli – Punjab",
+        "Pattachitra – Kerala"
+      ],
+      "answer": 1,
+      "explanation": "Madhubani painting is associated with the Mithila region of Bihar.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c57e8ae2",
+      "localization_status": "verified",
+      "text": "चित्रकला परंपरा और राज्य का कौन-सा संयोजन सही है?",
+      "options": [
+        "कलमकारी – हिमाचल प्रदेश",
+        "मधुबनी – बिहार",
+        "वारली – पंजाब",
+        "पट्टचित्र – केरल"
+      ],
+      "explanation": "मधुबनी चित्रकला बिहार के मिथिला क्षेत्र की है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-4-3",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Current affairs",
+      "text": "Which fort outside Maharashtra forms part of the Maratha Military Landscapes inscribed by UNESCO in 2025?",
+      "options": [
+        "Gingee",
+        "Kangra",
+        "Chittorgarh",
+        "Golconda"
+      ],
+      "answer": 0,
+      "explanation": "Gingee in Tamil Nadu is the component outside Maharashtra in the twelve-fort inscription.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard",
+      "factDate": "2025-07-11",
+      "source": "https://www.unesco.org/en/articles/maratha-military-landscapes-india-inscribed-unesco-world-heritage-list-indias-44th-world-heritage-0?hub=365",
+      "sourceReviewed": "2026-12-24"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d7d424ed",
+      "localization_status": "verified",
+      "text": "महाराष्ट्र के बाहर कौन-सा किला 2025 में UNESCO की सूची में शामिल मराठा सैन्य परिदृश्यों का हिस्सा है?",
+      "options": [
+        "जिंजी",
+        "काँगड़ा",
+        "चित्तौड़गढ़",
+        "गोलकुंडा"
+      ],
+      "explanation": "तमिलनाडु का जिंजी किला बारह किलों के समूह में महाराष्ट्र के बाहर का घटक है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-1",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "In basketball, how many points does a successful free throw score under standard rules?",
+      "options": [
+        "Two",
+        "Three",
+        "One",
+        "Four"
+      ],
+      "answer": 2,
+      "explanation": "A successful free throw is worth one point.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ba30a78",
+      "localization_status": "verified",
+      "text": "बास्केटबॉल के मानक नियमों में सफल फ्री थ्रो पर कितने अंक मिलते हैं?",
+      "options": [
+        "दो",
+        "तीन",
+        "एक",
+        "चार"
+      ],
+      "explanation": "सफल फ्री थ्रो का मूल्य एक अंक है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-2",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "A conservation programme grows rare plant species in a botanical garden outside their natural habitats. What kind of conservation is this?",
+      "options": [
+        "Ex situ conservation",
+        "In situ conservation",
+        "Biomagnification",
+        "Primary succession"
+      ],
+      "answer": 0,
+      "explanation": "Ex situ conservation protects organisms outside their natural habitat, for example in botanical gardens or seed banks.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cd14cb9c",
+      "localization_status": "verified",
+      "text": "किसी संरक्षण कार्यक्रम में दुर्लभ पौधों को उनके प्राकृतिक आवासों से बाहर एक वनस्पति उद्यान में उगाया जाता है। यह किस प्रकार का संरक्षण है?",
+      "options": [
+        "बहिःस्थ संरक्षण (Ex situ)",
+        "स्वस्थाने संरक्षण (In situ)",
+        "जैव आवर्धन",
+        "प्राथमिक अनुक्रमण"
+      ],
+      "explanation": "बहिःस्थ संरक्षण जीवों को उनके प्राकृतिक आवास के बाहर सुरक्षित करता है, जैसे वनस्पति उद्यान या बीज बैंक में।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-3",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "Assume exactly 10% of the energy at each trophic level is transferred to the next. If producers store 20,000 J, how much reaches secondary consumers?",
+      "options": [
+        "2,000 J",
+        "20 J",
+        "1,000 J",
+        "200 J"
+      ],
+      "answer": 3,
+      "explanation": "Primary consumers receive 2,000 J. Secondary consumers receive 10% of that, or 200 J.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bae40c40",
+      "localization_status": "verified",
+      "text": "मान लीजिए कि प्रत्येक पोषण स्तर की ऊर्जा का ठीक 10% अगले स्तर को मिलता है। यदि उत्पादकों में 20,000 J ऊर्जा है, तो द्वितीयक उपभोक्ताओं तक कितनी ऊर्जा पहुँचेगी?",
+      "options": [
+        "2,000 J",
+        "20 J",
+        "1,000 J",
+        "200 J"
+      ],
+      "explanation": "प्राथमिक उपभोक्ताओं को 2,000 J मिलता है। द्वितीयक उपभोक्ताओं को इसका 10%, अर्थात 200 J मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-4",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Who wrote the song 'Vande Mataram', later included in the novel Anandamath?",
+      "options": [
+        "Rabindranath Tagore",
+        "Bankim Chandra Chattopadhyay",
+        "Sarojini Naidu",
+        "Subramania Bharati"
+      ],
+      "answer": 1,
+      "explanation": "Bankim Chandra Chattopadhyay composed Vande Mataram and included it in his novel Anandamath.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3cc6f13",
+      "localization_status": "verified",
+      "text": "'वंदे मातरम्' गीत किसने लिखा, जिसे बाद में आनंदमठ उपन्यास में शामिल किया गया?",
+      "options": [
+        "रवींद्रनाथ टैगोर",
+        "बंकिम चंद्र चट्टोपाध्याय",
+        "सरोजिनी नायडू",
+        "सुब्रमण्यम भारती"
+      ],
+      "explanation": "बंकिम चंद्र चट्टोपाध्याय ने वंदे मातरम् की रचना की और इसे अपने उपन्यास आनंदमठ में शामिल किया।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-5",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Art and culture",
+      "text": "The rock-cut caves at Ajanta, noted for their ancient Buddhist paintings, are located in which Indian state?",
+      "options": [
+        "Gujarat",
+        "Karnataka",
+        "Maharashtra",
+        "Odisha"
+      ],
+      "answer": 2,
+      "explanation": "Ajanta is a group of rock-cut Buddhist cave monuments in Maharashtra, renowned for its paintings and sculptures.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cb257f2f",
+      "localization_status": "verified",
+      "text": "प्राचीन बौद्ध चित्रकला के लिए प्रसिद्ध अजंता की शैलकृत गुफाएँ भारत के किस राज्य में हैं?",
+      "options": [
+        "गुजरात",
+        "कर्नाटक",
+        "महाराष्ट्र",
+        "ओडिशा"
+      ],
+      "explanation": "अजंता महाराष्ट्र के शैलकृत बौद्ध गुफा स्मारकों का समूह है, जो चित्रकला और मूर्तिकला के लिए प्रसिद्ध है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-6",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "A lake receives excessive agricultural fertiliser runoff. Algae multiply rapidly and then many fish die as the algae decay. Which sequence best explains the loss of fish?",
+      "options": [
+        "Nutrient enrichment → algal growth → decomposition consumes dissolved oxygen",
+        "Nutrient enrichment → salt crystals form → water becomes a solid",
+        "Algal growth → photosynthesis stops permanently → the lake freezes",
+        "Decomposition → oxygen increases indefinitely → fish cannot breathe"
+      ],
+      "answer": 0,
+      "explanation": "Excess nutrients can trigger eutrophication. When algae die, microbial decomposition consumes dissolved oxygen, which can cause hypoxia and fish deaths.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5208b27a",
+      "localization_status": "verified",
+      "text": "एक झील में कृषि से बहकर अत्यधिक उर्वरक पहुँचते हैं। शैवाल तेजी से बढ़ते हैं और उनके सड़ने पर अनेक मछलियाँ मर जाती हैं। कौन-सा क्रम मछलियों की मृत्यु की सबसे अच्छी व्याख्या करता है?",
+      "options": [
+        "पोषक तत्वों की वृद्धि → शैवाल वृद्धि → अपघटन में घुलित ऑक्सीजन की खपत",
+        "पोषक तत्वों की वृद्धि → नमक के क्रिस्टल बनते हैं → पानी ठोस हो जाता है",
+        "शैवाल वृद्धि → प्रकाश संश्लेषण स्थायी रूप से रुकता है → झील जम जाती है",
+        "अपघटन → ऑक्सीजन अनिश्चित काल तक बढ़ती है → मछलियाँ साँस नहीं ले पातीं"
+      ],
+      "explanation": "अधिक पोषक तत्व सुपोषण का कारण बन सकते हैं। मृत शैवाल के सूक्ष्मजीवी अपघटन में घुलित ऑक्सीजन की खपत से ऑक्सीजन की कमी और मछलियों की मृत्यु हो सकती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-7",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Art and culture",
+      "text": "Which of these is primarily a traditional Indian percussion instrument played using the hands?",
+      "options": [
+        "Bansuri",
+        "Sitar",
+        "Shehnai",
+        "Tabla"
+      ],
+      "answer": 3,
+      "explanation": "The tabla is a pair of hand-played drums. Bansuri and shehnai are wind instruments, and sitar is a plucked string instrument.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "eb71d293",
+      "localization_status": "verified",
+      "text": "इनमें से कौन मुख्यतः हाथों से बजाया जाने वाला पारंपरिक भारतीय ताल वाद्य है?",
+      "options": [
+        "बाँसुरी",
+        "सितार",
+        "शहनाई",
+        "तबला"
+      ],
+      "explanation": "तबला हाथ से बजाए जाने वाले दो ढोलों का युग्म है। बाँसुरी और शहनाई सुषिर वाद्य हैं तथा सितार तार वाद्य है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-8",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "In India's official national calendar based on the Saka era, which month begins the year?",
+      "options": [
+        "Vaisakha",
+        "Chaitra",
+        "Ashadha",
+        "Kartika"
+      ],
+      "answer": 1,
+      "explanation": "The Saka national calendar begins with Chaitra, followed by Vaisakha.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "94376edb",
+      "localization_status": "verified",
+      "text": "शक संवत पर आधारित भारत के आधिकारिक राष्ट्रीय पंचांग में वर्ष किस महीने से शुरू होता है?",
+      "options": [
+        "वैशाख",
+        "चैत्र",
+        "आषाढ़",
+        "कार्तिक"
+      ],
+      "explanation": "शक राष्ट्रीय पंचांग चैत्र से शुरू होता है, जिसके बाद वैशाख आता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-5-9",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "A restoration plan for a fragmented forest reserves existing habitat and creates a vegetated link between two isolated forest patches. What is the principal ecological purpose of that link?",
+      "options": [
+        "Prevent all animals from migrating",
+        "Increase isolation between populations",
+        "Allow movement and gene flow between populations",
+        "Replace both forests with a single agricultural field"
+      ],
+      "answer": 2,
+      "explanation": "A habitat corridor can allow organisms to move between separated patches, supporting dispersal, recolonisation and gene flow.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "938194b6",
+      "localization_status": "verified",
+      "text": "खंडित वन की पुनर्बहाली योजना में मौजूदा आवास को सुरक्षित रखा जाता है और दो अलग वन खंडों के बीच वनस्पतियों से युक्त मार्ग बनाया जाता है। इस मार्ग का मुख्य पारिस्थितिक उद्देश्य क्या है?",
+      "options": [
+        "सभी जीवों का प्रवास रोकना",
+        "जीव आबादियों के बीच अलगाव बढ़ाना",
+        "आबादियों के बीच आवागमन और जीन प्रवाह संभव करना",
+        "दोनों वनों की जगह एक कृषि क्षेत्र बनाना"
+      ],
+      "explanation": "आवास गलियारा जीवों को अलग-अलग वन खंडों के बीच आने-जाने देता है। इससे प्रसार, पुनः बसावट और जीन प्रवाह में सहायता मिलती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-1",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which international organisation has its principal headquarters in New York City?",
+      "options": [
+        "World Health Organization",
+        "UNESCO",
+        "International Olympic Committee",
+        "United Nations"
+      ],
+      "answer": 3,
+      "explanation": "The principal UN headquarters is in New York; the alternatives have headquarters in Lausanne, Paris and Geneva respectively.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-2",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "In a standard cricket scorecard, what does the abbreviation LBW stand for?",
+      "options": [
+        "Long boundary win",
+        "Last ball wicket",
+        "Leg behind wicket",
+        "Leg before wicket"
+      ],
+      "answer": 3,
+      "explanation": "LBW is the abbreviation for the dismissal known as leg before wicket.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-3",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which list arranges these Indian civilian honours in ascending order of distinction?",
+      "options": [
+        "Bharat Ratna, Padma Shri, Padma Bhushan, Padma Vibhushan",
+        "Padma Shri, Padma Bhushan, Padma Vibhushan, Bharat Ratna",
+        "Padma Bhushan, Padma Shri, Bharat Ratna, Padma Vibhushan",
+        "Padma Vibhushan, Padma Bhushan, Padma Shri, Bharat Ratna"
+      ],
+      "answer": 1,
+      "explanation": "The Padma Shri, Padma Bhushan, and Padma Vibhushan are awarded in ascending tiers; Bharat Ratna is the highest civilian honour.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-4",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Art and culture",
+      "text": "Which Indian classical dance form is traditionally associated with the state of Manipur?",
+      "options": [
+        "Manipuri",
+        "Odissi",
+        "Kuchipudi",
+        "Kathakali"
+      ],
+      "answer": 0,
+      "explanation": "Manipuri is a classical dance tradition originating in Manipur.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-5",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Art and culture",
+      "text": "In traditional Indian architecture, a jali commonly refers to which feature?",
+      "options": [
+        "A solid dome with no opening",
+        "A ceremonial drum",
+        "A wooden string instrument",
+        "A perforated screen, often carved in stone"
+      ],
+      "answer": 3,
+      "explanation": "A jali is a perforated lattice screen that allows light and air to pass while providing enclosure.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-6",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Art and culture",
+      "text": "Which of these monument complexes is associated with the architectural remains of the Vijayanagara Empire?",
+      "options": [
+        "Hampi",
+        "Sarnath",
+        "Elephanta Caves",
+        "Fatehpur Sikri"
+      ],
+      "answer": 0,
+      "explanation": "Hampi preserves extensive ruins of the Vijayanagara capital in Karnataka.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-7",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "Which source of electricity is renewable on human timescales?",
+      "options": [
+        "Diesel combustion",
+        "Natural gas combustion",
+        "Wind power",
+        "Coal combustion"
+      ],
+      "answer": 2,
+      "explanation": "Wind is continually replenished by atmospheric processes; the other sources depend on finite fossil fuels.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-8",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "When invasive weeds establish in a freshwater wetland, why can native plant diversity decline?",
+      "options": [
+        "All plants stop requiring sunlight.",
+        "The invaders may compete with native plants for space, nutrients and light.",
+        "The invaders always create new native species instantly.",
+        "The invaders remove all oxygen from the atmosphere."
+      ],
+      "answer": 1,
+      "explanation": "Invasive species can displace native species by competing for limited resources and altering habitat.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-9",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "A city introduces permeable paving in place of some impermeable concrete surfaces. Which effect is expected during rainfall?",
+      "options": [
+        "Water will no longer evaporate from the city.",
+        "All groundwater will become saline.",
+        "More water can infiltrate the ground, potentially reducing surface runoff.",
+        "Rainfall will become more frequent everywhere."
+      ],
+      "answer": 2,
+      "explanation": "Permeable surfaces allow water to infiltrate and can reduce rapid runoff, depending on site conditions.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-10",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "Which day is observed annually as National Science Day in India?",
+      "options": [
+        "5 June",
+        "28 February",
+        "14 November",
+        "15 August"
+      ],
+      "answer": 1,
+      "explanation": "National Science Day commemorates the discovery of the Raman effect and is observed on 28 February.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-11",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Art and culture",
+      "text": "Which textile technique creates patterns by tying or binding selected parts of cloth before dyeing?",
+      "options": [
+        "Stone inlay",
+        "Fresco painting",
+        "Bandhani",
+        "Filigree"
+      ],
+      "answer": 2,
+      "explanation": "Bandhani is a resist-dyeing technique in which tied sections resist dye penetration, creating patterns.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-12",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "A wood-burning stove releases the carbon stored in the wood. Why is it incorrect to assume all wood burning is automatically carbon-neutral?",
+      "options": [
+        "Wood contains no carbon.",
+        "Burning wood stops all forest growth globally.",
+        "The net effect depends on forest regrowth, land-use change, supply-chain emissions and the time horizon.",
+        "Wood combustion never releases carbon dioxide."
+      ],
+      "answer": 2,
+      "explanation": "Combustion releases carbon; whether regrowth offsets it and when depends on how the wood is sourced and managed.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-13",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Static GK",
+      "text": "How long is the standard long-course pool used for competitive swimming at the Olympic Games?",
+      "options": [
+        "50 m",
+        "25 m",
+        "100 m",
+        "75 m"
+      ],
+      "answer": 0,
+      "explanation": "Long-course swimming uses a 50-metre pool, whereas short-course competitions use a 25-metre pool.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-14",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Art and culture",
+      "text": "A bronze figure of dancing Shiva with a circular ring of flames is commonly identified by which iconographic name?",
+      "options": [
+        "Yakshi",
+        "Nataraja",
+        "Bodhisattva Avalokiteshvara",
+        "Garuda"
+      ],
+      "answer": 1,
+      "explanation": "Nataraja represents Shiva as lord of the dance, often shown within a ring of flames.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-6-15",
+      "subject": "General Awareness",
+      "chapter": "Current and static GK",
+      "topic": "Environment",
+      "text": "A grassland recovers after a fire, with the original soil and some seed bank still present. What ecological process does this recovery exemplify?",
+      "options": [
+        "Biomagnification",
+        "Artificial selection",
+        "Primary succession on bare rock",
+        "Secondary succession"
+      ],
+      "answer": 3,
+      "explanation": "Secondary succession occurs after disturbance where soil remains, enabling surviving organisms and incoming species to recolonise.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "easy",
+      "text": "If 5y−12=23, find y.",
+      "options": [
+        "11",
+        "5",
+        "7",
+        "35"
+      ],
+      "answer": 2,
+      "explanation": "Add 12 to both sides: 5y=35, so y=7.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "The interior angles of a triangle are x, 2x+10° and 3x−10°. Find its largest angle.",
+      "options": [
+        "100°",
+        "70°",
+        "80°",
+        "90°"
+      ],
+      "answer": 2,
+      "explanation": "Their sum is 6x=180°, so x=30°; the angles are 30°, 70° and 80°.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "hard",
+      "text": "A rectangular tank measures 80 cm by 50 cm internally. Water initially stands at 30 cm. A fully submerged solid block displaces 12,000 cubic centimetres of water without overflow. What is the new water depth?",
+      "options": [
+        "42 cm",
+        "36 cm",
+        "31.5 cm",
+        "33 cm"
+      ],
+      "answer": 3,
+      "explanation": "The base area is 4,000 cm². Displacement raises the level by 12000/4000=3 cm, giving 33 cm.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "easy",
+      "text": "If θ is acute and sin θ=√2/2, what is cos θ?",
+      "options": [
+        "√2",
+        "√2/2",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 1,
+      "explanation": "Since sin²θ+cos²θ=1, the positive cosine is √(1−1/2)=√2/2.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A stall sold 48 notebooks on Monday, 60 on Tuesday and 72 on Wednesday. What share of these three days' total was sold on Tuesday?",
+      "options": [
+        "2/5",
+        "3/8",
+        "1/3",
+        "1/4"
+      ],
+      "answer": 2,
+      "explanation": "The total is 180; Tuesday accounts for 60/180=1/3.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "hard",
+      "text": "Given that x+y=13 and xy=36, find x³+y³.",
+      "options": [
+        "1,729",
+        "1,405",
+        "793",
+        "961"
+      ],
+      "answer": 2,
+      "explanation": "(x+y)³−3xy(x+y)=13³−3×36×13=2197−1404=793.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "easy",
+      "text": "Two parallel lines are cut by a transversal. An interior angle is 112°. What is the measure of its co-interior angle on the same side of the transversal?",
+      "options": [
+        "68°",
+        "78°",
+        "58°",
+        "112°"
+      ],
+      "answer": 0,
+      "explanation": "Same-side interior angles between parallel lines sum to 180°.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A cylindrical pipe has inner radius 7 cm and length 20 cm. What is its internal volume? Use π=22/7.",
+      "options": [
+        "880 cm³",
+        "3,080 cm³",
+        "1,540 cm³",
+        "6,160 cm³"
+      ],
+      "answer": 1,
+      "explanation": "Volume=πr²h=(22/7)×49×20=3,080 cm³.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "hard",
+      "text": "From a point 18 m away from the base of a tower on level ground, the tangent of its angle of elevation is 5/3. What is the height of the tower, assuming the observation is from ground level?",
+      "options": [
+        "36 m",
+        "30 m",
+        "10.8 m",
+        "24 m"
+      ],
+      "answer": 1,
+      "explanation": "tan θ=height/horizontal distance, so height=18×5/3=30 m.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "easy",
+      "text": "The numbers of books borrowed in four months are 135, 142, 118 and 155. What is the range of these monthly figures?",
+      "options": [
+        "37",
+        "55",
+        "25",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Range=maximum−minimum=155−118=37.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "Factorise 2x²+7x+3.",
+      "options": [
+        "(2x+3)(x+1)",
+        "(x+1)(2x+6)",
+        "(2x−1)(x−3)",
+        "(2x+1)(x+3)"
+      ],
+      "answer": 3,
+      "explanation": "Expanding (2x+1)(x+3) gives 2x²+6x+x+3.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "hard",
+      "text": "Two circles of radii 9 cm and 4 cm touch externally. A common external tangent touches them at P and Q. Find PQ.",
+      "options": [
+        "10 cm",
+        "12 cm",
+        "5 cm",
+        "13 cm"
+      ],
+      "answer": 1,
+      "explanation": "Centre distance is 13 and radius difference is 5; the right triangle gives PQ=√(169−25)=12.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

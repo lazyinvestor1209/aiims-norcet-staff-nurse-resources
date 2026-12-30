@@ -1,0 +1,2202 @@
+[
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Complete the series of letters: A, C, F, J, O, __. The gaps increase by one position at each step.",
+      "options": [
+        "T",
+        "U",
+        "V",
+        "W"
+      ],
+      "answer": 1,
+      "explanation": "The gaps are 2,3,4,5 and next 6, giving U.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9c728f3e",
+      "localization_status": "verified",
+      "text": "अक्षर श्रेणी पूरी कीजिए: A, C, F, J, O, __। हर चरण में अक्षरों के स्थानों का अंतर एक से बढ़ता है।",
+      "options": [
+        "T",
+        "U",
+        "V",
+        "W"
+      ],
+      "explanation": "अंतर 2, 3, 4, 5 हैं और अगला अंतर 6 है, जिससे U मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "easy",
+      "text": "Choose the relationship matching 'kilogram : mass'.",
+      "options": [
+        "Litre : time",
+        "Metre : length",
+        "Second : temperature",
+        "Kelvin : distance"
+      ],
+      "answer": 1,
+      "explanation": "Both are a unit and its measured quantity.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5c9313e9",
+      "localization_status": "verified",
+      "text": "'किलोग्राम : द्रव्यमान' से मेल खाता संबंध चुनिए।",
+      "options": [
+        "लीटर : समय",
+        "मीटर : लंबाई",
+        "सेकंड : तापमान",
+        "केल्विन : दूरी"
+      ],
+      "explanation": "दोनों में संबंध मात्रक और उससे मापी जाने वाली राशि का है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "text": "Which word is different because it names a process rather than an object?",
+      "options": [
+        "Hammer",
+        "Chisel",
+        "Grinding",
+        "File"
+      ],
+      "answer": 2,
+      "explanation": "Grinding is an operation; the others are tools.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c32771e9",
+      "localization_status": "verified",
+      "text": "कौन-सा शब्द अलग है क्योंकि वह किसी वस्तु के बजाय एक प्रक्रिया को दर्शाता है?",
+      "options": [
+        "हथौड़ा",
+        "छेनी",
+        "घिसाई",
+        "रेती"
+      ],
+      "explanation": "घिसाई एक प्रक्रिया है; शेष औजार हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "A code replaces each vowel with the digit 1 and each consonant with the digit 0, preserving the order. How is the word AUDIO coded?",
+      "options": [
+        "11101",
+        "11011",
+        "10111",
+        "01111"
+      ],
+      "answer": 1,
+      "explanation": "A,U,D,I,O are vowel,vowel,consonant,vowel,vowel: 11011.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "aca7fcbf",
+      "localization_status": "verified",
+      "text": "एक कूट में अंग्रेजी के प्रत्येक स्वर की जगह अंक 1 और प्रत्येक व्यंजन की जगह अंक 0 लिखा जाता है, जबकि मूल क्रम बरकरार रहता है। AUDIO का कूट क्या है?",
+      "options": [
+        "11101",
+        "11011",
+        "10111",
+        "01111"
+      ],
+      "explanation": "A, U, D, I, O क्रमशः स्वर, स्वर, व्यंजन, स्वर, स्वर हैं: 11011।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "medium",
+      "text": "A woman introduces a boy as the son of her mother's only daughter. The woman herself is that only daughter. How is the boy related to her?",
+      "options": [
+        "Brother",
+        "Nephew",
+        "Son",
+        "Cousin"
+      ],
+      "answer": 2,
+      "explanation": "Her mother's only daughter is the woman herself, so the boy is her son.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "baaee706",
+      "localization_status": "verified",
+      "text": "एक महिला एक लड़के का परिचय अपनी माँ की इकलौती बेटी के पुत्र के रूप में देती है। महिला स्वयं वह इकलौती बेटी है। लड़के का महिला से क्या संबंध है?",
+      "options": [
+        "भाई",
+        "भांजा",
+        "पुत्र",
+        "चचेरा या ममेरा भाई"
+      ],
+      "explanation": "उसकी माँ की इकलौती बेटी स्वयं वह महिला है, इसलिए लड़का उसका पुत्र है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "All members of club A are insured. No uninsured person is admitted to hall B. A member of club A arrives at hall B. What can be concluded about the person?",
+      "options": [
+        "They must be admitted to hall B",
+        "They are insured",
+        "They own hall B",
+        "They are uninsured"
+      ],
+      "answer": 1,
+      "explanation": "Club membership establishes insurance only; it does not guarantee admission.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c2f78836",
+      "localization_status": "verified",
+      "text": "क्लब A के सभी सदस्य बीमित हैं। सभागार B में किसी भी गैर-बीमित व्यक्ति को प्रवेश नहीं मिलता। क्लब A का एक सदस्य सभागार B में आता है। उस व्यक्ति के बारे में क्या निष्कर्ष निकाला जा सकता है?",
+      "options": [
+        "उसे सभागार B में अवश्य प्रवेश मिलेगा",
+        "वह बीमित है",
+        "वह सभागार B का मालिक है",
+        "वह बीमित नहीं है"
+      ],
+      "explanation": "क्लब की सदस्यता केवल यह स्थापित करती है कि व्यक्ति बीमित है; इससे प्रवेश की गारंटी नहीं मिलती।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "In a class, every student who studies Sanskrit also studies Hindi. No student who studies Hindi studies French. Which intersection of student groups must be empty?",
+      "options": [
+        "Sanskrit and Hindi",
+        "Sanskrit and French",
+        "Hindi and students of the class",
+        "French and students of the class"
+      ],
+      "answer": 1,
+      "explanation": "The Sanskrit set is inside the Hindi set, which is disjoint from the French set. Therefore Sanskrit and French cannot overlap.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ff11e3ea",
+      "localization_status": "verified",
+      "text": "एक कक्षा में संस्कृत पढ़ने वाला हर विद्यार्थी हिंदी भी पढ़ता है। हिंदी पढ़ने वाला कोई विद्यार्थी फ्रेंच नहीं पढ़ता। विद्यार्थियों के किन समूहों का प्रतिच्छेद अनिवार्य रूप से रिक्त होगा?",
+      "options": [
+        "संस्कृत और हिंदी",
+        "संस्कृत और फ्रेंच",
+        "हिंदी और कक्षा के विद्यार्थी",
+        "फ्रेंच और कक्षा के विद्यार्थी"
+      ],
+      "explanation": "संस्कृत का समुच्चय हिंदी के समुच्चय के अंदर है, जिसका फ्रेंच के समुच्चय से कोई प्रतिच्छेद नहीं है। इसलिए संस्कृत और फ्रेंच में कोई विद्यार्थी समान नहीं हो सकता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "Facing north, a person turns 45° clockwise and then 135° clockwise. Which direction is the person facing?",
+      "options": [
+        "East",
+        "South-east",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "explanation": "Total clockwise rotation is 180°, reversing north to south.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9ab27aa0",
+      "localization_status": "verified",
+      "text": "उत्तर की ओर मुँह करके एक व्यक्ति पहले 45° दक्षिणावर्त और फिर 135° दक्षिणावर्त घूमता है। अब उसका मुँह किस दिशा में है?",
+      "options": [
+        "पूर्व",
+        "दक्षिण-पूर्व",
+        "दक्षिण",
+        "पश्चिम"
+      ],
+      "explanation": "कुल दक्षिणावर्त घुमाव 180° है, जिससे उत्तर की दिशा उलटकर दक्षिण हो जाती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "In a race with distinct finish times, P finishes before Q but after R. S finishes before R and T finishes after Q. Which runner finishes fourth?",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "T"
+      ],
+      "answer": 1,
+      "explanation": "The given constraints force S,R,P,Q,T; fourth is Q.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "69605688",
+      "localization_status": "verified",
+      "text": "एक दौड़ में सभी के समाप्ति समय अलग हैं। P, Q से पहले लेकिन R के बाद दौड़ समाप्त करता है। S, R से पहले और T, Q के बाद दौड़ समाप्त करता है। कौन चौथे स्थान पर है?",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "T"
+      ],
+      "explanation": "दिए गए प्रतिबंधों से क्रम S, R, P, Q, T निश्चित होता है; चौथे स्थान पर Q है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "medium",
+      "text": "If the letters of ORANGE are arranged in alphabetical order, which letter immediately precedes N?",
+      "options": [
+        "E",
+        "G",
+        "O",
+        "R"
+      ],
+      "answer": 1,
+      "explanation": "Alphabetical order A,E,G,N,O,R; G precedes N.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6f87a069",
+      "localization_status": "verified",
+      "text": "यदि ORANGE के अक्षरों को अंग्रेजी वर्णमाला के क्रम में रखा जाए, तो N के ठीक पहले कौन-सा अक्षर आएगा?",
+      "options": [
+        "E",
+        "G",
+        "O",
+        "R"
+      ],
+      "explanation": "वर्णमाला क्रम A, E, G, N, O, R है; N से ठीक पहले G है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-21",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "A survey invited 200 residents but received only 70 replies. Of those replies, 50 support a new park. Which claim is justified?",
+      "options": [
+        "Most of all residents support the park",
+        "Exactly 50 of all invited residents support the park",
+        "50 respondents support the park",
+        "130 residents oppose the park"
+      ],
+      "answer": 2,
+      "explanation": "Only the reported respondents are observed; nonrespondents' views are unknown.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ec450b53",
+      "localization_status": "verified",
+      "text": "एक सर्वेक्षण में 200 निवासियों को आमंत्रित किया गया, लेकिन केवल 70 उत्तर प्राप्त हुए। उनमें से 50 नए पार्क का समर्थन करते हैं। कौन-सा दावा उचित है?",
+      "options": [
+        "सभी निवासियों में बहुमत पार्क का समर्थन करता है",
+        "आमंत्रित सभी निवासियों में से ठीक 50 पार्क का समर्थन करते हैं",
+        "50 उत्तरदाता पार्क का समर्थन करते हैं",
+        "130 निवासी पार्क का विरोध करते हैं"
+      ],
+      "explanation": "केवल उत्तर देने वालों की राय दर्ज हुई है; उत्तर न देने वालों की राय अज्ञात है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-22",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "medium",
+      "text": "A register sorts codes by the first letter alphabetically, then by the numerical value of the digits, regardless of leading zeros. Which code is last among A-019, B-007, A-105 and B-011?",
+      "options": [
+        "A-019",
+        "B-007",
+        "A-105",
+        "B-011"
+      ],
+      "answer": 3,
+      "explanation": "B codes come after A codes, and 11 is greater than 7.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "69c73ee5",
+      "localization_status": "verified",
+      "text": "एक रजिस्टर में कूटों को पहले शुरुआती अक्षर के वर्णमाला क्रम के अनुसार और फिर अंकों के संख्यात्मक मान के अनुसार क्रमबद्ध किया जाता है; शुरुआती शून्यों की उपेक्षा की जाती है। A-019, B-007, A-105 और B-011 में अंतिम कूट कौन-सा होगा?",
+      "options": [
+        "A-019",
+        "B-007",
+        "A-105",
+        "B-011"
+      ],
+      "explanation": "B वाले कूट A वालों के बाद आते हैं और 11, 7 से बड़ा है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-23",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "A pattern has a filled circle, an empty circle, two filled circles, two empty circles, three filled circles. What block comes next if the same rule continues?",
+      "options": [
+        "One empty circle",
+        "Three empty circles",
+        "Four filled circles",
+        "Two empty circles"
+      ],
+      "answer": 1,
+      "explanation": "Each size appears as a filled block then an empty block; the next is three empty circles.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "98db76b",
+      "localization_status": "verified",
+      "text": "एक पैटर्न में एक भरा वृत्त, एक खाली वृत्त, दो भरे वृत्त, दो खाली वृत्त और तीन भरे वृत्त हैं। इसी नियम के जारी रहने पर अगला समूह क्या होगा?",
+      "options": [
+        "एक खाली वृत्त",
+        "तीन खाली वृत्त",
+        "चार भरे वृत्त",
+        "दो खाली वृत्त"
+      ],
+      "explanation": "प्रत्येक संख्या के लिए पहले भरे और फिर खाली वृत्तों का समूह आता है; अगला समूह तीन खाली वृत्तों का है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-24",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A rectangular sheet is folded in half along its vertical midline, then cut straight through both layers parallel to the fold, halfway between the fold and the outer edge. After unfolding, how many separate rectangular pieces result?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "The cut reflects to two distinct parallel cuts on the opened sheet, dividing it into three strips.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8fc2822e",
+      "localization_status": "verified",
+      "text": "एक आयताकार कागज को उसकी ऊर्ध्वाधर मध्य रेखा के साथ आधा मोड़ा जाता है। फिर मोड़ और बाहरी किनारे के ठीक बीच में, मोड़ के समानांतर दोनों परतों को सीधा काटा जाता है। खोलने पर कितने अलग आयताकार टुकड़े बनेंगे?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "explanation": "खोले गए कागज पर कट के दो अलग समानांतर प्रतिबिंब बनते हैं, जिससे तीन पट्टियाँ बनती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-25",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "A reflection in a vertical mirror reverses the orientation of a horizontal arrow pointing right. A second reflection in a parallel vertical mirror is then taken. Which way does the final arrow point?",
+      "options": [
+        "Left",
+        "Right",
+        "Up",
+        "Down"
+      ],
+      "answer": 1,
+      "explanation": "Each vertical reflection reverses horizontal orientation; two reversals restore it.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5e7e22fc",
+      "localization_status": "verified",
+      "text": "एक ऊर्ध्वाधर दर्पण में परावर्तन से दाईं ओर संकेत करते क्षैतिज तीर की दिशा उलट जाती है। फिर एक समानांतर ऊर्ध्वाधर दर्पण में दूसरा परावर्तन लिया जाता है। अंत में तीर किस ओर संकेत करेगा?",
+      "options": [
+        "बाईं ओर",
+        "दाईं ओर",
+        "ऊपर",
+        "नीचे"
+      ],
+      "explanation": "हर ऊर्ध्वाधर परावर्तन क्षैतिज दिशा उलटता है; दो बार उलटने से मूल दिशा लौट आती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A sound wave enters water from air. Which property remains unchanged at the boundary, assuming a stationary source and interface?",
+      "options": [
+        "Speed",
+        "Frequency",
+        "Wavelength",
+        "Speed and wavelength"
+      ],
+      "answer": 1,
+      "explanation": "Frequency is fixed by the source; speed changes with medium and wavelength changes accordingly.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c8c27091",
+      "localization_status": "verified",
+      "text": "एक ध्वनि तरंग वायु से जल में प्रवेश करती है। स्रोत और माध्यमों की सीमा स्थिर मानें, तो सीमा पर कौन-सा गुण अपरिवर्तित रहता है?",
+      "options": [
+        "चाल",
+        "आवृत्ति",
+        "तरंगदैर्घ्य",
+        "चाल और तरंगदैर्घ्य"
+      ],
+      "explanation": "आवृत्ति स्रोत से निर्धारित होती है; माध्यम बदलने पर चाल और उसके अनुसार तरंगदैर्घ्य बदलते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "easy",
+      "text": "Which substance is a compound rather than an element or mixture?",
+      "options": [
+        "Oxygen",
+        "Brass",
+        "Sodium chloride",
+        "Dry air"
+      ],
+      "answer": 2,
+      "explanation": "Sodium chloride consists of sodium and chlorine chemically combined in a fixed ratio.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7d5c6d7f",
+      "localization_status": "verified",
+      "text": "कौन-सा पदार्थ तत्व या मिश्रण के बजाय यौगिक है?",
+      "options": [
+        "ऑक्सीजन",
+        "पीतल",
+        "सोडियम क्लोराइड",
+        "शुष्क वायु"
+      ],
+      "explanation": "सोडियम क्लोराइड में सोडियम और क्लोरीन निश्चित अनुपात में रासायनिक रूप से संयुक्त होते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which part of the human respiratory system contains the tiny sacs where most gas exchange occurs?",
+      "options": [
+        "Alveoli",
+        "Trachea",
+        "Larynx",
+        "Diaphragm"
+      ],
+      "answer": 0,
+      "explanation": "Alveoli provide a large, thin surface for exchange between air and pulmonary capillaries.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c59caee",
+      "localization_status": "verified",
+      "text": "मानव श्वसन तंत्र में गैसों का अधिकांश आदान-प्रदान करने वाली छोटी वायु थैलियों को क्या कहते हैं?",
+      "options": [
+        "वायुकोष (एल्विओलाई)",
+        "श्वासनली",
+        "स्वरयंत्र",
+        "मध्यपट (डायफ्राम)"
+      ],
+      "explanation": "वायुकोष वायु और फुफ्फुसीय केशिकाओं के बीच गैसों के आदान-प्रदान के लिए बड़ा और पतला पृष्ठ प्रदान करते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "What causes the apparent deflection of winds to the right in the Northern Hemisphere and to the left in the Southern Hemisphere?",
+      "options": [
+        "Ocean tides",
+        "Earth's magnetic field",
+        "Earth's revolution alone",
+        "Coriolis effect"
+      ],
+      "answer": 3,
+      "explanation": "Earth's rotation produces the Coriolis effect on moving air in the rotating reference frame.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f6bcf969",
+      "localization_status": "verified",
+      "text": "उत्तरी गोलार्ध में हवाओं का दाईं ओर और दक्षिणी गोलार्ध में बाईं ओर आभासी विक्षेप किसके कारण होता है?",
+      "options": [
+        "महासागरीय ज्वार",
+        "पृथ्वी का चुंबकीय क्षेत्र",
+        "केवल पृथ्वी की परिक्रमा",
+        "कोरिऑलिस प्रभाव"
+      ],
+      "explanation": "पृथ्वी का घूर्णन घूमते हुए संदर्भ तंत्र में गतिमान वायु पर कोरिऑलिस प्रभाव उत्पन्न करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "Which transaction directly counts as gross fixed capital formation rather than a transfer of ownership of an existing financial asset?",
+      "options": [
+        "Purchase of shares from another investor",
+        "Purchase of a newly produced factory machine for use in production",
+        "Receipt of a pension",
+        "Gift of cash to a friend"
+      ],
+      "answer": 1,
+      "explanation": "Acquisition of a newly produced fixed productive asset adds to fixed capital formation.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "11de1f05",
+      "localization_status": "verified",
+      "text": "निम्नलिखित में से कौन-सा लेन-देन किसी मौजूदा वित्तीय संपत्ति के स्वामित्व के हस्तांतरण के बजाय सीधे सकल स्थिर पूँजी निर्माण में गिना जाता है?",
+      "options": [
+        "किसी दूसरे निवेशक से शेयर खरीदना",
+        "उत्पादन में उपयोग के लिए नई निर्मित कारखाने की मशीन खरीदना",
+        "पेंशन प्राप्त करना",
+        "मित्र को नकद उपहार देना"
+      ],
+      "explanation": "नई निर्मित स्थायी उत्पादक संपत्ति की खरीद से स्थिर पूँजी निर्माण में वृद्धि होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "easy",
+      "text": "Which instrument detects and records vibrations caused by earthquakes?",
+      "options": [
+        "Hygrometer",
+        "Anemometer",
+        "Seismograph",
+        "Altimeter"
+      ],
+      "answer": 2,
+      "explanation": "A seismograph records ground vibrations; its record is a seismogram.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bb1d8336",
+      "localization_status": "verified",
+      "text": "भूकंप से उत्पन्न कंपन का पता लगाने और रिकॉर्ड करने वाला उपकरण कौन-सा है?",
+      "options": [
+        "आर्द्रतामापी",
+        "पवनवेगमापी",
+        "भूकंपलेखी (सीस्मोग्राफ)",
+        "ऊँचाईमापी"
+      ],
+      "explanation": "सीस्मोग्राफ भू-कंपनों को रिकॉर्ड करता है; उसके रिकॉर्ड को सीस्मोग्राम कहते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A 60 W lamp operates for 5 hours. How much electrical energy does it consume in kilowatt-hours?",
+      "options": [
+        "0.3 kWh",
+        "3 kWh",
+        "30 kWh",
+        "300 kWh"
+      ],
+      "answer": 0,
+      "explanation": "60 W=0.06 kW. Energy=0.06×5=0.3 kWh.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ecd5ca42",
+      "localization_status": "verified",
+      "text": "60 W का एक बल्ब 5 घंटे चलता है। वह कितनी विद्युत ऊर्जा किलोवाट-घंटे में खपत करता है?",
+      "options": [
+        "0.3 kWh",
+        "3 kWh",
+        "30 kWh",
+        "300 kWh"
+      ],
+      "explanation": "60 W = 0.06 kW। ऊर्जा = 0.06 × 5 = 0.3 kWh।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Which separation method exploits differences in boiling points to separate a mixture of two miscible liquids with close but distinct boiling points?",
+      "options": [
+        "Magnetic separation",
+        "Sieving",
+        "Filtration",
+        "Fractional distillation"
+      ],
+      "answer": 3,
+      "explanation": "Fractional distillation uses repeated vapour-liquid equilibration to separate miscible liquids with relatively close boiling points.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e8bc9c0f",
+      "localization_status": "verified",
+      "text": "करीब-करीब समान लेकिन अलग क्वथनांक वाले दो परस्पर मिश्रणीय द्रवों को अलग करने के लिए कौन-सी विधि क्वथनांक के अंतर का उपयोग करती है?",
+      "options": [
+        "चुंबकीय पृथक्करण",
+        "छलनी से छानना",
+        "निस्यंदन",
+        "प्रभाजी आसवन"
+      ],
+      "explanation": "प्रभाजी आसवन में बार-बार वाष्प-द्रव साम्य स्थापित करके निकट क्वथनांक वाले मिश्रणीय द्रव अलग किए जाते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "What is the main role of stomata in leaves?",
+      "options": [
+        "Absorb minerals from soil",
+        "Regulate gas exchange and water vapour loss",
+        "Carry sugars through roots",
+        "Anchor the plant"
+      ],
+      "answer": 1,
+      "explanation": "Stomatal pores permit gas exchange and regulate transpiration through guard-cell movements.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c380577d",
+      "localization_status": "verified",
+      "text": "पत्तियों में रंध्रों (स्टोमाटा) की मुख्य भूमिका क्या है?",
+      "options": [
+        "मिट्टी से खनिज अवशोषित करना",
+        "गैसों के आदान-प्रदान और जलवाष्प की हानि को नियंत्रित करना",
+        "जड़ों के माध्यम से शर्करा ले जाना",
+        "पौधे को स्थिर रखना"
+      ],
+      "explanation": "रंध्र गैसों के आदान-प्रदान की अनुमति देते हैं और रक्षक कोशिकाओं की गति से वाष्पोत्सर्जन नियंत्रित करते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "In a standard game of badminton, what is the term for the object struck back and forth over the net?",
+      "options": [
+        "Puck",
+        "Discus",
+        "Shuttlecock",
+        "Baton"
+      ],
+      "answer": 2,
+      "explanation": "Badminton players strike a shuttlecock rather than a ball.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2dcbdc8b",
+      "localization_status": "verified",
+      "text": "बैडमिंटन के मानक खेल में नेट के ऊपर आगे-पीछे मारी जाने वाली वस्तु को क्या कहते हैं?",
+      "options": [
+        "पक",
+        "चक्का (डिस्कस)",
+        "शटलकॉक",
+        "बैटन"
+      ],
+      "explanation": "बैडमिंटन खिलाड़ी गेंद की बजाय शटलकॉक को मारते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "Which quantity remains conserved in an isolated system during both elastic and inelastic collisions?",
+      "options": [
+        "Kinetic energy",
+        "Linear momentum",
+        "Speed of each body",
+        "Relative velocity"
+      ],
+      "answer": 1,
+      "explanation": "Total linear momentum is conserved without external impulse; kinetic energy is not conserved in all inelastic collisions.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f69fc9aa",
+      "localization_status": "verified",
+      "text": "एक पृथक तंत्र में प्रत्यास्थ और अप्रत्यास्थ, दोनों प्रकार की टक्करों के दौरान कौन-सी राशि संरक्षित रहती है?",
+      "options": [
+        "गतिज ऊर्जा",
+        "रैखिक संवेग",
+        "प्रत्येक पिंड की चाल",
+        "सापेक्ष वेग"
+      ],
+      "explanation": "बाहरी आवेग के अभाव में कुल रैखिक संवेग संरक्षित रहता है; सभी अप्रत्यास्थ टक्करों में गतिज ऊर्जा संरक्षित नहीं रहती।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A convex lens forms a real, inverted image of an object placed beyond twice its focal length. Where is the image formed?",
+      "options": [
+        "Between the lens and its focus",
+        "Between F and 2F on the opposite side",
+        "At infinity",
+        "On the object's side"
+      ],
+      "answer": 1,
+      "explanation": "For an object beyond 2F, a converging lens forms the image between F and 2F on the opposite side.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "472e370a",
+      "localization_status": "verified",
+      "text": "उत्तल लेंस अपनी फोकस दूरी के दोगुने से अधिक दूरी पर रखी वस्तु का वास्तविक और उलटा प्रतिबिंब बनाता है। प्रतिबिंब कहाँ बनता है?",
+      "options": [
+        "लेंस और उसके फोकस के बीच",
+        "विपरीत ओर F और 2F के बीच",
+        "अनंत पर",
+        "वस्तु वाली ओर"
+      ],
+      "explanation": "2F से परे रखी वस्तु का प्रतिबिंब अभिसारी लेंस की विपरीत ओर F और 2F के बीच बनता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Which metal is extracted from its principal ore bauxite?",
+      "options": [
+        "Copper",
+        "Iron",
+        "Aluminium",
+        "Zinc"
+      ],
+      "answer": 2,
+      "explanation": "Bauxite is the principal aluminium ore.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7a261671",
+      "localization_status": "verified",
+      "text": "कौन-सी धातु अपने मुख्य अयस्क बॉक्साइट से निकाली जाती है?",
+      "options": [
+        "ताँबा",
+        "लोहा",
+        "एल्युमिनियम",
+        "जस्ता"
+      ],
+      "explanation": "बॉक्साइट एल्युमिनियम का प्रमुख अयस्क है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "In a reaction, a catalyst provides an alternative pathway with lower activation energy. What happens to the equilibrium constant at a fixed temperature?",
+      "options": [
+        "It always doubles",
+        "It becomes zero",
+        "It remains unchanged",
+        "It reverses sign"
+      ],
+      "answer": 2,
+      "explanation": "A catalyst accelerates forward and reverse reactions without altering equilibrium thermodynamics.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7707c1",
+      "localization_status": "verified",
+      "text": "किसी अभिक्रिया में उत्प्रेरक कम सक्रियण ऊर्जा वाला वैकल्पिक मार्ग प्रदान करता है। स्थिर तापमान पर साम्य स्थिरांक का क्या होता है?",
+      "options": [
+        "वह हमेशा दोगुना हो जाता है",
+        "वह शून्य हो जाता है",
+        "वह अपरिवर्तित रहता है",
+        "उसका चिह्न उलट जाता है"
+      ],
+      "explanation": "उत्प्रेरक साम्य की ऊष्मागतिकी बदले बिना अग्र और पश्च दोनों अभिक्रियाओं की दर बढ़ाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which cells in the human retina are primarily responsible for colour vision in bright light?",
+      "options": [
+        "Rods",
+        "Cones",
+        "Platelets",
+        "Osteocytes"
+      ],
+      "answer": 1,
+      "explanation": "Cones mediate colour and high-acuity vision under brighter illumination.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d5d0000d",
+      "localization_status": "verified",
+      "text": "प्रखर प्रकाश में मानव रेटिना की कौन-सी कोशिकाएँ मुख्यतः रंग दृष्टि के लिए जिम्मेदार हैं?",
+      "options": [
+        "दंडिका कोशिकाएँ (रॉड्स)",
+        "शंकु कोशिकाएँ (कोन्स)",
+        "प्लेटलेट्स",
+        "अस्थि कोशिकाएँ (ऑस्टियोसाइट्स)"
+      ],
+      "explanation": "अधिक प्रकाश में शंकु कोशिकाएँ रंगों और सूक्ष्म विवरणों को देखने में सहायता करती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which type of connective tissue attaches skeletal muscle to bone?",
+      "options": [
+        "Tendon",
+        "Ligament",
+        "Cartilage",
+        "Adipose tissue"
+      ],
+      "answer": 0,
+      "explanation": "A tendon transmits force from muscle to bone. A ligament typically connects bones at a joint.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "39491a56",
+      "localization_status": "verified",
+      "text": "किस प्रकार का संयोजी ऊतक कंकालीय मांसपेशी को हड्डी से जोड़ता है?",
+      "options": [
+        "कंडरा (टेंडन)",
+        "स्नायुबंधन (लिगामेंट)",
+        "उपास्थि",
+        "वसा ऊतक"
+      ],
+      "explanation": "कंडरा मांसपेशी से हड्डी तक बल पहुँचाती है। स्नायुबंधन सामान्यतः जोड़ पर हड्डियों को आपस में जोड़ता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "A contour map shows closely spaced contours on one side of a hill and widely spaced contours on the other. What does the closely spaced side indicate?",
+      "options": [
+        "Lower altitude in all cases",
+        "A steeper slope",
+        "A wider river",
+        "A gentler slope"
+      ],
+      "answer": 1,
+      "explanation": "A given elevation change over a shorter horizontal distance means a steeper slope.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bb68af2c",
+      "localization_status": "verified",
+      "text": "एक समोच्च मानचित्र में पहाड़ी की एक ओर समोच्च रेखाएँ पास-पास और दूसरी ओर दूर-दूर हैं। पास-पास वाली रेखाएँ क्या दर्शाती हैं?",
+      "options": [
+        "हर स्थिति में कम ऊँचाई",
+        "अधिक तीव्र ढाल",
+        "अधिक चौड़ी नदी",
+        "कम तीव्र ढाल"
+      ],
+      "explanation": "कम क्षैतिज दूरी में समान ऊँचाई परिवर्तन अधिक तीव्र ढाल दर्शाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "Which type of ocean current generally carries warm water from low latitudes toward higher latitudes along the western boundary of an ocean basin?",
+      "options": [
+        "A warm western boundary current",
+        "A tidal bore",
+        "A cold upwelling current",
+        "A river discharge plume"
+      ],
+      "answer": 0,
+      "explanation": "Warm western boundary currents such as the Gulf Stream transport heat poleward.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bbbac2ab",
+      "localization_status": "verified",
+      "text": "किस प्रकार की महासागरीय धारा सामान्यतः महासागरीय बेसिन की पश्चिमी सीमा के साथ निम्न अक्षांशों से उच्च अक्षांशों की ओर गर्म जल ले जाती है?",
+      "options": [
+        "गर्म पश्चिमी सीमांत धारा",
+        "ज्वारीय उभार तरंग",
+        "ठंडी उत्प्रवाही धारा",
+        "नदी के निकास की जलधारा"
+      ],
+      "explanation": "गल्फ स्ट्रीम जैसी गर्म पश्चिमी सीमांत धाराएँ ऊष्मा को ध्रुवों की ओर ले जाती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "easy",
+      "text": "The Indian National Congress held its first session in 1885 in which city?",
+      "options": [
+        "Calcutta",
+        "Madras",
+        "Bombay",
+        "Allahabad"
+      ],
+      "answer": 2,
+      "explanation": "The first session was held in Bombay (now Mumbai) in December 1885.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "10c8eec1",
+      "localization_status": "verified",
+      "text": "भारतीय राष्ट्रीय कांग्रेस का पहला अधिवेशन 1885 में किस शहर में हुआ था?",
+      "options": [
+        "कलकत्ता",
+        "मद्रास",
+        "बंबई",
+        "इलाहाबाद"
+      ],
+      "explanation": "पहला अधिवेशन दिसंबर 1885 में बंबई (अब मुंबई) में हुआ था।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "The Champaran Satyagraha of 1917 was primarily associated with grievances of cultivators of which crop?",
+      "options": [
+        "Tea",
+        "Indigo",
+        "Cotton",
+        "Jute"
+      ],
+      "answer": 1,
+      "explanation": "Gandhi's Champaran movement addressed exploitation of indigo cultivators.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "913f4902",
+      "localization_status": "verified",
+      "text": "1917 का चंपारण सत्याग्रह मुख्यतः किस फसल के किसानों की शिकायतों से संबंधित था?",
+      "options": [
+        "चाय",
+        "नील",
+        "कपास",
+        "जूट"
+      ],
+      "explanation": "गांधी जी का चंपारण आंदोलन नील की खेती करने वाले किसानों के शोषण के विरुद्ध था।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-21",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Which house of the Indian Parliament is not subject to dissolution?",
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Both houses",
+        "Neither house"
+      ],
+      "answer": 1,
+      "explanation": "Rajya Sabha is a continuing chamber; members retire in rotation.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6ba00dc",
+      "localization_status": "verified",
+      "text": "भारतीय संसद में कौन-सा सदन विघटन के अधीन नहीं है?",
+      "options": [
+        "लोकसभा",
+        "राज्यसभा",
+        "दोनों सदन",
+        "कोई भी सदन नहीं"
+      ],
+      "explanation": "राज्यसभा एक स्थायी सदन है; उसके सदस्य क्रमवार सेवानिवृत्त होते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-22",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "easy",
+      "text": "Which constitutional office presides over meetings of the Rajya Sabha as its ex officio Chairman?",
+      "options": [
+        "President",
+        "Vice-President",
+        "Prime Minister",
+        "Speaker of Lok Sabha"
+      ],
+      "answer": 1,
+      "explanation": "The Vice-President of India is ex officio Chairman of the Rajya Sabha under Article 64.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "68a94f78",
+      "localization_status": "verified",
+      "text": "कौन-सा संवैधानिक पद राज्यसभा के पदेन सभापति के रूप में उसकी बैठकों की अध्यक्षता करता है?",
+      "options": [
+        "राष्ट्रपति",
+        "उपराष्ट्रपति",
+        "प्रधानमंत्री",
+        "लोकसभा अध्यक्ष"
+      ],
+      "explanation": "अनुच्छेद 64 के अनुसार भारत के उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-23",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "A bank lends at an annual rate of 10% and pays an annual deposit rate of 6%. What is the lending-deposit interest rate spread?",
+      "options": [
+        "2 percentage points",
+        "4 percentage points",
+        "6 percentage points",
+        "16 percentage points"
+      ],
+      "answer": 1,
+      "explanation": "The spread between lending and deposit rates is 10−6=4 percentage points.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "dd851735",
+      "localization_status": "verified",
+      "text": "एक बैंक 10% वार्षिक ब्याज पर ऋण देता है और जमा पर 6% वार्षिक ब्याज देता है। ऋण और जमा की ब्याज दरों का अंतर कितना है?",
+      "options": [
+        "2 प्रतिशत अंक",
+        "4 प्रतिशत अंक",
+        "6 प्रतिशत अंक",
+        "16 प्रतिशत अंक"
+      ],
+      "explanation": "ऋण और जमा की ब्याज दरों का अंतर 10 − 6 = 4 प्रतिशत अंक है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-24",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "easy",
+      "text": "Which instrument measures the speed of wind?",
+      "options": [
+        "Anemometer",
+        "Barometer",
+        "Hygrometer",
+        "Thermometer"
+      ],
+      "answer": 0,
+      "explanation": "An anemometer measures wind speed.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ae3fd1b9",
+      "localization_status": "verified",
+      "text": "कौन-सा उपकरण हवा की चाल मापता है?",
+      "options": [
+        "पवनवेगमापी (एनीमोमीटर)",
+        "वायुदाबमापी",
+        "आर्द्रतामापी",
+        "तापमापी"
+      ],
+      "explanation": "एनीमोमीटर हवा की चाल मापता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-G-25",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "Which Indian classical instrument is played by blowing air through a double reed?",
+      "options": [
+        "Tabla",
+        "Sitar",
+        "Shehnai",
+        "Sarangi"
+      ],
+      "answer": 2,
+      "explanation": "The shehnai is a double-reed wind instrument.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ce0b030c",
+      "localization_status": "verified",
+      "text": "कौन-सा भारतीय शास्त्रीय वाद्ययंत्र दोहरी रीड में हवा फूँककर बजाया जाता है?",
+      "options": [
+        "तबला",
+        "सितार",
+        "शहनाई",
+        "सारंगी"
+      ],
+      "explanation": "शहनाई दोहरी रीड वाला सुषिर वाद्ययंत्र है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "A value is 25% less than a second value. By what percentage is the second value greater than the first?",
+      "options": [
+        "25%",
+        "30%",
+        "33⅓%",
+        "40%"
+      ],
+      "answer": 2,
+      "explanation": "Take the second value as 100 and the first as 75. The increase relative to 75 is 25/75 × 100 = 33⅓%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "951f3c7f",
+      "localization_status": "verified",
+      "text": "एक मान दूसरे मान से 25% कम है। दूसरा मान पहले से कितने प्रतिशत अधिक है?",
+      "options": [
+        "25%",
+        "30%",
+        "33⅓%",
+        "40%"
+      ],
+      "explanation": "दूसरे मान को 100 और पहले को 75 मानें। 75 के सापेक्ष वृद्धि 25/75 × 100 = 33⅓% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "A shop buys 30 identical items at ₹40 each. Five are damaged and cannot be sold; the other 25 sell at ₹54 each. What is the overall profit percentage on the entire purchase?",
+      "options": [
+        "10%",
+        "12.5%",
+        "15%",
+        "20%"
+      ],
+      "answer": 1,
+      "explanation": "Total cost is ₹1,200 and total revenue is 25×54=₹1,350. Profit ₹150 is 12.5% of the total cost.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "80101f48",
+      "localization_status": "verified",
+      "text": "एक दुकान ₹40 प्रति वस्तु की दर से 30 समान वस्तुएँ खरीदती है। पाँच खराब हो जाती हैं और बेची नहीं जा सकतीं; शेष 25 को ₹54 प्रति वस्तु बेचा जाता है। पूरी खरीद पर कुल लाभ प्रतिशत क्या है?",
+      "options": [
+        "10%",
+        "12.5%",
+        "15%",
+        "20%"
+      ],
+      "explanation": "कुल लागत ₹1,200 और कुल बिक्री 25 × 54 = ₹1,350 है। ₹150 का लाभ कुल लागत का 12.5% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "A and B complete a job together in 8 days. A alone would take 24 days. What fraction of the total work does B perform during the joint job?",
+      "options": [
+        "1/3",
+        "1/2",
+        "3/4",
+        "2/3"
+      ],
+      "answer": 3,
+      "explanation": "A completes 8/24 = 1/3 of the job; B completes the remaining 2/3.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "76c77525",
+      "localization_status": "verified",
+      "text": "A और B मिलकर एक काम 8 दिनों में पूरा करते हैं। A अकेले 24 दिन लेता। साथ मिलकर काम करते समय B कुल कार्य का कितना भाग करता है?",
+      "options": [
+        "1/3",
+        "1/2",
+        "3/4",
+        "2/3"
+      ],
+      "explanation": "A कार्य का 8/24 = 1/3 भाग पूरा करता है; B शेष 2/3 भाग करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "How many positive divisors does 72 have, including 1 and 72?",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "72 = 2³ × 3². Choose the exponent of 2 in four ways and that of 3 in three ways, giving 12 divisors.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9774cb40",
+      "localization_status": "verified",
+      "text": "72 के कितने धनात्मक भाजक हैं, जिनमें 1 और 72 भी शामिल हैं?",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "14"
+      ],
+      "explanation": "72 = 2³ × 3²। 2 की घात चार प्रकार से और 3 की घात तीन प्रकार से चुनी जा सकती है। कुल 12 भाजक हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "If x²−y²=45 and x−y=5, what is the value of x?",
+      "options": [
+        "9",
+        "5",
+        "7",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Factor: (x−y)(x+y)=45, so x+y=9. Adding x−y=5 gives 2x=14.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4afaf373",
+      "localization_status": "verified",
+      "text": "यदि x² − y² = 45 और x − y = 5 है, तो x का मान क्या है?",
+      "options": [
+        "9",
+        "5",
+        "7",
+        "10"
+      ],
+      "explanation": "गुणनखंड करें: (x − y)(x + y) = 45, इसलिए x + y = 9। x − y = 5 जोड़ने पर 2x = 14 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "In a parallelogram, two adjacent interior angles are in the ratio 4:5. What is the smaller angle?",
+      "options": [
+        "72°",
+        "80°",
+        "90°",
+        "100°"
+      ],
+      "answer": 1,
+      "explanation": "Adjacent angles are supplementary. Nine parts equal 180°, so four parts equal 80°.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a0005090",
+      "localization_status": "verified",
+      "text": "एक समांतर चतुर्भुज के दो आसन्न अंतःकोण 4:5 के अनुपात में हैं। छोटा कोण कितना है?",
+      "options": [
+        "72°",
+        "80°",
+        "90°",
+        "100°"
+      ],
+      "explanation": "आसन्न कोण संपूरक हैं। नौ भाग 180° के बराबर हैं, इसलिए चार भाग 80° के बराबर हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A cylindrical metal pipe has outer radius 5 cm, inner radius 3 cm and length 10 cm. What is the volume of metal in it?",
+      "options": [
+        "80π cm³",
+        "100π cm³",
+        "250π cm³",
+        "160π cm³"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the inner cylinder from the outer: π(25−9)×10 = 160π cm³.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a2cfc64d",
+      "localization_status": "verified",
+      "text": "एक बेलनाकार धातु के पाइप की बाहरी त्रिज्या 5 cm, भीतरी त्रिज्या 3 cm और लंबाई 10 cm है। इसमें धातु का आयतन कितना है?",
+      "options": [
+        "80π cm³",
+        "100π cm³",
+        "250π cm³",
+        "160π cm³"
+      ],
+      "explanation": "बाहरी बेलन के आयतन से भीतरी बेलन का आयतन घटाएँ: π(25 − 9) × 10 = 160π cm³।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "For an acute angle θ, sec θ + tan θ = 3. What is sec θ − tan θ?",
+      "options": [
+        "1/3",
+        "2/3",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "The product of sec θ + tan θ and sec θ − tan θ is sec²θ−tan²θ=1. The required factor is 1/3.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "48f6a21d",
+      "localization_status": "verified",
+      "text": "एक न्यून कोण θ के लिए sec θ + tan θ = 3 है। sec θ − tan θ का मान क्या है?",
+      "options": [
+        "1/3",
+        "2/3",
+        "1",
+        "3"
+      ],
+      "explanation": "sec θ + tan θ और sec θ − tan θ का गुणनफल sec²θ − tan²θ = 1 है। अभीष्ट गुणनखंड 1/3 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "In a table of daily visitor counts, the values for Monday to Friday are 42, 65, 58, 80 and 55. What is the median daily count?",
+      "options": [
+        "55",
+        "60",
+        "58",
+        "65"
+      ],
+      "answer": 2,
+      "explanation": "Arrange the five counts: 42, 55, 58, 65, 80. The third value, 58, is the median.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f98ac922",
+      "localization_status": "verified",
+      "text": "प्रतिदिन के आगंतुकों की संख्या वाली तालिका में सोमवार से शुक्रवार तक के मान 42, 65, 58, 80 और 55 हैं। इनका माध्यिका मान कितना है?",
+      "options": [
+        "55",
+        "60",
+        "58",
+        "65"
+      ],
+      "explanation": "पाँचों संख्याओं को क्रमबद्ध करें: 42, 55, 58, 65, 80। तीसरा मान 58 माध्यिका है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "The average of 15 consecutive positive odd integers is 39. What is the greatest of these integers?",
+      "options": [
+        "51",
+        "53",
+        "55",
+        "57"
+      ],
+      "answer": 1,
+      "explanation": "The eighth (middle) integer is 39. The fifteenth is seven increments of 2 above it, or 53.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d19ed2d3",
+      "localization_status": "verified",
+      "text": "15 क्रमागत धनात्मक विषम पूर्णांकों का औसत 39 है। इनमें सबसे बड़ा पूर्णांक क्या है?",
+      "options": [
+        "51",
+        "53",
+        "55",
+        "57"
+      ],
+      "explanation": "आठवाँ (मध्य) पूर्णांक 39 है। पंद्रहवाँ पूर्णांक उससे 2 की सात वृद्धियाँ अधिक है, अर्थात 53।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

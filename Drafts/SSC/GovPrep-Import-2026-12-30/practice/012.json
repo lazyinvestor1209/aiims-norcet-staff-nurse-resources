@@ -1,0 +1,1656 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B12-P-048",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "medium",
+      "text": "A delivery of 19 boxes uses carts carrying at most five each. Exactly three carts carry five boxes. How many boxes remain for other carts?",
+      "options": [
+        "9",
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Three carry 15, leaving 4.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-049",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "medium",
+      "text": "A meeting needs one representative from each of three departments, with two, three and four eligible people respectively. How many teams are possible?",
+      "options": [
+        "12",
+        "24",
+        "9",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "Independent choices multiply: 2×3×4=24.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-050",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "hard",
+      "text": "A keypad code uses each digit of 2, 4, 6 exactly once. It is greater than 400 and its last digit is not 6. How many codes meet both conditions?",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "Valid codes are 462,624,642.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-051",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "easy",
+      "text": "A reading room is said to be popular because all seats are occupied each evening. Which observation independently supports the claim?",
+      "options": [
+        "The building is new.",
+        "Chairs are painted blue.",
+        "The room has a large clock.",
+        "Visitors wait for vacant seats most evenings."
+      ],
+      "answer": 3,
+      "explanation": "A queue is evidence of demand.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-052",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "medium",
+      "text": "A firm argues remote meetings always save time because employees avoid commuting. What most weakens the word always?",
+      "options": [
+        "The firm employs 200 people.",
+        "Employees use different laptops.",
+        "Some remote meetings take longer than travel and an in-person meeting combined.",
+        "The office has a cafeteria."
+      ],
+      "answer": 2,
+      "explanation": "A counterexample refutes a universal claim.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-053",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "medium",
+      "text": "A town's cycling rate rose after installing cycle lanes. Which evidence best isolates the effect of lanes?",
+      "options": [
+        "Comparable towns without new lanes showed no rise, with other conditions similar.",
+        "The lanes were painted green.",
+        "The town has hills.",
+        "Some residents own cars."
+      ],
+      "answer": 0,
+      "explanation": "A comparable control group helps separate the intervention from common trends.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-054",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "hard",
+      "text": "A survey of fitness app users finds 80% exercise daily, so a writer claims 80% of all adults exercise daily. What is the main flaw?",
+      "options": [
+        "Exercise cannot be measured in days.",
+        "Percentages cannot describe behaviour.",
+        "Adults never use apps.",
+        "App users may not represent all adults."
+      ],
+      "answer": 3,
+      "explanation": "The sample is selected for likely interest in exercise.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-055",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "difficulty": "easy",
+      "text": "A colleague seems distressed after receiving feedback. Which first response best demonstrates empathy?",
+      "options": [
+        "Assume they resent the team.",
+        "Ask privately whether they would like to talk.",
+        "Announce their distress to everyone.",
+        "Tell them to ignore their feelings."
+      ],
+      "answer": 1,
+      "explanation": "A private invitation respects feelings and choice.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-056",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "difficulty": "medium",
+      "text": "A teammate objects to your proposed deadline. What response best helps solve the disagreement collaboratively?",
+      "options": [
+        "Repeat the deadline more loudly.",
+        "Agree to everything without checking feasibility.",
+        "Remove them from discussion.",
+        "Ask about constraints and jointly review estimates."
+      ],
+      "answer": 3,
+      "explanation": "Shared evidence and constraints enable resolution.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-057",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "difficulty": "medium",
+      "text": "You discover your own reporting error before a presentation. Which action combines accountability and self-regulation?",
+      "options": [
+        "Correct the report and inform affected colleagues calmly.",
+        "Cancel without explanation.",
+        "Blame the reviewer.",
+        "Hide the mistake."
+      ],
+      "answer": 0,
+      "explanation": "Prompt correction and transparent communication address the error.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-058",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "difficulty": "hard",
+      "text": "Two quieter members have not spoken during a group decision. Which approach promotes inclusion without forcing participation?",
+      "options": [
+        "Require both to speak immediately.",
+        "Allow only the most experienced member to decide.",
+        "Assume silence means agreement.",
+        "Invite each to share if they wish and offer written feedback."
+      ],
+      "answer": 3,
+      "explanation": "Optional invitations and alternate channels preserve autonomy.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-059",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "easy",
+      "text": "Complete: “We stayed indoors ___ it was raining heavily.”",
+      "options": [
+        "or",
+        "because",
+        "unless",
+        "so that"
+      ],
+      "answer": 1,
+      "explanation": "Because introduces a reason.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-060",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "text": "Choose the correct pair: “___ the report is short, it presents ___ data and analysis.”",
+      "options": [
+        "Either; or",
+        "Neither; nor",
+        "Because; neither",
+        "Although; both"
+      ],
+      "answer": 3,
+      "explanation": "Although signals concession; both links included elements.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-061",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "text": "Complete: “You may borrow the camera ___ you return it by Friday.”",
+      "options": [
+        "whereas",
+        "provided that",
+        "nor",
+        "as if"
+      ],
+      "answer": 1,
+      "explanation": "Provided that expresses a condition.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-062",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "hard",
+      "text": "Choose the conjunction that preserves contrast: “The first draft was detailed, ___ the final version was deliberately brief.”",
+      "options": [
+        "whereas",
+        "so that",
+        "unless",
+        "because"
+      ],
+      "answer": 0,
+      "explanation": "Whereas compares contrasting statements.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-063",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "easy",
+      "text": "Choose the closest synonym of “concise”.",
+      "options": [
+        "Vague",
+        "Succinct",
+        "Hesitant",
+        "Verbose"
+      ],
+      "answer": 1,
+      "explanation": "Concise means expressing much in few words.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-064",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "medium",
+      "text": "In “Her explanation was lucid”, what is the closest meaning of lucid?",
+      "options": [
+        "Formal",
+        "Clear",
+        "Lengthy",
+        "Untrue"
+      ],
+      "answer": 1,
+      "explanation": "Lucid means clear and easy to understand.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-065",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "medium",
+      "text": "Choose the word closest in meaning to “tenacious”.",
+      "options": [
+        "Haphazard",
+        "Fragile",
+        "Indifferent",
+        "Persistent"
+      ],
+      "answer": 3,
+      "explanation": "Tenacious means holding firmly or persisting.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-066",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "hard",
+      "text": "In “The evidence corroborates the witness's account”, what does corroborates mean?",
+      "options": [
+        "Confirms",
+        "Conceals",
+        "Summarises",
+        "Contradicts"
+      ],
+      "answer": 0,
+      "explanation": "Corroborate means support a claim with further evidence.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-067",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "easy",
+      "text": "Which word completes both “a ___ of stairs” and “a ___ to Delhi”?",
+      "options": [
+        "journey",
+        "landing",
+        "step",
+        "flight"
+      ],
+      "answer": 3,
+      "explanation": "Flight means a set of stairs or an air journey.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-068",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "medium",
+      "text": "Choose the word for both “a ___ of fish” and “a ___ of thought”.",
+      "options": [
+        "school",
+        "classroom",
+        "shoal",
+        "lesson"
+      ],
+      "answer": 0,
+      "explanation": "School denotes a group of fish or a tradition of thought.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-069",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "medium",
+      "text": "Which word fits both “a ___ of light” and “a wooden roof ___”?",
+      "options": [
+        "ray",
+        "beam",
+        "pole",
+        "board"
+      ],
+      "answer": 1,
+      "explanation": "Beam refers to a shaft of light or structural support.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-070",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Homonyms",
+      "difficulty": "hard",
+      "text": "Which word means both “to judge the value of” and “a charge expressed per unit”?",
+      "options": [
+        "count",
+        "scale",
+        "fine",
+        "rate"
+      ],
+      "answer": 3,
+      "explanation": "Rate as a verb means assess; as a noun it denotes a charge per unit.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-071",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which chamber pumps oxygenated blood into the human aorta?",
+      "options": [
+        "Left atrium",
+        "Right ventricle",
+        "Right atrium",
+        "Left ventricle"
+      ],
+      "answer": 3,
+      "explanation": "The left ventricle pumps blood into systemic circulation through the aorta.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-072",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which cell structure translates messenger RNA into polypeptides?",
+      "options": [
+        "Lysosome",
+        "Centrosome",
+        "Ribosome",
+        "Vacuole"
+      ],
+      "answer": 2,
+      "explanation": "Ribosomes carry out translation.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-073",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which structure in a flower usually produces pollen grains?",
+      "options": [
+        "Anther",
+        "Stigma",
+        "Sepal",
+        "Ovary"
+      ],
+      "answer": 0,
+      "explanation": "Anthers contain pollen sacs where pollen develops.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-074",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "hard",
+      "text": "If a plant cell is placed in a sufficiently concentrated salt solution, what normally happens to its protoplast?",
+      "options": [
+        "It shrinks away from the cell wall.",
+        "It bursts as water enters.",
+        "It becomes a nucleus.",
+        "Its cell wall dissolves instantly."
+      ],
+      "answer": 0,
+      "explanation": "Water exits by osmosis; the protoplast retracts during plasmolysis.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-075",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "What landform is formed by long-term deposition of sediment at many river mouths?",
+      "options": [
+        "Delta",
+        "Volcanic crater",
+        "Glacier",
+        "Sea cliff"
+      ],
+      "answer": 0,
+      "explanation": "Sediment may accumulate where a river loses velocity near its mouth.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7128cc85",
+      "localization_status": "verified",
+      "text": "कई नदियों के मुहानों पर लंबे समय तक अवसादों के निक्षेप से कौन-सा स्थलरूप बनता है?",
+      "options": [
+        "डेल्टा",
+        "ज्वालामुखीय क्रेटर",
+        "हिमनद",
+        "समुद्री खड़ी चट्टान"
+      ],
+      "explanation": "नदी के मुहाने के पास चाल घटने पर अवसाद जमा हो सकते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-076",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "Why are contours closely spaced on a topographic map of a hill?",
+      "options": [
+        "The slope is steep.",
+        "The hill has no vegetation.",
+        "The ground is below sea level.",
+        "The land is flat."
+      ],
+      "answer": 0,
+      "explanation": "A large elevation change over a short horizontal distance indicates steepness.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f116391f",
+      "localization_status": "verified",
+      "text": "पहाड़ी के स्थलाकृतिक मानचित्र पर समोच्च रेखाएँ पास-पास क्यों हैं?",
+      "options": [
+        "ढाल तीव्र है।",
+        "पहाड़ी पर वनस्पति नहीं है।",
+        "भूमि समुद्र तल से नीचे है।",
+        "भूमि समतल है।"
+      ],
+      "explanation": "कम क्षैतिज दूरी में अधिक ऊँचाई परिवर्तन तीव्र ढाल दर्शाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-077",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "Which soil is characteristic of much of India's Deccan Trap basalt terrain?",
+      "options": [
+        "Black soil",
+        "Peaty soil",
+        "Alluvial silt only",
+        "Desert sand"
+      ],
+      "answer": 0,
+      "explanation": "Weathering of basalt contributes to widespread black soil in the Deccan.",
+      "source": "https://www.ncert.nic.in/textbook/pdf/jess101.pdf",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "942163d",
+      "localization_status": "verified",
+      "text": "भारत के दक्कन ट्रैप के बहुत से बेसाल्ट क्षेत्र में कौन-सी मिट्टी विशिष्ट है?",
+      "options": [
+        "काली मिट्टी",
+        "पीटयुक्त मिट्टी",
+        "केवल जलोढ़ गाद",
+        "रेगिस्तानी रेत"
+      ],
+      "explanation": "बेसाल्ट के अपक्षय से दक्कन में व्यापक काली मिट्टी विकसित होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-078",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "hard",
+      "text": "Why does an inland location often have a greater annual temperature range than a nearby coastal location at similar latitude?",
+      "options": [
+        "Coastal regions have no seasons.",
+        "Air over land contains no water vapour.",
+        "Land receives no sunlight in winter.",
+        "Water heats and cools more slowly than land."
+      ],
+      "answer": 3,
+      "explanation": "Water's high heat capacity moderates coastal temperature.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1c73bf5a",
+      "localization_status": "verified",
+      "text": "समान अक्षांश के पास के तटीय स्थान की तुलना में अंतर्देशीय स्थान पर अक्सर वार्षिक तापांतर अधिक क्यों होता है?",
+      "options": [
+        "तटीय क्षेत्रों में ऋतुएँ नहीं होतीं।",
+        "स्थल की हवा में जलवाष्प नहीं होती।",
+        "सर्दियों में स्थल को सूर्यप्रकाश नहीं मिलता।",
+        "जल स्थल की अपेक्षा धीरे गर्म और ठंडा होता है।"
+      ],
+      "explanation": "जल की अधिक ऊष्मा धारिता तटीय तापमान को संतुलित रखती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-079",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "easy",
+      "text": "Which body is the directly elected lower house of India's Parliament?",
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Finance Commission",
+        "Supreme Court"
+      ],
+      "answer": 0,
+      "explanation": "Lok Sabha members are elected directly from territorial constituencies.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2be085b6",
+      "localization_status": "verified",
+      "text": "भारत की संसद का सीधे निर्वाचित निचला सदन कौन-सा है?",
+      "options": [
+        "लोक सभा",
+        "राज्य सभा",
+        "वित्त आयोग",
+        "उच्चतम न्यायालय"
+      ],
+      "explanation": "लोक सभा के सदस्य प्रादेशिक निर्वाचन क्षेत्रों से सीधे निर्वाचित होते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-080",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Which article of the Indian Constitution abolishes untouchability?",
+      "options": [
+        "Article 21",
+        "Article 44",
+        "Article 17",
+        "Article 51A"
+      ],
+      "answer": 2,
+      "explanation": "Article 17 abolishes untouchability and forbids its practice.",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8c177ba3",
+      "localization_status": "verified",
+      "text": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता समाप्त करता है?",
+      "options": [
+        "अनुच्छेद 21",
+        "अनुच्छेद 44",
+        "अनुच्छेद 17",
+        "अनुच्छेद 51A"
+      ],
+      "explanation": "अनुच्छेद 17 अस्पृश्यता को समाप्त करता है और उसके आचरण को निषिद्ध करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-081",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Which constitutional schedule lists the Union, State and Concurrent Lists?",
+      "options": [
+        "Third Schedule",
+        "Ninth Schedule",
+        "Seventh Schedule",
+        "Twelfth Schedule"
+      ],
+      "answer": 2,
+      "explanation": "The Seventh Schedule distributes legislative subjects through three lists.",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "446b7fb",
+      "localization_status": "verified",
+      "text": "संघ सूची, राज्य सूची और समवर्ती सूची किस संवैधानिक अनुसूची में हैं?",
+      "options": [
+        "तीसरी अनुसूची",
+        "नौवीं अनुसूची",
+        "सातवीं अनुसूची",
+        "बारहवीं अनुसूची"
+      ],
+      "explanation": "सातवीं अनुसूची तीन सूचियों के माध्यम से विधायी विषयों का वितरण करती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-082",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "hard",
+      "text": "Under Article 110, who decides whether a Bill is a Money Bill when a question arises?",
+      "options": [
+        "Speaker of the Lok Sabha",
+        "Comptroller and Auditor General",
+        "Chairman of the Rajya Sabha",
+        "Chief Election Commissioner"
+      ],
+      "answer": 0,
+      "explanation": "Article 110(3) assigns the determination to the Speaker.",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4cdf0cd1",
+      "localization_status": "verified",
+      "text": "अनुच्छेद 110 के अंतर्गत, यदि यह प्रश्न उठे कि कोई विधेयक धन विधेयक है या नहीं, तो निर्णय कौन करता है?",
+      "options": [
+        "लोक सभा अध्यक्ष",
+        "नियंत्रक एवं महालेखापरीक्षक",
+        "राज्य सभा सभापति",
+        "मुख्य निर्वाचन आयुक्त"
+      ],
+      "explanation": "अनुच्छेद 110(3) निर्णय का अधिकार लोक सभा अध्यक्ष को देता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-083",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "easy",
+      "text": "What describes a fall in the general price level over time?",
+      "options": [
+        "Stagflation",
+        "Disinflation",
+        "Deflation",
+        "Depreciation"
+      ],
+      "answer": 2,
+      "explanation": "Deflation is a negative change in the general price level.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-084",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "If nominal income rises 5% and general prices rise 10%, what happens to purchasing power, all else equal?",
+      "options": [
+        "It increases by 15%.",
+        "It falls.",
+        "It stays unchanged.",
+        "It doubles."
+      ],
+      "answer": 1,
+      "explanation": "Real purchasing power scales by 1.05/1.10, below one.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-085",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "Which example illustrates a positive externality?",
+      "options": [
+        "A buyer pays the full price of a book.",
+        "A factory pollutes neighbours’ air.",
+        "A vaccinated person reduces infection risk for others.",
+        "A seller discounts their own stock."
+      ],
+      "answer": 2,
+      "explanation": "A positive externality benefits third parties who are not directly part of a transaction.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-086",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "hard",
+      "text": "Which transaction is normally excluded from current-year GDP because it is not newly produced output?",
+      "options": [
+        "Resale of an existing desk between households",
+        "A paid haircut this year",
+        "A newly manufactured desk",
+        "A new road built this year"
+      ],
+      "answer": 0,
+      "explanation": "The desk was counted when produced; newly provided resale services may count.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-087",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "easy",
+      "text": "Which country shares a land border with both India and Thailand?",
+      "options": [
+        "Bangladesh",
+        "Myanmar",
+        "Bhutan",
+        "Nepal"
+      ],
+      "answer": 1,
+      "explanation": "Myanmar borders India to its west and Thailand to its southeast.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-088",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "medium",
+      "text": "Which country on the northern Bay of Bengal has Dhaka as its capital?",
+      "options": [
+        "Bangladesh",
+        "Afghanistan",
+        "Nepal",
+        "Bhutan"
+      ],
+      "answer": 0,
+      "explanation": "Bangladesh has a Bay of Bengal coastline and capital Dhaka.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-089",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "medium",
+      "text": "Which country shares borders with India and Iran?",
+      "options": [
+        "Bhutan",
+        "Pakistan",
+        "Bangladesh",
+        "Nepal"
+      ],
+      "answer": 1,
+      "explanation": "Pakistan borders India and Iran.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-090",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "hard",
+      "text": "Which neighbour of India contains the port city of Chattogram?",
+      "options": [
+        "Bangladesh",
+        "Nepal",
+        "Afghanistan",
+        "Bhutan"
+      ],
+      "answer": 0,
+      "explanation": "Chattogram is a major seaport in southeastern Bangladesh.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-091",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "easy",
+      "text": "Which instrument is traditionally a pair of Indian hand drums?",
+      "options": [
+        "Bansuri",
+        "Sitar",
+        "Veena",
+        "Tabla"
+      ],
+      "answer": 3,
+      "explanation": "Tabla includes a smaller dayan and larger bayan.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-092",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which classical Indian dance tradition is associated with the temple arts of Tamil Nadu?",
+      "options": [
+        "Manipuri",
+        "Kathakali",
+        "Odissi",
+        "Bharatanatyam"
+      ],
+      "answer": 3,
+      "explanation": "Bharatanatyam developed in Tamil Nadu.",
+      "source": "https://www.indiaculture.gov.in/sites/default/files/festival_perucuba/pre_events/brochure%20peru%20cuba.pdf",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-093",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "The Ajanta caves are especially renowned for which artistic medium?",
+      "options": [
+        "Mughal marble inlay",
+        "Bronze cannons",
+        "Palm-leaf manuscripts only",
+        "Ancient wall paintings"
+      ],
+      "answer": 3,
+      "explanation": "Ajanta preserves Buddhist rock-cut architecture and mural paintings.",
+      "source": "https://whc.unesco.org/en/list/242/",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-094",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "hard",
+      "text": "The rock-cut Kailasa temple at Ellora is generally attributed to which dynasty?",
+      "options": [
+        "Kushan",
+        "Chola",
+        "Rashtrakuta",
+        "Gupta"
+      ],
+      "answer": 2,
+      "explanation": "The monument is associated with Rashtrakuta ruler Krishna I.",
+      "source": "https://www.asi.nic.in/pages/WorldHeritageElloraCaves",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-095",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "easy",
+      "text": "Which process enables green plants to fix carbon dioxide into organic matter?",
+      "options": [
+        "Evaporation",
+        "Condensation",
+        "Erosion",
+        "Photosynthesis"
+      ],
+      "answer": 3,
+      "explanation": "Photosynthesis uses light energy to assimilate carbon dioxide.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-096",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Why can nutrient-rich agricultural runoff cause oxygen depletion in a lake?",
+      "options": [
+        "Nutrients prevent microbial activity.",
+        "Decay of excess algal biomass consumes dissolved oxygen.",
+        "Fertiliser always freezes water.",
+        "Nutrients convert oxygen into sunlight."
+      ],
+      "answer": 1,
+      "explanation": "Eutrophication triggers algal growth; microbial decay reduces oxygen.",
+      "source": "https://www.epa.gov/water-research/water-quality-impacts-nutrients-research",
+      "sourceReviewed": "2026-12-26",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-097",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Which measure directly reduces soil erosion on a steep cultivated slope?",
+      "options": [
+        "Contour farming",
+        "Removing vegetation",
+        "Increasing bare soil exposure",
+        "Ploughing downhill"
+      ],
+      "answer": 0,
+      "explanation": "Contour farming slows runoff by working across the slope.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

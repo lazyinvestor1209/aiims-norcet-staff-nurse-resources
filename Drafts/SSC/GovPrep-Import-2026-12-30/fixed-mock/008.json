@@ -1,0 +1,1652 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "hard",
+      "text": "A plant is kept in darkness long enough to deplete previously stored leaf starch. One part of a leaf is then covered with opaque paper and the plant is illuminated. Which observation is expected in a later iodine starch test, assuming healthy photosynthesis in the exposed part?",
+      "options": [
+        "Both parts turn blue-black equally.",
+        "Neither part can ever contain starch.",
+        "Only the covered part turns blue-black.",
+        "Only the illuminated part turns blue-black."
+      ],
+      "answer": 3,
+      "explanation": "Light permits photosynthesis in the exposed region and starch accumulation; the covered region lacks light.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "easy",
+      "text": "Which method separates iron filings from a mixture of iron filings and sand?",
+      "options": [
+        "Using a magnet",
+        "Evaporation",
+        "Filtration through paper",
+        "Distillation"
+      ],
+      "answer": 0,
+      "explanation": "Iron is magnetic, while sand is not strongly attracted to a magnet.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A lamp rated 12 W is operated for 30 minutes at its rated power. How much electrical energy does it use?",
+      "options": [
+        "6,000 J",
+        "360 J",
+        "21,600 J",
+        "720 J"
+      ],
+      "answer": 2,
+      "explanation": "Energy=power×time=12 J/s×1800 s=21,600 J.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "hard",
+      "text": "A student mixes equal volumes of two nonreacting solutions containing the same solute at 0.2 mol/L and 0.8 mol/L. Assuming volumes are additive, what is the resulting concentration?",
+      "options": [
+        "1.0 mol/L",
+        "0.3 mol/L",
+        "0.6 mol/L",
+        "0.5 mol/L"
+      ],
+      "answer": 3,
+      "explanation": "Equal volumes contribute solute in proportion to each concentration, so the mean is (0.2+0.8)/2=0.5 mol/L.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which vascular tissue carries sugars from source leaves to other parts of a plant?",
+      "options": [
+        "Cork",
+        "Epidermis",
+        "Xylem",
+        "Phloem"
+      ],
+      "answer": 3,
+      "explanation": "Phloem transports photosynthates from source tissues to sinks such as roots and developing fruit.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "medium",
+      "text": "Why does a widely opened pair of scissors cut more easily near the pivot than near the tips, for the same handle force?",
+      "options": [
+        "The blade becomes hotter near the pivot.",
+        "The material loses mass near the pivot.",
+        "The shorter load arm gives a larger mechanical advantage.",
+        "The handle force disappears near the tips."
+      ],
+      "answer": 2,
+      "explanation": "With the same effort arm, a smaller load arm produces greater applied cutting force.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "hard",
+      "text": "A 4-ohm resistor and an 8-ohm resistor are connected in series across an ideal 24 V battery. What is the voltage drop across the 8-ohm resistor?",
+      "options": [
+        "12 V",
+        "24 V",
+        "8 V",
+        "16 V"
+      ],
+      "answer": 3,
+      "explanation": "Total resistance is 12 Ω, current is 24/12=2 A; the 8 Ω resistor drops 2×8=16 V.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "easy",
+      "text": "Which term describes atoms of the same element that differ in their neutron numbers?",
+      "options": [
+        "Molecules",
+        "Ions",
+        "Isobars",
+        "Isotopes"
+      ],
+      "answer": 3,
+      "explanation": "Isotopes have identical proton numbers but different neutron numbers.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which process allows oxygen to pass from alveolar air into blood across the thin respiratory surface?",
+      "options": [
+        "Movement through a digestive enzyme",
+        "Osmosis of oxygen molecules",
+        "Diffusion down its partial-pressure gradient",
+        "Active pumping by red blood cells"
+      ],
+      "answer": 2,
+      "explanation": "Oxygen moves passively from higher to lower partial pressure across the alveolar-capillary membrane.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "hard",
+      "text": "Two uncovered containers of water are placed in identical conditions. One is shallow and broad; the other narrow and deep. They contain equal volumes. Which loses water faster initially, all else being equal?",
+      "options": [
+        "The narrow container because its water is deeper.",
+        "Both always lose water at identical rates.",
+        "The shallow, broad container because more surface is exposed.",
+        "Neither can evaporate unless boiling."
+      ],
+      "answer": 2,
+      "explanation": "Evaporation occurs at the liquid surface, so a larger exposed area generally increases the rate under otherwise equal conditions.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "text": "A metal spoon feels colder than a wooden spoon at the same room temperature when touched. Which property primarily explains this?",
+      "options": [
+        "Metal starts at a lower temperature.",
+        "Metal transfers heat away from the hand faster.",
+        "Metal has no thermal energy.",
+        "Wood produces heat continuously."
+      ],
+      "answer": 1,
+      "explanation": "Metal conducts thermal energy away from the warmer hand more rapidly.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "A pure solid is heated at constant pressure and its temperature remains steady while it melts. Where does the supplied energy mainly go during this interval?",
+      "options": [
+        "Creating new chemical elements",
+        "Overcoming interactions that hold particles in the solid arrangement",
+        "Increasing the average kinetic energy continuously",
+        "Removing all molecular motion"
+      ],
+      "answer": 1,
+      "explanation": "During a phase change, energy changes particle arrangement and potential energy instead of raising temperature.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "hard",
+      "text": "A diploid organism has two alleles for a gene, and its gametes each receive only one of those alleles under ordinary Mendelian segregation. Which event provides the basis for this separation?",
+      "options": [
+        "Fertilisation separates each pair of alleles.",
+        "Homologous chromosomes separate during meiosis I.",
+        "DNA replication makes both alleles identical.",
+        "Mitosis halves the chromosome number of all daughter cells."
+      ],
+      "answer": 1,
+      "explanation": "Homologous chromosomes carrying the different alleles segregate in meiosis I, leading to haploid gametes.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "Which Indian state has the capital city of Panaji?",
+      "options": [
+        "Gujarat",
+        "Goa",
+        "Odisha",
+        "Kerala"
+      ],
+      "answer": 1,
+      "explanation": "Panaji is the capital of Goa on India's western coast.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Under Article 56 of the Indian Constitution, to whom may the President address a written resignation?",
+      "options": [
+        "Vice-President",
+        "Chief Election Commissioner",
+        "Prime Minister",
+        "Speaker of the Lok Sabha"
+      ],
+      "answer": 0,
+      "explanation": "Article 56 specifies resignation in writing addressed to the Vice-President.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "hard",
+      "text": "A price index rises from 150 to 165 over one year. What is the inflation rate measured by this index over that year?",
+      "options": [
+        "11%",
+        "10%",
+        "9.09%",
+        "15%"
+      ],
+      "answer": 1,
+      "explanation": "The percentage rise relative to the initial index is 15/150×100=10%.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "easy",
+      "text": "Which dynasty is associated with the construction of the monumental Sun Temple at Konark in the 13th century?",
+      "options": [
+        "Maurya",
+        "Gupta",
+        "Eastern Ganga",
+        "Kakatiya"
+      ],
+      "answer": 2,
+      "explanation": "The temple was built under Narasimhadeva I of the Eastern Ganga dynasty.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "medium",
+      "text": "Which of India's neighbours is situated between the Arabian Sea to the south and the Karakoram ranges in the north?",
+      "options": [
+        "Pakistan",
+        "Myanmar",
+        "Sri Lanka",
+        "Bangladesh"
+      ],
+      "answer": 0,
+      "explanation": "Pakistan has a coastline on the Arabian Sea and territory extending to the Karakoram region.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "hard",
+      "text": "A place is at 30° E longitude and another is at 45° E. Ignoring time zones, how much ahead is local solar time at the second place?",
+      "options": [
+        "2 hours",
+        "30 minutes",
+        "1 hour",
+        "15 minutes"
+      ],
+      "answer": 2,
+      "explanation": "Earth rotates approximately 15° of longitude per hour; the eastern place has later local solar time.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "easy",
+      "text": "Which house of the Indian Parliament is directly elected by the people from territorial constituencies?",
+      "options": [
+        "Lok Sabha",
+        "Both houses by the same direct method",
+        "Neither house",
+        "Rajya Sabha"
+      ],
+      "answer": 0,
+      "explanation": "Lok Sabha members are directly elected; Rajya Sabha members are principally elected indirectly or nominated.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "If the nominal wage of a worker rises by 5% while the price level also rises by 5%, what happens to purchasing power assuming the same consumption basket?",
+      "options": [
+        "It increases by 10%.",
+        "It increases by 5%.",
+        "It decreases by 5%.",
+        "It remains unchanged."
+      ],
+      "answer": 3,
+      "explanation": "The real wage is proportional to nominal wage divided by the price index; both change by the same factor.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "hard",
+      "text": "Which event was the immediate context for the Simon Commission's arrival in India in 1928?",
+      "options": [
+        "Implementation of the Mountbatten Plan",
+        "Review of the constitutional arrangements under the Government of India Act 1919",
+        "The first general election of independent India",
+        "Drafting of the Constitution by the Constituent Assembly"
+      ],
+      "answer": 1,
+      "explanation": "The commission was appointed to review the operation of the 1919 constitutional reforms.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "easy",
+      "text": "Which Sri Lankan city is the seat of its Parliament?",
+      "options": [
+        "Sri Jayawardenepura Kotte",
+        "Galle",
+        "Kandy",
+        "Jaffna"
+      ],
+      "answer": 0,
+      "explanation": "Sri Lanka's Parliament complex is in Sri Jayawardenepura Kotte near Colombo.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "Why does a coastal locality generally experience a smaller day-to-night temperature range than an inland locality under similar conditions?",
+      "options": [
+        "Coastal air never changes temperature.",
+        "The adjoining sea heats and cools relatively slowly.",
+        "Sea water prevents all cloud formation.",
+        "Land stores no heat at all."
+      ],
+      "answer": 1,
+      "explanation": "Water's high heat capacity moderates temperature changes in coastal regions.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "hard",
+      "text": "Under Article 124(2) of the Constitution, at what age must a judge of the Supreme Court of India retire?",
+      "options": [
+        "70 years",
+        "62 years",
+        "60 years",
+        "65 years"
+      ],
+      "answer": 3,
+      "explanation": "A Supreme Court judge holds office until attaining 65 years of age. High Court judges retire at 62.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "easy",
+      "text": "Which term means the amount buyers are willing and able to purchase at a given price during a stated period?",
+      "options": [
+        "Quantity demanded",
+        "Inventory loss",
+        "Budget surplus",
+        "Fiscal deficit"
+      ],
+      "answer": 0,
+      "explanation": "Quantity demanded is the amount purchasers are willing and able to buy at a specified price.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Which movement did Mahatma Gandhi lead in 1918 to support the demands of textile mill workers in Gujarat?",
+      "options": [
+        "Ahmedabad mill workers' strike",
+        "Quit India Movement",
+        "Champaran Satyagraha",
+        "Dandi March"
+      ],
+      "answer": 0,
+      "explanation": "The Ahmedabad labour dispute of 1918 involved textile mill workers and Gandhi's intervention.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-7-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "hard",
+      "text": "Which river is known as the Tsangpo in Tibet before entering India through the eastern Himalayas?",
+      "options": [
+        "Narmada",
+        "Mahanadi",
+        "Godavari",
+        "Brahmaputra"
+      ],
+      "answer": 3,
+      "explanation": "The Yarlung Tsangpo flows through Tibet and enters India in Arunachal Pradesh as the Siang/Dihang before becoming the Brahmaputra.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "How many players from one team are on the court at a time in standard indoor volleyball?",
+      "options": [
+        "Five",
+        "Nine",
+        "Six",
+        "Seven"
+      ],
+      "answer": 2,
+      "explanation": "Standard indoor volleyball uses six players per team on court.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Cheriyal narrative scroll painting is traditionally associated with which present-day Indian state?",
+      "options": [
+        "Punjab",
+        "Sikkim",
+        "Telangana",
+        "Goa"
+      ],
+      "answer": 2,
+      "explanation": "Cheriyal scroll painting is a storytelling tradition of Telangana.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "Why can a restored wetland reduce a downstream flood peak after heavy rainfall?",
+      "options": [
+        "It permanently stops every river from flowing.",
+        "It temporarily stores water and slows its release.",
+        "It causes all rain to evaporate immediately.",
+        "It changes the gravitational force on water."
+      ],
+      "answer": 1,
+      "explanation": "Wetlands can retain water and release it gradually, moderating the rate of runoff.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "In athletics, which combined event consists of ten track and field disciplines?",
+      "options": [
+        "Decathlon",
+        "Heptathlon",
+        "Triathlon",
+        "Pentathlon"
+      ],
+      "answer": 0,
+      "explanation": "The decathlon comprises ten events.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which Indian classical music tradition is particularly associated with the kriti composition form of Tyagaraja?",
+      "options": [
+        "Carnatic music",
+        "Hindustani dhrupad",
+        "Baul folk music",
+        "Sufi qawwali"
+      ],
+      "answer": 0,
+      "explanation": "Tyagaraja is a major composer in the Carnatic tradition, especially known for kritis.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "A species occupies a very small geographic range and is found naturally nowhere else. Which term describes that distribution?",
+      "options": [
+        "Migratory",
+        "Cosmopolitan",
+        "Domesticated",
+        "Endemic"
+      ],
+      "answer": 3,
+      "explanation": "Endemic species are restricted to a particular region; restricted range can increase vulnerability to local disturbances.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "Which instrument is used in traditional navigation to indicate magnetic north?",
+      "options": [
+        "Hygrometer",
+        "Barometer",
+        "Magnetic compass",
+        "Seismograph"
+      ],
+      "answer": 2,
+      "explanation": "A compass aligns with Earth's magnetic field, although magnetic and true north may differ.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which UNESCO World Heritage site in Bihar contains the archaeological remains of a major ancient centre of Buddhist learning?",
+      "options": [
+        "Nalanda Mahavihara",
+        "Group of Monuments at Pattadakal",
+        "Khajuraho Group of Monuments",
+        "Elephanta Caves"
+      ],
+      "answer": 0,
+      "explanation": "Nalanda Mahavihara preserves the remains of a renowned ancient monastic and educational institution.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "A factory replaces a single-use packaging material with a reusable container. Which information is most important to compare their overall environmental impacts per delivery?",
+      "options": [
+        "Production, transport, washing and number of reuses over the life cycle",
+        "Only the weight of the first container used once",
+        "Only the price charged at checkout",
+        "Only the containers' colours"
+      ],
+      "answer": 0,
+      "explanation": "A life-cycle comparison considers impacts across production, use, reuse and disposal per functional unit.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "In athletics, which event combines a run-up with a leap into a sandpit for horizontal distance?",
+      "options": [
+        "High jump",
+        "Discus throw",
+        "Shot put",
+        "Long jump"
+      ],
+      "answer": 3,
+      "explanation": "Long jump measures horizontal distance from the take-off area to the landing mark in sand.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "What does the term torana refer to in the context of the gateways at Sanchi?",
+      "options": [
+        "A subterranean water tank",
+        "A ceremonial gateway",
+        "A painted ceiling panel",
+        "A bronze percussion instrument"
+      ],
+      "answer": 1,
+      "explanation": "The carved toranas are gateways marking approaches to the stupa.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "A garden uses a thick layer of plant mulch on bare soil. Which pair of effects is most likely?",
+      "options": [
+        "Immediate conversion of soil into rock",
+        "Reduced evaporation and reduced direct soil erosion",
+        "Increased evaporation and increased erosion",
+        "Elimination of all soil organisms and rainfall"
+      ],
+      "answer": 1,
+      "explanation": "Mulch covers soil, slowing water loss and cushioning it from the direct impact of rain.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "Which international body is principally responsible for coordinating international public health within the United Nations system?",
+      "options": [
+        "World Trade Organization",
+        "World Health Organization",
+        "International Civil Aviation Organization",
+        "International Labour Organization"
+      ],
+      "answer": 1,
+      "explanation": "WHO is the UN specialised agency for health.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "The traditional puppets of Rajasthan known as kathputli are typically operated using what?",
+      "options": [
+        "Magnetic motors",
+        "Water jets",
+        "Strings",
+        "Gloves alone"
+      ],
+      "answer": 2,
+      "explanation": "Kathputli is a traditional string-puppetry form.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-7-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "A pesticide persists in organisms and its concentration increases from prey to their predators along a food chain. Which process is illustrated?",
+      "options": [
+        "Biomagnification",
+        "Nitrogen fixation",
+        "Primary succession",
+        "Photosynthesis"
+      ],
+      "answer": 0,
+      "explanation": "Biomagnification is the increase in concentration of persistent substances at successive trophic levels.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "easy",
+      "text": "A workshop completed 84 of 120 orders by noon. What percentage was complete?",
+      "options": [
+        "70%",
+        "65%",
+        "75%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "84/120×100=70%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "text": "A rectangle's length and width are in ratio 11:6. Its perimeter is 102 cm. Find its length.",
+      "options": [
+        "66 cm",
+        "33 cm",
+        "18 cm",
+        "27 cm"
+      ],
+      "answer": 1,
+      "explanation": "Length+width=51=17 parts; length=11×3.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "hard",
+      "text": "A retailer sells three equally costly items. Profit rates are 12%, 18% and −6%. What is the overall profit rate?",
+      "options": [
+        "10%",
+        "6%",
+        "8%",
+        "12%"
+      ],
+      "answer": 2,
+      "explanation": "Equal costs make the overall rate the arithmetic mean: (12+18−6)/3=8%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "easy",
+      "text": "A simple-interest loan earns ₹72 per month on an unchanged balance of ₹9,600. Find the annual rate.",
+      "options": [
+        "10%",
+        "9%",
+        "8%",
+        "7.5%"
+      ],
+      "answer": 1,
+      "explanation": "Yearly interest=72×12=864; 864/9600×100=9%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "A pump transfers 240 L in 16 minutes at constant rate. How long to transfer 525 L?",
+      "options": [
+        "40 minutes",
+        "35 minutes",
+        "45 minutes",
+        "32 minutes"
+      ],
+      "answer": 1,
+      "explanation": "Rate=15 L/min; 525/15=35.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "hard",
+      "text": "A 40 kg blend of rice costing ₹48/kg contains varieties costing ₹42/kg and ₹57/kg. How many kg are cheaper rice?",
+      "options": [
+        "30 kg",
+        "24 kg",
+        "20 kg",
+        "16 kg"
+      ],
+      "answer": 1,
+      "explanation": "Cheaper:dearer=9:6=3:2, so cheaper=24.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-arithmetic-challenge-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "easy",
+      "text": "A vendor sells 26, 34 and 45 newspapers on three mornings. Find the daily average.",
+      "options": [
+        "36",
+        "35",
+        "34",
+        "37"
+      ],
+      "answer": 1,
+      "explanation": "105/3=35.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-arithmetic-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

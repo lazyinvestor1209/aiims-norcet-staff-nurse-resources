@@ -1,0 +1,1657 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-grammar-2-2",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Voice",
+      "text": "Choose the passive form of “The team is testing the engine.”",
+      "options": [
+        "The engine is being tested by the team.",
+        "The engine has been tested by the team.",
+        "The engine tests the team.",
+        "The engine was tested by the team."
+      ],
+      "answer": 0,
+      "explanation": "Present continuous passive uses is being plus the past participle.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-2-3",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Sentence improvement",
+      "text": "Choose the formal correction for “Hardly the bell had rung than the hall emptied.”",
+      "options": [
+        "Hardly had the bell rang when the hall emptied.",
+        "Hardly the bell rang when the hall emptied.",
+        "Hardly did the bell rung than the hall emptied.",
+        "Hardly had the bell rung when the hall emptied."
+      ],
+      "answer": 3,
+      "explanation": "Initial hardly triggers inversion, takes the participle rung after had, and pairs with when.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-3-1",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Tenses",
+      "text": "The train ___ just now, so we missed it.",
+      "options": [
+        "leaves",
+        "leave",
+        "left",
+        "will leave"
+      ],
+      "answer": 2,
+      "explanation": "A completed past event calls for the simple past.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-3-2",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Error detection",
+      "text": "Which part contains the error? “Each of the files / have been checked / by the clerk / this morning.”",
+      "options": [
+        "by the clerk",
+        "Each of the files",
+        "this morning",
+        "have been checked"
+      ],
+      "answer": 3,
+      "explanation": "Each is singular, so use has been checked.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-3-3",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Sentence completion",
+      "text": "Had the survey been completed on time, the committee ___ the proposal last June.",
+      "options": [
+        "will approve",
+        "would approve tomorrow",
+        "can approve",
+        "could have approved"
+      ],
+      "answer": 3,
+      "explanation": "Had the survey been completed introduces a past unreal condition, followed by a modal perfect.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-4-1",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Subject–verb agreement",
+      "text": "The list of stops ___ printed on the ticket.",
+      "options": [
+        "have",
+        "is",
+        "were",
+        "are"
+      ],
+      "answer": 1,
+      "explanation": "The singular head noun list controls the verb.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-4-2",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Articles",
+      "text": "Choose both articles. “She is ___ European scholar who studies ___ Indian Ocean.”",
+      "options": [
+        "the, an",
+        "an, an",
+        "a, the",
+        "an, the"
+      ],
+      "answer": 2,
+      "explanation": "European starts with a consonant sound. Ocean names take the definite article.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-4-3",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Voice",
+      "text": "Choose the passive preserving time and modality. “Someone must have removed the seal before dawn.”",
+      "options": [
+        "The seal must have removed before dawn.",
+        "The seal must have been removed before dawn.",
+        "The seal was being removed before dawn.",
+        "The seal must be removed before dawn."
+      ],
+      "answer": 1,
+      "explanation": "Modal perfect passive has must + have + been + past participle.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-1",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Articles",
+      "text": "Choose the article: 'He has ___ MBA from a recognised university.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "The initialism MBA is pronounced with the vowel sound /em/, so an is used for an unspecified degree.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-2",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Conjunctions",
+      "text": "Choose the pair that correctly completes the correlative construction: 'The course teaches ___ research skills ___ presentation skills.'",
+      "options": [
+        "either / and",
+        "neither / or",
+        "both / and",
+        "both / or"
+      ],
+      "answer": 2,
+      "explanation": "The standard correlative conjunction both ... and joins the two skills.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-3",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Sentence improvement",
+      "text": "Choose the version with a correctly attached introductory modifier: 'Walking along the canal, the old bridge came into view.'",
+      "options": [
+        "Walking along the canal, the old bridge was seen.",
+        "Walking along the canal, the view was of the old bridge.",
+        "The old bridge, walking along the canal, came into view.",
+        "Walking along the canal, I saw the old bridge."
+      ],
+      "answer": 3,
+      "explanation": "The person who was walking must be the subject of the main clause. I saw the bridge supplies that subject.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-4",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Prepositions",
+      "text": "Complete: 'The report is based ___ interviews with local residents.'",
+      "options": [
+        "on",
+        "in",
+        "for",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "Based on identifies the evidence or foundation of the report.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-5",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Voice",
+      "text": "Choose the passive form beginning with Maya: 'The supervisor gave Maya a certificate.'",
+      "options": [
+        "Maya has given a certificate by the supervisor.",
+        "Maya was given a certificate by the supervisor.",
+        "Maya was giving a certificate by the supervisor.",
+        "Maya is given a certificate by the supervisor."
+      ],
+      "answer": 1,
+      "explanation": "The indirect object Maya becomes the passive subject. The simple past is preserved with was given.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-6",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Narration",
+      "text": "On Monday, Tara asked me, 'Have you mailed the form?' Which version reports her question later, using the conventional past-tense backshift?",
+      "options": [
+        "Tara asked me whether had I mailed the form.",
+        "Tara asked me whether I have mailed the form.",
+        "Tara asked me whether I had mailed the form.",
+        "Tara said to me whether I will mail the form."
+      ],
+      "answer": 2,
+      "explanation": "A reported yes/no question uses whether or if, statement word order, and present perfect backshifts to past perfect with the specified reporting convention.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-7",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Tenses",
+      "text": "Complete with the present perfect simple: 'Since 2018, the author ___ five novels.'",
+      "options": [
+        "wrote",
+        "writes",
+        "had written",
+        "has written"
+      ],
+      "answer": 3,
+      "explanation": "The period beginning in 2018 continues to the present. Has written is the requested present perfect simple form.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-8",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Error detection",
+      "text": "Which segment contains a grammatical error? 'The porter lifted / the fragile crate / careful / onto the cart.'",
+      "options": [
+        "onto the cart",
+        "careful",
+        "the fragile crate",
+        "The porter lifted"
+      ],
+      "answer": 1,
+      "explanation": "The word modifies the verb lifted, so the adverb carefully is required instead of the adjective careful.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-5-9",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Sentence improvement",
+      "text": "Choose the most concise parallel correction: 'The policy aims to reduce waste, conserving water and cut costs.'",
+      "options": [
+        "The policy aims to reducing waste, conserve water and cut costs.",
+        "The policy aims to reduce waste, conserving water and cutting costs.",
+        "The policy aims to reduce waste, conserve water and cut costs.",
+        "The policy aims to reduce waste, water conservation and cut costs."
+      ],
+      "answer": 2,
+      "explanation": "All three items share the infinitive marker to and should use parallel base verbs: reduce, conserve and cut.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-1",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Subject–verb agreement",
+      "text": "Choose the correct verb: “The price of these notebooks ___ the same at both shops.”",
+      "options": [
+        "is",
+        "were",
+        "are",
+        "have been"
+      ],
+      "answer": 0,
+      "explanation": "The grammatical subject is singular price, not plural notebooks; the present-tense verb is is.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-2",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Prepositions",
+      "text": "Complete: “The security guard prevented the visitors ___ entering the restricted room.”",
+      "options": [
+        "with",
+        "at",
+        "from",
+        "of"
+      ],
+      "answer": 2,
+      "explanation": "Prevent someone from doing something is the standard construction.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-3",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Error detection",
+      "text": "Identify the incorrect segment: “The manager / suggested me / a different approach / to the problem.”",
+      "options": [
+        "a different approach",
+        "to the problem",
+        "The manager",
+        "suggested me"
+      ],
+      "answer": 3,
+      "explanation": "Suggest does not take this double-object construction. Use suggested a different approach to me.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-4",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Articles",
+      "text": "Choose the correct article: “We photographed ___ one-horned rhinoceros.”",
+      "options": [
+        "no article",
+        "an",
+        "a",
+        "the only"
+      ],
+      "answer": 2,
+      "explanation": "One begins with the consonant sound /w/, so the indefinite article is a.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-5",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Conjunctions",
+      "text": "Complete the sentence: “Take a printed receipt ___ the electronic copy is difficult to retrieve.”",
+      "options": [
+        "even if",
+        "rather than",
+        "in case",
+        "as though"
+      ],
+      "answer": 2,
+      "explanation": "In case expresses a precaution against a possible future difficulty.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-6",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Narration",
+      "text": "Maya asked Dev, “Where did you leave my keys?” Reporting the question later with conventional past-tense backshift, choose the correct form.",
+      "options": [
+        "Maya asked Dev where he leaves her keys.",
+        "Maya asked Dev where she had left his keys.",
+        "Maya asked Dev where he had left her keys.",
+        "Maya asked Dev where had he left my keys."
+      ],
+      "answer": 2,
+      "explanation": "Use statement word order in a reported question. You becomes he, my becomes her, and did leave backshifts to had left.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-7",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Tenses",
+      "text": "Complete: “At this time tomorrow, we ___ to Jaipur.” (The action will be in progress at that time.)",
+      "options": [
+        "have travelled",
+        "travelled",
+        "were travelling",
+        "will be travelling"
+      ],
+      "answer": 3,
+      "explanation": "Future continuous expresses an action in progress at a specified future time.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-8",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Sentence improvement",
+      "text": "Replace the bracketed words: “The editor insisted [to check] every quotation before publication.”",
+      "options": [
+        "with check",
+        "on checking",
+        "to checking",
+        "for checking"
+      ],
+      "answer": 1,
+      "explanation": "Insist on followed by a gerund expresses determination to do something.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-9",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Voice",
+      "text": "Choose the passive form of “The clerk should have verified the invoice.”",
+      "options": [
+        "The invoice should had been verified by the clerk.",
+        "The invoice should be verifying the clerk.",
+        "The invoice should have verified the clerk.",
+        "The invoice should have been verified by the clerk."
+      ],
+      "answer": 3,
+      "explanation": "A modal perfect passive uses should have been plus the past participle verified.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-10",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Sentence completion",
+      "text": "Complete: “The courier was late, so we asked him to arrive ___ tomorrow.”",
+      "options": [
+        "more early than",
+        "earliest",
+        "earlier",
+        "early than"
+      ],
+      "answer": 2,
+      "explanation": "Earlier is the comparative adverb modifying arrive.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-11",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Tenses",
+      "text": "Complete with the past perfect: “By the time the match began, the rain ___.”",
+      "options": [
+        "had stopped",
+        "has stopped",
+        "will stop",
+        "was stopping"
+      ],
+      "answer": 0,
+      "explanation": "Past perfect marks the rain stopping before the later past event of the match beginning.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-12",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Error detection",
+      "text": "Identify the incorrect segment: “Not only / the price but also / the delivery charges / was increased.”",
+      "options": [
+        "was increased",
+        "the delivery charges",
+        "the price but also",
+        "Not only"
+      ],
+      "answer": 0,
+      "explanation": "With not only ... but also, agreement is ordinarily with the nearer subject, delivery charges. Use were increased.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-13",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Prepositions",
+      "text": "Complete: “He congratulated her ___ winning the award.”",
+      "options": [
+        "for to",
+        "at",
+        "with",
+        "on"
+      ],
+      "answer": 3,
+      "explanation": "Congratulate someone on an achievement is the standard construction.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-14",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Narration",
+      "text": "Choose the correct reported request: The passenger said to the driver, “Please stop at the next junction.” Assume the junction is the one then ahead.",
+      "options": [
+        "The passenger said to the driver please stopped at the next junction.",
+        "The passenger requested that the driver stopped at my junction.",
+        "The passenger requested the driver to stop at the next junction.",
+        "The passenger requested the driver to stopping at the next junction."
+      ],
+      "answer": 2,
+      "explanation": "A request can be reported using requested + object + to-infinitive, without repeating please.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-6-15",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Sentence improvement",
+      "text": "Choose the parallel revision: “A public notice should be accurate, concise and [contain clarity].”",
+      "options": [
+        "to be clear",
+        "clear",
+        "clarifying an issue",
+        "clearly"
+      ],
+      "answer": 1,
+      "explanation": "The first two complements are adjectives, so use the parallel adjective clear.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-1-1",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Spelling",
+      "text": "Choose the correctly spelt word.",
+      "options": [
+        "ocassionally",
+        "occassionally",
+        "occasionally",
+        "occasionly"
+      ],
+      "answer": 2,
+      "explanation": "Occasion has double c and one s. The ending is ally.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [
+      {
+        "id": "ssc:chsl-t1-m05-e03",
+        "pr": null
+      }
+    ],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-1-2",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Idioms",
+      "text": "A witness “sat on the fence” during the dispute. What did the witness do?",
+      "options": [
+        "Avoided taking sides",
+        "Accepted blame",
+        "Argued loudly",
+        "Spread rumours"
+      ],
+      "answer": 0,
+      "explanation": "The fence represents a position between opposing sides.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-1-3",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Vocabulary",
+      "text": "In “The judge found the account specious”, what does specious mean?",
+      "options": [
+        "Brief but precise",
+        "Openly insulting",
+        "Plausible but misleading",
+        "Entirely confidential"
+      ],
+      "answer": 2,
+      "explanation": "Something specious appears convincing on the surface but is unsound.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-2-1",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Antonyms",
+      "text": "Choose the opposite of abundant.",
+      "options": [
+        "Plentiful",
+        "Scarce",
+        "Copious",
+        "Ample"
+      ],
+      "answer": 1,
+      "explanation": "Abundant means available in large quantities. Scarce means in short supply.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-2-2",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "One-word substitution",
+      "text": "A person who prepares and edits dictionaries is a ___.",
+      "options": [
+        "cartographer",
+        "stenographer",
+        "calligrapher",
+        "lexicographer"
+      ],
+      "answer": 3,
+      "explanation": "Lexicography is the practice of compiling dictionaries.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-2-3",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Idioms",
+      "text": "The inspector “took the supplier’s assurances with a pinch of salt”. What is implied?",
+      "options": [
+        "She agreed without reservation.",
+        "She demanded a written apology.",
+        "She dismissed all the evidence outright.",
+        "She doubted their complete reliability."
+      ],
+      "answer": 3,
+      "explanation": "The idiom suggests scepticism without necessarily rejecting the whole claim.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-3-1",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Vocabulary",
+      "text": "Which word is closest to commence?",
+      "options": [
+        "Delay",
+        "Begin",
+        "Close",
+        "Repeat"
+      ],
+      "answer": 1,
+      "explanation": "To commence an activity is to start it.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-3-2",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Spelling",
+      "text": "Which pair is correctly spelt?",
+      "options": [
+        "privelege, parrallel",
+        "privilege, paralell",
+        "privilege, parallel",
+        "priviledge, parallel"
+      ],
+      "answer": 2,
+      "explanation": "Privilege ends in lege. Parallel has a double l in the middle and one final l.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-3-3",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Antonyms",
+      "text": "Choose the contextual opposite of “equivocal” in “The minister gave an equivocal reply.”",
+      "options": [
+        "Unambiguous",
+        "Guarded",
+        "Evasive",
+        "Noncommittal"
+      ],
+      "answer": 0,
+      "explanation": "Equivocal allows more than one interpretation. An unambiguous reply is clear.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-4-1",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "One-word substitution",
+      "text": "Which word means a place where birds are kept?",
+      "options": [
+        "Aviary",
+        "Orchard",
+        "Apiary",
+        "Aquarium"
+      ],
+      "answer": 0,
+      "explanation": "An aviary is an enclosure for birds. An apiary houses bees.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-4-2",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Idioms",
+      "text": "What does “cut no ice with the panel” mean?",
+      "options": [
+        "Start a friendly exchange",
+        "Make the panel angry",
+        "Have no influence on the panel",
+        "Impress the panel"
+      ],
+      "answer": 2,
+      "explanation": "The expression means to carry no weight with someone.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-vocabulary-4-3",
+      "subject": "English",
+      "chapter": "Vocabulary",
+      "topic": "Vocabulary",
+      "text": "“She was disinterested but never uninterested in the proceedings.” Which paraphrase preserves both meanings?",
+      "options": [
+        "She was hostile but silent.",
+        "She had no curiosity or opinion.",
+        "She was bored yet biased.",
+        "She was impartial yet attentive."
+      ],
+      "answer": 3,
+      "explanation": "In this contrast disinterested means free from personal bias, while uninterested means lacking interest.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-vocabulary-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-1-1",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "The museum closes on Tuesdays. On other days the last admission is at 4 pm. Which visitor meets these rules?",
+      "options": [
+        "Wednesday at 3 pm",
+        "Monday at 5 pm",
+        "Tuesday at noon",
+        "Friday at 4:30 pm"
+      ],
+      "answer": 0,
+      "explanation": "Wednesday is open and 3 pm precedes the admission cutoff.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-1-2",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "The report was brief. ___, it covered every point raised by the panel.",
+      "options": [
+        "Consequently",
+        "Likewise",
+        "Therefore",
+        "Nevertheless"
+      ],
+      "answer": 3,
+      "explanation": "The second sentence contrasts complete coverage with brevity.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-1-3",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Arrange the sentences. P: This discovery prompted an immediate recall. Q: Inspectors opened a sealed batch of juice. R: The recall ended after all bottles were returned. S: Inside it they found traces of glass.",
+      "options": [
+        "QRSP",
+        "SQRP",
+        "PQSR",
+        "QSPR"
+      ],
+      "answer": 3,
+      "explanation": "Q introduces the batch, S identifies the finding, P initiates the recall and R concludes it.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-2-1",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Cloze test",
+      "text": "She wore a coat ___ the wind was cold.",
+      "options": [
+        "until",
+        "unless",
+        "because",
+        "despite"
+      ],
+      "answer": 2,
+      "explanation": "The second clause gives the reason for wearing the coat.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-2-2",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Reading comprehension",
+      "text": "After the library extended its hours, evening visits rose but total daily visits stayed the same. What must have happened if each visit is counted once?",
+      "options": [
+        "Every visitor stayed longer.",
+        "Non-evening visits fell.",
+        "More books were issued.",
+        "The total staff increased."
+      ],
+      "answer": 1,
+      "explanation": "Evening and non-evening visits sum to a fixed total. One must fall as the other rises.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-2-3",
+      "subject": "English",
+      "chapter": "Comprehension",
+      "topic": "Sentence order",
+      "text": "Order the events. A: Only then did she mail the revised file. B: A reviewer flagged a missing chart. C: Before mailing, she checked that the inserted chart was legible. D: She restored it from a backup.",
+      "options": [
+        "DBCA",
+        "BCDA",
+        "BADC",
+        "BDCA"
+      ],
+      "answer": 3,
+      "explanation": "The missing chart must be identified, restored, checked and finally sent.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

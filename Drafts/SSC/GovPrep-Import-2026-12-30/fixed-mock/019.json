@@ -1,0 +1,1487 @@
+[
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "text": "Two vessels contain milk and water in ratios 3:1 and 1:2 respectively. Equal volumes from the vessels are mixed. What is the ratio of milk to water in the mixture?",
+      "options": [
+        "13:11",
+        "11:13",
+        "5:7",
+        "7:5"
+      ],
+      "answer": 0,
+      "explanation": "Milk fractions are 3/4 and 1/3. In equal volumes milk totals 13/12 units, water 11/12 units.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a4695ce8",
+      "localization_status": "verified",
+      "text": "दो बर्तनों में दूध और पानी क्रमशः 3:1 और 1:2 के अनुपात में हैं। दोनों बर्तनों से समान आयतन लेकर मिलाया जाता है। मिश्रण में दूध और पानी का अनुपात क्या होगा?",
+      "options": [
+        "13:11",
+        "11:13",
+        "5:7",
+        "7:5"
+      ],
+      "explanation": "दूध के अंश 3/4 और 1/3 हैं। समान आयतन में दूध कुल 13/12 इकाई और पानी 11/12 इकाई है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "medium",
+      "text": "At a fixed simple interest rate, the interest earned in 18 months is ₹720. How much interest would the same principal earn in 2 years and 9 months?",
+      "options": [
+        "₹1,080",
+        "₹1,200",
+        "₹1,320",
+        "₹1,440"
+      ],
+      "answer": 2,
+      "explanation": "Interest per month is ₹40; 33 months earn ₹1,320.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b001681a",
+      "localization_status": "verified",
+      "text": "साधारण ब्याज की एक निश्चित दर पर 18 महीने में ₹720 ब्याज मिलता है। उसी मूलधन पर 2 वर्ष 9 महीने में कितना ब्याज मिलेगा?",
+      "options": [
+        "₹1,080",
+        "₹1,200",
+        "₹1,320",
+        "₹1,440"
+      ],
+      "explanation": "प्रति माह ब्याज ₹40 है; 33 महीनों में ₹1,320 ब्याज होगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "medium",
+      "text": "Two trains of lengths 140 m and 160 m travel in the same direction at 72 km/h and 54 km/h. How long does the faster train take to completely pass the slower?",
+      "options": [
+        "30 s",
+        "45 s",
+        "60 s",
+        "75 s"
+      ],
+      "answer": 2,
+      "explanation": "Relative speed is 18 km/h=5 m/s; passing distance is 300 m, giving 60 s.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f26f39b7",
+      "localization_status": "verified",
+      "text": "140 m और 160 m लंबी दो रेलगाड़ियाँ क्रमशः 72 km/h और 54 km/h की चाल से एक ही दिशा में चलती हैं। तेज रेलगाड़ी धीमी रेलगाड़ी को पूरी तरह पार करने में कितना समय लेगी?",
+      "options": [
+        "30 s",
+        "45 s",
+        "60 s",
+        "75 s"
+      ],
+      "explanation": "सापेक्ष चाल 18 km/h = 5 m/s है; पार करने के लिए दूरी 300 m है, इसलिए समय 60 s है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "What is the largest three-digit integer that leaves remainder 2 when divided by 13?",
+      "options": [
+        "977",
+        "989",
+        "990",
+        "991"
+      ],
+      "answer": 2,
+      "explanation": "13×76=988; adding 2 gives 990. The next such integer exceeds 999.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b7f29ed0",
+      "localization_status": "verified",
+      "text": "तीन अंकों वाला सबसे बड़ा पूर्णांक कौन-सा है जिसे 13 से भाग देने पर शेष 2 मिलता है?",
+      "options": [
+        "977",
+        "989",
+        "990",
+        "991"
+      ],
+      "explanation": "13 × 76 = 988; 2 जोड़ने पर 990 मिलता है। ऐसी अगली संख्या 999 से अधिक होगी।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "For a nonzero real number x satisfying x²=3x+2, what is x³−11x?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "x³=3x²+2x=3(3x+2)+2x=11x+6.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "255a7e3a",
+      "localization_status": "verified",
+      "text": "यदि अशून्य वास्तविक संख्या x के लिए x² = 3x + 2 है, तो x³ − 11x का मान क्या होगा?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "explanation": "x³ = 3x² + 2x = 3(3x + 2) + 2x = 11x + 6।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "A circle is inscribed in a square of perimeter 48 cm. What is the area inside the square but outside the circle?",
+      "options": [
+        "144−36π cm²",
+        "144−144π cm²",
+        "48−36π cm²",
+        "144−12π cm²"
+      ],
+      "answer": 0,
+      "explanation": "The square side is 12 and the inscribed circle radius is 6. Subtract 36π from 144.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "64d0bfd0",
+      "localization_status": "verified",
+      "text": "48 cm परिमाप वाले एक वर्ग में एक वृत्त अंतर्लिखित है। वर्ग के अंदर लेकिन वृत्त के बाहर का क्षेत्रफल कितना है?",
+      "options": [
+        "144−36π cm²",
+        "144−144π cm²",
+        "48−36π cm²",
+        "144−12π cm²"
+      ],
+      "explanation": "वर्ग की भुजा 12 cm और अंतर्लिखित वृत्त की त्रिज्या 6 cm है। 144 से 36π घटाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A hemisphere has radius 7 cm. What is its total surface area including the circular base?",
+      "options": [
+        "98π cm²",
+        "147π cm²",
+        "196π cm²",
+        "49π cm²"
+      ],
+      "answer": 1,
+      "explanation": "Curved area is 2πr² and base is πr²; total=3π×49=147π.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8de2eed6",
+      "localization_status": "verified",
+      "text": "एक अर्धगोले की त्रिज्या 7 cm है। वृत्ताकार आधार सहित उसका कुल पृष्ठीय क्षेत्रफल कितना है?",
+      "options": [
+        "98π cm²",
+        "147π cm²",
+        "196π cm²",
+        "49π cm²"
+      ],
+      "explanation": "वक्र पृष्ठीय क्षेत्रफल 2πr² और आधार का क्षेत्रफल πr² है; कुल = 3π × 49 = 147π।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "If sin θ=3/5 for an acute angle θ, evaluate (1+cos θ)/(1−cos θ).",
+      "options": [
+        "4",
+        "5",
+        "9",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "cos θ=4/5, so (9/5)/(1/5)=9.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "90b40e52",
+      "localization_status": "verified",
+      "text": "यदि न्यून कोण θ के लिए sin θ = 3/5 है, तो (1 + cos θ)/(1 − cos θ) का मान ज्ञात कीजिए।",
+      "options": [
+        "4",
+        "5",
+        "9",
+        "16"
+      ],
+      "explanation": "cos θ = 4/5 है, इसलिए (9/5)/(1/5) = 9।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A table lists quarterly expenditure in ₹ thousands: rent 30,30,30,30; transport 12,15,9,18. What percentage of combined yearly rent and transport expenditure is transport?",
+      "options": [
+        "27%",
+        "30%",
+        "31.03% approximately",
+        "45%"
+      ],
+      "answer": 2,
+      "explanation": "Rent=120 and transport=54. 54/174×100≈31.03%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "58b6251",
+      "localization_status": "verified",
+      "text": "एक तालिका में तिमाही खर्च हजार रुपये में दिया गया है: किराया 30, 30, 30, 30; परिवहन 12, 15, 9, 18। संयुक्त वार्षिक किराया और परिवहन खर्च में परिवहन का कितना प्रतिशत है?",
+      "options": [
+        "27%",
+        "30%",
+        "लगभग 31.03%",
+        "45%"
+      ],
+      "explanation": "किराया = 120 और परिवहन = 54। 54/174 × 100 ≈ 31.03%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "A candidate needs 40% of the maximum marks to pass. She scores 168 and misses the pass mark by 12. What are the maximum marks?",
+      "options": [
+        "400",
+        "420",
+        "450",
+        "480"
+      ],
+      "answer": 2,
+      "explanation": "The pass mark is 180; maximum=180/0.4=450.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "20ee97f7",
+      "localization_status": "verified",
+      "text": "एक अभ्यर्थी को उत्तीर्ण होने के लिए अधिकतम अंकों के 40% अंक चाहिए। उसे 168 अंक मिलते हैं और वह उत्तीर्ण अंक से 12 अंक कम पाती है। अधिकतम अंक कितने हैं?",
+      "options": [
+        "400",
+        "420",
+        "450",
+        "480"
+      ],
+      "explanation": "उत्तीर्ण अंक 180 हैं; अधिकतम अंक = 180/0.4 = 450।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-21",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "A team working at a constant rate completes 3/8 of a job in 9 days. If the daily rate rises by 25% for the remaining work, how many additional days will it take?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "Original rate is 1/24 per day. New rate is 5/96; remaining 5/8 divided by 5/96 equals 12 days.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6c82f2d",
+      "localization_status": "verified",
+      "text": "स्थिर दर से कार्य कर रही एक टीम 9 दिनों में कार्य का 3/8 भाग पूरा करती है। यदि शेष कार्य के लिए दैनिक दर 25% बढ़ जाए, तो उसे कितने अतिरिक्त दिन लगेंगे?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "18"
+      ],
+      "explanation": "मूल दर 1/24 कार्य प्रतिदिन है। नई दर 5/96 है; शेष 5/8 को 5/96 से भाग देने पर 12 दिन मिलते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-22",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "A shop offers a 10% discount on the marked price and then charges a fixed packing fee of ₹30. The buyer pays ₹480 in total. What was the marked price?",
+      "options": [
+        "₹450",
+        "₹480",
+        "₹500",
+        "₹550"
+      ],
+      "answer": 2,
+      "explanation": "Remove the fee: discounted price ₹450. Marked price=450/0.9=₹500.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9d498d78",
+      "localization_status": "verified",
+      "text": "एक दुकान अंकित मूल्य पर 10% छूट देती है और फिर ₹30 का निश्चित पैकिंग शुल्क लेती है। खरीदार कुल ₹480 देता है। अंकित मूल्य कितना था?",
+      "options": [
+        "₹450",
+        "₹480",
+        "₹500",
+        "₹550"
+      ],
+      "explanation": "शुल्क हटाएँ: छूट के बाद की कीमत ₹450 है। अंकित मूल्य = 450/0.9 = ₹500।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-23",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "The mean of five numbers is 18. Their median is 17. If each number is multiplied by 3 and then increased by 2, what is the new median?",
+      "options": [
+        "51",
+        "53",
+        "54",
+        "56"
+      ],
+      "answer": 1,
+      "explanation": "A positive affine transformation preserves order, so the new median is 3×17+2=53.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d43363c9",
+      "localization_status": "verified",
+      "text": "पाँच संख्याओं का माध्य 18 और माध्यिका 17 है। यदि प्रत्येक संख्या को 3 से गुणा करके उसमें 2 जोड़ें, तो नई माध्यिका क्या होगी?",
+      "options": [
+        "51",
+        "53",
+        "54",
+        "56"
+      ],
+      "explanation": "धनात्मक रैखिक परिवर्तन संख्याओं का क्रम बरकरार रखता है, इसलिए नई माध्यिका 3 × 17 + 2 = 53 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-24",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "A rectangular photograph is enlarged so that each linear dimension increases by 20%. By what percentage does its area increase?",
+      "options": [
+        "20%",
+        "40%",
+        "44%",
+        "48%"
+      ],
+      "answer": 2,
+      "explanation": "Area scales by the square of the linear scale: 1.2²=1.44, a 44% increase.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1980cf68",
+      "localization_status": "verified",
+      "text": "एक आयताकार फोटो को इस प्रकार बड़ा किया जाता है कि हर रैखिक आयाम 20% बढ़ जाए। उसके क्षेत्रफल में कितने प्रतिशत की वृद्धि होगी?",
+      "options": [
+        "20%",
+        "40%",
+        "44%",
+        "48%"
+      ],
+      "explanation": "क्षेत्रफल रैखिक माप के वर्ग के अनुसार बढ़ता है: 1.2² = 1.44, अर्थात 44% वृद्धि।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-Q-25",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "Two chords of a circle intersect inside it at P. Their four segment lengths are AP=3 cm, PB=8 cm, CP=4 cm and PD unknown. What is PD?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "8 cm",
+        "12 cm"
+      ],
+      "answer": 1,
+      "explanation": "Intersecting chords theorem gives AP×PB=CP×PD. Thus 24=4×PD.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e7bd396d",
+      "localization_status": "verified",
+      "text": "एक वृत्त की दो जीवाएँ उसके अंदर P पर प्रतिच्छेद करती हैं। उनकी चार खंड लंबाइयों में AP = 3 cm, PB = 8 cm, CP = 4 cm है और PD अज्ञात है। PD कितना है?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "8 cm",
+        "12 cm"
+      ],
+      "explanation": "प्रतिच्छेदी जीवाओं के प्रमेय से AP × PB = CP × PD। इसलिए 24 = 4 × PD।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "medium",
+      "text": "Complete the general statement: “___ patience is essential when restoring fragile documents.”",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "answer": 3,
+      "explanation": "Patience is an uncountable abstract noun used in a general sense, so no article is required.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Choose the correct present-tense verb: “The scissors ___ on the workbench.”",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has been"
+      ],
+      "answer": 1,
+      "explanation": "Scissors is a plural-form noun and normally takes a plural verb.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Choose the replacement: “The report is [worth to read] before the meeting.”",
+      "options": [
+        "worth reading",
+        "worth read",
+        "worth to reading",
+        "worth of read"
+      ],
+      "answer": 0,
+      "explanation": "Worth is followed by a noun or gerund; worth reading is idiomatic.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "easy",
+      "text": "Which spelling correctly completes “The survey requires a high degree of ___”?",
+      "options": [
+        "accuracey",
+        "acuracy",
+        "accuracy",
+        "accuraccy"
+      ],
+      "answer": 2,
+      "explanation": "Accuracy is spelled a-c-c-u-r-a-c-y.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Convert to reported speech using a past-tense reporting verb: Meena said, “I lost my keys yesterday.” The report is made two days later.",
+      "options": [
+        "Meena said that I lost my keys yesterday.",
+        "Meena said that she had lost her keys the previous day.",
+        "Meena said that she will lose her keys the previous day.",
+        "Meena said that she loses her keys tomorrow."
+      ],
+      "answer": 1,
+      "explanation": "The pronouns change to she and her, lost backshifts to had lost, and yesterday becomes the previous day.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “a blessing in disguise” mean?",
+      "options": [
+        "A secret promise",
+        "An undeserved reward",
+        "An openly announced danger",
+        "Something initially unwelcome that turns out beneficial"
+      ],
+      "answer": 3,
+      "explanation": "The idiom describes a seemingly bad situation that ultimately has a positive outcome.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the antonym of 'augment' in the sense of increasing the size of something.",
+      "options": [
+        "Diminish",
+        "Enlarge",
+        "Extend",
+        "Amplify"
+      ],
+      "answer": 0,
+      "explanation": "Augment means increase or make larger; diminish means reduce or make smaller.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the fragments to make a grammatical sentence. P: before the deadline; Q: the revised application; R: must be submitted; S: to the admissions office.",
+      "options": [
+        "PQRS",
+        "QSRP",
+        "QRSP",
+        "RPQS"
+      ],
+      "answer": 2,
+      "explanation": "The subject Q is followed by predicate R, destination S and time phrase P.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “A bakery began weighing leftover bread every evening. After a month, it reduced the next day's production on days when leftovers were consistently high.” What evidence informed the decision?",
+      "options": [
+        "A competitor’s prices",
+        "Recorded quantities of unsold bread",
+        "Customers’ preferred packaging",
+        "The bakery's opening hours"
+      ],
+      "answer": 1,
+      "explanation": "The bakery used the measured quantities of leftovers to adjust production.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The two reports used different units. Before comparing their figures, the analyst converted them to a ___ scale.”",
+      "options": [
+        "hidden",
+        "random",
+        "temporary",
+        "common"
+      ],
+      "answer": 3,
+      "explanation": "A common scale makes values expressed in different units comparable.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the erroneous segment: “The news / were / announced / at noon.”",
+      "options": [
+        "The news",
+        "were",
+        "announced",
+        "at noon"
+      ],
+      "answer": 1,
+      "explanation": "News is grammatically singular and takes was, not were.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Choose the form that shows an activity continuing up to the present: “She ___ for the train for forty minutes and is still waiting.”",
+      "options": [
+        "waited",
+        "has been waiting",
+        "will wait",
+        "had waited"
+      ],
+      "answer": 1,
+      "explanation": "Present perfect continuous expresses an activity that started in the past and continues now.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete: “The new policy exempts small firms ___ this reporting requirement.”",
+      "options": [
+        "with",
+        "at",
+        "from",
+        "by"
+      ],
+      "answer": 2,
+      "explanation": "The conventional construction is exempt someone from something.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the passive equivalent of “Close the door.” using the conventional imperative passive with let.",
+      "options": [
+        "Let the door be closed.",
+        "Let the door closes.",
+        "The door has closed.",
+        "Let the door close itself."
+      ],
+      "answer": 0,
+      "explanation": "The imperative passive can be formed with let + object + be + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Report the statement: The guide said, “We are leaving now.” Assume the guide is not part of the reporter's group and the report is made later.",
+      "options": [
+        "The guide said that we leave now.",
+        "The guide said that they were leaving then.",
+        "The guide said that they leave yesterday.",
+        "The guide said that they had leaving then."
+      ],
+      "answer": 1,
+      "explanation": "We becomes they, present continuous backshifts to past continuous, and now becomes then.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "text": "A person who compiles or edits a collection of literary works by different authors is an:",
+      "options": [
+        "Anthologist",
+        "Archaeologist",
+        "Astronomer",
+        "Auditor"
+      ],
+      "answer": 0,
+      "explanation": "An anthologist selects and compiles works for an anthology.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "text": "In “The evidence was inconclusive,” what does inconclusive mean?",
+      "options": [
+        "Deliberately false",
+        "Not sufficient to settle the matter",
+        "Entirely irrelevant",
+        "Universally accepted"
+      ],
+      "answer": 1,
+      "explanation": "Inconclusive evidence does not establish a definite conclusion.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the antonym of 'benevolent' in the sense of wishing others well.",
+      "options": [
+        "Kind",
+        "Generous",
+        "Malevolent",
+        "Helpful"
+      ],
+      "answer": 2,
+      "explanation": "Malevolent means wishing harm, the opposite of benevolent.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does 'to throw in the towel' mean?",
+      "options": [
+        "Begin a new sport",
+        "Conceal a mistake",
+        "Celebrate success",
+        "Admit defeat or give up"
+      ],
+      "answer": 3,
+      "explanation": "The idiom derives from signalling surrender and means to stop trying.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "easy",
+      "text": "Select the correct spelling of the word meaning the ability to recover after difficulty.",
+      "options": [
+        "Resiliance",
+        "Resillience",
+        "Resilience",
+        "Resileance"
+      ],
+      "answer": 2,
+      "explanation": "The correct spelling is resilience.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-21",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "medium",
+      "text": "Choose the connector: “You may borrow the equipment ___ you return it by Friday.”",
+      "options": [
+        "unless",
+        "provided that",
+        "although",
+        "whereas"
+      ],
+      "answer": 1,
+      "explanation": "Provided that introduces the condition for borrowing.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-22",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Replace the bracketed phrase: “The new model is [superior than] its predecessor in battery life.”",
+      "options": [
+        "superior to",
+        "superior from",
+        "superior with",
+        "more superior than"
+      ],
+      "answer": 0,
+      "explanation": "The adjective superior conventionally takes to rather than than.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-23",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Order the fragments into a grammatical sentence: P: that the shipment; Q: the supplier confirmed; R: by Thursday; S: would arrive.",
+      "options": [
+        "QPSR",
+        "PQSR",
+        "SQPR",
+        "QRPS"
+      ],
+      "answer": 0,
+      "explanation": "The main clause Q introduces the subordinate subject P and verb S, followed by R.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-24",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “A school moved its morning assembly indoors on days when the air-quality index exceeded its safety threshold. The rule was based on measured pollution, not visible haze.” What determines the location of the assembly?",
+      "options": [
+        "The colour of the sky",
+        "The number of students",
+        "Measured pollution relative to the threshold",
+        "Whether teachers prefer outdoor events"
+      ],
+      "answer": 2,
+      "explanation": "The passage expressly bases the decision on measured air quality against a threshold.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-E-25",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The records were stored in duplicate at separate locations. This arrangement was intended to ___ the risk of losing all copies in one incident.”",
+      "options": [
+        "amplify",
+        "conceal",
+        "ignore",
+        "reduce"
+      ],
+      "answer": 3,
+      "explanation": "Separate duplicate storage mitigates the risk of simultaneous loss.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

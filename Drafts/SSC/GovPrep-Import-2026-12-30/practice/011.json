@@ -1,0 +1,1662 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B11-P-053",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “The riverfront path was redesigned with ramps at every entrance. The length of the path did not change, but more visitors using wheelchairs reported being able to enter it independently.” Which improvement does the passage identify?",
+      "options": [
+        "A reduction in the number of visitors",
+        "Elimination of river flooding",
+        "Greater independent access for wheelchair users",
+        "A longer recreational route"
+      ],
+      "answer": 2,
+      "explanation": "Ramps enhanced access; neither the path length nor the other outcomes changed in the stated evidence.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-054",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "hard",
+      "text": "Read: “For years, the community garden allocated plots in order of application. Many residents who worked daytime shifts missed the short registration window. The committee now accepts applications over three weeks and assigns oversubscribed plots by lottery.” What principle appears to guide the change?",
+      "options": [
+        "Eliminate gardening fees",
+        "Reward only previous plot holders",
+        "Ensure every applicant gets a plot",
+        "Reduce advantage from being able to apply early"
+      ],
+      "answer": 3,
+      "explanation": "A longer window and lottery reduce the effect of early availability without guaranteeing a plot.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B11-P-055",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "hard",
+      "text": "Read: “A small newspaper published its budget in a chart rather than in a long table. Readers found it easier to identify the largest expense. However, several could not determine the exact amount spent on minor categories.” Which conclusion best reflects both findings?",
+      "options": [
+        "The chart improved quick comparisons but reduced access to some precise values.",
+        "Readers could not identify any major expenses.",
+        "The chart was superior for every task.",
+        "The newspaper reduced its actual expenditure."
+      ],
+      "answer": 0,
+      "explanation": "The chart aided broad comparisons while making some exact minor figures harder to read.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "easy",
+      "text": "What is the remainder when 735 is divided by 8?",
+      "options": [
+        "7",
+        "1",
+        "5",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "8×91=728; subtract from 735.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "How many integers from 41 through 89 inclusive are multiples of 7?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "The multiples are 42,49,56,63,70,77,84.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "A positive integer has prime factorisation 2³×3²×5. How many positive divisors does it have?",
+      "options": [
+        "12",
+        "24",
+        "18",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "Choose exponents independently: (3+1)(2+1)(1+1)=24.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "hard",
+      "text": "What is the units digit of 7 raised to the power 83?",
+      "options": [
+        "1",
+        "3",
+        "9",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "The cycle is 7,9,3,1; 83 leaves remainder 3 modulo 4.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "hard",
+      "text": "Two positive integers have GCD 12 and LCM 420. If one is 60, find the other.",
+      "options": [
+        "72",
+        "105",
+        "84",
+        "96"
+      ],
+      "answer": 2,
+      "explanation": "The product equals GCD×LCM; 12×420/60=84.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "easy",
+      "text": "The mean of 17, 24, 31 and 36 is what number?",
+      "options": [
+        "28",
+        "27",
+        "26",
+        "29"
+      ],
+      "answer": 1,
+      "explanation": "Their sum is 108; divide by four.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "A group of 7 values averages 18. If a value of 24 is added, what is the new average?",
+      "options": [
+        "21",
+        "20",
+        "19",
+        "18.75"
+      ],
+      "answer": 3,
+      "explanation": "New total=126+24=150; divide by eight.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "The mean of five readings is 46. A reading of 39 was incorrectly entered as 59. What is the corrected mean?",
+      "options": [
+        "50",
+        "42",
+        "44",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 20 from total 230; 210/5=42.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "hard",
+      "text": "The mean score in a class of 30 is 68. Twelve pupils average 75. What is the mean of the remaining pupils?",
+      "options": [
+        "64 2/3",
+        "61",
+        "63 1/3",
+        "65"
+      ],
+      "answer": 2,
+      "explanation": "Remaining sum=2040−900=1140; 1140/18=63 1/3.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "hard",
+      "text": "Four successive even integers have mean 37. What is their largest member?",
+      "options": [
+        "40",
+        "38",
+        "44",
+        "42"
+      ],
+      "answer": 0,
+      "explanation": "The four are 34,36,38,40.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "easy",
+      "text": "A machine completes a task in 15 hours at a constant rate. What fraction of the task is done in 6 hours?",
+      "options": [
+        "5/2",
+        "2/5",
+        "1/3",
+        "3/5"
+      ],
+      "answer": 1,
+      "explanation": "6/15=2/5.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "A can paint a room in 10 days and B in 15 days. Working together at constant rates, how many days do they need?",
+      "options": [
+        "5",
+        "12",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Combined rate=1/10+1/15=1/6.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "Eight equally efficient workers finish a task in 21 days. How long would 14 workers take?",
+      "options": [
+        "36.75 days",
+        "12 days",
+        "18 days",
+        "14 days"
+      ],
+      "answer": 1,
+      "explanation": "Work=168 worker-days; 168/14=12.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "hard",
+      "text": "A pipe fills a tank in 8 hours; a drain empties a full tank in 24 hours. With both open and tank empty, when will the tank fill?",
+      "options": [
+        "6 hours",
+        "10 hours",
+        "16 hours",
+        "12 hours"
+      ],
+      "answer": 3,
+      "explanation": "Net rate=1/8−1/24=1/12 tank per hour.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "hard",
+      "text": "A can complete work in 20 days and B in 30 days. A works alone for 5 days, then both finish the remainder. How long is the entire job?",
+      "options": [
+        "9 days",
+        "15 days",
+        "17 days",
+        "14 days"
+      ],
+      "answer": 3,
+      "explanation": "A completes 1/4; joint rate=1/12, requiring 9 more days.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "easy",
+      "text": "An exterior angle of a triangle is 124°. One remote interior angle is 52°. What is the other remote interior angle?",
+      "options": [
+        "62°",
+        "76°",
+        "56°",
+        "72°"
+      ],
+      "answer": 3,
+      "explanation": "An exterior angle equals the sum of the remote interior angles; 124−52=72.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "Each interior angle of a regular polygon is 156°. How many diagonals does it have?",
+      "options": [
+        "75",
+        "120",
+        "105",
+        "90"
+      ],
+      "answer": 3,
+      "explanation": "Exterior angle 24° gives 15 vertices; diagonals=15×12/2=90.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "A chord of length 16 cm lies in a circle of radius 10 cm. Find its perpendicular distance from the centre.",
+      "options": [
+        "6 cm",
+        "4 cm",
+        "8 cm",
+        "12 cm"
+      ],
+      "answer": 0,
+      "explanation": "The perpendicular bisects the chord; √(100−64)=6.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "hard",
+      "text": "The legs of a right triangle are 9 cm and 40 cm. What is the radius of its circumscribed circle?",
+      "options": [
+        "41 cm",
+        "18 cm",
+        "20.5 cm",
+        "24.5 cm"
+      ],
+      "answer": 2,
+      "explanation": "Hypotenuse=41; circumradius is half the hypotenuse.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "hard",
+      "text": "A line parallel to the base of a triangle cuts its two sides at one-third of their lengths from the apex. What fraction of the whole area is below this line?",
+      "options": [
+        "4/9",
+        "2/3",
+        "8/9",
+        "1/9"
+      ],
+      "answer": 2,
+      "explanation": "The small similar triangle has 1/9 of the area; the remainder is 8/9.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "text": "A rectangular sheet of area 96 cm² has length 12 cm. What is its perimeter?",
+      "options": [
+        "32 cm",
+        "48 cm",
+        "40 cm",
+        "20 cm"
+      ],
+      "answer": 2,
+      "explanation": "Width=8; perimeter=2(12+8)=40.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a90c1298",
+      "localization_status": "verified",
+      "text": "एक आयताकार चादर का क्षेत्रफल 96 cm² और लंबाई 12 cm है। उसका परिमाप कितना है?",
+      "options": [
+        "32 cm",
+        "48 cm",
+        "40 cm",
+        "20 cm"
+      ],
+      "explanation": "चौड़ाई = 8; परिमाप = 2(12 + 8) = 40।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A cylinder has radius 3 cm and height 11 cm. What is its volume in terms of π?",
+      "options": [
+        "198π cm³",
+        "66π cm³",
+        "33π cm³",
+        "99π cm³"
+      ],
+      "answer": 3,
+      "explanation": "Volume=πr²h=π×9×11.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3266bf6c",
+      "localization_status": "verified",
+      "text": "एक बेलन की त्रिज्या 3 cm और ऊँचाई 11 cm है। π के रूप में उसका आयतन कितना है?",
+      "options": [
+        "198π cm³",
+        "66π cm³",
+        "33π cm³",
+        "99π cm³"
+      ],
+      "explanation": "आयतन = πr²h = π × 9 × 11।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A trapezium has parallel sides 9 and 15 cm and perpendicular height 8 cm. Find its area.",
+      "options": [
+        "192 cm²",
+        "120 cm²",
+        "72 cm²",
+        "96 cm²"
+      ],
+      "answer": 3,
+      "explanation": "(9+15)×8/2=96.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "71bd5d8d",
+      "localization_status": "verified",
+      "text": "एक समलंब चतुर्भुज की समानांतर भुजाएँ 9 और 15 cm तथा लंबवत ऊँचाई 8 cm है। उसका क्षेत्रफल ज्ञात कीजिए।",
+      "options": [
+        "192 cm²",
+        "120 cm²",
+        "72 cm²",
+        "96 cm²"
+      ],
+      "explanation": "(9 + 15) × 8/2 = 96।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "hard",
+      "text": "A solid cube of side 12 cm is cut into identical cubes of side 3 cm without wastage. How many smaller cubes result?",
+      "options": [
+        "48",
+        "16",
+        "64",
+        "144"
+      ],
+      "answer": 2,
+      "explanation": "Four cubes fit along each edge; 4³=64.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cd750cee",
+      "localization_status": "verified",
+      "text": "12 cm भुजा के एक ठोस घन को बिना हानि के 3 cm भुजा वाले समान घनों में काटा जाता है। कितने छोटे घन बनेंगे?",
+      "options": [
+        "48",
+        "16",
+        "64",
+        "144"
+      ],
+      "explanation": "प्रत्येक किनारे के साथ चार घन आते हैं; 4³ = 64।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-025",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "hard",
+      "text": "An open rectangular box has internal dimensions 15 cm by 10 cm by 8 cm. What is the maximum volume of water it holds in litres?",
+      "options": [
+        "120 L",
+        "1.2 L",
+        "0.12 L",
+        "12 L"
+      ],
+      "answer": 1,
+      "explanation": "Volume=1200 cm³; 1000 cm³=1 L.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f16f7bec",
+      "localization_status": "verified",
+      "text": "एक खुले आयताकार डिब्बे के आंतरिक आयाम 15 cm × 10 cm × 8 cm हैं। उसमें अधिकतम कितने लीटर पानी आ सकता है?",
+      "options": [
+        "120 L",
+        "1.2 L",
+        "0.12 L",
+        "12 L"
+      ],
+      "explanation": "आयतन = 1200 cm³; 1000 cm³ = 1 L।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-026",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "easy",
+      "text": "For an acute angle θ, if sin θ=1/2, what is θ?",
+      "options": [
+        "45°",
+        "15°",
+        "60°",
+        "30°"
+      ],
+      "answer": 3,
+      "explanation": "Sine at 30° equals 1/2.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b495aab7",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए यदि sin θ = 1/2 है, तो θ का मान क्या है?",
+      "options": [
+        "45°",
+        "15°",
+        "60°",
+        "30°"
+      ],
+      "explanation": "30° की ज्या 1/2 होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-027",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "If tan θ=5/12 for acute θ, find cos θ.",
+      "options": [
+        "12/13",
+        "5/12",
+        "5/13",
+        "13/12"
+      ],
+      "answer": 0,
+      "explanation": "Opposite and adjacent sides 5,12 give hypotenuse 13.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "aa5d483e",
+      "localization_status": "verified",
+      "text": "यदि न्यून कोण θ के लिए tan θ = 5/12 है, तो cos θ ज्ञात कीजिए।",
+      "options": [
+        "12/13",
+        "5/12",
+        "5/13",
+        "13/12"
+      ],
+      "explanation": "सम्मुख और आसन्न भुजाएँ 5 और 12 होने से कर्ण 13 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-028",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "Evaluate sin² 27° + cos² 27°.",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "answer": 2,
+      "explanation": "The Pythagorean identity holds for every angle.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "89354a34",
+      "localization_status": "verified",
+      "text": "sin² 27° + cos² 27° का मान ज्ञात कीजिए।",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "explanation": "त्रिकोणमितीय पाइथागोरस सर्वसमिका प्रत्येक कोण के लिए सत्य है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-029",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "hard",
+      "text": "Two observers stand 12 m and 36 m from a tower on level ground along the same ray. The nearer observer sees its top at 60°. What is the farther elevation angle?",
+      "options": [
+        "15°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "answer": 1,
+      "explanation": "Height=12√3; farther tangent=12√3/36=1/√3.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cb60a229",
+      "localization_status": "verified",
+      "text": "दो प्रेक्षक समतल जमीन पर एक मीनार से उसी किरण के साथ 12 m और 36 m दूर खड़े हैं। निकट वाला प्रेक्षक मीनार के शीर्ष को 60° के उन्नयन कोण से देखता है। दूर वाले का उन्नयन कोण क्या है?",
+      "options": [
+        "15°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "explanation": "ऊँचाई = 12√3; दूर वाले कोण की स्पर्शज्या = 12√3/36 = 1/√3।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-030",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "hard",
+      "text": "For acute θ, sec θ=17/8. What is tan θ?",
+      "options": [
+        "15/8",
+        "9/8",
+        "17/15",
+        "8/15"
+      ],
+      "answer": 0,
+      "explanation": "tan²θ=sec²θ−1=225/64; take positive root.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f8a84fc2",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए sec θ = 17/8 है। tan θ का मान क्या है?",
+      "options": [
+        "15/8",
+        "9/8",
+        "17/15",
+        "8/15"
+      ],
+      "explanation": "tan²θ = sec²θ − 1 = 225/64; धनात्मक वर्गमूल लें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-031",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "easy",
+      "text": "What is the amount after one year on ₹4,500 at 8% compounded annually?",
+      "options": [
+        "₹4,140",
+        "₹4,950",
+        "₹4,580",
+        "₹4,860"
+      ],
+      "answer": 3,
+      "explanation": "Multiply by 1.08.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-032",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "medium",
+      "text": "Find compound interest on ₹12,500 for two years at 4% per annum, compounded annually.",
+      "options": [
+        "₹1,020",
+        "₹1,040",
+        "₹520",
+        "₹1,000"
+      ],
+      "answer": 0,
+      "explanation": "12500×1.04²−12500=1020.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-033",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "medium",
+      "text": "A deposit earns 10% per annum compounded half-yearly. Find its effective annual interest rate.",
+      "options": [
+        "11%",
+        "10.25%",
+        "10%",
+        "10.5%"
+      ],
+      "answer": 1,
+      "explanation": "Each half-year earns 5%; (1.05²−1)×100=10.25%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-034",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "hard",
+      "text": "The difference between compound and simple interest for two years at 6% annually is ₹54. Find the principal.",
+      "options": [
+        "₹18,000",
+        "₹15,000",
+        "₹12,000",
+        "₹9,000"
+      ],
+      "answer": 1,
+      "explanation": "Difference=P×0.06²; 54/0.0036=15000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-035",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "easy",
+      "text": "Two partners invest ₹9,000 and ₹15,000 for equal durations. What fraction of profit belongs to the first?",
+      "options": [
+        "5/8",
+        "3/5",
+        "3/8",
+        "1/3"
+      ],
+      "answer": 2,
+      "explanation": "Capital ratio 3:5; first receives 3/8.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-036",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "medium",
+      "text": "P invests ₹20,000 for 12 months; Q invests ₹30,000 for 8 months. How should profits be shared?",
+      "options": [
+        "3:2",
+        "1:1",
+        "4:3",
+        "2:3"
+      ],
+      "answer": 1,
+      "explanation": "Both capital-time products equal 240,000 rupee-months.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-037",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "medium",
+      "text": "Partners share ₹18,900 in ratio 2:3:4. What does the middle partner receive?",
+      "options": [
+        "₹5,400",
+        "₹4,200",
+        "₹8,400",
+        "₹6,300"
+      ],
+      "answer": 3,
+      "explanation": "Three of nine profit units are ₹6,300.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-038",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "hard",
+      "text": "A invests ₹16,000 for a full year. B joins after four months with ₹24,000. C invests ₹12,000 for the final six months. Find C's share of ₹38,000 profit.",
+      "options": [
+        "₹8,000",
+        "₹6,000",
+        "₹9,500",
+        "₹12,000"
+      ],
+      "answer": 1,
+      "explanation": "Capital-time ratio=192:192:72=8:8:3; C gets 3/19×38000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-039",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "easy",
+      "text": "A 25 L solution contains 5 L of concentrate and the rest water. What percent is concentrate by volume?",
+      "options": [
+        "25%",
+        "20%",
+        "80%",
+        "5%"
+      ],
+      "answer": 1,
+      "explanation": "5/25×100=20%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-040",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "medium",
+      "text": "Mix 8 kg of tea priced ₹180/kg with 12 kg priced ₹230/kg. Find average price per kilogram.",
+      "options": [
+        "₹210",
+        "₹200",
+        "₹215",
+        "₹205"
+      ],
+      "answer": 0,
+      "explanation": "Total cost 4200 for 20 kg.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-041",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "medium",
+      "text": "In what ratio should 30% and 70% solutions be mixed to make a 45% solution?",
+      "options": [
+        "2:3",
+        "3:5",
+        "3:7",
+        "5:3"
+      ],
+      "answer": 3,
+      "explanation": "Alligation: (70−45):(45−30)=25:15=5:3.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-042",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "hard",
+      "text": "A 36 L solution is 25% salt by volume. How much water must be added to make it 15% salt, assuming volumes add?",
+      "options": [
+        "30 L",
+        "15 L",
+        "24 L",
+        "18 L"
+      ],
+      "answer": 2,
+      "explanation": "Salt remains 9 L; final volume=9/0.15=60 L.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-043",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "easy",
+      "text": "A kiosk sold 42, 36, 50 and 32 tickets on four successive days. How many tickets in total?",
+      "options": [
+        "150",
+        "160",
+        "156",
+        "166"
+      ],
+      "answer": 1,
+      "explanation": "42+36+50+32=160.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-044",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A library recorded 240 fiction and 160 nonfiction loans Monday, then 300 fiction and 200 nonfiction loans Tuesday. What was the percentage increase in total loans?",
+      "options": [
+        "30%",
+        "15%",
+        "25%",
+        "20%"
+      ],
+      "answer": 2,
+      "explanation": "Totals rose from 400 to 500; increase=100/400×100.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-045",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A budget allocates ₹48,000 to rent, ₹18,000 to transport and ₹54,000 to salaries. What angle represents transport in a pie chart?",
+      "options": [
+        "54°",
+        "45°",
+        "60°",
+        "72°"
+      ],
+      "answer": 0,
+      "explanation": "Transport is 15% of total; 0.15×360=54°.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-046",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "hard",
+      "text": "Factory A produced 500 pieces with 4% rejected; B produced 750 with 2% rejected. What percentage of combined production was rejected?",
+      "options": [
+        "3.5%",
+        "3%",
+        "2.4%",
+        "2.8%"
+      ],
+      "answer": 3,
+      "explanation": "Rejected=20+15=35 out of 1250; 35/1250×100=2.8%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B12-P-047",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "easy",
+      "text": "A packet holds six pens. What is the fewest full packets needed to supply at least 43 pens?",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Seven supply 42, one short; eight suffice.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

@@ -1,0 +1,1894 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-general-science-5-9",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "For a diploid organism heterozygous at two independently assorting loci (AaBb), which set contains all possible gamete genotypes?",
+      "options": [
+        "AA, aa, BB, bb",
+        "Aa, Bb, AB, ab",
+        "AB, Ab, aB, ab",
+        "AAB, Abb, aaB, abB"
+      ],
+      "answer": 2,
+      "explanation": "Gametes receive one allele at each locus. Independent assortment permits each combination of A or a with B or b.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f6429f46",
+      "localization_status": "verified",
+      "text": "दो जीन स्थलों पर स्वतंत्र अपव्यूहन मानते हुए, दोनों पर विषमयुग्मजी (AaBb) द्विगुणित जीव के लिए किस समुच्चय में युग्मकों के सभी संभव जीनोटाइप हैं?",
+      "options": [
+        "AA, aa, BB, bb",
+        "Aa, Bb, AB, ab",
+        "AB, Ab, aB, ab",
+        "AAB, Abb, aaB, abB"
+      ],
+      "explanation": "युग्मक को प्रत्येक जीन स्थल से एक एलील मिलता है। स्वतंत्र अपव्यूहन से A या a का B या b के साथ प्रत्येक संयोजन संभव है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-1",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "Which physical quantity equals mass multiplied by velocity?",
+      "options": [
+        "Work",
+        "Pressure",
+        "Power",
+        "Momentum"
+      ],
+      "answer": 3,
+      "explanation": "Linear momentum is p=mv.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-2",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "A car moves at constant speed 54 km/h. How far does it travel in 20 seconds?",
+      "options": [
+        "300 m",
+        "270 m",
+        "1,080 m",
+        "150 m"
+      ],
+      "answer": 0,
+      "explanation": "54 km/h=15 m/s; distance is 15×20=300 m.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-3",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "An electric heater of 1.2 kW runs for 10 minutes and a fan of 0.3 kW runs for 40 minutes. What is their combined electricity consumption at these constant power ratings?",
+      "options": [
+        "1.5 kWh",
+        "0.4 kWh",
+        "0.2 kWh",
+        "0.9 kWh"
+      ],
+      "answer": 1,
+      "explanation": "Heater energy=1.2×10/60=0.2 kWh. Fan energy=0.3×40/60=0.2 kWh. Together they use 0.4 kWh.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-4",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "Which of these is a chemical element rather than a compound?",
+      "options": [
+        "Ammonia",
+        "Sulfur",
+        "Water",
+        "Sodium chloride"
+      ],
+      "answer": 1,
+      "explanation": "Sulfur consists of one kind of chemical element; the others are compounds of two or more elements.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-5",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "A neutral atom of magnesium has atomic number 12 and mass number 24. How many neutrons does it contain?",
+      "options": [
+        "36",
+        "24",
+        "12",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Neutrons=mass number−atomic number=24−12=12.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-6",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "Calcium carbonate thermally decomposes according to CaCO₃ → CaO + CO₂. Using molar masses 100, 56 and 44 g/mol respectively, how much CaO is obtained from 250 g of pure CaCO₃ if decomposition is complete?",
+      "options": [
+        "110 g",
+        "56 g",
+        "140 g",
+        "250 g"
+      ],
+      "answer": 2,
+      "explanation": "250 g contains 2.5 mol CaCO₃ and gives 2.5 mol CaO. Its mass is 2.5×56=140 g.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-7",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "Which liquid component of blood carries dissolved nutrients, hormones and many other substances?",
+      "options": [
+        "Haemoglobin",
+        "Plasma",
+        "Platelets",
+        "Bone marrow"
+      ],
+      "answer": 1,
+      "explanation": "Blood plasma is the extracellular liquid in which blood cells are suspended and many substances are transported.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-8",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "What is the primary function of platelets in the human blood-clotting process?",
+      "options": [
+        "Carry most oxygen to the tissues",
+        "Produce digestive enzymes in the intestine",
+        "Transport nerve impulses",
+        "Form a platelet plug at damaged blood vessels"
+      ],
+      "answer": 3,
+      "explanation": "Platelets adhere and aggregate at damaged vessel walls, contributing to the first stages of blood clot formation.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-9",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "Why can damage to the myelin sheath around a nerve fibre disrupt normal nerve signalling?",
+      "options": [
+        "Myelin normally stores digestive enzymes.",
+        "Myelin is the main source of oxygen in blood.",
+        "The sheath prevents all communication between neurons.",
+        "The sheath helps impulses propagate rapidly along many axons."
+      ],
+      "answer": 3,
+      "explanation": "Myelin insulates axons and supports rapid saltatory conduction between nodes. Damage can slow or disrupt transmission.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-10",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Science",
+      "text": "Which device converts chemical energy directly into electrical energy during discharge?",
+      "options": [
+        "Microphone",
+        "Electric heater",
+        "Electric cell",
+        "Solar cell"
+      ],
+      "answer": 2,
+      "explanation": "A battery cell supplies electrical energy through chemical redox reactions during discharge.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-11",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Science",
+      "text": "Why is it easier to cut an object with a sharp knife than a blunt knife when equal force is applied?",
+      "options": [
+        "A sharp knife creates energy from nothing.",
+        "A blunt knife has no contact area.",
+        "Pressure is unrelated to the contact area.",
+        "A sharp edge exerts greater pressure over a smaller contact area."
+      ],
+      "answer": 3,
+      "explanation": "Pressure=force/area. A smaller contact area gives greater pressure at equal force.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-12",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Science",
+      "text": "Two sealed containers hold equal masses of water at the same temperature. One is wrapped in insulating foam and the other is unwrapped. In a cooler room, what happens initially and why?",
+      "options": [
+        "Neither cools because the lids prevent all energy transfer.",
+        "The wrapped container cools faster because insulation creates cold.",
+        "They must cool at precisely the same rate.",
+        "The unwrapped container cools faster because heat transfers more readily to the surroundings."
+      ],
+      "answer": 3,
+      "explanation": "Insulation reduces heat transfer; a seal does not prevent heat conduction or radiation.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-13",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Physics",
+      "text": "A sound wave cannot travel through which of the following?",
+      "options": [
+        "A perfect vacuum",
+        "Water",
+        "Air",
+        "Steel"
+      ],
+      "answer": 0,
+      "explanation": "Sound is a mechanical wave and needs a medium.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-14",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Chemistry",
+      "text": "Which pair contains an acid followed by a base?",
+      "options": [
+        "NaOH and HCl",
+        "HCl and NaOH",
+        "NaCl and KCl",
+        "H₂O and NaCl"
+      ],
+      "answer": 1,
+      "explanation": "Hydrochloric acid is an acid and sodium hydroxide is a base.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-6-15",
+      "subject": "General Awareness",
+      "chapter": "General science",
+      "topic": "Biology",
+      "text": "A single inherited trait shows complete dominance of allele A over allele a. Two heterozygous parents Aa are crossed. Among offspring expressing the dominant phenotype, what fraction is expected to be heterozygous?",
+      "options": [
+        "1/2",
+        "2/3",
+        "1/4",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "Genotypes occur in a 1 AA:2 Aa:1 aa ratio. Three express the dominant phenotype; two of those three are Aa.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-1-1",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "Which river flows west into the Arabian Sea?",
+      "options": [
+        "Mahanadi",
+        "Tapi",
+        "Krishna",
+        "Godavari"
+      ],
+      "answer": 1,
+      "explanation": "The Tapi reaches the Gulf of Khambhat. The others drain into the Bay of Bengal.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6bdd89ba",
+      "localization_status": "verified",
+      "text": "कौन-सी नदी पश्चिम की ओर बहकर अरब सागर में मिलती है?",
+      "options": [
+        "महानदी",
+        "तापी",
+        "कृष्णा",
+        "गोदावरी"
+      ],
+      "explanation": "तापी खंभात की खाड़ी में मिलती है। अन्य नदियाँ बंगाल की खाड़ी में गिरती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-1-2",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "Who founded the Servants of India Society in 1905?",
+      "options": [
+        "Bipin Chandra Pal",
+        "Bal Gangadhar Tilak",
+        "Dadabhai Naoroji",
+        "Gopal Krishna Gokhale"
+      ],
+      "answer": 3,
+      "explanation": "Gokhale established the society in Pune to train workers for public service.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "64454a82",
+      "localization_status": "verified",
+      "text": "1905 में सर्वेंट्स ऑफ इंडिया सोसाइटी की स्थापना किसने की थी?",
+      "options": [
+        "बिपिन चंद्र पाल",
+        "बाल गंगाधर तिलक",
+        "दादाभाई नौरोजी",
+        "गोपाल कृष्ण गोखले"
+      ],
+      "explanation": "गोखले ने जनसेवा के लिए कार्यकर्ताओं को प्रशिक्षित करने के उद्देश्य से पुणे में इस संस्था की स्थापना की।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-1-3",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "Nominal GDP grows 15.5% and the GDP deflator rises 10%. What is the real growth rate?",
+      "options": [
+        "5%",
+        "5.5%",
+        "6%",
+        "4.5%"
+      ],
+      "answer": 0,
+      "explanation": "Divide the nominal growth factor 1.155 by 1.10 to obtain 1.05.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7c0d880b",
+      "localization_status": "verified",
+      "text": "नाममात्र GDP में 15.5% वृद्धि होती है और GDP अपस्फीतिकारक में 10% वृद्धि होती है। वास्तविक वृद्धि दर कितनी है?",
+      "options": [
+        "5%",
+        "5.5%",
+        "6%",
+        "4.5%"
+      ],
+      "explanation": "नाममात्र वृद्धि गुणक 1.155 को 1.10 से भाग देने पर 1.05 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-2-1",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "Which house of Parliament is a permanent body with staggered retirement?",
+      "options": [
+        "Lok Sabha",
+        "Both houses",
+        "Neither house",
+        "Rajya Sabha"
+      ],
+      "answer": 3,
+      "explanation": "The Council of States is not dissolved. Approximately a third retire every two years.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "149493fa",
+      "localization_status": "verified",
+      "text": "संसद का कौन-सा सदन स्थायी है जिसके सदस्य क्रमवार सेवानिवृत्त होते हैं?",
+      "options": [
+        "लोकसभा",
+        "दोनों सदन",
+        "कोई भी सदन नहीं",
+        "राज्यसभा"
+      ],
+      "explanation": "राज्यसभा का विघटन नहीं होता। लगभग एक-तिहाई सदस्य हर दो वर्ष में सेवानिवृत्त होते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-2-2",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "Which pair of Indian states is crossed by the Tropic of Cancer?",
+      "options": [
+        "Punjab and Haryana",
+        "Tripura and Mizoram",
+        "Odisha and Bihar",
+        "Manipur and Nagaland"
+      ],
+      "answer": 1,
+      "explanation": "The tropic traverses Tripura and Mizoram near the eastern end of its Indian path.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ac306be7",
+      "localization_status": "verified",
+      "text": "कर्क रेखा भारतीय राज्यों के किस जोड़े से गुजरती है?",
+      "options": [
+        "पंजाब और हरियाणा",
+        "त्रिपुरा और मिजोरम",
+        "ओडिशा और बिहार",
+        "मणिपुर और नागालैंड"
+      ],
+      "explanation": "कर्क रेखा भारत में अपने मार्ग के पूर्वी छोर के पास त्रिपुरा और मिजोरम से गुजरती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-2-3",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "Which order runs from earliest to latest?",
+      "options": [
+        "Ilbert Bill controversy, Lucknow Pact, Bengal partition of 1905",
+        "Bengal partition of 1905, Lucknow Pact, Ilbert Bill controversy",
+        "Lucknow Pact, Ilbert Bill controversy, Bengal partition of 1905",
+        "Ilbert Bill controversy, Bengal partition of 1905, Lucknow Pact"
+      ],
+      "answer": 3,
+      "explanation": "The events belong to 1883, 1905 and 1916 respectively.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4c1ac6b9",
+      "localization_status": "verified",
+      "text": "सबसे पहले से सबसे बाद तक का सही कालक्रम कौन-सा है?",
+      "options": [
+        "इल्बर्ट बिल विवाद, लखनऊ समझौता, 1905 का बंगाल विभाजन",
+        "1905 का बंगाल विभाजन, लखनऊ समझौता, इल्बर्ट बिल विवाद",
+        "लखनऊ समझौता, इल्बर्ट बिल विवाद, 1905 का बंगाल विभाजन",
+        "इल्बर्ट बिल विवाद, 1905 का बंगाल विभाजन, लखनऊ समझौता"
+      ],
+      "explanation": "घटनाएँ क्रमशः 1883, 1905 और 1916 की हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-3-1",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "Which is an example of a direct tax in India?",
+      "options": [
+        "GST",
+        "Personal income tax",
+        "Excise duty",
+        "Customs duty"
+      ],
+      "answer": 1,
+      "explanation": "Income tax is imposed directly on the income of the taxpayer.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "84e570f5",
+      "localization_status": "verified",
+      "text": "भारत में प्रत्यक्ष कर का उदाहरण कौन-सा है?",
+      "options": [
+        "GST",
+        "व्यक्तिगत आयकर",
+        "उत्पाद शुल्क",
+        "सीमा शुल्क"
+      ],
+      "explanation": "आयकर सीधे करदाता की आय पर लगता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-3-2",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "Which constitutional schedule allocates seats in the Council of States to states and union territories?",
+      "options": [
+        "Seventh",
+        "Tenth",
+        "Fourth",
+        "Second"
+      ],
+      "answer": 2,
+      "explanation": "The Fourth Schedule sets out the allocation. The Seventh lists legislative subjects.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e1e6fe08",
+      "localization_status": "verified",
+      "text": "संविधान की कौन-सी अनुसूची राज्यसभा में राज्यों और केंद्रशासित प्रदेशों को सीटें आवंटित करती है?",
+      "options": [
+        "सातवीं",
+        "दसवीं",
+        "चौथी",
+        "दूसरी"
+      ],
+      "explanation": "चौथी अनुसूची में सीटों का आवंटन है। सातवीं में विधायी विषयों की सूचियाँ हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-3-3",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "At 82°30′ E the local mean solar time is noon. What is the simultaneous local mean solar time at 68°15′ E?",
+      "options": [
+        "10:57 am",
+        "11:17 am",
+        "12:57 pm",
+        "11:03 am"
+      ],
+      "answer": 3,
+      "explanation": "The second longitude is 14°15′ west. At 4 minutes per degree it is 57 minutes behind.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5d0aff8b",
+      "localization_status": "verified",
+      "text": "82°30′ पूर्व देशांतर पर स्थानीय माध्य सौर समय दोपहर 12 बजे है। उसी क्षण 68°15′ पूर्व देशांतर पर स्थानीय माध्य सौर समय क्या है?",
+      "options": [
+        "पूर्वाह्न 10:57",
+        "पूर्वाह्न 11:17",
+        "अपराह्न 12:57",
+        "पूर्वाह्न 11:03"
+      ],
+      "explanation": "दूसरा देशांतर 14°15′ पश्चिम है। प्रति डिग्री 4 मिनट से समय 57 मिनट पीछे है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-4-1",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "Which traveller visited the court of Harshavardhana?",
+      "options": [
+        "Ibn Battuta",
+        "Fa-Hien",
+        "Xuanzang",
+        "Marco Polo"
+      ],
+      "answer": 2,
+      "explanation": "Xuanzang travelled through India in the seventh century during Harsha’s reign.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5e40bde8",
+      "localization_status": "verified",
+      "text": "किस यात्री ने हर्षवर्धन के दरबार की यात्रा की थी?",
+      "options": [
+        "इब्न बतूता",
+        "फाह्यान",
+        "ह्वेनसांग (Xuanzang)",
+        "मार्को पोलो"
+      ],
+      "explanation": "ह्वेनसांग ने सातवीं शताब्दी में हर्ष के शासनकाल में भारत की यात्रा की।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-4-2",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "Which transaction counts as current domestic production in India’s GDP?",
+      "options": [
+        "Commission on a resale handled by a broker in Mumbai",
+        "Purchase of existing shares",
+        "The full resale price of an old bicycle",
+        "A cash gift from a parent"
+      ],
+      "answer": 0,
+      "explanation": "The commission pays for a newly supplied domestic service. The other transactions do not themselves create current output.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f819ab27",
+      "localization_status": "verified",
+      "text": "कौन-सा लेन-देन भारत के GDP में वर्तमान घरेलू उत्पादन में गिना जाता है?",
+      "options": [
+        "मुंबई में दलाल द्वारा कराई गई पुनर्बिक्री पर कमीशन",
+        "मौजूदा शेयरों की खरीद",
+        "पुरानी साइकिल की पुनर्बिक्री का पूरा मूल्य",
+        "माता-पिता का नकद उपहार"
+      ],
+      "explanation": "कमीशन नई घरेलू सेवा का भुगतान है; अन्य लेन-देन अपने आप में वर्तमान उत्पादन नहीं करते।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-4-3",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "Which pair correctly matches the articles concerning the Finance Commission and the Comptroller and Auditor General respectively?",
+      "options": [
+        "148 and 280",
+        "324 and 76",
+        "315 and 124",
+        "280 and 148"
+      ],
+      "answer": 3,
+      "explanation": "Article 280 provides for the Finance Commission and Article 148 for the CAG.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "417e21b5",
+      "localization_status": "verified",
+      "text": "कौन-सा जोड़ा वित्त आयोग और नियंत्रक एवं महालेखा परीक्षक के अनुच्छेदों को क्रमशः सही मिलाता है?",
+      "options": [
+        "148 and 280",
+        "324 and 76",
+        "315 and 124",
+        "280 and 148"
+      ],
+      "explanation": "अनुच्छेद 280 में वित्त आयोग और अनुच्छेद 148 में CAG का प्रावधान है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-1",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "Which process can build a river delta where a river slows as it enters a sea or lake?",
+      "options": [
+        "Deposition of transported sediment",
+        "Chemical weathering of mountain peaks only",
+        "Glacial abrasion",
+        "Wind deflation"
+      ],
+      "answer": 0,
+      "explanation": "As flow velocity drops near the mouth, the river loses carrying capacity and deposits sediment, which can accumulate into a delta.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6102175a",
+      "localization_status": "verified",
+      "text": "जब नदी समुद्र या झील में पहुँचकर धीमी होती है, तब कौन-सी प्रक्रिया नदी का डेल्टा बना सकती है?",
+      "options": [
+        "बहाकर लाए गए अवसाद का निक्षेपण",
+        "केवल पर्वत शिखरों का रासायनिक अपक्षय",
+        "हिमनदीय अपघर्षण",
+        "पवन द्वारा अपवहन"
+      ],
+      "explanation": "मुहाने पर प्रवाह धीमा होने से नदी की वहन क्षमता घटती है। जमा हुए अवसाद से डेल्टा बन सकता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-2",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "A household basket has a cost of ₹500 at the base period and ₹575 in the current period, using unchanged quantities. What is the basket price index with the base equal to 100?",
+      "options": [
+        "15",
+        "107.5",
+        "115",
+        "125"
+      ],
+      "answer": 2,
+      "explanation": "Index = (current basket cost ÷ base basket cost) × 100 = 575/500 × 100 = 115.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5265a9b1",
+      "localization_status": "verified",
+      "text": "अपरिवर्तित मात्राओं वाली घरेलू वस्तुओं की टोकरी की आधार अवधि में लागत ₹500 और वर्तमान अवधि में ₹575 है। आधार सूचकांक 100 होने पर वर्तमान मूल्य सूचकांक कितना है?",
+      "options": [
+        "15",
+        "107.5",
+        "115",
+        "125"
+      ],
+      "explanation": "सूचकांक = (वर्तमान लागत ÷ आधार लागत) × 100 = 575/500 × 100 = 115।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-3",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "Arrange these Acts in chronological order: P: Charter Act that ended the East India Company’s trade monopoly except tea and China trade; Q: Government of India Act transferring rule to the Crown; R: Regulating Act; S: Pitt's India Act.",
+      "options": [
+        "S-R-P-Q",
+        "R-P-S-Q",
+        "Q-P-S-R",
+        "R-S-P-Q"
+      ],
+      "answer": 3,
+      "explanation": "The Regulating Act was enacted in 1773, Pitt's India Act in 1784, the relevant Charter Act in 1813 and the Crown-transfer Act in 1858. The order is R-S-P-Q.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a22d213",
+      "localization_status": "verified",
+      "text": "इन अधिनियमों को कालक्रम में लगाइए: P: चार्टर अधिनियम जिसने चाय और चीन के व्यापार को छोड़कर ईस्ट इंडिया कंपनी का व्यापारिक एकाधिकार समाप्त किया; Q: भारत शासन अधिनियम जिसने शासन ब्रिटिश क्राउन को सौंपा; R: रेग्युलेटिंग एक्ट; S: पिट्स इंडिया एक्ट।",
+      "options": [
+        "S-R-P-Q",
+        "R-P-S-Q",
+        "Q-P-S-R",
+        "R-S-P-Q"
+      ],
+      "explanation": "रेग्युलेटिंग एक्ट 1773, पिट्स इंडिया एक्ट 1784, संबंधित चार्टर एक्ट 1813 और क्राउन को शासन सौंपने वाला अधिनियम 1858 का है। क्रम R-S-P-Q है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-4",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "Which article of the Indian Constitution guarantees the right to move the Supreme Court for enforcement of Fundamental Rights?",
+      "options": [
+        "Article 19",
+        "Article 32",
+        "Article 40",
+        "Article 51A"
+      ],
+      "answer": 1,
+      "explanation": "Article 32 provides the right to move the Supreme Court for enforcement of the rights conferred by Part III.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a952c18d",
+      "localization_status": "verified",
+      "text": "भारतीय संविधान का कौन-सा अनुच्छेद मौलिक अधिकारों के प्रवर्तन के लिए उच्चतम न्यायालय जाने का अधिकार सुनिश्चित करता है?",
+      "options": [
+        "अनुच्छेद 19",
+        "अनुच्छेद 32",
+        "अनुच्छेद 40",
+        "अनुच्छेद 51A"
+      ],
+      "explanation": "अनुच्छेद 32 भाग III द्वारा प्रदत्त अधिकारों के प्रवर्तन हेतु उच्चतम न्यायालय जाने का अधिकार देता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-5",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Neighbouring countries",
+      "text": "Which two countries share land boundaries with the Indian state of Mizoram?",
+      "options": [
+        "Nepal and Bhutan",
+        "Bangladesh and Bhutan",
+        "Bangladesh and Myanmar",
+        "Myanmar and Nepal"
+      ],
+      "answer": 2,
+      "explanation": "Mizoram shares an international boundary with Bangladesh to its west and Myanmar to its east and south.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f4a6ab12",
+      "localization_status": "verified",
+      "text": "भारत के मिजोरम राज्य के साथ किन दो देशों की स्थलीय सीमा लगती है?",
+      "options": [
+        "नेपाल और भूटान",
+        "बांग्लादेश और भूटान",
+        "बांग्लादेश और म्यांमार",
+        "म्यांमार और नेपाल"
+      ],
+      "explanation": "मिजोरम की अंतरराष्ट्रीय सीमा पश्चिम में बांग्लादेश तथा पूर्व और दक्षिण में म्यांमार से लगती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-6",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "A government has total expenditure of ₹950 crore, revenue receipts of ₹620 crore and non-debt capital receipts of ₹80 crore. What is its fiscal deficit?",
+      "options": [
+        "₹250 crore",
+        "₹330 crore",
+        "₹170 crore",
+        "₹410 crore"
+      ],
+      "answer": 0,
+      "explanation": "Fiscal deficit equals total expenditure minus total receipts excluding debt receipts: 950 − (620 + 80) = ₹250 crore.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "19fff6ee",
+      "localization_status": "verified",
+      "text": "किसी सरकार का कुल व्यय ₹950 करोड़, राजस्व प्राप्तियाँ ₹620 करोड़ और गैर-ऋण पूंजीगत प्राप्तियाँ ₹80 करोड़ हैं। राजकोषीय घाटा कितना है?",
+      "options": [
+        "₹250 करोड़",
+        "₹330 करोड़",
+        "₹170 करोड़",
+        "₹410 करोड़"
+      ],
+      "explanation": "राजकोषीय घाटा = कुल व्यय − ऋण रहित कुल प्राप्तियाँ = 950 − (620 + 80) = ₹250 करोड़।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-7",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "The 1930 Dandi March led by Mahatma Gandhi challenged which British colonial law?",
+      "options": [
+        "Press censorship restrictions",
+        "Forest grazing restrictions",
+        "Restrictions on overseas trade",
+        "The salt law"
+      ],
+      "answer": 3,
+      "explanation": "The march protested the colonial salt monopoly and tax through civil disobedience at Dandi.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "57fa6dd8",
+      "localization_status": "verified",
+      "text": "महात्मा गांधी के नेतृत्व में 1930 की दांडी यात्रा ने किस ब्रिटिश औपनिवेशिक कानून को चुनौती दी?",
+      "options": [
+        "प्रेस सेंसरशिप प्रतिबंध",
+        "वन चराई संबंधी प्रतिबंध",
+        "विदेशी व्यापार पर प्रतिबंध",
+        "नमक कानून"
+      ],
+      "explanation": "दांडी में सविनय अवज्ञा के माध्यम से औपनिवेशिक नमक एकाधिकार और कर का विरोध किया गया।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-8",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "On a clear day near the coast, land warms faster than the adjacent sea. Which near-surface wind pattern is favoured during the afternoon?",
+      "options": [
+        "Land breeze from land to sea",
+        "Sea breeze from sea to land",
+        "No movement because land and sea have equal temperatures",
+        "A wind flowing only along the coast"
+      ],
+      "answer": 1,
+      "explanation": "The relatively warm land favours rising air and lower surface pressure. Cooler air from the sea moves inland as a sea breeze.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "69e9af51",
+      "localization_status": "verified",
+      "text": "समुद्र तट के पास किसी साफ दिन में भूमि निकटवर्ती समुद्र की अपेक्षा तेजी से गर्म होती है। दोपहर में सतह के पास पवन का कौन-सा प्रकार चलने की संभावना अधिक है?",
+      "options": [
+        "स्थल से समुद्र की ओर स्थल समीर",
+        "समुद्र से स्थल की ओर समुद्री समीर",
+        "कोई गति नहीं क्योंकि भूमि और समुद्र का तापमान समान है",
+        "केवल तट के समानांतर चलने वाली पवन"
+      ],
+      "explanation": "अपेक्षाकृत गर्म भूमि के ऊपर हवा उठती है और सतही दाब कम होता है। समुद्र की ठंडी हवा समुद्री समीर के रूप में भूमि की ओर आती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-5-9",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "Which statement accurately reflects Article 37 of the Indian Constitution concerning the Directive Principles of State Policy?",
+      "options": [
+        "They are directly enforceable by all courts.",
+        "They automatically override Fundamental Rights in every case.",
+        "They are not enforceable by courts but are fundamental in the governance of the country.",
+        "They apply only to village panchayats."
+      ],
+      "answer": 2,
+      "explanation": "Article 37 expressly says the principles are not enforceable by any court, but are nevertheless fundamental in governance and must guide lawmaking.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ad3ecab5",
+      "localization_status": "verified",
+      "text": "राज्य के नीति निदेशक तत्वों के संबंध में भारतीय संविधान के अनुच्छेद 37 को कौन-सा कथन सही रूप से व्यक्त करता है?",
+      "options": [
+        "सभी न्यायालय इन्हें सीधे प्रवर्तित कर सकते हैं।",
+        "हर मामले में ये स्वतः मौलिक अधिकारों से ऊपर होते हैं।",
+        "ये न्यायालय द्वारा प्रवर्तनीय नहीं हैं, लेकिन देश के शासन में मूलभूत हैं।",
+        "ये केवल ग्राम पंचायतों पर लागू हैं।"
+      ],
+      "explanation": "अनुच्छेद 37 कहता है कि ये तत्व किसी न्यायालय द्वारा प्रवर्तनीय नहीं हैं, फिर भी शासन में मूलभूत हैं और विधि निर्माण में मार्गदर्शक होने चाहिए।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-1",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "What does an isobar on a weather map connect?",
+      "options": [
+        "Places of equal elevation",
+        "Places of equal temperature",
+        "Places of equal atmospheric pressure",
+        "Places of equal rainfall"
+      ],
+      "answer": 2,
+      "explanation": "Isobars join locations with equal atmospheric pressure. Isotherms show temperature and contours show elevation.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-2",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "What causes the Coriolis effect that deflects large-scale atmospheric motion relative to Earth's surface?",
+      "options": [
+        "Variation in ocean salinity",
+        "Earth's rotation",
+        "Earth's revolution alone",
+        "The Moon's phases alone"
+      ],
+      "answer": 1,
+      "explanation": "Earth's rotating frame causes apparent deflection of moving air and water, right in the Northern Hemisphere and left in the Southern.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-3",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Geography",
+      "text": "On a topographic survey the elevations of two points are 360 m and 540 m. Their horizontal distance is 900 m. What is the average gradient as vertical rise to horizontal distance?",
+      "options": [
+        "1:3",
+        "1:9",
+        "1:5",
+        "5:1"
+      ],
+      "answer": 2,
+      "explanation": "The rise is 540−360=180 m. The ratio 180:900 simplifies to 1:5.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-4",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "Which body is responsible for conducting elections to Parliament and state legislatures under Article 324 of the Constitution?",
+      "options": [
+        "Comptroller and Auditor General",
+        "Union Public Service Commission",
+        "Finance Commission",
+        "Election Commission of India"
+      ],
+      "answer": 3,
+      "explanation": "Article 324 vests the superintendence, direction and control of these elections in the Election Commission.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-5",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "Which of these may introduce a Money Bill in the Parliament of India?",
+      "options": [
+        "Lok Sabha only",
+        "Rajya Sabha only",
+        "Either House independently",
+        "A joint sitting as the first stage"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 109, a Money Bill cannot be introduced in the Council of States (Rajya Sabha).",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-6",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Polity",
+      "text": "If a Bill is returned by the President to Parliament for reconsideration under Article 111 and both Houses pass it again, what must the President do?",
+      "options": [
+        "Return it repeatedly without limit",
+        "Give assent to the Bill",
+        "Dissolve Parliament",
+        "Refer it automatically to the Supreme Court"
+      ],
+      "answer": 1,
+      "explanation": "Article 111 says that when a returned Bill is passed again and presented, the President shall not withhold assent. The return power does not apply to Money Bills.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-7",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "Which ancient Indian empire was founded by Chandragupta Maurya?",
+      "options": [
+        "Satavahana Empire",
+        "Gupta Empire",
+        "Maurya Empire",
+        "Kushan Empire"
+      ],
+      "answer": 2,
+      "explanation": "Chandragupta established the Mauryan dynasty in the late fourth century BCE.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-8",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "Which 1916 agreement brought the Indian National Congress and the Muslim League together on a common constitutional scheme?",
+      "options": [
+        "Gandhi-Irwin Pact",
+        "Lucknow Pact",
+        "Poona Pact",
+        "Simla Agreement"
+      ],
+      "answer": 1,
+      "explanation": "The Lucknow Pact was reached in 1916 between the Congress and the Muslim League.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-9",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "History",
+      "text": "Which pair of historical events is arranged in correct chronological order, earlier followed by later?",
+      "options": [
+        "Formation of the Indian National Congress; launch of the Non-Cooperation Movement",
+        "Quit India Movement; Swadeshi Movement after Bengal partition",
+        "Civil Disobedience Movement; formation of the Indian National Congress",
+        "Non-Cooperation Movement; Revolt of 1857"
+      ],
+      "answer": 0,
+      "explanation": "The Indian National Congress was formed in 1885; the Non-Cooperation Movement began in 1920.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-10",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "Which characteristic combination defines a pure public good in economics?",
+      "options": [
+        "Always produced by private companies",
+        "Non-rival and non-excludable",
+        "Only available to one buyer at a time",
+        "Rival and always excludable"
+      ],
+      "answer": 1,
+      "explanation": "A pure public good can be consumed by additional people without reducing others' benefit, and it is difficult to exclude non-payers.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-11",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "If a firm's sales revenue is ₹90,000 and its total cost is ₹72,000, what is its profit margin as a percentage of sales revenue?",
+      "options": [
+        "20%",
+        "25%",
+        "18%",
+        "80%"
+      ],
+      "answer": 0,
+      "explanation": "Profit=90,000−72,000=18,000. Profit margin=18,000/90,000×100=20%.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-12",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Economics",
+      "text": "In a basket with only two products, the base-year expenditure weights are 60% for grain and 40% for fuel. Their prices rise by 10% and 25% respectively, with base quantities unchanged. What is the resulting basket price increase?",
+      "options": [
+        "35%",
+        "14%",
+        "16%",
+        "17.5%"
+      ],
+      "answer": 2,
+      "explanation": "Weighted price increase=0.6×10%+0.4×25%=6%+10%=16%.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-6-13",
+      "subject": "General Awareness",
+      "chapter": "Social studies",
+      "topic": "Neighbouring countries",
+      "text": "Which group of islands forms a neighbouring country of India southwest of Sri Lanka?",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "Maldives",
+        "Laos"
+      ],
+      "answer": 2,
+      "explanation": "The Maldives is an archipelagic country in the Indian Ocean southwest of Sri Lanka and India.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

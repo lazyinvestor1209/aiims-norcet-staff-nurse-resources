@@ -1,0 +1,2087 @@
+[
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-quant-01",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Simple interest",
+      "difficulty": "medium",
+      "text": "At simple interest of 8% per annum, how long does an investment take to earn interest equal to 24% of its principal?",
+      "options": [
+        "2 years",
+        "2.5 years",
+        "3 years",
+        "4 years"
+      ],
+      "answer": 2,
+      "explanation": "Simple interest accrues at 8% of the original principal each year. Divide 24% by 8%.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3743c424",
+      "localization_status": "verified",
+      "text": "8% वार्षिक साधारण ब्याज की दर पर मूलधन के 24% के बराबर ब्याज अर्जित करने में कितना समय लगेगा?",
+      "options": [
+        "2 वर्ष",
+        "2.5 वर्ष",
+        "3 वर्ष",
+        "4 वर्ष"
+      ],
+      "explanation": "प्रत्येक वर्ष मूलधन का 8% साधारण ब्याज मिलता है। 24% को 8% से भाग दें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-quant-02",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "A shirt has a marked price of ₹750. After a discount of 12%, it still earns a profit of ₹60. What was the cost price?",
+      "options": [
+        "₹570",
+        "₹600",
+        "₹630",
+        "₹660"
+      ],
+      "answer": 1,
+      "explanation": "The selling price is 750 × 0.88 = 660. Subtract the profit of 60.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "df050010",
+      "localization_status": "verified",
+      "text": "एक शर्ट का अंकित मूल्य ₹750 है। 12% छूट के बाद भी ₹60 का लाभ होता है। क्रय मूल्य क्या था?",
+      "options": [
+        "₹570",
+        "₹600",
+        "₹630",
+        "₹660"
+      ],
+      "explanation": "विक्रय मूल्य 750 × 0.88 = ₹660 है। इसमें से ₹60 लाभ घटाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-quant-03",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "text": "A mixture contains juice and water in the ratio 5:2. If it contains 15 litres of juice, how much water must be added to make the ratio 3:2?",
+      "options": [
+        "2 L",
+        "3 L",
+        "4 L",
+        "6 L"
+      ],
+      "answer": 2,
+      "explanation": "It starts with 6 L of water. Keeping juice at 15 L requires 10 L of water for 3:2, so add 4 L.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b309efdc",
+      "localization_status": "verified",
+      "text": "एक मिश्रण में रस और पानी का अनुपात 5:2 है। यदि उसमें 15 लीटर रस है, तो अनुपात 3:2 करने के लिए कितना पानी मिलाना होगा?",
+      "options": [
+        "2 L",
+        "3 L",
+        "4 L",
+        "6 L"
+      ],
+      "explanation": "प्रारंभ में 6 L पानी है। रस को 15 L रखकर 3:2 के लिए 10 L पानी चाहिए, इसलिए 4 L पानी मिलाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-quant-04",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "medium",
+      "text": "A rider covers the same distance at 30 km/h outward and 60 km/h on the return. What is the average speed for the whole trip?",
+      "options": [
+        "35 km/h",
+        "40 km/h",
+        "45 km/h",
+        "50 km/h"
+      ],
+      "answer": 1,
+      "explanation": "For leg length d, total time is d/30 + d/60 = d/20 and total distance is 2d.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "935fec11",
+      "localization_status": "verified",
+      "text": "एक सवार जाते समय 30 km/h और लौटते समय 60 km/h की चाल से समान दूरी तय करता है। पूरी यात्रा की औसत चाल क्या है?",
+      "options": [
+        "35 km/h",
+        "40 km/h",
+        "45 km/h",
+        "50 km/h"
+      ],
+      "explanation": "एक तरफ की दूरी d हो तो कुल समय d/30 + d/60 = d/20 और कुल दूरी 2d है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-quant-05",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "text": "A cylinder has radius 4 cm and height 7 cm. What is its curved surface area?",
+      "options": [
+        "28π cm²",
+        "44π cm²",
+        "56π cm²",
+        "112π cm²"
+      ],
+      "answer": 2,
+      "explanation": "Curved area equals circumference times height, 2π × 4 × 7 = 56π cm².",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b8193628",
+      "localization_status": "verified",
+      "text": "एक बेलन की त्रिज्या 4 cm और ऊँचाई 7 cm है। उसका वक्र पृष्ठीय क्षेत्रफल क्या है?",
+      "options": [
+        "28π cm²",
+        "44π cm²",
+        "56π cm²",
+        "112π cm²"
+      ],
+      "explanation": "वक्र क्षेत्रफल = परिधि × ऊँचाई = 2π × 4 × 7 = 56π cm²।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-eng-01",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Choose the verb: “Each of the folders ___ a separate label.”",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "were having"
+      ],
+      "answer": 1,
+      "explanation": "Each is the singular subject. The intervening plural noun folders does not determine agreement.",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-eng-02",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "easy",
+      "text": "Choose the closest meaning of meticulous.",
+      "options": [
+        "Careless",
+        "Hasty",
+        "Very attentive to detail",
+        "Easily persuaded"
+      ],
+      "answer": 2,
+      "explanation": "Meticulous describes unusually careful attention to details.",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-eng-03",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete the sentence: “The committee consists ___ five elected members.”",
+      "options": [
+        "from",
+        "with",
+        "by",
+        "of"
+      ],
+      "answer": 3,
+      "explanation": "Consist of introduces the components of a whole.",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-eng-04",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "easy",
+      "text": "If someone is “on the fence” about a proposal, what does it mean?",
+      "options": [
+        "They are undecided",
+        "They strongly support it",
+        "They drafted it",
+        "They disclosed it early"
+      ],
+      "answer": 0,
+      "explanation": "On the fence means someone has not committed to either side.",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-eng-05",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Choose the verb form: “By next Friday, we ___ the audit.” Choose the future perfect.",
+      "options": [
+        "completed",
+        "will have completed",
+        "had completed",
+        "have completed yesterday"
+      ],
+      "answer": 1,
+      "explanation": "The future perfect describes an action expected to be complete by a specified future point.",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-QUANT-01",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "text": "An arc subtends 132° at the centre of a circle. What angle does the same arc subtend at a point on the remaining circumference?",
+      "options": [
+        "33°",
+        "48°",
+        "66°",
+        "132°"
+      ],
+      "answer": 2,
+      "explanation": "The angle at the circumference is half the central angle subtended by the same arc.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9a2afd70",
+      "localization_status": "verified",
+      "text": "एक चाप वृत्त के केंद्र पर 132° कोण बनाता है। उसी चाप द्वारा शेष परिधि पर स्थित एक बिंदु पर कितना कोण बनेगा?",
+      "options": [
+        "33°",
+        "48°",
+        "66°",
+        "132°"
+      ],
+      "explanation": "एक ही चाप द्वारा परिधि पर बना कोण केंद्र पर बने कोण का आधा होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-QUANT-02",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "text": "The lines y = 2x + 1 and y = 7 − x intersect at which point?",
+      "options": [
+        "(1, 3)",
+        "(2, 5)",
+        "(3, 7)",
+        "(5, 2)"
+      ],
+      "answer": 1,
+      "explanation": "Equate the expressions to obtain 3x = 6. Then x = 2 and y = 5.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f87f17d2",
+      "localization_status": "verified",
+      "text": "रेखाएँ y = 2x + 1 और y = 7 − x किस बिंदु पर प्रतिच्छेद करती हैं?",
+      "options": [
+        "(1, 3)",
+        "(2, 5)",
+        "(3, 7)",
+        "(5, 2)"
+      ],
+      "explanation": "दोनों व्यंजकों को बराबर करने पर 3x = 6। अतः x = 2 और y = 5।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-QUANT-03",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "text": "A cone and a cylinder have equal bases and equal heights. What is the ratio of their volumes, cone to cylinder?",
+      "options": [
+        "1:3",
+        "1:2",
+        "2:3",
+        "3:1"
+      ],
+      "answer": 0,
+      "explanation": "The cone volume is one third of base area times height, while the cylinder uses the full product.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "662d7f5f",
+      "localization_status": "verified",
+      "text": "एक शंकु और एक बेलन के आधारों के क्षेत्रफल तथा उनकी ऊँचाइयाँ बराबर हैं। उनके आयतनों का शंकु से बेलन का अनुपात क्या है?",
+      "options": [
+        "1:3",
+        "1:2",
+        "2:3",
+        "3:1"
+      ],
+      "explanation": "शंकु का आयतन आधार क्षेत्रफल × ऊँचाई का एक-तिहाई है, जबकि बेलन का आयतन पूरा गुणनफल है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-QUANT-04",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "text": "Which fraction lies strictly between 5/8 and 2/3?",
+      "options": [
+        "3/5",
+        "9/14",
+        "7/12",
+        "7/10"
+      ],
+      "answer": 1,
+      "explanation": "9/14 ≈ 0.643, between 0.625 and 0.667. The other options lie outside that interval.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "12ddde00",
+      "localization_status": "verified",
+      "text": "कौन-सी भिन्न 5/8 और 2/3 के बीच है, दोनों सिरों के बराबर नहीं?",
+      "options": [
+        "3/5",
+        "9/14",
+        "7/12",
+        "7/10"
+      ],
+      "explanation": "9/14 ≈ 0.643 है, जो 0.625 और 0.667 के बीच है। बाकी विकल्प इस अंतराल से बाहर हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-QUANT-05",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "text": "A trader pays ₹1,400 for 20 lamps and ₹100 for transport. What is the profit percentage if every lamp sells for ₹90?",
+      "options": [
+        "15%",
+        "25%",
+        "30%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "Total cost is ₹1,500 and revenue ₹1,800. The ₹300 profit is 20% of total cost.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c66fa800",
+      "localization_status": "verified",
+      "text": "एक व्यापारी 20 लैंप के लिए ₹1,400 और परिवहन के लिए ₹100 देता है। यदि हर लैंप ₹90 में बेचा जाए, तो लाभ प्रतिशत क्या है?",
+      "options": [
+        "15%",
+        "25%",
+        "30%",
+        "20%"
+      ],
+      "explanation": "कुल लागत ₹1,500 और कुल बिक्री ₹1,800 है। ₹300 का लाभ कुल लागत का 20% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-REASON-01",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "text": "A code writes the last letter of a word first, then writes the remaining letters in their original order. How does it encode MANGO?",
+      "options": [
+        "OGNAM",
+        "OMANG",
+        "OMAGN",
+        "MOGAN"
+      ],
+      "answer": 1,
+      "explanation": "Move O to the beginning and retain MANG in order.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6db55b88",
+      "localization_status": "verified",
+      "text": "एक कूट पहले शब्द का अंतिम अक्षर लिखता है, फिर शेष अक्षर अपने मूल क्रम में लिखता है। MANGO का कूट क्या होगा?",
+      "options": [
+        "OGNAM",
+        "OMANG",
+        "OMAGN",
+        "MOGAN"
+      ],
+      "explanation": "O को शुरुआत में ले जाएँ और MANG का क्रम बनाए रखें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-REASON-02",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "text": "Priya and Mohan are siblings. Priya’s son is Anuj and Mohan’s daughter is Gita. How many generations separate Gita from Anuj’s mother?",
+      "options": [
+        "Zero",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 3,
+      "explanation": "Gita is in the children’s generation and Priya in the parents’ generation.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9610dd13",
+      "localization_status": "verified",
+      "text": "प्रिया और मोहन भाई-बहन हैं। प्रिया का बेटा अनुज है और मोहन की बेटी गीता है। गीता और अनुज की माँ के बीच कितनी पीढ़ियों का अंतर है?",
+      "options": [
+        "शून्य",
+        "दो",
+        "तीन",
+        "एक"
+      ],
+      "explanation": "गीता बच्चों की पीढ़ी में और प्रिया माता-पिता की पीढ़ी में है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-REASON-03",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "text": "Find the missing term: 2, 6, 12, 20, __, 42.",
+      "options": [
+        "24",
+        "26",
+        "28",
+        "30"
+      ],
+      "answer": 3,
+      "explanation": "These are consecutive products n(n + 1), starting at n = 1. The fifth term is 5 × 6 = 30.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "92db3995",
+      "localization_status": "verified",
+      "text": "लुप्त पद ज्ञात कीजिए: 2, 6, 12, 20, __, 42।",
+      "options": [
+        "24",
+        "26",
+        "28",
+        "30"
+      ],
+      "explanation": "ये n(n + 1) के क्रमागत गुणनफल हैं, जहाँ n = 1 से शुरू होता है। पाँचवाँ पद 5 × 6 = 30 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-REASON-04",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "text": "Select the pair with the same relationship as “chapter : book”.",
+      "options": [
+        "Author : novel",
+        "Stanza : poem",
+        "Ingredient : recipe",
+        "Painter : portrait"
+      ],
+      "answer": 1,
+      "explanation": "A chapter is a structural part of a book, just as a stanza is a structural part of a poem.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d8dbc016",
+      "localization_status": "verified",
+      "text": "वह युग्म चुनिए जिसका संबंध “अध्याय : पुस्तक” जैसा है।",
+      "options": [
+        "लेखक : उपन्यास",
+        "पद्यांश : कविता",
+        "सामग्री : पाक-विधि",
+        "चित्रकार : चित्र"
+      ],
+      "explanation": "अध्याय पुस्तक का संरचनात्मक भाग है, उसी तरह पद्यांश कविता का संरचनात्मक भाग है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-REASON-05",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "text": "On a map, the station is due south of the market, and the park is due east of the market. Where is the station relative to the park?",
+      "options": [
+        "Northwest",
+        "Northeast",
+        "Southwest",
+        "Southeast"
+      ],
+      "answer": 2,
+      "explanation": "The station lies west of the park and south of the market and park.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "69d9e25d",
+      "localization_status": "verified",
+      "text": "मानचित्र पर स्टेशन बाजार के ठीक दक्षिण में और पार्क बाजार के ठीक पूर्व में है। पार्क के सापेक्ष स्टेशन कहाँ है?",
+      "options": [
+        "उत्तर-पश्चिम",
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम",
+        "दक्षिण-पूर्व"
+      ],
+      "explanation": "स्टेशन पार्क के पश्चिम में तथा बाजार और पार्क के दक्षिण में है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-ENG-01",
+      "subject": "English",
+      "topic": "Prepositions",
+      "text": "Fill in the blank: “The two teams agreed ___ a deadline after some discussion.”",
+      "options": [
+        "with",
+        "on",
+        "by",
+        "into"
+      ],
+      "answer": 1,
+      "explanation": "Agree on something means reach a shared decision about it.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-ENG-02",
+      "subject": "English",
+      "topic": "Articles",
+      "text": "Complete the sentence: “___ moon rose above the foothills just after sunset.”",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "Any"
+      ],
+      "answer": 2,
+      "explanation": "Here moon refers to Earth’s familiar natural satellite, which takes the definite article.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-ENG-03",
+      "subject": "English",
+      "topic": "Tenses",
+      "text": "Choose the verb that describes an activity in progress now: “Please be quiet. Mira ___ an interview.”",
+      "options": [
+        "is recording",
+        "recorded",
+        "records",
+        "will record"
+      ],
+      "answer": 0,
+      "explanation": "The present continuous describes the recording happening at the time of speaking.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-ENG-04",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "text": "Choose the correct verb: “The two runners and their coach ___ ready.”",
+      "options": [
+        "is",
+        "was",
+        "has been",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "The subjects joined by and form a plural subject and require are.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-ENG-05",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "text": "What is a short account of a book, film or play called?",
+      "options": [
+        "Appendix",
+        "Epilogue",
+        "Synopsis",
+        "Index"
+      ],
+      "answer": 2,
+      "explanation": "A synopsis briefly outlines the main content or plot.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-GA-01",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "text": "What type of bond forms when two chlorine atoms share a pair of electrons in Cl₂?",
+      "options": [
+        "Ionic",
+        "Metallic",
+        "Hydrogen bond",
+        "Covalent"
+      ],
+      "answer": 3,
+      "explanation": "A shared electron pair forms a covalent bond.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7ad30e30",
+      "localization_status": "verified",
+      "text": "Cl₂ में दो क्लोरीन परमाणु एक इलेक्ट्रॉन युग्म साझा करते हैं तो किस प्रकार का बंध बनता है?",
+      "options": [
+        "आयनिक",
+        "धात्विक",
+        "हाइड्रोजन बंध",
+        "सहसंयोजक"
+      ],
+      "explanation": "साझा इलेक्ट्रॉन युग्म सहसंयोजक बंध बनाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-GA-02",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "text": "Which blood component forms the initial plug at a cut in a small blood vessel?",
+      "options": [
+        "Red blood cells",
+        "Plasma water",
+        "Platelets",
+        "Lymphocytes"
+      ],
+      "answer": 2,
+      "explanation": "Platelets adhere and aggregate at the injury site to form the initial plug.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e8dc9700",
+      "localization_status": "verified",
+      "text": "छोटी रक्त वाहिका में कट लगने पर कौन-सा रक्त घटक प्रारंभिक अवरोध बनाता है?",
+      "options": [
+        "लाल रक्त कोशिकाएँ",
+        "प्लाज्मा का जल",
+        "प्लेटलेट्स",
+        "लिम्फोसाइट्स"
+      ],
+      "explanation": "प्लेटलेट्स चोट के स्थल पर चिपककर एकत्र होती हैं और प्रारंभिक अवरोध बनाती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-GA-03",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "text": "Which range lies along the western edge of the Deccan Plateau?",
+      "options": [
+        "Western Ghats",
+        "Aravalli Range",
+        "Eastern Ghats",
+        "Shivalik Range"
+      ],
+      "answer": 0,
+      "explanation": "The Western Ghats form the plateau’s western escarpment.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "74a90b31",
+      "localization_status": "verified",
+      "text": "दक्कन के पठार के पश्चिमी किनारे के साथ कौन-सी पर्वत शृंखला है?",
+      "options": [
+        "पश्चिमी घाट",
+        "अरावली शृंखला",
+        "पूर्वी घाट",
+        "शिवालिक शृंखला"
+      ],
+      "explanation": "पश्चिमी घाट पठार की पश्चिमी खड़ी ढाल बनाते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-GA-04",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "text": "Under which article may the President promulgate an ordinance when Lok Sabha is in session but Rajya Sabha is in recess and immediate action is necessary?",
+      "options": [
+        "Article 72",
+        "Article 280",
+        "Article 356",
+        "Article 123"
+      ],
+      "answer": 3,
+      "explanation": "Article 123 provides this power when Parliament is outside a simultaneous session and immediate action is necessary.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "27f83b71",
+      "localization_status": "verified",
+      "text": "जब लोकसभा का सत्र चल रहा हो लेकिन राज्यसभा का सत्र न चल रहा हो और तत्काल कार्रवाई आवश्यक हो, तो राष्ट्रपति किस अनुच्छेद के तहत अध्यादेश जारी कर सकते हैं?",
+      "options": [
+        "अनुच्छेद 72",
+        "अनुच्छेद 280",
+        "अनुच्छेद 356",
+        "अनुच्छेद 123"
+      ],
+      "explanation": "अनुच्छेद 123 के तहत जब संसद के दोनों सदन एक साथ सत्र में न हों और तत्काल कार्रवाई आवश्यक हो, तो यह शक्ति उपलब्ध होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MA-GA-05",
+      "subject": "General Awareness",
+      "topic": "History",
+      "text": "Which treaty, signed in 1765, is associated with the East India Company obtaining the Diwani of Bengal, Bihar and Orissa?",
+      "options": [
+        "Treaty of Salbai",
+        "Treaty of Allahabad",
+        "Treaty of Bassein",
+        "Treaty of Seringapatam"
+      ],
+      "answer": 1,
+      "explanation": "The 1765 Allahabad settlement with Shah Alam II granted the Company the Diwani rights.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b1d18dc4",
+      "localization_status": "verified",
+      "text": "1765 में हस्ताक्षरित कौन-सी संधि ईस्ट इंडिया कंपनी को बंगाल, बिहार और उड़ीसा की दीवानी प्राप्त होने से संबंधित है?",
+      "options": [
+        "सालबाई की संधि",
+        "इलाहाबाद की संधि",
+        "बसीन की संधि",
+        "श्रीरंगपट्टनम की संधि"
+      ],
+      "explanation": "शाह आलम द्वितीय के साथ 1765 के इलाहाबाद समझौते से कंपनी को दीवानी अधिकार मिले।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-3",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-QUANT-06",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "text": "At A in triangle ABC, the exterior angle formed by extending BA beyond A is 126°. If angle B is 51°, find angle C.",
+      "options": [
+        "54°",
+        "65°",
+        "75°",
+        "71°"
+      ],
+      "answer": 2,
+      "explanation": "The exterior angle equals the sum of the two remote interior angles, so C = 126° − 51°.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2434d78b",
+      "localization_status": "verified",
+      "text": "त्रिभुज ABC में BA को A से आगे बढ़ाने पर A पर बना बाह्य कोण 126° है। यदि कोण B = 51° है, तो कोण C ज्ञात कीजिए।",
+      "options": [
+        "54°",
+        "65°",
+        "75°",
+        "71°"
+      ],
+      "explanation": "बाह्य कोण दोनों दूरस्थ अंतःकोणों के योग के बराबर है, इसलिए C = 126° − 51°।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-QUANT-07",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "text": "Evaluate sin 30° × cos 60° + cos 30° × sin 60°.",
+      "options": [
+        "1/2",
+        "1",
+        "√3/2",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "The products are 1/4 and 3/4, which sum to 1.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1c1b38ec",
+      "localization_status": "verified",
+      "text": "sin 30° × cos 60° + cos 30° × sin 60° का मान ज्ञात कीजिए।",
+      "options": [
+        "1/2",
+        "1",
+        "√3/2",
+        "3/4"
+      ],
+      "explanation": "दोनों गुणनफल 1/4 और 3/4 हैं, जिनका योग 1 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-QUANT-08",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "text": "A bar chart shows exports of 40, 55 and 65 tonnes in April, May and June. By how many tonnes do May and June combined exceed twice April’s exports?",
+      "options": [
+        "25",
+        "65",
+        "40",
+        "80"
+      ],
+      "answer": 2,
+      "explanation": "May and June total 120 tonnes. Twice April is 80 tonnes, leaving 40 tonnes.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c9198404",
+      "localization_status": "verified",
+      "text": "एक दंड आलेख में अप्रैल, मई और जून के निर्यात क्रमशः 40, 55 और 65 टन हैं। मई और जून का संयुक्त निर्यात अप्रैल के दोगुने निर्यात से कितने टन अधिक है?",
+      "options": [
+        "25",
+        "65",
+        "40",
+        "80"
+      ],
+      "explanation": "मई और जून का कुल 120 टन है। अप्रैल का दोगुना 80 टन है। अंतर 40 टन है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-QUANT-09",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "text": "A tap fills a tank in 6 hours. An outlet empties the full tank in 9 hours. How long does filling take with both open?",
+      "options": [
+        "18 h",
+        "3 h",
+        "15 h",
+        "54 h"
+      ],
+      "answer": 0,
+      "explanation": "Net filling rate is 1/6 − 1/9 = 1/18 tank per hour.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "130bb611",
+      "localization_status": "verified",
+      "text": "एक नल टंकी को 6 घंटे में भरता है। एक निकास पूरी टंकी को 9 घंटे में खाली करता है। दोनों खुले हों तो भरने में कितना समय लगेगा?",
+      "options": [
+        "18 h",
+        "3 h",
+        "15 h",
+        "54 h"
+      ],
+      "explanation": "भरने की शुद्ध दर 1/6 − 1/9 = 1/18 टंकी प्रति घंटा है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-QUANT-10",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "text": "A map scale is 1:50,000. Two villages are 7.2 cm apart on the map. How far apart are they in reality?",
+      "options": [
+        "0.36 km",
+        "1.44 km",
+        "36 km",
+        "3.6 km"
+      ],
+      "answer": 3,
+      "explanation": "Multiply 7.2 cm by 50,000 and convert 360,000 cm to 3.6 km.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f13b3f35",
+      "localization_status": "verified",
+      "text": "मानचित्र का मापक 1:50,000 है। मानचित्र पर दो गाँवों के बीच 7.2 cm की दूरी है। वास्तविक दूरी कितनी है?",
+      "options": [
+        "0.36 km",
+        "1.44 km",
+        "36 km",
+        "3.6 km"
+      ],
+      "explanation": "7.2 cm को 50,000 से गुणा करें और 360,000 cm को 3.6 km में बदलें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-REASON-06",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "text": "All lanterns are devices. No device is edible. What necessarily follows?",
+      "options": [
+        "No lantern is edible",
+        "Some lanterns are edible",
+        "Every device is a lantern",
+        "All edible things are lanterns"
+      ],
+      "answer": 0,
+      "explanation": "Lanterns are within a category disjoint from edible things.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1480e0ac",
+      "localization_status": "verified",
+      "text": "सभी लालटेन उपकरण हैं। कोई उपकरण खाने योग्य नहीं है। कौन-सा निष्कर्ष अनिवार्य रूप से निकलता है?",
+      "options": [
+        "कोई लालटेन खाने योग्य नहीं है",
+        "कुछ लालटेन खाने योग्य हैं",
+        "हर उपकरण लालटेन है",
+        "सभी खाने योग्य वस्तुएँ लालटेन हैं"
+      ],
+      "explanation": "लालटेन ऐसे उपकरणों की श्रेणी में आती हैं जिसका खाने योग्य वस्तुओं से कोई साझा सदस्य नहीं है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-REASON-07",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "text": "Which month differs in number of days from the other three?",
+      "options": [
+        "March",
+        "May",
+        "July",
+        "April"
+      ],
+      "answer": 3,
+      "explanation": "April has 30 days. March, May and July have 31 each.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "261c7307",
+      "localization_status": "verified",
+      "text": "किस महीने में बाकी तीन महीनों से अलग संख्या में दिन होते हैं?",
+      "options": [
+        "मार्च",
+        "मई",
+        "जुलाई",
+        "अप्रैल"
+      ],
+      "explanation": "अप्रैल में 30 दिन होते हैं। मार्च, मई और जुलाई में 31-31 दिन होते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-REASON-08",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "text": "A 3 × 3 × 3 cube is painted on all outer faces and cut into unit cubes. How many unit cubes have exactly two painted faces?",
+      "options": [
+        "8",
+        "6",
+        "12",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Each of the 12 edges has one non-corner unit cube, with two painted faces.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3f215040",
+      "localization_status": "verified",
+      "text": "3 × 3 × 3 के घन के सभी बाहरी फलकों को रंगकर उसे इकाई घनों में काटा जाता है। कितने इकाई घनों के ठीक दो फलक रंगे होंगे?",
+      "options": [
+        "8",
+        "6",
+        "12",
+        "24"
+      ],
+      "explanation": "12 किनारों में से हर एक पर कोनों को छोड़कर एक इकाई घन है जिसके दो फलक रंगे हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-REASON-09",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "text": "An unfolded paper cube net has four squares in a straight row labelled A, B, C, D. E is above B and F below B. Which face is opposite A?",
+      "options": [
+        "C",
+        "B",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "explanation": "The four row squares wrap around the cube in cyclic order; A is opposite C.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f5709d1a",
+      "localization_status": "verified",
+      "text": "कागज के एक खुले घन-जाल में चार वर्ग A, B, C, D एक सीधी पंक्ति में हैं। E, B के ऊपर और F, B के नीचे है। A के विपरीत कौन-सा फलक है?",
+      "options": [
+        "C",
+        "B",
+        "D",
+        "E"
+      ],
+      "explanation": "चारों पंक्ति-वर्ग घन के चारों ओर क्रम से लिपटते हैं। A के विपरीत C है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-REASON-10",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "text": "Successive outlines have 3, 4, 6, 9 and 13 sides. If increases grow by one side each step, how many sides come next?",
+      "options": [
+        "14",
+        "16",
+        "17",
+        "18"
+      ],
+      "answer": 3,
+      "explanation": "The increases are 1, 2, 3 and 4. The next increase is 5.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ea5c1886",
+      "localization_status": "verified",
+      "text": "क्रमागत आकृतियों की भुजाओं की संख्या 3, 4, 6, 9 और 13 है। यदि प्रत्येक चरण में वृद्धि एक भुजा बढ़ती है, तो अगली आकृति की कितनी भुजाएँ होंगी?",
+      "options": [
+        "14",
+        "16",
+        "17",
+        "18"
+      ],
+      "explanation": "वृद्धि क्रमशः 1, 2, 3 और 4 है। अगली वृद्धि 5 होगी।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-ENG-06",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "text": "Read: “To protect nesting birds, the park moved dawn tours to the eastern path. The western path remained open after noon.” Which plan fits this arrangement?",
+      "options": [
+        "Take a dawn tour on the eastern path",
+        "Take a dawn tour on the western path",
+        "Visit the western path only at dawn",
+        "Close the eastern path after noon"
+      ],
+      "answer": 0,
+      "explanation": "The passage explicitly says dawn tours moved to the eastern path.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-ENG-07",
+      "subject": "English",
+      "topic": "Cloze test",
+      "text": "Choose the best pair: “The figures were checked twice ___ the report was sent, ___ the team wanted to catch any errors.”",
+      "options": [
+        "after / unless",
+        "until / although",
+        "while / despite",
+        "before / because"
+      ],
+      "answer": 3,
+      "explanation": "Before gives the intended sequence and because explains the repeated checks.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-ENG-08",
+      "subject": "English",
+      "topic": "Error detection",
+      "text": "Which segment contains an error in “The bus / arrived / more earlier / than expected”?",
+      "options": [
+        "The bus",
+        "more earlier",
+        "arrived",
+        "than expected"
+      ],
+      "answer": 1,
+      "explanation": "Earlier already marks the comparative. Remove more.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-ENG-09",
+      "subject": "English",
+      "topic": "Spelling",
+      "text": "Choose the correct spelling to complete this sentence: Access to the archive is a ___ reserved for registered researchers.",
+      "options": [
+        "Priviledge",
+        "Privilege",
+        "Privelege",
+        "Privilage"
+      ],
+      "answer": 1,
+      "explanation": "The standard spelling is p-r-i-v-i-l-e-g-e.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-ENG-10",
+      "subject": "English",
+      "topic": "Sentence order",
+      "text": "Put these parts in order. P: until the last bus arrived. Q: under the shelter. R: waited patiently. S: The passengers.",
+      "options": [
+        "P-S-Q-R",
+        "Q-S-P-R",
+        "R-P-S-Q",
+        "S-R-Q-P"
+      ],
+      "answer": 3,
+      "explanation": "The subject comes first, then the verb phrase, place and time clause.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-GA-06",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "text": "Which change shifts the supply curve for wheat to the right if all other factors remain constant?",
+      "options": [
+        "A higher price of fertiliser",
+        "A cheaper production method",
+        "A lower-yield seed",
+        "A harvest lost to drought"
+      ],
+      "answer": 1,
+      "explanation": "Lower production cost makes it profitable to supply more at each given price.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e8190b64",
+      "localization_status": "verified",
+      "text": "अन्य सभी कारकों के स्थिर रहने पर कौन-सा परिवर्तन गेहूँ के आपूर्ति वक्र को दाईं ओर खिसकाता है?",
+      "options": [
+        "उर्वरक की अधिक कीमत",
+        "सस्ती उत्पादन विधि",
+        "कम उपज वाला बीज",
+        "सूखे से फसल का नष्ट होना"
+      ],
+      "explanation": "उत्पादन लागत कम होने पर हर दी गई कीमत पर अधिक आपूर्ति करना लाभदायक हो जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-GA-07",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "text": "Which colour of visible light has the longest wavelength in vacuum?",
+      "options": [
+        "Green",
+        "Blue",
+        "Violet",
+        "Red"
+      ],
+      "answer": 3,
+      "explanation": "Red lies at the long-wavelength end of the visible spectrum.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "407b0074",
+      "localization_status": "verified",
+      "text": "निर्वात में दृश्य प्रकाश के किस रंग की तरंगदैर्ध्य सबसे लंबी होती है?",
+      "options": [
+        "हरा",
+        "नीला",
+        "बैंगनी",
+        "लाल"
+      ],
+      "explanation": "लाल रंग दृश्य स्पेक्ट्रम के लंबी तरंगदैर्ध्य वाले सिरे पर होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-GA-08",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "text": "Which cellular structure is directly responsible for translating mRNA into protein?",
+      "options": [
+        "Ribosome",
+        "Lysosome",
+        "Golgi apparatus",
+        "Centrosome"
+      ],
+      "answer": 0,
+      "explanation": "Ribosomes read mRNA codons and join amino acids into a polypeptide.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9156fce7",
+      "localization_status": "verified",
+      "text": "कौन-सी कोशिकीय संरचना mRNA का प्रोटीन में अनुवाद करने के लिए सीधे जिम्मेदार है?",
+      "options": [
+        "राइबोसोम",
+        "लाइसोसोम",
+        "गॉल्जी उपकरण",
+        "सेंट्रोसोम"
+      ],
+      "explanation": "राइबोसोम mRNA के कोडॉन पढ़ते हैं और अमीनो अम्लों को पॉलीपेप्टाइड में जोड़ते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-GA-09",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "text": "Which observation indicates a chemical change?",
+      "options": [
+        "Ice melting",
+        "Water boiling",
+        "Iron rusting",
+        "Sugar dissolving in water"
+      ],
+      "answer": 2,
+      "explanation": "Rusting produces iron oxides and related compounds, changing the substance’s composition.",
+      "difficulty": "easy",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ca3d9a0b",
+      "localization_status": "verified",
+      "text": "कौन-सा अवलोकन रासायनिक परिवर्तन दर्शाता है?",
+      "options": [
+        "बर्फ का पिघलना",
+        "पानी का उबलना",
+        "लोहे में जंग लगना",
+        "पानी में चीनी का घुलना"
+      ],
+      "explanation": "जंग लगने से लौह ऑक्साइड और संबंधित यौगिक बनते हैं, जिससे पदार्थ की संरचना बदल जाती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-MB-GA-10",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "text": "Which process explains why air rising over a mountain slope can produce rain on the windward side?",
+      "options": [
+        "Tidal mixing",
+        "Supplementary heating by the mountain",
+        "Warming during ascent",
+        "Expansion and cooling during ascent"
+      ],
+      "answer": 3,
+      "explanation": "Rising air expands in lower pressure, cools and may reach saturation, allowing condensation.",
+      "difficulty": "medium",
+      "kind": "original",
+      "examId": "cgl",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "371db06",
+      "localization_status": "verified",
+      "text": "कौन-सी प्रक्रिया समझाती है कि पर्वत की ढाल पर ऊपर उठती हवा पवनाभिमुख ओर वर्षा क्यों कर सकती है?",
+      "options": [
+        "ज्वारीय मिश्रण",
+        "पर्वत द्वारा अतिरिक्त ताप देना",
+        "ऊपर उठते समय गर्म होना",
+        "ऊपर उठते समय प्रसार और ठंडा होना"
+      ],
+      "explanation": "ऊपर उठती हवा कम दाब में फैलती है, ठंडी होती है और संतृप्त होकर संघनित हो सकती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-4",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

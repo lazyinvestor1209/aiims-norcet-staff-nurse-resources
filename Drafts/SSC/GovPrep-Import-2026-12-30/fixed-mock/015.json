@@ -1,0 +1,2092 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B4-M-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "A reservoir is 35% full. After adding 780 litres, it is 61% full. What is its capacity?",
+      "options": [
+        "2,800 L",
+        "3,000 L",
+        "3,200 L",
+        "3,600 L"
+      ],
+      "answer": 1,
+      "explanation": "The added 780 litres represent 26 percentage points; capacity is 780/0.26=3,000 litres.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "acad183",
+      "localization_status": "verified",
+      "text": "एक जलाशय 35% भरा है। 780 लीटर पानी डालने पर वह 61% भर जाता है। उसकी क्षमता क्या है?",
+      "options": [
+        "2,800 L",
+        "3,000 L",
+        "3,200 L",
+        "3,600 L"
+      ],
+      "explanation": "जोड़े गए 780 लीटर 26 प्रतिशत बिंदु के बराबर हैं। क्षमता=780/0.26=3,000 लीटर।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "Six identical machines produce 240 parts in 5 hours. How many parts will four such machines produce in 9 hours?",
+      "options": [
+        "216",
+        "270",
+        "288",
+        "360"
+      ],
+      "answer": 2,
+      "explanation": "One machine-hour produces 240/(6×5)=8 parts. Four machines for nine hours produce 288.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8313a541",
+      "localization_status": "verified",
+      "text": "छह समान मशीनें 5 घंटों में 240 पुर्जे बनाती हैं। चार ऐसी मशीनें 9 घंटों में कितने पुर्जे बनाएँगी?",
+      "options": [
+        "216",
+        "270",
+        "288",
+        "360"
+      ],
+      "explanation": "एक मशीन-घंटे में 240/(6×5)=8 पुर्जे बनते हैं। चार मशीनें नौ घंटों में 288 बनाएँगी।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A shop sold 80, 120 and 100 units in three months. Returns were 5%, 10% and 8% respectively. How many units were retained by customers?",
+      "options": [
+        "276",
+        "280",
+        "284",
+        "288"
+      ],
+      "answer": 0,
+      "explanation": "Returns were 4, 12 and 8 units, totalling 24; 300−24=276.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "93093bef",
+      "localization_status": "verified",
+      "text": "एक दुकान ने तीन महीनों में क्रमशः 80, 120 और 100 इकाइयाँ बेचीं। वापसी क्रमशः 5%, 10% और 8% थी। ग्राहकों ने कुल कितनी इकाइयाँ अपने पास रखीं?",
+      "options": [
+        "276",
+        "280",
+        "284",
+        "288"
+      ],
+      "explanation": "वापस की गई इकाइयाँ क्रमशः 4, 12 और 8 हैं, कुल 24। अतः 300−24=276।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "For an acute angle θ, if tan θ=1/√3, what is the value of 2 sin θ?",
+      "options": [
+        "√3",
+        "1/2",
+        "√2",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "θ=30°, so 2 sin 30°=1.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3211f929",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए यदि tan θ=1/√3 है, तो 2 sin θ का मान क्या है?",
+      "options": [
+        "√3",
+        "1/2",
+        "√2",
+        "1"
+      ],
+      "explanation": "θ=30°, इसलिए 2 sin 30°=1।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "A regular polygon has each exterior angle equal to 24°. How many sides does it have?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "The exterior angles sum to 360°. Divide by 24 to obtain 15.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "de2c8ec4",
+      "localization_status": "verified",
+      "text": "एक सम बहुभुज का हर बाह्य कोण 24° है। उसकी कितनी भुजाएँ हैं?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "24"
+      ],
+      "explanation": "बाह्य कोणों का योग 360° है। 24 से भाग देने पर 15 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "Of 50 candidates, 32 chose typing, 26 chose shorthand and 12 chose neither. How many chose both?",
+      "options": [
+        "12",
+        "20",
+        "18",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "The union is 50−12=38; intersection = 32+26−38=20.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c68bdbd4",
+      "localization_status": "verified",
+      "text": "50 अभ्यर्थियों में 32 ने टंकण, 26 ने आशुलिपि और 12 ने दोनों में से कोई भी नहीं चुना। कितनों ने दोनों चुने?",
+      "options": [
+        "12",
+        "20",
+        "18",
+        "24"
+      ],
+      "explanation": "संघ में 50−12=38 अभ्यर्थी हैं। प्रतिच्छेद=32+26−38=20।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "Five runners finish with no ties. K finishes before L and M. N finishes after M but before P. L finishes after P. Who finishes third?",
+      "options": [
+        "N",
+        "M",
+        "P",
+        "K"
+      ],
+      "answer": 0,
+      "explanation": "The order is K, M, N, P, L.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9c786ea",
+      "localization_status": "verified",
+      "text": "पाँच धावक दौड़ पूरी करते हैं और किसी के स्थान बराबर नहीं हैं। K, L और M से पहले आता है। N, M के बाद लेकिन P से पहले आता है। L, P के बाद आता है। तीसरे स्थान पर कौन है?",
+      "options": [
+        "N",
+        "M",
+        "P",
+        "K"
+      ],
+      "explanation": "क्रम K, M, N, P, L है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "Place exactly one pair of brackets in 18 − 6 ÷ 3 + 2 to obtain 6. Which expression works?",
+      "options": [
+        "18 − (6 ÷ 3) + 2",
+        "(18 − 6) ÷ (3 + 2)",
+        "18 − 6 ÷ (3 + 2)",
+        "(18 − 6) ÷ 3 + 2"
+      ],
+      "answer": 3,
+      "explanation": "(18−6)/3+2=12/3+2=6; the second option also uses two pairs, not one.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1a2bcab8",
+      "localization_status": "verified",
+      "text": "18 − 6 ÷ 3 + 2 में ठीक एक जोड़ी कोष्ठक लगाकर 6 प्राप्त कीजिए। कौन-सा व्यंजक सही है?",
+      "options": [
+        "18 − (6 ÷ 3) + 2",
+        "(18 − 6) ÷ (3 + 2)",
+        "18 − 6 ÷ (3 + 2)",
+        "(18 − 6) ÷ 3 + 2"
+      ],
+      "explanation": "(18−6)/3+2=12/3+2=6। दूसरे विकल्प में एक के बजाय दो जोड़ी कोष्ठक भी हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "A point lies at coordinates (−3, 4) on a grid. Its mirror image is taken across the horizontal x-axis. What are the reflected coordinates?",
+      "options": [
+        "(3, 4)",
+        "(−3, −4)",
+        "(3, −4)",
+        "(4, −3)"
+      ],
+      "answer": 1,
+      "explanation": "Reflection across the x-axis preserves x and reverses the sign of y.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6c861a97",
+      "localization_status": "verified",
+      "text": "ग्रिड पर एक बिंदु के निर्देशांक (−3, 4) हैं। क्षैतिज x-अक्ष के सापेक्ष उसका दर्पण प्रतिबिंब लिया जाता है। प्रतिबिंब के निर्देशांक क्या हैं?",
+      "options": [
+        "(3, 4)",
+        "(−3, −4)",
+        "(3, −4)",
+        "(4, −3)"
+      ],
+      "explanation": "x-अक्ष में परावर्तन करने पर x अपरिवर्तित रहता है और y का चिह्न उलट जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "medium",
+      "text": "Which pair of words is made from exactly the same letters, including repeated letters?",
+      "options": [
+        "LISTEN and SILENT",
+        "STONE and NOTESY",
+        "ALTER and ALERTS",
+        "EAST and SEATS"
+      ],
+      "answer": 0,
+      "explanation": "LISTEN and SILENT each contain E, I, L, N, S and T once.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a3ec4901",
+      "localization_status": "verified",
+      "text": "किस शब्द-युग्म में दोहराए गए अक्षरों सहित ठीक समान अक्षर हैं?",
+      "options": [
+        "LISTEN and SILENT",
+        "STONE and NOTESY",
+        "ALTER and ALERTS",
+        "EAST and SEATS"
+      ],
+      "explanation": "LISTEN और SILENT दोनों में E, I, L, N, S और T एक-एक बार आते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Replace the bracketed words: “I look forward to [meet you] next week.”",
+      "options": [
+        "have met you",
+        "be meeting you",
+        "meeting you",
+        "met you"
+      ],
+      "answer": 2,
+      "explanation": "In look forward to, to is a preposition followed by a gerund: meeting.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Choose the reported speech: The teacher said, “The earth revolves around the sun.”",
+      "options": [
+        "The teacher said that the earth revolves around the sun.",
+        "The teacher said that the earth will revolve around the sun yesterday.",
+        "The teacher said the sun revolves around the earth.",
+        "The teacher asked whether the earth revolves around the sun."
+      ],
+      "answer": 0,
+      "explanation": "A universal scientific fact can retain the present tense in reported speech; this was a statement, not a question.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "text": "Choose the antonym of reluctant.",
+      "options": [
+        "Willing",
+        "Hesitant",
+        "Uncertain",
+        "Resistant"
+      ],
+      "answer": 0,
+      "explanation": "Reluctant means unwilling; willing is its opposite.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the passive form of “The workers are painting the hall.”",
+      "options": [
+        "The hall painted the workers.",
+        "The hall is being painted by the workers.",
+        "The hall has painted the workers.",
+        "The hall was painted by the workers."
+      ],
+      "answer": 1,
+      "explanation": "Present continuous passive uses is/are + being + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “The museum moved its fragile manuscripts into a room with stable humidity. Visitors were given digital copies instead.” What was the likely reason for the move?",
+      "options": [
+        "To increase paper production",
+        "To replace the museum staff",
+        "To protect the original manuscripts",
+        "To sell the manuscripts"
+      ],
+      "answer": 2,
+      "explanation": "Stable humidity helps preserve fragile originals while copies maintain visitor access.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "easy",
+      "text": "Which type of simple machine is a conventional fixed pulley?",
+      "options": [
+        "A wedge",
+        "A screw",
+        "An inclined plane",
+        "A wheel with a rope"
+      ],
+      "answer": 3,
+      "explanation": "A fixed pulley is a grooved wheel carrying a rope; it changes the direction of applied force.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "47eec356",
+      "localization_status": "verified",
+      "text": "परंपरागत स्थिर चरखी किस प्रकार की सरल मशीन है?",
+      "options": [
+        "पच्चर",
+        "पेंच",
+        "आनत तल",
+        "रस्सी लगा पहिया"
+      ],
+      "explanation": "स्थिर चरखी एक खाँचेदार पहिया है जिस पर रस्सी होती है। यह लगाए गए बल की दिशा बदलती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "When a price ceiling is set below the competitive equilibrium price and is enforced, what typically results?",
+      "options": [
+        "Excess demand",
+        "Excess supply",
+        "No demand",
+        "An automatic rise in supply"
+      ],
+      "answer": 0,
+      "explanation": "At a binding ceiling, quantity demanded exceeds quantity supplied under ordinary demand and supply curves.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a5e12d5f",
+      "localization_status": "verified",
+      "text": "जब मूल्य की अधिकतम सीमा प्रतिस्पर्धी संतुलन मूल्य से कम निर्धारित की जाती है और लागू की जाती है, तो सामान्यतः क्या परिणाम होता है?",
+      "options": [
+        "अतिरिक्त माँग",
+        "अतिरिक्त आपूर्ति",
+        "कोई माँग नहीं",
+        "आपूर्ति में स्वतः वृद्धि"
+      ],
+      "explanation": "लागू मूल्य सीमा पर सामान्य माँग-आपूर्ति वक्रों के अनुसार माँगी गई मात्रा आपूर्ति की मात्रा से अधिक होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which part of a flowering plant develops into the seed following fertilisation?",
+      "options": [
+        "Stigma",
+        "Ovule",
+        "Anther",
+        "Sepal"
+      ],
+      "answer": 1,
+      "explanation": "The fertilised ovule develops into the seed; the ovary typically develops into fruit.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bca4cee5",
+      "localization_status": "verified",
+      "text": "निषेचन के बाद पुष्पीय पौधे का कौन-सा भाग बीज में विकसित होता है?",
+      "options": [
+        "वर्तिकाग्र",
+        "बीजांड",
+        "परागकोश",
+        "बाह्यदल"
+      ],
+      "explanation": "निषेचित बीजांड बीज में विकसित होता है, जबकि अंडाशय सामान्यतः फल बनता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "easy",
+      "text": "Which of the following solutions has a pH below 7 at room temperature?",
+      "options": [
+        "Pure distilled water",
+        "Dilute sodium hydroxide",
+        "Dilute acetic acid",
+        "Dilute sodium bicarbonate"
+      ],
+      "answer": 2,
+      "explanation": "Acetic acid in water donates protons, giving an acidic solution.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "13e9cc8c",
+      "localization_status": "verified",
+      "text": "कमरे के तापमान पर निम्नलिखित में से किस विलयन का pH 7 से कम है?",
+      "options": [
+        "शुद्ध आसुत जल",
+        "तनु सोडियम हाइड्रॉक्साइड",
+        "तनु एसिटिक अम्ल",
+        "तनु सोडियम बाइकार्बोनेट"
+      ],
+      "explanation": "जल में एसिटिक अम्ल प्रोटॉन देता है, जिससे विलयन अम्लीय हो जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B4-M-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "Which device converts electrical energy mainly into mechanical rotational energy?",
+      "options": [
+        "Transformer",
+        "Photovoltaic cell",
+        "Electric generator",
+        "Electric motor"
+      ],
+      "answer": 3,
+      "explanation": "An electric motor converts electrical input into mechanical rotation.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "56e03de2",
+      "localization_status": "verified",
+      "text": "कौन-सा उपकरण विद्युत ऊर्जा को मुख्यतः घूर्णन की यांत्रिक ऊर्जा में बदलता है?",
+      "options": [
+        "ट्रांसफॉर्मर",
+        "फोटोवोल्टिक सेल",
+        "विद्युत जनित्र",
+        "विद्युत मोटर"
+      ],
+      "explanation": "विद्युत मोटर विद्युत ऊर्जा को यांत्रिक घूर्णन में बदलती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-26-mini-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "Six people stand in a line. Three people stand between P and Q. If P is second from the left, what is Q's position from the right?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "answer": 0,
+      "explanation": "Q must be four positions away from P, so Q is sixth from the left and first from the right.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a2e65b1a",
+      "localization_status": "verified",
+      "text": "छह लोग एक पंक्ति में खड़े हैं। P और Q के बीच तीन लोग हैं। यदि P बाएँ से दूसरे स्थान पर है, तो Q दाएँ से किस स्थान पर है?",
+      "options": [
+        "पहला",
+        "दूसरा",
+        "तीसरा",
+        "चौथा"
+      ],
+      "explanation": "Q, P से चार स्थान दूर होगा। इसलिए वह बाएँ से छठे और दाएँ से पहले स्थान पर है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "easy",
+      "text": "Which word cannot be formed from the letters of DOCUMENTARY, using each letter at most as often as it occurs there?",
+      "options": [
+        "CEMENT",
+        "COUNT",
+        "DREAM",
+        "MOUNT"
+      ],
+      "answer": 0,
+      "explanation": "DOCUMENTARY has one E, but CEMENT requires two. The other words use available letters.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b01c0c4a",
+      "localization_status": "verified",
+      "text": "DOCUMENTARY के अक्षरों से कौन-सा शब्द नहीं बन सकता, यदि प्रत्येक अक्षर का उपयोग अधिकतम उतनी बार हो जितनी बार वह दिए गए शब्द में आता है?",
+      "options": [
+        "CEMENT",
+        "COUNT",
+        "DREAM",
+        "MOUNT"
+      ],
+      "explanation": "DOCUMENTARY में एक E है, लेकिन CEMENT में दो E चाहिए। बाकी शब्द उपलब्ध अक्षरों से बन सकते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "In a group, every cyclist is a swimmer and some swimmers are runners. Which statement must be true?",
+      "options": [
+        "Every runner is a cyclist",
+        "Some cyclists are runners",
+        "No cyclist is a runner",
+        "No cyclist is outside the set of swimmers"
+      ],
+      "answer": 3,
+      "explanation": "The cyclist set is contained in the swimmer set. The runner overlap with cyclists is unknown.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fd3377d",
+      "localization_status": "verified",
+      "text": "एक समूह में हर साइकिल चालक तैराक है और कुछ तैराक धावक हैं। कौन-सा कथन अनिवार्य रूप से सत्य है?",
+      "options": [
+        "हर धावक साइकिल चालक है",
+        "कुछ साइकिल चालक धावक हैं",
+        "कोई साइकिल चालक धावक नहीं है",
+        "कोई साइकिल चालक तैराकों के समुच्चय से बाहर नहीं है"
+      ],
+      "explanation": "साइकिल चालकों का समुच्चय तैराकों के समुच्चय में शामिल है। धावकों और साइकिल चालकों के बीच साझा सदस्य अज्ञात हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "medium",
+      "text": "A cube has opposite face pairs red–blue, green–yellow and white–black. If red is on top and green faces you, which colour cannot be on the right face?",
+      "options": [
+        "White",
+        "Black",
+        "Yellow",
+        "Either white or black"
+      ],
+      "answer": 2,
+      "explanation": "Yellow is opposite the front green face, so it is at the back. White and black occupy the two side faces.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7a75bb99",
+      "localization_status": "verified",
+      "text": "एक घन के विपरीत फलकों के रंग लाल–नीला, हरा–पीला और सफेद–काला हैं। यदि लाल ऊपर है और हरा आपके सामने है, तो दाएँ फलक पर कौन-सा रंग नहीं हो सकता?",
+      "options": [
+        "सफेद",
+        "काला",
+        "पीला",
+        "सफेद या काला में से कोई एक"
+      ],
+      "explanation": "पीला सामने वाले हरे फलक के विपरीत है, इसलिए पीछे है। सफेद और काला दोनों पार्श्व फलकों पर हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "A school permits only students with an identity card to enter its laboratory. Dev is inside the laboratory with permission. What necessarily follows?",
+      "options": [
+        "Dev is a teacher",
+        "Dev has an identity card",
+        "Dev owns the laboratory",
+        "Dev studies chemistry"
+      ],
+      "answer": 1,
+      "explanation": "Permitted entry requires an identity card under the stated rule; nothing else is established.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "467b0b7b",
+      "localization_status": "verified",
+      "text": "एक विद्यालय केवल पहचान पत्र वाले छात्रों को प्रयोगशाला में प्रवेश देता है। देव अनुमति लेकर प्रयोगशाला में है। अनिवार्य रूप से क्या निष्कर्ष निकलता है?",
+      "options": [
+        "देव शिक्षक है",
+        "देव के पास पहचान पत्र है",
+        "देव प्रयोगशाला का मालिक है",
+        "देव रसायन विज्ञान पढ़ता है"
+      ],
+      "explanation": "दिए गए नियम के अनुसार अनुमति से प्रवेश के लिए पहचान पत्र आवश्यक है। अन्य बात स्थापित नहीं होती।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "Which physical quantity has the SI unit pascal?",
+      "options": [
+        "Energy",
+        "Pressure",
+        "Power",
+        "Electric charge"
+      ],
+      "answer": 1,
+      "explanation": "A pascal is one newton per square metre, the SI derived unit of pressure.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "834eab2a",
+      "localization_status": "verified",
+      "text": "किस भौतिक राशि का SI मात्रक पास्कल है?",
+      "options": [
+        "ऊर्जा",
+        "दाब",
+        "शक्ति",
+        "विद्युत आवेश"
+      ],
+      "explanation": "एक पास्कल = एक न्यूटन प्रति वर्ग मीटर, जो दाब का SI व्युत्पन्न मात्रक है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Which of these is an example of a homogeneous mixture at room temperature?",
+      "options": [
+        "Sand in water",
+        "Oil and water",
+        "Air without suspended particles",
+        "Granite"
+      ],
+      "answer": 2,
+      "explanation": "The gases in clean air are uniformly mixed at the macroscopic scale; the other mixtures have distinct phases or components.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "88d2167e",
+      "localization_status": "verified",
+      "text": "कमरे के तापमान पर इनमें से कौन-सा समांगी मिश्रण है?",
+      "options": [
+        "पानी में रेत",
+        "तेल और पानी",
+        "निलंबित कणों से रहित वायु",
+        "ग्रेनाइट"
+      ],
+      "explanation": "स्वच्छ वायु में गैसें स्थूल स्तर पर समान रूप से मिश्रित हैं। अन्य मिश्रणों में अलग-अलग प्रावस्थाएँ या घटक हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which hormone is secreted by pancreatic beta cells and helps lower blood glucose?",
+      "options": [
+        "Glucagon",
+        "Insulin",
+        "Adrenaline",
+        "Thyroxine"
+      ],
+      "answer": 1,
+      "explanation": "Insulin promotes glucose uptake and storage, lowering blood glucose; pancreatic alpha cells secrete glucagon.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2e9f7770",
+      "localization_status": "verified",
+      "text": "अग्न्याशय की बीटा कोशिकाएँ कौन-सा हार्मोन स्रावित करती हैं, जो रक्त ग्लूकोज कम करने में मदद करता है?",
+      "options": [
+        "ग्लूकागॉन",
+        "इंसुलिन",
+        "एड्रेनालिन",
+        "थायरॉक्सिन"
+      ],
+      "explanation": "इंसुलिन ग्लूकोज के ग्रहण और भंडारण को बढ़ाकर रक्त ग्लूकोज घटाता है। अग्न्याशय की अल्फा कोशिकाएँ ग्लूकागॉन स्रावित करती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Which constitutional body recommends the distribution of net tax proceeds between the Union and the States under Article 280?",
+      "options": [
+        "Election Commission",
+        "Union Public Service Commission",
+        "Finance Commission",
+        "National Development Council"
+      ],
+      "answer": 2,
+      "explanation": "Article 280 provides for the Finance Commission, whose duties include recommending tax devolution.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d3d7f2b1",
+      "localization_status": "verified",
+      "text": "अनुच्छेद 280 के अंतर्गत कौन-सा संवैधानिक निकाय संघ और राज्यों के बीच करों की शुद्ध प्राप्तियों के वितरण की अनुशंसा करता है?",
+      "options": [
+        "निर्वाचन आयोग",
+        "संघ लोक सेवा आयोग",
+        "वित्त आयोग",
+        "राष्ट्रीय विकास परिषद"
+      ],
+      "explanation": "अनुच्छेद 280 वित्त आयोग का प्रावधान करता है, जिसके कार्यों में करों के वितरण की अनुशंसा शामिल है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Which ancient Indian text is traditionally attributed to Kautilya and discusses statecraft and economic administration?",
+      "options": [
+        "Arthashastra",
+        "Meghaduta",
+        "Ashtadhyayi",
+        "Charaka Samhita"
+      ],
+      "answer": 0,
+      "explanation": "The Arthashastra is traditionally attributed to Kautilya and concerns governance, administration and economics.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "878913ba",
+      "localization_status": "verified",
+      "text": "परंपरागत रूप से कौटिल्य को समर्पित कौन-सा प्राचीन भारतीय ग्रंथ शासन कला और आर्थिक प्रशासन की चर्चा करता है?",
+      "options": [
+        "अर्थशास्त्र",
+        "मेघदूत",
+        "अष्टाध्यायी",
+        "चरक संहिता"
+      ],
+      "explanation": "अर्थशास्त्र परंपरागत रूप से कौटिल्य की रचना माना जाता है और शासन, प्रशासन तथा अर्थव्यवस्था पर केंद्रित है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "A town's population increases by 10% in one year and decreases by 10% the next year. What is the net change over both years?",
+      "options": [
+        "1% decrease",
+        "No change",
+        "1% increase",
+        "2% decrease"
+      ],
+      "answer": 0,
+      "explanation": "The combined multiplier is 1.10 × 0.90 = 0.99, a decrease of 1%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "56425e4e",
+      "localization_status": "verified",
+      "text": "एक नगर की जनसंख्या एक वर्ष में 10% बढ़ती है और अगले वर्ष 10% घटती है। दोनों वर्षों का कुल परिवर्तन क्या है?",
+      "options": [
+        "1% कमी",
+        "कोई परिवर्तन नहीं",
+        "1% वृद्धि",
+        "2% कमी"
+      ],
+      "explanation": "संयुक्त गुणक 1.10 × 0.90 = 0.99 है, अर्थात 1% कमी।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "What is the greatest integer that divides 143 and 187 leaving the same remainder in each case?",
+      "options": [
+        "11",
+        "22",
+        "44",
+        "33"
+      ],
+      "answer": 2,
+      "explanation": "The divisor must divide the difference 187 − 143 = 44. The largest possible divisor is 44; both numbers leave remainder 11.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4050a084",
+      "localization_status": "verified",
+      "text": "वह सबसे बड़ी पूर्णांक संख्या कौन-सी है जो 143 और 187 को भाग देने पर दोनों में समान शेष छोड़े?",
+      "options": [
+        "11",
+        "22",
+        "44",
+        "33"
+      ],
+      "explanation": "भाजक को अंतर 187 − 143 = 44 को विभाजित करना होगा। सबसे बड़ा संभव भाजक 44 है; दोनों में शेष 11 रहता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "The parallel sides of a trapezium are 13 cm and 21 cm, and its area is 204 cm². Find its perpendicular height.",
+      "options": [
+        "6 cm",
+        "10 cm",
+        "12 cm",
+        "15 cm"
+      ],
+      "answer": 2,
+      "explanation": "Area = (13 + 21) × h / 2 = 17h; therefore h = 204/17 = 12 cm.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "baaa4334",
+      "localization_status": "verified",
+      "text": "एक समलंब चतुर्भुज की समानांतर भुजाएँ 13 cm और 21 cm हैं तथा उसका क्षेत्रफल 204 cm² है। उसकी लंबवत ऊँचाई ज्ञात कीजिए।",
+      "options": [
+        "6 cm",
+        "10 cm",
+        "12 cm",
+        "15 cm"
+      ],
+      "explanation": "क्षेत्रफल = (13 + 21) × h / 2 = 17h; इसलिए h = 204/17 = 12 cm।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "A ladder of length 10 m makes an angle of 60° with level ground. How far is its foot from the vertical wall against which it rests?",
+      "options": [
+        "5√3 m",
+        "5 m",
+        "10√3 m",
+        "20 m"
+      ],
+      "answer": 1,
+      "explanation": "The horizontal distance is adjacent to the angle: 10 cos 60° = 5 m.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ebfab71",
+      "localization_status": "verified",
+      "text": "10 m लंबी सीढ़ी समतल जमीन से 60° का कोण बनाती है। उसका निचला सिरा उस खड़ी दीवार से कितनी दूर है जिस पर वह टिकी है?",
+      "options": [
+        "5√3 m",
+        "5 m",
+        "10√3 m",
+        "20 m"
+      ],
+      "explanation": "क्षैतिज दूरी कोण की संलग्न भुजा है: 10 cos 60° = 5 m।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A factory rejects 6 of 150 items on Monday and 12 of 250 items on Tuesday. What percentage of all items produced on these two days is rejected?",
+      "options": [
+        "4.4%",
+        "4.5%",
+        "4.8%",
+        "5%"
+      ],
+      "answer": 1,
+      "explanation": "The combined rejection rate is (6+12)/(150+250) × 100 = 4.5%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "80d7773b",
+      "localization_status": "verified",
+      "text": "एक कारखाना सोमवार को 150 वस्तुओं में से 6 और मंगलवार को 250 में से 12 वस्तुएँ अस्वीकार करता है। इन दोनों दिनों में बनी कुल वस्तुओं का कितना प्रतिशत अस्वीकार हुआ?",
+      "options": [
+        "4.4%",
+        "4.5%",
+        "4.8%",
+        "5%"
+      ],
+      "explanation": "संयुक्त अस्वीकृति दर (6+12)/(150+250) × 100 = 4.5% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Select the passive form of “Someone must repair the damaged gate.”",
+      "options": [
+        "The damaged gate must repaired.",
+        "The damaged gate must be repaired.",
+        "The damaged gate is being repaired.",
+        "The damaged gate has repaired."
+      ],
+      "answer": 1,
+      "explanation": "A modal verb in the passive takes be followed by the past participle: must be repaired.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Choose the reported speech: He said, “I cannot attend today.” Use past-tense reporting and assume the report is made the next day.",
+      "options": [
+        "He said he could not attend that day.",
+        "He said I cannot attend today.",
+        "He said he could not attend tomorrow.",
+        "He said he cannot attended that day."
+      ],
+      "answer": 0,
+      "explanation": "Cannot backshifts to could not; I changes to he, and today changes to that day.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “to nip something in the bud” mean?",
+      "options": [
+        "To ignore a small problem",
+        "To stop something at an early stage",
+        "To postpone a decision indefinitely",
+        "To praise a new idea"
+      ],
+      "answer": 1,
+      "explanation": "The idiom means preventing an undesirable development before it grows.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the sentences logically: P: She compared the two quotations. Q: Anaya requested prices from two suppliers. R: Finally, she placed the order. S: Both suppliers replied the next morning.",
+      "options": [
+        "QSPR",
+        "QPSR",
+        "SPQR",
+        "PQRS"
+      ],
+      "answer": 0,
+      "explanation": "The request precedes the replies, then she compares the quotations and places the order.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-FULL-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "easy",
+      "text": "Choose the antonym of “transient” when it describes a temporary condition.",
+      "options": [
+        "Brief",
+        "Fleeting",
+        "Permanent",
+        "Momentary"
+      ],
+      "answer": 2,
+      "explanation": "Transient means lasting only a short time; permanent means enduring.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "In a code, 583 means red silk bag, 731 means blue silk ribbon and 526 means red cotton scarf. Which digit represents silk?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "The first two codes share only digit 3 and only word silk.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5aa78bfa",
+      "localization_status": "verified",
+      "text": "एक कूट में 583 का अर्थ लाल रेशमी थैला, 731 का अर्थ नीला रेशमी रिबन और 526 का अर्थ लाल सूती दुपट्टा है। रेशम को कौन-सा अंक दर्शाता है?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "explanation": "पहले दो कूटों में केवल अंक 3 और केवल रेशम शब्द समान हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "medium",
+      "text": "M is the brother of N. N is the mother of P, and P is the mother of Q. How is M related to Q?",
+      "options": [
+        "Maternal great-uncle",
+        "Maternal grandfather",
+        "Paternal uncle",
+        "Brother"
+      ],
+      "answer": 0,
+      "explanation": "M is Q's maternal grandmother's brother, a maternal great-uncle.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "19e98f33",
+      "localization_status": "verified",
+      "text": "M, N का भाई है। N, P की माँ है और P, Q की माँ है। M का Q से क्या संबंध है?",
+      "options": [
+        "मातृ पक्ष की नानी का भाई",
+        "नाना",
+        "पिता का भाई",
+        "भाई"
+      ],
+      "explanation": "M, Q की नानी का भाई है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "Which interchange of two operation symbols makes 18 + 6 × 2 − 4 = 10 true, using standard precedence after the interchange?",
+      "options": [
+        "Swap + and ×",
+        "Swap + and −",
+        "Swap × and −",
+        "No interchange"
+      ],
+      "answer": 1,
+      "explanation": "Swapping plus and minus produces 18 − 6 × 2 + 4=10. The other expressions give 106, 16 and 26 respectively.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f351b0e2",
+      "localization_status": "verified",
+      "text": "मानक गणितीय संक्रिया क्रम का पालन करते हुए 18 + 6 × 2 − 4 = 10 को सत्य बनाने के लिए किन दो संक्रिया चिह्नों की अदला-बदली करनी होगी?",
+      "options": [
+        "+ और × बदलें",
+        "+ और − बदलें",
+        "× और − बदलें",
+        "कोई अदला-बदली नहीं"
+      ],
+      "explanation": "जोड़ और घटाव के चिह्न बदलने पर 18 − 6 × 2 + 4 = 10 मिलता है। शेष विकल्पों में क्रमशः 106, 16 और 26 मिलते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A square sheet is folded along its vertical centre line and a triangular notch is cut from the middle of the folded edge, away from both corners. On unfolding, where is the resulting opening?",
+      "options": [
+        "At an outer corner",
+        "Centred on the vertical crease",
+        "Centred on the horizontal edges",
+        "Only on the right half"
+      ],
+      "answer": 1,
+      "explanation": "Cutting through the folded edge creates two reflected halves of one opening centred on the crease.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ab0f5373",
+      "localization_status": "verified",
+      "text": "एक वर्गाकार कागज को उसकी ऊर्ध्वाधर मध्य रेखा के साथ मोड़ा जाता है। दोनों कोनों से दूर, मुड़े हुए किनारे के बीच में एक त्रिभुजाकार कटाव काटा जाता है। कागज खोलने पर छेद कहाँ होगा?",
+      "options": [
+        "किसी बाहरी कोने पर",
+        "ऊर्ध्वाधर मोड़ की रेखा के केंद्र पर",
+        "क्षैतिज किनारों के केंद्र पर",
+        "केवल दाएँ आधे भाग में"
+      ],
+      "explanation": "मुड़े हुए किनारे पर काटने से एक ही छेद के दो परावर्तित आधे भाग बनते हैं, जिनका केंद्र मोड़ की रेखा पर होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "difficulty": "medium",
+      "text": "A notice states: 'Every entry submitted before noon receives a receipt. Some entries submitted after noon also receive receipts.' Mira received a receipt. Which statement follows?",
+      "options": [
+        "She definitely submitted before noon",
+        "She definitely submitted after noon",
+        "Her submission time cannot be determined",
+        "She submitted at exactly noon"
+      ],
+      "answer": 2,
+      "explanation": "Receiving a receipt does not identify the submission time because both groups can receive receipts.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "67e25fe3",
+      "localization_status": "verified",
+      "text": "एक सूचना में लिखा है: ‘दोपहर से पहले जमा की गई हर प्रविष्टि को रसीद मिलती है। दोपहर के बाद जमा की गई कुछ प्रविष्टियों को भी रसीद मिलती है।’ मीरा को रसीद मिली। कौन-सा कथन निष्कर्ष के रूप में निकलता है?",
+      "options": [
+        "उसने निश्चित रूप से दोपहर से पहले जमा किया",
+        "उसने निश्चित रूप से दोपहर के बाद जमा किया",
+        "उसके जमा करने का समय निर्धारित नहीं किया जा सकता",
+        "उसने ठीक दोपहर में जमा किया"
+      ],
+      "explanation": "दोनों समूहों को रसीद मिल सकती है, इसलिए केवल रसीद मिलने से जमा करने का समय ज्ञात नहीं होता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Find the missing term: 2, 5, 14, 41, __. Each term is three times the previous term minus one.",
+      "options": [
+        "119",
+        "120",
+        "122",
+        "124"
+      ],
+      "answer": 2,
+      "explanation": "3×41−1=122.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "26e85f6f",
+      "localization_status": "verified",
+      "text": "लुप्त पद ज्ञात कीजिए: 2, 5, 14, 41, __। हर पद पिछले पद के तीन गुने से एक कम है।",
+      "options": [
+        "119",
+        "120",
+        "122",
+        "124"
+      ],
+      "explanation": "3 × 41 − 1 = 122।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "Some poets are teachers. All teachers are graduates. No graduate is a minor. Which conclusion must follow?",
+      "options": [
+        "All poets are graduates",
+        "Some poets are not minors",
+        "No poets are minors",
+        "Some minors are teachers"
+      ],
+      "answer": 1,
+      "explanation": "The poets who are teachers are graduates and therefore cannot be minors.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f92d4d03",
+      "localization_status": "verified",
+      "text": "कुछ कवि शिक्षक हैं। सभी शिक्षक स्नातक हैं। कोई स्नातक नाबालिग नहीं है। कौन-सा निष्कर्ष अनिवार्य रूप से निकलता है?",
+      "options": [
+        "सभी कवि स्नातक हैं",
+        "कुछ कवि नाबालिग नहीं हैं",
+        "कोई कवि नाबालिग नहीं है",
+        "कुछ नाबालिग शिक्षक हैं"
+      ],
+      "explanation": "जो कवि शिक्षक हैं, वे स्नातक हैं और इसलिए नाबालिग नहीं हो सकते।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "In a group of 70 people, 35 speak Hindi, 30 speak English and 20 speak Tamil. Of these, 12 speak both Hindi and English, 8 speak both Hindi and Tamil, 7 speak both English and Tamil and 4 speak all three. Pair counts include the three-language speakers. How many speak none of these languages?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Inclusion-exclusion gives 35+30+20−12−8−7+4=62 speaking at least one; 70−62=8 speak none.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4bc9cb7",
+      "localization_status": "verified",
+      "text": "70 लोगों के समूह में 35 हिंदी, 30 अंग्रेजी और 20 तमिल बोलते हैं। इनमें से 12 हिंदी और अंग्रेजी दोनों, 8 हिंदी और तमिल दोनों, 7 अंग्रेजी और तमिल दोनों और 4 तीनों भाषाएँ बोलते हैं। युग्म की गणना में तीनों भाषाएँ बोलने वाले लोग शामिल हैं। कितने लोग इनमें से कोई भी भाषा नहीं बोलते?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "explanation": "समावेशन-बहिष्करण से कम से कम एक भाषा बोलने वाले 35+30+20−12−8−7+4=62 हैं। कोई भी भाषा नहीं बोलने वाले 70−62=8 हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "In a row of students, K is 12th from the left and M is 9th from the right. After exchanging positions, K becomes 20th from the left. How many students are in the row?",
+      "options": [
+        "27",
+        "28",
+        "29",
+        "31"
+      ],
+      "answer": 1,
+      "explanation": "M's original position is 20th from the left and 9th from the right; total=20+9−1=28.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f9ed9499",
+      "localization_status": "verified",
+      "text": "विद्यार्थियों की एक पंक्ति में K बाएँ से 12वें और M दाएँ से 9वें स्थान पर है। स्थान बदलने पर K बाएँ से 20वें स्थान पर आ जाता है। पंक्ति में कितने विद्यार्थी हैं?",
+      "options": [
+        "27",
+        "28",
+        "29",
+        "31"
+      ],
+      "explanation": "M का मूल स्थान बाएँ से 20वाँ और दाएँ से 9वाँ था। कुल = 20+9−1=28।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-R-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "A person walks 8 m east, 6 m north, 3 m west and 6 m south. How far and in what direction is the person from the starting point?",
+      "options": [
+        "5 m east",
+        "5 m west",
+        "11 m east",
+        "8 m north"
+      ],
+      "answer": 0,
+      "explanation": "North and south cancel. Eastward displacement is 8−3=5 m.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2bc2a311",
+      "localization_status": "verified",
+      "text": "एक व्यक्ति 8 m पूर्व, 6 m उत्तर, 3 m पश्चिम और 6 m दक्षिण चलता है। आरंभिक बिंदु से वह कितनी दूर और किस दिशा में है?",
+      "options": [
+        "5 m पूर्व",
+        "5 m पश्चिम",
+        "11 m पूर्व",
+        "8 m उत्तर"
+      ],
+      "explanation": "उत्तर और दक्षिण की दूरियाँ एक-दूसरे को निरस्त करती हैं। पूर्व की ओर विस्थापन 8−3=5 m है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

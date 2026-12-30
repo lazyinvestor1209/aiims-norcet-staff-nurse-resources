@@ -1,0 +1,2034 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "The Olympic symbol has how many interlaced rings?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "answer": 1,
+      "explanation": "The symbol consists of five interlocking rings.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "What is the commonly used name for the three-faced monumental sculpture of Shiva in the great cave at Elephanta?",
+      "options": [
+        "Trimurti",
+        "Lingaraja gopuram",
+        "Ashokan lion capital",
+        "Nataraja bronze"
+      ],
+      "answer": 0,
+      "explanation": "The rock-cut sculpture is often called Trimurti or Maheshmurti, representing three aspects of Shiva.",
+      "chapter": "Current and static GK",
+      "source": "https://whc.unesco.org/en/list/244",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "Why can an invasive species without its natural predators spread rapidly after introduction?",
+      "options": [
+        "It can never interact with native species.",
+        "It always provides a new limiting nutrient.",
+        "It automatically loses the ability to reproduce.",
+        "Reduced biological checks may permit rapid population growth."
+      ],
+      "answer": 3,
+      "explanation": "Release from natural enemies can help introduced species expand.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "In standard table tennis, which object divides the playing surface into two courts?",
+      "options": [
+        "Net",
+        "Wicket",
+        "Crossbar",
+        "Goalpost"
+      ],
+      "answer": 0,
+      "explanation": "A low net separates the two halves.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which traditional Rajasthani painting tradition uses long cloth scrolls to narrate stories of local deities and heroes?",
+      "options": [
+        "Warli",
+        "Pattachitra of Odisha",
+        "Madhubani",
+        "Phad"
+      ],
+      "answer": 3,
+      "explanation": "Phad scrolls illustrate narratives performed by traditional storytellers.",
+      "chapter": "Current and static GK",
+      "source": "https://www.indiaculture.gov.in/sites/default/files/pdf/Sustain_The_Craft_Idiom_16012024.pdf",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "Which action helps distinguish a true decline in a bird population from fewer sightings caused by changed survey effort?",
+      "options": [
+        "Survey only the busiest city street.",
+        "Compare counts collected using unrelated methods only.",
+        "Repeat comparable surveys with the same methods and effort.",
+        "Assume every missed sighting means a bird died."
+      ],
+      "answer": 2,
+      "explanation": "Consistent sampling methods and effort make counts more comparable over time.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "Which international organisation's abbreviation is ILO?",
+      "options": [
+        "Indian Logistics Organisation",
+        "International Labour Organization",
+        "International Lunar Observatory",
+        "International Literacy Office"
+      ],
+      "answer": 1,
+      "explanation": "ILO is the United Nations specialised agency focused on the world of work.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which historic complex in Delhi includes the Iron Pillar and a tall medieval minaret?",
+      "options": [
+        "Qutb complex",
+        "Jantar Mantar Jaipur",
+        "Gol Gumbaz",
+        "Sanchi complex"
+      ],
+      "answer": 0,
+      "explanation": "The Qutb complex contains the Qutb Minar and Iron Pillar.",
+      "chapter": "Current and static GK",
+      "source": "https://whc.unesco.org/en/list/233",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-focus-b17-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "easy",
+      "text": "Choose the connector: “___ the road was flooded, the school remained open.”",
+      "options": [
+        "Since",
+        "Although",
+        "Unless",
+        "So that"
+      ],
+      "answer": 1,
+      "explanation": "Although introduces a concession: the school remained open despite flooding.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-focus-b17-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Choose the grammatically correct sentence.",
+      "options": [
+        "Every one of the lamps were switched off.",
+        "Every one of the lamps have been switched off.",
+        "Every one of the lamps was switched off.",
+        "Every one of the lamps are switched off."
+      ],
+      "answer": 2,
+      "explanation": "The singular head every one takes was; lamps is inside a prepositional phrase.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [
+      {
+        "id": "ssc:chsl-t1-m05-e22",
+        "pr": null
+      }
+    ],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-focus-b17-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "hard",
+      "text": "Replace the bracketed portion: “Hardly had the train left [than the signal failed].”",
+      "options": [
+        "when the signal failed",
+        "then the signal has failed",
+        "that the signal fails",
+        "as soon the signal failed"
+      ],
+      "answer": 0,
+      "explanation": "The standard paired construction is hardly … when, with past perfect in the first clause.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-focus-b17-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "text": "Fill the blank: “The parcel was addressed ___ the principal.”",
+      "options": [
+        "for",
+        "with",
+        "at",
+        "to"
+      ],
+      "answer": 3,
+      "explanation": "Address something to a recipient.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-focus-b17-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the active form of “The documents are being checked by the clerk.”",
+      "options": [
+        "The clerk has checked the documents.",
+        "The clerk is checking the documents.",
+        "The clerk checks the documents.",
+        "The clerk was checking the documents."
+      ],
+      "answer": 1,
+      "explanation": "The present continuous passive are being checked corresponds to is checking in active voice.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-focus-b17-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "hard",
+      "text": "Choose the correct reported form: The guard said, “If you enter this room, you must wear a helmet.” I later reported the guard’s instruction to me.",
+      "options": [
+        "The guard said that if I entered that room, I had to wear a helmet.",
+        "The guard said that if I had entered that room, I must wore a helmet.",
+        "The guard said that if I enter that room, I had worn a helmet.",
+        "The guard said me to wear if I entered the room."
+      ],
+      "answer": 0,
+      "explanation": "In conventional backshift, enter becomes entered, this becomes that and obligation must becomes had to.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-focus-b17-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "text": "A student pushes horizontally against a stationary wall. The wall does not move. What mechanical work is done on the wall by this force?",
+      "options": [
+        "Zero",
+        "Equal to the force in joules",
+        "Equal to the wall’s weight",
+        "Negative work"
+      ],
+      "answer": 0,
+      "explanation": "Mechanical work is force times displacement in the force direction. The displacement is zero, so the work is zero.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ecbbd614",
+      "localization_status": "verified",
+      "text": "एक विद्यार्थी स्थिर दीवार पर क्षैतिज बल लगाता है। दीवार नहीं हिलती। इस बल द्वारा दीवार पर कितना यांत्रिक कार्य होता है?",
+      "options": [
+        "शून्य",
+        "बल के मान के बराबर जूल",
+        "दीवार के भार के बराबर",
+        "ऋणात्मक कार्य"
+      ],
+      "explanation": "यांत्रिक कार्य बल और बल की दिशा में विस्थापन का गुणनफल है। विस्थापन शून्य है, इसलिए कार्य शून्य है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-focus-b17-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "In a closed vessel, 10 g of calcium carbonate reacts completely and 4.4 g of carbon dioxide is produced. If all remaining reaction products together weigh 19.6 g, what total mass of reactants was present?",
+      "options": [
+        "14.4 g",
+        "19.6 g",
+        "24 g",
+        "34 g"
+      ],
+      "answer": 2,
+      "explanation": "Mass conservation requires total reactants = all products = 4.4 + 19.6 = 24 g.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "41f05734",
+      "localization_status": "verified",
+      "text": "एक बंद पात्र में 10 g कैल्शियम कार्बोनेट पूर्णतः अभिक्रिया करता है और 4.4 g कार्बन डाइऑक्साइड बनती है। यदि शेष सभी उत्पादों का कुल द्रव्यमान 19.6 g है, तो अभिकारकों का कुल द्रव्यमान कितना था?",
+      "options": [
+        "14.4 g",
+        "19.6 g",
+        "24 g",
+        "34 g"
+      ],
+      "explanation": "द्रव्यमान संरक्षण के अनुसार अभिकारकों का कुल द्रव्यमान = सभी उत्पादों का द्रव्यमान = 4.4 + 19.6 = 24 g।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-focus-b17-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "hard",
+      "text": "A 20 W lamp runs for 3 hours per day and a 40 W lamp runs for 5 hours per day. What is their combined energy consumption over three days?",
+      "options": [
+        "0.26 kWh",
+        "0.60 kWh",
+        "0.90 kWh",
+        "0.78 kWh"
+      ],
+      "answer": 3,
+      "explanation": "Daily energy is 20×3 + 40×5 = 260 Wh. Over three days it is 780 Wh = 0.78 kWh.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "79b73bc4",
+      "localization_status": "verified",
+      "text": "20 W का एक लैम्प प्रतिदिन 3 घंटे और 40 W का लैम्प प्रतिदिन 5 घंटे चलता है। तीन दिनों में दोनों की कुल ऊर्जा खपत कितनी होगी?",
+      "options": [
+        "0.26 kWh",
+        "0.60 kWh",
+        "0.90 kWh",
+        "0.78 kWh"
+      ],
+      "explanation": "दैनिक ऊर्जा 20×3 + 40×5 = 260 Wh है। तीन दिनों में 780 Wh = 0.78 kWh।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-focus-b17-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which part of a typical plant root increases the surface area for absorption of water from soil?",
+      "options": [
+        "Root hairs",
+        "Root cap",
+        "Flower stalk",
+        "Leaf veins"
+      ],
+      "answer": 0,
+      "explanation": "Root hairs are extensions of root epidermal cells that increase the absorptive surface area.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "25601109",
+      "localization_status": "verified",
+      "text": "एक सामान्य पादप की जड़ का कौन-सा भाग मिट्टी से जल अवशोषण का सतही क्षेत्रफल बढ़ाता है?",
+      "options": [
+        "मूल रोम",
+        "मूल गोप",
+        "पुष्प डंठल",
+        "पत्ती की शिराएँ"
+      ],
+      "explanation": "मूल रोम जड़ की बाह्यत्वचा कोशिकाओं के विस्तार हैं जो अवशोषक सतही क्षेत्रफल बढ़ाते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-focus-b17-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "A saturated solution of a solid solute is cooled without evaporation. Its solubility decreases as temperature falls. What is expected if equilibrium is reached?",
+      "options": [
+        "All the solvent evaporates",
+        "Some dissolved solute crystallises",
+        "The solute decomposes into gas",
+        "The solution must remain unsaturated"
+      ],
+      "answer": 1,
+      "explanation": "The lower temperature permits less solute to remain dissolved at equilibrium, so excess solute crystallises.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9c95fa02",
+      "localization_status": "verified",
+      "text": "किसी ठोस विलेय के संतृप्त विलयन को बिना वाष्पीकरण के ठंडा किया जाता है। तापमान घटने पर उसकी विलेयता कम होती है। साम्य प्राप्त होने पर क्या अपेक्षित है?",
+      "options": [
+        "सभी विलायक वाष्पित हो जाते हैं",
+        "कुछ घुला विलेय क्रिस्टल बनाता है",
+        "विलेय गैस में विघटित हो जाता है",
+        "विलयन अवश्य असंतृप्त रहता है"
+      ],
+      "explanation": "कम तापमान पर साम्य में कम विलेय घुला रह सकता है, इसलिए अतिरिक्त विलेय क्रिस्टल बनाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-focus-b17-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "hard",
+      "text": "In a simple Mendelian cross, tallness T is completely dominant over shortness t. A heterozygous tall plant is crossed with a short plant. What proportion of offspring is expected to be short?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "Tt × tt gives equal expected proportions of Tt (tall) and tt (short). Thus 50% are expected to be short.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9a779864",
+      "localization_status": "verified",
+      "text": "सरल मेंडलीय संकरण में लंबेपन का लक्षण T, बौनेपन के t पर पूर्णतः प्रभावी है। एक विषमयुग्मजी लंबा पौधा बौने पौधे से संकरित होता है। संतानों में कितने प्रतिशत बौने होने की अपेक्षा है?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "explanation": "Tt × tt में Tt (लंबे) और tt (बौने) की अपेक्षित संख्या समान है। अतः 50% बौने होंगे।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-focus-b17"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-reason-01",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Find the missing number if successive differences increase by 3: 4, 7, 13, 22, __, 49.",
+      "options": [
+        "31",
+        "33",
+        "34",
+        "37"
+      ],
+      "answer": 2,
+      "explanation": "Successive differences are 3, 6, 9, 12 and 15, so 22 + 12 = 34.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "30d5b81b",
+      "localization_status": "verified",
+      "text": "यदि क्रमागत पदों का अंतर हर बार 3 बढ़ता है, तो लुप्त संख्या ज्ञात कीजिए: 4, 7, 13, 22, __, 49।",
+      "options": [
+        "31",
+        "33",
+        "34",
+        "37"
+      ],
+      "explanation": "क्रमागत अंतर 3, 6, 9, 12 और 15 हैं, इसलिए 22 + 12 = 34।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-reason-02",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "easy",
+      "text": "A walker facing west turns 90° clockwise, then 180° anticlockwise. Which way is the walker facing?",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "explanation": "West turns clockwise to north. A half-turn from north leads to south.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b376a39f",
+      "localization_status": "verified",
+      "text": "पश्चिम की ओर मुख करके खड़ा व्यक्ति घड़ी की दिशा में 90° और फिर घड़ी की विपरीत दिशा में 180° घूमता है। अब उसका मुख किस दिशा में है?",
+      "options": [
+        "उत्तर",
+        "पूर्व",
+        "दक्षिण",
+        "पश्चिम"
+      ],
+      "explanation": "पश्चिम से घड़ी की दिशा में घूमने पर उत्तर आता है। उत्तर से आधा चक्कर लगाने पर दक्षिण आता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-reason-03",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "easy",
+      "text": "Which of these numbers is the only prime number?",
+      "options": [
+        "21",
+        "29",
+        "39",
+        "51"
+      ],
+      "answer": 1,
+      "explanation": "21 = 3 × 7, 39 = 3 × 13 and 51 = 3 × 17. No prime up to √29 divides 29.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "18ca3592",
+      "localization_status": "verified",
+      "text": "इनमें से एकमात्र अभाज्य संख्या कौन-सी है?",
+      "options": [
+        "21",
+        "29",
+        "39",
+        "51"
+      ],
+      "explanation": "21 = 3 × 7, 39 = 3 × 13 और 51 = 3 × 17। √29 तक की कोई अभाज्य संख्या 29 को विभाजित नहीं करती।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-reason-04",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "easy",
+      "text": "N is the daughter of P. Q is P’s brother. What is Q’s relationship to N?",
+      "options": [
+        "Grandfather",
+        "Brother",
+        "Uncle",
+        "Father"
+      ],
+      "answer": 2,
+      "explanation": "The brother of a person’s parent is that person’s uncle.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "76de5287",
+      "localization_status": "verified",
+      "text": "N, P की बेटी है। Q, P का भाई है। Q का N से क्या संबंध है?",
+      "options": [
+        "दादा/नाना",
+        "भाई",
+        "माता या पिता का भाई",
+        "पिता"
+      ],
+      "explanation": "किसी व्यक्ति के माता या पिता का भाई उसका मामा, चाचा या ताऊ होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-reason-05",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "A code reverses the letters of a word and then replaces each letter by its predecessor in the alphabet. What is the code for MINT?",
+      "options": [
+        "SMHL",
+        "LHMS",
+        "TNIM",
+        "SOHL"
+      ],
+      "answer": 0,
+      "explanation": "MINT reverses to TNIM. The predecessors of T, N, I and M are S, M, H and L.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "df4d8dc4",
+      "localization_status": "verified",
+      "text": "एक कूट में शब्द के अक्षरों का क्रम उलटकर हर अक्षर को अंग्रेजी वर्णमाला के उससे पहले वाले अक्षर से बदला जाता है। MINT का कूट क्या होगा?",
+      "options": [
+        "SMHL",
+        "LHMS",
+        "TNIM",
+        "SOHL"
+      ],
+      "explanation": "MINT को उलटने पर TNIM मिलता है। T, N, I और M से पहले क्रमशः S, M, H और L आते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-ga-01",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "What structure in an adult human eye changes shape to focus on near objects?",
+      "options": [
+        "Retina",
+        "Lens",
+        "Optic nerve",
+        "Pupil"
+      ],
+      "answer": 1,
+      "explanation": "Changes in the curvature of the lens alter its focusing power.",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7c7b22b9",
+      "localization_status": "verified",
+      "text": "वयस्क मानव नेत्र में पास की वस्तुओं पर फोकस करने के लिए कौन-सी संरचना अपना आकार बदलती है?",
+      "options": [
+        "दृष्टिपटल (रेटिना)",
+        "लेंस",
+        "दृष्टि तंत्रिका",
+        "पुतली"
+      ],
+      "explanation": "लेंस की वक्रता बदलने से उसकी फोकस करने की क्षमता बदलती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-ga-02",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "text": "Which process transfers heat through the vacuum between the Sun and Earth?",
+      "options": [
+        "Conduction",
+        "Convection",
+        "Radiation",
+        "Evaporation"
+      ],
+      "answer": 2,
+      "explanation": "Electromagnetic radiation can propagate through a vacuum.",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e7768bd2",
+      "localization_status": "verified",
+      "text": "सूर्य और पृथ्वी के बीच निर्वात में किस प्रक्रिया से ऊष्मा का स्थानांतरण होता है?",
+      "options": [
+        "चालन",
+        "संवहन",
+        "विकिरण",
+        "वाष्पीकरण"
+      ],
+      "explanation": "विद्युतचुंबकीय विकिरण निर्वात से होकर जा सकता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-ga-03",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "easy",
+      "text": "Which method separates dissolved salt from water and collects the water as liquid?",
+      "options": [
+        "Filtration",
+        "Sieving",
+        "Magnetic separation",
+        "Simple distillation"
+      ],
+      "answer": 3,
+      "explanation": "Water boils into vapour and is condensed into a separate vessel. The salt stays behind.",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a52bf376",
+      "localization_status": "verified",
+      "text": "किस विधि से पानी में घुले नमक को अलग करके पानी को द्रव रूप में इकट्ठा किया जाता है?",
+      "options": [
+        "निस्यंदन",
+        "छलनी से छानना",
+        "चुंबकीय पृथक्करण",
+        "साधारण आसवन"
+      ],
+      "explanation": "पानी उबलकर वाष्प बनता है और अलग पात्र में संघनित होता है। नमक पीछे रह जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-ga-04",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Who founded the Mauryan Empire?",
+      "options": [
+        "Bindusara",
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Kanishka"
+      ],
+      "answer": 2,
+      "explanation": "Chandragupta founded the Mauryan Empire. Bindusara and Ashoka ruled after him.",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ac5824b3",
+      "localization_status": "verified",
+      "text": "मौर्य साम्राज्य की स्थापना किसने की थी?",
+      "options": [
+        "बिंदुसार",
+        "अशोक",
+        "चंद्रगुप्त मौर्य",
+        "कनिष्क"
+      ],
+      "explanation": "चंद्रगुप्त ने मौर्य साम्राज्य स्थापित किया। बिंदुसार और अशोक ने उनके बाद शासन किया।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-ga-05",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "The Tropic of Capricorn lies in which hemisphere relative to the Equator?",
+      "options": [
+        "Northern",
+        "Southern",
+        "Both",
+        "Neither"
+      ],
+      "answer": 1,
+      "explanation": "The Tropic of Capricorn lies at about 23.5° south latitude.",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6104a0a9",
+      "localization_status": "verified",
+      "text": "भूमध्य रेखा के सापेक्ष मकर रेखा किस गोलार्ध में स्थित है?",
+      "options": [
+        "उत्तरी",
+        "दक्षिणी",
+        "दोनों",
+        "कोई नहीं"
+      ],
+      "explanation": "मकर रेखा लगभग 23.5° दक्षिण अक्षांश पर स्थित है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-quant-01",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "A salary is increased by 20% and the new salary is then reduced by 20%. What is the net change?",
+      "options": [
+        "No change",
+        "2% decrease",
+        "4% decrease",
+        "4% increase"
+      ],
+      "answer": 2,
+      "explanation": "The final multiplier is 1.20 × 0.80 = 0.96.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1fc81e5d",
+      "localization_status": "verified",
+      "text": "एक वेतन में 20% वृद्धि की जाती है और फिर नए वेतन में 20% कमी की जाती है। कुल परिवर्तन क्या है?",
+      "options": [
+        "कोई परिवर्तन नहीं",
+        "2% कमी",
+        "4% कमी",
+        "4% वृद्धि"
+      ],
+      "explanation": "अंतिम गुणक 1.20 × 0.80 = 0.96 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-quant-02",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "A completes a job in 10 days and B in 15 days. How many days do they take working together at constant rates?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "12.5"
+      ],
+      "answer": 1,
+      "explanation": "Their combined rate is 1/10 + 1/15 = 1/6 job per day.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d82af306",
+      "localization_status": "verified",
+      "text": "A किसी कार्य को 10 दिनों में और B 15 दिनों में पूरा करता है। स्थिर दर से दोनों मिलकर उसे कितने दिनों में पूरा करेंगे?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "12.5"
+      ],
+      "explanation": "दोनों की संयुक्त दर 1/10 + 1/15 = 1/6 कार्य प्रति दिन है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-quant-03",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "The average of five scores is 18. After a sixth score is added the average is 20. What is the sixth score?",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "30"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the old total of 90 from the new total of 120.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "927dff41",
+      "localization_status": "verified",
+      "text": "पाँच प्राप्तांकों का औसत 18 है। छठा प्राप्तांक जोड़ने पर औसत 20 हो जाता है। छठा प्राप्तांक क्या है?",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "30"
+      ],
+      "explanation": "नए कुल 120 में से पुराना कुल 90 घटाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-quant-04",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "medium",
+      "text": "A train 180 m long passes a stationary post in 12 seconds. What is its speed?",
+      "options": [
+        "45 km/h",
+        "48 km/h",
+        "54 km/h",
+        "60 km/h"
+      ],
+      "answer": 2,
+      "explanation": "Speed is 180/12 = 15 m/s. Multiply by 3.6 to get 54 km/h.",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "739ed62c",
+      "localization_status": "verified",
+      "text": "180 m लंबी ट्रेन एक स्थिर खंभे को 12 सेकंड में पार करती है। उसकी चाल क्या है?",
+      "options": [
+        "45 km/h",
+        "48 km/h",
+        "54 km/h",
+        "60 km/h"
+      ],
+      "explanation": "चाल 180/12 = 15 m/s है। 3.6 से गुणा करने पर 54 km/h मिलती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-quant-05",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "If x + 1/x = 5 and x is nonzero, find x² + 1/x².",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "answer": 1,
+      "explanation": "Squaring gives x² + 2 + 1/x² = 25. Subtract 2.",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ef01aa03",
+      "localization_status": "verified",
+      "text": "यदि x + 1/x = 5 है और x शून्य नहीं है, तो x² + 1/x² ज्ञात कीजिए।",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "explanation": "वर्ग करने पर x² + 2 + 1/x² = 25 मिलता है। 2 घटाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-eng-01",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "text": "Choose the article: “This is ___ unique opportunity.”",
+      "options": [
+        "a",
+        "an",
+        "any",
+        "no article"
+      ],
+      "answer": 0,
+      "explanation": "Unique starts with the consonant sound /j/, as in you, so use a.",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-eng-02",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "text": "Complete the sentence: “We arrived ___ the station just before noon.”",
+      "options": [
+        "on",
+        "at",
+        "onto",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "Arrive at is used for a particular point or facility such as a station.",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-eng-03",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Choose the form that explicitly marks the departure as completed before the speaker arrived: “When I reached the station, the train ___.”",
+      "options": [
+        "will leave",
+        "leaves",
+        "had left",
+        "is leaving"
+      ],
+      "answer": 2,
+      "explanation": "The past perfect places the departure before the past event reached.",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-eng-04",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “spill the beans” mean?",
+      "options": [
+        "Reveal a secret",
+        "Waste money",
+        "Lose an opportunity",
+        "Start an argument"
+      ],
+      "answer": 0,
+      "explanation": "The idiom means to disclose information that was supposed to remain secret.",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m1-eng-05",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "text": "What is a person who studies fossils called?",
+      "options": [
+        "Meteorologist",
+        "Palaeontologist",
+        "Seismologist",
+        "Botanist"
+      ],
+      "answer": 1,
+      "explanation": "Palaeontology studies ancient life through fossils.",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-01",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-reason-01",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "medium",
+      "text": "Barometer is to atmospheric pressure as hygrometer is to what?",
+      "options": [
+        "Sound intensity",
+        "Wind speed",
+        "Humidity",
+        "Light intensity"
+      ],
+      "answer": 2,
+      "explanation": "A hygrometer measures the humidity of air.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5c92eb39",
+      "localization_status": "verified",
+      "text": "बैरोमीटर का संबंध वायुमंडलीय दाब से है, तो हाइग्रोमीटर का संबंध किससे है?",
+      "options": [
+        "ध्वनि की तीव्रता",
+        "पवन की चाल",
+        "आर्द्रता",
+        "प्रकाश की तीव्रता"
+      ],
+      "explanation": "हाइग्रोमीटर वायु की आर्द्रता मापता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-reason-02",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "No painters are divers. Some teachers are painters. Which conclusion follows?",
+      "options": [
+        "All teachers are divers",
+        "Some divers are painters",
+        "No teachers are painters",
+        "Some teachers are not divers"
+      ],
+      "answer": 3,
+      "explanation": "At least one teacher is a painter and therefore cannot be a diver.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f560ff64",
+      "localization_status": "verified",
+      "text": "कोई चित्रकार गोताखोर नहीं है। कुछ शिक्षक चित्रकार हैं। कौन-सा निष्कर्ष निकलता है?",
+      "options": [
+        "सभी शिक्षक गोताखोर हैं",
+        "कुछ गोताखोर चित्रकार हैं",
+        "कोई शिक्षक चित्रकार नहीं है",
+        "कुछ शिक्षक गोताखोर नहीं हैं"
+      ],
+      "explanation": "कम से कम एक शिक्षक चित्रकार है और इसलिए गोताखोर नहीं हो सकता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-reason-03",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "Starting at the origin, a courier walks 9 m east and then 12 m north. What is the straight-line distance back to the origin?",
+      "options": [
+        "12 m",
+        "15 m",
+        "18 m",
+        "21 m"
+      ],
+      "answer": 1,
+      "explanation": "The two displacement components form the legs of a right triangle. Its hypotenuse is √(81 + 144) = 15 m.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5e489f7a",
+      "localization_status": "verified",
+      "text": "मूल बिंदु से एक संदेशवाहक 9 m पूर्व और फिर 12 m उत्तर की ओर चलता है। मूल बिंदु तक सीधी दूरी क्या है?",
+      "options": [
+        "12 m",
+        "15 m",
+        "18 m",
+        "21 m"
+      ],
+      "explanation": "विस्थापन के दोनों घटक समकोण त्रिभुज की भुजाएँ हैं। कर्ण √(81 + 144) = 15 m है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-reason-04",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "easy",
+      "text": "Which is the only two-dimensional figure in this list?",
+      "options": [
+        "Cube",
+        "Sphere",
+        "Cylinder",
+        "Triangle"
+      ],
+      "answer": 3,
+      "explanation": "A triangle is a plane figure. The other choices are solids.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3c1b952",
+      "localization_status": "verified",
+      "text": "इस सूची में एकमात्र द्विविमीय आकृति कौन-सी है?",
+      "options": [
+        "घन",
+        "गोला",
+        "बेलन",
+        "त्रिभुज"
+      ],
+      "explanation": "त्रिभुज समतल आकृति है। अन्य विकल्प ठोस आकृतियाँ हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-reason-05",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "A code assigns each letter its reverse alphabet position, so A = 26 and Z = 1. What is the sum of the codes for B and Y?",
+      "options": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "answer": 2,
+      "explanation": "B maps to 25 and Y maps to 2. Their sum is 27.",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "962618e8",
+      "localization_status": "verified",
+      "text": "एक कूट हर अक्षर को अंग्रेजी वर्णमाला में उसकी उलटी स्थिति देता है, अर्थात A = 26 और Z = 1। B और Y के कूटों का योग क्या है?",
+      "options": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "explanation": "B का कूट 25 और Y का 2 है। उनका योग 27 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-ga-01",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "easy",
+      "text": "Which part of the human digestive tract absorbs most digested nutrients?",
+      "options": [
+        "Stomach",
+        "Oesophagus",
+        "Small intestine",
+        "Large intestine"
+      ],
+      "answer": 2,
+      "explanation": "Most digested nutrients are absorbed across the lining of the small intestine, whose villi increase the surface area.",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "745bd09b",
+      "localization_status": "verified",
+      "text": "मानव पाचन तंत्र का कौन-सा भाग अधिकांश पचे हुए पोषक तत्वों का अवशोषण करता है?",
+      "options": [
+        "आमाशय",
+        "ग्रासनली",
+        "छोटी आँत",
+        "बड़ी आँत"
+      ],
+      "explanation": "अधिकांश पचे हुए पोषक तत्व छोटी आँत की परत से अवशोषित होते हैं, जिसकी आंत्र रसांकुर सतही क्षेत्रफल बढ़ाते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-ga-02",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A boat floats steadily in still water. What is true about the buoyant force on it?",
+      "options": [
+        "It is zero",
+        "It equals the boat’s weight",
+        "It is twice the boat’s weight",
+        "It depends only on the material of the hull"
+      ],
+      "answer": 1,
+      "explanation": "With no vertical acceleration, upward buoyancy balances downward weight.",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7dc2a344",
+      "localization_status": "verified",
+      "text": "एक नाव शांत पानी में स्थिर तैर रही है। उस पर लगने वाले उत्प्लावन बल के बारे में क्या सत्य है?",
+      "options": [
+        "यह शून्य है",
+        "यह नाव के भार के बराबर है",
+        "यह नाव के भार का दोगुना है",
+        "यह केवल नाव के ढाँचे की सामग्री पर निर्भर करता है"
+      ],
+      "explanation": "ऊर्ध्वाधर त्वरण न होने पर ऊपर की ओर उत्प्लावन बल नीचे की ओर भार को संतुलित करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-ga-03",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "easy",
+      "text": "Which allotrope of carbon has layers that can slide past one another, giving it lubricating properties?",
+      "options": [
+        "Diamond",
+        "Graphite",
+        "Quartz",
+        "Calcite"
+      ],
+      "answer": 1,
+      "explanation": "Strong bonds hold each graphite layer together, while weaker interactions between layers allow sliding.",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2d5e5d20",
+      "localization_status": "verified",
+      "text": "कार्बन के किस अपररूप की परतें एक-दूसरे पर फिसल सकती हैं, जिससे उसमें स्नेहन का गुण आता है?",
+      "options": [
+        "हीरा",
+        "ग्रेफाइट",
+        "क्वार्ट्ज",
+        "कैल्साइट"
+      ],
+      "explanation": "हर ग्रेफाइट परत में मजबूत बंधन हैं, जबकि परतों के बीच कमजोर आकर्षण उन्हें फिसलने देता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-ga-04",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "The ozone layer that absorbs much of the Sun’s ultraviolet radiation is concentrated in which atmospheric layer?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Exosphere"
+      ],
+      "answer": 1,
+      "explanation": "Most atmospheric ozone is concentrated in the stratosphere.",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f36dfa62",
+      "localization_status": "verified",
+      "text": "सूर्य के अधिकांश पराबैंगनी विकिरण को अवशोषित करने वाली ओजोन परत वायुमंडल की किस परत में केंद्रित है?",
+      "options": [
+        "क्षोभमंडल",
+        "समतापमंडल",
+        "मध्यमंडल",
+        "बहिर्मंडल"
+      ],
+      "explanation": "वायुमंडलीय ओजोन का अधिकांश भाग समतापमंडल में केंद्रित है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-2026-01-m2-ga-05",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "easy",
+      "text": "Which of these occupations belongs to the tertiary sector?",
+      "options": [
+        "Growing wheat",
+        "Mining iron ore",
+        "Manufacturing steel",
+        "Providing bus transport"
+      ],
+      "answer": 3,
+      "explanation": "The tertiary sector provides services, including passenger transport.",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a4e3c1fa",
+      "localization_status": "verified",
+      "text": "इनमें से कौन-सा व्यवसाय तृतीयक क्षेत्र से संबंधित है?",
+      "options": [
+        "गेहूँ उगाना",
+        "लौह अयस्क का खनन",
+        "इस्पात बनाना",
+        "बस परिवहन सेवा देना"
+      ],
+      "explanation": "तृतीयक क्षेत्र यात्री परिवहन सहित सेवाएँ प्रदान करता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-tier1-mini-02",
+      "cgl-2026-full-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

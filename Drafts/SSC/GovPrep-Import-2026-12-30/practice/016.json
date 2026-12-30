@@ -1,0 +1,1958 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B15-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "At which hill range do the Eastern Ghats and Western Ghats meet?",
+      "options": [
+        "Nilgiri Hills",
+        "Aravalli Range",
+        "Rajmahal Hills",
+        "Shivalik Hills"
+      ],
+      "answer": 0,
+      "explanation": "The Nilgiri Hills form the junction of the Eastern and Western Ghats.",
+      "source": "https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=7",
+      "sourceReviewed": "2026-12-29",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "91ebd87e",
+      "localization_status": "verified",
+      "text": "पूर्वी घाट और पश्चिमी घाट किस पहाड़ी श्रेणी में मिलते हैं?",
+      "options": [
+        "नीलगिरि पहाड़ियाँ",
+        "अरावली श्रेणी",
+        "राजमहल पहाड़ियाँ",
+        "शिवालिक पहाड़ियाँ"
+      ],
+      "explanation": "नीलगिरि पहाड़ियाँ पूर्वी और पश्चिमी घाटों का मिलन स्थल हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Under Article 100(3) of the Constitution of India, until Parliament provides otherwise by law, what fraction of the total membership constitutes a quorum for a meeting of either House?",
+      "options": [
+        "One-half",
+        "One-third",
+        "One-fifth",
+        "One-tenth"
+      ],
+      "answer": 3,
+      "explanation": "Article 100(3) provides for a quorum of one-tenth of the total membership of the House unless Parliament legislates otherwise.",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=75",
+      "sourceReviewed": "2026-12-29",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ca5bf379",
+      "localization_status": "verified",
+      "text": "भारत के संविधान के अनुच्छेद 100(3) के अनुसार, जब तक संसद विधि द्वारा अन्यथा व्यवस्था नहीं करती, किसी भी सदन की बैठक की गणपूर्ति के लिए कुल सदस्य संख्या का कितना भाग आवश्यक है?",
+      "options": [
+        "आधा",
+        "एक-तिहाई",
+        "एक-पाँचवाँ",
+        "एक-दसवाँ"
+      ],
+      "explanation": "अनुच्छेद 100(3) में, संसद द्वारा अन्यथा विधि बनाए जाने तक, सदन की कुल सदस्य संख्या के एक-दसवें भाग की गणपूर्ति का प्रावधान है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "The Vernacular Press Act of 1878 primarily sought to restrict which activity in British India?",
+      "options": [
+        "Use of railways by passengers",
+        "Publication of Indian-language newspapers",
+        "Cultivation of indigo",
+        "Founding of universities"
+      ],
+      "answer": 1,
+      "explanation": "The Act targeted the Indian-language press, allowing colonial restrictions on vernacular newspapers.",
+      "source": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/11/68/Journalism_1782372736356_822892632.pdf#page=113",
+      "sourceReviewed": "2026-12-29",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "39373a07",
+      "localization_status": "verified",
+      "text": "1878 के वर्नाक्युलर प्रेस एक्ट का मुख्य उद्देश्य ब्रिटिश भारत में किस गतिविधि को प्रतिबंधित करना था?",
+      "options": [
+        "यात्रियों द्वारा रेल का उपयोग",
+        "भारतीय भाषाओं के समाचारपत्रों का प्रकाशन",
+        "नील की खेती",
+        "विश्वविद्यालयों की स्थापना"
+      ],
+      "explanation": "यह अधिनियम भारतीय भाषाओं के प्रेस को निशाना बनाता था और औपनिवेशिक शासन को इन समाचारपत्रों पर प्रतिबंध लगाने की अनुमति देता था।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "In a small market there are only two buyers. At a price of ₹20 per unit, one demands 6 units and the other demands 9 units during the same week. What is the market quantity demanded at that price?",
+      "options": [
+        "3 units",
+        "7.5 units",
+        "15 units",
+        "20 units"
+      ],
+      "answer": 2,
+      "explanation": "Market quantity demanded at a given price is the sum of individual quantities demanded over the same period: 6 + 9 = 15 units.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5522d2b1",
+      "localization_status": "verified",
+      "text": "एक छोटे बाजार में केवल दो खरीदार हैं। ₹20 प्रति इकाई की कीमत पर समान सप्ताह में एक खरीदार 6 इकाइयों और दूसरा 9 इकाइयों की माँग करता है। उस कीमत पर बाजार की कुल माँगी गई मात्रा कितनी है?",
+      "options": [
+        "3 इकाइयाँ",
+        "7.5 इकाइयाँ",
+        "15 इकाइयाँ",
+        "20 इकाइयाँ"
+      ],
+      "explanation": "दी गई कीमत पर बाजार की माँगी गई मात्रा समान अवधि में व्यक्तिगत माँगी गई मात्राओं का योग है: 6 + 9 = 15 इकाइयाँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Which sentence correctly applies subject–verb agreement after the phrase “more than one”?",
+      "options": [
+        "More than one applicant has withdrawn.",
+        "More than one applicant have withdrawn.",
+        "More than one applicants has withdrawn.",
+        "More than one applicant were withdrawn."
+      ],
+      "answer": 0,
+      "explanation": "The expression “more than one” takes a singular count noun and normally a singular verb in this construction.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete: “The old wooden bridge is prone ___ damage during floods.”",
+      "options": [
+        "at",
+        "for",
+        "with",
+        "to"
+      ],
+      "answer": 3,
+      "explanation": "Prone to means likely to experience an undesirable event or condition.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "medium",
+      "text": "Select the correct pair: “He has ___ MSc degree and works at ___ university.”",
+      "options": [
+        "a / an",
+        "an / a",
+        "a / a",
+        "an / an"
+      ],
+      "answer": 1,
+      "explanation": "MSc begins with the vowel sound /em/ when spoken as initials; university begins with the consonant sound /j/.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Choose the best replacement for the bracketed text: “The revised process produces [less errors] than before.”",
+      "options": [
+        "little errors",
+        "least errors",
+        "fewer errors",
+        "fewest errors"
+      ],
+      "answer": 2,
+      "explanation": "Use fewer with plural countable nouns when making a comparison.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does “break the ice” mean in “The trainer told a joke to break the ice”?",
+      "options": [
+        "Make people feel more comfortable",
+        "End the meeting immediately",
+        "Damage the equipment",
+        "Avoid interacting with others"
+      ],
+      "answer": 0,
+      "explanation": "To break the ice is to ease initial tension or awkwardness and start friendly interaction.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B15-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "medium",
+      "text": "Choose the term for the study of inscriptions, especially those engraved on stone or metal.",
+      "options": [
+        "Numismatics",
+        "Entomology",
+        "Philately",
+        "Epigraphy"
+      ],
+      "answer": 3,
+      "explanation": "Epigraphy is the study and interpretation of inscriptions.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "A retailer marks goods 30% above cost and offers a 10% discount on the marked price. What is the profit percentage?",
+      "options": [
+        "13%",
+        "17%",
+        "20%",
+        "23%"
+      ],
+      "answer": 1,
+      "explanation": "Take cost as 100. Selling price is 130 × 0.9 = 117, so profit is 17%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8cea2160",
+      "localization_status": "verified",
+      "text": "एक दुकानदार वस्तुओं का अंकित मूल्य लागत से 30% अधिक रखता है और अंकित मूल्य पर 10% छूट देता है। लाभ प्रतिशत क्या है?",
+      "options": [
+        "13%",
+        "17%",
+        "20%",
+        "23%"
+      ],
+      "explanation": "लागत 100 मानें। विक्रय मूल्य 130 × 0.9 = 117 है, इसलिए लाभ 17% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "The average score of 12 players is 18. After one additional player joins, the average becomes 19. What is the additional player's score?",
+      "options": [
+        "24",
+        "28",
+        "29",
+        "31"
+      ],
+      "answer": 3,
+      "explanation": "The old total was 216 and the new total is 247. The added score is 31.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9ac3c5f8",
+      "localization_status": "verified",
+      "text": "12 खिलाड़ियों के अंकों का औसत 18 है। एक खिलाड़ी और जुड़ने पर औसत 19 हो जाता है। नए खिलाड़ी के अंक कितने हैं?",
+      "options": [
+        "24",
+        "28",
+        "29",
+        "31"
+      ],
+      "explanation": "पुराना योग 216 और नया योग 247 है। अतिरिक्त अंक 31 हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "hard",
+      "text": "A boat covers 24 km downstream in 2 hours and 24 km upstream in 3 hours. How long will it take to travel 35 km in still water?",
+      "options": [
+        "3.5 hours",
+        "4 hours",
+        "4.5 hours",
+        "5 hours"
+      ],
+      "answer": 0,
+      "explanation": "Downstream speed is 12 km/h and upstream speed 8 km/h. Still-water speed is (12 + 8)/2 = 10 km/h; time is 35/10 = 3.5 hours.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "41cefc08",
+      "localization_status": "verified",
+      "text": "एक नाव धारा के साथ 24 km दो घंटे में और धारा के विरुद्ध 24 km तीन घंटे में तय करती है। शांत जल में 35 km जाने में कितना समय लगेगा?",
+      "options": [
+        "3.5 घंटे",
+        "4 घंटे",
+        "4.5 घंटे",
+        "5 घंटे"
+      ],
+      "explanation": "धारा के साथ चाल 12 km/h और विरुद्ध 8 km/h है। शांत जल में चाल (12 + 8)/2 = 10 km/h है; समय 35/10 = 3.5 घंटे।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "medium",
+      "text": "A sum of ₹16,000 is invested at 10% annual compound interest, compounded half-yearly. What is the amount after one year?",
+      "options": [
+        "₹17,600",
+        "₹17,620",
+        "₹17,640",
+        "₹18,000"
+      ],
+      "answer": 2,
+      "explanation": "The half-yearly rate is 5%, applied twice. Amount = 16,000 × 1.05² = ₹17,640.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "407f0ffb",
+      "localization_status": "verified",
+      "text": "₹16,000 को 10% वार्षिक चक्रवृद्धि ब्याज पर निवेश किया जाता है, ब्याज छमाही जुड़ता है। एक वर्ष बाद मिश्रधन कितना होगा?",
+      "options": [
+        "₹17,600",
+        "₹17,620",
+        "₹17,640",
+        "₹18,000"
+      ],
+      "explanation": "छमाही दर 5% है, जो दो बार लागू होगी। मिश्रधन = 16,000 × 1.05² = ₹17,640।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "medium",
+      "text": "A invests ₹20,000 for 12 months and B invests ₹32,000 for 9 months. If the total profit is ₹22,000, what is B's share?",
+      "options": [
+        "₹10,000",
+        "₹12,000",
+        "₹13,200",
+        "₹14,000"
+      ],
+      "answer": 1,
+      "explanation": "The capital-time ratio is 240,000:288,000 = 5:6. B receives 6/11 of ₹22,000, or ₹12,000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "712b8a3b",
+      "localization_status": "verified",
+      "text": "A ₹20,000 को 12 महीनों के लिए और B ₹32,000 को 9 महीनों के लिए निवेश करता है। कुल लाभ ₹22,000 होने पर B का हिस्सा कितना होगा?",
+      "options": [
+        "₹10,000",
+        "₹12,000",
+        "₹13,200",
+        "₹14,000"
+      ],
+      "explanation": "पूँजी-समय अनुपात 240,000:288,000 = 5:6 है। B को ₹22,000 का 6/11 अर्थात ₹12,000 मिलेगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "medium",
+      "text": "A 36 L mixture contains fruit juice and water in the ratio 5:1. How many litres of water must be added to obtain a ratio of 5:3?",
+      "options": [
+        "8 L",
+        "10 L",
+        "14 L",
+        "12 L"
+      ],
+      "answer": 3,
+      "explanation": "Juice is 30 L and water 6 L. The required water is 18 L, so add 12 L.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "88a6664f",
+      "localization_status": "verified",
+      "text": "36 L मिश्रण में फलों का रस और पानी 5:1 के अनुपात में हैं। अनुपात 5:3 करने के लिए कितने लीटर पानी मिलाना होगा?",
+      "options": [
+        "8 L",
+        "10 L",
+        "14 L",
+        "12 L"
+      ],
+      "explanation": "रस 30 L और पानी 6 L है। वांछित अनुपात के लिए पानी 18 L चाहिए, इसलिए 12 L पानी मिलाएँ।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "medium",
+      "text": "A right triangle has perpendicular sides of lengths 9 cm and 12 cm. What is the distance from the right-angle vertex to the midpoint of the hypotenuse?",
+      "options": [
+        "7.5 cm",
+        "6 cm",
+        "9 cm",
+        "15 cm"
+      ],
+      "answer": 0,
+      "explanation": "The hypotenuse is √(9²+12²)=15 cm. The midpoint of a right triangle’s hypotenuse is equidistant from its three vertices, so the distance is 7.5 cm.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c57298f",
+      "localization_status": "verified",
+      "text": "एक समकोण त्रिभुज की परस्पर लंबवत भुजाओं की लंबाई 9 cm और 12 cm है। समकोण वाले शीर्ष से कर्ण के मध्यबिंदु की दूरी कितनी है?",
+      "options": [
+        "7.5 cm",
+        "6 cm",
+        "9 cm",
+        "15 cm"
+      ],
+      "explanation": "कर्ण √(9²+12²)=15 cm है। समकोण त्रिभुज के कर्ण का मध्यबिंदु तीनों शीर्षों से समान दूरी पर होता है, अतः दूरी 7.5 cm है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A store records returns of 12, 18 and 15 items on Monday, Tuesday and Wednesday, against sales of 240, 300 and 250 items respectively. On which day was the return rate highest?",
+      "options": [
+        "Monday",
+        "Tuesday only",
+        "Wednesday only",
+        "Tuesday and Wednesday equally"
+      ],
+      "answer": 3,
+      "explanation": "The rates are 12/240 = 5%, 18/300 = 6% and 15/250 = 6%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6f2a39e9",
+      "localization_status": "verified",
+      "text": "एक दुकान में सोमवार, मंगलवार और बुधवार को क्रमशः 240, 300 और 250 वस्तुओं की बिक्री के मुकाबले 12, 18 और 15 वस्तुएँ वापस आईं। किस दिन वापसी दर सबसे अधिक थी?",
+      "options": [
+        "सोमवार",
+        "केवल मंगलवार",
+        "केवल बुधवार",
+        "मंगलवार और बुधवार समान रूप से"
+      ],
+      "explanation": "दरें 12/240 = 5%, 18/300 = 6% और 15/250 = 6% हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "medium",
+      "text": "A parcel costs ₹45 to send if it weighs at most 1 kg, plus ₹15 for each additional started kilogram. What is the total cost of sending two separate parcels weighing 1.2 kg and 2.1 kg?",
+      "options": [
+        "₹120",
+        "₹135",
+        "₹150",
+        "₹165"
+      ],
+      "answer": 1,
+      "explanation": "The first parcel costs 45+15=60, and the second 45+30=75; total ₹135.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e94285ef",
+      "localization_status": "verified",
+      "text": "1 kg या उससे कम का पार्सल भेजने में ₹45 लगते हैं। प्रत्येक अतिरिक्त शुरू हुए किलोग्राम के लिए ₹15 और लगते हैं। 1.2 kg और 2.1 kg के दो अलग पार्सल भेजने का कुल खर्च कितना है?",
+      "options": [
+        "₹120",
+        "₹135",
+        "₹150",
+        "₹165"
+      ],
+      "explanation": "पहले का खर्च 45+15=60, दूसरे का 45+30=75 है; कुल ₹135।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "text": "Which group is different if the rule is that the middle number is the sum of the first and last numbers?",
+      "options": [
+        "4, 13, 9",
+        "7, 15, 8",
+        "5, 14, 10",
+        "6, 17, 11"
+      ],
+      "answer": 2,
+      "explanation": "In three groups the middle is the sum of the outer numbers. In 5,14,10 the sum is 15, not 14.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7c5c9f4",
+      "localization_status": "verified",
+      "text": "यदि नियम है कि बीच की संख्या पहली और अंतिम संख्या का योग है, तो कौन-सा समूह अलग है?",
+      "options": [
+        "4, 13, 9",
+        "7, 15, 8",
+        "5, 14, 10",
+        "6, 17, 11"
+      ],
+      "explanation": "तीन समूहों में बीच की संख्या बाहरी संख्याओं का योग है। 5,14,10 में योग 15 है, 14 नहीं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "All violinists are musicians. Some musicians are teachers. No teacher is a pilot. Which conclusion certainly follows?",
+      "options": [
+        "Some musicians are not pilots.",
+        "No musician is a pilot.",
+        "All violinists are teachers.",
+        "Some pilots are violinists."
+      ],
+      "answer": 0,
+      "explanation": "The musicians who are teachers cannot be pilots, so at least some musicians are not pilots.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3526752c",
+      "localization_status": "verified",
+      "text": "सभी वायलिन वादक संगीतकार हैं। कुछ संगीतकार शिक्षक हैं। कोई शिक्षक पायलट नहीं है। कौन-सा निष्कर्ष निश्चित रूप से निकलता है?",
+      "options": [
+        "कुछ संगीतकार पायलट नहीं हैं।",
+        "कोई संगीतकार पायलट नहीं है।",
+        "सभी वायलिन वादक शिक्षक हैं।",
+        "कुछ पायलट वायलिन वादक हैं।"
+      ],
+      "explanation": "जो संगीतकार शिक्षक हैं वे पायलट नहीं हो सकते, इसलिए कम-से-कम कुछ संगीतकार पायलट नहीं हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "In a row of 36 students, Dev is 12th from the left. Rina is 8th to his right. What is Rina's position from the right?",
+      "options": [
+        "15th",
+        "16th",
+        "18th",
+        "17th"
+      ],
+      "answer": 3,
+      "explanation": "Rina is 12+8 = 20th from the left. From the right she is 36−20+1 = 17th.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1276b705",
+      "localization_status": "verified",
+      "text": "36 विद्यार्थियों की पंक्ति में देव बाएँ से 12वें स्थान पर है। रीना उससे आठवें स्थान पर दाईं ओर है। रीना दाएँ से कौन-से स्थान पर है?",
+      "options": [
+        "15वाँ",
+        "16वाँ",
+        "18वाँ",
+        "17वाँ"
+      ],
+      "explanation": "रीना बाएँ से 12+8 = 20वें स्थान पर है। दाएँ से 36−20+1 = 17वाँ स्थान है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "medium",
+      "text": "K is the mother of L. M is the brother of K. N is M's daughter. Assuming the relationships are biological, how is N related to L?",
+      "options": [
+        "Sister",
+        "Maternal cousin",
+        "Mother",
+        "Aunt"
+      ],
+      "answer": 1,
+      "explanation": "M is L's maternal uncle, and M's daughter N is L's maternal cousin.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9b349b89",
+      "localization_status": "verified",
+      "text": "K, L की माँ है। M, K का भाई है। N, M की बेटी है। सभी संबंध जैविक मानें, तो N का L से क्या संबंध है?",
+      "options": [
+        "बहन",
+        "ममेरी बहन",
+        "माँ",
+        "मौसी"
+      ],
+      "explanation": "M, L का मामा है और M की बेटी N, L की ममेरी बहन है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "If @ means twice the first number plus the second number, and # means the first number minus the second, find (6 @ 5) # 4.",
+      "options": [
+        "9",
+        "12",
+        "13",
+        "17"
+      ],
+      "answer": 2,
+      "explanation": "6 @ 5 = 2×6+5 = 17; 17 # 4 = 17−4 = 13.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d5c1c66",
+      "localization_status": "verified",
+      "text": "यदि @ का अर्थ पहली संख्या का दोगुना तथा दूसरी संख्या का योग है, और # पहली में से दूसरी घटाने को दर्शाता है, तो (6 @ 5) # 4 ज्ञात कीजिए।",
+      "options": [
+        "9",
+        "12",
+        "13",
+        "17"
+      ],
+      "explanation": "6 @ 5 = 2×6+5 = 17; 17 # 4 = 17−4 = 13।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "medium",
+      "text": "Which word cannot be formed using the letters of the word FOUNDATION, with no letter used more often than it occurs in FOUNDATION?",
+      "options": [
+        "FUND",
+        "NATION",
+        "FOUND",
+        "FOOTNOTE"
+      ],
+      "answer": 3,
+      "explanation": "FOUNDATION has only two Os and no E. FOOTNOTE requires three Os and an E, so it cannot be formed.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fcf443c5",
+      "localization_status": "verified",
+      "text": "FOUNDATION के अक्षरों से कौन-सा शब्द नहीं बन सकता, यदि किसी अक्षर का प्रयोग उसकी मूल आवृत्ति से अधिक न हो?",
+      "options": [
+        "FUND",
+        "NATION",
+        "FOUND",
+        "FOOTNOTE"
+      ],
+      "explanation": "FOUNDATION में केवल दो O हैं और E नहीं है। FOOTNOTE के लिए तीन O और एक E चाहिए, इसलिए यह शब्द नहीं बन सकता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "medium",
+      "text": "A company tested a new checkout on one branch and found the average waiting time decreased. No other branches were tested. Which inference is best supported?",
+      "options": [
+        "Waiting time decreased in the tested branch.",
+        "Waiting time decreased in every branch.",
+        "No customer ever waited.",
+        "The checkout is necessarily cheaper to operate."
+      ],
+      "answer": 0,
+      "explanation": "The reported finding concerns the tested branch only. It does not establish results elsewhere or operating costs.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c6a3be66",
+      "localization_status": "verified",
+      "text": "एक कंपनी ने एक शाखा में नई चेकआउट प्रणाली का परीक्षण किया और पाया कि औसत प्रतीक्षा समय घटा। अन्य शाखाओं का परीक्षण नहीं हुआ। कौन-सा निष्कर्ष सबसे अधिक समर्थित है?",
+      "options": [
+        "परीक्षित शाखा में प्रतीक्षा समय घटा।",
+        "हर शाखा में प्रतीक्षा समय घटा।",
+        "किसी ग्राहक को कभी प्रतीक्षा नहीं करनी पड़ी।",
+        "चेकआउट का संचालन अनिवार्य रूप से सस्ता है।"
+      ],
+      "explanation": "रिपोर्ट केवल परीक्षित शाखा के परिणाम बताती है। अन्य शाखाओं या संचालन खर्च के बारे में निष्कर्ष नहीं निकलता।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A thin converging lens has a focal length of 25 cm. What is its power in dioptres?",
+      "options": [
+        "−4 D",
+        "+0.25 D",
+        "+4 D",
+        "+25 D"
+      ],
+      "answer": 2,
+      "explanation": "Power equals the reciprocal of focal length in metres. For a converging lens f=+0.25 m, giving +4 D.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ae07c037",
+      "localization_status": "verified",
+      "text": "एक पतले अभिसारी लेंस की फोकस दूरी 25 cm है। उसकी क्षमता डायॉप्टर में क्या है?",
+      "options": [
+        "−4 D",
+        "+0.25 D",
+        "+4 D",
+        "+25 D"
+      ],
+      "explanation": "क्षमता = मीटर में फोकस दूरी का व्युत्क्रम। अभिसारी लेंस के लिए f=+0.25 m, अतः +4 D।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "easy",
+      "text": "Which property describes a metal's ability to be hammered into thin sheets without breaking?",
+      "options": [
+        "Ductility",
+        "Malleability",
+        "Brittleness",
+        "Solubility"
+      ],
+      "answer": 1,
+      "explanation": "Malleability describes forming sheets by hammering or rolling. Ductility relates to drawing wires.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "4a4419d",
+      "localization_status": "verified",
+      "text": "किस गुण के कारण धातु को बिना टूटे पीटकर पतली चादर में बदला जा सकता है?",
+      "options": [
+        "तन्यता",
+        "आघातवर्धनीयता",
+        "भंगुरता",
+        "विलेयता"
+      ],
+      "explanation": "आघातवर्धनीयता से धातु को पीटकर या बेलकर चादर बनाई जा सकती है। तन्यता तार खींचने से संबंधित है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "In which organ is most urea formed from nitrogenous waste in the human body?",
+      "options": [
+        "Kidney",
+        "Pancreas",
+        "Lung",
+        "Liver"
+      ],
+      "answer": 3,
+      "explanation": "The liver converts toxic ammonia from amino acid breakdown into urea, which the kidneys then excrete.",
+      "source": "https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/biology/kelm315.pdf#page=4",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "26ff38d2",
+      "localization_status": "verified",
+      "text": "मानव शरीर में नाइट्रोजनयुक्त अपशिष्ट से अधिकांश यूरिया किस अंग में बनता है?",
+      "options": [
+        "वृक्क",
+        "अग्न्याशय",
+        "फेफड़ा",
+        "यकृत"
+      ],
+      "explanation": "यकृत अमीनो अम्लों के विघटन से उत्पन्न विषैली अमोनिया को यूरिया में बदलता है, जिसे वृक्क बाहर निकालते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "medium",
+      "text": "Why is a fuse connected in series with the live wire of a circuit?",
+      "options": [
+        "To interrupt current when it exceeds a safe limit",
+        "To increase the supply voltage",
+        "To store electrical charge",
+        "To convert alternating current to direct current"
+      ],
+      "answer": 0,
+      "explanation": "A fuse melts when excessive current flows, opening the series circuit and interrupting the supply.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c37dea52",
+      "localization_status": "verified",
+      "text": "किसी परिपथ की लाइव तार के साथ फ्यूज श्रेणीक्रम में क्यों जोड़ा जाता है?",
+      "options": [
+        "धारा सुरक्षित सीमा से अधिक होने पर उसे रोकने के लिए",
+        "आपूर्ति वोल्टता बढ़ाने के लिए",
+        "विद्युत आवेश संग्रहित करने के लिए",
+        "प्रत्यावर्ती धारा को दिष्ट धारा में बदलने के लिए"
+      ],
+      "explanation": "अत्यधिक धारा होने पर फ्यूज पिघलकर श्रेणी परिपथ खोल देता है और आपूर्ति रोकता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "In a food chain of grass → grasshopper → frog → snake, which organism is a primary consumer?",
+      "options": [
+        "Grass",
+        "Grasshopper",
+        "Frog",
+        "Snake"
+      ],
+      "answer": 1,
+      "explanation": "A primary consumer feeds directly on a producer. The grasshopper feeds on grass.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "76053f3a",
+      "localization_status": "verified",
+      "text": "घास → टिड्डा → मेंढक → साँप की खाद्य शृंखला में प्राथमिक उपभोक्ता कौन है?",
+      "options": [
+        "घास",
+        "टिड्डा",
+        "मेंढक",
+        "साँप"
+      ],
+      "explanation": "प्राथमिक उपभोक्ता सीधे उत्पादक को खाता है। टिड्डा घास खाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "medium",
+      "text": "Which transaction is an example of a transfer payment rather than payment for currently produced goods or services?",
+      "options": [
+        "Wages paid for teaching",
+        "Payment to a plumber",
+        "An unemployment allowance with no service in return",
+        "Purchase of a newly manufactured chair"
+      ],
+      "answer": 2,
+      "explanation": "A transfer payment redistributes income without a corresponding current good or service being supplied.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c0f84529",
+      "localization_status": "verified",
+      "text": "कौन-सा लेन-देन वर्तमान में उत्पादित वस्तु या सेवा के भुगतान के बजाय अंतरण भुगतान है?",
+      "options": [
+        "पढ़ाने के लिए दिया गया वेतन",
+        "प्लंबर को भुगतान",
+        "बदले में कोई सेवा न देकर मिलने वाला बेरोजगारी भत्ता",
+        "नई निर्मित कुर्सी खरीदना"
+      ],
+      "explanation": "अंतरण भुगतान में किसी वर्तमान वस्तु या सेवा की आपूर्ति के बिना आय का पुनर्वितरण होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "In which sport do players hit a shuttlecock across a net?",
+      "options": [
+        "Table tennis",
+        "Squash",
+        "Volleyball",
+        "Badminton"
+      ],
+      "answer": 3,
+      "explanation": "Badminton is played with rackets and a shuttlecock.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "700769b1",
+      "localization_status": "verified",
+      "text": "किस खेल में खिलाड़ी शटलकॉक को नेट के ऊपर से मारते हैं?",
+      "options": [
+        "टेबल टेनिस",
+        "स्क्वैश",
+        "वॉलीबॉल",
+        "बैडमिंटन"
+      ],
+      "explanation": "बैडमिंटन रैकेट और शटलकॉक से खेला जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "medium",
+      "text": "Which of the three major Chhau dance styles is traditionally performed without masks?",
+      "options": [
+        "Mayurbhanj",
+        "Purulia",
+        "Seraikella",
+        "All three use masks"
+      ],
+      "answer": 0,
+      "explanation": "The Mayurbhanj style is unmasked, unlike the traditional Seraikella and Purulia styles.",
+      "source": "https://ich.unesco.org/en/RL/chhau-dance-00337?lang=en",
+      "sourceReviewed": "2026-12-30",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7266380e",
+      "localization_status": "verified",
+      "text": "छऊ नृत्य की तीन प्रमुख शैलियों में से कौन-सी परंपरागत रूप से मुखौटे के बिना की जाती है?",
+      "options": [
+        "मयूरभंज",
+        "पुरुलिया",
+        "सरायकेला",
+        "तीनों में मुखौटे होते हैं"
+      ],
+      "explanation": "सरायकेला और पुरुलिया की पारंपरिक शैलियों के विपरीत मयूरभंज शैली बिना मुखौटे के होती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-025",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "text": "Choose the appropriate conjunction: “The guide spoke slowly ___ everyone could follow the instructions.”",
+      "options": [
+        "unless",
+        "although",
+        "so that",
+        "whereas"
+      ],
+      "answer": 2,
+      "explanation": "So that introduces the purpose of speaking slowly.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-026",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Complete the sentence: “By next Friday, the team ___ the report.” Choose the form that expresses expected completion before a future deadline.",
+      "options": [
+        "had submitted",
+        "will have submitted",
+        "would have submitted",
+        "have submitted"
+      ],
+      "answer": 1,
+      "explanation": "The future perfect, will have submitted, indicates completion by a specified future time.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-027",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Convert to indirect speech: Mr Roy said, “I have sent the receipt.” Assume the reporting occurs later.",
+      "options": [
+        "Mr Roy said that I have sent the receipt.",
+        "Mr Roy said that he sends the receipt.",
+        "Mr Roy said that he had sent the receipt.",
+        "Mr Roy said that he will send the receipt."
+      ],
+      "answer": 2,
+      "explanation": "With a past reporting verb, the present perfect normally backshifts to past perfect; the pronoun refers to Mr Roy.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-028",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Spelling",
+      "difficulty": "easy",
+      "text": "Which spelling is correct for the noun meaning persistence despite difficulty?",
+      "options": [
+        "Perseverance",
+        "Perseverence",
+        "Perserverance",
+        "Persevarance"
+      ],
+      "answer": 0,
+      "explanation": "Perseverance is the standard spelling.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-029",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the antonym of “obsolete” in the sentence “The company replaced its obsolete software.”",
+      "options": [
+        "Outdated",
+        "Discontinued",
+        "Old-fashioned",
+        "Up-to-date"
+      ],
+      "answer": 3,
+      "explanation": "Obsolete means no longer in use or outdated; up-to-date is its opposite in this context.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-030",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Synonyms",
+      "difficulty": "medium",
+      "text": "In “The audience gave a tumultuous welcome,” which word is closest in meaning to tumultuous?",
+      "options": [
+        "Quiet",
+        "Noisy and enthusiastic",
+        "Indifferent",
+        "Brief"
+      ],
+      "answer": 1,
+      "explanation": "Tumultuous describes a loud, excited or disorderly reaction.",
+      "chapter": "Vocabulary"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-031",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "medium",
+      "text": "Complete the sentence: “The researcher repeated the experiment to ___ that the initial result was not accidental.”",
+      "options": [
+        "conceal",
+        "dispute",
+        "ensure",
+        "ignore"
+      ],
+      "answer": 2,
+      "explanation": "Ensure means make certain; repetition helps establish whether the result is reliable.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B16-P-032",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the segment containing an error: “Each of the applicants / have attached / a recent photograph / to the form.”",
+      "options": [
+        "Each of the applicants",
+        "have attached",
+        "a recent photograph",
+        "to the form"
+      ],
+      "answer": 1,
+      "explanation": "Each of takes a singular verb here. Use has attached instead of have attached.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "A factory reports an average output of 84 units for 5 morning shifts and 96 units for 3 evening shifts. What is the average output per shift over all eight shifts?",
+      "options": [
+        "88.5",
+        "90",
+        "89",
+        "92"
+      ],
+      "answer": 0,
+      "explanation": "The total output is 5×84 + 3×96 = 708. Divide by 8 to obtain 88.5.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "358b3a41",
+      "localization_status": "verified",
+      "text": "एक कारखाने में सुबह की 5 पालियों का औसत उत्पादन 84 इकाइयाँ और शाम की 3 पालियों का औसत 96 इकाइयाँ है। सभी आठ पालियों में प्रति पाली औसत उत्पादन कितना है?",
+      "options": [
+        "88.5",
+        "90",
+        "89",
+        "92"
+      ],
+      "explanation": "कुल उत्पादन 5×84 + 3×96 = 708 इकाइयाँ है। 8 से भाग देने पर 88.5 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "A dealer sells goods at the marked price, which is 20% above the cost per kg, but delivers only 960 g when charging for 1 kg. What is the actual profit percentage on the goods delivered?",
+      "options": [
+        "20%",
+        "24%",
+        "28%",
+        "25%"
+      ],
+      "answer": 3,
+      "explanation": "If the cost of 1 kg is 100, the cost of 960 g is 96 and the selling price is 120. Profit = 24/96 × 100 = 25%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b7be9933",
+      "localization_status": "verified",
+      "text": "एक व्यापारी अंकित मूल्य पर माल बेचता है, जो प्रति kg क्रय मूल्य से 20% अधिक है, लेकिन 1 kg का शुल्क लेकर केवल 960 g देता है। दिए गए माल पर वास्तविक लाभ प्रतिशत कितना है?",
+      "options": [
+        "20%",
+        "24%",
+        "28%",
+        "25%"
+      ],
+      "explanation": "यदि 1 kg का क्रय मूल्य 100 है, तो 960 g का क्रय मूल्य 96 और विक्रय मूल्य 120 है। लाभ = 24/96 × 100 = 25%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "hard",
+      "text": "A bus is scheduled to cover 180 km at a constant speed of 60 km/h. After travelling 60 km it stops for 20 minutes. At what constant speed must it cover the rest to arrive on schedule?",
+      "options": [
+        "64 km/h",
+        "68 km/h",
+        "72 km/h",
+        "80 km/h"
+      ],
+      "answer": 2,
+      "explanation": "Scheduled time is 3 h. The first 60 km and stop take 1⅓ h. The remaining 120 km must be covered in 1⅔ h, requiring 72 km/h.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c3860fc6",
+      "localization_status": "verified",
+      "text": "एक बस को 180 km की यात्रा 60 km/h की नियत चाल से पूरी करनी है। 60 km चलने के बाद वह 20 मिनट रुकती है। तय समय पर पहुँचने के लिए शेष दूरी किस नियत चाल से तय करनी होगी?",
+      "options": [
+        "64 km/h",
+        "68 km/h",
+        "72 km/h",
+        "80 km/h"
+      ],
+      "explanation": "निर्धारित समय 3 h है। पहले 60 km और ठहराव में 1⅓ h लगते हैं। शेष 120 km को 1⅔ h में तय करना है, अतः चाल 72 km/h होगी।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "difficulty": "medium",
+      "text": "Two partners invest ₹24,000 and ₹36,000 for a full year. Before dividing profit in the investment ratio, they pay the first partner ₹6,000 for management. If the profit before this payment is ₹36,000, how much does the first partner receive in total?",
+      "options": [
+        "₹12,000",
+        "₹18,000",
+        "₹20,400",
+        "₹24,000"
+      ],
+      "answer": 1,
+      "explanation": "After paying ₹6,000, ₹30,000 remains. The first partner receives 2/5 of this, or ₹12,000, plus ₹6,000 = ₹18,000.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "facc4b4b",
+      "localization_status": "verified",
+      "text": "दो साझेदार पूरे वर्ष के लिए ₹24,000 और ₹36,000 लगाते हैं। निवेश अनुपात में लाभ बाँटने से पहले पहले साझेदार को प्रबंधन के लिए ₹6,000 दिए जाते हैं। यदि इस भुगतान से पहले लाभ ₹36,000 है, तो पहले साझेदार को कुल कितने रुपये मिलेंगे?",
+      "options": [
+        "₹12,000",
+        "₹18,000",
+        "₹20,400",
+        "₹24,000"
+      ],
+      "explanation": "₹6,000 देने के बाद ₹30,000 बचते हैं। पहले साझेदार का हिस्सा 2/5 × 30,000 = ₹12,000 है। कुल ₹18,000 मिलेंगे।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "difficulty": "hard",
+      "text": "A trader mixes two grades of rice priced at ₹48/kg and ₹72/kg. She sells the mixture at ₹69/kg and earns a 15% profit. What is the ratio of cheaper to dearer rice by mass?",
+      "options": [
+        "1:1",
+        "2:1",
+        "3:2",
+        "1:2"
+      ],
+      "answer": 0,
+      "explanation": "The cost of the mixture is 69/1.15 = ₹60/kg. Since 60 is exactly midway between 48 and 72, equal quantities are needed.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7faa873f",
+      "localization_status": "verified",
+      "text": "एक व्यापारी ₹48/kg और ₹72/kg के दो प्रकार के चावल मिलाती है। मिश्रण ₹69/kg में बेचने पर 15% लाभ होता है। द्रव्यमान के आधार पर सस्ते और महँगे चावल का अनुपात क्या है?",
+      "options": [
+        "1:1",
+        "2:1",
+        "3:2",
+        "1:2"
+      ],
+      "explanation": "मिश्रण का क्रय मूल्य 69/1.15 = ₹60/kg है। 60, 48 और 72 के ठीक बीच में है, इसलिए दोनों की समान मात्रा चाहिए।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "medium",
+      "text": "An integer leaves remainder 4 when divided by 7. What remainder does its square leave when divided by 7?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Write the integer as 7k+4. Its square has remainder equal to that of 16, namely 2.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5869e79c",
+      "localization_status": "verified",
+      "text": "एक पूर्णांक को 7 से भाग देने पर शेषफल 4 है। उसके वर्ग को 7 से भाग देने पर शेषफल कितना होगा?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "4"
+      ],
+      "explanation": "पूर्णांक 7k+4 है। इसके वर्ग का शेषफल 16 को 7 से भाग देने पर मिले शेषफल के बराबर, अर्थात 2 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "difficulty": "hard",
+      "text": "A library shelf contains five books A, B, C, D and E. A is heavier than C; D is lighter than B but heavier than A; E is heavier than B. Which book is the third heaviest?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "The descending order is E > B > D > A > C, so D is third.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a0e3d796",
+      "localization_status": "verified",
+      "text": "एक पुस्तकालय की शेल्फ पर पाँच पुस्तकें A, B, C, D और E हैं। A, C से भारी है; D, B से हल्की लेकिन A से भारी है; E, B से भारी है। तीसरी सबसे भारी पुस्तक कौन-सी है?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "घटते भार का क्रम E > B > D > A > C है, इसलिए D तीसरी है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B17-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "difficulty": "medium",
+      "text": "A shop extended its opening hours and its weekly sales rose. Which additional observation most weakens the claim that longer hours alone caused the increase?",
+      "options": [
+        "The shop sold the same products.",
+        "A large discount campaign began in the same week.",
+        "The shop has a clock.",
+        "A cashier worked both old and new hours."
+      ],
+      "answer": 1,
+      "explanation": "A simultaneous discount campaign offers a plausible alternative cause of the increase, so the effect cannot confidently be attributed to longer hours alone.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d8571e47",
+      "localization_status": "verified",
+      "text": "एक दुकान ने खुलने का समय बढ़ाया और उसकी साप्ताहिक बिक्री बढ़ गई। कौन-सा अतिरिक्त अवलोकन इस दावे को सबसे अधिक कमजोर करता है कि केवल बढ़े हुए समय से बिक्री बढ़ी?",
+      "options": [
+        "दुकान ने वही उत्पाद बेचे।",
+        "उसी सप्ताह बड़ी छूट का अभियान शुरू हुआ।",
+        "दुकान में एक घड़ी है।",
+        "एक कैशियर ने पुराने और नए दोनों समय में काम किया।"
+      ],
+      "explanation": "साथ में शुरू हुई छूट बिक्री बढ़ने का वैकल्पिक कारण हो सकती है, इसलिए वृद्धि को केवल बढ़े हुए समय से नहीं जोड़ सकते।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

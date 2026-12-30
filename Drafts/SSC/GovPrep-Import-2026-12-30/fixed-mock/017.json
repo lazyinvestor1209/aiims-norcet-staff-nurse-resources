@@ -1,0 +1,1927 @@
+[
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "In a two-candidate election, 12% of 2,500 votes are invalid. The winner receives 55% of valid votes. By how many valid votes does the winner lead?",
+      "options": [
+        "200",
+        "220",
+        "250",
+        "275"
+      ],
+      "answer": 1,
+      "explanation": "Valid votes=2,200. The difference between 55% and 45% is 10% of 2,200=220.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "abbcbea8",
+      "localization_status": "verified",
+      "text": "दो अभ्यर्थियों के एक चुनाव में 2,500 मतों के 12% अमान्य हैं। विजेता को वैध मतों के 55% मिले। विजेता कितने वैध मतों से आगे है?",
+      "options": [
+        "200",
+        "220",
+        "250",
+        "275"
+      ],
+      "explanation": "वैध मत=2,200। 55% और 45% का अंतर 2,200 का 10%=220 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Profit and loss",
+      "difficulty": "medium",
+      "text": "A shopkeeper buys 24 identical notebooks for ₹480 and sells 18 of them for ₹450. At what price per notebook must the remaining six be sold to make a total profit of 25%?",
+      "options": [
+        "₹20",
+        "₹30",
+        "₹35",
+        "₹25"
+      ],
+      "answer": 3,
+      "explanation": "Target revenue=480×1.25=600. Remaining revenue=150; each of six must sell for ₹25.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "37ed474e",
+      "localization_status": "verified",
+      "text": "एक दुकानदार ₹480 में 24 समान नोटबुक खरीदता है और उनमें से 18 को ₹450 में बेचता है। कुल 25% लाभ के लिए शेष छह नोटबुकों में से प्रत्येक को कितने रुपये में बेचना होगा?",
+      "options": [
+        "₹20",
+        "₹30",
+        "₹35",
+        "₹25"
+      ],
+      "explanation": "लक्षित बिक्री राशि=480×1.25=600। शेष बिक्री राशि ₹150 है। छह में से प्रत्येक को ₹25 में बेचना होगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A factory has shifts A, B and C. They employ 120, 150 and 180 workers respectively. The numbers absent are 6, 15 and 9. Which shift has the highest absence rate?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "A and C only"
+      ],
+      "answer": 1,
+      "explanation": "Absence rates are 5%, 10% and 5% respectively.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b2cda7c9",
+      "localization_status": "verified",
+      "text": "एक कारखाने में A, B और C तीन पालियाँ हैं। इनमें क्रमशः 120, 150 और 180 कर्मचारी हैं। अनुपस्थित कर्मचारियों की संख्या 6, 15 और 9 है। किस पाली में अनुपस्थिति दर सबसे अधिक है?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "केवल A और C"
+      ],
+      "explanation": "अनुपस्थिति दर क्रमशः 5%, 10% और 5% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "medium",
+      "text": "A cylindrical vessel of radius 7 cm contains water 12 cm deep. A solid object is fully immersed without overflow and the water rises to 15 cm. What is the object's volume?",
+      "options": [
+        "147π cm³",
+        "294π cm³",
+        "49π cm³",
+        "21π cm³"
+      ],
+      "answer": 0,
+      "explanation": "Displaced volume=π×7²×(15−12)=147π cm³.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1d12b73a",
+      "localization_status": "verified",
+      "text": "7 cm त्रिज्या वाले बेलनाकार पात्र में 12 cm गहरा पानी है। एक ठोस वस्तु को पूरी तरह डुबोने पर पानी बिना बाहर निकले 15 cm तक चढ़ जाता है। वस्तु का आयतन क्या है?",
+      "options": [
+        "147π cm³",
+        "294π cm³",
+        "49π cm³",
+        "21π cm³"
+      ],
+      "explanation": "विस्थापित आयतन=π×7²×(15−12)=147π cm³।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Algebra",
+      "difficulty": "medium",
+      "text": "For nonzero x and y, if 3x=2y and x+y=25, what is the value of x²−y²?",
+      "options": [
+        "−125",
+        "125",
+        "−25",
+        "25"
+      ],
+      "answer": 0,
+      "explanation": "From 3x=2y, x:y=2:3. Thus x=10 and y=15; x²−y²=100−225=−125.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "8f3730e8",
+      "localization_status": "verified",
+      "text": "अशून्य x और y के लिए, यदि 3x=2y और x+y=25 है, तो x²−y² का मान क्या है?",
+      "options": [
+        "−125",
+        "125",
+        "−25",
+        "25"
+      ],
+      "explanation": "3x=2y से x:y=2:3 है। अतः x=10 और y=15, तथा x²−y²=100−225=−125।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "text": "A solid sphere of radius 6 cm is melted without loss and recast into identical spheres of radius 2 cm. How many smaller spheres are formed?",
+      "options": [
+        "36",
+        "27",
+        "9",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "Sphere volumes scale as the cube of radius; (6/2)³=27.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b07fd6d0",
+      "localization_status": "verified",
+      "text": "6 cm त्रिज्या वाले एक ठोस गोले को बिना किसी हानि के पिघलाकर 2 cm त्रिज्या वाले समान छोटे गोले बनाए जाते हैं। कितने छोटे गोले बनेंगे?",
+      "options": [
+        "36",
+        "27",
+        "9",
+        "18"
+      ],
+      "explanation": "गोलों के आयतन त्रिज्या के घन के समानुपाती हैं: (6/2)³=27।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A table lists production in units for two factories: A: 120 in January and 180 in February; B: 150 in January and 210 in February. By what percentage did their combined production increase from January to February?",
+      "options": [
+        "33.33% (approximately)",
+        "50%",
+        "44.44% (approximately)",
+        "40%"
+      ],
+      "answer": 2,
+      "explanation": "Combined totals 270 and 390; increase 120/270×100=44.44%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "13e13607",
+      "localization_status": "verified",
+      "text": "एक तालिका में दो कारखानों के उत्पादन की इकाइयाँ इस प्रकार हैं: A: जनवरी में 120 और फरवरी में 180, B: जनवरी में 150 और फरवरी में 210। जनवरी से फरवरी तक दोनों के संयुक्त उत्पादन में कितने प्रतिशत वृद्धि हुई?",
+      "options": [
+        "33.33% (लगभग)",
+        "50%",
+        "44.44% (लगभग)",
+        "40%"
+      ],
+      "explanation": "संयुक्त उत्पादन क्रमशः 270 और 390 है। वृद्धि 120/270×100=44.44% है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "difficulty": "medium",
+      "text": "A job needs 120 worker-hours at normal efficiency. Three workers each work 5 hours daily at 80% of normal efficiency. How many days are required?",
+      "options": [
+        "8",
+        "12",
+        "15",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Daily effective work=3×5×0.8=12 normal worker-hours; 120/12=10.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d12aa06",
+      "localization_status": "verified",
+      "text": "एक कार्य को सामान्य कार्यक्षमता पर 120 श्रमिक-घंटों की आवश्यकता है। तीन श्रमिक प्रतिदिन 5-5 घंटे, सामान्य कार्यक्षमता के 80% पर काम करते हैं। कितने दिन आवश्यक हैं?",
+      "options": [
+        "8",
+        "12",
+        "15",
+        "10"
+      ],
+      "explanation": "प्रतिदिन प्रभावी कार्य=3×5×0.8=12 सामान्य श्रमिक-घंटे। 120/12=10 दिन।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Ratio",
+      "difficulty": "medium",
+      "text": "An alloy consists of copper and zinc in the ratio 3:2. It is mixed with an equal mass of pure zinc. What is the copper-to-zinc ratio in the new alloy?",
+      "options": [
+        "3:7",
+        "3:4",
+        "2:3",
+        "3:5"
+      ],
+      "answer": 0,
+      "explanation": "For original mass 5 units, copper=3 and zinc=2. Add 5 zinc; ratio=3:7.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c411d78a",
+      "localization_status": "verified",
+      "text": "एक मिश्रधातु में ताँबा और जस्ता 3:2 के अनुपात में हैं। उसमें उसके बराबर द्रव्यमान का शुद्ध जस्ता मिलाया जाता है। नई मिश्रधातु में ताँबे और जस्ते का अनुपात क्या है?",
+      "options": [
+        "3:7",
+        "3:4",
+        "2:3",
+        "3:5"
+      ],
+      "explanation": "मूल द्रव्यमान 5 इकाई मानें, तो ताँबा 3 और जस्ता 2 है। 5 इकाई जस्ता मिलाने पर अनुपात 3:7 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and distance",
+      "difficulty": "medium",
+      "text": "A person cycles from A to B at 18 km/h and returns by a route that is 50% longer at 27 km/h. What is the average speed over the whole trip?",
+      "options": [
+        "20 km/h",
+        "22.5 km/h",
+        "21.6 km/h",
+        "24 km/h"
+      ],
+      "answer": 1,
+      "explanation": "Let outbound distance be d. Each leg takes d/18 hours, so total distance 2.5d divided by 2d/18 is 22.5 km/h.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fff5b8c6",
+      "localization_status": "verified",
+      "text": "एक व्यक्ति A से B तक 18 km/h की चाल से साइकिल चलाता है और 50% लंबे मार्ग से 27 km/h की चाल पर वापस आता है। पूरी यात्रा की औसत चाल क्या है?",
+      "options": [
+        "20 km/h",
+        "22.5 km/h",
+        "21.6 km/h",
+        "24 km/h"
+      ],
+      "explanation": "जाने की दूरी d मानें। प्रत्येक दिशा में d/18 घंटे लगते हैं। कुल दूरी 2.5d को 2d/18 से भाग देने पर 22.5 km/h मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-21",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "easy",
+      "text": "For acute θ, if sin θ + cos θ = √(3/2), what is sin 2θ?",
+      "options": [
+        "1",
+        "1/4",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explanation": "Square: 1+2sinθcosθ=3/2, so sin 2θ=1/2.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e9c25ad8",
+      "localization_status": "verified",
+      "text": "न्यून कोण θ के लिए यदि sin θ + cos θ = √(3/2) है, तो sin 2θ का मान क्या है?",
+      "options": [
+        "1",
+        "1/4",
+        "1/2",
+        "√3/2"
+      ],
+      "explanation": "वर्ग करने पर 1+2sinθcosθ=3/2, इसलिए sin 2θ=1/2।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-22",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "difficulty": "medium",
+      "text": "A group of seven numbers has mean 24. After each of its first three numbers is increased by 5 and each of the remaining four is decreased by 2, what is the new mean?",
+      "options": [
+        "24",
+        "26",
+        "23",
+        "25"
+      ],
+      "answer": 3,
+      "explanation": "The sum changes by 15−8=7, so the mean increases by 1 to 25.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b629a6a",
+      "localization_status": "verified",
+      "text": "सात संख्याओं के एक समूह का माध्य 24 है। पहली तीन संख्याओं में प्रत्येक को 5 बढ़ाने और शेष चार में प्रत्येक को 2 घटाने पर नया माध्य क्या होगा?",
+      "options": [
+        "24",
+        "26",
+        "23",
+        "25"
+      ],
+      "explanation": "योग में 15−8=7 की वृद्धि होती है, इसलिए माध्य 1 बढ़कर 25 हो जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-23",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Geometry",
+      "difficulty": "difficult",
+      "text": "A triangle has sides 13 cm, 14 cm and 15 cm. What is its area?",
+      "options": [
+        "84 cm²",
+        "90 cm²",
+        "91 cm²",
+        "96 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Semiperimeter=21; Heron's formula gives √(21×8×7×6)=84.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "42336b88",
+      "localization_status": "verified",
+      "text": "एक त्रिभुज की भुजाएँ 13 cm, 14 cm और 15 cm हैं। उसका क्षेत्रफल कितना है?",
+      "options": [
+        "84 cm²",
+        "90 cm²",
+        "91 cm²",
+        "96 cm²"
+      ],
+      "explanation": "अर्धपरिमाप=21। हीरोन सूत्र से √(21×8×7×6)=84 cm²।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-24",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "difficulty": "difficult",
+      "text": "What is the smallest positive integer n for which 84n is a perfect cube?",
+      "options": [
+        "294",
+        "882",
+        "441",
+        "1764"
+      ],
+      "answer": 1,
+      "explanation": "84=2²×3×7; multiply by 2×3²×7²=882 to make all exponents multiples of three.",
+      "chapter": "Arithmetic"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "18621dbd",
+      "localization_status": "verified",
+      "text": "वह सबसे छोटा धनात्मक पूर्णांक n क्या है जिसके लिए 84n पूर्ण घन है?",
+      "options": [
+        "294",
+        "882",
+        "441",
+        "1764"
+      ],
+      "explanation": "84=2²×3×7 है। सभी घातों को तीन का गुणज बनाने के लिए 2×3²×7²=882 से गुणा करें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-Q-25",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "medium",
+      "text": "A pie chart shows spending on rent, food and travel with central angles 144°, 126° and 90° respectively. If travel costs ₹4,500, by how much does rent exceed food?",
+      "options": [
+        "₹1,350",
+        "₹1,800",
+        "₹900",
+        "₹450"
+      ],
+      "answer": 2,
+      "explanation": "90° costs ₹4500, so each degree costs ₹50. Difference=18×50=₹900.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "74c7382a",
+      "localization_status": "verified",
+      "text": "एक वृत्त आलेख में किराया, भोजन तथा यात्रा पर खर्च के केंद्रीय कोण क्रमशः 144°, 126° और 90° हैं। यदि यात्रा पर ₹4,500 खर्च होते हैं, तो किराया भोजन से कितना अधिक है?",
+      "options": [
+        "₹1,350",
+        "₹1,800",
+        "₹900",
+        "₹450"
+      ],
+      "explanation": "90° का खर्च ₹4500 है, अतः प्रति डिग्री ₹50 है। अंतर=18×50=₹900।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "text": "In 'Her frugal habits helped her build savings', choose the closest meaning of frugal.",
+      "options": [
+        "Careless",
+        "Extravagant",
+        "Economical",
+        "Impatient"
+      ],
+      "answer": 2,
+      "explanation": "Frugal means careful in spending or using resources.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "text": "Choose the verb form that explicitly expresses an ongoing action interrupted by another past event: “When the lights went out, we ___ dinner.”",
+      "options": [
+        "have cooked",
+        "were cooking",
+        "will cook",
+        "had cooked"
+      ],
+      "answer": 1,
+      "explanation": "Past continuous describes an action in progress when a past event interrupts it.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the erroneous segment: “Between you and I / the figures / appear / inconsistent.”",
+      "options": [
+        "Between you and I",
+        "the figures",
+        "appear",
+        "inconsistent"
+      ],
+      "answer": 0,
+      "explanation": "A pronoun after the preposition between takes object case: between you and me.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "easy",
+      "text": "A person who draws or produces maps is called a:",
+      "options": [
+        "Cartographer",
+        "Calligrapher",
+        "Curator",
+        "Choreographer"
+      ],
+      "answer": 0,
+      "explanation": "A cartographer makes maps.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete the passage: The committee postponed the vote because several members were absent. It hoped the delay would allow a more ___ discussion.",
+      "options": [
+        "hasty",
+        "inclusive",
+        "silent",
+        "accidental"
+      ],
+      "answer": 1,
+      "explanation": "Inclusive fits the stated aim of allowing absent members to participate.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does the idiom 'draw the line' mean in 'I draw the line at falsifying records'?",
+      "options": [
+        "Set a limit on what is acceptable",
+        "Write a formal report",
+        "Avoid giving an opinion",
+        "Finish a drawing"
+      ],
+      "answer": 0,
+      "explanation": "To draw the line at something means to refuse to accept or tolerate it.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete the sentence: “The new evidence is consistent ___ the witness's account.”",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "by"
+      ],
+      "answer": 2,
+      "explanation": "The idiomatic collocation is consistent with.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Select the antonym of 'obstinate' as used to describe a person unwilling to change an opinion.",
+      "options": [
+        "Stubborn",
+        "Inflexible",
+        "Resolute",
+        "Accommodating"
+      ],
+      "answer": 3,
+      "explanation": "An accommodating person is willing to adjust; obstinate means stubbornly resistant to change.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Select the passive form of “Did the inspector examine the records?”",
+      "options": [
+        "Were the records examined by the inspector?",
+        "Are the records examined by the inspector?",
+        "Did the records examined by the inspector?",
+        "Had the records been examined by the inspector?"
+      ],
+      "answer": 0,
+      "explanation": "A simple-past interrogative in the passive uses were plus the past participle examined.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “The town installed rain gauges in several neighbourhoods. The measurements differed sharply, even on the same day. The engineers therefore decided not to rely on a single gauge for flood planning.” Why did the engineers reject a single gauge?",
+      "options": [
+        "The gauges were all broken",
+        "Rainfall varied between locations",
+        "Flood planning no longer mattered",
+        "The measurements were always identical"
+      ],
+      "answer": 1,
+      "explanation": "The passage explains that measurements differed across neighbourhoods, so one location would not represent the town.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "medium",
+      "text": "Choose the verb: “Ten kilometres ___ too far to walk in this heat.”",
+      "options": [
+        "is",
+        "are",
+        "have been",
+        "were"
+      ],
+      "answer": 0,
+      "explanation": "A distance treated as a single quantity takes singular agreement here.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "medium",
+      "text": "Complete the sentence: “___ Ganges flows through northern India.”",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "answer": 2,
+      "explanation": "English convention uses the definite article before river names.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Replace the bracketed words: “If I [was you], I would check the figures again.” Choose the formal hypothetical form.",
+      "options": [
+        "were you",
+        "am you",
+        "will be you",
+        "had been you"
+      ],
+      "answer": 0,
+      "explanation": "Formal irrealis uses were in the hypothetical phrase if I were you.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Choose the reported instruction: The guide said to the visitors, “Do not touch the exhibits.”",
+      "options": [
+        "The guide told the visitors not to touch the exhibits.",
+        "The guide told the visitors do not touch the exhibits.",
+        "The guide asked that the visitors not touching the exhibits.",
+        "The guide said the visitors had touched the exhibits."
+      ],
+      "answer": 0,
+      "explanation": "A negative imperative is reported using told + object + not to + verb.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the sentences logically: P: The technician replaced the damaged fuse. Q: The machine suddenly stopped. R: It resumed normal operation. S: An inspection revealed a blown fuse.",
+      "options": [
+        "P-Q-S-R",
+        "Q-P-R-S",
+        "S-R-Q-P",
+        "Q-S-P-R"
+      ],
+      "answer": 3,
+      "explanation": "The failure prompts inspection, then repair, then restored operation.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "difficulty": "easy",
+      "text": "In “The witness gave a candid account of the incident,” what does candid most nearly mean?",
+      "options": [
+        "Secretive",
+        "Uncertain",
+        "Lengthy",
+        "Frank"
+      ],
+      "answer": 3,
+      "explanation": "Candid means open and honest.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Idioms",
+      "difficulty": "medium",
+      "text": "What does 'to weather the storm' mean when used about a struggling organisation?",
+      "options": [
+        "Survive a difficult period",
+        "Predict the weather",
+        "Avoid all responsibilities",
+        "Cause a crisis"
+      ],
+      "answer": 0,
+      "explanation": "The expression means endure a difficult situation successfully.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "One-word substitution",
+      "difficulty": "medium",
+      "text": "A person who studies the origin and history of words is called a:",
+      "options": [
+        "Ecologist",
+        "Etymologist",
+        "Entomologist",
+        "Ethnologist"
+      ],
+      "answer": 1,
+      "explanation": "Etymology concerns the origins and development of words.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the fragments: P: after the committee; Q: the revised budget; R: approved; S: the meeting ended.",
+      "options": [
+        "S P Q R",
+        "P S R Q",
+        "S P R Q",
+        "Q R P S"
+      ],
+      "answer": 2,
+      "explanation": "The meeting ended after the committee approved the revised budget.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete the passage: “The laboratory repeated the experiment under identical conditions. The second result closely matched the first, strengthening confidence in its ___.”",
+      "options": [
+        "irrelevance",
+        "ambiguity",
+        "fragility",
+        "reproducibility"
+      ],
+      "answer": 3,
+      "explanation": "Matching results support reproducibility.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-21",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "easy",
+      "text": "Identify the erroneous segment: “Had I known / about the delay, / I would have / took another route.”",
+      "options": [
+        "took another route",
+        "Had I known",
+        "about the delay,",
+        "I would have"
+      ],
+      "answer": 0,
+      "explanation": "After would have use the past participle taken, not took.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-22",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete the sentence: “The auditor refrained ___ commenting until the records arrived.”",
+      "options": [
+        "at",
+        "from",
+        "with",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "The verb refrain takes the preposition from before a gerund.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-23",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Antonyms",
+      "difficulty": "medium",
+      "text": "Choose the antonym of 'explicit' in the phrase 'explicit instructions'.",
+      "options": [
+        "Direct",
+        "Clear",
+        "Implicit",
+        "Detailed"
+      ],
+      "answer": 2,
+      "explanation": "Implicit instructions are implied rather than stated directly.",
+      "chapter": "Vocabulary"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-24",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the passive equivalent of “The panel will have reviewed the applications by Monday.”",
+      "options": [
+        "The applications will be reviewing by Monday.",
+        "The applications have been reviewed by Monday.",
+        "The panel will have been reviewed by Monday.",
+        "The applications will have been reviewed by the panel by Monday."
+      ],
+      "answer": 3,
+      "explanation": "Future perfect passive uses will have been + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN01-E-25",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Read: “The cooperative introduced a shared cold-storage facility. Farmers could hold produce instead of selling immediately after harvest, when supply was highest.” What benefit is suggested?",
+      "options": [
+        "Greater flexibility over when to sell produce",
+        "Elimination of all transport costs",
+        "A guaranteed doubling of harvests",
+        "An end to seasonal variation"
+      ],
+      "answer": 0,
+      "explanation": "Storage gives farmers the option of delaying sale.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-01"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Find the missing term in the alternating sequence 4, 20, 7, 17, 10, 14, __.",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Odd positions increase by 3: 4, 7, 10, 13. Even positions decrease by 3: 20, 17, 14.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b475b69a",
+      "localization_status": "verified",
+      "text": "इस वैकल्पिक क्रम में लुप्त पद ज्ञात कीजिए: 4, 20, 7, 17, 10, 14, __।",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "16"
+      ],
+      "explanation": "विषम स्थानों के पद 3 से बढ़ते हैं: 4, 7, 10, 13। सम स्थानों के पद 3 से घटते हैं: 20, 17, 14।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "easy",
+      "text": "Choose the corresponding relationship: Island : archipelago :: Star : ?",
+      "options": [
+        "Constellation",
+        "Telescope",
+        "Planet",
+        "Orbit"
+      ],
+      "answer": 0,
+      "explanation": "An archipelago is a group of islands; a constellation is a recognized grouping or pattern of stars.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "33cca194",
+      "localization_status": "verified",
+      "text": "समान संबंध चुनिए: द्वीप : द्वीपसमूह :: तारा : ?",
+      "options": [
+        "तारामंडल",
+        "दूरबीन",
+        "ग्रह",
+        "कक्षा"
+      ],
+      "explanation": "द्वीपसमूह द्वीपों का समूह होता है; तारामंडल तारों का पहचाना जाने वाला समूह या आकृति है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-03",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "text": "Three of these four-letter groups have their letters in strictly increasing alphabetical order. Which group is different?",
+      "options": [
+        "BDFH",
+        "CEGK",
+        "ADGJ",
+        "FHGI"
+      ],
+      "answer": 3,
+      "explanation": "B<D<F<H, C<E<G<K and A<D<G<J. In FHGI, H precedes the earlier letter G, breaking the increasing order.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "32e7791c",
+      "localization_status": "verified",
+      "text": "इन चार अक्षर-समूहों में से तीन में अक्षर वर्णमाला के अनुसार सख्ती से बढ़ते क्रम में हैं। कौन-सा समूह अलग है?",
+      "options": [
+        "BDFH",
+        "CEGK",
+        "ADGJ",
+        "FHGI"
+      ],
+      "explanation": "B<D<F<H, C<E<G<K और A<D<G<J हैं। FHGI में H के बाद वर्णमाला में पहले आने वाला G है, इसलिए बढ़ता क्रम टूटता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-04",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "A code encodes a three-letter word by writing the sum of the alphabet positions of its first and last letters, followed by the position of its middle letter. What is the code for DOG?",
+      "options": [
+        "15-11",
+        "11-15",
+        "4-22",
+        "26-15"
+      ],
+      "answer": 1,
+      "explanation": "D=4 and G=7, giving 11; O=15. The code is 11-15.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "19a4d449",
+      "localization_status": "verified",
+      "text": "एक कूट में तीन अक्षरों वाले शब्द के पहले और अंतिम अक्षर की वर्णमाला में स्थितियों का योग लिखा जाता है, फिर बीच वाले अक्षर की स्थिति लिखी जाती है। DOG का कूट क्या होगा?",
+      "options": [
+        "15-11",
+        "11-15",
+        "4-22",
+        "26-15"
+      ],
+      "explanation": "D=4 और G=7, जिनका योग 11 है; O=15। कूट 11-15 होगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-05",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "medium",
+      "text": "S is the father of T. T is the sister of U. U is the husband of V. Assuming T and U share the same parents, how is S related to V?",
+      "options": [
+        "Brother",
+        "Uncle",
+        "Father-in-law",
+        "Son-in-law"
+      ],
+      "answer": 2,
+      "explanation": "S is U’s father, and U is V’s spouse. Thus S is V’s father-in-law.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3f78d571",
+      "localization_status": "verified",
+      "text": "S, T का पिता है। T, U की बहन है। U, V का पति है। मान लें कि T और U के माता-पिता एक ही हैं। S का V से क्या संबंध है?",
+      "options": [
+        "भाई",
+        "चाचा या मामा",
+        "ससुर",
+        "दामाद"
+      ],
+      "explanation": "S, U का पिता है और U, V का पति है। इसलिए S, V का ससुर है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-06",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "Which pair of statements is logically inconsistent?",
+      "options": [
+        "All jars are containers; some containers are jars.",
+        "No jars are containers; some jars are containers.",
+        "Some jars are red; some jars are blue.",
+        "All jars are containers; some containers are red."
+      ],
+      "answer": 1,
+      "explanation": "The second pair asserts both that no jar belongs to the container set and that at least one does. Both cannot be true.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bd3425b7",
+      "localization_status": "verified",
+      "text": "कथनों का कौन-सा जोड़ा तार्किक रूप से असंगत है?",
+      "options": [
+        "सभी मर्तबान पात्र हैं; कुछ पात्र मर्तबान हैं।",
+        "कोई मर्तबान पात्र नहीं है; कुछ मर्तबान पात्र हैं।",
+        "कुछ मर्तबान लाल हैं; कुछ मर्तबान नीले हैं।",
+        "सभी मर्तबान पात्र हैं; कुछ पात्र लाल हैं।"
+      ],
+      "explanation": "दूसरे जोड़े में कहा गया है कि कोई मर्तबान पात्र नहीं है और कम-से-कम एक मर्तबान पात्र है। दोनों कथन एक साथ सत्य नहीं हो सकते।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-07",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "medium",
+      "text": "An archive indexes files by year (four digits), month (two digits), then sequence number (three digits). Which index sorts chronologically first when compared as ordinary digit strings?",
+      "options": [
+        "202511002",
+        "202510099",
+        "202601001",
+        "202511001"
+      ],
+      "answer": 1,
+      "explanation": "All 2025 records precede 2026. Within 2025, month 10 precedes month 11.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "7c761507",
+      "localization_status": "verified",
+      "text": "एक अभिलेखागार में फाइलों का सूचकांक पहले वर्ष (चार अंक), फिर महीना (दो अंक) और फिर क्रमांक (तीन अंक) से बनता है। साधारण अंक-स्ट्रिंग की तरह तुलना करने पर कालक्रम में कौन-सा सूचकांक पहले आएगा?",
+      "options": [
+        "202511002",
+        "202510099",
+        "202601001",
+        "202511001"
+      ],
+      "explanation": "2025 के सभी रिकॉर्ड 2026 से पहले आते हैं। 2025 में महीना 10, महीने 11 से पहले है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-08",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "medium",
+      "text": "A square card has A at the upper left, B at the upper right, C at the lower right and D at the lower left. Rotate the card 90° anticlockwise without turning it over. Which letter is now at the upper left?",
+      "options": [
+        "A",
+        "D",
+        "C",
+        "B"
+      ],
+      "answer": 3,
+      "explanation": "An anticlockwise quarter turn moves the original upper-right corner to the upper-left position.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fc08cfd5",
+      "localization_status": "verified",
+      "text": "एक वर्गाकार कार्ड के ऊपरी बाएँ कोने पर A, ऊपरी दाएँ पर B, निचले दाएँ पर C और निचले बाएँ पर D है। कार्ड को पलटे बिना 90° वामावर्त घुमाएँ। अब ऊपरी बाएँ कोने पर कौन-सा अक्षर होगा?",
+      "options": [
+        "A",
+        "D",
+        "C",
+        "B"
+      ],
+      "explanation": "90° वामावर्त घुमाने पर मूल ऊपरी दायाँ कोना ऊपरी बाएँ स्थान पर पहुँचता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-09",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "medium",
+      "text": "Two distinct straight lines cross at O. A and B lie on opposite rays of the first line, while C and D lie on opposite rays of the second. Which set of three points is collinear?",
+      "options": [
+        "A, O, C",
+        "A, O, B",
+        "B, O, D",
+        "A, B, D"
+      ],
+      "answer": 1,
+      "explanation": "A and B are on opposite rays of the same straight line through O; all three points lie on that line.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1df90592",
+      "localization_status": "verified",
+      "text": "दो अलग सीधी रेखाएँ O पर काटती हैं। A और B पहली रेखा की विपरीत किरणों पर हैं, जबकि C और D दूसरी रेखा की विपरीत किरणों पर हैं। तीन बिंदुओं का कौन-सा समूह संरेख है?",
+      "options": [
+        "A, O, C",
+        "A, O, B",
+        "B, O, D",
+        "A, B, D"
+      ],
+      "explanation": "A और B, O से गुजरने वाली उसी सीधी रेखा की विपरीत किरणों पर हैं; तीनों बिंदु एक ही रेखा पर हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-UNSEEN02-R-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "A machine first doubles a number and then adds 5. If its output is 37, what number was entered?",
+      "options": [
+        "11",
+        "16",
+        "19",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "Reverse the operations: subtract 5 to get 32, then divide by 2 to obtain 16.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6415ae05",
+      "localization_status": "verified",
+      "text": "एक मशीन पहले किसी संख्या को दोगुना करती है और फिर उसमें 5 जोड़ती है। यदि परिणाम 37 है, तो कौन-सी संख्या डाली गई थी?",
+      "options": [
+        "11",
+        "16",
+        "19",
+        "21"
+      ],
+      "explanation": "संक्रियाएँ उलटी दिशा में करें: 5 घटाने पर 32 मिलता है, फिर 2 से भाग देने पर 16 मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-2026-independent-02"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

@@ -1,0 +1,1618 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B8-P-25",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "medium",
+      "text": "Replace the bracketed phrase: 'The manager suggested [to postpone the meeting] until Tuesday.'",
+      "options": [
+        "postponing the meeting",
+        "postpone the meeting",
+        "to postponing the meeting",
+        "postponed the meeting"
+      ],
+      "answer": 0,
+      "explanation": "Suggest is followed by a gerund or a that-clause in this construction.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-26",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the passive form: 'Someone has misplaced the original receipt.'",
+      "options": [
+        "The original receipt was misplaced.",
+        "The original receipt has been misplaced.",
+        "The original receipt had been misplaced.",
+        "The original receipt is misplacing."
+      ],
+      "answer": 1,
+      "explanation": "Present perfect passive uses has/have been plus past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-27",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "medium",
+      "text": "Change to reported speech: Ravi said, 'I cannot attend the workshop today.' Assume the report is made the next day.",
+      "options": [
+        "Ravi said he cannot attend today.",
+        "Ravi said that he could not attend the workshop that day.",
+        "Ravi said that I could not attend that day.",
+        "Ravi said he will not attend yesterday."
+      ],
+      "answer": 1,
+      "explanation": "Backshift can to could, I to he, and today to that day.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-28",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange the fragments: P: before approving the design; Q: the engineer; R: checked; S: every measurement.",
+      "options": [
+        "QRSP",
+        "QPRS",
+        "RQPS",
+        "SQRP"
+      ],
+      "answer": 0,
+      "explanation": "The engineer checked every measurement before approving the design.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-29",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "medium",
+      "text": "Identify the erroneous segment: 'The furniture / in these rooms / are / quite expensive.'",
+      "options": [
+        "The furniture",
+        "in these rooms",
+        "are",
+        "quite expensive"
+      ],
+      "answer": 2,
+      "explanation": "Furniture is an uncountable singular noun; use is.",
+      "chapter": "Grammar"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-30",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: 'The bridge was closed for repairs. Drivers were advised to use an ___ route.'",
+      "options": [
+        "identical",
+        "alternative",
+        "immovable",
+        "irrelevant"
+      ],
+      "answer": 1,
+      "explanation": "Alternative means another available option.",
+      "chapter": "Comprehension"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-31",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Science",
+      "difficulty": "medium",
+      "text": "Which device changes alternating voltage by electromagnetic induction using two windings?",
+      "options": [
+        "Rectifier",
+        "Transformer",
+        "Fuse",
+        "Rheostat"
+      ],
+      "answer": 1,
+      "explanation": "A transformer uses changing magnetic flux between windings.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-32",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "A ray strikes a plane mirror at 35° to the normal. What is the angle between the incident and reflected rays?",
+      "options": [
+        "35°",
+        "55°",
+        "70°",
+        "110°"
+      ],
+      "answer": 2,
+      "explanation": "Both rays make 35° with the normal; the included angle is 70°.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-33",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "medium",
+      "text": "Which simple machine is represented by a ramp used to raise a load gradually?",
+      "options": [
+        "Pulley",
+        "Inclined plane",
+        "Wheel and axle",
+        "Lever"
+      ],
+      "answer": 1,
+      "explanation": "An inclined plane reduces the force needed by increasing the distance moved.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-34",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Which gas turns limewater milky when bubbled through it in a limited amount?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answer": 2,
+      "explanation": "CO₂ reacts with calcium hydroxide to form insoluble calcium carbonate.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-35",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "An aqueous solution has a pH of 3 at room temperature. Which description applies?",
+      "options": [
+        "Acidic",
+        "Neutral",
+        "Alkaline",
+        "Pure water"
+      ],
+      "answer": 0,
+      "explanation": "A pH below 7 indicates acidic conditions.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-36",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which cells regulate the width of the pores through which a leaf exchanges gases?",
+      "options": [
+        "Root hair cells",
+        "Guard cells",
+        "Pollen grains",
+        "Xylem vessels"
+      ],
+      "answer": 1,
+      "explanation": "A pair of guard cells surrounds each stoma. Changes in their turgor alter the pore opening.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-37",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Biology",
+      "difficulty": "medium",
+      "text": "Which part of a flower develops into the fruit after fertilisation in a typical flowering plant?",
+      "options": [
+        "Anther",
+        "Stigma",
+        "Ovary",
+        "Sepal"
+      ],
+      "answer": 2,
+      "explanation": "The ovary generally matures into a fruit; ovules become seeds.",
+      "chapter": "General science"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-38",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "Which soil-forming process removes soluble materials from upper soil layers through downward movement of water?",
+      "options": [
+        "Leaching",
+        "Sublimation",
+        "Condensation",
+        "Volcanism"
+      ],
+      "answer": 0,
+      "explanation": "Percolating water carries dissolved substances downward.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c4a37966",
+      "localization_status": "verified",
+      "text": "मृदा निर्माण की कौन-सी प्रक्रिया नीचे की ओर बहते जल से ऊपरी मृदा परतों के घुलनशील पदार्थ हटाती है?",
+      "options": [
+        "निक्षालन (लीचिंग)",
+        "ऊर्ध्वपातन",
+        "संघनन",
+        "ज्वालामुखीय क्रिया"
+      ],
+      "explanation": "मिट्टी से नीचे रिसता जल घुले पदार्थों को नीचे ले जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-39",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "text": "What type of plate boundary is characterised by two tectonic plates moving apart?",
+      "options": [
+        "Convergent",
+        "Transform",
+        "Divergent",
+        "Subduction"
+      ],
+      "answer": 2,
+      "explanation": "At divergent boundaries, plates separate and new crust may form.",
+      "chapter": "Social studies"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1dc7658b",
+      "localization_status": "verified",
+      "text": "दो विवर्तनिक प्लेटों के अलग-अलग दिशाओं में दूर जाने वाली सीमा कौन-सी है?",
+      "options": [
+        "अभिसारी",
+        "रूपांतरण",
+        "अपसारी",
+        "प्रविष्टन"
+      ],
+      "explanation": "अपसारी सीमा पर प्लेटें अलग होती हैं और नई भूपर्पटी बन सकती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B8-P-40",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "medium",
+      "text": "In chess, which piece is the only one normally able to jump over intervening pieces?",
+      "options": [
+        "Bishop",
+        "Knight",
+        "Rook",
+        "Queen"
+      ],
+      "answer": 1,
+      "explanation": "A knight moves in an L-shaped pattern and can leap over other pieces.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-1",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Number system",
+      "text": "What is the greatest integer k for which 12 raised to k divides 30 factorial exactly?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "30! contains 15 + 7 + 3 + 1 = 26 factors of 2 and 10 + 3 = 13 of 3. Each 12 needs two 2s and one 3, allowing 13 copies.",
+      "difficulty": "hard",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-2",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Average",
+      "text": "The average of 11 scores is 48. The first six average 45 and the last six average 52. What is the sixth score?",
+      "options": [
+        "49",
+        "52",
+        "54",
+        "56"
+      ],
+      "answer": 2,
+      "explanation": "The sixth score occurs in both partial sums. Subtract the total from 270 + 312 to get 54.",
+      "difficulty": "hard",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-3",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Time and work",
+      "text": "A takes twice as long as B to finish a job. Together they work for 4 days, then B finishes the remaining job in 3 days. How many days would A take alone?",
+      "options": [
+        "18",
+        "21",
+        "15",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Four days of A are equivalent to two of B. In all, B needs 2 + 4 + 3 = 9 days alone, and A needs 18.",
+      "difficulty": "hard",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-4",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "text": "A solid cone of radius 8 cm and height 18 cm is melted into solid spheres of radius 2 cm without loss. How many spheres result?",
+      "options": [
+        "18",
+        "24",
+        "48",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "The cone volume is 384π and each sphere occupies 32π/3 cubic cm. The ratio is 36.",
+      "difficulty": "hard",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c09fefda",
+      "localization_status": "verified",
+      "text": "8 cm त्रिज्या और 18 cm ऊँचाई के ठोस शंकु को पिघलाकर बिना किसी हानि के 2 cm त्रिज्या के ठोस गोले बनाए जाते हैं। कितने गोले बनेंगे?",
+      "options": [
+        "18",
+        "24",
+        "48",
+        "36"
+      ],
+      "explanation": "शंकु का आयतन 384π है और हर गोले का आयतन 32π/3 घन cm है। अनुपात 36 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-5",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "text": "A factory has two shifts. A produces 60% of all parts and rejects 3% of its output. B rejects 8% of its output. What fraction of all rejected parts comes from A?",
+      "options": [
+        "3/11",
+        "9/25",
+        "2/5",
+        "3/5"
+      ],
+      "answer": 1,
+      "explanation": "Of 1000 parts, A rejects 18 and B rejects 32. A accounts for 18/50.",
+      "difficulty": "hard",
+      "chapter": "Advanced mathematics",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-6",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "text": "Facing north, Asha walks 8 m, turns right for 6 m, turns right for 11 m, then turns right for 10 m. Where is she relative to the start?",
+      "options": [
+        "5 m south-west",
+        "7 m south-west",
+        "5 m south-east",
+        "5 m north-west"
+      ],
+      "answer": 0,
+      "explanation": "The displacement is 4 m west and 3 m south. Its length is √(16 + 9) = 5 m.",
+      "difficulty": "hard",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d0e94403",
+      "localization_status": "verified",
+      "text": "उत्तर की ओर मुँह करके आशा 8 m चलती है, दाएँ मुड़कर 6 m, फिर दाएँ मुड़कर 11 m और फिर दाएँ मुड़कर 10 m चलती है। प्रारंभ बिंदु से वह कहाँ है?",
+      "options": [
+        "5 m दक्षिण-पश्चिम",
+        "7 m दक्षिण-पश्चिम",
+        "5 m दक्षिण-पूर्व",
+        "5 m उत्तर-पश्चिम"
+      ],
+      "explanation": "विस्थापन 4 m पश्चिम और 3 m दक्षिण है। इसकी लंबाई √(16 + 9) = 5 m है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-7",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "text": "A 2-row, 3-column rectangular grid of unit squares has both diagonals drawn in the centre square of each row. How many axis-aligned rectangles, excluding squares, can be traced?",
+      "options": [
+        "18",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Choose two of 3 horizontal and two of 4 vertical lines for 18 rectangles. Remove 6 unit squares and 2 larger squares. Diagonals add no axis-aligned edges.",
+      "difficulty": "hard",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-8",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "text": "A display uses seven-segment digits except that 1 is a centred vertical line. Which time is seen in a vertical mirror when it reads 12:50?",
+      "options": [
+        "05:21",
+        "02:51",
+        "02:21",
+        "05:51"
+      ],
+      "answer": 1,
+      "explanation": "Reverse the order to 05:21 and swap 2 and 5. Here the digit 1 is printed as a single centred vertical stroke.",
+      "difficulty": "hard",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1f040a75",
+      "localization_status": "verified",
+      "text": "एक डिस्प्ले सात-खंड वाले अंकों का उपयोग करता है, सिवाय 1 के, जिसे केंद्र में एक ऊर्ध्वाधर रेखा से दिखाया जाता है। 12:50 दिखने पर ऊर्ध्वाधर दर्पण में कौन-सा समय दिखेगा?",
+      "options": [
+        "05:21",
+        "02:51",
+        "02:21",
+        "05:51"
+      ],
+      "explanation": "क्रम उलटकर 05:21 मिलता है, फिर 2 और 5 को आपस में बदलें। 1 यहाँ केंद्रित ऊर्ध्वाधर रेखा है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-9",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Figural classification",
+      "text": "Three figures have the same number of reflection axes as the order of their rotational symmetry. Which does not?",
+      "options": [
+        "Regular pentagon",
+        "Equilateral triangle",
+        "Non-square rectangle",
+        "Non-rectangular parallelogram with unequal adjacent sides"
+      ],
+      "answer": 3,
+      "explanation": "This parallelogram has rotational order 2 but no mirror axis. The other pairs of counts are 5, 3 and 2.",
+      "difficulty": "hard",
+      "chapter": "Non-verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-10",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Drawing inferences",
+      "text": "Every approved file has a signature. Some signed files need revision. No file needing revision is archived. Which follows necessarily?",
+      "options": [
+        "No approved file is archived",
+        "Some approved files need revision",
+        "Some signed files are not archived",
+        "Every signed file is approved"
+      ],
+      "answer": 2,
+      "explanation": "The signed files needing revision cannot be archived. Nothing establishes their approval status.",
+      "difficulty": "hard",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-11",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "text": "Choose the standard correction for “Were I knew of the delay, I would have waited.”",
+      "options": [
+        "If I know of the delay",
+        "Had I known of the delay",
+        "Were I knowing of the delay",
+        "Should I knew of the delay"
+      ],
+      "answer": 1,
+      "explanation": "A counterfactual past condition takes had plus the past participle, with inversion replacing if.",
+      "difficulty": "hard",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-12",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "text": "Choose the verb. “She is one of the few engineers who ___ both prototypes each month.”",
+      "options": [
+        "inspects",
+        "has inspected",
+        "inspect",
+        "is inspecting"
+      ],
+      "answer": 2,
+      "explanation": "The relative clause identifies the engineers who perform the monthly checks. Its antecedent is plural.",
+      "difficulty": "hard",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-13",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "text": "Which word fits both blanks? “A ___ review may miss errors. His glance was equally ___.”",
+      "options": [
+        "cursory",
+        "discursive",
+        "scrupulous",
+        "definitive"
+      ],
+      "answer": 0,
+      "explanation": "Cursory means hasty or superficial. It naturally describes a review or a glance lacking attention.",
+      "difficulty": "hard",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-14",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Idioms",
+      "text": "The report “damned the scheme with faint praise”. What did it do?",
+      "options": [
+        "Criticised it indirectly through lukewarm approval",
+        "Condemned it explicitly",
+        "Praised it without qualification",
+        "Ignored it entirely"
+      ],
+      "answer": 0,
+      "explanation": "The deliberately weak compliment implies that little is worth praising.",
+      "difficulty": "hard",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-15",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "text": "A survey found that readers who used a glossary scored higher. Readers chose whether to use it, and the researchers did not measure prior knowledge. What is the strongest supported claim?",
+      "options": [
+        "A glossary guarantees higher marks.",
+        "Prior knowledge alone explains the scores.",
+        "Glossary use was associated with higher scores in the sample.",
+        "Everyone would benefit equally."
+      ],
+      "answer": 2,
+      "explanation": "Self-selection and unknown starting knowledge prevent attribution of the difference to the glossary alone.",
+      "difficulty": "hard",
+      "chapter": "Comprehension",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-16",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "text": "A body starts from rest, accelerates at 2 m/s² for 5 s and then brakes uniformly to rest over 10 s. Find the total distance.",
+      "options": [
+        "50 m",
+        "75 m",
+        "100 m",
+        "150 m"
+      ],
+      "answer": 1,
+      "explanation": "Peak speed is 10 m/s. The speed–time triangle has area ½ × 15 × 10 = 75 m.",
+      "difficulty": "hard",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-17",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "text": "What mass of oxygen is needed for complete combustion of 8 g of methane? Take C = 12, H = 1 and O = 16.",
+      "options": [
+        "8 g",
+        "16 g",
+        "32 g",
+        "64 g"
+      ],
+      "answer": 2,
+      "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O. Half a mole of methane consumes one mole of oxygen, or 32 g.",
+      "difficulty": "hard",
+      "chapter": "General science",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-18",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "text": "Which constitutional amendment pair correctly matches Panchayats and Municipalities, respectively?",
+      "options": [
+        "74th and 73rd",
+        "42nd and 44th",
+        "61st and 69th",
+        "73rd and 74th"
+      ],
+      "answer": 3,
+      "explanation": "The 73rd inserted Part IX on Panchayats. The 74th added Part IXA for Municipalities.",
+      "difficulty": "hard",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b7a462ec",
+      "localization_status": "verified",
+      "text": "कौन-सा संवैधानिक संशोधन युग्म क्रमशः पंचायतों और नगरपालिकाओं से सही मेल खाता है?",
+      "options": [
+        "74वाँ और 73वाँ",
+        "42वाँ और 44वाँ",
+        "61वाँ और 69वाँ",
+        "73वाँ और 74वाँ"
+      ],
+      "explanation": "73वें संशोधन ने पंचायतों पर भाग IX जोड़ा और 74वें ने नगरपालिकाओं पर भाग IXA जोड़ा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-19",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "text": "A bank receives ₹50,000. In a simplified model banks retain 20% of each deposit and lend the rest, all loans are redeposited and there are no other leakages. Find total additional deposits excluding the initial ₹50,000.",
+      "options": [
+        "₹2,00,000",
+        "₹2,50,000",
+        "₹40,000",
+        "₹1,00,000"
+      ],
+      "answer": 0,
+      "explanation": "The deposit multiplier is 5. Total deposits of ₹2,50,000 include the initial ₹50,000.",
+      "difficulty": "hard",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-H-20",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "text": "Which option places the following classical dance forms in order of their associated states from west to east by state capital longitude?",
+      "options": [
+        "Odissi, Kathakali, Sattriya",
+        "Sattriya, Kathakali, Odissi",
+        "Kathakali, Odissi, Sattriya",
+        "Kathakali, Sattriya, Odissi"
+      ],
+      "answer": 2,
+      "explanation": "Thiruvananthapuram in Kerala is near 77° E, Bhubaneswar in Odisha near 86° E and Dispur in Assam near 92° E.",
+      "difficulty": "hard",
+      "chapter": "Current and static GK",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-1",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "text": "An investment earns 10% in year one and 20% in year two, compounded annually. Its final value is ₹7,920. What was invested?",
+      "options": [
+        "₹6,000",
+        "₹6,200",
+        "₹6,100",
+        "₹6,500"
+      ],
+      "answer": 0,
+      "explanation": "Divide 7920 by 1.1 × 1.2 = 1.32.",
+      "difficulty": "medium",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-2",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Partnership",
+      "text": "A invests ₹30,000 for a year. B joins after four months with ₹45,000. How much of a ₹22,000 profit goes to B in proportion to capital × time?",
+      "options": [
+        "₹8,800",
+        "₹13,200",
+        "₹11,000",
+        "₹9,000"
+      ],
+      "answer": 2,
+      "explanation": "30,000 × 12 equals 45,000 × 8. Each partner earns half.",
+      "difficulty": "medium",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-3",
+      "examId": "cgl",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mixture and alligation",
+      "text": "How much water must be added to 24 litres of a 35% salt solution by volume to make it 28%, assuming volumes add?",
+      "options": [
+        "4 L",
+        "6 L",
+        "8 L",
+        "5 L"
+      ],
+      "answer": 1,
+      "explanation": "The solute volume stays 8.4 litres. At 28% the total volume is 30 litres.",
+      "difficulty": "medium",
+      "chapter": "Arithmetic",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-4",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Problem solving",
+      "text": "P, Q, R and S occupy four consecutive seats. P is immediately left of R. Q is at the right end. S is not next to Q. Who is second from the left?",
+      "options": [
+        "R",
+        "Q",
+        "S",
+        "P"
+      ],
+      "answer": 3,
+      "explanation": "Q occupies seat 4. S cannot be third, so the PR block must occupy 2 and 3, leaving S first.",
+      "difficulty": "medium",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-5",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Critical reasoning",
+      "text": "A coach claims that attendance rose because class started later. Which observation most weakens that claim?",
+      "options": [
+        "The classroom was repainted.",
+        "Attendance rose equally in comparable classes whose start times did not change.",
+        "Students asked for a later start.",
+        "The timetable was printed in blue."
+      ],
+      "answer": 1,
+      "explanation": "A similar rise without the change suggests a shared cause could explain the increase.",
+      "difficulty": "medium",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-6",
+      "examId": "cgl",
+      "subject": "Reasoning",
+      "topic": "Emotional and social intelligence",
+      "text": "A teammate goes quiet after being interrupted several times. Which response best supports participation without putting them on the spot?",
+      "options": [
+        "Offer them a chance to finish and allow them to decline.",
+        "Insist they speak immediately.",
+        "Tell everyone they are shy.",
+        "Exclude them from future discussions."
+      ],
+      "answer": 0,
+      "explanation": "Offering a choice addresses the interruption and respects their autonomy.",
+      "difficulty": "medium",
+      "chapter": "Verbal reasoning",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-7",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Synonyms",
+      "text": "Which word is closest to “mitigate” in “Trees mitigate the effect of summer heat”?",
+      "options": [
+        "Predict",
+        "Intensify",
+        "Alleviate",
+        "Measure"
+      ],
+      "answer": 2,
+      "explanation": "To mitigate is to make an effect less severe.",
+      "difficulty": "medium",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-8",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Homonyms",
+      "text": "Which word completes both sentences? “The boat reached the river ___.” “The ___ approved the loan.”",
+      "options": [
+        "branch",
+        "shore",
+        "office",
+        "bank"
+      ],
+      "answer": 3,
+      "explanation": "Bank can mean land beside a river or a financial institution.",
+      "difficulty": "medium",
+      "chapter": "Vocabulary",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-9",
+      "examId": "cgl",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "text": "Choose the pair. “___ you agree ___ disagree, please give a reason.”",
+      "options": [
+        "Whether, or",
+        "Either, nor",
+        "Both, but",
+        "Though, yet"
+      ],
+      "answer": 0,
+      "explanation": "Whether … or introduces alternatives without asserting which one applies.",
+      "difficulty": "medium",
+      "chapter": "Grammar",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-10",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "text": "Which dance-drama tradition is recognised for its elaborate facial makeup and costumes in Kerala?",
+      "options": [
+        "Odissi",
+        "Kathakali",
+        "Kathak",
+        "Bharatanatyam"
+      ],
+      "answer": 1,
+      "explanation": "Kathakali uses codified makeup and gestures to portray characters in dance drama.",
+      "difficulty": "medium",
+      "chapter": "Current and static GK",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-11",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "text": "In a food chain with a persistent pollutant that biomagnifies, which organism is likely to have the highest tissue concentration?",
+      "options": [
+        "Algae",
+        "Small fish",
+        "Fish-eating eagle",
+        "Zooplankton"
+      ],
+      "answer": 2,
+      "explanation": "The eagle consumes many contaminated prey and occupies the highest trophic level listed.",
+      "difficulty": "medium",
+      "chapter": "Current and static GK",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-S-12",
+      "examId": "cgl",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "text": "Which pair of countries both share land borders with the Indian state of Sikkim?",
+      "options": [
+        "Nepal and Bhutan",
+        "Myanmar and Bhutan",
+        "Nepal and Bangladesh",
+        "China and Bangladesh"
+      ],
+      "answer": 0,
+      "explanation": "Sikkim borders Nepal to the west, Bhutan to the east and China to the north and northeast.",
+      "difficulty": "medium",
+      "chapter": "Social studies",
+      "kind": "original"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-01",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "easy",
+      "text": "A deposit of ₹5,000 earns 8% compounded annually for two years. How much interest is earned in the second year alone?",
+      "options": [
+        "₹400",
+        "₹432",
+        "₹800",
+        "₹464"
+      ],
+      "answer": 1,
+      "explanation": "After year one the balance is ₹5,400. Second-year interest is 8% of ₹5,400 = ₹432.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B9-P-02",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Compound interest",
+      "difficulty": "medium",
+      "text": "At 10% per annum, compounded annually, what is the difference between compound and simple interest on ₹18,000 over two years?",
+      "options": [
+        "₹180",
+        "₹198",
+        "₹1,800",
+        "₹360"
+      ],
+      "answer": 0,
+      "explanation": "The two-year difference is P(r/100)² = 18,000 × 0.1² = ₹180.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]
