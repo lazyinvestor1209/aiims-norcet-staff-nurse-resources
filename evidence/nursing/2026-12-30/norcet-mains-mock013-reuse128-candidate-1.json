@@ -15,7 +15,7 @@
     "medium": 52,
     "easy": 52
   },
-  "chaptersCovered": 31,
+  "chaptersCovered": 32,
   "requiredFreshScopes": [
     "Cardiovascular-System",
     "Fluids-Electrolytes-and-Acid-Base",
@@ -106,30 +106,32 @@
     },
     {
       "selectionId": "reuse-004",
-      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/03-Supervision-and-Competency-20-MCQs.md",
-      "sourceBlob": "afc9b366b3ed513e4d6e942778acef8e2fc2f307",
-      "sourceFileDigest": "745f29defaf36bf713890b234e8fc40113e0aafa575e3ffb5c1f4c420cdbee22",
-      "sourceQuestionDigest": "38020c683dda88e8f78dcd3c338dffd5cf1c2db408015c15e2069816276d5949",
-      "chapter": "Nursing-Management-and-Education",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/07C-Infusion-Rate-and-Drug-Infusion-Calculations-24-MCQs.md",
+      "sourceBlob": "20cfb7a31e8b1452cd86f5d71a0ed608c06f943e",
+      "sourceFileDigest": "af6467391009d3c5b453100f583cbd1e6eb2df766f3b2fd608f1f1c16f277fad",
+      "sourceQuestionDigest": "a4b76c2e43a5b7602c530b8c8ebab2e770b7f9d5c7ee2469bec926f36dbedc46",
+      "chapter": "Nursing-Foundations",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/",
-        "https://nursing.uth.edu/preceptors/bsn-preceptor-handbook"
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/",
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "https://youtu.be/R2XMro13dD0"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "38020c683dda88e8f78dcd3c338dffd5cf1c2db408015c15e2069816276d5949",
       "question": {
-        "id": "7-6",
-        "stem": "Two supervisors independently score the same simulated procedure using identical criteria. Their scores differ considerably. Which property of the assessment needs improvement?",
-        "extra": "**Difficulty:** Difficult | **Priority:** 🟠 HIGH YIELD | **Topic:** Supervision and competency | **Exam focus:** NORCET / Indian Nursing Officer original practice",
+        "id": "17-16",
+        "stem": "A fictional titration order changes an infusion from 0.5 to 0.7 mcg/kg/min for an 80-kg dosing weight. The concentration is 160 mcg/mL. What is the required increase in pump rate?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice · Calculation",
         "options": [
-          "Inter-rater reliability",
-          "Content coverage alone",
-          "Face validity alone",
-          "Cost efficiency"
+          "6 mL/hr",
+          "21 mL/hr",
+          "15 mL/hr",
+          "0.1 mL/hr"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Inter-rater reliability**\n\n**A kyun sahi hai:** Inter-rater reliability batati hai ki different assessors same performance ko kitni consistently rate karte hain. Large disagreement se scoring criteria ya assessor training review karni chahiye.\n\n**B kyun galat hai:** Content coverage se pata chalta hai relevant competencies include hain ya nahi. Same performance par different scores consistency ka issue hai.\n\n**C kyun galat hai:** Face validity se tool first impression mein suitable lagta hai ya nahi. Ye actual assessor agreement prove nahi karti.\n\n**D kyun galat hai:** Cost efficiency resources ki use se related hai. Score differences ka primary issue measurement consistency hai.\n\n**Reference:** [Preceptorship model](https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/) · [Clinical preceptor handbook](https://nursing.uth.edu/preceptors/bsn-preceptor-handbook)\n\n**YouTube MCQ practice:** Verification pending."
+        "explanation": "**Correct answer: A. 6 mL/hr**\n\n**Formula and reasoning:** Dose increase = 0.2 mcg/kg/min. Extra hourly mass required = 0.2 × 80 × 60 = 960 mcg/hr. 960/160 = 6 mL/hr increase. Original rate is 15 and the new rate 21 mL/hr. Follow only an authorized titration protocol.\n\n- **A (Correct):** 6 mL/hr is the difference between the two rates.\n- **B (Incorrect):** 21 mL/hr is the final rate, not the increase.\n- **C (Incorrect):** 15 mL/hr is the original rate.\n- **D (Incorrect):** 0.1 mL/min has not yet been converted to mL/hr.\n\n**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.\n\n[Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#weight-based-drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)\n\n**▶️ [RegisteredNurseRN — Dopamine IV drip calculations](https://youtu.be/R2XMro13dD0)** — linked in Open RN 5.17 as supplementary multi-step calculation practice. Related formula only, exact question and playback pending."
       }
     },
     {
@@ -215,29 +217,31 @@
     },
     {
       "selectionId": "reuse-008",
-      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/15-Chronic-Myeloid-Leukemia-CML-30-MCQs.md",
-      "sourceBlob": "021aca5ba11f7efa7e3ce20fc23bad45cb207457",
-      "sourceFileDigest": "cfb3de5d3f63b7765ae8082f740d8f1f703120493a6e3ef10c1f124931562533",
-      "sourceQuestionDigest": "07e202e7e6541b55e622806be9dbff10436bdbf0b2d08cbc7ed4e333bc95e8ed",
-      "chapter": "Hematology-and-Blood-Disorders",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/07C-Infusion-Rate-and-Drug-Infusion-Calculations-24-MCQs.md",
+      "sourceBlob": "20cfb7a31e8b1452cd86f5d71a0ed608c06f943e",
+      "sourceFileDigest": "af6467391009d3c5b453100f583cbd1e6eb2df766f3b2fd608f1f1c16f277fad",
+      "sourceQuestionDigest": "86b903462a7e676c6993cfdcdb7251253c2447bee098fba46901ee92d08f599b",
+      "chapter": "Nursing-Foundations",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/",
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "07e202e7e6541b55e622806be9dbff10436bdbf0b2d08cbc7ed4e333bc95e8ed",
       "question": {
-        "id": "4-3",
-        "stem": "Which finding best distinguishes CML from uncomplicated infection-related reactive neutrophilia?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "id": "22-21",
+        "stem": "A fictional intermittent infusion requires 90 mg. Two prepared bags are labeled 1.5 mg/mL and 3 mg/mL. Both would be delivered over the same authorized 30-minute period. What are the corresponding volume rates respectively?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice · Calculation",
         "options": [
-          "Raised C-reactive protein",
-          "BCR::ABL1 fusion in the appropriate myeloid clinical context",
-          "Fever improving after antibiotics",
-          "Toxic granulation in neutrophils"
+          "135 mL/hr and 270 mL/hr",
+          "120 mL/hr and 60 mL/hr",
+          "60 mL/hr and 30 mL/hr",
+          "60 mL/hr and 120 mL/hr"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. BCR::ABL1 fusion in the appropriate myeloid clinical context**\n\n- **A (Incorrect):** CRP nonspecific inflammatory marker hai.\n- **B (Correct):** Compatible myeloid findings ke saath fusion clonal CML support karta hai, sirf high count diagnostic nahi.\n- **C (Incorrect):** Antibiotic response infection support karta hai, CML confirm nahi.\n- **D (Incorrect):** Toxic granulation reactive inflammation mein common hai.\n\n**Clinical reference:** [Reference](https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq)\n\n**YouTube MCQ practice:** Exact question-specific video mapping pending."
+        "explanation": "**Correct answer: B. 120 mL/hr and 60 mL/hr**\n\n**Formula and reasoning:** The first bag requires 90/1.5 = 60 mL. The second requires 90/3 = 30 mL. To deliver these volumes over half an hour, rates are 120 and 60 mL/hr. Reverse: 120 × 0.5 × 1.5 = 90 and 60 × 0.5 × 3 = 90 mg.\n\n- **A (Incorrect):** 135 and 270 result from multiplication using mg, not the correct division.\n- **B (Correct):** Both rates deliver 90 mg at their respective concentrations.\n- **C (Incorrect):** These are required volumes, not hourly rates.\n- **D (Incorrect):** The rates are reversed. The more concentrated bag requires less volume.\n\n**Exam clue:** Match the units of concentration and ordered dose first, then reverse-check the calculation.\n\n[Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#drug-rate) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)\n\n**YouTube MCQ practice: verification pending.** Broad dosage video does not establish this specific task."
       }
     },
     {
@@ -269,29 +273,30 @@
     },
     {
       "selectionId": "reuse-010",
-      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/01-Applied-Sociology-Culture-Groups-Roles-and-Mobility-16-MCQs.md",
-      "sourceBlob": "a9bdd8bc12967cfd2892b1cb06deac770b37c6b0",
-      "sourceFileDigest": "68e4a336012c3e35236f11b70d2caf3f84d20e8da2e6ab83104ad97c2ef74d26",
-      "sourceQuestionDigest": "f61deafc87eb16208d0d7d7c99296514ccd9dbd0194d3e74946eb7d8d30daf6f",
-      "chapter": "Psychology-and-Sociology",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/03-ABG-Sampling-and-Interpretation-32-MCQs.md",
+      "sourceBlob": "71c1bd11c8af740f5a09cc4f4a2ed4a71d0cc3f1",
+      "sourceFileDigest": "ad5b806b08813fc91e60ab98b94f5bb76a4a8afb423f5ed1ef7a2d9d8c2f0c29",
+      "sourceQuestionDigest": "94c5777f2339db9d57e9f9f3678c94891a3c24185107482614fff6567029cb98",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/introduction-sociology-3e/pages/4-key-terms"
+        "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "f61deafc87eb16208d0d7d7c99296514ccd9dbd0194d3e74946eb7d8d30daf6f",
       "question": {
-        "id": "13-12",
-        "stem": "A ward educator has one formal position but must simultaneously prepare lessons, assess skills and complete accreditation records. There is no conflict with a separate family or employment role. Which interpretation is most precise?",
-        "extra": "**Difficulty:** Difficult | **Topic:** Role strain | **Priority:** High | **Provenance:** Original practice",
+        "id": "81-24",
+        "stem": "An ABG report lists pH 7.15, PaCO2 40 mmHg and calculated bicarbonate 24 mmol/L from the same specimen. For this teaching exercise, use pH = 6.1 + log10[HCO3/(0.03 × PaCO2)] and log10(20) = 1.30. Which nursing interpretation is safest?",
+        "extra": "**Question ID:** FEA-B01-081 | **Difficulty:** Difficult | **Priority:** High | **Topic:** ABG internal consistency | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
         "options": [
-          "Role conflict between distinct social positions",
-          "Role strain arising from competing requirements within one position",
-          "Intergenerational mobility",
-          "A negative sanction"
+          "The values are internally consistent and establish isolated metabolic acidosis",
+          "The calculated pH is approximately 7.40, so promptly verify the discrepancy while assessing the patient",
+          "The values establish complete compensation, so no assessment is required",
+          "Change the documented PaCO2 without laboratory confirmation"
         ],
         "key": "B",
-        "explanation": "**Correct: B. Role strain arising from competing requirements within one position**\n\n- **A. Kyun galat?** Role conflict mein separate roles ki expectations clash hoti hain. Stem explicitly ek position ki demands describe karta hai.\n\n- **B. Kyun sahi?** Ek hi educator role ke multiple requirements person par pressure bana rahe hain. Ye role strain hai. Workload prioritize karna aur management support lena practical response ho sakta hai.\n\n- **C. Kyun galat?** Intergenerational mobility parent-child rank comparison hai. Educator workload ka usse direct relation nahi.\n\n- **D. Kyun galat?** Negative sanction norm breach ke response mein disapproval ya penalty hai. Multiple assignments necessarily punishment nahi.\n\n**Exam clue:** Count the roles, not the number of tasks.\n\n**Academic reference:** [OpenStax Introduction to Sociology 3e — Role strain](https://openstax.org/books/introduction-sociology-3e/pages/4-key-terms).\n\n**Related practice video:** [SOCIALIZATION - MCQ - For Applied Sociology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=iWCoxGcThmI) and [SOCIAL SYSTEM AND SOCIAL ORGANIZATION - MCQ - For Applied Sociology for Nurses](https://www.youtube.com/watch?v=xJME3OJimZM). Indexed related practice titles; channel, exact-question coverage, playback and timestamps not independently verified.\n\n**Exam evidence:** Original practice. No authenticated matching staff nurse paper, official key, shift or question number; exact video timestamp unavailable."
+        "explanation": "**Correct answer: B. The calculated pH is approximately 7.40, so promptly verify the discrepancy while assessing the patient**\n\n**A. Incorrect:** Using the equation, 24 divided by 0.03 × 40 gives a ratio of 20. The calculated pH is 7.40, markedly different from the printed 7.15. These inconsistent values cannot establish isolated metabolic acidosis.\n\n**B. Correct:** 6.1 + 1.30 gives pH 7.40. A large mismatch between calculated bicarbonate and measured pH from one specimen may indicate a transcription or reporting issue. Assess the patient immediately, escalate concerning findings, and verify the report with the laboratory or clinician. Do not delay urgent care for repeat testing.\n\n**C. Incorrect:** Compensation can only be interpreted reliably when the blood gas values are consistent. The printed pH of 7.15 is concerning, so patient assessment cannot be omitted.\n\n**D. Incorrect:** The nurse must not independently change laboratory values. Preserve the original report and obtain confirmation or a corrected report so the clinical team can use accurate data.\n\n**Exam clue:** Check internal consistency before classifying an acid-base disorder.\n\n**Clinical reference:** [Relevant clinical source](https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs).\n\n**Related video:** [Chapter-level MCQ practice](https://www.youtube.com/watch?v=K55DcDIdgo8). Exact-question match and timestamp not verified."
       }
     },
     {
@@ -566,29 +571,31 @@
     },
     {
       "selectionId": "reuse-021",
-      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
-      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
-      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
-      "sourceQuestionDigest": "050713e99a343d477a106419be97116337feb4defb4bc285bf09663784ffe643",
-      "chapter": "Nursing-Research-and-Statistics",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/07C-Infusion-Rate-and-Drug-Infusion-Calculations-24-MCQs.md",
+      "sourceBlob": "20cfb7a31e8b1452cd86f5d71a0ed608c06f943e",
+      "sourceFileDigest": "af6467391009d3c5b453100f583cbd1e6eb2df766f3b2fd608f1f1c16f277fad",
+      "sourceQuestionDigest": "1d500e0ae6f455cac24b92332046c1d19610162bca93d01db5345cbfecc62e8b",
+      "chapter": "Nursing-Foundations",
       "difficulty": "difficult",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23"
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/",
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "050713e99a343d477a106419be97116337feb4defb4bc285bf09663784ffe643",
       "question": {
-        "id": "2-1",
-        "stem": "A hospital randomly allocates eight wards, rather than individual patients, to an enhanced handover protocol or usual handover. What is the most accurate design classification?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "id": "24-23",
+        "stem": "A simulated order has two authorized phases using the same 2-mg/mL solution: a 24-mg loading amount over 20 minutes and maintenance at 6 mg/hr for 2 hours. What total drug mass and solution volume are delivered when both phases finish?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice · Calculation",
         "options": [
-          "Individually randomized trial",
-          "Case-control study",
-          "Cross-sectional survey",
-          "Cluster randomized controlled trial"
+          "30 mg and 15 mL",
+          "48 mg and 24 mL",
+          "36 mg and 72 mL",
+          "36 mg and 18 mL"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Cluster randomized controlled trial**\n\n- **A.** Incorrect: Individual randomisation assigns each participant independently. Here the whole ward is assigned to one condition.\n- **B.** Incorrect: Case-control studies select people according to outcome status and compare exposures. Here the intervention is assigned at ward level.\n- **C.** Incorrect: A cross-sectional survey gathers data at a defined time and usually does not assign an intervention. This study compares assigned protocols.\n- **D.** Correct: Whole wards are randomly assigned. Patients and nurses in one ward share a care environment, so the analysis should account for similarities within each ward.\n\n**Exam clue:** The unit of randomisation is the ward, not the individual patient.\n\n**Related concept reference:** [Cochrane Handbook chapter 23](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+        "explanation": "**Correct answer: D. 36 mg and 18 mL**\n\n**Formula and reasoning:** A loading dose is a separate authorized amount given first. Here, the loading dose is 24 mg. Maintenance = 6 × 2 = 12 mg. Total = 36 mg. Concentration = 2 mg/mL, giving volume 36/2 = 18 mL. Reverse check: 18 × 2 = 36 mg.\n\n- **A (Incorrect):** 30 mg includes only 1 hour of maintenance drug mass.\n- **B (Incorrect):** 48 mg counts the 24 mg loading amount twice.\n- **C (Incorrect):** 36 mg is correct, but 72 mL would require 144 mg.\n- **D (Correct):** 36 mg total and 18 mL of volume match.\n\n**Exam clue:** Distinguish actual running time from total clock time.\n\n[Related concept](../Concepts/07C-Infusion-Rate-and-Drug-Infusion-Calculations.md#time-and-volume) · [Open RN multi-step calculation reference](https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/) · [OpenStax dosing](https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing)\n\n**YouTube MCQ practice: verification pending.** Broad dosage video does not establish this specific task."
       }
     },
     {
@@ -647,29 +654,31 @@
     },
     {
       "selectionId": "reuse-024",
-      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
-      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
-      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
-      "sourceQuestionDigest": "1a4d2e08b1c0728232e2a68e31defa637a83a8cd42ea542f59ad8272f7558349",
-      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md",
+      "sourceBlob": "0581cf9989f288659587b75a06f1e47df224900f",
+      "sourceFileDigest": "8608eb922e6886c721f50dd7d4059ac151a89253459a3a8aa5063b7fc8c0a25d",
+      "sourceQuestionDigest": "82fa621b1287edb9b1c9e73ef73e5c9d9519df007ba481818b351aae58d3a8e7",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/NG65/chapter/Recommendations"
+        "https://www.ncbi.nlm.nih.gov/books/NBK499929/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "1a4d2e08b1c0728232e2a68e31defa637a83a8cd42ea542f59ad8272f7558349",
       "question": {
-        "id": "47-22",
-        "stem": "A patient has a convincing inflammatory back pain history, but HLA-B27 testing is negative. Which statement should guide follow-up?",
-        "extra": "**Question ID:** IAR-B02-047 | **Difficulty:** Difficult | **Priority:** High | **Topic:** HLA-B27 negative testing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "id": "120-31",
+        "stem": "After substantial citrate-containing blood component transfusion, an adult with restored perfusion develops rising bicarbonate. The clinical team is reviewing possible causes of metabolic alkalosis. Which explanation should the nurse understand?",
+        "extra": "**Question ID:** FEA-B01-120 | **Difficulty:** Difficult | **Priority:** High | **Topic:** Citrate metabolism and acid-base balance after transfusion | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
         "options": [
-          "A negative result establishes mechanical back pain with certainty",
-          "A negative result means all further referrals must be cancelled",
-          "HLA-B27 directly measures the severity of spinal fusion",
-          "A negative HLA-B27 result alone does not exclude spondyloarthritis"
+          "Transfused citrate always produces metabolic acidosis regardless of its metabolism.",
+          "Transfused citrate directly prevents every rise in bicarbonate.",
+          "The bicarbonate rise proves that the patient no longer requires electrolyte monitoring.",
+          "Metabolism of citrate can contribute bicarbonate, while impaired citrate metabolism and other clinical factors may produce different disturbances."
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. A negative HLA-B27 result alone does not exclude spondyloarthritis**\n\n**A. Incorrect:** Mechanical pain diagnosis sirf negative genetic marker se establish nahi hota. Symptoms aur examination ka pattern relevant hai.\n\n**B. Incorrect:** Strong clinical suspicion mein referral cancel karna diagnostic delay create kar sakta hai. Test limitation communicate karo.\n\n**C. Incorrect:** HLA-B27 spinal fusion ki extent measure nahi karta. Structural changes ka assessment different clinical tools aur imaging se hota hai.\n\n**D. Correct:** HLA-B27 ek genetic marker hai jo disease likelihood ko influence kar sakta hai. Negative test ke bawajood spondyloarthritis possible hai; specialist clinical aur imaging findings assess karta hai.\n\n**Exam clue:** HLA-B27 modifies probability; it is not an exclusion test.\n\n**Clinical references:** [Clinical source](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+        "explanation": "**Correct answer: D. Metabolism of citrate can contribute bicarbonate, while impaired citrate metabolism and other clinical factors may produce different disturbances.**\n\n**A. Incorrect:** Blood components may contain citrate as an anticoagulant. When the body metabolizes citrate, it can contribute bicarbonate; acidosis is not inevitable after every transfusion.\n\n**B. Incorrect:** Citrate metabolism can contribute bicarbonate rather than prevent a bicarbonate rise. The patient's perfusion and kidney function also influence the result.\n\n**C. Incorrect:** Rising bicarbonate does not prove safe electrolyte status. After large transfusion, calcium, potassium and other measures may be abnormal. Continue prescribed serial tests, vital signs and clinical assessment.\n\n**D. Correct:** Citrate helps prevent stored blood from clotting. Its metabolism can contribute bicarbonate. With substantial citrate load and inability to excrete excess alkali, metabolic alkalosis may develop. Poor perfusion or impaired citrate metabolism may cause different problems. Communicate transfusion history, acid-base trends, electrolytes and clinical status to the team. Do not assume citrate alone establishes the final cause.\n\n**Exam clue:** Citrate's metabolic effect depends on perfusion, metabolism and bicarbonate handling.\n\n**Clinical references:** [Massive Transfusion](https://www.ncbi.nlm.nih.gov/books/NBK499929/) and [Acid-Base Disorders in the Critically Ill Patient](https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/).\n\n**Related video:** Exact-question mapping not established."
       }
     },
     {
@@ -755,30 +764,30 @@
     },
     {
       "selectionId": "reuse-028",
-      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
-      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
-      "sourceFileDigest": "49c0ddee2163d098946765993a0ded5228c60590627305cf12ecc37fc1f4f8f0",
-      "sourceQuestionDigest": "bc99724f5575218808531caf5b8654fbf8af65e349b2599e7451e07165a10d53",
-      "chapter": "Integumentary-System-and-Burns",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md",
+      "sourceBlob": "0581cf9989f288659587b75a06f1e47df224900f",
+      "sourceFileDigest": "8608eb922e6886c721f50dd7d4059ac151a89253459a3a8aa5063b7fc8c0a25d",
+      "sourceQuestionDigest": "c4cead0af7b759e795dc5256d7ffe54944b5068f3a41dbff1154ed2e540c3d13",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
       "difficulty": "medium",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+        "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "bc99724f5575218808531caf5b8654fbf8af65e349b2599e7451e07165a10d53",
       "question": {
-        "id": "9-8",
-        "stem": "A patient with impaired sweating becomes overheated during exertion. Which normal cooling mechanism has been compromised?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "id": "108-19",
+        "stem": "A patient with persistent metabolic alkalosis also has hypokalemia. Why is the potassium abnormality relevant to the acid-base review?",
+        "extra": "**Question ID:** FEA-B01-108 | **Difficulty:** Medium | **Priority:** High | **Topic:** Potassium and metabolic alkalosis | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
         "options": [
-          "Secretion of sebum",
-          "Contraction of arrector pili",
-          "Melanin transfer to keratinocytes",
-          "Evaporation of eccrine sweat"
+          "Potassium concentration cannot influence renal acid-base handling",
+          "Hypokalemia always causes metabolic acidosis only",
+          "Replacing potassium independently is safe without assessing kidney function",
+          "Potassium depletion can help maintain renal bicarbonate retention and metabolic alkalosis"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Evaporation of eccrine sweat**\n\nEccrine sweat jab skin se evaporate hota hai, toh body ki heat saath le jaata hai. Sweating kam hone par heat dissipate karna mushkil ho sakta hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Sebum skin ko lubricate karta hai. Yeh evaporative cooling ka major mechanism nahi hai.\n- **B.** Arrector pili hair ko raise karti hai. Human body mein yeh effective exertional cooling nahi deti.\n- **C.** Melanin UV damage se protection mein help karta hai. Yeh body heat evaporate nahi karta.\n\n**Clinical reference:** [OpenStax integumentary anatomy and physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) · [Skin functions](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system). **YouTube MCQ practice:** verification pending. Description-checked [Adda247 Nursing — Integumentary System in One Shot (MCQs)](https://www.youtube.com/watch?v=A5ffPLsCkjk) covers skin layers, hair, nails and glands at topic level. Exact question and playback verification remain pending."
+        "explanation": "**Correct answer: D. Potassium depletion can help maintain renal bicarbonate retention and metabolic alkalosis**\n\n**A. Incorrect:** The kidneys coordinate potassium and hydrogen ion handling. Potassium abnormalities can affect acid-base regulation.\n\n**B. Incorrect:** Hypokalemia can coexist with and sustain metabolic alkalosis. Not every case causes acidosis.\n\n**C. Incorrect:** Replacement depends on renal function, ECG risk and the prescription. Unsupervised potassium can be dangerous.\n\n**D. Correct:** Potassium depletion can influence renal hydrogen secretion and bicarbonate conservation. The clinician reviews the underlying cause and electrolyte correction together.\n\n**Exam clue:** Low potassium can sustain metabolic alkalosis.\n\n**Clinical reference:** [Merck Manual Professional clinical reference](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis).\n\n**Related video:** Topic-level resources in [chapter Notes & References](../Concepts/Fluids-Electrolytes-and-Acid-Base-Topic-Coverage-Map.md); exact-question video not established."
       }
     },
     {
@@ -810,29 +819,30 @@
     },
     {
       "selectionId": "reuse-030",
-      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
-      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
-      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
-      "sourceQuestionDigest": "83978efa3a9dee15139fd35de59646b6cfd434c9c25d0ca89a1ffa301a2b24fa",
-      "chapter": "Child-Health-Nursing",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceFileDigest": "5306e32a16a222e7397f2291005bd15a1dfe37a5268c999ca603eaecca235cac",
+      "sourceQuestionDigest": "a40086beb7eec3d54aa04c3eeee0d7e226ca51f24089b566c0e72e7d94752b73",
+      "chapter": "Renal-and-Urinary-System",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/act-early/milestones/9-months.html"
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "83978efa3a9dee15139fd35de59646b6cfd434c9c25d0ca89a1ffa301a2b24fa",
       "question": {
-        "id": "6-5",
-        "stem": "A nine-month-old cries when approached by an unfamiliar nurse but settles with the father. What is the best interpretation of this behavior?",
-        "extra": "**Difficulty:** Medium | **Priority:** 🟠 Important | **Topic:** Developmental surveillance | **Type:** Original",
+        "id": "29-28",
+        "stem": "A patient with IgA-dominant glomerular deposits also has established liver cirrhosis. Why should this history appear prominently in the nephrology handover?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** secondary disease",
         "options": [
-          "It establishes a diagnosis of autism",
-          "Stranger wariness may be developmentally expected",
-          "It confirms inadequate attachment to the father",
-          "It indicates that the child should be examined without a caregiver"
+          "Cirrhosis proves that the glomerular deposits are harmless",
+          "Liver disease is a possible secondary association that affects etiologic assessment",
+          "Cirrhosis excludes IgA-associated kidney injury",
+          "The liver history eliminates the need to review renal function"
         ],
         "key": "B",
-        "explanation": "**Correct: B. Stranger wariness may be developmentally expected**\n\n- **A.** Autism spectrum disorder ko diagnose karne ke liye social communication aur behaviour ka comprehensive assessment chahiye. Unfamiliar person ke paas crying alone se autism diagnose nahi hota.\n- **B.** Is age mein baby familiar aur unfamiliar people ko distinguish karna seekh raha hota hai. Unfamiliar nurse ke paas distress aur familiar father se comfort milna expected stranger wariness ke saath compatible hai.\n- **C.** Father ke saath settle hone ka matlab child ko familiar caregiver se comfort mil raha hai. Is observation se inadequate attachment confirm nahi hota. Attachment ke liye wider behavioural pattern assess karna hota hai.\n- **D.** Caregiver ko hata dene se baby zyada anxious ho sakta hai. Jab clinically safe ho, familiar caregiver ko saath rakhkar calm examination karna better observation aur cooperation support karta hai.\n\n**Exam clue:** Stranger wariness is age mein common ho sakti hai, lekin ek behaviour diagnosis nahi banata.\n\n**Reference:** [CDC developmental milestones](https://www.cdc.gov/act-early/milestones/9-months.html)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
+        "explanation": "**Correct answer: B. Liver disease is a possible secondary association that affects etiologic assessment**\n\n**A. Kyun galat hai:** Liver disease ke saath IgA-related glomerular findings ho sakti hain, lekin unhe automatically harmless nahi bol sakte. Kidney findings ka clinical significance assess hota hai.\n\n**B. Kyun sahi hai:** Cirrhosis IgA nephropathy ke possible secondary associations mein aata hai. Is history se primary versus secondary process evaluate karne aur overall care plan banane mein help milti hai.\n\n**C. Kyun galat hai:** Cirrhosis hone se IgA-associated renal injury exclude nahi hoti. Dono conditions coexist kar sakti hain.\n\n**D. Kyun galat hai:** Liver disease ke saath renal impairment ke additional causes bhi ho sakte hain. Isliye renal function ka review aur zyada relevant ho jaata hai.\n\n**Exam clue:** IgA-dominant biopsy mein systemic history ko preserve karo.\n\n**Clinical reference:** [KDIGO 2025 IgAN/IgAV key takeaways](https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf). [Concept notes](../Concepts/IgA-Nephropathy.md).\n\n**▶️ YouTube MCQ practice:** Specific nursing question-solving video verification pending."
       }
     },
     {
@@ -866,31 +876,49 @@
     },
     {
       "selectionId": "reuse-032",
-      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
-      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
-      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
-      "sourceQuestionDigest": "98b2e13e94ace1c8dff4c01ee61243f381de6dd6e9aa6002dd6520d8216d77f0",
-      "chapter": "Biochemistry-and-Pathology",
+      "sourcePath": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "sourceBlob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "sourceFileDigest": "6ee87790214151f0c116b86c5df149beb694f43358d8be8c6fa25cf895ec6348",
+      "sourceQuestionDigest": "8b5f755efa2cb2a240cc9fea05967c0387c81eab864dd353992a90a63f0c072f",
+      "chapter": "Pharmacology",
       "difficulty": "medium",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.ncbi.nlm.nih.gov/books/NBK482303/"
+        "https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics",
+        "https://www.msdmanuals.com/professional/multimedia/table/formulas-defining-basic-pharmacokinetic-parameters"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "98b2e13e94ace1c8dff4c01ee61243f381de6dd6e9aa6002dd6520d8216d77f0",
       "question": {
-        "id": "2-1",
-        "stem": "A glucose molecule yields four ATP during the payoff phase of glycolysis. After accounting for investment, what is the net direct ATP yield?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
+        "id": "12-11",
+        "stem": "A drug undergoes first-order elimination with a constant half-life of 6 hours. Its measured concentration is 32 mg/L after distribution. With no further doses, what is the expected concentration 18 hours later?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 HIGH YIELD | **Exam focus:** Original NORCET-style / all-India Staff Nurse practice",
         "options": [
-          "4 ATP",
-          "6 ATP",
-          "0 ATP",
-          "2 ATP"
+          "16 mg/L",
+          "8 mg/L",
+          "2 mg/L",
+          "4 mg/L"
         ],
         "key": "D",
-        "explanation": "**Correct: D. 2 ATP**\n\n- **A.** Chaar ATP glycolysis ke payoff phase mein bante hain. Lekin shuru mein kharch hue do ATP bhi ginna zaroori hai, isliye chaar net yield nahi hai.\n- **B.** Chhe ATP tab milte agar hum do kharch hue ATP ko galti se chaar bane ATP mein jod dein. Humein kharch ko subtract karna hai.\n- **C.** Shuru mein do ATP kharch hote hain, lekin baad mein chaar ATP milte hain. Isliye net yield zero nahi hoti.\n- **D.** Pehle do ATP investment mein kharch hote hain aur payoff phase mein chaar ATP bante hain. Isliye net direct yield 4 minus 2, yani do ATP hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK482303/). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
+        "explanation": "**Correct: D. 4 mg/L**\n\n- **A. Why incorrect:** 16 mg/L remains after the first 6-hour half-life. The question gives 18 hours, so two further halvings are required.\n\n- **B. Why incorrect:** 8 mg/L remains after two half-lives, or 12 hours. One more 6-hour interval remains.\n\n- **C. Why incorrect:** 2 mg/L would remain after four half-lives, or 24 hours. That is longer than the time given.\n\n- **D. Why correct:** 18 divided by 6 gives three half-lives. The concentration falls from 32 to 16, then 8, then 4 mg/L if elimination conditions remain stable.\n\n**YouTube MCQ practice:** [Foundations of Pharmacology MCQs](https://www.youtube.com/watch?v=wwytgeHKVAQ) — indexed description covers general pharmacokinetics/ADME, exact tested subtopic, channel attribution and playback verification pending. Do not treat as exact question evidence."
       }
     }
+  ],
+  "revision": 2,
+  "changedSelectionIds": [
+    "reuse-004",
+    "reuse-008",
+    "reuse-010",
+    "reuse-021",
+    "reuse-024",
+    "reuse-028",
+    "reuse-030",
+    "reuse-032",
+    "reuse-091",
+    "reuse-094",
+    "reuse-100",
+    "reuse-104",
+    "reuse-119"
   ],
   "part": 1
 }

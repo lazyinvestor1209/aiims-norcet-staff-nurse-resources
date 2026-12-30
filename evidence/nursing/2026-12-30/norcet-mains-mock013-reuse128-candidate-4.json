@@ -15,7 +15,7 @@
     "medium": 52,
     "easy": 52
   },
-  "chaptersCovered": 31,
+  "chaptersCovered": 32,
   "requiredFreshScopes": [
     "Cardiovascular-System",
     "Fluids-Electrolytes-and-Acid-Base",
@@ -106,29 +106,30 @@
     },
     {
       "selectionId": "reuse-100",
-      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md",
-      "sourceBlob": "27781bf4863cfc5211383ea25a1a88149909cb8f",
-      "sourceFileDigest": "5325f8301298e3573fbf777c0684d71c2b338ac14b37dcf28ead559a6ab172b4",
-      "sourceQuestionDigest": "28da02254ad05b8aa83f934218508a52c9a2fd5502a85df71c01f869eac3b414",
-      "chapter": "Oncology-and-Palliative-Care",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/03A-Neonatal-Jaundice-and-Phototherapy-20-MCQs.md",
+      "sourceBlob": "406ce8a4ae78a00b9e92d36b659b2abd598a5b94",
+      "sourceFileDigest": "516e4bc4e6aae04255597cc7a45e9c0c04f12bf4fa371d38efb64bc34c6b5662",
+      "sourceQuestionDigest": "c8f97edf7d02f0ff9f3b9748c04bcd426b4500bf2987e28038aef767b3103468",
+      "chapter": "Neonatal-Nursing",
       "difficulty": "easy",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.cancer.gov/about-cancer/treatment/research/car-t-cells"
+        "https://www.ncbi.nlm.nih.gov/books/NBK553311/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "28da02254ad05b8aa83f934218508a52c9a2fd5502a85df71c01f869eac3b414",
       "question": {
-        "id": "8-7",
-        "stem": "What does ICANS stand for in the context of immune effector cell treatment?",
-        "extra": "**Question ID:** OPC-C01-E-08 | **Difficulty:** Easy | **Topic:** Neurotoxicity terminology | **Priority:** High | **Provenance:** Original practice",
+        "id": "03-2",
+        "stem": "What does a direct antiglobulin test primarily detect on a newborn's red cells?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "Inherited cardiac autonomic neuropathy syndrome",
-          "Intracranial arterial narrowing syndrome",
-          "Infectious cutaneous allergic nodular syndrome",
-          "Immune effector cell-associated neurotoxicity syndrome"
+          "The amount of circulating glucose",
+          "The number of circulating platelets",
+          "The activity of hepatic conjugating enzymes",
+          "Antibody or complement attached to red cells"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Immune effector cell-associated neurotoxicity syndrome**\n\n- **A (Incorrect).** Inherited cardiac neuropathy is not the meaning of ICANS.\n\n- **B (Incorrect).** Arterial narrowing is a vascular concept, not the expansion of ICANS.\n\n- **C (Incorrect).** This expansion concerning skin infection is incorrect.\n\n- **D (Correct).** ICANS is a neurological complication of immune effector cell therapy. Cognition, speech and consciousness may change.\n\n**Exam clue:** ICANS = immune effector cell neurotoxicity.\n\n**Clinical reference:** [Clinical guidance](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells).\n\n**Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified."
+        "explanation": "**Correct answer: D. Antibody or complement attached to red cells**\n\n- **A — Incorrect:** Glucose measurement blood sugar batata hai. DAT glucose test nahi hai.\n- **B — Incorrect:** Platelet count CBC se assess hota hai. DAT platelet number nahi batata.\n- **C — Incorrect:** DAT liver enzyme activity measure nahi karta. Iska role immune hemolysis evaluation mein hai.\n- **D — Correct:** DAT red cells par attached antibodies ya complement detect karta hai. Result ko clinical context mein interpret karna chahiye.\n\n**Exam clue:** DAT ko red cell immune coating se connect karo.\n\n**Reference:** [Clinical source](https://www.ncbi.nlm.nih.gov/books/NBK553311/) · [Concepts](../Concepts/03A-Neonatal-Jaundice-and-Phototherapy.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
       }
     },
     {
@@ -218,7 +219,7 @@
       "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/08-Chikungunya-20-MCQs.md",
       "sourceBlob": "8906ad507116a30111cf3340d0371b86d5ab314d",
       "sourceFileDigest": "e17a477fb71adfcba6aae43740a1470f71f1eae18a470f7399bbf0bf437f7b0c",
-      "sourceQuestionDigest": "6773a6d47a5d9f60e823c62105324e944b9727d2b45f037fddc041e8917cf6b4",
+      "sourceQuestionDigest": "497711e40ca31da303ca66ebf023c5f7874ce4682370731f9b761320a2904cc1",
       "chapter": "Communicable-and-Tropical-Diseases",
       "difficulty": "easy",
       "requiresEnglishTranslation": true,
@@ -228,18 +229,19 @@
         "https://www.cdc.gov/chikungunya/hcp/treatment-prevention/index.html"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "6773a6d47a5d9f60e823c62105324e944b9727d2b45f037fddc041e8917cf6b4",
       "question": {
-        "id": "1-0",
-        "stem": "Which virus genus includes chikungunya virus?",
+        "id": "6-5",
+        "stem": "Which symptom may persist for months after acute chikungunya?",
         "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Chikungunya — Clinical Nursing | **Type:** Original practice",
         "options": [
-          "Flavivirus",
-          "Enterovirus",
-          "Morbillivirus",
-          "Alphavirus"
+          "Continuous viraemia in every patient",
+          "Permanent high fever in every patient",
+          "Obligatory gastrointestinal bleeding",
+          "Joint pain"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Alphavirus**\n\n- **A.** Dengue flavivirus hai, chikungunya nahi.\n- **B.** Enterovirus different virus group hai.\n- **C.** Morbillivirus measles se related hai.\n- **D.** Chikungunya Togaviridae family ka alphavirus hai.\n\n**Exam clue:** Chikungunya is an alphavirus."
+        "explanation": "**Correct: D. Joint pain**\n\n- **A.** Chronic pain ka matlab continuous viraemia nahi hai.\n- **B.** Persistent high fever universal outcome nahi hai.\n- **C.** GI bleeding obligatory feature nahi hai.\n- **D.** Persistent rheumatologic symptoms recovery ke baad bhi reh sakte hain.\n\n**Exam clue:** Joint symptoms may outlast acute infection."
       }
     },
     {
@@ -629,29 +631,30 @@
     },
     {
       "selectionId": "reuse-119",
-      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/07J-WHO-Labour-Care-Guide-20-MCQs.md",
-      "sourceBlob": "deb4fd972452e601f15de0570b5c83ad5a8cc708",
-      "sourceFileDigest": "70316106c5b082b356560b7fbedfbef6a7bbf1a99869a4a467d6750ba8d71eee",
-      "sourceQuestionDigest": "c6e7d6febe5e2f33b780a9ff7cbd40017d97f940a809ad7334c6a9dae3a255eb",
-      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceFileDigest": "94822ff6a1bdb7dc61e05a229f5330e383a07e4441d9e4e3de5222e61784aeb9",
+      "sourceQuestionDigest": "93323db8e8435bb837d7c00f850c0034c67a75745446bcb7b0b296739368fd56",
+      "chapter": "Child-Health-Nursing",
       "difficulty": "easy",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf"
+        "https://www.nice.org.uk/guidance/ng62/resources/cerebral-palsy-in-under-25s-assessment-and-management-pdf-1837570402501"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "c6e7d6febe5e2f33b780a9ff7cbd40017d97f940a809ad7334c6a9dae3a255eb",
       "question": {
-        "id": "03-2",
-        "stem": "Which group of observations belongs to the dedicated supportive-care section of the WHO LCG?",
-        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD",
+        "id": "015-14",
+        "stem": "A child with cerebral palsy has been identified as at risk of reduced bone mineral density. Which two nutrients should the dietary assessment specifically address?",
+        "extra": "**Question ID:** CHN-CP-20261228-015\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Nutrition assessment for bone health",
         "options": [
-          "Fetal position, caput, moulding and liquor",
-          "Pulse, blood pressure, temperature and urine",
-          "Companion, pain relief, oral fluid and posture",
-          "Cervical dilatation, descent, contractions and oxytocin"
+          "Vitamin C and sodium",
+          "Iron and vitamin B12 only",
+          "Calcium and vitamin D",
+          "Potassium and vitamin K only"
         ],
         "key": "C",
-        "explanation": "**Correct answer: C. Companion, pain relief, oral fluid and posture**\n\n- **A (Incorrect):** Fetal position, caput, moulding aur liquor baby ki wellbeing aur mechanical progress se related observations hain. Inka dedicated baby section hai.\n- **B (Incorrect):** Pulse, BP, temperature aur urine woman ke physiological observations hain. Inko maternal wellbeing section mein document karte hain.\n- **C (Correct):** LCG supportive care ko separate jagah deta hai. Companion, pain relief, fluids aur posture check karne se respectful care bhi monitoring ka routine part ban jati hai.\n- **D (Incorrect):** Cervix, descent aur contractions labour progress mein aate hain. Oxytocin medication section mein record hota hai, supportive-care row mein nahi.\n\n**Clinical reference:** [WHO source](https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf) · [Concepts](../Concepts/07J-WHO-Labour-Care-Guide.md)\n\n**YouTube MCQ practice:** Exact tested-concept mapping pending. [LCG topic practice candidate — Expert Nursing Classes](https://www.youtube.com/watch?v=eiQFJarzXsU) has an indexed description mentioning ten practice MCQs. Actual question content and playback remain unverified."
+        "explanation": "**Correct: C. Calcium and vitamin D**\n\n- **A.** Incorrect: These nutrients may be relevant to general health, but they are not the named pair for this bone-health assessment.\n- **B.** Incorrect: Iron and B12 matter for blood health but do not replace the specified bone nutrition review.\n- **C.** Correct: Calcium supports bone mineralization and vitamin D helps the body use calcium. Assess intake and arrange any indicated testing or supplementation with the clinical team.\n- **D.** Incorrect: Potassium and vitamin K do not replace the recommended calcium and vitamin D assessment.\n\n**Clinical reference:** [NICE NG62 1.12.4](https://www.nice.org.uk/guidance/ng62/resources/cerebral-palsy-in-under-25s-assessment-and-management-pdf-1837570402501)."
       }
     },
     {
@@ -902,6 +905,22 @@
         "explanation": "**Correct: D. All rice and half of the dal**\n\n- **A.** Incorrect: This overstates the dal portion; the patient ate only half of it.\n- **B.** Incorrect: This understates the rice and overstates the dal.\n- **C.** Incorrect: This understates the rice portion.\n- **D.** Correct: Record all the rice and half of the dal, matching the observed portions of each component. This gives the dietitian useful information for estimating nutrients.\n\n**Clinical reference:** [Official guidance](https://mg.salisbury.nhs.uk/media/3781/food-record-chart-new.pdf)."
       }
     }
+  ],
+  "revision": 2,
+  "changedSelectionIds": [
+    "reuse-004",
+    "reuse-008",
+    "reuse-010",
+    "reuse-021",
+    "reuse-024",
+    "reuse-028",
+    "reuse-030",
+    "reuse-032",
+    "reuse-091",
+    "reuse-094",
+    "reuse-100",
+    "reuse-104",
+    "reuse-119"
   ],
   "part": 4
 }

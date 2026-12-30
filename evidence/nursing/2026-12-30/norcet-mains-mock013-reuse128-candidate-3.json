@@ -15,7 +15,7 @@
     "medium": 52,
     "easy": 52
   },
-  "chaptersCovered": 31,
+  "chaptersCovered": 32,
   "requiredFreshScopes": [
     "Cardiovascular-System",
     "Fluids-Electrolytes-and-Acid-Base",
@@ -736,32 +736,30 @@
     },
     {
       "selectionId": "reuse-091",
-      "sourcePath": "Chapters/Community-Health-Nursing/MCQs/08-PMNDP-and-Dialysis-Service-Access-20-MCQs.md",
-      "sourceBlob": "d76075b5d8e71c5dc74239106bbab38ee4ad531d",
-      "sourceFileDigest": "cb83ab2a82c4c098db955212b409ff053196134e3d6b489da35af8ea45de7bd1",
-      "sourceQuestionDigest": "e23644e6e2ab6e86be7f4d438a84818eedf401cd7ff74b88289f1b9c3ab5f57b",
-      "chapter": "Community-Health-Nursing",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02B-Systemic-Anticancer-Treatment-and-Medication-Safety-24-MCQs.md",
+      "sourceBlob": "d41844a714348df6509ded6e1e81aedb6fdfc8eb",
+      "sourceFileDigest": "1a66899a99751288645c891d3519d9f214e42e172cbddc755c6cfe13942446bc",
+      "sourceQuestionDigest": "f65c2e91a5aee0eb00551e0ad7dbd1a109e6c32a74bf4fd2712c5ae41f9555a5",
+      "chapter": "Oncology-and-Palliative-Care",
       "difficulty": "easy",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://pmndp.mohfw.gov.in/en/introduction-of-pradhan-mantri-national-dialysis-program-pmndp",
-        "https://nhsrcindia.org/pradhan-mantri-national-dialysis-program",
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2151237&lang=2&reg=3",
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1896035&lang=2&reg=3"
+        "https://www.cancer.gov/about-cancer/treatment/types/chemotherapy"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "e23644e6e2ab6e86be7f4d438a84818eedf401cd7ff74b88289f1b9c3ab5f57b",
       "question": {
         "id": "1-0",
-        "stem": "In which year was the Pradhan Mantri National Dialysis Programme rolled out?",
-        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Pradhan Mantri National Dialysis Programme and Community Access | **Type:** Original practice",
+        "stem": "A patient receives systemic chemotherapy after definitive tumor resection to reduce the risk of recurrence. Which term describes this timing?",
+        "extra": "**Question ID:** OPC-C01-B-01 | **Difficulty:** Easy | **Topic:** Adjuvant chemotherapy | **Priority:** High | **Provenance:** Original practice",
         "options": [
-          "2020",
-          "2024",
-          "2016",
-          "2005"
+          "Diagnostic cytology",
+          "Neoadjuvant chemotherapy",
+          "Adjuvant chemotherapy",
+          "Radiotherapy simulation"
         ],
         "key": "C",
-        "explanation": "**Correct: C. 2016**\n\n- **A.** 2020 programme launch ke baad ka year hai.\n- **B.** 2024 original rollout year nahi hai.\n- **C.** PMNDP ko 2016 mein affordable dialysis access improve karne ke liye start kiya gaya tha.\n- **D.** 2005 NHM ke earlier rural mission se associated hai, PMNDP se nahi.\n\n**Exam clue:** PMNDP rollout 2016 yaad rakho."
+        "explanation": "**Correct: C. Adjuvant chemotherapy**\n\n- **A (Incorrect).** Cytology examines cells for diagnosis; it is not systemic treatment after surgery.\n\n- **B (Incorrect).** Neoadjuvant therapy is given before the main definitive treatment, for example to shrink a tumor.\n\n- **C (Correct).** Adjuvant treatment may be given after the main treatment to reduce the risk from microscopic residual disease. Selected patients may benefit even when no cancer is visible.\n\n- **D (Incorrect).** Simulation is a radiation-planning appointment; it does not describe chemotherapy timing.\n\n**Exam clue:** Adjuvant = additional treatment after primary treatment.\n\n**Clinical reference:** [Source for this objective](https://www.cancer.gov/about-cancer/treatment/types/chemotherapy).\n\n**Related practice video:** [Oncology Nursing Mcq | Oncology Mcqs for All Nursing Exam | Nursing mcq 2026](https://www.youtube.com/watch?v=28tgWXx-KlU) — indexed title and topic description; exact question, playback, timestamp not authenticated.\n\n**Exam evidence:** Original practice; no matching authenticated official paper/key established."
       }
     },
     {
@@ -821,29 +819,30 @@
     },
     {
       "selectionId": "reuse-094",
-      "sourcePath": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
-      "sourceBlob": "276db04fbb1c02da928db9b53446f3b3994e54a9",
-      "sourceFileDigest": "a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9",
-      "sourceQuestionDigest": "85ddfaa440ab77f7b619900cafd79ef3c041886c304890f5e43b00767557e520",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/14C-Diabetic-Autonomic-Neuropathy-20-MCQs.md",
+      "sourceBlob": "2f601f94d8ed7bdb44edbb0e9f3fbe31c9f5b2e1",
+      "sourceFileDigest": "38ca022655aa7596ae80c681546eb29d394284f0663b7820d989321d5816146f",
+      "sourceQuestionDigest": "de789ef179fad1e94c987081d0ca1d488840e21a6a17f7443267441521397317",
       "chapter": "Endocrine-System",
       "difficulty": "easy",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/autonomic-neuropathy"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "85ddfaa440ab77f7b619900cafd79ef3c041886c304890f5e43b00767557e520",
       "question": {
-        "id": "04-3",
-        "stem": "An adult carries a confirmed pathogenic germline RET variant associated with MEN2A. Besides thyroid surveillance, which endocrine complication warrants calcium and parathyroid hormone assessment?",
+        "id": "06-5",
+        "stem": "Which noninvasive assessment helps identify a cardiovascular autonomic response abnormality?",
         "extra": "**Difficulty:** Easy | **Priority:** 🟠 High yield | **Type:** Original practice",
         "options": [
-          "Isolated growth hormone deficiency",
-          "Primary hyperparathyroidism",
-          "Central diabetes insipidus",
-          "Secondary adrenal insufficiency due to pituitary failure"
+          "Visual acuity chart alone",
+          "Heart rate response during controlled deep breathing",
+          "Routine dental radiograph",
+          "Hand grip strength alone"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. Primary hyperparathyroidism**\n\n- **A — Incorrect:** GH deficiency pituitary axis disorder hai. Given genetic syndrome mein calcium-PTH evaluation parathyroid involvement assess karti hai.\n- **B — Correct:** MEN2A mein parathyroid hyperplasia ya primary hyperparathyroidism coexist kar sakta hai. Calcium aur PTH assessment associated gland disorder identify karne mein useful hai.\n- **C — Incorrect:** Central diabetes insipidus ADH deficiency se related hai aur MEN2A ka characteristic parathyroid complication nahi hai.\n- **D — Incorrect:** Pituitary-related adrenal insufficiency MEN2A ka typical association nahi hai. MEN2A mein adrenal medulla tumors relevant hote hain.\n\n**Exam clue:** MEN2A-associated parathyroid disease requires its own assessment.\n\n**Clinical reference:** [NCI thyroid cancer PDQ](https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register."
+        "explanation": "**Correct answer: B. Heart rate response during controlled deep breathing**\n\n- **A — Incorrect:** Visual acuity chart vision check karta hai. Yeh heart rate variability measure nahi karta.\n- **B — Correct:** Deep breathing ke saath heart rate normally badalta hai. Is response ka assessment autonomic heart control ke baare mein information deta hai.\n- **C — Incorrect:** Dental radiograph teeth aur supporting tissues ke liye hoti hai.\n- **D — Incorrect:** Grip strength hand muscles ki power batati hai. Isse cardiovascular autonomic response assess nahi hota.\n\n**Exam clue:** Breathing ke saath heart rate variation autonomic control ka clue hai.\n\n**Clinical reference:** [Clinical guidance](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/autonomic-neuropathy)\n\n**YouTube MCQ practice:** Item-specific mapping pending."
       }
     },
     {
@@ -901,6 +900,22 @@
         "explanation": "**Correct: D. Mitotically active basal keratinocytes**\n\nBasale mein keratinocytes divide hote hain aur naye cells dheere dheere surface ki taraf migrate karte hain. Isse outer cells shed hone ke baad epidermis maintain hoti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Corneocytes mature dead cells hote hain. Yeh khud divide karke replacement nahi karte.\n- **B.** Fibroblasts dermis mein collagen aur matrix banate hain. Yeh normal epidermal cell renewal ka main source nahi hain.\n- **C.** Sebaceous cells sebum release karte hain. Inka main kaam surface epidermis ko replace karna nahi hai.\n\n**Clinical reference:** [OpenStax integumentary anatomy and physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) · [Skin functions](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system). **YouTube MCQ practice:** verification pending. Description-checked [Adda247 Nursing — Integumentary System in One Shot (MCQs)](https://www.youtube.com/watch?v=A5ffPLsCkjk) covers skin layers, hair, nails and glands at topic level. Exact question and playback verification remain pending."
       }
     }
+  ],
+  "revision": 2,
+  "changedSelectionIds": [
+    "reuse-004",
+    "reuse-008",
+    "reuse-010",
+    "reuse-021",
+    "reuse-024",
+    "reuse-028",
+    "reuse-030",
+    "reuse-032",
+    "reuse-091",
+    "reuse-094",
+    "reuse-100",
+    "reuse-104",
+    "reuse-119"
   ],
   "part": 3
 }
