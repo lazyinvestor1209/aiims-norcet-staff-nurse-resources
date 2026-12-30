@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rrb:level1-cbt-m02-q01",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Evaluate mixed operations using brackets before multiplication and division",
+    "difficulty": "easy",
+    "text": "Evaluate 48÷(3+5)×7−4.",
+    "options": [
+      "38",
+      "2",
+      "42",
+      "34"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. First add 3+5=8. Divide 48÷8=6, multiply 6×7=42, subtract 4 to get 38.\n\nB. Incorrect. 2 does not follow the required left-to-right division and multiplication, then subtraction.\n\nC. Incorrect. 42 is the intermediate product before subtracting 4.\n\nD. Incorrect. 34 subtracts 8 from 42 instead of the stated 4.",
+    "optionRationales": [
+      "First add 3+5=8. Divide 48÷8=6, multiply 6×7=42, subtract 4 to get 38.",
+      "2 does not follow the required left-to-right division and multiplication, then subtraction.",
+      "42 is the intermediate product before subtracting 4.",
+      "34 subtracts 8 from 42 instead of the stated 4."
+    ],
+    "translations": {
+      "hi": {
+        "text": "48÷(3+5)×7−4 का मान निकालिए।",
+        "options": [
+          "38",
+          "2",
+          "42",
+          "34"
+        ],
+        "optionRationales": [
+          "पहले 3+5=8 जोड़ें। 48÷8=6, फिर 6×7=42 और 42−4=38।",
+          "2 में भाग, गुणा और फिर घटाव का सही क्रम नहीं अपनाया गया।",
+          "42 अंतिम 4 घटाने से पहले का मान है।",
+          "34 में 42 से दिए गए 4 की जगह 8 घटाया गया है।"
+        ],
+        "rationale": "A. सही। पहले 3+5=8 जोड़ें। 48÷8=6, फिर 6×7=42 और 42−4=38।\n\nB. गलत। 2 में भाग, गुणा और फिर घटाव का सही क्रम नहीं अपनाया गया।\n\nC. गलत। 42 अंतिम 4 घटाने से पहले का मान है।\n\nD. गलत। 34 में 42 से दिए गए 4 की जगह 8 घटाया गया है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q02",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Find the fraction of a whole represented by a specified fraction of a subset",
+    "difficulty": "easy",
+    "text": "A tank contains 3/5 of its capacity. One third of that water is used. What fraction of the full tank capacity is used?",
+    "options": [
+      "1/3",
+      "4/5",
+      "1/5",
+      "2/5"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. One third refers to the water present, not the entire tank.\n\nB. Incorrect. 4/5 is neither the starting filled fraction nor the used fraction.\n\nC. Correct. Multiply the filled fraction by the fraction used: 3/5×1/3=1/5.\n\nD. Incorrect. 2/5 is the remaining water, not the used portion.",
+    "optionRationales": [
+      "One third refers to the water present, not the entire tank.",
+      "4/5 is neither the starting filled fraction nor the used fraction.",
+      "Multiply the filled fraction by the fraction used: 3/5×1/3=1/5.",
+      "2/5 is the remaining water, not the used portion."
+    ],
+    "translations": {
+      "hi": {
+        "text": "टंकी अपनी क्षमता के 3/5 भाग तक भरी है। उसमें मौजूद पानी का एक तिहाई उपयोग होता है। पूरी क्षमता का कितना भाग इस्तेमाल हुआ?",
+        "options": [
+          "1/3",
+          "4/5",
+          "1/5",
+          "2/5"
+        ],
+        "optionRationales": [
+          "एक तिहाई टंकी में मौजूद पानी का है, पूरी टंकी का नहीं।",
+          "4/5 न प्रारंभिक भरा भाग है, न इस्तेमाल हुआ भाग।",
+          "भरे हुए भाग को इस्तेमाल वाले भाग से गुणा करें: 3/5×1/3=1/5।",
+          "2/5 शेष पानी है, इस्तेमाल हुआ भाग नहीं।"
+        ],
+        "rationale": "A. गलत। एक तिहाई टंकी में मौजूद पानी का है, पूरी टंकी का नहीं।\n\nB. गलत। 4/5 न प्रारंभिक भरा भाग है, न इस्तेमाल हुआ भाग।\n\nC. सही। भरे हुए भाग को इस्तेमाल वाले भाग से गुणा करें: 3/5×1/3=1/5।\n\nD. गलत। 2/5 शेष पानी है, इस्तेमाल हुआ भाग नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q03",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-place-value",
+    "objective": "Interpret how many thousandth units make a tenth unit",
+    "difficulty": "easy",
+    "text": "How many units of 0.001 are equal to 0.1?",
+    "options": [
+      "10",
+      "1",
+      "100",
+      "1000"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10×0.001=0.010, which is one hundredth.\n\nB. Incorrect. One unit is only 0.001.\n\nC. Correct. One tenth is 0.100. Divide 0.100 by 0.001 =100 thousandth units.\n\nD. Incorrect. 1000×0.001=1, which is ten times 0.1.",
+    "optionRationales": [
+      "10×0.001=0.010, which is one hundredth.",
+      "One unit is only 0.001.",
+      "One tenth is 0.100. Divide 0.100 by 0.001 =100 thousandth units.",
+      "1000×0.001=1, which is ten times 0.1."
+    ],
+    "translations": {
+      "hi": {
+        "text": "0.001 की कितनी इकाइयों का योग 0.1 होगा?",
+        "options": [
+          "10",
+          "1",
+          "100",
+          "1000"
+        ],
+        "optionRationales": [
+          "10×0.001=0.010, जो एक सौवाँ भाग है।",
+          "एक इकाई केवल 0.001 है।",
+          "एक दसवाँ भाग 0.100 है। 0.100÷0.001=100 हजारवें भाग।",
+          "1000×0.001=1, जो 0.1 का दस गुना है।"
+        ],
+        "rationale": "A. गलत। 10×0.001=0.010, जो एक सौवाँ भाग है।\n\nB. गलत। एक इकाई केवल 0.001 है।\n\nC. सही। एक दसवाँ भाग 0.100 है। 0.100÷0.001=100 हजारवें भाग।\n\nD. गलत। 1000×0.001=1, जो 0.1 का दस गुना है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q04",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "parity",
+    "objective": "Recognise zero as an even number under the divisibility definition",
+    "difficulty": "easy",
+    "text": "Which statement about the integer 0 is correct?",
+    "options": [
+      "It is neither odd nor even.",
+      "It is odd.",
+      "It is both odd and even.",
+      "It is even."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The parity definition applies to every integer, including zero.\n\nB. Incorrect. Odd integers have the form 2k+1 for integer k; zero cannot have this form.\n\nC. Incorrect. An integer cannot satisfy both mutually exclusive parity definitions.\n\nD. Correct. Even integers are multiples of 2: 0=2×0, so zero is even.",
+    "optionRationales": [
+      "The parity definition applies to every integer, including zero.",
+      "Odd integers have the form 2k+1 for integer k; zero cannot have this form.",
+      "An integer cannot satisfy both mutually exclusive parity definitions.",
+      "Even integers are multiples of 2: 0=2×0, so zero is even."
+    ],
+    "translations": {
+      "hi": {
+        "text": "पूर्णांक 0 के बारे में कौन-सा कथन सही है?",
+        "options": [
+          "यह न सम है, न विषम।",
+          "यह विषम है।",
+          "यह विषम भी है और सम भी।",
+          "यह सम है।"
+        ],
+        "optionRationales": [
+          "सम-विषम की परिभाषा शून्य समेत सभी पूर्णांकों पर लागू होती है।",
+          "विषम पूर्णांक 2k+1 के रूप में होते हैं जहाँ k पूर्णांक है; शून्य ऐसा नहीं हो सकता।",
+          "कोई पूर्णांक सम और विषम दोनों परिभाषाओं को एक साथ पूरा नहीं कर सकता।",
+          "सम पूर्णांक 2 के गुणज होते हैं। 0=2×0, इसलिए शून्य सम है।"
+        ],
+        "rationale": "A. गलत। सम-विषम की परिभाषा शून्य समेत सभी पूर्णांकों पर लागू होती है।\n\nB. गलत। विषम पूर्णांक 2k+1 के रूप में होते हैं जहाँ k पूर्णांक है; शून्य ऐसा नहीं हो सकता।\n\nC. गलत। कोई पूर्णांक सम और विषम दोनों परिभाषाओं को एक साथ पूरा नहीं कर सकता।\n\nD. सही। सम पूर्णांक 2 के गुणज होते हैं। 0=2×0, इसलिए शून्य सम है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q05",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Express a percentage as a count per thousand without changing the underlying rate",
+    "difficulty": "easy",
+    "text": "A factory reports 0.6% defective products. At the same rate, how many defects are expected per 1,000 products?",
+    "options": [
+      "600",
+      "60",
+      "0.6",
+      "6"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 600 per 1000 equals 60%, far greater.\n\nB. Incorrect. 60 per 1000 is 6%, ten times the rate.\n\nC. Incorrect. 0.6 is the count per 100, not per 1000.\n\nD. Correct. Expected count = 0.6/100×1000=6.",
+    "optionRationales": [
+      "600 per 1000 equals 60%, far greater.",
+      "60 per 1000 is 6%, ten times the rate.",
+      "0.6 is the count per 100, not per 1000.",
+      "Expected count = 0.6/100×1000=6."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक कारखाने में 0.6% उत्पाद खराब हैं। इसी दर पर 1,000 उत्पादों में कितने खराब उत्पाद होने की उम्मीद है?",
+        "options": [
+          "600",
+          "60",
+          "0.6",
+          "6"
+        ],
+        "optionRationales": [
+          "1,000 में 600 का अर्थ 60% है, जो बहुत अधिक है।",
+          "1,000 में 60 का अर्थ 6% है, यानी दस गुना दर।",
+          "0.6 प्रति 100 की संख्या है, प्रति 1,000 नहीं।",
+          "अपेक्षित संख्या = 0.6/100×1000=6।"
+        ],
+        "rationale": "A. गलत। 1,000 में 600 का अर्थ 60% है, जो बहुत अधिक है।\n\nB. गलत। 1,000 में 60 का अर्थ 6% है, यानी दस गुना दर।\n\nC. गलत। 0.6 प्रति 100 की संख्या है, प्रति 1,000 नहीं।\n\nD. सही। अपेक्षित संख्या = 0.6/100×1000=6।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q06",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Calculate a fractional value stated as a number of equal parts of unequal grouping",
+    "difficulty": "easy",
+    "text": "A sheet is divided into 16 equal pieces. How many pieces represent 3/8 of the sheet?",
+    "options": [
+      "8",
+      "3",
+      "6",
+      "12"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 8 pieces form one half.\n\nB. Incorrect. 3 would correspond to 3/16 of the sheet.\n\nC. Correct. One eighth is 16÷8=2 pieces; three eighths are 3×2=6 pieces.\n\nD. Incorrect. 12 pieces form three quarters.",
+    "optionRationales": [
+      "8 pieces form one half.",
+      "3 would correspond to 3/16 of the sheet.",
+      "One eighth is 16÷8=2 pieces; three eighths are 3×2=6 pieces.",
+      "12 pieces form three quarters."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक शीट को 16 बराबर टुकड़ों में बाँटा गया है। शीट का 3/8 भाग कितने टुकड़ों के बराबर होगा?",
+        "options": [
+          "8",
+          "3",
+          "6",
+          "12"
+        ],
+        "optionRationales": [
+          "8 टुकड़े आधी शीट हैं।",
+          "3 टुकड़े शीट के 3/16 भाग के बराबर हैं।",
+          "एक आठवाँ भाग=16÷8=2 टुकड़े। तीन आठवें भाग=3×2=6 टुकड़े।",
+          "12 टुकड़े तीन चौथाई शीट हैं।"
+        ],
+        "rationale": "A. गलत। 8 टुकड़े आधी शीट हैं।\n\nB. गलत। 3 टुकड़े शीट के 3/16 भाग के बराबर हैं।\n\nC. सही। एक आठवाँ भाग=16÷8=2 टुकड़े। तीन आठवें भाग=3×2=6 टुकड़े।\n\nD. गलत। 12 टुकड़े तीन चौथाई शीट हैं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q07",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Convert a combined minute-and-second duration into total seconds",
+    "difficulty": "easy",
+    "text": "A signal check takes 3 minutes 45 seconds. How many seconds is that in total?",
+    "options": [
+      "225",
+      "205",
+      "180",
+      "345"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 1 minute=60 seconds. Total=3×60+45=180+45=225 seconds.\n\nB. Incorrect. 205 uses an incorrect minute-to-second conversion or addition.\n\nC. Incorrect. 180 counts the three minutes only.\n\nD. Incorrect. 345 joins the digits rather than converting the minutes.",
+    "optionRationales": [
+      "1 minute=60 seconds. Total=3×60+45=180+45=225 seconds.",
+      "205 uses an incorrect minute-to-second conversion or addition.",
+      "180 counts the three minutes only.",
+      "345 joins the digits rather than converting the minutes."
+    ],
+    "translations": {
+      "hi": {
+        "text": "सिग्नल की जाँच में 3 मिनट 45 सेकंड लगते हैं। कुल कितने सेकंड हुए?",
+        "options": [
+          "225",
+          "205",
+          "180",
+          "345"
+        ],
+        "optionRationales": [
+          "1 मिनट=60 सेकंड। कुल=3×60+45=180+45=225 सेकंड।",
+          "205 में मिनट से सेकंड बदलना या जोड़ना गलत है।",
+          "180 में केवल तीन मिनट गिने गए।",
+          "345 में मिनटों को बदलने के बजाय अंक जोड़कर लिखे गए।"
+        ],
+        "rationale": "A. सही। 1 मिनट=60 सेकंड। कुल=3×60+45=180+45=225 सेकंड।\n\nB. गलत। 205 में मिनट से सेकंड बदलना या जोड़ना गलत है।\n\nC. गलत। 180 में केवल तीन मिनट गिने गए।\n\nD. गलत। 345 में मिनटों को बदलने के बजाय अंक जोड़कर लिखे गए।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q08",
+    "section": "quant",
+    "chapterId": "quant-mensuration",
+    "topicId": "volume-units",
+    "objective": "Convert capacity given in litres and millilitres to millilitres",
+    "difficulty": "easy",
+    "text": "Express 2 litres and 35 millilitres entirely in millilitres.",
+    "options": [
+      "235",
+      "2035",
+      "20035",
+      "2350"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 235 incorrectly uses fewer than 1000 mL per litre.\n\nB. Correct. 1 L=1000 mL. Therefore 2000+35=2035 mL.\n\nC. Incorrect. 20035 treats a litre as 10000 mL.\n\nD. Incorrect. 2350 is 2 L 350 mL, not 35 mL.",
+    "optionRationales": [
+      "235 incorrectly uses fewer than 1000 mL per litre.",
+      "1 L=1000 mL. Therefore 2000+35=2035 mL.",
+      "20035 treats a litre as 10000 mL.",
+      "2350 is 2 L 350 mL, not 35 mL."
+    ],
+    "translations": {
+      "hi": {
+        "text": "2 लीटर 35 मिलीलीटर को पूरी तरह मिलीलीटर में लिखिए।",
+        "options": [
+          "235",
+          "2035",
+          "20035",
+          "2350"
+        ],
+        "optionRationales": [
+          "235 में एक लीटर को 1000 मिलीलीटर से कम माना गया।",
+          "1 लीटर=1000 मिलीलीटर। इसलिए 2000+35=2035 मिलीलीटर।",
+          "20035 में एक लीटर को 10000 मिलीलीटर माना गया।",
+          "2350 का अर्थ 2 लीटर 350 मिलीलीटर है, 35 नहीं।"
+        ],
+        "rationale": "A. गलत। 235 में एक लीटर को 1000 मिलीलीटर से कम माना गया।\n\nB. सही। 1 लीटर=1000 मिलीलीटर। इसलिए 2000+35=2035 मिलीलीटर।\n\nC. गलत। 20035 में एक लीटर को 10000 मिलीलीटर माना गया।\n\nD. गलत। 2350 का अर्थ 2 लीटर 350 मिलीलीटर है, 35 नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q09",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Identify the mode of a repeated discrete data set",
+    "difficulty": "easy",
+    "text": "The numbers of parcels received on six shifts were 8, 11, 8, 9, 12, 8. What is the mode?",
+    "options": [
+      "9",
+      "11",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 9 occurs once.\n\nB. Incorrect. 11 occurs once.\n\nC. Correct. Mode means the value occurring most often. 8 occurs three times; each other value occurs once.\n\nD. Incorrect. 12 is the maximum but occurs only once.",
+    "optionRationales": [
+      "9 occurs once.",
+      "11 occurs once.",
+      "Mode means the value occurring most often. 8 occurs three times; each other value occurs once.",
+      "12 is the maximum but occurs only once."
+    ],
+    "translations": {
+      "hi": {
+        "text": "छह पालियों में मिले पार्सलों की संख्या 8, 11, 8, 9, 12, 8 थी। बहुलक क्या है?",
+        "options": [
+          "9",
+          "11",
+          "8",
+          "12"
+        ],
+        "optionRationales": [
+          "9 केवल एक बार आता है।",
+          "11 केवल एक बार आता है।",
+          "बहुलक वह मान है जो सबसे अधिक बार आए। 8 तीन बार आता है; बाकी हर मान एक बार।",
+          "12 सबसे बड़ा मान है, पर केवल एक बार आता है।"
+        ],
+        "rationale": "A. गलत। 9 केवल एक बार आता है।\n\nB. गलत। 11 केवल एक बार आता है।\n\nC. सही। बहुलक वह मान है जो सबसे अधिक बार आए। 8 तीन बार आता है; बाकी हर मान एक बार।\n\nD. गलत। 12 सबसे बड़ा मान है, पर केवल एक बार आता है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q10",
+    "section": "quant",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Translate a verbal decrease followed by multiplication into a one-step inverse equation",
+    "difficulty": "easy",
+    "text": "Three times a number after subtracting 4 from it is 24. What is the number?",
+    "options": [
+      "12",
+      "28",
+      "8",
+      "20"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Let the number be x. 3(x−4)=24. Divide by 3: x−4=8. Add 4: x=12.\n\nB. Incorrect. 28 adds 4 directly to 24 without dividing by 3.\n\nC. Incorrect. 8 is the value after subtracting 4; add 4 back.\n\nD. Incorrect. 20 subtracts 4 from 24 without reversing multiplication.",
+    "optionRationales": [
+      "Let the number be x. 3(x−4)=24. Divide by 3: x−4=8. Add 4: x=12.",
+      "28 adds 4 directly to 24 without dividing by 3.",
+      "8 is the value after subtracting 4; add 4 back.",
+      "20 subtracts 4 from 24 without reversing multiplication."
+    ],
+    "translations": {
+      "hi": {
+        "text": "किसी संख्या में से 4 घटाने के बाद उसे तीन से गुणा करने पर 24 मिलता है। संख्या क्या है?",
+        "options": [
+          "12",
+          "28",
+          "8",
+          "20"
+        ],
+        "optionRationales": [
+          "संख्या x मानें। 3(x−4)=24। 3 से भाग: x−4=8। फिर 4 जोड़ें: x=12।",
+          "28 में 3 से भाग दिए बिना 24 में 4 जोड़ा गया।",
+          "8 संख्या में से 4 घटाने के बाद का मान है; 4 वापस जोड़ना होगा।",
+          "20 में गुणा उलटने से पहले 24 से 4 घटाया गया।"
+        ],
+        "rationale": "A. सही। संख्या x मानें। 3(x−4)=24। 3 से भाग: x−4=8। फिर 4 जोड़ें: x=12।\n\nB. गलत। 28 में 3 से भाग दिए बिना 24 में 4 जोड़ा गया।\n\nC. गलत। 8 संख्या में से 4 घटाने के बाद का मान है; 4 वापस जोड़ना होगा।\n\nD. गलत। 20 में गुणा उलटने से पहले 24 से 4 घटाया गया।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q11",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Recover the actual quotient when both decimal operands are scaled to integers",
+    "difficulty": "medium",
+    "text": "Calculate 0.072 ÷ 0.006.",
+    "options": [
+      "120",
+      "0.12",
+      "1.2",
+      "12"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 120 would result from an extra factor of 10.\n\nB. Incorrect. 0.12 shifts the result two decimal places too far left.\n\nC. Incorrect. 1.2 shifts the result one place too far left.\n\nD. Correct. Multiply both numerator and denominator by 1000: 0.072/0.006=72/6=12.",
+    "optionRationales": [
+      "120 would result from an extra factor of 10.",
+      "0.12 shifts the result two decimal places too far left.",
+      "1.2 shifts the result one place too far left.",
+      "Multiply both numerator and denominator by 1000: 0.072/0.006=72/6=12."
+    ],
+    "translations": {
+      "hi": {
+        "text": "0.072 ÷ 0.006 का मान ज्ञात कीजिए।",
+        "options": [
+          "120",
+          "0.12",
+          "1.2",
+          "12"
+        ],
+        "optionRationales": [
+          "120 में 10 का एक अतिरिक्त गुणक जुड़ गया।",
+          "0.12 में उत्तर का दशमलव दो स्थान अधिक बाएँ गया।",
+          "1.2 में दशमलव एक स्थान अधिक बाएँ गया।",
+          "अंश और हर दोनों को 1000 से गुणा करें: 0.072/0.006=72/6=12।"
+        ],
+        "rationale": "A. गलत। 120 में 10 का एक अतिरिक्त गुणक जुड़ गया।\n\nB. गलत। 0.12 में उत्तर का दशमलव दो स्थान अधिक बाएँ गया।\n\nC. गलत। 1.2 में दशमलव एक स्थान अधिक बाएँ गया।\n\nD. सही। अंश और हर दोनों को 1000 से गुणा करें: 0.072/0.006=72/6=12।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q12",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Find the difference in interest between equal-rate unequal principals over an identical term",
+    "difficulty": "medium",
+    "text": "Reena invests ₹8,400 and Aman ₹6,600, each for 2.5 years at 8% annual simple interest. By how much does Reena's interest exceed Aman's?",
+    "options": [
+      "₹1,800",
+      "₹360",
+      "₹180",
+      "₹144"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹1,800 is the principal difference, not the interest difference.\n\nB. Correct. Difference of principals=8400−6600=1800. SI=P×R×T/100. Difference=1800×8×2.5/100=₹360.\n\nC. Incorrect. ₹180 applies half the needed cumulative rate.\n\nD. Incorrect. ₹144 is the interest difference for only one year.",
+    "optionRationales": [
+      "₹1,800 is the principal difference, not the interest difference.",
+      "Difference of principals=8400−6600=1800. SI=P×R×T/100. Difference=1800×8×2.5/100=₹360.",
+      "₹180 applies half the needed cumulative rate.",
+      "₹144 is the interest difference for only one year."
+    ],
+    "translations": {
+      "hi": {
+        "text": "रीना ₹8,400 और अमन ₹6,600 को 2.5 साल के लिए 8% वार्षिक साधारण ब्याज पर जमा करते हैं। रीना को कितना ज्यादा ब्याज मिलेगा?",
+        "options": [
+          "₹1,800",
+          "₹360",
+          "₹180",
+          "₹144"
+        ],
+        "optionRationales": [
+          "₹1,800 मूलधन का अंतर है, ब्याज का नहीं।",
+          "मूलधन का अंतर=8400−6600=1800। साधारण ब्याज=P×R×T/100। अंतर=1800×8×2.5/100=₹360।",
+          "₹180 में कुल ब्याज दर की आधी दर लगाई गई है।",
+          "₹144 केवल एक साल का ब्याज अंतर है।"
+        ],
+        "rationale": "A. गलत। ₹1,800 मूलधन का अंतर है, ब्याज का नहीं।\n\nB. सही। मूलधन का अंतर=8400−6600=1800। साधारण ब्याज=P×R×T/100। अंतर=1800×8×2.5/100=₹360।\n\nC. गलत। ₹180 में कुल ब्याज दर की आधी दर लगाई गई है।\n\nD. गलत। ₹144 केवल एक साल का ब्याज अंतर है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q13",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Find ratio of profit amounts on two equal selling prices with differing known profit margins on cost",
+    "difficulty": "medium",
+    "text": "Two products each sell for ₹660. One gives a 10% profit on cost and the other a 20% profit on cost. What is the ratio of the two rupee profits, in that order?",
+    "options": [
+      "11:6",
+      "6:11",
+      "1:2",
+      "10:11"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 11:6 reverses the order of the two profits.\n\nB. Correct. First cost=660/1.10=600, profit=60. Second cost=660/1.20=550, profit=110. Ratio 60:110=6:11.\n\nC. Incorrect. 1:2 compares the percentage rates, which have different cost bases.\n\nD. Incorrect. 10:11 is not the simplified ratio of 60 to 110.",
+    "optionRationales": [
+      "11:6 reverses the order of the two profits.",
+      "First cost=660/1.10=600, profit=60. Second cost=660/1.20=550, profit=110. Ratio 60:110=6:11.",
+      "1:2 compares the percentage rates, which have different cost bases.",
+      "10:11 is not the simplified ratio of 60 to 110."
+    ],
+    "translations": {
+      "hi": {
+        "text": "दो उत्पाद ₹660-₹660 में बिकते हैं। पहले पर लागत का 10% और दूसरे पर 20% लाभ होता है। उसी क्रम में दोनों लाभ राशियों का अनुपात क्या है?",
+        "options": [
+          "11:6",
+          "6:11",
+          "1:2",
+          "10:11"
+        ],
+        "optionRationales": [
+          "11:6 में लाभ का क्रम उलट गया।",
+          "पहली लागत=660/1.10=600, लाभ=60। दूसरी लागत=660/1.20=550, लाभ=110। अनुपात 60:110=6:11।",
+          "1:2 लाभ दरों की तुलना है, जबकि दोनों की लागत अलग है।",
+          "10:11, 60 और 110 का सरलतम अनुपात नहीं है।"
+        ],
+        "rationale": "A. गलत। 11:6 में लाभ का क्रम उलट गया।\n\nB. सही। पहली लागत=660/1.10=600, लाभ=60। दूसरी लागत=660/1.20=550, लाभ=110। अनुपात 60:110=6:11।\n\nC. गलत। 1:2 लाभ दरों की तुलना है, जबकि दोनों की लागत अलग है।\n\nD. गलत। 10:11, 60 और 110 का सरलतम अनुपात नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q14",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Compare two solution concentrations after known equal solute amounts in unequal total mixture masses",
+    "difficulty": "medium",
+    "text": "Mixture X has 18 g salt in 150 g of solution and mixture Y has 18 g salt in 120 g of solution. By how many percentage points is Y more concentrated?",
+    "options": [
+      "3",
+      "15",
+      "12",
+      "25"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. X concentration=18/150×100=12%. Y=18/120×100=15%. Difference=15−12=3 percentage points.\n\nB. Incorrect. 15% is Y's concentration.\n\nC. Incorrect. 12% is X's concentration.\n\nD. Incorrect. 25 is the relative increase from 12% to 15%, not the percentage-point difference.",
+    "optionRationales": [
+      "X concentration=18/150×100=12%. Y=18/120×100=15%. Difference=15−12=3 percentage points.",
+      "15% is Y's concentration.",
+      "12% is X's concentration.",
+      "25 is the relative increase from 12% to 15%, not the percentage-point difference."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मिश्रण X के 150 ग्राम घोल में 18 ग्राम नमक और Y के 120 ग्राम घोल में 18 ग्राम नमक है। Y कितने प्रतिशत अंक अधिक गाढ़ा है?",
+        "options": [
+          "3",
+          "15",
+          "12",
+          "25"
+        ],
+        "optionRationales": [
+          "X की सांद्रता=18/150×100=12%। Y=18/120×100=15%। अंतर=15−12=3 प्रतिशत अंक।",
+          "15% Y की सांद्रता है।",
+          "12% X की सांद्रता है।",
+          "25, 12% से 15% का सापेक्ष प्रतिशत बढ़ाव है, प्रतिशत अंकों का अंतर नहीं।"
+        ],
+        "rationale": "A. सही। X की सांद्रता=18/150×100=12%। Y=18/120×100=15%। अंतर=15−12=3 प्रतिशत अंक।\n\nB. गलत। 15% Y की सांद्रता है।\n\nC. गलत। 12% X की सांद्रता है।\n\nD. गलत। 25, 12% से 15% का सापेक्ष प्रतिशत बढ़ाव है, प्रतिशत अंकों का अंतर नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q15",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find the minimum count of additional full production shifts after an initial lower-rate period",
+    "difficulty": "medium",
+    "text": "A team completes 14 units during each of the first 3 shifts. After improving its routine it completes 18 units per shift. How many additional full shifts are needed to reach at least 130 units?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Four additional shifts give 42+72=114, below 130.\n\nB. Incorrect. Six shifts give 150; this works but is not the least number.\n\nC. Correct. First 3 shifts make 3×14=42 units. Need 130−42=88. Divide 88 by 18: 4 remainder 16. Therefore 5 full shifts (90 units) are needed.\n\nD. Incorrect. Seven shifts exceed the required minimum by more than necessary.",
+    "optionRationales": [
+      "Four additional shifts give 42+72=114, below 130.",
+      "Six shifts give 150; this works but is not the least number.",
+      "First 3 shifts make 3×14=42 units. Need 130−42=88. Divide 88 by 18: 4 remainder 16. Therefore 5 full shifts (90 units) are needed.",
+      "Seven shifts exceed the required minimum by more than necessary."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक दल पहली 3 पालियों में हर पाली 14 इकाइयाँ बनाता है। तरीका सुधारकर हर पाली 18 इकाइयाँ बनाता है। कम से कम 130 इकाइयों तक पहुँचने के लिए कितनी अतिरिक्त पूरी पालियाँ चाहिए?",
+        "options": [
+          "4",
+          "6",
+          "5",
+          "7"
+        ],
+        "optionRationales": [
+          "चार अतिरिक्त पालियों में 42+72=114 बनेंगे, 130 से कम।",
+          "छह पालियों में 150 बनेंगे; यह पर्याप्त है, पर न्यूनतम नहीं।",
+          "पहली 3 पालियाँ: 3×14=42। बाकी 130−42=88। 88÷18=4 शेष16। इसलिए 5 पूरी पालियाँ (90 इकाइयाँ) चाहिए।",
+          "सात पालियाँ जरूरत से ज्यादा हैं।"
+        ],
+        "rationale": "A. गलत। चार अतिरिक्त पालियों में 42+72=114 बनेंगे, 130 से कम।\n\nB. गलत। छह पालियों में 150 बनेंगे; यह पर्याप्त है, पर न्यूनतम नहीं।\n\nC. सही। पहली 3 पालियाँ: 3×14=42। बाकी 130−42=88। 88÷18=4 शेष16। इसलिए 5 पूरी पालियाँ (90 इकाइयाँ) चाहिए।\n\nD. गलत। सात पालियाँ जरूरत से ज्यादा हैं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q16",
+    "section": "quant",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Determine the difference of largest and smallest angles around a point using their full-turn ratio",
+    "difficulty": "medium",
+    "text": "Three angles around a point are in the ratio 3:4:5. What is the difference between the largest and smallest angles?",
+    "options": [
+      "60°",
+      "90°",
+      "30°",
+      "40°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Angles at a point total 360°. Parts=3+4+5=12. Each part=360/12=30°. Difference=(5−3)×30°=60°.\n\nB. Incorrect. 90° is the smallest angle itself.\n\nC. Incorrect. 30° is one ratio part, not the difference of two parts.\n\nD. Incorrect. 40° uses the wrong total ratio parts.",
+    "optionRationales": [
+      "Angles at a point total 360°. Parts=3+4+5=12. Each part=360/12=30°. Difference=(5−3)×30°=60°.",
+      "90° is the smallest angle itself.",
+      "30° is one ratio part, not the difference of two parts.",
+      "40° uses the wrong total ratio parts."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक बिंदु के चारों ओर तीन कोणों का अनुपात 3:4:5 है। सबसे बड़े और छोटे कोण का अंतर क्या है?",
+        "options": [
+          "60°",
+          "90°",
+          "30°",
+          "40°"
+        ],
+        "optionRationales": [
+          "बिंदु पर कोणों का योग 360° है। भाग=3+4+5=12। एक भाग=360/12=30°। अंतर=(5−3)×30°=60°।",
+          "90° सबसे छोटा कोण खुद है।",
+          "30° एक अनुपात भाग है, दो भागों का अंतर नहीं।",
+          "40° में कुल अनुपात भाग गलत लिए गए।"
+        ],
+        "rationale": "A. सही। बिंदु पर कोणों का योग 360° है। भाग=3+4+5=12। एक भाग=360/12=30°। अंतर=(5−3)×30°=60°।\n\nB. गलत। 90° सबसे छोटा कोण खुद है।\n\nC. गलत। 30° एक अनुपात भाग है, दो भागों का अंतर नहीं।\n\nD. गलत। 40° में कुल अनुपात भाग गलत लिए गए।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q17",
+    "section": "quant",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Recover box width from the combined area of two equal end faces and a known height",
+    "difficulty": "medium",
+    "text": "The two equal end faces of a rectangular box have a combined area of 240 cm². Each end is 10 cm high. Find its width.",
+    "options": [
+      "24 cm",
+      "10 cm",
+      "120 cm",
+      "12 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 24 divides total area by height without dividing by two ends.\n\nB. Incorrect. 10 is the given height, not the unknown width.\n\nC. Incorrect. 120 cm² is the area of one end; it is not the width in cm.\n\nD. Correct. One end area=240/2=120 cm². Since area=width×height, width=120/10=12 cm.",
+    "optionRationales": [
+      "24 divides total area by height without dividing by two ends.",
+      "10 is the given height, not the unknown width.",
+      "120 cm² is the area of one end; it is not the width in cm.",
+      "One end area=240/2=120 cm². Since area=width×height, width=120/10=12 cm."
+    ],
+    "translations": {
+      "hi": {
+        "text": "आयताकार डिब्बे के दो बराबर सिरों का कुल क्षेत्रफल 240 सेमी² है। हर सिरे की ऊँचाई 10 सेमी है। चौड़ाई ज्ञात कीजिए।",
+        "options": [
+          "24 सेमी",
+          "10 सेमी",
+          "120 सेमी",
+          "12 सेमी"
+        ],
+        "optionRationales": [
+          "24 में दोनों सिरों का कुल क्षेत्रफल सीधे ऊँचाई से भाग दिया गया।",
+          "10 दी गई ऊँचाई है, चौड़ाई नहीं।",
+          "120 सेमी² एक सिरे का क्षेत्रफल है, चौड़ाई सेमी में चाहिए।",
+          "एक सिरे का क्षेत्रफल=240/2=120 सेमी²। क्षेत्रफल=चौड़ाई×ऊँचाई, इसलिए चौड़ाई=120/10=12 सेमी।"
+        ],
+        "rationale": "A. गलत। 24 में दोनों सिरों का कुल क्षेत्रफल सीधे ऊँचाई से भाग दिया गया।\n\nB. गलत। 10 दी गई ऊँचाई है, चौड़ाई नहीं।\n\nC. गलत। 120 सेमी² एक सिरे का क्षेत्रफल है, चौड़ाई सेमी में चाहिए।\n\nD. सही। एक सिरे का क्षेत्रफल=240/2=120 सेमी²। क्षेत्रफल=चौड़ाई×ऊँचाई, इसलिए चौड़ाई=120/10=12 सेमी।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q18",
+    "section": "quant",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Determine the percentage of a production target achieved from three stated chart values",
+    "difficulty": "medium",
+    "text": "A chart gives production of 52, 48 and 60 pieces on Monday, Tuesday and Wednesday. The three-day target is 200 pieces. What percentage of the target was achieved?",
+    "options": [
+      "80%",
+      "75%",
+      "40%",
+      "100%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Add all three: 52+48+60=160. Divide by target and multiply by 100: 160/200×100=80%.\n\nB. Incorrect. 75% of 200 is 150, not the actual production 160.\n\nC. Incorrect. 40% would mean only 80 pieces.\n\nD. Incorrect. 100% would require all 200 pieces.",
+    "optionRationales": [
+      "Add all three: 52+48+60=160. Divide by target and multiply by 100: 160/200×100=80%.",
+      "75% of 200 is 150, not the actual production 160.",
+      "40% would mean only 80 pieces.",
+      "100% would require all 200 pieces."
+    ],
+    "translations": {
+      "hi": {
+        "text": "चार्ट में सोमवार, मंगलवार और बुधवार को क्रमशः 52, 48 और 60 वस्तुएँ बनीं। तीन दिनों का लक्ष्य 200 वस्तुएँ था। लक्ष्य का कितना प्रतिशत पूरा हुआ?",
+        "options": [
+          "80%",
+          "75%",
+          "40%",
+          "100%"
+        ],
+        "optionRationales": [
+          "तीनों जोड़ें: 52+48+60=160। लक्ष्य से भाग देकर 100 से गुणा: 160/200×100=80%।",
+          "200 का 75%=150 है, वास्तविक उत्पादन 160 नहीं।",
+          "40% का अर्थ केवल 80 वस्तुएँ है।",
+          "100% के लिए पूरे 200 चाहिए।"
+        ],
+        "rationale": "A. सही। तीनों जोड़ें: 52+48+60=160। लक्ष्य से भाग देकर 100 से गुणा: 160/200×100=80%।\n\nB. गलत। 200 का 75%=150 है, वास्तविक उत्पादन 160 नहीं।\n\nC. गलत। 40% का अर्थ केवल 80 वस्तुएँ है।\n\nD. गलत। 100% के लिए पूरे 200 चाहिए।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q19",
+    "section": "quant",
+    "chapterId": "quant-algebra",
+    "topicId": "integer-exponents",
+    "objective": "Determine unknown exponent by comparing product powers of the same base",
+    "difficulty": "medium",
+    "text": "If 2³×2ˣ=128, find x.",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. x=5 makes 2⁸=256.\n\nB. Correct. 128=2⁷. Multiplying same bases adds powers, so 3+x=7 and x=4.\n\nC. Incorrect. x=3 makes 2⁶=64.\n\nD. Incorrect. x=7 ignores the existing factor 2³.",
+    "optionRationales": [
+      "x=5 makes 2⁸=256.",
+      "128=2⁷. Multiplying same bases adds powers, so 3+x=7 and x=4.",
+      "x=3 makes 2⁶=64.",
+      "x=7 ignores the existing factor 2³."
+    ],
+    "translations": {
+      "hi": {
+        "text": "यदि 2³×2ˣ=128 है, तो x ज्ञात कीजिए।",
+        "options": [
+          "5",
+          "4",
+          "3",
+          "7"
+        ],
+        "optionRationales": [
+          "x=5 पर 2⁸=256।",
+          "128=2⁷। समान आधार को गुणा करने पर घात जुड़ती हैं: 3+x=7, इसलिए x=4।",
+          "x=3 पर 2⁶=64।",
+          "x=7 में पहले से मौजूद 2³ का ध्यान नहीं रखा गया।"
+        ],
+        "rationale": "A. गलत। x=5 पर 2⁸=256।\n\nB. सही। 128=2⁷। समान आधार को गुणा करने पर घात जुड़ती हैं: 3+x=7, इसलिए x=4।\n\nC. गलत। x=3 पर 2⁶=64।\n\nD. गलत। x=7 में पहले से मौजूद 2³ का ध्यान नहीं रखा गया।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q20",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Find distance covered while speed decreases at a fixed stated rate for a segment using minutes conversion",
+    "difficulty": "medium",
+    "text": "A maintenance vehicle normally travels at 48 km/h. On a restricted section its speed is 25% less. It takes 25 minutes to cross that section. How long is the section?",
+    "options": [
+      "15 km",
+      "36 km",
+      "12 km",
+      "20 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Reduced speed=48×(1−25/100)=36 km/h. Time=25/60 h. Distance=36×25/60=15 km.\n\nB. Incorrect. 36 km/h is the reduced speed, not a distance.\n\nC. Incorrect. 12 km treats the speed reduction amount 12 as distance.\n\nD. Incorrect. 20 km is the distance at the normal 48 km/h, not reduced speed.",
+    "optionRationales": [
+      "Reduced speed=48×(1−25/100)=36 km/h. Time=25/60 h. Distance=36×25/60=15 km.",
+      "36 km/h is the reduced speed, not a distance.",
+      "12 km treats the speed reduction amount 12 as distance.",
+      "20 km is the distance at the normal 48 km/h, not reduced speed."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक रखरखाव वाहन की सामान्य चाल 48 किमी/घंटा है। एक सीमित मार्ग पर चाल 25% कम है। उसे यह मार्ग पार करने में 25 मिनट लगे। मार्ग की लंबाई क्या है?",
+        "options": [
+          "15 किमी",
+          "36 किमी",
+          "12 किमी",
+          "20 किमी"
+        ],
+        "optionRationales": [
+          "घटी चाल=48×(1−25/100)=36 किमी/घंटा। समय=25/60 घंटा। दूरी=36×25/60=15 किमी।",
+          "36 किमी/घंटा घटी चाल है, दूरी नहीं।",
+          "12 किमी में चाल की कमी 12 को दूरी माना गया।",
+          "20 किमी सामान्य 48 किमी/घंटा की चाल पर दूरी है, घटी चाल पर नहीं।"
+        ],
+        "rationale": "A. सही। घटी चाल=48×(1−25/100)=36 किमी/घंटा। समय=25/60 घंटा। दूरी=36×25/60=15 किमी।\n\nB. गलत। 36 किमी/घंटा घटी चाल है, दूरी नहीं।\n\nC. गलत। 12 किमी में चाल की कमी 12 को दूरी माना गया।\n\nD. गलत। 20 किमी सामान्य 48 किमी/घंटा की चाल पर दूरी है, घटी चाल पर नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q21",
+    "section": "quant",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Calculate usage cost from a difference in decimal meter readings and a decimal per-unit tariff",
+    "difficulty": "medium",
+    "text": "A meter reads 135.8 units at the start and 146.3 units at the end. Each unit costs ₹6.40. What is the usage cost?",
+    "options": [
+      "₹64",
+      "₹6.72",
+      "₹70.40",
+      "₹67.20"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹64 omits the half unit.\n\nB. Incorrect. ₹6.72 misplaces the decimal by one place.\n\nC. Incorrect. ₹70.40 charges for 11 units.\n\nD. Correct. Consumption=146.3−135.8=10.5 units. Cost=10.5×6.40=10×6.40+0.5×6.40=64+3.20=₹67.20.",
+    "optionRationales": [
+      "₹64 omits the half unit.",
+      "₹6.72 misplaces the decimal by one place.",
+      "₹70.40 charges for 11 units.",
+      "Consumption=146.3−135.8=10.5 units. Cost=10.5×6.40=10×6.40+0.5×6.40=64+3.20=₹67.20."
+    ],
+    "translations": {
+      "hi": {
+        "text": "मीटर पहले 135.8 यूनिट और अंत में 146.3 यूनिट दिखाता है। प्रति यूनिट ₹6.40 है। उपयोग की लागत क्या है?",
+        "options": [
+          "₹64",
+          "₹6.72",
+          "₹70.40",
+          "₹67.20"
+        ],
+        "optionRationales": [
+          "₹64 में आधी यूनिट का खर्च छूट गया।",
+          "₹6.72 में दशमलव एक स्थान गलत है।",
+          "₹70.40 में 11 यूनिट का शुल्क लगा है।",
+          "खपत=146.3−135.8=10.5 यूनिट। लागत=10.5×6.40=10×6.40+0.5×6.40=64+3.20=₹67.20।"
+        ],
+        "rationale": "A. गलत। ₹64 में आधी यूनिट का खर्च छूट गया।\n\nB. गलत। ₹6.72 में दशमलव एक स्थान गलत है।\n\nC. गलत। ₹70.40 में 11 यूनिट का शुल्क लगा है।\n\nD. सही। खपत=146.3−135.8=10.5 यूनिट। लागत=10.5×6.40=10×6.40+0.5×6.40=64+3.20=₹67.20।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q22",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recover sum of an arithmetic sequence from endpoint values and the known number of equally spaced terms",
+    "difficulty": "medium",
+    "text": "A machine logs 9 evenly spaced positive readings in increasing order. The first reading is 18 and the last is 42. What is their sum?",
+    "options": [
+      "300",
+      "270",
+      "240",
+      "540"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 300 uses 10 readings instead of 9.\n\nB. Correct. For equally spaced readings, pairs from opposite ends have equal sum, so mean=(18+42)/2=30. Sum=9×30=270.\n\nC. Incorrect. 240 multiplies the correct mean of 30 by only 8 readings.\n\nD. Incorrect. 540 uses 18+42=60 as the mean, not half that amount.",
+    "optionRationales": [
+      "300 uses 10 readings instead of 9.",
+      "For equally spaced readings, pairs from opposite ends have equal sum, so mean=(18+42)/2=30. Sum=9×30=270.",
+      "240 multiplies the correct mean of 30 by only 8 readings.",
+      "540 uses 18+42=60 as the mean, not half that amount."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक मशीन बढ़ते क्रम में 9 धनात्मक रीडिंग दर्ज करती है। लगातार रीडिंग का अंतर समान है। पहली 18 और अंतिम 42 है। सभी का योग क्या है?",
+        "options": [
+          "300",
+          "270",
+          "240",
+          "540"
+        ],
+        "optionRationales": [
+          "300 में 9 की जगह 10 रीडिंग ली गईं।",
+          "समान अंतर वाली रीडिंग में दोनों सिरों के जोड़ों का योग समान है। औसत=(18+42)/2=30। योग=9×30=270।",
+          "240 में सही औसत 30 को केवल 8 रीडिंग से गुणा किया गया।",
+          "540 में 18+42=60 को औसत मान लिया; इसका आधा करना था।"
+        ],
+        "rationale": "A. गलत। 300 में 9 की जगह 10 रीडिंग ली गईं।\n\nB. सही। समान अंतर वाली रीडिंग में दोनों सिरों के जोड़ों का योग समान है। औसत=(18+42)/2=30। योग=9×30=270।\n\nC. गलत। 240 में सही औसत 30 को केवल 8 रीडिंग से गुणा किया गया।\n\nD. गलत। 540 में 18+42=60 को औसत मान लिया; इसका आधा करना था।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q23",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Infer the leak rate from measured slower combined filling time and a known fill-only rate",
+    "difficulty": "difficult",
+    "text": "A pipe alone fills a tank in 6 hours. With a leak open, the same pipe fills the empty tank in 10 hours. How long would the leak alone take to empty a full tank at its constant rate?",
+    "options": [
+      "4 h",
+      "15 h",
+      "16 h",
+      "8 h"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Subtracting 6 from 10 compares durations, not rates.\n\nB. Correct. Fill rate=1/6 tank/h. Net rate=1/10. Leak rate=1/6−1/10=(5−3)/30=1/15. Emptying time=15 h.\n\nC. Incorrect. 16 adds the fill durations instead of subtracting rates.\n\nD. Incorrect. 8 is not the reciprocal of the difference of the two rates.",
+    "optionRationales": [
+      "Subtracting 6 from 10 compares durations, not rates.",
+      "Fill rate=1/6 tank/h. Net rate=1/10. Leak rate=1/6−1/10=(5−3)/30=1/15. Emptying time=15 h.",
+      "16 adds the fill durations instead of subtracting rates.",
+      "8 is not the reciprocal of the difference of the two rates."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक पाइप अकेले टंकी 6 घंटे में भरता है। रिसाव खुला रहने पर वही पाइप खाली टंकी 10 घंटे में भरता है। स्थिर दर पर रिसाव अकेले भरी टंकी को कितने समय में खाली करेगा?",
+        "options": [
+          "4 घंटे",
+          "15 घंटे",
+          "16 घंटे",
+          "8 घंटे"
+        ],
+        "optionRationales": [
+          "10−6 से समय का अंतर मिलता है, दर का नहीं।",
+          "भरने की दर=1/6 टंकी/घंटा। शुद्ध दर=1/10। रिसाव दर=1/6−1/10=(5−3)/30=1/15। खाली होने का समय=15 घंटे।",
+          "16 में दर घटाने की जगह समय जोड़े गए।",
+          "8 दोनों दरों के अंतर का व्युत्क्रम नहीं है।"
+        ],
+        "rationale": "A. गलत। 10−6 से समय का अंतर मिलता है, दर का नहीं।\n\nB. सही। भरने की दर=1/6 टंकी/घंटा। शुद्ध दर=1/10। रिसाव दर=1/6−1/10=(5−3)/30=1/15। खाली होने का समय=15 घंटे।\n\nC. गलत। 16 में दर घटाने की जगह समय जोड़े गए।\n\nD. गलत। 8 दोनों दरों के अंतर का व्युत्क्रम नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q24",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Find an unknown excluded reading when one sensor's highest and lowest values are omitted from a given mean",
+    "difficulty": "difficult",
+    "text": "Six sorted readings are 8, 11, 14, 15, 17, x, with x≥17. The average of all six exceeds the average after removing the lowest and highest readings by 1.5. Find x.",
+    "options": [
+      "27.5",
+      "28.5",
+      "29.5",
+      "30.5"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 27.5 gives total 92.5, which is 2 less than the required 94.5.\n\nB. Incorrect. 28.5 makes total 93.5, not 94.5.\n\nC. Correct. Middle sum=11+14+15+17=57. Mean=57/4=14.25. Full mean=14.25+1.5=15.75; total=6×15.75=94.5. Known five sum=65. x=94.5−65=29.5.\n\nD. Incorrect. 30.5 gives total 95.5 and an average greater than the required 15.75.",
+    "optionRationales": [
+      "27.5 gives total 92.5, which is 2 less than the required 94.5.",
+      "28.5 makes total 93.5, not 94.5.",
+      "Middle sum=11+14+15+17=57. Mean=57/4=14.25. Full mean=14.25+1.5=15.75; total=6×15.75=94.5. Known five sum=65. x=94.5−65=29.5.",
+      "30.5 gives total 95.5 and an average greater than the required 15.75."
+    ],
+    "translations": {
+      "hi": {
+        "text": "क्रम में छह रीडिंग 8, 11, 14, 15, 17, x हैं, जहाँ x≥17। सभी छह का औसत सबसे छोटी और बड़ी रीडिंग हटाने के बाद के औसत से 1.5 अधिक है। x ज्ञात कीजिए।",
+        "options": [
+          "27.5",
+          "28.5",
+          "29.5",
+          "30.5"
+        ],
+        "optionRationales": [
+          "27.5 पर कुल 92.5 है, आवश्यक 94.5 से 2 कम।",
+          "28.5 पर कुल 93.5 है, 94.5 नहीं।",
+          "बीच की रीडिंग का योग=11+14+15+17=57। औसत=57/4=14.25। पूरा औसत=14.25+1.5=15.75; कुल=6×15.75=94.5। पहले पाँच का योग=65। x=94.5−65=29.5।",
+          "30.5 पर कुल 95.5 है और औसत आवश्यक 15.75 से अधिक होगा।"
+        ],
+        "rationale": "A. गलत। 27.5 पर कुल 92.5 है, आवश्यक 94.5 से 2 कम।\n\nB. गलत। 28.5 पर कुल 93.5 है, 94.5 नहीं।\n\nC. सही। बीच की रीडिंग का योग=11+14+15+17=57। औसत=57/4=14.25। पूरा औसत=14.25+1.5=15.75; कुल=6×15.75=94.5। पहले पाँच का योग=65। x=94.5−65=29.5।\n\nD. गलत। 30.5 पर कुल 95.5 है और औसत आवश्यक 15.75 से अधिक होगा।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  },
+  {
+    "id": "rrb:level1-cbt-m02-q25",
+    "section": "quant",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Recover original principal from second-year interest when two annual compound rates differ",
+    "difficulty": "difficult",
+    "text": "A deposit earns compound interest at 10% in year 1 and 20% in year 2. The interest earned in year 2 alone is ₹880. What was the original deposit?",
+    "options": [
+      "₹8,800",
+      "₹4,400",
+      "₹2,933",
+      "₹4,000"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹8,800 uses the first-year 10% rate against the second-year interest.\n\nB. Incorrect. ₹4,400 is balance at the beginning of year 2, not original deposit.\n\nC. Incorrect. ₹2,933 approximately divides by the sum 30%, ignoring the specified second-year compound basis.\n\nD. Correct. Let P be original deposit. After year 1, amount=1.10P. Year 2 interest=0.20×1.10P=0.22P=880. Divide: P=880/0.22=₹4,000.",
+    "optionRationales": [
+      "₹8,800 uses the first-year 10% rate against the second-year interest.",
+      "₹4,400 is balance at the beginning of year 2, not original deposit.",
+      "₹2,933 approximately divides by the sum 30%, ignoring the specified second-year compound basis.",
+      "Let P be original deposit. After year 1, amount=1.10P. Year 2 interest=0.20×1.10P=0.22P=880. Divide: P=880/0.22=₹4,000."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक जमा पर पहले साल 10% और दूसरे साल 20% वार्षिक चक्रवृद्धि ब्याज मिलता है। केवल दूसरे साल का ब्याज ₹880 है। प्रारंभिक जमा कितनी थी?",
+        "options": [
+          "₹8,800",
+          "₹4,400",
+          "₹2,933",
+          "₹4,000"
+        ],
+        "optionRationales": [
+          "₹8,800 में दूसरे साल के ब्याज पर पहले साल की 10% दर लगाई गई।",
+          "₹4,400 दूसरे साल के आरंभ की राशि है, प्रारंभिक जमा नहीं।",
+          "₹2,933 करीब 30% से भाग देने पर है, दूसरे साल के चक्रवृद्धि आधार को नज़रअंदाज़ करता है।",
+          "मूलधन P मानें। पहले साल बाद राशि=1.10P। दूसरे साल ब्याज=0.20×1.10P=0.22P=880। भाग: P=880/0.22=₹4,000।"
+        ],
+        "rationale": "A. गलत। ₹8,800 में दूसरे साल के ब्याज पर पहले साल की 10% दर लगाई गई।\n\nB. गलत। ₹4,400 दूसरे साल के आरंभ की राशि है, प्रारंभिक जमा नहीं।\n\nC. गलत। ₹2,933 करीब 30% से भाग देने पर है, दूसरे साल के चक्रवृद्धि आधार को नज़रअंदाज़ करता है।\n\nD. सही। मूलधन P मानें। पहले साल बाद राशि=1.10P। दूसरे साल ब्याज=0.20×1.10P=0.22P=880। भाग: P=880/0.22=₹4,000।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice based on officially published CEN 09/2025, not a previous-year question or a confirmed 2027/CEN 10/2026 pattern. CEN 09/2025 §14.1 p28 (indicative distribution and Math syllabus) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 ; §16.3(d) p31 (permitted medium) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31 ; official corroborating mirrors https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28 and https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31. Author calculation and Hindi parity check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02"
+  }
+]

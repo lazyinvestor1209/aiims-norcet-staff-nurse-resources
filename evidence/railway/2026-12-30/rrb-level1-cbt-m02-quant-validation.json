@@ -1,0 +1,20 @@
+{
+  "count": 25,
+  "priorCount": 2750,
+  "dimension": {
+    "easy": 10,
+    "medium": 12,
+    "difficult": 3
+  },
+  "answerCounts": {
+    "A": 7,
+    "C": 6,
+    "D": 6,
+    "B": 6
+  },
+  "answerSequence": "ACCDDCABCADBBACADABADBBCD",
+  "normalizedCollisions": [],
+  "taxonomyOrMappingFailures": [],
+  "reviewStatus": "Author screening only; independent review pending",
+  "sourceBasis": "CEN09/2025 p28/p31"
+}
