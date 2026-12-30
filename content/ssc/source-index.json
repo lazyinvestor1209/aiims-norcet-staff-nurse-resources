@@ -1960,6 +1960,46 @@
       "path": "mocks/chsl-2026-tier1-mock-05/general-awareness.json",
       "count": 25,
       "sha256": "343b1c6d91806d6968f682eb448ba08fab047fdc29be1519f7fc05b37ec5e236"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/reasoning.json",
+      "count": 25,
+      "sha256": "ce28fd024e3e6c875ba3fc7f7db2a03bd408da5d9847cab8f4e80ae62494ab6c"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/general-awareness.json",
+      "count": 25,
+      "sha256": "f27cec09c2aa8bf27cc7716e202f17b63f6d553785aba24cab17b7bee482787f"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/quant.json",
+      "count": 25,
+      "sha256": "109bfe67002d7bd276a92985d8a55832b5a4e174a3f12f2915a57b71ad8d5189"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/english.json",
+      "count": 25,
+      "sha256": "0016feba5e2a81928218bb3c6472c91968e5590df9f8e8c1853e6aa09280ccbf"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/english.json",
+      "count": 25,
+      "sha256": "86d01697e05f906cebe67f422cb728e84f3324aa9ddd85c5326ca5853afd0712"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/reasoning.json",
+      "count": 25,
+      "sha256": "1d095673f808cfc2dcffc104bcc846f0c3bfcb79f2ff7a67588abff39468c95d"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/quant.json",
+      "count": 25,
+      "sha256": "ed64253c5749d96a5387300b6b2cee64595d0170e84dfed6e2a4a693f9a7c006"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/general-awareness.json",
+      "count": 25,
+      "sha256": "cf537e592cb3655c63385a1a047a75428da0bd5b1127f5c038806dad701a97fb"
     }
   ],
   "mockManifests": [
@@ -2052,12 +2092,22 @@
       "path": "mocks/chsl-2026-tier1-mock-05/manifest.json",
       "count": 1,
       "sha256": "7d77c6baa6cc7e58ad3127f441533d41ae6b36bf6f71d73a2bd2200860153b33"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-10/manifest.json",
+      "count": 1,
+      "sha256": "4ab3f4e793094e83c5a3a4492fb5b395be59d54d448def61e17eb45ff9017e27"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-06/manifest.json",
+      "count": 1,
+      "sha256": "ccc98ff4e2439f64d8737dccf2c2f97b46de898977907bfebf995c525d1a3615"
     }
   ],
   "expectedCounts": {
-    "questionCount": 2010,
+    "questionCount": 2210,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 1770,
-    "mockCount": 18
+    "mockQuestionCount": 1970,
+    "mockCount": 20
   }
 }
