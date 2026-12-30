@@ -190,7 +190,8 @@
       "media_commit": "14a9d8a632a2132f520b69e9a928c0d8582b2fb4",
       "media_id": "18035220608879441",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-manual-exams-8206658756",
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/Dhjha4Vod56/",
+      "permalink_verified": true,
       "publishing_source": "owner_manual",
       "questions": [
         "math-ratio-5",
@@ -209,6 +210,7 @@
         "Ratio and proportion"
       ],
       "trigger": "owner_manual",
+      "verified_at": "2026-12-30T01:56:46.990638+00:00",
       "workflow_run": "52658339983"
     }
   },
