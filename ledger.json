@@ -257,6 +257,7 @@
         "review_model": "gemini-3.1-flash-lite"
       },
       "content_mode": "revision",
+      "creation_id": "18136147996865054",
       "evidence": [
         {
           "links": [
@@ -270,7 +271,7 @@
       "permalink_verified": false,
       "questions": [],
       "revision_id": "concept-fall-risk-tailored-plan-v1",
-      "status": "reserved",
+      "status": "publishing",
       "stems": [],
       "topic": "Preventing patient falls"
     },
