@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m08-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify relinquish as voluntarily give up possession or responsibility",
+    "difficulty": "easy",
+    "text": "The caretaker agreed to relinquish the key when her temporary duty ended. Choose the closest meaning of relinquish.",
+    "options": [
+      "Inspect",
+      "Give up",
+      "Hide",
+      "Borrow"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Inspect means examine carefully, not transfer possession.\n\nB. Correct. Relinquish means give up or surrender something, such as a key or responsibility.\n\nC. Incorrect. Hide means conceal something, rather than surrender it.\n\nD. Incorrect. Borrow means take temporarily with an intention to return; it does not mean give up.",
+    "optionRationales": [
+      "Inspect means examine carefully, not transfer possession.",
+      "Relinquish means give up or surrender something, such as a key or responsibility.",
+      "Hide means conceal something, rather than surrender it.",
+      "Borrow means take temporarily with an intention to return; it does not mean give up."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify strict as the contextual opposite of lenient in grading",
+    "difficulty": "easy",
+    "text": "The examiner was lenient when awarding marks for minor mistakes. Choose the opposite of lenient.",
+    "options": [
+      "Fair",
+      "Patient",
+      "Polite",
+      "Strict"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Fair means treating people justly; both a lenient or a strict examiner may be fair.\n\nB. Incorrect. Patient describes tolerance of waiting or difficulty, not severity when applying rules.\n\nC. Incorrect. Polite concerns courteous behaviour, not strictness.\n\nD. Correct. Lenient means not severe when applying rules; strict means applying rules firmly.",
+    "optionRationales": [
+      "Fair means treating people justly; both a lenient or a strict examiner may be fair.",
+      "Patient describes tolerance of waiting or difficulty, not severity when applying rules.",
+      "Polite concerns courteous behaviour, not strictness.",
+      "Lenient means not severe when applying rules; strict means applying rules firmly."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling of fluorescent",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelled adjective meaning that something emits light when excited by radiation.",
+    "options": [
+      "Fluorescent",
+      "Flourescent",
+      "Fluorescant",
+      "Florescent"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The standard spelling is fluorescent, beginning with flu-or- and ending in -escent.\n\nB. Incorrect. Flourescent reverses the order of u and o in the standard word.\n\nC. Incorrect. Fluorescant uses a instead of e in the final syllable.\n\nD. Incorrect. Florescent omits the u in the standard spelling of fluorescent; florescent can refer to flowering, but is not the intended spelling of the light-related word.",
+    "optionRationales": [
+      "The standard spelling is fluorescent, beginning with flu-or- and ending in -escent.",
+      "Flourescent reverses the order of u and o in the standard word.",
+      "Fluorescant uses a instead of e in the final syllable.",
+      "Florescent omits the u in the standard spelling of fluorescent; florescent can refer to flowering, but is not the intended spelling of the light-related word."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret on the fence as undecided between available choices",
+    "difficulty": "easy",
+    "text": "Riya is still on the fence about joining the afternoon course. What does the idiom on the fence mean?",
+    "options": [
+      "Unable to hear",
+      "Already registered",
+      "Still undecided",
+      "Very angry"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The phrase describes indecision, not a hearing problem.\n\nB. Incorrect. Registration would show that a choice had already been made.\n\nC. Correct. Being on the fence means not yet choosing a side or making a decision.\n\nD. Incorrect. The idiom does not express anger.",
+    "optionRationales": [
+      "The phrase describes indecision, not a hearing problem.",
+      "Registration would show that a choice had already been made.",
+      "Being on the fence means not yet choosing a side or making a decision.",
+      "The idiom does not express anger."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret draw up as prepare a formal written document",
+    "difficulty": "easy",
+    "text": "Before hiring staff, the manager will draw up a list of duties. What does draw up mean here?",
+    "options": [
+      "Count aloud",
+      "Destroy",
+      "Copy onto a wall",
+      "Prepare"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Count aloud means say numbers while counting, not write a document.\n\nB. Incorrect. Destroy means damage or remove something, the opposite of preparing a list.\n\nC. Incorrect. The expression does not literally mean draw an image on a wall.\n\nD. Correct. Draw up means prepare or compose a formal document, plan or list.",
+    "optionRationales": [
+      "Count aloud means say numbers while counting, not write a document.",
+      "Destroy means damage or remove something, the opposite of preparing a list.",
+      "The expression does not literally mean draw an image on a wall.",
+      "Draw up means prepare or compose a formal document, plan or list."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e06",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use against for physical contact or support with an upright object",
+    "difficulty": "easy",
+    "text": "The worker rested the ladder ___ the wall. Choose the correct preposition.",
+    "options": [
+      "against",
+      "among",
+      "between",
+      "through"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Against expresses contact with or support by the wall.\n\nB. Incorrect. Among describes position within a group.\n\nC. Incorrect. Between usually identifies a position separating two objects or points.\n\nD. Incorrect. Through suggests passing from one side to another, not leaning on a surface.",
+    "optionRationales": [
+      "Against expresses contact with or support by the wall.",
+      "Among describes position within a group.",
+      "Between usually identifies a position separating two objects or points.",
+      "Through suggests passing from one side to another, not leaning on a surface."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise plural of a compound noun where the main noun precedes postmodifier",
+    "difficulty": "easy",
+    "text": "Choose the plural form of passer-by.",
+    "options": [
+      "passers-bys",
+      "passers-by",
+      "passer-bys",
+      "passer-byies"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This incorrectly pluralises both parts of the compound.\n\nB. Correct. The main noun is passer, so add s to passer and keep by unchanged: passers-by.\n\nC. Incorrect. Adding s to by does not make the main noun plural.\n\nD. Incorrect. The ending -ies is not used for this compound noun.",
+    "optionRationales": [
+      "This incorrectly pluralises both parts of the compound.",
+      "The main noun is passer, so add s to passer and keep by unchanged: passers-by.",
+      "Adding s to by does not make the main noun plural.",
+      "The ending -ies is not used for this compound noun."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e08",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Use which as nonhuman subject in a non-defining relative clause",
+    "difficulty": "easy",
+    "text": "The old clock, ___ had stopped at noon, was repaired. Choose the correct relative pronoun.",
+    "options": [
+      "where",
+      "whom",
+      "which",
+      "whose"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Where is a relative adverb of place, not a subject of had stopped.\n\nB. Incorrect. Whom is an object pronoun for people, not a subject pronoun referring to a clock.\n\nC. Correct. Which refers to the clock and functions as the subject of had stopped in the non-defining clause.\n\nD. Incorrect. Whose indicates possession and must normally be followed by something possessed in this structure.",
+    "optionRationales": [
+      "Where is a relative adverb of place, not a subject of had stopped.",
+      "Whom is an object pronoun for people, not a subject pronoun referring to a clock.",
+      "Which refers to the clock and functions as the subject of had stopped in the non-defining clause.",
+      "Whose indicates possession and must normally be followed by something possessed in this structure."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e09",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert passive with an omitted agent to natural active using unspecified people without adding an identified agent",
+    "difficulty": "medium",
+    "text": "Choose the active form that preserves the meaning without identifying a particular person: 'The missing files were found yesterday.'",
+    "options": [
+      "The manager will find the missing files tomorrow.",
+      "The missing files found someone yesterday.",
+      "Someone found the missing files yesterday.",
+      "Someone finds the missing files every day."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This invents a particular agent and changes the action to future time.\n\nB. Incorrect. This makes files perform the action and changes the meaning.\n\nC. Correct. The passive does not name an agent. Someone is an indefinite active subject, found preserves the past, and yesterday remains unchanged.\n\nD. Incorrect. This changes a completed past event to a repeated present action.",
+    "optionRationales": [
+      "This invents a particular agent and changes the action to future time.",
+      "This makes files perform the action and changes the meaning.",
+      "The passive does not name an agent. Someone is an indefinite active subject, found preserves the past, and yesterday remains unchanged.",
+      "This changes a completed past event to a repeated present action."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e10",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Preserve prior possibility by converting modal perfect active to modal perfect passive",
+    "difficulty": "medium",
+    "text": "Choose the passive form: 'The clerk may have misplaced the receipt.'",
+    "options": [
+      "The receipt had been misplaced by the clerk.",
+      "The clerk may have been misplaced by the receipt.",
+      "The receipt may be misplaced by the clerk.",
+      "The receipt may have been misplaced by the clerk."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Had been misplaced removes the modal may and makes the action definite.\n\nB. Incorrect. This reverses the roles of the clerk and the receipt.\n\nC. Incorrect. May be misplaced is a modal passive without the perfect form, losing the earlier-time meaning.\n\nD. Correct. The receipt becomes the subject. May have been plus the past participle misplaced preserves the possibility of an earlier action.",
+    "optionRationales": [
+      "Had been misplaced removes the modal may and makes the action definite.",
+      "This reverses the roles of the clerk and the receipt.",
+      "May be misplaced is a modal passive without the perfect form, losing the earlier-time meaning.",
+      "The receipt becomes the subject. May have been plus the past participle misplaced preserves the possibility of an earlier action."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e11",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct prohibition as forbade plus object plus to-infinitive without changing the actor",
+    "difficulty": "medium",
+    "text": "The guard said to tourists, 'You must not enter the locked room.' Choose the report using forbade.",
+    "options": [
+      "The tourists forbade the guard to enter the locked room.",
+      "The guard forbade the tourists to enter the locked room.",
+      "The guard forbade the tourists not to enter the locked room.",
+      "The guard forbade entering the locked room to the tourists."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This reverses the speaker and the people receiving the prohibition.\n\nB. Correct. Forbade takes the object the tourists followed by to enter; it already means prohibited the action.\n\nC. Incorrect. Forbade already expresses a prohibition; adding not would forbid the opposite action.\n\nD. Incorrect. The word order is not the standard forbade plus object plus infinitive construction requested.",
+    "optionRationales": [
+      "This reverses the speaker and the people receiving the prohibition.",
+      "Forbade takes the object the tourists followed by to enter; it already means prohibited the action.",
+      "Forbade already expresses a prohibition; adding not would forbid the opposite action.",
+      "The word order is not the standard forbade plus object plus infinitive construction requested."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Convert a reporting verb with an explicit threat using threatened to plus the base verb",
+    "difficulty": "medium",
+    "text": "The contractor said to the supervisor, 'I will stop the work if the payment is not made.' Choose the report that retains the threat.",
+    "options": [
+      "The contractor threatened to stop the work if the payment was not made.",
+      "The contractor threatened stopping the payment if the work was not made.",
+      "The supervisor threatened to stop the work if the payment was not made.",
+      "The contractor promised that the payment would be made."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Threatened to stop reports the intended threatened action by the contractor. The past report may backshift is not made to was not made.\n\nB. Incorrect. This changes the threatened action from stopping the work to stopping payment and reverses the payment condition.\n\nC. Incorrect. This assigns the threat to the wrong person.\n\nD. Incorrect. A promise to make payment is not the stated threat to stop work.",
+    "optionRationales": [
+      "Threatened to stop reports the intended threatened action by the contractor. The past report may backshift is not made to was not made.",
+      "This changes the threatened action from stopping the work to stopping payment and reverses the payment condition.",
+      "This assigns the threat to the wrong person.",
+      "A promise to make payment is not the stated threat to stop work."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e13",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use plural verb with the collective plural noun cattle despite its lack of plural s",
+    "difficulty": "medium",
+    "text": "Choose the correct verb: The cattle ___ grazing in the field now.",
+    "options": [
+      "was",
+      "is",
+      "has",
+      "are"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Was is singular and past, while now indicates present activity.\n\nB. Incorrect. Is is singular and does not agree with cattle in standard English.\n\nC. Incorrect. Has is singular and cannot directly precede grazing in this incomplete construction.\n\nD. Correct. Cattle refers to multiple animals and takes a plural verb. Are grazing correctly describes the ongoing present activity.",
+    "optionRationales": [
+      "Was is singular and past, while now indicates present activity.",
+      "Is is singular and does not agree with cattle in standard English.",
+      "Has is singular and cannot directly precede grazing in this incomplete construction.",
+      "Cattle refers to multiple animals and takes a plural verb. Are grazing correctly describes the ongoing present activity."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e14",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish precede meaning come before from proceed meaning continue",
+    "difficulty": "medium",
+    "text": "Choose the word that completes the sentence: A brief welcome will ___ the main lecture.",
+    "options": [
+      "precede",
+      "prevent",
+      "proceed",
+      "perceive"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Precede means come before; the welcome occurs before the lecture.\n\nB. Incorrect. Prevent means stop something from happening, not occur before it.\n\nC. Incorrect. Proceed means go forward or continue, and would not directly take the main lecture as its object in this meaning.\n\nD. Incorrect. Perceive means become aware of something, not introduce it in time.",
+    "optionRationales": [
+      "Precede means come before; the welcome occurs before the lecture.",
+      "Prevent means stop something from happening, not occur before it.",
+      "Proceed means go forward or continue, and would not directly take the main lecture as its object in this meaning.",
+      "Perceive means become aware of something, not introduce it in time."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e15",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Order an explanation of a mechanical fault using observation, diagnosis, correction, and confirmation",
+    "difficulty": "medium",
+    "text": "Arrange the sentences. P: The fan made a rattling sound every time it was switched on. Q: An electrician found that one of the screws securing its cover was loose. R: She tightened that screw and fitted the cover securely. S: The next time the fan ran, the noise had disappeared.",
+    "options": [
+      "RSPQ",
+      "QPSR",
+      "PQRS",
+      "PSRQ"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. R refers to the loose screw before Q identifies it; S then precedes the original symptom.\n\nB. Incorrect. Q diagnoses a fault before P presents the symptom, and S precedes its correction.\n\nC. Correct. P introduces the problem, Q identifies its cause, R describes the repair, and S confirms the result.\n\nD. Incorrect. S reports the result before R explains the repair.",
+    "optionRationales": [
+      "R refers to the loose screw before Q identifies it; S then precedes the original symptom.",
+      "Q diagnoses a fault before P presents the symptom, and S precedes its correction.",
+      "P introduces the problem, Q identifies its cause, R describes the repair, and S confirms the result.",
+      "S reports the result before R explains the repair."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e16",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Identify an explicit exception to an access restriction in a short notice",
+    "difficulty": "medium",
+    "text": "Read: 'The archive is closed to general visitors on Tuesdays. Researchers with a confirmed appointment may use the consultation room on that day. The exhibition hall remains closed to everyone.' Who can use the consultation room on Tuesday?",
+    "options": [
+      "Everyone at the usual opening time",
+      "Researchers with confirmed appointments",
+      "No person under any circumstances",
+      "Any visitor who wishes to see the exhibition"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. General visitors are excluded on Tuesdays.\n\nB. Correct. The notice expressly allows researchers with confirmed appointments to use that room on Tuesday.\n\nC. Incorrect. There is a stated exception for researchers with appointments, so access is not completely barred.\n\nD. Incorrect. The exhibition hall remains closed, regardless of a visitor's interest.",
+    "optionRationales": [
+      "General visitors are excluded on Tuesdays.",
+      "The notice expressly allows researchers with confirmed appointments to use that room on Tuesday.",
+      "There is a stated exception for researchers with appointments, so access is not completely barred.",
+      "The exhibition hall remains closed, regardless of a visitor's interest."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e17",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert active with negative object quantifier no to passive preserving negative scope and modal-free present tense",
+    "difficulty": "difficult",
+    "text": "Which passive sentence preserves the exact meaning of 'No delivery worker opens these sealed boxes'?",
+    "options": [
+      "No sealed boxes are opened by any person.",
+      "These sealed boxes are opened by no delivery worker.",
+      "These sealed boxes are not opened by every delivery worker.",
+      "These sealed boxes will not be opened by a delivery worker."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This expands the claim to every sealed box and every person, beyond the original subjects and objects.\n\nB. Correct. The active says zero delivery workers open these specific boxes. Opened passive with by no delivery worker preserves both the restricted agent group and simple present.\n\nC. Incorrect. Not every delivery worker means at least one does not, but others possibly do. It is weaker than saying none opens the boxes.\n\nD. Incorrect. This changes the present statement into a future statement, rather than simply changing voice.",
+    "optionRationales": [
+      "This expands the claim to every sealed box and every person, beyond the original subjects and objects.",
+      "The active says zero delivery workers open these specific boxes. Opened passive with by no delivery worker preserves both the restricted agent group and simple present.",
+      "Not every delivery worker means at least one does not, but others possibly do. It is weaker than saying none opens the boxes.",
+      "This changes the present statement into a future statement, rather than simply changing voice."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Distinguish reticent as unwilling to speak freely from having difficulty hearing or recalling",
+    "difficulty": "difficult",
+    "text": "During the interview, the witness answered questions about his journey but was reticent about the people he had met. What does reticent mean in this context?",
+    "options": [
+      "Unwilling to disclose details freely",
+      "Unaware of what was being asked",
+      "Eager to reveal every detail",
+      "Unable to recall the names accurately"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Reticent means reserved or unwilling to say much about a topic. The witness chooses not to disclose details freely.\n\nB. Incorrect. Nothing implies that the witness does not understand the questions.\n\nC. Incorrect. Eagerness to reveal information is the opposite of being reticent.\n\nD. Incorrect. Reticence does not necessarily indicate a memory problem; the witness may remember but prefer not to tell.",
+    "optionRationales": [
+      "Reticent means reserved or unwilling to say much about a topic. The witness chooses not to disclose details freely.",
+      "Nothing implies that the witness does not understand the questions.",
+      "Eagerness to reveal information is the opposite of being reticent.",
+      "Reticence does not necessarily indicate a memory problem; the witness may remember but prefer not to tell."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer that quoted label marks a different viewpoint rather than the author's endorsement",
+    "difficulty": "difficult",
+    "text": "Read: 'The contractor described the renovated hall as a \"minor improvement\" in his report. For wheelchair users who can now reach every floor, that description hardly captures the change. The new lift has made the entire building accessible to them.' Why does the author quote the words minor improvement?",
+    "options": [
+      "To imply that the contractor personally uses a wheelchair.",
+      "To claim that the contractor did not write the report.",
+      "To identify the contractor's description and contrast it with the significance of the change for wheelchair users.",
+      "To show that the author considers the installation insignificant for everyone."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. No statement identifies the contractor as a wheelchair user.\n\nB. Incorrect. The passage explicitly says the phrase appears in the contractor's report.\n\nC. Correct. The author attributes the phrase to the contractor, then explains why that description understates the actual benefit for wheelchair users.\n\nD. Incorrect. The author explicitly challenges the description by highlighting the substantial accessibility improvement.",
+    "optionRationales": [
+      "No statement identifies the contractor as a wheelchair user.",
+      "The passage explicitly says the phrase appears in the contractor's report.",
+      "The author attributes the phrase to the contractor, then explains why that description understates the actual benefit for wheelchair users.",
+      "The author explicitly challenges the description by highlighting the substantial accessibility improvement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e20",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret might have plus past participle as an uncertain explanation of a past event rather than confirmed fact or past obligation",
+    "difficulty": "difficult",
+    "text": "Read: 'The package is not at the desk. The courier might have left it with the receptionist, but we have not checked.' What does might have left express?",
+    "options": [
+      "An obligation the courier failed to fulfil",
+      "A confirmed conclusion about where the package is",
+      "A planned action that will certainly happen tomorrow",
+      "An uncertain possibility about a completed past action"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The sentence is not a criticism of an unmet duty; it proposes a possible past action.\n\nB. Incorrect. Might does not express certainty or confirmation.\n\nC. Incorrect. The perfect form refers to an earlier event, not a definite future plan.\n\nD. Correct. Might have plus past participle presents one possible explanation of an earlier event; the speaker explicitly has not verified it.",
+    "optionRationales": [
+      "The sentence is not a criticism of an unmet duty; it proposes a possible past action.",
+      "Might does not express certainty or confirmation.",
+      "The perfect form refers to an earlier event, not a definite future plan.",
+      "Might have plus past participle presents one possible explanation of an earlier event; the speaker explicitly has not verified it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e21",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose prevent as avoiding accidental damage in original cloze",
+    "difficulty": "easy",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (1).",
+    "options": [
+      "describe",
+      "ignore",
+      "prevent",
+      "repeat"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Describe means tell what something is like; it would not explain why the path was marked.\n\nB. Incorrect. Ignore means pay no attention, whereas the project aims to avoid harm.\n\nC. Correct. Prevent means stop something from happening; a marked path helps keep people away from the plants.\n\nD. Incorrect. Repeat means cause or do something again, contrary to the aim of avoiding damage.",
+    "optionRationales": [
+      "Describe means tell what something is like; it would not explain why the path was marked.",
+      "Ignore means pay no attention, whereas the project aims to avoid harm.",
+      "Prevent means stop something from happening; a marked path helps keep people away from the plants.",
+      "Repeat means cause or do something again, contrary to the aim of avoiding damage."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e22",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose follow as moving along a designated path in original cloze",
+    "difficulty": "easy",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (2).",
+    "options": [
+      "paint",
+      "weigh",
+      "fold",
+      "follow"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Paint means apply colour, not walk along a route.\n\nB. Incorrect. Weigh means determine weight; it makes no sense with the designated path.\n\nC. Incorrect. Fold means bend something over itself; a route is not folded.\n\nD. Correct. Follow a path means move along the route indicated by the signs.",
+    "optionRationales": [
+      "Paint means apply colour, not walk along a route.",
+      "Weigh means determine weight; it makes no sense with the designated path.",
+      "Fold means bend something over itself; a route is not folded.",
+      "Follow a path means move along the route indicated by the signs."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use the natural collocation draw conclusions from recorded observations",
+    "difficulty": "medium",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (3).",
+    "options": [
+      "conclusions",
+      "decorations",
+      "interruptions",
+      "translations"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Draw conclusions means form judgments based on information. The team waits for more evidence about which species are suitable.\n\nB. Incorrect. Decorations are things added for appearance; this concerns evaluation, not appearance.\n\nC. Incorrect. Interruptions are breaks or disturbances; drawing interruptions is not the intended expression.\n\nD. Incorrect. Translations express content in another language, not a judgment about suitable plants.",
+    "optionRationales": [
+      "Draw conclusions means form judgments based on information. The team waits for more evidence about which species are suitable.",
+      "Decorations are things added for appearance; this concerns evaluation, not appearance.",
+      "Interruptions are breaks or disturbances; drawing interruptions is not the intended expression.",
+      "Translations express content in another language, not a judgment about suitable plants."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose throughout to express continuity across the whole stated period in an original cloze",
+    "difficulty": "medium",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (4).",
+    "options": [
+      "towards",
+      "throughout",
+      "since",
+      "behind"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Towards means in the direction of, or near a specified time; it does not express continuity for the whole year.\n\nB. Correct. Throughout means during the whole period, matching the full first year from January to December.\n\nC. Incorrect. Since generally identifies a starting point and continuing time after it, not a completed whole period in this context.\n\nD. Incorrect. Behind describes relative position or delay, not duration across a year.",
+    "optionRationales": [
+      "Towards means in the direction of, or near a specified time; it does not express continuity for the whole year.",
+      "Throughout means during the whole period, matching the full first year from January to December.",
+      "Since generally identifies a starting point and continuing time after it, not a completed whole period in this context.",
+      "Behind describes relative position or delay, not duration across a year."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose assessed as evaluating success through evidence gathered over time in an original cloze",
+    "difficulty": "difficult",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (5).",
+    "options": [
+      "guaranteed",
+      "attributed",
+      "sustained",
+      "assessed"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Guaranteed means promised as certain. The project does not promise success; the workers reserve judgment until enough evidence exists.\n\nB. Incorrect. Attributed means assigned a cause or credited to someone or something. The sentence is about a method of evaluation, not determining who or what caused the success.\n\nC. Incorrect. Sustained means maintained over time. The sentence concerns how to judge success, not how long success itself is maintained.\n\nD. Correct. Assessed means evaluated using evidence. The final phrase contrasts evaluation across a suitable period with judgment from one observation.",
+    "optionRationales": [
+      "Guaranteed means promised as certain. The project does not promise success; the workers reserve judgment until enough evidence exists.",
+      "Attributed means assigned a cause or credited to someone or something. The sentence is about a method of evaluation, not determining who or what caused the success.",
+      "Sustained means maintained over time. The sentence concerns how to judge success, not how long success itself is maintained.",
+      "Assessed means evaluated using evidence. The final phrase contrasts evaluation across a suitable period with judgment from one observation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Independently authored language item and four explanations; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  }
+]
