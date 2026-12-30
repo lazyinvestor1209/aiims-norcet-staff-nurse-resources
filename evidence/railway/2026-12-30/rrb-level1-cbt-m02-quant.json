@@ -462,40 +462,40 @@
     "id": "rrb:level1-cbt-m02-q10",
     "section": "quant",
     "chapterId": "quant-number-system",
-    "topicId": "division-algorithm",
-    "objective": "Distinguish zero numerator from zero denominator in integer division",
+    "topicId": "whole-number-computation",
+    "objective": "Recognise commutativity of integer multiplication without assuming subtraction or division commute",
     "difficulty": "easy",
-    "text": "Which expression is undefined in ordinary arithmetic?",
+    "text": "For every pair of positive integers p and q, which equality must hold?",
     "options": [
-      "8 ÷ 0",
-      "0 ÷ 8",
-      "8 ÷ 8",
-      "0 ÷ 1"
+      "p×q=q×p",
+      "p−q=q−p",
+      "p÷q=q÷p",
+      "p+q=p×q"
     ],
     "answer": 0,
-    "rationale": "A. Correct. If 8÷0=x existed, then 0×x=8 would need to hold. Zero times any number is zero, so division by zero is undefined.\n\nB. Incorrect. Zero divided by nonzero 8 is 0 because 8×0=0.\n\nC. Incorrect. A nonzero number divided by itself is 1: 8÷8=1.\n\nD. Incorrect. Zero divided by 1 is 0.",
+    "rationale": "A. Correct. Multiplication is commutative: changing the order of the two factors leaves their product unchanged.\n\nB. Incorrect. For p=3, q=2, p−q=1 while q−p=−1. Subtraction is not commutative.\n\nC. Incorrect. For p=4, q=2, p÷q=2 while q÷p=1/2. Division is not commutative.\n\nD. Incorrect. For p=3, q=4, p+q=7 but p×q=12. Sum and product need not be equal.",
     "optionRationales": [
-      "If 8÷0=x existed, then 0×x=8 would need to hold. Zero times any number is zero, so division by zero is undefined.",
-      "Zero divided by nonzero 8 is 0 because 8×0=0.",
-      "A nonzero number divided by itself is 1: 8÷8=1.",
-      "Zero divided by 1 is 0."
+      "Multiplication is commutative: changing the order of the two factors leaves their product unchanged.",
+      "For p=3, q=2, p−q=1 while q−p=−1. Subtraction is not commutative.",
+      "For p=4, q=2, p÷q=2 while q÷p=1/2. Division is not commutative.",
+      "For p=3, q=4, p+q=7 but p×q=12. Sum and product need not be equal."
     ],
     "translations": {
       "hi": {
-        "text": "सामान्य अंकगणित में कौन-सा व्यंजक अपरिभाषित है?",
+        "text": "हर जोड़ी धनात्मक पूर्णांक p और q के लिए कौन-सी समानता हमेशा सही होगी?",
         "options": [
-          "8 ÷ 0",
-          "0 ÷ 8",
-          "8 ÷ 8",
-          "0 ÷ 1"
+          "p×q=q×p",
+          "p−q=q−p",
+          "p÷q=q÷p",
+          "p+q=p×q"
         ],
         "optionRationales": [
-          "यदि 8÷0=x का कोई मान होता, तो 0×x=8 होना चाहिए। शून्य को किसी भी संख्या से गुणा करने पर शून्य ही मिलता है, इसलिए शून्य से भाग अपरिभाषित है।",
-          "शून्य को 8 से भाग देने पर 0 मिलता है क्योंकि 8×0=0।",
-          "शून्येतर संख्या को उसी से भाग देने पर 1 मिलता है: 8÷8=1।",
-          "शून्य को 1 से भाग देने पर 0 मिलता है।"
+          "गुणा का क्रमविनिमेय गुण है: दोनों गुणकों का क्रम बदलने से गुणनफल नहीं बदलता।",
+          "p=3, q=2 लेने पर p−q=1 और q−p=−1। घटाव में क्रम बदलने पर मान बदल सकता है।",
+          "p=4, q=2 लेने पर p÷q=2 और q÷p=1/2। भाग में क्रम बदलने पर मान बदल सकता है।",
+          "p=3, q=4 लेने पर p+q=7 लेकिन p×q=12। योग और गुणनफल बराबर होना जरूरी नहीं।"
         ],
-        "rationale": "A. सही। यदि 8÷0=x का कोई मान होता, तो 0×x=8 होना चाहिए। शून्य को किसी भी संख्या से गुणा करने पर शून्य ही मिलता है, इसलिए शून्य से भाग अपरिभाषित है।\n\nB. गलत। शून्य को 8 से भाग देने पर 0 मिलता है क्योंकि 8×0=0।\n\nC. गलत। शून्येतर संख्या को उसी से भाग देने पर 1 मिलता है: 8÷8=1।\n\nD. गलत। शून्य को 1 से भाग देने पर 0 मिलता है।"
+        "rationale": "A. सही। गुणा का क्रमविनिमेय गुण है: दोनों गुणकों का क्रम बदलने से गुणनफल नहीं बदलता।\n\nB. गलत। p=3, q=2 लेने पर p−q=1 और q−p=−1। घटाव में क्रम बदलने पर मान बदल सकता है।\n\nC. गलत। p=4, q=2 लेने पर p÷q=2 और q÷p=1/2। भाग में क्रम बदलने पर मान बदल सकता है।\n\nD. गलत। p=3, q=4 लेने पर p+q=7 लेकिन p×q=12। योग और गुणनफल बराबर होना जरूरी नहीं।"
       }
     },
     "reviewed": false,
@@ -514,39 +514,39 @@
     "section": "quant",
     "chapterId": "quant-number-system",
     "topicId": "decimal-computation",
-    "objective": "Recover the actual quotient when both decimal operands are scaled to integers",
+    "objective": "Compare rounding each item separately with rounding their exact combined bill",
     "difficulty": "medium",
-    "text": "Calculate 0.072 ÷ 0.006.",
+    "text": "Three items cost ₹12.49, ₹17.49 and ₹20.49. A clerk rounds each price to the nearest whole rupee and adds the rounded prices. Another clerk adds the exact prices and rounds the total to the nearest whole rupee. How does the first clerk's total compare with the second clerk's? Use the usual nearest-rupee rounding.",
     "options": [
-      "120",
-      "0.12",
-      "1.2",
-      "12"
+      "₹1 higher",
+      "Equal",
+      "₹2 lower",
+      "₹1 lower"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 120 would result from an extra factor of 10.\n\nB. Incorrect. 0.12 shifts the result two decimal places too far left.\n\nC. Incorrect. 1.2 shifts the result one place too far left.\n\nD. Correct. Multiply both numerator and denominator by 1000: 0.072/0.006=72/6=12.",
+    "rationale": "A. Incorrect. The first clerk rounds every 49 paise down, so the total cannot be ₹1 higher.\n\nB. Incorrect. The first total is 12+17+20=49, but the exact sum 50.47 rounds to 50.\n\nC. Incorrect. The rounded totals differ by only 50−49=1, not 2.\n\nD. Correct. First method: ₹12+₹17+₹20=₹49. Second method: 12.49+17.49+20.49=₹50.47, rounded to ₹50. Thus ₹49 is ₹1 lower than ₹50.",
     "optionRationales": [
-      "120 would result from an extra factor of 10.",
-      "0.12 shifts the result two decimal places too far left.",
-      "1.2 shifts the result one place too far left.",
-      "Multiply both numerator and denominator by 1000: 0.072/0.006=72/6=12."
+      "The first clerk rounds every 49 paise down, so the total cannot be ₹1 higher.",
+      "The first total is 12+17+20=49, but the exact sum 50.47 rounds to 50.",
+      "The rounded totals differ by only 50−49=1, not 2.",
+      "First method: ₹12+₹17+₹20=₹49. Second method: 12.49+17.49+20.49=₹50.47, rounded to ₹50. Thus ₹49 is ₹1 lower than ₹50."
     ],
     "translations": {
       "hi": {
-        "text": "0.072 ÷ 0.006 का मान ज्ञात कीजिए।",
+        "text": "तीन वस्तुओं की कीमतें ₹12.49, ₹17.49 और ₹20.49 हैं। पहला कर्मचारी हर कीमत को निकटतम पूरे रुपये तक गोल करके जोड़ता है। दूसरा कर्मचारी पहले असली कीमतें जोड़ता है, फिर कुल को निकटतम पूरे रुपये तक गोल करता है। सामान्य नियम से गोल करने पर पहले कर्मचारी का कुल दूसरे से कितना अलग होगा?",
         "options": [
-          "120",
-          "0.12",
-          "1.2",
-          "12"
+          "₹1 ज्यादा",
+          "बराबर",
+          "₹2 कम",
+          "₹1 कम"
         ],
         "optionRationales": [
-          "120 में 10 का एक अतिरिक्त गुणक जुड़ गया।",
-          "0.12 में उत्तर का दशमलव दो स्थान अधिक बाएँ गया।",
-          "1.2 में दशमलव एक स्थान अधिक बाएँ गया।",
-          "अंश और हर दोनों को 1000 से गुणा करें: 0.072/0.006=72/6=12।"
+          "पहला कर्मचारी हर 49 पैसे को नीचे गोल करता है, इसलिए उसका कुल ₹1 ज्यादा नहीं हो सकता।",
+          "पहला कुल 12+17+20=49 है, लेकिन असली योग 50.47 को गोल करने पर ₹50 मिलता है।",
+          "गोल किए हुए दोनों कुलों का अंतर केवल 50−49=1 है, 2 नहीं।",
+          "पहला तरीका: ₹12+₹17+₹20=₹49। दूसरा तरीका: 12.49+17.49+20.49=₹50.47, जिसे गोल करने पर ₹50 मिलता है। इसलिए ₹49, ₹50 से ₹1 कम है।"
         ],
-        "rationale": "A. गलत। 120 में 10 का एक अतिरिक्त गुणक जुड़ गया।\n\nB. गलत। 0.12 में उत्तर का दशमलव दो स्थान अधिक बाएँ गया।\n\nC. गलत। 1.2 में दशमलव एक स्थान अधिक बाएँ गया।\n\nD. सही। अंश और हर दोनों को 1000 से गुणा करें: 0.072/0.006=72/6=12।"
+        "rationale": "A. गलत। पहला कर्मचारी हर 49 पैसे को नीचे गोल करता है, इसलिए उसका कुल ₹1 ज्यादा नहीं हो सकता।\n\nB. गलत। पहला कुल 12+17+20=49 है, लेकिन असली योग 50.47 को गोल करने पर ₹50 मिलता है।\n\nC. गलत। गोल किए हुए दोनों कुलों का अंतर केवल 50−49=1 है, 2 नहीं।\n\nD. सही। पहला तरीका: ₹12+₹17+₹20=₹49। दूसरा तरीका: 12.49+17.49+20.49=₹50.47, जिसे गोल करने पर ₹50 मिलता है। इसलिए ₹49, ₹50 से ₹1 कम है।"
       }
     },
     "reviewed": false,

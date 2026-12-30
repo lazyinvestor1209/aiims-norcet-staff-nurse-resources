@@ -15,14 +15,12 @@
   "answerSequence": "ACCDDCABCADBBACADABADBBCD",
   "normalizedCollisions": [],
   "taxonomyOrMappingFailures": [],
-  "reviewStatus": "Author correction; final independent review pending",
+  "reviewStatus": "Author corrected known Q10 and Q11 semantic collisions; independent review pending",
   "sourceBasis": "CEN09/2025 p28/p31",
-  "revisionFrom": "d49bc042fc5ed7ed4117144880bd769bee915b0b",
+  "revisionFrom": "eed6029c0008b01814105f581b75214b699e721d",
   "changedRecords": [
-    "rrb:level1-cbt-m02-q02",
-    "rrb:level1-cbt-m02-q06",
     "rrb:level1-cbt-m02-q10",
-    "rrb:level1-cbt-m02-q25"
+    "rrb:level1-cbt-m02-q11"
   ],
   "allOtherRecordsExact": true
 }
