@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rrb:level1-cbt-m02-s01",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Explain spherical mirror ray retracing at centre of curvature",
+    "difficulty": "easy",
+    "text": "A ray directed along a radius of a concave spherical mirror reaches its reflecting surface. Where does it travel after reflection?",
+    "options": [
+      "Parallel to the principal axis.",
+      "Along its original path in reverse.",
+      "Through the mirror's glass.",
+      "At right angles to its incoming direction."
+    ],
+    "optionRationales": [
+      "This normally describes a ray passing through the focus, not the centre of curvature.",
+      "A radius is perpendicular to the spherical surface. Incidence is normal, so the reflected ray retraces its path.",
+      "The question asks about reflection at the reflecting surface, not transmitted light.",
+      "Normal incidence has zero incidence angle and zero reflection angle, so there is no 90° turn."
+    ],
+    "rationale": "A. Incorrect. This normally describes a ray passing through the focus, not the centre of curvature.\n\nB. Correct. A radius is perpendicular to the spherical surface. Incidence is normal, so the reflected ray retraces its path.\n\nC. Incorrect. The question asks about reflection at the reflecting surface, not transmitted light.\n\nD. Incorrect. Normal incidence has zero incidence angle and zero reflection angle, so there is no 90° turn.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=6, mirror ray rules Fig. 9.5. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "अवतल गोलीय दर्पण की त्रिज्या के अनुदिश एक किरण उसकी परावर्तक सतह तक पहुँचती है। परावर्तन के बाद वह कहाँ जाती है?",
+        "options": [
+          "मुख्य अक्ष के समांतर।",
+          "उसी मार्ग पर विपरीत दिशा में।",
+          "दर्पण के काँच के आर-पार।",
+          "आने वाली दिशा से समकोण पर।"
+        ],
+        "optionRationales": [
+          "यह सामान्यतः फोकस से आने वाली किरण के लिए सही है, वक्रता केंद्र से आने वाली के लिए नहीं।",
+          "त्रिज्या गोलीय सतह पर लंबवत होती है। अभिलंब पर आपतन होने से परावर्तित किरण उसी मार्ग पर लौटती है।",
+          "प्रश्न परावर्तक सतह से परावर्तन के बारे में है, पार जाने वाले प्रकाश के बारे में नहीं।",
+          "अभिलंब पर आपतन और परावर्तन कोण शून्य होते हैं, इसलिए 90° का मोड़ नहीं होता।"
+        ],
+        "rationale": "A. गलत. यह सामान्यतः फोकस से आने वाली किरण के लिए सही है, वक्रता केंद्र से आने वाली के लिए नहीं।\n\nB. सही. त्रिज्या गोलीय सतह पर लंबवत होती है। अभिलंब पर आपतन होने से परावर्तित किरण उसी मार्ग पर लौटती है।\n\nC. गलत. प्रश्न परावर्तक सतह से परावर्तन के बारे में है, पार जाने वाले प्रकाश के बारे में नहीं।\n\nD. गलत. अभिलंब पर आपतन और परावर्तन कोण शून्य होते हैं, इसलिए 90° का मोड़ नहीं होता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s02",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-metal-properties",
+    "objective": "Recognise ductility as drawing metal into fine wire",
+    "difficulty": "easy",
+    "text": "A workshop selects a metal specifically because it can be drawn into long thin wires without breaking. Which property is required?",
+    "options": [
+      "Sonority.",
+      "Brittleness.",
+      "Malleability.",
+      "Ductility."
+    ],
+    "optionRationales": [
+      "Sonority is producing a ringing sound when struck; it does not describe wire formation.",
+      "A brittle material tends to fracture instead of deforming into a long wire.",
+      "This refers to forming sheets by hammering or rolling, not drawing wires.",
+      "Ductility is the ability to undergo elongation and form wire."
+    ],
+    "rationale": "A. Incorrect. Sonority is producing a ringing sound when struck; it does not describe wire formation.\n\nB. Incorrect. A brittle material tends to fracture instead of deforming into a long wire.\n\nC. Incorrect. This refers to forming sheets by hammering or rolling, not drawing wires.\n\nD. Correct. Ductility is the ability to undergo elongation and form wire.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc103.pdf, Class X Metals and Non-metals, physical properties; https://www.ncert.nic.in/textbook/pdf/gecu104.pdf#page=4, NCERT Grade 7 §4.1.2 ductility. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक कार्यशाला ऐसी धातु चुनती है जिसे बिना टूटे लंबा और पतला तार बनाया जा सके। कौन-सा गुण चाहिए?",
+        "options": [
+          "ध्वानिकता।",
+          "भंगुरता।",
+          "आघातवर्धनीयता।",
+          "तन्यता।"
+        ],
+        "optionRationales": [
+          "ध्वानिकता चोट करने पर घंटी जैसी आवाज उत्पन्न करने का गुण है, तार बनने का नहीं।",
+          "भंगुर पदार्थ खिंचकर लंबा तार बनने की बजाय टूटने की प्रवृत्ति रखता है।",
+          "इसका संबंध पीटकर या बेलकर चादर बनाने से है, तार खींचने से नहीं।",
+          "तन्यता धातु को खींचकर तार बनाने का गुण है।"
+        ],
+        "rationale": "A. गलत. ध्वानिकता चोट करने पर घंटी जैसी आवाज उत्पन्न करने का गुण है, तार बनने का नहीं।\n\nB. गलत. भंगुर पदार्थ खिंचकर लंबा तार बनने की बजाय टूटने की प्रवृत्ति रखता है।\n\nC. गलत. इसका संबंध पीटकर या बेलकर चादर बनाने से है, तार खींचने से नहीं।\n\nD. सही. तन्यता धातु को खींचकर तार बनाने का गुण है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s03",
+    "chapterId": "ga-science",
+    "topicId": "human-digestion",
+    "objective": "Relate small intestinal villi to digestive nutrient absorption area",
+    "difficulty": "easy",
+    "text": "Which feature of the small intestine mainly enlarges the surface available for absorbing digested nutrients?",
+    "options": [
+      "Many villi projecting from its lining.",
+      "Teeth breaking food into smaller pieces.",
+      "The stomach's acid secretion.",
+      "The oesophagus connecting mouth to stomach."
+    ],
+    "optionRationales": [
+      "Villi extend the contact surface between intestinal contents and the absorptive lining, improving absorption.",
+      "Chewing increases food particle surface for digestion, not the intestine's own absorptive area.",
+      "Acid secretion helps digestion in the stomach and does not enlarge the small intestine's surface.",
+      "The oesophagus conveys food; it is not the intestinal absorptive surface."
+    ],
+    "rationale": "A. Correct. Villi extend the contact surface between intestinal contents and the absorptive lining, improving absorption.\n\nB. Incorrect. Chewing increases food particle surface for digestion, not the intestine's own absorptive area.\n\nC. Incorrect. Acid secretion helps digestion in the stomach and does not enlarge the small intestine's surface.\n\nD. Incorrect. The oesophagus conveys food; it is not the intestinal absorptive surface.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/gesc102.pdf#page=7, absorption in small intestine. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "छोटी आँत का कौन-सा गुण पचे हुए पोषक तत्वों के अवशोषण के लिए उपलब्ध सतह मुख्यतः बढ़ाता है?",
+        "options": [
+          "उसकी भीतरी सतह पर अनेक रसांकुर (विल्ली)।",
+          "दाँतों से भोजन छोटे टुकड़ों में टूटना।",
+          "आमाशय से अम्ल स्राव।",
+          "मुख को आमाशय से जोड़ने वाली ग्रासनली।"
+        ],
+        "optionRationales": [
+          "रसांकुर आंत्र सामग्री और अवशोषक सतह के बीच संपर्क क्षेत्र बढ़ाते हैं, जिससे अवशोषण बेहतर होता है।",
+          "चबाने से पाचन के लिए भोजन के कणों का क्षेत्र बढ़ता है, आँत का अवशोषक क्षेत्र नहीं।",
+          "अम्ल स्राव आमाशय में पाचन में सहायता करता है, छोटी आँत की सतह नहीं बढ़ाता।",
+          "ग्रासनली भोजन ले जाती है; वह आँत की अवशोषक सतह नहीं है।"
+        ],
+        "rationale": "A. सही. रसांकुर आंत्र सामग्री और अवशोषक सतह के बीच संपर्क क्षेत्र बढ़ाते हैं, जिससे अवशोषण बेहतर होता है।\n\nB. गलत. चबाने से पाचन के लिए भोजन के कणों का क्षेत्र बढ़ता है, आँत का अवशोषक क्षेत्र नहीं।\n\nC. गलत. अम्ल स्राव आमाशय में पाचन में सहायता करता है, छोटी आँत की सतह नहीं बढ़ाता।\n\nD. गलत. ग्रासनली भोजन ले जाती है; वह आँत की अवशोषक सतह नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s04",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Identify protective earthing as metal enclosure safety",
+    "difficulty": "easy",
+    "text": "Which connection helps reduce electric shock risk if a faulty household appliance energises its metal casing?",
+    "options": [
+      "A second decorative indicator lamp.",
+      "A resistor inserted solely into the indicator branch.",
+      "A protective earth connection.",
+      "An insulating finish on the switch handle only."
+    ],
+    "optionRationales": [
+      "A lamp can indicate power but does not make a metal casing safely earthed.",
+      "A resistor in an unrelated branch does not provide the casing with a protective earth path.",
+      "A sound earth connection provides a low-resistance path for fault current so protective devices can operate instead of current passing through a person.",
+      "Insulation on one handle does not protect against an energised metal casing elsewhere."
+    ],
+    "rationale": "A. Incorrect. A lamp can indicate power but does not make a metal casing safely earthed.\n\nB. Incorrect. A resistor in an unrelated branch does not provide the casing with a protective earth path.\n\nC. Correct. A sound earth connection provides a low-resistance path for fault current so protective devices can operate instead of current passing through a person.\n\nD. Incorrect. Insulation on one handle does not protect against an energised metal casing elsewhere.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jhsc112.pdf#page=13, domestic electric circuits protective earthing. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "किसी खराब घरेलू उपकरण के धातु आवरण में विद्युत रिसाव हो जाने पर कौन-सा संयोजन झटके का जोखिम घटाता है?",
+        "options": [
+          "एक दूसरा सजावटी संकेतक बल्ब।",
+          "केवल संकेतक शाखा में लगाया गया प्रतिरोधक।",
+          "सुरक्षात्मक भू-संपर्क।",
+          "केवल स्विच की मूठ पर विद्युतरोधी परत।"
+        ],
+        "optionRationales": [
+          "बल्ब बिजली होने का संकेत दे सकता है, लेकिन आवरण को सुरक्षित भू-संपर्क नहीं देता।",
+          "अलग शाखा का प्रतिरोधक आवरण के लिए सुरक्षात्मक भू-संपर्क का रास्ता नहीं बनाता।",
+          "सही भू-संपर्क रिसाव की धारा के लिए कम प्रतिरोध वाला रास्ता देता है, जिससे सुरक्षा उपकरण काम कर सकें और व्यक्ति से धारा गुजरने का जोखिम घटे।",
+          "केवल एक मूठ का विद्युतरोधन दूसरे हिस्से के विद्युतयुक्त धातु आवरण से नहीं बचाता।"
+        ],
+        "rationale": "A. गलत. बल्ब बिजली होने का संकेत दे सकता है, लेकिन आवरण को सुरक्षित भू-संपर्क नहीं देता।\n\nB. गलत. अलग शाखा का प्रतिरोधक आवरण के लिए सुरक्षात्मक भू-संपर्क का रास्ता नहीं बनाता।\n\nC. सही. सही भू-संपर्क रिसाव की धारा के लिए कम प्रतिरोध वाला रास्ता देता है, जिससे सुरक्षा उपकरण काम कर सकें और व्यक्ति से धारा गुजरने का जोखिम घटे।\n\nD. गलत. केवल एक मूठ का विद्युतरोधन दूसरे हिस्से के विद्युतयुक्त धातु आवरण से नहीं बचाता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s05",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "Identify role of water in acidic behaviour of hydrogen chloride",
+    "difficulty": "easy",
+    "text": "On a written laboratory report, dry hydrogen chloride gas did not change perfectly dry blue litmus, but changed moist blue litmus to red. What explains the difference?",
+    "options": [
+      "Water allows hydrogen chloride to form hydrated hydrogen ions.",
+      "Dry litmus contains no dye.",
+      "Hydrogen chloride becomes a different element in water.",
+      "Water changes hydrogen chloride into an alkali."
+    ],
+    "optionRationales": [
+      "Hydrogen chloride dissolves in water and forms H₃O⁺ ions. These are responsible for its acidic behaviour in the moist paper.",
+      "Dry blue litmus already contains the indicator dye; the absent factor is water for ion formation.",
+      "Dissolving and ion formation do not convert one chemical element into another.",
+      "The moist blue paper turns red, an acidic response rather than alkaline."
+    ],
+    "rationale": "A. Correct. Hydrogen chloride dissolves in water and forms H₃O⁺ ions. These are responsible for its acidic behaviour in the moist paper.\n\nB. Incorrect. Dry blue litmus already contains the indicator dye; the absent factor is water for ion formation.\n\nC. Incorrect. Dissolving and ion formation do not convert one chemical element into another.\n\nD. Incorrect. The moist blue paper turns red, an acidic response rather than alkaline.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=7, acidic behaviour in water. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक लिखित प्रयोग रिपोर्ट में शुष्क हाइड्रोजन क्लोराइड गैस ने पूरी तरह सूखे नीले लिटमस का रंग नहीं बदला, लेकिन नम नीला लिटमस लाल हो गया। इसका क्या कारण है?",
+        "options": [
+          "पानी हाइड्रोजन क्लोराइड को जलयोजित हाइड्रोजन आयन बनाने देता है।",
+          "सूखे लिटमस में कोई रंगद्रव्य नहीं होता।",
+          "हाइड्रोजन क्लोराइड पानी में नया तत्व बन जाता है।",
+          "पानी हाइड्रोजन क्लोराइड को क्षार में बदल देता है।"
+        ],
+        "optionRationales": [
+          "हाइड्रोजन क्लोराइड पानी में घुलकर H₃O⁺ आयन बनाता है। नम कागज में अम्लीय व्यवहार इन्हीं के कारण है।",
+          "सूखे नीले लिटमस में भी सूचक रंगद्रव्य है; आयन बनने के लिए पानी की कमी है।",
+          "घुलने और आयन बनने से एक रासायनिक तत्व दूसरे में नहीं बदलता।",
+          "नम नीला कागज लाल होता है, जो क्षारीय नहीं बल्कि अम्लीय प्रतिक्रिया है।"
+        ],
+        "rationale": "A. सही. हाइड्रोजन क्लोराइड पानी में घुलकर H₃O⁺ आयन बनाता है। नम कागज में अम्लीय व्यवहार इन्हीं के कारण है।\n\nB. गलत. सूखे नीले लिटमस में भी सूचक रंगद्रव्य है; आयन बनने के लिए पानी की कमी है।\n\nC. गलत. घुलने और आयन बनने से एक रासायनिक तत्व दूसरे में नहीं बदलता।\n\nD. गलत. नम नीला कागज लाल होता है, जो क्षारीय नहीं बल्कि अम्लीय प्रतिक्रिया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s06",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify cerebellum as coordinator of posture and balance",
+    "difficulty": "easy",
+    "text": "Which brain region is particularly important when a person adjusts posture and balance while walking on a narrow path?",
+    "options": [
+      "Medulla only.",
+      "Cerebellum.",
+      "Olfactory bulb.",
+      "Pituitary gland."
+    ],
+    "optionRationales": [
+      "The medulla supports vital involuntary functions such as breathing; balance coordination particularly involves the cerebellum.",
+      "The cerebellum coordinates voluntary movements and helps maintain posture and balance.",
+      "The olfactory bulb processes smell information, not primarily posture.",
+      "The pituitary mainly secretes hormones; it is not the principal centre for coordinating balance."
+    ],
+    "rationale": "A. Incorrect. The medulla supports vital involuntary functions such as breathing; balance coordination particularly involves the cerebellum.\n\nB. Correct. The cerebellum coordinates voluntary movements and helps maintain posture and balance.\n\nC. Incorrect. The olfactory bulb processes smell information, not primarily posture.\n\nD. Incorrect. The pituitary mainly secretes hormones; it is not the principal centre for coordinating balance.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=5, human brain and cerebellum. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "साँकरे रास्ते पर चलते समय व्यक्ति के शरीर की मुद्रा और संतुलन को समायोजित करने में मस्तिष्क का कौन-सा भाग विशेष रूप से महत्वपूर्ण है?",
+        "options": [
+          "केवल मेडुला।",
+          "अनुमस्तिष्क (सेरिबेलम)।",
+          "घ्राण कंद।",
+          "पीयूष ग्रंथि।"
+        ],
+        "optionRationales": [
+          "मेडुला श्वसन जैसी आवश्यक अनैच्छिक क्रियाओं में सहायता करती है; संतुलन का समन्वय विशेष रूप से अनुमस्तिष्क करता है।",
+          "अनुमस्तिष्क इच्छानुसार होने वाली गतियों का समन्वय करता है और मुद्रा व संतुलन बनाए रखने में मदद करता है।",
+          "घ्राण कंद गंध की जानकारी को संसाधित करता है, मुख्यतः मुद्रा को नहीं।",
+          "पीयूष ग्रंथि मुख्यतः हार्मोन स्रावित करती है; वह संतुलन के समन्वय का प्रमुख केंद्र नहीं।"
+        ],
+        "rationale": "A. गलत. मेडुला श्वसन जैसी आवश्यक अनैच्छिक क्रियाओं में सहायता करती है; संतुलन का समन्वय विशेष रूप से अनुमस्तिष्क करता है।\n\nB. सही. अनुमस्तिष्क इच्छानुसार होने वाली गतियों का समन्वय करता है और मुद्रा व संतुलन बनाए रखने में मदद करता है।\n\nC. गलत. घ्राण कंद गंध की जानकारी को संसाधित करता है, मुख्यतः मुद्रा को नहीं।\n\nD. गलत. पीयूष ग्रंथि मुख्यतः हार्मोन स्रावित करती है; वह संतुलन के समन्वय का प्रमुख केंद्र नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s07",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Identify rheostat in variable resistance circuit",
+    "difficulty": "easy",
+    "text": "In a school low-voltage circuit, which component can vary the resistance smoothly while keeping the source unchanged?",
+    "options": [
+      "Fixed resistor.",
+      "Voltmeter.",
+      "Ordinary two-position switch.",
+      "Rheostat."
+    ],
+    "optionRationales": [
+      "A fixed resistor has a set nominal resistance and is not meant for smooth adjustment.",
+      "A voltmeter measures potential difference rather than adjusting circuit resistance.",
+      "A switch opens or closes the circuit but does not provide smooth resistance adjustment.",
+      "Its movable contact changes the effective resistive wire length and hence the resistance."
+    ],
+    "rationale": "A. Incorrect. A fixed resistor has a set nominal resistance and is not meant for smooth adjustment.\n\nB. Incorrect. A voltmeter measures potential difference rather than adjusting circuit resistance.\n\nC. Incorrect. A switch opens or closes the circuit but does not provide smooth resistance adjustment.\n\nD. Correct. Its movable contact changes the effective resistive wire length and hence the resistance.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=6, §11.4 variable resistance. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "विद्यालय के कम वोल्टेज वाले परिपथ में स्रोत बदले बिना प्रतिरोध को धीरे-धीरे बदलने के लिए किस उपकरण का उपयोग किया जाता है?",
+        "options": [
+          "स्थिर प्रतिरोधक।",
+          "वोल्टमीटर।",
+          "साधारण चालू-बंद स्विच।",
+          "धारा नियंत्रक (रियोस्टैट)।"
+        ],
+        "optionRationales": [
+          "स्थिर प्रतिरोधक का नाममात्र प्रतिरोध तय होता है; उसे धीरे-धीरे बदलने के लिए नहीं बनाया जाता।",
+          "वोल्टमीटर विभवांतर मापता है, परिपथ का प्रतिरोध समायोजित नहीं करता।",
+          "स्विच परिपथ खोलता या बंद करता है, प्रतिरोध को धीरे-धीरे नहीं बदलता।",
+          "इसका चल संपर्क प्रतिरोधी तार की प्रभावी लंबाई बदलता है, जिससे प्रतिरोध बदलता है।"
+        ],
+        "rationale": "A. गलत. स्थिर प्रतिरोधक का नाममात्र प्रतिरोध तय होता है; उसे धीरे-धीरे बदलने के लिए नहीं बनाया जाता।\n\nB. गलत. वोल्टमीटर विभवांतर मापता है, परिपथ का प्रतिरोध समायोजित नहीं करता।\n\nC. गलत. स्विच परिपथ खोलता या बंद करता है, प्रतिरोध को धीरे-धीरे नहीं बदलता।\n\nD. सही. इसका चल संपर्क प्रतिरोधी तार की प्रभावी लंबाई बदलता है, जिससे प्रतिरोध बदलता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s08",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Recognise heat-releasing reactions as exothermic",
+    "difficulty": "easy",
+    "text": "A closed insulated vessel contains a reaction mixture whose temperature rises because the chemical reaction transfers energy to the mixture as heat. How is the reaction classified?",
+    "options": [
+      "A physical change only.",
+      "Thermally neutral.",
+      "Exothermic.",
+      "Endothermic."
+    ],
+    "optionRationales": [
+      "The stem explicitly states that a chemical reaction takes place.",
+      "This would mean no net heat release or absorption by the reaction, unlike the stated heat release.",
+      "A reaction that releases energy as heat is exothermic. The released heat raises the mixture temperature.",
+      "An endothermic reaction absorbs heat rather than releasing it."
+    ],
+    "rationale": "A. Incorrect. The stem explicitly states that a chemical reaction takes place.\n\nB. Incorrect. This would mean no net heat release or absorption by the reaction, unlike the stated heat release.\n\nC. Correct. A reaction that releases energy as heat is exothermic. The released heat raises the mixture temperature.\n\nD. Incorrect. An endothermic reaction absorbs heat rather than releasing it.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc101.pdf, Class X Chemical Reactions and Equations, exothermic reactions. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक बंद ऊष्मारोधी पात्र में अभिक्रिया मिश्रण का तापमान बढ़ता है क्योंकि रासायनिक अभिक्रिया मिश्रण को ऊष्मा देती है। इस अभिक्रिया का वर्गीकरण क्या है?",
+        "options": [
+          "केवल भौतिक परिवर्तन।",
+          "ऊष्मीय दृष्टि से उदासीन।",
+          "ऊष्माक्षेपी।",
+          "ऊष्माशोषी।"
+        ],
+        "optionRationales": [
+          "प्रश्न में स्पष्ट है कि रासायनिक अभिक्रिया हो रही है।",
+          "इसका अर्थ अभिक्रिया से शुद्ध ऊष्मा न निकलना या न अवशोषित होना होता, जबकि यहाँ ऊष्मा निकल रही है।",
+          "जो अभिक्रिया ऊष्मा के रूप में ऊर्जा देती है वह ऊष्माक्षेपी है। निकली ऊष्मा मिश्रण का तापमान बढ़ाती है।",
+          "ऊष्माशोषी अभिक्रिया ऊष्मा छोड़ने के बजाय उसे अवशोषित करती है।"
+        ],
+        "rationale": "A. गलत. प्रश्न में स्पष्ट है कि रासायनिक अभिक्रिया हो रही है।\n\nB. गलत. इसका अर्थ अभिक्रिया से शुद्ध ऊष्मा न निकलना या न अवशोषित होना होता, जबकि यहाँ ऊष्मा निकल रही है।\n\nC. सही. जो अभिक्रिया ऊष्मा के रूप में ऊर्जा देती है वह ऊष्माक्षेपी है। निकली ऊष्मा मिश्रण का तापमान बढ़ाती है।\n\nD. गलत. ऊष्माशोषी अभिक्रिया ऊष्मा छोड़ने के बजाय उसे अवशोषित करती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s09",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Recognise testes as sperm-producing male gonads",
+    "difficulty": "easy",
+    "text": "In the human male reproductive system, in which organ are sperm cells produced?",
+    "options": [
+      "Vas deferens.",
+      "Testes.",
+      "Prostate gland.",
+      "Urinary bladder."
+    ],
+    "optionRationales": [
+      "The vas deferens transports sperm from the reproductive tract; production occurs in the testes.",
+      "The testes contain sites of sperm formation and also secrete the sex hormone testosterone.",
+      "The prostate contributes fluid to semen but does not produce sperm cells.",
+      "The bladder stores urine, not sperm-producing cells."
+    ],
+    "rationale": "A. Incorrect. The vas deferens transports sperm from the reproductive tract; production occurs in the testes.\n\nB. Correct. The testes contain sites of sperm formation and also secrete the sex hormone testosterone.\n\nC. Incorrect. The prostate contributes fluid to semen but does not produce sperm cells.\n\nD. Incorrect. The bladder stores urine, not sperm-producing cells.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=11, §7.3.3(a) male reproductive system. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "मानव पुरुष जनन तंत्र में शुक्राणु किस अंग में बनते हैं?",
+        "options": [
+          "शुक्रवाहिनी।",
+          "वृषण।",
+          "प्रोस्टेट ग्रंथि।",
+          "मूत्राशय।"
+        ],
+        "optionRationales": [
+          "शुक्रवाहिनी जनन मार्ग से शुक्राणु ले जाती है; उनका निर्माण वृषण में होता है।",
+          "वृषण में शुक्राणु बनने की जगह होती है और वे लैंगिक हार्मोन टेस्टोस्टेरोन भी स्रावित करते हैं।",
+          "प्रोस्टेट वीर्य में द्रव मिलाती है, लेकिन शुक्राणु नहीं बनाती।",
+          "मूत्राशय मूत्र जमा करता है, शुक्राणु बनाने वाली कोशिकाएँ नहीं।"
+        ],
+        "rationale": "A. गलत. शुक्रवाहिनी जनन मार्ग से शुक्राणु ले जाती है; उनका निर्माण वृषण में होता है।\n\nB. सही. वृषण में शुक्राणु बनने की जगह होती है और वे लैंगिक हार्मोन टेस्टोस्टेरोन भी स्रावित करते हैं।\n\nC. गलत. प्रोस्टेट वीर्य में द्रव मिलाती है, लेकिन शुक्राणु नहीं बनाती।\n\nD. गलत. मूत्राशय मूत्र जमा करता है, शुक्राणु बनाने वाली कोशिकाएँ नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s10",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Distinguish spectrum dispersion by a glass prism",
+    "difficulty": "easy",
+    "text": "A white-light beam forms separated bands of colours after passing through a triangular glass prism. What is this phenomenon called?",
+    "options": [
+      "Diffusion.",
+      "Reflection alone.",
+      "Absorption alone.",
+      "Dispersion."
+    ],
+    "optionRationales": [
+      "Diffusion is spreading or mixing, not the specific splitting of light into colours.",
+      "Reflection returns light from a surface; the described colour separation is due to unequal refraction.",
+      "Absorption removes some light energy and is not itself the separation of white light by a prism.",
+      "The different wavelengths refract by different amounts, separating white light into its component colours."
+    ],
+    "rationale": "A. Incorrect. Diffusion is spreading or mixing, not the specific splitting of light into colours.\n\nB. Incorrect. Reflection returns light from a surface; the described colour separation is due to unequal refraction.\n\nC. Incorrect. Absorption removes some light energy and is not itself the separation of white light by a prism.\n\nD. Correct. The different wavelengths refract by different amounts, separating white light into its component colours.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc110.pdf, Human Eye and Colourful World, dispersion of white light by a glass prism. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "सफेद प्रकाश की किरण त्रिभुजाकार काँच के प्रिज्म से गुजरकर अलग-अलग रंगों की पट्टियाँ बनाती है। इस घटना को क्या कहते हैं?",
+        "options": [
+          "विसरण।",
+          "केवल परावर्तन।",
+          "केवल अवशोषण।",
+          "वर्ण-विक्षेपण।"
+        ],
+        "optionRationales": [
+          "विसरण फैलने या मिश्रण की प्रक्रिया है, प्रकाश के रंगों में बँटने की विशेष घटना नहीं।",
+          "परावर्तन सतह से प्रकाश लौटाता है; यहाँ रंग असमान अपवर्तन से अलग होते हैं।",
+          "अवशोषण कुछ प्रकाश ऊर्जा को ग्रहण करता है; यह प्रिज्म में रंगों को अलग करने वाली घटना नहीं है।",
+          "अलग तरंगदैर्घ्य अलग मात्रा में अपवर्तित होते हैं, जिससे सफेद प्रकाश के घटक रंग अलग हो जाते हैं।"
+        ],
+        "rationale": "A. गलत. विसरण फैलने या मिश्रण की प्रक्रिया है, प्रकाश के रंगों में बँटने की विशेष घटना नहीं।\n\nB. गलत. परावर्तन सतह से प्रकाश लौटाता है; यहाँ रंग असमान अपवर्तन से अलग होते हैं।\n\nC. गलत. अवशोषण कुछ प्रकाश ऊर्जा को ग्रहण करता है; यह प्रिज्म में रंगों को अलग करने वाली घटना नहीं है।\n\nD. सही. अलग तरंगदैर्घ्य अलग मात्रा में अपवर्तित होते हैं, जिससे सफेद प्रकाश के घटक रंग अलग हो जाते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s11",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Identify chlor-alkali process by products from brine",
+    "difficulty": "easy",
+    "text": "An industrial process uses aqueous sodium chloride as its starting solution and produces sodium hydroxide, chlorine and hydrogen. What is the usual name of this process?",
+    "options": [
+      "Crystallisation.",
+      "Chlor-alkali process.",
+      "Sublimation.",
+      "Neutralisation."
+    ],
+    "optionRationales": [
+      "Crystallisation separates a dissolved solid as crystals, rather than chemically producing these three substances.",
+      "It is the electrolysis of brine. Chlorine and the alkali sodium hydroxide are characteristic products, along with hydrogen.",
+      "Sublimation is a direct solid-to-gas phase change and does not describe electrolysis of brine.",
+      "Neutralisation typically uses an acid and base to form salt and water, not this product set."
+    ],
+    "rationale": "A. Incorrect. Crystallisation separates a dissolved solid as crystals, rather than chemically producing these three substances.\n\nB. Correct. It is the electrolysis of brine. Chlorine and the alkali sodium hydroxide are characteristic products, along with hydrogen.\n\nC. Incorrect. Sublimation is a direct solid-to-gas phase change and does not describe electrolysis of brine.\n\nD. Incorrect. Neutralisation typically uses an acid and base to form salt and water, not this product set.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=14, common salt chlor-alkali process. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक औद्योगिक प्रक्रिया में जलीय सोडियम क्लोराइड प्रारंभिक विलयन है और सोडियम हाइड्रॉक्साइड, क्लोरीन तथा हाइड्रोजन प्राप्त होते हैं। इस प्रक्रिया का सामान्य नाम क्या है?",
+        "options": [
+          "क्रिस्टलीकरण।",
+          "क्लोर-क्षार प्रक्रिया।",
+          "ऊर्ध्वपातन।",
+          "उदासीनीकरण।"
+        ],
+        "optionRationales": [
+          "क्रिस्टलीकरण घुले ठोस को क्रिस्टल के रूप में अलग करता है, इन तीन नए पदार्थों को रासायनिक रूप से नहीं बनाता।",
+          "यह लवण जल का विद्युत अपघटन है। क्लोरीन और क्षार सोडियम हाइड्रॉक्साइड इसके विशिष्ट उत्पाद हैं, साथ ही हाइड्रोजन बनती है।",
+          "ऊर्ध्वपातन ठोस से सीधे गैस में बदलने की अवस्था प्रक्रिया है; यह लवण जल के विद्युत अपघटन को नहीं दर्शाता।",
+          "उदासीनीकरण में सामान्यतः अम्ल और क्षार से लवण तथा पानी बनते हैं, ये उत्पाद नहीं।"
+        ],
+        "rationale": "A. गलत. क्रिस्टलीकरण घुले ठोस को क्रिस्टल के रूप में अलग करता है, इन तीन नए पदार्थों को रासायनिक रूप से नहीं बनाता।\n\nB. सही. यह लवण जल का विद्युत अपघटन है। क्लोरीन और क्षार सोडियम हाइड्रॉक्साइड इसके विशिष्ट उत्पाद हैं, साथ ही हाइड्रोजन बनती है।\n\nC. गलत. ऊर्ध्वपातन ठोस से सीधे गैस में बदलने की अवस्था प्रक्रिया है; यह लवण जल के विद्युत अपघटन को नहीं दर्शाता।\n\nD. गलत. उदासीनीकरण में सामान्यतः अम्ल और क्षार से लवण तथा पानी बनते हैं, ये उत्पाद नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s12",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Infer resistance from slope of a voltage versus current graph",
+    "difficulty": "medium",
+    "text": "Two ohmic resistors are kept at constant temperature. A graph with voltage on the vertical axis and current on the horizontal axis has a steeper straight line for Y than for X. Which statement is correct?",
+    "options": [
+      "Y has greater resistance.",
+      "Resistance cannot be compared unless both are made of the same material.",
+      "Y has lower resistance.",
+      "Both must have equal resistance because both graphs are straight."
+    ],
+    "optionRationales": [
+      "From V=IR, the slope V/I equals R. A steeper voltage-versus-current graph therefore means a larger resistance.",
+      "Measured voltage and current already determine R, regardless of the materials.",
+      "This would be true for a shallower V versus I slope. It reverses the relationship in the specified axes.",
+      "Straight lines mean constant resistance for each resistor, not equal numerical slopes."
+    ],
+    "rationale": "A. Correct. From V=IR, the slope V/I equals R. A steeper voltage-versus-current graph therefore means a larger resistance.\n\nB. Incorrect. Measured voltage and current already determine R, regardless of the materials.\n\nC. Incorrect. This would be true for a shallower V versus I slope. It reverses the relationship in the specified axes.\n\nD. Incorrect. Straight lines mean constant resistance for each resistor, not equal numerical slopes.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=6, §11.4 Fig. 11.3. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "दो ओमीय प्रतिरोधक स्थिर तापमान पर हैं। ऊर्ध्वाधर अक्ष पर वोल्टेज और क्षैतिज अक्ष पर धारा के ग्राफ में Y की सीधी रेखा X से अधिक ढलान वाली है। कौन-सा कथन सही है?",
+        "options": [
+          "Y का प्रतिरोध अधिक है।",
+          "समान पदार्थ से बने बिना प्रतिरोध की तुलना नहीं हो सकती।",
+          "Y का प्रतिरोध कम है।",
+          "दोनों का प्रतिरोध बराबर है क्योंकि दोनों रेखाएँ सीधी हैं।"
+        ],
+        "optionRationales": [
+          "V=IR से ढलान V/I प्रतिरोध R के बराबर है। इसलिए वोल्टेज-धारा ग्राफ की अधिक ढलान अधिक प्रतिरोध दर्शाती है।",
+          "मापे गए वोल्टेज और धारा से ही R पता चलता है, चाहे पदार्थ अलग हों।",
+          "कम ढलान होने पर यह सही होता। दिए गए अक्षों के लिए यह संबंध उलट देता है।",
+          "सीधी रेखा हर प्रतिरोधक का स्थिर प्रतिरोध दर्शाती है, दोनों की ढलान बराबर होना जरूरी नहीं।"
+        ],
+        "rationale": "A. सही. V=IR से ढलान V/I प्रतिरोध R के बराबर है। इसलिए वोल्टेज-धारा ग्राफ की अधिक ढलान अधिक प्रतिरोध दर्शाती है।\n\nB. गलत. मापे गए वोल्टेज और धारा से ही R पता चलता है, चाहे पदार्थ अलग हों।\n\nC. गलत. कम ढलान होने पर यह सही होता। दिए गए अक्षों के लिए यह संबंध उलट देता है।\n\nD. गलत. सीधी रेखा हर प्रतिरोधक का स्थिर प्रतिरोध दर्शाती है, दोनों की ढलान बराबर होना जरूरी नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s13",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Identify species reduced and oxidised by oxygen transfer in copper oxide reaction",
+    "difficulty": "medium",
+    "text": "Consider the equation CuO + H₂ → Cu + H₂O. Which statement correctly identifies what is reduced and what is oxidised in the oxygen-transfer definition?",
+    "options": [
+      "CuO is oxidised; H₂ is reduced.",
+      "Both are reduced.",
+      "CuO is reduced; H₂ is oxidised.",
+      "Neither changes because the equation is balanced."
+    ],
+    "optionRationales": [
+      "This reverses the oxygen-transfer roles: CuO loses oxygen and hydrogen gains it.",
+      "Hydrogen gains rather than loses oxygen, so both cannot be reduced.",
+      "CuO loses oxygen to become Cu, so it is reduced. Hydrogen gains oxygen to become water, so it is oxidised.",
+      "A balanced equation conserves atoms; it does not mean substances or oxidation states are unchanged."
+    ],
+    "rationale": "A. Incorrect. This reverses the oxygen-transfer roles: CuO loses oxygen and hydrogen gains it.\n\nB. Incorrect. Hydrogen gains rather than loses oxygen, so both cannot be reduced.\n\nC. Correct. CuO loses oxygen to become Cu, so it is reduced. Hydrogen gains oxygen to become water, so it is oxidised.\n\nD. Incorrect. A balanced equation conserves atoms; it does not mean substances or oxidation states are unchanged.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://ncert.nic.in/division/dek/pdf/Manual_Secondary_Science_Kit-9%2610_EN.pdf#page=134, copper oxide reduction. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "समीकरण CuO + H₂ → Cu + H₂O पर विचार करें। ऑक्सीजन के स्थानांतरण के आधार पर कौन-सा कथन सही बताता है कि किसका अपचयन और किसका ऑक्सीकरण हुआ?",
+        "options": [
+          "CuO का ऑक्सीकरण और H₂ का अपचयन होता है।",
+          "दोनों का अपचयन होता है।",
+          "CuO का अपचयन और H₂ का ऑक्सीकरण होता है।",
+          "समीकरण संतुलित है, इसलिए किसी में परिवर्तन नहीं हुआ।"
+        ],
+        "optionRationales": [
+          "यह ऑक्सीजन स्थानांतरण की भूमिकाएँ उलटता है; CuO ऑक्सीजन खोता है और हाइड्रोजन पाता है।",
+          "हाइड्रोजन ऑक्सीजन खोने के बजाय ग्रहण करता है, इसलिए दोनों का अपचयन नहीं हो सकता।",
+          "CuO ऑक्सीजन खोकर Cu बनता है, इसलिए उसका अपचयन होता है। हाइड्रोजन ऑक्सीजन ग्रहण करके पानी बनाता है, इसलिए उसका ऑक्सीकरण होता है।",
+          "संतुलित समीकरण परमाणुओं की संख्या बनाए रखता है, इसका मतलब पदार्थ या ऑक्सीकरण अवस्थाएँ नहीं बदलतीं ऐसा नहीं है।"
+        ],
+        "rationale": "A. गलत. यह ऑक्सीजन स्थानांतरण की भूमिकाएँ उलटता है; CuO ऑक्सीजन खोता है और हाइड्रोजन पाता है।\n\nB. गलत. हाइड्रोजन ऑक्सीजन खोने के बजाय ग्रहण करता है, इसलिए दोनों का अपचयन नहीं हो सकता।\n\nC. सही. CuO ऑक्सीजन खोकर Cu बनता है, इसलिए उसका अपचयन होता है। हाइड्रोजन ऑक्सीजन ग्रहण करके पानी बनाता है, इसलिए उसका ऑक्सीकरण होता है।\n\nD. गलत. संतुलित समीकरण परमाणुओं की संख्या बनाए रखता है, इसका मतलब पदार्थ या ऑक्सीकरण अवस्थाएँ नहीं बदलतीं ऐसा नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s14",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Explain how renal tubules recover glucose from filtrate",
+    "difficulty": "medium",
+    "text": "In a healthy person, glucose enters the initial kidney filtrate but normally very little reaches the final urine. What process mainly accounts for this?",
+    "options": [
+      "The urinary bladder converts glucose into amino acids.",
+      "Ureters filter glucose back into the kidneys.",
+      "Glucose is not filtered in the first place.",
+      "Selective reabsorption from kidney tubules into the blood."
+    ],
+    "optionRationales": [
+      "The bladder mainly stores urine and is not the site of the stated selective recovery.",
+      "Ureters carry urine to the bladder; selective reabsorption takes place within kidney tubules.",
+      "The small molecule enters the initial filtrate; its later recovery explains the difference.",
+      "Tubular cells take useful dissolved substances such as glucose back into the bloodstream. Thus filtration need not mean loss in final urine."
+    ],
+    "rationale": "A. Incorrect. The bladder mainly stores urine and is not the site of the stated selective recovery.\n\nB. Incorrect. Ureters carry urine to the bladder; selective reabsorption takes place within kidney tubules.\n\nC. Incorrect. The small molecule enters the initial filtrate; its later recovery explains the difference.\n\nD. Correct. Tubular cells take useful dissolved substances such as glucose back into the bloodstream. Thus filtration need not mean loss in final urine.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=19, excretion and selective reabsorption. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक स्वस्थ व्यक्ति में ग्लूकोज़ गुर्दे के प्रारंभिक निस्यंद में आता है, लेकिन सामान्यतः अंतिम मूत्र में बहुत कम पहुँचता है। इसका मुख्य कारण कौन-सी प्रक्रिया है?",
+        "options": [
+          "मूत्राशय ग्लूकोज़ को अमीनो अम्ल में बदलता है।",
+          "मूत्रवाहिनियाँ ग्लूकोज़ को छानकर वापस गुर्दों में भेजती हैं।",
+          "ग्लूकोज़ का शुरू में निस्यंदन ही नहीं होता।",
+          "गुर्दे की नलिकाओं से रक्त में चयनात्मक पुनरवशोषण।"
+        ],
+        "optionRationales": [
+          "मूत्राशय मुख्यतः मूत्र संग्रह करता है; यह दिए गए चयनात्मक पुनरवशोषण का स्थान नहीं।",
+          "मूत्रवाहिनियाँ मूत्र को मूत्राशय में ले जाती हैं; चयनात्मक पुनरवशोषण गुर्दे की नलिकाओं में होता है।",
+          "छोटा ग्लूकोज़ अणु प्रारंभिक निस्यंद में आता है; बाद में वापस लेना अंतर समझाता है।",
+          "नलिकाओं की कोशिकाएँ ग्लूकोज़ जैसे उपयोगी घुले पदार्थों को वापस रक्त में पहुँचाती हैं। इसलिए प्रारंभिक निस्यंदन का मतलब अंतिम मूत्र में हानि नहीं है।"
+        ],
+        "rationale": "A. गलत. मूत्राशय मुख्यतः मूत्र संग्रह करता है; यह दिए गए चयनात्मक पुनरवशोषण का स्थान नहीं।\n\nB. गलत. मूत्रवाहिनियाँ मूत्र को मूत्राशय में ले जाती हैं; चयनात्मक पुनरवशोषण गुर्दे की नलिकाओं में होता है।\n\nC. गलत. छोटा ग्लूकोज़ अणु प्रारंभिक निस्यंद में आता है; बाद में वापस लेना अंतर समझाता है।\n\nD. सही. नलिकाओं की कोशिकाएँ ग्लूकोज़ जैसे उपयोगी घुले पदार्थों को वापस रक्त में पहुँचाती हैं। इसलिए प्रारंभिक निस्यंदन का मतलब अंतिम मूत्र में हानि नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s15",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Predict reversal of magnetic field direction around straight wire when current reverses",
+    "difficulty": "medium",
+    "text": "At a fixed point near a long straight wire, the wire's magnetic field points north when a steady current flows. The current is reversed while its magnitude stays the same. Ignore other magnetic fields. What happens at that point?",
+    "options": [
+      "The field points south with the same magnitude.",
+      "The field rotates by 90° toward east.",
+      "It stays north but doubles.",
+      "The field becomes zero."
+    ],
+    "optionRationales": [
+      "The right-hand thumb rule reverses the field direction when current reverses. Equal current magnitude and distance leave the field magnitude unchanged.",
+      "The right-hand rule predicts an opposite direction, a 180° reversal rather than a quarter turn.",
+      "Reversing current changes direction, not its stated magnitude; the field does not double.",
+      "The current still flows with unchanged magnitude, so its field remains nonzero."
+    ],
+    "rationale": "A. Correct. The right-hand thumb rule reverses the field direction when current reverses. Equal current magnitude and distance leave the field magnitude unchanged.\n\nB. Incorrect. The right-hand rule predicts an opposite direction, a 180° reversal rather than a quarter turn.\n\nC. Incorrect. Reversing current changes direction, not its stated magnitude; the field does not double.\n\nD. Incorrect. The current still flows with unchanged magnitude, so its field remains nonzero.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jhsc112.pdf#page=4, §12.2 reversal of current. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक लंबे सीधे तार के पास किसी निश्चित बिंदु पर स्थिर धारा से बना चुंबकीय क्षेत्र उत्तर की ओर है। धारा का परिमाण समान रखते हुए दिशा उलट दी जाती है। अन्य चुंबकीय क्षेत्रों को नगण्य मानें। उस बिंदु पर क्या होगा?",
+        "options": [
+          "क्षेत्र समान परिमाण के साथ दक्षिण की ओर हो जाता है।",
+          "क्षेत्र 90° घूमकर पूर्व की ओर हो जाता है।",
+          "वह उत्तर में रहता है, पर दोगुना हो जाता है।",
+          "क्षेत्र शून्य हो जाता है।"
+        ],
+        "optionRationales": [
+          "दक्षिण-हस्त अंगुष्ठ नियम के अनुसार धारा उलटने से क्षेत्र की दिशा उलटती है। समान धारा परिमाण और दूरी से क्षेत्र का परिमाण नहीं बदलता।",
+          "दक्षिण-हस्त नियम विपरीत दिशा बताता है, यानी 180° उलटना, 90° घूमना नहीं।",
+          "धारा उलटने से दिशा बदलती है, दिया गया परिमाण नहीं; क्षेत्र दोगुना नहीं होता।",
+          "धारा पहले के समान परिमाण से बहती रहती है, इसलिए उसका क्षेत्र शून्य नहीं होता।"
+        ],
+        "rationale": "A. सही. दक्षिण-हस्त अंगुष्ठ नियम के अनुसार धारा उलटने से क्षेत्र की दिशा उलटती है। समान धारा परिमाण और दूरी से क्षेत्र का परिमाण नहीं बदलता।\n\nB. गलत. दक्षिण-हस्त नियम विपरीत दिशा बताता है, यानी 180° उलटना, 90° घूमना नहीं।\n\nC. गलत. धारा उलटने से दिशा बदलती है, दिया गया परिमाण नहीं; क्षेत्र दोगुना नहीं होता।\n\nD. गलत. धारा पहले के समान परिमाण से बहती रहती है, इसलिए उसका क्षेत्र शून्य नहीं होता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s16",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-carbon",
+    "objective": "Distinguish saturated and unsaturated hydrocarbon from carbon-carbon bonds",
+    "difficulty": "medium",
+    "text": "Compound P has two carbon atoms joined by a single carbon–carbon bond and only single bonds to hydrogen. Compound Q has two carbon atoms joined by a double bond and single bonds to hydrogen. What is correct?",
+    "options": [
+      "P is unsaturated and Q is saturated.",
+      "P is saturated and Q is unsaturated.",
+      "Both are saturated because each contains only carbon and hydrogen.",
+      "Both are unsaturated because each has more than one carbon atom."
+    ],
+    "optionRationales": [
+      "This is the opposite classification according to the stated bond types.",
+      "Saturated hydrocarbons have only single carbon–carbon bonds. A carbon–carbon double bond makes Q unsaturated.",
+      "Both are hydrocarbons, but that alone does not determine saturation; Q has a double bond.",
+      "The number of carbon atoms does not determine saturation. Single versus multiple carbon bonds does."
+    ],
+    "rationale": "A. Incorrect. This is the opposite classification according to the stated bond types.\n\nB. Correct. Saturated hydrocarbons have only single carbon–carbon bonds. A carbon–carbon double bond makes Q unsaturated.\n\nC. Incorrect. Both are hydrocarbons, but that alone does not determine saturation; Q has a double bond.\n\nD. Incorrect. The number of carbon atoms does not determine saturation. Single versus multiple carbon bonds does.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc104.pdf, Class X Carbon and its Compounds, saturated and unsaturated compounds. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "यौगिक P में दो कार्बन परमाणु एकल कार्बन-कार्बन बंध से जुड़े हैं और हाइड्रोजन से केवल एकल बंध हैं। यौगिक Q में दो कार्बन द्विबंध से जुड़े हैं और हाइड्रोजन से एकल बंध हैं। क्या सही है?",
+        "options": [
+          "P असंतृप्त है और Q संतृप्त है।",
+          "P संतृप्त है और Q असंतृप्त है।",
+          "दोनों संतृप्त हैं क्योंकि दोनों में केवल कार्बन और हाइड्रोजन हैं।",
+          "दोनों असंतृप्त हैं क्योंकि दोनों में एक से अधिक कार्बन हैं।"
+        ],
+        "optionRationales": [
+          "दिए गए बंधों के प्रकार के आधार पर यह वर्गीकरण उलटा है।",
+          "संतृप्त हाइड्रोकार्बन में केवल एकल कार्बन-कार्बन बंध होते हैं। कार्बन-कार्बन द्विबंध Q को असंतृप्त बनाता है।",
+          "दोनों हाइड्रोकार्बन हैं, लेकिन इससे संतृप्ति तय नहीं होती; Q में द्विबंध है।",
+          "कार्बन परमाणुओं की संख्या संतृप्ति तय नहीं करती। एकल या बहु कार्बन बंध इसे तय करते हैं।"
+        ],
+        "rationale": "A. गलत. दिए गए बंधों के प्रकार के आधार पर यह वर्गीकरण उलटा है।\n\nB. सही. संतृप्त हाइड्रोकार्बन में केवल एकल कार्बन-कार्बन बंध होते हैं। कार्बन-कार्बन द्विबंध Q को असंतृप्त बनाता है।\n\nC. गलत. दोनों हाइड्रोकार्बन हैं, लेकिन इससे संतृप्ति तय नहीं होती; Q में द्विबंध है।\n\nD. गलत. कार्बन परमाणुओं की संख्या संतृप्ति तय नहीं करती। एकल या बहु कार्बन बंध इसे तय करते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s17",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Distinguish rapid touch-sensitive leaf folding from growth response",
+    "difficulty": "medium",
+    "text": "Leaves of a touch-sensitive plant fold rapidly when touched and later reopen. How does this particular movement differ from growth towards light?",
+    "options": [
+      "It is caused by muscle tissue identical to animal skeletal muscle.",
+      "It is caused only by heat from the touching finger.",
+      "It mainly results from reversible changes in cell water content, not permanent growth.",
+      "It requires one side of each leaf to grow permanently longer."
+    ],
+    "optionRationales": [
+      "This plant lacks such animal muscle tissue. Changes in plant cell water pressure produce the movement.",
+      "The response is to mechanical stimulation; touching with other suitable objects can also trigger it.",
+      "Rapid bending at specialised leaf joints results from changed turgor pressure. Reopening shows that permanent unequal growth is not required.",
+      "Unequal growth can cause tropisms over time; it does not explain rapid reversible folding."
+    ],
+    "rationale": "A. Incorrect. This plant lacks such animal muscle tissue. Changes in plant cell water pressure produce the movement.\n\nB. Incorrect. The response is to mechanical stimulation; touching with other suitable objects can also trigger it.\n\nC. Correct. Rapid bending at specialised leaf joints results from changed turgor pressure. Reopening shows that permanent unequal growth is not required.\n\nD. Incorrect. Unequal growth can cause tropisms over time; it does not explain rapid reversible folding.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc106.pdf, Class X Control and Coordination, immediate response to stimulus. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "छुईमुई के पत्ते छूने पर तेजी से मुड़ते हैं और बाद में फिर खुल जाते हैं। यह गति प्रकाश की ओर वृद्धि से कैसे अलग है?",
+        "options": [
+          "यह पशुओं जैसी कंकालीय पेशियों से होती है।",
+          "यह केवल छूने वाली उंगली की गर्मी से होती है।",
+          "यह मुख्यतः कोशिका की जल मात्रा में उलट सकने वाले परिवर्तन से होती है, स्थायी वृद्धि से नहीं।",
+          "हर पत्ती के एक ओर स्थायी रूप से अधिक वृद्धि आवश्यक है।"
+        ],
+        "optionRationales": [
+          "इस पौधे में पशुओं जैसी पेशियाँ नहीं होतीं। पौध कोशिकाओं के जल दाब में बदलाव गति उत्पन्न करता है।",
+          "प्रतिक्रिया यांत्रिक उत्तेजना से होती है; अन्य उचित वस्तुओं के स्पर्श से भी हो सकती है।",
+          "पत्ती के विशेष जोड़ों में स्फीति दाब बदलने से तेज गति होती है। फिर खुलना दिखाता है कि स्थायी असमान वृद्धि जरूरी नहीं।",
+          "असमान वृद्धि समय के साथ अनुवर्तन उत्पन्न कर सकती है, तेज और उलट सकने वाली गति नहीं समझाती।"
+        ],
+        "rationale": "A. गलत. इस पौधे में पशुओं जैसी पेशियाँ नहीं होतीं। पौध कोशिकाओं के जल दाब में बदलाव गति उत्पन्न करता है।\n\nB. गलत. प्रतिक्रिया यांत्रिक उत्तेजना से होती है; अन्य उचित वस्तुओं के स्पर्श से भी हो सकती है।\n\nC. सही. पत्ती के विशेष जोड़ों में स्फीति दाब बदलने से तेज गति होती है। फिर खुलना दिखाता है कि स्थायी असमान वृद्धि जरूरी नहीं।\n\nD. गलत. असमान वृद्धि समय के साथ अनुवर्तन उत्पन्न कर सकती है, तेज और उलट सकने वाली गति नहीं समझाती।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s18",
+    "chapterId": "ga-science",
+    "topicId": "physics-motion",
+    "objective": "Calculate signed acceleration from a velocity-time graph segment",
+    "difficulty": "medium",
+    "text": "On a straight-line velocity–time graph, a trolley's velocity changes uniformly from +14 m/s at 2 s to +5 m/s at 5 s. What is its acceleration during that segment?",
+    "options": [
+      "−9 m/s²",
+      "+3 m/s²",
+      "−1.8 m/s²",
+      "−3 m/s²"
+    ],
+    "optionRationales": [
+      "−9 m/s is the total change in velocity. Dividing by the 3-second interval is essential to obtain acceleration.",
+      "The magnitude is 3 but the velocity decreases, so acceleration is negative rather than positive.",
+      "This divides the −9 m/s change by 5 seconds; the actual interval is only 3 seconds.",
+      "Acceleration = change in velocity ÷ elapsed time = (5−14)/(5−2) = −9/3 = −3 m/s². The sign means velocity is decreasing along the positive direction."
+    ],
+    "rationale": "A. Incorrect. −9 m/s is the total change in velocity. Dividing by the 3-second interval is essential to obtain acceleration.\n\nB. Incorrect. The magnitude is 3 but the velocity decreases, so acceleration is negative rather than positive.\n\nC. Incorrect. This divides the −9 m/s change by 5 seconds; the actual interval is only 3 seconds.\n\nD. Correct. Acceleration = change in velocity ÷ elapsed time = (5−14)/(5−2) = −9/3 = −3 m/s². The sign means velocity is decreasing along the positive direction.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/iesc104.pdf#page=9, Grade 9 Exploration §4.2. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "सीधी रेखा में गति के वेग-समय ग्राफ में ट्रॉली का वेग 2 सेकंड पर +14 m/s से 5 सेकंड पर +5 m/s तक समान रूप से बदलता है। उस खंड में त्वरण क्या है?",
+        "options": [
+          "−9 m/s²",
+          "+3 m/s²",
+          "−1.8 m/s²",
+          "−3 m/s²"
+        ],
+        "optionRationales": [
+          "−9 m/s कुल वेग परिवर्तन है। त्वरण के लिए इसे 3 सेकंड के अंतराल से बाँटना जरूरी है।",
+          "परिमाण 3 है लेकिन वेग घटता है, इसलिए त्वरण धनात्मक नहीं, ऋणात्मक है।",
+          "इसमें −9 m/s का परिवर्तन 5 सेकंड से बाँटा गया है; वास्तविक अंतराल केवल 3 सेकंड है।",
+          "त्वरण = वेग में परिवर्तन ÷ बीता समय = (5−14)/(5−2) = −9/3 = −3 m/s²। ऋणात्मक चिह्न बताता है कि धनात्मक दिशा में वेग घट रहा है।"
+        ],
+        "rationale": "A. गलत. −9 m/s कुल वेग परिवर्तन है। त्वरण के लिए इसे 3 सेकंड के अंतराल से बाँटना जरूरी है।\n\nB. गलत. परिमाण 3 है लेकिन वेग घटता है, इसलिए त्वरण धनात्मक नहीं, ऋणात्मक है।\n\nC. गलत. इसमें −9 m/s का परिवर्तन 5 सेकंड से बाँटा गया है; वास्तविक अंतराल केवल 3 सेकंड है।\n\nD. सही. त्वरण = वेग में परिवर्तन ÷ बीता समय = (5−14)/(5−2) = −9/3 = −3 m/s²। ऋणात्मक चिह्न बताता है कि धनात्मक दिशा में वेग घट रहा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s19",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-common-salts",
+    "objective": "Explain hard setting of plaster of Paris by hydration to gypsum",
+    "difficulty": "medium",
+    "text": "A sculptor mixes plaster of Paris powder with water. The mixture gradually sets into a hard solid. Which chemical explanation fits?",
+    "options": [
+      "Gypsum loses all its water to form calcium metal.",
+      "Calcium carbonate decomposes to calcium oxide.",
+      "Calcium sulphate hemihydrate takes up water and forms gypsum.",
+      "The powder changes entirely into sodium sulphate."
+    ],
+    "optionRationales": [
+      "Adding water hydrates plaster; it neither removes all water nor produces elemental calcium.",
+      "That is a different high-temperature process involving a carbonate, not plaster setting.",
+      "The change is CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O. Formation of hydrated gypsum crystals hardens the mass.",
+      "There is no sodium source and gypsum retains calcium sulphate."
+    ],
+    "rationale": "A. Incorrect. Adding water hydrates plaster; it neither removes all water nor produces elemental calcium.\n\nB. Incorrect. That is a different high-temperature process involving a carbonate, not plaster setting.\n\nC. Correct. The change is CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O. Formation of hydrated gypsum crystals hardens the mass.\n\nD. Incorrect. There is no sodium source and gypsum retains calcium sulphate.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=17, plaster of Paris reaction. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक मूर्तिकार प्लास्टर ऑफ पेरिस के चूर्ण में पानी मिलाता है। मिश्रण धीरे-धीरे कठोर ठोस बन जाता है। इसका सही रासायनिक कारण क्या है?",
+        "options": [
+          "जिप्सम सारा पानी खोकर कैल्शियम धातु बनाता है।",
+          "कैल्शियम कार्बोनेट विघटित होकर कैल्शियम ऑक्साइड बनता है।",
+          "कैल्शियम सल्फेट अर्धजलयोजित पदार्थ पानी ग्रहण कर जिप्सम बनाता है।",
+          "चूर्ण पूरी तरह सोडियम सल्फेट में बदल जाता है।"
+        ],
+        "optionRationales": [
+          "पानी मिलाने पर प्लास्टर जलयोजित होता है; न सारा पानी निकलता है, न कैल्शियम धातु बनती है।",
+          "यह कार्बोनेट की अलग उच्च तापमान वाली प्रक्रिया है, प्लास्टर जमना नहीं।",
+          "परिवर्तन CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O है। जलयोजित जिप्सम क्रिस्टल बनने से ठोस कठोर होता है।",
+          "सोडियम का कोई स्रोत नहीं है और जिप्सम कैल्शियम सल्फेट ही रहता है।"
+        ],
+        "rationale": "A. गलत. पानी मिलाने पर प्लास्टर जलयोजित होता है; न सारा पानी निकलता है, न कैल्शियम धातु बनती है।\n\nB. गलत. यह कार्बोनेट की अलग उच्च तापमान वाली प्रक्रिया है, प्लास्टर जमना नहीं।\n\nC. सही. परिवर्तन CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O है। जलयोजित जिप्सम क्रिस्टल बनने से ठोस कठोर होता है।\n\nD. गलत. सोडियम का कोई स्रोत नहीं है और जिप्सम कैल्शियम सल्फेट ही रहता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s20",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Differentiate single from double circulatory passage in fish versus humans",
+    "difficulty": "medium",
+    "text": "Following one full circuit through the oxygen-exchange organ and body tissues, how often does the blood pass through the heart in a typical fish compared with a healthy human?",
+    "options": [
+      "Fish: once; human: twice.",
+      "Both once.",
+      "Both twice.",
+      "Fish: twice; human: once."
+    ],
+    "optionRationales": [
+      "Fish blood goes heart → gills → body → heart. Humans have pulmonary and systemic circuits linked through the heart, so it passes through the heart twice per full circuit.",
+      "Humans return oxygenated blood from lungs to the heart before it is pumped to the body, creating the second passage.",
+      "Fish blood generally goes from gills directly to the body tissues before returning to the heart.",
+      "This reverses single circulation in typical fish and double circulation in humans."
+    ],
+    "rationale": "A. Correct. Fish blood goes heart → gills → body → heart. Humans have pulmonary and systemic circuits linked through the heart, so it passes through the heart twice per full circuit.\n\nB. Incorrect. Humans return oxygenated blood from lungs to the heart before it is pumped to the body, creating the second passage.\n\nC. Incorrect. Fish blood generally goes from gills directly to the body tissues before returning to the heart.\n\nD. Incorrect. This reverses single circulation in typical fish and double circulation in humans.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=14, double circulation. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "ऑक्सीजन आदान-प्रदान करने वाले अंग और शरीर के ऊतकों से एक पूरा परिसंचरण करने में रक्त सामान्य मछली और स्वस्थ मनुष्य के हृदय से कितनी बार गुजरता है?",
+        "options": [
+          "मछली: एक बार; मनुष्य: दो बार।",
+          "दोनों एक बार।",
+          "दोनों दो बार।",
+          "मछली: दो बार; मनुष्य: एक बार।"
+        ],
+        "optionRationales": [
+          "मछली में रक्त हृदय → गलफड़े → शरीर → हृदय जाता है। मनुष्य में फुफ्फुसीय और दैहिक परिसंचरण हृदय से जुड़े हैं, इसलिए पूर्ण चक्र में दो बार हृदय से गुजरता है।",
+          "मनुष्य में ऑक्सीजनयुक्त रक्त फेफड़ों से पहले हृदय में लौटता है, फिर शरीर में जाता है; यह दूसरा मार्ग बनाता है।",
+          "मछली में रक्त सामान्यतः गलफड़ों से सीधे शरीर के ऊतकों में जाता है, फिर हृदय में लौटता है।",
+          "यह सामान्य मछली के एकल और मनुष्य के दोहरे परिसंचरण को उलट देता है।"
+        ],
+        "rationale": "A. सही. मछली में रक्त हृदय → गलफड़े → शरीर → हृदय जाता है। मनुष्य में फुफ्फुसीय और दैहिक परिसंचरण हृदय से जुड़े हैं, इसलिए पूर्ण चक्र में दो बार हृदय से गुजरता है।\n\nB. गलत. मनुष्य में ऑक्सीजनयुक्त रक्त फेफड़ों से पहले हृदय में लौटता है, फिर शरीर में जाता है; यह दूसरा मार्ग बनाता है।\n\nC. गलत. मछली में रक्त सामान्यतः गलफड़ों से सीधे शरीर के ऊतकों में जाता है, फिर हृदय में लौटता है।\n\nD. गलत. यह सामान्य मछली के एकल और मनुष्य के दोहरे परिसंचरण को उलट देता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s21",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Distinguish sound pitch and loudness for same-frequency signals",
+    "difficulty": "medium",
+    "text": "Two tuning sources produce sounds of the same frequency in the same room. At a listener, sound X has a larger pressure-wave amplitude than Y. All else is equal. What generally differs?",
+    "options": [
+      "X has a longer period.",
+      "X sounds louder, with the same pitch.",
+      "X has a higher pitch but the same loudness.",
+      "X travels faster through the same air."
+    ],
+    "optionRationales": [
+      "Period is the reciprocal of frequency; equal frequencies have equal periods.",
+      "Greater amplitude gives a greater sound intensity under the stated conditions. Equal frequency means equal pitch.",
+      "Pitch depends mainly on frequency, which is equal, not on the larger amplitude.",
+      "For ordinary small-amplitude sound, speed is set mainly by the medium and temperature, not this difference in amplitude."
+    ],
+    "rationale": "A. Incorrect. Period is the reciprocal of frequency; equal frequencies have equal periods.\n\nB. Correct. Greater amplitude gives a greater sound intensity under the stated conditions. Equal frequency means equal pitch.\n\nC. Incorrect. Pitch depends mainly on frequency, which is equal, not on the larger amplitude.\n\nD. Incorrect. For ordinary small-amplitude sound, speed is set mainly by the medium and temperature, not this difference in amplitude.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=21, Grade 9 Exploration sound amplitude, intensity and frequency. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक ही कमरे में दो ध्वनि स्रोत समान आवृत्ति की ध्वनि उत्पन्न करते हैं। श्रोता के पास X का दाब-तरंग आयाम Y से बड़ा है। अन्य सभी स्थितियाँ समान हैं। सामान्यतः क्या अलग होगा?",
+        "options": [
+          "X का आवर्तकाल अधिक है।",
+          "X अधिक प्रबल सुनाई देती है, तारत्व समान है।",
+          "X का तारत्व अधिक है, प्रबलता समान है।",
+          "X उसी हवा में अधिक तेजी से चलती है।"
+        ],
+        "optionRationales": [
+          "आवर्तकाल आवृत्ति का व्युत्क्रम है; समान आवृत्ति होने पर आवर्तकाल समान है।",
+          "दी गई स्थितियों में बड़ा आयाम अधिक ध्वनि तीव्रता देता है। समान आवृत्ति का अर्थ समान तारत्व है।",
+          "तारत्व मुख्यतः आवृत्ति पर निर्भर करता है, जो समान है; बड़े आयाम पर नहीं।",
+          "सामान्य छोटे आयाम की ध्वनि में चाल मुख्यतः माध्यम और तापमान से तय होती है, आयाम के इस अंतर से नहीं।"
+        ],
+        "rationale": "A. गलत. आवर्तकाल आवृत्ति का व्युत्क्रम है; समान आवृत्ति होने पर आवर्तकाल समान है।\n\nB. सही. दी गई स्थितियों में बड़ा आयाम अधिक ध्वनि तीव्रता देता है। समान आवृत्ति का अर्थ समान तारत्व है।\n\nC. गलत. तारत्व मुख्यतः आवृत्ति पर निर्भर करता है, जो समान है; बड़े आयाम पर नहीं।\n\nD. गलत. सामान्य छोटे आयाम की ध्वनि में चाल मुख्यतः माध्यम और तापमान से तय होती है, आयाम के इस अंतर से नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s22",
+    "chapterId": "ga-science",
+    "topicId": "ecology",
+    "objective": "Classify biodegradable waste by microbial breakdown rather than immediate appearance",
+    "difficulty": "medium",
+    "text": "A school compost bin receives dry leaves and small fragments of ordinary polyethylene film. Under normal composting conditions, which statement best describes their difference?",
+    "options": [
+      "Microorganisms readily break down the leaves; ordinary polyethylene generally persists much longer.",
+      "Both must decompose equally fast because both are small pieces.",
+      "Polyethylene decomposes faster because it is manufactured.",
+      "Leaves cannot decompose without bright sunlight."
+    ],
+    "optionRationales": [
+      "Leaves contain biodegradable biological material. Ordinary polyethylene is resistant to normal biological breakdown, even when cut into small pieces.",
+      "Size can affect exposure area but the chemical nature of the material controls whether microbes can readily break it down.",
+      "Being manufactured does not imply biodegradability; ordinary polyethylene usually persists.",
+      "Microbial decomposition can occur without bright sunlight when suitable moisture, oxygen and other conditions exist."
+    ],
+    "rationale": "A. Correct. Leaves contain biodegradable biological material. Ordinary polyethylene is resistant to normal biological breakdown, even when cut into small pieces.\n\nB. Incorrect. Size can affect exposure area but the chemical nature of the material controls whether microbes can readily break it down.\n\nC. Incorrect. Being manufactured does not imply biodegradability; ordinary polyethylene usually persists.\n\nD. Incorrect. Microbial decomposition can occur without bright sunlight when suitable moisture, oxygen and other conditions exist.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc113.pdf, Class X Our Environment, biodegradable/non-biodegradable waste. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "विद्यालय के कम्पोस्ट पात्र में सूखे पत्ते और साधारण पॉलीएथिलीन फिल्म के छोटे टुकड़े डाले गए हैं। सामान्य कम्पोस्ट बनने की स्थितियों में इनके अंतर को कौन-सा कथन ठीक बताता है?",
+        "options": [
+          "सूक्ष्मजीव पत्तों का आसानी से अपघटन करते हैं; साधारण पॉलीएथिलीन सामान्यतः बहुत लंबे समय तक रहता है।",
+          "दोनों समान तेजी से अपघटित होंगे क्योंकि दोनों छोटे टुकड़े हैं।",
+          "पॉलीएथिलीन अधिक तेजी से अपघटित होता है क्योंकि यह निर्मित पदार्थ है।",
+          "तेज धूप के बिना पत्तों का अपघटन नहीं हो सकता।"
+        ],
+        "optionRationales": [
+          "पत्तों में जैव अपघटनीय प्राकृतिक पदार्थ होते हैं। साधारण पॉलीएथिलीन छोटे टुकड़ों में होने पर भी सामान्य जैव अपघटन का प्रतिरोध करता है।",
+          "आकार संपर्क क्षेत्र बदल सकता है, लेकिन पदार्थ का रासायनिक स्वरूप तय करता है कि सूक्ष्मजीव उसे आसानी से तोड़ सकते हैं या नहीं।",
+          "निर्मित होना जैव अपघटनीयता का संकेत नहीं है; साधारण पॉलीएथिलीन आम तौर पर टिकता है।",
+          "उचित नमी, ऑक्सीजन और अन्य स्थितियों में सूक्ष्मजीवी अपघटन तेज धूप के बिना भी हो सकता है।"
+        ],
+        "rationale": "A. सही. पत्तों में जैव अपघटनीय प्राकृतिक पदार्थ होते हैं। साधारण पॉलीएथिलीन छोटे टुकड़ों में होने पर भी सामान्य जैव अपघटन का प्रतिरोध करता है।\n\nB. गलत. आकार संपर्क क्षेत्र बदल सकता है, लेकिन पदार्थ का रासायनिक स्वरूप तय करता है कि सूक्ष्मजीव उसे आसानी से तोड़ सकते हैं या नहीं।\n\nC. गलत. निर्मित होना जैव अपघटनीयता का संकेत नहीं है; साधारण पॉलीएथिलीन आम तौर पर टिकता है।\n\nD. गलत. उचित नमी, ऑक्सीजन और अन्य स्थितियों में सूक्ष्मजीवी अपघटन तेज धूप के बिना भी हो सकता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s23",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Calculate protective series resistance and resistor dissipation at lamp rated operating point",
+    "difficulty": "difficult",
+    "text": "A small lamp is rated 6 V, 3 W. Treat it at its rated operating point. To operate it at that point from an ideal 15 V DC supply, an ideal resistor is placed in series. What resistance and power dissipation are required for the resistor?",
+    "options": [
+      "30 Ω and 7.5 W.",
+      "18 Ω and 4.5 W.",
+      "9 Ω and 4.5 W.",
+      "12 Ω and 3 W."
+    ],
+    "optionRationales": [
+      "These are total circuit resistance 15/0.5=30 Ω and total supply power 15×0.5=7.5 W; the lamp already uses part of both.",
+      "Rated lamp current I=P/V=3/6=0.5 A. Resistor voltage=15−6=9 V. R=9/0.5=18 Ω. Its dissipation P=VI=9×0.5=4.5 W.",
+      "9 is the voltage drop in volts, not resistance. It must be divided by 0.5 A to give 18 Ω.",
+      "These are the lamp's effective resistance (6/0.5=12 Ω) and rated power, not the extra resistor's values."
+    ],
+    "rationale": "A. Incorrect. These are total circuit resistance 15/0.5=30 Ω and total supply power 15×0.5=7.5 W; the lamp already uses part of both.\n\nB. Correct. Rated lamp current I=P/V=3/6=0.5 A. Resistor voltage=15−6=9 V. R=9/0.5=18 Ω. Its dissipation P=VI=9×0.5=4.5 W.\n\nC. Incorrect. 9 is the voltage drop in volts, not resistance. It must be divided by 0.5 A to give 18 Ω.\n\nD. Incorrect. These are the lamp's effective resistance (6/0.5=12 Ω) and rated power, not the extra resistor's values.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=6 and Chapter 11 electric power/series circuits. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक छोटे बल्ब की रेटिंग 6 V, 3 W है। उसे रेटिंग के अनुसार कार्यरत मानें। आदर्श 15 V DC स्रोत से उसी स्थिति में चलाने के लिए श्रेणीक्रम में एक आदर्श प्रतिरोधक लगाया जाता है। प्रतिरोधक के लिए कितना प्रतिरोध और शक्ति व्यय चाहिए?",
+        "options": [
+          "30 Ω और 7.5 W।",
+          "18 Ω और 4.5 W।",
+          "9 Ω और 4.5 W।",
+          "12 Ω और 3 W।"
+        ],
+        "optionRationales": [
+          "ये पूरे परिपथ का प्रतिरोध 15/0.5=30 Ω और स्रोत की कुल शक्ति 15×0.5=7.5 W हैं; बल्ब इनका एक हिस्सा लेता है।",
+          "बल्ब की निर्धारित धारा I=P/V=3/6=0.5 A है। प्रतिरोधक का वोल्टेज=15−6=9 V। R=9/0.5=18 Ω। शक्ति व्यय P=VI=9×0.5=4.5 W।",
+          "9 वोल्टेज का अंतर है, प्रतिरोध नहीं। इसे 0.5 A से बाँटने पर 18 Ω मिलता है।",
+          "ये बल्ब का प्रभावी प्रतिरोध (6/0.5=12 Ω) और रेटिंग की शक्ति हैं, अतिरिक्त प्रतिरोधक के नहीं।"
+        ],
+        "rationale": "A. गलत. ये पूरे परिपथ का प्रतिरोध 15/0.5=30 Ω और स्रोत की कुल शक्ति 15×0.5=7.5 W हैं; बल्ब इनका एक हिस्सा लेता है।\n\nB. सही. बल्ब की निर्धारित धारा I=P/V=3/6=0.5 A है। प्रतिरोधक का वोल्टेज=15−6=9 V। R=9/0.5=18 Ω। शक्ति व्यय P=VI=9×0.5=4.5 W।\n\nC. गलत. 9 वोल्टेज का अंतर है, प्रतिरोध नहीं। इसे 0.5 A से बाँटने पर 18 Ω मिलता है।\n\nD. गलत. ये बल्ब का प्रभावी प्रतिरोध (6/0.5=12 Ω) और रेटिंग की शक्ति हैं, अतिरिक्त प्रतिरोधक के नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s24",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-stoichiometry",
+    "objective": "Identify limiting reactant and excess mass from balanced iron-sulfur reaction",
+    "difficulty": "difficult",
+    "text": "In a theoretical complete reaction, Fe + S → FeS. A mixture contains 28 g Fe and 24 g S. Use molar masses Fe=56, S=32, FeS=88 g/mol. What mass of FeS forms and what mass of sulfur remains?",
+    "options": [
+      "44 g FeS; 12 g S remains.",
+      "52 g FeS; no sulfur remains.",
+      "66 g FeS; no sulfur remains.",
+      "44 g FeS; 8 g S remains."
+    ],
+    "optionRationales": [
+      "The product is right, but 0.5 mol of sulfur means 16 g is used, not 12 g. Remaining sulfur is 8 g.",
+      "Adding starting masses assumes both react completely, but sulfur is in excess in moles.",
+      "Multiplying 0.75 mol sulfur by 88 ignores the insufficient 0.5 mol Fe. The product cannot exceed the total starting mass either.",
+      "Fe=28/56=0.5 mol and S=24/32=0.75 mol. The 1:1 equation means Fe limits formation to 0.5 mol FeS, mass=0.5×88=44 g. S used=0.5×32=16 g, leaving 24−16=8 g."
+    ],
+    "rationale": "A. Incorrect. The product is right, but 0.5 mol of sulfur means 16 g is used, not 12 g. Remaining sulfur is 8 g.\n\nB. Incorrect. Adding starting masses assumes both react completely, but sulfur is in excess in moles.\n\nC. Incorrect. Multiplying 0.75 mol sulfur by 88 ignores the insufficient 0.5 mol Fe. The product cannot exceed the total starting mass either.\n\nD. Correct. Fe=28/56=0.5 mol and S=24/32=0.75 mol. The 1:1 equation means Fe limits formation to 0.5 mol FeS, mass=0.5×88=44 g. S used=0.5×32=16 g, leaving 24−16=8 g.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc101.pdf, balanced chemical equations and conservation; molar masses supplied in stem. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक सैद्धांतिक पूर्ण अभिक्रिया Fe + S → FeS है। मिश्रण में 28 g Fe और 24 g S हैं। मोलर द्रव्यमान Fe=56, S=32, FeS=88 g/mol लें। कितना FeS बनेगा और कितना सल्फर बचेगा?",
+        "options": [
+          "44 g FeS; 12 g S शेष।",
+          "52 g FeS; कोई सल्फर शेष नहीं।",
+          "66 g FeS; कोई सल्फर शेष नहीं।",
+          "44 g FeS; 8 g S शेष।"
+        ],
+        "optionRationales": [
+          "उत्पाद सही है, लेकिन 0.5 mol सल्फर के 16 g प्रयुक्त होते हैं, 12 g नहीं। शेष सल्फर 8 g है।",
+          "शुरुआती द्रव्यमानों का योग मानता है कि दोनों पूरी तरह प्रतिक्रिया करते हैं, पर सल्फर मोल में अधिक है।",
+          "0.75 mol सल्फर को 88 से गुणा करना उपलब्ध 0.5 mol Fe की कमी को अनदेखा करता है। उत्पाद शुरुआती कुल द्रव्यमान से भी अधिक नहीं हो सकता।",
+          "Fe=28/56=0.5 mol और S=24/32=0.75 mol। 1:1 अनुपात में Fe सीमित अभिकारक है; FeS=0.5 mol, द्रव्यमान=0.5×88=44 g। प्रयुक्त S=0.5×32=16 g, शेष=24−16=8 g।"
+        ],
+        "rationale": "A. गलत. उत्पाद सही है, लेकिन 0.5 mol सल्फर के 16 g प्रयुक्त होते हैं, 12 g नहीं। शेष सल्फर 8 g है।\n\nB. गलत. शुरुआती द्रव्यमानों का योग मानता है कि दोनों पूरी तरह प्रतिक्रिया करते हैं, पर सल्फर मोल में अधिक है।\n\nC. गलत. 0.75 mol सल्फर को 88 से गुणा करना उपलब्ध 0.5 mol Fe की कमी को अनदेखा करता है। उत्पाद शुरुआती कुल द्रव्यमान से भी अधिक नहीं हो सकता।\n\nD. सही. Fe=28/56=0.5 mol और S=24/32=0.75 mol। 1:1 अनुपात में Fe सीमित अभिकारक है; FeS=0.5 mol, द्रव्यमान=0.5×88=44 g। प्रयुक्त S=0.5×32=16 g, शेष=24−16=8 g।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m02-s25",
+    "chapterId": "ga-science",
+    "topicId": "genetics",
+    "objective": "Calculate joint probability of one dominant and one recessive phenotype in independent dihybrid cross",
+    "difficulty": "difficult",
+    "text": "In a hypothetical plant, G is fully dominant to g for green leaves, and P is fully dominant to p for purple flowers. The genes assort independently. Two GgPp plants are crossed. What fraction of offspring is expected to have green leaves and non-purple flowers?",
+    "options": [
+      "9/16",
+      "1/16",
+      "3/16",
+      "1/4"
+    ],
+    "optionRationales": [
+      "9/16 equals 3/4×3/4, the probability of both dominant phenotypes. Non-purple flowers require pp.",
+      "1/16 equals 1/4×1/4, the probability of both recessive phenotypes, not green leaves.",
+      "Gg×Gg gives GG, Gg, Gg, gg, so green leaves occur 3/4 of the time. Pp×Pp gives pp in 1/4. Independent assortment means multiply: 3/4×1/4=3/16.",
+      "This is the probability of non-purple flowers alone. It ignores the additional condition that leaves are green."
+    ],
+    "rationale": "A. Incorrect. 9/16 equals 3/4×3/4, the probability of both dominant phenotypes. Non-purple flowers require pp.\n\nB. Incorrect. 1/16 equals 1/4×1/4, the probability of both recessive phenotypes, not green leaves.\n\nC. Correct. Gg×Gg gives GG, Gg, Gg, gg, so green leaves occur 3/4 of the time. Pp×Pp gives pp in 1/4. Independent assortment means multiply: 3/4×1/4=3/16.\n\nD. Incorrect. This is the probability of non-purple flowers alone. It ignores the additional condition that leaves are green.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/jesc108.pdf#page=4, independent inheritance of two traits Fig. 8.5. Independently authored question and explanation, independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक काल्पनिक पौधे में हरे पत्तों के लिए G, g पर पूर्ण प्रभावी है और बैंगनी फूलों के लिए P, p पर पूर्ण प्रभावी है। दोनों जीन स्वतंत्र रूप से पृथक होते हैं। दो GgPp पौधों का संकरण किया जाता है। संतानों के किस अंश में हरे पत्ते और गैर-बैंगनी फूल अपेक्षित हैं?",
+        "options": [
+          "9/16",
+          "1/16",
+          "3/16",
+          "1/4"
+        ],
+        "optionRationales": [
+          "9/16 = 3/4×3/4 दोनों प्रभावी लक्षणों की संभावना है। गैर-बैंगनी फूलों के लिए pp चाहिए।",
+          "1/16 = 1/4×1/4 दोनों अप्रभावी लक्षणों की संभावना है, हरे पत्तों की नहीं।",
+          "Gg×Gg से GG, Gg, Gg, gg मिलते हैं, इसलिए हरे पत्तों की संभावना 3/4 है। Pp×Pp से pp की संभावना 1/4 है। स्वतंत्र पृथक्करण में गुणा करें: 3/4×1/4=3/16।",
+          "यह केवल गैर-बैंगनी फूलों की संभावना है। हरे पत्तों की अतिरिक्त शर्त को छोड़ देता है।"
+        ],
+        "rationale": "A. गलत. 9/16 = 3/4×3/4 दोनों प्रभावी लक्षणों की संभावना है। गैर-बैंगनी फूलों के लिए pp चाहिए।\n\nB. गलत. 1/16 = 1/4×1/4 दोनों अप्रभावी लक्षणों की संभावना है, हरे पत्तों की नहीं।\n\nC. सही. Gg×Gg से GG, Gg, Gg, gg मिलते हैं, इसलिए हरे पत्तों की संभावना 3/4 है। Pp×Pp से pp की संभावना 1/4 है। स्वतंत्र पृथक्करण में गुणा करें: 3/4×1/4=3/16।\n\nD. गलत. यह केवल गैर-बैंगनी फूलों की संभावना है। हरे पत्तों की अतिरिक्त शर्त को छोड़ देता है।"
+      }
+    }
+  }
+]
