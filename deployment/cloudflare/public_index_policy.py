@@ -11,7 +11,7 @@ import json
 import re
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
-from seo import Head
+from seo import Head, route_file
 
 PRIMARY_ORIGIN = "https://www.justmockai.com"
 PUBLIC_ORIGINS = (PRIMARY_ORIGIN, "https://justmockai.com", "https://sarkaripe.pages.dev")
@@ -92,6 +92,32 @@ def verify_header_config(headers):
             raise ValueError("Missing explicit raw-source noindex rule")
 
 
+def verify_native_canonical_coverage(site, urls):
+    """Discover omitted self-canonical HTML anywhere in the packaged public tree.
+
+    A missing SEO declaration requires editorial review; never automatically
+    detach noindex for private/preview pages or aliases.
+    """
+    listed = set(urls)
+    for path in site.rglob("*.html"):
+        relative = path.relative_to(site)
+        if relative.parts[0] in {"source-cache", "media-cache", "_static"}:
+            continue
+        head = Head()
+        head.feed(path.read_text(encoding="utf-8"))
+        if "noindex" in (head.meta.get("robots") or "").lower():
+            continue
+        for canonical in head.canonicals:
+            if not canonical or not canonical.startswith(PRIMARY_ORIGIN + "/"):
+                continue
+            try:
+                _, target = route_file(site, canonical)
+            except ValueError:
+                continue
+            if target == path and canonical not in listed:
+                raise ValueError("Public self-canonical HTML omitted from sitemap: " + canonical)
+
+
 def validate_public_index_policy(site):
     """Ensure bounded chapter pattern cannot expose generated non-public files."""
     site = Path(site)
@@ -143,6 +169,7 @@ def validate_public_index_policy(site):
         if head.canonicals != [PRIMARY_ORIGIN + "/" + p.removesuffix("index.html")] or (
                 "noindex" in head.meta.get("robots", "").lower()):
             raise ValueError("Unexpected generated chapter canonical: " + p)
+    verify_native_canonical_coverage(site, urls)
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:

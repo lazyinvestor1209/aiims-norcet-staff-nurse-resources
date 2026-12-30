@@ -81,9 +81,19 @@ def check_page(page, width, route, canonical):
         item.focus()
         assert item.evaluate("(el)=>el===document.activeElement"), route
         if width == 1440:
-            item.hover()
+            # A previous route can leave the pointer over this card while it
+            # animates. Move away, wait for the transition, then perform a real
+            # pointer move into its stable center and verify the hover state.
+            page.mouse.move(0, 0)
+            page.wait_for_timeout(260)
+            item.scroll_into_view_if_needed()
+            page.wait_for_timeout(260)
+            box = item.bounding_box()
+            assert box, route
+            page.mouse.move(box["x"] + box["width"]/2, box["y"] + box["height"]/2)
             card = item.locator("..")
-            page.wait_for_timeout(220)
+            page.wait_for_timeout(260)
+            assert item.evaluate("(el)=>el.matches(':hover')"), route
             assert card.evaluate("(el)=>getComputedStyle(el).transform") != "none", route
 
 

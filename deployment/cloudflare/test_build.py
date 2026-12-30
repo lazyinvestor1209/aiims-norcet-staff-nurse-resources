@@ -136,6 +136,15 @@ class PublicIndexPolicyTest(unittest.TestCase):
                 path.write_text('<html><head><link rel="canonical" href="' + url +
                                 '"></head></html>', encoding="utf-8")
             validate_public_index_policy(site)
+            forgotten = site/"new-public-guide.html"
+            forgotten.write_text('<html><head><link rel="canonical" href="' +
+                                 ORIGIN + '/new-public-guide"></head></html>', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "omitted from sitemap"):
+                validate_public_index_policy(site)
+            forgotten.write_text('<html><head><meta name="robots" content="noindex"><link rel="canonical" href="' +
+                                 ORIGIN + '/new-public-guide"></head></html>', encoding="utf-8")
+            validate_public_index_policy(site)
+            forgotten.unlink()
             # The bounded rule only has an unknown-slug match at this one level,
             # but its asset must not exist. Live Pages should return noindex 404.
             missing = site/"nursing/not-a-real-chapter/index.html"

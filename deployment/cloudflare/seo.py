@@ -14,9 +14,9 @@ from xml.etree import ElementTree as ET
 ORIGIN = "https://www.justmockai.com"
 SHARE = ORIGIN + "/seo-share.png?v=3-justmockai-violet"
 HUBS = {
-    "/exams?exam=all": ("exams.html", "JustMockAI Exams | Free Government Exam Practice",
+    "/exams?exam=all": ("exams.html", "Free Government Exam Mock Tests & MCQs | JustMockAI",
         "Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
-    "/?exam=nursing": ("index.html", "JustMockAI Nursing | NORCET & Staff Nurse Practice",
+    "/?exam=nursing": ("index.html", "Free NORCET & Staff Nurse MCQs and Mock Tests | JustMockAI",
         "Prepare for NORCET and Staff Nurse exams with free chapter-wise nursing revision, MCQs, mock tests, previous-year practice and answer explanations."),
 }
 DESCRIPTIONS = {
@@ -26,7 +26,7 @@ DESCRIPTIONS = {
     "/privacy": "Understand how JustMockAI stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
     "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
     "/contact": "Contact JustMockAI for study resource feedback, question corrections or technical problems. Find the project's official support and community links.",
-    "/study-directory": "Browse JustMockAI's nursing chapter directory for NORCET and Staff Nurse preparation, including chapter study guides, revision topics and question banks.",
+    "/study-directory": "Browse free nursing chapter guides for NORCET and Staff Nurse preparation, including revision topics, available practice MCQs and chapter question banks.",
     "/norcet/mock-tests/": "Practise free full-syllabus NORCET mock tests with timed sections, negative marking, answer explanations and saved results on independent JustMockAI.",
 }
 
@@ -68,12 +68,38 @@ class Head(HTMLParser):
 
 def chapter_description(name):
     candidates = [
-        f"Browse {name} resources for NORCET and Staff Nurse exams, with chapter-wise study guidance and links to available practice questions and revision.",
-        f"Revise {name} for NORCET and Staff Nurse exams. Browse chapter study guidance, relevant revision resources and available practice.",
-        f"Study {name} for NORCET and Staff Nurse exams. Find chapter revision guidance and available practice resources.",
+        f"Browse free {name} resources for NORCET and Staff Nurse exams, with chapter study guidance and available practice questions and revision.",
+        f"Revise {name} for NORCET and Staff Nurse exams. Find free chapter study guidance, relevant revision resources and available practice.",
+        f"Study {name} for NORCET and Staff Nurse exams. Find free chapter revision guidance and available practice resources.",
     ]
     return next((s for s in candidates if 130 <= len(s) <= 160),
                 min(candidates, key=lambda s: abs(len(s) - 145)))
+
+
+def free_ssc_description(description):
+    """Retain the chapter's editorial topic detail and add free intent naturally."""
+    if not description or re.search(r"\bfree\b", description, re.I):
+        return description
+    for before, after in (("practice questions", "free MCQs"), ("original questions", "free original questions"),
+                          ("questions", "free questions"), ("examples", "free examples"),
+                          ("interactive practice", "free interactive practice")):
+        if before in description:
+            revised = description.replace(before, after, 1)
+            if 130 <= len(revised) <= 160:
+                return revised
+    return description
+
+
+def public_title(key, head):
+    if key in HUBS:
+        return HUBS[key][1]
+    if key.startswith("/nursing/"):
+        return f"Free {head.h1} MCQs | NORCET & Staff Nurse | JustMockAI"
+    if key.startswith("/ssc/chapters/"):
+        return f"Free SSC {head.h1} MCQs | JustMockAI"
+    if key == "/study-directory":
+        return "Free Nursing Chapter MCQs & Study Guides | JustMockAI"
+    return head.title
 
 
 def route_file(site, url):
@@ -134,9 +160,10 @@ def add_seo_metadata(site):
         original = re.sub(r"<!-- sarkaripe-seo:start -->.*?<!-- sarkaripe-seo:end -->\n?", "", original, flags=re.S)
         head = Head()
         head.feed(original)
-        title = HUBS[key][1] if key in HUBS else head.title
+        title = public_title(key, head)
         description = (HUBS[key][2] if key in HUBS else
                        chapter_description(head.h1) if key.startswith("/nursing/") else
+                       free_ssc_description(head.meta.get("description")) if key.startswith("/ssc/chapters/") else
                        head.meta.get("description") if key.startswith("/ssc/") else DESCRIPTIONS[key])
         if not title or not isinstance(description, str) or not 130 <= len(description) <= 160 or title in seen_titles or description in seen_descriptions:
             raise ValueError("Missing or duplicate public metadata: " + url)
@@ -154,8 +181,7 @@ def add_seo_metadata(site):
         if key not in HUBS and head.canonicals != [url]:
             raise ValueError("Native landing needs a static canonical")
         tags = []
-        if key in HUBS:
-            original = re.sub(r"<title>.*?</title>", lambda _: "<title>" + escape(title) + "</title>", original, count=1, flags=re.S)
+        original = re.sub(r"<title>.*?</title>", lambda _: "<title>" + escape(title) + "</title>", original, count=1, flags=re.S)
         original, count = re.subn(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', original, count=1)
         if count != 1:
             raise ValueError("Missing expected description: " + url)
