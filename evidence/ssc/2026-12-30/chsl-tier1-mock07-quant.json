@@ -418,23 +418,23 @@
   {
     "id": "ssc:chsl-t1-m07-q14",
     "chapterId": "quant-algebra",
-    "topicId": "algebraic-identities",
-    "objective": "Recover the square sum using the product and difference identity",
+    "topicId": "elementary-surds",
+    "objective": "Simplify a signed sum of square roots by extracting perfect-square factors and collecting the common radical",
     "difficulty": "medium",
-    "text": "If a−b=5 and ab=12, find a²+b².",
+    "text": "Simplify √75 + √48 − √27.",
     "options": [
-      "49",
-      "37",
-      "13",
-      "25"
+      "6√3",
+      "12√3",
+      "6√2",
+      "√96"
     ],
     "answer": 0,
-    "rationale": "A. Correct. (a−b)²=a²+b²−2ab. Rearrange a²+b²=(a−b)²+2ab=25+24=49.\n\nB. Incorrect. 37 adds ab once instead of twice.\n\nC. Incorrect. 13 subtracts ab once rather than adding 2ab.\n\nD. Incorrect. 25 is just the square of the difference.",
+    "rationale": "A. Correct. √75=√(25×3)=5√3; √48=√(16×3)=4√3; √27=√(9×3)=3√3. Combine the coefficients of √3: (5+4−3)√3=6√3.\n\nB. Incorrect. 12√3 adds the final 3√3 instead of subtracting it.\n\nC. Incorrect. The common radical is √3, not √2, because all three radicands have a factor of 3 after extracting their perfect-square factors.\n\nD. Incorrect. Although 75+48−27=96, roots do not distribute over addition or subtraction. First simplify each root separately, then combine like radicals.",
     "optionRationales": [
-      "(a−b)²=a²+b²−2ab. Rearrange a²+b²=(a−b)²+2ab=25+24=49.",
-      "37 adds ab once instead of twice.",
-      "13 subtracts ab once rather than adding 2ab.",
-      "25 is just the square of the difference."
+      "√75=√(25×3)=5√3; √48=√(16×3)=4√3; √27=√(9×3)=3√3. Combine the coefficients of √3: (5+4−3)√3=6√3.",
+      "12√3 adds the final 3√3 instead of subtracting it.",
+      "The common radical is √3, not √2, because all three radicands have a factor of 3 after extracting their perfect-square factors.",
+      "Although 75+48−27=96, roots do not distribute over addition or subtraction. First simplify each root separately, then combine like radicals."
     ],
     "reviewed": false,
     "source": {
