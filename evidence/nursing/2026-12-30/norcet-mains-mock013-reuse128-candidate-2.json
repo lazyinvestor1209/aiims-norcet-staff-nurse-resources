@@ -15,7 +15,7 @@
     "medium": 52,
     "easy": 52
   },
-  "chaptersCovered": 31,
+  "chaptersCovered": 32,
   "requiredFreshScopes": [
     "Cardiovascular-System",
     "Fluids-Electrolytes-and-Acid-Base",
@@ -109,29 +109,29 @@
     },
     {
       "selectionId": "reuse-036",
-      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
-      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
-      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
-      "sourceQuestionDigest": "2f3a828b207680056f56ce0258c4ec229b5131ca1749084eb3b7f96b5c90eb7a",
-      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/19-Transfusion-Reactions-and-Hemovigilance-32-MCQs.md",
+      "sourceBlob": "9caabbbd41ba55f3c22660e282e95b85b405aba2",
+      "sourceFileDigest": "ebdb1722300d3c8b90a6ad4617a02b46808ea27d86d2cff6e570bc7810bc854e",
+      "sourceQuestionDigest": "6f174faf001f63337b5b5a54011bef08a10429816f7d3adf3282f80267c8d39b",
+      "chapter": "Hematology-and-Blood-Disorders",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/NG65/chapter/Recommendations"
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "40-15",
-        "stem": "A patient with Crohn disease reports persistent heel attachment-site pain without a recent injury. Which history should the nurse communicate to the rheumatology team?",
-        "extra": "**Question ID:** IAR-B02-040 | **Difficulty:** Medium | **Priority:** High | **Topic:** Inflammatory bowel disease and joints | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "id": "2-1",
+        "stem": "During an investigation of suspected acute hemolytic transfusion reaction, which paired specimen approach best helps the blood centre distinguish pre-existing findings from new immune incompatibility?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "Crohn disease excludes extraintestinal inflammatory symptoms",
-          "The bowel history proves the heel pain is a fracture",
-          "Only the number of previous abdominal operations is relevant",
-          "The established inflammatory bowel disease may be relevant to peripheral spondyloarthritis"
+          "Repeat only a platelet count from the original sample",
+          "Collect only a urine culture after discharge",
+          "Use an unlabelled specimen to avoid identifying the patient",
+          "Compare retained pretransfusion and freshly collected postreaction blood specimens using repeat grouping, antibody testing and DAT as indicated"
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. The established inflammatory bowel disease may be relevant to peripheral spondyloarthritis**\n\n**A. Incorrect:** IBD sirf gut tak limited nahi reh sakti. Joint aur other extraintestinal manifestations possible hain.\n\n**B. Incorrect:** Fracture diagnosis ke liye relevant injury, examination aur imaging chahiye. Crohn history akeli fracture prove nahi karti.\n\n**C. Incorrect:** Surgical history useful ho sakti hai, lekin inflammatory symptoms aur disease activity bhi relevant hain.\n\n**D. Correct:** IBD ke saath peripheral arthritis ya enthesitis ho sakti hai. Persistent heel insertion pain ka pattern aur bowel disease history clinician ko possible extraintestinal involvement evaluate karne mein help karta hai.\n\n**Exam clue:** Inflammatory bowel disease can have musculoskeletal manifestations.\n\n**Clinical references:** [Clinical source](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+        "explanation": "**Correct answer: D. Compare retained pretransfusion and freshly collected postreaction blood specimens using repeat grouping, antibody testing and DAT as indicated**\n\n- **A (Incorrect):** Platelet count DIC workup mein relevant ho sakta hai, lekin alone donor-recipient compatibility ya new immune coating evaluate nahi karta.\n- **B (Incorrect):** Urine culture urinary infection identify kar sakti hai. Acute immune hemolysis investigate karne ke liye timely blood-centre specimens aur clinical assessment needed hain.\n- **C (Incorrect):** Unlabelled specimen se wrong-patient result ka risk hota hai. Approved identifiers aur accurate sample timing investigation ki foundation hain.\n- **D (Correct):** Pre aur post samples compare karne se blood centre identity, compatibility aur newly detected red cell coating assess kar sakta hai. Clinical hemolysis markers bhi saath interpret hote hain.\n\n**Exam clue:** Paired pre/post samples changes ko identify karne mein help karte hain.\n\n**Clinical reference:** [Source](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions) · [Related concept](../Concepts/19-Transfusion-Reactions-and-Hemovigilance.md#hemolytic-reactions)\n\n**YouTube MCQ practice:** Specific question-level coverage verification pending."
       }
     },
     {
@@ -164,29 +164,29 @@
     },
     {
       "selectionId": "reuse-038",
-      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02B-Systemic-Anticancer-Treatment-and-Medication-Safety-24-MCQs.md",
-      "sourceBlob": "d41844a714348df6509ded6e1e81aedb6fdfc8eb",
-      "sourceFileDigest": "1a66899a99751288645c891d3519d9f214e42e172cbddc755c6cfe13942446bc",
-      "sourceQuestionDigest": "715453680341a63142f040ab0d223609c919c906a9a8216ead7125ce327890b7",
-      "chapter": "Oncology-and-Palliative-Care",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/19-Transfusion-Reactions-and-Hemovigilance-32-MCQs.md",
+      "sourceBlob": "9caabbbd41ba55f3c22660e282e95b85b405aba2",
+      "sourceFileDigest": "ebdb1722300d3c8b90a6ad4617a02b46808ea27d86d2cff6e570bc7810bc854e",
+      "sourceQuestionDigest": "1985ff8a64a1fed952678e854b112b3bcd69799b67e827d06537a3e7ff82e4e4",
+      "chapter": "Hematology-and-Blood-Disorders",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq"
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "16-15",
-        "stem": "A patient has little nausea on the day of chemotherapy but develops significant vomiting two days later. What is the most useful interpretation for supportive-care review?",
-        "extra": "**Question ID:** OPC-C01-B-16 | **Difficulty:** Medium | **Topic:** Delayed chemotherapy emesis | **Priority:** High | **Provenance:** Original practice",
+        "id": "1-0",
+        "stem": "A patient has confirmed ABO-incompatible red cell exposure. Which immune mechanism best explains the rapid intravascular destruction of donor cells?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "Anticancer treatment cannot cause symptoms after the first day",
-          "Delayed treatment-related emesis is possible; assess other causes and review the prescribed antiemetic plan",
-          "The symptom must be anticipatory nausea",
-          "The patient necessarily has disease progression"
+          "Donor platelets suppress erythropoietin production",
+          "Recipient anti-A or anti-B activates complement against donor red cells",
+          "Recipient iron stores immediately become depleted",
+          "Donor T cells engraft and attack the marrow immediately"
         ],
         "key": "B",
-        "explanation": "**Correct: B. Delayed treatment-related emesis is possible; assess other causes and review the prescribed antiemetic plan**\n\n- **A (Incorrect).** The delayed phase of chemotherapy nausea and vomiting may develop after the first 24 hours. Timing does not exclude a treatment effect.\n\n- **B (Correct).** Delayed vomiting is possible. Assess fluid intake, urine output, severity and warning signs; promptly escalate persistent or severe symptoms. The oncology team reviews regimen-specific prevention.\n\n- **C (Incorrect).** Anticipatory symptoms are associated with cues before the next treatment. Here symptoms followed recent treatment.\n\n- **D (Incorrect).** Vomiting alone does not prove progression. Infection, obstruction, metabolic causes and medicines may also require assessment.\n\n**Exam clue:** Delayed nausea can occur after the initial 24-hour period.\n\n**Clinical reference:** [Source for this objective](https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq).\n\n**Related practice video:** [Oncology Nursing Mcq | Oncology Mcqs for All Nursing Exam | Nursing mcq 2026](https://www.youtube.com/watch?v=28tgWXx-KlU) — indexed title and topic description; exact question, playback, timestamp not authenticated.\n\n**Exam evidence:** Original practice; no matching authenticated official paper/key established."
+        "explanation": "**Correct answer: B. Recipient anti-A or anti-B activates complement against donor red cells**\n\n- **A (Incorrect):** Platelets ka primary role hemostasis hai. Erythropoietin suppression se acute donor-cell destruction ka mechanism explain nahi hota.\n- **B (Correct):** Recipient ki naturally occurring ABO antibodies incompatible donor cells se bind kar sakti hain. Complement activation se cells circulation ke andar rapidly break ho sakti hain aur severe systemic reaction develop ho sakti hai.\n- **C (Incorrect):** Iron deficiency red cell production ko gradually affect karti hai. Yeh minutes mein incompatible donor cells destroy hone ka mechanism nahi hai.\n- **D (Incorrect):** Donor T-cell engraftment TA-GVHD ka mechanism hai aur usually delayed presentation hoti hai. Acute ABO hemolysis ka main mechanism antibody aur complement hai.\n\n**Exam clue:** ABO mismatch mein antibody-mediated complement injury yaad rakho.\n\n**Clinical reference:** [Source](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions) · [Related concept](../Concepts/19-Transfusion-Reactions-and-Hemovigilance.md#hemolytic-reactions)\n\n**▶️ [Dedicated MCQ practice — Nursing Star, Top 25 Blood Transfusion MCQs](https://www.youtube.com/watch?v=znP9DL53hRU).** Indexed description covers febrile, allergic and hemolytic reactions. Topic-level lead only. Exact item and playback pending."
       }
     },
     {
@@ -218,57 +218,56 @@
     },
     {
       "selectionId": "reuse-040",
-      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
-      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
-      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
-      "sourceQuestionDigest": "3c14701fdc52ae0e45a25a53e53ac24343483ca27126ae9e0ed3c242488547b0",
-      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/20-Anticoagulation-and-Safe-Nursing-Management-32-MCQs.md",
+      "sourceBlob": "a562397c33c1d9621c9b6f87d477dbc66b7ecdf1",
+      "sourceFileDigest": "aceee5e39904151bd0ff45f9d5e4cb7e92945177115d17f7f877a8102fa7b6fc",
+      "sourceQuestionDigest": "cd45e29793f120540ffdb6c6a1195da959d4f652b97be620d2b11c190f306a7f",
+      "chapter": "Hematology-and-Blood-Disorders",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/NG65/chapter/Recommendations"
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/10/11/26/2020-acc-expert-consensus-decision-pathway-on-bleeding"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "34-9",
-        "stem": "A 28-year-old reports months of low back discomfort that wakes him in the second half of the night and improves after movement. Which interpretation best guides referral?",
-        "extra": "**Question ID:** IAR-B02-034 | **Difficulty:** Medium | **Priority:** High | **Topic:** Inflammatory back pain | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "id": "18-17",
+        "stem": "A patient on warfarin develops life-threatening intracranial bleeding with elevated INR. Which prescribed reversal combination is generally preferred when available?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "The history conclusively establishes a lumbar fracture",
-          "Improvement with movement excludes inflammatory disease",
-          "The symptoms should be classified as normal aging",
-          "An inflammatory back pain pattern merits assessment for axial spondyloarthritis"
+          "Oral vitamin K alone without urgent reversal assessment",
+          "Protamine alone",
+          "Idarucizumab alone",
+          "Four-factor PCC plus intravenous vitamin K"
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. An inflammatory back pain pattern merits assessment for axial spondyloarthritis**\n\n**A. Incorrect:** Fracture ke liye trauma, risk factors aur appropriate examination/imaging chahiye. Yeh history fracture conclusively establish nahi karti.\n\n**B. Incorrect:** Inflammatory back pain movement se improve ho sakta hai. Is feature ko inflammatory cause exclude karne ke liye use nahi karna chahiye.\n\n**C. Incorrect:** Young adult mein persistent sleep-disrupting pain normal aging bolkar ignore nahi karna chahiye. Functional impact aur associated symptoms assess karo.\n\n**D. Correct:** Young age mein persistent back pain, night waking aur movement se improvement inflammatory pattern suggest kar sakte hain. Yeh diagnosis confirm nahi karta, par specialist evaluation ke liye useful history hai.\n\n**Exam clue:** Movement relief can suggest inflammatory rather than mechanical pain.\n\n**Clinical references:** [Clinical source](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+        "explanation": "**Correct answer: D. Four-factor PCC plus intravenous vitamin K**\n\n- **A (Incorrect):** Vitamin K effect develop hone mein time lag sakta hai. Life-threatening bleeding mein faster factor replacement aur emergency source management consider karna important hai.\n- **B (Incorrect):** Protamine heparin neutralization ke liye relevant hai. Warfarin ki vitamin K-dependent factor deficiency direct correct nahi karti.\n- **C (Incorrect):** Idarucizumab dabigatran bind karta hai. Warfarin critical bleeding mein vitamin K aur factor replacement appropriate considerations hain.\n- **D (Correct):** PCC functional factors rapidly replace karta hai, jabki vitamin K liver ko new functional factors banane mein help karti hai. Critical bleeding mein immediate aur sustained reversal dono useful hote hain.\n\n**Exam clue:** Major VKA bleeding mein PCC aur vitamin K ka complementary role hai.\n\n**Clinical reference:** [Source](https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/10/11/26/2020-acc-expert-consensus-decision-pathway-on-bleeding) · [Related concept](../Concepts/20-Anticoagulation-and-Safe-Nursing-Management.md#warfarin)\n\n**YouTube MCQ practice:** Specific question coverage verification pending."
       }
     },
     {
       "selectionId": "reuse-041",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
-      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
-      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
-      "sourceQuestionDigest": "c75a543d27186922cd5e517ec36e2483503439a9db4d85befebe38eeda7d6c68",
-      "chapter": "Mental-Health-Nursing",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/20-Anticoagulation-and-Safe-Nursing-Management-32-MCQs.md",
+      "sourceBlob": "a562397c33c1d9621c9b6f87d477dbc66b7ecdf1",
+      "sourceFileDigest": "aceee5e39904151bd0ff45f9d5e4cb7e92945177115d17f7f877a8102fa7b6fc",
+      "sourceQuestionDigest": "60bdc8d710caf5050c6555b9a9d54d49862ea60bc8848a98b9b457a377c07f6b",
+      "chapter": "Hematology-and-Blood-Disorders",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment",
-        "https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment"
+        "https://pmc.ncbi.nlm.nih.gov/articles/6258919/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "29-28",
-        "stem": "A patient reports previously managing all daily tasks independently but now needs help arranging meals. What is the best history interpretation?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "id": "11-10",
+        "stem": "A complete and reliable 4Ts assessment gives 2 in a stable patient. Which ASH principle applies?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "There is a reported change in instrumental daily functioning",
-          "The patient definitely has dementia",
-          "The patient is unable to perform every basic self-care task",
-          "The change proves a medication side effect"
+          "Low probability generally does not warrant empiric HIT treatment unless new findings change the assessment",
+          "Every platelet fall requires empiric therapeutic non-heparin treatment",
+          "A score of 2 establishes immune HIT",
+          "The score must never be repeated even if new thrombosis occurs"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. There is a reported change in instrumental daily functioning**\n\n**Why this is correct:** Arranging meals is an instrumental activity of daily living. Comparing previous independence with current support needs helps establish functional change without deciding the cause.\n\n**Why the other options are incorrect:**\n\n- **B.** The report alone cannot diagnose dementia.\n- **C.** Difficulty with one instrumental activity does not prove inability to perform all basic self-care tasks.\n- **D.** The history does not prove a medication adverse effect.\n\n**Exam clue:** Assess change in daily function before deciding the cause.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Initial psychiatric assessment](https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**"
+        "explanation": "**Correct answer: A. Low probability generally does not warrant empiric HIT treatment unless new findings change the assessment**\n\n- **A (Correct):** Low 4Ts score HIT unlikely suggest karta hai. Unnecessary non-heparin anticoagulant bleeding risk create kar sakta hai, isliye new clinical evidence par reassessment karo rather than automatic treatment.\n- **B (Incorrect):** Platelets many causes se gir sakti hain. Clinical probability low ho toh empiric treatment ka avoidable harm consider karna chahiye.\n- **C (Incorrect):** 4Ts pretest probability tool hai, definitive diagnosis nahi. Two low category mein aata hai, confirmed HIT category nahi.\n- **D (Incorrect):** New thrombosis probability change kar sakti hai. Clinical picture change ho toh score dobara calculate karna relevant hai.\n\n**Exam clue:** Reliable low 4Ts unnecessary empiric HIT treatment se bachata hai.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/6258919/) · [Related concept](../Concepts/20-Anticoagulation-and-Safe-Nursing-Management.md#heparin-induced-thrombocytopenia)\n\n**▶️ [Dedicated anticoagulant MCQ practice](https://www.youtube.com/watch?v=3TV0TiXshLo).** Indexed description specifically lists INR and HIT. Related topic lead only, exact item and playback pending."
       }
     },
     {
@@ -355,56 +354,56 @@
     },
     {
       "selectionId": "reuse-045",
-      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
-      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
-      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
-      "sourceQuestionDigest": "faa56ace29e64a27965c67a8f925453db7b0ef08b7e4c0180a6cb862f73f593c",
-      "chapter": "Psychology-and-Sociology",
+      "sourcePath": "Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md",
+      "sourceBlob": "188919fb525026d91f7e7ba51a0192fd45e67a3d",
+      "sourceFileDigest": "a85f886cbe41c44de52818d1c9308259b6af7db65141ee996f765b63834ae74d",
+      "sourceQuestionDigest": "15b7e4b153a4514f54b680c8d4a833a7c3194481eb1205868f6a55ee45c11028",
+      "chapter": "Cardiovascular-System",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+        "https://openstax.org/books/medical-surgical-nursing/pages/index"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "7-6",
-        "stem": "A nurse studying a new extension number keeps recalling the old extension instead. Which forgetting mechanism is most consistent with this direction of interference?",
-        "extra": "**Difficulty:** Medium | **Topic:** Proactive interference | **Priority:** High | **Provenance:** Original practice",
+        "id": "33-32",
+        "stem": "A patient has a systolic murmur best heard at the apex and radiating toward the axilla. Which valve lesion is classically associated?",
+        "extra": "**Difficulty:** Medium | **Topic:** Valves and inflammation",
         "options": [
-          "Proactive interference",
-          "Retroactive interference",
-          "Sensory adaptation",
-          "Positive reinforcement"
+          "Mitral regurgitation",
+          "Aortic regurgitation",
+          "Mitral stenosis",
+          "Pulmonary stenosis"
         ],
         "key": "A",
-        "explanation": "**Correct: A. Proactive interference**\n\n- **A. Correct:** The old extension number interferes with recalling the new one. That direction is proactive interference; current verified contact lists can help avoid errors.\n\n- **B. Incorrect:** Retroactive interference means new information disrupts recall of older information. The direction is reversed here.\n\n- **C. Incorrect:** Sensory adaptation is altered sensitivity during continuing stimulation, not competition between remembered numbers.\n\n- **D. Incorrect:** Positive reinforcement adds a consequence to increase behaviour. Interference between numbers is not reinforcement.\n\n**Exam clue:** Proactive: old blocks new.\n\n**Academic reference:** [OpenStax Psychology 2e — Proactive interference](https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory).\n\n**Related practice video:** [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated.\n\n**Exam evidence:** Original practice; no authenticated matching staff nurse exam paper, official key, shift, question number or exact video timestamp."
+        "explanation": "**Correct: A. Mitral regurgitation**\n\nMitral valve systole mein properly close na ho toh blood left atrium mein wapas jaata hai. Murmur apex se axilla tak radiate kar sakta hai.\n\n**Baaki options kyun sahi nahi hain?**\n\n- **B.** Aortic regurgitation usually diastolic murmur deti hai.\n- **C.** Mitral stenosis usually diastolic rumble deti hai.\n- **D.** Pulmonary stenosis upper left sternal area mein heard ho sakti hai."
       }
     },
     {
       "selectionId": "reuse-046",
-      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/02-Preoperative-Assessment-and-Preparation-20-MCQs.md",
-      "sourceBlob": "b704b22c55039083b52df36de2704954ba93522c",
-      "sourceFileDigest": "0ecaf2df0d7354e012fad318a8f7af7bc49f9e551144e9102d99914bdc7c9650",
-      "sourceQuestionDigest": "1da37dbbdac95efe8ab175a1b023ca60c7a8af2efc7b9e1377f87e068679fe43",
-      "chapter": "Perioperative-Nursing",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "cbe9313d2664ecda620d11ed8c609656ec32464371c41943e8cf01a116a73a55",
+      "chapter": "Respiratory-System",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities"
+        "https://www.ncbi.nlm.nih.gov/books/NBK448165/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "9-8",
-        "stem": "During preadmission assessment, a patient describes severe vomiting following two previous anesthetics. Which action is most useful for the planned surgery?",
-        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "id": "56-55",
+        "stem": "A patient alternates progressively deeper breaths, progressively shallower breaths and periods of apnea. Which pattern is described?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🔴 MOST IMPORTANT · NORCET / PGIMER / HP Staff Nurse (original)",
         "options": [
-          "Assume postoperative vomiting is unavoidable",
-          "Communicate the history so the anesthesia team can individualize prevention",
-          "Prescribe the same antiemetic for every patient",
-          "Wait until severe vomiting occurs before recording the history"
+          "Kussmaul respiration",
+          "Cheyne-Stokes respiration",
+          "Normal eupnea",
+          "Isolated orthopnea"
         ],
         "key": "B",
-        "explanation": "**Correct: B. Communicate the history so the anesthesia team can individualize prevention**\n\n- **A.** Past history se risk identify hota hai, lekin preventive planning possible hoti hai. Vomiting ko inevitable maan kar assessment skip nahi karna chahiye.\n\n- **B.** Prior postoperative nausea aur vomiting risk assessment mein useful hai. Anesthesia team history ke basis par preventive measures aur medicines individualize kar sakti hai.\n\n- **C.** Antiemetic selection patient risk, contraindication aur anesthetic plan ke hisaab se hoti hai. Nurse unauthorized uniform prescription nahi deti.\n\n- **D.** History ko baad tak delay karne se prevention planning ka opportunity miss ho jata hai. Preoperative assessment mein isko share karna chahiye.\n\n**Exam clue:** Past PONV ko prevention planning ke liye use karo.\n\n**Clinical reference:** [OpenStax 25.2 — preoperative priorities](https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+        "explanation": "**Correct answer: B. Cheyne-Stokes respiration**\n\n**Kyun sahi hai?** Cheyne-Stokes breathing mein breaths gradually deepen aur phir shallow hoti hain, beech mein central apnea periods aa sakte hain. Ye heart failure ya neurological conditions mein ho sakti hai. New abnormal breathing pattern ki assessment aur escalation zaroori hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Kussmaul sustained deep breathing hai, typical cyclical apnea pattern nahi.\n- **C.** Eupnea normal quiet breathing hai.\n- **D.** Orthopnea lying flat par breathlessness hai.\n\n**Exam trick:** Crescendo-decrescendo with apnea Cheyne-Stokes.\n\n[Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK448165/)\n\n**YouTube MCQ practice: verification pending**.\n\n[Concept teaching — MediNext Live breathing patterns](https://www.youtube.com/watch?v=Yk4dMs5xJCM) — description lists these topics; lecture, not counted as MCQ practice."
       }
     },
     {
@@ -436,29 +435,29 @@
     },
     {
       "selectionId": "reuse-048",
-      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
-      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
-      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
-      "sourceQuestionDigest": "7ce61c54d3b13b611fc9410c6a9765229e7c368ca0c697ce6769621aa3c04da6",
-      "chapter": "Child-Health-Nursing",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/01-Fluid-Assessment-and-Balance-24-MCQs.md",
+      "sourceBlob": "8306b2fa29ded1beb8fa3f6379ccdff8f0bbe179",
+      "sourceFileDigest": "3abe05149c166049375cfc3308de1cb9eba3d4fa0e7d53c457075d50707915d5",
+      "sourceQuestionDigest": "389fd9a12911bf40d1f4a11e649e345878435eb5ec1de44cb11dc1c28e02daa3",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
       "difficulty": "medium",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/act-early/milestones/1-year.html"
+        "https://www.nice.org.uk/guidance/cg174/chapter/recommendations"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "8-7",
-        "stem": "A one-year-old repeatedly tries to place a block inside a cup. Which interpretation best matches the developmental task?",
-        "extra": "**Difficulty:** Medium | **Priority:** 🔴 High | **Topic:** Developmental surveillance | **Type:** Original",
+        "id": "18-17",
+        "stem": "An adult has a prescribed enteral formula labelled as containing 80 mL of water per 100 mL of formula. If 500 mL of formula is actually administered, what water contribution should be reported for a water-specific intake review?",
+        "extra": "**Question ID:** FEA-B01-018 | **Difficulty:** Medium | **Priority:** High | **Topic:** Oral versus enteral intake documentation | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
         "options": [
-          "Abstract algebraic reasoning",
-          "Mastery of written language",
-          "Evidence of an abnormal repetitive movement by itself",
-          "Early container play and object-fit problem solving"
+          "80 mL",
+          "100 mL",
+          "500 mL",
+          "400 mL"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Early container play and object-fit problem solving**\n\n- **A.** Abstract algebra mein numbers aur symbols ke complex relationships solve karne padte hain. One-year-old ka block cup mein fit karna early object learning hai, formal abstract reasoning nahi.\n- **B.** Written language ke liye symbols ko meaning dena aur writing ya reading skills chahiye. Child ka block container mein rakhna un academic abilities ko establish nahi karta.\n- **C.** Repeated purposeful attempts se child object aur container ka relationship explore kar sakta hai. Sirf repetition ke basis par movement ko pathological label nahi karna chahiye. Concern ho toh wider development assess karo.\n- **D.** Child cup aur block ko manipulate karke seekh raha hai ki object opening ke andar kaise fit hota hai. Is task mein early cognitive problem solving aur eye-hand coordination dono ka use hota hai. Yeh particular observation kisi advanced reasoning stage ko prove nahi karti.\n\n**Exam clue:** Container play early learning, thinking aur object-use ko dikhata hai. Isse higher abstract reasoning assume mat karo.\n\n**Reference:** [CDC developmental milestones](https://www.cdc.gov/act-early/milestones/1-year.html)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
+        "explanation": "**Correct answer: D. 400 mL**\n\n**A. Incorrect:** 80 mL is the water contribution from only 100 mL of formula. A 500 mL dose contains five such portions.\n\n**B. Incorrect:** 100 mL is the reference formula volume, not the administered water amount.\n\n**C. Incorrect:** 500 mL is the total formula volume. The question asks for its water content; the formula volume and water contribution can be recorded separately.\n\n**D. Correct:** 500 × 0.80 = 400 mL of water. Record the actual formula volume according to charting policy and use its verified water fraction for a water-specific review.\n\n**Exam clue:** Do not confuse formula volume with its water contribution.\n\n**Clinical reference:** [NICE adult IV fluid guidance](https://www.nice.org.uk/guidance/cg174/chapter/recommendations).\n\n**Related video:** Topic-level resources in [chapter Notes & References](../Concepts/Fluids-Electrolytes-and-Acid-Base-Topic-Coverage-Map.md); exact-question video not established."
       }
     },
     {
@@ -491,29 +490,29 @@
     },
     {
       "selectionId": "reuse-050",
-      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/03H-Maternal-Skin-Adaptations-19-MCQs.md",
-      "sourceBlob": "828c726f356f30b094cdd5876c5939522446035e",
-      "sourceFileDigest": "f0b2295eaa3cc9dcb5bd83eede1843414027b138b42714451b5f3b56a98a8742",
-      "sourceQuestionDigest": "4d7ff6d1c1ba211852787226e1d98484625976d54a0186c562afab797b5a37b8",
-      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/02-Electrolyte-Assessment-and-Management-32-MCQs.md",
+      "sourceBlob": "383f15ec8b6ec368536f4148386cd328b17d581f",
+      "sourceFileDigest": "e95b68313f7a318c0826c026c63aa12e24a60093d2b1aa687c82d24d4528bc61",
+      "sourceQuestionDigest": "f18cb1dc8dce6c9d408b166c12e3807d7bba0ea3d867512352f08a91e5be18e5",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
       "difficulty": "medium",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148579/"
+        "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "06-5",
-        "stem": "A woman has symmetrical painless redness of both palms without systemic symptoms. Which physiological mechanism can contribute?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "id": "48-23",
+        "stem": "A patient receiving digoxin has newly identified hypokalemia. Which concern is most important?",
+        "extra": "**Question ID:** FEA-B01-048 | **Difficulty:** Medium | **Priority:** High | **Topic:** Hypokalemia and digoxin | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
         "options": [
-          "Complete cessation of skin blood flow",
-          "Hormone-associated superficial vascular dilation",
-          "Melanin deposition alone producing redness",
-          "Mandatory bacterial infection of both palms"
+          "Low potassium guarantees that digoxin is ineffective",
+          "Low potassium can increase susceptibility to digoxin-related arrhythmias",
+          "Digoxin always corrects potassium deficiency",
+          "Low potassium makes cardiac assessment unnecessary"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. Hormone-associated superficial vascular dilation**\n\n- **A (Incorrect):** Blood flow band hone se ischemia ho sakti hai, physiological vascular redness explain nahi hoti.\n- **B (Correct):** Estrogen-associated vascular changes se palms red dikh sakte hain. Other clinical findings ho toh unka assessment bhi important hai.\n- **C (Incorrect):** Melanin pigmentation brown-dark colour se associated hai, erythema mainly vascular hota hai.\n- **D (Incorrect):** Painless symmetrical redness alone infection prove nahi karti.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC12148579/) · [Related concepts](../Concepts/03G-Maternal-Musculoskeletal-and-Skin-Adaptations.md)\n\n**YouTube MCQ practice:** [Pregnancy physiology question session](https://www.youtube.com/watch?v=1ZTmqJVWtQk). Published skin-pigmentation topic lead at 12:36, exact item coverage and playback pending."
+        "explanation": "**Correct answer: B. Low potassium can increase susceptibility to digoxin-related arrhythmias**\n\n**A. Incorrect:** Low potassium does not necessarily make digoxin ineffective. The more relevant concern is increased risk of toxicity.\n\n**B. Correct:** Potassium and digoxin have related effects on the cardiac sodium-potassium pump. Hypokalemia can increase digoxin-related toxicity and rhythm disturbance. Review and report the result and symptoms urgently.\n\n**C. Incorrect:** Digoxin is not a potassium replacement medicine. Treat potassium deficiency according to a separate clinical plan.\n\n**D. Incorrect:** Low potassium can increase electrical instability in the heart, making ECG and clinical assessment especially important during digoxin treatment.\n\n**Exam clue:** Digoxin with low potassium raises toxicity risk.\n\n**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia).\n\n**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping."
       }
     },
     {
@@ -572,31 +571,29 @@
     },
     {
       "selectionId": "reuse-053",
-      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/05-Japanese-Encephalitis-20-MCQs.md",
-      "sourceBlob": "7d75eac75fa2bc7fa32f354350c59ff0872a5faa",
-      "sourceFileDigest": "b06fdfd5eb0636e0f040014bc98aace48d0e5eba3cd1051588089054f425f1c4",
-      "sourceQuestionDigest": "fa4c460b2541922332204b86177cb9b1f022489ebd81df09a692b1258e04479f",
-      "chapter": "Communicable-and-Tropical-Diseases",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/01-Fluid-Assessment-and-Balance-24-MCQs.md",
+      "sourceBlob": "8306b2fa29ded1beb8fa3f6379ccdff8f0bbe179",
+      "sourceFileDigest": "3abe05149c166049375cfc3308de1cb9eba3d4fa0e7d53c457075d50707915d5",
+      "sourceQuestionDigest": "153c6bbf1b7f43b9247a58213154433f5db8ec68c0507d9938ceef60236ed985",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
       "difficulty": "medium",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.who.int/en/news-room/fact-sheets/detail/japanese-encephalitis",
-        "https://www.cdc.gov/japanese-encephalitis/causes-and-spread/index.html",
-        "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&lid=3761&linkid=484"
+        "https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "9-8",
-        "stem": "A suspected JE patient has negative early IgM testing but persistent compatible illness. What is best?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Japanese Encephalitis — Clinical Nursing | **Type:** Original practice",
+        "id": "11-10",
+        "stem": "A patient's urine has a high specific gravity and also contains substantial glucose. Why should the nurse avoid interpreting the specific gravity as dehydration alone?",
+        "extra": "**Question ID:** FEA-B01-011 | **Difficulty:** Medium | **Priority:** High | **Topic:** Urine specimen context | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
         "options": [
-          "Continue evaluation and consider later specimens according to protocol",
-          "Exclude JE conclusively from any single early negative",
-          "Discontinue neurological monitoring immediately",
-          "Diagnose influenza solely from the negative result"
+          "Dissolved glucose can contribute to the measured urine density",
+          "Urine specific gravity is always identical to serum sodium",
+          "Glucose makes every urine specimen dilute",
+          "Specific gravity measures arterial blood pH"
         ],
         "key": "A",
-        "explanation": "**Correct: A. Continue evaluation and consider later specimens according to protocol**\n\n- **A.** Early antibody test negative ho sakta hai; clinician timing aur differential ke hisab se reassess kare.\n- **B.** Early negative disease reliably exclude nahi karta.\n- **C.** Neurological symptoms ongoing monitoring demand karte hain.\n- **D.** Negative JE result influenza prove nahi karta.\n\n**Exam clue:** Consider test timing and alternative causes."
+        "explanation": "**Correct answer: A. Dissolved glucose can contribute to the measured urine density**\n\n**A. Correct:** Specific gravity compares urine density. Dissolved substances such as glucose can raise the reading; assess hydration alongside symptoms, volumes and other laboratory findings.\n\n**B. Incorrect:** Serum sodium is the blood electrolyte concentration; urine specific gravity is a separate urine measurement. Their values are not numerically identical.\n\n**C. Incorrect:** Glucose adds solute to urine and may cause osmotic diuresis. High urine glucose does not mean every specimen is dilute.\n\n**D. Incorrect:** Arterial pH is measured by an arterial blood gas test. Urine density cannot directly determine blood pH.\n\n**Exam clue:** Solutes can also change urine density.\n\n**Clinical reference:** [OpenStax urine specimens](https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen).\n\n**Related video:** Topic-level resources in [chapter Notes & References](../Concepts/Fluids-Electrolytes-and-Acid-Base-Topic-Coverage-Map.md); exact-question video not established."
       }
     },
     {
@@ -683,83 +680,83 @@
     },
     {
       "selectionId": "reuse-057",
-      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/06-Curriculum-and-Instruction-24-MCQs.md",
-      "sourceBlob": "b45409a925145efeaee1043e908bb15fc04cf0fc",
-      "sourceFileDigest": "d9a970e3c062a91c1d17bb526ca5a059bbb5b4c2e3427ac22fbb2ff5a0d1d81d",
-      "sourceQuestionDigest": "83eeb5b053a15ab212fa23d51b6495e44f3840e9be81ed114482d4c1c67ef5c0",
-      "chapter": "Nursing-Management-and-Education",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/20-Anticoagulation-and-Safe-Nursing-Management-32-MCQs.md",
+      "sourceBlob": "a562397c33c1d9621c9b6f87d477dbc66b7ecdf1",
+      "sourceFileDigest": "aceee5e39904151bd0ff45f9d5e4cb7e92945177115d17f7f877a8102fa7b6fc",
+      "sourceQuestionDigest": "c6dddb5940b6a04911fc12527d5ac6fe6dcce18b8cd206bf094074a3ef103fa7",
+      "chapter": "Hematology-and-Blood-Disorders",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.who.int/publications/i/item/nurse-educator-core-competencies"
+        "https://www.nams-india.in/anams/2024/NAMS%20task%20force%20report%20on%20Venous%20thromboembolism.pdf"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "13-12",
-        "stem": "A tutor wants students to practice responding respectfully to an angry relative without involving a real patient. Which method is best suited to this objective?",
-        "extra": "**Question ID:** NME-B02-013 | **Difficulty:** Medium | **Priority:** High | **Topic:** Teaching method selection | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "id": "14-13",
+        "stem": "A stable VTE patient taking warfarin has a documented target INR of 2.0–3.0 and a measured INR of 1.6. Which interpretation is correct?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "Role play with a structured discussion afterward",
-          "A silent reading of the attendance policy",
-          "A lecture without learner participation",
-          "A written list of hospital departments"
+          "Below the stated target, requiring adherence, interaction and authorized dosing review",
+          "Above target, requiring immediate vitamin K",
+          "Therapeutic because it exceeds the usual untreated INR",
+          "An indication to double the next dose independently"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Role play with a structured discussion afterward**\n\n**A. Correct:** Role play mein learner safe simulated interaction mein communication words, tone aur response practice karta hai. Baad mein discussion se strengths aur improvement areas samajh aate hain.\n\n**B. Incorrect:** Attendance policy reading se relative ke saath interaction practice nahi hoti. Iska content objective se match nahi karta.\n\n**C. Incorrect:** Lecture principles introduce kar sakta hai lekin learner ko real-time response try karne ka opportunity nahi deta.\n\n**D. Incorrect:** Department list organization ka knowledge deti hai. Respectful communication skill practice isse directly assess nahi hoti.\n\n**Exam clue:** Interpersonal situation rehearse karni ho toh role play useful hai.\n\n**Academic reference:** [Relevant education guidance](https://www.who.int/publications/i/item/nurse-educator-core-competencies).\n\n**Related video:** [Nursing education MCQ practice](https://www.youtube.com/watch?v=RLz81RRCllM) — topic-level search-indexed practice, exact question and timestamp not verified."
+        "explanation": "**Correct answer: A. Below the stated target, requiring adherence, interaction and authorized dosing review**\n\n- **A (Correct):** INR 1.6 target lower boundary se neeche hai, toh clot prevention inadequate ho sakti hai. Nurse recent dose history aur interacting factors review karke prescriber se plan clarify karegi.\n- **B (Incorrect):** Numeric INR 1.6 actually 2.0 se kam hai. Vitamin K warfarin effect further reduce kar sakta hai, so automatic reversal yahan appropriate nahi hai.\n- **C (Incorrect):** Baseline untreated INR aur therapeutic INR alag hote hain. Patient-specific target se comparison required hai.\n- **D (Incorrect):** Low INR ka cause missed dose, diet ya other interaction ho sakta hai. Unauthorized doubling delayed excessive effect create kar sakti hai.\n\n**Exam clue:** INR ko patient ke documented indication-specific target se compare karo.\n\n**Clinical reference:** [Source](https://www.nams-india.in/anams/2024/NAMS%20task%20force%20report%20on%20Venous%20thromboembolism.pdf) · [Related concept](../Concepts/20-Anticoagulation-and-Safe-Nursing-Management.md#warfarin)\n\n**▶️ [Dedicated anticoagulant MCQ practice](https://www.youtube.com/watch?v=3TV0TiXshLo).** Indexed description specifically lists INR and HIT. Related topic lead only, exact item and playback pending."
       }
     },
     {
       "selectionId": "reuse-058",
-      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
-      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
-      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
-      "sourceQuestionDigest": "4d02dbaa0eaed33a81a129667512a4319b193a4535aa7eae5e01d440c4cdf726",
-      "chapter": "Respiratory-System",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/02-Electrolyte-Assessment-and-Management-32-MCQs.md",
+      "sourceBlob": "383f15ec8b6ec368536f4148386cd328b17d581f",
+      "sourceFileDigest": "e95b68313f7a318c0826c026c63aa12e24a60093d2b1aa687c82d24d4528bc61",
+      "sourceQuestionDigest": "3ea03a513c055c58f949f8a5957f389699aef3f16661fa836bb22d8a1cbb8200",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
       "difficulty": "medium",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders"
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "18-17",
-        "stem": "ABG pH 7.49, PaCO₂ 31, HCO₃⁻ 24. Best interpretation?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse (All India)",
+        "id": "37-12",
+        "stem": "Two laboratories report serum magnesium in different units. A previous value is 0.80 mmol/L and a new value is 1.94 mg/dL. Using the stated conversion of 1 mmol/L = 2.43 mg/dL, which interpretation is most accurate?",
+        "extra": "**Question ID:** FEA-B01-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Magnesium reporting units | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
         "options": [
-          "Metabolic acidosis",
-          "Respiratory alkalosis",
-          "Respiratory acidosis",
-          "Metabolic alkalosis"
+          "The magnesium concentration has approximately doubled",
+          "The values are approximately equivalent after conversion",
+          "The magnesium concentration has fallen to less than half its earlier level",
+          "The second result automatically establishes severe hypermagnesemia"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. Respiratory alkalosis**\n\n**Kyun sahi hai?** pH 7.49 alkalemia hai aur PaCO₂ 31 low hai. Isliye primary respiratory alkalosis best answer hai. HCO₃⁻ 24 usual teaching interval mein hai, lekin acute compensation aur rounding ki wajah se values ko simple pattern se aage clinical context mein assess karo.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Metabolic acidosis primary low bicarbonate aur acidemia se associated hai.\n- **C.** Respiratory acidosis primary high PaCO₂ se associated hai.\n- **D.** Metabolic alkalosis primary bicarbonate elevation se associated hai.\n\n**Exam trick:** CO₂ aur pH opposite direction in primary respiratory disorders.\n\n[Clinical reference](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders)\n\n[📖 Concept detail se padho](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📚 Paper-linked questions](../Previous-Year-Questions/README.md)"
+        "explanation": "**Correct answer: B. The values are approximately equivalent after conversion**\n\n**A. Incorrect:** Comparing only the numbers 0.80 and 1.94 can be misleading. The reports use different units, so convert to the same unit first.\n\n**B. Correct:** 0.80 × 2.43 = 1.944 mg/dL, approximately equal to 1.94 mg/dL. Also consider the reference range and clinical condition; these values do not establish a major change.\n\n**C. Incorrect:** After conversion, the concentrations are approximately the same, not half the previous value.\n\n**D. Incorrect:** Assess hypermagnesemia using the correct units, local reference range and clinical condition. A larger number alone does not establish severe hypermagnesemia.\n\n**Exam clue:** Convert to matching units before comparing laboratory trends.\n\n**Clinical reference:** [Relevant clinical source](https://www.labcorp.com/test-menu/resources/si-unit-conversion-table).\n\n**Related video:** [Chapter-level MCQ practice](https://www.youtube.com/watch?v=K55DcDIdgo8). Exact-question match and timestamp not verified."
       }
     },
     {
       "selectionId": "reuse-059",
-      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/06-Continence-and-Bowel-Care-20-MCQs.md",
-      "sourceBlob": "f719f86f77b168830c17301f747df32da53c309b",
-      "sourceFileDigest": "27ca6d1e64b5499d631cf6e3a1e603b8eaad4577c657c744e5a04038f995d187",
-      "sourceQuestionDigest": "52424d0472c7d8b06f315e163d93db7e774864ff70ef9df402781fd9f68390d2",
-      "chapter": "Geriatric-Nursing",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/19-Transfusion-Reactions-and-Hemovigilance-32-MCQs.md",
+      "sourceBlob": "9caabbbd41ba55f3c22660e282e95b85b405aba2",
+      "sourceFileDigest": "ebdb1722300d3c8b90a6ad4617a02b46808ea27d86d2cff6e570bc7810bc854e",
+      "sourceQuestionDigest": "e65c05abd6000d2c13cf444e0652caac56e0b3c9b82f7cda90278dd36249bb8f",
+      "chapter": "Hematology-and-Blood-Disorders",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment"
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "13-12",
-        "stem": "A clinician discusses a continence pessary with an older woman who has persistent stress leakage. What is the intended mechanical effect?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse — Original practice",
+        "id": "5-4",
+        "stem": "Eight days after a red cell transfusion, a patient who initially improved develops an unexplained hemoglobin fall and jaundice. A newly detectable red cell alloantibody is identified. Which complication is most consistent?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "Increase kidney filtration directly",
-          "Permanently destroy detrusor contractions",
-          "Support the urethral region to reduce leakage",
-          "Drain retained urine through an external bag"
+          "Febrile nonhemolytic transfusion reaction",
+          "Transfusion-associated circulatory overload",
+          "Delayed hemolytic transfusion reaction",
+          "Isolated mild allergic reaction"
         ],
         "key": "C",
-        "explanation": "**Correct answer: C. Support the urethral region to reduce leakage**\n\n**Kyun sahi hai?** Pessary vaginal device hota hai jo nearby urethra ko support de sakta hai. Suitable fitting aur follow-up clinician arrange karta hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Pessary local mechanical support deta hai. Kidney filtration directly increase karna iska mechanism nahi hai.\n- **B.** Pessary detrusor muscle ko destroy nahi karta. Bladder contractions par aisa permanent effect intended nahi hai.\n- **D.** Urinary catheter drainage bag se urine collect karta hai. Pessary ka purpose local support hai, drainage nahi.\n\n[Clinical reference](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment)\n\n**YouTube MCQ practice:** Exact item-level dedicated video evidence pending hai."
+        "explanation": "**Correct answer: C. Delayed hemolytic transfusion reaction**\n\n- **A (Incorrect):** FNHTR usually transfusion ke dauran ya shortly after fever se present hoti hai. New alloantibody ke saath delayed hemoglobin fall hemolysis suggest karta hai.\n- **B (Incorrect):** TACO acute respiratory distress aur circulatory overload se related hai. Delayed jaundice aur new red cell alloantibody iska typical pattern nahi hai.\n- **C (Correct):** Delayed reaction mein previous sensitization ke baad antibody response rise kar sakta hai aur transfused red cells destroy ho sakti hain. Initial improvement ke baad anemia aur jaundice important clues hain.\n- **D (Incorrect):** Mild allergy mein itching ya hives ho sakti hain. Delayed red cell destruction ko allergy alone explain nahi karti.\n\n**Exam clue:** Days later Hb fall plus alloantibody DHTR evaluate karne ka clue hai.\n\n**Clinical reference:** [Source](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR) · [Related concept](../Concepts/19-Transfusion-Reactions-and-Hemovigilance.md#hemolytic-reactions)\n\n**▶️ [Dedicated MCQ practice — Nursing Star, Top 25 Blood Transfusion MCQs](https://www.youtube.com/watch?v=znP9DL53hRU).** Indexed description covers febrile, allergic and hemolytic reactions. Topic-level lead only. Exact item and playback pending."
       }
     },
     {
@@ -897,6 +894,25 @@
         "explanation": "**Correct answer: D. Splenomegaly compressing the stomach**\n\n- **A (Incorrect):** Platelet dysfunction bleeding risk badhata hai, gastric compression nahi.\n- **B (Incorrect):** Low ferritin iron deficiency suggest karta hai, early satiety ka direct explanation nahi.\n- **C (Incorrect):** Neutrophil dysfunction infection risk badha sakta hai, gastric compression nahi.\n- **D (Correct):** Enlarged spleen stomach par pressure daal sakta hai, isliye early satiety hoti hai.\n\n**Clinical reference:** [Reference](https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq)\n\n**YouTube MCQ practice:** Exact question-specific video mapping pending."
       }
     }
+  ],
+  "revision": 3,
+  "changedSelectionIds": [
+    "reuse-036",
+    "reuse-038",
+    "reuse-040",
+    "reuse-041",
+    "reuse-045",
+    "reuse-046",
+    "reuse-048",
+    "reuse-050",
+    "reuse-053",
+    "reuse-057",
+    "reuse-058",
+    "reuse-059",
+    "reuse-072",
+    "reuse-074",
+    "reuse-076",
+    "reuse-080"
   ],
   "part": 2
 }

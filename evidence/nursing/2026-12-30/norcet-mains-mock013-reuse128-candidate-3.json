@@ -220,29 +220,29 @@
     },
     {
       "selectionId": "reuse-072",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
-      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
-      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
-      "sourceQuestionDigest": "cbe2f92db9c7b0003eda162264eb2b8cb66eae0bcb770c571f1646fb7d8c5dba",
-      "chapter": "Mental-Health-Nursing",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+      "sourceBlob": "276db04fbb1c02da928db9b53446f3b3994e54a9",
+      "sourceFileDigest": "a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9",
+      "sourceQuestionDigest": "d4f4fde3aedde2a26bacdd5c29701f8bc04a7616c66065dd0f4452270b5da23c",
+      "chapter": "Endocrine-System",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+        "https://www.thyroid.org/thyroid-health-medullary/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "20-19",
-        "stem": "A patient reports recurrent intrusive unwanted thoughts that cause distress and are resisted. No ritual or fixed belief is described. Which finding fits?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "id": "08-7",
+        "stem": "After total thyroidectomy for isolated medullary carcinoma, a patient asks why the levothyroxine dose is intended to maintain normal thyroid function rather than markedly suppress TSH. What is the best explanation?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
         "options": [
-          "Delusion",
-          "Compulsion",
-          "Hallucination",
-          "Obsession"
+          "Medullary carcinoma requires a persistently high TSH to prevent metastasis",
+          "All thyroid cancer types require undetectable TSH indefinitely",
+          "Levothyroxine is unnecessary after removal of the entire thyroid",
+          "Medullary carcinoma is not a TSH-dependent follicular-cell tumor, so routine cancer-related TSH suppression is not indicated"
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. Obsession**\n\n**Kyun sahi hai?** Obsession recurrent intrusive unwanted thought, image ya urge ho sakta hai. Nurse distress aur daily function par effect assess karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Delusion fixed belief se related hai. Yahan patient thought unwanted samajhkar resist karta hai.\n- **B.** Compulsion repeated act ya mental ritual hota hai, jo stem mein nahi diya.\n- **C.** Hallucination sensory experience hai, intrusive thought nahi.\n\n**Exam clue:** Obsession thought hai aur compulsion repeated act ya mental ritual hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+        "explanation": "**Correct answer: D. Medullary carcinoma is not a TSH-dependent follicular-cell tumor, so routine cancer-related TSH suppression is not indicated**\n\n- **A — Incorrect:** Elevated TSH insufficient thyroid hormone exposure indicate kar sakta hai. MTC prevention ka target deliberately high TSH nahi hai.\n- **B — Incorrect:** Cancer histology aur treatment response TSH goals determine karte hain. Universal suppression unnecessary cardiac aur bone risks create kar sakti hai.\n- **C — Incorrect:** Total thyroidectomy ke baad hormone replacement generally necessary hoti hai. Normal TSH target ka meaning replacement discontinue karna nahi hai.\n- **D — Correct:** MTC C cells se originate karta hai, jo follicular-derived cancer ki tarah TSH-dependent nahi hain. Replacement aim euthyroidism maintain karna hai.\n\n**Exam clue:** MTC replacement target differs from selected follicular-derived cancers.\n\n**Clinical reference:** [ATA medullary carcinoma overview](https://www.thyroid.org/thyroid-health-medullary/)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register."
       }
     },
     {
@@ -274,29 +274,29 @@
     },
     {
       "selectionId": "reuse-074",
-      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
-      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
-      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
-      "sourceQuestionDigest": "e4d3e9460ebda99b5e857a714f6ad0d44218ee37339305ec70d48f39a437269f",
-      "chapter": "Respiratory-System",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/11B-Pelvic-Floor-Prolapse-Expansion-Q31-40.md",
+      "sourceBlob": "5e934e5b0f650e9222c0670b71d540a2d93a2643",
+      "sourceFileDigest": "ec848200ee1acc64aaa96ee5d305d293d7ade40b059e94f897695f4e39f612cf",
+      "sourceQuestionDigest": "fb0131ebc5dcc62d8305b3011376a2d8a1d68bf5125b3aa84eea1ac2c7458c13",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+        "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-organ-prolapse/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "23-22",
-        "stem": "If IC = 3450 mL and TV = 500 mL, IRV equals:",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse (All India)",
+        "id": "35-4",
+        "stem": "A woman wants to preserve her uterus and asks which abdominal or laparoscopic operation attaches the uterus toward the sacrum using mesh. Which procedure fits?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
         "options": [
-          "3950",
-          "2950",
-          "2450",
-          "3450"
+          "Anterior colporrhaphy",
+          "Sacrohysteropexy",
+          "Total vaginal hysterectomy",
+          "Colpocleisis"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. 2950**\n\n**Kyun sahi hai?** IC = TV + IRV. Isliye IRV = 3450 − 500 = 2950 mL.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 3950 mL addition ka result hai, subtraction ka nahi.\n- **C.** 2450 mL given values ka correct difference nahi hai.\n- **D.** 3450 mL poora IC hai, IRV alone nahi.\n\n**Exam trick:** Total se known component minus karo.\n\n[Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)\n\n[📖 Poora concept phir se padho](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Related Previous Year Questions](../Previous-Year-Questions/README.md)"
+        "explanation": "**Correct: B. Sacrohysteropexy**\n\n- **A kyun galat hai:** Anterior colporrhaphy anterior vaginal wall support repair hai.\n- **B kyun sahi hai:** Sacrohysteropexy uterus ko retain karke sacral support provide karta hai. Mesh risks, recurrence aur pregnancy plans specialist se discuss hote hain.\n- **C kyun galat hai:** Hysterectomy uterus remove karti hai, preservation nahi.\n- **D kyun galat hai:** Colpocleisis vaginal canal close karne wala option hai, sacral suspension nahi.\n\n**Exam clue:** Sacrohysteropexy preserves uterus, sacrocolpopexy supports vault.\n\n**Clinical reference:** [RCOG pelvic organ prolapse](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/pelvic-organ-prolapse/)\n\n**YouTube MCQ practice:** Verification pending. [POP MCQ Discussion — Dr. Aditya Nimbkar](https://www.youtube.com/watch?v=d91HR6HcvTI) is an indexed topic-level lead. Exact coverage and playback not verified."
       }
     },
     {
@@ -328,30 +328,29 @@
     },
     {
       "selectionId": "reuse-076",
-      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/03-Supervision-and-Competency-20-MCQs.md",
-      "sourceBlob": "afc9b366b3ed513e4d6e942778acef8e2fc2f307",
-      "sourceFileDigest": "745f29defaf36bf713890b234e8fc40113e0aafa575e3ffb5c1f4c420cdbee22",
-      "sourceQuestionDigest": "2f3be5a426372eef32bd748f7d108f5e167849b2f07badd696f6139a9eb84ac3",
-      "chapter": "Nursing-Management-and-Education",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/10-Immune-Thrombocytopenia-ITP-30-MCQs.md",
+      "sourceBlob": "e24f78e7c405226dad87b4e6e911f77752dfac1b",
+      "sourceFileDigest": "16e4b8a49f4e7a290a99a81995d6ce4c6999ae59789c09d522b527fd68591279",
+      "sourceQuestionDigest": "6b08acdabef2c589f6c517950acd2ac07f5f0e3d420100f692cc55f37367723e",
+      "chapter": "Hematology-and-Blood-Disorders",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/",
-        "https://nursing.uth.edu/preceptors/bsn-preceptor-handbook"
+        "https://doi.org/10.1182/bloodadvances.2019000812"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "5-4",
-        "stem": "A preceptor assesses a new nurse during the third day of orientation and identifies specific learning needs before the next supervised practice session. What type of assessment is this?",
-        "extra": "**Difficulty:** Medium | **Priority:** 🟠 HIGH YIELD | **Topic:** Supervision and competency | **Exam focus:** NORCET / Indian Nursing Officer original practice",
+        "id": "6-5",
+        "stem": "An adult with otherwise typical ITP has had ongoing thrombocytopenia for seven months since diagnosis. Which duration category applies?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "Summative assessment",
-          "Financial audit",
-          "Selection interview",
-          "Formative assessment"
+          "Newly diagnosed ITP",
+          "Chronic ITP",
+          "Acute HIT",
+          "Persistent ITP"
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. Formative assessment**\n\n**A kyun galat hai:** Summative assessment defined learning period ke end par achievement evaluate karti hai. Day three ka improvement-focused check formative hai.\n\n**B kyun galat hai:** Financial audit money aur financial controls review karta hai. Clinical learning needs assessment uska purpose nahi hai.\n\n**C kyun galat hai:** Selection interview employment ya course entry decision mein use hota hai. Nurse already orientation mein hai.\n\n**D kyun sahi hai:** Formative assessment learning ke dauraan hoti hai taaki gaps identify karke practice improve ki ja sake. Yahan result next session guide kar raha hai.\n\n**Reference:** [Preceptorship model](https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/) · [Clinical preceptor handbook](https://nursing.uth.edu/preceptors/bsn-preceptor-handbook)\n\n**YouTube MCQ practice:** Verification pending."
+        "explanation": "**Correct answer: D. Persistent ITP**\n\n- **A (Incorrect):** Newly diagnosed label usually first three months tak apply hota hai. Seven months us period se beyond hai.\n- **B (Incorrect):** Chronic ITP twelve months se zyada duration ke liye use hota hai. Seven months chronic threshold meet nahi karta.\n- **C (Incorrect):** HIT heparin exposure aur specific immune mechanism se related separate syndrome hai. Disease duration alone HIT establish nahi karti.\n- **D (Correct):** Diagnosis ke first three months newly diagnosed category hai. Three se twelve months ke period ko persistent ITP kehte hain, so seven months is interval mein aata hai.\n\n**Clinical reference:** [Clinical guidance](https://doi.org/10.1182/bloodadvances.2019000812)\n\n**YouTube MCQ practice:** Exact question-specific MCQ video verification pending."
       }
     },
     {
@@ -438,29 +437,30 @@
     },
     {
       "selectionId": "reuse-080",
-      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
-      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
-      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
-      "sourceQuestionDigest": "62ff87f6b1781269d34d3f0577f1b359355b8dd042f9c74e5092710f448d49db",
-      "chapter": "Gastrointestinal-System",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/35B-Pancreatic-Fluid-Leakage-Easy-Balancing-Supplement-2-MCQs.md",
+      "sourceBlob": "3d417836bcdecf1aaac63a25e7b9b30df0ca4e25",
+      "sourceFileDigest": "3a909e59b2803dad7838f4b16dc550dd1a25e5dede8f9529e942e580b9422183",
+      "sourceQuestionDigest": "bd5f55704478052e59fed531613aefb9146165a4bd3689aa282df354bfdd1b14",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
       "difficulty": "easy",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12070342/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6120288/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "002-1",
-        "stem": "A patient asks whether IBS itself usually destroys the intestinal lining. What should the nurse explain?",
-        "extra": "**Question ID:** GI-IBS-20261228-002\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** No visible damage",
+        "id": "1-0",
+        "stem": "Which enzyme concentration is characteristically elevated in ascitic fluid caused by a leaking pancreatic duct?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "IBS permanently destroys the bowel's blood supply",
-          "IBS always causes deep ulcers",
-          "IBS inevitably develops into bowel cancer",
-          "IBS does not itself cause visible intestinal tissue damage"
+          "Alkaline phosphatase as the defining finding",
+          "Creatine kinase-MB",
+          "Acetylcholinesterase",
+          "Amylase"
         ],
         "key": "D",
-        "explanation": "**Correct: D. IBS does not itself cause visible intestinal tissue damage**\n\n- **A.** Incorrect: Loss of blood supply is a separate serious problem.\n- **B.** Incorrect: Deep ulcers suggest another disorder.\n- **C.** Incorrect: IBS itself does not turn into bowel cancer. New concerning symptoms still require assessment.\n- **D.** Correct: People may have significant discomfort with IBS even though the digestive tract does not show visible tissue damage from IBS itself. New concerning symptoms still require assessment.\n\n**Clinical reference:** [NIDDK IBS definition and facts](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts)."
+        "explanation": "**Correct: D. Amylase**\n\n**Option-wise explanation:**\n- **A (Galat):** Alkaline phosphatase biliary aur bone disorders mein useful marker hai. Pancreatic ascites ki characteristic enzyme finding high amylase hai.\n- **B (Galat):** CK-MB primarily cardiac muscle injury se associated marker hai. Pancreatic secretion ka typical diagnostic enzyme nahi hai.\n- **C (Galat):** Acetylcholinesterase nerve signaling se related enzyme hai. Pancreatic ascites ka standard fluid marker nahi hai.\n- **D (Sahi):** Jab pancreatic duct leak karti hai, toh enzyme-rich pancreatic fluid peritoneal cavity mein pahunch sakti hai. Isliye ascitic fluid mein amylase bahut badh sakti hai. Fluid protein, gradient aur imaging bhi diagnosis ke liye important hain.\n\n**Exam clue:** Marked ascitic amylase elevation supports a pancreatic leak."
       }
     },
     {
@@ -901,21 +901,24 @@
       }
     }
   ],
-  "revision": 2,
+  "revision": 3,
   "changedSelectionIds": [
-    "reuse-004",
-    "reuse-008",
-    "reuse-010",
-    "reuse-021",
-    "reuse-024",
-    "reuse-028",
-    "reuse-030",
-    "reuse-032",
-    "reuse-091",
-    "reuse-094",
-    "reuse-100",
-    "reuse-104",
-    "reuse-119"
+    "reuse-036",
+    "reuse-038",
+    "reuse-040",
+    "reuse-041",
+    "reuse-045",
+    "reuse-046",
+    "reuse-048",
+    "reuse-050",
+    "reuse-053",
+    "reuse-057",
+    "reuse-058",
+    "reuse-059",
+    "reuse-072",
+    "reuse-074",
+    "reuse-076",
+    "reuse-080"
   ],
   "part": 3
 }
