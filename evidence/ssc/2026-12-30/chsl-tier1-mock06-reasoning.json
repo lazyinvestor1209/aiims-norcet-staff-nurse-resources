@@ -483,7 +483,7 @@
     "id": "ssc:chsl-t1-m06-r16",
     "chapterId": "reasoning-logical",
     "topicId": "clock-reasoning",
-    "objective": "Infer actual clock time after a fixed offset changes due to a later explicit adjustment",
+    "objective": "Recover the displayed clock reading after uniform accumulated gain and an additional manual adjustment",
     "difficulty": "medium",
     "text": "At 8:00 a.m. a clock is set correctly but runs 4 minutes fast for every 60 real minutes, uniformly. At actual 10:30 a.m. someone mistakenly moves its display another 5 minutes forward. What time does the clock then show?",
     "options": [

@@ -354,23 +354,23 @@
   {
     "id": "ssc:chsl-t1-m06-q12",
     "chapterId": "quant-arithmetic",
-    "topicId": "simple-interest",
-    "objective": "Find interest-bearing term when simple-interest amount is an explicitly stated fraction of principal and annual rate is known",
+    "topicId": "averages",
+    "objective": "Recover the positive difference of two quantities from their given arithmetic and geometric means",
     "difficulty": "medium",
-    "text": "A loan earns simple interest at 7.5% per year. After how long will the interest itself equal 3/8 of the original principal?",
+    "text": "Two positive numbers have arithmetic mean 25 and geometric mean 20. What is the positive difference between the numbers?",
     "options": [
-      "3.75 years",
-      "5 years",
-      "4 years",
-      "2.5 years"
+      "10",
+      "30",
+      "50",
+      "45"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 3.75 years earns 28.125%, not 37.5%.\n\nB. Correct. Simple interest I=P×R×T/100. Given I/P=3/8=0.375. The annual fractional rate is 7.5/100=0.075. Therefore T=0.375÷0.075=5 years. Check: 7.5%×5=37.5%=3/8.\n\nC. Incorrect. Four years earns 4×7.5%=30%, less than 37.5%.\n\nD. Incorrect. 2.5 years earns 18.75%, exactly half the target.",
+    "rationale": "A. Incorrect. 10 is the smaller number, not the difference between the two numbers.\n\nB. Correct. Let the numbers be a and b. Arithmetic mean=(a+b)/2=25, so a+b=50. Geometric mean=√(ab)=20, so ab=400. Apply (a−b)²=(a+b)²−4ab=50²−4×400=2500−1600=900. Taking the positive square root gives |a−b|=30. Check: 10 and 40 have mean 25 and product 400; their difference is 30.\n\nC. Incorrect. 50 is the sum a+b, not the difference.\n\nD. Incorrect. 45 is obtained by adding the two means, not by recovering the difference. A difference of 45 would give product (2500−2025)/4=118.75, contradicting ab=400.",
     "optionRationales": [
-      "3.75 years earns 28.125%, not 37.5%.",
-      "Simple interest I=P×R×T/100. Given I/P=3/8=0.375. The annual fractional rate is 7.5/100=0.075. Therefore T=0.375÷0.075=5 years. Check: 7.5%×5=37.5%=3/8.",
-      "Four years earns 4×7.5%=30%, less than 37.5%.",
-      "2.5 years earns 18.75%, exactly half the target."
+      "10 is the smaller number, not the difference between the two numbers.",
+      "Let the numbers be a and b. Arithmetic mean=(a+b)/2=25, so a+b=50. Geometric mean=√(ab)=20, so ab=400. Apply (a−b)²=(a+b)²−4ab=50²−4×400=2500−1600=900. Taking the positive square root gives |a−b|=30. Check: 10 and 40 have mean 25 and product 400; their difference is 30.",
+      "50 is the sum a+b, not the difference.",
+      "45 is obtained by adding the two means, not by recovering the difference. A difference of 45 would give product (2500−2025)/4=118.75, contradicting ab=400."
     ],
     "reviewed": false,
     "source": {
@@ -451,7 +451,7 @@
     "id": "ssc:chsl-t1-m06-q15",
     "chapterId": "quant-algebra",
     "topicId": "factorisation",
-    "objective": "Factor a common squared binomial from a sum and difference of two cubic multiples",
+    "objective": "Simplify an expression by factoring and cancelling a common nonzero squared binomial",
     "difficulty": "medium",
     "text": "If a≠b, simplify [(a−b)³+5(a−b)²]/(a−b)².",
     "options": [
