@@ -66,10 +66,20 @@ class AssetTests(unittest.TestCase):
                 dest.parent.mkdir(parents=True,exist_ok=True)
                 base="../"*(len(Path(entry).parts)-1)
                 dest.write_text(shell.replace("<head>",f'<head><base href="{base}">').replace("</head>",'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+            (root/"study-metrics.json").write_text('{"masterSeries":{"records":[{"profile":"norcet-mains-practice","number":4}]}}')
+            norcet_entries=("norcet/mock-tests/index.html","norcet/mock-tests/mock-004/index.html")
+            master=(root/"master-series.html").read_text()
+            for entry in norcet_entries:
+                dest=root/entry;dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_text(master.replace("<head>",'<head><base href="'+"../"*(len(Path(entry).parts)-1)+'">').replace("</head>",'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
             result=fingerprint_assets(root,frozenset({"a.css","a.js"}))
             self.assertEqual(len(result),3)
             shared=[v for _,_,v in AssetTags((root/"exams.html").read_text()).refs[:2]]
             for entry in entries:
+                parsed=AssetTags((root/entry).read_text())
+                self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
+                self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
+            for entry in norcet_entries:
                 parsed=AssetTags((root/entry).read_text())
                 self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
                 self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
