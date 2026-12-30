@@ -59,6 +59,17 @@ class SlotContentTests(unittest.TestCase):
         self.assertEqual(regular[3]["content_mode"],"practice")
         self.assertNotIn("image_asset_blob",regular[3])
         self.assertTrue(set(meta["questions"]).isdisjoint(regular[3]["questions"]))
+        # Clinical wording is preferred, but the same strict original/source
+        # and difficulty checks permit broader nursing knowledge when the
+        # clinical reserve cannot make a complete post. Unknown failures stay closed.
+        with patch("publisher.choose",side_effect=[RuntimeError("Insufficient unused, eligible Easy questions that fit the design. No publication."),(regular[0],regular[1])]) as pick:
+            fallback=prepare_scheduled_mcq_carousel(bank,state,day+timedelta(days=1),ROOT)
+            self.assertEqual(pick.call_count,2)
+            self.assertEqual(fallback[3]["questions"],regular[3]["questions"])
+            self.assertTrue(set(pick.call_args_list[0].args[0]).issubset(set(pick.call_args_list[1].args[0])))
+        with patch("publisher.choose",side_effect=RuntimeError("Unexpected renderer failure")):
+            with self.assertRaisesRegex(RuntimeError,"Unexpected renderer failure"):
+                prepare_scheduled_mcq_carousel(bank,state,day+timedelta(days=1),ROOT)
         # Exhaustion allows ordinary practice, while corrupted artwork fails closed.
         with patch("publisher.choose_image",side_effect=RuntimeError("No unused reviewed image questions. No publication.")):
             self.assertEqual(prepare_scheduled_mcq_carousel(bank,state,day,ROOT)[3]["content_mode"],"practice")

@@ -445,8 +445,10 @@ def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
     practice=[q for q in bank if q.id not in protected and q.stem_hash not in hashes
               and q.label=="NORCET-style practice" and q.exam==q.label
               and q.path!=IMAGE_BANK.as_posix() and q.evidence
-              and re.search(r"\b(?:nurse|nursing|patients?|clients?|care|infants?|children|child|newborns?|medicines?|infection|safety|procedures?|clinical|pregnancy|treatment|medication|blood pressure)\b",q.stem+" "+q.subject,re.I)
               and all(u.startswith("https://") for u in q.evidence)]
+    clinical=[q for q in practice if re.search(
+        r"\b(?:nurse|nursing|patients?|clients?|care|infants?|children|child|newborns?|medicines?|infection|safety|procedures?|clinical|pregnancy|treatment|medication|blood pressure)\b",
+        q.stem+" "+q.subject,re.I)]
     item=None
     initial=None
     if day.toordinal()%3==0:
@@ -474,30 +476,44 @@ def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
     # Reject and reselect the final challenge when its answer is inadvertently
     # named in an earlier question, answer or caption. No selected IDs are
     # consumed by this pure preparation step.
-    for _ in range(12):
-        chosen,slides=choose(practice,ledger,11 if item else 6,day,initial=initial,reserved=history)
-        q1,q2,challenge=chosen
-        topic=image_topic(item) if item else q1.subject
-        prefix=f"🩺 {topic} | NORCET & Staff Nurse practice"
-        if item: prefix+="\nLook at the original teaching diagram on slide 1."
-        blocks=[]
-        for i,q in enumerate(chosen[:2],1):
-            answer=q.options["ABCD".index(q.letter)]
-            blocks.append(f"Q{i}: {q.letter}. {answer}\n{simple_words(q.explanation)}\nRemember: {simple_words(q.tip)}")
-        tail=(f"Comment your answer to Q3 (A, B, C or D) and tell us why.\n"
-              "Original nursing practice, not an official exam question. "
-              f"Free mock tests and practice: {nursing.URL} (link in bio).\n"
-              f"Follow {nursing.handle()} for daily practice.\n"
-              "Telegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
-        links="\n".join(dict.fromkeys(u for q in chosen[:2] for u in q.evidence))
-        cap=prefix+"\n\n"+"\n\n".join(blocks)+"\n\n"+tail
-        with_links=cap+"\nSources:\n"+links
-        if len(with_links)<=MAX_CAPTION and does_not_disclose(with_links,challenge): cap=with_links
-        early=" ".join(" ".join((q.stem,*q.options,q.explanation,q.tip,q.subject)) for q in (q1,q2))
-        if len(cap)<=MAX_CAPTION and does_not_disclose(cap,challenge) and does_not_disclose(early,challenge) and does_not_disclose(challenge.subject,challenge): break
-        practice=[q for q in practice if q.id!=challenge.id]
-    else:
-        raise RuntimeError("No distinct non-disclosed original MCQ challenge with a readable caption.")
+    selected=False
+    for candidates in (clinical,practice):
+        trial=list(candidates)
+        for _ in range(12):
+            try:
+                chosen,slides=choose(trial,ledger,11 if item else 6,day,initial=initial,reserved=history)
+            except RuntimeError as exc:
+                if str(exc)=="No unused eligible classified questions." or re.fullmatch(
+                        r"Insufficient unused, eligible (Easy|Medium|Difficult) questions that fit the design\. No publication\.",str(exc)):
+                    break
+                raise
+            q1,q2,challenge=chosen
+            topic=image_topic(item) if item else q1.subject
+            prefix=f"🩺 {topic} | NORCET & Staff Nurse practice"
+            if item: prefix+="\nLook at the original teaching diagram on slide 1."
+            blocks=[]
+            for i,q in enumerate(chosen[:2],1):
+                answer=q.options["ABCD".index(q.letter)]
+                blocks.append(f"Q{i}: {q.letter}. {answer}\n{simple_words(q.explanation)}\nRemember: {simple_words(q.tip)}")
+            tail=(f"Comment your answer to Q3 (A, B, C or D) and tell us why.\n"
+                  "Original nursing practice, not an official exam question. "
+                  f"Free mock tests and practice: {nursing.URL} (link in bio).\n"
+                  f"Follow {nursing.handle()} for daily practice.\n"
+                  "Telegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
+            links="\n".join(dict.fromkeys(u for q in chosen[:2] for u in q.evidence))
+            cap=prefix+"\n\n"+"\n\n".join(blocks)+"\n\n"+tail
+            with_links=cap+"\nSources:\n"+links
+            if len(with_links)<=MAX_CAPTION and does_not_disclose(with_links,challenge): cap=with_links
+            early=" ".join(" ".join((q.stem,*q.options,q.explanation,q.tip,q.subject)) for q in (q1,q2))
+            if len(cap)<=MAX_CAPTION and does_not_disclose(cap,challenge) and does_not_disclose(early,challenge) and does_not_disclose(challenge.subject,challenge):
+                selected=True
+                break
+            trial=[q for q in trial if q.id!=challenge.id]
+        if selected: break
+        if candidates is clinical:
+            print("CLINICAL_MCQ_RESERVE_LOW: using broader reviewed original nursing knowledge.",flush=True)
+    if not selected:
+        raise RuntimeError("No distinct non-disclosed original nursing MCQ set with a readable caption.")
     evidence=[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]
     metadata={"content_mode":"image" if item else "practice","topic":topic,
               "questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
