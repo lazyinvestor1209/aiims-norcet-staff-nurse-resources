@@ -15,6 +15,12 @@
   "answerSequence": "DBCABDBACADBCDACAADBBDCCA",
   "normalizedCollisions": [],
   "taxonomyOrMappingFailures": [],
-  "reviewStatus": "Author screening only; independent review pending",
-  "sourceBasis": "CEN09/2025 p28/p31"
+  "reviewStatus": "Author corrected peer overlap and optimization ambiguity; final peer pending",
+  "sourceBasis": "CEN09/2025 p28/p31",
+  "revisionFrom": "dc04c10ec03b56e64866c3223101432a8e8b1228",
+  "changedRecords": [
+    "rrb:level1-cbt-m03-q15",
+    "rrb:level1-cbt-m03-q16"
+  ],
+  "allOtherRecordsExact": true
 }

@@ -717,40 +717,40 @@
     "id": "rrb:level1-cbt-m03-q15",
     "section": "quant",
     "chapterId": "quant-mensuration",
-    "topicId": "area-units",
-    "objective": "Recover a drawing's linear scale from measured area ratio in matching units",
+    "topicId": "quadrilaterals",
+    "objective": "Compare area before and after reforming a rectangular wire frame into a square while preserving perimeter",
     "difficulty": "medium",
-    "text": "A rectangular plot has area 900 m². The area of its similar drawing, expressed in the same square-metre unit, is 0.09 m². What is the drawing-to-real linear scale in lowest terms?",
+    "text": "A thin wire forms a rectangle 17 cm long and 11 cm wide. The same wire is bent into a square without cutting or stretching it. By how much does the enclosed area increase?",
     "options": [
-      "1:100",
-      "1:10",
-      "1:1,000",
-      "1:10,000"
+      "9 cm²",
+      "187 cm²",
+      "196 cm²",
+      "56 cm²"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Area ratio=0.09:900=1:10,000. For similar shapes, area ratio is the square of the linear ratio. √10,000=100, so length scale=1:100.\n\nB. Incorrect. A 1:10 linear scale gives area ratio 1:100, not 1:10,000.\n\nC. Incorrect. 1:1,000 squared gives 1:1,000,000, too small.\n\nD. Incorrect. 1:10,000 is the ratio of areas, not lengths.",
+    "rationale": "A. Correct. Rectangle area=17×11=187 cm². Wire length=perimeter=2(17+11)=56 cm. Square side=56÷4=14 cm, area=14×14=196 cm². Increase=196−187=9 cm².\n\nB. Incorrect. 187 cm² is the original area, not the increase.\n\nC. Incorrect. 196 cm² is the square's new area, not the increase.\n\nD. Incorrect. 56 cm is the unchanged wire length, not an area difference.",
     "optionRationales": [
-      "Area ratio=0.09:900=1:10,000. For similar shapes, area ratio is the square of the linear ratio. √10,000=100, so length scale=1:100.",
-      "A 1:10 linear scale gives area ratio 1:100, not 1:10,000.",
-      "1:1,000 squared gives 1:1,000,000, too small.",
-      "1:10,000 is the ratio of areas, not lengths."
+      "Rectangle area=17×11=187 cm². Wire length=perimeter=2(17+11)=56 cm. Square side=56÷4=14 cm, area=14×14=196 cm². Increase=196−187=9 cm².",
+      "187 cm² is the original area, not the increase.",
+      "196 cm² is the square's new area, not the increase.",
+      "56 cm is the unchanged wire length, not an area difference."
     ],
     "translations": {
       "hi": {
-        "text": "एक आयताकार भूखंड का क्षेत्रफल 900 मी² है। उसके समान आकार के नक्शे का क्षेत्रफल भी वर्ग मीटर में 0.09 मी² है। नक्शे और वास्तविक भूखंड का लंबाई अनुपात सरलतम रूप में क्या है?",
+        "text": "एक पतले तार से 17 सेमी लंबा और 11 सेमी चौड़ा आयत बनाया है। उसी तार को बिना काटे या खींचे वर्ग बनाया जाता है। घिरे क्षेत्रफल में कितनी वृद्धि हुई?",
         "options": [
-          "1:100",
-          "1:10",
-          "1:1,000",
-          "1:10,000"
+          "9 सेमी²",
+          "187 सेमी²",
+          "196 सेमी²",
+          "56 सेमी²"
         ],
         "optionRationales": [
-          "क्षेत्रफल अनुपात=0.09:900=1:10,000। समान आकारों में क्षेत्रफल अनुपात लंबाई अनुपात का वर्ग होता है। √10,000=100, इसलिए लंबाई अनुपात=1:100।",
-          "1:10 लंबाई अनुपात का क्षेत्रफल अनुपात 1:100 है, 1:10,000 नहीं।",
-          "1:1,000 का वर्ग 1:1,000,000 है, जो बहुत छोटा है।",
-          "1:10,000 क्षेत्रफल अनुपात है, लंबाई अनुपात नहीं।"
+          "आयत का क्षेत्रफल=17×11=187 सेमी²। तार की लंबाई=परिमाप=2(17+11)=56 सेमी। वर्ग की भुजा=56÷4=14 सेमी, क्षेत्रफल=14×14=196 सेमी²। वृद्धि=196−187=9 सेमी²।",
+          "187 सेमी² मूल क्षेत्रफल है, वृद्धि नहीं।",
+          "196 सेमी² नए वर्ग का क्षेत्रफल है, वृद्धि नहीं।",
+          "56 सेमी तार की अपरिवर्तित लंबाई है, क्षेत्रफल का अंतर नहीं।"
         ],
-        "rationale": "A. सही। क्षेत्रफल अनुपात=0.09:900=1:10,000। समान आकारों में क्षेत्रफल अनुपात लंबाई अनुपात का वर्ग होता है। √10,000=100, इसलिए लंबाई अनुपात=1:100।\n\nB. गलत। 1:10 लंबाई अनुपात का क्षेत्रफल अनुपात 1:100 है, 1:10,000 नहीं।\n\nC. गलत। 1:1,000 का वर्ग 1:1,000,000 है, जो बहुत छोटा है।\n\nD. गलत। 1:10,000 क्षेत्रफल अनुपात है, लंबाई अनुपात नहीं।"
+        "rationale": "A. सही। आयत का क्षेत्रफल=17×11=187 सेमी²। तार की लंबाई=परिमाप=2(17+11)=56 सेमी। वर्ग की भुजा=56÷4=14 सेमी, क्षेत्रफल=14×14=196 सेमी²। वृद्धि=196−187=9 सेमी²।\n\nB. गलत। 187 सेमी² मूल क्षेत्रफल है, वृद्धि नहीं।\n\nC. गलत। 196 सेमी² नए वर्ग का क्षेत्रफल है, वृद्धि नहीं।\n\nD. गलत। 56 सेमी तार की अपरिवर्तित लंबाई है, क्षेत्रफल का अंतर नहीं।"
       }
     },
     "reviewed": false,
@@ -771,7 +771,7 @@
     "topicId": "ratio-proportion",
     "objective": "Compare amount of total quantity affordable when spending a fixed budget on different packet sizes",
     "difficulty": "medium",
-    "text": "A store sells 250 g packs for ₹45 and 500 g packs for ₹80. With ₹240, what is the difference in grams between buying only larger packs and only smaller packs, using whole packs?",
+    "text": "A store sells 250 g packs for ₹45 and 500 g packs for ₹80. Using the same ₹240 budget separately for each option, buy the maximum possible number of whole packs of only that size. What is the difference in total weight between these two purchases?",
     "options": [
       "750",
       "1250",
@@ -788,7 +788,7 @@
     ],
     "translations": {
       "hi": {
-        "text": "दुकान में 250 ग्राम का पैक ₹45 और 500 ग्राम का पैक ₹80 है। ₹240 से केवल बड़े पैक और केवल छोटे पैक खरीदने पर, पूरे पैक लेकर, दोनों मात्राओं का अंतर कितने ग्राम होगा?",
+        "text": "दुकान में 250 ग्राम का पैक ₹45 और 500 ग्राम का पैक ₹80 है। दोनों विकल्पों के लिए अलग-अलग वही ₹240 का बजट लें। हर विकल्प में केवल उसी आकार के जितने अधिक हो सकें उतने पूरे पैक खरीदें। दोनों खरीद की कुल मात्राओं का अंतर कितने ग्राम होगा?",
         "options": [
           "750",
           "1250",
