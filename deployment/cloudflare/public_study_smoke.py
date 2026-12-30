@@ -104,7 +104,7 @@ def check_fresh_home_inventory(browser, base):
               window.__inventoryRequests=[];window.__releaseFullInventory=release;
               window.fetch=(input,init)=>{
                 const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
-                if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$/.test(path))
+                if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$|NORCET-Full-Chapter-Index[.]md$/.test(path))
                   window.__inventoryRequests.push({path,boot:document.documentElement.dataset.workspaceBoot||null,ready:document.readyState});
                 if(path.endsWith('/study-metrics.json'))return hold.then(()=>original(input,init));
                 return original(input,init);
@@ -120,6 +120,7 @@ def check_fresh_home_inventory(browser, base):
             assert not any(row["path"].endswith("/study-metrics.json") and row["boot"] for row in requested),requested
             assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
             if "exam=nursing" in target:
+                assert not any(row["path"].endswith("/NORCET-Full-Chapter-Index.md") for row in requested),requested
                 expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
                 assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
                 page.evaluate("window.__releaseFullInventory()")
