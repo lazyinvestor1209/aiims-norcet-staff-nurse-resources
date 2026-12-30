@@ -163,22 +163,22 @@
     "id": "ssc:chsl-t1-m08-e06",
     "chapterId": "english-grammar",
     "topicId": "prepositions",
-    "objective": "Use against for physical contact or support with an upright object",
+    "objective": "Use along for movement following the length of a linear feature",
     "difficulty": "easy",
-    "text": "The worker rested the ladder ___ the wall. Choose the correct preposition.",
+    "text": "The hikers walked ___ the riverbank for several kilometres, following its course. Choose the correct preposition.",
     "options": [
-      "against",
-      "among",
-      "between",
-      "through"
+      "along",
+      "inside",
+      "above",
+      "between"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Against expresses contact with or support by the wall.\n\nB. Incorrect. Among describes position within a group.\n\nC. Incorrect. Between usually identifies a position separating two objects or points.\n\nD. Incorrect. Through suggests passing from one side to another, not leaning on a surface.",
+    "rationale": "A. Correct. Along indicates movement following the length of a feature, such as the riverbank.\n\nB. Incorrect. Inside indicates a position within an enclosed space, not movement following the bank.\n\nC. Incorrect. Above indicates a higher position, rather than walking beside and following the river.\n\nD. Incorrect. Between indicates a position or route separating two points or objects; only one feature is specified.",
     "optionRationales": [
-      "Against expresses contact with or support by the wall.",
-      "Among describes position within a group.",
-      "Between usually identifies a position separating two objects or points.",
-      "Through suggests passing from one side to another, not leaning on a surface."
+      "Along indicates movement following the length of a feature, such as the riverbank.",
+      "Inside indicates a position within an enclosed space, not movement following the bank.",
+      "Above indicates a higher position, rather than walking beside and following the river.",
+      "Between indicates a position or route separating two points or objects; only one feature is specified."
     ],
     "reviewed": false,
     "source": {
@@ -483,22 +483,22 @@
     "id": "ssc:chsl-t1-m08-e16",
     "chapterId": "english-comprehension",
     "topicId": "reading-comprehension",
-    "objective": "Identify an explicit exception to an access restriction in a short notice",
+    "objective": "Identify the explicit handover condition transferring responsibility between two roles in a short workplace passage",
     "difficulty": "medium",
-    "text": "Read: 'The archive is closed to general visitors on Tuesdays. Researchers with a confirmed appointment may use the consultation room on that day. The exhibition hall remains closed to everyone.' Who can use the consultation room on Tuesday?",
+    "text": "Read: 'During the evening shift, the duty clerk handles incoming parcels until the security officer signs the handover register. After that signature, the security officer takes responsibility for any further deliveries. The clerk may remain at the desk for paperwork.' What determines when responsibility for new deliveries passes to the security officer?",
     "options": [
-      "Everyone at the usual opening time",
-      "Researchers with confirmed appointments",
-      "No person under any circumstances",
-      "Any visitor who wishes to see the exhibition"
+      "The clerk's departure from the desk",
+      "The security officer's signature in the handover register",
+      "The arrival of the final parcel",
+      "The completion of the clerk's paperwork"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. General visitors are excluded on Tuesdays.\n\nB. Correct. The notice expressly allows researchers with confirmed appointments to use that room on Tuesday.\n\nC. Incorrect. There is a stated exception for researchers with appointments, so access is not completely barred.\n\nD. Incorrect. The exhibition hall remains closed, regardless of a visitor's interest.",
+    "rationale": "A. Incorrect. The clerk may remain at the desk even after responsibility changes, so departure is not the condition.\n\nB. Correct. The passage expressly identifies the officer's signature in the register as the moment responsibility changes.\n\nC. Incorrect. No final parcel is mentioned as the trigger; subsequent deliveries are still possible.\n\nD. Incorrect. Paperwork may continue after the responsibility change, so finishing paperwork is not required.",
     "optionRationales": [
-      "General visitors are excluded on Tuesdays.",
-      "The notice expressly allows researchers with confirmed appointments to use that room on Tuesday.",
-      "There is a stated exception for researchers with appointments, so access is not completely barred.",
-      "The exhibition hall remains closed, regardless of a visitor's interest."
+      "The clerk may remain at the desk even after responsibility changes, so departure is not the condition.",
+      "The passage expressly identifies the officer's signature in the register as the moment responsibility changes.",
+      "No final parcel is mentioned as the trigger; subsequent deliveries are still possible.",
+      "Paperwork may continue after the responsibility change, so finishing paperwork is not required."
     ],
     "reviewed": false,
     "source": {
@@ -515,7 +515,7 @@
     "id": "ssc:chsl-t1-m08-e17",
     "chapterId": "english-grammar",
     "topicId": "voice",
-    "objective": "Convert active with negative object quantifier no to passive preserving negative scope and modal-free present tense",
+    "objective": "Preserve restricted negative agent quantifier and present tense in passive conversion",
     "difficulty": "difficult",
     "text": "Which passive sentence preserves the exact meaning of 'No delivery worker opens these sealed boxes'?",
     "options": [
@@ -579,22 +579,22 @@
     "id": "ssc:chsl-t1-m08-e19",
     "chapterId": "english-comprehension",
     "topicId": "interpretation",
-    "objective": "Infer that quoted label marks a different viewpoint rather than the author's endorsement",
+    "objective": "Infer a metaphor distinguishing selective guiding information from an exhaustive representation of reality",
     "difficulty": "difficult",
-    "text": "Read: 'The contractor described the renovated hall as a \"minor improvement\" in his report. For wheelchair users who can now reach every floor, that description hardly captures the change. The new lift has made the entire building accessible to them.' Why does the author quote the words minor improvement?",
+    "text": "Read: 'A town's emergency guide is a map, not a photograph. It need not show every minor feature of every street. It must show the routes, exits and hazards a traveller needs to make safe decisions quickly.' What does the comparison between a map and a photograph chiefly suggest?",
     "options": [
-      "To imply that the contractor personally uses a wheelchair.",
-      "To claim that the contractor did not write the report.",
-      "To identify the contractor's description and contrast it with the significance of the change for wheelchair users.",
-      "To show that the author considers the installation insignificant for everyone."
+      "The guide should contain photographs rather than written instructions.",
+      "The town has deliberately hidden every dangerous street feature.",
+      "The guide should select details for its intended practical purpose instead of trying to depict everything.",
+      "The guide should omit emergency exits because they are only minor features."
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. No statement identifies the contractor as a wheelchair user.\n\nB. Incorrect. The passage explicitly says the phrase appears in the contractor's report.\n\nC. Correct. The author attributes the phrase to the contractor, then explains why that description understates the actual benefit for wheelchair users.\n\nD. Incorrect. The author explicitly challenges the description by highlighting the substantial accessibility improvement.",
+    "rationale": "A. Incorrect. The comparison is figurative. The author does not recommend picture-based instructions over written ones.\n\nB. Incorrect. Hazards are explicitly listed as essential information, not something to hide.\n\nC. Correct. A map selects information useful for navigation rather than reproducing all visual details. The guide likewise includes details needed for safe decisions.\n\nD. Incorrect. The text specifically includes exits among the features a useful guide must show.",
     "optionRationales": [
-      "No statement identifies the contractor as a wheelchair user.",
-      "The passage explicitly says the phrase appears in the contractor's report.",
-      "The author attributes the phrase to the contractor, then explains why that description understates the actual benefit for wheelchair users.",
-      "The author explicitly challenges the description by highlighting the substantial accessibility improvement."
+      "The comparison is figurative. The author does not recommend picture-based instructions over written ones.",
+      "Hazards are explicitly listed as essential information, not something to hide.",
+      "A map selects information useful for navigation rather than reproducing all visual details. The guide likewise includes details needed for safe decisions.",
+      "The text specifically includes exits among the features a useful guide must show."
     ],
     "reviewed": false,
     "source": {
@@ -610,23 +610,23 @@
   {
     "id": "ssc:chsl-t1-m08-e20",
     "chapterId": "english-grammar",
-    "topicId": "modal-verbs",
-    "objective": "Interpret might have plus past participle as an uncertain explanation of a past event rather than confirmed fact or past obligation",
+    "topicId": "verb-patterns",
+    "objective": "Distinguish gerund after cannot help from bare infinitive after cannot help but in two equivalent constructions",
     "difficulty": "difficult",
-    "text": "Read: 'The package is not at the desk. The courier might have left it with the receptionist, but we have not checked.' What does might have left express?",
+    "text": "Choose the pair of verb forms that correctly completes both fixed expressions: 'She could not help ___ when she heard the joke, and her brother could not help but ___ too.'",
     "options": [
-      "An obligation the courier failed to fulfil",
-      "A confirmed conclusion about where the package is",
-      "A planned action that will certainly happen tomorrow",
-      "An uncertain possibility about a completed past action"
+      "to laugh; laughing",
+      "laugh; to laugh",
+      "laughed; laughing",
+      "laughing; laugh"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. The sentence is not a criticism of an unmet duty; it proposes a possible past action.\n\nB. Incorrect. Might does not express certainty or confirmation.\n\nC. Incorrect. The perfect form refers to an earlier event, not a definite future plan.\n\nD. Correct. Might have plus past participle presents one possible explanation of an earlier event; the speaker explicitly has not verified it.",
+    "rationale": "A. Incorrect. The expression could not help takes the gerund laughing, not the to-infinitive; after could not help but, the conventional form is the base verb laugh.\n\nB. Incorrect. Could not help without but requires an -ing form here, whereas could not help but normally takes a base verb, not a to-infinitive.\n\nC. Incorrect. Laughed is a past-tense or past-participle form and does not complete the first construction. The second requires the base form laugh.\n\nD. Correct. Could not help laughing and could not help but laugh are both standard ways to say they could not avoid laughing. The first takes an -ing form and the second a bare infinitive.",
     "optionRationales": [
-      "The sentence is not a criticism of an unmet duty; it proposes a possible past action.",
-      "Might does not express certainty or confirmation.",
-      "The perfect form refers to an earlier event, not a definite future plan.",
-      "Might have plus past participle presents one possible explanation of an earlier event; the speaker explicitly has not verified it."
+      "The expression could not help takes the gerund laughing, not the to-infinitive; after could not help but, the conventional form is the base verb laugh.",
+      "Could not help without but requires an -ing form here, whereas could not help but normally takes a base verb, not a to-infinitive.",
+      "Laughed is a past-tense or past-participle form and does not complete the first construction. The second requires the base form laugh.",
+      "Could not help laughing and could not help but laugh are both standard ways to say they could not avoid laughing. The first takes an -ing form and the second a bare infinitive."
     ],
     "reviewed": false,
     "source": {
@@ -645,7 +645,7 @@
     "topicId": "cloze-test",
     "objective": "Choose prevent as avoiding accidental damage in original cloze",
     "difficulty": "easy",
-    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (1).",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. The first reports were circulated among gardeners with a note explaining that later seasonal observations could change the picture. The reports were therefore (5) ___ rather than a final account. Select the best word for blank (1).",
     "options": [
       "describe",
       "ignore",
@@ -677,7 +677,7 @@
     "topicId": "cloze-test",
     "objective": "Choose follow as moving along a designated path in original cloze",
     "difficulty": "easy",
-    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (2).",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. The first reports were circulated among gardeners with a note explaining that later seasonal observations could change the picture. The reports were therefore (5) ___ rather than a final account. Select the best word for blank (2).",
     "options": [
       "paint",
       "weigh",
@@ -709,7 +709,7 @@
     "topicId": "cloze-test",
     "objective": "Use the natural collocation draw conclusions from recorded observations",
     "difficulty": "medium",
-    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (3).",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. The first reports were circulated among gardeners with a note explaining that later seasonal observations could change the picture. The reports were therefore (5) ___ rather than a final account. Select the best word for blank (3).",
     "options": [
       "conclusions",
       "decorations",
@@ -741,7 +741,7 @@
     "topicId": "cloze-test",
     "objective": "Choose throughout to express continuity across the whole stated period in an original cloze",
     "difficulty": "medium",
-    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (4).",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. The first reports were circulated among gardeners with a note explaining that later seasonal observations could change the picture. The reports were therefore (5) ___ rather than a final account. Select the best word for blank (4).",
     "options": [
       "towards",
       "throughout",
@@ -771,22 +771,22 @@
     "id": "ssc:chsl-t1-m08-e25",
     "chapterId": "english-comprehension",
     "topicId": "cloze-test",
-    "objective": "Choose assessed as evaluating success through evidence gathered over time in an original cloze",
+    "objective": "Infer provisional as a report open to revision after further evidence in an original cloze",
     "difficulty": "difficult",
-    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. Their patient approach reflected their belief that success should be (5) ___ over a suitable period, not judged from a single observation. Select the best word for blank (5).",
+    "text": "Cloze passage: A coastal town wanted to protect a newly planted belt of trees from strong wind. Volunteers first marked out a narrow path to (1) ___ accidental damage to the young plants. The town placed signs near the entrances so visitors could (2) ___ the designated path. During the first month, the team recorded which plants survived, but it waited until the next season before drawing (3) ___ about the most suitable species. Several trees that looked weak at first eventually recovered. The volunteers therefore decided to continue the project (4) ___ the first year, from January to December. The first reports were circulated among gardeners with a note explaining that later seasonal observations could change the picture. The reports were therefore (5) ___ rather than a final account. Select the best word for blank (5).",
     "options": [
-      "guaranteed",
-      "attributed",
-      "sustained",
-      "assessed"
+      "Definitive",
+      "Comprehensive",
+      "Retrospective",
+      "Provisional"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Guaranteed means promised as certain. The project does not promise success; the workers reserve judgment until enough evidence exists.\n\nB. Incorrect. Attributed means assigned a cause or credited to someone or something. The sentence is about a method of evaluation, not determining who or what caused the success.\n\nC. Incorrect. Sustained means maintained over time. The sentence concerns how to judge success, not how long success itself is maintained.\n\nD. Correct. Assessed means evaluated using evidence. The final phrase contrasts evaluation across a suitable period with judgment from one observation.",
+    "rationale": "A. Incorrect. Definitive means final or conclusive. The reports may be revised after later observations, so they are not yet definitive.\n\nB. Incorrect. Comprehensive means covering a subject thoroughly. The contrast concerns whether the findings are final, not simply their breadth.\n\nC. Incorrect. Retrospective means looking back at earlier events. The important point here is that later evidence could alter the conclusions, not whether the report describes past observations.\n\nD. Correct. Provisional means accepted for the present but subject to revision when more information is available. The report may change after seasonal observations, so this term fits the context.",
     "optionRationales": [
-      "Guaranteed means promised as certain. The project does not promise success; the workers reserve judgment until enough evidence exists.",
-      "Attributed means assigned a cause or credited to someone or something. The sentence is about a method of evaluation, not determining who or what caused the success.",
-      "Sustained means maintained over time. The sentence concerns how to judge success, not how long success itself is maintained.",
-      "Assessed means evaluated using evidence. The final phrase contrasts evaluation across a suitable period with judgment from one observation."
+      "Definitive means final or conclusive. The reports may be revised after later observations, so they are not yet definitive.",
+      "Comprehensive means covering a subject thoroughly. The contrast concerns whether the findings are final, not simply their breadth.",
+      "Retrospective means looking back at earlier events. The important point here is that later evidence could alter the conclusions, not whether the report describes past observations.",
+      "Provisional means accepted for the present but subject to revision when more information is available. The report may change after seasonal observations, so this term fits the context."
     ],
     "reviewed": false,
     "source": {
