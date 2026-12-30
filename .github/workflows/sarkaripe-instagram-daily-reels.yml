@@ -1,4 +1,5 @@
 name: SarkariPe Nursing daily Reels
+run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
 
 # 07:00 paired MCQ, 20:00 MCQ, 22:00 animated concept Asia/Kolkata.
 # Independent of the three educational carousels. Same shared publication lock.
@@ -87,6 +88,7 @@ jobs:
       - name: Verify exact daily schedule or locked owner recovery without Instagram credentials
         id: event
         env:
+          RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 820 && startsWith(github.event.comment.body, 'reel-recover ') && github.token || '' }}
           MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'quiz' || github.event.comment.body == 'reel') && github.token || '' }}
         run: /usr/bin/python3 social_carousel/daily_reel_event.py
 
@@ -110,6 +112,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
       - name: Publish exactly one fresh Reel for the authorized nominal day
         env:
+          RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 820 && startsWith(github.event.comment.body, 'reel-recover ') && github.token || '' }}
           MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'quiz' || github.event.comment.body == 'reel') && github.token || '' }}
           IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
           IG_REEL_PUBLISH_ENABLED: ${{ vars.IG_REEL_PUBLISH_ENABLED }}

@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m03-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "analogy",
+    "objective": "Match complementary components designed to fit together",
+    "difficulty": "easy",
+    "text": "A screw is paired with a matching nut. In the same way, a plug used in an electrical connection is paired with which component?",
+    "options": [
+      "Switch",
+      "Lamp",
+      "Socket",
+      "Wire"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A switch controls a circuit but is not the receiving component for the plug.",
+      "A lamp is an electrical device, not the mating component for the plug.",
+      "A plug is designed to fit a compatible socket, like a screw with its matching nut.",
+      "Wire carries current but does not receive the plug."
+    ],
+    "rationale": "A. Incorrect. A switch controls a circuit but is not the receiving component for the plug.\n\nB. Incorrect. A lamp is an electrical device, not the mating component for the plug.\n\nC. Correct. A plug is designed to fit a compatible socket, like a screw with its matching nut.\n\nD. Incorrect. Wire carries current but does not receive the plug.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a three-digit code whose middle digit equals the first digit divided by its nonzero last digit",
+    "difficulty": "easy",
+    "text": "Which three-digit code obeys this rule: divide the first digit by the last digit, and the result must equal the middle digit?",
+    "options": [
+      "963",
+      "642",
+      "824",
+      "733"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "9÷3=3, not 6.",
+      "6÷2=3, not 4.",
+      "The first and last digits are 8 and 4. 8÷4=2, which matches the middle digit.",
+      "7÷3 is not the integer 3 shown in the middle."
+    ],
+    "rationale": "A. Incorrect. 9÷3=3, not 6.\n\nB. Incorrect. 6÷2=3, not 4.\n\nC. Correct. The first and last digits are 8 and 4. 8÷4=2, which matches the middle digit.\n\nD. Incorrect. 7÷3 is not the integer 3 shown in the middle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a series of alphabet pairs with an identical fixed alphabet distance and one-step progression",
+    "difficulty": "easy",
+    "text": "Complete the series: AD, BE, CF, DG, __.",
+    "options": [
+      "EI",
+      "EH",
+      "FH",
+      "EG"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The second letter should follow G immediately, so it is H.",
+      "The first letters advance A,B,C,D,E and the second advance D,E,F,G,H. Each pair is three alphabet positions apart.",
+      "The first letter should follow D immediately, so it is E.",
+      "G repeats instead of advancing."
+    ],
+    "rationale": "A. Incorrect. The second letter should follow G immediately, so it is H.\n\nB. Correct. The first letters advance A,B,C,D,E and the second advance D,E,F,G,H. Each pair is three alphabet positions apart.\n\nC. Incorrect. The first letter should follow D immediately, so it is E.\n\nD. Incorrect. G repeats instead of advancing.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Find month of a stated quarterly event after shifting by two calendar quarters",
+    "difficulty": "easy",
+    "text": "A maintenance check occurs every three calendar months. If one check is in February, which month is the second check after February?",
+    "options": [
+      "May",
+      "July",
+      "August",
+      "November"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is the first subsequent check, not the second.",
+      "This is five months after February, not six.",
+      "The first subsequent check is May (February+3 months); the second is August (+3).",
+      "This is the third subsequent check."
+    ],
+    "rationale": "A. Incorrect. This is the first subsequent check, not the second.\n\nB. Incorrect. This is five months after February, not six.\n\nC. Correct. The first subsequent check is May (February+3 months); the second is August (+3).\n\nD. Incorrect. This is the third subsequent check.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Recognise that a letter-count code ignoring spaces is unchanged by rearranging spaces",
+    "difficulty": "easy",
+    "text": "A label code is the number of letters after removing spaces. Which two labels must have the same code?",
+    "options": [
+      "AB C and A BC",
+      "AB C and AB CD",
+      "A B and ABC",
+      "AB CD and A BC"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Both contain the same three letters; spacing is ignored.",
+      "The first has three letters and the second four.",
+      "The first has two letters and the second three.",
+      "Their letter counts are four and three."
+    ],
+    "rationale": "A. Correct. Both contain the same three letters; spacing is ignored.\n\nB. Incorrect. The first has three letters and the second four.\n\nC. Incorrect. The first has two letters and the second three.\n\nD. Incorrect. Their letter counts are four and three.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Recognise a polygon whose total vertices are twice those of a triangle",
+    "difficulty": "easy",
+    "text": "A triangle has three corners. Which shape has twice that number of corners?",
+    "options": [
+      "Pentagon",
+      "Hexagon",
+      "Quadrilateral",
+      "Octagon"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A pentagon has five vertices.",
+      "Twice three is six. A hexagon has six vertices.",
+      "A quadrilateral has four vertices.",
+      "An octagon has eight vertices."
+    ],
+    "rationale": "A. Incorrect. A pentagon has five vertices.\n\nB. Correct. Twice three is six. A hexagon has six vertices.\n\nC. Incorrect. A quadrilateral has four vertices.\n\nD. Incorrect. An octagon has eight vertices.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Recognise a list sorted by ascending letter group and descending number within each group",
+    "difficulty": "easy",
+    "text": "Which list is ordered first by the letter A before B, and then by decreasing number within each letter?",
+    "options": [
+      "B4, B2, A3, A1",
+      "A1, A3, B4, B2",
+      "A3, B4, A1, B2",
+      "A3, A1, B4, B2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The number order is right inside each group, but B comes before A.",
+      "Inside A, the numbers increase instead of decrease.",
+      "The A group is split by a B entry.",
+      "A comes before B; within A, 3>1, and within B, 4>2."
+    ],
+    "rationale": "A. Incorrect. The number order is right inside each group, but B comes before A.\n\nB. Incorrect. Inside A, the numbers increase instead of decrease.\n\nC. Incorrect. The A group is split by a B entry.\n\nD. Correct. A comes before B; within A, 3>1, and within B, 4>2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Determine the relative vertical position of a shape by interpreting row numbers increasing downward",
+    "difficulty": "easy",
+    "text": "A grid has rows 1, 2, 3 from top to bottom. A triangle is in row 1 and a circle is in row 3, both in the same column. Where is the circle relative to the triangle?",
+    "options": [
+      "Two rows above",
+      "One row below",
+      "Two columns to the right",
+      "Two rows below"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Row 3 is below row 1, not above.",
+      "There is a row between them, so the displacement is two rows.",
+      "They are in the same column.",
+      "Rows increase downward, and 3−1=2, so the circle is two rows below."
+    ],
+    "rationale": "A. Incorrect. Row 3 is below row 1, not above.\n\nB. Incorrect. There is a row between them, so the displacement is two rows.\n\nC. Incorrect. They are in the same column.\n\nD. Correct. Rows increase downward, and 3−1=2, so the circle is two rows below.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Determine which two of four items change category after applying a signed score correction to each",
+    "difficulty": "medium",
+    "text": "A club marks any member with 10 points or more as eligible. Current scores are P=9, Q=12, R=10, S=8. Corrections add 2 to P, subtract 1 from Q, subtract 2 from R, and add 1 to S. Which members change eligibility status?",
+    "options": [
+      "P and Q",
+      "P and R",
+      "Q and S",
+      "R and S"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Q remains eligible at 11 points.",
+      "P rises from 9 to 11, becoming eligible. Q falls from 12 to 11 and remains eligible. R falls from 10 to 8, losing eligibility. S rises from 8 to 9 and remains ineligible.",
+      "Q stays eligible and S stays ineligible.",
+      "R loses eligibility, but S stays below 10 points."
+    ],
+    "rationale": "A. Incorrect. Q remains eligible at 11 points.\n\nB. Correct. P rises from 9 to 11, becoming eligible. Q falls from 12 to 11 and remains eligible. R falls from 10 to 8, losing eligibility. S rises from 8 to 9 and remains ineligible.\n\nC. Incorrect. Q stays eligible and S stays ineligible.\n\nD. Incorrect. R loses eligibility, but S stays below 10 points.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "inference",
+    "objective": "Determine order of dated events using a fixed anchor and two relative-day offsets",
+    "difficulty": "medium",
+    "text": "A library inspection is on 15 May. Cleaning is two days before the inspection, and painting is three days after cleaning. When is painting?",
+    "options": [
+      "12 May",
+      "15 May",
+      "18 May",
+      "16 May"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "12 May is three days before the inspection, not three days after cleaning.",
+      "That is the inspection date; painting is one day after it.",
+      "This adds three days to the inspection instead of cleaning.",
+      "Cleaning is 13 May. Adding three days gives 16 May."
+    ],
+    "rationale": "A. Incorrect. 12 May is three days before the inspection, not three days after cleaning.\n\nB. Incorrect. That is the inspection date; painting is one day after it.\n\nC. Incorrect. This adds three days to the inspection instead of cleaning.\n\nD. Correct. Cleaning is 13 May. Adding three days gives 16 May.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a word by restoring original consonant order while vowel positions remain fixed",
+    "difficulty": "medium",
+    "text": "A code reverses the order of consonants only, leaving every vowel in its original position. The coded string is DREAB. What was the original word?",
+    "options": [
+      "BEARD",
+      "BREAD",
+      "DREAB",
+      "DRABE"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This moves E and A to positions 2 and 3, contrary to the rule.",
+      "The consonants D,R,B reverse to B,R,D. E and A remain in positions 3 and 4. Restored word BREAD.",
+      "The consonants remain unchanged, rather than reversing.",
+      "This moves the vowels away from their original positions."
+    ],
+    "rationale": "A. Incorrect. This moves E and A to positions 2 and 3, contrary to the rule.\n\nB. Correct. The consonants D,R,B reverse to B,R,D. E and A remain in positions 3 and 4. Restored word BREAD.\n\nC. Incorrect. The consonants remain unchanged, rather than reversing.\n\nD. Incorrect. This moves the vowels away from their original positions.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Select a cart satisfying an inclusive weight and exclusive height threshold",
+    "difficulty": "medium",
+    "text": "A gate admits carts weighing no more than 80 kg and strictly less than 150 cm tall. Which cart can pass?",
+    "options": [
+      "79 kg, 150 cm",
+      "81 kg, 149 cm",
+      "80 kg, 149 cm",
+      "80 kg, 151 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The height equals 150, which is excluded.",
+      "The weight exceeds the allowed limit.",
+      "80 kg is allowed because the weight limit is inclusive. The height 149 cm is strictly below 150.",
+      "The height exceeds the permitted limit."
+    ],
+    "rationale": "A. Incorrect. The height equals 150, which is excluded.\n\nB. Incorrect. The weight exceeds the allowed limit.\n\nC. Correct. 80 kg is allowed because the weight limit is inclusive. The height 149 cm is strictly below 150.\n\nD. Incorrect. The height exceeds the permitted limit.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Determine which fixed-count group attribute necessarily holds when only one object has a property",
+    "difficulty": "medium",
+    "text": "Exactly one of four cards P,Q,R,S is red. P and Q are not red. R and S have different colours. Which statement is guaranteed?",
+    "options": [
+      "R is red",
+      "S is red",
+      "Exactly one of R and S is red",
+      "Neither R nor S is red"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "It could instead be S.",
+      "It could instead be R.",
+      "Only R and S can be red because P,Q are excluded; exactly one red card is required.",
+      "That would leave no red card."
+    ],
+    "rationale": "A. Incorrect. It could instead be S.\n\nB. Incorrect. It could instead be R.\n\nC. Correct. Only R and S can be red because P,Q are excluded; exactly one red card is required.\n\nD. Incorrect. That would leave no red card.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Determine the final position of a person after a block of three consecutive people is moved intact to the front",
+    "difficulty": "medium",
+    "text": "Seven people stand in order P,Q,R,S,T,U,V from front to back. The block S,T,U moves intact to the front; the remaining people retain their relative order. Which person is now fifth?",
+    "options": [
+      "P",
+      "R",
+      "T",
+      "Q"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "P moves to position four.",
+      "R occupies position six.",
+      "T is second in the moved block.",
+      "The new order is S,T,U,P,Q,R,V. Q occupies position five."
+    ],
+    "rationale": "A. Incorrect. P moves to position four.\n\nB. Incorrect. R occupies position six.\n\nC. Incorrect. T is second in the moved block.\n\nD. Correct. The new order is S,T,U,P,Q,R,V. Q occupies position five.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count edges of two adjacent squares counting their shared side only once",
+    "difficulty": "medium",
+    "text": "Two identical unit squares touch along one full side with no overlap. How many different unit-length edge segments exist if their shared side is included once?",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This counts the common side twice.",
+      "This counts only exterior segments and excludes the shared side.",
+      "This omits two distinct unit segments.",
+      "Each square has four unit sides. Counting both gives 8, but the shared side was counted twice. Subtract 1: 7."
+    ],
+    "rationale": "A. Incorrect. This counts the common side twice.\n\nB. Incorrect. This counts only exterior segments and excludes the shared side.\n\nC. Incorrect. This omits two distinct unit segments.\n\nD. Correct. Each square has four unit sides. Counting both gives 8, but the shared side was counted twice. Subtract 1: 7.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Choose evidence demonstrating the accuracy of a tally by checking a complete independent count rather than an unrelated measure",
+    "difficulty": "medium",
+    "text": "A class monitor says 14 students chose option A. Which check would most directly verify the accuracy of that tally?",
+    "options": [
+      "Independently recount all original response slips marked A",
+      "Count the number of desks",
+      "Ask how many students understood the question",
+      "Check the classroom clock"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The original slips directly contain the choices. An independent complete recount compares the same quantity.",
+      "Desk count does not determine which students chose A.",
+      "Understanding does not determine the tally of A answers.",
+      "Time does not verify answer counts."
+    ],
+    "rationale": "A. Correct. The original slips directly contain the choices. An independent complete recount compares the same quantity.\n\nB. Incorrect. Desk count does not determine which students chose A.\n\nC. Incorrect. Understanding does not determine the tally of A answers.\n\nD. Incorrect. Time does not verify answer counts.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count feasible purchases with two item types, exact budget, and minimum required quantity of each",
+    "difficulty": "difficult",
+    "text": "A student has exactly ₹40 to spend on notebooks at ₹8 each and pens at ₹4 each. At least one notebook and at least two pens must be bought, spending the entire ₹40. How many different quantity pairs are possible?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Let notebook count n, pen count p. 8n+4p=40, so 2n+p=10. With n≥1,p≥2, possible n=1,2,3,4 and p=8,6,4,2. Four pairs.",
+      "This includes n=5,p=0, which violates the two-pen minimum.",
+      "It omits a valid pair, such as n=4,p=2.",
+      "It includes cases that violate the minima or budget."
+    ],
+    "rationale": "A. Correct. Let notebook count n, pen count p. 8n+4p=40, so 2n+p=10. With n≥1,p≥2, possible n=1,2,3,4 and p=8,6,4,2. Four pairs.\n\nB. Incorrect. This includes n=5,p=0, which violates the two-pen minimum.\n\nC. Incorrect. It omits a valid pair, such as n=4,p=2.\n\nD. Incorrect. It includes cases that violate the minima or budget.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count possible routes ending in a target with an exact number of moves under independent lane-change restrictions",
+    "difficulty": "difficult",
+    "text": "A token starts in lane A. Whenever it moves, it must go to a different lane among A, B and C. In exactly three moves, how many different ordered lane sequences return it to A?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This includes paths that do not return to A on move three or contain two consecutive equal lanes.",
+      "First move: B or C. If first B, second must be C because moving back to A would make the third move leave A; then third is A. Similarly first C requires B then A. Two routes: A-B-C-A and A-C-B-A.",
+      "There are only two possible first moves, each forcing the second and third.",
+      "This counts arrangements of three distinct lane labels without fixing the starting and ending lane."
+    ],
+    "rationale": "A. Incorrect. This includes paths that do not return to A on move three or contain two consecutive equal lanes.\n\nB. Correct. First move: B or C. If first B, second must be C because moving back to A would make the third move leave A; then third is A. Similarly first C requires B then A. Two routes: A-B-C-A and A-C-B-A.\n\nC. Incorrect. There are only two possible first moves, each forcing the second and third.\n\nD. Incorrect. This counts arrangements of three distinct lane labels without fixing the starting and ending lane.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find minimum adjacent transfers needed to make three ordered counters occupy consecutive positions",
+    "difficulty": "difficult",
+    "text": "A row has eight cells numbered 1–8; three movable counters occupy cells 1,4,8. Each move shifts one counter by one cell left or right into an empty cell. What is the minimum number of moves to make the three counters occupy three consecutive cells?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "For any consecutive target triple k,k+1,k+2, order of counters cannot change. Total step count is |1−k|+|4−(k+1)|+|8−(k+2)|. With k=3, total 2+0+3=5. At least five moves are needed because the outer span must shrink from 7 to 2, and one move reduces that span by at most 1. A feasible sequence moves 1→2→3 and 8→7→6→5, leaving 3,4,5.",
+      "Four moves cannot reduce the distance between extreme counters from seven cells of span to two; at least five are needed.",
+      "Five is already achievable with final cells 3,4,5.",
+      "Five moves suffice, so seven is not minimal."
+    ],
+    "rationale": "A. Correct. For any consecutive target triple k,k+1,k+2, order of counters cannot change. Total step count is |1−k|+|4−(k+1)|+|8−(k+2)|. With k=3, total 2+0+3=5. At least five moves are needed because the outer span must shrink from 7 to 2, and one move reduces that span by at most 1. A feasible sequence moves 1→2→3 and 8→7→6→5, leaving 3,4,5.\n\nB. Incorrect. Four moves cannot reduce the distance between extreme counters from seven cells of span to two; at least five are needed.\n\nC. Incorrect. Five is already achievable with final cells 3,4,5.\n\nD. Incorrect. Five moves suffice, so seven is not minimal.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Recover a unique bounded integer count satisfying two distinct remainder conditions",
+    "difficulty": "difficult",
+    "text": "A box contains between 20 and 40 counters inclusive. Grouping them into sets of 6 leaves 4 counters. Grouping them into sets of 5 also leaves 4. How many counters are in the box?",
+    "options": [
+      "34",
+      "22",
+      "28",
+      "40"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Numbers from 20 to 40 leaving remainder 4 on division by 6 are 22,28,34,40. Their remainders on division by 5 are 2,3,4,0 respectively. Only 34 satisfies both.",
+      "22 divided by 6 leaves 4, but by 5 leaves 2.",
+      "28 divided by 6 leaves 4, but by 5 leaves 3.",
+      "40 divided by 6 leaves 4, but by 5 leaves 0."
+    ],
+    "rationale": "A. Correct. Numbers from 20 to 40 leaving remainder 4 on division by 6 are 22,28,34,40. Their remainders on division by 5 are 2,3,4,0 respectively. Only 34 satisfies both.\n\nB. Incorrect. 22 divided by 6 leaves 4, but by 5 leaves 2.\n\nC. Incorrect. 28 divided by 6 leaves 4, but by 5 leaves 3.\n\nD. Incorrect. 40 divided by 6 leaves 4, but by 5 leaves 0.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  }
+]
