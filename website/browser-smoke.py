@@ -886,9 +886,41 @@ def verify_master_series(page, inventory):
         expect(exam.locator("dialog.exam-instructions")).to_have_count(0)
         assert exam.evaluate("p=>localStorage.getItem('nursing-master-series-v1:active:'+p)",rec["path"])==original_attempt
         expect(exam.locator("#exam")).to_be_hidden()
+        # A failed source response restores the actual catalog and leaves saved
+        # attempts untouched. A later genuine attempt can retry normally.
+        exam.evaluate("""p=>{const original=fetch.bind(window);let failed=false;
+          window.fetch=(input,init)=>{const path=decodeURIComponent(new URL(typeof input==='string'?input:input.url||String(input),document.baseURI).pathname);
+            if(!failed&&path.endsWith('/source-cache/'+p)){failed=true;return Promise.resolve(new Response('',{status:503}))}
+            return original(input,init)};
+        }""",rec["path"])
+        card.get_by_role("button",name="Start Strict Simulation").click()
+        acknowledge_exam_instructions(exam,expected_mode="Strict exam simulation")
+        expect(exam.locator("#status")).to_have_text("The approved paper could not be loaded.")
+        expect(exam.locator("#workspace-startup")).to_have_count(0)
+        expect(card).to_be_visible()
+        expect(exam.locator("#exam")).to_be_hidden()
+        assert exam.evaluate("p=>localStorage.getItem('nursing-master-series-v1:active:'+p)",rec["path"])==original_attempt
+        # Hold the real approved paper after accepting instructions. The catalog
+        # must remain under the existing centered cover, and no timed attempt
+        # may exist before the source is verified. Run in both test viewports.
+        exam.evaluate("""p=>{let release;const gate=new Promise(r=>release=r),original=fetch.bind(window);
+          window.__releaseMasterPaper=()=>{window.__masterReleasedAt=Date.now();release()};window.__masterPaperRequests=0;
+          window.fetch=(input,init)=>{const path=decodeURIComponent(new URL(typeof input==='string'?input:input.url||String(input),document.baseURI).pathname);
+            if(!path.endsWith('/source-cache/'+p))return original(input,init);
+            window.__masterPaperRequests++;return gate.then(()=>original(input,init))};
+        }""",rec["path"])
         card.get_by_role("button",name="Start Strict Simulation").click()
         acknowledge_exam_instructions(exam,expected_mode="Strict exam simulation",exercise_back=True)
+        exam.wait_for_function("window.__masterPaperRequests===1",timeout=10000)
+        expect(exam.locator("#workspace-startup .workspace-startup-indicator")).to_be_visible()
+        expect(exam.locator("body > main")).to_be_hidden()
+        expect(exam.locator("#catalog")).to_be_hidden()
+        expect(exam.locator("#exam")).to_be_hidden()
+        assert exam.evaluate("p=>localStorage.getItem('nursing-master-series-v1:active:'+p)",rec["path"])==original_attempt
+        exam.evaluate("window.__releaseMasterPaper()")
+        expect(exam.locator("#workspace-startup")).to_have_count(0,timeout=30000)
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
+        assert exam.evaluate("p=>JSON.parse(localStorage.getItem('nursing-master-series-v1:active:'+p)).start>=window.__masterReleasedAt",rec["path"])
         expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
         expect(exam.locator("#section-ring")).to_be_visible()
