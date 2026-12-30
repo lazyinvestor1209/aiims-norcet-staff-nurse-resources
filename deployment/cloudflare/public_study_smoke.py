@@ -6,7 +6,7 @@ import json
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree as ET
 from playwright.sync_api import sync_playwright
 from public_index_policy import PUBLIC_ORIGINS, public_rule, validate_public_index_policy
@@ -62,9 +62,49 @@ def check_page(page, width, route, canonical):
     for link in page.locator(".public-study-card>a").all():
         box = link.bounding_box()
         assert box and box["height"] >= 44 and box["x"] >= 0 and box["x"]+box["width"] <= width+1, (route, box)
+    if canonical == ORIGIN + "/norcet/mock-tests/":
+        metrics = json.loads((ROOT/"study-metrics.json").read_text())
+        active = metrics["masterSeries"]["records"]
+        mains = [r for r in active if r["profile"] == "norcet-mains-practice"]
+        assert mains
+        assert page.locator("h1").inner_text() == "Free NORCET Full Mock Tests"
+        assert page.title() == "Free NORCET Full Mock Tests | JustMockAI"
+        main = page.locator("main")
+        summary = f'{len(mains)} full NORCET Mains mock tests are available, with {sum(r["scoreable"] for r in mains):,} scored practice question slots.'
+        assert summary in main.inner_text()
+        for phrase in ("160 nursing questions", "180 minutes", "four sections of 40 questions",
+                       "45 minutes per section", "minus one-third mark", "2027 preparation", "not a claim about a future official notice"):
+            assert phrase in main.inner_text(), phrase
+        cards = main.locator(".public-study-card>a")
+        assert cards.count() == len(active)
+        def stable(r):
+            return "./norcet/mock-tests/" + ("mock-" if r["profile"]=="norcet-mains-practice" else "prelims-mock-") + f'{r["number"]:03d}/'
+        paths = cards.evaluate_all("els=>els.map(e=>e.getAttribute('href'))")
+        assert paths == [stable(r) for r in active]
+        first = main.get_by_role("link", name="Open Full Mock Test", exact=True)
+        assert first.count() == 1 and first.is_visible()
+        assert first.get_attribute("href") == stable(mains[0])
+        assert page.locator("base").get_attribute("href")=="../../"
+        assert page.locator(".master-topbar").count()==1
+        assert page.locator("#norcet-native-guide").is_visible()
+    if canonical.startswith(ORIGIN + "/nursing/") or canonical == ORIGIN + "/study-directory":
+        links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
+        assert links.count() == 1 and links.is_visible()
+        assert urlsplit(links.evaluate("e=>e.href")).path == "/norcet/mock-tests/"
     if canonical == ORIGIN + "/about":
-        assert page.locator('main a[href="ssc/"]').count() == 1
-        assert page.locator('main a[href="ssc/mock-tests/"]').count() == 1
+        for label, href in (("Open Library", "./exams.html?exam=ssc&library=1"),
+                            ("My Progress", "./exams.html?exam=ssc&progress=1"),
+                            ("View Study Metrics", "./exams.html?exam=ssc&metrics=1"),
+                            ("Open Mock Tests", "./exams.html?exam=all&mocks=1")):
+            link = page.locator("main").get_by_role("link", name=label, exact=True)
+            assert link.count() == 1 and link.is_visible() and link.get_attribute("href") == href, label
+        assert page.locator('main a[href="ssc/"], main a[href="ssc/mock-tests/"], main a[href="./ssc/"], main a[href="./ssc/mock-tests/"]').count() == 0
+    if canonical.startswith(ORIGIN + "/ssc/chapters/"):
+        guide=page.locator("#ssc-native-guide")
+        assert guide.is_visible() and guide.locator("h1").count()==1
+        assert guide.locator(".study-example").count()==0
+        assert "Available practice topics" in guide.inner_text() and "Reviewed references:" in guide.inner_text()
+        assert guide.locator('a[href^="https://"]').count()>0
     detail = page.locator(".study-example details").first
     if detail.count():
         assert not detail.get_attribute("open"), route
@@ -119,8 +159,8 @@ def check_fresh_home_inventory(browser, base):
             assert next(row for row in requested if row["path"].endswith("/study-home-metrics.json"))["ready"]=="loading",requested
             assert not any(row["path"].endswith("/study-metrics.json") and row["boot"] for row in requested),requested
             assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
+            assert not any(row["path"].endswith("/NORCET-Full-Chapter-Index.md") for row in requested),requested
             if "exam=nursing" in target:
-                assert not any(row["path"].endswith("/NORCET-Full-Chapter-Index.md") for row in requested),requested
                 expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
                 assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
                 page.evaluate("window.__releaseFullInventory()")
@@ -252,23 +292,183 @@ def main():
                     check_page(page, width, base + target, canonical)
                 response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
-                    link = page.locator(f'#exam-main a[href="{href}"]')
-                    assert link.count() == 1 and link.is_visible() and link.inner_text() == label, href
+                # The single meaningful CTA goes directly to the canonical
+                # real SSC Home, with no duplicate directory shortcuts.
+                open_ssc=page.get_by_role("link", name="Open SSC workspace", exact=True)
+                assert open_ssc.is_visible() and open_ssc.get_attribute("href")=="./ssc/"
+                assert page.locator('#exam-main a[href="./ssc/"]').count()==1
+                assert page.locator('#exam-main a[href="./ssc/mock-tests/"]').count()==0
+                response = page.goto(base + "/study-directory.html", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                brand = page.get_by_role("link", name="JustMockAI Nursing home", exact=True)
+                assert brand.is_visible() and brand.get_attribute("href") == "./?exam=nursing"
                 context.close()
-                # Verify the same public links in the actual interactive All exams home without modifying state.
+                # Verify actual interactive home and exam-filter controls without modifying study state.
                 context = browser.new_context(viewport={"width": width, "height": 900})
                 context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base)
                               else route.abort())
                 page = context.new_page()
                 response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                nav = page.get_by_role("navigation", name="SSC public study resources")
-                nav.wait_for(state="visible", timeout=30000)
-                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
-                    link = nav.get_by_role("link", name=label, exact=True)
-                    assert link.get_attribute("href") == href and link.bounding_box()["height"] >= 44
+                page.get_by_role("link", name="Open SSC ›", exact=True).wait_for(state="visible", timeout=30000)
+                assert page.get_by_role("link", name="Open SSC ›", exact=True).get_attribute("href")=="./ssc/"
+                assert page.locator('#exam-main a[href="./ssc/"]').count()==1
+                assert page.locator('#exam-main a[href="./ssc/mock-tests/"]').count()==0
+                assert page.get_by_role("link", name="Open Nursing ›", exact=True).is_visible()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                response = page.goto(base + "/exams.html?exam=all&mocks=1", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                filters = page.get_by_role("group", name="Filter by exam")
+                filters.wait_for(state="visible", timeout=30000)
+                for name in ("All exams", "SSC", "Nursing"):
+                    control = filters.get_by_role("button", name=name, exact=True)
+                    assert control.is_visible() and control.bounding_box()["height"] >= 44
+                    assert control.locator('svg[aria-hidden="true"][focusable="false"]').count() == 1
+                filters.get_by_role("button", name="Nursing", exact=True).click()
+                assert filters.get_by_role("button", name="Nursing", exact=True).get_attribute("aria-pressed") == "true"
+                assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0
+                assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() >= 1
+                assert page.locator('.ts-card a[href="./norcet/mock-tests/"]').count() >= 1
+                ssc = filters.get_by_role("button", name="SSC", exact=True)
+                ssc.press("Enter")
+                assert ssc.get_attribute("aria-pressed") == "true"
+                assert page.locator('.ts-card img[src="./exam-icon-ssc.svg?v=2-violet-book-check"]').count() >= 1
+                assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() == 0
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                # Direct Nursing mock URL is the existing real master-series
+                # workspace, not a second static directory. No synthetic answers
+                # or camera access are needed for the route parity check.
+                page.evaluate("()=>{localStorage.setItem('sarkarpe-exam-v1','ssc');localStorage.setItem('sarkaripe-theme-preset-v1','ember')}")
+                native_mock=base+"/norcet/mock-tests/"
+                page.goto(native_mock,wait_until="domcontentloaded")
+                actual=page.locator("#catalog .card[data-paper]:not([data-archived])")
+                actual.first.wait_for(state="visible",timeout=30000)
+                expected=json.loads((ROOT/"study-metrics.json").read_text())["masterSeries"]["records"]
+                assert sorted(actual.evaluate_all("els=>els.map(e=>e.dataset.paper)"))==sorted(r["path"] for r in expected)
+                assert page.url==native_mock and page.title()=="Free NORCET Full Mock Tests | JustMockAI"
+                assert page.locator("main h1").inner_text()=="Free NORCET Full Mock Tests"
+                assert page.locator(".master-topbar").is_visible() and page.locator("#norcet-native-guide").is_visible()
+                assert page.locator("#catalog .public-study-card").count()==0
+                assert page.locator("#workspace-startup").count()==0
+                assert page.locator("html").get_attribute("data-exam")=="nursing"
+                assert page.locator("html").get_attribute("data-theme-preset")=="ember"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==0
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+                if width==390:
+                    actual.first.get_by_role("button",name="Open Mock Test",exact=True).click()
+                    dialog=page.locator("dialog.exam-instructions[open]")
+                    dialog.wait_for(state="visible",timeout=10000)
+                    dialog.get_by_role("button",name="Cancel",exact=True).click()
+                    assert page.locator("#exam").is_hidden() and page.locator("#norcet-native-guide").is_visible()
+                    record=next(r for r in expected if r["profile"]=="norcet-mains-practice" and r["number"]==4)
+                    paper=record["path"]
+                    page.goto(native_mock+"mock-004/",wait_until="domcontentloaded")
+                    selected=page.locator("#catalog .card[data-paper]").filter(has=page.get_by_text(record["title"],exact=True))
+                    selected.wait_for(state="visible",timeout=30000)
+                    assert selected.get_attribute("data-paper")==paper
+                    assert page.locator("base").get_attribute("href")=="../../../"
+                    assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/norcet/mock-tests/"
+                    assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                    assert page.locator("#exam").is_hidden()
+                    page.goto(base+"/master-series.html?paper="+quote(paper,safe=""),wait_until="domcontentloaded")
+                    page.locator('#catalog .card[data-paper="'+paper+'"]').wait_for(state="visible",timeout=30000)
+                    assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                    assert page.locator("html").get_attribute("data-theme-preset")=="ember"
+                    assert page.locator("#exam").is_hidden()
+                    # Project-prefix assets must resolve within the exact legacy
+                    # deployment root, not the server root or the nested route.
+                    project="/aiims-norcet-staff-nurse-resources/"
+                    context.route("**"+project+"**",lambda route:route.fulfill(response=route.fetch(url=route.request.url.replace(project,"/",1))))
+                    page.goto(base+project+"norcet/mock-tests/",wait_until="domcontentloaded")
+                    page.locator("#catalog .card[data-paper]").first.wait_for(state="visible",timeout=30000)
+                    assert page.evaluate("new URL('./study-metrics.json',document.baseURI).pathname")==project+"study-metrics.json"
+                    assert page.locator("html").get_attribute("data-exam")=="nursing"
+                    assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                    assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/norcet/mock-tests/"
+                # Restore the prior test's expected default theme before SSC.
+                page.evaluate("localStorage.removeItem('sarkaripe-theme-preset-v1');localStorage.removeItem('nursing-theme')")
+                # Native chapter URL renders one shared practice reader and an
+                # optional concise revision guide, without static answer leakage.
+                chapter=base+"/ssc/chapters/quant-geometry/"
+                page.goto(chapter,wait_until="domcontentloaded")
+                reader=page.locator("#ssc-question-reader")
+                reader.locator("button",has_text="Check answer").wait_for(state="visible",timeout=30000)
+                assert page.url == chapter
+                assert page.locator("link[rel=canonical]").get_attribute("href") == ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==0
+                assert page.locator("h1:visible").count()==1
+                assert page.locator("#ssc-native-guide .study-example").count()==0
+                disclosure=page.locator(".ssc-native-guide-disclosure")
+                assert disclosure.count()==1 and disclosure.is_visible() and not disclosure.get_attribute("open")
+                assert not page.locator("#ssc-native-guide").is_visible()
+                assert page.locator("#ssc-question-reader").count()==1
+                summary=disclosure.locator("summary");summary.focus();summary.press("Enter")
+                assert disclosure.get_attribute("open") is not None
+                assert "Reviewed references:" in page.locator("#ssc-native-guide").inner_text()
+                assert not page.locator("#ssc-native-guide [data-ssc-fallback]").first.is_visible()
+                assert page.locator("#ssc-native-guide .ssc-native-guide-title").count()==0
+                summary.press("Enter")
+                assert page.locator("#exam-navigation [aria-current=page]").inner_text()=="Library"
+                assert "Triangle ABC has AB=8 cm" in reader.inner_text()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),width
+                # Record a synthetic answer in the isolated browser context,
+                # then open a legacy query bookmark and verify history/identity.
+                reader.get_by_role("radio",name="D. Angle A").check()
+                reader.get_by_role("button",name="Check answer").click()
+                reader.get_by_text("Correct",exact=True).wait_for(state="visible")
+                legacy=base+"/exams.html?exam=ssc&library=1&chapter=quant-geometry"
+                page.goto(legacy,wait_until="domcontentloaded")
+                page.locator("#ssc-question-reader .ssc-prior-practice").wait_for(state="visible",timeout=30000)
+                assert page.url==legacy
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # The legacy UI also points back to the canonical chapter.
+                chooser=page.locator(".ssc-topic-chooser")
+                chooser.locator("summary").click()
+                topic=chooser.get_by_role("link",name="Triangle Midsegments",exact=False)
+                topic.click()
+                page.locator("#ssc-question-reader").get_by_text("In triangle ABC",exact=False).wait_for(state="visible",timeout=30000)
+                assert page.url.startswith(chapter+"?topic=triangle-midsegments")
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # Historical native index.html alias loads the identical real
+                # chapter/topic; it remains nonindexable with clean canonical.
+                alias=chapter+"index.html?topic=triangle-midsegments"
+                page.goto(alias,wait_until="domcontentloaded")
+                page.locator("#ssc-question-reader").get_by_text("In triangle ABC",exact=False).wait_for(state="visible",timeout=30000)
+                assert page.url==alias
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/ssc/chapters/quant-geometry/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # The user-reported History route has exactly one reader as well.
+                history=base+"/ssc/chapters/ga-history/"
+                page.goto(history,wait_until="domcontentloaded")
+                page.locator("#ssc-question-reader button",has_text="Check answer").wait_for(state="visible",timeout=30000)
+                assert page.locator("#ssc-question-reader").count()==1
+                assert page.locator("#ssc-native-guide .study-example").count()==0
+                assert not page.locator("#ssc-native-guide").is_visible()
+                assert page.locator("h1:visible").count()==1
+                if width==390:
+                    for guide_route in ("/ssc/","/ssc/mock-tests/"):
+                        page.goto(base+guide_route,wait_until="domcontentloaded")
+                        page.locator(".ssc-native-guide-disclosure").wait_for(state="visible",timeout=30000)
+                        assert not page.locator("#ssc-native-guide").is_visible()
+                        assert page.locator("h1:visible").count()==1
+                    # A failed verified question shard must not hide the static
+                    # revision/reference fallback, and Retry must restore one UI.
+                    shards="**/ssc-data/v2/*.json"
+                    def fail_shard(route):
+                        if route.request.url.endswith("/manifest.json"):route.continue_()
+                        else:route.abort()
+                    page.route(shards,fail_shard)
+                    page.goto(history,wait_until="domcontentloaded")
+                    page.locator("#ssc-question-reader button",has_text="Retry").wait_for(state="visible",timeout=30000)
+                    assert page.locator("#ssc-native-guide").is_visible()
+                    assert page.locator("#ssc-native-guide .study-example").count()==0
+                    page.unroute(shards,fail_shard)
+                    page.locator("#ssc-question-reader button",has_text="Retry").click()
+                    page.locator("#ssc-question-reader button",has_text="Check answer").wait_for(state="visible",timeout=30000)
+                    assert not page.locator("#ssc-native-guide").is_visible()
+                    assert page.locator("#ssc-question-reader").count()==1
                 context.close()
             check_fresh_home_inventory(browser, base)
             check_mobile_lab(browser, base)

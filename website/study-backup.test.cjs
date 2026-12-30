@@ -44,6 +44,17 @@ assert.deepEqual(dest.dump(),empty);assert.equal(p.summary.add,Object.keys(keys)
 assert.equal(B.apply(p,dest),Object.keys(keys).length);assert.deepEqual(dest.dump(),keys);assert.deepEqual(src.dump(),before);
 assert.equal(S.historyStatus(dest).valid,3);assert.equal(B.plan(decoded,dest).changes.length,0);
 assert.equal(B.snapshot(dest,destOrigin,new Date(now)).origin,destOrigin);
+// Optional Ember is a dark preset, exported and explicitly restored without
+// overwriting an existing destination theme or weakening legacy compatibility.
+const emberKeys={'nursing-theme':'dark','sarkaripe-theme-preset-v1':'ember'};
+const emberBackup=B.decode(J(B.snapshot(store(emberKeys),sourceOrigin,new Date(now))));
+assert.equal(emberBackup.entries.length,2);
+const emberDest=store();B.apply(B.plan(emberBackup,emberDest),emberDest);
+assert.deepEqual(emberDest.dump(),emberKeys);
+const emberOnly=store({'sarkaripe-theme-preset-v1':'ember'});
+B.apply(B.plan(emberBackup,emberOnly),emberOnly);assert.deepEqual(emberOnly.dump(),emberKeys);
+const emberConflict=store({'nursing-theme':'light','sarkaripe-theme-preset-v1':'sky'});
+assert.equal(B.plan(emberBackup,emberConflict).changes.length,0);
 const changed={...complete,revision:99};
 const p2={...practice,answer:2,correct:false};
 const fresh=ssc('ssc-new-destination');

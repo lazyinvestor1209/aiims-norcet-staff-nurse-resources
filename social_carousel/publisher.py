@@ -13,6 +13,7 @@ from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
 import nursing_brand as nursing
 from recovery_event import event_mode
+from schedule_profile import SCHEDULE_CUTOVER,carousel_hours,delivery_minutes,nominal_aliases
 from manual_publish_event import manual_event,verify_live_manual
 from concept_lessons import choose_lesson, render_lesson, lesson_caption
 from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
@@ -20,7 +21,8 @@ from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
+LEGACY_CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
+CRONS={"30 1 * * *":7,"30 7 * * *":13}
 SLOTS=list(CRONS.values())
 # Historical formats retained for offline editorial validation only.
 LEGACY_SLOTS=(6,11,14,18,22)
@@ -39,17 +41,19 @@ def run_git(root,*args, capture=True):
     return p.stdout.strip() if capture else ""
 
 def slot_for(now,cron):
-    if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
-    h=CRONS[cron]
+    crons=LEGACY_CRONS if now.date()<SCHEDULE_CUTOVER else CRONS
+    if cron not in crons: raise ValueError("Unexpected schedule; no publishing.")
+    h=crons[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-    if not 0<=(now-target).total_seconds()<=(45 if h==6 else 90)*60: raise ValueError("Outside the scheduled delivery window.")
+    if not 0<=(now-target).total_seconds()<=delivery_minutes(now.date(),h)*60: raise ValueError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
 
 def existing_slot(data, slot):
     """Preserve the verified 10 AM publication for the schedule transition day."""
     slots=data["slots"]
-    if slot in slots:
-        return slot
+    aliases=[key for key in nominal_aliases(slot) if key in slots]
+    if len(aliases)>1: raise RuntimeError("Multiple same-day nominal media keys; reconcile before publishing.")
+    if aliases: return aliases[0]
     if slot=="2026-12-28-11" and "2026-12-28-10" in slots:
         return "2026-12-28-10"
     return None
@@ -57,7 +61,7 @@ def existing_slot(data, slot):
 def test_slot_for(now):
     # The first test replaces today's nearest scheduled slot, avoiding a
     # second post for the same slot when the scheduler starts.
-    h=min(SLOTS,key=lambda h:abs((now-now.replace(hour=h,minute=0,second=0,microsecond=0)).total_seconds()))
+    h=min(carousel_hours(now.date()),key=lambda h:abs((now-now.replace(hour=h,minute=0,second=0,microsecond=0)).total_seconds()))
     return f"{now.date().isoformat()}-{h:02d}",h
 
 def test_confirmed(data):
@@ -352,15 +356,25 @@ def choose(bank,ledger,h,day,initial=None,verified=False,reserved=()):
     return chosen,slides
 
 def caption(questions,slot):
+    from nursing_copy import answered_question,does_not_disclose,MAX_CAPTION
     subjects=" / ".join(dict.fromkeys(q.subject for q in questions))
     provenance="\n".join(f"Q{i} ({q.difficulty}): {q.exam}" + (" (independent source-based adaptation)" if q.label.endswith('Source-based') else " (recall-based adaptation)" if q.label.endswith('Recall-based') else " (original exam-pattern practice; not a PYQ)") for i,q in enumerate(questions,1))
-    return (f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
-            "Two MCQs with answers, plus an easy bonus challenge! Swipe to revise, then solve Q3.\n\n"+provenance+
-            "\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
-            f"💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow {nursing.handle()}.\n"
-            f"Practise more for FREE: {nursing.URL} (link in bio)\n"
-            "Telegram: https://t.me/sarkaripenursing\n\n"
-            "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
+    lead=(f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
+          "Two MCQs with answers, plus an easy bonus challenge! Swipe to revise, then solve Q3.\n\n")
+    tail=(provenance+"\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
+          +f"💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Save this for your next revision; follow {nursing.handle()} for free daily nursing practice.\n"
+          +f"Practise more for FREE: {nursing.URL} (link in bio)\n"
+          +"Telegram: https://t.me/sarkaripenursing\n\n"
+          +"#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
+    # Include full reviewed Q1/Q2 explanations. Optional details may be omitted
+    # only in whole blocks to preserve clinical meaning, caption bounds and Q3.
+    for contrast,tip,links in ((True,True,True),(False,True,True),(False,True,False),(False,False,False)):
+        blocks=[answered_question(q,i,include_sources=links,contrast=contrast,tip=tip) for i,q in enumerate(questions[:2],1)]
+        if len(questions)>2:
+            blocks=[block for block in blocks if does_not_disclose(block,questions[2])]
+        result=lead+("\n\n".join(blocks)+"\n\n" if blocks else "")+tail
+        if len(result)<=MAX_CAPTION:return result
+    raise RuntimeError("Full reviewed MCQ caption exceeds Instagram limit.")
 
 def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
     """Offline validation of retained historical quiz/PYQ/image templates; never scheduled."""
@@ -415,9 +429,121 @@ def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
+def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
+    """Prepare the reviewed six-slide MCQ carousel, without publishing or changing slots.
+
+    One of every three nominal dates asks an image-identification question when
+    unused pinned first-party diagrams remain. Never re-use a used diagram or
+    a held/future morning pair. The other dates use original nursing MCQs.
+    """
+    from image_questions import image_topic
+    from paired_topics import future_pair_ids,reserved_pair_ids,reserved_pair_hashes,reserved_pair_stems
+    from nursing_copy import does_not_disclose,MAX_CAPTION
+    protected=future_pair_ids(ledger)|reserved_pair_ids(ledger)
+    history=historical_stems(ledger,bank)|reserved_pair_stems(ledger)
+    history.update(normalized_stem(q.stem) for q in bank if q.id in protected)
+    history.update(normalized_stem(row["stem"]) for row in VERIFIED_ROWS)
+    hashes=reserved_pair_hashes(ledger)
+    # Original practice only; previous-year/recall formats and direct image bank
+    # rows remain protected by their own existing reviewed paths.
+    practice=[q for q in bank if q.id not in protected and q.stem_hash not in hashes
+              and q.label=="NORCET-style practice" and q.exam==q.label
+              and q.path!=IMAGE_BANK.as_posix() and q.evidence
+              and all(u.startswith("https://") for u in q.evidence)]
+    clinical=[q for q in practice if re.search(
+        r"\b(?:nurse|nursing|patients?|clients?|care|infants?|children|child|newborns?|medicines?|infection|safety|procedures?|clinical|pregnancy|treatment|medication|blood pressure)\b",
+        q.stem+" "+q.subject,re.I)]
+    item=None
+    initial=None
+    if day.toordinal()%3==0:
+        # A corrupt source/asset must fail closed. Only genuine exhaustion may
+        # fall back to non-image reviewed practice.
+        items=[candidate for candidate in load_images(root)
+               if candidate.question.id not in protected and candidate.question.stem_hash not in hashes]
+        # Rotate the initial reviewed subject as well as the date; the original
+        # selector still checks every exact used ID, stem and asset pin.
+        if items:
+            offset=(day.toordinal()//3)%len(items)
+            items=items[offset:]+items[:offset]
+        try:
+            item=choose_image(items,ledger,history,near_duplicate)
+        except RuntimeError as exc:
+            if str(exc)!="No unused reviewed image questions. No publication.": raise
+            print("IMAGE_RESERVE_EXHAUSTED: using ordinary original MCQ practice.",flush=True)
+        if item is not None:
+            q=item.question
+            topic=image_topic(item)
+            initial=(q,[render_image_question(item,topic=topic),
+                        theme.answer(2,1,q.label,q.letter,q.options["ABCD".index(q.letter)],
+                                     simple_words(q.explanation),simple_words(q.tip),topic,difficulty=q.difficulty)])
+    # The unchanged six-slide layout: Q1, answer, Q2, answer, Q3 comment, promo.
+    # Reject and reselect the final challenge when its answer is inadvertently
+    # named in an earlier question, answer or caption. No selected IDs are
+    # consumed by this pure preparation step.
+    selected=False
+    for candidates in (clinical,practice):
+        trial=list(candidates)
+        for _ in range(12):
+            try:
+                chosen,slides=choose(trial,ledger,11 if item else 6,day,initial=initial,reserved=history)
+            except RuntimeError as exc:
+                if str(exc)=="No unused eligible classified questions." or re.fullmatch(
+                        r"Insufficient unused, eligible (Easy|Medium|Difficult) questions that fit the design\. No publication\.",str(exc)):
+                    break
+                raise
+            q1,q2,challenge=chosen
+            topic=image_topic(item) if item else q1.subject
+            prefix=f"🩺 {topic} | NORCET & Staff Nurse practice"
+            if item: prefix+="\nLook at the original teaching diagram on slide 1."
+            blocks=[]
+            for i,q in enumerate(chosen[:2],1):
+                answer=q.options["ABCD".index(q.letter)]
+                blocks.append(f"Q{i}: {q.letter}. {answer}\n{simple_words(q.explanation)}\nRemember: {simple_words(q.tip)}")
+            tail=(f"Comment your answer to Q3 (A, B, C or D) and tell us why.\n"
+                  "Original nursing practice, not an official exam question. "
+                  f"Free mock tests and practice: {nursing.URL} (link in bio).\n"
+                  f"Follow {nursing.handle()} for daily practice.\n"
+                  "Telegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
+            links="\n".join(dict.fromkeys(u for q in chosen[:2] for u in q.evidence))
+            cap=prefix+"\n\n"+"\n\n".join(blocks)+"\n\n"+tail
+            with_links=cap+"\nSources:\n"+links
+            if len(with_links)<=MAX_CAPTION and does_not_disclose(with_links,challenge): cap=with_links
+            early=" ".join(" ".join((q.stem,*q.options,q.explanation,q.tip,q.subject)) for q in (q1,q2))
+            if len(cap)<=MAX_CAPTION and does_not_disclose(cap,challenge) and does_not_disclose(early,challenge) and does_not_disclose(challenge.subject,challenge):
+                selected=True
+                break
+            trial=[q for q in trial if q.id!=challenge.id]
+        if selected: break
+        if candidates is clinical:
+            print("CLINICAL_MCQ_RESERVE_LOW: using broader reviewed original nursing knowledge.",flush=True)
+    if not selected:
+        raise RuntimeError("No distinct non-disclosed original nursing MCQ set with a readable caption.")
+    evidence=[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]
+    metadata={"content_mode":"image" if item else "practice","topic":topic,
+              "questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
+              "content_generation":{"origin":"verified-bank"},"evidence":evidence}
+    if item: metadata.update(image_id=item.question.id,image_asset=item.asset.as_posix(),image_asset_blob=item.asset_blob)
+    if len(slides)!=theme.SLIDE_COUNT or any(im.size!=(1080,1350) for im in slides):
+        raise RuntimeError("Invalid reviewed MCQ carousel dimensions.")
+    # Public preview evidence is intentionally separate from private ledger
+    # metadata. The unanswered item's semantic ID, options/key, rationale and
+    # source path can disclose its answer even without the letter.
+    public_evidence=[q.__dict__ for q in chosen[:2]]
+    public_evidence.append({"role":"unanswered-challenge","stem_hash":chosen[2].stem_hash})
+    return chosen,slides,cap,metadata,public_evidence
+
+
 def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False,standalone=False):
-    """Only the approved three educational carousel formats are live."""
-    if h not in SLOTS: raise ValueError("No active carousel at this hour.")
+    """Resolve exact date-effective nominal content; manual visual stays standalone."""
+    if standalone:
+        if h not in (6,13): raise ValueError("Unknown standalone carousel.")
+    elif h not in carousel_hours(day): raise ValueError("No active carousel at this hour.")
+    if not standalone and day>=SCHEDULE_CUTOVER and h==13:
+        if require_gemini: raise RuntimeError("Scheduled MCQ uses the verified question bank; verify the concept slot instead.")
+        return prepare_scheduled_mcq_carousel(bank,ledger,day,root)
+    if not standalone and day>=SCHEDULE_CUTOVER and h==7:
+        h=6
+        standalone=True
     from education_schedule import prepare_education
     promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
     questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,gemini=gemini,require_gemini=require_gemini,standalone=standalone)
@@ -560,7 +686,7 @@ def main():
     ap.add_argument("--verify-account",action="store_true")
     ap.add_argument("--verify-gemini",action="store_true",help="Read-only live Gemini concept preview; no posting")
     ap.add_argument("--publish-test",action="store_true")
-    ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
+    ap.add_argument("--slot",type=int,choices=sorted(set(SLOTS)|set(LEGACY_CRONS.values())),default=None)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
     if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini))>1: raise RuntimeError("Choose exactly one run mode.")
@@ -580,7 +706,8 @@ def main():
                 or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
             raise RuntimeError("Gemini verification requires manual dispatch on main.")
         day=opts.date or now.date()
-        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root,
+        hour=opts.slot if opts.slot is not None else carousel_hours(day)[0]
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),hour,day,root=opts.root,
                 gemini=opts.verify_gemini,require_gemini=opts.verify_gemini)
         write_media(images,opts.output)
         (opts.output/"caption.txt").write_text(cap)

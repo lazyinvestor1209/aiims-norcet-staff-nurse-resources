@@ -48,6 +48,8 @@ jobs:
       - name: Finalize exact production-style artifact with content-addressed static assets
         working-directory: deployment/cloudflare
         run: python3 -c 'import build_sarkaripe as launch; launch.finalize(launch.build.OUTPUT)'
+      - name: Verify exact legacy-domain-only red notice and unchanged focus mode
+        run: python3 deployment/cloudflare/test_legacy_site_notice.py
       - name: Preserve public pages and cold mobile lab after fingerprinting
         run: python3 deployment/cloudflare/public_study_smoke.py
       - name: Measure real repeat-tab browser cache reuse on desktop and mobile

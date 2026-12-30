@@ -5,6 +5,25 @@
  if(id==='nursing')return;
  const list=id==='all'?E.families:[selected];
  const main=document.getElementById('exam-main'),nav=document.getElementById('exam-navigation'),routeTitle=document.getElementById('exam-route-title');
+ const nativeGuide=selection.native?document.getElementById('ssc-native-guide'):null;
+ const nativeGuideTitle=nativeGuide?.querySelector('h1')?.textContent||'';
+ function attachNativeGuide(surface){
+  if(!nativeGuide){main.replaceChildren(surface);return;}
+  const old=nativeGuide.querySelector('h1,.ssc-native-guide-title');if(old)old.remove();
+  nativeGuide.prepend(n('h2',nativeGuideTitle,'ssc-native-guide-title'));
+  nativeGuide.querySelectorAll('[data-ssc-fallback]').forEach(node=>node.hidden=false);
+  main.replaceChildren(surface,nativeGuide);
+ }
+ function compactNativeGuide(surface){
+  if(id!=='ssc'||!nativeGuide||!surface.isConnected||nativeGuide.parentElement!==main)return;
+  nativeGuide.querySelector('.ssc-native-guide-title')?.remove();
+  // Equivalent topic/mock navigation has now mounted. Leave the same useful
+  // editorial text and official links available, without a second visible page.
+  nativeGuide.querySelectorAll('[data-ssc-fallback]').forEach(node=>node.hidden=true);
+  const details=n('details','','ssc-native-guide-disclosure');
+  details.append(n('summary',selection.native?.chapter?'Revision guide and official references':'Study guide and official references'),nativeGuide);
+  surface.append(details);
+ }
  const labels={home:'Home',library:'Library',mocks:id==='all'?'Test series':'Mock series',progress:'My Progress',metrics:'Metrics',saved:'Saved',resume:'Resume'};
  const checks=['m3 17 2 2 4-4','m3 7 2 2 4-4','M13 6h8','M13 12h8','M13 18h8'];
  const glyphs={home:['M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8','M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'],library:['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'],mocks:['M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2','M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z','M9 12h6','M9 16h6'],progress:checks,metrics:['M12 16v5','M16 14v7','M20 10v11','m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15','M4 18v3','M8 14v7'],saved:['m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'],resume:['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']};
@@ -32,7 +51,7 @@
  function frame(){
   document.getElementById('exam-brand-context').textContent=selected?selected.name.toUpperCase():'EXAMS';
   document.getElementById('exam-brand-home').href=E.href(id);
-  document.title=id==='all'&&view==='home'?'JustMockAI Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'JustMockAI Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | JustMockAI';
+  if(!selection.native)document.title=id==='all'&&view==='home'?'JustMockAI Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'JustMockAI Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | JustMockAI';
   routeTitle.textContent=labels[view]||'Home';
   const wide=matchMedia('(min-width:701px)'),navLink=key=>{const a=link('',E.href(id,key));a.title=labels[key];if(view===key)a.setAttribute('aria-current','page');a.append(icon(key),n('span',labels[key]));return a};
   const drawNav=()=>{
@@ -77,9 +96,6 @@
    else facts.append(n('span','Resource totals are temporarily unavailable.','muted exam-family-detail'));
    const action=link(row.upcoming?'View exam workspace':'Open '+f.name,E.href(f.id),'panel-text-link personal-preview-link exam-family-action');action.append(n('span',' ›','exam-action-arrow'));
    body.append(facts,action);article.append(body);
-   if(id==='all'&&view==='home'&&f.id==='ssc'){
-    const guides=n('nav','','chapter-links');guides.setAttribute('aria-label','SSC public study resources');guides.append(link('SSC study guides','./ssc/','panel-text-link'),link('SSC mock test directory','./ssc/mock-tests/','panel-text-link'));article.append(guides);
-   }
    grid.append(article);
   }return grid
  }
@@ -276,22 +292,23 @@
   const home=view==='home',surface=n('section');
   surface.id=home?'home':view==='progress'?'progress-page':view==='metrics'?'metrics':view==='saved'?'saved-page':view==='resume'?'resume-page':'';
   if(view==='saved'||view==='resume')surface.classList.add('personal-page');
-  main.replaceChildren(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
+  attachNativeGuide(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
   // An exact saved SSC attempt is opened from its existing local snapshot. No catalog fetch can block resume.
-  if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=new URLSearchParams(location.search);if(params.has('attempt')){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&route.attemptId&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
+  if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=E.routeParams(new URL(location.href));if(params.has('attempt')){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&route.attemptId&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
   const rows=await Promise.all(list.map(inventory));if(!surface.isConnected)return;loading.remove();
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
    let backing=null;try{backing=window.localStorage}catch{}
-   const route=window.SarkariPeSSC.mockRoute?.(rows[0],new URLSearchParams(location.search),backing);
-   if(route&&!route.invalid&&window.SarkariPeSSC.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;
+   const route=window.SarkariPeSSC.mockRoute?.(rows[0],E.routeParams(new URL(location.href)),backing);
+   if(route&&!route.invalid&&window.SarkariPeSSC.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route})){if(rows[0]?.loaded&&!route.mockId)compactNativeGuide(surface);return;}
    if(window.SarkariPeTestCatalog?.render(surface,rows)){
     if(route?.invalid){const message=empty('This test or saved attempt is unavailable. Choose an available series or open Resume study.');message.setAttribute('role','status');surface.prepend(message,link('Resume study',E.href('ssc','resume'),'panel-text-link'))}
+    else if(rows[0]?.loaded)compactNativeGuide(surface);
     return;
    }
   }
   if(view==='mocks'&&window.SarkariPeTestCatalog?.render(surface,rows))return;
-  if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods}))return;
+  if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,onPracticeReady:()=>compactNativeGuide(surface)})){if(rows[0]?.loaded&&!selection.native?.chapter)compactNativeGuide(surface);return;}
   if(home){
    if(id==='all'){
     surface.append(familyCards(rows));

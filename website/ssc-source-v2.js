@@ -81,7 +81,7 @@ function createLoader({dataAPI,baseURL,fetchImpl,sha256,decode,timeoutMs=15000})
  }
  return Object.freeze({manifest,practice,mock});
 }
-function browserLoader(){const api=g.SarkariPeSSCData;return createLoader({dataAPI:api,baseURL:g.location.href,fetchImpl:g.fetch.bind(g),sha256:async bytes=>Array.from(new Uint8Array(await g.crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join(''),decode:bytes=>new TextDecoder('utf-8',{fatal:true}).decode(bytes)})}
+function browserLoader(){const api=g.SarkariPeSSCData;return createLoader({dataAPI:api,baseURL:g.document?.baseURI||g.location.href,fetchImpl:g.fetch.bind(g),sha256:async bytes=>Array.from(new Uint8Array(await g.crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join(''),decode:bytes=>new TextDecoder('utf-8',{fatal:true}).decode(bytes)})}
 const api=Object.freeze({validateManifest,createLoader,browserLoader,MAX_SHARD_BYTES,MAX_MANIFEST_BYTES,MAX_SHARD_ROWS});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.SarkariPeSSCSourceV2=api;
 })(typeof window==='undefined'?globalThis:window);
