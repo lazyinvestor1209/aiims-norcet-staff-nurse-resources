@@ -314,9 +314,10 @@ async function home(){if(libraryPage){$('home').hidden=true;$('library').hidden=
    if(hydrating)return hydrating;
    drawRoutine(current,'loading');
    hydrating=getMetrics().then(full=>{
-    if(!full){drawRoutine(current,'unavailable',refresh);return}
-    current=full;progressCatalog=completionRecords(full);drawInventoryCounts(full);$('theory-total').textContent=theoryRecords(full).length.toLocaleString('en-IN');$('theory-done').textContent=completionSummary(progressCatalog.filter(r=>r.kind==='theory'),loadCompletion(),loadRoutine()).done+' completed';drawRoutine(full);
-   }).finally(()=>{hydrating=null});
+    if(!full)throw Error('Personal inventory unavailable');
+    const records=completionRecords(full);drawInventoryCounts(full);$('theory-total').textContent=theoryRecords(full).length.toLocaleString('en-IN');$('theory-done').textContent=completionSummary(records.filter(r=>r.kind==='theory'),loadCompletion(),loadRoutine()).done+' completed';drawRoutine(full);
+    current=full;progressCatalog=records;
+   }).catch(()=>{drawRoutine(current,'unavailable',refresh)}).finally(()=>{hydrating=null});
    return hydrating
   }
   drawRoutine(current)

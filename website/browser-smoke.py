@@ -3114,6 +3114,12 @@ def verify_centered_route_data_gate(browser):
                 if(!path.endsWith('/study-metrics.json'))return original(input,init);window.__detailRequests++;return hold.then(()=>original(input,init))};
             })()""".replace("FIXTURE",json.dumps({"path":bank["path"],"questionKeys":bank["questionKeys"]}),1))
             page=ctx.new_page()
+            page.goto(base+"exams.html?exam=all",wait_until="domcontentloaded")
+            expect(page.locator("#workspace-startup")).to_have_count(0,timeout=15000)
+            expect(page.locator('#home .exam-family-count[data-family="nursing"]')).to_contain_text("questions")
+            expect(page.locator("#home .exam-daily-total strong")).to_have_text("1")
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')===window.__routineBefore")
+            no_overflow(page)
             page.goto(base+"?exam=nursing",wait_until="domcontentloaded")
             expect(page.locator("#workspace-startup")).to_have_count(0,timeout=15000)
             expect(page.locator("#daily-study .daily-progress-label")).to_contain_text("1 / 50")

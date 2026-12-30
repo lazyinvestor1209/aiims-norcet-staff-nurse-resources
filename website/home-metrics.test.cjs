@@ -4,13 +4,14 @@ const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'study-ui.js'),'utf8');
 const registry=fs.readFileSync(path.join(__dirname,'exam-registry.js'),'utf8');
 const base={schema:1,sourceCommit:'fixture',totals:{mcq:3},resources:{},chapters:[],masterSeries:{records:[]}};
-const full={...base,chapters:[{id:'test',records:[{questionKeys:['a','b','c']}]}]};
-const summary={...base,homeSummary:true,chapters:[{id:'test',records:[{}]}]};
-function fixture({returning=false,failed=false,invalid=false,delay=false,delayFull=false,failedFull=false,url=null,entry='nursing',saved={},storageDenied=false,ready='loading'}={}){
- const requests=[],redirects=[];let hasActivity=returning,release,releaseFull,fullAttempts=0;
+const record={path:'Chapters/Test/MCQs/Test.md',slots:3,scoreable:3};
+const full={...base,chapters:[{id:'test',records:[{...record,questionKeys:['a','b','c']}]}]};
+const summary={...base,homeSummary:true,chapters:[{id:'test',records:[record]}]};
+function fixture({returning=false,failed=false,invalid=false,delay=false,delayFull=false,failedFull=false,invalidFull=false,failedHomeOnce=false,url=null,entry='nursing',saved={},storageDenied=false,ready='loading'}={}){
+ const requests=[],redirects=[];let hasActivity=returning,release,releaseFull,fullAttempts=0,homeAttempts=0;
  const store=new Map(Object.entries(saved));
  const ctx=vm.createContext({studyInventory:null,loadRoutine:()=>({banks:hasActivity?{test:{}}:{},days:{},outcomes:{}}),loadCompletion:()=>({}),
-  fetch:async url=>{requests.push(url);if(url.includes('home')&&delay)await new Promise(r=>release=r);if(!url.includes('home')&&delayFull)await new Promise(r=>releaseFull=r);return {ok:!(failed&&url.includes('home'))&&!(!url.includes('home')&&failedFull&&++fullAttempts===1),json:async()=>url.includes('home')?(invalid?{}:summary):full}}});
+  fetch:async url=>{requests.push(url);if(url.includes('home')&&delay)await new Promise(r=>release=r);if(!url.includes('home')&&delayFull)await new Promise(r=>releaseFull=r);const home=url.includes('home'),attempt=home?++homeAttempts:++fullAttempts;return {ok:!(home&&(failed||failedHomeOnce&&attempt===1))&&!(!home&&failedFull&&attempt===1),json:async()=>home?(invalid?{}:summary):invalidFull&&attempt===1?{...full,chapters:[{id:'test',records:[null]}]}:full}}});
  if(url){
   Object.assign(ctx,{URL,URLSearchParams,document:{head:null,readyState:ready,documentElement:{dataset:{}}},location:{href:'https://example.com'+url,replace:value=>redirects.push(value)},
    localStorage:{getItem:key=>{if(storageDenied)throw Error('Storage denied');return store.get(key)??null},setItem:(key,value)=>store.set(key,value),key:i=>[...store.keys()][i],get length(){return store.size}}});
@@ -72,6 +73,8 @@ function fixture({returning=false,failed=false,invalid=false,delay=false,delayFu
  const personal=slowReturning.call('getMetrics');assert.deepEqual(slowReturning.requests,['./study-home-metrics.json','./study-metrics.json']);
  assert.equal(await slowReturning.call('getHomeDisplayMetrics'),summary,'pending full load cannot block Home');slowReturning.releaseFull();assert.equal(await personal,full);assert.equal(await slowReturning.call('getHomeDisplayMetrics'),full);
  const recover=fixture({returning:true,failedFull:true});assert.equal(await recover.call('getMetrics'),null);assert.equal(await recover.call('getMetrics'),full,'failed full request can be retried');
+ const malformed=fixture({returning:true,invalidFull:true});assert.equal(await malformed.call('getMetrics'),null);assert.equal(malformed.ctx.studyInventory,null,'malformed HTTP200 is not installed');assert.equal(await malformed.call('getMetrics'),full,'invalid HTTP200 is retryable');
+ const earlyRetry=fixture({url:'/?exam=nursing',failedHomeOnce:true});assert.equal(await earlyRetry.call('getHomeDisplayMetrics'),summary);assert.deepEqual(earlyRetry.requests,['./study-home-metrics.json','./study-home-metrics.json']);
  const deadline=fixture();Object.assign(deadline.ctx,{setTimeout,clearTimeout});await assert.rejects(vm.runInContext('inventoryDeadline(new Promise(()=>{}),10)',deadline.ctx),/timed out/);
  const unavailable=fixture({returning:true,failed:true});assert.equal(await unavailable.call('getHomeDisplayMetrics'),null);assert.deepEqual(unavailable.requests,['./study-home-metrics.json']);
  const later=fixture({url:'/?exam=nursing',saved:{'nursing-routine-v1':'{}'}});

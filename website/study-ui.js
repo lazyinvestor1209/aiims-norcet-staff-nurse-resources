@@ -39,17 +39,28 @@ function inventoryJSON(path,ms){
  return inventoryDeadline(work,ms,()=>controller?.abort());
 }
 function getMetrics(){
- if(!metricsPromise){const pending=inventoryJSON('./study-metrics.json',30000).then(installMetrics).catch(()=>{if(metricsPromise===pending)metricsPromise=null;return null});metricsPromise=pending}
+ if(!metricsPromise){const pending=inventoryJSON('./study-metrics.json',30000).then(data=>{if(!validStudyInventory(data,false))throw Error('Invalid full inventory');return installMetrics(data)}).catch(()=>{if(metricsPromise===pending)metricsPromise=null;return null});metricsPromise=pending}
  return metricsPromise
 }
-function validHomeInventory(data){return data?.schema===1&&data.homeSummary===true&&typeof data.sourceCommit==='string'&&data.totals&&data.resources&&Array.isArray(data.chapters)&&Array.isArray(data.masterSeries?.records)}
+function inventoryObject(value){return value!==null&&typeof value==='object'&&!Array.isArray(value)}
+function validStudyInventory(data,summary){
+ if(!inventoryObject(data)||data.schema!==1||(data.homeSummary===true)!==summary||typeof data.sourceCommit!=='string'||!data.sourceCommit||
+    !inventoryObject(data.totals)||!inventoryObject(data.resources)||!Object.values(data.resources).every(inventoryObject)||
+    !Array.isArray(data.chapters)||!inventoryObject(data.masterSeries)||!Array.isArray(data.masterSeries.records))return false;
+ const record=r=>inventoryObject(r)&&typeof r.path==='string'&&r.path.length>0&&Number.isSafeInteger(r.slots)&&r.slots>=0&&Number.isSafeInteger(r.scoreable)&&r.scoreable>=0&&
+    (summary?!Object.hasOwn(r,'questionKeys'):Array.isArray(r.questionKeys)&&r.questionKeys.every(k=>typeof k==='string'));
+ return data.chapters.every(c=>inventoryObject(c)&&typeof c.id==='string'&&Array.isArray(c.records)&&c.records.every(record))&&
+  data.masterSeries.records.every(record)&&
+  ['historicalRecords'].every(key=>data[key]===undefined||Array.isArray(data[key])&&data[key].every(record));
+}
+function validHomeInventory(data){return validStudyInventory(data,true)}
 // Only public counts/metadata, never personalized question completion. Return
 // immediately even if the detailed inventory is separately being fetched.
 function getHomeDisplayMetrics(){
  if(studyInventory?.schema===1&&studyInventory.homeSummary!==true)return Promise.resolve(studyInventory);
  if(!homeDisplayPromise){
   const early=globalThis.SarkariPeExams?.earlyHomeInventory?.();
-  homeDisplayPromise=(early?inventoryDeadline(early,10000):inventoryJSON('./study-home-metrics.json',10000)).then(data=>{
+  homeDisplayPromise=(early?inventoryDeadline(Promise.resolve(early).catch(()=>null).then(data=>validHomeInventory(data)?data:inventoryJSON('./study-home-metrics.json',10000)),10000):inventoryJSON('./study-home-metrics.json',10000)).then(data=>{
    if(!validHomeInventory(data))throw Error('Invalid Home inventory');
    return studyInventory?.schema===1&&studyInventory.homeSummary!==true?studyInventory:installMetrics(data)
   }).catch(()=>{homeDisplayPromise=null;return null});
