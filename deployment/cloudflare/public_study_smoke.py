@@ -99,6 +99,12 @@ def check_page(page, width, route, canonical):
             link = page.locator("main").get_by_role("link", name=label, exact=True)
             assert link.count() == 1 and link.is_visible() and link.get_attribute("href") == href, label
         assert page.locator('main a[href="ssc/"], main a[href="ssc/mock-tests/"], main a[href="./ssc/"], main a[href="./ssc/mock-tests/"]').count() == 0
+    if canonical.startswith(ORIGIN + "/ssc/chapters/"):
+        guide=page.locator("#ssc-native-guide")
+        assert guide.is_visible() and guide.locator("h1").count()==1
+        assert guide.locator(".study-example").count()==0
+        assert "Available practice topics" in guide.inner_text() and "Reviewed references:" in guide.inner_text()
+        assert guide.locator('a[href^="https://"]').count()>0
     detail = page.locator(".study-example details").first
     if detail.count():
         assert not detail.get_attribute("open"), route
@@ -380,8 +386,8 @@ def main():
                     assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/norcet/mock-tests/"
                 # Restore the prior test's expected default theme before SSC.
                 page.evaluate("localStorage.removeItem('sarkaripe-theme-preset-v1');localStorage.removeItem('nursing-theme')")
-                # Native chapter URL renders the exact shared practice reader,
-                # retaining the visible source guide and canonical after JS.
+                # Native chapter URL renders one shared practice reader and an
+                # optional concise revision guide, without static answer leakage.
                 chapter=base+"/ssc/chapters/quant-geometry/"
                 page.goto(chapter,wait_until="domcontentloaded")
                 reader=page.locator("#ssc-question-reader")
@@ -390,8 +396,17 @@ def main():
                 assert page.locator("link[rel=canonical]").get_attribute("href") == ORIGIN+"/ssc/chapters/quant-geometry/"
                 assert page.locator("meta[name=robots][content*=noindex]").count()==0
                 assert page.locator("h1:visible").count()==1
-                assert page.locator("#ssc-native-guide .study-example").count()==3
-                assert page.locator("#ssc-native-guide").is_visible()
+                assert page.locator("#ssc-native-guide .study-example").count()==0
+                disclosure=page.locator(".ssc-native-guide-disclosure")
+                assert disclosure.count()==1 and disclosure.is_visible() and not disclosure.get_attribute("open")
+                assert not page.locator("#ssc-native-guide").is_visible()
+                assert page.locator("#ssc-question-reader").count()==1
+                summary=disclosure.locator("summary");summary.focus();summary.press("Enter")
+                assert disclosure.get_attribute("open") is not None
+                assert "Reviewed references:" in page.locator("#ssc-native-guide").inner_text()
+                assert not page.locator("#ssc-native-guide [data-ssc-fallback]").first.is_visible()
+                assert page.locator("#ssc-native-guide .ssc-native-guide-title").count()==0
+                summary.press("Enter")
                 assert page.locator("#exam-navigation [aria-current=page]").inner_text()=="Library"
                 assert "Triangle ABC has AB=8 cm" in reader.inner_text()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),width
@@ -423,6 +438,36 @@ def main():
                 assert page.url==alias
                 assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/ssc/chapters/quant-geometry/"
                 assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # The user-reported History route has exactly one reader as well.
+                history=base+"/ssc/chapters/ga-history/"
+                page.goto(history,wait_until="domcontentloaded")
+                page.locator("#ssc-question-reader button",has_text="Check answer").wait_for(state="visible",timeout=30000)
+                assert page.locator("#ssc-question-reader").count()==1
+                assert page.locator("#ssc-native-guide .study-example").count()==0
+                assert not page.locator("#ssc-native-guide").is_visible()
+                assert page.locator("h1:visible").count()==1
+                if width==390:
+                    for guide_route in ("/ssc/","/ssc/mock-tests/"):
+                        page.goto(base+guide_route,wait_until="domcontentloaded")
+                        page.locator(".ssc-native-guide-disclosure").wait_for(state="visible",timeout=30000)
+                        assert not page.locator("#ssc-native-guide").is_visible()
+                        assert page.locator("h1:visible").count()==1
+                    # A failed verified question shard must not hide the static
+                    # revision/reference fallback, and Retry must restore one UI.
+                    shards="**/ssc-data/v2/*.json"
+                    def fail_shard(route):
+                        if route.request.url.endswith("/manifest.json"):route.continue_()
+                        else:route.abort()
+                    page.route(shards,fail_shard)
+                    page.goto(history,wait_until="domcontentloaded")
+                    page.locator("#ssc-question-reader button",has_text="Retry").wait_for(state="visible",timeout=30000)
+                    assert page.locator("#ssc-native-guide").is_visible()
+                    assert page.locator("#ssc-native-guide .study-example").count()==0
+                    page.unroute(shards,fail_shard)
+                    page.locator("#ssc-question-reader button",has_text="Retry").click()
+                    page.locator("#ssc-question-reader button",has_text="Check answer").wait_for(state="visible",timeout=30000)
+                    assert not page.locator("#ssc-native-guide").is_visible()
+                    assert page.locator("#ssc-question-reader").count()==1
                 context.close()
             check_fresh_home_inventory(browser, base)
             check_mobile_lab(browser, base)

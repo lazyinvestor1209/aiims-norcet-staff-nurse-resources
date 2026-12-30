@@ -2,8 +2,8 @@
 
 The interactive SSC workspace, attempts, scored question IDs, and public
 catalogs are not modified by these editorial projections. Only reviewed
-original practice excerpts, never mock questions or private records, appear
-on the static pages. Counts reflect each exact published catalog build.
+source-reviewed chapter revision notes and authoritative reference links appear
+on the static pages. Scored question stems, options and answers stay only in the interactive reader. Counts reflect each exact published catalog build.
 """
 import json
 import re
@@ -143,22 +143,16 @@ def references(question):
     return out
 
 
-def excerpt(question, topic):
+def reviewed_references(question):
+    # Preserve the existing exact original sample admission and source checks,
+    # but never duplicate scored question content in the static guide.
     need(question.get("reviewed") is True and question.get("purpose", "practice") == "practice"
-         and question.get("mockId") is None, "Unreviewed or nonpractice excerpt")
+         and question.get("mockId") is None, "Unreviewed or nonpractice reference")
     options, rationale, answer = question.get("options"), question.get("optionRationales"), question.get("answer")
     need(isinstance(options, list) and len(options) == 4 and isinstance(rationale, list) and len(rationale) == 4
          and type(answer) is int and 0 <= answer <= 3 and all(isinstance(x, str) and x.strip() for x in options+rationale),
-         "Invalid excerpt options or key")
-    choices = "".join(f"<li>{e(choice)}</li>" for choice in options)
-    key = e("ABCD"[answer] + ". " + options[answer])
-    reasons = "".join(f"<li><strong>{'ABCD'[i]}. {'Correct' if i == answer else 'Incorrect'}</strong>: {e(reason)}</li>"
-                      for i, reason in enumerate(rationale))
-    source_links = " · ".join(link(url, label) for url, label in references(question))
-    return (f'<section class="study-example"><h3>{e(topic)} · practice example</h3><p>{e(question["text"])}</p>'
-            f'<ol type="A">{choices}</ol><details><summary>Answer and explanation</summary>'
-            f'<p><strong>{key}</strong></p><ul>{reasons}</ul></details>'
-            f'<p><small>Reviewed references: {source_links}. Original practice, not a previous-year question.</small></p></section>')
+         "Invalid reference question options or key")
+    return references(question)
 
 
 class PageParser(HTMLParser):
@@ -210,7 +204,7 @@ def render_page(prefix, route, title, description, heading, body, shell):
     html = re.sub(r"<title>[^<]*</title>", lambda _: "<title>"+e(title)+"</title>", shell, count=1)
     html = re.sub(r'<meta name="description" content="[^"]*">',
                   lambda _: '<meta name="description" content="'+e(description)+'">', html, count=1)
-    html = html.replace('</head>', f'<link rel="canonical" href="{e(canonical)}"><link rel="stylesheet" href="./public-study.css?v=2-native-ssc-workspace"></head>', 1)
+    html = html.replace('</head>', f'<link rel="canonical" href="{e(canonical)}"><link rel="stylesheet" href="./public-study.css?v=3-compact-native-ssc-guide"></head>', 1)
     html = html.replace('<head>', f'<head><base href="{prefix}">', 1)
     html = html.replace('class="exam-workspace-page"', 'class="exam-workspace-page public-study-page ssc-native-page"', 1)
     html = html.replace('href="#exam-main"', 'href="./'+route.lstrip('/')+'#exam-main"', 1)
@@ -290,7 +284,7 @@ def build(site, guides_path=None):
     home = (f'<p>Prepare for SSC recruitment exams using free, independent practice resources. '
             f'The current catalogue provides {len(practice)} chapter practice questions across {len(ids)} chapters, '
             f'plus {len(mocks)} published full mock tests containing {data["mockQuestionCount"]} separate mock questions.</p>'
-            '<p>Begin with a chapter guide, try its example questions and check the explanations. '
+            '<p>Begin with a chapter guide and work through its interactive practice questions. '
             'Use the interactive library for the complete available practice, then take a mock to work on timing. '
             'Coverage varies by chapter; this is not a claim of complete syllabus coverage or official previous-year papers.</p>'
             f'<p>{link(workspace("../", library=1), "Open SSC practice library")} · {link("mock-tests/", "Browse SSC mock tests")}</p>'
@@ -298,7 +292,7 @@ def build(site, guides_path=None):
             + f'<h2>Study chapters by subject</h2>{"".join(groups)}'
             + common_syllabus_section()
             + '<h2>How to use the study guides</h2><p>Start by recalling the topic rule without looking at the answer. '
-            'Try the original sample, read all the option explanations, and repeat a similar question in the practice library. '
+            'Try a question, read its explanation after checking your answer, and work through another in the practice library. '
             'Use full mock tests when ready to practise multiple sections together. Review the official exam notice for current eligibility, syllabus and exam rules.</p>'
             f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../study-directory.html", "Nursing chapter guides")}</p>')
     pages["index.html"] = render_page("../", "/ssc/", "SSC 2027 Preparation: Free MCQs & Mock Tests | JustMockAI",
@@ -324,24 +318,25 @@ def build(site, guides_path=None):
             if q["chapterId"] == cid:
                 need(q["topicId"] in topics and q.get("reviewed") is True, "Invalid chapter topic or review status")
                 topic_counts[q["topicId"]] = topic_counts.get(q["topicId"], 0) + 1
-        samples = []
+        source_refs = []
         for qid in sample_ids:
             q = by_id.get(qid, {})
             need(q.get("chapterId") == cid and q.get("topicId") in topic_counts, "Missing or moved chapter example")
-            samples.append(excerpt(q, topics[q["topicId"]]))
+            for reference in reviewed_references(q):
+                if reference not in source_refs:
+                    source_refs.append(reference)
         prefix = "../../../"
-        chapter_link = "./#ssc-question-reader"
+        source_links = " · ".join(link(url, label) for url, label in source_refs)
         topic_rows = "".join(f'<li>{link("?"+urlencode({"topic":tid}), topics[tid])} · {total} questions</li>'
                              for tid,total in topic_counts.items())
         nearby = [item for item in chapters if item["subject"] == ch["subject"] and item["id"] != cid][:3]
         nearby_links = "".join(f'<li>{link("../"+item["id"]+"/", item["name"])}</li>' for item in nearby)
-        body = (f'<nav aria-label="Breadcrumb">{link("../../", "SSC preparation")} / {e(name)}</nav>'
-                f'<p>{e(guide["intro"])}</p><p>{counts[cid]} reviewed original practice questions available in this chapter. '
-                f'{link(chapter_link, "Practice on this page (JavaScript required)")}</p>'
-                f'<h2>Available practice topics</h2><ul>{topic_rows}</ul>'
-                f'<h2>Try three original practice questions</h2><p>These are existing examples from the chapter bank, not additional scored questions.</p>{"".join(samples)}'
+        body = (f'<nav data-ssc-fallback aria-label="Breadcrumb">{link("../../", "SSC preparation")} / {e(name)}</nav>'
+                f'<p>{e(guide["intro"])}</p><div data-ssc-fallback><p>{counts[cid]} reviewed original practice questions available in this chapter. Enable JavaScript to practise and check answers here.</p>'
+                f'<h2>Available practice topics</h2><ul>{topic_rows}</ul></div>'
                 f'<h2>How to revise {e(name)}</h2><p>{e(guide["revision"])}</p><h2>Common mistake to avoid</h2><p>{e(guide["mistake"])}</p>'
-                f'<p>{link(chapter_link, "Practise the full chapter bank above")} · {link("../../mock-tests/", "SSC mock tests")} · {link("../../", "All SSC chapters")}</p>'
+                f'<p><strong>Reviewed references:</strong> {source_links}. The practice questions are original, not official previous-year papers.</p>'
+                f'<p>{link("../../mock-tests/", "SSC mock tests")} · {link("../../", "All SSC chapters")}</p>'
                 + (f'<h2>Related chapters</h2><ul>{nearby_links}</ul>' if nearby else ''))
         title, description = metadata(name, guide)
         need(title not in titles and description not in descriptions, "Duplicate SSC static metadata")
@@ -379,7 +374,7 @@ def build(site, guides_path=None):
                  'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'
                  '<p>Use these published 2025/2026 exam-pattern practice papers for your 2027 preparation. Check the newest official notice for any pattern changes before your exam.</p>'
                  + published_mock_overview(mocks)
-                 + f'<h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul>'
+                 + f'<div data-ssc-fallback><h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
                  '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '
                  'Review unanswered or marked questions using the question navigation, subject to the selected mode. '
                  'Strict mode follows the listed sectional timing rules; flexible practice allows you to practise at your own pace. '
@@ -419,7 +414,7 @@ def build(site, guides_path=None):
         if destination.exists():
             shutil.rmtree(destination)
         stage.rename(destination)
-    print(f"STATIC SSC LANDINGS: {len(pages)} distinct HTML pages; {len(sample_seen)} existing practice excerpts; "
+    print(f"STATIC SSC LANDINGS: {len(pages)} distinct HTML pages; {len(sample_seen)} source-checked reference questions (not rendered); "
           f"{len(mocks)} published mock links", flush=True)
 
 
