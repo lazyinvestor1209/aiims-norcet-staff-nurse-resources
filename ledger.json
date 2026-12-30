@@ -206,6 +206,28 @@
       "trigger": "owner_recovery",
       "verified_at": "2026-12-30T07:41:08.488252+00:00"
     },
+    "2026-12-30-1400": {
+      "kind": "carousel",
+      "questions": [
+        "en-020",
+        "en-agreement-16",
+        "en-grammar-3"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Grammar and error spotting": [
+          "https://cdn.testbook.com/1771253443352-SSC%20CGL%202024%20Tier-I%20Official%20Paper%20%28Held%20On%2013%20Sept%202024%20Shift%202%29%20English.pdf/1771253445.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Grammar and error spotting",
+        "Grammar and error spotting",
+        "Grammar and error spotting"
+      ],
+      "trigger": "owner_recovery"
+    },
     "2026-12-30-manual-exams-8206658756": {
       "asset_sha256": {
         "cover.jpg": "c61a73285e9d7642a84efc737010637d512f45b06010cd4e3c088f874bdc1168",
@@ -262,7 +284,10 @@
     "math-ratio-9",
     "math-profit-8",
     "math-profit-83",
-    "math-profit-51"
+    "math-profit-51",
+    "en-020",
+    "en-agreement-16",
+    "en-grammar-3"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -284,7 +309,10 @@
     "99c7f498ad2af17986a292deff8cfea70618adf556879c0cb2701c0d717c381b",
     "ccfe821898ed499ae00b0b363bac14919b08068ba2f436bd7bd847730c0937d9",
     "f87431364459ae9197854660b6dd3affa523f9854e5fa0ba17922989ecca616e",
-    "99cb50654da97799d743b6598f9accfa3689eadfc9d25806903a9017f58b9e8b"
+    "99cb50654da97799d743b6598f9accfa3689eadfc9d25806903a9017f58b9e8b",
+    "fc548876ff8b7a121c59dff7950aeb00731a771514918c1d96f2e314ab839d5c",
+    "3e5dddc4313d295e4ae9f5abf5c0e0b9c6b4795216f59d66148aeb4dd3cb463f",
+    "29cff936ffaa3f940ad277af9674b74411158cb74fb03ab1d04ead30ea4d338a"
   ],
   "version": 1
 }
