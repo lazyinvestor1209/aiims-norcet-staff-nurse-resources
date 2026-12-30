@@ -13,6 +13,19 @@ class TestRecoveryEvent(unittest.TestCase):
           "issue":{"number":800,"locked":True,"state":"open"},"sender":owner.copy(),
           "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-28 13",
                      "created_at":"2026-12-28T07:39:00Z","updated_at":"2026-12-28T07:39:00Z"}}
+    def test_date_effective_recovery_and_old_delayed_command(self):
+        after=dt.datetime(2027,1,1,10,0,tzinfo=TZ)
+        for day,hour,valid in ((dt.date(2026,12,30),6,True),(dt.date(2026,12,30),18,True),
+                              (dt.date(2026,12,30),7,False),(dt.date(2026,12,31),7,True),
+                              (dt.date(2026,12,31),13,True),(dt.date(2026,12,31),6,False),
+                              (dt.date(2026,12,31),18,False)):
+            data=copy.deepcopy(self.payload)
+            stamp=dt.datetime.combine(day,dt.time(hour,10),tzinfo=TZ).isoformat()
+            data["comment"].update(body=f"recover {day.isoformat()} {hour:02d}",created_at=stamp,updated_at=stamp)
+            if valid:
+                self.assertEqual(validate(data,after,self.env),("recover",day.isoformat(),hour))
+            else:
+                with self.assertRaises(ValueError):validate(data,after,self.env)
     def test_probe_and_recover(self):
         self.assertEqual(validate(self.payload,self.now,self.env),("probe","2026-12-28",13))
         self.payload["comment"]["body"]="recover 2026-12-28 13"

@@ -13,6 +13,7 @@ from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
 import nursing_brand as nursing
 from recovery_event import event_mode
+from schedule_profile import SCHEDULE_CUTOVER,carousel_hours,delivery_minutes,nominal_aliases
 from manual_publish_event import manual_event,verify_live_manual
 from concept_lessons import choose_lesson, render_lesson, lesson_caption
 from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
@@ -20,7 +21,8 @@ from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
+LEGACY_CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
+CRONS={"30 1 * * *":7,"30 7 * * *":13}
 SLOTS=list(CRONS.values())
 # Historical formats retained for offline editorial validation only.
 LEGACY_SLOTS=(6,11,14,18,22)
@@ -39,17 +41,19 @@ def run_git(root,*args, capture=True):
     return p.stdout.strip() if capture else ""
 
 def slot_for(now,cron):
-    if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
-    h=CRONS[cron]
+    crons=LEGACY_CRONS if now.date()<SCHEDULE_CUTOVER else CRONS
+    if cron not in crons: raise ValueError("Unexpected schedule; no publishing.")
+    h=crons[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-    if not 0<=(now-target).total_seconds()<=(45 if h==6 else 90)*60: raise ValueError("Outside the scheduled delivery window.")
+    if not 0<=(now-target).total_seconds()<=delivery_minutes(now.date(),h)*60: raise ValueError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
 
 def existing_slot(data, slot):
     """Preserve the verified 10 AM publication for the schedule transition day."""
     slots=data["slots"]
-    if slot in slots:
-        return slot
+    aliases=[key for key in nominal_aliases(slot) if key in slots]
+    if len(aliases)>1: raise RuntimeError("Multiple same-day nominal media keys; reconcile before publishing.")
+    if aliases: return aliases[0]
     if slot=="2026-12-28-11" and "2026-12-28-10" in slots:
         return "2026-12-28-10"
     return None
@@ -530,8 +534,16 @@ def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
 
 
 def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False,standalone=False):
-    """Only the approved three educational carousel formats are live."""
-    if h not in SLOTS: raise ValueError("No active carousel at this hour.")
+    """Resolve exact date-effective nominal content; manual visual stays standalone."""
+    if standalone:
+        if h not in (6,13): raise ValueError("Unknown standalone carousel.")
+    elif h not in carousel_hours(day): raise ValueError("No active carousel at this hour.")
+    if not standalone and day>=SCHEDULE_CUTOVER and h==13:
+        if require_gemini: raise RuntimeError("Scheduled MCQ uses the verified question bank; verify the concept slot instead.")
+        return prepare_scheduled_mcq_carousel(bank,ledger,day,root)
+    if not standalone and day>=SCHEDULE_CUTOVER and h==7:
+        h=6
+        standalone=True
     from education_schedule import prepare_education
     promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
     questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,gemini=gemini,require_gemini=require_gemini,standalone=standalone)
@@ -674,7 +686,7 @@ def main():
     ap.add_argument("--verify-account",action="store_true")
     ap.add_argument("--verify-gemini",action="store_true",help="Read-only live Gemini concept preview; no posting")
     ap.add_argument("--publish-test",action="store_true")
-    ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
+    ap.add_argument("--slot",type=int,choices=sorted(set(SLOTS)|set(LEGACY_CRONS.values())),default=None)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
     if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini))>1: raise RuntimeError("Choose exactly one run mode.")
@@ -694,7 +706,8 @@ def main():
                 or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
             raise RuntimeError("Gemini verification requires manual dispatch on main.")
         day=opts.date or now.date()
-        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root,
+        hour=opts.slot if opts.slot is not None else carousel_hours(day)[0]
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),hour,day,root=opts.root,
                 gemini=opts.verify_gemini,require_gemini=opts.verify_gemini)
         write_media(images,opts.output)
         (opts.output/"caption.txt").write_text(cap)
