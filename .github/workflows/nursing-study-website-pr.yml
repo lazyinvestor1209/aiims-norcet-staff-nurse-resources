@@ -38,6 +38,8 @@ jobs:
         run: |
           node deployment/ssc/build-catalog.cjs
           node deployment/ssc/build-catalog.test.cjs
+          node deployment/railway/build-catalog.cjs
+          node website/railway-catalog.test.cjs
       - name: Check scripts and regression units
         run: |
           for script in media titles study-ui build-metrics app progress routine quiz study-routes ssc-catalog ssc-reader ssc-source-v2; do

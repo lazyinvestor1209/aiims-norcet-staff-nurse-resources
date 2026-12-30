@@ -3,7 +3,7 @@
  'use strict';
  const E=window.SarkariPeExams,selection=E.resolve(new URL(location.href),E.getPreference()),id=selection.id,view=selection.view,selected=E.family(id);
  if(id==='nursing')return;
- const list=id==='all'?E.families:[selected];
+ const list=id==='all'?E.families:[selected];let stopRailwayReader=null;
  const main=document.getElementById('exam-main'),nav=document.getElementById('exam-navigation'),routeTitle=document.getElementById('exam-route-title');
  const nativeGuide=selection.native?document.getElementById('ssc-native-guide'):null;
  const nativeGuideTitle=nativeGuide?.querySelector('h1')?.textContent||'';
@@ -80,6 +80,7 @@
   try{
    if(f.id==='ssc'){const D=window.SarkariPeSSCData,V=window.SarkariPeSSCSourceV2;if(!D||!V)throw Error('SSC source loader unavailable');const loader=V.browserLoader(),data=await loader.manifest(f.manifest);if(data.questionCount===0)throw Error('No reviewed SSC bank');const totals=D.catalogCounts(data);return {f,loaded:true,catalog:data,loader,questions:totals.total,chapters:totals.chapters,mocks:totals.mocks};}
    const response=await fetch(f.manifest,{cache:'no-cache'});if(!response.ok)throw Error('Catalog unavailable');
+   if(f.id==='railway'){const D=window.JustMockAIRailwayData;if(!D)throw Error('Railway source loader unavailable');const data=D.validateSummary(await response.json()),totals=D.catalogCounts(data);return {f,loaded:true,catalog:data,questions:totals.total,chapters:0,mocks:totals.mocks};}
    const data=await response.json();if(data.schema!==1||data.exam!==f.id||!Array.isArray(data.chapters)||!Array.isArray(data.mocks)||count(data.questionCount)===null)throw Error('Invalid exam catalog');
    return {f,loaded:true,catalog:data,questions:data.questionCount,chapters:data.chapters.length,mocks:data.mocks.length};
   }catch{return {f,loaded:false,questions:null,chapters:null,mocks:null}}
@@ -120,6 +121,7 @@
     const attempts=window.SarkariPeSSCData.load(localStorage).filter(a=>a&&typeof a.id==='string'&&typeof a.mockId==='string'&&window.SarkariPeSSCData.profiles.some(p=>p.id===a.profileId)).sort((a,b)=>(b.completedAt||b.startedAt||0)-(a.completedAt||a.startedAt||0));
     for(const a of attempts)entries.push({family:'SSC',title:a.mockTitle||a.title||a.mockId,detail:a.completedAt===null?'Saved mock attempt':'Completed mock result',href:E.href('ssc','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})})
    }catch{}
+   else if(row.f.id==='railway'&&kind==='resume'&&window.JustMockAIRailwayData)try{const attempts=window.JustMockAIRailwayData.load(localStorage).sort((a,b)=>(b.completedAt||b.startedAt)-(a.completedAt||a.startedAt));for(const a of attempts)entries.push({family:'Railway',title:a.mockTitle||a.title||a.mockId,detail:a.completedAt===null?'Saved mock attempt':'Completed mock result',href:E.href('railway','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})})}catch{}
   }
   return entries
  }
@@ -195,14 +197,14 @@
  }
  function nursingActivityRow(rows){return rows.find(r=>r.f.adapter==='legacy-nursing')}
  function studyPerformance(rows){
-  const row=nursingActivityRow(rows),box=n('div','','exam-performance-body'),ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.questions>0);
-  if(!row&&!ssc){box.append(empty('Your results will appear here after study resources are published.'));return box}
-  if(row)box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));if(ssc&&window.SarkariPeSSCData){const D=window.SarkariPeSSCData;box.append(n('p','SSC practice and mock activity on this device.','muted exam-scope-note'),resultPeriods((D.activitySummary||D.practiceSummary)(localStorage,ssc.catalog)))}return box
+  const row=nursingActivityRow(rows),box=n('div','','exam-performance-body'),ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.questions>0),railway=rows.find(r=>r.f.id==='railway'&&r.loaded&&!r.upcoming&&r.questions>0);
+  if(!row&&!ssc&&!railway){box.append(empty('Your results will appear here after study resources are published.'));return box}
+  if(row)box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));if(ssc&&window.SarkariPeSSCData){const D=window.SarkariPeSSCData;box.append(n('p','SSC practice and mock activity on this device.','muted exam-scope-note'),resultPeriods((D.activitySummary||D.practiceSummary)(localStorage,ssc.catalog)))}if(railway&&window.JustMockAIRailwayData){box.append(n('p','Railway mock activity on this device.','muted exam-scope-note'),resultPeriods(window.JustMockAIRailwayData.activitySummary(localStorage,railway.catalog)))}return box
  }
  // All-family activity is a read-only union of real civil-day records. No answer
  // or check-in is synthesized, and neither family's storage keys are modified.
  function allActivityStore(rows){
-  const S=window.NursingStreak,hasNursing=rows.some(r=>r.f.adapter==='legacy-nursing'),hasSSC=rows.some(r=>r.f.id==='ssc'),sscPrefix=window.SarkariPeSSC?.STREAK_PREFIX;
+  const S=window.NursingStreak,hasNursing=rows.some(r=>r.f.adapter==='legacy-nursing'),hasSSC=rows.some(r=>r.f.id==='ssc'),sscPrefix=window.SarkariPeSSC?.STREAK_PREFIX,hasRailway=rows.some(r=>r.f.id==='railway'),railwayPrefix=window.JustMockAIRailwayData?.dayKey;
   let storage=null;try{storage=window.localStorage}catch{}
   let keys=[];
   function refresh(){
@@ -211,6 +213,7 @@
     const key=storage.key(i);if(typeof key!=='string')continue;
     if(hasNursing&&(key.startsWith(S.DAY_PREFIX)||key.startsWith(S.ANSWER_PREFIX)))set.add(key);
     if(hasSSC&&sscPrefix&&key.startsWith(sscPrefix))set.add(S.DAY_PREFIX+key.slice(sscPrefix.length));
+    if(hasRailway&&railwayPrefix&&key.startsWith(railwayPrefix))set.add(S.DAY_PREFIX+key.slice(railwayPrefix.length));
    }}catch{}
    keys=[...set];
   }
@@ -221,11 +224,11 @@
     if(key.startsWith(S.ANSWER_PREFIX))return hasNursing?storage.getItem(key):null;
     if(!key.startsWith(S.DAY_PREFIX))return null;
     const day=key.slice(S.DAY_PREFIX.length);if(S.dayOrdinal(day)===null)return null;
-    return ((hasNursing&&storage.getItem(key)==='1')||(hasSSC&&sscPrefix&&storage.getItem(sscPrefix+day)==='1'))?'1':null;
+    return ((hasNursing&&storage.getItem(key)==='1')||(hasSSC&&sscPrefix&&storage.getItem(sscPrefix+day)==='1')||(hasRailway&&railwayPrefix&&storage.getItem(railwayPrefix+day)==='1'))?'1':null;
    }catch{return null}
   }});
  }
- function additionalStudyDayKey(key){const prefix=window.SarkariPeSSC?.STREAK_PREFIX;return typeof key==='string'&&Boolean(prefix&&key.startsWith(prefix))}
+ function additionalStudyDayKey(key){const prefix=window.SarkariPeSSC?.STREAK_PREFIX,railway=window.JustMockAIRailwayData?.dayKey;return typeof key==='string'&&Boolean(prefix&&key.startsWith(prefix)||railway&&key.startsWith(railway))}
  function allStudyDates(rows,routine,today){
   const S=window.NursingStreak;if(!S)return [];
   const store=allActivityStore(rows),merged=S.mergeRecordedAnswers(routine,store),upper=S.dayOrdinal(today);
@@ -257,7 +260,7 @@
  }
  function studyActivity(rows){
   const active=nursingActivityRow(rows),box=n('div','','exam-personal-activity');
-  if(!active){box.append(empty('Study resources are coming soon. Your daily study activity will appear here.'));return box}
+  if(!active){const railway=rows.find(r=>r.f.id==='railway'&&r.loaded&&!r.upcoming&&r.questions>0);if(railway&&window.JustMockAIRailwayData){const stats=window.JustMockAIRailwayData.activitySummary(localStorage,railway.catalog);box.append(n('p',number(stats.daily.solved)+' Railway questions studied today · '+number(stats.unique)+' distinct questions studied','muted exam-scope-note'),link('Open Mock Series',E.href('railway','mocks'),'studio-action'));return box}box.append(empty('Study resources are coming soon. Your daily study activity will appear here.'));return box}
   const routine=loadRoutine(),marks=loadCompletion(),daily=dailyStudyStats(routine,marks),performance=performanceStudyStats(routine),today=performance.daily.solved,goal=DAILY_MCQ_GOAL;
   const allTime=Object.keys(routine.days||{}).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&d<=localDay()&&localDay(new Date(d+'T12:00:00'))===d).reduce((sum,d)=>sum+datedOutcomeStats(routine,d).solved,0);
   const dailyBox=n('div','','daily-progress'),total=n('div','','exam-daily-total');
@@ -265,8 +268,9 @@
   const meter=n('progress');meter.max=goal;meter.value=Math.min(daily.total,goal);meter.setAttribute('aria-label','Daily 50-question study goal');
   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong','Daily goal · '+goal+' MCQs'),n('span',daily.total>=goal?'Goal reached':number(goal-daily.total)+' remaining'));dailyBox.append(progressLabel,meter);
   if(daily.extra)dailyBox.append(n('small','+'+number(daily.extra)+' marked done (not answers)','muted'));
-  dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Answer totals are from Nursing; the streak includes SSC and Nursing study days.','muted'));box.append(dailyBox);
+  dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Nursing answer totals are separate; the streak includes SSC, Railway and Nursing study days.','muted'));box.append(dailyBox);
   const ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.questions>0);if(ssc&&window.SarkariPeSSCData){const D=window.SarkariPeSSCData,stats=(D.activitySummary||D.practiceSummary)(localStorage,ssc.catalog),hasMocks=ssc.catalog.mocks.length>0;box.append(n('p',number(stats.daily.solved)+' SSC questions '+(hasMocks?'studied':'practised')+' today · '+number(stats.unique)+' distinct SSC questions '+(hasMocks?'studied':'practised'),'muted exam-scope-note'))}
+  const railway=rows.find(r=>r.f.id==='railway'&&r.loaded&&!r.upcoming&&r.questions>0);if(railway&&window.JustMockAIRailwayData){const stats=window.JustMockAIRailwayData.activitySummary(localStorage,railway.catalog);box.append(n('p',number(stats.daily.solved)+' Railway questions studied today · '+number(stats.unique)+' distinct Railway questions studied','muted exam-scope-note'))}
   const streak=renderAllStreak(rows);if(streak)box.append(streak)
   return box
  }
@@ -288,13 +292,35 @@
   copy.append(n('p',id==='all'?'JUSTMOCKAI EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Choose a workspace and pick up where you left off.':selected.subtitle+' · Study resources coming soon.'));
   hero.append(copy);return hero
  }
+ function railwayMount(surface,row,params){
+  const D=window.JustMockAIRailwayData,R=window.SarkariPeSSCReader,mock=params.get('mock'),attempt=params.get('attempt'),series=params.get('series');
+  if(!D||!R)return false;
+  const unavailable=()=>{surface.append(empty('This Railway mock or saved attempt is unavailable. Choose an available test or reopen Resume study.'),link('Back to Mock Series',E.href('railway','mocks'),'studio-action'));return true};
+  if(params.has('invalid')||['series','mock','attempt'].some(k=>params.getAll(k).length>1))return unavailable();
+  if(mock){
+   if(series!==D.profile.id||!/^rrb-level1-cen09-2025-cbt-mock-(0[1-9]|[1-9][0-9])$/.test(mock)||(attempt!==null&&!/^[a-z0-9][a-z0-9-]{0,199}$/.test(attempt)))return unavailable();
+   let backing;try{backing=localStorage}catch{return unavailable()}
+   const mount=data=>{if(!surface.isConnected)return;surface.replaceChildren();stopRailwayReader=R.mountMock(surface,data,mock,backing,{family:'railway',engine:D,attemptId:attempt,seriesId:series,seriesHref:E.href('railway','mocks'),attemptHref:a=>E.href('railway','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})});};
+   if(attempt){mount(null);return true}
+   if(!row?.catalog?.mocks.some(m=>m.id===mock))return unavailable();
+   const status=n('p','Loading reviewed Railway test…','muted');status.setAttribute('role','status');surface.append(status);
+   return fetch('./railway-catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Railway catalog unavailable');return r.json()}).then(data=>{D.validate(data);if(!data.mocks.some(m=>m.id===mock))throw Error('Railway mock unavailable');mount(data);return true}).catch(()=>{status.remove();return unavailable()});
+  }
+  if(attempt||series&&series!==D.profile.id)return unavailable();
+  if(!row?.loaded)return unavailable();
+  const grid=n('div','','chapter-grid exam-family-grid'),rank=window.SarkariPeExamInstructions?.rankNotice?.();if(rank)surface.append(rank);const upcoming=window.SarkariPeExamInstructions?.upcomingNotice?.('railway');if(upcoming)surface.append(upcoming);
+  for(const m of row.catalog.mocks){grid.append(card(m.title,'100 questions · 90 minutes · English / Hindi · +1 / −⅓',E.href('railway','mocks',{series:m.profileId,mock:m.id}),'mocks'))}
+  surface.append(panel('RRB Group D (Level 1)',grid),n('p','2027 preparation based on official prior CEN 09/2025. One overall 90-minute timer; standard-time English and Hindi only.','muted'));return true;
+ }
  async function render(){
+  if(stopRailwayReader){stopRailwayReader();stopRailwayReader=null;}
   const home=view==='home',surface=n('section');
   surface.id=home?'home':view==='progress'?'progress-page':view==='metrics'?'metrics':view==='saved'?'saved-page':view==='resume'?'resume-page':'';
   if(view==='saved'||view==='resume')surface.classList.add('personal-page');
   attachNativeGuide(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
   // An exact saved SSC attempt is opened from its existing local snapshot. No catalog fetch can block resume.
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=E.routeParams(new URL(location.href));if(params.has('attempt')){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&route.attemptId&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
+  if(view==='mocks'&&id==='railway'&&E.routeParams(new URL(location.href)).has('attempt')){await railwayMount(surface,null,E.routeParams(new URL(location.href)));return;}
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
   const rows=await Promise.all(list.map(inventory));if(!surface.isConnected)return;loading.remove();
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
@@ -307,6 +333,7 @@
     return;
    }
   }
+  if(view==='mocks'&&id==='railway'){await railwayMount(surface,rows[0],E.routeParams(new URL(location.href)));return;}
   if(view==='mocks'&&window.SarkariPeTestCatalog?.render(surface,rows))return;
   if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,onPracticeReady:()=>compactNativeGuide(surface)})){if(rows[0]?.loaded&&!selection.native?.chapter)compactNativeGuide(surface);return;}
   if(home){

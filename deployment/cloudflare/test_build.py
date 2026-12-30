@@ -71,7 +71,7 @@ class PackagingTest(unittest.TestCase):
             public += tuple("nursing/" + chapter + "/" for chapter in chapter_ids)
             root = Path(__file__).resolve().parents[2]
             guides = json.loads((root/"deployment/ssc/chapter-landing-guides.json").read_text())["chapters"]
-            public += ("ssc/", "ssc/mock-tests/") + tuple("ssc/chapters/" + chapter + "/" for chapter in guides)
+            public += ("railway/", "railway/mock-tests/", "ssc/", "ssc/mock-tests/") + tuple("ssc/chapters/" + chapter + "/" for chapter in guides)
             self.assertTrue((output / "nursing/nursing-foundations/index.html").is_file())
             self.assertFalse((output / "nursing/.generated-chapter-landings").exists())
             self.assertTrue((output / "ssc/chapters/quant-arithmetic/index.html").is_file())
@@ -84,7 +84,7 @@ class PackagingTest(unittest.TestCase):
                     self.assertIsNotNone(rule, (host, path))
                     self.assertIn(rule + "\n  ! X-Robots-Tag\n", headers)
                 for private in ("source-cache/Chapters/example.md", "study-backup.html",
-                                "master-series", "ssc-data/v2/manifest.json",
+                                "master-series", "ssc-data/v2/manifest.json", "railway/mock-tests/mock-01/", "railway-catalog.json", "railway-manifest.json",
                                 "_static/" + "a" * 64 + "/studio.css",
                                 "nursing/hidden/nested/", "ssc/chapters/hidden/private/",
                                 "nursing/hidden/file.html", "unrecognized-path"):
@@ -118,6 +118,30 @@ class PackagingTest(unittest.TestCase):
 
 
 class PublicIndexPolicyTest(unittest.TestCase):
+    def test_native_railway_routes(self):
+        source=Path(__file__).resolve().parents[2]/"website"/"exam-registry.js"
+        subprocess.run(["node","-e",r"""
+const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm');
+const ctx={URL,URLSearchParams};vm.createContext(ctx);vm.runInContext(fs.readFileSync(process.argv[1],'utf8'),ctx);
+const E=ctx.SarkariPeExams,base='https://www.justmockai.com',mock='rrb-level1-cen09-2025-cbt-mock-01';
+assert.equal(E.resolve(new URL(base+'/railway/'),'nursing').id,'railway');
+assert.equal(E.resolve(new URL(base+'/railway/mock-tests/'),'ssc').view,'mocks');
+const p=E.routeParams(new URL(base+'/railway/mock-tests/mock-01/?attempt=local-attempt'));
+assert.equal(p.get('mock'),mock);assert.equal(p.get('attempt'),'local-attempt');
+assert.equal(E.routeParams(new URL(base+'/railway/mock-tests/mock-01/?mock=other')).get('invalid'),'1');
+assert.equal(E.routeParams(new URL(base+'/railway/mock-tests/mock-01/?attempt=x&attempt=y')).get('invalid'),'1');
+assert.equal(E.href('railway','mocks',{series:'rrb-level1-cen09-2025-cbt',mock,attempt:'local-attempt'}),'./railway/mock-tests/mock-01/?attempt=local-attempt');
+assert.equal(E.href('railway','mocks',{series:'evil',mock:'../bad'}),'./railway/mock-tests/');
+assert.equal(E.resolve(new URL(base+'/railway/mock-tests/mock-00/'),'ssc').native,undefined);
+""",str(source)],check=True)
+
+    def test_railway_routes_public_index_bounded(self):
+        for host in PUBLIC_ORIGINS:
+            self.assertIsNotNone(public_rule(host+"/railway/"))
+            self.assertIsNotNone(public_rule(host+"/railway/mock-tests/"))
+            for route in ("/railway/mock-tests/mock-01/", "/railway/mock-tests/mock-99/", "/railway-catalog.json", "/railway-manifest.json"):
+                self.assertIsNone(public_rule(host+route))
+
     def test_bounded_patterns_fail_closed_on_unlisted_native_files(self):
         root = Path(__file__).resolve().parents[2]
         with tempfile.TemporaryDirectory() as temp:
@@ -210,7 +234,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.9-native-norcet-and-ssc",
+                for ref in ("exam-registry.js?v=2.1-native-railway-nursing-reader-ssc",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)

@@ -4,10 +4,12 @@
  const preferenceKey='sarkaripe-exam-v1';
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
-  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'})
+  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'}),
+  Object.freeze({id:'railway',name:'Railway',subtitle:'RRB · Group D (Level 1)',adapter:'manifest',available:true,manifest:'./railway-manifest.json',storagePrefix:'justmockai-exam:railway:'})
  ]);
  // Presentation order is independent of learner history and default selection.
- const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>Number(idOf(b)==='ssc')-Number(idOf(a)==='ssc'));
+ const priority=Object.freeze({ssc:0,railway:1,nursing:2});
+ const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>(priority[idOf(a)]??99)-(priority[idOf(b)]??99));
  const family=id=>families.find(f=>f.id===id)||null;
  const valid=id=>id==='all'||Boolean(family(id));
  const getPreference=()=>{try{const id=global.localStorage.getItem(preferenceKey);return valid(id)?id:'all'}catch{return 'all'}};
@@ -39,7 +41,15 @@
   const match=/^\/ssc\/chapters\/([a-z0-9]+(?:-[a-z0-9]+)*)\/$/.exec(canonical);
   return match?{view:'library',path:canonical,chapter:match[1]}:null;
  }
+ function nativeRailway(path){
+  const project='/aiims-norcet-staff-nurse-resources/',relative=path.startsWith(project)?'/'+path.slice(project.length):path,canonical=relative.endsWith('/index.html')?relative.slice(0,-'index.html'.length):relative;
+  if(canonical==='/railway/')return {view:'home',path:canonical};
+  if(canonical==='/railway/mock-tests/')return {view:'mocks',path:canonical};
+  const match=/^\/railway\/mock-tests\/mock-(0[1-9]|[1-9][0-9])\/$/.exec(canonical);
+  return match?{view:'mocks',path:canonical,railwayMock:'rrb-level1-cen09-2025-cbt-mock-'+match[1]}:null;
+ }
  function routeParams(url){
+  const railway=nativeRailway(url.pathname);if(railway){const p=new URLSearchParams({exam:'railway'});if(railway.view!=='home')p.set(railway.view,'1');if(railway.railwayMock){p.set('series','rrb-level1-cen09-2025-cbt');p.set('mock',railway.railwayMock);const keys=[...url.searchParams.keys()];if(keys.some(k=>k!=='attempt')||url.searchParams.getAll('attempt').length>1)p.set('invalid','1');else if(keys.length===1){const attempt=url.searchParams.get('attempt');if(/^[a-z0-9][a-z0-9-]{0,199}$/.test(attempt||''))p.set('attempt',attempt);else p.set('invalid','1')}}return p}
   const native=nativeSSC(url.pathname);if(!native)return new URLSearchParams(url.search);
   const p=new URLSearchParams({exam:'ssc'});if(native.view!=='home')p.set(native.view,'1');
   if(native.chapter){p.set('chapter',native.chapter);const topic=url.searchParams.get('topic');if(url.searchParams.getAll('topic').length===1&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(topic||''))p.set('topic',topic);}
@@ -64,6 +74,7 @@
   const study=global.SarkariPeStudyRoutes;if(study?.nativeNamespace(url.pathname))return {id:'nursing',view:'reader',explicit:null,legacy:false,native:{view:'reader',path:study.nativeRoute(url.pathname)}};
   const nursingMock=nativeNorcetMock(url.pathname);
   if(nursingMock)return {id:'nursing',view:'mocks',explicit:null,legacy:false,native:nursingMock};
+  const railway=nativeRailway(url.pathname);if(railway)return {id:'railway',view:railway.view,explicit:null,legacy:false,native:railway};
   const native=nativeSSC(url.pathname);if(native)return {id:'ssc',view:native.view,explicit:null,legacy:false,native};
   const p=url.searchParams,path=url.pathname,doc=global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc'),explicit=valid(p.get('exam'))?p.get('exam'):null;
   const master=/\/master-series(?:\.html)?\/?$/.test(path);
@@ -78,6 +89,11 @@
  function href(id,view='home',extra={}){
   if(!valid(id))id='all';
   if(!pages.includes(view))view='home';
+  if(id==='railway'&&view==='home'&&Object.keys(extra).length===0)return './railway/';
+  if(id==='railway'&&view==='mocks'){const m=/^rrb-level1-cen09-2025-cbt-mock-(0[1-9]|[1-9][0-9])$/.exec(extra.mock||'');
+   if(m&&extra.series==='rrb-level1-cen09-2025-cbt'&&Object.keys(extra).every(k=>['series','mock','attempt'].includes(k))&&(!extra.attempt||/^[a-z0-9][a-z0-9-]{0,199}$/.test(extra.attempt)))return './railway/mock-tests/mock-'+m[1]+'/'+(extra.attempt?'?'+new URLSearchParams({attempt:extra.attempt}):'');
+   return './railway/mock-tests/';
+  }
   if(id==='ssc'&&view==='home'&&Object.keys(extra).length===0)return './ssc/';
   if(id==='ssc'&&view==='mocks'&&Object.keys(extra).length===0)return './ssc/mock-tests/';
   if(id==='ssc'&&view==='library'&&Object.keys(extra).every(key=>key==='chapter'||key==='topic')&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.chapter||'')&&(!extra.topic||/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.topic))){
@@ -98,7 +114,7 @@
   if(selection.native){
    // The generated native SSC/NORCET document owns its exact title, description and canonical.
    // Query variants are not separately indexable; never change preview HTTP guards.
-   if(selection.native.view==='reader'||selection.native.paperId||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+   if(selection.native.view==='reader'||selection.native.paperId||selection.native.railwayMock||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
@@ -110,21 +126,24 @@
   if(chapterLanding)canonical=new URL(chapterLanding,origin);
   else if(selection.view==='reader'){canonical.searchParams.set('doc',global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc'));}
   else{
-   if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
+   if(selection.id==='railway'&&selection.view==='home')canonical=new URL('/railway/',origin);
+   else if(selection.id==='railway'&&selection.view==='mocks')canonical=new URL('/railway/mock-tests/',origin);
+   else if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
    else if(selection.id==='ssc'&&selection.view==='mocks'&&!['series','mock','attempt'].some(key=>p.has(key)))canonical=new URL('/ssc/mock-tests/',origin);
    else {canonical.searchParams.set('exam',selection.id);if(selection.view!=='home'&&pages.includes(selection.view)&&!privateView)canonical.searchParams.set(selection.view,'1');}
   }
   let link=head.querySelector('link[rel="canonical"]');if(!link){link=d.createElement('link');link.rel='canonical';head.append(link);}link.href=canonical.href;
   let robots=head.querySelector('meta[name="robots"]');
-  if(selection.id==='ssc'||pending||privateView||privateReader||selection.view==='library'||selection.view==='mocks'){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+  if(selection.id==='ssc'||selection.id==='railway'||pending||privateView||privateReader||selection.view==='library'||selection.view==='mocks'){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
   const socialUrl=head.querySelector('meta[property="og:url"]');if(socialUrl)socialUrl.content=canonical.href;
   // The static public hub JSON-LD describes only that hub, not personal,
   // reader, test-session or provisional SSC routes sharing the HTML shell.
-  if(selection.view!=='home'||selection.id==='ssc'){
+  if(selection.view!=='home'||selection.id==='ssc'||selection.id==='railway'){
    for(const tag of head.querySelectorAll('script[type="application/ld+json"]'))tag.remove();
   }
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
+  else if(desc&&selection.id==='railway')desc.content='Prepare for Railway Group D with reviewed free bilingual English and Hindi CBT practice, based on prior official CEN 09/2025.';
   else if(desc&&selection.id==='all')desc.content='Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
  // Hold the real workspace until its initial asynchronous render is settled.
@@ -223,7 +242,7 @@
     // Mock attempts and series must stay on the legacy private-route shell;
     // a native catalog intentionally ignores private attempt query parameters.
     const extra={};
-    if(selection.id==='ssc'){
+    if(selection.id==='ssc'||selection.id==='railway'){
      const keys=selection.view==='mocks'?['series','mock','attempt']:selection.view==='library'?['chapter','topic']:[];
      for(const key of keys){const value=p.get(key);if(p.getAll(key).length===1&&typeof value==='string'&&/^[a-z0-9][a-z0-9-]{0,199}$/i.test(value))extra[key]=value}
     }

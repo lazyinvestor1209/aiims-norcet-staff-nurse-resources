@@ -18,7 +18,7 @@ PUBLIC_ORIGINS = (PRIMARY_ORIGIN, "https://justmockai.com", "https://sarkaripe.p
 TOP_LEVEL = (
     "/", "/exams", "/about", "/editorial", "/privacy", "/terms", "/contact",
     "/disclaimer", "/study-directory", "/norcet/mock-tests/", "/robots.txt",
-    "/sitemap.xml", "/ssc/", "/ssc/mock-tests/",
+    "/sitemap.xml", "/ssc/", "/ssc/mock-tests/", "/railway/", "/railway/mock-tests/",
 )
 CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/")
 PUBLIC_PATTERNS = TOP_LEVEL + CHAPTER_PATTERNS
@@ -77,14 +77,14 @@ def verify_header_config(headers):
         raise ValueError("Default noindex/security boundary is missing or changed")
     # Retain existing cache revalidation and noindex rules, no broad exceptions.
     private = {
-        "/*", "/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
+        "/*", "/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json", "/railway-catalog.json", "/railway-manifest.json",
         *(host + "/source-cache/*" for host in PUBLIC_ORIGINS),
     }
     if set(blocks) != expected | private | {"/_static/*"}:
         raise ValueError("Unexpected header rule outside the reviewed public inventory")
     if blocks["/_static/*"] != ["Cache-Control: public, max-age=31536000, immutable"]:
         raise ValueError("Fingerprint cache rule must only set immutable caching")
-    for rule in ("/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
+    for rule in ("/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json", "/railway-catalog.json", "/railway-manifest.json"):
         if blocks[rule] != ["Cache-Control: no-cache"]:
             raise ValueError("Missing existing cache revalidation rule")
     for host in PUBLIC_ORIGINS:
@@ -171,6 +171,29 @@ def validate_public_index_policy(site):
             route="/norcet/mock-tests/"+entry.removesuffix("index.html")
             if head.canonicals!=[PRIMARY_ORIGIN+"/norcet/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
                 raise ValueError("NORCET launch alias must remain noindex: "+entry)
+    railway_dir=site/"railway"
+    if railway_dir.exists():
+        bank=json.loads((site/"railway-catalog.json").read_text(encoding="utf-8"))
+        expected={"index.html","mock-tests/index.html"}
+        private_entries=set()
+        for row in bank["mocks"]:
+            match=re.fullmatch(r"rrb-level1-cen09-2025-cbt-mock-(0[1-9]|[1-9][0-9])",row["id"])
+            if not match:raise ValueError("Invalid Railway launch identity")
+            entry="mock-tests/mock-"+match[1]+"/index.html"
+            if entry in expected:raise ValueError("Duplicate Railway launch identity")
+            expected.add(entry);private_entries.add(entry)
+        actual={p.relative_to(railway_dir).as_posix() for p in railway_dir.rglob("*") if p.is_file()}
+        if actual!=expected:raise ValueError("Packaged Railway launch inventory differs from reviewed catalog")
+        for entry in sorted(expected):
+            path=railway_dir/entry
+            head=Head();head.feed(path.read_text(encoding="utf-8"))
+            route="/railway/"+entry.removesuffix("index.html")
+            private=entry in private_entries
+            canonical=PRIMARY_ORIGIN+("/railway/mock-tests/" if private else route)
+            if head.canonicals!=[canonical] or ("noindex" in head.meta.get("robots","").lower())!=private or any(bool(public_rule(host+route))==private for host in PUBLIC_ORIGINS):
+                raise ValueError("Unexpected Railway native route or indexing: "+entry)
+        for asset in ("/railway-catalog.json","/railway-manifest.json"):
+            if any(public_rule(host+asset) for host in PUBLIC_ORIGINS):raise ValueError("Railway source JSON must remain noindex")
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:

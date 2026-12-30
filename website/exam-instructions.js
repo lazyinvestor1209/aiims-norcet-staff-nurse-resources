@@ -38,6 +38,11 @@
   note.append(node('strong','All India Rank · Coming soon','exam-rank-label'),node('p','National ranks and leaderboards are not available yet.','exam-rank-copy'));
   return note;
  }
+ function upcomingNotice(family='all'){
+  const note=node('aside',undefined,'exam-upcoming-notice');note.setAttribute('aria-label','Upcoming mock tests');
+  note.append(node('strong',family==='railway'?'More Railway mocks coming soon':'More free mock tests coming soon','exam-upcoming-title'),node('p','New reviewed full mock tests are in preparation. Practise the available tests in the meantime.','exam-upcoming-copy'));
+  return note;
+ }
  // Pointer activation for a discovery card. Its existing anchor or native button remains the
  // single native Tab/Enter target; links, text selection and secondary controls
  // keep their own behaviour. No synthetic navigation to a guessed destination.
@@ -242,5 +247,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,upcomingNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
 })();

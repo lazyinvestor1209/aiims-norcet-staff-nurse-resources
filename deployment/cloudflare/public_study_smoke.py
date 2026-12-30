@@ -263,7 +263,7 @@ def main():
     assert len(ss) == 21
     # Verify existing native Nursing and legal pages along with every new SSC route.
     routes = ss + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
-                   or urlsplit(url).path in ("/norcet/mock-tests/", "/study-directory", "/about",
+                   or url.startswith(ORIGIN+"/railway/") or urlsplit(url).path in ("/norcet/mock-tests/", "/study-directory", "/about",
                                              "/contact", "/editorial", "/privacy", "/terms", "/disclaimer")]
     headers = (ROOT/"_headers").read_text()
     assert "/*\n" in headers and "X-Robots-Tag: noindex" in headers
@@ -319,10 +319,13 @@ def main():
                 assert response and response.status == 200
                 filters = page.get_by_role("group", name="Filter by exam")
                 filters.wait_for(state="visible", timeout=30000)
-                for name in ("All exams", "SSC", "Nursing"):
+                for name in ("All exams", "SSC", "Railway", "Nursing"):
                     control = filters.get_by_role("button", name=name, exact=True)
                     assert control.is_visible() and control.bounding_box()["height"] >= 44
                     assert control.locator('svg[aria-hidden="true"][focusable="false"]').count() == 1
+                filters.get_by_role("button", name="Railway", exact=True).click()
+                assert page.locator('.ts-card[data-series-id="rrb-level1-cen09-2025-cbt"] a[href="./railway/mock-tests/"]').count()==1
+                assert page.locator('.ts-card').count()==1
                 filters.get_by_role("button", name="Nursing", exact=True).click()
                 assert filters.get_by_role("button", name="Nursing", exact=True).get_attribute("aria-pressed") == "true"
                 assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0

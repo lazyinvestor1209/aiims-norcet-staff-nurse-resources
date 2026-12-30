@@ -31,6 +31,10 @@ def rank_notice(page):
     expect(notice.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
     expect(notice.locator(".exam-rank-copy")).to_have_text("National ranks and leaderboards are not available yet.")
     expect(notice.locator("a,button,input,[tabindex]")).to_have_count(0)
+    upcoming=page.locator(".exam-upcoming-notice")
+    expect(upcoming).to_have_count(1)
+    expect(upcoming.locator(".exam-upcoming-title")).to_have_text("More free mock tests coming soon")
+    expect(upcoming.locator("a,button,input,[tabindex]")).to_have_count(0)
     box=notice.evaluate("""e=>{
       const r=e.getBoundingClientRect(),label=e.querySelector('.exam-rank-label'),copy=e.querySelector('.exam-rank-copy'),a=label.getBoundingClientRect(),b=copy.getBoundingClientRect(),s=getComputedStyle(e);
       return {fit:r.left>=-2&&r.right<=innerWidth+2&&a.left>=r.left&&a.right<=r.right&&b.left>=r.left&&b.right<=r.right,

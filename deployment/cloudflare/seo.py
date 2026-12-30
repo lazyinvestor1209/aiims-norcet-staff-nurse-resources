@@ -94,7 +94,7 @@ def schema_for(key, title, url, description, heading):
     website = {"@type": "WebSite", "@id": ORIGIN + "/#website",
                "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all",
                "publisher": {"@id": org["@id"]}}
-    page = {"@type": "CollectionPage" if key in HUBS or key == "/study-directory" or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
+    page = {"@type": "CollectionPage" if key in HUBS or key == "/study-directory" or key.startswith(("/nursing/", "/norcet/", "/ssc/", "/railway/")) else "WebPage",
             "@id": url + "#webpage", "url": url, "name": title,
             "description": description, "inLanguage": "en",
             "isPartOf": {"@id": website["@id"]}, "publisher": {"@id": org["@id"]}}
@@ -137,7 +137,7 @@ def add_seo_metadata(site):
         title = HUBS[key][1] if key in HUBS else head.title
         description = (HUBS[key][2] if key in HUBS else
                        chapter_description(head.h1) if key.startswith("/nursing/") else
-                       head.meta.get("description") if key.startswith("/ssc/") else DESCRIPTIONS[key])
+                       head.meta.get("description") if key.startswith(("/ssc/","/railway/")) else DESCRIPTIONS[key])
         if not title or not isinstance(description, str) or not 130 <= len(description) <= 160 or title in seen_titles or description in seen_descriptions:
             raise ValueError("Missing or duplicate public metadata: " + url)
         seen_titles.add(title)

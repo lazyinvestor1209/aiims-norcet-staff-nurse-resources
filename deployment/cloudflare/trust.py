@@ -40,7 +40,7 @@ def add_trust_footer(html):
 
 def apply_trust_footers(site):
     paths = list(site.glob('*.html'))
-    for folder in ('nursing', 'norcet', 'ssc'):
+    for folder in ('nursing', 'norcet', 'ssc', 'railway'):
         paths.extend((site / folder).rglob('index.html'))
     for path in paths:
         html = path.read_text(encoding='utf-8')

@@ -32,6 +32,11 @@ seed = """async () => {
   D.choose(cpoPaused,99,cpoPaused.questionOrder[99].answer,now-119999);D.pause(cpoPaused,now-119000);D.save(localStorage,cpoPaused);
   const cpoDone=D.makeAttempt(catalog,cpo.id,now-5000,'strict');
   D.choose(cpoDone,0,cpoDone.questionOrder[0].answer,now-4999);D.choose(cpoDone,1,(cpoDone.questionOrder[1].answer+1)%4,now-4998);D.finish(cpoDone,now-2000);D.save(localStorage,cpoDone);
+  const R=window.JustMockAIRailwayData,rail=await (await fetch('./railway-catalog.json')).json(),railMock=rail.mocks[0];
+  const rPaused=R.makeAttempt(rail,railMock.id,now-180000,'flexible','hi');
+  R.choose(rPaused,99,rPaused.questionOrder[99].answer,now-179999);R.pause(rPaused,now-179000);R.save(localStorage,rPaused);
+  const rDone=R.makeAttempt(rail,railMock.id,now-6000,'strict','en');
+  R.choose(rDone,0,rDone.questionOrder[0].answer,now-5999);R.choose(rDone,99,(rDone.questionOrder[99].answer+1)%4,now-5998);R.finish(rDone,now-3000);R.save(localStorage,rDone);
   localStorage.setItem('nursing-master-series-v1:history:'+published.path,JSON.stringify([{id:'legacy-ui-summary',finishedAt:now,outcome:{score:1,total:published.scoreable,correct:1,wrong:0,skipped:published.scoreable-1}}]));
   localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:p,stem:'Source mark'}]));
   localStorage.setItem('nursing-study-streak-day-v1:'+day,'1');
@@ -54,9 +59,9 @@ try:
             # Neither production domain nor any learner's real data are touched.
             bad_requests=[]
             context.on("request",lambda r:bad_requests.append(r.url) if r.method!="GET" or not any(r.url.startswith(u.rsplit("/",1)[0]+"/") for u in urls) else None)
-            src=context.new_page();src.goto(urls[0]);src.wait_for_function("typeof StudyBackup!=='undefined'&&!!window.SarkariPeSSCData")
+            src=context.new_page();src.goto(urls[0]);src.wait_for_function("typeof StudyBackup!=='undefined'&&!!window.SarkariPeSSCData&&!!window.JustMockAIRailwayData")
             before=src.evaluate(seed)
-            dst=context.new_page();dst.goto(urls[1]);dst.wait_for_function("typeof StudyBackup!=='undefined'&&!!window.SarkariPeSSCData")
+            dst=context.new_page();dst.goto(urls[1]);dst.wait_for_function("typeof StudyBackup!=='undefined'&&!!window.SarkariPeSSCData&&!!window.JustMockAIRailwayData")
             assert dst.evaluate("localStorage.length")==0
             dst.evaluate("""()=>{localStorage.setItem('nursing-theme','dark');localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:'Chapters/Nursing-Foundations/MCQs/Bank.md',stem:'Destination mark'}]))}""")
             dest_before=dst.evaluate("Object.fromEntries(Object.entries(localStorage))")
@@ -103,6 +108,13 @@ try:
             done_mts=next(a for a in mts_rows if a["mode"]=="strict")
             assert paused_mts["pausedAt"] is not None and paused_mts["elapsedMs"]==1000
             assert done_mts["result"]["score"]==2 and [r["score"] for r in done_mts["result"]["sections"]]==[0,3,2,0]
+            railway_rows=json.loads(exported["justmockai-exam:railway:attempts:v1"])
+            assert len(railway_rows)==2
+            paused_rail=next(a for a in railway_rows if a["mode"]=="flexible")
+            done_rail=next(a for a in railway_rows if a["mode"]=="strict")
+            assert paused_rail["language"]=="hi" and paused_rail["elapsedMs"]==1000 and paused_rail["pausedAt"] is not None
+            assert done_rail["result"]["scoreThirds"]==2 and done_rail["result"]["score"]==2/3
+            assert dst.evaluate("JustMockAIRailwayData.historyStatus(localStorage).valid")==2
             cpo_rows=[a for a in json.loads(exported["sarkaripe-exam:ssc:attempts:v1"]) if a["profileId"]=="cpo-2026-paper1"]
             assert len(cpo_rows)==2
             paused_cpo=next(a for a in cpo_rows if a["mode"]=="flexible")
@@ -172,6 +184,19 @@ try:
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",done_mts["id"])==done_mts
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",done_cpo["id"])==done_cpo
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",resumed_cpo["id"])==cpo_after_navigation
+                rail_url=origin+"/railway/mock-tests/mock-01/?attempt="
+                dst.goto(rail_url+done_rail["id"])
+                expect(dst.locator(".ssc-mock-result")).to_be_visible(timeout=30000)
+                expect(dst.locator(".ssc-mock-result")).to_have_attribute("data-right","1")
+                assert dst.evaluate("id=>JustMockAIRailwayData.load(localStorage).find(a=>a.id===id).result",done_rail["id"])==done_rail["result"]
+                dst.goto(rail_url+paused_rail["id"])
+                expect(dst.locator(".ssc-mock-pause-note")).to_be_visible(timeout=30000)
+                expect(dst.get_by_role("combobox",name="Question language")).to_have_value("hi")
+                assert dst.evaluate("id=>JustMockAIRailwayData.load(localStorage).find(a=>a.id===id)",paused_rail["id"])==paused_rail
+                dst.get_by_role("button",name="Resume Timer").click()
+                expect(dst.locator(".ssc-mock-pause-note")).to_have_count(0)
+                resumed_rail=dst.evaluate("id=>JustMockAIRailwayData.load(localStorage).find(a=>a.id===id)",paused_rail["id"])
+                assert resumed_rail["pausedAt"] is None and resumed_rail["elapsedMs"]>=1000 and resumed_rail["answers"]==paused_rail["answers"]
                 dst.goto(origin+"/master-series.html")
                 saved_paper=next(k.split(":history:",1)[1] for k in exported if k.startswith("nursing-master-series-v1:history:"))
                 card=dst.locator(".card[data-paper]").filter(has=dst.locator(".latest-score"))

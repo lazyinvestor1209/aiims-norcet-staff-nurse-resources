@@ -20,7 +20,7 @@ PUBLIC_EXTENSIONS = {
     ".jpeg", ".gif", ".webp", ".avif", ".bmp", ".ico", ".woff", ".woff2",
     ".ttf", ".otf", ".webmanifest", ".txt", ".xml", ".md",
 }
-REQUIRED = ("index.html", "site-catalog.json", "ssc-catalog.json", "study-metrics.json",
+REQUIRED = ("index.html", "site-catalog.json", "ssc-catalog.json", "railway-catalog.json", "railway-manifest.json", "study-metrics.json",
             "study-home-metrics.json", "source-audit.json", "title-audit.json",
             "source-cache/Chapters/NORCET-Full-Chapter-Index.md")
 
@@ -55,7 +55,7 @@ def package(site, destination, source_commit):
             or any(home_metrics.get(key) != metrics.get(key) for key in ("schema", "totals", "banks", "missionGoal"))):
         raise RuntimeError("Home inventory does not match the generated full inventory")
     # Validate parseability, not clinical accuracy or independent question counts.
-    for name in ("site-catalog.json", "ssc-catalog.json", "source-audit.json", "title-audit.json"):
+    for name in ("site-catalog.json", "ssc-catalog.json", "railway-catalog.json", "railway-manifest.json", "source-audit.json", "title-audit.json"):
         json.loads((site / name).read_text(encoding="utf-8"))
     count = size = 0
     for src in sorted(site.rglob("*")):

@@ -13,6 +13,10 @@
   Cache-Control: no-cache
 /site-catalog.json
   Cache-Control: no-cache
+/railway-catalog.json
+  Cache-Control: no-cache
+/railway-manifest.json
+  Cache-Control: no-cache
 
 # These three exact verified public hosts serve the same site. Their public
 # pages point to www.justmockai.com with canonical annotations. Preview hosts
@@ -61,6 +65,12 @@ https://www.justmockai.com/ssc/
   ! X-Robots-Tag
 
 https://www.justmockai.com/ssc/mock-tests/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/railway/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/railway/mock-tests/
   ! X-Robots-Tag
 
 https://www.justmockai.com/nursing/:chapter/
@@ -115,6 +125,12 @@ https://justmockai.com/ssc/
 https://justmockai.com/ssc/mock-tests/
   ! X-Robots-Tag
 
+https://justmockai.com/railway/
+  ! X-Robots-Tag
+
+https://justmockai.com/railway/mock-tests/
+  ! X-Robots-Tag
+
 https://justmockai.com/nursing/:chapter/
   ! X-Robots-Tag
 
@@ -165,6 +181,12 @@ https://sarkaripe.pages.dev/ssc/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/ssc/mock-tests/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/railway/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/railway/mock-tests/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/nursing/:chapter/

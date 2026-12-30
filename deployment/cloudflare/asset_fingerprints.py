@@ -36,6 +36,7 @@ ALLOWED = frozenset([
   "quiz.js",
   "routine.js",
   "ssc-catalog.js",
+  "railway-catalog.js",
   "ssc-reader.js",
   "ssc-source-v2.js",
   "studio.css",
@@ -202,9 +203,26 @@ def native_nursing_reader_entries(root):
     return tuple(entries)
 
 
+def native_railway_entries(root):
+    if not (root/"railway").exists():return ()
+    catalog=json.loads((root/"railway-catalog.json").read_text(encoding="utf-8"))
+    entries=["railway/index.html","railway/mock-tests/index.html"]
+    for row in catalog["mocks"]:
+        match=re.fullmatch(r"rrb-level1-cen09-2025-cbt-mock-(0[1-9]|[1-9][0-9])",row["id"])
+        if not match:raise ValueError("Invalid Railway cache paper identity")
+        entries.append(f"railway/mock-tests/mock-{match[1]}/index.html")
+    actual={p.relative_to(root).as_posix() for p in (root/"railway").rglob("*.html")}
+    if len(entries)!=len(set(entries)) or actual!=set(entries):raise ValueError("Unexpected Railway native cache entries")
+    for entry in entries:
+        path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):raise ValueError("Unsafe Railway native cache entry")
+        if AssetTags(path.read_text(encoding="utf-8")).bases!=["../"*(len(Path(entry).parts)-1)]:raise ValueError("Unexpected Railway native cache entry base")
+    return tuple(entries)
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_railway_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}
