@@ -3,7 +3,7 @@
     "id": "ssc:gd-2026-m01-r01",
     "chapterId": "reasoning-logical",
     "topicId": "semantic-analogy",
-    "objective": "Identify the relationship between a tool's measuring surface and the material marked by it",
+    "objective": "Relate a writing implement to its intended writing surface by analogy",
     "difficulty": "easy",
     "text": "Chalk is to blackboard as marker pen intended for a dry-erase board is to what?",
     "options": [
@@ -67,22 +67,22 @@
     "id": "ssc:gd-2026-m01-r03",
     "chapterId": "reasoning-logical",
     "topicId": "number-classification",
-    "objective": "Distinguish a number ending in a zero from numbers ending in five under a shared last-digit pattern",
+    "objective": "Identify the only three-digit label that uses three distinct digits rather than two",
     "difficulty": "easy",
-    "text": "Which number differs from the others by its units digit?",
+    "text": "Which number contains three different digits while each of the others contains exactly two different digits?",
     "options": [
-      "35",
-      "65",
-      "85",
-      "90"
+      "544",
+      "929",
+      "883",
+      "726"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 35 ends in 5, like 65 and 85.\n\nB. Incorrect. 65 ends in 5, like 35 and 85.\n\nC. Incorrect. 85 ends in 5, like 35 and 65.\n\nD. Correct. 90 ends in 0; all three other numbers end in 5.",
+    "rationale": "A. Incorrect. 544 uses 5 and 4 only; 4 appears twice.\n\nB. Incorrect. 929 uses 9 and 2 only; 9 appears twice.\n\nC. Incorrect. 883 uses 8 and 3 only; 8 appears twice.\n\nD. Correct. 726 uses 7, 2 and 6 once each, so it has three different digits.",
     "optionRationales": [
-      "35 ends in 5, like 65 and 85.",
-      "65 ends in 5, like 35 and 85.",
-      "85 ends in 5, like 35 and 65.",
-      "90 ends in 0; all three other numbers end in 5."
+      "544 uses 5 and 4 only; 4 appears twice.",
+      "929 uses 9 and 2 only; 9 appears twice.",
+      "883 uses 8 and 3 only; 8 appears twice.",
+      "726 uses 7, 2 and 6 once each, so it has three different digits."
     ],
     "reviewed": false,
     "source": {
@@ -163,22 +163,22 @@
     "id": "ssc:gd-2026-m01-r06",
     "chapterId": "reasoning-logical",
     "topicId": "visual-discrimination",
-    "objective": "Identify opposite orientation between two adjacent arrow shafts on the same axis",
+    "objective": "Identify two straight strokes meeting at a single interior crossing rather than endpoints or parallel",
     "difficulty": "easy",
-    "text": "Which pair of arrows points directly away from the central gap, rather than towards it or in parallel?",
+    "text": "Each symbol below is drawn from two straight strokes. Which symbol has the two strokes crossing each other at their middles, not just touching at an end?",
     "options": [
-      "→ ←",
-      "↑ ↑",
-      "→ →",
-      "← →"
+      "V",
+      "L",
+      "=",
+      "X"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. The left arrow points right and the right arrow points left, so both point toward the gap.\n\nB. Incorrect. Both point up, parallel to each other.\n\nC. Incorrect. Both point right, so the left arrow points toward the gap.\n\nD. Correct. The left arrow points left; the right arrow points right. Each points away from the gap.",
+    "rationale": "A. Incorrect. The two strokes meet only at their bottom ends, not at their middles.\n\nB. Incorrect. The two strokes meet at an end of each, not at an interior crossing.\n\nC. Incorrect. The two strokes are parallel and never meet.\n\nD. Correct. The two diagonal strokes cross at an interior point of both strokes, with each stroke continuing past the crossing.",
     "optionRationales": [
-      "The left arrow points right and the right arrow points left, so both point toward the gap.",
-      "Both point up, parallel to each other.",
-      "Both point right, so the left arrow points toward the gap.",
-      "The left arrow points left; the right arrow points right. Each points away from the gap."
+      "The two strokes meet only at their bottom ends, not at their middles.",
+      "The two strokes meet at an end of each, not at an interior crossing.",
+      "The two strokes are parallel and never meet.",
+      "The two diagonal strokes cross at an interior point of both strokes, with each stroke continuing past the crossing."
     ],
     "reviewed": false,
     "source": {
@@ -355,7 +355,7 @@
     "id": "ssc:gd-2026-m01-r12",
     "chapterId": "reasoning-logical",
     "topicId": "visual-discrimination",
-    "objective": "Compare a row of paired shapes by position of repeated identical shape types after one shape changes",
+    "objective": "Apply simultaneous one-pass shape substitutions while preserving unmodified positions",
     "difficulty": "medium",
     "text": "The row is ○ △ □ ○ △. If each triangle becomes a square and each original square becomes a circle simultaneously, what is the new row?",
     "options": [
@@ -482,23 +482,23 @@
   {
     "id": "ssc:gd-2026-m01-r16",
     "chapterId": "reasoning-logical",
-    "topicId": "paper-folding",
-    "objective": "Find a point reflected across a fold line separating five evenly spaced points",
+    "topicId": "space-visualization",
+    "objective": "Recognise that a four-square block meeting at a central vertex cannot be a cube-net region",
     "difficulty": "medium",
-    "text": "A strip has five equally spaced labelled points A B C D E. Fold along the line through C so that E meets A. A small mark was made on D before folding. Which point now coincides with that mark on D?",
+    "text": "A proposed cube net contains four unit squares joined in a 2×2 block, with two more unit squares attached elsewhere. Can all six squares be folded into the six distinct faces of an ordinary cube without overlap or cutting?",
     "options": [
-      "B",
-      "A",
-      "C",
-      "E"
+      "No, because the four squares in the 2×2 block share a vertex, but only three faces can meet at one cube vertex.",
+      "Yes, because any arrangement of six joined squares folds into a cube.",
+      "Yes, because four squares can meet at one cube corner.",
+      "No, because a cube has only four square faces."
     ],
     "answer": 0,
-    "rationale": "A. Correct. D is one step to the right of C; its reflected point is one step to the left of C, namely B.\n\nB. Incorrect. A is two steps left of C and meets E, which is two steps right.\n\nC. Incorrect. C lies on the fold and coincides with itself, not D.\n\nD. Incorrect. E is at the far edge and meets A. It is not at the position of D's reflection.",
+    "rationale": "A. Correct. At the central point of the 2×2 block, four faces meet. A cube corner has exactly three faces meeting, so the four square faces cannot fold into distinct cube faces without overlap or cutting.\n\nB. Incorrect. Six faces are necessary, but their arrangement also matters. Not every arrangement of six joined squares is a cube net.\n\nC. Incorrect. An ordinary cube has three square faces meeting at each corner, not four.\n\nD. Incorrect. A cube has six square faces. The issue is the four-face shared vertex, not a lack of faces.",
     "optionRationales": [
-      "D is one step to the right of C; its reflected point is one step to the left of C, namely B.",
-      "A is two steps left of C and meets E, which is two steps right.",
-      "C lies on the fold and coincides with itself, not D.",
-      "E is at the far edge and meets A. It is not at the position of D's reflection."
+      "At the central point of the 2×2 block, four faces meet. A cube corner has exactly three faces meeting, so the four square faces cannot fold into distinct cube faces without overlap or cutting.",
+      "Six faces are necessary, but their arrangement also matters. Not every arrangement of six joined squares is a cube net.",
+      "An ordinary cube has three square faces meeting at each corner, not four.",
+      "A cube has six square faces. The issue is the four-face shared vertex, not a lack of faces."
     ],
     "reviewed": false,
     "source": {
