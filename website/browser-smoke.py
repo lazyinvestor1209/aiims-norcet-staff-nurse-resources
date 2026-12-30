@@ -3384,6 +3384,10 @@ try:
         page.locator("#library-link").click()
         expect(cards).to_have_count(count,timeout=30000)
         assert page.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
+        toolbar=page.locator("#library-results .library-results-toolbar")
+        expect(toolbar.locator("#count")).to_be_visible()
+        expect(toolbar.locator("#master-series-entry")).to_be_visible()
+        assert toolbar.evaluate("""e=>{const h=e.querySelector('h2').getBoundingClientRect(),c=e.querySelector('#count').getBoundingClientRect(),a=e.querySelector('#master-series-entry').getBoundingClientRect(),r=e.getBoundingClientRect();return Math.abs((h.top+h.height/2)-(c.top+c.height/2))<3&&Math.abs((c.top+c.height/2)-(a.top+a.height/2))<3&&r.height<=60}"""), "Library result heading/count/series should share a compact aligned desktop row"
         print("V12.5 desktop dedicated Library, legacy route and expanded Home passed.",flush=True)
         assert page.locator('.chapter-card').filter(has_text='Nursing Foundations').get_by_text('Revision',exact=True).count()==0
         expect(page.locator("#library-filters")).to_be_hidden()
@@ -4385,6 +4389,10 @@ try:
                 print(f"V12 compact mobile library and independent panels passed at {width}x{height}.",flush=True)
             assert mobile.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
             assert mobile.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
+            toolbar=mobile.locator("#library-results .library-results-toolbar")
+            expect(toolbar.locator("#count")).to_be_visible()
+            expect(toolbar.locator("#master-series-entry")).to_be_visible()
+            assert toolbar.evaluate("""e=>{const r=e.getBoundingClientRect(),h=e.querySelector('h2').getBoundingClientRect(),c=e.querySelector('#count').getBoundingClientRect(),a=e.querySelector('#master-series-entry').getBoundingClientRect();return [h,c,a].every(b=>b.left>=r.left-1&&b.right<=r.right+1)&&r.height<=160&&a.height>=44}"""), "Compact library results controls must remain visible and contained on mobile"
             print(f"V12.5 separate Library and expanded Home passed at {width}x{height}.",flush=True)
             if mobile.locator("#library-filters").is_hidden():
                 mobile.locator("#library-search-toggle").tap()
