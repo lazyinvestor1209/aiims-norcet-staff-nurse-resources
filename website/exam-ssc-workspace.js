@@ -191,8 +191,11 @@
   function catalog(kind){
    const host=n('div');
    if(kind==='chapters'&&hasBank){
-    const p=new URLSearchParams(location.search),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');
+    const p=E.routeParams(new URL(location.href)),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');
     if(chapter&&chapterCountFor(chapter)>0){
+     // Legacy query bookmarks continue working; once the actual catalog confirms
+     // the chapter identity, consolidate their indexing to the native chapter.
+     if(!E.resolve(new URL(location.href),E.getPreference()).native){const canonical=document.querySelector('link[rel=canonical]');if(canonical)canonical.href='https://www.justmockai.com/ssc/chapters/'+chapter.id+'/';}
      const selection=chapter.topics.find(t=>t.id===topic);
      const header=n('div','','ssc-chapter-heading');header.append(link('← All SSC chapters',href('library'),'panel-text-link'),n('h2',chapter.name));host.append(header);
      const chooser=n('details','','ssc-topic-chooser'),summary=n('summary'),current=n('span',selection?selection.name:'All topics','ssc-topic-selection');
@@ -230,7 +233,7 @@
    surface.id='home';
    surface.append(hero(),daily(),sectionPanel('My performance',performance()),sectionPanel('Recent study',history('resume',{preview:true})),sectionPanel('Bookmarked questions',history('saved',{preview:true}),{open:false}),sectionPanel('Your workspace',workspaceCards(),{open:false}));
   }else if(view==='library'){
-   const selectedChapter=row.catalog?.chapters?.some(c=>c.id===new URLSearchParams(location.search).get('chapter'));
+   const selectedChapter=row.catalog?.chapters?.some(c=>c.id===E.routeParams(new URL(location.href)).get('chapter'));
    surface.classList.add('exam-library-view','ssc-library-view');
    const head=heading('Chapters','Browse SSC study topics and practice resources.',false);head.classList.add('exam-library-heading','ssc-library-heading');
    const overview=sectionPanel('Library overview',resources(),{open:!selectedChapter});

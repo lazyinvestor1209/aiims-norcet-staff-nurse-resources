@@ -27,8 +27,8 @@ class Handler(SimpleHTTPRequestHandler):
             time.sleep(RTT)
         # Baseline serves exactly the candidate HTML except replacing hashes
         # with original, revalidating aliases of the exact same bytes.
-        if self.server.baseline and path in ("/","/index.html","/exams.html","/master-series.html"):
-            file = ROOT / ("index.html" if path == "/" else path[1:])
+        if self.server.baseline and path in ("/","/index.html","/exams.html","/master-series.html","/ssc/"):
+            file = ROOT / ("index.html" if path == "/" else "ssc/index.html" if path == "/ssc/" else path[1:])
             data = FP.sub(lambda m:"./"+m[2]+"?v=baseline-"+m[1],file.read_text(encoding="utf-8")).encode()
             self.send_response(200)
             self.send_header("Content-Type","text/html; charset=utf-8")
@@ -120,7 +120,7 @@ def check(browser,width,baseline):
         # assets can go to network. Shared CSS/registry/theme must reuse cache.
         hit,timing,ms=traffic(page,server,label+" SSC Home",
                               lambda:page.get_by_role("combobox",name="Switch exam").select_option("ssc"),"#home.ssc-workspace")
-        assert "exam=ssc" in page.url
+        assert urlsplit(page.url).path == "/ssc/" and not urlsplit(page.url).query
         if not baseline:
             assert any(r["path"].endswith("/studio.css") and r["size"]==0 for r in timing["hashed"]),timing
             assert not any(k.endswith("/studio.css") for k in hit),hit
