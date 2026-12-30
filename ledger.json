@@ -207,6 +207,7 @@
       "verified_at": "2026-12-30T07:41:08.488252+00:00"
     },
     "2026-12-30-1400": {
+      "creation_id": "17891330058533697",
       "kind": "carousel",
       "media_commit": "5d9cc94156c485214c250b9ee232bfdebcaf49cf",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-1400",
@@ -216,7 +217,7 @@
         "en-grammar-3"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Grammar and error spotting": [
           "https://cdn.testbook.com/1771253443352-SSC%20CGL%202024%20Tier-I%20Official%20Paper%20%28Held%20On%2013%20Sept%202024%20Shift%202%29%20English.pdf/1771253445.pdf",
