@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 from seo import add_seo_metadata
+from exam_landings import add_exam_landings
 from public_index_policy import validate_public_index_policy
 from trust import apply_trust_footers
 
@@ -102,9 +103,13 @@ def main():
         stage = Path(temp) / "public"
         stage.mkdir()
         count, size = package(SITE, stage, commit)
+        add_exam_landings(stage, SITE / "build-ssc-landings.py")
         apply_trust_footers(stage)
         add_seo_metadata(stage)
         validate_public_index_policy(stage)
+        count = sum(1 for p in stage.rglob("*") if p.is_file())
+        if count > MAX_FILES:
+            raise RuntimeError(f"Cloudflare free-plan limit exceeded: {count} files")
         size = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())
         if OUTPUT.is_symlink() or (OUTPUT.exists() and not OUTPUT.is_dir()):
             raise RuntimeError("Unsafe Cloudflare output path")

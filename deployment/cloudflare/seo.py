@@ -108,7 +108,7 @@ def schema_for(key, title, url, description, heading):
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
         graph.append(breadcrumb)
-    if key.startswith("/ssc/chapters/") or key == "/ssc/mock-tests/":
+    if key.startswith(("/ssc/chapters/", "/ssc/exam-preparation/")) or key == "/ssc/mock-tests/":
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
                           {"@type": "ListItem", "position": 1, "name": "SSC preparation", "item": ORIGIN + "/ssc/"},

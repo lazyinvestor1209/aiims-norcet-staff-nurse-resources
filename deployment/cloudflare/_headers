@@ -69,6 +69,9 @@ https://www.justmockai.com/nursing/:chapter/
 https://www.justmockai.com/ssc/chapters/:chapter/
   ! X-Robots-Tag
 
+https://www.justmockai.com/ssc/exam-preparation/:chapter/
+  ! X-Robots-Tag
+
 https://www.justmockai.com/source-cache/*
   X-Robots-Tag: noindex
 
@@ -121,6 +124,9 @@ https://justmockai.com/nursing/:chapter/
 https://justmockai.com/ssc/chapters/:chapter/
   ! X-Robots-Tag
 
+https://justmockai.com/ssc/exam-preparation/:chapter/
+  ! X-Robots-Tag
+
 https://justmockai.com/source-cache/*
   X-Robots-Tag: noindex
 
@@ -171,6 +177,9 @@ https://sarkaripe.pages.dev/nursing/:chapter/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/ssc/chapters/:chapter/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/exam-preparation/:chapter/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/source-cache/*

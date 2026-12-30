@@ -220,7 +220,10 @@ def check_mobile_lab(browser, base):
 def main():
     locs = [node.text for node in ET.parse(ROOT/"sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     ss = [url for url in locs if url.startswith(ORIGIN + "/ssc/")]
-    assert len(ss) == 21
+    catalog = json.loads((ROOT/"ssc-catalog.json").read_text())
+    expected = {ORIGIN + "/ssc/exam-preparation/" + m["profileId"].split("-", 1)[0] + "/" for m in catalog["mocks"]}
+    assert {u for u in ss if "/ssc/exam-preparation/" in u} == expected
+    assert len(ss) == len(catalog["chapters"]) + 2 + len(expected)
     # Verify existing native Nursing and legal pages along with every new SSC route.
     routes = ss + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
                    or urlsplit(url).path in ("/norcet/mock-tests/", "/study-directory", "/about",

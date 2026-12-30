@@ -7,6 +7,7 @@ inventory is checked below. A missing chapter returns the noindex 404 page.
 https://developers.cloudflare.com/pages/configuration/headers/#match-a-path
 """
 from pathlib import Path
+import json
 import re
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
@@ -19,9 +20,9 @@ TOP_LEVEL = (
     "/disclaimer", "/study-directory", "/norcet/mock-tests/", "/robots.txt",
     "/sitemap.xml", "/ssc/", "/ssc/mock-tests/",
 )
-CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/")
+CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/", "/ssc/exam-preparation/:chapter/")
 PUBLIC_PATTERNS = TOP_LEVEL + CHAPTER_PATTERNS
-CHAPTER_ROUTE = re.compile(r"/(?:nursing|ssc/chapters)/[a-z0-9]+(?:-[a-z0-9]+)*/")
+CHAPTER_ROUTE = re.compile(r"/(?:nursing|ssc/chapters|ssc/exam-preparation)/[a-z0-9]+(?:-[a-z0-9]+)*/")
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 
@@ -119,12 +120,21 @@ def validate_public_index_policy(site):
             "/" + p.removesuffix("index.html") for p in expected_chapters}:
         raise ValueError("Missing exact native/top-level public sitemap routes")
     actual_chapters = set()
-    for prefix in ("nursing", "ssc/chapters"):
+    for prefix in ("nursing", "ssc/chapters", "ssc/exam-preparation"):
         path = site / prefix
         if not path.is_dir():
+            if prefix == "ssc/exam-preparation" and not any(p.startswith(prefix + "/") for p in expected_chapters):
+                continue
             raise ValueError("Missing generated chapter namespace: " + prefix)
         actual_chapters.update(p.relative_to(site).as_posix()
                                for p in path.rglob("*") if p.is_file())
+    catalog_path = site / "ssc-catalog.json"
+    if catalog_path.is_file():
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        families = {mock["profileId"].split("-", 1)[0] for mock in catalog["mocks"]}
+        expected_exam_pages = {"ssc/exam-preparation/" + family + "/index.html" for family in families}
+        if expected_exam_pages != {p for p in expected_chapters if p.startswith("ssc/exam-preparation/")}:
+            raise ValueError("Published SSC exam family missing from sitemap")
     if actual_chapters != expected_chapters:
         raise ValueError("Packaged chapter inventory differs from public sitemap")
     for p in expected_chapters:
