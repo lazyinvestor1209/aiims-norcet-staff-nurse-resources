@@ -1,0 +1,32 @@
+{
+  "status": "author_candidate_independent_bilingual_source_review_pending",
+  "profile": "rrb-level1-cen09-2025-cbt",
+  "mockId": "rrb-level1-cen09-2025-cbt-mock-02",
+  "section": "general-awareness",
+  "count": 20,
+  "difficulty": {
+    "easy": 10,
+    "medium": 9,
+    "difficult": 1
+  },
+  "answerDistribution": {
+    "A": 5,
+    "B": 6,
+    "C": 4,
+    "D": 5
+  },
+  "keySequence": "BDACBADBCADBCABDACBD",
+  "sha256": "2526bab423e5381cdcfc6220561902219c60526d08e5dce2fd6b72a143ab7caa",
+  "provenance": "original not PYQ; official CEN 09/2025 §14.1 p28 and §16.3(d) p31; factual primary references in each row",
+  "comparison": {
+    "active": 2510,
+    "m01": 100,
+    "chsl08GA": 25,
+    "total": 2750,
+    "collisions": [],
+    "extraHeld": 115
+  },
+  "semantic_review": "Author screened all 655 current SSC GA objectives, 25 held CHSL08 GA and M01 20 GA/25 science; replaced overlapping Article50, Kutiyattam, flag ratio and Lahore 1929. No exact normalized id, stem or objective collision across comparison; no claim of complete semantic independence until peer and coauthor crosscheck.",
+  "scope": "Evidence only. 20 English and 20 Hindi stems, 80 option rationales per language; reviewed:false. No active registry changes.",
+  "sourceBase": "17014e2e2fe4598f136c283ddb50d47c13855518"
+}
