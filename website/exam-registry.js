@@ -85,7 +85,7 @@
   }
   const q=new URLSearchParams({exam:id});
   if(id==='all'&&view==='library')view='home';
-  if(id==='nursing'&&view==='mocks')return './master-series.html';
+  if(id==='nursing'&&view==='mocks')return './norcet/mock-tests/';
   if(view!=='home')q.set(view,'1');
   for(const [key,value] of Object.entries(extra))if(key!=='exam'&&value!==null&&value!==undefined)q.set(key,String(value));
   return (id==='nursing'?'./?':'./exams.html?')+q.toString();
@@ -211,7 +211,7 @@
   if(selection.explicit)setPreference(selection.explicit);
   if(entry==='master'){if(selection.native&&selection.id==='nursing')applyRouteMetadata(selection,url);return selection;}
   applyRouteMetadata(selection,url);
-  if(entry==='nursing'&&selection.id==='nursing'&&selection.view==='mocks'&&!selection.legacy){global.location.replace(new URL('./master-series.html',url).href);return selection;}
+  if(entry==='nursing'&&selection.id==='nursing'&&selection.view==='mocks'&&!selection.legacy){global.location.replace(new URL('./norcet/mock-tests/',url).href);return selection;}
   const nursing=selection.id==='nursing';
   if((entry==='nursing'&&!nursing)||(entry==='shared'&&nursing)){
    let destination=new URL(nursing?'./':'./exams.html',url);

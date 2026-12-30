@@ -3230,7 +3230,7 @@ try:
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"]
         expect(page.locator("#nav-more")).to_have_count(0)
-        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
+        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./norcet/mock-tests/")
         expect(page.locator(".hero-mock-series")).to_be_visible()
         expect(page.locator(".topbar .brand-mark img")).to_have_attribute("src","./favicon.svg?v=3-justmockai")
         expect(page.locator("footer a[href*=study-backup]")).to_have_count(0)

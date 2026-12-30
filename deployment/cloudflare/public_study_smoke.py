@@ -321,6 +321,7 @@ def main():
                 assert filters.get_by_role("button", name="Nursing", exact=True).get_attribute("aria-pressed") == "true"
                 assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() >= 1
+                assert page.locator('.ts-card a[href="./norcet/mock-tests/"]').count() >= 1
                 ssc = filters.get_by_role("button", name="SSC", exact=True)
                 ssc.press("Enter")
                 assert ssc.get_attribute("aria-pressed") == "true"
