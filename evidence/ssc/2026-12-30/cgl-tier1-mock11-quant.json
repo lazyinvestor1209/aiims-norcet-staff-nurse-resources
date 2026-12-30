@@ -485,7 +485,7 @@
     "topicId": "triangle-congruence",
     "objective": "Use angle-side-angle congruence to map a side between differently labelled corresponding vertices",
     "difficulty": "medium",
-    "text": "In triangle ABC, ∠A=40°, ∠B=75°, AB=6 cm, and AC=8 cm. In triangle PQR, ∠P=75°, ∠Q=40° and PQ=6 cm. What is QR?",
+    "text": "In triangle ABC, ∠A=90°, AB=6 cm and AC=8 cm. In triangle PQR, ∠Q=90°, ∠P=∠B and PQ=6 cm. What is QR?",
     "options": [
       "6 cm",
       "Not enough information",

@@ -291,22 +291,22 @@
     "id": "ssc:cgl-t1-m11-r10",
     "chapterId": "reasoning-logical",
     "topicId": "social-intelligence",
-    "objective": "Choose an appropriate acknowledgement after a misunderstanding has been discovered in shared written instructions",
+    "objective": "Give accurate credit to the original contributor when a useful suggestion is repeated in a discussion",
     "difficulty": "easy",
-    "text": "A group task was delayed because your written instruction was ambiguous. A teammate points out the ambiguity calmly. What is the best response?",
+    "text": "During a team discussion, Meera suggests a useful idea. The group does not respond until another teammate repeats the same idea later. What is the fairest response?",
     "options": [
-      "Blame the teammate for asking questions.",
-      "Repeat the same wording without clarification.",
-      "Hide the original instruction and deny any problem.",
-      "Acknowledge the ambiguity, clarify the instruction and check shared understanding."
+      "Give credit only to the teammate who repeated it.",
+      "Reject the idea because it was repeated.",
+      "Credit the entire idea to yourself.",
+      "Recognise Meera’s original suggestion and discuss the idea on its merits."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This discourages useful feedback and does not clarify the instruction.\n\nB. Incorrect. Repeating an ambiguous message may preserve the misunderstanding.\n\nC. Incorrect. Denying an identified problem prevents correction and damages trust.\n\nD. Correct. Acknowledging the misunderstanding and replacing it with clear instructions addresses the problem without assigning unfair blame. Checking understanding helps prevent recurrence.",
+    "rationale": "A. Incorrect. The first contribution is overlooked even though it introduced the idea.\n\nB. Incorrect. Repetition does not make a useful idea less valuable.\n\nC. Incorrect. Claiming another person’s contribution is inaccurate and unfair.\n\nD. Correct. Recognising Meera’s original contribution gives accurate credit. Discussing the idea on its merits keeps the decision focused on its usefulness.",
     "optionRationales": [
-      "This discourages useful feedback and does not clarify the instruction.",
-      "Repeating an ambiguous message may preserve the misunderstanding.",
-      "Denying an identified problem prevents correction and damages trust.",
-      "Acknowledging the misunderstanding and replacing it with clear instructions addresses the problem without assigning unfair blame. Checking understanding helps prevent recurrence."
+      "The first contribution is overlooked even though it introduced the idea.",
+      "Repetition does not make a useful idea less valuable.",
+      "Claiming another person’s contribution is inaccurate and unfair.",
+      "Recognising Meera’s original contribution gives accurate credit. Discussing the idea on its merits keeps the decision focused on its usefulness."
     ],
     "reviewed": false,
     "source": {
