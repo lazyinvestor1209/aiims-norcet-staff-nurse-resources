@@ -48,7 +48,8 @@
   // Explicit preview capability only passed by offline fixture; never query
   // parameters, localStorage, cookies, user input or remote source content.
   const entryFor=p=>{const row=index.registry.banks.find(x=>x.legacyPath===p);return row&&(enabled.has(row.bankId)||allowPreview===true)?{row,entry:index.entries.find(e=>e.bankId===row.bankId)}:null};
-  const matchRecord=(row,record,sourceCommit)=>record&&sourceCommit===index.sourceCommit&&record.path===row.legacyPath&&(record.category==='mcq'||record.kind==='mcq')&&record.slots===row.slots&&record.scoreable===row.scoreable&&record.signature===row.signature&&Array.isArray(record.questionKeys)&&record.questionKeys.length===row.scoreable;
+  const matchLegacyRecord=(row,record)=>record&&record.path===row.legacyPath&&(record.category==='mcq'||record.kind==='mcq')&&record.slots===row.slots&&record.scoreable===row.scoreable&&record.signature===row.signature&&Array.isArray(record.questionKeys)&&record.questionKeys.length===row.scoreable;
+  const matchRecord=(row,record,sourceCommit)=>sourceCommit===index.sourceCommit&&matchLegacyRecord(row,record);
   const request=async(file,expected)=>{
    assert(safeFile(file),'unsafe file');
    const url=new URL(file,base);assert(url.origin===base.origin&&url.pathname.startsWith(base.pathname),'external resource');
@@ -74,7 +75,10 @@
    }catch{return {status:'fallback',reason:'Canonical content verification failed'};}
   }
   async function verifyLegacyFallback(p,record,sourceCommit,md){
-   const found=entryFor(p);assert(found&&matchRecord(found.row,record,sourceCommit)&&typeof md==='string','fallback identity');
+   const found=entryFor(p);// A stale registry must never serve canonical bytes. It can only permit
+   // the exact immutable legacy source if current metadata and source digest
+   // still independently match (ordinary rolling deployment/cache recovery).
+   assert(found&&hex(sourceCommit,40)&&matchLegacyRecord(found.row,record)&&typeof md==='string','fallback identity');
    const bytes=new TextEncoder().encode(md);assert(await adapter.sha256(bytes,subtle)===found.entry.sourceSha256,'legacy source digest');
    const bank=identity.parseBank(md),row=found.row;
    assert(bank.total===row.scoreable&&bank.items.length===row.scoreable&&bank.rejected.length===0&&identity.countSlots(md)===row.slots&&identity.bankSignature(bank.items)===row.signature&&same(bank.items.map(identity.practiceKey),record.questionKeys),'legacy fallback parity');

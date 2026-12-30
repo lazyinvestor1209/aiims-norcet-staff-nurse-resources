@@ -22,6 +22,8 @@ async function main(){
    const result=await preview.load(p,record,index.sourceCommit);assert.equal(result.status,'ready');assert.equal(result.legacyPath,p);assert.deepEqual(result.bank,identity.parseBank(md));assert.equal(calls.length,2);assert(!calls.some(x=>x.includes('.md')));
    assert.equal(result.presentation.markup,marked.parse(format.standaloneOptionLists(format.compactRawQuestionMetadata(md)),{gfm:true}));assert.equal(result.presentation.defaultTimerMinutes,20);
    calls.length=0;assert.equal((await preview.load(p,record,'0'.repeat(40))).status,'unavailable');assert.equal(calls.length,0);
+   assert.deepEqual(await preview.verifyLegacyFallback(p,record,'0'.repeat(40),md),identity.parseBank(md));
+   await assert.rejects(preview.verifyLegacyFallback(p,{...record,signature:'bad-20'},'0'.repeat(40),md),/fallback identity/);
    for(const file of [entry.bankFile,entry.presentationFile]){
     breakFile=file;const failed=await preview.load(p,record,index.sourceCommit);assert.equal(failed.status,'fallback');
     assert.deepEqual(await preview.verifyLegacyFallback(p,record,index.sourceCommit,md),identity.parseBank(md));
