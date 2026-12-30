@@ -1,0 +1,1656 @@
+{
+  "schema": 1,
+  "status": "independent_content_review_pass_with_assembly_order_recommendation",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "candidateCommit": "5426e5938645be3ddc29616a947e03faa33f4748",
+  "candidateBlob": "218149f2651f3eaffcb7611c76712e1e81c3ce82",
+  "target": "NORCET Mains Mock 013",
+  "part": 2,
+  "reviewedCount": 32,
+  "reviewNotes": [
+    "All 32 medium-difficulty stems, options and keys are unchanged from exact revision4 canonical selection; 128 English rationales and item-specific source locators reviewed. Clinical guidance applies to stated context; no certification or active release.",
+    "Arrange 036/038/059 transfusion-reaction objectives separately where possible (diagnostic workup, ABO mechanism, delayed diagnosis), and 054 hysterectomy vs057 otherwise healthy perimenopause separately. Final full-paper duplicate and cross-clue review remains integration gate.",
+    "053 specific-gravity measurement method caveat: refractometric readings can be increased by glucose; ionic reagent strips may differ. No learner-facing video links or pending text."
+  ],
+  "rows": [
+    {
+      "selectionId": "reuse-033",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/10-Primary-Sclerosing-Cholangitis-20-MCQs.md",
+      "sourceBlob": "44b446e3cd3198711bfe992ea55a0071ec1a39ad",
+      "sourceFileDigest": "a7f4721bd6c3241b31ddaf98a1898f186436e961773e1350a3cb4292269bba9c",
+      "sourceQuestionDigest": "c7fef2ac4f6139f12f19645c292580b8b43df8a13b693fd051ddcfa4dc530e97",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32771",
+        "https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/primary-sclerosing-cholangitis-management-tips-and",
+        "https://www.niddk.nih.gov/health-information/liver-disease/primary-sclerosing-cholangitis",
+        "https://www.sciencedirect.com/science/article/pii/S0168827822003269"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "3-2",
+        "stem": "A stable adult has suspected PSC after initial ultrasound and liver tests. Which study is preferred to characterize the biliary tree noninvasively?",
+        "extra": "**Difficulty:** Medium · **Priority:** HIGH YIELD · **Exam focus:** NORCET / HPRCA HP Staff Nurse / PGIMER · Original practice",
+        "options": [
+          "High-quality MRI with MRCP",
+          "Routine diagnostic ERCP as the first choice",
+          "Plain abdominal radiography",
+          "Barium swallow"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. High-quality MRI with MRCP**\n\n- **A.** MRI with MRCP visualizes the bile ducts without routine instrumentation and is preferred for evaluating suspected primary sclerosing cholangitis (PSC).\n- **B.** ERCP is invasive and can cause complications; it is reserved for appropriate specialist intervention or tissue sampling rather than routine first diagnostic imaging.\n- **C.** Plain radiography cannot provide a detailed biliary duct map.\n- **D.** Barium swallow assesses the upper swallowing tract, not the biliary system.\n\n**Clinical reference:** [Source](https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/primary-sclerosing-cholangitis-management-tips-and) — Diagnosis: MRCP imaging of choice after initial cholestasis work-up.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "MRI with MRCP visualizes the bile ducts without routine instrumentation and is preferred for evaluating suspected primary sclerosing cholangitis (PSC)."
+          },
+          {
+            "option": "B",
+            "explanation": "ERCP is invasive and can cause complications; it is reserved for appropriate specialist intervention or tissue sampling rather than routine first diagnostic imaging."
+          },
+          {
+            "option": "C",
+            "explanation": "Plain radiography cannot provide a detailed biliary duct map."
+          },
+          {
+            "option": "D",
+            "explanation": "Barium swallow assesses the upper swallowing tract, not the biliary system."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/primary-sclerosing-cholangitis-management-tips-and",
+          "locator": "Diagnosis: MRCP imaging of choice after initial cholestasis work-up."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-034",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/06-Curriculum-and-Instruction-24-MCQs.md",
+      "sourceBlob": "b45409a925145efeaee1043e908bb15fc04cf0fc",
+      "sourceFileDigest": "d9a970e3c062a91c1d17bb526ca5a059bbb5b4c2e3427ac22fbb2ff5a0d1d81d",
+      "sourceQuestionDigest": "6033f463ecf19f8f4050f0a7451b56962da7c0a08ad7e126f3949a8a1b5c2f0f",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/training-development/php/about/design-training-learning-objectives.html"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "10-9",
+        "stem": "An educator writes: 'Using a supplied medication chart, the learner will identify three transcription discrepancies.' Which phrase specifies the condition of performance?",
+        "extra": "**Question ID:** NME-B02-010 | **Difficulty:** Medium | **Priority:** High | **Topic:** Objective condition | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "The learner",
+          "Using a supplied medication chart",
+          "Identify",
+          "Three transcription discrepancies"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Using a supplied medication chart**\n\n- **A.** The learner identifies the audience, meaning the person expected to perform the task.\n- **B.** Using a supplied medication chart states the condition: the resource provided during performance.\n- **C.** Identify is the measurable behavior, describing what the learner will do.\n- **D.** Three transcription discrepancies describes the expected quantity or degree, not the conditions in which the task is performed.\n\n**Clinical reference:** [Source](https://www.cdc.gov/training-development/php/about/design-training-learning-objectives.html) — ABCD method; audience, behavior, condition and degree.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "The learner identifies the audience, meaning the person expected to perform the task."
+          },
+          {
+            "option": "B",
+            "explanation": "Using a supplied medication chart states the condition: the resource provided during performance."
+          },
+          {
+            "option": "C",
+            "explanation": "Identify is the measurable behavior, describing what the learner will do."
+          },
+          {
+            "option": "D",
+            "explanation": "Three transcription discrepancies describes the expected quantity or degree, not the conditions in which the task is performed."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.cdc.gov/training-development/php/about/design-training-learning-objectives.html",
+          "locator": "ABCD method; audience, behavior, condition and degree."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-035",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "16a2e1682eaff96e82fe5cc1df24e092d667c7363a0e6b70811cd030fb780d4d",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "8-7",
+        "stem": "After learning a revised room-allocation code, a student finds it harder to remember the original code for a historical worksheet. Which mechanism fits?",
+        "extra": "**Difficulty:** Medium | **Topic:** Retroactive interference | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Procedural learning",
+          "Proactive interference",
+          "Retroactive interference",
+          "Recognition"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Retroactive interference**\n\n- **A.** Procedural learning involves learning skills; it does not explain new memory competing with old recall.\n- **B.** Proactive interference occurs when previous learning gets in the way of new information, the opposite direction.\n- **C.** Retroactive interference occurs when newly learned information makes earlier learned information difficult to recall. Verify historical codes against original records rather than relying on memory alone.\n- **D.** Recognition means identifying previously encountered material when it is presented; the scenario concerns competing information rather than recognition itself.\n\n**Clinical reference:** [Source](https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory) — Interference subsection and Figure 8.18, retroactive/new learning.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Procedural learning involves learning skills; it does not explain new memory competing with old recall."
+          },
+          {
+            "option": "B",
+            "explanation": "Proactive interference occurs when previous learning gets in the way of new information, the opposite direction."
+          },
+          {
+            "option": "C",
+            "explanation": "Retroactive interference occurs when newly learned information makes earlier learned information difficult to recall. Verify historical codes against original records rather than relying on memory alone."
+          },
+          {
+            "option": "D",
+            "explanation": "Recognition means identifying previously encountered material when it is presented; the scenario concerns competing information rather than recognition itself."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+          "locator": "Interference subsection and Figure 8.18, retroactive/new learning."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-036",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/19-Transfusion-Reactions-and-Hemovigilance-32-MCQs.md",
+      "sourceBlob": "9caabbbd41ba55f3c22660e282e95b85b405aba2",
+      "sourceFileDigest": "ebdb1722300d3c8b90a6ad4617a02b46808ea27d86d2cff6e570bc7810bc854e",
+      "sourceQuestionDigest": "6f174faf001f63337b5b5a54011bef08a10429816f7d3adf3282f80267c8d39b",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "2-1",
+        "stem": "During an investigation of suspected acute hemolytic transfusion reaction, which paired specimen approach best helps the blood centre distinguish pre-existing findings from new immune incompatibility?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Repeat only a platelet count from the original sample",
+          "Collect only a urine culture after discharge",
+          "Use an unlabelled specimen to avoid identifying the patient",
+          "Compare retained pretransfusion and freshly collected postreaction blood specimens using repeat grouping, antibody testing and DAT as indicated"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Compare retained pretransfusion and freshly collected postreaction blood specimens using repeat grouping, antibody testing and DAT as indicated**\n\n- **A.** A platelet count may help assess disseminated intravascular coagulation, but cannot establish new red-cell antibody binding or compatibility by itself.\n- **B.** A delayed urine culture investigates infection; it does not identify immune transfusion incompatibility. Acute suspected reactions require prompt escalation, stopping transfusion immediately and investigation.\n- **C.** An unlabelled sample risks a wrong-patient result. Correct identification, labels and specimen timing are essential.\n- **D.** Compare retained pretransfusion and freshly collected postreaction specimens for group, antibody screen and direct antiglobulin testing as indicated, alongside repeat compatibility checks and haemolysis markers. This helps distinguish earlier findings from new immune red-cell coating.\n\n**Clinical reference:** [Source](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions) — Investigation, compare pre/post samples, DAT and compatibility.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A platelet count may help assess disseminated intravascular coagulation, but cannot establish new red-cell antibody binding or compatibility by itself."
+          },
+          {
+            "option": "B",
+            "explanation": "A delayed urine culture investigates infection; it does not identify immune transfusion incompatibility. Acute suspected reactions require prompt escalation, stopping transfusion immediately and investigation."
+          },
+          {
+            "option": "C",
+            "explanation": "An unlabelled sample risks a wrong-patient result. Correct identification, labels and specimen timing are essential."
+          },
+          {
+            "option": "D",
+            "explanation": "Compare retained pretransfusion and freshly collected postreaction specimens for group, antibody screen and direct antiglobulin testing as indicated, alongside repeat compatibility checks and haemolysis markers. This helps distinguish earlier findings from new immune red-cell coating."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions",
+          "locator": "Investigation, compare pre/post samples, DAT and compatibility."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-037",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/03-Supervision-and-Competency-20-MCQs.md",
+      "sourceBlob": "afc9b366b3ed513e4d6e942778acef8e2fc2f307",
+      "sourceFileDigest": "745f29defaf36bf713890b234e8fc40113e0aafa575e3ffb5c1f4c420cdbee22",
+      "sourceQuestionDigest": "9819701c9537980004d9b11f80c4e91ecd320aec52cb64d85bd7bcd0ee1a9b82",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/",
+        "https://nursing.uth.edu/preceptors/bsn-preceptor-handbook"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "11-10",
+        "stem": "A supervisor avoids both high and low scores and marks nearly every nurse as average regardless of documented differences. Which error is most likely?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 HIGH YIELD | **Topic:** Supervision and competency | **Exam focus:** NORCET / Indian Nursing Officer original practice",
+        "options": [
+          "Central tendency bias",
+          "Recency bias",
+          "Horns effect",
+          "Criterion-referenced scoring"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Central tendency bias**\n\n- **A.** Central tendency is the rater's tendency to avoid extreme ratings and cluster scores toward the middle, obscuring actual differences in performance.\n- **B.** Recency bias overweights recent behavior. The stem describes a preference for middle scores rather than a time-based bias.\n- **C.** The horns effect involves a negative impression unfairly lowering other ratings, not rating almost everyone in the middle.\n- **D.** Criterion-referenced scoring compares demonstrated performance against defined standards; ignoring the recorded differences does not do this.\n\n**Clinical reference:** [Source](https://piv.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/guide.pdf#page=29) — Appendix F common rating errors, central tendency.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Central tendency is the rater's tendency to avoid extreme ratings and cluster scores toward the middle, obscuring actual differences in performance."
+          },
+          {
+            "option": "B",
+            "explanation": "Recency bias overweights recent behavior. The stem describes a preference for middle scores rather than a time-based bias."
+          },
+          {
+            "option": "C",
+            "explanation": "The horns effect involves a negative impression unfairly lowering other ratings, not rating almost everyone in the middle."
+          },
+          {
+            "option": "D",
+            "explanation": "Criterion-referenced scoring compares demonstrated performance against defined standards; ignoring the recorded differences does not do this."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://piv.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/guide.pdf#page=29",
+          "locator": "Appendix F common rating errors, central tendency."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-038",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/19-Transfusion-Reactions-and-Hemovigilance-32-MCQs.md",
+      "sourceBlob": "9caabbbd41ba55f3c22660e282e95b85b405aba2",
+      "sourceFileDigest": "ebdb1722300d3c8b90a6ad4617a02b46808ea27d86d2cff6e570bc7810bc854e",
+      "sourceQuestionDigest": "1985ff8a64a1fed952678e854b112b3bcd69799b67e827d06537a3e7ff82e4e4",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "A patient has confirmed ABO-incompatible red cell exposure. Which immune mechanism best explains the rapid intravascular destruction of donor cells?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Donor platelets suppress erythropoietin production",
+          "Recipient anti-A or anti-B activates complement against donor red cells",
+          "Recipient iron stores immediately become depleted",
+          "Donor T cells engraft and attack the marrow immediately"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Recipient anti-A or anti-B activates complement against donor red cells**\n\n- **A.** Platelet function is not the primary mechanism of immediate immune destruction of incompatible donor red cells; reduced erythropoietin would cause a different, slower production problem.\n- **B.** Naturally occurring recipient anti-A or anti-B antibodies can bind corresponding donor red-cell antigens, activate complement and cause rapid intravascular haemolysis.\n- **C.** Iron deficiency impairs erythropoiesis over time; it cannot explain immediate immune haemolysis of transfused red cells.\n- **D.** Donor T-cell engraftment is the mechanism of transfusion-associated graft-versus-host disease, generally a delayed complication, not the characteristic acute ABO complement reaction.\n\n**Clinical reference:** [Source](https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO) — ABO antibodies activate complement in incompatible red-cell transfusion.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Platelet function is not the primary mechanism of immediate immune destruction of incompatible donor red cells; reduced erythropoietin would cause a different, slower production problem."
+          },
+          {
+            "option": "B",
+            "explanation": "Naturally occurring recipient anti-A or anti-B antibodies can bind corresponding donor red-cell antigens, activate complement and cause rapid intravascular haemolysis."
+          },
+          {
+            "option": "C",
+            "explanation": "Iron deficiency impairs erythropoiesis over time; it cannot explain immediate immune haemolysis of transfused red cells."
+          },
+          {
+            "option": "D",
+            "explanation": "Donor T-cell engraftment is the mechanism of transfusion-associated graft-versus-host disease, generally a delayed complication, not the characteristic acute ABO complement reaction."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.lifeblood.com.au/health-professionals/testing/blood-groups/ABO",
+          "locator": "ABO antibodies activate complement in incompatible red-cell transfusion."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-039",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/10-Immune-Thrombocytopenia-ITP-30-MCQs.md",
+      "sourceBlob": "e24f78e7c405226dad87b4e6e911f77752dfac1b",
+      "sourceFileDigest": "16e4b8a49f4e7a290a99a81995d6ce4c6999ae59789c09d522b527fd68591279",
+      "sourceQuestionDigest": "55f135cc7f7a70c34461fae585303c7b09bed668792a60f8249dee2bbcaabf62",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/hematology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "Which mechanism best explains primary immune thrombocytopenia?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Isolated deficiency of factor VIII",
+          "Mechanical fragmentation of red cells as the sole mechanism",
+          "Immune-mediated platelet destruction with impaired platelet production",
+          "Excessive absorption of dietary iron"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Immune-mediated platelet destruction with impaired platelet production**\n\n- **A.** Factor VIII deficiency impairs a coagulation factor pathway, as in haemophilia A; ITP primarily affects platelet count.\n- **B.** Mechanical red-cell fragmentation suggests microangiopathic haemolysis, not the principal mechanism of ITP.\n- **C.** In ITP the immune system targets platelets, increasing their clearance and interfering with megakaryocyte platelet production. Both can contribute to thrombocytopenia.\n- **D.** Excess iron absorption does not explain the autoimmune destruction or underproduction of platelets.\n\n**Clinical reference:** [Source](https://www.merckmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp?media=full) — Pathophysiology, immune-mediated destruction and inhibition of platelet release.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Factor VIII deficiency impairs a coagulation factor pathway, as in haemophilia A; ITP primarily affects platelet count."
+          },
+          {
+            "option": "B",
+            "explanation": "Mechanical red-cell fragmentation suggests microangiopathic haemolysis, not the principal mechanism of ITP."
+          },
+          {
+            "option": "C",
+            "explanation": "In ITP the immune system targets platelets, increasing their clearance and interfering with megakaryocyte platelet production. Both can contribute to thrombocytopenia."
+          },
+          {
+            "option": "D",
+            "explanation": "Excess iron absorption does not explain the autoimmune destruction or underproduction of platelets."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.merckmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp?media=full",
+          "locator": "Pathophysiology, immune-mediated destruction and inhibition of platelet release."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-040",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/20-Anticoagulation-and-Safe-Nursing-Management-32-MCQs.md",
+      "sourceBlob": "a562397c33c1d9621c9b6f87d477dbc66b7ecdf1",
+      "sourceFileDigest": "aceee5e39904151bd0ff45f9d5e4cb7e92945177115d17f7f877a8102fa7b6fc",
+      "sourceQuestionDigest": "cd45e29793f120540ffdb6c6a1195da959d4f652b97be620d2b11c190f306a7f",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2020/07/10/11/26/2020-acc-expert-consensus-decision-pathway-on-bleeding"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "18-17",
+        "stem": "A patient on warfarin develops life-threatening intracranial bleeding with elevated INR. Which prescribed reversal combination is generally preferred when available?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Oral vitamin K alone without urgent reversal assessment",
+          "Protamine alone",
+          "Idarucizumab alone",
+          "Four-factor PCC plus intravenous vitamin K"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Four-factor PCC plus intravenous vitamin K**\n\n- **A.** Oral vitamin K alone acts too slowly for a life-threatening intracranial haemorrhage; urgent specialist reversal and haemorrhage care are necessary.\n- **B.** Protamine reverses heparin rather than warfarin's effect on vitamin K-dependent clotting factors.\n- **C.** Idarucizumab is the specific reversal agent for dabigatran, not warfarin.\n- **D.** Four-factor prothrombin complex concentrate rapidly replaces vitamin K-dependent factors; intravenous vitamin K supports continued endogenous factor production and reduces later INR rebound. This urgent reversal is clinician-directed, with bleeding source management.\n\n**Clinical reference:** [Source](https://professional.heart.org/-/media/CPR2-Files/Private/2022-Guideline-for-the-Management-of-Patients-With-Spontaneous-Intracerebral-Hemorrhage-1.pdf#page=19) — AHA/ASA 2022 ICH guidance: rapid four-factor PCC plus IV vitamin K.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Oral vitamin K alone acts too slowly for a life-threatening intracranial haemorrhage; urgent specialist reversal and haemorrhage care are necessary."
+          },
+          {
+            "option": "B",
+            "explanation": "Protamine reverses heparin rather than warfarin's effect on vitamin K-dependent clotting factors."
+          },
+          {
+            "option": "C",
+            "explanation": "Idarucizumab is the specific reversal agent for dabigatran, not warfarin."
+          },
+          {
+            "option": "D",
+            "explanation": "Four-factor prothrombin complex concentrate rapidly replaces vitamin K-dependent factors; intravenous vitamin K supports continued endogenous factor production and reduces later INR rebound. This urgent reversal is clinician-directed, with bleeding source management."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://professional.heart.org/-/media/CPR2-Files/Private/2022-Guideline-for-the-Management-of-Patients-With-Spontaneous-Intracerebral-Hemorrhage-1.pdf#page=19",
+          "locator": "AHA/ASA 2022 ICH guidance: rapid four-factor PCC plus IV vitamin K."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-041",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/20-Anticoagulation-and-Safe-Nursing-Management-32-MCQs.md",
+      "sourceBlob": "a562397c33c1d9621c9b6f87d477dbc66b7ecdf1",
+      "sourceFileDigest": "aceee5e39904151bd0ff45f9d5e4cb7e92945177115d17f7f877a8102fa7b6fc",
+      "sourceQuestionDigest": "60bdc8d710caf5050c6555b9a9d54d49862ea60bc8848a98b9b457a377c07f6b",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/6258919/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "11-10",
+        "stem": "A complete and reliable 4Ts assessment gives 2 in a stable patient. Which ASH principle applies?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Low probability generally does not warrant empiric HIT treatment unless new findings change the assessment",
+          "Every platelet fall requires empiric therapeutic non-heparin treatment",
+          "A score of 2 establishes immune HIT",
+          "The score must never be repeated even if new thrombosis occurs"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Low probability generally does not warrant empiric HIT treatment unless new findings change the assessment**\n\n- **A.** A reliable 4Ts score of 2 is low probability. ASH recommends against routine empiric HIT treatment in the low-probability category; reassess if clinical information changes or earlier information was incomplete.\n- **B.** Platelet decline can have many causes, and automatically prescribing a non-heparin anticoagulant at low probability can expose patients to avoidable bleeding.\n- **C.** The 4Ts score is a pretest probability tool; 2 does not establish immune HIT.\n- **D.** New thrombosis or other changes can alter pretest probability. Reassessment is important when new evidence appears.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/) — ASH HIT guideline, recommendation 2.3 low-probability 4Ts against empiric treatment.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A reliable 4Ts score of 2 is low probability. ASH recommends against routine empiric HIT treatment in the low-probability category; reassess if clinical information changes or earlier information was incomplete."
+          },
+          {
+            "option": "B",
+            "explanation": "Platelet decline can have many causes, and automatically prescribing a non-heparin anticoagulant at low probability can expose patients to avoidable bleeding."
+          },
+          {
+            "option": "C",
+            "explanation": "The 4Ts score is a pretest probability tool; 2 does not establish immune HIT."
+          },
+          {
+            "option": "D",
+            "explanation": "New thrombosis or other changes can alter pretest probability. Reassessment is important when new evidence appears."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/",
+          "locator": "ASH HIT guideline, recommendation 2.3 low-probability 4Ts against empiric treatment."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-042",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/08A-Peripheral-IV-Access-and-Maintenance-22-MCQs.md",
+      "sourceBlob": "85ddd901b207aed96fa6d43f8f11ae1431fb6783",
+      "sourceFileDigest": "b72c09180e79b4d57ea83e0e9f5fb280b54c7037b11efb7640fe233510f90c79",
+      "sourceQuestionDigest": "4097f3f8df97d75ae1a1fae5ade03a3deb9df69efeaaca9efd36d47538d08db6",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters",
+        "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "A stable adult needs a peripheral-compatible antibiotic. Two suitable veins are available, one over the wrist joint and one in the straight forearm. Both can accommodate the required catheter. Which choice best reduces mechanical disruption during daily activity?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application · Original practice",
+        "options": [
+          "The largest catheter in either site regardless of vein size",
+          "The straight forearm vein",
+          "The wrist joint vein because movement keeps it patent",
+          "A vein in the foot despite suitable upper-limb veins"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. The straight forearm vein**\n\n- **A.** Catheter size should match vein size and therapy; choosing the largest available catheter regardless of vein may increase trauma.\n- **B.** A suitable straight forearm vein moves less with joint activity and reduces bending or traction on the catheter.\n- **C.** Wrist motion can disrupt the catheter or dressing; it does not reliably maintain patency.\n- **D.** In adults, a suitable upper-limb vein is generally preferred to a foot vein for routine peripheral access.\n\n**Clinical reference:** [Source](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) — PIVC clinical care standard, insertion site choice and preservation of vein health.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Catheter size should match vein size and therapy; choosing the largest available catheter regardless of vein may increase trauma."
+          },
+          {
+            "option": "B",
+            "explanation": "A suitable straight forearm vein moves less with joint activity and reduces bending or traction on the catheter."
+          },
+          {
+            "option": "C",
+            "explanation": "Wrist motion can disrupt the catheter or dressing; it does not reliably maintain patency."
+          },
+          {
+            "option": "D",
+            "explanation": "In adults, a suitable upper-limb vein is generally preferred to a foot vein for routine peripheral access."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters",
+          "locator": "PIVC clinical care standard, insertion site choice and preservation of vein health."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-043",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "e7503cb87f91df11c97cca64648216898c75f146b8f570dd4e0e266316b3fb8a",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "36-35",
+        "stem": "A student sees TLC 5.4 L and VC 4.1 L on a report. Which lung volume is 1.3 L?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse (All India)",
+        "options": [
+          "Expiratory reserve volume",
+          "Tidal volume",
+          "Residual volume",
+          "Inspiratory reserve volume"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Residual volume**\n\n- **A.** Expiratory reserve volume is additional air exhaled after normal expiration and is part of vital capacity.\n- **B.** Tidal volume is the volume moved in an ordinary breath and is part of vital capacity.\n- **C.** Total lung capacity = vital capacity + residual volume. Therefore residual volume = 5.4 − 4.1 = 1.3 L, the air left after maximal expiration.\n- **D.** Inspiratory reserve volume is additional air inhaled after a normal inspiration; it also forms part of vital capacity.\n\n**Clinical reference:** [Source](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing) — Pulmonary volumes and capacities.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Expiratory reserve volume is additional air exhaled after normal expiration and is part of vital capacity."
+          },
+          {
+            "option": "B",
+            "explanation": "Tidal volume is the volume moved in an ordinary breath and is part of vital capacity."
+          },
+          {
+            "option": "C",
+            "explanation": "Total lung capacity = vital capacity + residual volume. Therefore residual volume = 5.4 − 4.1 = 1.3 L, the air left after maximal expiration."
+          },
+          {
+            "option": "D",
+            "explanation": "Inspiratory reserve volume is additional air inhaled after a normal inspiration; it also forms part of vital capacity."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+          "locator": "Pulmonary volumes and capacities."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-044",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "4eba92dcebc598e059195e943922e62f9b2b84a1a3a060447746b41e58493ad8",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "13-12",
+        "stem": "Which recorded variable is measured on an interval scale rather than a ratio scale?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Body weight in kilograms",
+          "Duration of a procedure in seconds",
+          "Number of clinic visits",
+          "Body temperature in degrees Celsius"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Body temperature in degrees Celsius**\n\n- **A.** Weight in kilograms has a meaningful zero and supports meaningful ratios; it is ratio scale.\n- **B.** Elapsed duration has a meaningful zero meaning no elapsed time, and supports ratios.\n- **C.** A zero count means no visits; counts have a meaningful zero and support ratios.\n- **D.** Celsius has meaningful equal intervals but its zero does not represent absence of absolute temperature. Thus 40°C is not twice 20°C on an absolute-temperature scale.\n\n**Clinical reference:** [Source](https://openstax.org/books/introductory-business-statistics/pages/1-3-levels-of-measurement) — Interval Celsius scale and ratio true zero.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Weight in kilograms has a meaningful zero and supports meaningful ratios; it is ratio scale."
+          },
+          {
+            "option": "B",
+            "explanation": "Elapsed duration has a meaningful zero meaning no elapsed time, and supports ratios."
+          },
+          {
+            "option": "C",
+            "explanation": "A zero count means no visits; counts have a meaningful zero and support ratios."
+          },
+          {
+            "option": "D",
+            "explanation": "Celsius has meaningful equal intervals but its zero does not represent absence of absolute temperature. Thus 40°C is not twice 20°C on an absolute-temperature scale."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/introductory-business-statistics/pages/1-3-levels-of-measurement",
+          "locator": "Interval Celsius scale and ratio true zero."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-045",
+      "sourcePath": "Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md",
+      "sourceBlob": "188919fb525026d91f7e7ba51a0192fd45e67a3d",
+      "sourceFileDigest": "a85f886cbe41c44de52818d1c9308259b6af7db65141ee996f765b63834ae74d",
+      "sourceQuestionDigest": "15b7e4b153a4514f54b680c8d4a833a7c3194481eb1205868f6a55ee45c11028",
+      "chapter": "Cardiovascular-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/medical-surgical-nursing/pages/index"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "33-32",
+        "stem": "A patient has a systolic murmur best heard at the apex and radiating toward the axilla. Which valve lesion is classically associated?",
+        "extra": "**Difficulty:** Medium | **Topic:** Valves and inflammation",
+        "options": [
+          "Mitral regurgitation",
+          "Aortic regurgitation",
+          "Mitral stenosis",
+          "Pulmonary stenosis"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Mitral regurgitation**\n\n- **A.** Mitral regurgitation allows blood to flow from the left ventricle back into the left atrium during systole. A classic holosystolic murmur is heard at the apex and may radiate toward the left axilla; clinical assessment and echocardiography establish the diagnosis.\n- **B.** Aortic regurgitation is typically associated with a diastolic decrescendo murmur.\n- **C.** Mitral stenosis is typically associated with a low-pitched diastolic rumble at the apex.\n- **D.** Pulmonary stenosis generally produces an ejection systolic murmur best heard around the upper left sternal border, rather than this classic apex-to-axilla pattern.\n\n**Clinical reference:** [Source](https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-regurgitation) — Symptoms and signs: apex holosystolic murmur radiating to left axilla.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Mitral regurgitation allows blood to flow from the left ventricle back into the left atrium during systole. A classic holosystolic murmur is heard at the apex and may radiate toward the left axilla; clinical assessment and echocardiography establish the diagnosis."
+          },
+          {
+            "option": "B",
+            "explanation": "Aortic regurgitation is typically associated with a diastolic decrescendo murmur."
+          },
+          {
+            "option": "C",
+            "explanation": "Mitral stenosis is typically associated with a low-pitched diastolic rumble at the apex."
+          },
+          {
+            "option": "D",
+            "explanation": "Pulmonary stenosis generally produces an ejection systolic murmur best heard around the upper left sternal border, rather than this classic apex-to-axilla pattern."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-regurgitation",
+          "locator": "Symptoms and signs: apex holosystolic murmur radiating to left axilla."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-046",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "cbe9313d2664ecda620d11ed8c609656ec32464371c41943e8cf01a116a73a55",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK448165/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "56-55",
+        "stem": "A patient alternates progressively deeper breaths, progressively shallower breaths and periods of apnea. Which pattern is described?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🔴 MOST IMPORTANT · NORCET / PGIMER / HP Staff Nurse (original)",
+        "options": [
+          "Kussmaul respiration",
+          "Cheyne-Stokes respiration",
+          "Normal eupnea",
+          "Isolated orthopnea"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Cheyne-Stokes respiration**\n\n- **A.** Kussmaul respirations consist of sustained deep, often rapid breathing associated with metabolic acidosis; they do not have the described periodic waxing and waning pattern.\n- **B.** Cheyne-Stokes respirations alternate progressively increasing and decreasing ventilation with central apnoea. This can occur with heart failure or neurological conditions; a new abnormal pattern needs prompt assessment.\n- **C.** Eupnoea describes normal quiet breathing rather than alternating deep/shallow breaths and apnoea.\n- **D.** Orthopnoea is breathlessness when lying flat, not a characteristic cyclical respiratory pattern.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/books/NBK448165/) — Introduction, periodic crescendo-decrescendo ventilation with central apnea.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Kussmaul respirations consist of sustained deep, often rapid breathing associated with metabolic acidosis; they do not have the described periodic waxing and waning pattern."
+          },
+          {
+            "option": "B",
+            "explanation": "Cheyne-Stokes respirations alternate progressively increasing and decreasing ventilation with central apnoea. This can occur with heart failure or neurological conditions; a new abnormal pattern needs prompt assessment."
+          },
+          {
+            "option": "C",
+            "explanation": "Eupnoea describes normal quiet breathing rather than alternating deep/shallow breaths and apnoea."
+          },
+          {
+            "option": "D",
+            "explanation": "Orthopnoea is breathlessness when lying flat, not a characteristic cyclical respiratory pattern."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK448165/",
+          "locator": "Introduction, periodic crescendo-decrescendo ventilation with central apnea."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-047",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "a6e29c379fa15fe5eebea472e6f20cd28470ea2161a179cb31efe85248b13ddf",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "27-26",
+        "stem": "A patient begins using invented words whose meanings are not shared by others. Which term is appropriate if confirmed after language and cultural assessment?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Original nursing exam practice",
+        "options": [
+          "Dysphonia",
+          "Euthymia",
+          "Neologism",
+          "Amnesia"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Neologism**\n\n- **A.** Dysphonia is altered voice quality, such as hoarseness, rather than invented words.\n- **B.** Euthymia denotes a relatively stable usual mood and does not describe language content.\n- **C.** A neologism is a newly invented word or expression not shared by others in that context. Document actual examples and consider language, culture and communication before interpreting the finding.\n- **D.** Amnesia is memory loss, not the creation of idiosyncratic words.\n\n**Clinical reference:** [Source](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) — Mental status assessment, thought content/process and communication.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Dysphonia is altered voice quality, such as hoarseness, rather than invented words."
+          },
+          {
+            "option": "B",
+            "explanation": "Euthymia denotes a relatively stable usual mood and does not describe language content."
+          },
+          {
+            "option": "C",
+            "explanation": "A neologism is a newly invented word or expression not shared by others in that context. Document actual examples and consider language, culture and communication before interpreting the finding."
+          },
+          {
+            "option": "D",
+            "explanation": "Amnesia is memory loss, not the creation of idiosyncratic words."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+          "locator": "Mental status assessment, thought content/process and communication."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-048",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/01-Fluid-Assessment-and-Balance-24-MCQs.md",
+      "sourceBlob": "8306b2fa29ded1beb8fa3f6379ccdff8f0bbe179",
+      "sourceFileDigest": "3abe05149c166049375cfc3308de1cb9eba3d4fa0e7d53c457075d50707915d5",
+      "sourceQuestionDigest": "389fd9a12911bf40d1f4a11e649e345878435eb5ec1de44cb11dc1c28e02daa3",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg174/chapter/recommendations"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "18-17",
+        "stem": "An adult has a prescribed enteral formula labelled as containing 80 mL of water per 100 mL of formula. If 500 mL of formula is actually administered, what water contribution should be reported for a water-specific intake review?",
+        "extra": "**Question ID:** FEA-B01-018 | **Difficulty:** Medium | **Priority:** High | **Topic:** Oral versus enteral intake documentation | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "80 mL",
+          "100 mL",
+          "500 mL",
+          "400 mL"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. 400 mL**\n\n- **A.** 80 mL is the water contribution of just 100 mL of formula, not the full 500 mL administered.\n- **B.** 100 mL is the reference serving of formula, not the total water contribution.\n- **C.** 500 mL is the total formula volume. The actual water amount is a separate quantity for a water-specific review.\n- **D.** Formula contains 80 mL water per 100 mL, or 0.80 mL water per mL formula. 500 × 0.80 = 400 mL water. Record total formula volume and water contribution according to the clinical charting policy.\n\n**Clinical reference:** [Source](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations) — Recommendation 1.1.4 accounts for oral/enteral and other fluid sources; formula water fraction supplied in stem.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "80 mL is the water contribution of just 100 mL of formula, not the full 500 mL administered."
+          },
+          {
+            "option": "B",
+            "explanation": "100 mL is the reference serving of formula, not the total water contribution."
+          },
+          {
+            "option": "C",
+            "explanation": "500 mL is the total formula volume. The actual water amount is a separate quantity for a water-specific review."
+          },
+          {
+            "option": "D",
+            "explanation": "Formula contains 80 mL water per 100 mL, or 0.80 mL water per mL formula. 500 × 0.80 = 400 mL water. Record total formula volume and water contribution according to the clinical charting policy."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.nice.org.uk/guidance/cg174/chapter/Recommendations",
+          "locator": "Recommendation 1.1.4 accounts for oral/enteral and other fluid sources; formula water fraction supplied in stem."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-049",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/03B-Total-Laryngectomy-Nursing-16-MCQs.md",
+      "sourceBlob": "a6b10c9ea0d966af14f80721d55f7ea5cf34d9b9",
+      "sourceFileDigest": "164627f28e8c404cb78c74b75342e4cd105893da00fef89c987c05308f852d51",
+      "sourceQuestionDigest": "dafbe59921145c1aa62fb39651d615a562aa09674b0e84558dc685b5fbbefca3",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5288539/",
+        "https://www.cambridge.org/core/journals/journal-of-laryngology-and-otology/article/head-and-neck-cancer-united-kingdom-national-multidisciplinary-guidelines-sixth-edition/81BBBF470F5F55A75935F78A88B15422"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "26-9",
+        "stem": "After total laryngectomy with a left neck dissection, the surgical drain output becomes milky and increases after enteral feeding resumes. Which complication should the nurse suspect and report promptly?",
+        "extra": "**Question ID:** ONC-B03-026 | **Difficulty:** Medium | **Priority:** High | **Topic:** Cervical chyle leak | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Cervical chyle leak due to disruption of lymphatic drainage",
+          "Expected serosanguineous drainage from a healing incision",
+          "Isolated obstruction of the enteral feeding tube",
+          "A superficial adhesive-related skin injury"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Cervical chyle leak due to disruption of lymphatic drainage**\n\n- **A.** A neck dissection can disrupt the thoracic duct or lymphatic channels. Chyle contains absorbed dietary lipid; new milky drainage increasing after feeding suggests chyle leak. Document and promptly report for surgical assessment.\n- **B.** Serosanguineous drainage is serum mixed with a small amount of blood and is usually pink or reddish; milky drainage linked to feeding is not expected.\n- **C.** Feeding-tube obstruction may interfere with administration or flushing but does not explain increased milky lymphatic drainage from a neck wound.\n- **D.** Adhesive skin injury affects superficial skin and cannot explain deep drain fluid linked to resumed feeding.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5288539/) — Table 1, clinical manifestations of chyle leak after enteral feeding.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A neck dissection can disrupt the thoracic duct or lymphatic channels. Chyle contains absorbed dietary lipid; new milky drainage increasing after feeding suggests chyle leak. Document and promptly report for surgical assessment."
+          },
+          {
+            "option": "B",
+            "explanation": "Serosanguineous drainage is serum mixed with a small amount of blood and is usually pink or reddish; milky drainage linked to feeding is not expected."
+          },
+          {
+            "option": "C",
+            "explanation": "Feeding-tube obstruction may interfere with administration or flushing but does not explain increased milky lymphatic drainage from a neck wound."
+          },
+          {
+            "option": "D",
+            "explanation": "Adhesive skin injury affects superficial skin and cannot explain deep drain fluid linked to resumed feeding."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5288539/",
+          "locator": "Table 1, clinical manifestations of chyle leak after enteral feeding."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-050",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/05A-Preterm-IVH-and-Neuroimaging-20-MCQs.md",
+      "sourceBlob": "b8c37c9342bb3abd1c213c2d5a0dc190bcfe1928",
+      "sourceFileDigest": "909ac3bb4c31e3f0f82b7e6f4254a5e9cc1ca1ffc446f9cf0af496dc9f7168d4",
+      "sourceQuestionDigest": "592b46c0b43d7353a0a7703d7687835fa78c5f0996945fa37e6b1cbecbfc4515",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.618236/full"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "10-9",
+        "stem": "Under contemporary classification, a scan shows germinal matrix bleeding confined outside the ventricular cavity. Which grade is most consistent?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Grade 3 IVH with distension",
+          "Grade 1 GMH",
+          "Total retinal detachment",
+          "Post-hemorrhagic ventricular dilatation"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Grade 1 GMH**\n\n- **A.** Grade III intraventricular haemorrhage includes ventricular blood with ventricular distension. The stem specifically describes bleeding confined outside the ventricular cavity.\n- **B.** A haemorrhage confined to the germinal matrix without intraventricular blood is consistent with Grade I GMH in the cited contemporary cranial ultrasound classification. Specialist interpretation and follow-up determine the full clinical picture.\n- **C.** Retinal detachment is an eye disorder and is not a grade of germinal matrix or intraventricular haemorrhage.\n- **D.** Post-haemorrhagic ventricular dilatation is enlargement of the ventricles after haemorrhage, not the grade of an isolated germinal matrix bleed.\n\n**Clinical reference:** [Source](https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.618236/full) — Consensus preterm cranial ultrasound classification, Grade I GMH-IVH and Figure 2.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Grade III intraventricular haemorrhage includes ventricular blood with ventricular distension. The stem specifically describes bleeding confined outside the ventricular cavity."
+          },
+          {
+            "option": "B",
+            "explanation": "A haemorrhage confined to the germinal matrix without intraventricular blood is consistent with Grade I GMH in the cited contemporary cranial ultrasound classification. Specialist interpretation and follow-up determine the full clinical picture."
+          },
+          {
+            "option": "C",
+            "explanation": "Retinal detachment is an eye disorder and is not a grade of germinal matrix or intraventricular haemorrhage."
+          },
+          {
+            "option": "D",
+            "explanation": "Post-haemorrhagic ventricular dilatation is enlargement of the ventricles after haemorrhage, not the grade of an isolated germinal matrix bleed."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.618236/full",
+          "locator": "Consensus preterm cranial ultrasound classification, Grade I GMH-IVH and Figure 2."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-051",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceFileDigest": "dfaa60185ae7ce3d23bd5b902a03d0bda97ed4e727fbfd579ccf1de45dc20329",
+      "sourceQuestionDigest": "6f795d9f2ccb6a8764019819bffac78ac1c4c35bde2cc60a686f8f673437378d",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "2-1",
+        "stem": "A patient reports drinking 180 mL of a beverage containing 40% alcohol by volume. Using ethanol density 0.789 g/mL, approximately how many grams of ethanol were consumed?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "72 g",
+          "142 g",
+          "57 g",
+          "180 g"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. 57 g**\n\n- **A.** 180 × 0.40 = 72 mL of ethanol, which is volume, not grams of ethanol.\n- **B.** 180 × 0.789 is approximately 142 g only if the entire drink is pure ethanol; the drink is 40% ethanol by volume.\n- **C.** Pure ethanol volume = 180 mL × 0.40 = 72 mL. Mass = 72 mL × 0.789 g/mL = 56.808 g, approximately 57 g.\n- **D.** 180 mL is the beverage volume and is neither the pure ethanol volume nor its mass.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/) — Alcohol-associated liver disease guideline, clinical assessment of alcohol quantity; density explicitly supplied in stem.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "180 × 0.40 = 72 mL of ethanol, which is volume, not grams of ethanol."
+          },
+          {
+            "option": "B",
+            "explanation": "180 × 0.789 is approximately 142 g only if the entire drink is pure ethanol; the drink is 40% ethanol by volume."
+          },
+          {
+            "option": "C",
+            "explanation": "Pure ethanol volume = 180 mL × 0.40 = 72 mL. Mass = 72 mL × 0.789 g/mL = 56.808 g, approximately 57 g."
+          },
+          {
+            "option": "D",
+            "explanation": "180 mL is the beverage volume and is neither the pure ethanol volume nor its mass."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/",
+          "locator": "Alcohol-associated liver disease guideline, clinical assessment of alcohol quantity; density explicitly supplied in stem."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-052",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "b802a6424fa3ad951c2e3c848dd854855de908ad0f32d68ff773adf645ea74fb",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK556002/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "8-7",
+        "stem": "How many beta-oxidation cycles are required to completely cleave palmitoyl-CoA, a 16-carbon saturated fatty acyl-CoA?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "8 cycles",
+          "16 cycles",
+          "4 cycles",
+          "7 cycles"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. 7 cycles**\n\n- **A.** Palmitoyl-CoA yields eight acetyl-CoA molecules, but the final cycle cleaves a four-carbon chain into two acetyl-CoA molecules; there are only seven cycles.\n- **B.** Sixteen is the number of carbons, not the number of beta-oxidation cycles.\n- **C.** Four cycles remove four two-carbon units and leave a shorter acyl chain; oxidation is not complete.\n- **D.** For an even-chain saturated fatty acyl-CoA, cycles = (carbon atoms ÷ 2) − 1. Here (16 ÷ 2) − 1 = 7 cycles, yielding eight acetyl-CoA molecules.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/) — Figure 7, mitochondrial beta-oxidation of 16-carbon palmitate.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Palmitoyl-CoA yields eight acetyl-CoA molecules, but the final cycle cleaves a four-carbon chain into two acetyl-CoA molecules; there are only seven cycles."
+          },
+          {
+            "option": "B",
+            "explanation": "Sixteen is the number of carbons, not the number of beta-oxidation cycles."
+          },
+          {
+            "option": "C",
+            "explanation": "Four cycles remove four two-carbon units and leave a shorter acyl chain; oxidation is not complete."
+          },
+          {
+            "option": "D",
+            "explanation": "For an even-chain saturated fatty acyl-CoA, cycles = (carbon atoms ÷ 2) − 1. Here (16 ÷ 2) − 1 = 7 cycles, yielding eight acetyl-CoA molecules."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411952/",
+          "locator": "Figure 7, mitochondrial beta-oxidation of 16-carbon palmitate."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-053",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/01-Fluid-Assessment-and-Balance-24-MCQs.md",
+      "sourceBlob": "8306b2fa29ded1beb8fa3f6379ccdff8f0bbe179",
+      "sourceFileDigest": "3abe05149c166049375cfc3308de1cb9eba3d4fa0e7d53c457075d50707915d5",
+      "sourceQuestionDigest": "153c6bbf1b7f43b9247a58213154433f5db8ec68c0507d9938ceef60236ed985",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/10-1-urine-specimen"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "11-10",
+        "stem": "A patient's urine has a high specific gravity and also contains substantial glucose. Why should the nurse avoid interpreting the specific gravity as dehydration alone?",
+        "extra": "**Question ID:** FEA-B01-011 | **Difficulty:** Medium | **Priority:** High | **Topic:** Urine specimen context | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Dissolved glucose can contribute to the measured urine density",
+          "Urine specific gravity is always identical to serum sodium",
+          "Glucose makes every urine specimen dilute",
+          "Specific gravity measures arterial blood pH"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Dissolved glucose can contribute to the measured urine density**\n\n- **A.** Urine specific gravity reflects density, which may be raised by dissolved glucose on methods such as refractometry. Reagent strips primarily measure ionic strength and may respond differently. Interpret the result with measurement method, hydration status and other findings rather than assuming dehydration.\n- **B.** Serum sodium represents a different blood electrolyte measurement, not a numerical equivalent of urine specific gravity.\n- **C.** Glucose increases urinary solute and can cause osmotic diuresis; the effect on measured specific gravity is method-dependent and urine is not always dilute.\n- **D.** Arterial pH is measured by blood-gas analysis; urine specific gravity does not directly measure it.\n\n**Clinical reference:** [Source](https://pubmed.ncbi.nlm.nih.gov/6670111/) — Original laboratory comparison: glucose increased refractometric specific gravity but not reagent-strip ionic measurement.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Urine specific gravity reflects density, which may be raised by dissolved glucose on methods such as refractometry. Reagent strips primarily measure ionic strength and may respond differently. Interpret the result with measurement method, hydration status and other findings rather than assuming dehydration."
+          },
+          {
+            "option": "B",
+            "explanation": "Serum sodium represents a different blood electrolyte measurement, not a numerical equivalent of urine specific gravity."
+          },
+          {
+            "option": "C",
+            "explanation": "Glucose increases urinary solute and can cause osmotic diuresis; the effect on measured specific gravity is method-dependent and urine is not always dilute."
+          },
+          {
+            "option": "D",
+            "explanation": "Arterial pH is measured by blood-gas analysis; urine specific gravity does not directly measure it."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6670111/",
+          "locator": "Original laboratory comparison: glucose increased refractometric specific gravity but not reagent-strip ionic measurement."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-054",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "228480b10f784e16a755e3bf40225f57b554e5d1fa313655d98fadd0da53fb31",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "26-5",
+        "stem": "A 51-year-old had a hysterectomy with ovarian conservation several years ago and now reports new hot flushes. Why is menstrual history alone insufficient to date her menopause?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "Her ovaries must have been removed with the uterus",
+          "Removal of the uterus prevents menstrual bleeding even while ovaries function",
+          "Hysterectomy always increases estradiol permanently",
+          "The cervix determines ovarian hormone production"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Removal of the uterus prevents menstrual bleeding even while ovaries function**\n\n- **A.** A hysterectomy removes the uterus; the stem explicitly says ovaries were conserved.\n- **B.** Without a uterus there is no ordinary menstrual shedding even if the ovaries continue hormone production. For someone aged 45 or more with a hysterectomy, symptoms such as hot flushes help guide menopausal assessment.\n- **C.** Hysterectomy does not necessarily cause a permanent increase in oestradiol; ovarian function changes with age and individual factors.\n- **D.** The ovaries produce the relevant ovarian hormones, not the cervix.\n\n**Clinical reference:** [Source](https://www.nice.org.uk/guidance/ng23/resources/menopause-diagnosis-andmanagement-pdf-1837330217413#page=9) — Recognition of menopause in people aged 45+ with hysterectomy and symptoms.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A hysterectomy removes the uterus; the stem explicitly says ovaries were conserved."
+          },
+          {
+            "option": "B",
+            "explanation": "Without a uterus there is no ordinary menstrual shedding even if the ovaries continue hormone production. For someone aged 45 or more with a hysterectomy, symptoms such as hot flushes help guide menopausal assessment."
+          },
+          {
+            "option": "C",
+            "explanation": "Hysterectomy does not necessarily cause a permanent increase in oestradiol; ovarian function changes with age and individual factors."
+          },
+          {
+            "option": "D",
+            "explanation": "The ovaries produce the relevant ovarian hormones, not the cervix."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng23/resources/menopause-diagnosis-andmanagement-pdf-1837330217413#page=9",
+          "locator": "Recognition of menopause in people aged 45+ with hysterectomy and symptoms."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-055",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceFileDigest": "dfaa60185ae7ce3d23bd5b902a03d0bda97ed4e727fbfd579ccf1de45dc20329",
+      "sourceQuestionDigest": "34e72dc341a093265043e6a893b4ce98f5e76ec223f26ba0d6dd0b6209b1f37d",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "5-4",
+        "stem": "Which blood biomarker can help corroborate recent alcohol exposure when used with a confidential clinical history?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Alpha-fetoprotein",
+          "Serum ceruloplasmin",
+          "Phosphatidylethanol (PEth)",
+          "Hepatitis B surface antigen"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Phosphatidylethanol (PEth)**\n\n- **A.** Alpha-fetoprotein has uses in selected liver and other tumour assessments but is not a direct marker of alcohol exposure.\n- **B.** Ceruloplasmin is a copper-associated protein with relevance to Wilson disease assessment, not a direct alcohol exposure biomarker.\n- **C.** Phosphatidylethanol forms in the presence of ethanol and accumulates especially in erythrocytes. It can support assessment of recent alcohol exposure, interpreted with timing, clinical history and privacy safeguards.\n- **D.** Hepatitis B surface antigen indicates HBV infection status, not recent alcohol intake.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC13471211/) — Biogenesis and distribution of phosphatidylethanol in erythrocytes; alcohol biomarkers.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Alpha-fetoprotein has uses in selected liver and other tumour assessments but is not a direct marker of alcohol exposure."
+          },
+          {
+            "option": "B",
+            "explanation": "Ceruloplasmin is a copper-associated protein with relevance to Wilson disease assessment, not a direct alcohol exposure biomarker."
+          },
+          {
+            "option": "C",
+            "explanation": "Phosphatidylethanol forms in the presence of ethanol and accumulates especially in erythrocytes. It can support assessment of recent alcohol exposure, interpreted with timing, clinical history and privacy safeguards."
+          },
+          {
+            "option": "D",
+            "explanation": "Hepatitis B surface antigen indicates HBV infection status, not recent alcohol intake."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13471211/",
+          "locator": "Biogenesis and distribution of phosphatidylethanol in erythrocytes; alcohol biomarkers."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-056",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "cac94a15f9419e204a110935dc6e140903ce16c04bb85f4958d112c35940b141",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://dermnetnz.org/topics/dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "13-12",
+        "stem": "A bedridden incontinent patient develops diffuse erythema in skin exposed to urine and stool. Which explanation is most appropriate?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Stage 3 pressure injury based on redness alone",
+          "Allergic contact dermatitis confirmed without testing",
+          "Systemic fungal infection",
+          "Moisture-associated irritant dermatitis"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Moisture-associated irritant dermatitis**\n\n- **A.** Stage 3 pressure injury involves full-thickness skin loss; diffuse redness alone does not justify that stage.\n- **B.** Allergic contact dermatitis may be considered when appropriate, but it is not confirmed by this history alone.\n- **C.** Localized diffuse erythema does not establish systemic fungal infection.\n- **D.** Prolonged exposure to urine and stool damages the skin barrier and can cause incontinence-associated irritant dermatitis. Assess distribution and other signs because pressure injury and infection may coexist.\n\n**Clinical reference:** [Source](https://dermnetnz.org/topics/incontinence-associated-dermatitis) — Incontinence-associated dermatitis clinical features and irritant moisture exposure.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Stage 3 pressure injury involves full-thickness skin loss; diffuse redness alone does not justify that stage."
+          },
+          {
+            "option": "B",
+            "explanation": "Allergic contact dermatitis may be considered when appropriate, but it is not confirmed by this history alone."
+          },
+          {
+            "option": "C",
+            "explanation": "Localized diffuse erythema does not establish systemic fungal infection."
+          },
+          {
+            "option": "D",
+            "explanation": "Prolonged exposure to urine and stool damages the skin barrier and can cause incontinence-associated irritant dermatitis. Assess distribution and other signs because pressure injury and infection may coexist."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://dermnetnz.org/topics/incontinence-associated-dermatitis",
+          "locator": "Incontinence-associated dermatitis clinical features and irritant moisture exposure."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-057",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "31216f48f87f67cfa692bc4abf9282539eb19dcd3c851e488b65dc88666090b9",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "21-0",
+        "stem": "A healthy 49-year-old has new hot flushes and increasingly irregular cycles. She is not using hormonal contraception and has no features suggesting another illness. Under NICE NG23, which diagnostic approach is appropriate?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "Identify perimenopause clinically without routine hormone testing",
+          "Require a single estradiol measurement before any counselling",
+          "Require pelvic MRI to confirm ovarian aging",
+          "Measure AMH routinely as a mandatory test"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Identify perimenopause clinically without routine hormone testing**\n\n- **A.** In an otherwise healthy person aged 45 or more with newly developed vasomotor symptoms and menstrual cycle changes, NICE NG23 supports clinical identification of perimenopause without routine laboratory tests. Assess atypical features separately.\n- **B.** Oestradiol fluctuates during transition; a mandatory single measurement is not the recommended routine diagnostic approach in this clinical context.\n- **C.** Pelvic MRI assesses structural pathology when indicated; routine MRI is not required to identify a typical menopausal transition.\n- **D.** Anti-Müllerian hormone is a marker related to ovarian reserve, but NICE does not recommend routine AMH testing for identifying menopause or perimenopause in this context.\n\n**Clinical reference:** [Source](https://www.nice.org.uk/guidance/ng23/resources/menopause-identification-and-management-pdf-1837330217413#page=9) — Recommendation 1.3.1, identify typical perimenopause without laboratory tests age 45 or older.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "In an otherwise healthy person aged 45 or more with newly developed vasomotor symptoms and menstrual cycle changes, NICE NG23 supports clinical identification of perimenopause without routine laboratory tests. Assess atypical features separately."
+          },
+          {
+            "option": "B",
+            "explanation": "Oestradiol fluctuates during transition; a mandatory single measurement is not the recommended routine diagnostic approach in this clinical context."
+          },
+          {
+            "option": "C",
+            "explanation": "Pelvic MRI assesses structural pathology when indicated; routine MRI is not required to identify a typical menopausal transition."
+          },
+          {
+            "option": "D",
+            "explanation": "Anti-Müllerian hormone is a marker related to ovarian reserve, but NICE does not recommend routine AMH testing for identifying menopause or perimenopause in this context."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng23/resources/menopause-identification-and-management-pdf-1837330217413#page=9",
+          "locator": "Recommendation 1.3.1, identify typical perimenopause without laboratory tests age 45 or older."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-058",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/02-Electrolyte-Assessment-and-Management-32-MCQs.md",
+      "sourceBlob": "383f15ec8b6ec368536f4148386cd328b17d581f",
+      "sourceFileDigest": "e95b68313f7a318c0826c026c63aa12e24a60093d2b1aa687c82d24d4528bc61",
+      "sourceQuestionDigest": "3ea03a513c055c58f949f8a5957f389699aef3f16661fa836bb22d8a1cbb8200",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "37-12",
+        "stem": "Two laboratories report serum magnesium in different units. A previous value is 0.80 mmol/L and a new value is 1.94 mg/dL. Using the stated conversion of 1 mmol/L = 2.43 mg/dL, which interpretation is most accurate?",
+        "extra": "**Question ID:** FEA-B01-037 | **Difficulty:** Medium | **Priority:** High | **Topic:** Magnesium reporting units | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "The magnesium concentration has approximately doubled",
+          "The values are approximately equivalent after conversion",
+          "The magnesium concentration has fallen to less than half its earlier level",
+          "The second result automatically establishes severe hypermagnesemia"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. The values are approximately equivalent after conversion**\n\n- **A.** Numerical values in different units do not compare directly. Convert them into the same unit first.\n- **B.** Convert 0.80 mmol/L using 1 mmol/L = 2.43 mg/dL: 0.80 × 2.43 = 1.944 mg/dL, approximately 1.94 mg/dL. The measured concentrations are essentially equivalent.\n- **C.** The converted values are almost equal, not a fall to less than half.\n- **D.** The larger numerical value in mg/dL is not itself evidence of excess magnesium. Interpret with matched units, local range and clinical context.\n\n**Clinical reference:** [Source](https://www.labcorp.com/test-menu/resources/si-unit-conversion-table) — Magnesium SI mmol/L to conventional mg/dL conversion; stem provides 2.43 factor.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Numerical values in different units do not compare directly. Convert them into the same unit first."
+          },
+          {
+            "option": "B",
+            "explanation": "Convert 0.80 mmol/L using 1 mmol/L = 2.43 mg/dL: 0.80 × 2.43 = 1.944 mg/dL, approximately 1.94 mg/dL. The measured concentrations are essentially equivalent."
+          },
+          {
+            "option": "C",
+            "explanation": "The converted values are almost equal, not a fall to less than half."
+          },
+          {
+            "option": "D",
+            "explanation": "The larger numerical value in mg/dL is not itself evidence of excess magnesium. Interpret with matched units, local range and clinical context."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.labcorp.com/test-menu/resources/si-unit-conversion-table",
+          "locator": "Magnesium SI mmol/L to conventional mg/dL conversion; stem provides 2.43 factor."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-059",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/19-Transfusion-Reactions-and-Hemovigilance-32-MCQs.md",
+      "sourceBlob": "9caabbbd41ba55f3c22660e282e95b85b405aba2",
+      "sourceFileDigest": "ebdb1722300d3c8b90a6ad4617a02b46808ea27d86d2cff6e570bc7810bc854e",
+      "sourceQuestionDigest": "e65c05abd6000d2c13cf444e0652caac56e0b3c9b82f7cda90278dd36249bb8f",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "5-4",
+        "stem": "Eight days after a red cell transfusion, a patient who initially improved develops an unexplained hemoglobin fall and jaundice. A newly detectable red cell alloantibody is identified. Which complication is most consistent?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Febrile nonhemolytic transfusion reaction",
+          "Transfusion-associated circulatory overload",
+          "Delayed hemolytic transfusion reaction",
+          "Isolated mild allergic reaction"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Delayed hemolytic transfusion reaction**\n\n- **A.** A febrile nonhaemolytic reaction usually causes fever during or shortly after transfusion; delayed anaemia, jaundice and new alloantibody instead suggest haemolysis.\n- **B.** TACO presents with circulatory overload and respiratory findings, not a delayed immune red-cell destruction pattern.\n- **C.** Delayed haemolytic transfusion reactions may follow an anamnestic alloantibody response to red-cell antigens. A subsequent haemoglobin fall, jaundice and new antibody support the suspicion; arrange prompt blood-centre and clinical assessment.\n- **D.** A mild allergic reaction usually produces itching or urticaria and does not explain the delayed immune red-cell destruction described.\n\n**Clinical reference:** [Source](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR) — Delayed haemolytic reaction: fall in Hb, jaundice and positive antibody screen.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A febrile nonhaemolytic reaction usually causes fever during or shortly after transfusion; delayed anaemia, jaundice and new alloantibody instead suggest haemolysis."
+          },
+          {
+            "option": "B",
+            "explanation": "TACO presents with circulatory overload and respiratory findings, not a delayed immune red-cell destruction pattern."
+          },
+          {
+            "option": "C",
+            "explanation": "Delayed haemolytic transfusion reactions may follow an anamnestic alloantibody response to red-cell antigens. A subsequent haemoglobin fall, jaundice and new antibody support the suspicion; arrange prompt blood-centre and clinical assessment."
+          },
+          {
+            "option": "D",
+            "explanation": "A mild allergic reaction usually produces itching or urticaria and does not explain the delayed immune red-cell destruction described."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/DHTR",
+          "locator": "Delayed haemolytic reaction: fall in Hb, jaundice and positive antibody screen."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-060",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceFileDigest": "a0eb5efb9992403c52da430aa575eee030284b1d09896c5c2a4dd548e0c4dfe1",
+      "sourceQuestionDigest": "4782ac38ecf18bb751304a7c194fb0080c04e3d16488831f0be35bc5deb8e562",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "10-9",
+        "stem": "A partially obstructed airway in MAS allows gas to enter more readily than it can leave during expiration. Which effect is most likely?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Uniform reduction in all airway resistance",
+          "Immediate complete alveolar emptying with each expiration",
+          "Increased intestinal absorption",
+          "Air trapping and regional hyperinflation"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Air trapping and regional hyperinflation**\n\n- **A.** Partial meconium obstruction increases local airflow resistance rather than reducing it uniformly.\n- **B.** If expiration is impeded, complete emptying cannot be assumed.\n- **C.** Intestinal absorption is unrelated to this airway mechanism.\n- **D.** A partial ball-valve obstruction may allow inspiration more readily than expiration, trapping gas and causing regional hyperinflation and possible air leak.\n\n**Clinical reference:** [Source](https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome?media=print) — Meconium aspiration, partial airway obstruction and air trapping.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Partial meconium obstruction increases local airflow resistance rather than reducing it uniformly."
+          },
+          {
+            "option": "B",
+            "explanation": "If expiration is impeded, complete emptying cannot be assumed."
+          },
+          {
+            "option": "C",
+            "explanation": "Intestinal absorption is unrelated to this airway mechanism."
+          },
+          {
+            "option": "D",
+            "explanation": "A partial ball-valve obstruction may allow inspiration more readily than expiration, trapping gas and causing regional hyperinflation and possible air leak."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome?media=print",
+          "locator": "Meconium aspiration, partial airway obstruction and air trapping."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-061",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+      "sourceBlob": "276db04fbb1c02da928db9b53446f3b3994e54a9",
+      "sourceFileDigest": "a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9",
+      "sourceQuestionDigest": "e934f3b5a1398be8bae7af48b0bf6c62e22ffcca8dd0a77224fd52dc8a04ce2e",
+      "chapter": "Endocrine-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "02-1",
+        "stem": "A newly diagnosed patient with medullary thyroid carcinoma has no known family history of endocrine malignancy. Which hereditary assessment should still be offered?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+        "options": [
+          "Genetic counseling and germline RET testing",
+          "No genetic assessment because a negative family history excludes inherited disease",
+          "Only germline BRCA1 testing as the standard MTC test",
+          "Testing only after metastatic disease develops"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Genetic counseling and germline RET testing**\n\n- **A.** All people with medullary thyroid carcinoma should be offered appropriate genetic assessment including germline RET pathogenic variant testing, even when family history is negative. Genetic counseling helps address implications for the patient and relatives.\n- **B.** A negative family history does not exclude inherited disease; history may be incomplete or a variant may arise newly.\n- **C.** BRCA1 is associated with other inherited cancer risks, not the standard hereditary MTC test.\n- **D.** Genetic evaluation is relevant at diagnosis and can guide management and family assessment; waiting until metastasis is unnecessary.\n\n**Clinical reference:** [Source](https://www.cancer.gov/publications/pdq/information-summaries/genetics/men2-hp-pdq) — Genetic counseling and germline RET testing for all MTC patients.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "All people with medullary thyroid carcinoma should be offered appropriate genetic assessment including germline RET pathogenic variant testing, even when family history is negative. Genetic counseling helps address implications for the patient and relatives."
+          },
+          {
+            "option": "B",
+            "explanation": "A negative family history does not exclude inherited disease; history may be incomplete or a variant may arise newly."
+          },
+          {
+            "option": "C",
+            "explanation": "BRCA1 is associated with other inherited cancer risks, not the standard hereditary MTC test."
+          },
+          {
+            "option": "D",
+            "explanation": "Genetic evaluation is relevant at diagnosis and can guide management and family assessment; waiting until metastasis is unnecessary."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.cancer.gov/publications/pdq/information-summaries/genetics/men2-hp-pdq",
+          "locator": "Genetic counseling and germline RET testing for all MTC patients."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-062",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/01-Applied-Sociology-Culture-Groups-Roles-and-Mobility-16-MCQs.md",
+      "sourceBlob": "a9bdd8bc12967cfd2892b1cb06deac770b37c6b0",
+      "sourceFileDigest": "68e4a336012c3e35236f11b70d2caf3f84d20e8da2e6ab83104ad97c2ef74d26",
+      "sourceQuestionDigest": "88a1aebdd65e8b04880f8794983caa677b8c3cf41617066a591033b6d718e1c8",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introduction-sociology-3e/pages/7-1-deviance-and-control"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "8-7",
+        "stem": "A college imposes an official written penalty after a documented breach of its examination rules through due process. How is this classified?",
+        "extra": "**Difficulty:** Medium | **Topic:** Formal negative sanction | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "An informal positive sanction",
+          "A formal negative sanction",
+          "A reference group",
+          "Anticipatory socialization"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. A formal negative sanction**\n\n- **A.** An informal positive sanction is spontaneous social approval, not a written institutional penalty.\n- **B.** A formal negative sanction is an official adverse consequence imposed for a rule violation through a recognized procedure.\n- **C.** A reference group is used as a standard against which people compare themselves; it is not a disciplinary consequence.\n- **D.** Anticipatory socialization means preparing for a future role, not responding to a present rule breach.\n\n**Clinical reference:** [Source](https://openstax.org/books/introduction-sociology-3e/pages/7-1-deviance-and-control) — Social control and formal negative sanctions.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "An informal positive sanction is spontaneous social approval, not a written institutional penalty."
+          },
+          {
+            "option": "B",
+            "explanation": "A formal negative sanction is an official adverse consequence imposed for a rule violation through a recognized procedure."
+          },
+          {
+            "option": "C",
+            "explanation": "A reference group is used as a standard against which people compare themselves; it is not a disciplinary consequence."
+          },
+          {
+            "option": "D",
+            "explanation": "Anticipatory socialization means preparing for a future role, not responding to a present rule breach."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/7-1-deviance-and-control",
+          "locator": "Social control and formal negative sanctions."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-063",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceFileDigest": "5306e32a16a222e7397f2291005bd15a1dfe37a5268c999ca603eaecca235cac",
+      "sourceQuestionDigest": "1790a8c0acb8a059405a2a1a245af5c43815ed283975ff7cb846c9da879d0792",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "12-11",
+        "stem": "An adult treated for IgA nephropathy has urine protein excretion of 0.42 g/day. Which interpretation matches the KDIGO 2025 treatment goal?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** treatment targets",
+        "options": [
+          "It remains above both the general and ideal targets",
+          "It is already below the ideal 0.3 g/day target",
+          "It is below 0.5 g/day but not yet below the ideal 0.3 g/day target",
+          "The measurement has no relevance once treatment begins"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. It is below 0.5 g/day but not yet below the ideal 0.3 g/day target**\n\n- **A.** 0.42 g/day is already below 0.5, so it is not above both targets.\n- **B.** 0.42 is greater than 0.3; the ideal target of below 0.3 g/day is not reached.\n- **C.** KDIGO's treatment goal includes proteinuria below 0.5 g/day and ideally below 0.3 g/day. A value of 0.42 meets the first threshold but not the ideal; assess trend, eGFR and overall clinical context.\n- **D.** Urine protein trends remain important for evaluating treatment response and progression risk.\n\n**Clinical reference:** [Source](https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=17) — Practice point 1.4.2.1 urine protein target <0.5 ideally <0.3 g/day.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "0.42 g/day is already below 0.5, so it is not above both targets."
+          },
+          {
+            "option": "B",
+            "explanation": "0.42 is greater than 0.3; the ideal target of below 0.3 g/day is not reached."
+          },
+          {
+            "option": "C",
+            "explanation": "KDIGO's treatment goal includes proteinuria below 0.5 g/day and ideally below 0.3 g/day. A value of 0.42 meets the first threshold but not the ideal; assess trend, eGFR and overall clinical context."
+          },
+          {
+            "option": "D",
+            "explanation": "Urine protein trends remain important for evaluating treatment response and progression risk."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=17",
+          "locator": "Practice point 1.4.2.1 urine protein target <0.5 ideally <0.3 g/day."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-064",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/15-Chronic-Myeloid-Leukemia-CML-30-MCQs.md",
+      "sourceBlob": "021aca5ba11f7efa7e3ce20fc23bad45cb207457",
+      "sourceFileDigest": "cfb3de5d3f63b7765ae8082f740d8f1f703120493a6e3ef10c1f124931562533",
+      "sourceQuestionDigest": "50cbfe16edf7083bfb9777d57e40cd2e39eec904abd96f9d4274c5ac0d9de219",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "3-2",
+        "stem": "Why may a person with CML feel full after eating a small meal?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Reduced platelet aggregation",
+          "Low serum ferritin",
+          "Reduced neutrophil phagocytosis",
+          "Splenomegaly compressing the stomach"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Splenomegaly compressing the stomach**\n\n- **A.** Reduced platelet function can increase bleeding propensity but does not explain mechanical stomach compression.\n- **B.** Low ferritin suggests low iron stores, not a direct mechanism of early satiety in CML.\n- **C.** Neutrophil dysfunction may affect infection risk, not explain abdominal crowding.\n- **D.** Splenomegaly is common in CML; an enlarged spleen can occupy abdominal space and press on nearby stomach, causing fullness after small meals. Report changes and assess other causes rather than assuming.\n\n**Clinical reference:** [Source](https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq) — Clinical presentation, enlarged spleen can fill abdomen and cause fullness.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Reduced platelet function can increase bleeding propensity but does not explain mechanical stomach compression."
+          },
+          {
+            "option": "B",
+            "explanation": "Low ferritin suggests low iron stores, not a direct mechanism of early satiety in CML."
+          },
+          {
+            "option": "C",
+            "explanation": "Neutrophil dysfunction may affect infection risk, not explain abdominal crowding."
+          },
+          {
+            "option": "D",
+            "explanation": "Splenomegaly is common in CML; an enlarged spleen can occupy abdominal space and press on nearby stomach, causing fullness after small meals. Report changes and assess other causes rather than assuming."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq",
+          "locator": "Clinical presentation, enlarged spleen can fill abdomen and cause fullness."
+        }
+      ]
+    }
+  ]
+}
