@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "enabled": false,
+  "anchor": "2026-12-31T06:00:00+05:30",
+  "windowHours": 48,
+  "assignments": [
+    {
+      "cycle": 0,
+      "path": "Mock-Tests/NORCET-Mains-Test-Series-001-160-v2.md",
+      "digest": "c89b159f4cffe69c2fb449176d20517591ead38b7cdb30e367f978f4e4a8904b",
+      "profileId": "norcet-mains-practice",
+      "audiences": [
+        "norcet",
+        "staff-nurse"
+      ]
+    }
+  ]
+}

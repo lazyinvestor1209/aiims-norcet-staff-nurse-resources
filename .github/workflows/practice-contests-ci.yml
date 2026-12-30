@@ -1,0 +1,29 @@
+name: Practice contest calendar offline verification
+on:
+  pull_request:
+    paths:
+      - 'website/practice-contests.*'
+      - 'website/master-mock-releases.json'
+      - 'website/master-mock-archives.json'
+      - '.github/workflows/practice-contests-ci.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'website/practice-contests.*'
+      - 'website/master-mock-releases.json'
+      - 'website/master-mock-archives.json'
+      - '.github/workflows/practice-contests-ci.yml'
+permissions:
+  contents: read
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check website/practice-contests.js && node website/practice-contests.test.cjs

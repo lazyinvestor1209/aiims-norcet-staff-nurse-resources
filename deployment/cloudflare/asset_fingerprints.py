@@ -32,6 +32,8 @@ ALLOWED = frozenset([
   "master-series.css",
   "master-series.js",
   "practice-compact.css",
+  "practice-contests.css",
+  "practice-contests.js",
   "progress.js",
   "quiz.js",
   "routine.js",

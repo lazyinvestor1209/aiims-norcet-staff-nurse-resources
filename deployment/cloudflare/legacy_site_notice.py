@@ -4,7 +4,7 @@ import re
 
 TOP_LEVEL = frozenset((
     "index.html", "exams.html", "master-series.html", "weekly-competition.html",
-    "study-backup.html", "study-directory.html", "about.html", "contact.html",
+    "study-backup.html", "study-directory.html", "practice-contests.html", "about.html", "contact.html",
     "editorial.html", "privacy.html", "terms.html", "disclaimer.html", "404.html",
 ))
 # Only packaged, already validated learner HTML, never raw source/cache, reports,

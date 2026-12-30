@@ -1,0 +1,42 @@
+.practice-contest-page body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--ui-font,system-ui,sans-serif)}
+:is(.practice-contest-page,.practice-contest-surface) *{box-sizing:border-box}
+.practice-contest-page a{color:var(--link)}
+.practice-contest-page .contest-skip{position:absolute;left:8px;top:-60px;background:var(--paper);padding:10px;z-index:60}
+.practice-contest-page .contest-skip:focus{top:8px}
+.practice-contest-page .contest-topbar{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:var(--paper)}
+.practice-contest-page .contest-topbar-inner{max-width:1230px;margin:0 auto;padding:12px 22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.practice-contest-page .contest-brand{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:800;text-decoration:none;font-size:20px;line-height:1.1}
+.practice-contest-page .contest-brand small{display:block;font-size:10px;letter-spacing:.06em;color:var(--muted)}
+.practice-contest-page .contest-topbar nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-inline-start:auto}
+.practice-contest-page .contest-topbar nav a{display:inline-flex;align-items:center;min-height:44px;padding:7px 12px;text-decoration:none;color:var(--muted);font-weight:650;border-radius:9px}
+.practice-contest-page .contest-topbar nav a[aria-current=page]{background:var(--accent-bg);color:var(--accent);font-weight:750}
+.practice-contest-page #contest-main{max-width:1180px;margin:0 auto;padding:clamp(14px,3vw,36px);min-height:70vh}
+.practice-contest-page h1,.practice-contest-page h2,.practice-contest-page h3{color:var(--ink);margin:0}
+.practice-contest-page h1{font-size:clamp(26px,4vw,36px);line-height:1.2}
+:is(.practice-contest-page,.practice-contest-surface) h2{font-size:19px;margin-bottom:12px}
+:is(.practice-contest-page,.practice-contest-surface) h3{font-size:17px;line-height:1.4;overflow-wrap:anywhere}
+.practice-contest-page .contest-intro{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.practice-contest-page .contest-intro p{color:var(--muted);margin:8px 0 0}
+.practice-contest-page .contest-eyebrow{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:8px;letter-spacing:.05em;text-transform:uppercase}
+:is(.practice-contest-page,.practice-contest-surface) .contest-audiences{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+:is(.practice-contest-page,.practice-contest-surface) .contest-filter,:is(.practice-contest-page,.practice-contest-surface) .contest-primary,:is(.practice-contest-page,.practice-contest-surface) .contest-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;border-radius:10px;font:650 14px/1.3 var(--ui-font,system-ui,sans-serif);text-decoration:none;color:var(--accent);background:var(--paper);border:1px solid var(--line);cursor:pointer}
+:is(.practice-contest-page,.practice-contest-surface) .contest-filter[aria-pressed=true]{background:var(--accent-bg);color:var(--accent);border-color:var(--accent)}
+:is(.practice-contest-page,.practice-contest-surface) .contest-primary{background:var(--ambient-primary,var(--accent));color:var(--ambient-primary-ink,#fff);border-color:transparent}
+:is(.practice-contest-page,.practice-contest-surface) .contest-primary:hover{filter:brightness(1.05)}
+:is(.practice-contest-page,.practice-contest-surface) .contest-secondary:disabled{background:var(--bg);color:var(--muted);cursor:not-allowed}
+:is(.practice-contest-page,.practice-contest-surface) :is(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+:is(.practice-contest-page,.practice-contest-surface) .contest-section{margin-top:24px}
+:is(.practice-contest-page,.practice-contest-surface) .contest-card{display:flex;flex-direction:column;gap:9px;padding:clamp(14px,2vw,20px);margin-top:12px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:var(--panel-radius,14px);box-shadow:var(--studio-shadow,0 4px 12px #0001);min-width:0}
+:is(.practice-contest-page,.practice-contest-surface) .contest-card.contest-live{border-color:var(--accent)}
+:is(.practice-contest-page,.practice-contest-surface) .contest-card-heading{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+:is(.practice-contest-page,.practice-contest-surface) .contest-chip{font-size:12px;font-weight:750;padding:4px 8px;color:var(--accent);background:var(--accent-bg);border-radius:6px}
+:is(.practice-contest-page,.practice-contest-surface) .contest-card.contest-live .contest-chip{color:var(--good);background:var(--good-bg)}
+:is(.practice-contest-page,.practice-contest-surface) .contest-note,:is(.practice-contest-page,.practice-contest-surface) .contest-range{font-size:14px;color:var(--muted);margin:0;overflow-wrap:anywhere}
+:is(.practice-contest-page,.practice-contest-surface) .contest-panel>.contest-note{margin:8px 0}
+:is(.practice-contest-page,.practice-contest-surface) .contest-range{font-weight:650}
+:is(.practice-contest-page,.practice-contest-surface) .contest-timer{font-weight:750;color:var(--accent);font-variant-numeric:tabular-nums;margin:0}
+:is(.practice-contest-page,.practice-contest-surface) .contest-card :is(.contest-primary,.contest-secondary){align-self:flex-start}
+:is(.practice-contest-page,.practice-contest-surface) .contest-rank{margin-top:24px;color:var(--muted);font-weight:650;text-align:center;padding:14px;border:1px dashed var(--line);border-radius:12px}
+@media(max-width:480px){.practice-contest-page .contest-topbar-inner{padding:10px 12px;gap:4px}.practice-contest-page .contest-topbar nav{margin-inline-start:0;width:100%}.practice-contest-page .contest-topbar nav a{padding:6px 8px;font-size:13px}}
+
+.practice-contest-discovery{display:inline-block;font-size:13px;font-weight:650;color:var(--link);text-decoration:none}.practice-contest-discovery:hover{text-decoration:underline}.practice-contest-surface .contest-section h2{font-size:16px;margin-bottom:8px}.practice-contest-surface .contest-master-host{min-width:0}.practice-contest-surface .catalog-heading{flex-wrap:wrap;align-items:center}.practice-contest-surface .contest-card{box-shadow:none}.practice-contest-surface .contest-section{margin-top:12px}

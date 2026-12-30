@@ -110,6 +110,13 @@
   const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Regular practice allows free navigation between all sections. Strict simulation follows the official section limits. '+(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving alone does not pause the timer. In flexible practice, Pause Timer freezes time until you resume. Strict simulation never pauses. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
   if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(node('p','Stage I (Prelims) is a qualifying exam: 100 questions in 90 minutes (80 nursing + 20 general knowledge and aptitude). Stage II (Mains) tests nursing knowledge and clinical application: 160 questions in 180 minutes.','muted'),source)}
   ready.append(rules);catalog.append(ready);
+  // Keep exact paper deep links/legacy focus and active exam screens unchanged.
+  if(!nativePaperId&&!linkedPaper&&mains.length){
+   const calendar=node('section',undefined,'practice-contest-surface weekly-feature');calendar.setAttribute('aria-label','48-hour practice contests');
+   const heading=node('div',undefined,'catalog-heading weekly-heading');heading.append(node('h2','48-hour practice contests'));const discover=node('a','View contest calendar →','practice-contest-discovery');discover.href='./practice-contests.html';heading.append(discover);calendar.append(heading);
+   const host=node('div',undefined,'contest-master-host');calendar.append(host);catalog.append(calendar);
+   window.JustMockAIPracticeContests?.mount(host,{embedded:true});
+  }
   const weekly=featuredWeek(mains.length?mains:list);
   const featured=node('section',undefined,'weekly-feature');featured.setAttribute('aria-label',"This week's practice");
   const weeklyHeading=node('div',undefined,'catalog-heading weekly-heading'),weeklyTitle=node('h2',"This week's mock"),available=node('span',undefined,'weekly-available');

@@ -769,6 +769,31 @@ def verify_master_series(page, inventory):
                 expect(featured).to_have_attribute("data-paper",repaired["path"])
                 expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
                 expect(week_page.locator("[data-archived=true]")).to_have_count(0)
+                # Actual master shell: disabled plan stays compact; a local synthetic
+                # reviewed enabled plan shows live / metadata-only upcoming / replay.
+                from datetime import timedelta
+                contest_plan=week_page.request.get(base+"practice-contests.json").json()
+                contest_plan["enabled"]=False
+                week_page.route("**/practice-contests.json",lambda route:route.fulfill(json=contest_plan))
+                week_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
+                panel=week_page.locator(".practice-contest-surface")
+                expect(panel).to_contain_text("All published mocks remain available below")
+                expect(panel.locator("a")).to_have_count(1)
+                expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
+                contest_plan["enabled"]=True
+                opened=datetime.fromisoformat(contest_plan["anchor"])
+                week_page.clock.set_fixed_time(opened)
+                week_page.reload(wait_until="domcontentloaded")
+                expect(panel.get_by_role("heading",name="Current practice contest")).to_be_visible()
+                expect(panel.get_by_role("link",name="Open live practice test")).to_have_attribute("href","./norcet/mock-tests/mock-001/")
+                expect(panel.locator(".contest-upcoming button:disabled")).to_have_count(3)
+                expect(panel.locator(".contest-upcoming a")).to_have_count(0)
+                panel.get_by_role("button",name="Staff Nurse").click()
+                expect(panel).to_contain_text("not a separate official Staff Nurse exam pattern")
+                expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
+                week_page.clock.set_fixed_time(opened+timedelta(hours=48))
+                week_page.reload(wait_until="domcontentloaded")
+                expect(panel.get_by_role("link",name="Replay practice")).to_have_attribute("href","./norcet/mock-tests/mock-001/")
             finally:
                 week_ctx.close()
         exam=ctx.new_page()
