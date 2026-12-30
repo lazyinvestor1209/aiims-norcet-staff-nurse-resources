@@ -1,0 +1,891 @@
+{
+  "schema": 1,
+  "status": "unreviewed_selection",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "target": "NORCET Mains Mock 012",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "counts": {
+    "easy": 52,
+    "C": 32,
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "D": 32,
+    "medium": 52
+  },
+  "rows": [
+    {
+      "selectionId": "reuse-097",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "sourceBlob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "sourceFileDigest": "ee2e43ea9212797e7fec2ecad5a7855f8d9a7e102375b58f36b639f33603a15a",
+      "sourceQuestionDigest": "73038d318f7b2b68a053960e818907308519ec322f4ac0bce0772c4db7be9638",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=34"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "006-5",
+        "stem": "At a relief desk a parent asks whether a missing relative is safe. The nurse does not have verified information. What should the nurse say?",
+        "extra": "**Question ID:** MH-PFA-20261228-006\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Reliable information when unknown",
+        "options": [
+          "Your relative is definitely safe",
+          "I will find out how we can obtain reliable information",
+          "Someone told me the relative was safe, so that is enough",
+          "No updates will be given until tomorrow"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. I will find out how we can obtain reliable information**\n\n- **A.** Incorrect: A nurse cannot guarantee safety without evidence.\n- **B.** Correct: Being honest about uncertainty and directing the parent to reliable updates avoids false reassurance.\n- **C.** Incorrect: Unverified information may mislead.\n- **D.** Incorrect: Withholding available support is unnecessary.\n\n**Clinical reference:** [WHO Psychological First Aid guide](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=34)."
+      }
+    },
+    {
+      "selectionId": "reuse-098",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03B-Social-Anxiety-Disorder-Easy-20-MCQs.md",
+      "sourceBlob": "9c81f846556612a2f760ab22a034af1a133e4d71",
+      "sourceFileDigest": "1f5893bef1115c9df943e71a820c2fa230f1be644de012e00e4958e888eb9b9f",
+      "sourceQuestionDigest": "ffdb0eb5c118f46288570222e949be042d0f58e021f06284f82661f7024329e8",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg159"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "019-18",
+        "stem": "A school-age child is receiving treatment for social anxiety. Their teacher asks how the school can support the agreed therapy goals. Which approach follows NICE CG159?",
+        "extra": "**Question ID:** MH-SAD-20261228-019\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** School support for treatment goals",
+        "options": [
+          "Remove the child from all social and educational activity",
+          "Require the teacher to replace the trained therapist",
+          "Work with the child and care team to make the school environment support agreed practice goals",
+          "Discuss the child's difficulties openly with classmates without permission"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Work with the child and care team to make the school environment support agreed practice goals**\n\n- **A.** Incorrect: Excluding all activity can increase isolation.\n- **B.** Incorrect: Teachers may support goals but do not replace competent clinicians.\n- **C.** Correct: The guideline encourages collaboration with school staff and others to support emotional, educational and social goals.\n- **D.** Incorrect: Privacy and appropriate agreement should be respected.\n\n**Clinical reference:** [NICE CG159](https://www.nice.org.uk/guidance/cg159) — 1.5.2."
+      }
+    },
+    {
+      "selectionId": "reuse-099",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Metabolic-Acidosis-30-MCQs.md",
+      "sourceBlob": "12d51ab7095907dede922dcfea169cf4bc880b14",
+      "sourceFileDigest": "d6bac97a1cef377f26779eab97dd3b612b1ffd05f114b2f5981424ff273e3566",
+      "sourceQuestionDigest": "0983bd095ad244f2eb02bdf979d1df3cc038166526defccafd39a8a971c03171",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "5-4",
+        "stem": "A malnourished dialysis patient has measured AG 11 mmol/L and albumin 2 g/dL. Using AG correction of 2.5 per g/dL below albumin 4, what is the corrected value?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "16 mmol/L",
+          "6 mmol/L",
+          "13.5 mmol/L",
+          "22 mmol/L"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. 16 mmol/L**\n\n**Kyun sahi hai?** 11 + 2.5 × (4 − 2) = 16. Low albumin unmeasured negative charge reduce karke high gap mask kar sakta hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** 6 correction ko reverse karta hai.\n- **C.** 13.5 sirf one-unit albumin deficit count karta hai.\n- **D.** 22 simple doubling hai, formula nahi.\n\n[📖 Related concept](../Concepts/Renal-Metabolic-Acidosis.md#1-acid-handling-and-serum-anion-gap) · [Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-100",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Pharmacology-30-MCQs.md",
+      "sourceBlob": "4ba0942ce87e041945437646b1b4a3d1d3d2ed7e",
+      "sourceFileDigest": "c9a56b2306d311b1a38e038d1014baedc1583d154186447cbeed812a49c5af11",
+      "sourceQuestionDigest": "8411a1f57b11948c26ea5eb7ebd38fd0662b054655a7f436995f93c486f74a4e",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "25-24",
+        "stem": "A patient receiving an aminoglycoside has a drug concentration sample collected at an undocumented time. What is the appropriate response?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Interpret every random sample as a trough",
+          "Increase the next dose automatically if the random result seems low",
+          "Ignore sampling time because renal clearance is reduced",
+          "Confirm exact administration and sampling times before interpreting the concentration"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Confirm exact administration and sampling times before interpreting the concentration**\n\n**Kyun sahi hai?** Drug level interpretation regimen and timing dependent hai. Exact dose and blood collection time confirm karke pharmacist/clinician se review karo.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Trough specified pre-dose timing require kar sakta hai.\n- **B.** Random concentration se independent dose increase unsafe hai.\n- **C.** Reduced clearance timing importance increase karti hai.\n\n**Exam clue:** Drug levels need accurate timestamps.\n\n[📖 Related concept](../Concepts/Renal-Pharmacology.md#4-nephrotoxicity-accumulation-and-transitions-of-care) · [Clinical reference](https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-101",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Physiology-Urine-Formation-and-Regulation-30-MCQs.md",
+      "sourceBlob": "be98ca73e3940e69c57f08c3ae681081149700cc",
+      "sourceFileDigest": "521640601c7fcbe7869373fe63e4db608284d3b24c0711575183b297a7a60f3c",
+      "sourceQuestionDigest": "ad88fc91590c717114f87841df265e5999952240fb348c8eae52f1f978dfa065",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "22-21",
+        "stem": "A patient has deficient ADH action at the kidney. Which change is expected if other factors are unchanged?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Large volume of dilute urine",
+          "Small volume of highly concentrated urine",
+          "Complete absence of urine production in every case",
+          "Increased collecting duct aquaporin-2 insertion"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Large volume of dilute urine**\n\n**Kyun sahi hai?** ADH action kam hone se collecting duct water permeability kam ho sakti hai. Zyada paani urine mein nikalta hai aur urine dilute hota hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Concentrated low-volume urine strong ADH effect ke saath zyada consistent hai.\n- **C.** ADH deficiency filtration ko har case mein completely stop nahi karti.\n- **D.** ADH normally aquaporin-2 insertion promote karta hai. Deficiency mein insertion kam ho sakti hai.\n\n**Exam clue:** DI physiology: water loss and dilute urine.\n\n[📖 Related concept](../Concepts/Renal-Physiology-Urine-Formation-and-Regulation.md#3-adh-raas-aur-renal-endocrine-functions) · [Clinical reference](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-102",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Pharmacology-30-MCQs.md",
+      "sourceBlob": "4ba0942ce87e041945437646b1b4a3d1d3d2ed7e",
+      "sourceFileDigest": "c9a56b2306d311b1a38e038d1014baedc1583d154186447cbeed812a49c5af11",
+      "sourceQuestionDigest": "ec691cea9d934cd58c767b51c69101d151a31de180300014addb911308e102d2",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "5-4",
+        "stem": "An underweight patient with severe muscle wasting requires a narrow-therapeutic-range drug. Creatinine-based eGFR seems unexpectedly high. What should be considered before dosing?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Assume the high creatinine-based estimate is unquestionably accurate",
+          "Use body weight alone as a substitute for renal function",
+          "A more accurate kidney-function estimate using creatinine-cystatin C or measured GFR where indicated",
+          "Ignore therapeutic drug monitoring because creatinine is low"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. A more accurate kidney-function estimate using creatinine-cystatin C or measured GFR where indicated**\n\n**Kyun sahi hai?** Low muscle mass se serum creatinine low ho sakta hai aur GFR overestimate ho sakti hai. KDIGO more accurate estimate consider karta hai when dosing risk high ho.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Creatinine production muscle mass se affected hai.\n- **B.** Weight alone clearance measure nahi karta.\n- **D.** Narrow therapeutic range mein level monitoring useful ho sakti hai.\n\n**Exam clue:** Low muscle mass can distort creatinine-based dosing estimates.\n\n[📖 Related concept](../Concepts/Renal-Pharmacology.md#1-kidney-clearance-and-dose-verification) · [Clinical reference](https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-103",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Metabolic-Acidosis-30-MCQs.md",
+      "sourceBlob": "12d51ab7095907dede922dcfea169cf4bc880b14",
+      "sourceFileDigest": "d6bac97a1cef377f26779eab97dd3b612b1ffd05f114b2f5981424ff273e3566",
+      "sourceQuestionDigest": "8ad7f4fedc9896d2d01e059db2c9f73fe2fb79869908d90fbdccf481ffb98fe6",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=45"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "28-27",
+        "stem": "During follow-up of CKD alkali therapy, bicarbonate rises above the laboratory upper normal limit. What should be done?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Aim for an even higher bicarbonate regardless of symptoms",
+          "Report possible overcorrection for prescribed treatment review",
+          "Assume high bicarbonate is always protective",
+          "Stop all kidney medications permanently without review"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Report possible overcorrection for prescribed treatment review**\n\n**Kyun sahi hai?** KDIGO practice point upper normal limit se above bicarbonate avoid karne par emphasis karta hai. Clinical team dose aur cause review karegi.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Further elevation target nahi hai.\n- **C.** Overcorrection metabolic alkalosis risk increase kar sakti hai.\n- **D.** Independent permanent cessation unsafe hai.\n\n[📖 Related concept](../Concepts/Renal-Metabolic-Acidosis.md#4-ckd-bicarbonate-treatment-and-nursing-safety) · [Clinical reference](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=45)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-104",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/29-VAP-and-Surgical-Site-Infection-Prevention-40-MCQs.md",
+      "sourceBlob": "a4bcfd1620cb84403c1a95c3fa7405d29ad3f0c4",
+      "sourceFileDigest": "407d8b81d5d184d9e9ba44099a57f68deb55e401ad49414eb775a1b1adcccecb",
+      "sourceQuestionDigest": "eba856077b7f04518ecbcc4a3bb779e0651fccc2592d7765fbb836b385638526",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903147/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867741/",
+        "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+        "https://www.cdc.gov/nhsn/psc/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A ventilated patient develops thick secretions and declining oxygen saturation. What is the priority?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High",
+        "options": [
+          "Wait until fixed suction time",
+          "Instill saline routinely before every suction",
+          "Increase enteral feeding",
+          "Assess airway patency and suction when indicated"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Assess airway patency and suction when indicated**\n\n**Why this is correct:** Falling oxygen saturation with thick secretions may indicate impaired airflow or obstruction. Assess the airway and oxygenation immediately, and perform suction when indicated as part of the clinical response.\n\n**Why are the other options incorrect?**\n\n- **A.** A fixed suction schedule must not delay assessment of acute deterioration.\n- **B.** Routine saline instillation is generally not recommended for every suction episode.\n- **C.** Increasing feeds cannot resolve suspected airway obstruction."
+      }
+    },
+    {
+      "selectionId": "reuse-105",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30-Environmental-IPC-Outbreak-Investigation-and-Surveillance-Calculations-40-MCQs.md",
+      "sourceBlob": "2c5f4a866a27371ee4b4d0b15e78d60f9ce310fe",
+      "sourceFileDigest": "88f8c37c6228e918f3a8d7465f5bd262241ab1b0e7bcdb3739e77de2bcfc0222",
+      "sourceQuestionDigest": "d3775b51c9654dc872b4f5a133dad58241e5cb191b0dc4bc136cc6a7bdf67648",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html",
+        "https://www.cdc.gov/field-epi-manual/php/chapters/healthcare-settings.html",
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html",
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "40-39",
+        "stem": "No new outbreak-associated cases have been detected after interventions. What should guide declaration of outbreak closure?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High",
+        "options": [
+          "Immediate closure the day of first intervention",
+          "A fixed universal interval for every organism",
+          "Pathogen-specific observation period, evidence that transmission risks are controlled and a follow-up surveillance plan",
+          "A single negative environmental culture alone"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Pathogen-specific observation period, evidence that transmission risks are controlled and a follow-up surveillance plan**\n\n**Why this is correct:** Outbreak closure requires evidence that transmission risk is controlled and no new related cases have appeared during a suitable pathogen-specific observation period. Plan follow-up surveillance and document findings to help detect recurrence.\n\n**Why are the other options incorrect?**\n\n- **A.** Closing immediately after intervention is premature.\n- **B.** Different organisms and settings require different monitoring periods.\n- **D.** One negative environmental culture cannot establish that transmission has stopped."
+      }
+    },
+    {
+      "selectionId": "reuse-106",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceFileDigest": "2ea6ebf3db6b3a18c148212d8b3b00eb0347c39a8003a3965e6a427a16a6ec9e",
+      "sourceQuestionDigest": "c663ac38da394a4e024c8318e63229a4bdcc4fba9beba741048443fbd9a1928c",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "018-17",
+        "stem": "A cognitively impaired adult repeatedly pulls off a prescribed patch placed within easy reach. The product information permits upper-back placement. Which site may the clinical team consider to reduce unintentional removal while respecting the patient's consent and care plan?",
+        "extra": "**Question ID:** PHARM-PATCH-20261228-018\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Approved less-accessible site",
+        "options": [
+          "An approved upper-back site that is less accessible to the patient",
+          "The inside of a skin fold where the patch cannot be seen",
+          "The sole of the foot regardless of the product instructions",
+          "Any damaged skin area so the patch attaches more firmly"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. An approved upper-back site that is less accessible to the patient**\n\n- **A.** Correct: If permitted by the product, an upper-back site can reduce unintended removal because it is harder to reach. The team should assess the person's preferences, capacity, consent and local policy; do not use placement to conceal unauthorized medication.\n- **B.** Incorrect: A skin fold can reduce reliable contact with the patch.\n- **C.** Incorrect: The sole is not an approved choice merely because it is less accessible.\n- **D.** Incorrect: Damaged skin may affect drug absorption and worsen irritation.\n\n**Clinical reference:** [SPS safe patches](https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/)."
+      }
+    },
+    {
+      "selectionId": "reuse-107",
+      "sourcePath": "Chapters/Pharmacology/MCQs/14-Safe-Eye-and-Ear-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "cf12dea5416152ce2af2449e2508a9d0a1afa71a",
+      "sourceFileDigest": "0131c8da150c7e2119aca5a14efa533a07611aea965f6bde82b3dbc71be66bf7",
+      "sourceQuestionDigest": "6026ea19d3981a2db287bebe0258fac4af74a25fc5dcd9fcbf572ef9a78de8c2",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.fda.gov/drugs/buying-using-medicine-safely/what-you-should-know-about-eye-drops",
+        "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/alcon-laboratories-issues-voluntary-nationwide-recall-one-1-lot-systane-lubricant-eye-drops-ultra-pf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "012-11",
+        "stem": "A patient identifies their lubricating eye-drop bottle as belonging to a lot named in a confirmed regulatory recall for microbial contamination. They currently feel well. What should the nurse advise?",
+        "extra": "**Question ID:** PHARM-EYE-EAR-20261228-012\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Contaminated product recall",
+        "options": [
+          "Continue until symptoms of infection appear.",
+          "Stop using the affected product, follow the recall instructions and arrange an appropriate replacement.",
+          "Use it only once daily instead of twice.",
+          "Wash the outside of the bottle and continue treatment."
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Stop using the affected product, follow the recall instructions and arrange an appropriate replacement.**\n\n- **A.** Incorrect: Waiting for symptoms can unnecessarily expose the eye to a contaminated product.\n- **B.** Correct: The affected lot should not be used. Follow the official recall instructions and obtain a suitable replacement. If eye pain, discharge or vision changes develop, seek urgent eye-care assessment without delay.\n- **C.** Incorrect: Reducing dose frequency does not remove contamination risk.\n- **D.** Incorrect: Cleaning the outside cannot make contaminated contents safe.\n\n**Exam clue:** Affected recall lot: stop use even before symptoms.\n\n**Clinical reference:** [FDA ophthalmic medicine and recall safety](https://www.fda.gov/drugs/buying-using-medicine-safely/what-you-should-know-about-eye-drops); [FDA example contaminated lubricant eye-drop recall](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/alcon-laboratories-issues-voluntary-nationwide-recall-one-1-lot-systane-lubricant-eye-drops-ultra-pf)."
+      }
+    },
+    {
+      "selectionId": "reuse-108",
+      "sourcePath": "Chapters/Pharmacology/MCQs/15-Safe-Rectal-and-Vaginal-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "86574824f5f7e5e57c27d13907c5eadd38a5bd9b",
+      "sourceFileDigest": "6a4d1f98e2419553b658a5b8e73e80cf909fb3b15eb997f6ab4fceac16c5d249",
+      "sourceQuestionDigest": "07efd8f4b9baae699672a64bbc228c48519cf86b4cd80f6854d245619dbf8b90",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.rightdecisions.scot.nhs.uk/media/1266/clotrimazole-pessary-canesten-m-ex-v2.pdf#page=3"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "018-17",
+        "stem": "A patient with vaginal dryness notices small chalky pieces after using a prescribed clotrimazole pessary. They have no warning symptoms. What explanation is reasonable while arranging advice if it recurs?",
+        "extra": "**Question ID:** PHARM-RECTAL-VAGINAL-20261228-018\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Undissolved clotrimazole pessary fragments",
+        "options": [
+          "The pieces prove that yeast has turned into stones.",
+          "It proves the patient is allergic to all antifungal medicines.",
+          "It means the pessary should be crushed and swallowed next time.",
+          "Vaginal dryness may prevent the pessary dissolving completely."
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Vaginal dryness may prevent the pessary dissolving completely.**\n\n- **A.** Incorrect: Yeast does not transform into stones in this situation.\n- **B.** Incorrect: Fragments are not proof of an allergic reaction.\n- **C.** Incorrect: Crushing and swallowing would misuse the medicine.\n- **D.** Correct: Some pessaries need adequate moisture to dissolve; with vaginal dryness, fragments can remain. Check the exact leaflet and discuss persistent problems or symptoms with the clinician rather than altering the route.\n\n**Exam clue:** Dryness may affect pessary dissolution.\n\n**Clinical reference:** [NHS Scotland pessary information](https://www.rightdecisions.scot.nhs.uk/media/1266/clotrimazole-pessary-canesten-m-ex-v2.pdf#page=3)."
+      }
+    },
+    {
+      "selectionId": "reuse-109",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceFileDigest": "2ea6ebf3db6b3a18c148212d8b3b00eb0347c39a8003a3965e6a427a16a6ec9e",
+      "sourceQuestionDigest": "3339c4e6a212b2319621c2095418a76f8fb33caf4ae3bec420b3d4605062814f",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://sps.nhs.uk/articles/example-medicines-to-prescribe-by-brand-name/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "002-1",
+        "stem": "The pharmacy supplies a different brand of a prescribed buprenorphine patch, and the package instructions show a different wear interval from the patient's regular product. What should the nurse do?",
+        "extra": "**Question ID:** PHARM-PATCH-20261228-002\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Brand substitution wear interval",
+        "options": [
+          "Confirm the exact formulation, strength and schedule with pharmacy or the prescriber before administration",
+          "Ask the patient to choose the shorter interval",
+          "Apply the substitute and use the old change schedule automatically",
+          "Assume products containing the same medicine always have identical release patterns"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Confirm the exact formulation, strength and schedule with pharmacy or the prescriber before administration**\n\n- **A.** Correct: Buprenorphine patch brands can have different intended wear times. A product switch must be reviewed so the new schedule and dose match the prescribed plan; the nurse should not guess.\n- **B.** Incorrect: The patient should be informed of the verified plan, not asked to invent an interval.\n- **C.** Incorrect: Using the previous schedule without review could cause an error.\n- **D.** Incorrect: Different formulations can release the same drug over different periods.\n\n**Clinical reference:** [SPS brand prescribing](https://sps.nhs.uk/articles/example-medicines-to-prescribe-by-brand-name/)."
+      }
+    },
+    {
+      "selectionId": "reuse-110",
+      "sourcePath": "Chapters/Pharmacology/MCQs/14-Safe-Eye-and-Ear-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "cf12dea5416152ce2af2449e2508a9d0a1afa71a",
+      "sourceFileDigest": "0131c8da150c7e2119aca5a14efa533a07611aea965f6bde82b3dbc71be66bf7",
+      "sourceQuestionDigest": "4a64608d1f9df0a6277a10e69737cd631f9e731d65e7ac1736c29391e71c7343",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.royalberkshire.nhs.uk/media/mrhhkjmt/how-to-use-ear-drops-factsheet_pa-22_may26.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "017-16",
+        "stem": "A hearing-aid user is preparing to apply prescribed ear drops. The hearing aid is in the treated ear. Which action is appropriate?",
+        "extra": "**Question ID:** PHARM-EYE-EAR-20261228-017\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Hearing aid and ear-drop administration",
+        "options": [
+          "Keep the hearing aid in position while administering drops around it.",
+          "Pour the drops into the hearing aid to clean it.",
+          "Remove the hearing aid for instillation and follow the care team's guidance about when to replace it.",
+          "Stop using the hearing aid permanently."
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Remove the hearing aid for instillation and follow the care team's guidance about when to replace it.**\n\n- **A.** Incorrect: The device may obstruct instillation and can be exposed to the liquid preparation.\n- **B.** Incorrect: A hearing aid is not a route for administration and should not be filled with medicine.\n- **C.** Correct: Remove the device before giving drops. Follow the specific regimen and care advice before putting it back; avoid changing the medicine schedule independently.\n- **D.** Incorrect: Temporary removal for treatment does not mean the person must stop using hearing support permanently.\n\n**Exam clue:** Remove the aid during ear instillation.\n\n**Clinical reference:** [Royal Berkshire NHS ear-drop factsheet](https://www.royalberkshire.nhs.uk/media/mrhhkjmt/how-to-use-ear-drops-factsheet_pa-22_may26.pdf)."
+      }
+    },
+    {
+      "selectionId": "reuse-111",
+      "sourcePath": "Chapters/Pharmacology/MCQs/15-Safe-Rectal-and-Vaginal-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "86574824f5f7e5e57c27d13907c5eadd38a5bd9b",
+      "sourceFileDigest": "6a4d1f98e2419553b658a5b8e73e80cf909fb3b15eb997f6ab4fceac16c5d249",
+      "sourceQuestionDigest": "191026527859694289d41c3e4e480b0f5ef1e0d0059b1c0a591f1b27fdfdfb2f",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/medicines/clotrimazole/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "003-2",
+        "stem": "A patient has used an advised clotrimazole vaginal treatment as directed for suspected thrush. Seven days later the symptoms have not improved. What should the nurse recommend?",
+        "extra": "**Question ID:** PHARM-RECTAL-VAGINAL-20261228-003\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Persistent thrush symptoms after recommended clotrimazole course",
+        "options": [
+          "Continue buying and repeating the same treatment indefinitely.",
+          "Assume all vaginal symptoms are due to Candida.",
+          "Use another patient's prescription medicine.",
+          "Arrange clinical review to check the diagnosis and whether further treatment is appropriate."
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Arrange clinical review to check the diagnosis and whether further treatment is appropriate.**\n\n- **A.** Incorrect: Repeated treatment could delay identifying another cause.\n- **B.** Incorrect: Other infections and noninfectious conditions can cause similar symptoms.\n- **C.** Incorrect: A medicine prescribed to someone else may not be safe or suitable.\n- **D.** Correct: A lack of improvement after the stated treatment interval needs professional review. Symptoms can have other causes or require a different treatment; avoid repeated self-treatment without assessment.\n\n**Exam clue:** No improvement after seven days: arrange review.\n\n**Clinical reference:** [NHS clotrimazole treatment response guidance](https://www.nhs.uk/medicines/clotrimazole/)."
+      }
+    },
+    {
+      "selectionId": "reuse-112",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceFileDigest": "2ea6ebf3db6b3a18c148212d8b3b00eb0347c39a8003a3965e6a427a16a6ec9e",
+      "sourceQuestionDigest": "fb32bf1b47a7176fa4b591deaff284080fb4658be82f112ae4a5434af5124411",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "005-4",
+        "stem": "When opening a prescribed medicine patch, the nurse finds a visible tear in the patch before any drug has been applied. What is the safest action?",
+        "extra": "**Question ID:** PHARM-PATCH-20261228-005\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Inspect patch integrity before applying",
+        "options": [
+          "Cover the tear with ordinary tape and use it",
+          "Do not apply the damaged patch; obtain an intact replacement according to the medication procedure",
+          "Cut away the damaged portion and use the remainder",
+          "Apply it and monitor only if symptoms develop"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Do not apply the damaged patch; obtain an intact replacement according to the medication procedure**\n\n- **A.** Incorrect: Tape cannot restore the manufacturer's drug-release design.\n- **B.** Correct: A damaged patch may not deliver medicine at the intended rate. It should be replaced safely using the local medication procedure rather than repaired or modified.\n- **C.** Incorrect: Cutting a patch can alter dosing unpredictably.\n- **D.** Incorrect: Monitoring after applying a known damaged product does not prevent the dosing error.\n\n**Clinical reference:** [SPS safe patches](https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/)."
+      }
+    },
+    {
+      "selectionId": "reuse-113",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-04-Ventilation-Artificial-Airways-Suction-VAP.md",
+      "sourceBlob": "2c30cad192126f9360fc634e13dfec091c6e613f",
+      "sourceFileDigest": "5c2ae74d95e8304cbacb67ba9700b0c05830aca05e257f4cf7c1adab9bd93a6a",
+      "sourceQuestionDigest": "0c47d114401fcd206184dbbfcb2387a2a42dfb603c3bd7c89223257f7f962379",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pubmed.ncbi.nlm.nih.gov/38443142/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "What is the purpose of a spontaneous breathing trial?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style",
+        "options": [
+          "Prove every patient can immediately be extubated",
+          "Measure only temperature",
+          "Replace airway protection assessment",
+          "Assess ability to breathe with reduced ventilatory assistance"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Assess ability to breathe with reduced ventilatory assistance**\n\n**Kyun sahi hai?** Spontaneous breathing trial (SBT) mein team dekhti hai ki patient reduced ya minimal ventilator assistance ke saath adequate breathing maintain kar sakta hai ya nahi. SBT pass karne ke baad bhi cough, secretions, airway protection aur clinical stability check karni hoti hai. 2024 AARC guidance mein SBT with or without pressure support possible hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** SBT success automatic extubation clearance nahi hoti.\n- **B.** Temperature alone breathing readiness establish nahi karti.\n- **C.** Airway protection assessment SBT ke baad bhi zaroori hai.\n\n**Exam trick:** SBT tests ventilation readiness.\n\n[Clinical reference 1](https://pubmed.ncbi.nlm.nih.gov/38443142/)\n\n**Revision mapping:** Clinical Mock Q18 related SBT. Do not automatically count related revision as distinct authorship.\n\n**YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-114",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "3682b07e4039a58abfcf05d4385441891afc482515903213f55ea9417d1b8fd3",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "38-37",
+        "stem": "Total minute ventilation increases from 7.2 L/min to 9.0 L/min. What is the percentage increase?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse (All India) · Revision overlap",
+        "options": [
+          "20%",
+          "25%",
+          "30%",
+          "40%"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. 25%**\n\n**Kyun sahi hai?** Increase = 9.0 − 7.2 = 1.8 L/min. Old value 7.2 se divide karo: 1.8 ÷ 7.2 × 100 = 25%.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 20% new denominator use karne se aata hai.\n- **C.** 30% correct fraction se match nahi karta.\n- **D.** 40% bhi correct calculation nahi hai.\n\n**Exam trick:** Percent increase: Old MV base.\n\n[Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)\n\n**Revision mapping:** Q30 same percentage calculation. Retained for learner history. Do not count as a new unique question without semantic reconciliation.\n\n[📖 Poora concept phir se padho](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Related Previous Year Questions](../Previous-Year-Questions/README.md)"
+      }
+    },
+    {
+      "selectionId": "reuse-115",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md",
+      "sourceBlob": "8e53010ffd9d606493b1821f23324c9f4a03c356",
+      "sourceFileDigest": "26ba02ea854cd5003b6c6b2da5caeb8a008974892a34465d0edaec901b510a27",
+      "sourceQuestionDigest": "286fb485e505783840d67719dc391cea6005d9d4190d2042b35c94543c78344a",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "7-6",
+        "stem": "Why does alveolar consolidation in bacterial pneumonia reduce oxygenation?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Inflammatory exudate displaces alveolar air",
+          "Pleural pressure always becomes atmospheric",
+          "Hemoglobin production immediately stops",
+          "Pulmonary arteries necessarily rupture"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Inflammatory exudate displaces alveolar air**\n\n**Kyun sahi hai?** Consolidation mein inflammatory material alveolar air ko replace karta hai. Blood flow chal sakta hai jab ventilation kam hoti hai. Is mismatch se oxygen transfer kam hota hai. Nurse oxygenation aur effort assess kare.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Pleural pressure atmospheric ho jana pneumonia ka mandatory mechanism nahi.\n- **C.** Hemoglobin production turant stop nahi hoti.\n- **D.** Arterial rupture consolidation ka usual cause nahi hai.\n\n**Exam trick:** Fluid replaces alveolar air.\n\n[Clinical reference](https://www.nice.org.uk/guidance/ng250/chapter/Recommendations)\n\n**YouTube MCQ practice: verification pending**. Specific tested concept-solving segment not confirmed."
+      }
+    },
+    {
+      "selectionId": "reuse-116",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Respiratory-Advanced-Topic-Wise-32.md",
+      "sourceBlob": "b1417a65d7faba01753d1088baf88c170608ad46",
+      "sourceFileDigest": "134816bb02f2ad08113d7fffa58f1f24235706df8530186f9c7f40aa05d04d11",
+      "sourceQuestionDigest": "04a86f1668c29fa0c96405144c043f669a94f4814159d97cb57259085d1c6dd1",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10289864/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "24-23",
+        "stem": "A patient with bronchiectasis has a large increase in bloody sputum and dizziness. Which nursing response is best?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🔴 MOST IMPORTANT | **Exam focus:** NORCET / Staff Nurse",
+        "options": [
+          "Ask the patient to walk to clear secretions",
+          "Wait for the next routine sputum collection",
+          "Assess airway and circulation and arrange emergency evaluation",
+          "Start vigorous chest percussion immediately"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Assess airway and circulation and arrange emergency evaluation**\n\n**Kyun sahi hai?** Bronchiectasis mein bleeding airway ko block kar sakti hai aur circulation compromise kar sakti hai. Bloody sputum ka sudden increase aur dizziness urgent warning signs hain. Patient ki airway, breathing aur circulation turant assess karo aur emergency team ko bulao. Routine airway clearance ko emergency stabilization se pehle prioritize mat karo.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Walking se unstable patient gir sakta hai aur emergency care delay ho sakti hai.\n- **B.** Routine sputum collection airway aur circulation stabilize karne se pehle priority nahi hai.\n- **D.** Active significant bleeding ke dauran vigorous percussion appropriate immediate response nahi hai.\n\n**Exam trick:** Significant hemoptysis is an airway emergency.\n\n**Clinical reference:** [Clinical guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10289864/)"
+      }
+    },
+    {
+      "selectionId": "reuse-117",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "9387276ffd8dcfc40b7749ff3e807b4faacc980a0cc45484e3156fed9847f551",
+      "chapter": "Respiratory-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=48"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "001-0",
+        "stem": "A formal sleep-study report for an adult with suspected obstructive sleep apnea includes an apnea–hypopnea index (AHI). What does this measure describe?",
+        "extra": "**Question ID:** RESP-OSA-20261228-001\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** AHI meaning",
+        "options": [
+          "The oxygen flow rate prescribed for the patient",
+          "Total number of hours the patient sleeps each week",
+          "The average number of breathing pauses and reductions in breathing per hour of sleep",
+          "The number of medicines taken before bedtime"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. The average number of breathing pauses and reductions in breathing per hour of sleep**\n\n- **A.** Incorrect: Oxygen flow is recorded separately from respiratory events.\n- **B.** Incorrect: The AHI measures breathing events rather than weekly sleep duration.\n- **C.** Correct: The AHI counts how frequently apneas (breathing pauses) and hypopneas (reductions in breathing) occur per hour of sleep. The sleep team interprets it alongside other clinical findings to assess severity.\n- **D.** Incorrect: Medicine counts are not the basis of the AHI.\n\n**Clinical reference:** [NICE NG202 definitions](https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=48)."
+      }
+    },
+    {
+      "selectionId": "reuse-118",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "1a9318f4c234b667d245c0d12d4320d3d46977aa3f64f60038ad9e90f3187ae2",
+      "chapter": "Respiratory-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=11"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "010-9",
+        "stem": "A person being investigated for suspected obstructive sleep apnea cannot safely manage either home respiratory polygraphy or home oximetry. Which alternative does NICE NG202 support?",
+        "extra": "**Question ID:** RESP-OSA-20261228-010\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Hospital testing if home impractical",
+        "options": [
+          "Cancel the assessment permanently",
+          "Consider hospital respiratory polygraphy with appropriate support",
+          "Use the person's reported sleep duration as the only diagnostic test",
+          "Ask the person to administer sedatives at home to complete the test"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Consider hospital respiratory polygraphy with appropriate support**\n\n- **A.** Incorrect: Home difficulty should not remove access to testing.\n- **B.** Correct: NICE supports considering hospital respiratory polygraphy when both home respiratory polygraphy and home oximetry are impractical, or when additional monitoring is needed. This helps obtain usable clinical information in a supported setting.\n- **C.** Incorrect: Reported sleep duration cannot replace objective sleep assessment.\n- **D.** Incorrect: Unprescribed sedation may be unsafe and does not solve the equipment issue.\n\n**Clinical reference:** [NICE NG202 investigations](https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=11)."
+      }
+    },
+    {
+      "selectionId": "reuse-119",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "a5b9ba0f9687bf7944ee12727afe653450f5d4e43af7807e9f33cda21a4b9cd6",
+      "chapter": "Respiratory-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.fda.gov/consumers/consumer-updates/do-you-need-device-claims-clean-cpap-machine"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "017-16",
+        "stem": "A person using CPAP wants to buy an advertised add-on device claiming to disinfect the mask and tubing instead of performing the regular recommended cleaning. What should the nurse explain?",
+        "extra": "**Question ID:** RESP-OSA-20261228-017\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Add-on cleaning cannot replace routine",
+        "options": [
+          "A device that uses ozone or UV light is always appropriate for every CPAP model",
+          "Any device sold for cleaning is automatically proven safe",
+          "The add-on makes it unnecessary to replace filters as instructed",
+          "A compatible authorized add-on, if used, does not replace the manufacturer's regular cleaning process"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. A compatible authorized add-on, if used, does not replace the manufacturer's regular cleaning process**\n\n- **A.** Incorrect: Ozone and UV products are not universally suitable for CPAP equipment.\n- **B.** Incorrect: Advertising alone does not establish safety or effectiveness.\n- **C.** Incorrect: Filter replacement or cleaning remains product-specific.\n- **D.** Correct: FDA guidance says no device is cleared or approved specifically to clean, disinfect or sanitize CPAP equipment; one add-on is authorized only to reduce bacteria on specific compatible masks and hoses. This is not a general disinfection or cleaning authorization and does not replace the manufacturer's regular cleaning or filter care. Confirm compatibility and the permitted use rather than relying on advertising.\n\n**Clinical reference:** [FDA CPAP cleaning](https://www.fda.gov/consumers/consumer-updates/do-you-need-device-claims-clean-cpap-machine)."
+      }
+    },
+    {
+      "selectionId": "reuse-120",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30S-Essential-Environmental-Cleaning-Easy-20-MCQs.md",
+      "sourceBlob": "5deecb1c53bf70eb9179b6ab91be240569b6d702",
+      "sourceFileDigest": "b9cd3f7cd7269aebae81ab350cd35e08b4f60f7867e63215e92261712ba4b119",
+      "sourceQuestionDigest": "37d515c6bb540e1a347d5035950935dc3fb6fb6771c55b8fcf19dc2398ae953d",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/supplies-and-equipment.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "005-4",
+        "stem": "A hospital uses different cloth colours for cleaning toilets and cleaning general patient rooms. Why is this useful?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Color-coded cleaning cloths\n**Priority:** High yield (editorial)",
+        "options": [
+          "It helps staff avoid using a toilet cloth in a patient-care area",
+          "It proves all cloths are already sterile",
+          "It replaces the need to wash used cloths",
+          "It removes the need for training"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. It helps staff avoid using a toilet cloth in a patient-care area**\n\n- **A.** Correct. A local colour-coding system helps separate supplies by area and reduces cross-contamination. Follow the hospital's assigned colours rather than assuming a universal code.\n- **B.** Incorrect. Cloth colour does not demonstrate sterility or cleanliness.\n- **C.** Incorrect. Used reusable cloths still require proper reprocessing.\n- **D.** Incorrect. Staff need training so the assigned colours and method are understood.\n\n**Clinical reference:** [Guidance](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/supplies-and-equipment.html)."
+      }
+    },
+    {
+      "selectionId": "reuse-121",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceFileDigest": "e9c478138d3c8281997c39a42e3df3a710c173f2fd388f332d4caf0b9d0b8661",
+      "sourceQuestionDigest": "799cce278f4012e0b8fee4e7b95dea8499517b24ef75479db20f2e7d87e8a358",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf#page=46"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "018-17",
+        "stem": "Under India's national IPC guidelines, which hospital body should approve the CSSD procedure manual that records its standard operating procedures?",
+        "extra": "**Difficulty:** Easy\n**Topic:** CSSD procedure manual governance in India\n**Priority:** High yield (editorial)",
+        "options": [
+          "Hospital purchase committee",
+          "Biomedical equipment maintenance team",
+          "Hospital pharmacy and therapeutics committee",
+          "Hospital Infection Control Committee (HICC)"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Hospital Infection Control Committee (HICC)**\n\n- **A.** Incorrect. Purchasing is distinct from approval of the IPC procedure manual.\n- **B.** Incorrect. The maintenance team supports equipment function but does not provide the specified IPC governance approval.\n- **C.** Incorrect. This committee's medicines role is distinct from CSSD SOP approval.\n- **D.** Correct. India's national IPC guidance identifies the HICC as approving and periodically reviewing the CSSD procedure manual.\n\n**Clinical reference:** [Guidance](https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf#page=46)."
+      }
+    },
+    {
+      "selectionId": "reuse-122",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/18S-Essential-Fungal-Infection-Basics-Easy-20-MCQs.md",
+      "sourceBlob": "415c91b9b60df53c9651361271da2b22e584b469",
+      "sourceFileDigest": "653582c5cc52cb60ef385deeacd214d3178f22362233f201cd05d31203009a77",
+      "sourceQuestionDigest": "6adb31657012cfa97b7e4bfe0e297f09cbabe1a740ed097970fd56f2b92ee77c",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/histoplasmosis/prevention/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "016-15",
+        "stem": "A person at increased risk of severe fungal illness plans to sweep dry soil contaminated with large amounts of bird droppings. What advice is appropriate?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Preventing histoplasmosis exposure\n**Priority:** High yield (editorial)",
+        "options": [
+          "Sweep vigorously to remove material quickly",
+          "Avoid disturbing contaminated material and arrange appropriate safe cleanup",
+          "Use an ordinary fan to blow the dust around",
+          "Collect dry material by hand without protection"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Avoid disturbing contaminated material and arrange appropriate safe cleanup**\n\n- **A.** Incorrect. Dry sweeping can release spores into the air.\n- **B.** Correct. Disturbing contaminated soil can increase inhalation exposure to Histoplasma spores. Large accumulations require appropriate professional cleanup.\n- **C.** Incorrect. A fan may disperse contaminated dust.\n- **D.** Incorrect. Handling contaminated dry material without protection can increase exposure.\n\n**Clinical reference:** [Guidance](https://www.cdc.gov/histoplasmosis/prevention/)."
+      }
+    },
+    {
+      "selectionId": "reuse-123",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceFileDigest": "b2ba6dd36064f5bce1dd2e383aac2249f5ef320a5e54448da27fc59cbf006b41",
+      "sourceQuestionDigest": "f8fa34cac3bbb147691233add82c8d8ba304e0eaa97d7b5f09e58f53bde77a1d",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm#page=30"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "009-8",
+        "stem": "A biomedical waste vehicle has a rough, absorbent waste-compartment lining that holds water after washing. Which material feature is preferable?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Waste vehicle interior surface\n**Priority:** High yield (editorial)",
+        "options": [
+          "An absorbent fabric that traps moisture",
+          "A deeply grooved porous lining",
+          "A smooth surface that is easy to wash and retains less water",
+          "An unfinished timber floor that cannot be disinfected"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. A smooth surface that is easy to wash and retains less water**\n\n- **A.** Incorrect. Absorbent fabric can hold contaminants and moisture.\n- **B.** Incorrect. Grooves can make appropriate cleaning more difficult.\n- **C.** Correct. CPCB specifies smooth inner surfaces in the waste cabin to minimize water retention, with a design permitting washing and disinfection.\n- **D.** Incorrect. Unfinished timber may be difficult to clean and disinfect properly.\n\n**Clinical reference:** [Guidance](https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm#page=30)."
+      }
+    },
+    {
+      "selectionId": "reuse-124",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceFileDigest": "e9c478138d3c8281997c39a42e3df3a710c173f2fd388f332d4caf0b9d0b8661",
+      "sourceQuestionDigest": "359a6b9f4cbc0b3224c11a789e8972c0514eaedbfdacef30e2546fb174df8697",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "017-16",
+        "stem": "A technician notices gray staining on unprotected skin after contact with ortho-phthalaldehyde (OPA) disinfectant. What does this finding indicate?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Recognizing OPA chemical exposure\n**Priority:** High yield (editorial)",
+        "options": [
+          "OPA exposure can stain proteins; review safe handling and PPE",
+          "The stain confirms the concentration of OPA is suitable for all instruments",
+          "The skin stain proves that the technician's gloves are effective",
+          "Staining is a routine marker of completed equipment disinfection"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. OPA exposure can stain proteins; review safe handling and PPE**\n\n- **A.** Correct. OPA can stain proteins including unprotected skin. Manage the exposure according to safety instructions and review PPE and handling.\n- **B.** Incorrect. Skin staining does not measure disinfectant concentration or suitability.\n- **C.** Incorrect. Staining unprotected skin indicates an exposure and need for review.\n- **D.** Incorrect. This is not a validated indicator of completed instrument disinfection.\n\n**Clinical reference:** [Guidance](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html)."
+      }
+    },
+    {
+      "selectionId": "reuse-125",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
+      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
+      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
+      "sourceQuestionDigest": "c463857574e1242cb28a6e74de7772e3e29f918505ea24af86155704fc7256fd",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "26-25",
+        "stem": "A patient cannot identify what improved symptoms during a previous admission. Which question is most useful?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "What changes in routine, therapy or medication did you notice before improvement?",
+          "Which ward had the best paint color?",
+          "Was improvement definitely caused by one specific tablet?",
+          "Can we assume all previous interventions worked?"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. What changes in routine, therapy or medication did you notice before improvement?**\n\n**Why this is correct:** This neutral question invites the patient to describe possible helpful changes without assuming a single cause. The team can then verify the reported associations.\n\n**Why the other options are incorrect:**\n\n- **B.** Ward paint does not establish what helped the symptoms.\n- **C.** The question suggests a particular medication as the cause without evidence.\n- **D.** Improvement does not prove that every intervention was helpful.\n\n**Exam clue:** Use open questions about what helped previously.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health assessment](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · **YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-126",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
+      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
+      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
+      "sourceQuestionDigest": "cda14abcf15c0389454e6ddd48f6f801714df8a84ed9f989efdd4cf8e4ec88b6",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychiatric-mental-health/pages/1-2-risk-and-protective-factors-of-mental-health"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A patient has a first-degree relative with a psychiatric diagnosis. How should the nurse interpret this history?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "It rules out environmental influences",
+          "It is one risk factor that must be interpreted with other findings",
+          "It proves the patient has the same disorder",
+          "It establishes that treatment cannot help"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. It is one risk factor that must be interpreted with other findings**\n\n**Why this is correct:** A family history is one factor that may suggest vulnerability. It must be interpreted with the patient's symptoms, environment and other history.\n\n**Why the other options are incorrect:**\n\n- **A.** Family history does not exclude environmental or social factors.\n- **C.** A relative's diagnosis does not establish the patient's diagnosis.\n- **D.** Family history does not mean treatment will fail.\n\n**Exam clue:** Risk factors are not diagnoses.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health risk and protective factors](https://openstax.org/books/psychiatric-mental-health/pages/1-2-risk-and-protective-factors-of-mental-health) · **YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-127",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
+      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
+      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
+      "sourceQuestionDigest": "148ad13c46f35b62fa079d87344c214815372f29648463aa04e5f1dc3ed43d81",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ahrq.gov/patient-safety/settings/hospital/match/figure-9.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "A patient takes several herbal products but does not consider them medicines. Which action improves medication history?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Ask the patient to discontinue all products independently",
+          "Ignore products without a printed label",
+          "Ask about all prescription, nonprescription and complementary products",
+          "List prescription medicines only"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Ask about all prescription, nonprescription and complementary products**\n\n**Why this is correct:** A full medicine history includes prescribed, over-the-counter and complementary products because products may interact or cause symptoms. Record names and available labels.\n\n**Why the other options are incorrect:**\n\n- **A.** The nurse should not advise stopping every product without an appropriate clinical review.\n- **B.** Unlabelled products can still be relevant to safety; document what is known.\n- **D.** Listing prescriptions only misses possible interactions and adverse effects.\n\n**Exam clue:** Include all medicines and supplements in medication reconciliation.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [AHRQ medication history interview](https://www.ahrq.gov/patient-safety/settings/hospital/match/figure-9.html) · **YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-128",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02E-Electroencephalogram-EEG-30-MCQs.md",
+      "sourceBlob": "4cef219cb8cce56a33e1fe172179d16d6a3421c0",
+      "sourceFileDigest": "b6b9b62b362e12a1a0daaeb57a02ae921bf87d4fa3aab1af5ace7cd13feb4f86",
+      "sourceQuestionDigest": "ca4c1d895bccf7f242d0812102521c5d0e74517b57aec947b6d9620b50b6d0c9",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/tests-and-treatments/electroencephalogram/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "Which patient preparation most directly improves contact between routine scalp EEG electrodes and the scalp?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Apply a thick layer of hair oil",
+          "Cover the scalp with an adhesive cosmetic product",
+          "Avoid all hair washing for several days",
+          "Wash the hair and avoid oils, gels and sprays as instructed"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Wash the hair and avoid oils, gels and sprays as instructed**\n\n**Kyun sahi hai?** Clean scalp par electrode contact establish karna easier hota hai. Hair products contact aur recording quality ko interfere kar sakte hain.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Thick oil electrode contact disturb kar sakta hai.\n- **B.** Cosmetic adhesive approved electrode material ka replacement nahi hai.\n- **C.** Washing avoid karna scalp preparation ka recommended goal nahi hai.\n\n**Exam clue:** Clean hair aur no styling products yaad rakho.\n\n[📚 Concepts](../Concepts/02E-Electroencephalogram-EEG.md) · [Clinical reference](https://www.nhs.uk/tests-and-treatments/electroencephalogram/) · **YouTube MCQ practice: verification pending.**"
+      }
+    }
+  ],
+  "part": 4
+}

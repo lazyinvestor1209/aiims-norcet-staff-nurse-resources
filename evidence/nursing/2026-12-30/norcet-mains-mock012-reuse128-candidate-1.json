@@ -1,0 +1,891 @@
+{
+  "schema": 1,
+  "status": "unreviewed_selection",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "target": "NORCET Mains Mock 012",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "counts": {
+    "easy": 52,
+    "C": 32,
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "D": 32,
+    "medium": 52
+  },
+  "rows": [
+    {
+      "selectionId": "reuse-001",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/Vitreomacular-Traction-30-MCQs.md",
+      "sourceBlob": "02fdd354bd0bfe923dafcb7b99c4f9dcbc9e6386",
+      "sourceFileDigest": "2e4cbc918b79023031e7449d9f3d7037c5afba6918d82a737f5fc6dfac7ec991",
+      "sourceQuestionDigest": "066e3137f80f06455e9bcbc78d976395a2e5d1d833a1ce56595037d427a98033",
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11885654/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "Which demographic pattern is reported more commonly in idiopathic VMT, without being diagnostic by itself?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original clinical practice",
+        "options": [
+          "Only newborn male infants",
+          "Only adolescent athletes",
+          "Older adults, particularly women",
+          "Only adults with congenital color blindness"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Older adults, particularly women**\n\n**Kyun sahi hai:** Age-related vitreous changes common hote hain aur studies mein older women ka association report hua hai. Demographic feature alone diagnosis confirm nahi karta.\n\n**Baaki options kyun galat hain?**\n\n- **A.** VMT newborn males tak limited nahi hai.\n- **B.** Activity ya adolescence VMT ki defining demographic category nahi.\n- **D.** Congenital color deficiency VMT ka necessary risk factor nahi.\n\n**Revision:** [Related concept](../Concepts/Vitreomacular-Traction-Concepts.md#risk-and-assessment) · [Clinical reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC11885654/).\n\n**YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-002",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
+      "sourceQuestionDigest": "b0f1fe7f08790cb394a1b2f548cded3bea471c52dce9700fc9082c50049789a4",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://healthit.gov/resources/2025-safer-guide-test-results-reporting-and-follow-up/",
+        "https://ecqi.healthit.gov/cds/about"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "15-14",
+        "stem": "A laboratory confirms that an urgent result was finalized, but the ward's electronic inbox did not receive it because of an interface problem. What is the safest next action?",
+        "extra": "**Difficulty:** Difficult | **Topic:** Closed-loop result communication | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault",
+          "Assume the result was normal because no alert arrived",
+          "Wait until the next shift for the electronic inbox to refresh",
+          "Ask the patient to interpret the laboratory result"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault**\n\n- **A. Kyun sahi?** Closed-loop communication mein information sirf bhejna kaafi nahi hai. Nurse approved route se urgent result communicate karti hai, responsible clinician ke receipt ko confirm karti hai aur required patient assessment aur escalation karti hai. Interface fault bhi report hota hai taaki doosre patients ke results miss na hon.\n\n- **B. Kyun galat?** Alert nahi aana normal result ka proof nahi hai. Interface problem ke kaaran important report bhi screen par nahi aa sakti.\n\n- **C. Kyun galat?** Next shift tak wait karne se urgent result par action delay ho sakta hai. Electronic delivery fail ho chuki hai, isliye alternative route abhi use karna important hai.\n\n- **D. Kyun galat?** Patient ko result interpret karne ki responsibility dena safe clinical workflow nahi hai. Urgent report qualified care team tak pahunchni chahiye.\n\n**Exam clue:** Sent aur received ek jaise nahi hain. Urgent result ke liye confirmed receipt aur action pathway yaad rakho.\n\n**Academic references:** [SAFER result reporting](https://healthit.gov/resources/2025-safer-guide-test-results-reporting-and-follow-up/) · [Clinical decision support](https://ecqi.healthit.gov/cds/about).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
+      }
+    },
+    {
+      "selectionId": "reuse-003",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/04-Health-Data-Security-and-Cybersecurity-Safeguards-16-MCQs.md",
+      "sourceBlob": "e34e1cf42f16bfdb4c27b432a06e89541ab880f8",
+      "sourceFileDigest": "c760c0d315099276e1b53da0be40d923c7052eee91fd8285091afacd47055722",
+      "sourceQuestionDigest": "3793ad534e768d5e04ff27206c8916cf3ad0d50912b83bf9a8339206864b04c2",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://hhscyber.hhs.gov/cybersecurity-performance-goals.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "Which sign-in method combines two different authentication factor types?",
+        "extra": "**Difficulty:** Easy | **Topic:** Multifactor authentication | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Password and PIN",
+          "Password and an authenticator-generated code",
+          "Two different passwords",
+          "Two security questions"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Password and an authenticator-generated code**\n\n- **A. Kyun galat?** Password aur PIN dono knowledge factors hain. Dono aisi cheezein hain jo user ko yaad hoti hain. Do knowledge factors use karna automatically multifactor authentication nahi banata.\n\n- **B. Kyun sahi?** Password knowledge factor hai aur registered authenticator ka code possession factor ko represent kar sakta hai. Do alag factor types se unauthorized access ka risk kam ho sakta hai. Nurse ko apni approved authentication device secure rakhni chahiye.\n\n- **C. Kyun galat?** Do passwords bhi knowledge category mein hi aate hain. Passwords alag hone se factor type alag nahi ho jata.\n\n- **D. Kyun galat?** Security questions ke answers knowledge factors hain. Do questions use karna two independent factor types ke barabar nahi hai.\n\n**Exam clue:** MFA mein factor types dekho: something you know, have, or are.\n\n**Academic references:** [HHS Healthcare Cybersecurity Performance Goals](https://hhscyber.hhs.gov/cybersecurity-performance-goals.html).\n\n**Related video lead:** [Health Nursing Informatics & Technology Question paper l Bsc Nursing 2nd sem 2023](https://www.youtube.com/watch?v=xHAZKwH9YIA). Indexed related nursing paper-discussion lead. Channel, original paper, exact question, playback and timestamp not verified.\n\n**Exam evidence:** No authenticated matching exam paper or official key established. Exact-question video evidence remains a gap."
+      }
+    },
+    {
+      "selectionId": "reuse-004",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Respiratory-Advanced-Topic-Wise-32.md",
+      "sourceBlob": "b1417a65d7faba01753d1088baf88c170608ad46",
+      "sourceFileDigest": "134816bb02f2ad08113d7fffa58f1f24235706df8530186f9c7f40aa05d04d11",
+      "sourceQuestionDigest": "7c7b2267da1a4add87a4060ae9a72a1a82b6ee5987fa013720f6f74954b96397",
+      "chapter": "Respiratory-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3681336/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "28-27",
+        "stem": "A ventilated patient develops simultaneous increases in peak and plateau pressure. Which cause should be considered?",
+        "extra": "**Difficulty:** Difficult | **Priority:** 🟡 IMPORTANT — critical care enrichment | **Exam focus:** NORCET / Staff Nurse",
+        "options": [
+          "A simple circuit leak",
+          "An isolated loose connection",
+          "A completely deflated reservoir bag on a face mask",
+          "Reduced respiratory-system compliance"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Reduced respiratory-system compliance**\n\n**Kyun sahi hai?** Agar tidal volume, flow aur PEEP comparable hain aur peak aur plateau dono pressure badh rahe hain, toh respiratory system ki compliance kam ho sakti hai. ARDS, edema ya chest wall problems jaise causes consider kiye ja sakte hain. Patient ki breathing, oxygenation aur hemodynamic status assess karo. Pressure pattern alone definitive diagnosis nahi hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Simple leak se aam taur par pressure ya volume loss hota hai.\n- **B.** Loose connection typical simultaneous pressure rise ka explanation nahi hai.\n- **C.** Face mask reservoir invasive ventilation pressure measurements ka direct cause nahi hai.\n\n**Exam trick:** Both pressures rise with poor compliance.\n\n**Clinical reference:** [Clinical guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC3681336/)"
+      }
+    },
+    {
+      "selectionId": "reuse-005",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/07A-Postoperative-Bowel-Recovery-Easy-Top-Up-5-MCQs.md",
+      "sourceBlob": "9360c4a9743ff398bcbaedb560e82ceaa4cd6f15",
+      "sourceFileDigest": "6e148b352673b84f31645b76a0542fe28a7bf1c814cf7dec8b8c55971e64814b",
+      "sourceQuestionDigest": "5be735384e74736fe52109e0bab7ca650af5bb1421fb216752b13f44bed1705f",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "What does ERAS stand for in a perioperative recovery pathway?",
+        "extra": "**Difficulty:** Easy | **Priority:** IMPORTANT | **Exam focus:** NORCET / HPRCA HP Staff Nurse original practice",
+        "options": [
+          "Emergency Resuscitation After Sedation",
+          "Endoscopic Repair of Abdominal Structures",
+          "Enhanced Recovery After Surgery",
+          "Elective Radiology Assessment Service"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Enhanced Recovery After Surgery**\n\n- **A.** Yeh ERAS ka recognized expansion nahi hai; resuscitation separate emergency process hai.\n\n- **B.** Endoscopic repair procedure-specific technique ho sakti hai, ERAS pathway ka full form nahi.\n\n- **C.** ERAS coordinated evidence-based interventions ko integrate karta hai to support recovery and reduce avoidable complications.\n\n- **D.** Radiology assessment diagnostic service hai, ERAS recovery framework nahi.\n\n**Exam clue:** ERAS is a multimodal recovery pathway.\n\n**Clinical reference:** [Clinical source E](https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347/)\n\n**Dedicated MCQ video:** Exact mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-006",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/22-Suture-Materials-Needles-and-Closure-Safety-20-MCQs.md",
+      "sourceBlob": "a6c02e295fd3142dfd627ce5b952e4b3486d6957",
+      "sourceFileDigest": "3c2b832d2cbf0b2443b687f099e64f0f401650a175c1dc727f8378f9f7009cca",
+      "sourceQuestionDigest": "d821130285057b7b80c7def07cb1a1152a29fcb93592de6ea002c96a9b3e77d4",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539891/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "7-6",
+        "stem": "Which material is a natural absorbable suture?",
+        "extra": "**Difficulty:** Easy | **Priority:** IMPORTANT | **Exam focus:** NORCET / HPRCA HP Staff Nurse original practice",
+        "options": [
+          "Nylon",
+          "Polyester",
+          "Polypropylene",
+          "Plain surgical gut"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Plain surgical gut**\n\n- **A.** Nylon synthetic and generally nonabsorbable hai.\n\n- **B.** Polyester synthetic nonabsorbable suture hai.\n\n- **C.** Polypropylene synthetic nonabsorbable polymer hai.\n\n- **D.** Surgical gut collagen-derived material hai. Body enzymes isko gradually break down karte hain.\n\n**Exam clue:** Gut is natural absorbable.\n\n**Clinical reference:** [NCBI sutures and needles](https://www.ncbi.nlm.nih.gov/books/NBK539891/)\n\n**Dedicated MCQ video:** Exact mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-007",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
+      "sourceQuestionDigest": "cba6b6014c192d7ec93ecffe930c984db7e661983099ab10ea9e1a7ff1d66ae7",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2017129&lang=2&reg=48",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "A patient wants to use an authorized personal health record application to view and manage linked digital health records. Which function best matches that application?",
+        "extra": "**Difficulty:** Medium | **Topic:** Patient-held digital records | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Changing all hospital staff access rights",
+          "Helping the patient access and manage their own health records",
+          "Automatically rewriting a clinician's diagnosis",
+          "Replacing all hospital clinical documentation"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Helping the patient access and manage their own health records**\n\n- **A. Kyun galat?** Hospital staff ke access rights institution aur authorized administrators manage karte hain. Personal health record app ka kaam sabhi staff permissions control karna nahi hai.\n\n- **B. Kyun sahi?** Personal health record app patient ko apne linked records dekhne aur manage karne mein madad kar sakti hai. ABDM environment mein authorized sharing ke options bhi ho sakte hain. Isse patient follow-up ke waqt purane reports access kar sakta hai.\n\n- **C. Kyun galat?** Patient app se report dekh sakta hai, lekin clinician ki diagnosis ko silently rewrite karna iska purpose nahi hai. Correction ke liye proper clinical process zaroori hai.\n\n- **D. Kyun galat?** Hospital ki clinical documentation care delivery ka essential record hai. Patient-held application usse poori tarah replace nahi karti.\n\n**Exam clue:** Personal health record ko patient ki record access aur management se jodo, hospital administrator ki power se nahi.\n\n**Academic references:** [Government of India ABDM personal records](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2017129&lang=2&reg=48) · [Government of India ABDM update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
+      }
+    },
+    {
+      "selectionId": "reuse-008",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "aa0a59da87758f43661fabe2a76438e2a6848c1e7491ce48ca0d89c7baf66529",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "A researcher wants to estimate the proportion of current inpatients with a pressure injury on one specified survey day. Which design fits this objective most directly?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Cross-sectional prevalence study",
+          "Prospective incidence cohort",
+          "Randomized controlled trial",
+          "Grounded theory study"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Cross-sectional prevalence study**\n\n- **A.** Correct: Assessing eligible patients on a specified day estimates the proportion with an existing pressure injury on that day, not the rate of new injuries.\n- **B.** Incorrect: To estimate incidence, a researcher must follow people at risk over time. A one-day snapshot cannot measure future new cases.\n- **C.** Incorrect: A randomised trial is useful for comparing intervention effects. This study only measures the current burden of a condition.\n- **D.** Incorrect: Grounded theory develops an explanation of a process from qualitative data. Estimating numerical prevalence is not its main purpose.\n\n**Exam clue:** Existing cases on a specified day measure prevalence.\n\n**Related concept reference:** [CDC analytic study designs](https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-009",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "f1eba31c6866b7e9b1408930db0496af786cdbcd5a7188c804791109b62418d9",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "Which statement represents the null hypothesis for a comparison of mean knowledge scores between two teaching methods?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "The interactive method has a higher population mean",
+          "The population means are different",
+          "Both groups will complete the same questionnaire",
+          "The population mean knowledge scores are equal for the two methods"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. The population mean knowledge scores are equal for the two methods**\n\n- **A. Incorrect:** This is a directional alternative hypothesis predicting a higher mean for one method.\n\n- **B. Incorrect:** This is a two-sided alternative hypothesis because it predicts a difference rather than equality.\n\n- **C. Incorrect:** Using the same questionnaire is a study procedure that supports comparable measurement, not a hypothesis about population means.\n\n- **D. Correct:** The null hypothesis in this comparison specifies no difference between the population means. The statistical test assesses evidence against this statement.\n\n**Exam clue:** Equal population means represent a two-sided no-difference null hypothesis.\n\n**Related concept reference:** [OpenStax hypothesis testing, section 9.1](https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-010",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "8ffd2d9bd1b9667f34a2989f4ab67305efb7b40d251b7e1ea1bde9cb3475a713",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2846442/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "Assume that two unrelated factors, a patient's distance from hospital and symptom severity, both influence whether the patient attends a specialist clinic. A researcher studies only clinic attendees and finds an association between distance and severity. Which mechanism could produce this association even if the factors are unrelated in the source population?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Confounding by a common cause of distance and severity",
+          "Mediation of the effect of distance through symptom severity",
+          "Selection bias from conditioning on a common effect",
+          "Random measurement error in a continuous variable"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Selection bias from conditioning on a common effect**\n\n- **A. Incorrect:** Confounding can occur when a third factor is a common cause of the exposure and outcome. Here, clinic attendance is an effect of both factors, not their common cause.\n\n- **B. Incorrect:** A mediator lies between an exposure and an outcome in a causal pathway. The question assumes distance and severity are unrelated in the source population, so such a pathway is not established.\n\n- **C. Correct:** Clinic attendance is influenced by both factors, making it a common effect, also called a collider. Selecting only attendees can create an artificial association between distance and severity. This does not establish a direct causal effect.\n\n- **D. Incorrect:** Random measurement error concerns uncertainty in readings or recording. Here the problem comes from selection based on clinic attendance, not evidence of measurement error.\n\n**Exam clue:** Restricting a study to a common effect can create an artificial association.\n\n**Related concept reference:** [Cole et al., conditioning on a collider](https://pmc.ncbi.nlm.nih.gov/articles/PMC2846442/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-011",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "801b9510edc411a8f0b2d403594647f5732c91a5691c4bdcb1f3a83e9bbaa37a",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "A nurse finds an itchy rash in the flexures of a child with a history of asthma and recurrent dry skin. Which condition is most consistent?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Plaque psoriasis",
+          "Atopic dermatitis",
+          "Seborrhoeic dermatitis",
+          "Allergic urticaria"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Atopic dermatitis**\n\nAtopic dermatitis mein skin barrier weak aur inflammation recurrent ho sakta hai. Flexural itching aur asthma ki history is diagnosis ko support karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Psoriasis mein often well-defined scaly plaques extensor surfaces par milte hain. Asthma ke saath flexural eczema ka pattern zyada atopic dermatitis se fit hota hai.\n- **C.** Seborrhoeic dermatitis mainly scalp aur oily areas mein greasy scaling deta hai. Child ki recurrent flexural dryness iska typical pattern nahi hai.\n- **D.** Urticaria mein raised wheals aate hain aur usually individual lesions jaldi disappear hote hain. Persistent dry eczema iska typical lesion nahi hai.\n\n**Clinical reference:** [DermNet clinical reference](https://dermnetnz.org/topics/treatment-of-atopic-dermatitis) · [OpenStax integumentary disorders](https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders). **YouTube MCQ practice:** specific coverage verification pending. Broad indexed [integumentary MCQ session](https://www.youtube.com/watch?v=A5ffPLsCkjk) is not a verified exact match."
+      }
+    },
+    {
+      "selectionId": "reuse-012",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
+      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
+      "sourceFileDigest": "49c0ddee2163d098946765993a0ded5228c60590627305cf12ecc37fc1f4f8f0",
+      "sourceQuestionDigest": "130787124d2a2121a7da37b0cf7d1912ac98e4e8c04d0d4abb7525d08856bca7",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "A topical solvent removes surface lipids without causing visible deep injury. Which function is most directly impaired?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Production of dermal collagen",
+          "Limitation of transepidermal water loss",
+          "Contraction of arrector pili muscle",
+          "Detection of deep vibration"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Limitation of transepidermal water loss**\n\nStratum corneum ke cells aur unke beech lipids ek barrier banate hain. Lipids hatne par skin se paani zyada nikal sakta hai aur dryness badh sakti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Collagen production dermal fibroblasts ka kaam hai. Surface lipid removal se yeh directly explain nahi hota.\n- **C.** Arrector pili smooth muscle hair ko raise karti hai. Yeh surface water barrier nahi banati.\n- **D.** Deep vibration ko deeper mechanoreceptors sense karte hain. Surface lipids ka direct function vibration detection nahi hai.\n\n**Clinical reference:** [OpenStax integumentary anatomy and physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) · [Skin functions](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system). **YouTube MCQ practice:** verification pending. Description-checked [Adda247 Nursing — Integumentary System in One Shot (MCQs)](https://www.youtube.com/watch?v=A5ffPLsCkjk) covers skin layers, hair, nails and glands at topic level. Exact question and playback verification remain pending."
+      }
+    },
+    {
+      "selectionId": "reuse-013",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/10C-Diarrhoea-Dietary-Care-20-MCQs.md",
+      "sourceBlob": "2e6996172c7fbe372b3952b4aa392f955cc06a95",
+      "sourceFileDigest": "32690bbe0a8be3181d77db555f97ed3678ea089b334a5ae2e15ee19fdcdd1f4f",
+      "sourceQuestionDigest": "85d673d7ffeb56d216ac821b5e002dfe6782cfe2078033ebfdc4bc88dd624380",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "18-17",
+        "stem": "For a medically assessed 9-kg child over six months receiving Diet A, the team is using the 2023 F-IMNCI module’s stated minimum 110 kcal/kg/day. Recorded intake across the six feeds is 810 kcal. What is the mathematical gap to report for clinical review?",
+        "extra": "**Difficulty:** 🔴 Difficult | **Priority:** Exam relevance provisional | **Topic:** Prescribed Diet A energy reconciliation | **Type:** Original practice",
+        "options": [
+          "180 kcal below the stated minimum",
+          "90 kcal below the stated minimum",
+          "180 kcal above the stated minimum",
+          "990 kcal below the stated minimum"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. 180 kcal below the stated minimum**\n\n- **A. Correct:** 9 × 110 = 990 kcal/day. 990 − 810 = 180 kcal shortfall hai. Nurse actual intake and tolerance report kare. team safe adjustment decide kare.\n- **B. Incorrect:** 90 kcal shortfall tab hota agar target 900 kcal hota. Named target 110 kcal/kg/day hai, so 990 kcal required by given plan.\n- **C. Incorrect:** 810 kcal actual intake 990 kcal target se less hai. Difference deficit hai, surplus nahi.\n- **D. Incorrect:** 990 kcal full calculated target hai. Actual 810 kcal contribution ko subtract karna zaroori hai.\n\n**Exam clue:** Specified target 110 × kg se actual intake subtract karo, without autonomous feed escalation.\n\n**Evidence:** [MoHFW, F-IMNCI Participant Module 2023, section 6.9 and boxes 6.6–6.7, printed pp. 119–123](https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf). [Concept guide](../Concepts/30-Diarrhoea-Dietary-Care.md).\n\n**YouTube MCQ practice:** Specific item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-014",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "f59840e8dd88572280eb7fcba8d6250e918c18fb5013dbad1f6d0c96fb283e59",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "A patient with psoriasis reports prolonged morning stiffness and swollen finger joints. Which response is best?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Arrange assessment for possible psoriatic arthritis",
+          "Reassure that psoriasis affects only epidermis",
+          "Recommend stronger topical steroid for all joints",
+          "Advise complete immobility without assessment"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Arrange assessment for possible psoriatic arthritis**\n\nPsoriasis ke saath inflammatory arthritis bhi ho sakti hai. Morning stiffness aur joint swelling ko early assess karna joint damage prevention ke liye important hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Psoriasis skin ke alawa joints ko bhi affect kar sakti hai. Sirf skin disease maan kar symptoms ignore karna unsafe hai.\n- **C.** Topical skin steroid joint inflammation ka adequate treatment nahi hai. Joint assessment aur appropriate management chahiye.\n- **D.** Bina cause assess kiye complete immobility recommend karna function ko affect kar sakta hai. First step appropriate evaluation hai.\n\n**Clinical reference:** [DermNet clinical reference](https://dermnetnz.org/topics/psoriasis) · [OpenStax integumentary disorders](https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders). **YouTube MCQ practice:** specific coverage verification pending. Broad indexed [integumentary MCQ session](https://www.youtube.com/watch?v=A5ffPLsCkjk) is not a verified exact match."
+      }
+    },
+    {
+      "selectionId": "reuse-015",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "00e1bd571df394156ab2dfff95dd7ba8e2cfaabfa524520d9de5223fe866ec6a",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "5-4",
+        "stem": "A person can smoothly tie shoelaces through a well-practiced sequence without consciously describing each movement. Which type of memory is primarily illustrated?",
+        "extra": "**Difficulty:** Easy | **Topic:** Procedural memory | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Echoic memory",
+          "Episodic memory",
+          "Semantic memory",
+          "Procedural memory"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Procedural memory**\n\n- **A. Incorrect:** Echoic memory is a brief sound trace. Retaining a shoelace-tying skill is not auditory memory.\n\n- **B. Incorrect:** Episodic memory recalls personal events. The example concerns performing a skill rather than recalling when it was learned.\n\n- **C. Incorrect:** Semantic memory includes factual knowledge and meanings. Executing a movement sequence mainly uses procedural memory.\n\n- **D. Correct:** Procedural memory supports familiar skills and action sequences. They may feel automatic, but nurses must still follow required safety checks during clinical practice.\n\n**Exam clue:** Procedure = knowing how to do something.\n\n**Academic reference:** [OpenStax Psychology 2e — Procedural memory](https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions).\n\n**Related practice video:** [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated.\n\n**Exam evidence:** Original practice; no authenticated matching staff nurse exam paper, official key, shift, question number or exact video timestamp."
+      }
+    },
+    {
+      "selectionId": "reuse-016",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "f029b4e63a1270abaa744382fd4ea479081ac5b416ce77bd4b15cc57d004f257",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A student links the concept of diffusion to a familiar example of oxygen movement instead of repeating the definition without meaning. Which technique is illustrated?",
+        "extra": "**Difficulty:** Medium | **Topic:** Elaborative rehearsal | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Retroactive interference",
+          "Maintenance rehearsal alone",
+          "Elaborative rehearsal",
+          "Sensory habituation"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Elaborative rehearsal**\n\n- **A. Incorrect:** Retroactive interference means new learning disrupts older recall. Making meaningful connections is not a forgetting mechanism.\n\n- **B. Incorrect:** Maintenance rehearsal is simple repetition without necessarily adding meaning. The example emphasizes links to prior knowledge.\n\n- **C. Correct:** Elaborative rehearsal connects new information with existing knowledge and meaning. Relating diffusion to a familiar example can create helpful cues for later recall.\n\n- **D. Incorrect:** Habituation means reduced response to repeated harmless stimulation, not linking concepts to improve memory.\n\n**Exam clue:** Elaborate = add meaning and connections.\n\n**Academic reference:** [OpenStax Psychology 2e — Elaborative rehearsal](https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory).\n\n**Related practice video:** [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated.\n\n**Exam evidence:** Original practice; no authenticated matching staff nurse exam paper, official key, shift, question number or exact video timestamp."
+      }
+    },
+    {
+      "selectionId": "reuse-017",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "8b3283bfd31401a97d5cd0932855f579d3171c6107af2730a7dc88a28318d67a",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "9-8",
+        "stem": "A learner remembers a nine-character practice identifier by dividing it into three meaningful groups. Which strategy is being applied?",
+        "extra": "**Difficulty:** Medium | **Topic:** Chunking | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Punishment",
+          "Chunking",
+          "Sensory adaptation",
+          "Response extinction"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Chunking**\n\n- **A. Incorrect:** Punishment involves a consequence intended to reduce behaviour. Grouping information is not punishment.\n\n- **B. Correct:** Chunking organizes separate elements into larger meaningful groups, making immediate memory demands easier to manage. Never guess a clinical identifier; verify its actual source.\n\n- **C. Incorrect:** Sensory adaptation is altered sensitivity to repeated or ongoing stimulation. Organizing digits is a cognitive strategy.\n\n- **D. Incorrect:** Extinction occurs when a learned response declines after the relevant association or reinforcement stops. Grouping is intended to improve remembering.\n\n**Exam clue:** Chunk = meaningful group, not extra digits.\n\n**Academic reference:** [OpenStax Psychology 2e — Chunking](https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions).\n\n**Related practice video:** [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated.\n\n**Exam evidence:** Original practice; no authenticated matching staff nurse exam paper, official key, shift, question number or exact video timestamp."
+      }
+    },
+    {
+      "selectionId": "reuse-018",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/10-Community-Geriatric-Care-and-NPHCE-20-MCQs.md",
+      "sourceBlob": "28ed2228d050420c9c171321c992756c4022bedc",
+      "sourceFileDigest": "e987f2edd033dfb5bdbdbc39188792fd97893abca76415ca44e077d651044dea",
+      "sourceQuestionDigest": "67327b55d4dab77beb15c6caac3e3486bdc99daa8223c8d6eadcd4d71e7d0145",
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://dghs.mohfw.gov.in/national-programme-for-the-health-care-of-the-elderly.php"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "Which Indian public health programme specifically organizes dedicated comprehensive health services for older people?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse / CHO — Original practice",
+        "options": [
+          "National Programme for Control of Blindness and Visual Impairment",
+          "National AIDS Control Programme",
+          "National Tuberculosis Elimination Programme",
+          "National Programme for the Health Care of the Elderly"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. National Programme for the Health Care of the Elderly**\n\n**Kyun sahi hai?** NPHCE ka focus older people ki overall health par hai. Ismein prevention, treatment aur rehabilitation ko jodkar care di jaati hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Blindness programme aankhon ki problems par focus karta hai. Older people ko eye care ki zaroorat ho sakti hai, lekin unke liye overall dedicated programme NPHCE hai.\n- **B.** AIDS programme HIV prevention aur treatment par focus karta hai. Yeh elderly ke liye comprehensive geriatric programme nahi hai.\n- **C.** TB programme tuberculosis ki detection aur treatment ke liye hai. Iska scope sabhi geriatric services ko cover nahi karta.\n\n[Clinical/programme reference](https://dghs.mohfw.gov.in/national-programme-for-the-health-care-of-the-elderly.php) · [Detailed concept](../Concepts/Community-Geriatric-Care-and-NPHCE.md)\n\n**YouTube MCQ practice:** Dedicated question-solving video aur exact item mapping pending hai. Is gap ko verified video evidence mein count nahi kiya gaya hai."
+      }
+    },
+    {
+      "selectionId": "reuse-019",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "70ed9126c40206fa65cb5a89d9ec261e0d61be8e823b80f3bbea41648fd7bed2",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "20-19",
+        "stem": "After a nonrandomized staffing intervention, falls decline. During the same period the hospital also introduces a separate fall-prevention bundle. Which interpretation is most defensible?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "The staffing effect cannot be isolated from the concurrent bundle without further evidence",
+          "The staffing intervention alone caused the entire reduction",
+          "The separate bundle must have had no effect because staffing changed first",
+          "The decline proves that randomization occurred"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. The staffing effect cannot be isolated from the concurrent bundle without further evidence**\n\n- **A.** Correct: When another important change occurs alongside an intervention, it is difficult to attribute an improvement confidently to one cause. An appropriate comparison and information on time trends can help assess alternative explanations.\n- **B.** Incorrect: Falls declined, but the concurrent prevention bundle may also affect falls. Giving staffing all the credit is not justified without distinguishing their effects.\n- **C.** Incorrect: The timing of one intervention does not rule out an effect from the other. Compare timing, implementation and outcome information carefully.\n- **D.** Incorrect: An outcome change is not evidence of random assignment. Randomisation is an allocation procedure established by protocol and study records.\n\n**Exam clue:** Separate the effect of concurrent changes before attributing a result to one intervention.\n\n**Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-020",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/08-Elder-Abuse-and-Safeguarding-20-MCQs.md",
+      "sourceBlob": "1cb772cd41ec0f118f8fa2d2469aa753a2d27304",
+      "sourceFileDigest": "7f84b48face656324513c6af0564e7ed1ace67fca402adf62ad91508c344b3ea",
+      "sourceQuestionDigest": "610d032483e3d0aefa9c94e7724055e2035ac51cee46fdadc56f52bacefb3aed",
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng189/chapter/Recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "An older adult with decision-making capacity refuses a proposed non-emergency social service referral after safeguarding discussion. What should the nurse do?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse / CHO — Original practice",
+        "options": [
+          "Override the refusal solely because of age",
+          "Delete the concern and cease follow-up",
+          "Explore reasons and safety, respect informed choices within applicable duties, document and seek advice",
+          "Obtain a relative's signature to replace the person's valid refusal"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Explore reasons and safety, respect informed choices within applicable duties, document and seek advice**\n\n**Kyun sahi hai?** Specific decision ko samajhkar choice karne wale patient ki autonomy respect karo. Nurse reasons aur risk explore karti hai, applicable safeguarding advice leti hai aur plan document karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Age alone se capacity khatam nahi hoti. Bina lawful reason refusal override karna autonomy harm karta hai.\n- **B.** Refusal ke baad bhi safety concern aur follow-up record karna important hai. Record delete karna unsafe hai.\n- **D.** Relative ki signature capacity rakhne wale patient ke valid refusal ko automatically replace nahi karti. Local legal process follow karo.\n\n[Clinical or programme reference](https://www.nice.org.uk/guidance/ng189/chapter/Recommendations)\n\n**YouTube MCQ practice:** Dedicated question-specific video evidence pending hai."
+      }
+    },
+    {
+      "selectionId": "reuse-021",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/04C-Atrial-Septal-Defect-20-MCQs.md",
+      "sourceBlob": "036ab9d9a4a607c3c01f614a35dc3e6d7b3fbecc",
+      "sourceFileDigest": "af1270cbd2ba7bd5046edfc7cbf2c3cd4fa3fcdf92b292f5d002fc6b6a1d0bc1",
+      "sourceQuestionDigest": "66ec18dc108944f314e3b961f22307fe2cc914cd787a14e4348586a5dc6290b5",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6796629/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "19-18",
+        "stem": "A child has had ASD device closure and follow-up imaging identifies a residual shunt immediately adjacent to the prosthetic device. Which implication should be clarified with cardiology?",
+        "extra": "**Difficulty:** Difficult | **Priority:** 🔴 High | **Topic:** Pediatric atrial septal defect | **Type:** Original",
+        "options": [
+          "Whether ongoing dental endocarditis prophylaxis remains indicated because of the residual adjacent defect",
+          "Whether the device must be ignored because closure was once documented",
+          "Whether every medication should be stopped after six months without review",
+          "Whether a residual shunt guarantees that no infection risk can exist"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Whether ongoing dental endocarditis prophylaxis remains indicated because of the residual adjacent defect**\n\n- **A.** Residual defect prosthetic material ke adjacent ho toh prophylaxis decision usual early period se beyond extend ho sakta hai. Cardiology current criteria aur actual shunt relation confirm kare.\n- **B.** Initial closure report subsequent imaging findings replace nahi karta. Residual shunt clinically relevant ho sakta hai.\n- **C.** Six-month milestone alone all medicines or precautions stop karne ka authority nahi hai. Individual plan review karo.\n- **D.** Residual shunt infection risk eliminate nahi karta. Location aur prosthetic material relation guidance mein relevant hai.\n\n**Exam clue:** Residual shunt next to prosthetic material changes prophylaxis considerations.\n\n**Reference:** [MSD Professional pediatric ASD](https://www.msdmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/atrial-septal-defect-asd) · [Indian congenital heart disease intervention consensus, 2019, indexed lead](https://pmc.ncbi.nlm.nih.gov/articles/PMC6796629/)\n\n**MCQ-practice evidence:** Dedicated ASD question-solving video and exact item mapping pending. No unverified timestamp claimed."
+      }
+    },
+    {
+      "selectionId": "reuse-022",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Physiology-Urine-Formation-and-Regulation-30-MCQs.md",
+      "sourceBlob": "be98ca73e3940e69c57f08c3ae681081149700cc",
+      "sourceFileDigest": "521640601c7fcbe7869373fe63e4db608284d3b24c0711575183b297a7a60f3c",
+      "sourceQuestionDigest": "d08873776e4ab364e4e937f412c8013f035a1bd29c2f8c8d3ddca5f067061840",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "A patient has renal blood flow 1,000 mL/min, hematocrit 40% and GFR 90 mL/min. What is the filtration fraction?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT",
+        "options": [
+          "9%",
+          "15%",
+          "22.5%",
+          "60%"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. 15%**\n\n**Kyun sahi hai?** Pehle RPF = 1,000 × 0.60 = 600 mL/min. Ab FF = 90 ÷ 600 × 100 = 15%.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 9% GFR ko poore blood flow se divide karta hai. Denominator plasma flow hona chahiye.\n- **C.** 22.5% hematocrit wale fraction ko denominator bana deta hai, jo plasma nahi hai.\n- **D.** 60% plasma fraction hai, filtration fraction nahi.\n\n**Exam clue:** Find plasma flow first, then filtration fraction.\n\n[📖 Related concept](../Concepts/Renal-Physiology-Urine-Formation-and-Regulation.md#1-urine-kaise-banta-hai-aur-gfr-kya-hai) · [Clinical reference](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-023",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Metabolic-Acidosis-30-MCQs.md",
+      "sourceBlob": "12d51ab7095907dede922dcfea169cf4bc880b14",
+      "sourceFileDigest": "d6bac97a1cef377f26779eab97dd3b612b1ffd05f114b2f5981424ff273e3566",
+      "sourceQuestionDigest": "dfe234533067ba74025d3b2eb0eada6bae068a5c69504961f547d0fb7dedd8ea",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "A patient with CKD and diarrhea has AG 20 and bicarbonate 8 mmol/L. Using reference AG 12 and bicarbonate 24, what does the delta ratio of 0.5 suggest?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Pure metabolic alkalosis",
+          "Additional respiratory acidosis is proven by the ratio",
+          "An additional normal-gap metabolic acidosis may coexist with high-gap acidosis",
+          "No unmeasured anion accumulation"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. An additional normal-gap metabolic acidosis may coexist with high-gap acidosis**\n\n**Kyun sahi hai?** Delta ratio = (20 − 12) ÷ (24 − 8) = 8 ÷ 16 = 0.5. Bicarbonate fall gap rise se proportionally greater hai, suggesting added normal-gap acidosis.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Bicarbonate low hai aur AG high hai.\n- **B.** Respiratory component PaCO2 se assess hota hai, delta ratio se nahi.\n- **D.** AG baseline se increased hai.\n\n[📖 Related concept](../Concepts/Renal-Metabolic-Acidosis.md#1-acid-handling-and-serum-anion-gap) · [Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-024",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Pharmacology-30-MCQs.md",
+      "sourceBlob": "4ba0942ce87e041945437646b1b4a3d1d3d2ed7e",
+      "sourceFileDigest": "c9a56b2306d311b1a38e038d1014baedc1583d154186447cbeed812a49c5af11",
+      "sourceQuestionDigest": "c9caf8f0fde4eb88f603fc40d8e4959b8efafa98c8e9c0c9b7e57fa04fe89e05",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "Serum creatinine rises from 1.6 to 2.2 mg/dL within three weeks after an ACE inhibitor dose increase. What percentage rise is recorded and what action is appropriate under KDIGO 2024?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT",
+        "options": [
+          "27.3% rise, requiring no further assessment",
+          "60% rise, mandating permanent discontinuation without evaluation",
+          "6% rise, proving normal kidney function",
+          "37.5% rise, prompting clinical review for contributing causes and treatment reassessment"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. 37.5% rise, prompting clinical review for contributing causes and treatment reassessment**\n\n**Kyun sahi hai?** Rise = (2.2 − 1.6) ÷ 1.6 × 100 = 37.5%. Four weeks mein >30% rise review warrant karta hai. Volume, drugs and other causes assess karo.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 27.3 final creatinine ko denominator banata hai, baseline required hai.\n- **B.** 60 absolute difference ko wrongly percentage treat karta hai. Permanent stop automatic nahi.\n- **C.** 0.6 mg/dL difference 6% nahi hai.\n\n**Exam clue:** Use the baseline value as denominator for percentage rise.\n\n[📖 Related concept](../Concepts/Renal-Pharmacology.md#2-kidney-protective-medicines) · [Clinical reference](https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf)\n\n**YouTube MCQ practice: verification pending**"
+      }
+    },
+    {
+      "selectionId": "reuse-025",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
+      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
+      "sourceFileDigest": "49c0ddee2163d098946765993a0ded5228c60590627305cf12ecc37fc1f4f8f0",
+      "sourceQuestionDigest": "c91697223a89497ab6a72584b06e121c1c9728a63a9f515b4da21fcd39d6d4e9",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "Which sensation is most closely associated with Pacinian corpuscles in deeper skin tissues?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Skin pigmentation",
+          "Surface temperature regulation",
+          "Vibration and deep pressure",
+          "Sebum production"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Vibration and deep pressure**\n\nPacinian corpuscles rapidly changing deep pressure aur vibration detect karte hain. Inki sensory signals nervous system tak pahunchti hain.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Pigmentation melanocyte ke melanin se related hai. Sensory corpuscle pigment nahi banata.\n- **B.** Temperature regulation vessels aur sweating ke through hoti hai. Pacinian corpuscle iska effector nahi hai.\n- **D.** Sebum sebaceous gland banati hai. Pacinian corpuscle secretory gland nahi hai.\n\n**Clinical reference:** [OpenStax integumentary anatomy and physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) · [Skin functions](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system). **YouTube MCQ practice:** verification pending. Description-checked [Adda247 Nursing — Integumentary System in One Shot (MCQs)](https://www.youtube.com/watch?v=A5ffPLsCkjk) covers skin layers, hair, nails and glands at topic level. Exact question and playback verification remain pending."
+      }
+    },
+    {
+      "selectionId": "reuse-026",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01-Nursing-Process-and-Clinical-Judgment-20-MCQs.md",
+      "sourceBlob": "bb7126ad1bad471255469e0b5afc626c42fa0723",
+      "sourceFileDigest": "9ea72c35ae30b980819dcc1bebb1333bd16ac4bca0955b790f31d9865b8eb42c",
+      "sourceQuestionDigest": "1624aece2f9547d528774e122175574f073af42561a2c975382e63618605a47e",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "18-17",
+        "stem": "Which outcome is best suited to evaluation of a pressure injury prevention plan?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Clinical application",
+        "options": [
+          "The patient's heels remain intact without new nonblanchable discoloration during the shift",
+          "The nurse is always busy",
+          "The patient receives a diagnosis of hypertension",
+          "The patient never needs assessment again"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. The patient's heels remain intact without new nonblanchable discoloration during the shift**\n\n<!-- job5-rationale -->\nEvaluation of pressure injury prevention checks whether skin integrity has been maintained and whether new warning signs have developed. Intact heels without new nonblanchable discoloration during the shift provide a specific observable outcome to compare with the prevention goal.\n\n**Option-by-option reasoning**\n\n- **A:** This describes patient skin status and a defined evaluation period.\n- **B:** The nurse's workload does not directly measure the patient's skin integrity.\n- **C:** Hypertension diagnosis is unrelated to this prevention outcome.\n- **D:** Ongoing risk and skin assessment may still be necessary even when prevention succeeds.\n\n**Exam clue:** Evaluate a prevention plan using specific findings related to the problem it addresses.\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Historical exam match not established. Further verification pending.\n\n**Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#evaluation-and-clinical-example) · [Learning reference](https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process)\n<!-- /job4-metadata -->\n\n<!-- job4-link-addition -->\n**Mock revision:** [Mock 5, Q99](../Mock-Tests/Nursing-Foundations-Mock-05-120.md) (same original stem, shuffled options).\n\n**▶️ [YouTube MCQ practice — Nursing process introduction, BSN Graduates](https://www.youtube.com/watch?v=deAKEtiEWNY)** · Dedicated topic practice indexed; exact item/playback pending. [Additional Indian exam practice — Iram Fatima](https://www.youtube.com/watch?v=9jVmMFtv9Mg) (description lists nursing process, individual question coverage not established).\n<!-- /job4-link-addition -->"
+      }
+    },
+    {
+      "selectionId": "reuse-027",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01B-Clinical-Judgment-and-Reasoning-27-MCQs.md",
+      "sourceBlob": "7eb870d0eb72faccd5dd11a08d83bee90dddb329",
+      "sourceFileDigest": "0d1d06c3c35daee71fcf5228107f563eb5aac834b4eaa601b6127bb1e687c229",
+      "sourceQuestionDigest": "bc9078ff6a495ccc812320215fca7909662d2943bb7cf36e122ddbfa2279c4e4",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model",
+        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "25-24",
+        "stem": "A nursing student correctly recalls a guideline but cannot apply it when several patient cues conflict. What learning approach is most suitable?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical scenario",
+        "options": [
+          "Judge competence only by speed of answer",
+          "Guided case reasoning with feedback on cue interpretation and decisions",
+          "Memorize additional isolated definitions only",
+          "Avoid all clinical scenarios until graduation"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Guided case reasoning with feedback on cue interpretation and decisions**\n\n<!-- job5-rationale -->\nRemembering a guideline and applying it appropriately to a patient's situation are different skills. A student may recall facts but struggle to interpret conflicting findings. In guided case reasoning, the educator provides a scenario and the student identifies cues, compares possible explanations, chooses an action and explains why. Feedback identifies confusion in reasoning. Practicing varied cases may help apply knowledge in new clinical situations.\n\n**Option-by-option reasoning**\n\n- **A:** A quick answer does not prove safe reasoning. Assess how clues were interpreted and why a decision was made.\n- **B:** Guided cases and specific feedback address the actual difficulty of applying knowledge to clinical decisions. B is correct.\n- **C:** Definitions support basic knowledge, but memorizing isolated facts does not automatically teach how to connect patient findings.\n- **D:** Avoiding cases until graduation misses supervised practice and feedback opportunities.\n\n**Exam clue:** Recall means remembering knowledge; application means using it in the patient's actual situation.\n\n**Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Exact historical appearance not established. Verification pending.\n\n**Related study:** [Concept](../Concepts/01B-Clinical-Judgment-and-Reasoning.md#nursing-role-and-examples) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n\n**YouTube MCQ practice: verification pending** — dedicated coverage of this specific reasoning, communication, ethics or cognitive-bias topic not established.\n<!-- /job4-metadata -->"
+      }
+    },
+    {
+      "selectionId": "reuse-028",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01-Nursing-Process-and-Clinical-Judgment-20-MCQs.md",
+      "sourceBlob": "bb7126ad1bad471255469e0b5afc626c42fa0723",
+      "sourceFileDigest": "9ea72c35ae30b980819dcc1bebb1333bd16ac4bca0955b790f31d9865b8eb42c",
+      "sourceQuestionDigest": "e40b3a7cff95ac13532424b6cff75e003b612429ffa784e3690f78c643cbac29",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "9-8",
+        "stem": "Which action is an independent nursing intervention within the nurse's competence and facility policy?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Clinical application",
+        "options": [
+          "Independently prescribe a new antibiotic",
+          "Change the surgeon's operative plan",
+          "Order a new anesthetic without authorization",
+          "Reposition an immobile patient according to the individualized prevention plan"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Reposition an immobile patient according to the individualized prevention plan**\n\n<!-- job5-rationale -->\nIndependent nursing actions are those permitted within the nurse's competence, scope and policy without a new independent prescriber decision. Repositioning according to an individualized prevention plan is part of routine nursing care, with attention to mobility restrictions and patient safety.\n\n**Option-by-option reasoning**\n\n- **A:** Prescribing a new antibiotic requires appropriate prescribing authority.\n- **B:** The surgeon's operative plan is not independently changed by the bedside nurse.\n- **C:** A new anesthetic order requires appropriate clinical authority.\n- **D:** Repositioning under the established prevention plan is a nursing intervention within scope.\n\n**Exam clue:** Distinguish independent bedside care from actions requiring prescribing authority.\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Historical exam match not established. Further verification pending.\n\n**Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#diagnosis-planning-and-implementation) · [Learning reference](https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process)\n<!-- /job4-metadata -->\n\n<!-- job4-link-addition -->\n**Mock revision:** [Mock 3, Q71](../Mock-Tests/Nursing-Foundations-Mock-03-120.md) (same original stem, shuffled options).\n\n**▶️ [YouTube MCQ practice — Nursing process introduction, BSN Graduates](https://www.youtube.com/watch?v=deAKEtiEWNY)** · Dedicated topic practice indexed; exact item/playback pending. [Additional Indian exam practice — Iram Fatima](https://www.youtube.com/watch?v=9jVmMFtv9Mg) (description lists nursing process, individual question coverage not established).\n<!-- /job4-link-addition -->"
+      }
+    },
+    {
+      "selectionId": "reuse-029",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01B-Clinical-Judgment-and-Reasoning-27-MCQs.md",
+      "sourceBlob": "7eb870d0eb72faccd5dd11a08d83bee90dddb329",
+      "sourceFileDigest": "0d1d06c3c35daee71fcf5228107f563eb5aac834b4eaa601b6127bb1e687c229",
+      "sourceQuestionDigest": "01fdbbcf6c518ae752e076fb5667d1bd7b687eefe5e8c07e29cd5fa2a7de034c",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model",
+        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "After identifying likely dehydration in a stable patient, the nurse compares appropriate fluid-support options and their restrictions with the team. Which reasoning activity is demonstrated?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical scenario",
+        "options": [
+          "Generating solutions",
+          "Recognizing the initial cue only",
+          "Evaluating an already delivered intervention",
+          "Assigning a definitive medical diagnosis without review"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Generating solutions**\n\n<!-- job5-rationale -->\nGenerating solutions means considering and comparing safe care options after identifying a possible nursing concern. This patient is stable and possible dehydration has been recognized. Review oral intake, prescribed fluid support, swallowing safety and applicable restrictions with the team. Heart or kidney conditions may affect fluid type and amount. At this stage, choose a suitable plan rather than automatically administering fluid.\n\n**Option-by-option reasoning**\n\n- **A:** Comparing safe fluid support options and reviewing restrictions is part of generating solutions. A is correct.\n- **B:** Initial cue recognition has occurred because possible dehydration is already identified. The nurse is now comparing care options.\n- **C:** Evaluation assesses effects of an intervention actually delivered. None has been delivered yet.\n- **D:** Discussing care options does not establish a definitive medical diagnosis. Appropriate evidence and review are needed.\n\n**Exam clue:** Generating solutions chooses possible actions. Taking action performs the selected intervention.\n\n**Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Exact historical appearance not established. Verification pending.\n\n**Related study:** [Concept](../Concepts/01B-Clinical-Judgment-and-Reasoning.md#clinical-judgment-and-reasoning) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n\n**▶️ [YouTube MCQ practice — Clinical reasoning and nursing-process scenarios, ADAPT NCLEX REVIEW](https://www.youtube.com/watch?v=Nczi2xT76QA)** · Published description confirms critical-thinking question practice and clinical prioritization chapters; supplementary NCLEX topic practice, exact item/playback pending.\n\n**🎬 [Teaching — Clinical Judgment Measurement Model](https://www.youtube.com/watch?v=V_5xgAx-07Q)** · Center for Medical Education, indexed description explains model components; teaching only, not counted as question practice.\n<!-- /job4-metadata -->"
+      }
+    },
+    {
+      "selectionId": "reuse-030",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "d6723b7c277657fd1eb2cca90739c514c17ef3eebc7e44c570c8faac77d81899",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK554523/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "During prolonged fasting, which organ is the main site of ketone body production?",
+        "extra": "**Difficulty:** Easy | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "Skeletal muscle",
+          "Liver",
+          "Red blood cells",
+          "Brain"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Liver**\n\n- **A.** Skeletal muscle prolonged fasting mein ketone bodies ko energy ke liye use kar sakta hai. Systemic fasting ketone production ka main organ liver hai.\n- **B.** Fasting mein liver ko adipose tissue se fatty acids milte hain. Hepatic mitochondria fatty acids se bane acetyl-CoA ka kuch hissa ketone bodies mein convert karke blood mein release karte hain.\n- **C.** Mature RBC mein mitochondria nahi hote. Isliye woh mitochondrial ketogenesis ya ketone oxidation ke bajay glycolysis se ATP banata hai.\n- **D.** Brain prolonged fasting mein circulating ketone bodies ko fuel ke roop mein use kar sakta hai. Blood mein fasting ketone production ka principal source liver hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK554523/). Indexed source-level evidence. Full item-specific independent review remains pending.\n\n**MCQ practice video:** Verified exact item mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-031",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "61b53236e2a1401f1f4775e4cca01b8f41a821429dc7e19641fa449a7406a1b9",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "003-2",
+        "stem": "A patient with established Bell's palsy reports that ordinary sounds seem unusually loud in the affected ear. Which symptom should the nurse recognize?",
+        "extra": "**Question ID:** NEU-CN-20261228-003\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Hyperacusis recognition",
+        "options": [
+          "Loss of smell",
+          "Loss of near vision",
+          "A complete loss of touch sensation in both legs",
+          "Increased sensitivity to sound (hyperacusis)"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Increased sensitivity to sound (hyperacusis)**\n\n- **A.** Incorrect: Smell is a different sensory function.\n- **B.** Incorrect: Near vision does not explain sound sensitivity.\n- **C.** Incorrect: Leg touch loss is not an isolated facial nerve symptom.\n- **D.** Correct: Increased sensitivity to sound can occur with facial nerve dysfunction. This is called hyperacusis and should be documented alongside the other symptoms.\n\n**Clinical reference:** [NIH/NINDS Bell's palsy](https://www.ninds.nih.gov/health-information/disorders/bells-palsy)."
+      }
+    },
+    {
+      "selectionId": "reuse-032",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "d377538e24722166777b514cc6df6e56b03b325cb6a9ebacc287314f00d8d598",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/conditions/trigeminal-neuralgia/treatment/",
+        "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "016-15",
+        "stem": "A patient with trigeminal neuralgia asks why ordinary painkillers such as paracetamol have provided little relief. Which explanation is appropriate?",
+        "extra": "**Question ID:** NEU-CN-20261228-016\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Ordinary analgesics often ineffective",
+        "options": [
+          "The pain is always caused by an untreated fracture",
+          "Ordinary painkillers always cure abnormal nerve signaling",
+          "This is neuropathic pain, for which ordinary painkillers often provide limited relief",
+          "The patient should keep doubling the painkiller dose until it works"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. This is neuropathic pain, for which ordinary painkillers often provide limited relief**\n\n- **A.** Incorrect: A fracture is not an explanation for typical trigeminal neuralgia.\n- **B.** Incorrect: Common painkillers are not reliably effective for this disorder.\n- **C.** Correct: Trigeminal neuralgia involves abnormal nerve pain signaling. Common analgesics are often ineffective for this kind of pain, and the clinician may use nerve-pain medicines instead.\n- **D.** Incorrect: Doubling doses independently can be dangerous.\n\n**Clinical reference:** [NHS trigeminal neuralgia treatment](https://www.nhs.uk/conditions/trigeminal-neuralgia/treatment/) · [NIH/NINDS trigeminal neuralgia](https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia)."
+      }
+    }
+  ],
+  "part": 1
+}

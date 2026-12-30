@@ -1,0 +1,895 @@
+{
+  "schema": 1,
+  "status": "unreviewed_selection",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "target": "NORCET Mains Mock 012",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "counts": {
+    "easy": 52,
+    "C": 32,
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "D": 32,
+    "medium": 52
+  },
+  "rows": [
+    {
+      "selectionId": "reuse-065",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "261c1fc3b0c1e3084d5388b38c0625f76e0f727a11c8173a9314c556be25ef33",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pubchem.ncbi.nlm.nih.gov/pathway/WikiPathways%3AWP1946"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "In a simplified complete Cori cycle, peripheral glycolysis produces two ATP per glucose while hepatic regeneration of glucose consumes six ATP equivalents. What is the net whole-body energy cost per turn?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "A gain of four ATP equivalents",
+          "A cost of two ATP equivalents",
+          "A cost of four ATP equivalents",
+          "No net energy cost"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. A cost of four ATP equivalents**\n\n- **A.** Peripheral tissue ko do ATP milte hain, lekin liver ko glucose wapas banane ke liye chhe ATP equivalents kharch karne padte hain. Isliye total body ka net gain chaar nahi hota.\n- **B.** Do ATP peripheral glycolysis ka local gain hai. Liver ka energy expenditure bhi include karne par net cost alag hoti hai.\n- **C.** Liver chhe ATP equivalents kharch karta hai aur peripheral glycolysis do ATP banati hai. Dono ko combine karne par 6 minus 2, yani chaar ATP equivalents ka net cost hota hai. Yeh cycle peripheral tissues ko glucose aur energy support deti hai.\n- **D.** Cycle mein glucose carbon recycle hota hai, lekin energy free mein recycle nahi hoti. Hepatic gluconeogenesis ka cost peripheral ATP gain se zyada hai.\n\n**Clinical reference:** [Relevant mechanism](https://pubchem.ncbi.nlm.nih.gov/pathway/WikiPathways%3AWP1946). Indexed source evidence. Independent review pending.\n\n**MCQ practice video:** Exact item mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-066",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/26-Serous-Cavity-Fluid-Laboratory-Interpretation-20-MCQs.md",
+      "sourceBlob": "143387f2f3a0433adf97de8a0cd75b7a4a3a20fa",
+      "sourceFileDigest": "56225a9aa03efbf4746f7106ad50a3358d0085e0ad463a9ab12b7d01d87ac98c",
+      "sourceQuestionDigest": "cece013243e8731720dc5576cde6b7c73304c9c5b1c3ce52ea98fbf8cb92834c",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6904973/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "20-19",
+        "stem": "A serous fluid cell-count aliquot has clotted before testing. Which consequence is most important?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Serous cavity fluid laboratory interpretation | **Exam focus:** NORCET-style original",
+        "options": [
+          "Cells may be trapped in the clot, making enumeration unreliable",
+          "The count becomes identical to peripheral blood",
+          "Clotting affects only the color of the container",
+          "The clot guarantees accurate enumeration of every leukocyte"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Cells may be trapped in the clot, making enumeration unreliable**\n\n- **A.** Clot mein cells sequester ho sakte hain aur sampled liquid count falsely low ya unreliable ho sakta hai. Laboratory specimen policy ke according handling karo.\n- **B.** Body fluid count aur peripheral blood count separate measurements hain. Clotting unko identical nahi banati.\n- **C.** Clotting actual cellular distribution affect karti hai. Ye sirf appearance issue nahi hai.\n- **D.** Clot cells trap kar sakta hai, isliye representative cell count guarantee nahi hoti.\n\n**Exam clue:** Clot mein cells trap ho sakte hain aur count unreliable ho sakta hai.\n\n**Clinical reference:** [Guideline or laboratory interpretation reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC6904973/)\n\n**YouTube MCQ practice:** verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-067",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01-Nursing-Process-and-Clinical-Judgment-20-MCQs.md",
+      "sourceBlob": "bb7126ad1bad471255469e0b5afc626c42fa0723",
+      "sourceFileDigest": "9ea72c35ae30b980819dcc1bebb1333bd16ac4bca0955b790f31d9865b8eb42c",
+      "sourceQuestionDigest": "29ab1b0c3799c8253b7d86d06e1e2775af63b01d1218d3641c586a601c2ece48",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "14-13",
+        "stem": "A patient with limited English proficiency nods during teaching but cannot explain the medication schedule. Which action best evaluates understanding?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Clinical application",
+        "options": [
+          "Assume nodding confirms understanding",
+          "Repeat the same instructions louder",
+          "Ask an unrelated visitor to decide whether the patient understood",
+          "Use a qualified interpreter and ask the patient to explain the schedule in their own words"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Use a qualified interpreter and ask the patient to explain the schedule in their own words**\n\n<!-- job5-rationale -->\nNodding may indicate politeness or an attempt to cooperate rather than understanding. Use a qualified interpreter and ask the patient to explain the medication schedule in their own words. Correct misunderstandings and repeat teach-back in a supportive manner.\n\n**Option-by-option reasoning**\n\n- **A:** Nodding alone does not verify comprehension.\n- **B:** Speaking louder does not solve a language barrier.\n- **C:** An unrelated visitor is not an appropriate substitute for qualified interpretation and patient assessment.\n- **D:** Interpreter-supported teach-back checks how the patient actually understands the instructions.\n\n**Exam clue:** Teach-back asks the patient to explain or demonstrate the information, not just agree.\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Historical exam match not established. Further verification pending.\n\n**Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#evaluation-and-clinical-example) · [Learning reference](https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process)\n<!-- /job4-metadata -->\n\n<!-- job4-link-addition -->\n**Mock revision:** [Mock 4, Q56](../Mock-Tests/Nursing-Foundations-Mock-04-120.md) (same original stem, shuffled options).\n\n**▶️ [YouTube MCQ practice — Nursing process introduction, BSN Graduates](https://www.youtube.com/watch?v=deAKEtiEWNY)** · Dedicated topic practice indexed; exact item/playback pending. [Additional Indian exam practice — Iram Fatima](https://www.youtube.com/watch?v=9jVmMFtv9Mg) (description lists nursing process, individual question coverage not established).\n<!-- /job4-link-addition -->"
+      }
+    },
+    {
+      "selectionId": "reuse-068",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01B-Clinical-Judgment-and-Reasoning-27-MCQs.md",
+      "sourceBlob": "7eb870d0eb72faccd5dd11a08d83bee90dddb329",
+      "sourceFileDigest": "0d1d06c3c35daee71fcf5228107f563eb5aac834b4eaa601b6127bb1e687c229",
+      "sourceQuestionDigest": "6fff8de62058df2b4d964006a6ebe8768e84b6f5116e82ff447e03cd70986ade",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation",
+        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "Following a nursing intervention, a measured clinical variable improves but the patient's symptoms worsen. What is the best reasoning response?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Patient safety · Clinical application",
+        "options": [
+          "Repeat the same intervention automatically without assessing harm",
+          "Reassess both findings and reconsider whether the overall intended outcome has been achieved",
+          "Declare success from the improved number alone",
+          "Declare every measurement inaccurate"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Reassess both findings and reconsider whether the overall intended outcome has been achieved**\n\n<!-- job5-rationale -->\nA measurement may improve after intervention while the patient feels worse. One better number does not establish overall treatment success. For example, oxygen saturation may improve despite greater breathing effort. Assess measurement validity and patient symptoms together. Escalate for urgent help if new danger signs appear. Evaluation considers benefit, adverse effects and overall condition.\n\n**Option-by-option reasoning**\n\n- **A:** Repeating the same intervention without reassessment may worsen adverse effects or deterioration. Understand the actual response first.\n- **B:** Reassessing both the improved number and worsening symptoms determines whether the intended overall outcome was achieved. B is correct.\n- **C:** One better number does not establish overall improvement. Ignoring worsening symptoms may be unsafe.\n- **D:** Assuming every measurement is wrong is not evidence-based validation. Verify relevant readings with appropriate technique.\n\n**Exam clue:** Assess clinical condition alongside measurements. A monitor number alone does not prove treatment success.\n\n**Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Exact historical appearance not established. Verification pending.\n\n**Related study:** [Concept](../Concepts/01B-Clinical-Judgment-and-Reasoning.md#clinical-judgment-and-reasoning) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n\n**▶️ [YouTube MCQ practice — Clinical reasoning and nursing-process scenarios, ADAPT NCLEX REVIEW](https://www.youtube.com/watch?v=Nczi2xT76QA)** · Published description confirms critical-thinking question practice and clinical prioritization chapters; supplementary NCLEX topic practice, exact item/playback pending.\n\n**🎬 [Teaching — Clinical Judgment Measurement Model](https://www.youtube.com/watch?v=V_5xgAx-07Q)** · Center for Medical Education, indexed description explains model components; teaching only, not counted as question practice.\n<!-- /job4-metadata -->"
+      }
+    },
+    {
+      "selectionId": "reuse-069",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/08-Elder-Abuse-and-Safeguarding-20-MCQs.md",
+      "sourceBlob": "1cb772cd41ec0f118f8fa2d2469aa753a2d27304",
+      "sourceFileDigest": "7f84b48face656324513c6af0564e7ed1ace67fca402adf62ad91508c344b3ea",
+      "sourceQuestionDigest": "1e9548360a5ede1ac9645fbd0e3e4de1c06c2de5cf966a8bb19849cfc8ebb0bc",
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "A staff training session says disrespect is acceptable because older residents are less productive. Which underlying societal factor should the nurse challenge?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse / CHO — Original practice",
+        "options": [
+          "Person-centred care",
+          "Supported decision-making",
+          "Ageism",
+          "Healthy ageing"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Ageism**\n\n**Kyun sahi hai?** Ageism mein age ke basis par stereotype ya discrimination hota hai. Patient ki dignity productivity se decide nahi hoti.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Person-centred care patient ki values aur needs respect karti hai. Disrespect ko normal banana uske opposite hai.\n- **B.** Supported decision-making patient ko informed choice express karne mein help karti hai. Yeh age-based disrespect justify nahi karti.\n- **D.** Healthy ageing function aur wellbeing support karta hai. Productivity ke basis par dignity kam karna is approach ka part nahi hai.\n\n[Clinical or programme reference](https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people)\n\n**YouTube MCQ practice:** Dedicated question-specific video evidence pending hai."
+      }
+    },
+    {
+      "selectionId": "reuse-070",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/09-Caregiver-Support-and-Care-Continuity-20-MCQs.md",
+      "sourceBlob": "66df9335106db73ebf76392c7234fbacbc9ef863",
+      "sourceFileDigest": "7f8cd679231e92a79a1d90483fcda67ea975e5862ce15f4f511edf6f6b186d19",
+      "sourceQuestionDigest": "43e3a38177ca268394816a4d24cf7be5c00c56b334bf8e6635c60c359b672b7e",
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng150/chapter/Recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "7-6",
+        "stem": "During a joint appointment a caregiver appears distressed but avoids discussing personal difficulties in front of the older person. Which action best supports assessment?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse — Original practice",
+        "options": [
+          "Require all personal details to be disclosed in the patient's presence",
+          "Record a psychiatric diagnosis without asking further questions",
+          "Automatically share the caregiver's private disclosures with all relatives",
+          "Offer a private caregiver discussion while respecting both individuals' confidentiality"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Offer a private caregiver discussion while respecting both individuals' confidentiality**\n\n**Kyun sahi hai?** Private conversation caregiver ko freely concerns batane mein help kar sakti hai. Confidentiality aur safety-related exceptions explain karke individual needs assess karni chahiye.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Joint disclosure force karne se sensitive concerns hide ho sakte hain.\n- **B.** Appearance alone se psychiatric diagnosis nahi kiya ja sakta.\n- **C.** Private information sharing consent aur applicable safety requirements par depend karti hai.\n\n[Clinical reference](https://www.nice.org.uk/guidance/ng150/chapter/Recommendations)\n\n**YouTube MCQ practice:** Question-specific dedicated video mapping pending hai."
+      }
+    },
+    {
+      "selectionId": "reuse-071",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
+      "sourceQuestionDigest": "5cb87759f039f12c685b468dce8a75597ff42036d62303d7274ff7886f574a5f",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "20-19",
+        "stem": "A patient develops a serpiginous itchy skin track after beach exposure without evidence of intestinal infection. Which distinction is important?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Skin findings alone establish chronic gastrointestinal blood loss",
+          "Zoonotic cutaneous larva migrans differs from typical patent human intestinal hookworm",
+          "Every creeping eruption proves adult intestinal hookworm",
+          "All animal hookworm larvae become adult intestinal worms in humans"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Zoonotic cutaneous larva migrans differs from typical patent human intestinal hookworm**\n\n- **A.** Incorrect: Skin symptoms alone do not prove gastrointestinal blood loss.\n- **B.** Correct: Animal hookworm larvae can migrate through skin and cause cutaneous larva migrans.\n- **C.** Incorrect: A creeping eruption does not establish adult intestinal hookworm.\n- **D.** Incorrect: Many animal hookworms do not mature into adult worms in the human intestine.\n\n**Exam clue:** Distinguish cutaneous and intestinal hookworm disease."
+      }
+    },
+    {
+      "selectionId": "reuse-072",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceFileDigest": "acb2292673f9d2f31d05ab00f6423e7bae82622b15d1124c13e7a0725bb6c056",
+      "sourceQuestionDigest": "3ad67531e7d889f0fad579819b2fb99f58f4c1a9a7ab30a135c6b2bd75cc4c75",
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/nutritional-supplements-age-related-macular-degeneration"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "18-17",
+        "stem": "A patient with late AMD in one eye and nonadvanced AMD in the other asks about AREDS2. What is the intended potential benefit?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application",
+        "options": [
+          "Reduce progression risk in the fellow eye when clinically appropriate",
+          "Regenerate destroyed photoreceptors in the advanced eye",
+          "Replace any prescribed neovascular treatment",
+          "Guarantee identical acuity in both eyes"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Reduce progression risk in the fellow eye when clinically appropriate**\n\n**Kyun sahi hai:** Stage-specific supplementation other eye ko advanced disease tak progress karne ka risk reduce kar sakti hai. Lost tissue regenerate karne ki guarantee nahi hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Destroyed photoreceptors supplement se restore nahi hote.\n- **C.** Active wet disease separate specialist therapy maangti hai.\n- **D.** Dono eyes ki acuity different factors par depend karti hai.\n\n**Revision:** [Related concept](../Concepts/Age-Related-Macular-Degeneration-and-Nursing.md#treatment) · [Clinical reference](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/nutritional-supplements-age-related-macular-degeneration).\n\n**YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-073",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceFileDigest": "acb2292673f9d2f31d05ab00f6423e7bae82622b15d1124c13e7a0725bb6c056",
+      "sourceQuestionDigest": "09db9366d58ab01d3ca34f60413ce845b63a15e1db0a768f7ec3e1038c758cbf",
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A patient with a first-degree relative affected by AMD asks about prevention. Which response is most appropriate?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application",
+        "options": [
+          "Inheritance guarantees severe AMD at a fixed age",
+          "Family history increases risk but does not make the disease inevitable, so arrange appropriate eye care and address modifiable risks",
+          "Genetic risk makes smoking cessation irrelevant",
+          "A normal examination once eliminates all future risk"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Family history increases risk but does not make the disease inevitable, so arrange appropriate eye care and address modifiable risks**\n\n**Kyun sahi hai:** Family history risk factor hai, certainty nahi. Age aur exposures bhi matter karte hain. Regular recommended examination aur healthy habits important hain.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Individual onset aur severity fixed nahi hoti.\n- **C.** Modifiable risk address karna still useful hai.\n- **D.** Single exam future disease exclude nahi karta.\n\n**Revision:** [Related concept](../Concepts/Age-Related-Macular-Degeneration-and-Nursing.md#recognition) · [Clinical reference](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration).\n\n**YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-074",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02C-Cognitive-Screening-MMSE-30-MCQs.md",
+      "sourceBlob": "9f0e28adc0f760cf6184bffcdcb6e7fcb1550e08",
+      "sourceFileDigest": "29f6a0545d76889125bcaba197a7a6dbb9d14a6a0c597b32dc1c2c59c29e3302",
+      "sourceQuestionDigest": "a8d1119d7106639116fa1f68ccb7edcfe9fb978b130f8db5ad9152f83bcfe832",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "27-26",
+        "stem": "At a community clinic, a patient has a positive cognitive screen and no acute safety concerns. What should the nurse arrange next?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT · Original nursing exam practice",
+        "options": [
+          "Immediate dementia medication without clinician review",
+          "A definitive dementia subtype label in the register",
+          "Appropriate clinical follow-up to evaluate causes, function and support needs",
+          "No follow-up until the patient becomes dependent"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Appropriate clinical follow-up to evaluate causes, function and support needs**\n\n**Kyun sahi hai?** Positive screen further evaluation ki need suggest karta hai. Nurse physical health, medications, daily function aur community referral ki practical planning mein help karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Medication diagnostic review aur prescription ke bina start nahi karni chahiye.\n- **B.** Subtype screening score se establish nahi hota.\n- **D.** Early evaluation ko dependency tak delay karna useful nahi hai.\n\n**Exam clue:** Positive screen se referral pathway activate karo.\n\n[📚 Concepts](../Concepts/02C-Cognitive-Screening-MMSE.md) · [Clinical reference](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations) · **YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-075",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "022fb9cf875bd14ad63f340d6837de12fca060fcafafc04debfd397ed6f1fea9",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "26-25",
+        "stem": "A patient describes a spiritual belief shared by their cultural community. What should the nurse do before classifying it as a delusion?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Explore cultural context, flexibility, distress and functional impact",
+          "Classify every unusual belief as psychosis",
+          "Avoid discussing beliefs",
+          "Document absent judgment"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Explore cultural context, flexibility, distress and functional impact**\n\n**Kyun sahi hai?** Respectful exploration se belief ka meaning, context aur function par impact samajh aata hai. Nurse isolated belief se diagnosis nahi lagati.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Har unusual belief pathological nahi hota. Culture ke bina psychosis label galat ho sakta hai.\n- **C.** Belief discuss na karne se important patient experience aur needs miss ho sakti hain.\n- **D.** Judgment decision-making ka domain hai, spiritual belief alone impaired judgment prove nahi karta.\n\n**Exam clue:** Cultural context thought content assessment ka important hissa hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-076",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/17S-Essential-Pain-Rest-and-Sleep-Easy-20-MCQs.md",
+      "sourceBlob": "284cc24ed64ff890e713f9cde4feb1f3e62ad445",
+      "sourceFileDigest": "1152e17068cacdd07dd75b02b65e192b1632bb8c6592f15addeed4f1888a7fdc",
+      "sourceQuestionDigest": "43b2e032f5b9a3ed7cc3088c1a7418e0bb5e8220c2ba9aff4e2d2fc3a7c842e9",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://medlineplus.gov/ency/patientinstructions/000853.htm"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "002-1",
+        "stem": "A patient drinks alcohol immediately before bed because it makes them feel sleepy. What should the nurse explain?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Alcohol and sleep\n**Priority:** High yield (editorial)",
+        "options": [
+          "Alcohol always improves sleep quality",
+          "Alcohol prevents waking throughout the night",
+          "Alcohol is the preferred long-term sleep treatment",
+          "Alcohol can disrupt restful sleep later in the night"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Alcohol can disrupt restful sleep later in the night**\n\n- **A.** Incorrect. Feeling sleepy initially does not mean sleep quality improves.\n- **B.** Incorrect. Alcohol may interfere with later sleep rather than preventing waking.\n- **C.** Incorrect. Alcohol is not a recommended insomnia treatment.\n- **D.** Correct. Alcohol may make falling asleep feel easier initially but can disrupt deeper, restorative sleep later. Avoid using alcohol as a sleep aid.\n\n**Clinical reference:** [Guidance](https://medlineplus.gov/ency/patientinstructions/000853.htm)."
+      }
+    },
+    {
+      "selectionId": "reuse-077",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/13A-Essential-Personal-Hygiene-and-Comfort-Easy-20-MCQs.md",
+      "sourceBlob": "9f1b276c52473212a427972e990a4dce5935e91e",
+      "sourceFileDigest": "b15b20863f044848b61bc57845107f40e331c57b3875fc5f8772c24b9baf5fae",
+      "sourceQuestionDigest": "acf42671e063fab4699e927c37b7b9eebcf12d3633db33088183cdc0055ba87c",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/healthcare-associated-infections/hcp/prevention-healthcare/oral-health-pneumonia-toolkit.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "006-5",
+        "stem": "A patient able to brush independently asks how long each regular toothbrushing session should last. What should the nurse say?",
+        "extra": "**Question ID:** NF-E13A-20261228-006\n**Difficulty:** Easy\n**Topic:** Two-minute brushing time\n**Priority:** Important",
+        "options": [
+          "About 15 seconds",
+          "About 30 seconds",
+          "About 5 seconds per session",
+          "About two minutes"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. About two minutes**\n\n- **A.** Incorrect: Fifteen seconds does not provide much time to clean all tooth surfaces.\n- **B.** Incorrect: Thirty seconds is the approximate time for one quarter of the mouth, not the whole mouth.\n- **C.** Incorrect: A few seconds would leave many surfaces untouched.\n- **D.** Correct: Two minutes gives time to clean all four sections of the mouth, around 30 seconds in each.\n\n**Clinical reference:** [Guidance](https://www.cdc.gov/healthcare-associated-infections/hcp/prevention-healthcare/oral-health-pneumonia-toolkit.html)."
+      }
+    },
+    {
+      "selectionId": "reuse-078",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/17S-Essential-Pain-Rest-and-Sleep-Easy-20-MCQs.md",
+      "sourceBlob": "284cc24ed64ff890e713f9cde4feb1f3e62ad445",
+      "sourceFileDigest": "1152e17068cacdd07dd75b02b65e192b1632bb8c6592f15addeed4f1888a7fdc",
+      "sourceQuestionDigest": "fb235b95d83d89efc6cf44ef6980a29f7de9877dc612c6de7fb6e4310916d939",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "006-5",
+        "stem": "An adult regularly sleeps for too few hours and reports feeling hungrier than usual. Which normal appetite-related change may contribute?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Sleep and appetite\n**Priority:** High yield (editorial)",
+        "options": [
+          "Sleep loss can increase ghrelin, a hormone associated with hunger",
+          "Sleep loss always eliminates hunger",
+          "Sleep loss prevents hormones from affecting appetite",
+          "Sleep loss stops the body from using glucose entirely"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Sleep loss can increase ghrelin, a hormone associated with hunger**\n\n- **A.** Correct. Insufficient sleep can increase ghrelin and reduce leptin, which helps signal fullness. This may increase hunger; appetite changes can also have other causes.\n- **B.** Incorrect. Lack of sleep does not reliably eliminate hunger.\n- **C.** Incorrect. Hormones continue to influence appetite.\n- **D.** Incorrect. The body still uses glucose; sleep deficiency can affect glucose regulation.\n\n**Clinical reference:** [Guidance](https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects)."
+      }
+    },
+    {
+      "selectionId": "reuse-079",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/13A-Essential-Personal-Hygiene-and-Comfort-Easy-20-MCQs.md",
+      "sourceBlob": "9f1b276c52473212a427972e990a4dce5935e91e",
+      "sourceFileDigest": "b15b20863f044848b61bc57845107f40e331c57b3875fc5f8772c24b9baf5fae",
+      "sourceQuestionDigest": "163ab20756aa40529ca4061a832ccbd8d4f29e90e76390e2956fff9d7b839bf9",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "009-8",
+        "stem": "A patient has tightly curled hair and asks the nurse for help removing tangles during routine grooming. Which comb is most suitable?",
+        "extra": "**Question ID:** NF-E13A-20261228-009\n**Difficulty:** Easy\n**Topic:** Wide-tooth comb for tightly curled hair\n**Priority:** Important",
+        "options": [
+          "A fine-toothed comb",
+          "A densely packed stiff brush",
+          "A wide-toothed comb",
+          "A metal styling comb with sharp tips"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. A wide-toothed comb**\n\n- **A.** Incorrect: A fine-toothed comb can catch tightly curled hair and cause discomfort.\n- **B.** Incorrect: A stiff brush may pull at tangled curls rather than separate them gently.\n- **C.** Correct: Wider spaces between the teeth help separate curls with less pulling. Respect the patient's usual hair-care practice.\n- **D.** Incorrect: Sharp tips can injure the scalp, and a styling comb is not needed to remove ordinary tangles.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion)."
+      }
+    },
+    {
+      "selectionId": "reuse-080",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceFileDigest": "94822ff6a1bdb7dc61e05a229f5330e383a07e4441d9e4e3de5222e61784aeb9",
+      "sourceQuestionDigest": "63a52f3701840fce2f7967a513c018a2eb7cfb02ad20a6ded897c74aeb364e0b",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/cerebral-palsy/about/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "001-0",
+        "stem": "A child with clinician-diagnosed cerebral palsy has unusually stiff muscles that make ordinary movement difficult. Which type of cerebral palsy best matches this dominant feature?",
+        "extra": "**Question ID:** CHN-CP-20261228-001\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Spastic movement pattern",
+        "options": [
+          "Ataxic",
+          "Spastic",
+          "Dyskinetic",
+          "Mixed spastic-dyskinetic pattern"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Spastic**\n\n- **A.** Incorrect: Ataxic muscle control mainly affects coordination and balance.\n- **B.** Correct: Spastic cerebral palsy causes increased muscle tone. The stiffness can make movements awkward and limit everyday activities.\n- **C.** Incorrect: Dyskinetic cerebral palsy primarily involves involuntary movements and fluctuating tone.\n- **D.** Incorrect: A mixed pattern has features of more than one main motor type. Here stiffness is the dominant feature and no uncontrolled movements are described.\n\n**Clinical reference:** [CDC types](https://www.cdc.gov/cerebral-palsy/about/)."
+      }
+    },
+    {
+      "selectionId": "reuse-081",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "sourceBlob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "sourceFileDigest": "8b03e437d334f759a38df6ee45426dcaeeeaaabc3dbcfeadd48152d3ed575326",
+      "sourceQuestionDigest": "445a9f9a9644761e0d6005d6f599644fb93c3af5f43aa11a7eeddf9d896a20e8",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "002-1",
+        "stem": "A baby has confirmed developmental dysplasia of the hip but does not appear to be in pain. What should the nurse explain to the caregiver?",
+        "extra": "**Question ID:** CHN-DDH-20261228-002\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** DDH usually painless in infancy",
+        "options": [
+          "DDH is impossible if the baby does not cry",
+          "The baby can stop specialist follow-up because there is no discomfort",
+          "Pain is required before any hip assessment",
+          "Hip dysplasia is often painless in infancy, so treatment and follow-up may still be needed"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Hip dysplasia is often painless in infancy, so treatment and follow-up may still be needed**\n\n- **A.** Incorrect: Crying is not necessary for DDH to be present.\n- **B.** Incorrect: Normal-looking comfort does not replace follow-up.\n- **C.** Incorrect: Assessment should not wait for pain.\n- **D.** Correct: A baby with DDH may have little or no pain. Lack of pain does not show that the joint is developing normally, so the prescribed treatment and reviews remain important.\n\n**Clinical reference:** [NHS DDH](https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/)."
+      }
+    },
+    {
+      "selectionId": "reuse-082",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceFileDigest": "94822ff6a1bdb7dc61e05a229f5330e383a07e4441d9e4e3de5222e61784aeb9",
+      "sourceQuestionDigest": "a3fbb095438ec85baa87e82e365b8acd9f2c1aa83a8e8017c7ca5f62d7faf459",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/cerebral-palsy/about/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "002-1",
+        "stem": "A child with cerebral palsy has uncontrolled writhing movements, and muscle tone varies considerably during the day. Which pattern is most characteristic?",
+        "extra": "**Question ID:** CHN-CP-20261228-002\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Dyskinetic movement pattern",
+        "options": [
+          "Dyskinetic",
+          "Pure spastic",
+          "Pure ataxic",
+          "Fixed joint contracture only"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Dyskinetic**\n\n- **A.** Correct: The dominant involuntary movements and variable tone fit the dyskinetic type. These movements may affect sitting, walking, feeding or speech.\n- **B.** Incorrect: The dominant feature of pure spastic cerebral palsy is stiffness rather than variable uncontrolled movements.\n- **C.** Incorrect: Ataxia mainly impairs coordinated movement and balance.\n- **D.** Incorrect: A fixed contracture describes limited motion at a joint and does not explain changing involuntary movements.\n\n**Clinical reference:** [CDC types](https://www.cdc.gov/cerebral-palsy/about/)."
+      }
+    },
+    {
+      "selectionId": "reuse-083",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
+      "sourceQuestionDigest": "a23643d271dbefbb8c5417207d99f2d97edf8a5619a42cf0d2116a3898365d48",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/act-early/milestones/4-years.html",
+        "https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "A four-year-old can describe daily events but cannot consistently catch a large ball. Which interpretation best avoids overgeneralization?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🔴 High | **Topic:** Developmental surveillance | **Type:** Original",
+        "options": [
+          "Normal language guarantees normal gross motor development",
+          "A single ball task proves global developmental delay",
+          "Language and gross motor skills can progress differently and should be assessed separately",
+          "The nurse should assess only the strongest domain"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Language and gross motor skills can progress differently and should be assessed separately**\n\n- **A.** Child daily events describe kar sakta hai, jisse language skill ka useful sample milta hai. Lekin language development aur gross motor control alag abilities hain. Normal language se motor concern automatically exclude nahi hota.\n- **B.** Ek ball catch task mein difficulty se global developmental delay conclude nahi kar sakte. Opportunity, vision, attention aur wider motor findings assess karni chahiye before interpreting the concern.\n- **C.** Child ke different developmental domains different pace se progress kar sakte hain. Nurse language strength document kare aur gross motor coordination ko separately assess kare. Concern persist ho toh appropriate screening aur referral consider kare.\n- **D.** Sirf strongest domain assess karne se child ki support needs miss ho sakti hain. Comprehensive surveillance mein multiple domains aur caregiver observations include hote hain.\n\n**Exam clue:** Development ke har domain ko alag observe karo. Ek strong skill doosri difficulty exclude nahi karti.\n\n**Reference:** [CDC developmental milestones](https://www.cdc.gov/act-early/milestones/4-years.html) · [CDC developmental monitoring and screening](https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-084",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01A-Preventive-Pediatrics-and-Injury-Prevention-20-MCQs.md",
+      "sourceBlob": "fe866b64917b86128aa24145f1d52dc41f6fe14a",
+      "sourceFileDigest": "2020ece4be4ccfb69405cd8d7f7adc5664730f8d6e356eb46c4a7367e0fdee55",
+      "sourceQuestionDigest": "25eebf2137e0c7e0ac93591ae06cfa4881249885252edab643180f6fa034c142",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.aap.org/en/patient-care/safe-sleep/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "After a car journey, a young infant remains asleep in the car safety seat now placed inside the home. Which action is best?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🔴 High | **Topic:** Childhood injury prevention | **Type:** Original",
+        "options": [
+          "Leave the infant in the seat for the entire night",
+          "Transfer the infant as soon as practical to a firm flat safe sleep surface on the back",
+          "Place additional pillows around the infant's face in the seat",
+          "Move the seat onto a sofa and leave the infant unattended"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Transfer the infant as soon as practical to a firm flat safe sleep surface on the back**\n\n- **A.** Car seat road crash se protection ke liye design hoti hai. Ghar mein prolonged sleep ke dauran semi-seated posture baby ke head aur neck ko unsafe position mein la sakta hai, isliye poori raat ismein sulana recommended nahi hai.\n- **B.** Destination par pahunchkar infant ko safe way mein car seat se nikaal kar peeth ke bal firm flat clear sleep surface par transfer karo. Car seat ka purpose travel safety hai, routine home sleep nahi.\n- **C.** Face ke aas-paas pillows rakhne se baby ki nose ya mouth cover ho sakti hai. Soft objects adding karna semi-seated sleep ko safe nahi banata.\n- **D.** Sofa ek soft aur uneven surface ho sakta hai, jis par car seat unstable ho kar tip kar sakti hai. Baby ko unattended chhodna additional risk create karta hai.\n\n**Exam clue:** Car seat travel restraint hai, destination par baby ko as soon as practical safe flat sleep surface par transfer karo.\n\n**Reference:** [AAP child safety guidance](https://www.aap.org/en/patient-care/safe-sleep/) · [AAP safe sleep guidance](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx)\n\n**MCQ-practice evidence:** Dedicated question-mapped video pending. No historical exam attribution."
+      }
+    },
+    {
+      "selectionId": "reuse-085",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
+      "sourceQuestionDigest": "0bf6f1d2dd46b958d6b10a353f23c3681845b375fdc5a753a5929021c0e4abba",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/act-early/milestones/18-months.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "An 18-month-old points at a passing bus and looks toward the mother to share interest. Which social communication skill is illustrated?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 Important | **Topic:** Developmental surveillance | **Type:** Original",
+        "options": [
+          "Independent dressing",
+          "Conservation of volume",
+          "Joint attention",
+          "Reflexive rooting"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Joint attention**\n\n- **A.** Dressing mein child kapde manipulate karna aur body movements coordinate karna seekhta hai. Yeh self-care skill hai, passing bus ka interest share karne wala social interaction nahi.\n- **B.** Conservation of volume ka matlab shape ya container badalne ke bawajood quantity same samajhna hai. Passing bus ki taraf point karna is logical concept ka assessment nahi hai.\n- **C.** Joint attention mein do log ek hi object ya event par attention share karte hain. Child bus ki taraf point karta hai aur mother ki taraf dekhta hai, jisse woh apna interest share kar raha hai. Yeh early social communication ka useful observation hai.\n- **D.** Rooting newborn ka feeding-related reflex hai, jisme cheek ke paas stimulus se baby head turn kar sakta hai. Bus ko point karke caregiver ki taraf dekhna intentional communication hai, primitive reflex nahi.\n\n**Exam clue:** Joint attention mein child object aur caregiver dono ki taraf attention coordinate karta hai.\n\n**Reference:** [CDC developmental milestones](https://www.cdc.gov/act-early/milestones/18-months.html)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-086",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01A-Preventive-Pediatrics-and-Injury-Prevention-20-MCQs.md",
+      "sourceBlob": "fe866b64917b86128aa24145f1d52dc41f6fe14a",
+      "sourceFileDigest": "2020ece4be4ccfb69405cd8d7f7adc5664730f8d6e356eb46c4a7367e0fdee55",
+      "sourceQuestionDigest": "1d1e05569db5da7b7507e176bbe7b59017fb92a1cb1e19cbd77130eaa316c7a0",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cpsc.gov/safety-education/safety-guides/kids-and-babies/Childproofing-Your-Home?language=en"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "A toddler climbs the drawers of an unsecured chest of drawers. Which environmental intervention addresses the mechanism of serious injury?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 Important | **Topic:** Childhood injury prevention | **Type:** Original",
+        "options": [
+          "Anchor the furniture to the wall using appropriate hardware",
+          "Leave heavier objects on the top to stabilize it",
+          "Open all drawers so the child can climb evenly",
+          "Place a soft rug beneath the furniture as the only measure"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Anchor the furniture to the wall using appropriate hardware**\n\n- **A.** Jab toddler open drawer par chadhta hai, toh cabinet ka weight balance aage shift ho sakta hai. Wall anchoring appropriate hardware se cabinet ko stable rakhne mein help karti hai, isliye crush injury ka risk kam hota hai.\n- **B.** Heavy items top par rakhne se cabinet ka weight upar concentrate ho sakta hai. Agar furniture tip kare toh ye items bhi bachche par gir sakte hain. Proper anchor ki jagah heavy objects use nahi karne chahiye.\n- **C.** Ek se zyada drawers kholne par weight aur aage shift hota hai. Child ko climbing ke steps bhi mil jaate hain, isliye ye action tipping risk kam karne ke bajay badha sakta hai.\n- **D.** Soft rug minor fall ka impact kuch had tak kam kar sakta hai. Lekin heavy cabinet bachche par girne se jo crush injury hoti hai, use rug reliably prevent nahi kar sakta.\n\n**Exam clue:** Drawer par weight padne se cabinet aage tip kar sakti hai, isliye proper anchoring karo.\n\n**Reference:** [CPSC child safety guidance](https://www.cpsc.gov/safety-education/safety-guides/kids-and-babies/Childproofing-Your-Home?language=en)\n\n**MCQ-practice evidence:** Dedicated question-mapped video pending. No historical exam attribution."
+      }
+    },
+    {
+      "selectionId": "reuse-087",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/04E-Pediatric-Hydrocephalus-20-MCQs.md",
+      "sourceBlob": "877aaec792da4d7bcddd23f49f6d7e0c28aee94d",
+      "sourceFileDigest": "a56b4218d950d28f19cc39af05979a2e43c74a28caf416aad0326bc4dee3a793",
+      "sourceQuestionDigest": "3881c740ee5c9010dc80046f97f31dda5cc1ee2a58d557e17b448136885cf41a",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://publications.aap.org/neoreviews/article/19/8/e467/91971/Neonatal-Hydrocephalus"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "2-1",
+        "stem": "At serial visits an infant's occipitofrontal circumference crosses upward through several growth percentiles. Which interpretation is most appropriate?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🔴 High | **Topic:** Pediatric hydrocephalus | **Type:** Original",
+        "options": [
+          "A single measurement within the population reference interval rules out hydrocephalus",
+          "The accelerating trend warrants assessment for hydrocephalus and other causes of macrocephaly",
+          "The trend establishes congenital hydrocephalus without further assessment",
+          "Compare head circumference with adult reference values instead"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. The accelerating trend warrants assessment for hydrocephalus and other causes of macrocephaly**\n\n- **A.** Single normal-range reading individual trajectory ko hide kar sakti hai. Upward crossing trend ko separately assess karna chahiye.\n- **B.** Serial trajectory rapid head growth detect kar sakti hai. Hydrocephalus ek important possibility hai but other causes bhi hote hain. Repeat accurate measurement, development, examination aur indicated imaging integrate karo.\n- **C.** Macrocephaly multiple causes se ho sakti hai. Clinical and imaging confirmation needed hai before diagnosis.\n- **D.** Infant head circumference age and sex appropriate chart par interpret hoti hai. Adult values inappropriate comparison hain.\n\n**Exam clue:** Head-growth velocity matters more than isolated reassurance.\n\n**Reference:** [AAP neonatal hydrocephalus indexed source](https://publications.aap.org/neoreviews/article/19/8/e467/91971/Neonatal-Hydrocephalus)\n\n**MCQ-practice evidence:** [Hydrocephalus Child Health Nursing NORCET booster](https://www.youtube.com/watch?v=RnQ9UQIgnzE) indexed teaching lead only. Dedicated exact-item solving video and playback verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-088",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "f565274de5d7611d8ab6f520b8dbe5ac11b1c03651a702b266e958d77faf29d2",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.worcsacute.nhs.uk/leaflets/a-guide-to-assisting-adults-to-feed-and-supporting-the-patient-experience-volunteer-feeding/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "A patient with a prescribed therapeutic diet can say what they enjoy but is unable to read the hospital menu. What should the nurse or helper do?",
+        "extra": "**Question ID:** NUT-E06BS-016\n**Difficulty:** Easy\n**Topic:** patient menu ordering support\n**Priority:** Important",
+        "options": [
+          "Select an approved dish without asking the patient",
+          "Read the choices from the unrestricted hospital menu",
+          "Wait until a relative visits to make the meal selection",
+          "Explain choices on the approved menu and assist"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Explain choices on the approved menu and assist**\n\n- **A.** Incorrect: A helper should involve the patient who can express preferences, even if the chosen dish would be clinically allowed.\n- **B.** Incorrect: Selections still need to match the patient's clinical diet and safety requirements.\n- **C.** Incorrect: Waiting for a relative may unnecessarily delay access to meals.\n- **D.** Correct: Help the patient understand approved choices and express a preference. This preserves participation without compromising the diet plan.\n\n**Clinical reference:** [Official guidance](https://www.worcsacute.nhs.uk/leaflets/a-guide-to-assisting-adults-to-feed-and-supporting-the-patient-experience-volunteer-feeding/)."
+      }
+    },
+    {
+      "selectionId": "reuse-089",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "56347d097122e008e8b29529c48ad26d718361b7c234e27487ab5a8a94fff78c",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.qehkl.nhs.uk/Document/training/Nutrition_Training_Workbook_v4.pdf#page=12"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "05-4",
+        "stem": "A patient is able to eat independently when the meal is within reach, but the overbed table is too far away. What is the simplest appropriate support?",
+        "extra": "**Question ID:** NUT-E06BS-005\n**Difficulty:** Easy\n**Topic:** table safely within reach\n**Priority:** Important",
+        "options": [
+          "Provide full feeding assistance at each meal",
+          "Remove the tray until the patient requests help",
+          "Move the table safely within comfortable reach",
+          "Transfer the meal to a nearby unstable surface"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Move the table safely within comfortable reach**\n\n- **A.** Incorrect: The patient does not need full feeding assistance if the barrier is only table position.\n- **B.** Incorrect: Removing food delays intake without addressing the barrier.\n- **C.** Correct: A safe reachable table helps the person use their retained abilities and eat with independence.\n- **D.** Incorrect: An unstable surface risks spills, falls or difficulty reaching the meal.\n\n**Clinical reference:** [Official guidance](https://www.qehkl.nhs.uk/Document/training/Nutrition_Training_Workbook_v4.pdf#page=12)."
+      }
+    },
+    {
+      "selectionId": "reuse-090",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "b3a1451efbee409a2678ca694c106ab33cfc37cf7f9d092a6930a71d6014e874",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.qehkl.nhs.uk/Document/training/Nutrition_Training_Workbook_v4.pdf#page=16"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "04-3",
+        "stem": "An assistant is about to collect a patient's meal tray. The patient has an active food-intake chart. When should the nurse or designated staff member record the remaining meal portions?",
+        "extra": "**Question ID:** NUT-E06BS-004\n**Difficulty:** Easy\n**Topic:** chart promptly before tray collection\n**Priority:** Important",
+        "options": [
+          "At the end of the next nursing shift",
+          "Before portions are cleared at tray collection",
+          "At the end of the planned hospital admission",
+          "When the clinician changes the diet order"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Before portions are cleared at tray collection**\n\n- **A.** Incorrect: Delaying until the next shift can make the actual amount harder to remember.\n- **B.** Correct: Recording promptly while portions can still be observed improves the accuracy of the food-intake record.\n- **C.** Incorrect: By discharge, the information may no longer be available for timely intervention.\n- **D.** Incorrect: Intake monitoring is separate from prescribing a new diet. Record it during the existing plan.\n\n**Clinical reference:** [Official guidance](https://www.qehkl.nhs.uk/Document/training/Nutrition_Training_Workbook_v4.pdf#page=16)."
+      }
+    },
+    {
+      "selectionId": "reuse-091",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/20-ICU-End-of-Life-Communication-and-Legal-Safeguards-20-MCQs.md",
+      "sourceBlob": "aec695e7358db2b188d4b466928b2a692cae29c9",
+      "sourceFileDigest": "9905d2bf8255a76375c68279521112183d4d09d0ac4a31e16852f4a09b8fde1d",
+      "sourceQuestionDigest": "c0cea42d722ee7a9580129706821f225fa124b42efb01f1580afc3b255d0e565",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "An adult with decision-making capacity asks how to revoke a previously executed advance medical directive. Which principle is specified in the framework restated by the Supreme Court in 2026?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Type:** Original practice | **Topic:** ICU end-of-life communication and legal safeguards",
+        "options": [
+          "Revocation may be made while capacity is retained, in writing following the prescribed recording procedure",
+          "A directive can never be revoked once signed",
+          "Only an unrelated visitor can revoke the directive",
+          "A change of ICU bed automatically cancels the directive"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Revocation may be made while capacity is retained, in writing following the prescribed recording procedure**\n\n- **A.** Capacity retain hone par executor prescribed procedure se written revocation kar sakta hai. Current institutional legal guidance verify karo.\n- **B.** Directive irrevocable nahi hai. Patient ki informed preferences change ho sakti hain.\n- **C.** Unrelated visitor ko automatic revocation authority nahi hai.\n- **D.** Bed transfer administrative change hai, legal revocation nahi.\n\n**Exam clue:** Advance directives are revocable through the prescribed process.\n\n**Reference:** [Supreme Court Harish Rana, 11 March 2026 (Common Cause framework, paras 98–103)](https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf).\n\n**YouTube MCQ practice:** exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-092",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/01-Routine-Adult-Triage-and-Reassessment-20-MCQs.md",
+      "sourceBlob": "0523bdd2b37c19d95cef6823e80082e4cc75be3f",
+      "sourceFileDigest": "a4ecbeb8264884a935deddb8f7baf875d194e73d65854486552be876c534edb4",
+      "sourceQuestionDigest": "e10890a757372163d1e9228dbde0744c91c3f1bf4bb01d6800a5d1673bac030f",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs",
+        "https://www.who.int/tools/triage"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "A person with a recent needlestick reports within a time-sensitive prophylaxis window. There are no red criteria or high-risk vital signs. Which routine IITT action is appropriate?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Type:** Original practice | **Topic:** Routine adult triage",
+        "options": [
+          "Assign green because vital signs are normal",
+          "Delay assessment until a baseline serology report returns",
+          "Assign red to all occupational exposures without checking criteria",
+          "Assign yellow and expedite clinical assessment for indicated prophylaxis"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Assign yellow and expedite clinical assessment for indicated prophylaxis**\n\n- **A.** Normal vitals infection exposure ka risk khatam nahi karte. Prevention ka decision timely hona chahiye.\n- **B.** Baseline tests useful hain, lekin indicated prophylaxis assess karne mein unnecessary delay nahi karna chahiye.\n- **C.** Har exposure automatically red nahi hota. Is case mein specific yellow criterion diya gaya hai aur red signs absent hain.\n- **D.** Needlestick ke baad kuch preventive medicines time-sensitive hoti hain. IITT mein aise exposure ko yellow rakhkar jaldi assess karte hain.\n\n**Reference:** [WHO IITT Adult IITT yellow criteria](https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/iitt/iitt_adult.pdf?sfvrsn=b2a91431_1) · [Scope and tool](https://www.who.int/tools/triage).\n\n**YouTube MCQ practice:** verification pending for this specific learning task."
+      }
+    },
+    {
+      "selectionId": "reuse-093",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/19-Critical-Care-Infusion-Device-Safety-20-MCQs.md",
+      "sourceBlob": "5119a7cf02336baed93f2e8c742344d76f9a53ac",
+      "sourceFileDigest": "46f5e742f4891d56580167e9bcb38175f3ba3b44f1a06a5c177a0e855a62e665",
+      "sourceQuestionDigest": "4de0d4701d9832c3989b9588d89d51820c31019bc2f583d18cb44b7b661cf435",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pubmed.ncbi.nlm.nih.gov/34878612/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "18-17",
+        "stem": "A dose change is programmed correctly for a short-acting infusion that enters a shared lumen through a long downstream fluid path. Why might the clinical effect not change immediately?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Type:** Original practice | **Topic:** Critical-care infusion device safety",
+        "options": [
+          "The downstream fluid volume and total flow can delay arrival of the new concentration at the patient",
+          "The new dose always reaches the circulation at the instant the key is pressed",
+          "The pump immediately removes all previous solution from the downstream path",
+          "The delay necessarily proves that the patient is resistant to the medicine"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. The downstream fluid volume and total flow can delay arrival of the new concentration at the patient**\n\n- **A.** Downstream fluid ko displace hone mein time lagta hai. Dead volume aur total flow concentration transition delay kar sakte hain.\n- **B.** Programming aur patient tak actual delivery same instant nahi hoti.\n- **C.** Pump previous downstream fluid automatically remove nahi karta.\n- **D.** Delayed effect delivery mechanics se bhi ho sakta hai; resistance automatically diagnose nahi karo.\n\n**Exam clue:** Programming time and drug arrival time differ.\n\n**Reference:** [2023 syringe microinfusion safety review](https://doi.org/10.1097/EJA.0000000000001839) · [Infusion delivery lag study](https://pubmed.ncbi.nlm.nih.gov/34878612/).\n\n**YouTube MCQ practice:** exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-094",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
+      "sourceQuestionDigest": "a9270ab57573926a840a0b45253d81c386c031dab4a77f84b7f6125c45d9193c",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "A patient develops cough and eosinophilia after soil exposure. What should be considered?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Definite adult intestinal hookworm based only on cough",
+          "Exclusion of parasites after one early negative stool test",
+          "Definite asthma based only on eosinophilia",
+          "Larval pulmonary migration among other respiratory causes"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Larval pulmonary migration among other respiratory causes**\n\n- **A.** Incorrect: Cough alone cannot identify the organism.\n- **B.** Incorrect: During the prepatent phase, stool examination may be negative.\n- **C.** Incorrect: Multiple conditions can cause eosinophilia.\n- **D.** Correct: Larval migration can produce respiratory symptoms and eosinophilia; evaluate other possible causes.\n\n**Exam clue:** Migration can precede egg production."
+      }
+    },
+    {
+      "selectionId": "reuse-095",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
+      "sourceQuestionDigest": "aaf33fa0b9d72420fb9d73457dfd4aaeafd2d42577471b6fb11e3039fddacb6f",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "12-11",
+        "stem": "Which advice directly reduces percutaneous hookworm exposure?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Avoid all cooked vegetables",
+          "Wear suitable footwear and avoid bare-skin contact with contaminated soil",
+          "Rely solely on a mosquito net",
+          "Drink sweetened water"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Wear suitable footwear and avoid bare-skin contact with contaminated soil**\n\n- **A.** Incorrect: Avoiding cooked vegetables is not required for this purpose.\n- **B.** Correct: Footwear and skin protection reduce exposure to infective larvae in soil.\n- **C.** Incorrect: Mosquito nets do not prevent skin contact with contaminated soil.\n- **D.** Incorrect: Sweetened water does not reduce percutaneous exposure.\n\n**Exam clue:** Protect feet and exposed skin."
+      }
+    },
+    {
+      "selectionId": "reuse-096",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
+      "sourceQuestionDigest": "0adf66a0fd0f99cfa43ccdb3b26d7589b2608143f5f0c3caf41020f683314f62",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "A patient completes deworming but remains iron deficient. What should follow-up include?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Stop follow-up after parasite treatment",
+          "Prescribe unlimited iron without assessment",
+          "Assessment and management of iron replacement and haemoglobin recovery",
+          "Assume treatment instantly restores iron stores"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Assessment and management of iron replacement and haemoglobin recovery**\n\n- **A.** Incorrect: Persistent anemia needs follow-up.\n- **B.** Incorrect: Iron dosing must follow clinical assessment.\n- **C.** Correct: Parasite clearance can reduce blood loss, but depleted iron stores need separate management.\n- **D.** Incorrect: Iron stores do not recover immediately.\n\n**Exam clue:** Treat parasite and iron deficit."
+      }
+    }
+  ],
+  "part": 3
+}

@@ -1,0 +1,903 @@
+{
+  "schema": 1,
+  "status": "unreviewed_selection",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "target": "NORCET Mains Mock 012",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "counts": {
+    "easy": 52,
+    "C": 32,
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "D": 32,
+    "medium": 52
+  },
+  "rows": [
+    {
+      "selectionId": "reuse-033",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "48af031beeaed343b6d94940f71d0193d3f910c0fcef78a3883f6247606e97e2",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy",
+        "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16",
+        "https://www.nice.org.uk/guidance/ng128/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/bells-palsy/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "002-1",
+        "stem": "A patient with uncomplicated Bell's palsy asks whether everyone regains full facial movement within a few days. Which explanation is most accurate?",
+        "extra": "**Question ID:** NEU-CN-20261228-002\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Variable recovery expectation",
+        "options": [
+          "Recovery varies and may take weeks or months; some people have lasting weakness",
+          "Everyone is fully recovered within 48 hours",
+          "Recovery cannot occur without facial nerve surgery",
+          "Once facial weakness begins it is always permanent"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Recovery varies and may take weeks or months; some people have lasting weakness**\n\n- **A.** Correct: Recovery often occurs gradually over weeks to several months, and some people have incomplete recovery. Sudden facial weakness with new arm weakness or speech difficulty needs immediate emergency stroke assessment. Inability to protect or close the eye needs prompt eye protection; eye pain, redness or vision changes need urgent eye assessment.\n- **B.** Incorrect: Complete recovery within two days cannot be guaranteed.\n- **C.** Incorrect: Most people do not need surgery to recover.\n- **D.** Incorrect: Persistent weakness is possible, but many people recover some or all facial movement.\n\n**Clinical reference:** [NIH/NINDS Bell's palsy](https://www.ninds.nih.gov/health-information/disorders/bells-palsy) · [NICE NG127 adult recognition and referral](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) · [NICE NG128 stroke recognition](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations) · [NHS Bell's palsy](https://www.nhs.uk/conditions/bells-palsy/)."
+      }
+    },
+    {
+      "selectionId": "reuse-034",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "90e6c3b81163c03a49a871bc428ad779f1b3d536e3272ad971e7696f7e956f77",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "017-16",
+        "stem": "An adult with multiple sclerosis develops clinically assessed trigeminal neuralgia. Why can the two disorders be associated?",
+        "extra": "**Question ID:** NEU-CN-20261228-017\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** MS as secondary cause",
+        "options": [
+          "Trigeminal neuralgia is caused by low blood glucose in every person with MS",
+          "Multiple sclerosis makes all facial pain a dental infection",
+          "The association proves that the patient has a brain tumour",
+          "Multiple sclerosis can damage nerve coverings and contribute to secondary trigeminal neuralgia"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Multiple sclerosis can damage nerve coverings and contribute to secondary trigeminal neuralgia**\n\n- **A.** Incorrect: Low blood glucose is not the universal explanation.\n- **B.** Incorrect: Dental infection is a different possible cause of pain.\n- **C.** Incorrect: An association with MS does not establish a tumour.\n- **D.** Correct: Multiple sclerosis can damage myelin, the protective covering of nerve fibers. It is one recognized underlying cause of secondary trigeminal neuralgia, although facial pain needs proper assessment.\n\n**Clinical reference:** [NIH/NINDS trigeminal neuralgia](https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia)."
+      }
+    },
+    {
+      "selectionId": "reuse-035",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "86d937b7f21bc99af20b32285ce758ef1c54a009547c69a6210372c897c47826",
+      "chapter": "Anatomy-and-Physiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "010-9",
+        "stem": "Which passage carries sound from the visible outer ear toward the eardrum?",
+        "extra": "**Question ID:** AP-E01-20261228-010\n**Difficulty:** 🟢 Easy\n**Topic:** External auditory canal\n**Priority:** Basic (editorial)",
+        "options": [
+          "Auditory tube to the throat",
+          "External auditory canal",
+          "Cochlear duct",
+          "Semicircular canal"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. External auditory canal**\n\n- **A.** Incorrect. The auditory tube connects the middle ear with the throat region and helps adjust middle-ear pressure.\n- **B.** Correct. The external auditory canal is the short passage from the outer ear to the eardrum. Incoming sound travels through it before vibrating the eardrum.\n- **C.** Incorrect. The cochlear duct is inside the inner ear and is involved in hearing after sound vibrations have been transmitted inward.\n- **D.** Incorrect. The semicircular canals are inner-ear structures that sense rotational head movement and help maintain balance.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception)."
+      }
+    },
+    {
+      "selectionId": "reuse-036",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "f1582c3cc0c6fb12565880a0c30b0284d6e6559aec53fb285f979c4403386404",
+      "chapter": "Anatomy-and-Physiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "006-5",
+        "stem": "In a drawing of a movable synovial joint, which strong tissue enclosure surrounds the joint space and attaches to the bones near their meeting surfaces?",
+        "extra": "**Question ID:** AP-E01-20261228-006\n**Difficulty:** 🟢 Easy\n**Topic:** Synovial joint capsule\n**Priority:** Basic (editorial)",
+        "options": [
+          "Bone marrow",
+          "Articular cartilage",
+          "Fibrous joint capsule",
+          "Tendon sheath"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Fibrous joint capsule**\n\n- **A.** Incorrect. Marrow occupies spaces inside bone. It does not enclose the joint space.\n- **B.** Incorrect. Articular cartilage cushions the ends of bones where they meet but does not form the surrounding wall.\n- **C.** Correct. The joint capsule is a tough enclosing layer around the joint. It supports the joint and helps contain the lubricating fluid within its cavity.\n- **D.** Incorrect. A tendon sheath surrounds a tendon along part of its course rather than enclosing the whole joint cavity.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints)."
+      }
+    },
+    {
+      "selectionId": "reuse-037",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "d526625219dccc274f73dd9c8dd8b408f089dc5665a22e08d2f5264c896e4265",
+      "chapter": "Anatomy-and-Physiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "019-18",
+        "stem": "On a skeletal muscle model, which connective tissue sheath surrounds the entire muscle rather than just a bundle or one muscle fiber?",
+        "extra": "**Question ID:** AP-E01-20261228-019\n**Difficulty:** 🟢 Easy\n**Topic:** Epimysium\n**Priority:** Basic (editorial)",
+        "options": [
+          "Endomysium",
+          "Perimysium",
+          "Sarcolemma",
+          "Epimysium"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Epimysium**\n\n- **A.** Incorrect. The endomysium surrounds individual muscle fibers.\n- **B.** Incorrect. The perimysium surrounds groups of muscle fibers called fascicles.\n- **C.** Incorrect. The sarcolemma is the cell membrane of a single muscle fiber.\n- **D.** Correct. The epimysium wraps the whole skeletal muscle and helps hold it together as the muscle contracts.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle)."
+      }
+    },
+    {
+      "selectionId": "reuse-038",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "0217baf4b318d96e8d05891048c9504ce83b94cbb986b092379aa8a8a397411a",
+      "chapter": "Anatomy-and-Physiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "015-14",
+        "stem": "What is a major storage function of the cells known as adipocytes?",
+        "extra": "**Question ID:** AP-E01-20261228-015\n**Difficulty:** 🟢 Easy\n**Topic:** Adipocytes\n**Priority:** Basic (editorial)",
+        "options": [
+          "Store oxygen in muscle fibers",
+          "Store calcium in bone tissue",
+          "Store fat as an energy reserve",
+          "Store digestive enzymes in the pancreas"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Store fat as an energy reserve**\n\n- **A.** Incorrect. Muscle cells use myoglobin to bind oxygen. This is not the principal storage role of adipocytes.\n- **B.** Incorrect. Bone tissue contains mineral salts, especially calcium and phosphate. Adipocytes are not the main calcium store.\n- **C.** Correct. Adipocytes are fat cells. They hold fat, mainly as triglycerides, that the body can mobilize as fuel when needed.\n- **D.** Incorrect. The pancreatic cells that produce digestive enzymes are a different cell type.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects)."
+      }
+    },
+    {
+      "selectionId": "reuse-039",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "e858ae8ab1ba5982e5b828788ce77d603461b9f3ec1c69116b0ff0a8287f714f",
+      "chapter": "Gastrointestinal-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "008-7",
+        "stem": "An adult with IBS often misses lunch and eats a very large meal at night. What general dietary pattern should the nurse discuss?",
+        "extra": "**Question ID:** GI-IBS-20261228-008\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Regular meals",
+        "options": [
+          "Skip breakfast and lunch routinely",
+          "Eat regular meals and avoid long gaps between them",
+          "Eat only when symptoms become severe",
+          "Replace all meals with sweetened drinks"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Eat regular meals and avoid long gaps between them**\n\n- **A.** Incorrect: Skipping meals produces long gaps.\n- **B.** Correct: Regular meals taken at a comfortable pace are part of NICE general dietary advice for IBS. A consistent pattern may help the person manage symptoms.\n- **C.** Incorrect: Waiting for severe symptoms is not a regular eating plan.\n- **D.** Incorrect: Sweetened drinks do not replace balanced food.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.2.1.4."
+      }
+    },
+    {
+      "selectionId": "reuse-040",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "af3608ebb4a780f6956394baa56e3c34314756ceb8f4f6b3096590ca88768a3c",
+      "chapter": "Gastrointestinal-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "009-8",
+        "stem": "During assessment of possible IBS, an adult reports a small amount of clear mucus with stool but no blood. Which interpretation is appropriate under NICE CG61?",
+        "extra": "**Question ID:** GI-IBS-20261228-009\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Mucus as accompanying symptom",
+        "options": [
+          "Passage of mucus can be one of the accompanying symptoms, but it does not establish IBS by itself",
+          "Mucus alone proves colorectal cancer",
+          "Mucus alone establishes a bacterial infection",
+          "Mucus means that the clinician should stop taking a symptom history"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Passage of mucus can be one of the accompanying symptoms, but it does not establish IBS by itself**\n\n- **A.** Correct: Passage of mucus is one possible accompanying IBS symptom. A clinician considers the whole symptom pattern, examination and alarm features before making the diagnosis.\n- **B.** Incorrect: Mucus alone does not establish cancer.\n- **C.** Incorrect: It does not identify a bacterial infection on its own.\n- **D.** Incorrect: Further history remains important.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.1.1.4."
+      }
+    },
+    {
+      "selectionId": "reuse-041",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "128397c7c3a8e7857e57e2b873236f6152303a191a9ed55d85bf5a2afe3c8523",
+      "chapter": "Gastrointestinal-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "010-9",
+        "stem": "An adult with IBS drinks six cups of caffeinated tea each day. What general adjustment does NICE CG61 recommend?",
+        "extra": "**Question ID:** GI-IBS-20261228-010\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Caffeine intake",
+        "options": [
+          "Increase caffeinated drinks to replace meals",
+          "Avoid all water and rely on tea",
+          "Limit tea and coffee to no more than three cups per day",
+          "Drink extra coffee whenever abdominal cramps occur"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Limit tea and coffee to no more than three cups per day**\n\n- **A.** Incorrect: Replacing meals with caffeinated drinks is not balanced care.\n- **B.** Incorrect: Water is generally appropriate unless an individual restriction applies.\n- **C.** Correct: NICE recommends restricting tea and coffee to no more than three cups daily as part of lifestyle advice. The person can choose water or suitable non-caffeinated drinks instead.\n- **D.** Incorrect: More coffee is not a standard response to cramps.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.2.1.4."
+      }
+    },
+    {
+      "selectionId": "reuse-042",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "3a3de397f1d6426ce110308fa869e7720c71dbbeeb1b7b7140c4173b63fe3b00",
+      "chapter": "Gastrointestinal-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "012-11",
+        "stem": "A clinician recommends adjusting fibre in an adult with IBS. If additional fibre is considered appropriate, which type does NICE favour?",
+        "extra": "**Question ID:** GI-IBS-20261228-012\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Soluble vs insoluble fibre",
+        "options": [
+          "Large doses of wheat bran regardless of symptoms",
+          "Only coarse insoluble fibre",
+          "Fibre should always be eliminated completely",
+          "Soluble fibre such as ispaghula, adjusted to symptoms"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Soluble fibre such as ispaghula, adjusted to symptoms**\n\n- **A.** Incorrect: Large amounts of bran can worsen symptoms in some people.\n- **B.** Incorrect: NICE discourages insoluble bran in IBS.\n- **C.** Incorrect: Complete elimination is not the standard advice.\n- **D.** Correct: Soluble fibre can absorb water and form a gel. NICE advises reviewing and adjusting intake according to symptoms and choosing soluble rather than insoluble fibre if an increase is advised.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.2.1.5."
+      }
+    },
+    {
+      "selectionId": "reuse-043",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30-Environmental-IPC-Outbreak-Investigation-and-Surveillance-Calculations-40-MCQs.md",
+      "sourceBlob": "2c5f4a866a27371ee4b4d0b15e78d60f9ce310fe",
+      "sourceFileDigest": "88f8c37c6228e918f3a8d7465f5bd262241ab1b0e7bcdb3739e77de2bcfc0222",
+      "sourceQuestionDigest": "3b33b563d90c86eba39e68320010725db11d50cbe2a94df12ff8135c61a2843d",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html",
+        "https://www.cdc.gov/field-epi-manual/php/chapters/healthcare-settings.html",
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html",
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "19-18",
+        "stem": "Which information belongs in an operational outbreak case definition?",
+        "extra": "**Difficulty:** Medium | **Priority:** High",
+        "options": [
+          "Clinical or laboratory criteria plus relevant person, place and time parameters",
+          "Names of all staff regardless of exposure",
+          "Only the investigator's preferred diagnosis",
+          "Treatment cost alone"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Clinical or laboratory criteria plus relevant person, place and time parameters**\n\n**Why this is correct:** A case definition sets consistent criteria for deciding who belongs in an investigation. It typically includes clinical or laboratory findings and relevant characteristics of the affected person, location and time interval.\n\n**Why are the other options incorrect?**\n\n- **B.** An unrelated list of staff does not define a case.\n- **C.** A preferred diagnosis alone can miss cases and introduce bias.\n- **D.** Treatment cost does not identify who has the outbreak-related illness."
+      }
+    },
+    {
+      "selectionId": "reuse-044",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/29-VAP-and-Surgical-Site-Infection-Prevention-40-MCQs.md",
+      "sourceBlob": "a4bcfd1620cb84403c1a95c3fa7405d29ad3f0c4",
+      "sourceFileDigest": "407d8b81d5d184d9e9ba44099a57f68deb55e401ad49414eb775a1b1adcccecb",
+      "sourceQuestionDigest": "45752f13b68e8be88f588ece2e3dbfbec878c85324505450135878304c2c5cb5",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903147/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867741/",
+        "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
+        "https://www.cdc.gov/nhsn/psc/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "A clean ventilator circuit is functioning normally. When should it be replaced?",
+        "extra": "**Difficulty:** Medium | **Priority:** High",
+        "options": [
+          "Never even when damaged",
+          "When soiled, malfunctioning or otherwise indicated by instructions",
+          "Every shift routinely",
+          "During every oral care episode"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. When soiled, malfunctioning or otherwise indicated by instructions**\n\n**Why this is correct:** Changing a clean, functioning circuit unnecessarily creates opportunities for contamination and interrupting ventilation. Replace it when visibly soiled, malfunctioning or otherwise required by the equipment instructions and local protocol.\n\n**Why are the other options incorrect?**\n\n- **A.** A damaged circuit must be assessed and replaced when necessary.\n- **C.** Routine shift-based changes are not recommended solely to prevent pneumonia.\n- **D.** Oral care does not require circuit replacement."
+      }
+    },
+    {
+      "selectionId": "reuse-045",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30-Environmental-IPC-Outbreak-Investigation-and-Surveillance-Calculations-40-MCQs.md",
+      "sourceBlob": "2c5f4a866a27371ee4b4d0b15e78d60f9ce310fe",
+      "sourceFileDigest": "88f8c37c6228e918f3a8d7465f5bd262241ab1b0e7bcdb3739e77de2bcfc0222",
+      "sourceQuestionDigest": "02791b09c72c903e181641aa5e09bb3aa3dd41684a2340fc83b796c955b817c9",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html",
+        "https://www.cdc.gov/field-epi-manual/php/chapters/healthcare-settings.html",
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html",
+        "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "Soiled linen needs transport from an isolation room. Which handling is appropriate?",
+        "extra": "**Difficulty:** Medium | **Priority:** High",
+        "options": [
+          "Contain at point of use and avoid shaking or unnecessary handling",
+          "Shake linen to remove dust",
+          "Carry uncovered against uniform",
+          "Sort contaminated linen on patient bed"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Contain at point of use and avoid shaking or unnecessary handling**\n\n**Why this is correct:** Contain used linen where it is removed and handle it as little as possible. Avoiding shaking limits dispersal of microorganisms and using an appropriate bag prevents contamination during transport.\n\n**Why are the other options incorrect?**\n\n- **B.** Shaking can spread particles into the air.\n- **C.** Uncovered linen can contaminate the worker's clothing or surrounding area.\n- **D.** Sorting on a patient bed exposes the environment unnecessarily."
+      }
+    },
+    {
+      "selectionId": "reuse-046",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/10A-GLIM-Adult-Malnutrition-Diagnosis-20-MCQs.md",
+      "sourceBlob": "6c15f0d7ec321b59fc8248b8d670480a21a6e9a3",
+      "sourceFileDigest": "8739145acee3b012ae097eb26c2bf66ed3e36240c199e5a97292bc0b198442b1",
+      "sourceQuestionDigest": "781eb800cd8a090ef9b28ffb8db2d164a53078879be7eb4961491478177ae1a4",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12053077/",
+        "https://pubmed.ncbi.nlm.nih.gov/42178847/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "Under the 2025 GLIM consensus, a patient whose usual intake met estimated requirements now reliably consumes 70% of those requirements for three weeks. Which interpretation is appropriate?",
+        "extra": "**Difficulty:** 🟡 Medium | **Priority:** 🟠 HIGH YIELD | **Topic:** Longer partial intake deficit | **Type:** Original practice",
+        "options": [
+          "Only intakes below 50% can ever qualify",
+          "A sustained intake reduction can satisfy the etiologic criterion despite intake exceeding 50%",
+          "The patient must have low BMI for the intake criterion to count",
+          "Three weeks is too short under every GLIM intake rule"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. A sustained intake reduction can satisfy the etiologic criterion despite intake exceeding 50%**\n\n- **A. Incorrect:** 50% threshold short-duration branch hai. Longer reduction ke liye separate condition di gayi hai.\n\n- **B. Correct:** GLIM 2025 mein sustained reduction for more than two weeks bhi criterion hai. Prior usual intake se decline three weeks tak raha hai, isliye longer-duration rule relevant hai.\n\n- **C. Incorrect:** BMI diagnostic phenotype hai. Intake criterion ko independently assess kiya jaata hai.\n\n- **D. Incorrect:** Three weeks two weeks se zyada hai. Longer-duration intake criterion apply ho sakta hai.\n\n**Exam clue:** The longer-duration branch is not restricted to half of requirements.\n\n**Evidence:** [GLIM Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12053077/) · [2026 intake/assimilation guidance, indexed abstract only](https://pubmed.ncbi.nlm.nih.gov/42178847/)\n\n**YouTube MCQ practice:** Specific item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-047",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceFileDigest": "0509361879b215fd83a4479b2ccc848a1b62f27cb22a5b8ffba14f06a576ce37",
+      "sourceQuestionDigest": "845da28066f23a2210836c59f4dba3bad31d4c57987a12b7369ebdd558648eda",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/conditions/hypothermia/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "006-5",
+        "stem": "While emergency help is being arranged for a mildly cold-exposed adult, the person is fully alert and can swallow normally. Which oral item is suitable if there is no other contraindication?",
+        "extra": "**Question ID:** ECC-HYPO-20261228-006\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Warm oral intake when safe",
+        "options": [
+          "A large alcoholic drink",
+          "Nothing by mouth in every alert patient regardless of swallowing",
+          "A warm nonalcoholic drink and an available carbohydrate snack",
+          "An ice-cold drink as the main warming method"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. A warm nonalcoholic drink and an available carbohydrate snack**\n\n- **A.** Incorrect: Alcohol is unsafe as a warming method.\n- **B.** Incorrect: There is no universal ban on oral intake for a fully alert person with safe swallowing.\n- **C.** Correct: A warm nonalcoholic drink and suitable carbohydrate food may help an alert person who can swallow safely. This does not replace medical assessment or other needed warming measures.\n- **D.** Incorrect: An ice-cold drink is not a warming intervention.\n\n**Clinical reference:** [NHS hypothermia](https://www.nhs.uk/conditions/hypothermia/)."
+      }
+    },
+    {
+      "selectionId": "reuse-048",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "sourceBlob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "sourceFileDigest": "d25f072ff820357c3034adde73276b3c0e386a9f06b116c243072171bdb766e1",
+      "sourceQuestionDigest": "18ff769bb21c5010b35565c58d42e00863c65fa61c2828f18b31c94d5e102145",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://iris.who.int/bitstream/handle/10665/364455/9789290210115-eng.pdf#page=67"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "003-2",
+        "stem": "A child survives a severe drowning event but later has difficulty learning and remembering information. Which complication may explain these problems?",
+        "extra": "**Question ID:** ECC-DROWN-20261228-003\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Hypoxic brain injury sequelae",
+        "options": [
+          "A minor superficial skin abrasion",
+          "A routine temporary change in hair growth",
+          "A normal developmental milestone caused by swimming",
+          "Brain injury due to lack of oxygen during the drowning event"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Brain injury due to lack of oxygen during the drowning event**\n\n- **A.** Incorrect: A skin abrasion does not explain the cognitive changes.\n- **B.** Incorrect: Hair growth changes do not account for memory impairment.\n- **C.** Incorrect: Learning difficulties after severe hypoxia should not automatically be considered normal development.\n- **D.** Correct: Severe oxygen deprivation can injure the brain. Survivors may have long-term cognitive or functional problems and need appropriate developmental and rehabilitation follow-up.\n\n**Clinical reference:** [WHO drowning regional report](https://iris.who.int/bitstream/handle/10665/364455/9789290210115-eng.pdf#page=67)."
+      }
+    },
+    {
+      "selectionId": "reuse-049",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/01-Routine-Adult-Triage-and-Reassessment-20-MCQs.md",
+      "sourceBlob": "0523bdd2b37c19d95cef6823e80082e4cc75be3f",
+      "sourceFileDigest": "a4ecbeb8264884a935deddb8f7baf875d194e73d65854486552be876c534edb4",
+      "sourceQuestionDigest": "60775856960ba30e040741af2f5e0c4899de0b2ce3d8b5d3efe95075e38f385f",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs",
+        "https://www.who.int/tools/triage"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "03-2",
+        "stem": "At shift change, a triage nurse has verbally assigned categories but none appears in the patient records. Which improvement is most appropriate?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Routine adult triage",
+        "options": [
+          "Record only the eventual discharge diagnosis",
+          "Use bed numbers as substitutes for triage categories",
+          "Document each category in the clinical record and communicate it during handover",
+          "Record the category only if a patient is admitted"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Document each category in the clinical record and communicate it during handover**\n\n- **A.** Discharge diagnosis baad mein milta hai. Usse initial priority ka reliable record nahi banta.\n- **B.** Bed number location batata hai, patient ki clinical urgency nahi.\n- **C.** Category likhne se agli nurse ko patient ki initial urgency samajh aati hai. Isse reassessment aur audit mein bhi madad milti hai.\n- **D.** Discharge hone wale patient ki bhi initial urgency aur waiting care record honi chahiye.\n\n**Reference:** [WHO IITT FAQ 6](https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/iitt/iitt-faq.pdf?sfvrsn=cc11cf12_5) · [Scope and tool](https://www.who.int/tools/triage).\n\n**YouTube MCQ practice:** verification pending for this specific learning task."
+      }
+    },
+    {
+      "selectionId": "reuse-050",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/19-Critical-Care-Infusion-Device-Safety-20-MCQs.md",
+      "sourceBlob": "5119a7cf02336baed93f2e8c742344d76f9a53ac",
+      "sourceFileDigest": "46f5e742f4891d56580167e9bcb38175f3ba3b44f1a06a5c177a0e855a62e665",
+      "sourceQuestionDigest": "73a77abce398d3cd53bdfabbce0fd4db1743a0140cb14da7fddc733f2c735243",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "09-8",
+        "stem": "During programming a high-risk infusion, the hospital requires an independent double-check. Which workflow fulfills the independence requirement?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Critical-care infusion device safety",
+        "options": [
+          "Two clinicians separately check the order and programmed parameters, then compare findings",
+          "One clinician reads the intended settings aloud while the other simply agrees",
+          "Both clinicians sign without examining the pump",
+          "One clinician verifies only the drug name while the other signs for all parameters"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Two clinicians separately check the order and programmed parameters, then compare findings**\n\n- **A.** Separate checks confirmation bias reduce kar sakte hain. Findings compare karke discrepancy resolve karo.\n- **B.** Read-aloud agreement independent calculation ya verification nahi hai.\n- **C.** Signature alone verification prove nahi karti. Actual parameters check karo.\n- **D.** Partial drug-name check all required settings ka independent review nahi hai.\n\n**Exam clue:** Independent means separate verification before comparison.\n\n**Reference:** [FDA pump risk reduction](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians).\n\n**YouTube MCQ practice:** exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-051",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/01-Routine-Adult-Triage-and-Reassessment-20-MCQs.md",
+      "sourceBlob": "0523bdd2b37c19d95cef6823e80082e4cc75be3f",
+      "sourceFileDigest": "a4ecbeb8264884a935deddb8f7baf875d194e73d65854486552be876c534edb4",
+      "sourceQuestionDigest": "94b996ad5e01b915107f68cc4d7f7339394084c2a740b12c37253259795c3c1a",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs",
+        "https://www.who.int/tools/triage"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "12-11",
+        "stem": "A nurse uses an IITT red category as proof that an adult must be admitted to the ICU. Which correction is best?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Routine adult triage",
+        "options": [
+          "Automatically admit every red patient to ICU",
+          "Use the category as the final diagnosis",
+          "Use the category as the sole basis for referral",
+          "Use triage to set urgency, then determine admission after clinical evaluation"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Use triage to set urgency, then determine admission after clinical evaluation**\n\n- **A.** Kuch red patients emergency treatment ke baad stabilize ho sakte hain. ICU admission separate clinical decision hai.\n- **B.** Color se disease ka naam pata nahi chalta. Diagnosis ke liye proper assessment chahiye.\n- **C.** Referral ka decision services aur clinical needs par bhi depend karta hai. Color akela kaafi nahi hai.\n- **D.** Red urgency batata hai. Treatment ke baad patient ki actual condition, diagnosis aur zaroorat ke hisaab se admission ka decision liya jaata hai.\n\n**Reference:** [WHO IITT FAQ 14](https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/iitt/iitt-faq.pdf?sfvrsn=cc11cf12_5) · [Scope and tool](https://www.who.int/tools/triage).\n\n**YouTube MCQ practice:** verification pending for this specific learning task."
+      }
+    },
+    {
+      "selectionId": "reuse-052",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/19-Critical-Care-Infusion-Device-Safety-20-MCQs.md",
+      "sourceBlob": "5119a7cf02336baed93f2e8c742344d76f9a53ac",
+      "sourceFileDigest": "46f5e742f4891d56580167e9bcb38175f3ba3b44f1a06a5c177a0e855a62e665",
+      "sourceQuestionDigest": "273ae5350ab2994ef31a60b35c5a3bbe18eabad92885c3a3401fcf7e84ca6c1c",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.fda.gov/medical-devices/infusion-pumps/examples-reported-infusion-pump-problems"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "A pump requires a weight value in kilograms. The verified dosing weight is displayed in pounds in an external record. What is safest before entering the value?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Critical-care infusion device safety",
+        "options": [
+          "Enter the pound value unchanged",
+          "Enter the number with a decimal chosen to make it look typical",
+          "Verify the authorized dosing weight in the required unit and reconcile any discrepancy",
+          "Select the patient's age instead of weight"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Verify the authorized dosing weight in the required unit and reconcile any discrepancy**\n\n- **A.** Pound value directly kg field mein enter karne se large dose error ho sakta hai.\n- **B.** Typical-looking number actual verified weight ka substitute nahi.\n- **C.** Pounds aur kilograms different units hain. Correct unit conversion aur ordered dosing weight check karo.\n- **D.** Age weight-based dosing parameter nahi hai.\n\n**Exam clue:** Always match the unit to the pump field.\n\n**Reference:** [FDA reported pump problems](https://www.fda.gov/medical-devices/infusion-pumps/examples-reported-infusion-pump-problems).\n\n**YouTube MCQ practice:** exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-053",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/02-Adult-BLS-and-Resuscitation-Quality-20-MCQs.md",
+      "sourceBlob": "230c5e3d62a9fbf93da5adf1bf3acaf029366ed8",
+      "sourceFileDigest": "fca1d45b874b5f76fd84b57f5f58036dfdb9efa6fa831b78afa1d4e1404f0075",
+      "sourceQuestionDigest": "a927e488d46578a3694fa9a0b6d28d2db559ef81fdfad78bef44b73bd49e4bc9",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "08-7",
+        "stem": "The feedback monitor shows a rate of 145 compressions/min with adequate depth in an adult. Which correction is indicated?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Adult BLS and resuscitation quality",
+        "options": [
+          "Maintain 145/min because depth is adequate",
+          "Guide the rescuer toward 100–120 compressions/min while maintaining depth and recoil",
+          "Reduce the rate to 60/min to allow more recoil",
+          "Increase the rate to 180/min to improve perfusion"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Guide the rescuer toward 100–120 compressions/min while maintaining depth and recoil**\n\n- **A.** Depth acceptable hone se rate ka target irrelevant nahi ho jaata. Dono parameters ko optimize karna chahiye.\n- **B.** Adult target rate 100 se 120/min hai. Bahut tez rate mein adequate recoil aur overall compression quality maintain karna mushkil ho sakta hai.\n- **C.** 60/min adult recommended range se kaafi kam hai. Isse sufficient circulation maintain karna mushkil ho sakta hai.\n- **D.** 180/min aur bhi excessive rate hai. Isse quality improve hone ki guarantee nahi hai.\n\n**Reference:** [AHA 2025 Adult BLS, 7.3](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support).\n\n**YouTube MCQ practice:** [The Nurse, BLS and cardiac arrest MCQs](https://www.youtube.com/watch?v=ztNcRcHC05U) — indexed title and description indicate broad topic practice, exact item, channel page, playback and protocol-version verification pending. Refer to the AHA guideline for the current answer."
+      }
+    },
+    {
+      "selectionId": "reuse-054",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/18-ICU-Transitional-Care-and-Recovery-20-MCQs.md",
+      "sourceBlob": "7bcb2970e6c5c90e28c212012927e26456e787f0",
+      "sourceFileDigest": "45da82b3ea73cb6fa3a673a44cd1ea8ea1c0d504b8dc1bea0de21a51e4ad8464",
+      "sourceQuestionDigest": "3cef01059339a5d998d41a3eb5bfc4d741d130c78c4af5d440c60d03c52f5048",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK11657/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "14-13",
+        "stem": "An ICU survivor has persistent flashbacks related to frightening memories of mechanical ventilation. What should the recovery team arrange?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** ICU transitional care and recovery",
+        "options": [
+          "Assessment and appropriate referral for trauma-related symptoms",
+          "Tell the patient that no psychological symptoms can follow ICU care",
+          "Record a definite PTSD diagnosis without assessment",
+          "Increase rehabilitation exercise intensity solely to eliminate the memories"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Assessment and appropriate referral for trauma-related symptoms**\n\n- **A.** Intrusive memories trauma-related distress suggest kar sakti hain. Appropriate clinical assessment aur referral needed hai.\n- **B.** ICU survivors mein nonphysical symptoms recognized hain.\n- **C.** Flashbacks alone se diagnosis automatically establish nahi hoti. Qualified assessment chahiye.\n- **D.** Physical rehabilitation helpful ho sakti hai but trauma symptoms ka specific assessment replace nahi karti.\n\n**Exam clue:** Traumatic memories warrant assessment, not automatic labeling.\n\n**Reference:** [NICE CG83 rehabilitation recommendations (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK11657/).\n\n**YouTube MCQ practice:** exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-055",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/Vitreous-Hemorrhage-30-MCQs.md",
+      "sourceBlob": "1deae3e2f5f4863892c57284fbc53284c036da6e",
+      "sourceFileDigest": "108a9b425d72a0dc8c7af9522822d36fa163464a49cc2413276acee9e00372b5",
+      "sourceQuestionDigest": "5367c96210072b0ccbdd46b7047cf1dfd058fe622ce207d1e81437ed16842789",
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK559131/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "An examination shows a boat-shaped hemorrhage immediately anterior to the macula. Which interpretation is appropriate?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original clinical practice",
+        "options": [
+          "The appearance proves blood is exclusively inside the anterior chamber",
+          "A premacular preretinal collection is possible and its precise plane needs specialist assessment",
+          "The appearance proves a full-thickness macular hole",
+          "All premacular hemorrhages have the same anatomic plane and treatment"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. A premacular preretinal collection is possible and its precise plane needs specialist assessment**\n\n**Kyun sahi hai:** Blood subhyaloid ya sub-internal limiting membrane space mein collect ho sakta hai. OCT if adequate view helps localize the plane. Location treatment decision affect karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Anterior chamber lens ke front mein hoti hai.\n- **C.** Blood collection macular hole establish nahi karti.\n- **D.** Different planes aur causes ke management vary karte hain.\n\n**Revision:** [Related concept](../Concepts/Vitreous-Hemorrhage-and-Nursing.md#assessment) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK559131/).\n\n**YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-056",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
+      "sourceQuestionDigest": "eba2efc7ab9f825ffdfdd88db975ee4d8c62894684806f8bce9af76e780694e6",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/hookworm/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "5-4",
+        "stem": "Which adult human intestinal hookworm has characteristic cutting plates in its mouth capsule rather than sharp teeth?",
+        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Ancylostoma duodenale",
+          "Necator americanus",
+          "Ascaris lumbricoides",
+          "Trichuris trichiura"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Necator americanus**\n\n- **A.** Incorrect: This species has sharp teeth in its buccal capsule.\n- **B.** Correct: Necator americanus has characteristic cutting plates in its buccal capsule.\n- **C.** Incorrect: Ascaris is another intestinal nematode, not this hookworm species.\n- **D.** Incorrect: Trichuris is whipworm, not the cutting-plate hookworm.\n\n**Exam clue:** Necator has cutting plates; Ancylostoma has teeth.\n\n**Clinical reference:** [CDC DPDx intestinal hookworm](https://www.cdc.gov/dpdx/hookworm/)."
+      }
+    },
+    {
+      "selectionId": "reuse-057",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
+      "sourceQuestionDigest": "e01b515dc1dc1b998e2f3238d77bc0d42e872aa3fce7ba79936f771e49b83e9e",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "Where do adult intestinal hookworms usually reside?",
+        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Urinary bladder",
+          "Brain ventricles",
+          "Red blood cells",
+          "Small intestine"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Small intestine**\n\n- **A.** Incorrect: The bladder is not the usual habitat.\n- **B.** Incorrect: Brain ventricles are not the usual adult habitat.\n- **C.** Incorrect: Red blood cells are targeted by malaria parasites, not adult hookworm.\n- **D.** Correct: Adult worms attach to the small intestinal mucosa.\n\n**Exam clue:** Adult worms attach to intestinal mucosa."
+      }
+    },
+    {
+      "selectionId": "reuse-058",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
+      "sourceQuestionDigest": "220a500336a4f508a39d7111c6237d939e36220e56ce1e40d4bd8bf729258a75",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "Which nutritional deficiency is particularly associated with chronic heavy hookworm infection?",
+        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Iron deficiency",
+          "Vitamin C deficiency exclusively",
+          "Iodine excess",
+          "Vitamin D toxicity"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Iron deficiency**\n\n- **A.** Correct: Chronic intestinal blood loss depletes iron stores.\n- **B.** Incorrect: Vitamin C deficiency is not the main specific complication.\n- **C.** Incorrect: Excess iodine affects thyroid function.\n- **D.** Incorrect: Vitamin D toxicity is not an expected effect.\n\n**Exam clue:** Hookworm causes chronic blood loss."
+      }
+    },
+    {
+      "selectionId": "reuse-059",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/01-Surgical-Safety-Checklist-20-MCQs.md",
+      "sourceBlob": "220544959351e7350b9c39627b865b26cd26cd7b",
+      "sourceFileDigest": "69e79aab740f96ca520941b4a75c2f5036ae14e04588721fdb650875219d4364",
+      "sourceQuestionDigest": "383adc832cbd2081e830cfb5a6dd297545d2041566f42cf3d6a326d65042a82a",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.who.int/publications/i/item/9789241598590"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "14-13",
+        "stem": "The planned laparoscopic procedure was converted to an open operation. Which procedure information should be confirmed during sign out?",
+        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "options": [
+          "Only the originally scheduled procedure",
+          "Only the duration of anesthesia",
+          "Only the billing code entered before admission",
+          "The actual operation performed, including the conversion"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. The actual operation performed, including the conversion**\n\n- **A.** Schedule initial plan dikhata hai. Jab actual operation change ho gaya hai toh recovery team ko performed procedure pata hona chahiye.\n\n- **B.** Anesthesia duration useful hai lekin actual surgery ko describe nahi karti. Dono types ki information recovery planning mein alag kaam karti hain.\n\n- **C.** Billing code initial administrative entry ho sakti hai. Clinical record mein actual performed operation verify karna zaroori hai.\n\n- **D.** Conversion se wound, pain aur recovery requirements change ho sakti hain. Nurse sign out mein actual operation confirm karke accurate handover aur record ensure karti hai.\n\n**Exam clue:** Sign out planned procedure nahi, actually performed procedure confirm karta hai.\n\n**Clinical reference:** [WHO manual, sign out](https://www.who.int/publications/i/item/9789241598590)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-060",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/02-Preoperative-Assessment-and-Preparation-20-MCQs.md",
+      "sourceBlob": "b704b22c55039083b52df36de2704954ba93522c",
+      "sourceFileDigest": "0ecaf2df0d7354e012fad318a8f7af7bc49f9e551144e9102d99914bdc7c9650",
+      "sourceQuestionDigest": "a3c4813bea5170609da22fa30260c17c36bf18c73f6aacd092f41aa0ce1be822",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "18-17",
+        "stem": "During transfer to the operating room, a preoperative nurse discovers that an important abnormal test result has not been included in the electronic handoff. What should the nurse do?",
+        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "options": [
+          "Rely on the receiving nurse to find it later",
+          "Send only a copy of the original normal result",
+          "Communicate the current abnormal result directly and confirm receipt during handoff",
+          "Remove the test from the chart to prevent confusion"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Communicate the current abnormal result directly and confirm receipt during handoff**\n\n- **A.** Receiving nurse busy ho sakti hai aur important information miss ho sakti hai. Direct handoff critical result ke liye useful hai.\n\n- **B.** Purana normal result current abnormality ko represent nahi karta. Dono ka clinical relevance alag ho sakta hai.\n\n- **C.** Critical information transfer ke waqt clearly communicate aur acknowledge karna continuity of care ko improve karta hai. Nurse accurate current result record bhi preserve karti hai.\n\n- **D.** Test remove karne se record incomplete ho jayega. Confusion ko clarification aur accurate documentation se address karte hain.\n\n**Exam clue:** Handoff mein critical new information ko actively communicate karo.\n\n**Clinical reference:** [OpenStax 25.2 — preoperative priorities](https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-061",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/01-Surgical-Safety-Checklist-20-MCQs.md",
+      "sourceBlob": "220544959351e7350b9c39627b865b26cd26cd7b",
+      "sourceFileDigest": "69e79aab740f96ca520941b4a75c2f5036ae14e04588721fdb650875219d4364",
+      "sourceQuestionDigest": "5a0721525665be1adce3e8dd1506cd1a00643d4bc88b6fcdd7e8549dd6599206",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.who.int/publications/i/item/9789241598590"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "20-19",
+        "stem": "A hospital appoints a circulating nurse as checklist coordinator. Which statement correctly describes the coordinator's role?",
+        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "options": [
+          "The coordinator leads the checks and ensures unresolved safety concerns are addressed before progression",
+          "The coordinator independently determines the surgical and anesthesia plan",
+          "The coordinator alone performs every safety action without consulting other team members",
+          "The coordinator may sign the checklist without confirming the individual steps"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. The coordinator leads the checks and ensures unresolved safety concerns are addressed before progression**\n\n- **A.** Ek designated person process ko organized rakhta hai. Circulating nurse team ke saath checks confirm karke missing action raise karti hai, taaki applicable safety concerns address ho sakein.\n\n- **B.** Coordinator checklist process lead karti hai, lekin surgical aur anesthesia clinical decisions relevant qualified team members lete hain. Role collaboration ka hai.\n\n- **C.** Safety tasks different team members ki responsibilities hoti hain. Coordinator unki actual completion confirm karti hai, sab roles khud replace nahi karti.\n\n- **D.** Signature alone se omitted steps identify nahi hote. Coordinator ko appropriate team members ke saath confirmation karna chahiye.\n\n**Exam clue:** Checklist coordinator process ka leader hai, poori clinical team ka replacement nahi.\n\n**Clinical reference:** [WHO manual, checklist coordinator](https://www.who.int/publications/i/item/9789241598590)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-062",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/21-Spinal-Epidural-Anesthesia-and-Neuraxial-Safety-20-MCQs.md",
+      "sourceBlob": "d6459dada21fdf4da541506dcf820b7d66c30bed",
+      "sourceFileDigest": "4fbae02dd879f92b268c2a3c6e442c8342016a260d921603581e7124837ed826",
+      "sourceQuestionDigest": "9a0b2cca87f4892187ca5ca0c446fd449fa519cb30119b5a1b43fd3350bc73cf",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cuh.nhs.uk/patient-information/post-epidural-infusioninjection-discharge-instructions/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "19-18",
+        "stem": "Several days after discontinuation of an epidural infusion a patient develops fever, increasing insertion-site tenderness and new difficulty controlling bowel function. Which concern requires urgent escalation?",
+        "extra": "**Difficulty:** Difficult | **Priority:** IMPORTANT | **Exam focus:** NORCET / HPRCA HP Staff Nurse original practice",
+        "options": [
+          "Routine residual analgesia without any complication",
+          "Normal healing because the surgical wound looks clean",
+          "Simple constipation requiring only routine dietary advice",
+          "Possible neuraxial infection or compression requiring emergency evaluation"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Possible neuraxial infection or compression requiring emergency evaluation**\n\n- **A.** Residual analgesic effect alone fever aur progressive dysfunction explain nahi karta.\n\n- **B.** Epidural site pathology surgical incision se separate ho sakti hai.\n\n- **C.** New sphincter dysfunction plus fever serious neuraxial warning sign ho sakta hai.\n\n- **D.** Epidural infection aur abscess neural structures compress kar sakte hain. Fever plus neurological dysfunction urgent specialist assessment demand karti hai.\n\n**Exam clue:** Delayed epidural complications can occur after catheter removal.\n\n**Clinical reference:** [Neuraxial clinical source C](https://www.cuh.nhs.uk/patient-information/post-epidural-infusioninjection-discharge-instructions/)\n\n**Dedicated MCQ video:** Exact mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-063",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/22-Suture-Materials-Needles-and-Closure-Safety-20-MCQs.md",
+      "sourceBlob": "a6c02e295fd3142dfd627ce5b952e4b3486d6957",
+      "sourceFileDigest": "3c2b832d2cbf0b2443b687f099e64f0f401650a175c1dc727f8378f9f7009cca",
+      "sourceQuestionDigest": "4a8d662b52c43f4712db4a4529b1357e1710134e213a21d2fc1c42f6d6a03396",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK470598/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "17-16",
+        "stem": "A patient has a wound under considerable tension and the skin edges are becoming pale after approximation. What concern should the nurse communicate?",
+        "extra": "**Difficulty:** Difficult | **Priority:** IMPORTANT | **Exam focus:** NORCET / HPRCA HP Staff Nurse original practice",
+        "options": [
+          "Pallor confirms optimal wound oxygen delivery",
+          "Excessive tension may impair local cutaneous perfusion and requires reassessment",
+          "Increase tightening solely to make the wound look flatter",
+          "Wound edge color is unrelated to closure safety"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Excessive tension may impair local cutaneous perfusion and requires reassessment**\n\n- **A.** Pallor reduced perfusion ka possible clue hai, optimal oxygenation proof nahi.\n\n- **B.** Tight closure tissue blood flow compromise kar sakti hai. Surgeon tension distribution aur repair plan reassess karega.\n\n- **C.** Additional tension ischemia aur tissue cut-through worsen kar sakti hai.\n\n- **D.** Color clinical tissue perfusion assessment ka ek useful component hai.\n\n**Exam clue:** Closure should approximate without excessive tissue tension.\n\n**Clinical reference:** [NCBI wound closure techniques](https://www.ncbi.nlm.nih.gov/sites/books/NBK470598/)\n\n**Dedicated MCQ video:** Exact mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-064",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/25-Stool-Clinical-Pathology-and-Biochemical-Tests-20-MCQs.md",
+      "sourceBlob": "642dd5220d5cae9e1a6377c0f35afa436e345f54",
+      "sourceFileDigest": "9c00906fec4598ac2eea151f9b04d2fb79c541de30c6ce7cd16ed09d70d66e77",
+      "sourceQuestionDigest": "82872913ac8e2a2e8e0bb94e0d9373059f8cb8dbafd18d5142d6ec1f1f191a7f",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "A patient has taken large doses of vitamin C before a guaiac-based stool occult blood test. Which analytical concern is most plausible?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Stool clinical pathology and biochemical tests | **Exam focus:** NORCET-style original",
+        "options": [
+          "An increased fecal fat result due to direct conversion of vitamin C into lipid",
+          "A falsely elevated parasite egg count",
+          "A falsely negative guaiac reaction from inhibition of oxidation",
+          "A false-positive FIT result caused by human globin synthesis"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. A falsely negative guaiac reaction from inhibition of oxidation**\n\n- **A.** Vitamin C lipid mein directly convert hokar stool fat assay ko is tarah alter nahi karta.\n- **B.** Parasite egg count microscopy se assess hota hai. Guaiac chemistry interference egg count increase ka direct mechanism nahi hai.\n- **C.** Vitamin C reducing agent hai aur guaiac color-producing oxidation ko inhibit kar sakta hai. Isliye test instructions ke hisaab se intake document karna important hai.\n- **D.** FIT antibody-based detection hai. Vitamin C human globin synthesize karke is mechanism se false positive nahi banata.\n\n**Exam clue:** Vitamin C oxidation ko inhibit karke false-negative guaiac result de sakta hai.\n\n**Clinical reference:** [Laboratory method and interpretation](https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/)\n\n**YouTube MCQ practice:** verification pending."
+      }
+    }
+  ],
+  "part": 2
+}
