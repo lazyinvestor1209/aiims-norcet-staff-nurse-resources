@@ -31,3 +31,10 @@
 .ssc-native-page #exam-main .ssc-native-guide p,.ssc-native-page #exam-main .ssc-native-guide li{line-height:1.55;font-size:14px}
 .ssc-native-page #exam-main .ssc-native-guide a{color:var(--link);overflow-wrap:anywhere}
 .ssc-native-page #exam-main .study-example{padding:14px;margin-block:10px}
+
+/* Native SSC pages keep one interactive workspace; the same useful revision text
+   remains available on demand after the exact reader or catalogue has loaded. */
+.ssc-native-page #exam-main .ssc-native-guide-disclosure{margin:12px 0 0;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+.ssc-native-page #exam-main .ssc-native-guide-disclosure>summary{min-height:44px;cursor:pointer;font-weight:650;padding:12px 14px;color:var(--link);box-sizing:border-box}
+.ssc-native-page #exam-main .ssc-native-guide-disclosure>summary:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:10px}
+.ssc-native-page #exam-main .ssc-native-guide-disclosure .ssc-native-guide{margin:0;border:0;box-shadow:none;background:transparent;padding:0 14px 14px}

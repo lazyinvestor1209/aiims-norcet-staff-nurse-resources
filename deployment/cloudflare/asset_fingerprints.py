@@ -152,9 +152,34 @@ def native_ssc_entries(root):
     return entries
 
 
+def native_norcet_entries(root):
+    if not (root/"norcet").exists():
+        return ()
+    series=json.loads((root/"study-metrics.json").read_text(encoding="utf-8"))["masterSeries"]
+    ids=set()
+    for row in series["records"]:
+        profile=row["profile"]
+        mains=profile=="norcet-mains-practice"
+        if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+            raise ValueError("Invalid NORCET cache paper identity")
+        ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
+        if ident in ids:raise ValueError("Duplicate NORCET cache paper identity")
+        ids.add(ident)
+    entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)))
+    actual={p.relative_to(root).as_posix() for p in (root/"norcet").rglob("*.html")}
+    if actual!=set(entries):raise ValueError("Unexpected NORCET native cache entries")
+    for entry in entries:
+        path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):
+            raise ValueError("Unsafe NORCET native cache entry")
+        if AssetTags(path.read_text(encoding="utf-8")).bases!=["../"*(len(Path(entry).parts)-1)]:
+            raise ValueError("Unexpected NORCET native cache entry base")
+    return entries
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}

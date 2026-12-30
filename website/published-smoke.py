@@ -1209,7 +1209,7 @@ with sync_playwright() as p:
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         # Match the same responsive navigation contract as the pre-deploy browser gate.
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == (["Home", "Library", "Mock series", "My Progress", "Metrics", "More"] if width <= 700 else ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"])
-        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
+        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./norcet/mock-tests/")
         expect(page.locator(".hero-mock-series")).to_be_visible()
         assert page.locator(".hero-mock-series").bounding_box()["height"]>=44
         expect(page.locator("#home > a[href*=master-series]")).to_have_count(0)

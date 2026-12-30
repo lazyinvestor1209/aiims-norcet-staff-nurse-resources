@@ -7,7 +7,7 @@ from pathlib import Path
 
 # Load shared dependencies exactly as production entrypoint does.
 import publish as p
-from bank import bank,choose,CRONS,SLOTS,subject_for
+from bank import bank,choose,CRONS,SLOTS,NEW_SLOTS,SCHEDULE_CUTOVER,slots_for,format_for,subject_for
 from priority import TOPICS,eligible
 from reels import timed_plan,concept_plan,QUESTION_SECONDS,ANSWER_SECONDS,CHALLENGE_SECONDS,PROMO_SECONDS
 from ai import prepare,CHECKS
@@ -121,7 +121,11 @@ class ExamsTests(unittest.TestCase):
             os.environ["GITHUB_RUN_ATTEMPT"]="2"
             with self.assertRaises(RuntimeError): p.authorize(now)
         with self.assertRaises(RuntimeError):p.slot_for(now-dt.timedelta(minutes=1),"30 0 * * *")
-        self.assertEqual(len(CRONS),4)
+        self.assertEqual(set(CRONS.values()),set(NEW_SLOTS))
+        for hour in (20,22):
+            cron=next(k for k,v in CRONS.items() if v==hour)
+            with self.assertRaises(RuntimeError):p.slot_for(dt.datetime(2026,12,30,hour,tzinfo=p.TZ),cron)
+            self.assertEqual(p.slot_for(dt.datetime(2026,12,31,hour,tzinfo=p.TZ),cron),(f"2026-12-31-{hour:02d}00",hour))
     def test_ledger_independent_and_ambiguous_intent_blocks(self):
         self.assertNotEqual(p.STATE_BRANCH,"sarkaripe-social-publisher-state")
         self.assertTrue(p.MEDIA_PREFIX.startswith("refs/heads/sarkaripe-exams-"))
@@ -199,7 +203,7 @@ class ExamsTests(unittest.TestCase):
         from collections import Counter
         used=set(); subjects=Counter()
         for offset in range(8):
-            day=DAY-dt.timedelta(days=DAY.toordinal()%4)+dt.timedelta(days=offset)
+            day=DAY-dt.timedelta(days=20+DAY.toordinal()%4)+dt.timedelta(days=offset)
             seen=set()
             for h,kind in SLOTS.items():
                 qs=choose(h,day,used)
@@ -238,7 +242,7 @@ class ExamsTests(unittest.TestCase):
             self.assertEqual(plan.durations,[11,12,17,12,4]);self.assertEqual(plan.seconds,56)
     def test_reel_render_fit_and_original_audio_metadata(self):
         for h in (10,18):
-            qs=choose(h,DAY,set());plan=p.renderer_for(h)(qs)
+            qs=choose(h,DAY,set());plan=p.renderer_for(h,DAY)(qs)
             self.assertTrue(all(i.size==(1080,1920) for i in plan.frames))
         from reels import reel_caption
         qs=choose(18,DAY,set());caption=reel_caption(qs,"mcq_reel")

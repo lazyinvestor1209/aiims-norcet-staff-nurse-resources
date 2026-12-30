@@ -176,7 +176,7 @@ def render_lesson(lesson):
     slides=[]
     for page,(title,nodes,explain,tip) in enumerate(lesson["cards"],1):
         im=theme.bg(); d=ImageDraw.Draw(im); theme.header(im,d,lesson["subject"])
-        theme.exam_label(d,"CONCEPT LESSON")
+        theme.exam_label(d,lesson["topic"])
         theme.tx(d,(1016,207),f"STEP {page:02}",22,theme.MUTED,True,'rt')
         _fitted(d,64,274,title,(53,49,45,41),952,142,theme.INK,True)
         # Original flow graphic: fixed nodes with arrow connectors. No copied images.

@@ -12,7 +12,7 @@ from publisher import fresh_state,remember_questions
 from question_bank import load_bank
 from fact_bank import load_facts
 from daily_reel_event import (validate,Trigger,REPOSITORY,REPO_ID,OWNER_ID,OWNER_LOGIN,
-                              ISSUE,WORKFLOW_REF,CRONS,FIRST_DAY,TZ)
+                              ISSUE,WORKFLOW_REF,CRONS,LEGACY_CRONS,FIRST_DAY,TZ)
 import daily_reel_publisher as p
 
 DAY=dt.date(2026,12,29)
@@ -45,15 +45,29 @@ class DailyGateTests(unittest.TestCase):
             with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *"},now,ENV)
         with self.assertRaises(ValueError):validate({"schedule":"45 14 * * *"},NOW,ENV)
         with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *","repository":{**repository(),"fork":True}},NOW,ENV)
-    def test_all_three_slots_and_no_past_morning_backfill(self):
-        for cron,hour in CRONS.items():
-            now=dt.datetime.combine(DAY,dt.time(hour,5),tzinfo=TZ)
-            trigger=validate({"schedule":cron},now,ENV)
-            self.assertEqual(trigger.hour,hour)
-            self.assertEqual(trigger.slot,f"reel-{DAY.isoformat()}-{hour:02d}")
+    def test_date_effective_slots_and_no_wrong_day_route(self):
+        for day,crons in ((DAY,LEGACY_CRONS),(dt.date(2026,12,31),CRONS)):
+            for cron,hour in crons.items():
+                now=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ)
+                trigger=validate({"schedule":cron},now,ENV)
+                self.assertEqual(trigger.hour,hour)
+                self.assertEqual(trigger.slot,f"reel-{day.isoformat()}-{hour:02d}")
+        with self.assertRaises(ValueError):validate({"schedule":"30 1 * * *"},dt.datetime(2026,12,31,7,5,tzinfo=TZ),ENV)
+        with self.assertRaises(ValueError):validate({"schedule":"30 0 * * *"},dt.datetime(2026,12,30,6,5,tzinfo=TZ),ENV)
         with self.assertRaises(ValueError):validate({"schedule":"30 1 * * *"},NOW,ENV)
         with self.assertRaises(ValueError):
             validate({"schedule":"30 1 * * *"},dt.datetime.combine(DAY,dt.time(7,46),tzinfo=TZ),ENV)
+    def test_delayed_historical_and_new_recovery_date_profile(self):
+        after=dt.datetime(2027,1,1,10,0,tzinfo=TZ)
+        for day,hour,valid in ((dt.date(2026,12,30),7,True),(dt.date(2026,12,30),6,False),
+                              (dt.date(2026,12,30),18,False),(dt.date(2026,12,31),6,True),
+                              (dt.date(2026,12,31),18,True),(dt.date(2026,12,31),7,False)):
+            data=recovery();stamp=dt.datetime.combine(day,dt.time(hour,10),tzinfo=TZ).isoformat()
+            data["comment"].update(body=f"reel-recover {day.isoformat()} {hour:02d}",created_at=stamp,updated_at=stamp)
+            if valid:
+                self.assertEqual(validate(data,after,RECOVER_ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
+            else:
+                with self.assertRaises(ValueError):validate(data,after,RECOVER_ENV)
     def test_wrong_runner_context_rejected(self):
         for key,val in (("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_EVENT_NAME","push"),
                         ("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REF","refs/heads/other"),

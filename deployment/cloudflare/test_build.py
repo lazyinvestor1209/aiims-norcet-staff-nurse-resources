@@ -210,7 +210,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in (("exam-registry.js?v=1.8-native-ssc-routes" if name=="exams.html" else "exam-registry.js?v=1.7-early-home-inventory"),
+                for ref in ("exam-registry.js?v=1.9-native-norcet-and-ssc",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -383,6 +383,21 @@ for (const [suffix,view,chapter] of [['ssc/','home',null],['ssc/mock-tests/','mo
   assert.equal(p.get('chapter'),chapter);if(chapter)assert.equal(p.get('topic'),'triangle-midsegments');
 }
 assert.equal(E.resolve(new URL('/unknown/ssc/',project),'nursing').native,undefined);
+for(const root of [origin+'/',project]){
+ const direct=new URL('norcet/mock-tests/',root),selected=E.resolve(direct,'ssc');
+ assert.equal(selected.id,'nursing');assert.equal(selected.view,'mocks');assert.equal(selected.native.path,'/norcet/mock-tests/');
+ const paper=E.resolve(new URL('norcet/mock-tests/mock-004/?exam=ssc',root),'ssc');
+ assert.equal(paper.id,'nursing');assert.equal(paper.native.paperId,'mock-004');
+ assert.equal(new URL('../../',direct).href,root);
+}
+const active={path:'Mock-Tests/NORCET-Mains-Test-Series-004-160-v2.md',profile:'norcet-mains-practice',number:4};
+assert.equal(E.masterPublicId(active),'mock-004');
+assert.equal(E.masterPublicHref(active),'./norcet/mock-tests/mock-004/');
+assert.equal(E.masterPublicId({...active,path:'Mock-Tests/NORCET-Mains-Test-Series-004-160.md'}),'mock-004');
+assert.equal(E.masterPublicId({...active,archived:true}),null);
+assert.equal(E.masterPublicId({...active,number:5}),null);
+assert.equal(E.masterPublicId({...active,path:'../private.md'}),null);
+assert.equal(E.resolve(new URL('/norcet/mock-tests/mock-000/',origin),'ssc').native,undefined);
 let projectDestination;
 global.document={head:null,documentElement:{dataset:{}}};
 global.location={href:project+'?exam=ssc&mocks=1&series=series-1&mock=mock-1&attempt=existing-attempt',replace(value){projectDestination=new URL(value)}};
@@ -431,21 +446,30 @@ class SscLandingTest(unittest.TestCase):
             self.assertEqual(first, {p.relative_to(site).as_posix(): p.read_bytes()
                                      for p in (site/"ssc").rglob("*.html")})
             all_html = "".join(x.decode() for x in first.values())
-            self.assertEqual(all_html.count('class="study-example"'), 57)
+            self.assertEqual(all_html.count('class="study-example"'), 0)
             self.assertNotIn("source-cache", all_html)
             self.assertNotIn("github.com/", all_html)
             for chapter in guides:
                 html = first[f"ssc/chapters/{chapter}/index.html"].decode()
-                self.assertEqual(html.count('class="study-example"'), 3)
+                self.assertNotIn('class="study-example"', html)
+                self.assertNotIn('Answer and explanation', html)
+                self.assertIn(guides[chapter]['intro'], unescape(html))
+                self.assertIn(guides[chapter]['revision'], unescape(html))
+                self.assertIn(guides[chapter]['mistake'], unescape(html))
+                self.assertIn('Available practice topics', html)
+                self.assertIn('Reviewed references:', html)
                 for qid in guides[chapter]["sampleIds"]:
                     q = by_id[qid]
                     self.assertEqual(q["chapterId"], chapter)
                     self.assertTrue(q["reviewed"])
                     self.assertEqual(q["source"]["kind"], "original")
-                    self.assertIn(q["text"], unescape(html))
-                    self.assertIn("ABCD"[q["answer"]]+". "+q["options"][q["answer"]], unescape(html))
-                    for option in q["options"] + q["optionRationales"]:
-                        self.assertIn(option, unescape(html))
+                    self.assertNotIn(q["text"], unescape(html))
+                    self.assertNotIn("ABCD"[q["answer"]]+". "+q["options"][q["answer"]], unescape(html))
+                    for reason in q['optionRationales']:
+                        self.assertNotIn(reason, unescape(html))
+                    for url, label in builder.reviewed_references(q):
+                        self.assertIn(url, unescape(html))
+                        self.assertIn(label, unescape(html))
             self.assertEqual(first["ssc/mock-tests/index.html"].decode().count("mocks=1&amp;series="), len(mocks))
             mts_mocks = [m for m in mocks if m["profileId"] == "mts-2025-cbe"]
             self.assertTrue(mts_mocks, "Reviewed MTS grouped-session candidate is required")

@@ -205,16 +205,37 @@ def bank():
 # A full cycle covers all four official SSC CGL Tier-I sections, without
 # pretending editorial topic weights are official exam frequencies.
 SUBJECTS=("Quantitative aptitude","Reasoning","English","General awareness")
+# Preserve every nominal slot and format before the coordinated owner cutover.
+SCHEDULE_CUTOVER=Date(2026,12,31)
 SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}
-CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18}
+NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}
+CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}
+
+def slots_for(day):
+    return NEW_SLOTS if day>=SCHEDULE_CUTOVER else SLOTS
+
 def subject_for(hour,day):
-    if hour not in SLOTS: raise ValueError("Unknown Exams slot.")
-    # Randomly shuffle each four-day cycle, then rotate within it. All
-    # subjects appear daily and at each time once per cycle; retries stay stable.
+    if hour not in slots_for(day): raise ValueError("Unknown Exams slot.")
+    # Preserve the historical four-slot subject resolution exactly.
     cycle,offset=divmod(day.toordinal(),len(SUBJECTS))
     order=list(SUBJECTS)
     random.Random(f"exams-subject-v5:{cycle}").shuffle(order)
-    return order[(offset+list(SLOTS).index(hour))%len(SUBJECTS)]
+    if day<SCHEDULE_CUTOVER:return order[(offset+list(SLOTS).index(hour))%len(SUBJECTS)]
+    challenge=("Quantitative aptitude","Reasoning")[day.toordinal()%2]
+    if hour==20:return challenge
+    if hour==22:
+        # A second subject repeats only once, and not the fixed 20:00 challenge.
+        return next(order[(offset+i)%len(order)] for i in range(len(order)) if order[(offset+i)%len(order)]!=challenge)
+    # 06/10/14/18 cover all four subjects every day, rotating each slot.
+    return order[(offset+(6,10,14,18).index(hour))%len(SUBJECTS)]
+
+def format_for(hour,day):
+    kind=slots_for(day)[hour]
+    if day<SCHEDULE_CUTOVER or kind!="carousel":return kind
+    if hour==14:return "mcq_carousel"
+    # Formula-only teaching appears on alternating quantitative cycles,
+    # not on every concept carousel, and never in the MCQ slot.
+    return "formula_carousel" if subject_for(hour,day)=="Quantitative aptitude" and (day.toordinal()//4)%2==0 else "concept_carousel"
 
 REVISION_COOLDOWN=14
 
@@ -259,6 +280,17 @@ def quiz_pair_distinct(first,second):
     answer=_quiz_words(second.correct)
     return bool(answer) and (" "+answer+" ") not in _quiz_revealed(first)
 
+def topics_used_on(day,history):
+    from renewable import KEY_TOPICS
+    base=reel_bank()
+    seen=set()
+    for qid,when in history.items():
+        if when!=day:continue
+        anchor=original_id(qid)
+        topic=base[anchor].topic if anchor in base else KEY_TOPICS.get(anchor.split("-")[1]) if anchor.startswith("renew-") else None
+        if topic:seen.add(topic)
+    return seen
+
 def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=None):
     """Fresh-first distinct topic pair. Scheduled only: labelled cooldown revision.
     Manual quiz never revisits an anchor. No changes to the original source IDs.
@@ -270,6 +302,7 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
     rng=random.Random("exams-quiz-pair-v1:"+str(manual_key or f"{day.isoformat()}-{hour}"))
     used=set(used);prior=set(prior_stems);history=history or {}
     subject=None if manual_key else subject_for(hour,day)
+    today_topics=topics_used_on(day,history) if not manual_key and day>=SCHEDULE_CUTOVER else set()
     consumed=Counter()
     for qid in used:
         original=original_id(qid)
@@ -299,12 +332,15 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
                 if q.id not in seen_id and q.fingerprint not in seen_stem:
                     pool.append(q);seen_id.add(q.id);seen_stem.add(q.fingerprint)
                     if sum(x.difficulty==difficulty for x in pool)>=4:break
-        if not manual_key and not pool:
+        if not manual_key and (not pool or day>=SCHEDULE_CUTOVER):
             old=[q for q in base.values() if q.topic==topic and q.id in history
                  and (day-history[q.id]).days>=REVISION_COOLDOWN
                  and "revision--"+q.id+"--"+day.isoformat() not in used]
             old.sort(key=lambda q:(history[q.id],q.id))
-            pool=[replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id) for q in old[:4]]
+            # Add cooldown candidates only as fallback on the denser schedule.
+            # The pair score always prefers fresh questions; this prevents a
+            # lone fresh but cross-clue-conflicting candidate exhausting a topic.
+            pool.extend(replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id) for q in old[:4])
         if pool:groups[topic]=pool
     # Two different topics teach different objectives and prevent the reveal
     # from directly supplying Q2's answer. Both are from one actual exam subject.
@@ -315,7 +351,7 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
             for a in items:
                 for b in others:
                     if not quiz_pair_distinct(a,b):continue
-                    score=(int(bool(a.revision_of))+int(bool(b.revision_of)),int(b.difficulty!="Easy"),
+                    score=(int(bool(a.revision_of))+int(bool(b.revision_of)),int(topic in today_topics)+int(other in today_topics),int(b.difficulty!="Easy"),
                            int((a.difficulty=="Medium")!=medium_first),
                            consumed[topic]/TOPICS[topic][1]+consumed[other]/TOPICS[other][1])
                     pairs.append((score,a,b))
@@ -325,7 +361,9 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
     return [a,b]
 
 def choose(hour,day,used,prior_stems=(),history=None):
-    if SLOTS[hour]=="mcq_reel":return choose_quiz_pair(day,used,prior_stems,history,hour=hour)
+    kind=slots_for(day)[hour]
+    fmt=format_for(hour,day)
+    if kind=="mcq_reel":return choose_quiz_pair(day,used,prior_stems,history,hour=hour)
     from collections import Counter
     from priority import TOPICS
     from renewable import candidates, KEY_TOPICS
@@ -333,7 +371,7 @@ def choose(hour,day,used,prior_stems=(),history=None):
     rng=random.Random(f"exams-v4-{day.isoformat()}-{hour}")
     used=set(used); prior=set(prior_stems); history=history or {}
     subject=subject_for(hour,day)
-    count={"carousel":3,"concept_reel":1,"mcq_reel":2}[SLOTS[hour]]
+    count=2 if fmt=="concept_carousel" else {"carousel":3,"concept_reel":1,"mcq_reel":2}[kind]
     consumed=Counter()
     for qid in used:
         original=original_id(qid)
@@ -365,7 +403,10 @@ def choose(hour,day,used,prior_stems=(),history=None):
     if not groups: raise RuntimeError("No new or cooldown-eligible reviewed topic questions.")
     # Randomize equally underserved important topics with their vetted
     # editorial weights. A slot/date remains deterministic across retries.
-    least=min(consumed[t]/TOPICS[t][1] for t in groups)
-    candidates=[t for t in groups if consumed[t]/TOPICS[t][1]==least]
+    today_topics=topics_used_on(day,history) if day>=SCHEDULE_CUTOVER else set()
+    candidates_without_repeats=[t for t in groups if t not in today_topics]
+    eligible_topics=candidates_without_repeats or list(groups)
+    least=min(consumed[t]/TOPICS[t][1] for t in eligible_topics)
+    candidates=[t for t in eligible_topics if consumed[t]/TOPICS[t][1]==least]
     topic=rng.choices(candidates,weights=[TOPICS[t][1] for t in candidates],k=1)[0]
     return groups[topic]

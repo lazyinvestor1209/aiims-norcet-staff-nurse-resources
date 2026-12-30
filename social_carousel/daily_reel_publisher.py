@@ -1,4 +1,4 @@
-"""Independent daily Reel publisher. Three distinct nominal slots per IST day, no test post.
+"""Independent daily Reel publisher. Date-effective nominal slots per IST day, no test post.
 
 Uses the shared account, quota, ledger and concurrency safeguards. Only the
 new daily schedule or exact locked owner recovery event can reach publication.
@@ -20,13 +20,14 @@ import tempfile
 from PIL import Image,ImageChops,ImageStat
 from io import BytesIO
 from publisher import (ROOT,State,run_git,connected_meta,test_confirmed,historical_stems,
-                       near_duplicate,remember_questions,unresolved_publication,verify_nursing_account)
+                       near_duplicate,remember_questions,unresolved_publication,verify_nursing_account,existing_slot)
 from question_bank import load_bank,normalized_stem
 from fact_bank import load_facts,REL,SOURCES
 from verified_pyq import ROWS as RESERVED_PYQ
 from reel_test_publisher import (check_mp4_layout,check_checkout,verify_public_media,
                                  build_reel,verified_reel_permalink,MAX_VIDEO,MAX_COVER,FILES)
 from daily_reel_event import REPOSITORY,TZ,FIRST_DAY,event_trigger
+from schedule_profile import SCHEDULE_CUTOVER,carousel_hours,reel_hours,requires_pair
 
 AUDIO_DESCRIPTOR="Original programmed soft tonal mallet/piano harmony, two crisp accelerating countdowns, one bright answer reveal and gentle promotional outro; no sampled music, noise or rain"
 PRIOR_TEST="reel-test-2026-12-28"
@@ -183,8 +184,12 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
 class TemporaryDailyReelMedia:
     """Host only the approved current nominal Reel MP4 and cover."""
     def __init__(self,root,folder,slot):
-        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(07|20|22|manual-nursing-[1-9][0-9]*)",slot):
+        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(06|07|18|20|22|manual-nursing-[1-9][0-9]*)",slot):
             raise RuntimeError("Invalid daily Reel slot.")
+        if re.fullmatch(r"reel-\d{4}-\d{2}-\d{2}-\d{2}",slot):
+            try: day=dt.date.fromisoformat(slot[5:15]); hour=int(slot[-2:])
+            except ValueError: raise RuntimeError("Invalid nominal Reel date.") from None
+            if hour not in reel_hours(day): raise RuntimeError("Invalid Reel kind for nominal date.")
         self.repo=root;self.ref="refs/heads/sarkaripe-social-media/"+slot
         if run_git(root,"ls-remote","--heads","origin",self.ref):
             raise RuntimeError("Daily Reel media ref already exists; never overwrite.")
@@ -313,6 +318,7 @@ def gemini_draft(anchor,ledger,bank,required=False):
                   "source_stem_hash":anchor.stem_hash}
 
 def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False):
+    if hour not in reel_hours(day): raise RuntimeError("Unknown Reel slot for nominal date.")
     if hour==22:
         from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS,preflight_concept
         from gemini_concept import render_or_fallback
@@ -325,11 +331,22 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
                   "topic":lesson["topic"],"questions":[],"stems":[],"content_generation":origin,
                   "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],"duration_seconds":50}]}
         return [],caption,hashes,metadata
-    if hour not in (7,20): raise RuntimeError("Unknown Reel slot.")
-    from daily_reel_preview import select_daily_question,select_second_question,render_daily_reel,distinct_second,SECONDS
+    from daily_reel_preview import select_daily_question,select_second_question,render_daily_reel,distinct_second,SECONDS,candidates
     parent_key=None;parent=None
-    if hour==7:
+    case_selected=False
+    if requires_pair(day,hour):
         parent_key,parent,selected=paired_parent(ledger,day,bank)
+    elif day>=SCHEDULE_CUTOVER and hour==18:
+        # Prefer an existing genuinely scenario-worded source-bound Easy
+        # fact; no unreviewed clinical scenarios or fabricated case labels.
+        cases=[q for q in candidates(root,ledger)
+               if re.match(r"^(?:A|An|The) (?:nurse|healthcare worker|patient|client|caregiver|child|infant|newborn)\b",q.stem,re.I)]
+        if cases:
+            selected=min(cases,key=lambda q:sha256((day.isoformat()+"|18|"+q.id).encode()).hexdigest())
+            case_selected=True
+        else:
+            print("CLINICAL_REEL_CASE_RESERVE_LOW: no unused reviewed scenario; using ordinary original MCQ.",flush=True)
+            selected=select_daily_question(root,ledger,day)
     else:
         selected=select_daily_question(root,ledger,day)
     allowed={q.id:q for q in eligible_facts(root,ledger,bank,parent_key)}
@@ -340,7 +357,7 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     unused={q.id:q for q in eligible_facts(root,ledger,bank,allow_medium=True)}
     if unused.get(second.id)!=second or not distinct_second(selected,second):
         raise RuntimeError("Second Reel question is not independently eligible or distinct.")
-    draft,origin=gemini_draft(selected,ledger,bank,required=require_gemini) if gemini else (None,{"origin":"verified-bank","reason":"preview"})
+    draft,origin=gemini_draft(selected,ledger,bank,required=require_gemini) if gemini and not case_selected else (None,{"origin":"verified-bank","reason":"approved clinical wording" if case_selected else "preview"})
     if draft is not None and not distinct_second(draft,second):
         if require_gemini:raise RuntimeError("Gemini review disclosed or overlapped the second question.")
         draft=None;origin={"origin":"verified-bank","reason":"second question cross-clue"}
@@ -349,7 +366,8 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     if len(questions)!=2 or questions[0]!=(draft or selected) or questions[1]!=second:
         raise RuntimeError("Daily Reel verifier did not return both exact eligible questions.")
     q,second=questions
-    metadata={"content_mode":"paired_mcq_reel" if hour==7 else "daily_reel",
+    metadata={"content_mode":"paired_mcq_reel" if requires_pair(day,hour) else "daily_reel",
+              "clinical_scenario_selected":case_selected,
               "questions":[q.id,second.id],"stems":[q.stem_hash,second.stem_hash],"eligible_reel_candidates_remaining":remaining,
               "evidence":[{"path":q.path,"source_blob":source_blob(root),"source_locator":q.id,
                            "links":list(q.evidence),"difficulty":q.difficulty,"answer_reveal_seconds":15,
@@ -373,7 +391,8 @@ def publish_daily(root):
     try:
         if not reel_bootstrap_confirmed(state.data):
             raise RuntimeError("Verified one-time Reel and carousel bootstrap required.")
-        existing=state.data["slots"].get(trigger.slot)
+        existing_key=existing_slot(state.data,trigger.slot)
+        existing=state.data["slots"].get(existing_key) if existing_key is not None else None
         if existing is not None:
             if existing.get("status")=="published" and existing.get("permalink_verified") is True:
                 print("Daily Reel already published; no duplicate. Post:",existing["permalink"]);return
@@ -459,10 +478,13 @@ def main():
         from publisher import fresh_state,prepare_slot
         day=opts.date or dt.datetime.now(TZ).date()
         bank=load_bank(ROOT);ledger=fresh_state()
-        _,slides,_,morning,_=prepare_slot(bank,ledger,6,day,root=ROOT)
-        if len(slides)!=6: raise RuntimeError("Morning pair preview failed.")
-        ledger["slots"][day.isoformat()+"-06"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/","permalink_verified":True,**morning}
-        for hour in (7,20,22):
+        for hour in sorted(carousel_hours(day)+reel_hours(day)):
+            if hour in carousel_hours(day):
+                questions,slides,_,meta,_=prepare_slot(bank,ledger,hour,day,root=ROOT)
+                if len(slides)!=6: raise RuntimeError("Carousel schedule preview failed.")
+                if questions: remember_questions(ledger,questions,bank)
+                ledger["slots"][f"{day.isoformat()}-{hour:02d}"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/","permalink_verified":True,**meta}
+                continue
             folder=opts.preview_all/f"{hour:02d}"
             questions,_,_,metadata=prepare_reel(ROOT,folder,ledger,bank,day,hour)
             if questions: remember_questions(ledger,questions,bank)

@@ -27,7 +27,7 @@
   return nursingPatterns.map(pattern=>{
    // Active, scoreable records only. Historical/held versions are never counted.
    const active=records?new Set(records.filter(r=>r.profile===pattern.id&&r.scoreable===pattern.questions&&typeof r.path==='string').map(r=>r.path)).size:null;
-   return {...pattern,family:row.f.id,familyName:row.f.name,count:active,status:active===null?'unavailable':active?'available':'upcoming',href:active?'./master-series.html':null};
+   return {...pattern,family:row.f.id,familyName:row.f.name,count:active,status:active===null?'unavailable':active?'available':'upcoming',href:active?'./norcet/mock-tests/':null};
   });
  }
  function publishedRows(row){
