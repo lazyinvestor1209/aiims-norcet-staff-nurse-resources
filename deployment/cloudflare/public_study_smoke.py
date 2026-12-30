@@ -284,7 +284,7 @@ def main():
                 assert response and response.status == 200
                 filters = page.get_by_role("group", name="Filter by exam")
                 filters.wait_for(state="visible", timeout=30000)
-                for name in ("All exams", "SSC", "Nursing"):
+                for name in ("All exams", "SSC", "Railway", "Nursing"):
                     control = filters.get_by_role("button", name=name, exact=True)
                     assert control.is_visible() and control.bounding_box()["height"] >= 44
                     assert control.locator('svg[aria-hidden="true"][focusable="false"]').count() == 1
@@ -292,12 +292,29 @@ def main():
                 assert filters.get_by_role("button", name="Nursing", exact=True).get_attribute("aria-pressed") == "true"
                 assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() >= 1
+                railway = filters.get_by_role("button", name="Railway", exact=True)
+                railway.press("Enter")
+                assert railway.get_attribute("aria-pressed") == "true"
+                assert page.locator(".ts-result").inner_text()=="0 available series"
+                rail=page.locator('.ts-card[data-series-id="rrb-level1-cen09-2025-cbt"]')
+                assert rail.is_visible() and rail.get_attribute("data-status")=="upcoming"
+                assert rail.locator(".ts-open").count()==0
+                assert rail.locator('img[src="./exam-icon-railway.svg"]').count()==1
+                assert "90 min" in rail.inner_text() and "−⅓ wrong" in rail.inner_text()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 ssc = filters.get_by_role("button", name="SSC", exact=True)
                 ssc.press("Enter")
                 assert ssc.get_attribute("aria-pressed") == "true"
                 assert page.locator('.ts-card img[src="./exam-icon-ssc.svg?v=2-violet-book-check"]').count() >= 1
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() == 0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                page.goto(base+"/exams.html?exam=railway",wait_until="domcontentloaded")
+                page.get_by_role("link",name="View Group D exam pattern ›",exact=True).wait_for(state="visible",timeout=30000)
+                assert page.locator('meta[name=robots][content*=noindex]').count()==1
+                assert page.locator(".exam-family-count[data-family=railway]").count()==0
+                page.get_by_role("link",name="View Group D exam pattern ›",exact=True).click()
+                page.locator('.ts-card[data-series-id="rrb-level1-cen09-2025-cbt"]').wait_for(state="visible",timeout=30000)
+                assert page.locator('meta[name=robots][content*=noindex]').count()==1
                 # Native chapter URL renders the exact shared practice reader,
                 # retaining the visible source guide and canonical after JS.
                 chapter=base+"/ssc/chapters/quant-geometry/"

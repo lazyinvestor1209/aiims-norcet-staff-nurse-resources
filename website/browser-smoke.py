@@ -1514,7 +1514,7 @@ def verify_exam_switcher(browser):
             assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" questions"
             selector=page.get_by_role("combobox",name="Switch exam")
             assert selector.bounding_box()["width"] >= (90 if width<600 else 135),"Exam selector is too narrow"
-            expect(selector.locator("option")).to_have_text(["All exams","SSC","Nursing"])
+            expect(selector.locator("option")).to_have_text(["All exams","SSC","Railway","Nursing"])
             expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2)
             assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
             for name in ("Open Nursing","Open SSC"):
@@ -1524,7 +1524,10 @@ def verify_exam_switcher(browser):
                 assert action.evaluate("a=>getComputedStyle(a,'::before').backgroundColor===getComputedStyle(a).getPropertyValue('--ds-action').trim()||getComputedStyle(a,'::before').backgroundColor!=='rgba(0, 0, 0, 0)'"),"Chooser CTA missing primary accent"
             expect(page.locator(".exam-chooser-grid .chapter[href]")).to_have_count(0)
             expect(page.locator(".exam-overview-stats")).to_have_count(0)
-            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(2)
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
+            expect(page.locator(".exam-chooser-grid .chapter > div > strong")).to_have_text(["SSC","Railway","Nursing"])
+            expect(page.get_by_role("link",name="Explore Railway ›",exact=True)).to_be_visible()
+            expect(page.locator(".exam-family-count[data-family=railway]")).to_have_count(0)
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
@@ -1535,7 +1538,7 @@ def verify_exam_switcher(browser):
             expected_mains=page.evaluate("""async()=>{const data=await (await fetch('./study-metrics.json')).json();return new Set(data.masterSeries.records.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160).map(r=>r.path)).size}""")
             mains=page.locator(".ts-card[data-series-id=norcet-mains-practice]")
             expect(mains).to_be_visible()
-            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing"])
+            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Railway","Nursing"])
             families=page.locator(".ts-card .ts-family").all_text_contents()
             assert families and families[0]=="SSC" and families[-1]=="Nursing" and families==sorted(families,key=lambda x:x!="SSC"), families
             expect(mains.locator("img.ts-family-image")).to_have_count(1)
@@ -1548,6 +1551,14 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-result")).to_have_text(str(expected_series+expected_ssc_series)+" available series")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Test-series catalog overflow"
             if width<600: assert mains.locator(".ts-open").bounding_box()["height"]>=44,"Catalog CTA target too small"
+            page.get_by_role("button",name="Railway",exact=True).click()
+            expect(page.locator(".ts-result")).to_have_text("0 available series")
+            rail=page.locator(".ts-card[data-series-id=rrb-level1-cen09-2025-cbt]")
+            expect(rail).to_be_visible()
+            expect(rail).to_contain_text("RRB Group D (Level 1)")
+            expect(rail).to_contain_text("Coming soon")
+            expect(rail.locator(".ts-open")).to_have_count(0)
+            expect(rail.get_by_role("link",name="Official pattern")).to_have_attribute("href","https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28")
             page.get_by_role("button",name="SSC",exact=True).click()
             expect(page.locator(".ts-card[data-series-id=norcet-mains-practice]")).to_have_count(0)
             expect(page.locator(".ts-result")).to_have_text(f"{expected_ssc_series} available series")

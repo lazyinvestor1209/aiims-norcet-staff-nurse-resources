@@ -76,7 +76,7 @@
    if(!row.upcoming&&row.loaded){const countLine=n('strong',number(row.questions)+' questions','exam-family-count');countLine.dataset.family=f.id;facts.append(countLine,n('span',number(row.chapters)+' chapters · '+number(row.mocks)+' full mocks','muted exam-family-detail'))}
    else if(row.upcoming)facts.append(n('span','Study resources are being prepared.','muted exam-family-detail'));
    else facts.append(n('span','Resource totals are temporarily unavailable.','muted exam-family-detail'));
-   const action=link(row.upcoming?'View exam workspace':'Open '+f.name,E.href(f.id),'panel-text-link personal-preview-link exam-family-action');action.append(n('span',' ›','exam-action-arrow'));
+   const action=link(row.upcoming?'Explore '+f.name:'Open '+f.name,E.href(f.id),'panel-text-link personal-preview-link exam-family-action');action.append(n('span',' ›','exam-action-arrow'));
    body.append(facts,action);article.append(body);
    grid.append(article);
   }return grid
@@ -291,6 +291,9 @@
   if(view==='mocks'&&window.SarkariPeTestCatalog?.render(surface,rows))return;
   if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods}))return;
   if(home){
+   if(id==='railway'&&rows[0].upcoming){
+    const content=n('div');content.append(n('p','Free Railway Group D mock tests and practice are being prepared. The current verified preparation pattern is CEN 09/2025; no tests have been published yet.','muted'),link('View Group D exam pattern ›',E.href(id,'mocks'),'studio-action'));surface.append(panel('Railway Group D (Level 1)',content));return;
+   }
    if(id==='all'){
     surface.append(familyCards(rows));
     const catalogEntry=n('div','','ts-home-entry');catalogEntry.append(link('Browse test series ›',E.href('all','mocks'),'studio-action personal-preview-link'));surface.append(catalogEntry);

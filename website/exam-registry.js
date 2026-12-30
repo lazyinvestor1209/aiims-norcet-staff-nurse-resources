@@ -4,10 +4,12 @@
  const preferenceKey='sarkaripe-exam-v1';
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
-  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'})
+  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'}),
+  Object.freeze({id:'railway',name:'Railway',subtitle:'RRB · Group D (Level 1)',adapter:'manifest',available:false,storagePrefix:'justmockai-exam:railway:'})
  ]);
  // Presentation order is independent of learner history and default selection.
- const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>Number(idOf(b)==='ssc')-Number(idOf(a)==='ssc'));
+ const priority=Object.freeze({ssc:0,railway:1,nursing:2});
+ const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>(priority[idOf(a)]??99)-(priority[idOf(b)]??99));
  const family=id=>families.find(f=>f.id===id)||null;
  const valid=id=>id==='all'||Boolean(family(id));
  const getPreference=()=>{try{const id=global.localStorage.getItem(preferenceKey);return valid(id)?id:'all'}catch{return 'all'}};
@@ -84,7 +86,7 @@
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
-  const pending=selection.id==='ssc'&&!family('ssc')?.available;
+  const pending=Boolean(family(selection.id)&&!family(selection.id).available);
   const privateView=privateViews.includes(selection.view);
   let canonical=new URL(selection.id==='nursing'?'/':'/exams',origin);
   const chapterLanding=selection.view==='reader'?overviewCanonical(p.get('doc')):null;
@@ -102,11 +104,12 @@
   const socialUrl=head.querySelector('meta[property="og:url"]');if(socialUrl)socialUrl.content=canonical.href;
   // The static public hub JSON-LD describes only that hub, not personal,
   // reader, test-session or provisional SSC routes sharing the HTML shell.
-  if(selection.view!=='home'||selection.id==='ssc'){
+  if(selection.view!=='home'||selection.id==='ssc'||pending){
    for(const tag of head.querySelectorAll('script[type="application/ld+json"]'))tag.remove();
   }
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
+  else if(desc&&selection.id==='railway')desc.content='Prepare for Railway Group D (Level 1) exams. Free reviewed mock tests are being prepared on JustMockAI. Check current official RRB notices for exam details.';
   else if(desc&&selection.id==='all')desc.content='Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
  // Hold the real workspace until its initial asynchronous render is settled.
