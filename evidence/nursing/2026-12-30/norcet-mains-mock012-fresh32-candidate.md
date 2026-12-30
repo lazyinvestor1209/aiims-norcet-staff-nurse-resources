@@ -207,7 +207,7 @@ Correct answer: C
 - C. Kangaroo care can involve a substitute caregiver. Sustained supported skin contact helps maintain thermal stability; feeds and monitoring continue as appropriate.
 - D. Maternal rest does not require unnecessary separation from all warming support or delayed feeding.
 
-Clinical reference: [Source](https://nhm.gov.in/New-Update-2022-24/CH-Programmes/KMC-Documents/Operational-Guidelines_KMC.pdf#page=19)
+Clinical reference: [NHM facility KMC guidance](https://nhm.gov.in/New-Update-2022-24/CH-Programmes/KMC-Documents/Operational-Guidelines_KMC.pdf#page=19) · [IMNCI 2023 module, printed p.58, PDF p.61](https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-health-worker/IMNCI-Participants-Module-Health-Workers-2023.pdf#page=61)
 
 </details>
 
@@ -239,19 +239,19 @@ Chapter: Nervous-System
 Difficulty: Easy
 Priority: High yield
 
-- A. A laboratory technician.
+- A. A Parkinson-specific physiotherapist focused on balance and gait.
 - B. An occupational therapist experienced in Parkinson disease.
-- C. A radiographer.
-- D. A blood bank technician.
+- C. A speech and language therapist focused on communication and swallowing.
+- D. A dietitian focused on nutrition and dietary requirements.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: B
 
-- A. Laboratory services support diagnosis or monitoring rather than retraining daily activities.
+- A. Physiotherapy helps with mobility, gait, balance and motor function. Adapting dressing and meal preparation as everyday tasks is specifically an occupational therapy objective.
 - B. Occupational therapy assesses everyday functional tasks and helps adapt techniques or equipment; NICE NG71 recommends disease-specific care for these difficulties.
-- C. Radiography produces diagnostic images and does not retrain dressing or meal preparation.
-- D. Blood bank services manage blood components, not functional rehabilitation.
+- C. Speech and language therapy addresses communication, swallowing and saliva difficulties; it is not the most direct service for dressing and meal preparation tasks.
+- D. A dietitian can advise on nutritional needs and diet, but functional adaptation of meal preparation and dressing is the occupational therapist’s role.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=21)
 
@@ -326,7 +326,7 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/ng98/resources/hea
 
 </details>
 
-## Q15. An inpatient adult weighs 72 kg. For eight consecutive hours, the measured hourly urine output remains 30 mL. The previous creatinine is not yet available. Under NICE NG148, what should the nurse recognise from the urine-output data alone?
+## Q15. An inpatient adult weighs 72 kg. For eight consecutive hours, the measured hourly urine output remains 30 mL. The previous creatinine is not yet available. Under NICE NG148, does the urine-output criterion for acute kidney injury apply based on these data alone?
 Chapter: Fluids-Electrolytes-and-Acid-Base
 Difficulty: Difficult
 Priority: High yield
@@ -334,7 +334,7 @@ Priority: High yield
 - A. It is not met unless there has been complete anuria.
 - B. It is not met because the total urine output is greater than 200 mL.
 - C. It is not met because serum creatinine is not yet measured.
-- D. The urine-output criterion for acute kidney injury is met, so promptly escalate for clinical assessment.
+- D. Yes, the criterion is met, so promptly escalate for clinical assessment.
 
 <details><summary>Answer and explanation</summary>
 
@@ -493,7 +493,7 @@ Difficulty: Medium
 Priority: High yield
 
 - A. Trained delivery of a common fixed-intensity functional programme with individual review only at the end.
-- B. Trained delivery, individually tailored progressive functional balance, coordination and strength work, with regular progress reviews.
+- B. Trained delivery of progressive, individually tailored balance, coordination, strength and power exercises, with regular progress reviews and a duration supporting lasting changes in activity and sedentary habits.
 - C. Individually chosen functional exercises at an unchanged intensity without progress reviews.
 - D. Individually progressive stretching only, with frequent review but without balance or strength work.
 
@@ -502,7 +502,7 @@ Priority: High yield
 Correct answer: B
 
 - A. Training and functional content are helpful, but identical fixed intensity and no interim review miss individual progression.
-- B. NG249's exercise recommendation combines trained delivery, individual progression, functional components related to falling, and regular review. These safeguards act together.
+- B. NICE NG249 recommendation 1.3.10 requires appropriately trained professionals, progression tailored to needs, preferences, goals and abilities, functional exercises such as balance, coordination, strength and power, regular progress reviews and a programme duration and delivery supporting changes in physical activity and sedentary habits.
 - C. Individual choice is useful, but unchanged intensity and absent progress reviews miss the recommended adaptive approach.
 - D. Progression and review alone do not replace the functional components relevant to falling, including balance, coordination, strength and power.
 
@@ -552,7 +552,7 @@ Correct answer: D
 - C. Control and suspect samples should match antigen, manufacturer and batch; changing product would undermine the comparison.
 - D. In the Indian handbook, a suspect vial that settles at the same or a faster rate than the deliberately frozen control fails the test. Vial monitors reflect heat exposure, not freeze injury. Release decisions remain with the authorised cold-chain process.
 
-Clinical reference: [Source](https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Health_Workers-English.pdf#page=84)
+Clinical reference: [Health Workers handbook, PDF p.84](https://www.nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Health_Workers-English.pdf#page=84) · [Medical Officers handbook, PDF pp.122–123](https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Medical_Officers%202017.pdf#page=123)
 
 </details>
 
