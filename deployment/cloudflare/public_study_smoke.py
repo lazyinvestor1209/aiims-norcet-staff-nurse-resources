@@ -6,7 +6,7 @@ import json
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
-from urllib.parse import urlsplit, parse_qs
+from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree as ET
 from playwright.sync_api import sync_playwright
 from public_index_policy import PUBLIC_ORIGINS, public_rule, validate_public_index_policy
@@ -77,11 +77,16 @@ def check_page(page, width, route, canonical):
             assert phrase in main.inner_text(), phrase
         cards = main.locator(".public-study-card>a")
         assert cards.count() == len(active)
-        paths = [parse_qs(urlsplit(href).query).get("paper") for href in cards.evaluate_all("els=>els.map(e=>e.getAttribute('href'))")]
-        assert paths == [[r["path"]] for r in active]
+        def stable(r):
+            return "./norcet/mock-tests/" + ("mock-" if r["profile"]=="norcet-mains-practice" else "prelims-mock-") + f'{r["number"]:03d}/'
+        paths = cards.evaluate_all("els=>els.map(e=>e.getAttribute('href'))")
+        assert paths == [stable(r) for r in active]
         first = main.get_by_role("link", name="Open Full Mock Test", exact=True)
         assert first.count() == 1 and first.is_visible()
-        assert parse_qs(urlsplit(first.get_attribute("href")).query).get("paper") == [mains[0]["path"]]
+        assert first.get_attribute("href") == stable(mains[0])
+        assert page.locator("base").get_attribute("href")=="../../"
+        assert page.locator(".master-topbar").count()==1
+        assert page.locator("#norcet-native-guide").is_visible()
     if canonical.startswith(ORIGIN + "/nursing/") or canonical == ORIGIN + "/study-directory":
         links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
         assert links.count() == 1 and links.is_visible()
@@ -322,6 +327,58 @@ def main():
                 assert page.locator('.ts-card img[src="./exam-icon-ssc.svg?v=2-violet-book-check"]').count() >= 1
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() == 0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                # Direct Nursing mock URL is the existing real master-series
+                # workspace, not a second static directory. No synthetic answers
+                # or camera access are needed for the route parity check.
+                page.evaluate("()=>{localStorage.setItem('sarkarpe-exam-v1','ssc');localStorage.setItem('sarkaripe-theme-preset-v1','ember')}")
+                native_mock=base+"/norcet/mock-tests/"
+                page.goto(native_mock,wait_until="domcontentloaded")
+                actual=page.locator("#catalog .card[data-paper]:not([data-archived])")
+                actual.first.wait_for(state="visible",timeout=30000)
+                expected=json.loads((ROOT/"study-metrics.json").read_text())["masterSeries"]["records"]
+                assert sorted(actual.evaluate_all("els=>els.map(e=>e.dataset.paper)"))==sorted(r["path"] for r in expected)
+                assert page.url==native_mock and page.title()=="Free NORCET Full Mock Tests | JustMockAI"
+                assert page.locator("main h1").inner_text()=="Free NORCET Full Mock Tests"
+                assert page.locator(".master-topbar").is_visible() and page.locator("#norcet-native-guide").is_visible()
+                assert page.locator("#catalog .public-study-card").count()==0
+                assert page.locator("#workspace-startup").count()==0
+                assert page.locator("html").get_attribute("data-exam")=="nursing"
+                assert page.locator("html").get_attribute("data-theme-preset")=="ember"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==0
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+                if width==390:
+                    actual.first.get_by_role("button",name="Open Mock Test",exact=True).click()
+                    dialog=page.locator("dialog.exam-instructions[open]")
+                    dialog.wait_for(state="visible",timeout=10000)
+                    dialog.get_by_role("button",name="Cancel",exact=True).click()
+                    assert page.locator("#exam").is_hidden() and page.locator("#norcet-native-guide").is_visible()
+                    record=next(r for r in expected if r["profile"]=="norcet-mains-practice" and r["number"]==4)
+                    paper=record["path"]
+                    page.goto(native_mock+"mock-004/",wait_until="domcontentloaded")
+                    selected=page.locator("#catalog .card[data-paper]").filter(has=page.get_by_text(record["title"],exact=True))
+                    selected.wait_for(state="visible",timeout=30000)
+                    assert selected.get_attribute("data-paper")==paper
+                    assert page.locator("base").get_attribute("href")=="../../../"
+                    assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/norcet/mock-tests/"
+                    assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                    assert page.locator("#exam").is_hidden()
+                    page.goto(base+"/master-series.html?paper="+quote(paper,safe=""),wait_until="domcontentloaded")
+                    page.locator('#catalog .card[data-paper="'+paper+'"]').wait_for(state="visible",timeout=30000)
+                    assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                    assert page.locator("html").get_attribute("data-theme-preset")=="ember"
+                    assert page.locator("#exam").is_hidden()
+                    # Project-prefix assets must resolve within the exact legacy
+                    # deployment root, not the server root or the nested route.
+                    project="/aiims-norcet-staff-nurse-resources/"
+                    context.route("**"+project+"**",lambda route:route.fulfill(response=route.fetch(url=route.request.url.replace(project,"/",1))))
+                    page.goto(base+project+"norcet/mock-tests/",wait_until="domcontentloaded")
+                    page.locator("#catalog .card[data-paper]").first.wait_for(state="visible",timeout=30000)
+                    assert page.evaluate("new URL('./study-metrics.json',document.baseURI).pathname")==project+"study-metrics.json"
+                    assert page.locator("html").get_attribute("data-exam")=="nursing"
+                    assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                    assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/norcet/mock-tests/"
+                # Restore the prior test's expected default theme before SSC.
+                page.evaluate("localStorage.removeItem('sarkaripe-theme-preset-v1');localStorage.removeItem('nursing-theme')")
                 # Native chapter URL renders the exact shared practice reader,
                 # retaining the visible source guide and canonical after JS.
                 chapter=base+"/ssc/chapters/quant-geometry/"

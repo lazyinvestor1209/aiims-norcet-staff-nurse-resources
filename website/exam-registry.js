@@ -45,7 +45,24 @@
   if(native.chapter){p.set('chapter',native.chapter);const topic=url.searchParams.get('topic');if(url.searchParams.getAll('topic').length===1&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(topic||''))p.set('topic',topic);}
   return p;
  }
+ function nativeNorcetMock(path){
+  const project='/aiims-norcet-staff-nurse-resources/';
+  const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
+  const canonical=relative.endsWith('/index.html')?relative.slice(0,-'index.html'.length):relative;
+  if(canonical==='/norcet/mock-tests/')return {view:'mocks',path:canonical};
+  const match=/^\/norcet\/mock-tests\/((?:prelims-)?mock-(?:0[0-9][0-9]|100))\/$/.exec(canonical);
+  return match&&Number(match[1].slice(-3))>0?{view:'mocks',path:canonical,paperId:match[1]}:null;
+ }
+ function masterPublicId(record){
+  if(!record||record.archived===true||!Number.isSafeInteger(record.number)||record.number<1||record.number>100||typeof record.path!=='string')return null;
+  const mains=record.profile==='norcet-mains-practice',prelims=record.profile==='norcet-prelims-practice';
+  const match=mains?/^Mock-Tests\/NORCET-Mains-Test-Series-(\d{3})-160(?:-v(?:[2-9]|[1-9]\d))?\.md$/.exec(record.path):prelims?/^Mock-Tests\/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md$/.exec(record.path):null;
+  return match&&Number(match[1])===record.number?(mains?'mock-':'prelims-mock-')+String(record.number).padStart(3,'0'):null;
+ }
+ function masterPublicHref(record){const id=masterPublicId(record);return id?'./norcet/mock-tests/'+id+'/':'./norcet/mock-tests/';}
  function resolve(url,preference='all'){
+  const nursingMock=nativeNorcetMock(url.pathname);
+  if(nursingMock)return {id:'nursing',view:'mocks',explicit:null,legacy:false,native:nursingMock};
   const native=nativeSSC(url.pathname);if(native)return {id:'ssc',view:native.view,explicit:null,legacy:false,native};
   const p=url.searchParams,path=url.pathname,doc=p.get('doc'),explicit=valid(p.get('exam'))?p.get('exam'):null;
   const master=/\/master-series(?:\.html)?\/?$/.test(path);
@@ -78,9 +95,9 @@
  function applyRouteMetadata(selection,url){
   const d=global.document,head=d.head;if(!head)return;
   if(selection.native){
-   // The generated native document owns its exact title, description and canonical.
+   // The generated native SSC/NORCET document owns its exact title, description and canonical.
    // Query variants are not separately indexable; never change preview HTTP guards.
-   if(url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+   if(selection.native.paperId||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
@@ -192,7 +209,7 @@
   global.document.documentElement.dataset.exam=selection.id;
   // Persist only explicit valid choices, never legacy deep links or conflict URLs.
   if(selection.explicit)setPreference(selection.explicit);
-  if(entry==='master')return selection;
+  if(entry==='master'){if(selection.native&&selection.id==='nursing')applyRouteMetadata(selection,url);return selection;}
   applyRouteMetadata(selection,url);
   if(entry==='nursing'&&selection.id==='nursing'&&selection.view==='mocks'&&!selection.legacy){global.location.replace(new URL('./master-series.html',url).href);return selection;}
   const nursing=selection.id==='nursing';
@@ -240,5 +257,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,displayOrder,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,masterPublicId,masterPublicHref,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

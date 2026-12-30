@@ -197,21 +197,103 @@ def build(site):
     other_count=len(active)-len(mains)
     if other_count:
         mains_summary += f' The catalog also includes {other_count} other full NORCET practice tests.'
-    first_mains_href="../../master-series.html?paper="+quote(mains[0]["path"],safe="")
+    def stable_paper_id(row):
+        profile=row["profile"]
+        pattern=(r"Mock-Tests/NORCET-Mains-Test-Series-(\d{3})-160(?:-v(?:[2-9]|[1-9]\d))?\.md"
+                 if profile=="norcet-mains-practice" else
+                 r"Mock-Tests/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md"
+                 if profile=="norcet-prelims-practice" else None)
+        match=re.fullmatch(pattern,row["path"]) if pattern else None
+        if not match or type(row["number"]) is not int or not 1<=row["number"]<=100 or int(match.group(1))!=row["number"]:
+            raise ValueError("Invalid active NORCET mock identity")
+        return ("mock-" if profile=="norcet-mains-practice" else "prelims-mock-")+str(row["number"]).zfill(3)
+    papers={stable_paper_id(row):row for row in active}
+    assert len(papers)==len(active), "Duplicate active NORCET mock identity"
+    first_mains_href="./norcet/mock-tests/"+stable_paper_id(mains[0])+"/"
     records=[]
     for row in active:
         profile=series["profiles"][row["profile"]]
         assert row["slots"]==row["scoreable"]==profile["questions"]
         assert (site/"source-cache"/row["path"]).is_file()
-        href="../../master-series.html?paper="+quote(row["path"],safe="")
+        href="./norcet/mock-tests/"+stable_paper_id(row)+"/"
         records.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(row["title"])}</strong><span>{row["slots"]} questions · {profile["minutes"]} minutes</span></a></li>')
     canonical=ORIGIN+"/norcet/mock-tests/"
     assert canonical in locations
-    mock_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free NORCET Full Mock Tests | JustMockAI</title><meta name="description" content="Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up."><link rel="canonical" href="{canonical}"><link rel="icon" href="../../favicon.svg?v=3-justmockai"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="../../community-footer.css?v=1-justmockai"><link rel="stylesheet" href="../../public-study.css?v=1"><link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header><main class="policy-main"><article class="policy-article"><h1>Free NORCET Full Mock Tests</h1><p>Prepare for the Nursing Officer Recruitment Common Eligibility Test with independent, full-syllabus nursing practice. {mains_summary} No account or subscription is required.</p><p><a class="policy-navlink" href="{e(first_mains_href)}">Open Full Mock Test</a> · <a href="../../master-series.html">Browse the timed mock workspace</a></p><h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul><h2>NORCET Mains exam pattern and 2027 preparation</h2><p>Use these practice papers for 2027 preparation. The current practice profile is based on the published NORCET-11 Stage II scheme (AIIMS Notice No. 103/2026, 24 July 2026, pages 10–11), not a claim about a future official notice.</p><ul><li>160 nursing questions for 160 marks, with four choices per question.</li><li>180 minutes in total: four sections of 40 questions, with 45 minutes per section.</li><li>Scoring: +1 for a correct answer, minus one-third mark for a wrong answer, and zero for an unattempted question.</li><li>Strict practice mode follows the timed section sequence; previous sections close once their time is up. Flexible practice mode is available for revision and is not the official exam format.</li></ul><h2>How to use the free mock test series</h2><p>Choose an available full test and read the instructions. Set aside three hours for strict Mains practice. After submitting, review your wrong and skipped questions with the answer explanations, revise weak chapters, then try another full paper. Results and study progress are saved on your browser; no login is required.</p><p><a href="../../master-series.html">Open the timed mock workspace</a> · <a href="../../study-directory.html">Revise chapter-wise questions</a></p><p>JustMockAI is an independent educational practice resource, not AIIMS or an official examination. Check the applicable official AIIMS exam notice for eligibility and current examination rules. <a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a correction</a></p></article></main>{footer}</body></html>"""
+    # The canonical landing is the real master-series shell, not a parallel UI.
+    # A relative base preserves the GitHub Pages project-prefix deployment too.
+    shell=(site/"master-series.html").read_text(encoding="utf-8")
+    title="Free NORCET Full Mock Tests | JustMockAI"
+    description="Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up."
+    fallback=(f'<p>{e(mains_summary)}</p><p><a class="policy-navlink" href="{e(first_mains_href)}">Open Full Mock Test</a></p>'
+              '<noscript><p>Enable JavaScript to use the timed mock workspace. The reviewed papers and exam-pattern guide are listed below.</p></noscript>'
+              f'<h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')
+    guide=(f'<article id="norcet-native-guide" class="policy-article"><h2>NORCET Mains exam pattern and 2027 preparation</h2>'
+           f'<p>{e(mains_summary)} Use these free independent practice papers for 2027 preparation. No account or subscription is required. '
+           'The current practice profile is based on the published NORCET-11 Stage II scheme (AIIMS Notice No. 103/2026, 24 July 2026, pages 10–11), not a claim about a future official notice.</p>'
+           '<ul><li>160 nursing questions for 160 marks, with four choices per question.</li>'
+           '<li>180 minutes in total: four sections of 40 questions, with 45 minutes per section.</li>'
+           '<li>Scoring: +1 for a correct answer, minus one-third mark for a wrong answer, and zero for an unattempted question.</li>'
+           '<li>Strict practice mode follows the timed section sequence; previous sections close once their time is up. Flexible practice mode is available for revision and is not the official exam format.</li></ul>'
+           '<h2>How to use the free mock test series</h2>'
+           '<p>Choose an available full test and read the instructions. Set aside three hours for strict Mains practice. After submitting, review your wrong and skipped questions with the answer explanations, revise weak chapters, then try another full paper. Results and study progress are saved on your browser; no login is required.</p>'
+           '<p><a href="./?library=1">Open the interactive chapter library</a> · <a href="./study-directory.html">Nursing chapter guides</a></p>'
+           '<p>JustMockAI is an independent educational practice resource, not AIIMS or an official examination. Check the applicable official AIIMS exam notice for eligibility and current examination rules. '
+           '<a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="./editorial.html">Editorial policy</a> · <a href="./contact.html">Report a correction</a></p></article>')
+    def replace_shell(html,before,after):
+        if html.count(before)!=1:
+            raise ValueError("Shared master-series shell changed: "+before[:60])
+        return html.replace(before,after,1)
+    mock_page=replace_shell(shell,'<head>','<head><base href="../../">')
+    mock_page=replace_shell(mock_page,'<title>NORCET mock test series · JustMockAI</title>',f'<title>{e(title)}</title><meta name="description" content="{e(description)}">')
+    mock_page=replace_shell(mock_page,'<meta name="robots" content="noindex, follow">','')
+    mock_page=replace_shell(mock_page,'</head>','<link rel="stylesheet" href="./public-study.css?v=2-native-ssc-workspace"></head>')
+    mock_page=replace_shell(mock_page,'class="master-series-page"','class="master-series-page public-study-page norcet-native-page"')
+    mock_page=replace_shell(mock_page,'href="#main"','href="./norcet/mock-tests/#main"')
+    mock_page=replace_shell(mock_page,'id="master-series-nav" href="./master-series.html"','id="master-series-nav" href="./norcet/mock-tests/"')
+    mock_page=replace_shell(mock_page,'<h1>NORCET mock test series</h1>','<h1>Free NORCET Full Mock Tests</h1>')
+    mock_page=replace_shell(mock_page,'<section id="catalog" aria-label="Mock series"></section>',f'<section id="catalog" aria-label="Mock series">{fallback}</section>')
+    mock_page=replace_shell(mock_page,'</main>',guide+'</main>')
+    template=OverviewParser();template.feed(shell)
     parsed=OverviewParser();parsed.feed(mock_page)
-    assert parsed.headings==1 and parsed.canonicals==[canonical] and not parsed.scripts
-    native=site/"norcet"/"mock-tests";native.mkdir(parents=True,exist_ok=True)
-    (native/"index.html").write_text(mock_page,encoding="utf-8")
+    assert parsed.headings==1 and parsed.canonicals==[canonical] and parsed.description==[description] and parsed.scripts==template.scripts>0
+    # Each stable paper route uses the same runner and selects a current
+    # released record. Launch aliases are intentionally noindex; only the
+    # meaningful catalog page appears in the public sitemap.
+    native=site/"norcet"/"mock-tests"
+    marker=".generated-norcet-mock-landings"
+    if native.is_symlink():
+        raise ValueError("Unsafe NORCET mock output")
+    if native.exists() and not (native/marker).is_file():
+        if set(p.name for p in native.iterdir())!={"index.html"} or not (native/"index.html").is_file() or (native/"index.html").is_symlink():
+            raise ValueError("Refusing to replace non-generated NORCET mock output")
+        previous=OverviewParser();previous.feed((native/"index.html").read_text(encoding="utf-8"))
+        if previous.canonicals!=[canonical]:
+            raise ValueError("Unexpected legacy NORCET mock canonical")
+    if native.exists() and any(p.is_symlink() for p in native.rglob("*")):
+        raise ValueError("Unsafe NORCET generated output")
+    native.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix=".norcet-landings-",dir=site) as temp:
+        stage=Path(temp)/"mock-tests";stage.mkdir()
+        (stage/marker).write_text("Generated by build-chapter-landings.py\\n",encoding="utf-8")
+        (stage/"index.html").write_text(mock_page,encoding="utf-8")
+        for paper_id,row in papers.items():
+            paper_route="./norcet/mock-tests/"+paper_id+"/"
+            # Keep the same visible guide and shared engine, but do not
+            # present a second indexable catalog for each selected paper.
+            paper_page=replace_shell(mock_page,'<base href="../../">','<base href="../../../">')
+            paper_page=replace_shell(paper_page,'href="./norcet/mock-tests/#main"','href="'+paper_route+'#main"')
+            paper_page=replace_shell(paper_page,f'<title>{e(title)}</title>',f'<title>{e(row["title"])} | JustMockAI</title><meta name="robots" content="noindex, follow">')
+            selected_fallback=(f'<p>{e(row["title"])} · {row["slots"]} questions. Enable JavaScript to open the selected practice paper.</p>'
+                               '<p><a href="./norcet/mock-tests/">Browse all available full mock tests</a></p>')
+            paper_page=replace_shell(paper_page,f'<section id="catalog" aria-label="Mock series">{fallback}</section>',f'<section id="catalog" aria-label="Mock series">{selected_fallback}</section>')
+            pp=OverviewParser();pp.feed(paper_page)
+            assert pp.headings==1 and pp.canonicals==[canonical] and pp.scripts==template.scripts
+            target=stage/paper_id;target.mkdir()
+            (target/"index.html").write_text(paper_page,encoding="utf-8")
+        if native.exists():
+            shutil.rmtree(native)
+        stage.rename(native)
+    assert all((native/ident/"index.html").is_file() for ident in papers)
 
     canonical_seen = set()
     with tempfile.TemporaryDirectory(prefix="chapter-landings-", dir=site) as tmp:

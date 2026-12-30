@@ -7,6 +7,7 @@ inventory is checked below. A missing chapter returns the noindex 404 page.
 https://developers.cloudflare.com/pages/configuration/headers/#match-a-path
 """
 from pathlib import Path
+import json
 import re
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
@@ -133,6 +134,27 @@ def validate_public_index_policy(site):
         if head.canonicals != [PRIMARY_ORIGIN + "/" + p.removesuffix("index.html")] or (
                 "noindex" in head.meta.get("robots", "").lower()):
             raise ValueError("Unexpected generated chapter canonical: " + p)
+    # Stable paper launches are intentionally private-to-indexing aliases.
+    # Only the genuine shared catalog is a public canonical page.
+    mock_dir=site/"norcet"/"mock-tests"
+    if mock_dir.exists():
+        series=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["masterSeries"]
+        expected={"index.html"}
+        for row in series["records"]:
+            mains=row["profile"]=="norcet-mains-practice"
+            if not (mains or row["profile"]=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                raise ValueError("Invalid NORCET launch identity")
+            entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
+            if entry in expected:raise ValueError("Duplicate NORCET launch identity")
+            expected.add(entry)
+        actual={p.relative_to(mock_dir).as_posix() for p in mock_dir.rglob("*") if p.is_file()}
+        if actual!=expected:raise ValueError("Packaged NORCET launch inventory differs from active mocks")
+        for entry in sorted(expected-{"index.html"}):
+            path=mock_dir/entry
+            head=Head();head.feed(path.read_text(encoding="utf-8"))
+            route="/norcet/mock-tests/"+entry.removesuffix("index.html")
+            if head.canonicals!=[PRIMARY_ORIGIN+"/norcet/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError("NORCET launch alias must remain noindex: "+entry)
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:
