@@ -180,6 +180,8 @@
     },
     "2026-12-30-0600": {
       "kind": "carousel",
+      "media_commit": "6f035a3b7c35649cfe9d16367ae66cea8de01174",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-0600",
       "questions": [
         "math-profit-8",
         "math-profit-83",
