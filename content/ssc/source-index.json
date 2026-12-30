@@ -898,6 +898,10 @@
         {
           "id": "map-scale",
           "name": "Map Scale and Area"
+        },
+        {
+          "id": "earthquakes",
+          "name": "Earthquakes"
         }
       ]
     },
@@ -1896,6 +1900,66 @@
       "path": "mocks/chsl-2026-tier1-mock-04/general-awareness.json",
       "count": 25,
       "sha256": "6e7f27be1c68124d23bb870c750c310359f401fd155c8407bde39feeb56c6824"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/quant.json",
+      "count": 20,
+      "sha256": "a9c5935119060562ff1147e82b004ce1fe761203c7bc27e94918c0a07920151a"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/reasoning.json",
+      "count": 20,
+      "sha256": "8b7b858cb418549d5367cafaeef50f7a7c683b58a04e25f8a89148875648c6ae"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/general-awareness.json",
+      "count": 25,
+      "sha256": "8cd1866b56a597bdc92072562ec20d76038a55223173b32c099a6bcb99268607"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/english.json",
+      "count": 25,
+      "sha256": "0e4f377e99f16d6760e2d77bb0e197b0c86a0929adcddd432c7775b10c57fdb9"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/reasoning.json",
+      "count": 25,
+      "sha256": "383001614e16135f95b7a2b8094219992d5e9162bebfe9a452b205ef876d01f6"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/general-awareness.json",
+      "count": 25,
+      "sha256": "8bcf4ba1e88073ac3be53e5d6f123e275735e940ebb1d7d744eb861da003f6a2"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/quant.json",
+      "count": 25,
+      "sha256": "8f2ea0803326a7ea508fa1b97d528ffc5f2f00f2f2f06df074ed1fb777f6e1dc"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/english.json",
+      "count": 25,
+      "sha256": "501730d392988eef5320475195e730d1fd8c0f943f54c18ede89825ed07a0906"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/english.json",
+      "count": 25,
+      "sha256": "beb613dcd584cbf1bad8583cc08b4f5603c18da6f7469165a9b5cecbc7cfb48c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/reasoning.json",
+      "count": 25,
+      "sha256": "48f8f65d03f1228bc9d8d09f6da4e638b067eb5f16ca8a5d39754c2b4c1c2dc0"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/quant.json",
+      "count": 25,
+      "sha256": "9e31c1a84bcd7016afee8f0e7c1bf663b7c2274403cda944b6dcd095973b7fb9"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/general-awareness.json",
+      "count": 25,
+      "sha256": "343b1c6d91806d6968f682eb448ba08fab047fdc29be1519f7fc05b37ec5e236"
     }
   ],
   "mockManifests": [
@@ -1973,12 +2037,27 @@
       "path": "mocks/chsl-2026-tier1-mock-04/manifest.json",
       "count": 1,
       "sha256": "dd8a61b26d109fc22e7bec3feda96f19a2b60cf7c4a1eb1359284b06f7723a63"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-03/manifest.json",
+      "count": 1,
+      "sha256": "1bc3e975eec50949de8ca61f030c9685f795fc8d2ce081ee3aa6cf3382990027"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-09/manifest.json",
+      "count": 1,
+      "sha256": "33b24a43a68dc4c1b6707be88ce05d854a07afb7b72fed14cecc522e66064dea"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-05/manifest.json",
+      "count": 1,
+      "sha256": "7d77c6baa6cc7e58ad3127f441533d41ae6b36bf6f71d73a2bd2200860153b33"
     }
   ],
   "expectedCounts": {
-    "questionCount": 1720,
+    "questionCount": 2010,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 1480,
-    "mockCount": 15
+    "mockQuestionCount": 1770,
+    "mockCount": 18
   }
 }
