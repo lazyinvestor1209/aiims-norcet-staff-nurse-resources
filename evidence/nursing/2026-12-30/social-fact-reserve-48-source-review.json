@@ -1,0 +1,454 @@
+{
+  "status": "author-validated, independent clinical and semantic review PENDING; not active",
+  "scope": "48 original short source-bound Nursing Reel reserves; no official PYQ claims, no treatment/dose instructions",
+  "checkedOn": "2026-12-30",
+  "currentMain": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "activeBankCheckout": "2fec1d9063ecf57a01071667a2a5d0196c07021f",
+  "activeBankIdentity": "Chapter tree unchanged across 27 commits / 115 changed paths verified compare; question_bank.py and verified_facts.tsv exact same blob SHA",
+  "activeBankCount": 459,
+  "ledgerReadCommit": "eac0e637f43574fec66bc09da58969184d95d74c",
+  "ledgerUsedIdCount": 9,
+  "ledgerKnownStemHashCount": 14,
+  "duplicateScreen": "No exact IDs/stems or existing publisher near_duplicate matches against all 459 eligible social questions, candidate-to-candidate, and latest known used-stem ledger. Manual same-answer and lexical nearest comparison removed mirrors of existing urethral sphincter and injection patient-count prompts.",
+  "layoutValidation": "Actual exact #948 renderer parsed all 48 and rendered each as Question 1, Question 2, and answer. Final two edited CDC rows re-rendered and full candidate rechecked. No overflow, no invalid data. Fixture only, no live posting.",
+  "difficulty": {
+    "Easy": 36,
+    "Medium": 12
+  },
+  "preservesExistingExclusions": true,
+  "morningPairNote": "These items replenish independent 20:00 first question and second questions only; not an extension of the 06/07 exact paired concept inventory.",
+  "items": [
+    {
+      "id": "fact:reserve-body-catabolism",
+      "difficulty": "Easy",
+      "subject": "Body Basics",
+      "sourceKey": "bodyfunctions",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+      "sourceLocator": "Life Process > Metabolism",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-body-responsiveness",
+      "difficulty": "Easy",
+      "subject": "Body Basics",
+      "sourceKey": "bodyfunctions",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+      "sourceLocator": "Life Process > Responsiveness",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-body-specialization",
+      "difficulty": "Easy",
+      "subject": "Cell Biology",
+      "sourceKey": "bodyfunctions",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+      "sourceLocator": "Life Process > Differentiation",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-body-growth-balance",
+      "difficulty": "Medium",
+      "subject": "Body Basics",
+      "sourceKey": "bodyfunctions",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+      "sourceLocator": "Life Process > Growth",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-skeletal-blood",
+      "difficulty": "Easy",
+      "subject": "Skeletal System",
+      "sourceKey": "skeletal",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/skeletal/review.html",
+      "sourceLocator": "Review > functions of bones and spongy bone",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-skeletal-mineral",
+      "difficulty": "Easy",
+      "subject": "Skeletal System",
+      "sourceKey": "skeletal",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/skeletal/review.html",
+      "sourceLocator": "Review > functions of bones",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-skeletal-osteo",
+      "difficulty": "Easy",
+      "subject": "Skeletal System",
+      "sourceKey": "skeletal",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/skeletal/review.html",
+      "sourceLocator": "Review > osteogenesis",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-skeletal-membrane",
+      "difficulty": "Medium",
+      "subject": "Skeletal System",
+      "sourceKey": "skeletal",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/skeletal/review.html",
+      "sourceLocator": "Review > intramembranous ossification",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-joint-bonebone",
+      "difficulty": "Easy",
+      "subject": "Skeletal System",
+      "sourceKey": "articulations",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+      "sourceLocator": "Diarthroses",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-joint-cartilage",
+      "difficulty": "Easy",
+      "subject": "Skeletal System",
+      "sourceKey": "articulations",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+      "sourceLocator": "Diarthroses",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-joint-symphysis",
+      "difficulty": "Medium",
+      "subject": "Skeletal System",
+      "sourceKey": "articulations",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+      "sourceLocator": "Amphiarthroses",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-muscle-posture",
+      "difficulty": "Easy",
+      "subject": "Muscular System",
+      "sourceKey": "muscular",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/muscular/review.html",
+      "sourceLocator": "Review > functions of contraction",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-muscle-joint",
+      "difficulty": "Easy",
+      "subject": "Muscular System",
+      "sourceKey": "muscular",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/muscular/review.html",
+      "sourceLocator": "Review > functions of contraction",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-neuro-pns",
+      "difficulty": "Easy",
+      "subject": "Nervous System",
+      "sourceKey": "nervous",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/nervous/review.html",
+      "sourceLocator": "Review > CNS/PNS",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-neuro-corpus",
+      "difficulty": "Medium",
+      "subject": "Nervous System",
+      "sourceKey": "cns",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+      "sourceLocator": "Brain > Cerebrum",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-neuro-reflex",
+      "difficulty": "Easy",
+      "subject": "Nervous System",
+      "sourceKey": "cns",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+      "sourceLocator": "Spinal Cord > reflex center",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-neuro-cauda",
+      "difficulty": "Medium",
+      "subject": "Nervous System",
+      "sourceKey": "cns",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+      "sourceLocator": "Spinal Cord",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-neuro-spinalpairs",
+      "difficulty": "Easy",
+      "subject": "Nervous System",
+      "sourceKey": "cns",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+      "sourceLocator": "Spinal Cord",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-endo-melatonin",
+      "difficulty": "Easy",
+      "subject": "Endocrine System",
+      "sourceKey": "pituitary",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html",
+      "sourceLocator": "Pineal Gland",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-endo-cortical-class",
+      "difficulty": "Medium",
+      "subject": "Endocrine System",
+      "sourceKey": "adrenal",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/endocrine/glands/adrenal.html",
+      "sourceLocator": "Hormones of the Adrenal Cortex",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-endo-exocrine",
+      "difficulty": "Easy",
+      "subject": "Digestive System",
+      "sourceKey": "pancreas",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pancreas.html",
+      "sourceLocator": "Pancreas, exocrine portion",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-resp-pharynx",
+      "difficulty": "Easy",
+      "subject": "Respiratory System",
+      "sourceKey": "respiratory",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/respiratory/review.html",
+      "sourceLocator": "Review > pharynx and larynx",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-resp-diaphragm",
+      "difficulty": "Easy",
+      "subject": "Respiratory System",
+      "sourceKey": "respvent",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/respiratory/mechanics.html",
+      "sourceLocator": "Inspiration",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-resp-pressure",
+      "difficulty": "Medium",
+      "subject": "Respiratory System",
+      "sourceKey": "respvent",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/respiratory/mechanics.html",
+      "sourceLocator": "Pulmonary Ventilation > pressures; Inspiration",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-resp-outflow",
+      "difficulty": "Easy",
+      "subject": "Respiratory System",
+      "sourceKey": "respvent",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/respiratory/mechanics.html",
+      "sourceLocator": "Expiration",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-digest-villi",
+      "difficulty": "Easy",
+      "subject": "Digestive System",
+      "sourceKey": "intestine",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/digestive/regions/intestine.html",
+      "sourceLocator": "Small Intestine",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-digest-goblet",
+      "difficulty": "Easy",
+      "subject": "Digestive System",
+      "sourceKey": "intestine",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/digestive/regions/intestine.html",
+      "sourceLocator": "Large Intestine",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-digest-muscle",
+      "difficulty": "Easy",
+      "subject": "Digestive System",
+      "sourceKey": "digeststructure",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/digestive/structure.html",
+      "sourceLocator": "General Structure > muscular layer",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-digest-plexus",
+      "difficulty": "Medium",
+      "subject": "Digestive System",
+      "sourceKey": "digeststructure",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/digestive/structure.html",
+      "sourceLocator": "General Structure > muscular layer",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-renal-parenchyma",
+      "difficulty": "Easy",
+      "subject": "Urinary System",
+      "sourceKey": "urinary",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/urinary/review.html",
+      "sourceLocator": "Review > kidney regions",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-renal-hormone-pair",
+      "difficulty": "Medium",
+      "subject": "Urinary System",
+      "sourceKey": "urinary",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/urinary/review.html",
+      "sourceLocator": "Review > regulatory functions",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-lymph-fat",
+      "difficulty": "Easy",
+      "subject": "Lymphatic System",
+      "sourceKey": "lymphatic",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/lymphatic/review.html",
+      "sourceLocator": "Review > three lymphatic functions",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-lymph-thymus-age",
+      "difficulty": "Easy",
+      "subject": "Lymphatic System",
+      "sourceKey": "lymphatic",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/lymphatic/review.html",
+      "sourceLocator": "Review > thymus",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-lymph-movement",
+      "difficulty": "Easy",
+      "subject": "Lymphatic System",
+      "sourceKey": "lymphatic",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/lymphatic/review.html",
+      "sourceLocator": "Review > pressure gradients",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-repro-scrotum",
+      "difficulty": "Easy",
+      "subject": "Reproductive System",
+      "sourceKey": "reproductive",
+      "sourceUrl": "https://training.seer.cancer.gov/anatomy/reproductive/review.html",
+      "sourceLocator": "Review > male reproductive system",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-training",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 2",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-spill",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5b",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-vial-septum",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5c item 3",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-vial-reentry",
+      "difficulty": "Medium",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5c item 5",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-preparation-area",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5c item 1",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-epidural-mask",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5c item 9",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-gown-exposure",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5d item 1b",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-eye-splash",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5d item 1c",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-glove-reuse",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5d items 5–6",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-equipment-separate",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdccore",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/core-practices/index.html",
+      "sourceLocator": "Core Practice 5f item 2",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-droplet-mask",
+      "difficulty": "Medium",
+      "subject": "Infection Control",
+      "sourceKey": "cdctrans",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+      "sourceLocator": "Droplet Precautions > transport",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-transport-restrict",
+      "difficulty": "Easy",
+      "subject": "Infection Control",
+      "sourceKey": "cdctrans",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+      "sourceLocator": "Contact Precautions > transport",
+      "reviewed": false
+    },
+    {
+      "id": "fact:reserve-ipc-airborne-respirator",
+      "difficulty": "Medium",
+      "subject": "Infection Control",
+      "sourceKey": "cdctrans",
+      "sourceUrl": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+      "sourceLocator": "Airborne Precautions > respirator",
+      "reviewed": false
+    }
+  ]
+}
