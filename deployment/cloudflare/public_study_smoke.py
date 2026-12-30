@@ -6,7 +6,7 @@ import json
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 from xml.etree import ElementTree as ET
 from playwright.sync_api import sync_playwright
 from public_index_policy import PUBLIC_ORIGINS, public_rule, validate_public_index_policy
@@ -62,6 +62,30 @@ def check_page(page, width, route, canonical):
     for link in page.locator(".public-study-card>a").all():
         box = link.bounding_box()
         assert box and box["height"] >= 44 and box["x"] >= 0 and box["x"]+box["width"] <= width+1, (route, box)
+    if canonical == ORIGIN + "/norcet/mock-tests/":
+        metrics = json.loads((ROOT/"study-metrics.json").read_text())
+        active = metrics["masterSeries"]["records"]
+        mains = [r for r in active if r["profile"] == "norcet-mains-practice"]
+        assert mains
+        assert page.locator("h1").inner_text() == "Free NORCET Full Mock Tests"
+        assert page.title() == "Free NORCET Full Mock Tests | JustMockAI"
+        main = page.locator("main")
+        summary = f'{len(mains)} full NORCET Mains mock tests are available, with {sum(r["scoreable"] for r in mains):,} scored practice question slots.'
+        assert summary in main.inner_text()
+        for phrase in ("160 nursing questions", "180 minutes", "four sections of 40 questions",
+                       "45 minutes per section", "minus one-third mark", "2027 preparation", "not a claim about a future official notice"):
+            assert phrase in main.inner_text(), phrase
+        cards = main.locator(".public-study-card>a")
+        assert cards.count() == len(active)
+        paths = [parse_qs(urlsplit(href).query).get("paper") for href in cards.evaluate_all("els=>els.map(e=>e.getAttribute('href'))")]
+        assert paths == [[r["path"]] for r in active]
+        first = main.get_by_role("link", name="Open Full Mock Test", exact=True)
+        assert first.count() == 1 and first.is_visible()
+        assert parse_qs(urlsplit(first.get_attribute("href")).query).get("paper") == [mains[0]["path"]]
+    if canonical.startswith(ORIGIN + "/nursing/") or canonical == ORIGIN + "/study-directory":
+        links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
+        assert links.count() == 1 and links.is_visible()
+        assert urlsplit(links.evaluate("e=>e.href")).path == "/norcet/mock-tests/"
     if canonical == ORIGIN + "/about":
         for label, href in (("Open Library", "./exams.html?exam=ssc&library=1"),
                             ("My Progress", "./exams.html?exam=ssc&progress=1"),
