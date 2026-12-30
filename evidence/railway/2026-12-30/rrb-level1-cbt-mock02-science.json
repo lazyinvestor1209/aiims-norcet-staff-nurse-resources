@@ -513,23 +513,23 @@
     "id": "rrb:level1-cbt-m02-s11",
     "chapterId": "ga-science",
     "topicId": "chemical-reactions",
-    "objective": "Identify chlor-alkali process by products from brine",
-    "difficulty": "easy",
-    "text": "An industrial process uses aqueous sodium chloride as its starting solution and produces sodium hydroxide, chlorine and hydrogen. What is the usual name of this process?",
+    "objective": "Infer product locations from chlor-alkali electrolysis of aqueous sodium chloride",
+    "difficulty": "medium",
+    "text": "In the chlor-alkali process, three separate products are collected from aqueous sodium chloride. Which arrangement correctly matches the gas at each electrode and the alkali formed near the cathode?",
     "options": [
-      "Crystallisation.",
-      "Chlor-alkali process.",
-      "Sublimation.",
-      "Neutralisation."
+      "Anode: hydrogen; cathode: chlorine; solution: sodium hydroxide.",
+      "Anode: oxygen; cathode: chlorine; solution: sodium hydroxide.",
+      "Anode: chlorine; cathode: hydrogen; solution: sodium hydroxide.",
+      "Anode: chlorine; cathode: hydrogen; solution: sodium metal."
     ],
     "optionRationales": [
-      "Crystallisation separates a dissolved solid as crystals, rather than chemically producing these three substances.",
-      "It is the electrolysis of brine. Chlorine and the alkali sodium hydroxide are characteristic products, along with hydrogen.",
-      "Sublimation is a direct solid-to-gas phase change and does not describe electrolysis of brine.",
-      "Neutralisation typically uses an acid and base to form salt and water, not this product set."
+      "The two electrode gases are reversed. In this process chloride ions form chlorine at the positive anode, and hydrogen forms at the negative cathode.",
+      "The chlor-alkali process uses brine, not just water. Chlorine originates at the anode and hydrogen at the cathode in the intended industrial reaction.",
+      "At the anode chloride ions lose electrons to form chlorine. Water is reduced at the cathode, producing hydrogen and hydroxide ions. Sodium ions in the solution give aqueous sodium hydroxide.",
+      "The electrode gases are right, but sodium metal is not the product of the aqueous cathode reaction. Water is reduced, and sodium remains in solution with hydroxide ions."
     ],
-    "rationale": "A. Incorrect. Crystallisation separates a dissolved solid as crystals, rather than chemically producing these three substances.\n\nB. Correct. It is the electrolysis of brine. Chlorine and the alkali sodium hydroxide are characteristic products, along with hydrogen.\n\nC. Incorrect. Sublimation is a direct solid-to-gas phase change and does not describe electrolysis of brine.\n\nD. Incorrect. Neutralisation typically uses an acid and base to form salt and water, not this product set.",
-    "answer": 1,
+    "rationale": "A. Incorrect. The two electrode gases are reversed. In this process chloride ions form chlorine at the positive anode, and hydrogen forms at the negative cathode.\n\nB. Incorrect. The chlor-alkali process uses brine, not just water. Chlorine originates at the anode and hydrogen at the cathode in the intended industrial reaction.\n\nC. Correct. At the anode chloride ions lose electrons to form chlorine. Water is reduced at the cathode, producing hydrogen and hydroxide ions. Sodium ions in the solution give aqueous sodium hydroxide.\n\nD. Incorrect. The electrode gases are right, but sodium metal is not the product of the aqueous cathode reaction. Water is reduced, and sodium remains in solution with hydroxide ions.",
+    "answer": 2,
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -543,20 +543,20 @@
     "section": "science",
     "translations": {
       "hi": {
-        "text": "एक औद्योगिक प्रक्रिया में जलीय सोडियम क्लोराइड प्रारंभिक विलयन है और सोडियम हाइड्रॉक्साइड, क्लोरीन तथा हाइड्रोजन प्राप्त होते हैं। इस प्रक्रिया का सामान्य नाम क्या है?",
+        "text": "क्लोर-क्षार प्रक्रिया में जलीय सोडियम क्लोराइड से तीन अलग उत्पाद प्राप्त होते हैं। प्रत्येक इलेक्ट्रोड पर बनने वाली गैस और कैथोड के पास बनने वाले क्षार का सही मिलान कौन-सा है?",
         "options": [
-          "क्रिस्टलीकरण।",
-          "क्लोर-क्षार प्रक्रिया।",
-          "ऊर्ध्वपातन।",
-          "उदासीनीकरण।"
+          "ऐनोड: हाइड्रोजन; कैथोड: क्लोरीन; विलयन: सोडियम हाइड्रॉक्साइड।",
+          "ऐनोड: ऑक्सीजन; कैथोड: क्लोरीन; विलयन: सोडियम हाइड्रॉक्साइड।",
+          "ऐनोड: क्लोरीन; कैथोड: हाइड्रोजन; विलयन: सोडियम हाइड्रॉक्साइड।",
+          "ऐनोड: क्लोरीन; कैथोड: हाइड्रोजन; विलयन: सोडियम धातु।"
         ],
         "optionRationales": [
-          "क्रिस्टलीकरण घुले ठोस को क्रिस्टल के रूप में अलग करता है, इन तीन नए पदार्थों को रासायनिक रूप से नहीं बनाता।",
-          "यह लवण जल का विद्युत अपघटन है। क्लोरीन और क्षार सोडियम हाइड्रॉक्साइड इसके विशिष्ट उत्पाद हैं, साथ ही हाइड्रोजन बनती है।",
-          "ऊर्ध्वपातन ठोस से सीधे गैस में बदलने की अवस्था प्रक्रिया है; यह लवण जल के विद्युत अपघटन को नहीं दर्शाता।",
-          "उदासीनीकरण में सामान्यतः अम्ल और क्षार से लवण तथा पानी बनते हैं, ये उत्पाद नहीं।"
+          "दोनों इलेक्ट्रोड की गैसें उलट दी गई हैं। इस प्रक्रिया में धनात्मक ऐनोड पर क्लोराइड आयन क्लोरीन बनाते हैं और ऋणात्मक कैथोड पर हाइड्रोजन बनती है।",
+          "क्लोर-क्षार प्रक्रिया में केवल पानी नहीं, लवण जल का उपयोग होता है। इस औद्योगिक अभिक्रिया में ऐनोड पर क्लोरीन और कैथोड पर हाइड्रोजन बनती है।",
+          "ऐनोड पर क्लोराइड आयन इलेक्ट्रॉन खोकर क्लोरीन बनाते हैं। कैथोड पर पानी का अपचयन होता है, जिससे हाइड्रोजन और हाइड्रॉक्साइड आयन बनते हैं। विलयन में सोडियम आयनों के साथ जलीय सोडियम हाइड्रॉक्साइड प्राप्त होता है।",
+          "इलेक्ट्रोड की गैसें सही हैं, लेकिन जलीय विलयन में कैथोड पर सोडियम धातु नहीं बनती। पानी का अपचयन होता है और सोडियम आयन हाइड्रॉक्साइड आयनों के साथ विलयन में रहते हैं।"
         ],
-        "rationale": "A. गलत. क्रिस्टलीकरण घुले ठोस को क्रिस्टल के रूप में अलग करता है, इन तीन नए पदार्थों को रासायनिक रूप से नहीं बनाता।\n\nB. सही. यह लवण जल का विद्युत अपघटन है। क्लोरीन और क्षार सोडियम हाइड्रॉक्साइड इसके विशिष्ट उत्पाद हैं, साथ ही हाइड्रोजन बनती है।\n\nC. गलत. ऊर्ध्वपातन ठोस से सीधे गैस में बदलने की अवस्था प्रक्रिया है; यह लवण जल के विद्युत अपघटन को नहीं दर्शाता।\n\nD. गलत. उदासीनीकरण में सामान्यतः अम्ल और क्षार से लवण तथा पानी बनते हैं, ये उत्पाद नहीं।"
+        "rationale": "A. गलत. दोनों इलेक्ट्रोड की गैसें उलट दी गई हैं। इस प्रक्रिया में धनात्मक ऐनोड पर क्लोराइड आयन क्लोरीन बनाते हैं और ऋणात्मक कैथोड पर हाइड्रोजन बनती है।\n\nB. गलत. क्लोर-क्षार प्रक्रिया में केवल पानी नहीं, लवण जल का उपयोग होता है। इस औद्योगिक अभिक्रिया में ऐनोड पर क्लोरीन और कैथोड पर हाइड्रोजन बनती है।\n\nC. सही. ऐनोड पर क्लोराइड आयन इलेक्ट्रॉन खोकर क्लोरीन बनाते हैं। कैथोड पर पानी का अपचयन होता है, जिससे हाइड्रोजन और हाइड्रॉक्साइड आयन बनते हैं। विलयन में सोडियम आयनों के साथ जलीय सोडियम हाइड्रॉक्साइड प्राप्त होता है।\n\nD. गलत. इलेक्ट्रोड की गैसें सही हैं, लेकिन जलीय विलयन में कैथोड पर सोडियम धातु नहीं बनती। पानी का अपचयन होता है और सोडियम आयन हाइड्रॉक्साइड आयनों के साथ विलयन में रहते हैं।"
       }
     }
   },
@@ -890,7 +890,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/iesc104.pdf#page=9, Grade 9 Exploration §4.2. Independently authored question and explanation, independent bilingual review pending."
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/iesc104.pdf#page=9, Grade 9 Exploration §4.2; https://www.ncert.nic.in/textbook/pdf/iesc104.pdf#page=15, velocity–time graph slope. Independently authored question and explanation, independent bilingual review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1011,11 +1011,11 @@
         ],
         "optionRationales": [
           "मछली में रक्त हृदय → गलफड़े → शरीर → हृदय जाता है। मनुष्य में फुफ्फुसीय और दैहिक परिसंचरण हृदय से जुड़े हैं, इसलिए पूर्ण चक्र में दो बार हृदय से गुजरता है।",
-          "मनुष्य में ऑक्सीजनयुक्त रक्त फेफड़ों से पहले हृदय में लौटता है, फिर शरीर में जाता है; यह दूसरा मार्ग बनाता है।",
+          "मनुष्य में ऑक्सीजनयुक्त रक्त फेफड़ों से निकलकर पहले हृदय में लौटता है, फिर शरीर में भेजा जाता है; यह दूसरा मार्ग बनाता है।",
           "मछली में रक्त सामान्यतः गलफड़ों से सीधे शरीर के ऊतकों में जाता है, फिर हृदय में लौटता है।",
           "यह सामान्य मछली के एकल और मनुष्य के दोहरे परिसंचरण को उलट देता है।"
         ],
-        "rationale": "A. सही. मछली में रक्त हृदय → गलफड़े → शरीर → हृदय जाता है। मनुष्य में फुफ्फुसीय और दैहिक परिसंचरण हृदय से जुड़े हैं, इसलिए पूर्ण चक्र में दो बार हृदय से गुजरता है।\n\nB. गलत. मनुष्य में ऑक्सीजनयुक्त रक्त फेफड़ों से पहले हृदय में लौटता है, फिर शरीर में जाता है; यह दूसरा मार्ग बनाता है।\n\nC. गलत. मछली में रक्त सामान्यतः गलफड़ों से सीधे शरीर के ऊतकों में जाता है, फिर हृदय में लौटता है।\n\nD. गलत. यह सामान्य मछली के एकल और मनुष्य के दोहरे परिसंचरण को उलट देता है।"
+        "rationale": "A. सही. मछली में रक्त हृदय → गलफड़े → शरीर → हृदय जाता है। मनुष्य में फुफ्फुसीय और दैहिक परिसंचरण हृदय से जुड़े हैं, इसलिए पूर्ण चक्र में दो बार हृदय से गुजरता है।\n\nB. गलत. मनुष्य में ऑक्सीजनयुक्त रक्त फेफड़ों से निकलकर पहले हृदय में लौटता है, फिर शरीर में भेजा जाता है; यह दूसरा मार्ग बनाता है।\n\nC. गलत. मछली में रक्त सामान्यतः गलफड़ों से सीधे शरीर के ऊतकों में जाता है, फिर हृदय में लौटता है।\n\nD. गलत. यह सामान्य मछली के एकल और मनुष्य के दोहरे परिसंचरण को उलट देता है।"
       }
     }
   },
@@ -1043,7 +1043,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=21, Grade 9 Exploration sound amplitude, intensity and frequency. Independently authored question and explanation, independent bilingual review pending."
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28. NCERT reference: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=21, Grade 9 Exploration sound amplitude, intensity and frequency; https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=16, loudness and pitch. Independently authored question and explanation, independent bilingual review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1189,9 +1189,9 @@
       "The product is right, but 0.5 mol of sulfur means 16 g is used, not 12 g. Remaining sulfur is 8 g.",
       "Adding starting masses assumes both react completely, but sulfur is in excess in moles.",
       "Multiplying 0.75 mol sulfur by 88 ignores the insufficient 0.5 mol Fe. The product cannot exceed the total starting mass either.",
-      "Fe=28/56=0.5 mol and S=24/32=0.75 mol. The 1:1 equation means Fe limits formation to 0.5 mol FeS, mass=0.5×88=44 g. S used=0.5×32=16 g, leaving 24−16=8 g."
+      "Fe=28/56=0.5 mol and S=24/32=0.75 mol. The 1:1 equation means Fe limits formation to 0.5 mol FeS, mass=0.5×88=44 g. S used=0.5×32=16 g, leaving 24−16=8 g. Equivalently, 56 g Fe needs 32 g S, so 28 g needs half, 16 g S; 28+16=44 g FeS, with 8 g S left."
     ],
-    "rationale": "A. Incorrect. The product is right, but 0.5 mol of sulfur means 16 g is used, not 12 g. Remaining sulfur is 8 g.\n\nB. Incorrect. Adding starting masses assumes both react completely, but sulfur is in excess in moles.\n\nC. Incorrect. Multiplying 0.75 mol sulfur by 88 ignores the insufficient 0.5 mol Fe. The product cannot exceed the total starting mass either.\n\nD. Correct. Fe=28/56=0.5 mol and S=24/32=0.75 mol. The 1:1 equation means Fe limits formation to 0.5 mol FeS, mass=0.5×88=44 g. S used=0.5×32=16 g, leaving 24−16=8 g.",
+    "rationale": "A. Incorrect. The product is right, but 0.5 mol of sulfur means 16 g is used, not 12 g. Remaining sulfur is 8 g.\n\nB. Incorrect. Adding starting masses assumes both react completely, but sulfur is in excess in moles.\n\nC. Incorrect. Multiplying 0.75 mol sulfur by 88 ignores the insufficient 0.5 mol Fe. The product cannot exceed the total starting mass either.\n\nD. Correct. Fe=28/56=0.5 mol and S=24/32=0.75 mol. The 1:1 equation means Fe limits formation to 0.5 mol FeS, mass=0.5×88=44 g. S used=0.5×32=16 g, leaving 24−16=8 g. Equivalently, 56 g Fe needs 32 g S, so 28 g needs half, 16 g S; 28+16=44 g FeS, with 8 g S left.",
     "answer": 3,
     "reviewed": false,
     "source": {
@@ -1217,9 +1217,9 @@
           "उत्पाद सही है, लेकिन 0.5 mol सल्फर के 16 g प्रयुक्त होते हैं, 12 g नहीं। शेष सल्फर 8 g है।",
           "शुरुआती द्रव्यमानों का योग मानता है कि दोनों पूरी तरह प्रतिक्रिया करते हैं, पर सल्फर मोल में अधिक है।",
           "0.75 mol सल्फर को 88 से गुणा करना उपलब्ध 0.5 mol Fe की कमी को अनदेखा करता है। उत्पाद शुरुआती कुल द्रव्यमान से भी अधिक नहीं हो सकता।",
-          "Fe=28/56=0.5 mol और S=24/32=0.75 mol। 1:1 अनुपात में Fe सीमित अभिकारक है; FeS=0.5 mol, द्रव्यमान=0.5×88=44 g। प्रयुक्त S=0.5×32=16 g, शेष=24−16=8 g।"
+          "Fe=28/56=0.5 mol और S=24/32=0.75 mol। 1:1 अनुपात में Fe सीमित अभिकारक है; FeS=0.5 mol, द्रव्यमान=0.5×88=44 g। प्रयुक्त S=0.5×32=16 g, शेष=24−16=8 g। दूसरे तरीके से, 56 g Fe के लिए 32 g S चाहिए, इसलिए 28 g Fe के लिए आधा यानी 16 g S चाहिए। 28+16=44 g FeS और 8 g S शेष।"
         ],
-        "rationale": "A. गलत. उत्पाद सही है, लेकिन 0.5 mol सल्फर के 16 g प्रयुक्त होते हैं, 12 g नहीं। शेष सल्फर 8 g है।\n\nB. गलत. शुरुआती द्रव्यमानों का योग मानता है कि दोनों पूरी तरह प्रतिक्रिया करते हैं, पर सल्फर मोल में अधिक है।\n\nC. गलत. 0.75 mol सल्फर को 88 से गुणा करना उपलब्ध 0.5 mol Fe की कमी को अनदेखा करता है। उत्पाद शुरुआती कुल द्रव्यमान से भी अधिक नहीं हो सकता।\n\nD. सही. Fe=28/56=0.5 mol और S=24/32=0.75 mol। 1:1 अनुपात में Fe सीमित अभिकारक है; FeS=0.5 mol, द्रव्यमान=0.5×88=44 g। प्रयुक्त S=0.5×32=16 g, शेष=24−16=8 g।"
+        "rationale": "A. गलत. उत्पाद सही है, लेकिन 0.5 mol सल्फर के 16 g प्रयुक्त होते हैं, 12 g नहीं। शेष सल्फर 8 g है।\n\nB. गलत. शुरुआती द्रव्यमानों का योग मानता है कि दोनों पूरी तरह प्रतिक्रिया करते हैं, पर सल्फर मोल में अधिक है।\n\nC. गलत. 0.75 mol सल्फर को 88 से गुणा करना उपलब्ध 0.5 mol Fe की कमी को अनदेखा करता है। उत्पाद शुरुआती कुल द्रव्यमान से भी अधिक नहीं हो सकता।\n\nD. सही. Fe=28/56=0.5 mol और S=24/32=0.75 mol। 1:1 अनुपात में Fe सीमित अभिकारक है; FeS=0.5 mol, द्रव्यमान=0.5×88=44 g। प्रयुक्त S=0.5×32=16 g, शेष=24−16=8 g। दूसरे तरीके से, 56 g Fe के लिए 32 g S चाहिए, इसलिए 28 g Fe के लिए आधा यानी 16 g S चाहिए। 28+16=44 g FeS और 8 g S शेष।"
       }
     }
   },
