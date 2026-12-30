@@ -187,7 +187,10 @@
    releaseLoading?.();opening=false;
    // The existing view focus ran while the cover was visible. Restore focus
    // only after the actual question is ready, without touching the clock.
-   if(focusAfterLoad&&!exam.hidden)focusQuestion();else if(!results.hidden)results.focus({preventScroll:true});else if(!catalog.hidden&&trigger?.isConnected)trigger.focus({preventScroll:true});
+   if(focusAfterLoad&&!exam.hidden&&document.visibilityState!=='hidden'){
+    if(exam.dataset.paused==='true')(exam.querySelector('h2')||exam).focus({preventScroll:true});
+    else if(byId('master-question-heading'))focusQuestion();else exam.focus({preventScroll:true});
+   }else if(!results.hidden)results.focus({preventScroll:true});else if(!catalog.hidden&&trigger?.isConnected)trigger.focus({preventScroll:true});
   }
  }
  function sync(){

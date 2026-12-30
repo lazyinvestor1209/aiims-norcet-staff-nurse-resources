@@ -1322,6 +1322,8 @@ def verify_master_series(page, inventory):
                 flex_page.reload(wait_until="domcontentloaded")
                 flex_card.get_by_role("button",name="Resume paused practice",exact=True).click()
                 expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+                expect(flex_page.locator("#workspace-startup")).to_have_count(0)
+                expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_focused()
                 expect(flex_page.get_by_role("timer",name="Paused time remaining")).to_have_text(frozen)
                 flex_page.get_by_role("button",name="Resume Timer",exact=True).click()
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
