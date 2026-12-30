@@ -177,6 +177,34 @@
       ],
       "trigger": "owner_extra",
       "verified_at": "2026-12-29T02:20:22.873052+00:00"
+    },
+    "2026-12-30-manual-exams-8206658756": {
+      "asset_sha256": {
+        "cover.jpg": "c61a73285e9d7642a84efc737010637d512f45b06010cd4e3c088f874bdc1168",
+        "reel.mp4": "e31573776fd81e155470870818983485a610993a2c2c2c7ece8abfa424111d35"
+      },
+      "comment_id": 8206658756,
+      "content_type": "quiz",
+      "kind": "mcq_reel",
+      "publishing_source": "owner_manual",
+      "questions": [
+        "math-ratio-5",
+        "math-ratio-9"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Ratio and proportion": [
+          "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2825-09-2024%29-shift-2.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Ratio and proportion",
+        "Ratio and proportion"
+      ],
+      "trigger": "owner_manual",
+      "workflow_run": "52658339983"
     }
   },
   "used_ids": [
@@ -194,7 +222,9 @@
     "en-vocab-30",
     "en-vocab-20",
     "math-work-84",
-    "math-work-55"
+    "math-work-55",
+    "math-ratio-5",
+    "math-ratio-9"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -211,7 +241,9 @@
     "62771408f8395846b43f64b0d6b6b393b1c11436a0075212aca52eae1fd320c3",
     "cb6d2517d5efd30ce85d02df4d30892b430ae1fdf5b32b9238a23449ae5c5fd5",
     "490b07b004be76c07aeb02066a048fcec4dc0c4dfc600b31028797d89d403efc",
-    "45f5db93b24a665cf63e35fd90ddc78a9ba67ed8a37e642d01747aa29cd79db2"
+    "45f5db93b24a665cf63e35fd90ddc78a9ba67ed8a37e642d01747aa29cd79db2",
+    "b4c7357345edb7faef99d81e7538bd80d74d0458a44983805975a7be4f9e8778",
+    "99c7f498ad2af17986a292deff8cfea70618adf556879c0cb2701c0d717c381b"
   ],
   "version": 1
 }
