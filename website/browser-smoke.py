@@ -109,7 +109,7 @@ def verify_neutral_result_theme(page):
     # developing state shares the same cascade; probe its CSS without modifying scores.
     previous=page.evaluate("SarkariPeThemes.get().preference")
     try:
-        for preset in ("system","sky","mint","sand","midnight","forest"):
+        for preset in ("system","sky","mint","sand","midnight","forest","ember"):
             page.evaluate("p=>SarkariPeThemes.set(p)",preset)
             for state in ("review","developing"):
                 hero.evaluate("(e,p)=>e.dataset.performance=p",state)
@@ -3422,7 +3422,7 @@ try:
         theme_picker.press("Enter")
         expect(theme_menu).to_be_visible()
         expect(theme_picker).to_have_attribute("aria-expanded","true")
-        assert theme_menu.locator('[role="menuitemradio"]').evaluate_all("items=>items.map(e=>e.dataset.themeOption)")==["system","sky","mint","sand","midnight","forest"]
+        assert theme_menu.locator('[role="menuitemradio"]').evaluate_all("items=>items.map(e=>e.dataset.themeOption)")==["system","sky","mint","sand","midnight","forest","ember"]
         page.keyboard.press("Escape")
         expect(theme_menu).to_be_hidden()
         expect(theme_picker).to_be_focused()
@@ -3441,7 +3441,8 @@ try:
             ("mint","light","#eff7f3","#eaf6ef","#196550","rgb(234, 246, 239)","#f9fefa","#f0faf4","#e0f2e9"),
             ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)","#fffcf6","#fff8ec","#f3e7d4"),
             ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)","#1b293d","#17243a","#2b4160"),
-            ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)","#1d3329","#1a3026","#304e3d")):
+            ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)","#1d3329","#1a3026","#304e3d"),
+            ("ember","dark","#151310","#151310","#ffaf75","rgb(21, 19, 16)","#211e1b","#1c1916","#3f2a20")):
             theme_picker.click()
             expect(theme_menu).to_be_visible()
             option=theme_menu.locator(f'[role="menuitemradio"][data-theme-option="{preset}"]')
@@ -3456,11 +3457,21 @@ try:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
                 actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-                action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+                action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22","ember":"#29180f"}[preset],accent)
                 assert actual==[root_color,bg,canvas,accent,action,action,on_action,border,scheme], (preset,actual)
             rgb=lambda value: "rgb("+", ".join(str(int(value[i:i+2],16)) for i in (1,3,5))+")"
             role_colors=page.evaluate("""()=>{const q=s=>getComputedStyle(document.querySelector(s));return [q('.topbar').backgroundColor,q('.studio-nav').backgroundColor,q('#library-link').backgroundColor,q('#library-link').color,q('#library-link').borderTopColor,q('.chapter-card').backgroundColor]}""")
             assert role_colors==[rgb(nav_surface),rgb(nav_surface),rgb(active_tint),rgb(accent),rgb(border),rgb(paper)], (preset,role_colors)
+            if preset=="ember":
+                contrast=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement),v=k=>s.getPropertyValue(k).trim(),lum=c=>{const rgb=c.slice(1).match(/../g).map(h=>parseInt(h,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722},ratio=(a,b)=>{const [x,y]=[lum(v(a)),lum(v(b))].sort((a,b)=>b-a);return (x+.05)/(y+.05)};return [ratio('--ink','--paper'),ratio('--muted','--paper'),ratio('--accent','--accent-bg'),ratio('--theme-on-action','--theme-action'),ratio('--theme-on-action','--theme-action-hover'),ratio('--focus','--paper')]}""")
+                assert min(contrast)>=4.5, contrast
+                patterned=page.locator("#library .chapter-card").first
+                assert "radial-gradient" in patterned.evaluate("el=>getComputedStyle(el).backgroundImage")
+                assert patterned.evaluate("""el=>{document.body.dataset.mockSession='active';try{return getComputedStyle(el).backgroundImage==='none'}finally{delete document.body.dataset.mockSession}}""")
+                theme_picker.press("ArrowDown")
+                page.keyboard.press("Escape")
+                expect(theme_picker).to_be_focused()
+                assert theme_picker.evaluate("el=>getComputedStyle(el).outlineColor")=="rgb(255, 186, 134)"
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
         expect(theme_menu).to_be_hidden()
