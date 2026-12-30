@@ -1,0 +1,907 @@
+{
+  "schema": 1,
+  "status": "provisional original practice selection; independent review and plain-English rationale verification pending",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "target": "NORCET Mains Mock 013",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "priorMockComparison": 1920,
+  "counts": {
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "C": 32,
+    "D": 32,
+    "medium": 52,
+    "easy": 52
+  },
+  "chaptersCovered": 31,
+  "requiredFreshScopes": [
+    "Cardiovascular-System",
+    "Fluids-Electrolytes-and-Acid-Base",
+    "Nervous-System",
+    "Musculoskeletal-System"
+  ],
+  "rows": [
+    {
+      "selectionId": "reuse-097",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "78be23bca20f356761dfd4409be5fe631a6701d13907a398a19a4c004d9c4fe5",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cuh.nhs.uk/patient-information/protected-mealtimes-information-for-patients-visitors-and-relatives/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "01-0",
+        "stem": "An inpatient returns from a scheduled investigation after lunch. The treating team has confirmed that the patient may eat the prescribed diet now. What should the ward nurse do about the missed lunch?",
+        "extra": "**Question ID:** NUT-E06BS-001\n**Difficulty:** Easy\n**Topic:** missed hospital meal replacement\n**Priority:** Important",
+        "options": [
+          "Arrange a suitable replacement meal or snack",
+          "Wait until tomorrow's breakfast",
+          "Provide any spare tray regardless of the diet order",
+          "Record the missed lunch as a full meal"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Arrange a suitable replacement meal or snack**\n\n- **A.** Correct: A suitable replacement prevents avoidable loss of nutrition. Check the current diet order, swallowing needs and any restrictions before arranging the meal.\n- **B.** Incorrect: Waiting until the next day creates an unnecessary period without food.\n- **C.** Incorrect: A spare tray may be unsuitable for the person's prescribed diet or allergy requirements.\n- **D.** Incorrect: The chart must reflect what was actually eaten; a missed meal is not a full meal.\n\n**Clinical reference:** [Official guidance](https://www.cuh.nhs.uk/patient-information/protected-mealtimes-information-for-patients-visitors-and-relatives/)."
+      }
+    },
+    {
+      "selectionId": "reuse-098",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceFileDigest": "2ea6ebf3db6b3a18c148212d8b3b00eb0347c39a8003a3965e6a427a16a6ec9e",
+      "sourceQuestionDigest": "2e7e420c158ebf1bd6ed1ddb5968690e4a3a3b8415e8d47d327df724f75314b5",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "003-2",
+        "stem": "A patient's skin at the proposed patch application site is intact but has just been coated with oily moisturiser. What is the best preparation?",
+        "extra": "**Question ID:** PHARM-PATCH-20261228-003\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Avoid fresh oils and moisturisers",
+        "options": [
+          "Apply the patch immediately over the fresh oil",
+          "Choose another product-approved clean, dry site without fresh moisturiser",
+          "Cover the site with powder before applying",
+          "Add more lotion to improve medicine delivery"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Choose another product-approved clean, dry site without fresh moisturiser**\n\n- **A.** Incorrect: Fresh oil can reduce adhesion or change drug absorption.\n- **B.** Correct: Oils and moisturisers can affect how well a patch attaches or how medicine passes through the skin. Choose a suitable clean, dry site according to the product instructions.\n- **C.** Incorrect: Powder may also interfere with adhesion and is not a standard preparation.\n- **D.** Incorrect: Extra lotion does not ensure correct drug delivery.\n\n**Clinical reference:** [SPS safe patches](https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/)."
+      }
+    },
+    {
+      "selectionId": "reuse-099",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "478969ff2ccde7dd8ed683efad1b36d68265dff51b36c86a56cc5bf34df60eeb",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK305896/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "Which metabolic enzyme is directly inhibited by statin drugs?",
+        "extra": "**Difficulty:** Easy | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "HMG-CoA lyase",
+          "Acetyl-CoA carboxylase",
+          "HMG-CoA reductase",
+          "Glycogen synthase"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. HMG-CoA reductase**\n\n- **A.** HMG-CoA lyase ketone body synthesis mein kaam karta hai. Statins cholesterol synthesis ka HMG-CoA reductase step inhibit karte hain, lyase nahi.\n- **B.** Acetyl-CoA carboxylase malonyl-CoA banata hai aur fatty acid synthesis mein important hai. Statins ka direct target yeh enzyme nahi hai.\n- **C.** Statins HMG-CoA reductase ko inhibit karte hain, jo hepatic cholesterol synthesis mein important enzyme hai. Liver ki response mein LDL receptor activity badh sakti hai aur circulating LDL-C kam ho sakta hai.\n- **D.** Glycogen synthase glucose ko stored glycogen mein jodne mein help karta hai. Yeh carbohydrate storage ka enzyme hai aur statin ka direct molecular target nahi hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK305896/). Indexed source-level evidence. Full item-specific independent review remains pending.\n\n**MCQ practice video:** Verified exact item mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-100",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md",
+      "sourceBlob": "27781bf4863cfc5211383ea25a1a88149909cb8f",
+      "sourceFileDigest": "5325f8301298e3573fbf777c0684d71c2b338ac14b37dcf28ead559a6ab172b4",
+      "sourceQuestionDigest": "28da02254ad05b8aa83f934218508a52c9a2fd5502a85df71c01f869eac3b414",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/about-cancer/treatment/research/car-t-cells"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "What does ICANS stand for in the context of immune effector cell treatment?",
+        "extra": "**Question ID:** OPC-C01-E-08 | **Difficulty:** Easy | **Topic:** Neurotoxicity terminology | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Inherited cardiac autonomic neuropathy syndrome",
+          "Intracranial arterial narrowing syndrome",
+          "Infectious cutaneous allergic nodular syndrome",
+          "Immune effector cell-associated neurotoxicity syndrome"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Immune effector cell-associated neurotoxicity syndrome**\n\n- **A (Incorrect).** Inherited cardiac neuropathy is not the meaning of ICANS.\n\n- **B (Incorrect).** Arterial narrowing is a vascular concept, not the expansion of ICANS.\n\n- **C (Incorrect).** This expansion concerning skin infection is incorrect.\n\n- **D (Correct).** ICANS is a neurological complication of immune effector cell therapy. Cognition, speech and consciousness may change.\n\n**Exam clue:** ICANS = immune effector cell neurotoxicity.\n\n**Clinical reference:** [Clinical guidance](https://www.cancer.gov/about-cancer/treatment/research/car-t-cells).\n\n**Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-101",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
+      "sourceQuestionDigest": "6d856fc9a618f9132f6192588e8fc0537d6e09e89e6f49691edb7d82161e372c",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537",
+        "https://www.nrces.in/ndhm/fhir/r4/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "In Ayushman Bharat Digital Mission, which component facilitates consent-based exchange of health records between participating providers?",
+        "extra": "**Difficulty:** Easy | **Topic:** Health information exchange gateway | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Health Information Exchange and Consent Manager",
+          "Health Facility Registry",
+          "Healthcare Professionals Registry",
+          "Health Information Provider"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Health Information Exchange and Consent Manager**\n\n- **A. Kyun sahi?** Health Information Exchange and Consent Manager, ya HIECM, ABDM network mein health information sharing ko patient consent se jodne mein madad karta hai. Isse record transfer ke waqt authorization ka process support hota hai. Nurse ko samajhna chahiye ki electronic availability ka matlab unrestricted access nahi hota.\n\n- **B. Kyun galat?** Health Facility Registry health facilities ki identity aur listing se related hai. Record sharing ka consent workflow manage karna iska primary function nahi hai.\n\n- **C. Kyun galat?** Healthcare Professionals Registry health professionals ki identity aur registration information se related hai. Ye record-sharing permission manage karne wala exchange component nahi hai.\n\n- **D. Kyun galat?** Health Information Provider clinical record create karke share kar sakta hai. Ye exchange mein ek participating entity hai, lekin consent workflow facilitate karne wala HIECM component nahi hai.\n\n**Exam clue:** HIECM ke naam mein exchange aur consent dono likhe hain. Isi se iska purpose yaad rakho.\n\n**Academic references:** [Government of India ABDM update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537) · [NRCeS ABDM FHIR guide](https://www.nrces.in/ndhm/fhir/r4/index.html).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
+      }
+    },
+    {
+      "selectionId": "reuse-102",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "2d44946f370f3b763a86c61b85c56ed024dfa776f09b463e2cf4ee21fe2dae18",
+      "chapter": "Anatomy-and-Physiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "004-3",
+        "stem": "A nurse identifies the firm curved upper rim of the hip bone on an anatomy model. Which landmark is this?",
+        "extra": "**Question ID:** AP-E01-20261228-004\n**Difficulty:** 🟢 Easy\n**Topic:** Iliac crest\n**Priority:** Basic (editorial)",
+        "options": [
+          "Acetabulum",
+          "Iliac crest",
+          "Pubic symphysis",
+          "Ischial spine"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Iliac crest**\n\n- **A.** Incorrect. The acetabulum is the hip socket that receives the head of the femur.\n- **B.** Correct. The iliac crest is the upper edge of the broad ilium. It is a useful bony landmark when describing the pelvis.\n- **C.** Incorrect. The pubic symphysis is the joint at the front where the two pubic bones meet.\n- **D.** Incorrect. The ischial spine is a smaller projecting point of the posterior pelvis, not the upper rim.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis)."
+      }
+    },
+    {
+      "selectionId": "reuse-103",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/06F-Biophysical-Profile-BPP-20-MCQs.md",
+      "sourceBlob": "22c2f9cddef10c5e6b071cd2782c28d566e0f2ad",
+      "sourceFileDigest": "2c4ca7c8dd56b0bb9ef81eef8191ed929ec676ddb174510bca41283911219ffd",
+      "sourceQuestionDigest": "6368e4d83aa7898357405fe8def565dd7cad476f4f6d3c38df13ebe7d942d202",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "14-13",
+        "stem": "Which two measures constitute the modified BPP?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Fetal breathing and fetal tone",
+          "CST and placental grading",
+          "NST and amniotic fluid assessment",
+          "Fundal height and maternal blood pressure"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. NST and amniotic fluid assessment**\n\n- **A (Incorrect):** Ye full BPP ke ultrasound behaviors hain, modified combination nahi.\n- **B (Incorrect):** CST aur placental grade standard modified BPP nahi hain.\n- **C (Correct):** Modified BPP short-term reactivity ko NST se aur fluid-related longer-term clue ko ultrasound se assess karta hai.\n- **D (Incorrect):** Maternal assessment important hai par modified BPP ka composition different hai.\n\n**Clinical reference:** [Antenatal fetal surveillance](https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/) · [Concepts](../Concepts/06F-Biophysical-Profile-BPP.md)\n\n**YouTube MCQ practice:** [Mission High Nursing OBG diagnostic procedures](https://www.youtube.com/watch?v=JRGj6qU3yg4). BPP explicitly listed in MCQ-oriented description. Specific item and playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-104",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/08-Chikungunya-20-MCQs.md",
+      "sourceBlob": "8906ad507116a30111cf3340d0371b86d5ab314d",
+      "sourceFileDigest": "e17a477fb71adfcba6aae43740a1470f71f1eae18a470f7399bbf0bf437f7b0c",
+      "sourceQuestionDigest": "6773a6d47a5d9f60e823c62105324e944b9727d2b45f037fddc041e8917cf6b4",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/chikungunya/hcp/clinical-signs/index.html",
+        "https://www.cdc.gov/chikungunya/hcp/diagnosis-testing/index.html",
+        "https://www.cdc.gov/chikungunya/hcp/treatment-prevention/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "Which virus genus includes chikungunya virus?",
+        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Chikungunya — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Flavivirus",
+          "Enterovirus",
+          "Morbillivirus",
+          "Alphavirus"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Alphavirus**\n\n- **A.** Dengue flavivirus hai, chikungunya nahi.\n- **B.** Enterovirus different virus group hai.\n- **C.** Morbillivirus measles se related hai.\n- **D.** Chikungunya Togaviridae family ka alphavirus hai.\n\n**Exam clue:** Chikungunya is an alphavirus."
+      }
+    },
+    {
+      "selectionId": "reuse-105",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "aa06695a0364bd46412ae00479762464592640eda02ebc1fae0c44b90e7e1e18",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://nhm.tn.gov.in/wp-content/uploads/2026/Guidelines/Infrastructure/Guidelines_for_Modern_Kitchen_and_Dietary_Services%20-%20REVISED%20Sep%2015.pdf#page=20"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "17-16",
+        "stem": "A district hospital transports prepared food from its kitchen to ward pantries, where individual meals are portioned and served. Which type of food service is this?",
+        "extra": "**Question ID:** NUT-E06BS-017\n**Difficulty:** Easy\n**Topic:** decentralized ward pantry food service\n**Priority:** Important",
+        "options": [
+          "Decentralized meal service",
+          "A centralized individual tray service",
+          "Parenteral nutrition service",
+          "An outpatient nutrition clinic"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Decentralized meal service**\n\n- **A.** Correct: In decentralized service, prepared food is sent to ward serving areas and portions are assembled closer to patients.\n- **B.** Incorrect: Under centralized individual tray service, trays are generally portioned and assembled in the main dietary area before distribution.\n- **C.** Incorrect: Parenteral nutrition delivers nutrients intravenously and is unrelated to meal distribution.\n- **D.** Incorrect: An outpatient clinic provides advice or assessment rather than the described inpatient meal delivery.\n\n**Clinical reference:** [Official guidance](https://nhm.tn.gov.in/wp-content/uploads/2026/Guidelines/Infrastructure/Guidelines_for_Modern_Kitchen_and_Dietary_Services%20-%20REVISED%20Sep%2015.pdf#page=20)."
+      }
+    },
+    {
+      "selectionId": "reuse-106",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "364b543be680e1491058e52e47e4551c8f2b3aff135f00d4a93ca15fc7f86b05",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://dermnetnz.org/topics/dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "12-11",
+        "stem": "An adult has greasy yellowish scales on the scalp and nasolabial folds. Which diagnosis is most consistent?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Plaque morphea",
+          "Seborrhoeic dermatitis",
+          "Acute cellulitis",
+          "Vitiligo"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Seborrhoeic dermatitis**\n\nSeborrhoeic dermatitis oily areas mein Malassezia-associated inflammatory response se linked hoti hai. Scalp aur nasolabial folds common sites hain.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Morphea localized skin hardening produce karti hai. Greasy scaling iska defining feature nahi hai.\n- **C.** Cellulitis deeper skin infection hai aur often painful warmth aur spreading erythema deta hai. Symmetrical greasy scale is pattern ko support nahi karti.\n- **D.** Vitiligo pigment loss ke sharply defined patches produce karta hai. Greasy scales expected finding nahi hai.\n\n**Clinical reference:** [DermNet clinical reference](https://dermnetnz.org/topics/dermatitis) · [OpenStax integumentary disorders](https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders). **YouTube MCQ practice:** specific coverage verification pending. Broad indexed [integumentary MCQ session](https://www.youtube.com/watch?v=A5ffPLsCkjk) is not a verified exact match."
+      }
+    },
+    {
+      "selectionId": "reuse-107",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceFileDigest": "94822ff6a1bdb7dc61e05a229f5330e383a07e4441d9e4e3de5222e61784aeb9",
+      "sourceQuestionDigest": "441db9001dc2a972e05c11f2cbefbe97291c5c247fae2bda3e71672c3d54a1cc",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/cerebral-palsy/about/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "003-2",
+        "stem": "A therapist describes a child's established cerebral palsy as spastic diplegia. Which distribution of stiffness is typical?",
+        "extra": "**Question ID:** CHN-CP-20261228-003\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Diplegic distribution",
+        "options": [
+          "Both arms only",
+          "Only the right side",
+          "Both legs more than the arms",
+          "Face only"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Both legs more than the arms**\n\n- **A.** Incorrect: This does not describe the typical leg-predominant involvement.\n- **B.** Incorrect: One-sided involvement is a different distribution of motor impairment.\n- **C.** Correct: In diplegia the legs are affected more than the arms. Walking may be difficult because of stiffness in the hips and legs.\n- **D.** Incorrect: Facial movement alone does not fit the typical distribution.\n\n**Clinical reference:** [CDC types](https://www.cdc.gov/cerebral-palsy/about/)."
+      }
+    },
+    {
+      "selectionId": "reuse-108",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/03B-Total-Laryngectomy-Nursing-16-MCQs.md",
+      "sourceBlob": "a6b10c9ea0d966af14f80721d55f7ea5cf34d9b9",
+      "sourceFileDigest": "164627f28e8c404cb78c74b75342e4cd105893da00fef89c987c05308f852d51",
+      "sourceQuestionDigest": "cd9359f25c7156ef0933a49be953f67eb7fde63920914e3471127742cea97cc2",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cuh.nhs.uk/patient-information/caring-for-a-laryngeal-stoma-and-voice-prosthesis-after-a-laryngectomy/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "20-3",
+        "stem": "A tracheoesophageal puncture for voice rehabilitation creates a small channel between which two structures?",
+        "extra": "**Question ID:** ONC-B03-020 | **Difficulty:** Easy | **Priority:** High | **Topic:** Voice restoration anatomy | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Nasal cavity and maxillary sinus",
+          "Pleural cavity and bronchus",
+          "Oral cavity and external ear",
+          "Trachea and esophagus"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Trachea and esophagus**\n\n**A. Incorrect:** The nasal cavity and sinus are not connected for a voice prosthesis.\n\n**B. Incorrect:** The pleural cavity surrounds the lung. A tracheoesophageal puncture does not pass through the pleural space.\n\n**C. Incorrect:** The external ear is part of hearing. It has no anatomical connection with tracheoesophageal voice restoration.\n\n**D. Correct:** A tracheoesophageal puncture creates a controlled tract between the trachea and esophagus. A suitable prosthesis helps redirect air from the lungs for speech. Specialist fitting and care are needed.\n\n**Exam clue:** TEP connects trachea and esophagus.\n\n**Clinical reference:** [Relevant clinical guidance](https://www.cuh.nhs.uk/patient-information/caring-for-a-laryngeal-stoma-and-voice-prosthesis-after-a-laryngectomy/).\n\n**Related video:** See bank-level learning resources; exact item mapping not established."
+      }
+    },
+    {
+      "selectionId": "reuse-109",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "sourceBlob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "sourceFileDigest": "ee2e43ea9212797e7fec2ecad5a7855f8d9a7e102375b58f36b639f33603a15a",
+      "sourceQuestionDigest": "b1a950aab0e8ed11ff02bc9470476b2ef92e8e202d3533f66e81d7d4a8972ee5",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=25"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "002-1",
+        "stem": "A nurse arrives at a relief site where conditions may change suddenly. Before approaching affected families, what should the nurse establish?",
+        "extra": "**Question ID:** MH-PFA-20261228-002\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Look: scene safety",
+        "options": [
+          "The safety of the immediate surroundings",
+          "A full family psychiatric history",
+          "The names of all volunteers in the district",
+          "The person's detailed recollection of the event"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. The safety of the immediate surroundings**\n\n- **A.** Correct: Checking surroundings helps avoid exposing the nurse or affected people to further danger.\n- **B.** Incorrect: A psychiatric history can wait until safety is established.\n- **C.** Incorrect: A district-wide volunteer list is not necessary for this first check.\n- **D.** Incorrect: A detailed account of distress is not needed before checking safety.\n\n**Clinical reference:** [WHO Psychological First Aid guide](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=25)."
+      }
+    },
+    {
+      "selectionId": "reuse-110",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "55aec7da1423ef51e3892ec66b5b2c619283f94306fcbd247adc6e9b85c5f396",
+      "chapter": "Respiratory-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+        "https://www.nhs.uk/conditions/sleep-apnoea/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "003-2",
+        "stem": "An adult with diagnosed obstructive sleep apnea reports a headache after waking in the morning. Which interpretation is appropriate?",
+        "extra": "**Question ID:** RESP-OSA-20261228-003\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Morning headache possible symptom",
+        "options": [
+          "The headache proves the apnea has completely resolved",
+          "Morning headache is a recognized possible symptom of sleep apnea, but other causes still need assessment",
+          "Morning headaches occur only in people with migraine",
+          "The headache means a higher CPAP pressure must automatically be selected"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Morning headache is a recognized possible symptom of sleep apnea, but other causes still need assessment**\n\n- **A.** Incorrect: A headache does not show that apnea has resolved.\n- **B.** Correct: Repeated sleep disruption and breathing problems can be associated with headaches on waking. The symptom is not specific to sleep apnea, so a clinician should assess persistent or new headaches and other possible causes.\n- **C.** Incorrect: Many conditions can cause morning headaches.\n- **D.** Incorrect: A single symptom is not enough to change prescribed pressure safely.\n\n**Clinical reference:** [NIH sleep apnea symptoms](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms); [NHS sleep apnoea](https://www.nhs.uk/conditions/sleep-apnoea/)."
+      }
+    },
+    {
+      "selectionId": "reuse-111",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceFileDigest": "acb2292673f9d2f31d05ab00f6423e7bae82622b15d1124c13e7a0725bb6c056",
+      "sourceQuestionDigest": "a3827ebe0364e6375f1861c021f649444949bc7fb02b4f1aeeb8940e54b11c7b",
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "Which modifiable exposure should be specifically addressed in an AMD risk-reduction discussion?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Clinical application",
+        "options": [
+          "Use of appropriately prescribed spectacles",
+          "Reading with adequate task lighting",
+          "Tobacco smoking",
+          "Routine dilated retinal examination"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Tobacco smoking**\n\n**Kyun sahi hai:** Smoking AMD risk se strongly associated hai. Nonjudgmental cessation support aur follow-up useful hain.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Correct spectacles AMD progression cause nahi karti.\n- **B.** Task lighting functional reading help kar sakti hai.\n- **D.** Dilated examination detection support karti hai.\n\n**Revision:** [Related concept](../Concepts/Age-Related-Macular-Degeneration-and-Nursing.md#recognition) · [Clinical reference](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration).\n\n**YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-112",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "e222f4c92b65c581d13eb37f20cfb304a752570051c477097f4d399063c6c331",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "24-3",
+        "stem": "A patient experiences natural menopause at age 42. Which classification is most appropriate?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "Premature ovarian insufficiency by age definition",
+          "Usual-age menopause without any additional considerations",
+          "Delayed menopause",
+          "Early menopause"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Early menopause**\n\n- **A kyun galat hai:** POI generally 40 saal se pehle ovarian function loss ko describe karta hai. Age 42 is definition se bahar hai.\n- **B kyun galat hai:** 42 ki age natural menopause ke liye early hai. Bone health aur individual treatment discussion relevant hain.\n- **C kyun galat hai:** Delayed menopause ka matlab later-than-expected transition hota hai. Yahan age kam hai.\n- **D kyun sahi hai:** 40–44 years mein menopause ko early menopause kaha jaata hai. Risks aur benefits ko age-specific context mein discuss karna chahiye.\n\n**Exam clue:** POI before 40, early menopause at 40–44.\n\n**Clinical reference:** [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/recommendations)\n\n**YouTube MCQ practice:** Exact matching video verification pending. [Menopause Gynecology MCQ question practice — indexed topic lead](https://www.youtube.com/watch?v=Gvp062WOhGo). Title and description retrieved, channel and question-level playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-113",
+      "sourcePath": "Chapters/Community-Health-Nursing/MCQs/08-PMNDP-and-Dialysis-Service-Access-20-MCQs.md",
+      "sourceBlob": "d76075b5d8e71c5dc74239106bbab38ee4ad531d",
+      "sourceFileDigest": "cb83ab2a82c4c098db955212b409ff053196134e3d6b489da35af8ea45de7bd1",
+      "sourceQuestionDigest": "f128291a34cf1a8f267eead6a84c863e001522931770f0aebc55393cae047860",
+      "chapter": "Community-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmndp.mohfw.gov.in/en/introduction-of-pradhan-mantri-national-dialysis-program-pmndp",
+        "https://nhsrcindia.org/pradhan-mantri-national-dialysis-program",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2151237&lang=2&reg=3",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1896035&lang=2&reg=3"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "What was the principal objective of the original district-hospital dialysis initiative?",
+        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Pradhan Mantri National Dialysis Programme and Community Access | **Type:** Original practice",
+        "options": [
+          "Improve access to affordable dialysis for poor patients",
+          "Provide kidney transplantation to every resident",
+          "Replace all primary care services",
+          "Provide dialysis to healthy adults as prevention"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Improve access to affordable dialysis for poor patients**\n\n- **A.** District level par dialysis available hone se poor patients ka cost aur travel burden kam ho sakta hai.\n- **B.** Transplant sab patients ke liye automatically indicated ya available nahi hai.\n- **C.** Dialysis primary care ko replace nahi karta.\n- **D.** Healthy adults ko routine preventive dialysis ki zaroorat nahi hoti.\n\n**Exam clue:** PMNDP financial aur geographic access par focus karta hai."
+      }
+    },
+    {
+      "selectionId": "reuse-114",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/03A-Neonatal-Jaundice-and-Phototherapy-20-MCQs.md",
+      "sourceBlob": "406ce8a4ae78a00b9e92d36b659b2abd598a5b94",
+      "sourceFileDigest": "516e4bc4e6aae04255597cc7a45e9c0c04f12bf4fa371d38efb64bc34c6b5662",
+      "sourceQuestionDigest": "3ac9e1d318b298568474286f3bf6b2cc0032edbcd0597b3909e5c62e7eb74719",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK553311/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "04-3",
+        "stem": "Which blood test directly quantifies total bilirubin for neonatal treatment decisions?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Serum creatinine",
+          "Total serum bilirubin",
+          "Packed cell volume alone",
+          "Serum sodium"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Total serum bilirubin**\n\n- **A — Incorrect:** Creatinine renal function assess karta hai, bilirubin concentration nahi.\n- **B — Correct:** TSB blood mein total bilirubin quantify karta hai. Treatment decision appropriate age aur risk chart ke saath hota hai.\n- **C — Incorrect:** Packed cell volume anemia evaluate karne mein useful hai, TSB ka substitute nahi hai.\n- **D — Incorrect:** Sodium electrolyte balance batata hai. Isse jaundice severity quantify nahi hoti.\n\n**Exam clue:** Treatment chart par actual bilirubin value use karo.\n\n**Reference:** [Clinical source](https://www.ncbi.nlm.nih.gov/books/NBK553311/) · [Concepts](../Concepts/03A-Neonatal-Jaundice-and-Phototherapy.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-115",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/06-Curriculum-and-Instruction-24-MCQs.md",
+      "sourceBlob": "b45409a925145efeaee1043e908bb15fc04cf0fc",
+      "sourceFileDigest": "d9a970e3c062a91c1d17bb526ca5a059bbb5b4c2e3427ac22fbb2ff5a0d1d81d",
+      "sourceQuestionDigest": "ead6b74c412482ef22c1fcf322ded1c732e9e2ff3aa587217d6eab0269365cce",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.who.int/publications/i/item/nurse-educator-core-competencies"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "Which teaching aid physically represents a structure in three dimensions?",
+        "extra": "**Question ID:** NME-B02-006 | **Difficulty:** Easy | **Priority:** High | **Topic:** Learning materials | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Printed chart",
+          "Audio recording",
+          "Model",
+          "Written handout"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Model**\n\n**A. Incorrect:** Chart flat surface par visual information show karta hai. Yeh relationships samjhata hai lekin structure ka physical three-dimensional representation nahi hai.\n\n**B. Incorrect:** Audio recording sirf sound ke through information deti hai. Shape aur depth physically dikhane ka kaam nahi karti.\n\n**C. Correct:** Model kisi object ya anatomical structure ka three-dimensional representation hota hai. Learner different sides se dekhkar spatial relation samajh sakta hai.\n\n**D. Incorrect:** Handout written reference hota hai. Revision mein helpful hai lekin physical 3D structure nahi hai.\n\n**Exam clue:** Model mein height, width aur depth hoti hai.\n\n**Academic reference:** [Relevant education guidance](https://www.who.int/publications/i/item/nurse-educator-core-competencies).\n\n**Related video:** [Nursing education MCQ practice](https://www.youtube.com/watch?v=RLz81RRCllM) — topic-level search-indexed practice, exact question and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-116",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/11-Giardiasis-20-MCQs.md",
+      "sourceBlob": "29cff22fff68fd326ab82c4057011ac9e60c4241",
+      "sourceFileDigest": "c9e02a06e27f4c48adac55935e86cc2a5d7178f97fe8e7d861fbe1912206ff30",
+      "sourceQuestionDigest": "5449f15e4805a25cf8f5e971882810373b3bc55c96fb385df54aa0a1e8e535f6",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/giardiasis/",
+        "https://www.cdc.gov/giardia/hcp/diagnosis-testing/",
+        "https://www.cdc.gov/giardia/hcp/clinical-care/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "Which stool description is especially suggestive of giardiasis?",
+        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Giardiasis — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Black tarry stool as the defining feature",
+          "Bright red blood in every stool",
+          "Clay-coloured stool without diarrhoea",
+          "Greasy, foul-smelling stool"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Greasy, foul-smelling stool**\n\n- **A.** Melena bleeding ka clue hai, typical Giardia feature nahi.\n- **B.** Visible blood typical Giardia presentation nahi hai.\n- **C.** Clay colour biliary problem suggest kar sakta hai.\n- **D.** Fat malabsorption se greasy aur foul-smelling stool ho sakta hai.\n\n**Exam clue:** Think steatorrhoea and bloating."
+      }
+    },
+    {
+      "selectionId": "reuse-117",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceFileDigest": "0509361879b215fd83a4479b2ccc848a1b62f27cb22a5b8ffba14f06a576ce37",
+      "sourceQuestionDigest": "df2845047e09a4497e77127e4a5c9000822150ef2295af6791c2b1f5932132f5",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/conditions/hypothermia/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "020-19",
+        "stem": "A person with suspected hypothermia appears somewhat better after being brought into shelter. What should the caregiver do about medical assessment?",
+        "extra": "**Question ID:** ECC-HYPO-20261228-020\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Medical assessment despite subjective recovery",
+        "options": [
+          "Continue emergency medical assessment and help rather than cancel it",
+          "Cancel help as soon as the person says they feel warmer",
+          "Ask the person to return outside to confirm improvement",
+          "Wait for complete unresponsiveness before seeking care"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Continue emergency medical assessment and help rather than cancel it**\n\n- **A.** Correct: Feeling warmer does not prove core temperature or circulation has recovered. Suspected hypothermia is a medical emergency; continue safe protection and emergency assessment or assistance even if the person feels better.\n- **B.** Incorrect: Subjective improvement does not prove recovery.\n- **C.** Incorrect: More cold exposure can worsen the condition.\n- **D.** Incorrect: Waiting for unconsciousness delays necessary care.\n\n**Clinical reference:** [NHS hypothermia](https://www.nhs.uk/conditions/hypothermia/)."
+      }
+    },
+    {
+      "selectionId": "reuse-118",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceFileDigest": "e9c478138d3c8281997c39a42e3df3a710c173f2fd388f332d4caf0b9d0b8661",
+      "sourceQuestionDigest": "8d68fbd5cc327292acaa99c91663ad36dec8784ca4249d2ffb908069e66e5d7f",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "004-3",
+        "stem": "A technician selects ordinary metal foil to wrap a device for ethylene oxide sterilization. Which action is appropriate?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Ethylene oxide packaging compatibility\n**Priority:** High yield (editorial)",
+        "options": [
+          "Use ordinary foil because gas can penetrate any wrap",
+          "Use packaging specifically validated for ethylene oxide",
+          "Use the same wrapper selected for steam without checking compatibility",
+          "Place the device in a sealed solid container not validated for gas processing"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Use packaging specifically validated for ethylene oxide**\n\n- **A.** Incorrect. Ordinary foil is not suitable packaging for ethylene oxide processing.\n- **B.** Correct. Select packaging validated for ethylene oxide penetration, aeration and maintenance of the intended sterile barrier.\n- **C.** Incorrect. Packaging compatibility differs between sterilization processes.\n- **D.** Incorrect. The package must permit the validated sterilant exposure; an unvalidated solid sealed container may prevent it.\n\n**Clinical reference:** [Guidance](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html)."
+      }
+    },
+    {
+      "selectionId": "reuse-119",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/07J-WHO-Labour-Care-Guide-20-MCQs.md",
+      "sourceBlob": "deb4fd972452e601f15de0570b5c83ad5a8cc708",
+      "sourceFileDigest": "70316106c5b082b356560b7fbedfbef6a7bbf1a99869a4a467d6750ba8d71eee",
+      "sourceQuestionDigest": "c6e7d6febe5e2f33b780a9ff7cbd40017d97f940a809ad7334c6a9dae3a255eb",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "03-2",
+        "stem": "Which group of observations belongs to the dedicated supportive-care section of the WHO LCG?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Fetal position, caput, moulding and liquor",
+          "Pulse, blood pressure, temperature and urine",
+          "Companion, pain relief, oral fluid and posture",
+          "Cervical dilatation, descent, contractions and oxytocin"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Companion, pain relief, oral fluid and posture**\n\n- **A (Incorrect):** Fetal position, caput, moulding aur liquor baby ki wellbeing aur mechanical progress se related observations hain. Inka dedicated baby section hai.\n- **B (Incorrect):** Pulse, BP, temperature aur urine woman ke physiological observations hain. Inko maternal wellbeing section mein document karte hain.\n- **C (Correct):** LCG supportive care ko separate jagah deta hai. Companion, pain relief, fluids aur posture check karne se respectful care bhi monitoring ka routine part ban jati hai.\n- **D (Incorrect):** Cervix, descent aur contractions labour progress mein aate hain. Oxytocin medication section mein record hota hai, supportive-care row mein nahi.\n\n**Clinical reference:** [WHO source](https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf) · [Concepts](../Concepts/07J-WHO-Labour-Care-Guide.md)\n\n**YouTube MCQ practice:** Exact tested-concept mapping pending. [LCG topic practice candidate — Expert Nursing Classes](https://www.youtube.com/watch?v=eiQFJarzXsU) has an indexed description mentioning ten practice MCQs. Actual question content and playback remain unverified."
+      }
+    },
+    {
+      "selectionId": "reuse-120",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/10-Primary-Sclerosing-Cholangitis-20-MCQs.md",
+      "sourceBlob": "44b446e3cd3198711bfe992ea55a0071ec1a39ad",
+      "sourceFileDigest": "a7f4721bd6c3241b31ddaf98a1898f186436e961773e1350a3cb4292269bba9c",
+      "sourceQuestionDigest": "76bac879a7991042320cabbc78f29a6584c6fa1337d21ba01e6b07494eea51ca",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32771",
+        "https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/primary-sclerosing-cholangitis-management-tips-and",
+        "https://www.niddk.nih.gov/health-information/liver-disease/primary-sclerosing-cholangitis",
+        "https://www.sciencedirect.com/science/article/pii/S0168827822003269"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "Which duct distribution is characteristically affected in large-duct primary sclerosing cholangitis (PSC)?",
+        "extra": "**Difficulty:** Easy · **Priority:** HIGH YIELD · **Exam focus:** NORCET / HPRCA HP Staff Nurse / PGIMER · Original practice",
+        "options": [
+          "Only microscopic pancreatic acini",
+          "Only the gallbladder mucosa",
+          "Only the hepatic veins",
+          "Intrahepatic and/or extrahepatic bile ducts"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Intrahepatic and/or extrahepatic bile ducts**\n\n**A. Kyun galat hai:** Pancreatic acini digestive enzymes banate hain. PSC ka main target biliary tree hai.\n\n**B. Kyun galat hai:** Gallbladder mucosa alone ki disease se PSC define nahi hoti.\n\n**C. Kyun galat hai:** Hepatic veins blood drain karti hain. Unki obstruction Budd-Chiari syndrome se related ho sakti hai.\n\n**D. Kyun sahi hai:** PSC mein bile ducts ke andar inflammation aur fibrosis se narrowing hoti hai. Large-duct disease liver ke andar ya bahar ke ducts ko affect kar sakti hai.\n\n**Exam clue:** PSC mein biliary tree ki multifocal injury hoti hai."
+      }
+    },
+    {
+      "selectionId": "reuse-121",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03B-Social-Anxiety-Disorder-Easy-20-MCQs.md",
+      "sourceBlob": "9c81f846556612a2f760ab22a034af1a133e4d71",
+      "sourceFileDigest": "1f5893bef1115c9df943e71a820c2fa230f1be644de012e00e4958e888eb9b9f",
+      "sourceQuestionDigest": "af330709f7dfc0f65c04e7181df40220824817001626b16206e52aa6f469c5af",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg159"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "005-4",
+        "stem": "An adult with social anxiety spends hours after a meeting replaying every conversation and judging how they appeared. Which cognitive pattern should the nurse document?",
+        "extra": "**Question ID:** MH-SAD-20261228-005\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Post-event processing",
+        "options": [
+          "Post-event processing",
+          "Sleepwalking",
+          "Disorientation",
+          "Hallucination"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Post-event processing**\n\n- **A.** Correct: Repeated review of a social experience after it happens is called post-event processing and is relevant to social anxiety assessment.\n- **B.** Incorrect: Sleepwalking occurs during sleep rather than conscious rumination.\n- **C.** Incorrect: Disorientation means difficulty identifying time, place or person.\n- **D.** Incorrect: Hallucination involves a sensory perception without a corresponding external stimulus.\n\n**Clinical reference:** [NICE CG159](https://www.nice.org.uk/guidance/cg159) — 1.2.7."
+      }
+    },
+    {
+      "selectionId": "reuse-122",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/14C-Diabetic-Autonomic-Neuropathy-20-MCQs.md",
+      "sourceBlob": "2f601f94d8ed7bdb44edbb0e9f3fbe31c9f5b2e1",
+      "sourceFileDigest": "38ca022655aa7596ae80c681546eb29d394284f0663b7820d989321d5816146f",
+      "sourceQuestionDigest": "d94d5a7d15fb266687265e667e52d6e1bcba1c348174ebab304c9af62a3232b0",
+      "chapter": "Endocrine-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/autonomic-neuropathy"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "01-0",
+        "stem": "Which type of nerve damage in diabetes affects involuntary control of internal organs?",
+        "extra": "**Difficulty:** Easy | **Priority:** 🟠 High yield | **Type:** Original practice",
+        "options": [
+          "Isolated sensory neuropathy",
+          "Autonomic neuropathy",
+          "Isolated motor neuropathy",
+          "Optic neuritis"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Autonomic neuropathy**\n\n- **A — Incorrect:** Sensory nerves touch aur pain ka signal deti hain. Sirf unka damage involuntary organ control ko define nahi karta.\n- **B — Correct:** Autonomic nerves heart, bowel aur bladder jaise organs ko bina conscious effort ke control karti hain. In nerves ka damage autonomic neuropathy kehlata hai.\n- **C — Incorrect:** Motor nerves voluntary muscle movement mein madad karti hain. Unka isolated damage internal organ control ki primary problem nahi hai.\n- **D — Incorrect:** Optic neuritis optic nerve ki inflammation hai. Yeh multiple autonomic organs ki problem nahi batati.\n\n**Exam clue:** Automatic body functions ko autonomic nerves sambhalti hain.\n\n**Clinical reference:** [Clinical guidance](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/autonomic-neuropathy)\n\n**YouTube MCQ practice:** Item-specific mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-123",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "6af70cd797889ff82aa4f49bc6ce2c4af39ab99f8f80bbe58e6b0c02a44c8b99",
+      "chapter": "Gastrointestinal-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "004-3",
+        "stem": "When taking a history for possible IBS, which feature of abdominal discomfort should the nurse specifically ask about?",
+        "extra": "**Question ID:** GI-IBS-20261228-004\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Pain relation to bowel habit",
+        "options": [
+          "Whether it changes only when the patient moves their arm",
+          "Whether it is related to the patient's visual acuity",
+          "Whether discomfort is relieved by defecation or associated with a change in stool frequency or form",
+          "Whether it disappears only during sleep"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Whether discomfort is relieved by defecation or associated with a change in stool frequency or form**\n\n- **A.** Incorrect: Arm movement is not a usual bowel-related symptom criterion.\n- **B.** Incorrect: Visual acuity does not determine an IBS pattern.\n- **C.** Correct: NICE considers this relationship as part of possible IBS. At least two accompanying features (changed stool passage, bloating, worsening after eating, or mucus) should also be present. This pattern alone does not establish the diagnosis; clinicians assess other findings and alarm features.\n- **D.** Incorrect: Symptoms disappearing during sleep is not the defining criterion.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.1.1.4."
+      }
+    },
+    {
+      "selectionId": "reuse-124",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01A-Preventive-Pediatrics-and-Injury-Prevention-20-MCQs.md",
+      "sourceBlob": "fe866b64917b86128aa24145f1d52dc41f6fe14a",
+      "sourceFileDigest": "2020ece4be4ccfb69405cd8d7f7adc5664730f8d6e356eb46c4a7367e0fdee55",
+      "sourceQuestionDigest": "c0a8ab51d44daf49743338016976a61fc32f46377ac450436765ae53a0684800",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.aap.org/en/patient-care/safe-sleep/",
+        "https://www.cdc.gov/sudden-infant-death/sleep-safely/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A healthy infant is ready for a routine nap at home. Which sleep arrangement is safest?",
+        "extra": "**Difficulty:** Easy | **Priority:** 🟠 Important | **Topic:** Childhood injury prevention | **Type:** Original",
+        "options": [
+          "Place the infant prone on a soft pillow",
+          "Use a padded recliner with the infant unattended",
+          "Use an inclined cushion surrounded by stuffed toys",
+          "Place the infant on the back on a firm flat separate sleep surface with no loose bedding"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Place the infant on the back on a firm flat separate sleep surface with no loose bedding**\n\n- **A.** Prone ka matlab pet ke bal sona hai. Routine infant sleep mein prone position aur soft pillow airway obstruction aur sleep-related death ka risk badha sakte hain. Baby ko peeth ke bal safe sleep surface par rakhna chahiye.\n- **B.** Recliner mein infant slide ya slump ho sakta hai aur neck position airway ko narrow kar sakti hai. Adult recliner firm flat infant sleep surface ka replacement nahi hai.\n- **C.** Inclined cushion par baby neeche slide kar sakta hai. Stuffed toys face cover kar sakte hain ya baby ko trap kar sakte hain. Isliye sleep area mein loose soft objects aur incline avoid karte hain.\n- **D.** Baby ko peeth ke bal firm, flat, non-inclined infant sleep surface par rakhna recommended hai. Separate clear sleep space mein loose pillows, blankets aur toys na hon, taaki suffocation aur sleep-related injury ka risk kam ho.\n\n**Exam clue:** Routine infant sleep ke liye back, firm flat separate surface aur clear sleep space yaad rakho.\n\n**Reference:** [AAP child safety guidance](https://www.aap.org/en/patient-care/safe-sleep/) · [CDC safe infant sleep](https://www.cdc.gov/sudden-infant-death/sleep-safely/)\n\n**MCQ-practice evidence:** Dedicated question-mapped video pending. No historical exam attribution."
+      }
+    },
+    {
+      "selectionId": "reuse-125",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/06C-Neonatal-Referral-Transport-and-Handover-20-MCQs.md",
+      "sourceBlob": "85f62335b269604420bf335bfbe92ef1cdae79ad",
+      "sourceFileDigest": "7ee113443d665d9ceb734dcb8b5381e5b530d19f58e5c8d7b1ec317c047ccf92",
+      "sourceQuestionDigest": "2b90d5cfee52418566fba3269f35265b81cb8a0786a84577d8f530f66a4bd7ae",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "03-2",
+        "stem": "Which portable device measures the newborn's oxygen saturation during transport?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Pulse oximeter with neonatal probe",
+          "Glucometer",
+          "Stethoscope alone",
+          "Blood pressure cuff alone"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Pulse oximeter with neonatal probe**\n\n- **A — Correct:** Pulse oximeter SpO2 estimate karta hai. Appropriate neonatal probe and signal quality verify karo.\n- **B — Incorrect:** Glucometer blood glucose measure karta hai.\n- **C — Incorrect:** Stethoscope breath aur heart sounds assess karta hai, saturation quantify nahi.\n- **D — Incorrect:** BP cuff pressure measure karta hai.\n\n**Exam clue:** Match the device to the parameter.\n\n**Reference:** [NHM FBNC 2025](https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf) · [Concept guide](../Concepts/06C-Neonatal-Referral-Transport-and-Handover.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-126",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "c9305a7f0aecf18348560a800a7ebd21d5e2daf489b61f2c524506ab7cde2386",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "004-3",
+        "stem": "A patient recovering from Bell's palsy says that familiar foods now taste different. Which interpretation is appropriate?",
+        "extra": "**Question ID:** NEU-CN-20261228-004\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Associated taste disturbance",
+        "options": [
+          "Altered taste proves an intestinal infection",
+          "Taste disturbance can occur with facial nerve dysfunction",
+          "It shows that the patient has permanently lost all sensation",
+          "Altered taste means the optic nerve is damaged"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Taste disturbance can occur with facial nerve dysfunction**\n\n- **A.** Incorrect: Taste change alone does not establish intestinal infection.\n- **B.** Correct: The facial nerve has sensory functions related to taste as well as controlling facial muscles. Taste changes can accompany Bell's palsy, but should be assessed if there are other concerning findings.\n- **C.** Incorrect: Taste change does not establish permanent loss of all sensation.\n- **D.** Incorrect: The optic nerve is associated with sight.\n\n**Clinical reference:** [NIH/NINDS Bell's palsy](https://www.ninds.nih.gov/health-information/disorders/bells-palsy)."
+      }
+    },
+    {
+      "selectionId": "reuse-127",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/07-Budgeting-and-Financial-Management-24-MCQs.md",
+      "sourceBlob": "0a5b922f372644dab70e61936248558f22433ac8",
+      "sourceFileDigest": "5876ad8838a2448914281958f71c3e2a080f69e3c37629058ea342dde32a7c6d",
+      "sourceQuestionDigest": "6c1cd993f6bac657d0480a44196defa8feba6a183f1949943f2802788979b71a",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK589707/",
+        "https://www.saskoer.ca/nursingleadership/chapter/developing-a-budget/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "26-1",
+        "stem": "Which expenditure is ordinarily included in a ward's operating budget?",
+        "extra": "**Question ID:** NME-B02-026 | **Difficulty:** Easy | **Priority:** High | **Topic:** Operating expenses | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Purchase of land for a new hospital",
+          "Construction of a new building",
+          "Routine monthly electricity charges",
+          "Acquisition of an entire hospital"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Routine monthly electricity charges**\n\n**A. Incorrect:** Land long-term asset hai. Aise purchase ko normally capital investment ke roop mein review karte hain.\n\n**B. Incorrect:** New building kai saalon tak service provide karti hai. Construction normally capital budget ka part hota hai.\n\n**C. Correct:** Electricity ward ko regularly chalane ke liye chahiye. Monthly utility charge recurring operating expense hai, jo everyday service delivery se related hai.\n\n**D. Incorrect:** Entire hospital acquire karna major investment decision hai. Yeh routine monthly ward operation ka expenditure nahi hai.\n\n**Exam clue:** Recurring utility expense operating budget mein aata hai.\n\n**Academic reference:** [Healthcare budgeting](https://www.ncbi.nlm.nih.gov/books/NBK589707/) · [Nursing leadership budget development](https://www.saskoer.ca/nursingleadership/chapter/developing-a-budget/).\n\n**Related video:** [C9L2: Budgeting in Nursing Administration — MedEdResources](https://www.youtube.com/watch?v=nwgqKVZx7CM) — concept-level coverage indexed, exact-question MCQ video and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-128",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "affd61968588383a575df75611ed1c49aabdaf5e8ee3675d9470ee85378ba459",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://mg.salisbury.nhs.uk/media/3781/food-record-chart-new.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "03-2",
+        "stem": "A patient finishes the rice on a lunch tray but eats only half of the dal. The nurse is completing a food chart. Which entry gives the dietitian the most useful information?",
+        "extra": "**Question ID:** NUT-E06BS-003\n**Difficulty:** Easy\n**Topic:** record actual component-specific portions\n**Priority:** Important",
+        "options": [
+          "All rice and all of the dal",
+          "Half the rice and all of the dal",
+          "Half the rice and half of the dal",
+          "All rice and half of the dal"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. All rice and half of the dal**\n\n- **A.** Incorrect: This overstates the dal portion; the patient ate only half of it.\n- **B.** Incorrect: This understates the rice and overstates the dal.\n- **C.** Incorrect: This understates the rice portion.\n- **D.** Correct: Record all the rice and half of the dal, matching the observed portions of each component. This gives the dietitian useful information for estimating nutrients.\n\n**Clinical reference:** [Official guidance](https://mg.salisbury.nhs.uk/media/3781/food-record-chart-new.pdf)."
+      }
+    }
+  ],
+  "part": 4
+}

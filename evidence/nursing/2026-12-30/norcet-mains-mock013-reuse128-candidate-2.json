@@ -1,0 +1,902 @@
+{
+  "schema": 1,
+  "status": "provisional original practice selection; independent review and plain-English rationale verification pending",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "target": "NORCET Mains Mock 013",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "priorMockComparison": 1920,
+  "counts": {
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "C": 32,
+    "D": 32,
+    "medium": 52,
+    "easy": 52
+  },
+  "chaptersCovered": 31,
+  "requiredFreshScopes": [
+    "Cardiovascular-System",
+    "Fluids-Electrolytes-and-Acid-Base",
+    "Nervous-System",
+    "Musculoskeletal-System"
+  ],
+  "rows": [
+    {
+      "selectionId": "reuse-033",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/10-Primary-Sclerosing-Cholangitis-20-MCQs.md",
+      "sourceBlob": "44b446e3cd3198711bfe992ea55a0071ec1a39ad",
+      "sourceFileDigest": "a7f4721bd6c3241b31ddaf98a1898f186436e961773e1350a3cb4292269bba9c",
+      "sourceQuestionDigest": "c7fef2ac4f6139f12f19645c292580b8b43df8a13b693fd051ddcfa4dc530e97",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32771",
+        "https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/primary-sclerosing-cholangitis-management-tips-and",
+        "https://www.niddk.nih.gov/health-information/liver-disease/primary-sclerosing-cholangitis",
+        "https://www.sciencedirect.com/science/article/pii/S0168827822003269"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "A stable adult has suspected PSC after initial ultrasound and liver tests. Which study is preferred to characterize the biliary tree noninvasively?",
+        "extra": "**Difficulty:** Medium · **Priority:** HIGH YIELD · **Exam focus:** NORCET / HPRCA HP Staff Nurse / PGIMER · Original practice",
+        "options": [
+          "High-quality MRI with MRCP",
+          "Routine diagnostic ERCP as the first choice",
+          "Plain abdominal radiography",
+          "Barium swallow"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. High-quality MRI with MRCP**\n\n**A. Kyun sahi hai:** MRCP magnetic resonance imaging se bile ducts visualize karti hai without routine duct instrumentation. Typical PSC diagnosis mein ye preferred approach hai.\n\n**B. Kyun galat hai:** ERCP invasive hai aur pancreatitis ya infection ka risk hai. Isko routine diagnostic first choice nahi banate.\n\n**C. Kyun galat hai:** Plain X-ray duct strictures ki detailed map nahi deta.\n\n**D. Kyun galat hai:** Barium swallow esophagus assess karta hai, biliary tree nahi.\n\n**Exam clue:** MRCP diagnoses, ERCP is reserved for appropriate intervention or sampling."
+      }
+    },
+    {
+      "selectionId": "reuse-034",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/06-Curriculum-and-Instruction-24-MCQs.md",
+      "sourceBlob": "b45409a925145efeaee1043e908bb15fc04cf0fc",
+      "sourceFileDigest": "d9a970e3c062a91c1d17bb526ca5a059bbb5b4c2e3427ac22fbb2ff5a0d1d81d",
+      "sourceQuestionDigest": "6033f463ecf19f8f4050f0a7451b56962da7c0a08ad7e126f3949a8a1b5c2f0f",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/training-development/php/about/design-training-learning-objectives.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "An educator writes: 'Using a supplied medication chart, the learner will identify three transcription discrepancies.' Which phrase specifies the condition of performance?",
+        "extra": "**Question ID:** NME-B02-010 | **Difficulty:** Medium | **Priority:** High | **Topic:** Objective condition | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "The learner",
+          "Using a supplied medication chart",
+          "Identify",
+          "Three transcription discrepancies"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Using a supplied medication chart**\n\n**A. Incorrect:** The learner audience ko identify karta hai, yani task kaun karega. Yeh task ki condition nahi batata.\n\n**B. Correct:** Using a supplied medication chart batata hai ki learner ko kis resource aur situation mein kaam karna hai. Isi ko performance condition kehte hain.\n\n**C. Incorrect:** Identify observable behaviour hai. Yeh learner kya karega batata hai, kis condition mein karega nahi.\n\n**D. Incorrect:** Three discrepancies task ki expected quantity ko specify karta hai. Chart available hona condition hai aur teen items output ka criterion hai.\n\n**Exam clue:** Condition = kis situation ya resource ke saath.\n\n**Academic reference:** [Relevant education guidance](https://www.cdc.gov/training-development/php/about/design-training-learning-objectives.html).\n\n**Related video:** [Nursing education MCQ practice](https://www.youtube.com/watch?v=RLz81RRCllM) — topic-level search-indexed practice, exact question and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-035",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "16a2e1682eaff96e82fe5cc1df24e092d667c7363a0e6b70811cd030fb780d4d",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "After learning a revised room-allocation code, a student finds it harder to remember the original code for a historical worksheet. Which mechanism fits?",
+        "extra": "**Difficulty:** Medium | **Topic:** Retroactive interference | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Procedural learning",
+          "Proactive interference",
+          "Retroactive interference",
+          "Recognition"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Retroactive interference**\n\n- **A. Incorrect:** Procedural learning involves developing skills, not this specific difficulty recalling an old code.\n\n- **B. Incorrect:** Proactive interference means old learning interferes with new learning or recall. Here the direction is new to old.\n\n- **C. Correct:** The newly learned code makes it harder to recall the original one. This is retroactive interference. When accuracy matters, verify historical codes against the actual records.\n\n- **D. Incorrect:** Recognition identifies previously encountered material from presented alternatives or cues. The problem is competing learned information.\n\n**Exam clue:** Retroactive: new blocks old.\n\n**Academic reference:** [OpenStax Psychology 2e — Retroactive interference](https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory).\n\n**Related practice video:** [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated.\n\n**Exam evidence:** Original practice; no authenticated matching staff nurse exam paper, official key, shift, question number or exact video timestamp."
+      }
+    },
+    {
+      "selectionId": "reuse-036",
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
+      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
+      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
+      "sourceQuestionDigest": "2f3a828b207680056f56ce0258c4ec229b5131ca1749084eb3b7f96b5c90eb7a",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/NG65/chapter/Recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "40-15",
+        "stem": "A patient with Crohn disease reports persistent heel attachment-site pain without a recent injury. Which history should the nurse communicate to the rheumatology team?",
+        "extra": "**Question ID:** IAR-B02-040 | **Difficulty:** Medium | **Priority:** High | **Topic:** Inflammatory bowel disease and joints | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Crohn disease excludes extraintestinal inflammatory symptoms",
+          "The bowel history proves the heel pain is a fracture",
+          "Only the number of previous abdominal operations is relevant",
+          "The established inflammatory bowel disease may be relevant to peripheral spondyloarthritis"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. The established inflammatory bowel disease may be relevant to peripheral spondyloarthritis**\n\n**A. Incorrect:** IBD sirf gut tak limited nahi reh sakti. Joint aur other extraintestinal manifestations possible hain.\n\n**B. Incorrect:** Fracture diagnosis ke liye relevant injury, examination aur imaging chahiye. Crohn history akeli fracture prove nahi karti.\n\n**C. Incorrect:** Surgical history useful ho sakti hai, lekin inflammatory symptoms aur disease activity bhi relevant hain.\n\n**D. Correct:** IBD ke saath peripheral arthritis ya enthesitis ho sakti hai. Persistent heel insertion pain ka pattern aur bowel disease history clinician ko possible extraintestinal involvement evaluate karne mein help karta hai.\n\n**Exam clue:** Inflammatory bowel disease can have musculoskeletal manifestations.\n\n**Clinical references:** [Clinical source](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+      }
+    },
+    {
+      "selectionId": "reuse-037",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/03-Supervision-and-Competency-20-MCQs.md",
+      "sourceBlob": "afc9b366b3ed513e4d6e942778acef8e2fc2f307",
+      "sourceFileDigest": "745f29defaf36bf713890b234e8fc40113e0aafa575e3ffb5c1f4c420cdbee22",
+      "sourceQuestionDigest": "9819701c9537980004d9b11f80c4e91ecd320aec52cb64d85bd7bcd0ee1a9b82",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/",
+        "https://nursing.uth.edu/preceptors/bsn-preceptor-handbook"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A supervisor avoids both high and low scores and marks nearly every nurse as average regardless of documented differences. Which error is most likely?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 HIGH YIELD | **Topic:** Supervision and competency | **Exam focus:** NORCET / Indian Nursing Officer original practice",
+        "options": [
+          "Central tendency bias",
+          "Recency bias",
+          "Horns effect",
+          "Criterion-referenced scoring"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Central tendency bias**\n\n**A kyun sahi hai:** Central tendency bias mein assessor extremes avoid karke middle score choose karta hai. Isse actual strong aur weak performance ka difference hide ho sakta hai.\n\n**B kyun galat hai:** Recency bias recent behaviour ko excessive importance deta hai. Yahan timing ke bajaye middle score preference hai.\n\n**C kyun galat hai:** Horns effect negative impression se unrelated ratings low karta hai. Yahan sabko average diya ja raha hai.\n\n**D kyun galat hai:** Criterion-referenced scoring mein actual performance defined standards se compare hoti hai. Evidence ignore karke average dena is method ke against hai.\n\n**Reference:** [Preceptorship model](https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/) · [Clinical preceptor handbook](https://nursing.uth.edu/preceptors/bsn-preceptor-handbook)\n\n**YouTube MCQ practice:** Verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-038",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02B-Systemic-Anticancer-Treatment-and-Medication-Safety-24-MCQs.md",
+      "sourceBlob": "d41844a714348df6509ded6e1e81aedb6fdfc8eb",
+      "sourceFileDigest": "1a66899a99751288645c891d3519d9f214e42e172cbddc755c6cfe13942446bc",
+      "sourceQuestionDigest": "715453680341a63142f040ab0d223609c919c906a9a8216ead7125ce327890b7",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "A patient has little nausea on the day of chemotherapy but develops significant vomiting two days later. What is the most useful interpretation for supportive-care review?",
+        "extra": "**Question ID:** OPC-C01-B-16 | **Difficulty:** Medium | **Topic:** Delayed chemotherapy emesis | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Anticancer treatment cannot cause symptoms after the first day",
+          "Delayed treatment-related emesis is possible; assess other causes and review the prescribed antiemetic plan",
+          "The symptom must be anticipatory nausea",
+          "The patient necessarily has disease progression"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Delayed treatment-related emesis is possible; assess other causes and review the prescribed antiemetic plan**\n\n- **A (Incorrect).** The delayed phase of chemotherapy nausea and vomiting may develop after the first 24 hours. Timing does not exclude a treatment effect.\n\n- **B (Correct).** Delayed vomiting is possible. Assess fluid intake, urine output, severity and warning signs; promptly escalate persistent or severe symptoms. The oncology team reviews regimen-specific prevention.\n\n- **C (Incorrect).** Anticipatory symptoms are associated with cues before the next treatment. Here symptoms followed recent treatment.\n\n- **D (Incorrect).** Vomiting alone does not prove progression. Infection, obstruction, metabolic causes and medicines may also require assessment.\n\n**Exam clue:** Delayed nausea can occur after the initial 24-hour period.\n\n**Clinical reference:** [Source for this objective](https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq).\n\n**Related practice video:** [Oncology Nursing Mcq | Oncology Mcqs for All Nursing Exam | Nursing mcq 2026](https://www.youtube.com/watch?v=28tgWXx-KlU) — indexed title and topic description; exact question, playback, timestamp not authenticated.\n\n**Exam evidence:** Original practice; no matching authenticated official paper/key established."
+      }
+    },
+    {
+      "selectionId": "reuse-039",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/10-Immune-Thrombocytopenia-ITP-30-MCQs.md",
+      "sourceBlob": "e24f78e7c405226dad87b4e6e911f77752dfac1b",
+      "sourceFileDigest": "16e4b8a49f4e7a290a99a81995d6ce4c6999ae59789c09d522b527fd68591279",
+      "sourceQuestionDigest": "55f135cc7f7a70c34461fae585303c7b09bed668792a60f8249dee2bbcaabf62",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/hematology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "Which mechanism best explains primary immune thrombocytopenia?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Isolated deficiency of factor VIII",
+          "Mechanical fragmentation of red cells as the sole mechanism",
+          "Immune-mediated platelet destruction with impaired platelet production",
+          "Excessive absorption of dietary iron"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Immune-mediated platelet destruction with impaired platelet production**\n\n- **A (Incorrect):** Factor VIII deficiency secondary coagulation pathway affect karti hai. ITP mein main problem platelet count aur immune-mediated production or clearance hai.\n- **B (Incorrect):** Red cell fragmentation microangiopathic hemolysis suggest karti hai. ITP typically isolated thrombocytopenia hoti hai, not primary red cell injury.\n- **C (Correct):** ITP mein immune system platelet surface targets ke against react kar sakta hai. Platelet clearance badhta hai aur megakaryocyte function bhi impair ho sakta hai, isliye low platelet count sirf destruction ka result nahi hota.\n- **D (Incorrect):** Iron absorption erythropoiesis aur iron burden se related hai. ITP ka immune platelet mechanism isse explain nahi hota.\n\n**Clinical reference:** [Clinical guidance](https://www.merckmanuals.com/professional/hematology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp)\n\n**YouTube MCQ practice:** [NCLEX/NORCET/RRB nursing MCQ practice](https://www.youtube.com/watch?v=NaUYrdAxxNo). Indexed description discusses ITP-related bleeding risk. Exact item, timestamp and playback unverified."
+      }
+    },
+    {
+      "selectionId": "reuse-040",
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
+      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
+      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
+      "sourceQuestionDigest": "3c14701fdc52ae0e45a25a53e53ac24343483ca27126ae9e0ed3c242488547b0",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/NG65/chapter/Recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "34-9",
+        "stem": "A 28-year-old reports months of low back discomfort that wakes him in the second half of the night and improves after movement. Which interpretation best guides referral?",
+        "extra": "**Question ID:** IAR-B02-034 | **Difficulty:** Medium | **Priority:** High | **Topic:** Inflammatory back pain | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "The history conclusively establishes a lumbar fracture",
+          "Improvement with movement excludes inflammatory disease",
+          "The symptoms should be classified as normal aging",
+          "An inflammatory back pain pattern merits assessment for axial spondyloarthritis"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. An inflammatory back pain pattern merits assessment for axial spondyloarthritis**\n\n**A. Incorrect:** Fracture ke liye trauma, risk factors aur appropriate examination/imaging chahiye. Yeh history fracture conclusively establish nahi karti.\n\n**B. Incorrect:** Inflammatory back pain movement se improve ho sakta hai. Is feature ko inflammatory cause exclude karne ke liye use nahi karna chahiye.\n\n**C. Incorrect:** Young adult mein persistent sleep-disrupting pain normal aging bolkar ignore nahi karna chahiye. Functional impact aur associated symptoms assess karo.\n\n**D. Correct:** Young age mein persistent back pain, night waking aur movement se improvement inflammatory pattern suggest kar sakte hain. Yeh diagnosis confirm nahi karta, par specialist evaluation ke liye useful history hai.\n\n**Exam clue:** Movement relief can suggest inflammatory rather than mechanical pain.\n\n**Clinical references:** [Clinical source](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+      }
+    },
+    {
+      "selectionId": "reuse-041",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
+      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
+      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
+      "sourceQuestionDigest": "c75a543d27186922cd5e517ec36e2483503439a9db4d85befebe38eeda7d6c68",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment",
+        "https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "29-28",
+        "stem": "A patient reports previously managing all daily tasks independently but now needs help arranging meals. What is the best history interpretation?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "There is a reported change in instrumental daily functioning",
+          "The patient definitely has dementia",
+          "The patient is unable to perform every basic self-care task",
+          "The change proves a medication side effect"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. There is a reported change in instrumental daily functioning**\n\n**Why this is correct:** Arranging meals is an instrumental activity of daily living. Comparing previous independence with current support needs helps establish functional change without deciding the cause.\n\n**Why the other options are incorrect:**\n\n- **B.** The report alone cannot diagnose dementia.\n- **C.** Difficulty with one instrumental activity does not prove inability to perform all basic self-care tasks.\n- **D.** The history does not prove a medication adverse effect.\n\n**Exam clue:** Assess change in daily function before deciding the cause.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Initial psychiatric assessment](https://www.merckmanuals.com/professional/multimedia/table/initial-psychiatric-assessment) · **YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-042",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/08A-Peripheral-IV-Access-and-Maintenance-22-MCQs.md",
+      "sourceBlob": "85ddd901b207aed96fa6d43f8f11ae1431fb6783",
+      "sourceFileDigest": "b72c09180e79b4d57ea83e0e9f5fb280b54c7037b11efb7640fe233510f90c79",
+      "sourceQuestionDigest": "4097f3f8df97d75ae1a1fae5ade03a3deb9df69efeaaca9efd36d47538d08db6",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters",
+        "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "A stable adult needs a peripheral-compatible antibiotic. Two suitable veins are available, one over the wrist joint and one in the straight forearm. Both can accommodate the required catheter. Which choice best reduces mechanical disruption during daily activity?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application · Original practice",
+        "options": [
+          "The largest catheter in either site regardless of vein size",
+          "The straight forearm vein",
+          "The wrist joint vein because movement keeps it patent",
+          "A vein in the foot despite suitable upper-limb veins"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. The straight forearm vein**\n\n- **A (Incorrect):** Match catheter gauge to the therapy and the size of the vein. Simply choosing a larger catheter may increase vessel trauma.\n- **B (Correct):** The straight forearm segment is less affected by joint movement. This may reduce the chance of catheter bending or traction.\n- **C (Incorrect):** Wrist movement can bend or pull the catheter. Movement is not a reliable method of maintaining patency.\n- **D (Incorrect):** In adults with a suitable upper limb available, the lower limb is not the routine first choice.\n\n**Exam clue:** Preserve veins for future access and patient comfort.\n\n[Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#site-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)\n\n**YouTube MCQ practice: verification pending.** [IV Cannulation MCQ for Staff Nurse, ANM, GNM and Nursing Officer Exams](https://www.youtube.com/watch?v=YIViQbu0xzY) is an indexed title-level lead only. Direct access failed and specific coverage, channel and timestamps are not authenticated."
+      }
+    },
+    {
+      "selectionId": "reuse-043",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "e7503cb87f91df11c97cca64648216898c75f146b8f570dd4e0e266316b3fb8a",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "36-35",
+        "stem": "A student sees TLC 5.4 L and VC 4.1 L on a report. Which lung volume is 1.3 L?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse (All India)",
+        "options": [
+          "Expiratory reserve volume",
+          "Tidal volume",
+          "Residual volume",
+          "Inspiratory reserve volume"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Residual volume**\n\n**Kyun sahi hai?** TLC = VC + RV. RV = 5.4 − 4.1 = 1.3 L. Ye maximum forced expiration ke baad remaining volume hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** ERV vital capacity mein included hai.\n- **B.** TV bhi vital capacity ka component hai.\n- **D.** IRV bhi vital capacity mein included hai.\n\n**Exam trick:** TLC−VC = RV.\n\n[Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)\n\n[📖 Poora concept phir se padho](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Related Previous Year Questions](../Previous-Year-Questions/README.md)"
+      }
+    },
+    {
+      "selectionId": "reuse-044",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "4eba92dcebc598e059195e943922e62f9b2b84a1a3a060447746b41e58493ad8",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "Which recorded variable is measured on an interval scale rather than a ratio scale?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Body weight in kilograms",
+          "Duration of a procedure in seconds",
+          "Number of clinic visits",
+          "Body temperature in degrees Celsius"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Body temperature in degrees Celsius**\n\n- **A. Incorrect:** Body weight has a meaningful zero and supports ratio comparisons.\n\n- **B. Incorrect:** Duration has a meaningful zero representing no elapsed time, with equal units and meaningful ratios.\n\n- **C. Incorrect:** A count of clinic visits has a meaningful zero and supports ratios; it is a discrete ratio variable.\n\n- **D. Correct:** The Celsius scale has equal numerical intervals, but zero Celsius is not the absence of temperature. Thus, 40 degrees Celsius is not twice the temperature of 20 degrees Celsius on an absolute scale.\n\n**Exam clue:** Zero Celsius does not represent an absolute absence of temperature.\n\n**Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-045",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "faa56ace29e64a27965c67a8f925453db7b0ef08b7e4c0180a6cb862f73f593c",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "7-6",
+        "stem": "A nurse studying a new extension number keeps recalling the old extension instead. Which forgetting mechanism is most consistent with this direction of interference?",
+        "extra": "**Difficulty:** Medium | **Topic:** Proactive interference | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Proactive interference",
+          "Retroactive interference",
+          "Sensory adaptation",
+          "Positive reinforcement"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Proactive interference**\n\n- **A. Correct:** The old extension number interferes with recalling the new one. That direction is proactive interference; current verified contact lists can help avoid errors.\n\n- **B. Incorrect:** Retroactive interference means new information disrupts recall of older information. The direction is reversed here.\n\n- **C. Incorrect:** Sensory adaptation is altered sensitivity during continuing stimulation, not competition between remembered numbers.\n\n- **D. Incorrect:** Positive reinforcement adds a consequence to increase behaviour. Interference between numbers is not reinforcement.\n\n**Exam clue:** Proactive: old blocks new.\n\n**Academic reference:** [OpenStax Psychology 2e — Proactive interference](https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory).\n\n**Related practice video:** [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated.\n\n**Exam evidence:** Original practice; no authenticated matching staff nurse exam paper, official key, shift, question number or exact video timestamp."
+      }
+    },
+    {
+      "selectionId": "reuse-046",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/02-Preoperative-Assessment-and-Preparation-20-MCQs.md",
+      "sourceBlob": "b704b22c55039083b52df36de2704954ba93522c",
+      "sourceFileDigest": "0ecaf2df0d7354e012fad318a8f7af7bc49f9e551144e9102d99914bdc7c9650",
+      "sourceQuestionDigest": "1da37dbbdac95efe8ab175a1b023ca60c7a8af2efc7b9e1377f87e068679fe43",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "9-8",
+        "stem": "During preadmission assessment, a patient describes severe vomiting following two previous anesthetics. Which action is most useful for the planned surgery?",
+        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "options": [
+          "Assume postoperative vomiting is unavoidable",
+          "Communicate the history so the anesthesia team can individualize prevention",
+          "Prescribe the same antiemetic for every patient",
+          "Wait until severe vomiting occurs before recording the history"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Communicate the history so the anesthesia team can individualize prevention**\n\n- **A.** Past history se risk identify hota hai, lekin preventive planning possible hoti hai. Vomiting ko inevitable maan kar assessment skip nahi karna chahiye.\n\n- **B.** Prior postoperative nausea aur vomiting risk assessment mein useful hai. Anesthesia team history ke basis par preventive measures aur medicines individualize kar sakti hai.\n\n- **C.** Antiemetic selection patient risk, contraindication aur anesthetic plan ke hisaab se hoti hai. Nurse unauthorized uniform prescription nahi deti.\n\n- **D.** History ko baad tak delay karne se prevention planning ka opportunity miss ho jata hai. Preoperative assessment mein isko share karna chahiye.\n\n**Exam clue:** Past PONV ko prevention planning ke liye use karo.\n\n**Clinical reference:** [OpenStax 25.2 — preoperative priorities](https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-047",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "a6e29c379fa15fe5eebea472e6f20cd28470ea2161a179cb31efe85248b13ddf",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "27-26",
+        "stem": "A patient begins using invented words whose meanings are not shared by others. Which term is appropriate if confirmed after language and cultural assessment?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Original nursing exam practice",
+        "options": [
+          "Dysphonia",
+          "Euthymia",
+          "Neologism",
+          "Amnesia"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Neologism**\n\n**Kyun sahi hai?** Neologism mein patient naya word create karta hai jiska meaning doosron ko samajh nahi aata. Nurse exact example document karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Dysphonia voice quality ki disturbance hai, jaise hoarseness.\n- **B.** Euthymia relatively normal stable mood hai, language finding nahi.\n- **D.** Amnesia memory loss hai, invented words ka term nahi.\n\n**Exam clue:** Neologism ko ordinary slang ya language difference se distinguish karo.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-048",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
+      "sourceQuestionDigest": "7ce61c54d3b13b611fc9410c6a9765229e7c368ca0c697ce6769621aa3c04da6",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/act-early/milestones/1-year.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "A one-year-old repeatedly tries to place a block inside a cup. Which interpretation best matches the developmental task?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🔴 High | **Topic:** Developmental surveillance | **Type:** Original",
+        "options": [
+          "Abstract algebraic reasoning",
+          "Mastery of written language",
+          "Evidence of an abnormal repetitive movement by itself",
+          "Early container play and object-fit problem solving"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Early container play and object-fit problem solving**\n\n- **A.** Abstract algebra mein numbers aur symbols ke complex relationships solve karne padte hain. One-year-old ka block cup mein fit karna early object learning hai, formal abstract reasoning nahi.\n- **B.** Written language ke liye symbols ko meaning dena aur writing ya reading skills chahiye. Child ka block container mein rakhna un academic abilities ko establish nahi karta.\n- **C.** Repeated purposeful attempts se child object aur container ka relationship explore kar sakta hai. Sirf repetition ke basis par movement ko pathological label nahi karna chahiye. Concern ho toh wider development assess karo.\n- **D.** Child cup aur block ko manipulate karke seekh raha hai ki object opening ke andar kaise fit hota hai. Is task mein early cognitive problem solving aur eye-hand coordination dono ka use hota hai. Yeh particular observation kisi advanced reasoning stage ko prove nahi karti.\n\n**Exam clue:** Container play early learning, thinking aur object-use ko dikhata hai. Isse higher abstract reasoning assume mat karo.\n\n**Reference:** [CDC developmental milestones](https://www.cdc.gov/act-early/milestones/1-year.html)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-049",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/03B-Total-Laryngectomy-Nursing-16-MCQs.md",
+      "sourceBlob": "a6b10c9ea0d966af14f80721d55f7ea5cf34d9b9",
+      "sourceFileDigest": "164627f28e8c404cb78c74b75342e4cd105893da00fef89c987c05308f852d51",
+      "sourceQuestionDigest": "dafbe59921145c1aa62fb39651d615a562aa09674b0e84558dc685b5fbbefca3",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5288539/",
+        "https://www.cambridge.org/core/journals/journal-of-laryngology-and-otology/article/head-and-neck-cancer-united-kingdom-national-multidisciplinary-guidelines-sixth-edition/81BBBF470F5F55A75935F78A88B15422"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "26-9",
+        "stem": "After total laryngectomy with a left neck dissection, the surgical drain output becomes milky and increases after enteral feeding resumes. Which complication should the nurse suspect and report promptly?",
+        "extra": "**Question ID:** ONC-B03-026 | **Difficulty:** Medium | **Priority:** High | **Topic:** Cervical chyle leak | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Cervical chyle leak due to disruption of lymphatic drainage",
+          "Expected serosanguineous drainage from a healing incision",
+          "Isolated obstruction of the enteral feeding tube",
+          "A superficial adhesive-related skin injury"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Cervical chyle leak due to disruption of lymphatic drainage**\n\n**A. Correct:** Neck dissection may injure the thoracic duct or its lymphatic branches. Chyle contains absorbed dietary fat, so drain output may become milky and increase after feeding resumes. Record the amount and appearance and promptly report to the surgical team. Laboratory testing of drainage may help confirm the suspicion.\n\n**B. Incorrect:** Serosanguineous drainage contains serum and a small amount of blood, so it is usually pink or reddish. New milky output after feeding raises concern about a lymph leak and should not be dismissed as normal healing.\n\n**C. Incorrect:** A feeding tube blockage can make it hard to pass feed or flushes. A blocked tube alone does not explain increased milky lymphatic fluid in a neck drain.\n\n**D. Incorrect:** Adhesive-related injury may cause redness, blisters or damage on the skin surface. It does not explain milky output from a deep surgical drain linked with feeding.\n\n**Exam clue:** Neck dissection plus milky drainage after feeding suggests a chyle leak.\n\n**Clinical reference:** [Review of chyle leak after head and neck surgery](https://pmc.ncbi.nlm.nih.gov/articles/PMC5288539/) and [UK multidisciplinary head and neck cancer guidelines](https://www.cambridge.org/core/journals/journal-of-laryngology-and-otology/article/head-and-neck-cancer-united-kingdom-national-multidisciplinary-guidelines-sixth-edition/81BBBF470F5F55A75935F78A88B15422).\n\n**Related video:** Specific question-solving coverage and timestamp are not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-050",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/03H-Maternal-Skin-Adaptations-19-MCQs.md",
+      "sourceBlob": "828c726f356f30b094cdd5876c5939522446035e",
+      "sourceFileDigest": "f0b2295eaa3cc9dcb5bd83eede1843414027b138b42714451b5f3b56a98a8742",
+      "sourceQuestionDigest": "4d7ff6d1c1ba211852787226e1d98484625976d54a0186c562afab797b5a37b8",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148579/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "06-5",
+        "stem": "A woman has symmetrical painless redness of both palms without systemic symptoms. Which physiological mechanism can contribute?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Complete cessation of skin blood flow",
+          "Hormone-associated superficial vascular dilation",
+          "Melanin deposition alone producing redness",
+          "Mandatory bacterial infection of both palms"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Hormone-associated superficial vascular dilation**\n\n- **A (Incorrect):** Blood flow band hone se ischemia ho sakti hai, physiological vascular redness explain nahi hoti.\n- **B (Correct):** Estrogen-associated vascular changes se palms red dikh sakte hain. Other clinical findings ho toh unka assessment bhi important hai.\n- **C (Incorrect):** Melanin pigmentation brown-dark colour se associated hai, erythema mainly vascular hota hai.\n- **D (Incorrect):** Painless symmetrical redness alone infection prove nahi karti.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC12148579/) · [Related concepts](../Concepts/03G-Maternal-Musculoskeletal-and-Skin-Adaptations.md)\n\n**YouTube MCQ practice:** [Pregnancy physiology question session](https://www.youtube.com/watch?v=1ZTmqJVWtQk). Published skin-pigmentation topic lead at 12:36, exact item coverage and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-051",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceFileDigest": "dfaa60185ae7ce3d23bd5b902a03d0bda97ed4e727fbfd579ccf1de45dc20329",
+      "sourceQuestionDigest": "6f795d9f2ccb6a8764019819bffac78ac1c4c35bde2cc60a686f8f673437378d",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "2-1",
+        "stem": "A patient reports drinking 180 mL of a beverage containing 40% alcohol by volume. Using ethanol density 0.789 g/mL, approximately how many grams of ethanol were consumed?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "72 g",
+          "142 g",
+          "57 g",
+          "180 g"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. 57 g**\n\n**Option-wise explanation:**\n- **A (Galat):** 72 ethanol ka volume mL mein hai, mass grams mein nahi. Density ka conversion abhi baaki hai.\n- **B (Galat):** 142 g tab aata hai jab total beverage volume ko pure ethanol maan kar density lagate hain. Beverage sirf 40% alcohol hai.\n- **C (Sahi):** Pehle beverage ka ethanol volume nikaalo: 180 × 0.40 = 72 mL. Ab 72 × 0.789 = 56.8 g, yani lagbhag 57 g.\n- **D (Galat):** 180 mL total drink ka volume hai. Yeh ethanol ka gram weight nahi hai.\n\n**Exam clue:** Volume × alcohol fraction × ethanol density se grams milte hain.\n\n**Clinical reference:** [ACG 2024 ALD guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/). **YouTube MCQ practice:** specific coverage pending."
+      }
+    },
+    {
+      "selectionId": "reuse-052",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "b802a6424fa3ad951c2e3c848dd854855de908ad0f32d68ff773adf645ea74fb",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK556002/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "How many beta-oxidation cycles are required to completely cleave palmitoyl-CoA, a 16-carbon saturated fatty acyl-CoA?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "8 cycles",
+          "16 cycles",
+          "4 cycles",
+          "7 cycles"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. 7 cycles**\n\n- **A.** Palmitoyl-CoA ke 16 carbons se aath acetyl-CoA molecules milte hain. Lekin last cycle do acetyl-CoA deti hai, isliye cycles ki sankhya aath nahi hoti.\n- **B.** Solah palmitoyl-CoA ke carbon atoms ki sankhya hai. Har cycle do carbons remove karti hai, isliye solah cycles ki zaroorat nahi hai.\n- **C.** Chaar cycles ke baad fatty acyl chain abhi completely cleave nahi hui hogi. Poore 16-carbon chain ke liye saat cycles chahiye.\n- **D.** Even-chain saturated fatty acyl-CoA ke liye cycles ka formula carbon count divided by two minus one hai. Palmitoyl-CoA ke liye 16/2 minus 1, yani saat cycles hote hain aur aath acetyl-CoA bante hain.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK556002/). Indexed source-level evidence. Full item-specific independent review remains pending.\n\n**MCQ practice video:** Verified exact item mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-053",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/05-Japanese-Encephalitis-20-MCQs.md",
+      "sourceBlob": "7d75eac75fa2bc7fa32f354350c59ff0872a5faa",
+      "sourceFileDigest": "b06fdfd5eb0636e0f040014bc98aace48d0e5eba3cd1051588089054f425f1c4",
+      "sourceQuestionDigest": "fa4c460b2541922332204b86177cb9b1f022489ebd81df09a692b1258e04479f",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.who.int/en/news-room/fact-sheets/detail/japanese-encephalitis",
+        "https://www.cdc.gov/japanese-encephalitis/causes-and-spread/index.html",
+        "https://ncvbdc.mohfw.gov.in/index4.php?lang=1&level=0&lid=3761&linkid=484"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "9-8",
+        "stem": "A suspected JE patient has negative early IgM testing but persistent compatible illness. What is best?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Japanese Encephalitis — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Continue evaluation and consider later specimens according to protocol",
+          "Exclude JE conclusively from any single early negative",
+          "Discontinue neurological monitoring immediately",
+          "Diagnose influenza solely from the negative result"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Continue evaluation and consider later specimens according to protocol**\n\n- **A.** Early antibody test negative ho sakta hai; clinician timing aur differential ke hisab se reassess kare.\n- **B.** Early negative disease reliably exclude nahi karta.\n- **C.** Neurological symptoms ongoing monitoring demand karte hain.\n- **D.** Negative JE result influenza prove nahi karta.\n\n**Exam clue:** Consider test timing and alternative causes."
+      }
+    },
+    {
+      "selectionId": "reuse-054",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "228480b10f784e16a755e3bf40225f57b554e5d1fa313655d98fadd0da53fb31",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "26-5",
+        "stem": "A 51-year-old had a hysterectomy with ovarian conservation several years ago and now reports new hot flushes. Why is menstrual history alone insufficient to date her menopause?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "Her ovaries must have been removed with the uterus",
+          "Removal of the uterus prevents menstrual bleeding even while ovaries function",
+          "Hysterectomy always increases estradiol permanently",
+          "The cervix determines ovarian hormone production"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Removal of the uterus prevents menstrual bleeding even while ovaries function**\n\n- **A kyun galat hai:** Hysterectomy mein uterus remove hota hai. Ovaries retain ho sakti hain, jaise is case mein hua hai.\n- **B kyun sahi hai:** Uterus na hone se bleeding nahi hoti, even if ovaries hormones bana rahi hain. Symptoms aur clinical history se menopause assess karna padta hai, especially age 45 ya usse zyada mein.\n- **C kyun galat hai:** Hysterectomy ke baad estrogen hamesha high nahi hota. Ovarian function age aur individual factors se change hoti hai.\n- **D kyun galat hai:** Cervix lower uterine part hai. Main ovarian hormones ovaries se aate hain.\n\n**Exam clue:** No uterus means no periods, not necessarily immediate menopause.\n\n**Clinical reference:** [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/recommendations)\n\n**YouTube MCQ practice:** Exact matching video verification pending. [Menopause Gynecology MCQ question practice — indexed topic lead](https://www.youtube.com/watch?v=Gvp062WOhGo). Title and description retrieved, channel and question-level playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-055",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceFileDigest": "dfaa60185ae7ce3d23bd5b902a03d0bda97ed4e727fbfd579ccf1de45dc20329",
+      "sourceQuestionDigest": "34e72dc341a093265043e6a893b4ce98f5e76ec223f26ba0d6dd0b6209b1f37d",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "5-4",
+        "stem": "Which blood biomarker can help corroborate recent alcohol exposure when used with a confidential clinical history?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Alpha-fetoprotein",
+          "Serum ceruloplasmin",
+          "Phosphatidylethanol (PEth)",
+          "Hepatitis B surface antigen"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Phosphatidylethanol (PEth)**\n\n**Option-wise explanation:**\n- **A (Galat):** AFP kuch liver tumors ke assessment mein useful ho sakta hai. Yeh alcohol exposure ka direct marker nahi hai.\n- **B (Galat):** Ceruloplasmin copper transport se related protein hai. Iska use Wilson disease evaluation mein hota hai.\n- **C (Sahi):** PEth alcohol ki presence mein red blood cells ki membrane mein banta hai. Yeh recent exposure ka supportive marker hai, lekin timing aur clinical context ke saath interpret hota hai.\n- **D (Galat):** HBsAg hepatitis B infection ka marker hai. Yeh patient ki drinking history confirm nahi karta.\n\n**Exam clue:** Biomarker ko supportive aur nonjudgmental assessment ke liye use karo.\n\n**Clinical reference:** [ACG 2024 ALD guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/). **YouTube MCQ practice:** specific coverage pending."
+      }
+    },
+    {
+      "selectionId": "reuse-056",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "cac94a15f9419e204a110935dc6e140903ce16c04bb85f4958d112c35940b141",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://dermnetnz.org/topics/dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "A bedridden incontinent patient develops diffuse erythema in skin exposed to urine and stool. Which explanation is most appropriate?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Stage 3 pressure injury based on redness alone",
+          "Allergic contact dermatitis confirmed without testing",
+          "Systemic fungal infection",
+          "Moisture-associated irritant dermatitis"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Moisture-associated irritant dermatitis**\n\nUrine aur stool ka prolonged contact skin barrier ko irritate karta hai. Moisture-associated dermatitis diffuse distribution mein develop ho sakti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Stage 3 pressure injury mein full-thickness tissue loss hota hai. Redness alone se stage 3 diagnose nahi hota.\n- **B.** Allergy ek differential ho sakti hai lekin specific exposure aur assessment ke bina confirm nahi kar sakte. Moisture irritant damage zyada likely hai.\n- **C.** Localized erythema systemic fungal infection ka sufficient evidence nahi hai. Moisture aur skin assessment important hain.\n\n**Clinical reference:** [DermNet clinical reference](https://dermnetnz.org/topics/dermatitis) · [OpenStax integumentary disorders](https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders). **YouTube MCQ practice:** specific coverage verification pending. Broad indexed [integumentary MCQ session](https://www.youtube.com/watch?v=A5ffPLsCkjk) is not a verified exact match."
+      }
+    },
+    {
+      "selectionId": "reuse-057",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/06-Curriculum-and-Instruction-24-MCQs.md",
+      "sourceBlob": "b45409a925145efeaee1043e908bb15fc04cf0fc",
+      "sourceFileDigest": "d9a970e3c062a91c1d17bb526ca5a059bbb5b4c2e3427ac22fbb2ff5a0d1d81d",
+      "sourceQuestionDigest": "83eeb5b053a15ab212fa23d51b6495e44f3840e9be81ed114482d4c1c67ef5c0",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.who.int/publications/i/item/nurse-educator-core-competencies"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "A tutor wants students to practice responding respectfully to an angry relative without involving a real patient. Which method is best suited to this objective?",
+        "extra": "**Question ID:** NME-B02-013 | **Difficulty:** Medium | **Priority:** High | **Topic:** Teaching method selection | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Role play with a structured discussion afterward",
+          "A silent reading of the attendance policy",
+          "A lecture without learner participation",
+          "A written list of hospital departments"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Role play with a structured discussion afterward**\n\n**A. Correct:** Role play mein learner safe simulated interaction mein communication words, tone aur response practice karta hai. Baad mein discussion se strengths aur improvement areas samajh aate hain.\n\n**B. Incorrect:** Attendance policy reading se relative ke saath interaction practice nahi hoti. Iska content objective se match nahi karta.\n\n**C. Incorrect:** Lecture principles introduce kar sakta hai lekin learner ko real-time response try karne ka opportunity nahi deta.\n\n**D. Incorrect:** Department list organization ka knowledge deti hai. Respectful communication skill practice isse directly assess nahi hoti.\n\n**Exam clue:** Interpersonal situation rehearse karni ho toh role play useful hai.\n\n**Academic reference:** [Relevant education guidance](https://www.who.int/publications/i/item/nurse-educator-core-competencies).\n\n**Related video:** [Nursing education MCQ practice](https://www.youtube.com/watch?v=RLz81RRCllM) — topic-level search-indexed practice, exact question and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-058",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "4d02dbaa0eaed33a81a129667512a4319b193a4535aa7eae5e01d440c4cdf726",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "18-17",
+        "stem": "ABG pH 7.49, PaCO₂ 31, HCO₃⁻ 24. Best interpretation?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse (All India)",
+        "options": [
+          "Metabolic acidosis",
+          "Respiratory alkalosis",
+          "Respiratory acidosis",
+          "Metabolic alkalosis"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Respiratory alkalosis**\n\n**Kyun sahi hai?** pH 7.49 alkalemia hai aur PaCO₂ 31 low hai. Isliye primary respiratory alkalosis best answer hai. HCO₃⁻ 24 usual teaching interval mein hai, lekin acute compensation aur rounding ki wajah se values ko simple pattern se aage clinical context mein assess karo.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Metabolic acidosis primary low bicarbonate aur acidemia se associated hai.\n- **C.** Respiratory acidosis primary high PaCO₂ se associated hai.\n- **D.** Metabolic alkalosis primary bicarbonate elevation se associated hai.\n\n**Exam trick:** CO₂ aur pH opposite direction in primary respiratory disorders.\n\n[Clinical reference](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders)\n\n[📖 Concept detail se padho](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📚 Paper-linked questions](../Previous-Year-Questions/README.md)"
+      }
+    },
+    {
+      "selectionId": "reuse-059",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/06-Continence-and-Bowel-Care-20-MCQs.md",
+      "sourceBlob": "f719f86f77b168830c17301f747df32da53c309b",
+      "sourceFileDigest": "27ca6d1e64b5499d631cf6e3a1e603b8eaad4577c657c744e5a04038f995d187",
+      "sourceQuestionDigest": "52424d0472c7d8b06f315e163d93db7e774864ff70ef9df402781fd9f68390d2",
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "A clinician discusses a continence pessary with an older woman who has persistent stress leakage. What is the intended mechanical effect?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse — Original practice",
+        "options": [
+          "Increase kidney filtration directly",
+          "Permanently destroy detrusor contractions",
+          "Support the urethral region to reduce leakage",
+          "Drain retained urine through an external bag"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Support the urethral region to reduce leakage**\n\n**Kyun sahi hai?** Pessary vaginal device hota hai jo nearby urethra ko support de sakta hai. Suitable fitting aur follow-up clinician arrange karta hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Pessary local mechanical support deta hai. Kidney filtration directly increase karna iska mechanism nahi hai.\n- **B.** Pessary detrusor muscle ko destroy nahi karta. Bladder contractions par aisa permanent effect intended nahi hai.\n- **D.** Urinary catheter drainage bag se urine collect karta hai. Pessary ka purpose local support hai, drainage nahi.\n\n[Clinical reference](https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment)\n\n**YouTube MCQ practice:** Exact item-level dedicated video evidence pending hai."
+      }
+    },
+    {
+      "selectionId": "reuse-060",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceFileDigest": "a0eb5efb9992403c52da430aa575eee030284b1d09896c5c2a4dd548e0c4dfe1",
+      "sourceQuestionDigest": "4782ac38ecf18bb751304a7c194fb0080c04e3d16488831f0be35bc5deb8e562",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "A partially obstructed airway in MAS allows gas to enter more readily than it can leave during expiration. Which effect is most likely?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Uniform reduction in all airway resistance",
+          "Immediate complete alveolar emptying with each expiration",
+          "Increased intestinal absorption",
+          "Air trapping and regional hyperinflation"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Air trapping and regional hyperinflation**\n\n- **A — Incorrect:** Partial plug airway resistance reduce nahi karta. Flow obstruction present hai.\n- **B — Incorrect:** Gas exit impaired hai, isliye complete emptying expected nahi.\n- **C — Incorrect:** Intestinal absorption airway mechanics se unrelated hai.\n- **D — Correct:** Ball-valve obstruction expiration mein gas exit limit karta hai. Trapped gas regional hyperinflation cause kar sakti hai.\n\n**Exam clue:** Partial obstruction can trap gas.\n\n**Reference:** [Clinical reference](https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome) · [Concept guide](../Concepts/04D-Meconium-Aspiration-and-PPHN.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-061",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+      "sourceBlob": "276db04fbb1c02da928db9b53446f3b3994e54a9",
+      "sourceFileDigest": "a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9",
+      "sourceQuestionDigest": "e934f3b5a1398be8bae7af48b0bf6c62e22ffcca8dd0a77224fd52dc8a04ce2e",
+      "chapter": "Endocrine-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "02-1",
+        "stem": "A newly diagnosed patient with medullary thyroid carcinoma has no known family history of endocrine malignancy. Which hereditary assessment should still be offered?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 High yield | **Type:** Original practice",
+        "options": [
+          "Genetic counseling and germline RET testing",
+          "No genetic assessment because a negative family history excludes inherited disease",
+          "Only germline BRCA1 testing as the standard MTC test",
+          "Testing only after metastatic disease develops"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Genetic counseling and germline RET testing**\n\n- **A — Correct:** Apparently sporadic MTC mein bhi germline RET pathogenic variant possible hai. Counseling aur testing patient aur family ke liye important implications clarify kar sakti hain.\n- **B — Incorrect:** Family history incomplete ho sakti hai aur new germline variant possible hai. Negative history hereditary disease completely exclude nahi karti.\n- **C — Incorrect:** BRCA1 primarily other hereditary cancer contexts se associated hai. MTC ke liye relevant germline gene RET hai.\n- **D — Incorrect:** Genetic result initial management aur family screening affect kar sakta hai. Metastasis tak assessment defer nahi karna chahiye.\n\n**Exam clue:** Germline RET evaluation is relevant even in apparent sporadic MTC.\n\n**Clinical reference:** [NCI thyroid cancer PDQ](https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register."
+      }
+    },
+    {
+      "selectionId": "reuse-062",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/01-Applied-Sociology-Culture-Groups-Roles-and-Mobility-16-MCQs.md",
+      "sourceBlob": "a9bdd8bc12967cfd2892b1cb06deac770b37c6b0",
+      "sourceFileDigest": "68e4a336012c3e35236f11b70d2caf3f84d20e8da2e6ab83104ad97c2ef74d26",
+      "sourceQuestionDigest": "88a1aebdd65e8b04880f8794983caa677b8c3cf41617066a591033b6d718e1c8",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introduction-sociology-3e/pages/7-1-deviance-and-control"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "A college imposes an official written penalty after a documented breach of its examination rules through due process. How is this classified?",
+        "extra": "**Difficulty:** Medium | **Topic:** Formal negative sanction | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "An informal positive sanction",
+          "A formal negative sanction",
+          "A reference group",
+          "Anticipatory socialization"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. A formal negative sanction**\n\n- **A. Kyun galat?** Peer compliment informal positive sanction ho sakta hai. Official penalty neither spontaneous praise nor positive approval hai.\n\n- **B. Kyun sahi?** Official institution rule breach par written penalty apply karti hai. Ye formal negative sanction hai. Legitimate procedure aur proportionality important hain; concept penalty ki social control role describe karta hai.\n\n- **C. Kyun galat?** Reference group comparison standard hota hai. Penalty ek group category nahi.\n\n- **D. Kyun galat?** Anticipatory socialization future role ki preparation hai. Current rule violation par official response alag hai.\n\n**Exam clue:** Official penalty = formal negative sanction.\n\n**Academic reference:** [OpenStax Introduction to Sociology 3e — Formal negative sanction](https://openstax.org/books/introduction-sociology-3e/pages/7-1-deviance-and-control).\n\n**Related practice video:** [SOCIALIZATION - MCQ - For Applied Sociology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=iWCoxGcThmI) and [SOCIAL SYSTEM AND SOCIAL ORGANIZATION - MCQ - For Applied Sociology for Nurses](https://www.youtube.com/watch?v=xJME3OJimZM). Indexed related practice titles; channel, exact-question coverage, playback and timestamps not independently verified.\n\n**Exam evidence:** Original practice. No authenticated matching staff nurse paper, official key, shift or question number; exact video timestamp unavailable."
+      }
+    },
+    {
+      "selectionId": "reuse-063",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceFileDigest": "5306e32a16a222e7397f2291005bd15a1dfe37a5268c999ca603eaecca235cac",
+      "sourceQuestionDigest": "1790a8c0acb8a059405a2a1a245af5c43815ed283975ff7cb846c9da879d0792",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "12-11",
+        "stem": "An adult treated for IgA nephropathy has urine protein excretion of 0.42 g/day. Which interpretation matches the KDIGO 2025 treatment goal?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** treatment targets",
+        "options": [
+          "It remains above both the general and ideal targets",
+          "It is already below the ideal 0.3 g/day target",
+          "It is below 0.5 g/day but not yet below the ideal 0.3 g/day target",
+          "The measurement has no relevance once treatment begins"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. It is below 0.5 g/day but not yet below the ideal 0.3 g/day target**\n\n**A. Kyun galat hai:** 0.42 g/day, 0.5 se kam hai. Isliye ye general protein target ke neeche hai, lekin ideal target se upar hai.\n\n**B. Kyun galat hai:** 0.42, 0.3 se bada hai. Ideal target meet hua hai, ye kehna mathematically galat hoga.\n\n**C. Kyun sahi hai:** KDIGO protein excretion ko 0.5 g/day se kam aur ideally 0.3 g/day se kam rakhne ka goal batata hai. Is report ko eGFR aur complete treatment context ke saath interpret karte hain.\n\n**D. Kyun galat hai:** Treatment ke baad bhi protein excretion ka trend response aur risk assess karne mein important hai. Monitoring ki value khatam nahi hoti.\n\n**Exam clue:** General aur ideal protein targets alag hain.\n\n**Clinical reference:** [KDIGO 2025 IgAN/IgAV key takeaways](https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf). [Concept notes](../Concepts/IgA-Nephropathy.md).\n\n**▶️ YouTube MCQ practice:** Specific nursing question-solving video verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-064",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/15-Chronic-Myeloid-Leukemia-CML-30-MCQs.md",
+      "sourceBlob": "021aca5ba11f7efa7e3ce20fc23bad45cb207457",
+      "sourceFileDigest": "cfb3de5d3f63b7765ae8082f740d8f1f703120493a6e3ef10c1f124931562533",
+      "sourceQuestionDigest": "50cbfe16edf7083bfb9777d57e40cd2e39eec904abd96f9d4274c5ac0d9de219",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "Why may a person with CML feel full after eating a small meal?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Reduced platelet aggregation",
+          "Low serum ferritin",
+          "Reduced neutrophil phagocytosis",
+          "Splenomegaly compressing the stomach"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Splenomegaly compressing the stomach**\n\n- **A (Incorrect):** Platelet dysfunction bleeding risk badhata hai, gastric compression nahi.\n- **B (Incorrect):** Low ferritin iron deficiency suggest karta hai, early satiety ka direct explanation nahi.\n- **C (Incorrect):** Neutrophil dysfunction infection risk badha sakta hai, gastric compression nahi.\n- **D (Correct):** Enlarged spleen stomach par pressure daal sakta hai, isliye early satiety hoti hai.\n\n**Clinical reference:** [Reference](https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq)\n\n**YouTube MCQ practice:** Exact question-specific video mapping pending."
+      }
+    }
+  ],
+  "part": 2
+}

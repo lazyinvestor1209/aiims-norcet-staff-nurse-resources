@@ -1,0 +1,896 @@
+{
+  "schema": 1,
+  "status": "provisional original practice selection; independent review and plain-English rationale verification pending",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "target": "NORCET Mains Mock 013",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "priorMockComparison": 1920,
+  "counts": {
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "C": 32,
+    "D": 32,
+    "medium": 52,
+    "easy": 52
+  },
+  "chaptersCovered": 31,
+  "requiredFreshScopes": [
+    "Cardiovascular-System",
+    "Fluids-Electrolytes-and-Acid-Base",
+    "Nervous-System",
+    "Musculoskeletal-System"
+  ],
+  "rows": [
+    {
+      "selectionId": "reuse-001",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceFileDigest": "dfaa60185ae7ce3d23bd5b902a03d0bda97ed4e727fbfd579ccf1de45dc20329",
+      "sourceQuestionDigest": "06360240acbb93ed1234f9414c0f684b21435216e46a22aac08f342a7f628084",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "A patient with compensated alcohol-associated liver disease is being evaluated for acamprosate, and the creatinine clearance is 24 mL/min. Which response is appropriate?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Flag severe renal impairment for prescriber review before initiation",
+          "Start the usual dose because the drug is not hepatically metabolized",
+          "Double the initial dose to compensate for reduced clearance",
+          "Use the drug to treat acute alcohol withdrawal seizures"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Flag severe renal impairment for prescriber review before initiation**\n\n**Option-wise explanation:**\n- **A (Sahi):** Acamprosate kidney se eliminate hoti hai aur severe renal impairment mein contraindicated ho sakti hai. Creatinine clearance 24 par prescriber ko initiation se pehle batana chahiye.\n- **B (Galat):** Liver metabolism kam hone ka matlab kidney safety automatically normal nahi hota. Renal clearance important hai.\n- **C (Galat):** Clearance kam hone par higher dose se accumulation ka risk badh sakta hai. Dose double karna unsafe hai.\n- **D (Galat):** Acamprosate abstinence maintain karne mein help karti hai. Acute withdrawal seizure management ka replacement nahi hai.\n\n**Exam clue:** Liver-friendly medicine bhi renal contraindication rakh sakti hai.\n\n**Clinical reference:** [ACG 2024 ALD guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/). **YouTube MCQ practice:** specific coverage pending."
+      }
+    },
+    {
+      "selectionId": "reuse-002",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/06-Continence-and-Bowel-Care-20-MCQs.md",
+      "sourceBlob": "f719f86f77b168830c17301f747df32da53c309b",
+      "sourceFileDigest": "27ca6d1e64b5499d631cf6e3a1e603b8eaad4577c657c744e5a04038f995d187",
+      "sourceQuestionDigest": "7a5b50e517794e31f60b1e0db8c79b16db709bf2803c7dd29a73b371ea62691b",
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.aafp.org/afp/2025/0600/nocturia"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "A 76-year-old has a measured 24-hour urine volume of 1,800 mL, including 800 mL of nocturnal urine volume using the appropriate diary definition. Using the traditional over-33% threshold, which interpretation is correct?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse — Original practice",
+        "options": [
+          "Approximately 44.4%, suggesting nocturnal polyuria",
+          "Approximately 22.2%, below the threshold",
+          "Approximately 80%, proving global polyuria",
+          "Approximately 33%, confirming urinary retention"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Approximately 44.4%, suggesting nocturnal polyuria**\n\n**Kyun sahi hai?** 800 ko 1800 se divide karke 100 se multiply karo, toh 44.4 percent aata hai. Yeh traditional older-adult threshold se upar hai, lekin cause aur clinical context assess karna zaroori hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** 22.2 percent correct calculation nahi hai. Night volume ko total measured 24-hour volume se compare karo.\n- **C.** 80 percent calculation se nahi aata. Global polyuria total output ka concept hai, sirf nocturnal fraction ka nahi.\n- **D.** 33 percent yahan actual fraction nahi hai. Urinary retention bladder emptying se related hai aur is ratio se confirm nahi hoti.\n\n[Clinical reference](https://www.aafp.org/afp/2025/0600/nocturia)\n\n**YouTube MCQ practice:** Exact item-level dedicated video evidence pending hai."
+      }
+    },
+    {
+      "selectionId": "reuse-003",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/06-Aplastic-Anemia-30-MCQs.md",
+      "sourceBlob": "5eecda1b63da4e7a453a9c1c2097216def766e0e",
+      "sourceFileDigest": "d94c816fc010d4d0bf2863c1057723b05ea4306ec8b01638747f9e5de4f086fa",
+      "sourceQuestionDigest": "3f0c6b3d75fdcdf44ac90fd7c59c5f71bcb26b3d9e05d882157d7f29b2fad9be",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "A young adult with marrow failure has short stature, abnormal thumb development and a family history of early cytopenias. Which action is most appropriate before selecting a transplant regimen?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Refer for evaluation of inherited marrow failure syndromes",
+          "Assume the condition is acquired because diagnosis occurred in adulthood",
+          "Start a standard transplant regimen without investigating the family history",
+          "Use a normal serum iron result to exclude inherited marrow disease"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Refer for evaluation of inherited marrow failure syndromes**\n\n- **A (Correct):** Congenital physical features aur family history inherited marrow failure ka clue ho sakte hain. Fanconi anemia jaise disorders identify karna transplant conditioning aur family donor assessment ko influence kar sakta hai.\n- **B (Incorrect):** Inherited syndromes kabhi adulthood mein bhi diagnose ho sakte hain. Age at diagnosis alone inherited cause exclude nahi karti.\n- **C (Incorrect):** Inherited disorders mein treatment toxicity aur conditioning requirements differ kar sakti hain. Relevant inherited cause evaluation skip karna unsafe ho sakta hai.\n- **D (Incorrect):** Iron studies iron metabolism assess karti hain. Normal iron result inherited stem cell disorder exclude nahi karta.\n\n**Clinical reference:** [Clinical guidance for this item](https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/)\n\n**YouTube MCQ practice:** Exact question mapping pending. No verified timestamp claimed."
+      }
+    },
+    {
+      "selectionId": "reuse-004",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/03-Supervision-and-Competency-20-MCQs.md",
+      "sourceBlob": "afc9b366b3ed513e4d6e942778acef8e2fc2f307",
+      "sourceFileDigest": "745f29defaf36bf713890b234e8fc40113e0aafa575e3ffb5c1f4c420cdbee22",
+      "sourceQuestionDigest": "38020c683dda88e8f78dcd3c338dffd5cf1c2db408015c15e2069816276d5949",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/",
+        "https://nursing.uth.edu/preceptors/bsn-preceptor-handbook"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "7-6",
+        "stem": "Two supervisors independently score the same simulated procedure using identical criteria. Their scores differ considerably. Which property of the assessment needs improvement?",
+        "extra": "**Difficulty:** Difficult | **Priority:** 🟠 HIGH YIELD | **Topic:** Supervision and competency | **Exam focus:** NORCET / Indian Nursing Officer original practice",
+        "options": [
+          "Inter-rater reliability",
+          "Content coverage alone",
+          "Face validity alone",
+          "Cost efficiency"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Inter-rater reliability**\n\n**A kyun sahi hai:** Inter-rater reliability batati hai ki different assessors same performance ko kitni consistently rate karte hain. Large disagreement se scoring criteria ya assessor training review karni chahiye.\n\n**B kyun galat hai:** Content coverage se pata chalta hai relevant competencies include hain ya nahi. Same performance par different scores consistency ka issue hai.\n\n**C kyun galat hai:** Face validity se tool first impression mein suitable lagta hai ya nahi. Ye actual assessor agreement prove nahi karti.\n\n**D kyun galat hai:** Cost efficiency resources ki use se related hai. Score differences ka primary issue measurement consistency hai.\n\n**Reference:** [Preceptorship model](https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/) · [Clinical preceptor handbook](https://nursing.uth.edu/preceptors/bsn-preceptor-handbook)\n\n**YouTube MCQ practice:** Verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-005",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/10D-Thyroiditis-and-Amiodarone-20-MCQs.md",
+      "sourceBlob": "39ca6233405eaa444a9c22f6f85cb4bdd13b936a",
+      "sourceFileDigest": "917bef99577157363a000126e524fff0b78040adb5ece58d495bcccc69081d87",
+      "sourceQuestionDigest": "b9f709f12eb88252e62cec49d2d62a590b473c58ae7e51ffd7ff9943e540162c",
+      "chapter": "Endocrine-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pubmed.ncbi.nlm.nih.gov/29594056/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "14-13",
+        "stem": "A patient taking amiodarone develops thyrotoxicosis, and specialist Doppler assessment shows absent hypervascularity in the thyroid gland. Which interpretation is most appropriate?",
+        "extra": "**Difficulty:** Difficult | **Priority:** 🟠 High yield | **Type:** Original practice",
+        "options": [
+          "The finding can support destructive type 2 AIT in the appropriate context, but mixed disease remains possible",
+          "Absent hypervascularity independently proves a precise subtype in every patient",
+          "The Doppler finding guarantees that thyroid hormone levels are normal",
+          "The patient can be classified using thyroid size alone without clinical review"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. The finding can support destructive type 2 AIT in the appropriate context, but mixed disease remains possible**\n\n- **A — Correct:** Type 2 destructive AIT mein increased synthesis ki tarah hypervascularity usually present nahi hoti. Doppler supportive clue hai, lekin clinical context aur mixed forms consider hote hain.\n- **B — Incorrect:** Single imaging feature har case mein definitive nahi hoti. Multiple findings combine karke subtype decide hota hai.\n- **C — Incorrect:** Blood flow pattern hormone concentration directly measure nahi karta. Thyroid blood tests still needed hain.\n- **D — Incorrect:** Gland size alone disease mechanism reliably establish nahi karta. History, biochemical tests aur imaging integrated assessment chahiye.\n\n**Exam clue:** Doppler vascularity supportive evidence hai, absolute subtype proof nahi.\n\n**Clinical reference:** [2018 ETA amiodarone-associated thyroid dysfunction guideline](https://pubmed.ncbi.nlm.nih.gov/29594056/)\n\n**YouTube MCQ practice:** Specific item coverage pending. See evidence register."
+      }
+    },
+    {
+      "selectionId": "reuse-006",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceFileDigest": "a0eb5efb9992403c52da430aa575eee030284b1d09896c5c2a4dd548e0c4dfe1",
+      "sourceQuestionDigest": "12609bd52f0943ebc2ecb0eba5d99a702b2f9ecd79055b8fe8b3bbf2cd5695c7",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/persistent-pulmonary-hypertension-of-the-newborn-pphn"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "15-14",
+        "stem": "A newborn with PPHN has right-to-left flow through a patent ductus arteriosus. What explains lower oxygen saturation in the foot than the right hand?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Relatively deoxygenated pulmonary arterial blood enters the descending aorta distal to the right upper-limb arterial supply",
+          "Oxygenated aortic blood flows into the pulmonary artery and directly lowers foot saturation",
+          "The fetal ductus exclusively connects both atria",
+          "The right hand receives blood only from the umbilical vein after birth"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Relatively deoxygenated pulmonary arterial blood enters the descending aorta distal to the right upper-limb arterial supply**\n\n- **A — Correct:** Right-to-left ductal flow lower-body aorta mein less oxygenated blood mix kar sakta hai. Right hand preductal supply se comparatively higher saturation mil sakti hai.\n- **B — Incorrect:** Left-to-right ductal flow opposite direction hai; given differential mechanism explain nahi karta.\n- **C — Incorrect:** Ductus arteriosus pulmonary artery aur aorta connect karta hai. Atrial opening foramen ovale hai.\n- **D — Incorrect:** Birth ke baad right hand systemic arterial circulation se supply hota hai, umbilical vein se directly nahi.\n\n**Exam clue:** Ductal shunt direction explains differential cyanosis.\n\n**Reference:** [Clinical reference](https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/persistent-pulmonary-hypertension-of-the-newborn-pphn) · [Concept guide](../Concepts/04D-Meconium-Aspiration-and-PPHN.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-007",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/11B-Pelvic-Floor-Prolapse-Expansion-Q31-40.md",
+      "sourceBlob": "5e934e5b0f650e9222c0670b71d540a2d93a2643",
+      "sourceFileDigest": "ec848200ee1acc64aaa96ee5d305d293d7ade40b059e94f897695f4e39f612cf",
+      "sourceQuestionDigest": "76e2f22cb1e1b225855200b0fa6c985ad46f6513280cdc453d68487b91ea70ba",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng123/chapter/recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "31-0",
+        "stem": "A woman with advanced prolapse has no leakage before pessary fitting, but leaks during coughing after the prolapse is reduced. What best explains this finding?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "A new vesicovaginal fistula is confirmed",
+          "Previously masked stress urinary incontinence may become apparent",
+          "The pessary has permanently destroyed the bladder",
+          "The finding proves urinary tract infection"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Previously masked stress urinary incontinence may become apparent**\n\n- **A kyun galat hai:** Fistula se often continuous leakage hoti hai. Sirf cough ke saath leakage se fistula confirm nahi hoti.\n- **B kyun sahi hai:** Advanced prolapse urethra ko kink karke stress leakage mask kar sakta hai. Support restore hone par pressure-related leakage appear ho sakti hai. Patient ko review aur continence assessment chahiye.\n- **C kyun galat hai:** New leakage ka matlab permanent bladder destruction nahi hota. Fit aur symptoms assess karo.\n- **D kyun galat hai:** UTI mein burning ya urgency ho sakti hai. Cough-related leakage alone infection prove nahi karti.\n\n**Exam clue:** Reducing prolapse can uncover stress incontinence.\n\n**Clinical reference:** [NICE NG123](https://www.nice.org.uk/guidance/ng123/chapter/recommendations)\n\n**YouTube MCQ practice:** Verification pending. [POP MCQ Discussion — Dr. Aditya Nimbkar](https://www.youtube.com/watch?v=d91HR6HcvTI) is an indexed topic-level lead. Exact coverage and playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-008",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/15-Chronic-Myeloid-Leukemia-CML-30-MCQs.md",
+      "sourceBlob": "021aca5ba11f7efa7e3ce20fc23bad45cb207457",
+      "sourceFileDigest": "cfb3de5d3f63b7765ae8082f740d8f1f703120493a6e3ef10c1f124931562533",
+      "sourceQuestionDigest": "07e202e7e6541b55e622806be9dbff10436bdbf0b2d08cbc7ed4e333bc95e8ed",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "Which finding best distinguishes CML from uncomplicated infection-related reactive neutrophilia?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Raised C-reactive protein",
+          "BCR::ABL1 fusion in the appropriate myeloid clinical context",
+          "Fever improving after antibiotics",
+          "Toxic granulation in neutrophils"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. BCR::ABL1 fusion in the appropriate myeloid clinical context**\n\n- **A (Incorrect):** CRP nonspecific inflammatory marker hai.\n- **B (Correct):** Compatible myeloid findings ke saath fusion clonal CML support karta hai, sirf high count diagnostic nahi.\n- **C (Incorrect):** Antibiotic response infection support karta hai, CML confirm nahi.\n- **D (Incorrect):** Toxic granulation reactive inflammation mein common hai.\n\n**Clinical reference:** [Reference](https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq)\n\n**YouTube MCQ practice:** Exact question-specific video mapping pending."
+      }
+    },
+    {
+      "selectionId": "reuse-009",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "b6ab75f776e7fd8b090a1a46b401759748f29a063a32aba15f98e5ac1496c8ad",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "22-1",
+        "stem": "A 48-year-old using combined hormonal contraception requests an FSH test to decide whether to stop contraception. Which explanation follows NICE guidance?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "A low FSH proves permanent infertility",
+          "FSH is unreliable for identifying menopause during combined hormonal contraception",
+          "A high FSH always establishes menopause regardless of medication",
+          "An LH result alone determines contraceptive eligibility"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. FSH is unreliable for identifying menopause during combined hormonal contraception**\n\n- **A kyun galat hai:** Combined pill pituitary hormones suppress kar sakti hai. Low FSH permanent infertility establish nahi karta.\n- **B kyun sahi hai:** Combined estrogen-progestogen contraception natural FSH pattern ko alter karti hai. Isliye FSH se menopause diagnose nahi karna chahiye. Safe contraception plan age, history aur method ke hisaab se review karo.\n- **C kyun galat hai:** Medication ke effect ko ignore karke ek high result se final decision lena safe nahi hai.\n- **D kyun galat hai:** LH bhi hormone therapy se affect ho sakta hai. Sirf ek result contraceptive eligibility decide nahi karta.\n\n**Exam clue:** Do not interpret FSH for menopause while using combined contraception.\n\n**Clinical reference:** [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/recommendations)\n\n**YouTube MCQ practice:** Exact matching video verification pending. [Menopause Gynecology MCQ question practice — indexed topic lead](https://www.youtube.com/watch?v=Gvp062WOhGo). Title and description retrieved, channel and question-level playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-010",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/01-Applied-Sociology-Culture-Groups-Roles-and-Mobility-16-MCQs.md",
+      "sourceBlob": "a9bdd8bc12967cfd2892b1cb06deac770b37c6b0",
+      "sourceFileDigest": "68e4a336012c3e35236f11b70d2caf3f84d20e8da2e6ab83104ad97c2ef74d26",
+      "sourceQuestionDigest": "f61deafc87eb16208d0d7d7c99296514ccd9dbd0194d3e74946eb7d8d30daf6f",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introduction-sociology-3e/pages/4-key-terms"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "13-12",
+        "stem": "A ward educator has one formal position but must simultaneously prepare lessons, assess skills and complete accreditation records. There is no conflict with a separate family or employment role. Which interpretation is most precise?",
+        "extra": "**Difficulty:** Difficult | **Topic:** Role strain | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Role conflict between distinct social positions",
+          "Role strain arising from competing requirements within one position",
+          "Intergenerational mobility",
+          "A negative sanction"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Role strain arising from competing requirements within one position**\n\n- **A. Kyun galat?** Role conflict mein separate roles ki expectations clash hoti hain. Stem explicitly ek position ki demands describe karta hai.\n\n- **B. Kyun sahi?** Ek hi educator role ke multiple requirements person par pressure bana rahe hain. Ye role strain hai. Workload prioritize karna aur management support lena practical response ho sakta hai.\n\n- **C. Kyun galat?** Intergenerational mobility parent-child rank comparison hai. Educator workload ka usse direct relation nahi.\n\n- **D. Kyun galat?** Negative sanction norm breach ke response mein disapproval ya penalty hai. Multiple assignments necessarily punishment nahi.\n\n**Exam clue:** Count the roles, not the number of tasks.\n\n**Academic reference:** [OpenStax Introduction to Sociology 3e — Role strain](https://openstax.org/books/introduction-sociology-3e/pages/4-key-terms).\n\n**Related practice video:** [SOCIALIZATION - MCQ - For Applied Sociology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=iWCoxGcThmI) and [SOCIAL SYSTEM AND SOCIAL ORGANIZATION - MCQ - For Applied Sociology for Nurses](https://www.youtube.com/watch?v=xJME3OJimZM). Indexed related practice titles; channel, exact-question coverage, playback and timestamps not independently verified.\n\n**Exam evidence:** Original practice. No authenticated matching staff nurse paper, official key, shift or question number; exact video timestamp unavailable."
+      }
+    },
+    {
+      "selectionId": "reuse-011",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/07J-WHO-Labour-Care-Guide-20-MCQs.md",
+      "sourceBlob": "deb4fd972452e601f15de0570b5c83ad5a8cc708",
+      "sourceFileDigest": "70316106c5b082b356560b7fbedfbef6a7bbf1a99869a4a467d6750ba8d71eee",
+      "sourceQuestionDigest": "bd0f3b581505f5e44f9a3d5b2746a8e52d07a9debe6b9963d6252519da08b83a",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "Which pairing of cervical dilatation and unchanged duration meets the corresponding standard WHO LCG alert?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "5 cm for 4 hours",
+          "7 cm for 3 hours",
+          "8 cm for 2 hours",
+          "9 cm for 1 hour"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. 7 cm for 3 hours**\n\n- **A (Incorrect):** Five centimetres par unchanged duration six hours ya zyada alert threshold hai. Four hours us specific threshold se kam hai.\n- **B (Correct):** Seven centimetres par three hours ya zyada without progression alert criterion meet karta hai. Nurse finding record karke overall reassessment aur escalation facilitate karti hai.\n- **C (Incorrect):** Eight centimetres ka threshold two and a half hours hai. Two hours alone specified time criterion meet nahi karta.\n- **D (Incorrect):** Nine centimetres par two hours ya zyada without change alert hai. One hour ka isolated interval us threshold se kam hai.\n\n**Clinical reference:** [WHO source](https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf) · [Concepts](../Concepts/07J-WHO-Labour-Care-Guide.md)\n\n**YouTube MCQ practice:** Exact tested-concept mapping pending. [LCG topic practice candidate — Expert Nursing Classes](https://www.youtube.com/watch?v=eiQFJarzXsU) has an indexed description mentioning ten practice MCQs. Actual question content and playback remain unverified."
+      }
+    },
+    {
+      "selectionId": "reuse-012",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceFileDigest": "5306e32a16a222e7397f2291005bd15a1dfe37a5268c999ca603eaecca235cac",
+      "sourceQuestionDigest": "95308363ea88afe340b75da125ddfc649c12ccfd3ba4264850869578f646baa1",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "25-24",
+        "stem": "A patient with IgA nephropathy developed AKI during visible hematuria. Two weeks after the hematuria resolved, kidney function has not improved despite supportive management. Which specialist evaluation should the nurse anticipate under KDIGO 2025?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** AKI follow-up",
+        "options": [
+          "Discharge because the urine is clear",
+          "Consideration of a repeat kidney biopsy",
+          "Routine removal of the ureter",
+          "Permanent cessation of kidney-function monitoring"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Consideration of a repeat kidney biopsy**\n\n**A. Kyun galat hai:** Visible blood rukna aur kidney function recover hona alag events hain. Persistent impairment ko reassess karne ki zaroorat hai.\n\n**B. Kyun sahi hai:** KDIGO visible hematuria-associated AKI mein supportive management ke baad hematuria resolve hone ke do weeks tak renal recovery na ho toh repeat biopsy consider karne ko kehta hai. Nurse trend report karti hai aur planned evaluation support karti hai.\n\n**C. Kyun galat hai:** Ureter removal is clinical pattern ka routine evaluation nahi hai. Persistent AKI ke causes nephrology team investigate karti hai.\n\n**D. Kyun galat hai:** Serial creatinine aur clinical monitoring ongoing impairment mein aur bhi important hain. Monitoring ko permanent stop karna unsafe hai.\n\n**Exam clue:** Hematuria rukne ke baad bhi kidney recovery confirm karo.\n\n**Clinical reference:** [KDIGO 2025 IgAN/IgAV key takeaways](https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf). [Concept notes](../Concepts/IgA-Nephropathy.md).\n\n**▶️ YouTube MCQ practice:** Specific nursing question-solving video verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-013",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/06F-Biophysical-Profile-BPP-20-MCQs.md",
+      "sourceBlob": "22c2f9cddef10c5e6b071cd2782c28d566e0f2ad",
+      "sourceFileDigest": "2c4ca7c8dd56b0bb9ef81eef8191ed929ec676ddb174510bca41283911219ffd",
+      "sourceQuestionDigest": "842854ea02b3f0592222781bbb2c1d2ddc01fe2bb1351f30278c107d42556f74",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "At 39 weeks a BPP is 6/10. What is the appropriate interpretation for the obstetric team?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT",
+        "options": [
+          "Normal score requiring no discussion",
+          "Automatic reassurance because the fetus is mature",
+          "Equivocal score at term warrants review with delivery strongly considered",
+          "Delay reassessment until 42 weeks"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Equivocal score at term warrants review with delivery strongly considered**\n\n- **A (Incorrect):** 6 normal reassuring category nahi hai.\n- **B (Incorrect):** Maturity compromise exclude nahi karti.\n- **C (Correct):** Term par equivocal BPP mein delivery strongly consider ki jati hai, full context aur patient discussion ke saath.\n- **D (Incorrect):** Delay without review inappropriate ho sakta hai.\n\n**Clinical reference:** [Antenatal fetal surveillance](https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/) · [Concepts](../Concepts/06F-Biophysical-Profile-BPP.md)\n\n**YouTube MCQ practice:** [Mission High Nursing OBG diagnostic procedures](https://www.youtube.com/watch?v=JRGj6qU3yg4). BPP explicitly listed in MCQ-oriented description. Specific item and playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-014",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/03H-Maternal-Skin-Adaptations-19-MCQs.md",
+      "sourceBlob": "828c726f356f30b094cdd5876c5939522446035e",
+      "sourceFileDigest": "f0b2295eaa3cc9dcb5bd83eede1843414027b138b42714451b5f3b56a98a8742",
+      "sourceQuestionDigest": "3ae3d67aae5a67af0f2d8281f52f4139856a067b23e0047e3740138b9a3ef54e",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK430864/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "17-16",
+        "stem": "Which rash pattern is more consistent with polymorphic eruption of pregnancy than pemphigoid gestationis?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT",
+        "options": [
+          "A single painless dark abdominal midline without rash",
+          "Periumbilical eruption evolving into tense blisters",
+          "Itchy urticarial papules beginning in abdominal striae with relative umbilical sparing",
+          "Diffuse scalp shedding without skin lesions"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Itchy urticarial papules beginning in abdominal striae with relative umbilical sparing**\n\n- **A (Incorrect):** Yeh linea nigra se compatible hai, inflammatory urticarial eruption nahi.\n- **B (Incorrect):** Yeh pattern pemphigoid gestationis ke liye more concerning hai.\n- **C (Correct):** Polymorphic eruption often abdominal stretch marks se start hota hai aur umbilicus relatively spared rehta hai. Clinical assessment se diagnosis confirm hota hai.\n- **D (Incorrect):** Hair shedding separate hair-cycle issue hai, abdominal rash pattern nahi.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/sites/books/NBK430864/) · [Related concepts](../Concepts/03G-Maternal-Musculoskeletal-and-Skin-Adaptations.md)\n\n**YouTube MCQ practice:** [Pregnancy physiology question session](https://www.youtube.com/watch?v=1ZTmqJVWtQk). Published skin-pigmentation topic lead at 12:36, exact item coverage and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-015",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "b5d28d1262f60f63075847fc7951292c6393d7484b7c03b38936de99342bddad",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "A neonatal nurse researcher identifies infants with a rare congenital anomaly and selects unaffected infants from the same source population. Previous maternal exposures are then compared. What is the key reason for this design choice?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "The design measures incidence directly from the selected case-to-control ratio",
+          "The design guarantees that exposure recall is unbiased",
+          "Outcome-based recruitment makes a rare outcome more efficient to investigate",
+          "The researcher can randomly assign the past maternal exposure"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Outcome-based recruitment makes a rare outcome more efficient to investigate**\n\n- **A.** Incorrect: The researcher selects the numbers of cases and controls. Their selected ratio does not represent the population's actual disease risk.\n- **B.** Incorrect: Parents may recall old exposures differently, especially when the outcome is known. Standardised sources can reduce bias but cannot guarantee its absence.\n- **C.** Correct: Following a very large population until a rare outcome occurs may be inefficient. Starting with cases and suitable controls makes associations with prior exposures easier to study, but generally does not directly estimate incidence.\n- **D.** Incorrect: Past exposure has already happened and cannot be assigned. This is observational research, not an experimental trial.\n\n**Exam clue:** Case-control recruitment can be efficient for investigating rare outcomes.\n\n**Related concept reference:** [CDC analytic study designs](https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending. Related topic-level lead: [Aarogyam Infinity Part 1](https://www.youtube.com/watch?v=bXmkZFibU2w), published description lists a case-control discussion, exact item and playback not checked."
+      }
+    },
+    {
+      "selectionId": "reuse-016",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "7837c1f860e150d7f83676f4768083a8f817b65714ca46b95a54ef3286b334f9",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "23-2",
+        "stem": "A 39-year-old has persistent absent periods and symptoms of estrogen deficiency. Pregnancy and other common causes are being assessed. Under NICE NG23, which approach supports diagnosis of premature ovarian insufficiency?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "One low serum prolactin result",
+          "One elevated FSH result regardless of history",
+          "Elevated FSH on two samples taken four to six weeks apart, with compatible clinical features",
+          "An isolated normal pelvic ultrasound"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Elevated FSH on two samples taken four to six weeks apart, with compatible clinical features**\n\n- **A kyun galat hai:** Prolactin amenorrhea evaluation mein useful ho sakta hai, lekin low prolactin POI ka diagnostic criterion nahi hai.\n- **B kyun galat hai:** NICE POI diagnose karne ke liye ek single FSH result par depend nahi karta. Different international guidelines ka approach differ kar sakta hai.\n- **C kyun sahi hai:** POI ka matlab 40 saal se pehle ovaries ki function kam hona hai. NICE compatible symptoms aur 4–6 weeks ke gap se do elevated FSH samples use karta hai. Provider other causes bhi evaluate karega.\n- **D kyun galat hai:** Normal ultrasound hormone function normal hone ka proof nahi hai. Isse POI exclude nahi hoti.\n\n**Exam clue:** NICE-specific POI diagnosis: history plus two FSH samples.\n\n**Original visual revision:**\n\n```mermaid\nflowchart TD\nA[Symptoms of ovarian insufficiency before 40] --> B[Assess pregnancy and other causes]\nB --> C[Clinical features and FSH testing per named guideline]\nC --> D[Confirm diagnosis and discuss fertility and bone health]\n```\n\nAge aur other causes check kiye bina single lab result se diagnosis nahi karna hai.\n\n**Clinical reference:** [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/recommendations)\n\n**YouTube MCQ practice:** Exact matching video verification pending. [Menopause Gynecology MCQ question practice — indexed topic lead](https://www.youtube.com/watch?v=Gvp062WOhGo). Title and description retrieved, channel and question-level playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-017",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceFileDigest": "5306e32a16a222e7397f2291005bd15a1dfe37a5268c999ca603eaecca235cac",
+      "sourceQuestionDigest": "c3aaaaddbc5faac6ccc224b7e9809130a640bc9aad3a8fd07bfb65b014753d5a",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "24-23",
+        "stem": "A patient with established IgA nephropathy has eGFR values of 84 and 38 mL/min/1.73 m² eight weeks apart. Other causes of AKI and RPGN have been excluded by the team. Which KDIGO 2025 interpretation fits?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT · **Exam focus:** NORCET / all-India Staff Nurse · **Topic:** progression calculation",
+        "options": [
+          "The decline is approximately 15%, below the rapidly progressive threshold",
+          "The decline is approximately 55%, but eight weeks is too short to qualify",
+          "The decline is approximately 55% within three months, meeting the described rapidly progressive IgAN criterion",
+          "The decline cannot be expressed as a percentage"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. The decline is approximately 55% within three months, meeting the described rapidly progressive IgAN criterion**\n\n**A. Kyun galat hai:** eGFR mein difference 84 minus 38, yaani 46 hai. Initial 84 ke comparison mein ye 15 percent nahi, lagbhag 55 percent decline hai.\n\n**B. Kyun galat hai:** Lagbhag 55 percent calculation sahi hai, lekin eight weeks three months se kam hain. Isliye time interval criterion ke andar aata hai.\n\n**C. Kyun sahi hai:** 46 ko 84 se divide karke 100 se multiply karne par lagbhag 54.8 percent decline milta hai. Dusre causes exclude hone par 50 percent ya zyada decline three months ke andar rapidly progressive IgAN definition se match karta hai.\n\n**D. Kyun galat hai:** Initial aur repeat eGFR values available hain. Inse relative decline calculate kiya ja sakta hai, although clinical context zaroori hai.\n\n**Exam clue:** Relative decline = change divided by starting value × 100. Acute deterioration ko assess karne ke liye teen mahine wait nahi karte.\n\n**Clinical reference:** [KDIGO 2025 IgAN/IgAV key takeaways](https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf). [Concept notes](../Concepts/IgA-Nephropathy.md).\n\n**▶️ YouTube MCQ practice:** Specific nursing question-solving video verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-018",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "b9adb2d3cacfdbdcc70cd161c496da41b9faf23545c4089d4f83becc7d743b97",
+      "chapter": "Respiratory-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "52-51",
+        "stem": "A patient with chronic hypoventilation has pH 7.36, PaCO2 60 mmHg and HCO3 33 mEq/L. Which pattern is most consistent?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟡 IMPORTANT · NORCET / HP Staff Nurse / PGIMER (original)",
+        "options": [
+          "All ABG values normal",
+          "Uncompensated metabolic acidosis",
+          "Chronic respiratory acidosis with renal compensation",
+          "Isolated respiratory alkalosis"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Chronic respiratory acidosis with renal compensation**\n\n**Kyun sahi hai?** PaCO₂ 60 high hai aur HCO₃⁻ 33 elevated hai. Chronic CO₂ retention mein kidneys bicarbonate retain karti hain, jisse pH normal ke paas aa sakta hai. Given history chronic respiratory acidosis with compensation support karti hai. Approximate expected bicarbonate 30–32 hai agar baseline 24 aur CO₂ 40 ho, isliye exact isolated disorder assert nahi karna chahiye.\n\n**Baaki options kyun galat hain?**\n\n- **A.** CO₂ aur bicarbonate dono abnormal hain.\n- **B.** Primary metabolic acidosis mein bicarbonate low hota hai.\n- **D.** Respiratory alkalosis mein primary CO₂ reduction hoti hai.\n\n**Exam trick:** CO2 high with HCO3 high and near-normal pH supports renal compensation.\n\n[Clinical reference](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation)\n\n**▶️ [YouTube MCQ practice — Ambition Nursing Classes, ABG](https://www.youtube.com/watch?v=G_2-0P9EfAg)** — description tags indicate ABG/acid-base practice, exact subtopic and item playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-019",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceFileDigest": "a0eb5efb9992403c52da430aa575eee030284b1d09896c5c2a4dd548e0c4dfe1",
+      "sourceQuestionDigest": "db58eee2d65a8fb521bac9553a70cfa9af4e0a2bc022548ff979983379c8b2c7",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/persistent-pulmonary-hypertension-of-the-newborn-pphn"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "19-18",
+        "stem": "A ventilated infant with severe MAS has FiO2 0.80, mean airway pressure 15 cm H2O and arterial PaO2 60 mmHg. Using oxygenation index = FiO2 × mean airway pressure × 100 / PaO2, what is the index?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "2",
+          "12",
+          "80",
+          "20"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. 20**\n\n- **A — Incorrect:** 2 calculation mein tenfold error hai. FiO2 fraction aur factor 100 check karo.\n- **B — Incorrect:** 12 FiO2 × pressure ka product hai. Factor 100 aur PaO2 division missing hai.\n- **C — Incorrect:** 80 inspired oxygen percentage hai, calculated index nahi.\n- **D — Correct:** 0.80 × 15 × 100 ÷ 60 = 20. Trend aur clinical context specialist review karta hai; number alone treatment order nahi hai.\n\n**Exam clue:** Use FiO2 as a fraction in the given formula.\n\n**Reference:** [Clinical reference](https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/persistent-pulmonary-hypertension-of-the-newborn-pphn) · [Concept guide](../Concepts/04D-Meconium-Aspiration-and-PPHN.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-020",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceFileDigest": "dfaa60185ae7ce3d23bd5b902a03d0bda97ed4e727fbfd579ccf1de45dc20329",
+      "sourceQuestionDigest": "54adf32dd86d1d7dab43a130ff7eb48ae159382df13d7df2c2b72ded2d71498f",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "A person with heavy alcohol use develops jaundice after prolonged shock, with AST 2,400 U/L. Which issue should be raised before accepting alcohol-associated hepatitis as the sole diagnosis?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "A typical isolated alcohol-associated hepatitis enzyme pattern",
+          "A laboratory diagnosis of uncomplicated steatosis",
+          "An indication to begin corticosteroids without further assessment",
+          "Possible ischemic hepatic injury requiring evaluation"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Possible ischemic hepatic injury requiring evaluation**\n\n**Option-wise explanation:**\n- **A (Galat):** Typical alcohol-associated hepatitis mein AST aksar moderate range mein hota hai. Itna marked rise aur shock history alternative cause ka clue hain.\n- **B (Galat):** Simple steatosis se shock ke baad itni severe enzyme elevation ko safely explain nahi kar sakte.\n- **C (Galat):** Steroids dene se pehle diagnosis, severity aur contraindications assess hote hain. Sirf drinking history treatment ka basis nahi hai.\n- **D (Sahi):** Shock mein liver ko oxygenated blood kam mil sakta hai aur AST bahut zyada badh sakta hai. Is atypical pattern mein ischemic injury assess karna zaroori hai.\n\n**Exam clue:** Atypical marked aminotransferase rise par diagnostic anchoring mat karo.\n\n**Clinical reference:** [ACG 2024 ALD guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/). **YouTube MCQ practice:** specific coverage pending."
+      }
+    },
+    {
+      "selectionId": "reuse-021",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "050713e99a343d477a106419be97116337feb4defb4bc285bf09663784ffe643",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "2-1",
+        "stem": "A hospital randomly allocates eight wards, rather than individual patients, to an enhanced handover protocol or usual handover. What is the most accurate design classification?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Individually randomized trial",
+          "Case-control study",
+          "Cross-sectional survey",
+          "Cluster randomized controlled trial"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Cluster randomized controlled trial**\n\n- **A.** Incorrect: Individual randomisation assigns each participant independently. Here the whole ward is assigned to one condition.\n- **B.** Incorrect: Case-control studies select people according to outcome status and compare exposures. Here the intervention is assigned at ward level.\n- **C.** Incorrect: A cross-sectional survey gathers data at a defined time and usually does not assign an intervention. This study compares assigned protocols.\n- **D.** Correct: Whole wards are randomly assigned. Patients and nurses in one ward share a care environment, so the analysis should account for similarities within each ward.\n\n**Exam clue:** The unit of randomisation is the ward, not the individual patient.\n\n**Related concept reference:** [Cochrane Handbook chapter 23](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-022",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/06-Aplastic-Anemia-30-MCQs.md",
+      "sourceBlob": "5eecda1b63da4e7a453a9c1c2097216def766e0e",
+      "sourceFileDigest": "d94c816fc010d4d0bf2863c1057723b05ea4306ec8b01638747f9e5de4f086fa",
+      "sourceQuestionDigest": "ba4a2edf5348e26963ae2a461e637d42f1224317b099d8ce1c338059d96fb9e8",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-diagnosis-and-management-of-adult-aplastic-anaemia"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "2-1",
+        "stem": "A patient has severe anemia and very low reticulocytes, but normal neutrophil and platelet counts. Which marrow disorder should be considered before labeling this as generalized aplastic anemia?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Severe acquired aplastic anemia established solely by hemoglobin",
+          "Immune thrombocytopenia",
+          "Isolated neutropenia",
+          "Pure red cell aplasia"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Pure red cell aplasia**\n\n- **A (Incorrect):** Severe aplastic anemia classify karne ke liye marrow cellularity aur multiple peripheral blood criteria evaluate kiye jaate hain. Sirf low hemoglobin sufficient nahi hai.\n- **B (Incorrect):** Immune thrombocytopenia primarily platelet count reduce karti hai. Normal platelets ke saath selective severe anemia is diagnosis ko support nahi karti.\n- **C (Incorrect):** Isolated neutropenia mein main abnormality neutrophil count ki hoti hai. Yahan neutrophils normal hain aur erythroid production compromised hai.\n- **D (Correct):** Pure red cell aplasia mein erythroid production selectively suppressed hoti hai. Neutrophils aur platelets relatively preserved ho sakte hain, isliye isolated red cell failure ko generalized aplastic anemia se distinguish karna important hai.\n\n**Clinical reference:** [Clinical guidance for this item](https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-diagnosis-and-management-of-adult-aplastic-anaemia)\n\n**YouTube MCQ practice:** [Top Anemia MCQ Quiz for Staff Nurse Exam](https://www.youtube.com/watch?v=UHxc4Rfe4tE). Broad anemia practice lead, exact aplastic anemia concept, channel and playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-023",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/03A-Neonatal-Jaundice-and-Phototherapy-20-MCQs.md",
+      "sourceBlob": "406ce8a4ae78a00b9e92d36b659b2abd598a5b94",
+      "sourceFileDigest": "516e4bc4e6aae04255597cc7a45e9c0c04f12bf4fa371d38efb64bc34c6b5662",
+      "sourceQuestionDigest": "6bc0492f0eec8beff6c27b250681393dc890ef086bee05eb744f00433b07297b",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK553311/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "15-14",
+        "stem": "A bilirubin result rises from 180 to 234 micromol/L over six hours during initial phototherapy. Which interpretation follows the NICE rapid-rise criterion?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "The rise is 54 micromol/L/hour and can be ignored",
+          "The rise is 3 micromol/L/hour and proves treatment success",
+          "The bilirubin has fallen by 9 micromol/L/hour",
+          "The rise is 9 micromol/L/hour and requires prompt review for intensified treatment"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. The rise is 9 micromol/L/hour and requires prompt review for intensified treatment**\n\n- **A — Incorrect:** 54 total change hai, hourly rate nahi. Rising bilirubin ignore nahi karna chahiye.\n- **B — Incorrect:** 3 per hour calculation wrong hai. Treatment ke dauran rise concern hai.\n- **C — Incorrect:** Final value initial value se higher hai, isliye fall nahi hua.\n- **D — Correct:** Difference 54 hai aur six hours se divide karne par 9 per hour milta hai. NICE ka rapid-rise criterion 8.5 se zyada hai. Team ko prompt escalation review chahiye.\n\n**Exam clue:** Rate equals change divided by elapsed hours.\n\n**Reference:** [Clinical source](https://www.ncbi.nlm.nih.gov/books/NBK553311/) · [Concepts](../Concepts/03A-Neonatal-Jaundice-and-Phototherapy.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-024",
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
+      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
+      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
+      "sourceQuestionDigest": "1a4d2e08b1c0728232e2a68e31defa637a83a8cd42ea542f59ad8272f7558349",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nice.org.uk/guidance/NG65/chapter/Recommendations"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "47-22",
+        "stem": "A patient has a convincing inflammatory back pain history, but HLA-B27 testing is negative. Which statement should guide follow-up?",
+        "extra": "**Question ID:** IAR-B02-047 | **Difficulty:** Difficult | **Priority:** High | **Topic:** HLA-B27 negative testing | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "A negative result establishes mechanical back pain with certainty",
+          "A negative result means all further referrals must be cancelled",
+          "HLA-B27 directly measures the severity of spinal fusion",
+          "A negative HLA-B27 result alone does not exclude spondyloarthritis"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. A negative HLA-B27 result alone does not exclude spondyloarthritis**\n\n**A. Incorrect:** Mechanical pain diagnosis sirf negative genetic marker se establish nahi hota. Symptoms aur examination ka pattern relevant hai.\n\n**B. Incorrect:** Strong clinical suspicion mein referral cancel karna diagnostic delay create kar sakta hai. Test limitation communicate karo.\n\n**C. Incorrect:** HLA-B27 spinal fusion ki extent measure nahi karta. Structural changes ka assessment different clinical tools aur imaging se hota hai.\n\n**D. Correct:** HLA-B27 ek genetic marker hai jo disease likelihood ko influence kar sakta hai. Negative test ke bawajood spondyloarthritis possible hai; specialist clinical aur imaging findings assess karta hai.\n\n**Exam clue:** HLA-B27 modifies probability; it is not an exclusion test.\n\n**Clinical references:** [Clinical source](https://www.nice.org.uk/guidance/NG65/chapter/Recommendations).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+      }
+    },
+    {
+      "selectionId": "reuse-025",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "88ee6086383a0f01e49dee53cd95c4c3cb6ce2bd173caea12b4b0f59591f8c3e",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A patient repeats three words correctly at first but cannot recall them after a short delay without prompts. Which finding is most specific?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Impaired delayed recall",
+          "Impaired remote memory alone",
+          "Preserved delayed recall",
+          "Impaired articulation"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Impaired delayed recall**\n\n**Kyun sahi hai?** Immediate registration sahi thi lekin delayed retrieval nahi hui. Nurse baseline, attention aur illness ka context bhi assess karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Remote memory purane events se related hai, yahan recently learned words test hue.\n- **C.** Delay ke baad patient words recall nahi kar paaya, isliye delayed recall preserved nahi hai.\n- **D.** Articulation pronunciation hai. Patient pehle words repeat kar chuka hai.\n\n**Exam clue:** Registration sahi ho sakti hai jab delayed recall impaired ho.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-026",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md",
+      "sourceBlob": "27781bf4863cfc5211383ea25a1a88149909cb8f",
+      "sourceFileDigest": "5325f8301298e3573fbf777c0684d71c2b338ac14b37dcf28ead559a6ab172b4",
+      "sourceQuestionDigest": "864e8ba3bcfda135aba3181e7137428b6019a4f1f4e66607cd2b2ae4377a73e0",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873297/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A mediastinal tumor obstructs the superior vena cava. Which mechanism explains facial and neck swelling?",
+        "extra": "**Question ID:** OPC-C01-E-11 | **Difficulty:** Medium | **Topic:** Venous obstruction mechanism | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Increased bile drainage",
+          "Impaired venous return from the upper body",
+          "Loss of pancreatic enzymes",
+          "Decreased cerebrospinal fluid production"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Impaired venous return from the upper body**\n\n- **A (Incorrect).** Bile drainage does not explain upper-body venous pressure.\n\n- **B (Correct).** Superior vena cava obstruction reduces venous drainage from the upper body to the right atrium. Raised venous pressure causes facial and neck swelling.\n\n- **C (Incorrect).** Loss of pancreatic enzymes is associated with poor digestion, not swelling from superior vena cava obstruction.\n\n- **D (Incorrect).** Changes in cerebrospinal fluid production do not explain superior vena cava obstruction.\n\n**Exam clue:** SVCO causes upper-body venous congestion.\n\n**Clinical reference:** [Clinical guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9873297/).\n\n**Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-027",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md",
+      "sourceBlob": "27781bf4863cfc5211383ea25a1a88149909cb8f",
+      "sourceFileDigest": "5325f8301298e3573fbf777c0684d71c2b338ac14b37dcf28ead559a6ab172b4",
+      "sourceQuestionDigest": "8f01fb676650ffc0314a6196830601f670f3ba1785fc0e1d971cfbf1aaf45cf6",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/types/childhood-cancers/hp-stem-cell-transplant/car-t-cell-therapy"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "16-15",
+        "stem": "Why is serial language and handwriting assessment useful after CAR T-cell therapy?",
+        "extra": "**Question ID:** OPC-C01-E-16 | **Difficulty:** Medium | **Topic:** CAR T neurologic surveillance | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "It confirms cure of every malignancy",
+          "It directly measures serum uric acid",
+          "It may identify evolving neurologic toxicity early",
+          "It replaces vital-sign monitoring"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. It may identify evolving neurologic toxicity early**\n\n- **A (Incorrect).** Normal handwriting does not prove a cure.\n\n- **B (Incorrect).** Uric acid is measured through laboratory testing, not handwriting.\n\n- **C (Correct).** New difficulty finding words, writing or thinking can be early clues of ICANS. Comparison with baseline is useful.\n\n- **D (Incorrect).** Neurological monitoring complements vital signs and other assessments.\n\n**Exam clue:** Compare neurologic function with baseline.\n\n**Clinical reference:** [Clinical guidance](https://www.cancer.gov/types/childhood-cancers/hp-stem-cell-transplant/car-t-cell-therapy).\n\n**Exam evidence:** Original practice; no authenticated matching official paper/key established. Exact question-specific video and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-028",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
+      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
+      "sourceFileDigest": "49c0ddee2163d098946765993a0ded5228c60590627305cf12ecc37fc1f4f8f0",
+      "sourceQuestionDigest": "bc99724f5575218808531caf5b8654fbf8af65e349b2599e7451e07165a10d53",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "9-8",
+        "stem": "A patient with impaired sweating becomes overheated during exertion. Which normal cooling mechanism has been compromised?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Secretion of sebum",
+          "Contraction of arrector pili",
+          "Melanin transfer to keratinocytes",
+          "Evaporation of eccrine sweat"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Evaporation of eccrine sweat**\n\nEccrine sweat jab skin se evaporate hota hai, toh body ki heat saath le jaata hai. Sweating kam hone par heat dissipate karna mushkil ho sakta hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Sebum skin ko lubricate karta hai. Yeh evaporative cooling ka major mechanism nahi hai.\n- **B.** Arrector pili hair ko raise karti hai. Human body mein yeh effective exertional cooling nahi deti.\n- **C.** Melanin UV damage se protection mein help karta hai. Yeh body heat evaporate nahi karta.\n\n**Clinical reference:** [OpenStax integumentary anatomy and physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) · [Skin functions](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system). **YouTube MCQ practice:** verification pending. Description-checked [Adda247 Nursing — Integumentary System in One Shot (MCQs)](https://www.youtube.com/watch?v=A5ffPLsCkjk) covers skin layers, hair, nails and glands at topic level. Exact question and playback verification remain pending."
+      }
+    },
+    {
+      "selectionId": "reuse-029",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceFileDigest": "acb2292673f9d2f31d05ab00f6423e7bae82622b15d1124c13e7a0725bb6c056",
+      "sourceQuestionDigest": "18fe2d70af677dd954cd64690da279f3e9704791ac6eae13f1b0aee57c3aec74",
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "7-6",
+        "stem": "A patient with advanced AMD has preserved side vision but cannot recognize a face while looking directly at it. Which functional interpretation is best?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application",
+        "options": [
+          "The patient may detect objects using peripheral vision but lacks fine central detail",
+          "Preserved peripheral vision guarantees safe driving",
+          "The patient's visual complaint is inconsistent with retinal disease",
+          "Normal side vision establishes normal reading ability"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. The patient may detect objects using peripheral vision but lacks fine central detail**\n\n**Kyun sahi hai:** Macular damage central detail reduce karta hai. Side vision useful reh sakti hai lekin face recognition aur reading difficult ho sakte hain. Functional assessment zaroori hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Driving ke liye central acuity aur other legal criteria bhi matter karte hain.\n- **C.** Macular pathology se yeh pattern expected ho sakta hai.\n- **D.** Reading central detail par depend karti hai.\n\n**Revision:** [Related concept](../Concepts/Age-Related-Macular-Degeneration-and-Nursing.md#recognition) · [Clinical reference](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration).\n\n**YouTube MCQ practice: verification pending.**"
+      }
+    },
+    {
+      "selectionId": "reuse-030",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
+      "sourceQuestionDigest": "83978efa3a9dee15139fd35de59646b6cfd434c9c25d0ca89a1ffa301a2b24fa",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/act-early/milestones/9-months.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "A nine-month-old cries when approached by an unfamiliar nurse but settles with the father. What is the best interpretation of this behavior?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 Important | **Topic:** Developmental surveillance | **Type:** Original",
+        "options": [
+          "It establishes a diagnosis of autism",
+          "Stranger wariness may be developmentally expected",
+          "It confirms inadequate attachment to the father",
+          "It indicates that the child should be examined without a caregiver"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Stranger wariness may be developmentally expected**\n\n- **A.** Autism spectrum disorder ko diagnose karne ke liye social communication aur behaviour ka comprehensive assessment chahiye. Unfamiliar person ke paas crying alone se autism diagnose nahi hota.\n- **B.** Is age mein baby familiar aur unfamiliar people ko distinguish karna seekh raha hota hai. Unfamiliar nurse ke paas distress aur familiar father se comfort milna expected stranger wariness ke saath compatible hai.\n- **C.** Father ke saath settle hone ka matlab child ko familiar caregiver se comfort mil raha hai. Is observation se inadequate attachment confirm nahi hota. Attachment ke liye wider behavioural pattern assess karna hota hai.\n- **D.** Caregiver ko hata dene se baby zyada anxious ho sakta hai. Jab clinically safe ho, familiar caregiver ko saath rakhkar calm examination karna better observation aur cooperation support karta hai.\n\n**Exam clue:** Stranger wariness is age mein common ho sakti hai, lekin ek behaviour diagnosis nahi banata.\n\n**Reference:** [CDC developmental milestones](https://www.cdc.gov/act-early/milestones/9-months.html)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
+      }
+    },
+    {
+      "selectionId": "reuse-031",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/11-Giardiasis-20-MCQs.md",
+      "sourceBlob": "29cff22fff68fd326ab82c4057011ac9e60c4241",
+      "sourceFileDigest": "c9e02a06e27f4c48adac55935e86cc2a5d7178f97fe8e7d861fbe1912206ff30",
+      "sourceQuestionDigest": "4d7a99a8ca9c8bd633ae066f636c8c949af41c40758c250c4df591404dc5ddbf",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/dpdx/giardiasis/",
+        "https://www.cdc.gov/giardia/hcp/diagnosis-testing/",
+        "https://www.cdc.gov/giardia/hcp/clinical-care/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "12-11",
+        "stem": "A patient has recurrent bloating after milk intake following giardiasis. Which possibility should be discussed?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Giardiasis — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Universal permanent lactose intolerance",
+          "Guaranteed recurrent parasite infection",
+          "Temporary lactose intolerance following intestinal injury",
+          "Definite milk allergy based solely on bloating"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Temporary lactose intolerance following intestinal injury**\n\n- **A.** Lactose intolerance necessarily lifelong nahi hoti.\n- **B.** Symptoms alone active Giardia prove nahi karte.\n- **C.** Mucosal injury ke baad transient lactase deficiency ho sakti hai.\n- **D.** Allergy diagnose karne ke liye history aur assessment chahiye.\n\n**Exam clue:** Postinfectious lactose intolerance is possible."
+      }
+    },
+    {
+      "selectionId": "reuse-032",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "98b2e13e94ace1c8dff4c01ee61243f381de6dd6e9aa6002dd6520d8216d77f0",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK482303/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "2-1",
+        "stem": "A glucose molecule yields four ATP during the payoff phase of glycolysis. After accounting for investment, what is the net direct ATP yield?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "4 ATP",
+          "6 ATP",
+          "0 ATP",
+          "2 ATP"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. 2 ATP**\n\n- **A.** Chaar ATP glycolysis ke payoff phase mein bante hain. Lekin shuru mein kharch hue do ATP bhi ginna zaroori hai, isliye chaar net yield nahi hai.\n- **B.** Chhe ATP tab milte agar hum do kharch hue ATP ko galti se chaar bane ATP mein jod dein. Humein kharch ko subtract karna hai.\n- **C.** Shuru mein do ATP kharch hote hain, lekin baad mein chaar ATP milte hain. Isliye net yield zero nahi hoti.\n- **D.** Pehle do ATP investment mein kharch hote hain aur payoff phase mein chaar ATP bante hain. Isliye net direct yield 4 minus 2, yani do ATP hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK482303/). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
+      }
+    }
+  ],
+  "part": 1
+}

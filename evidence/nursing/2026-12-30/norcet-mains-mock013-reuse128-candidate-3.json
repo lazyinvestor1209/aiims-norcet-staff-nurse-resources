@@ -1,0 +1,906 @@
+{
+  "schema": 1,
+  "status": "provisional original practice selection; independent review and plain-English rationale verification pending",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "target": "NORCET Mains Mock 013",
+  "expectedReuse": 128,
+  "expectedFresh": 32,
+  "priorMockComparison": 1920,
+  "counts": {
+    "difficult": 24,
+    "A": 32,
+    "B": 32,
+    "C": 32,
+    "D": 32,
+    "medium": 52,
+    "easy": 52
+  },
+  "chaptersCovered": 31,
+  "requiredFreshScopes": [
+    "Cardiovascular-System",
+    "Fluids-Electrolytes-and-Acid-Base",
+    "Nervous-System",
+    "Musculoskeletal-System"
+  ],
+  "rows": [
+    {
+      "selectionId": "reuse-065",
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
+      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
+      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
+      "sourceQuestionDigest": "765e787d85b02326e2f3f338dcc09867467fe7d63595c1a34fa45a61139e8eec",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/reactive-arthritis"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "42-17",
+        "stem": "A patient with suspected reactive arthritis develops thick, crusted lesions on the soles. Which term may the clinician use for this associated finding?",
+        "extra": "**Question ID:** IAR-B02-042 | **Difficulty:** Medium | **Priority:** High | **Topic:** Reactive arthritis skin finding | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Keratoderma blennorrhagicum",
+          "Malar erythema",
+          "Sclerodactyly",
+          "Heliotrope eruption"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Keratoderma blennorrhagicum**\n\n**A. Correct:** Reactive arthritis mein palms aur soles par hyperkeratotic lesions develop ho sakte hain, jinhe keratoderma blennorrhagicum kehte hain. Lesion ko document karo; diagnosis clinician clinical context mein karta hai.\n\n**B. Incorrect:** Malar erythema cheeks aur nasal bridge ki redness describe karta hai. Sole lesions ka term alag hai.\n\n**C. Incorrect:** Sclerodactyly fingers ki skin tightening hai, systemic sclerosis mein relevant. Yeh crusted plantar eruption nahi hai.\n\n**D. Incorrect:** Heliotrope eruption eyelid discoloration ka term hai. Soles ke hyperkeratotic lesions ko aise nahi describe karte.\n\n**Exam clue:** Reactive arthritis can have palm and sole lesions.\n\n**Clinical references:** [Clinical source](https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/reactive-arthritis).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+      }
+    },
+    {
+      "selectionId": "reuse-066",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/10-Primary-Sclerosing-Cholangitis-20-MCQs.md",
+      "sourceBlob": "44b446e3cd3198711bfe992ea55a0071ec1a39ad",
+      "sourceFileDigest": "a7f4721bd6c3241b31ddaf98a1898f186436e961773e1350a3cb4292269bba9c",
+      "sourceQuestionDigest": "91a5bca4655eb51eded82b2ac02c924a82324f28c8fe333d235a8d68ffa78c9d",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32771",
+        "https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/primary-sclerosing-cholangitis-management-tips-and",
+        "https://www.niddk.nih.gov/health-information/liver-disease/primary-sclerosing-cholangitis",
+        "https://www.sciencedirect.com/science/article/pii/S0168827822003269"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "2-1",
+        "stem": "Which cholangiographic pattern most strongly supports large-duct PSC after secondary causes are excluded?",
+        "extra": "**Difficulty:** Medium · **Priority:** HIGH YIELD · **Exam focus:** NORCET / HPRCA HP Staff Nurse / PGIMER · Original practice",
+        "options": [
+          "A single stone in an otherwise normal cystic duct",
+          "Multiple strictures alternating with normal or dilated duct segments",
+          "Uniform dilation of every duct without narrowing",
+          "An isolated pancreatic tail cyst"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Multiple strictures alternating with normal or dilated duct segments**\n\n**A. Kyun galat hai:** Isolated cystic duct stone gallstone disease suggest karta hai, PSC ka typical multifocal pattern nahi.\n\n**B. Kyun sahi hai:** Multiple narrowed aur relatively dilated segments se beaded appearance banti hai. Appropriate clinical context mein ye large-duct PSC support karti hai.\n\n**C. Kyun galat hai:** Uniform dilation mein alternating strictures absent hain.\n\n**D. Kyun galat hai:** Pancreatic tail cyst biliary beading ka diagnostic pattern nahi hai.\n\n**Exam clue:** Multifocal beading is the characteristic imaging clue."
+      }
+    },
+    {
+      "selectionId": "reuse-067",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/08-Chikungunya-20-MCQs.md",
+      "sourceBlob": "8906ad507116a30111cf3340d0371b86d5ab314d",
+      "sourceFileDigest": "e17a477fb71adfcba6aae43740a1470f71f1eae18a470f7399bbf0bf437f7b0c",
+      "sourceQuestionDigest": "269e69f3c4ff2aa2dad9a7394808595e47509cfe9cc2019597ea420bbf61566a",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/chikungunya/hcp/clinical-signs/index.html",
+        "https://www.cdc.gov/chikungunya/hcp/diagnosis-testing/index.html",
+        "https://www.cdc.gov/chikungunya/hcp/treatment-prevention/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "10-9",
+        "stem": "A patient with fever and joint pain requests ibuprofen before dengue has been excluded. What should the nurse advise?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Chikungunya — Clinical Nursing | **Type:** Original practice",
+        "options": [
+          "Combine multiple NSAIDs routinely",
+          "Begin anticoagulation for joint pain",
+          "Use prescribed paracetamol when suitable pending clinical evaluation",
+          "Recommend aspirin immediately"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Use prescribed paracetamol when suitable pending clinical evaluation**\n\n- **A.** Multiple NSAIDs adverse effects badhate hain.\n- **B.** Anticoagulation arthralgia treatment nahi hai.\n- **C.** Dengue possibility mein bleeding risk ki wajah se paracetamol safer initial option hai.\n- **D.** Aspirin platelet function impair kar sakti hai.\n\n**Exam clue:** Exclude dengue before NSAID use."
+      }
+    },
+    {
+      "selectionId": "reuse-068",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "d273066b1629b2283290b76e68cfcbe4a5962a46a3147465be6b5525f2edda3e",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/types-of-hormone-replacement-therapy-hrt/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "28-7",
+        "stem": "A patient with an intact uterus is using prescribed sequential combined HRT. Which expected pattern distinguishes this regimen from continuous combined HRT?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
+        "options": [
+          "Both hormones are taken only once a year",
+          "Estrogen is omitted throughout the cycle",
+          "Progestogen is never used",
+          "Estrogen is given throughout the cycle with progestogen for a defined part, often producing withdrawal bleeding"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Estrogen is given throughout the cycle with progestogen for a defined part, often producing withdrawal bleeding**\n\n- **A kyun galat hai:** Yearly use standard sequential combined schedule nahi hai. Prescribed regimen regularly follow karna hota hai.\n- **B kyun galat hai:** Estrogen menopausal symptoms ko manage karne ka main hormone hai. Sequential combined regimen mein estrogen regularly diya jaata hai.\n- **C kyun galat hai:** Uterus present ho toh systemic estrogen ke saath endometrial protection important hai.\n- **D kyun sahi hai:** Sequential regimen mein estrogen continuously aur progestogen cycle ke kuch din diya jaata hai. Progestogen stop hone ke baad withdrawal bleed aa sakta hai. Unexpected bleeding ka assessment alag hota hai.\n\n**Exam clue:** Sequential HRT can produce a scheduled withdrawal bleed.\n\n**Clinical reference:** [NHS HRT types](https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/types-of-hormone-replacement-therapy-hrt/)\n\n**YouTube MCQ practice:** Exact matching video verification pending. [Menopause Gynecology MCQ question practice — indexed topic lead](https://www.youtube.com/watch?v=Gvp062WOhGo). Title and description retrieved, channel and question-level playback not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-069",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/08A-Peripheral-IV-Access-and-Maintenance-22-MCQs.md",
+      "sourceBlob": "85ddd901b207aed96fa6d43f8f11ae1431fb6783",
+      "sourceFileDigest": "b72c09180e79b4d57ea83e0e9f5fb280b54c7037b11efb7640fe233510f90c79",
+      "sourceQuestionDigest": "5993b4582af2b15a6ae321fef3df75ac8eac587750b42c5feab25c6e9adc40c2",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters",
+        "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "6-5",
+        "stem": "A nurse compares two compatible peripheral catheters for a fragile vein requiring a low-flow prescribed infusion. A smaller-diameter catheter meets the therapy requirements. Why is it preferable?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application · Original practice",
+        "options": [
+          "It can reduce unnecessary vessel trauma while meeting the prescribed flow",
+          "A larger catheter always causes less venous irritation",
+          "The smaller diameter guarantees that infiltration cannot occur",
+          "The catheter diameter should be selected independently of the therapy"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. It can reduce unnecessary vessel trauma while meeting the prescribed flow**\n\n- **A (Correct):** If a smaller diameter meets the prescribed flow needs, it may reduce unnecessary vessel irritation.\n- **B (Incorrect):** A large catheter can occupy more of a fragile vein's lumen and does not always cause less irritation.\n- **C (Incorrect):** Infiltration can occur with any catheter size. Site monitoring remains necessary.\n- **D (Incorrect):** Therapy characteristics, required flow and vein size are important factors in device selection.\n\n**Exam clue:** Consider the therapy, vein, catheter diameter and catheter length together.\n\n[Related concept](../Concepts/08A-Peripheral-IV-Access-and-Maintenance.md#device-selection) · [Australian PIVC clinical care standard](https://www.safetyandquality.gov.au/clinical-care-standards/management-peripheral-intravenous-catheters) · [CDC catheter recommendations](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)\n\n**YouTube MCQ practice: verification pending.** [IV Cannulation MCQ for Staff Nurse, ANM, GNM and Nursing Officer Exams](https://www.youtube.com/watch?v=YIViQbu0xzY) is an indexed title-level lead only. Direct access failed and specific coverage, channel and timestamps are not authenticated."
+      }
+    },
+    {
+      "selectionId": "reuse-070",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "b60b7dccc5eaa79f9c80a64a07c8ccb8db4a328a69f2cbd099b5880f556fecd1",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "8-7",
+        "stem": "Which product of glycogen phosphorylase can enter glucose metabolism without the initial hexokinase ATP cost after conversion to glucose-6-phosphate?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "Free fructose",
+          "Glucose-1-phosphate",
+          "Lactose",
+          "Acetyl-CoA"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Glucose-1-phosphate**\n\n- **A.** Glycogen glucose units se bana hai. Glycogen phosphorylase un units ko glucose-1-phosphate ke roop mein release karta hai, free fructose ke roop mein nahi.\n- **B.** Glycogen phosphorylase glucose-1-phosphate release karta hai. Phosphoglucomutase ise glucose-6-phosphate bana deta hai, isliye free glucose ko phosphorylate karne wala hexokinase ATP cost bypass ho jata hai.\n- **C.** Lactose doodh mein milne wala glucose aur galactose ka disaccharide hai. Glycogen todne se lactose nahi banta.\n- **D.** Acetyl-CoA glucose ke breakdown ya fatty acid metabolism ke aage ke steps mein ban sakta hai. Glycogen phosphorylase ise directly produce nahi karta.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK549820/). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-071",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/06-Aplastic-Anemia-30-MCQs.md",
+      "sourceBlob": "5eecda1b63da4e7a453a9c1c2097216def766e0e",
+      "sourceFileDigest": "d94c816fc010d4d0bf2863c1057723b05ea4306ec8b01638747f9e5de4f086fa",
+      "sourceQuestionDigest": "9fd079099c35db66c253c6d137f0e7498b7888efe5bf34be335554b90d4676f6",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK613075/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "25-24",
+        "stem": "A patient with profound neutropenia and thrombocytopenia needs temperature monitoring. Which route should generally be avoided?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Tympanic measurement when appropriate for the device and patient",
+          "Axillary measurement when appropriate and documented",
+          "Rectal temperature measurement",
+          "Oral measurement when clinically appropriate and mucosa is suitable"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Rectal temperature measurement**\n\n- **A (Incorrect):** Tympanic route generally rectal mucosal trauma create nahi karti. Device accuracy aur clinical circumstances ke according use ki ja sakti hai.\n- **B (Incorrect):** Axillary route noninvasive hai, although readings less precise ho sakti hain. Protocol ke according route aur result document karo.\n- **C (Correct):** Rectal instrumentation mucosal injury, bleeding aur microbial entry ka risk create kar sakti hai. Severe neutropenia aur thrombocytopenia mein nontraumatic route local protocol ke according select karo.\n- **D (Incorrect):** Oral route selected patients mein appropriate ho sakti hai. Severe oral mucositis ya other contraindications ho toh alternative route choose karo.\n\n**Clinical reference:** [Clinical guidance for this item](https://www.ncbi.nlm.nih.gov/books/NBK613075/)\n\n**YouTube MCQ practice:** Exact question mapping pending. No verified timestamp claimed."
+      }
+    },
+    {
+      "selectionId": "reuse-072",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "cbe2f92db9c7b0003eda162264eb2b8cb66eae0bcb770c571f1646fb7d8c5dba",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "20-19",
+        "stem": "A patient reports recurrent intrusive unwanted thoughts that cause distress and are resisted. No ritual or fixed belief is described. Which finding fits?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Delusion",
+          "Compulsion",
+          "Hallucination",
+          "Obsession"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Obsession**\n\n**Kyun sahi hai?** Obsession recurrent intrusive unwanted thought, image ya urge ho sakta hai. Nurse distress aur daily function par effect assess karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Delusion fixed belief se related hai. Yahan patient thought unwanted samajhkar resist karta hai.\n- **B.** Compulsion repeated act ya mental ritual hota hai, jo stem mein nahi diya.\n- **C.** Hallucination sensory experience hai, intrusive thought nahi.\n\n**Exam clue:** Obsession thought hai aur compulsion repeated act ya mental ritual hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-073",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceFileDigest": "a0eb5efb9992403c52da430aa575eee030284b1d09896c5c2a4dd548e0c4dfe1",
+      "sourceQuestionDigest": "1a13ec822b49c8fbd055beed44b711ef45387e0f64533fc425f1179cb81c2018",
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "11-10",
+        "stem": "A term newborn with respiratory distress after meconium exposure has a chest radiograph showing patchy opacities and mixed areas of hyperinflation and collapse. Which diagnosis is most consistent?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "options": [
+          "Meconium aspiration syndrome",
+          "Isolated uncomplicated cephalhematoma",
+          "Physiological neonatal breast enlargement",
+          "Isolated developmental dysplasia of the hip"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Meconium aspiration syndrome**\n\n- **A — Correct:** Meconium history aur heterogeneous lung pattern MAS support karte hain. Infection aur other differential bhi assess karne hain.\n- **B — Incorrect:** Cephalhematoma scalp injury hai. Diffuse respiratory pattern explain nahi karta.\n- **C — Incorrect:** Breast enlargement hormonal adaptation hai; patchy pulmonary findings ka cause nahi.\n- **D — Incorrect:** Hip dysplasia orthopedic issue hai, acute lung opacities nahi.\n\n**Exam clue:** MAS often creates heterogeneous lung involvement.\n\n**Reference:** [Clinical reference](https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome) · [Concept guide](../Concepts/04D-Meconium-Aspiration-and-PPHN.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-074",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "e4d3e9460ebda99b5e857a714f6ad0d44218ee37339305ec70d48f39a437269f",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "23-22",
+        "stem": "If IC = 3450 mL and TV = 500 mL, IRV equals:",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse (All India)",
+        "options": [
+          "3950",
+          "2950",
+          "2450",
+          "3450"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. 2950**\n\n**Kyun sahi hai?** IC = TV + IRV. Isliye IRV = 3450 − 500 = 2950 mL.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 3950 mL addition ka result hai, subtraction ka nahi.\n- **C.** 2450 mL given values ka correct difference nahi hai.\n- **D.** 3450 mL poora IC hai, IRV alone nahi.\n\n**Exam trick:** Total se known component minus karo.\n\n[Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)\n\n[📖 Poora concept phir se padho](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Related Previous Year Questions](../Previous-Year-Questions/README.md)"
+      }
+    },
+    {
+      "selectionId": "reuse-075",
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
+      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
+      "sourceFileDigest": "33d5d53a047f4eea5a2247cb557128bc81c39b33251990d2bec932936ceba0c1",
+      "sourceQuestionDigest": "d706537999aa7fb288906a0ed60a9ac72e035a605b669d05ffb099ad7083b770",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/psoriatic-arthritis"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "35-10",
+        "stem": "A patient with asymmetric inflammatory joint swelling has no obvious plaques on exposed skin. Which additional history and examination could help identify psoriatic arthritis?",
+        "extra": "**Question ID:** IAR-B02-035 | **Difficulty:** Medium | **Priority:** High | **Topic:** Hidden psoriasis assessment | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Exclude psoriasis because the forearms are clear",
+          "Inspect only the oral cavity for dental caries",
+          "Ask about previous or family psoriasis and inspect the scalp and nails",
+          "Use shoe size as a diagnostic criterion"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Ask about previous or family psoriasis and inspect the scalp and nails**\n\n**A. Incorrect:** Clear forearms se psoriasis exclude nahi hoti. Whole relevant skin history aur examination chahiye.\n\n**B. Incorrect:** Dental examination oral care ke liye useful hai, lekin hidden psoriasis identify karne ka main approach nahi.\n\n**C. Correct:** Psoriasis hidden sites jaise scalp mein ho sakti hai ya joint symptoms se pehle ya baad mein appear ho sakti hai. Past aur family history plus nail examination diagnostic assessment improve karte hain.\n\n**D. Incorrect:** Shoe size inflammatory arthritis diagnose nahi karta. Joint pattern, nail aur skin clues more relevant hain.\n\n**Exam clue:** No visible plaques does not exclude psoriatic arthritis.\n\n**Clinical references:** [Clinical source](https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/psoriatic-arthritis).\n\n**Related video:** See chapter-level lecture leads above. Exact-question coverage not established."
+      }
+    },
+    {
+      "selectionId": "reuse-076",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/03-Supervision-and-Competency-20-MCQs.md",
+      "sourceBlob": "afc9b366b3ed513e4d6e942778acef8e2fc2f307",
+      "sourceFileDigest": "745f29defaf36bf713890b234e8fc40113e0aafa575e3ffb5c1f4c420cdbee22",
+      "sourceQuestionDigest": "2f3be5a426372eef32bd748f7d108f5e167849b2f07badd696f6139a9eb84ac3",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/",
+        "https://nursing.uth.edu/preceptors/bsn-preceptor-handbook"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "5-4",
+        "stem": "A preceptor assesses a new nurse during the third day of orientation and identifies specific learning needs before the next supervised practice session. What type of assessment is this?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🟠 HIGH YIELD | **Topic:** Supervision and competency | **Exam focus:** NORCET / Indian Nursing Officer original practice",
+        "options": [
+          "Summative assessment",
+          "Financial audit",
+          "Selection interview",
+          "Formative assessment"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Formative assessment**\n\n**A kyun galat hai:** Summative assessment defined learning period ke end par achievement evaluate karti hai. Day three ka improvement-focused check formative hai.\n\n**B kyun galat hai:** Financial audit money aur financial controls review karta hai. Clinical learning needs assessment uska purpose nahi hai.\n\n**C kyun galat hai:** Selection interview employment ya course entry decision mein use hota hai. Nurse already orientation mein hai.\n\n**D kyun sahi hai:** Formative assessment learning ke dauraan hoti hai taaki gaps identify karke practice improve ki ja sake. Yahan result next session guide kar raha hai.\n\n**Reference:** [Preceptorship model](https://www.england.nhs.uk/long-read/national-preceptorship-model-for-nursing/) · [Clinical preceptor handbook](https://nursing.uth.edu/preceptors/bsn-preceptor-handbook)\n\n**YouTube MCQ practice:** Verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-077",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "4e9acdd7062b529bfd604092e91c3cc0ff45bb68cd0671b0a06625a04941ae1d",
+      "chapter": "Anatomy-and-Physiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "011-10",
+        "stem": "Which midline structure separates the nasal cavity into a right passage and a left passage?",
+        "extra": "**Question ID:** AP-E01-20261228-011\n**Difficulty:** 🟢 Easy\n**Topic:** Nasal septum\n**Priority:** Basic (editorial)",
+        "options": [
+          "Nasal septum",
+          "Hard palate",
+          "Inferior nasal concha",
+          "Nasal vestibule"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Nasal septum**\n\n- **A.** Correct. The nasal septum forms the central dividing wall of the nose. Bone and cartilage contribute to this wall.\n- **B.** Incorrect. The hard palate is the bony front part of the roof of the mouth. It separates the mouth from the nasal space above it.\n- **C.** Incorrect. The inferior nasal concha projects from the side wall of the nasal cavity and helps condition incoming air.\n- **D.** Incorrect. The nasal vestibule is the initial region just inside the nostril, rather than the central dividing wall.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull)."
+      }
+    },
+    {
+      "selectionId": "reuse-078",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceFileDigest": "0509361879b215fd83a4479b2ccc848a1b62f27cb22a5b8ffba14f06a576ce37",
+      "sourceQuestionDigest": "b13fb2322bd10e30fde2f7c20c31f535fb8a75927e6b0452ba7925f7d39903d1",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/winter-weather/prevention/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "003-2",
+        "stem": "Why may a person developing accidental hypothermia fail to recognize that they need help?",
+        "extra": "**Question ID:** ECC-HYPO-20261228-003\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Impaired self-rescue",
+        "options": [
+          "Cold always improves alertness",
+          "Cooling can impair thinking and movement, making self-rescue harder",
+          "Hypothermia affects only the skin",
+          "A person must be able to recognize any serious illness"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Cooling can impair thinking and movement, making self-rescue harder**\n\n- **A.** Incorrect: Cooling may reduce alertness.\n- **B.** Correct: Cooling affects the brain and coordination. Someone may not judge the danger or be able to move to safety, so other people should watch for changes and seek medical help.\n- **C.** Incorrect: The brain and other organs can be affected.\n- **D.** Incorrect: A person may not appreciate an evolving medical emergency.\n\n**Clinical reference:** [CDC preventing hypothermia](https://www.cdc.gov/winter-weather/prevention/)."
+      }
+    },
+    {
+      "selectionId": "reuse-079",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceFileDigest": "b2ba6dd36064f5bce1dd2e383aac2249f5ef320a5e54448da27fc59cbf006b41",
+      "sourceQuestionDigest": "587ca85f6acdb6ee6403ae29d5226beeb3828d7d035f1594db3ed7f70da4372e",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://iris.who.int/bitstream/handle/10665/259491/WHO-FWC-WSH-17.05-eng.pdf#page=10",
+        "https://www.who.int/publications/i/item/WHO-FWC-WSH-17.05"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "015-14",
+        "stem": "A worker suggests closing a plastic infectious waste bag with metal staples. What alternative is recommended?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Safe closure of infectious waste bags\n**Priority:** High yield (editorial)",
+        "options": [
+          "Leave the bag completely open",
+          "Use more staples to create a stronger closure",
+          "Use an appropriate tie, knot or approved sealing method",
+          "Fold the bag without securing it and send it for transport"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Use an appropriate tie, knot or approved sealing method**\n\n- **A.** Incorrect. An open bag can allow contents to spill or escape.\n- **B.** Incorrect. Staples are not recommended for closing plastic waste bags and introduce a sharp hazard.\n- **C.** Correct. WHO recommends closing suitable plastic bags with a knot or approved tag/tie rather than stapling. Follow local biomedical waste procedures.\n- **D.** Incorrect. An unsecured fold does not reliably contain the contents.\n\n**Clinical reference:** [Guidance](https://iris.who.int/bitstream/handle/10665/259491/WHO-FWC-WSH-17.05-eng.pdf#page=10); [WHO publication](https://www.who.int/publications/i/item/WHO-FWC-WSH-17.05)."
+      }
+    },
+    {
+      "selectionId": "reuse-080",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "62ff87f6b1781269d34d3f0577f1b359355b8dd042f9c74e5092710f448d49db",
+      "chapter": "Gastrointestinal-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "002-1",
+        "stem": "A patient asks whether IBS itself usually destroys the intestinal lining. What should the nurse explain?",
+        "extra": "**Question ID:** GI-IBS-20261228-002\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** No visible damage",
+        "options": [
+          "IBS permanently destroys the bowel's blood supply",
+          "IBS always causes deep ulcers",
+          "IBS inevitably develops into bowel cancer",
+          "IBS does not itself cause visible intestinal tissue damage"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. IBS does not itself cause visible intestinal tissue damage**\n\n- **A.** Incorrect: Loss of blood supply is a separate serious problem.\n- **B.** Incorrect: Deep ulcers suggest another disorder.\n- **C.** Incorrect: IBS itself does not turn into bowel cancer. New concerning symptoms still require assessment.\n- **D.** Correct: People may have significant discomfort with IBS even though the digestive tract does not show visible tissue damage from IBS itself. New concerning symptoms still require assessment.\n\n**Clinical reference:** [NIDDK IBS definition and facts](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts)."
+      }
+    },
+    {
+      "selectionId": "reuse-081",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "100357d736d057026f5659c1c35c38544b30c8c2e49673907854b9f41ddfd2d3",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "005-4",
+        "stem": "A patient asks whether every episode of Bell's palsy is caused by a proven herpes infection. Which response is accurate?",
+        "extra": "**Question ID:** NEU-CN-20261228-005\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Cause often unknown",
+        "options": [
+          "The exact cause is often unknown; inflammation of the facial nerve may be involved",
+          "Every episode is confirmed by a positive herpes test",
+          "It is always caused by untreated bacterial meningitis",
+          "A particular diet is the proven cause in every patient"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. The exact cause is often unknown; inflammation of the facial nerve may be involved**\n\n- **A.** Correct: Bell's palsy is commonly diagnosed when no specific cause of acute peripheral facial weakness is identified. Viral reactivation and nerve inflammation are possible contributors, but an exact cause cannot be assumed in every person.\n- **B.** Incorrect: Herpes infection is not proven in every episode.\n- **C.** Incorrect: Bacterial meningitis is a different diagnosis.\n- **D.** Incorrect: No single diet is established as the universal cause.\n\n**Clinical reference:** [NIH/NINDS Bell's palsy](https://www.ninds.nih.gov/health-information/disorders/bells-palsy)."
+      }
+    },
+    {
+      "selectionId": "reuse-082",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "fae743bb68731f8501770b4e706d8fdb6545d22265cb391982c4e216aec5b250",
+      "chapter": "Nutrition-and-Dietetics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.worcsacute.nhs.uk/leaflets/a-guide-to-assisting-adults-to-feed-and-supporting-the-patient-experience-volunteer-feeding/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "12-11",
+        "stem": "A patient needs supervised help with a prescribed meal, and the helper can sit or stand safely nearby. Which position best supports respectful feeding assistance and communication?",
+        "extra": "**Question ID:** NUT-E06BS-012\n**Difficulty:** Easy\n**Topic:** sit at patient level during feeding assistance\n**Priority:** Important",
+        "options": [
+          "Stand behind the patient and reach around them",
+          "Sit at patient level, in front or to the side",
+          "Reach across the bed from the opposite side",
+          "Stand at the doorway and give verbal prompts"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Sit at patient level, in front or to the side**\n\n- **A.** Incorrect: This makes face-to-face communication and observation difficult.\n- **B.** Correct: Sitting near the patient's level supports eye contact and lets the helper observe comfort and readiness. Follow the patient's safe positioning and swallowing plan.\n- **C.** Incorrect: Reaching across can make feeding awkward and adds risk of spillage.\n- **D.** Incorrect: A distant helper cannot safely provide the hands-on support the patient requires.\n\n**Clinical reference:** [Official guidance](https://www.worcsacute.nhs.uk/leaflets/a-guide-to-assisting-adults-to-feed-and-supporting-the-patient-experience-volunteer-feeding/)."
+      }
+    },
+    {
+      "selectionId": "reuse-083",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceFileDigest": "2ea6ebf3db6b3a18c148212d8b3b00eb0347c39a8003a3965e6a427a16a6ec9e",
+      "sourceQuestionDigest": "7db8908c1dcd3fcd2c371c0e6213f25fc869c369f440c8e7fddcc5f78f73328f",
+      "chapter": "Pharmacology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "007-6",
+        "stem": "After applying a medicine patch to the correct site, how can the nurse check that it is attached properly?",
+        "extra": "**Question ID:** PHARM-PATCH-20261228-007\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Confirm full-edge attachment after applying",
+        "options": [
+          "Lift the edges immediately to see whether the adhesive works",
+          "Rub the patch with alcohol after placement",
+          "Press it as directed by the product and check that the edges remain attached",
+          "Leave one edge loose so air can enter underneath"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Press it as directed by the product and check that the edges remain attached**\n\n- **A.** Incorrect: Lifting the edges can weaken attachment.\n- **B.** Incorrect: Alcohol may irritate the skin or interfere with adhesive.\n- **C.** Correct: Good contact between the patch and skin helps the product deliver medicine as intended. Use the specified pressure and contact time, then check the edges without deliberately removing them.\n- **D.** Incorrect: Loose edges may reduce reliable contact.\n\n**Clinical reference:** [SPS safe patches](https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/)."
+      }
+    },
+    {
+      "selectionId": "reuse-084",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "7f0879bffcad2532f5bcb83108b41d48585f2added6cd0192495b4d716bbb10b",
+      "chapter": "Anatomy-and-Physiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "016-15",
+        "stem": "A diagram of the heart has a wall drawn between its two upper chambers. What is this wall called?",
+        "extra": "**Question ID:** AP-E01-20261228-016\n**Difficulty:** 🟢 Easy\n**Topic:** Atrial septum\n**Priority:** Basic (editorial)",
+        "options": [
+          "Interventricular septum",
+          "Atrioventricular valve",
+          "Papillary muscle",
+          "Interatrial septum"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Interatrial septum**\n\n- **A.** Incorrect. The interventricular septum divides the lower pumping chambers, not the upper chambers.\n- **B.** Incorrect. An atrioventricular valve controls flow between an upper chamber and the lower chamber on the same side.\n- **C.** Incorrect. Papillary muscles in the ventricles support the closing action of the atrioventricular valves through attached cords.\n- **D.** Correct. The interatrial septum divides the right atrium from the left atrium. It normally keeps blood in these upper receiving chambers separate.\n\n**Clinical reference:** [Guidance](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy)."
+      }
+    },
+    {
+      "selectionId": "reuse-085",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceFileDigest": "e9c478138d3c8281997c39a42e3df3a710c173f2fd388f332d4caf0b9d0b8661",
+      "sourceQuestionDigest": "146bda9746986b6b059d49305f386e632eaa0c4dbf2631cde70861416c937d6e",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "012-11",
+        "stem": "Why should a technician choose a cloth approved for use with a quaternary ammonium surface disinfectant?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Wiper compatibility with quaternary ammonium disinfectant\n**Priority:** High yield (editorial)",
+        "options": [
+          "Some cotton materials can absorb active disinfectant",
+          "Cotton increases the concentration delivered to each surface",
+          "Any cloth provides equivalent chemical delivery",
+          "The cloth removes the need to follow the stated wet contact time"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Some cotton materials can absorb active disinfectant**\n\n- **A.** Correct. Cotton and some other materials can retain active quaternary ammonium compounds, reducing what reaches the surface. Use a compatible wiper.\n- **B.** Incorrect. Retention may reduce rather than increase the delivered concentration.\n- **C.** Incorrect. Different wiping materials interact differently with disinfectants.\n- **D.** Incorrect. Specified wet contact time remains essential.\n\n**Clinical reference:** [Guidance](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html)."
+      }
+    },
+    {
+      "selectionId": "reuse-086",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "sourceBlob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "sourceFileDigest": "d25f072ff820357c3034adde73276b3c0e386a9f06b116c243072171bdb766e1",
+      "sourceQuestionDigest": "d48834fac1c387b925cccd08cbb5f9c91615b2901da8ce59fe8b1c6a84f05e2b",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/drowning/prevention/index.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "020-19",
+        "stem": "A swimming instructor notices students repeatedly taking very rapid breaths before starting a long underwater breath-holding contest. What should the nurse teach about this activity?",
+        "extra": "**Question ID:** ECC-DROWN-20261228-020\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Avoid intentional hyperventilation and prolonged underwater breath holding",
+        "options": [
+          "It reliably prevents loss of consciousness",
+          "Avoid this practice because it increases the risk of unconsciousness and drowning",
+          "It is safe if participants are confident swimmers",
+          "It should be encouraged for beginners"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. Avoid this practice because it increases the risk of unconsciousness and drowning**\n\n- **A.** Incorrect: Rapid breathing does not reliably prevent unconsciousness.\n- **B.** Correct: CDC warns against intentional hyperventilation and prolonged underwater breath holding. A swimmer may lose consciousness as oxygen levels fall, even if initially healthy or skilled.\n- **C.** Incorrect: Swimming ability does not eliminate the risk of underwater blackout.\n- **D.** Incorrect: This is a dangerous activity, not a safe beginner exercise.\n\n**Clinical reference:** [CDC drowning prevention](https://www.cdc.gov/drowning/prevention/index.html)."
+      }
+    },
+    {
+      "selectionId": "reuse-087",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "7f58efd13151ba8b697fa82cdfcb9e1ddab47585ac635935eeeac8f10b17743d",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "011-10",
+        "stem": "Which cranial nerve number is affected in clinician-confirmed trigeminal neuralgia?",
+        "extra": "**Question ID:** NEU-CN-20261228-011\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Trigeminal nerve V",
+        "options": [
+          "III",
+          "XII",
+          "V",
+          "XI"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. V**\n\n- **A.** Incorrect: The oculomotor nerve controls several eye movements.\n- **B.** Incorrect: The hypoglossal nerve controls tongue movement.\n- **C.** Correct: The fifth cranial nerve is the trigeminal nerve. It carries sensation from much of the face, including branches supplying the forehead, cheek and jaw. Abnormal signaling in this nerve can result in trigeminal neuralgia.\n- **D.** Incorrect: The accessory nerve helps control certain neck and shoulder muscles.\n\n**Clinical reference:** [NIH/NINDS trigeminal neuralgia](https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia)."
+      }
+    },
+    {
+      "selectionId": "reuse-088",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/07-Budgeting-and-Financial-Management-24-MCQs.md",
+      "sourceBlob": "0a5b922f372644dab70e61936248558f22433ac8",
+      "sourceFileDigest": "5876ad8838a2448914281958f71c3e2a080f69e3c37629058ea342dde32a7c6d",
+      "sourceQuestionDigest": "a1239cb2985d3b39fc7b2f19d2c088c9d8de9335ca9b9513e9f00901a62bc1eb",
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK589707/",
+        "https://www.saskoer.ca/nursingleadership/chapter/developing-a-budget/"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "28-3",
+        "stem": "Which budget primarily forecasts the timing of cash receipts and cash payments?",
+        "extra": "**Question ID:** NME-B02-028 | **Difficulty:** Easy | **Priority:** High | **Topic:** Cash planning | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "options": [
+          "Personnel budget",
+          "Capital expenditure list only",
+          "Teaching timetable",
+          "Cash budget"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Cash budget**\n\n**A. Incorrect:** Personnel budget staffing-related expenses plan karta hai. Saare cash inflows aur outflows ki timing iska primary purpose nahi hai.\n\n**B. Incorrect:** Capital list asset purchases identify karti hai. Cash planning ko salaries aur other payments ke saath incoming money bhi consider karna padta hai.\n\n**C. Incorrect:** Teaching timetable class schedule batata hai. Yeh payment availability ka forecast nahi hai.\n\n**D. Correct:** Cash budget batata hai kis period mein actual money receive aur pay hone ki expectation hai. Isse organization payment due hone se pehle liquidity arrange kar sakti hai.\n\n**Exam clue:** Cash budget mein timing important hai.\n\n**Academic reference:** [Healthcare budgeting](https://www.ncbi.nlm.nih.gov/books/NBK589707/) · [Nursing leadership budget development](https://www.saskoer.ca/nursingleadership/chapter/developing-a-budget/).\n\n**Related video:** [C9L2: Budgeting in Nursing Administration — MedEdResources](https://www.youtube.com/watch?v=nwgqKVZx7CM) — concept-level coverage indexed, exact-question MCQ video and timestamp not verified."
+      }
+    },
+    {
+      "selectionId": "reuse-089",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "sourceBlob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "sourceFileDigest": "8b03e437d334f759a38df6ee45426dcaeeeaaabc3dbcfeadd48152d3ed575326",
+      "sourceQuestionDigest": "04aa4f500d418e9230a8485b391d614e6154cac3896bd6da3d131038065eacfb",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/pavlik-harness-treatment-developmental-dysplasia-hip-patients-guide"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "013-12",
+        "stem": "Why is ultrasound commonly used to assess suspected hip dysplasia in a very young infant?",
+        "extra": "**Question ID:** CHN-DDH-20261228-013\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Ultrasound developing cartilage",
+        "options": [
+          "It can evaluate the developing hip before much of the bone has ossified",
+          "It gives an exact measurement of blood glucose",
+          "It is used mainly to assess lung airflow",
+          "It requires the hip to be forcefully dislocated"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. It can evaluate the developing hip before much of the bone has ossified**\n\n- **A.** Correct: Early infant hip structures contain cartilage that is difficult to assess fully on plain radiographs. Ultrasound can visualize the developing joint and support assessment without ionizing radiation.\n- **B.** Incorrect: Ultrasound does not measure blood glucose.\n- **C.** Incorrect: This examination is for the hip, not lung airflow.\n- **D.** Incorrect: A trained imaging assessment does not require forceful dislocation.\n\n**Clinical reference:** [Royal National Orthopaedic Hospital Pavlik guide](https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/pavlik-harness-treatment-developmental-dysplasia-hip-patients-guide)."
+      }
+    },
+    {
+      "selectionId": "reuse-090",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "9ef6cb02c7cff91f5720dc8ab456cc592f99975aad6a409f8e9caf58cf1c6b9d",
+      "chapter": "Gastrointestinal-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "001-0",
+        "stem": "Which description best explains irritable bowel syndrome (IBS) to a newly diagnosed adult?",
+        "extra": "**Question ID:** GI-IBS-20261228-001\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Gut–brain interaction",
+        "options": [
+          "A permanent ulcer in the small intestine",
+          "A disorder of communication between the gut and brain that can alter bowel function",
+          "An infection caused by a single known bacterium",
+          "A mechanical blockage of the colon"
+        ],
+        "key": "B",
+        "explanation": "**Correct: B. A disorder of communication between the gut and brain that can alter bowel function**\n\n- **A.** Incorrect: An ulcer is a structural injury, not the defining mechanism of IBS.\n- **B.** Correct: IBS is a disorder of gut–brain interaction. The bowel can become more sensitive or its movement can change, causing symptoms even without a visible structural injury.\n- **C.** Incorrect: IBS is not defined by a single bacterial infection.\n- **D.** Incorrect: Mechanical obstruction is a separate condition requiring different assessment.\n\n**Clinical reference:** [NIDDK IBS definition and facts](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts)."
+      }
+    },
+    {
+      "selectionId": "reuse-091",
+      "sourcePath": "Chapters/Community-Health-Nursing/MCQs/08-PMNDP-and-Dialysis-Service-Access-20-MCQs.md",
+      "sourceBlob": "d76075b5d8e71c5dc74239106bbab38ee4ad531d",
+      "sourceFileDigest": "cb83ab2a82c4c098db955212b409ff053196134e3d6b489da35af8ea45de7bd1",
+      "sourceQuestionDigest": "e23644e6e2ab6e86be7f4d438a84818eedf401cd7ff74b88289f1b9c3ab5f57b",
+      "chapter": "Community-Health-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://pmndp.mohfw.gov.in/en/introduction-of-pradhan-mantri-national-dialysis-program-pmndp",
+        "https://nhsrcindia.org/pradhan-mantri-national-dialysis-program",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2151237&lang=2&reg=3",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1896035&lang=2&reg=3"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "1-0",
+        "stem": "In which year was the Pradhan Mantri National Dialysis Programme rolled out?",
+        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Pradhan Mantri National Dialysis Programme and Community Access | **Type:** Original practice",
+        "options": [
+          "2020",
+          "2024",
+          "2016",
+          "2005"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. 2016**\n\n- **A.** 2020 programme launch ke baad ka year hai.\n- **B.** 2024 original rollout year nahi hai.\n- **C.** PMNDP ko 2016 mein affordable dialysis access improve karne ke liye start kiya gaya tha.\n- **D.** 2005 NHM ke earlier rural mission se associated hai, PMNDP se nahi.\n\n**Exam clue:** PMNDP rollout 2016 yaad rakho."
+      }
+    },
+    {
+      "selectionId": "reuse-092",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02B-Systemic-Anticancer-Treatment-and-Medication-Safety-24-MCQs.md",
+      "sourceBlob": "d41844a714348df6509ded6e1e81aedb6fdfc8eb",
+      "sourceFileDigest": "1a66899a99751288645c891d3519d9f214e42e172cbddc755c6cfe13942446bc",
+      "sourceQuestionDigest": "63caa9ac3d389cfaa48ca677c376e4ed18cdfece521ae066179f8007abb92033",
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "4-3",
+        "stem": "What is the main purpose of prescribed prophylactic antiemetics given before emetogenic chemotherapy?",
+        "extra": "**Question ID:** OPC-C01-B-04 | **Difficulty:** Easy | **Topic:** Antiemetic prophylaxis | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "To confirm tumor stage",
+          "To increase platelet production",
+          "To replace intravenous access",
+          "To prevent or reduce treatment-related nausea and vomiting"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. To prevent or reduce treatment-related nausea and vomiting**\n\n- **A (Incorrect).** Stage is assigned from diagnostic and clinical evidence. Antiemetics are not staging tests.\n\n- **B (Incorrect).** Antiemetics affect nausea pathways; they do not produce platelets.\n\n- **C (Incorrect).** IV access is needed for drug delivery according to the regimen. Antiemetics do not replace access.\n\n- **D (Correct).** Giving antiemetics beforehand can prevent or reduce nausea and vomiting. Follow prescriptions according to the regimen's emetic risk and patient factors.\n\n**Exam clue:** Prophylaxis means preventing symptoms before they occur.\n\n**Clinical reference:** [Source for this objective](https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq).\n\n**Related practice video:** [Oncology Nursing Mcq | Oncology Mcqs for All Nursing Exam | Nursing mcq 2026](https://www.youtube.com/watch?v=28tgWXx-KlU) — indexed title and topic description; exact question, playback, timestamp not authenticated.\n\n**Exam evidence:** Original practice; no matching authenticated official paper/key established."
+      }
+    },
+    {
+      "selectionId": "reuse-093",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceFileDigest": "b2ba6dd36064f5bce1dd2e383aac2249f5ef320a5e54448da27fc59cbf006b41",
+      "sourceQuestionDigest": "d62a8c401ea0e6120e4b4a3f6df81cc429d5b63bcc5ce151ce0b5b91e1c84eb9",
+      "chapter": "Infection-Control-and-Microbiology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://iris.who.int/bitstream/handle/10665/259491/WHO-FWC-WSH-17.05-eng.pdf#page=10",
+        "https://www.who.int/publications/i/item/WHO-FWC-WSH-17.05"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "017-16",
+        "stem": "How should routine general non-hazardous waste be collected in relation to infectious healthcare waste?",
+        "extra": "**Difficulty:** Easy\n**Topic:** Separate general and infectious waste collection\n**Priority:** High yield (editorial)",
+        "options": [
+          "Use separate collection arrangements and trolleys",
+          "Put both types into one collection trolley to save time",
+          "Mix both types before they reach the storage area",
+          "Collect general waste inside opened infectious-waste bags"
+        ],
+        "key": "A",
+        "explanation": "**Correct: A. Use separate collection arrangements and trolleys**\n\n- **A.** Correct. WHO recommends that general non-hazardous and infectious or hazardous waste be collected separately, including separate carts and collection arrangements. Follow India's prescribed categories.\n- **B.** Incorrect. Shared carriage can contaminate non-hazardous waste and create exposure risks.\n- **C.** Incorrect. Mixing defeats segregation at the point of generation.\n- **D.** Incorrect. Infectious-waste packaging should not be reused to carry ordinary waste.\n\n**Clinical reference:** [Guidance](https://iris.who.int/bitstream/handle/10665/259491/WHO-FWC-WSH-17.05-eng.pdf#page=10); [WHO publication](https://www.who.int/publications/i/item/WHO-FWC-WSH-17.05)."
+      }
+    },
+    {
+      "selectionId": "reuse-094",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+      "sourceBlob": "276db04fbb1c02da928db9b53446f3b3994e54a9",
+      "sourceFileDigest": "a8f7fc60d4d2256a8f4a8e88996209420c52ac4cf14af56d790e47abee8c1ee9",
+      "sourceQuestionDigest": "85ddfaa440ab77f7b619900cafd79ef3c041886c304890f5e43b00767557e520",
+      "chapter": "Endocrine-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "04-3",
+        "stem": "An adult carries a confirmed pathogenic germline RET variant associated with MEN2A. Besides thyroid surveillance, which endocrine complication warrants calcium and parathyroid hormone assessment?",
+        "extra": "**Difficulty:** Easy | **Priority:** 🟠 High yield | **Type:** Original practice",
+        "options": [
+          "Isolated growth hormone deficiency",
+          "Primary hyperparathyroidism",
+          "Central diabetes insipidus",
+          "Secondary adrenal insufficiency due to pituitary failure"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Primary hyperparathyroidism**\n\n- **A — Incorrect:** GH deficiency pituitary axis disorder hai. Given genetic syndrome mein calcium-PTH evaluation parathyroid involvement assess karti hai.\n- **B — Correct:** MEN2A mein parathyroid hyperplasia ya primary hyperparathyroidism coexist kar sakta hai. Calcium aur PTH assessment associated gland disorder identify karne mein useful hai.\n- **C — Incorrect:** Central diabetes insipidus ADH deficiency se related hai aur MEN2A ka characteristic parathyroid complication nahi hai.\n- **D — Incorrect:** Pituitary-related adrenal insufficiency MEN2A ka typical association nahi hai. MEN2A mein adrenal medulla tumors relevant hote hain.\n\n**Exam clue:** MEN2A-associated parathyroid disease requires its own assessment.\n\n**Clinical reference:** [NCI thyroid cancer PDQ](https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq)\n\n**YouTube MCQ practice:** Individual coverage pending. See evidence register."
+      }
+    },
+    {
+      "selectionId": "reuse-095",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "sourceBlob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "sourceFileDigest": "d25f072ff820357c3034adde73276b3c0e386a9f06b116c243072171bdb766e1",
+      "sourceQuestionDigest": "b24a63e3610f35ac5f33645c9e47bc15bf70545d6171df41c124ca72358dde96",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "001-0",
+        "stem": "Why is cardiac arrest after drowning commonly different in origin from a sudden primary cardiac arrest?",
+        "extra": "**Question ID:** ECC-DROWN-20261228-001\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Hypoxaemia causing cardiac arrest",
+        "options": [
+          "It usually begins with a fracture",
+          "It is always caused by a shockable cardiac rhythm",
+          "Severe lack of oxygen is commonly the precipitating problem",
+          "It is caused by a high blood glucose level in all patients"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Severe lack of oxygen is commonly the precipitating problem**\n\n- **A.** Incorrect: A fracture is not the usual primary mechanism.\n- **B.** Incorrect: A shockable rhythm is possible but uncommon after drowning.\n- **C.** Correct: Submersion can interrupt breathing and severely reduce oxygen delivery. Respiratory failure may progress to cardiac arrest, which is why effective breathing support is especially important.\n- **D.** Incorrect: High blood glucose is not the universal cause.\n\n**Clinical reference:** [AHA drowning 2025](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation)."
+      }
+    },
+    {
+      "selectionId": "reuse-096",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
+      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
+      "sourceFileDigest": "49c0ddee2163d098946765993a0ded5228c60590627305cf12ecc37fc1f4f8f0",
+      "sourceQuestionDigest": "731f97e84e75783a2c5feef5d1808167f9312c03e1ba9f1651c6c91a691fcd65",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "question": {
+        "id": "3-2",
+        "stem": "Which cell population primarily replaces epidermal cells lost during normal surface shedding?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Mature corneocytes",
+          "Dermal fibroblasts",
+          "Sebaceous gland cells",
+          "Mitotically active basal keratinocytes"
+        ],
+        "key": "D",
+        "explanation": "**Correct: D. Mitotically active basal keratinocytes**\n\nBasale mein keratinocytes divide hote hain aur naye cells dheere dheere surface ki taraf migrate karte hain. Isse outer cells shed hone ke baad epidermis maintain hoti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Corneocytes mature dead cells hote hain. Yeh khud divide karke replacement nahi karte.\n- **B.** Fibroblasts dermis mein collagen aur matrix banate hain. Yeh normal epidermal cell renewal ka main source nahi hain.\n- **C.** Sebaceous cells sebum release karte hain. Inka main kaam surface epidermis ko replace karna nahi hai.\n\n**Clinical reference:** [OpenStax integumentary anatomy and physiology](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin) · [Skin functions](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system). **YouTube MCQ practice:** verification pending. Description-checked [Adda247 Nursing — Integumentary System in One Shot (MCQs)](https://www.youtube.com/watch?v=A5ffPLsCkjk) covers skin layers, hair, nails and glands at topic level. Exact question and playback verification remain pending."
+      }
+    }
+  ],
+  "part": 3
+}
