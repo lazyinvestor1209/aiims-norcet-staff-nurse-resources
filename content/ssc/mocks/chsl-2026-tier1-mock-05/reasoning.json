@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m05-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "analogy",
+    "objective": "Match a hand tool to its characteristic action on a material",
+    "difficulty": "easy",
+    "text": "Pliers grip a small object. What does a hole punch do to a sheet of paper?",
+    "options": [
+      "Makes a hole",
+      "Erases a mark",
+      "Joins two sheets with a staple",
+      "Measures the length"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A hole punch uses a cutting pin to make a hole in paper. The relationship is tool to its characteristic action.",
+      "An eraser removes a suitable mark rather than making a hole.",
+      "A stapler joins sheets using a staple. That is a different tool.",
+      "Length is measured with a ruler or measuring tape, not a hole punch."
+    ],
+    "rationale": "A. Correct. A hole punch uses a cutting pin to make a hole in paper. The relationship is tool to its characteristic action.\n\nB. Incorrect. An eraser removes a suitable mark rather than making a hole.\n\nC. Incorrect. A stapler joins sheets using a staple. That is a different tool.\n\nD. Incorrect. Length is measured with a ruler or measuring tape, not a hole punch.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue alternating base numbers and their fixed multiples as an ordered series",
+    "difficulty": "easy",
+    "text": "Complete the sequence: 2, 10, 3, 15, 4, 20, 5, ?",
+    "options": [
+      "6",
+      "30",
+      "25",
+      "21"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "6 is the first term of the next pair; the current pair has not yet been completed.",
+      "30 is the partner of 6, which belongs to the next pair.",
+      "Read the terms in pairs: (2,10), (3,15), (4,20). The first number increases by 1, and its partner is 5 times that number. The fourth pair is (5,5×5)=(5,25).",
+      "21 would be 20+1, but the even-positioned term follows the multiply-by-5 rule for its paired first term."
+    ],
+    "rationale": "A. Incorrect. 6 is the first term of the next pair; the current pair has not yet been completed.\n\nB. Incorrect. 30 is the partner of 6, which belongs to the next pair.\n\nC. Correct. Read the terms in pairs: (2,10), (3,15), (4,20). The first number increases by 1, and its partner is 5 times that number. The fourth pair is (5,5×5)=(5,25).\n\nD. Incorrect. 21 would be 20+1, but the even-positioned term follows the multiply-by-5 rule for its paired first term.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Order words by their final letters instead of their initial letters",
+    "difficulty": "easy",
+    "text": "Which word would appear FIRST when the words are sorted alphabetically by their final letters only?",
+    "options": [
+      "Harp",
+      "Flute",
+      "Drum",
+      "Viola"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Harp ends in P, which comes last among A, E, M and P.",
+      "Flute ends in E, which follows the A at the end of Viola.",
+      "Drum ends in M. A and E both precede M.",
+      "The final letters are A, M, E and P. A comes before E, M and P, so Viola comes first."
+    ],
+    "rationale": "A. Incorrect. Harp ends in P, which comes last among A, E, M and P.\n\nB. Incorrect. Flute ends in E, which follows the A at the end of Viola.\n\nC. Incorrect. Drum ends in M. A and E both precede M.\n\nD. Correct. The final letters are A, M, E and P. A comes before E, M and P, so Viola comes first.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode the number of consonant positions before the first vowel of a word",
+    "difficulty": "easy",
+    "text": "A code is the number of letters before the first vowel (A, E, I, O or U) of a word. What is the code for STRIPE?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "4 is the position of the vowel I, which is not the count before it.",
+      "Read letters from the beginning: S, T, R, I. The first vowel is I in position 4. Exactly three letters precede it, so the code is 3.",
+      "2 counts only two of S, T and R and omits the third preceding letter.",
+      "6 is the length of STRIPE, rather than the count before its first vowel."
+    ],
+    "rationale": "A. Incorrect. 4 is the position of the vowel I, which is not the count before it.\n\nB. Correct. Read letters from the beginning: S, T, R, I. The first vowel is I in position 4. Exactly three letters precede it, so the code is 3.\n\nC. Incorrect. 2 counts only two of S, T and R and omits the third preceding letter.\n\nD. Incorrect. 6 is the length of STRIPE, rather than the count before its first vowel.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify a brother-in-law relationship through a woman's biological sister's husband",
+    "difficulty": "easy",
+    "text": "Maya and Lata are biological sisters. Lata is married to Ravi. What is Ravi's relationship to Maya?",
+    "options": [
+      "Brother-in-law",
+      "Brother",
+      "Father-in-law",
+      "Son-in-law"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Ravi is the husband of Maya's sister Lata, so he is Maya's brother-in-law. This is an in-law relation through a sibling's marriage.",
+      "Ravi is married to Maya's sister; no relationship as Maya's biological brother is stated.",
+      "A father-in-law is the father of a person's spouse. Ravi is not described as the father of Maya's spouse.",
+      "A son-in-law is a person's daughter's husband. Lata is Maya's sister, not her daughter."
+    ],
+    "rationale": "A. Correct. Ravi is the husband of Maya's sister Lata, so he is Maya's brother-in-law. This is an in-law relation through a sibling's marriage.\n\nB. Incorrect. Ravi is married to Maya's sister; no relationship as Maya's biological brother is stated.\n\nC. Incorrect. A father-in-law is the father of a person's spouse. Ravi is not described as the father of Maya's spouse.\n\nD. Incorrect. A son-in-law is a person's daughter's husband. Lata is Maya's sister, not her daughter.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Interpret a verbal clock reading stated as minutes before the next hour",
+    "difficulty": "easy",
+    "text": "An invitation says a meeting starts at 'twenty minutes to four in the afternoon'. Which clock reading is meant?",
+    "options": [
+      "4:20 p.m.",
+      "3:20 p.m.",
+      "4:40 p.m.",
+      "3:40 p.m."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "4:20 p.m. means twenty minutes after four, not before it.",
+      "3:20 p.m. is forty minutes before four because 4:00−3:20=40 minutes.",
+      "4:40 p.m. is forty minutes after four, rather than twenty minutes before.",
+      "Start at 4:00 p.m. and subtract 20 minutes. Borrow one hour as 60 minutes: 3:(60−20)=3:40 p.m. This is twenty minutes before four."
+    ],
+    "rationale": "A. Incorrect. 4:20 p.m. means twenty minutes after four, not before it.\n\nB. Incorrect. 3:20 p.m. is forty minutes before four because 4:00−3:20=40 minutes.\n\nC. Incorrect. 4:40 p.m. is forty minutes after four, rather than twenty minutes before.\n\nD. Correct. Start at 4:00 p.m. and subtract 20 minutes. Borrow one hour as 60 minutes: 3:(60−20)=3:40 p.m. This is twenty minutes before four.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Identify a date of a specified ordinal weekday using the first occurrence of that weekday",
+    "difficulty": "easy",
+    "text": "In a month with 31 days, the first Tuesday is the 5th. On which date is the fourth Tuesday?",
+    "options": [
+      "19th",
+      "26th",
+      "28th",
+      "27th"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The 19th is the third Tuesday after two intervals of seven days.",
+      "The first Tuesday is the 5th. Add 7 days for each later Tuesday: second 12th, third 19th, fourth 26th. Hence 5+3×7=26.",
+      "The 28th is two days after Tuesday the 26th, hence Thursday.",
+      "The 27th is the day after the fourth Tuesday, hence Wednesday."
+    ],
+    "rationale": "A. Incorrect. The 19th is the third Tuesday after two intervals of seven days.\n\nB. Correct. The first Tuesday is the 5th. Add 7 days for each later Tuesday: second 12th, third 19th, fourth 26th. Hence 5+3×7=26.\n\nC. Incorrect. The 28th is two days after Tuesday the 26th, hence Thursday.\n\nD. Incorrect. The 27th is the day after the fourth Tuesday, hence Wednesday.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Recognise a triangular prism from the number and shapes of its plane faces",
+    "difficulty": "easy",
+    "text": "A solid has exactly two triangular faces and three rectangular faces. All five faces are flat. Which solid is described?",
+    "options": [
+      "Triangular pyramid",
+      "Rectangular cuboid",
+      "Triangular prism",
+      "Cone"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A triangular pyramid has four triangular faces, not two triangles and three rectangles.",
+      "A cuboid has six rectangular faces and no triangular face.",
+      "A triangular prism has two parallel triangular end faces joined by three rectangular side faces. That gives exactly five flat faces as described.",
+      "A cone has a circular base and a curved surface, not five flat faces."
+    ],
+    "rationale": "A. Incorrect. A triangular pyramid has four triangular faces, not two triangles and three rectangles.\n\nB. Incorrect. A cuboid has six rectangular faces and no triangular face.\n\nC. Correct. A triangular prism has two parallel triangular end faces joined by three rectangular side faces. That gives exactly five flat faces as described.\n\nD. Incorrect. A cone has a circular base and a curved surface, not five flat faces.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify a row where each occurrence of a specified mark is immediately followed by an unmarked cell",
+    "difficulty": "easy",
+    "text": "In a row, X is a marked cell and . is an unmarked cell. Every X must have an unmarked cell immediately after it, and no X may be the final cell. Which row follows the rule?",
+    "options": [
+      "X..X..",
+      "XX....",
+      "..X..X",
+      "X.XX.."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The row contains two X marks, at positions 1 and 4. Each is followed by . at positions 2 and 5, and the final cell is unmarked.",
+      "The X in position 1 is followed by another X, which violates the rule.",
+      "The X in the final position has no following cell, which violates the rule.",
+      "The X at position 3 is followed by another X at position 4, which violates the rule."
+    ],
+    "rationale": "A. Correct. The row contains two X marks, at positions 1 and 4. Each is followed by . at positions 2 and 5, and the final cell is unmarked.\n\nB. Incorrect. The X in position 1 is followed by another X, which violates the rule.\n\nC. Incorrect. The X in the final position has no following cell, which violates the rule.\n\nD. Incorrect. The X at position 3 is followed by another X at position 4, which violates the rule.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-classification",
+    "objective": "Count adjacent changes between two kinds of symbols without counting identical neighbouring symbols",
+    "difficulty": "easy",
+    "text": "In the row P P Q Q P Q P P, how many adjacent pairs consist of different symbols?",
+    "options": [
+      "4",
+      "3",
+      "7",
+      "5"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Read the seven adjacent pairs: PP, PQ, QQ, QP, PQ, QP, PP. Four pairs (PQ, QP, PQ, QP) contain different symbols.",
+      "3 is the count of identical pairs PP, QQ and PP, not the count of different pairs.",
+      "7 is the total number of adjacent pairs in a row of eight symbols; three of those pairs are identical.",
+      "5 would wrongly include one of the three identical pairs."
+    ],
+    "rationale": "A. Correct. Read the seven adjacent pairs: PP, PQ, QQ, QP, PQ, QP, PP. Four pairs (PQ, QP, PQ, QP) contain different symbols.\n\nB. Incorrect. 3 is the count of identical pairs PP, QQ and PP, not the count of different pairs.\n\nC. Incorrect. 7 is the total number of adjacent pairs in a row of eight symbols; three of those pairs are identical.\n\nD. Incorrect. 5 would wrongly include one of the three identical pairs.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence using a changing divisor inferred from consecutive exact quotients",
+    "difficulty": "medium",
+    "text": "Complete the sequence: 720, 360, 120, 30, 6, ?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "2 results from dividing 6 by 3, but 3 was used earlier. The next divisor is 6.",
+      "3 results from dividing by 2, which was the first divisor, not the next.",
+      "0 cannot be obtained by dividing the positive number 6 by the next positive divisor 6.",
+      "The successive divisors are 2, 3, 4 and 5: 720÷2=360, 360÷3=120, 120÷4=30, 30÷5=6. Continue with divisor 6: 6÷6=1."
+    ],
+    "rationale": "A. Incorrect. 2 results from dividing 6 by 3, but 3 was used earlier. The next divisor is 6.\n\nB. Incorrect. 3 results from dividing by 2, which was the first divisor, not the next.\n\nC. Incorrect. 0 cannot be obtained by dividing the positive number 6 by the next positive divisor 6.\n\nD. Correct. The successive divisors are 2, 3, 4 and 5: 720÷2=360, 360÷3=120, 120÷4=30, 30÷5=6. Continue with divisor 6: 6÷6=1.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word by counting specified target letters in a prescribed output order",
+    "difficulty": "medium",
+    "text": "In a code for a word, write the count of E followed by the count of R followed by the count of T. For example, TREE gives 211. What is the code for RETREATER?",
+    "options": [
+      "321",
+      "332",
+      "233",
+      "331"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "321 counts only two Rs and one T; R occurs at positions 1,4,9 and T at 3,7.",
+      "RETREATER = R E T R E A T E R. E occurs 3 times, R occurs 3 times, and T occurs 2 times. The required code in E,R,T order is 332.",
+      "233 would count two Es and three Ts; the E count is 3 and T count is 2.",
+      "331 counts only one T, but there are two Ts at positions 3 and 7."
+    ],
+    "rationale": "A. Incorrect. 321 counts only two Rs and one T; R occurs at positions 1,4,9 and T at 3,7.\n\nB. Correct. RETREATER = R E T R E A T E R. E occurs 3 times, R occurs 3 times, and T occurs 2 times. The required code in E,R,T order is 332.\n\nC. Incorrect. 233 would count two Es and three Ts; the E count is 3 and T count is 2.\n\nD. Incorrect. 331 counts only one T, but there are two Ts at positions 3 and 7.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Recognise that a universal inclusion with a stated nonempty proper excess forbids equality of categories",
+    "difficulty": "medium",
+    "text": "Every sealed jar in a store is a glass jar. At least one glass jar in the store is unsealed. Which conclusion must be true?",
+    "options": [
+      "Every glass jar is sealed.",
+      "There is at least one sealed jar in the store.",
+      "The sealed jars form a proper subset of the glass jars.",
+      "Every unsealed item in the store is a glass jar."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The given unsealed glass jar directly disproves the statement that every glass jar is sealed.",
+      "A universal inclusion does not assert that the subset is nonempty. The premises do not require a sealed jar.",
+      "All sealed jars are glass jars, and an unsealed glass jar is explicitly given. Thus the sealed-jar set is contained in, but cannot equal, the glass-jar set. It may even be empty.",
+      "The premises say nothing about unsealed items other than the one glass jar. Other materials may occur."
+    ],
+    "rationale": "A. Incorrect. The given unsealed glass jar directly disproves the statement that every glass jar is sealed.\n\nB. Incorrect. A universal inclusion does not assert that the subset is nonempty. The premises do not require a sealed jar.\n\nC. Correct. All sealed jars are glass jars, and an unsealed glass jar is explicitly given. Thus the sealed-jar set is contained in, but cannot equal, the glass-jar set. It may even be empty.\n\nD. Incorrect. The premises say nothing about unsealed items other than the one glass jar. Other materials may occur.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Compute intervening people from two positions measured from different ends of the same line",
+    "difficulty": "medium",
+    "text": "There are 18 people in one line. Nina is 6th from the front, and Omar is 5th from the back. How many people stand strictly between them?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "8 counts the intervals between ranks 6 and 14 (14−6=8). The number of people strictly between the two ends is one fewer, namely 7.",
+      "Omar's front position is 18−5+1=14. Nina is at position 6. Positions strictly between them are 7 through 13, so count=14−6−1=7.",
+      "6 misses one of the seven positions 7,8,9,10,11,12,13.",
+      "9 would require two additional positions, but the stated ranks fix both endpoints."
+    ],
+    "rationale": "A. Incorrect. 8 counts the intervals between ranks 6 and 14 (14−6=8). The number of people strictly between the two ends is one fewer, namely 7.\n\nB. Correct. Omar's front position is 18−5+1=14. Nina is at position 6. Positions strictly between them are 7 through 13, so count=14−6−1=7.\n\nC. Incorrect. 6 misses one of the seven positions 7,8,9,10,11,12,13.\n\nD. Incorrect. 9 would require two additional positions, but the stated ranks fix both endpoints.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Determine which of two outer edges meet under a half-width fold that brings one edge exactly onto the other",
+    "difficulty": "medium",
+    "text": "A square sheet is labelled top-left A, top-right B, bottom-right C and bottom-left D. Fold the left half onto the right half along the vertical center line. Which two named edges coincide?",
+    "options": [
+      "AB and CD",
+      "AD and CD",
+      "AB and BC",
+      "AD and BC"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "AB and CD are the top and bottom edges; vertical folding does not bring top to bottom.",
+      "AD is vertical and CD horizontal; they touch at one corner but cannot coincide along their full lengths.",
+      "AB is a horizontal top edge and BC is vertical. A vertical reflection preserves horizontal versus vertical orientation.",
+      "The left outer vertical edge AD is reflected across the vertical center line onto the right outer vertical edge BC. Their endpoints coincide A with B and D with C."
+    ],
+    "rationale": "A. Incorrect. AB and CD are the top and bottom edges; vertical folding does not bring top to bottom.\n\nB. Incorrect. AD is vertical and CD horizontal; they touch at one corner but cannot coincide along their full lengths.\n\nC. Incorrect. AB is a horizontal top edge and BC is vertical. A vertical reflection preserves horizontal versus vertical orientation.\n\nD. Correct. The left outer vertical edge AD is reflected across the vertical center line onto the right outer vertical edge BC. Their endpoints coincide A with B and D with C.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count visible top and two side unit faces of a rectangular slab viewed from one upper corner",
+    "difficulty": "medium",
+    "text": "Four identical unit cubes are joined as a 2×2 slab, one cube high, with no gaps. The slab is viewed from above its front-right corner, so its top, front and right surfaces are visible. How many unit square faces of individual cubes can be seen in total?",
+    "options": [
+      "12",
+      "4",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "12 counts additional faces not visible from the specified viewpoint. The back, left and underside are hidden.",
+      "4 counts only the top unit faces and misses both visible side surfaces.",
+      "The top has 2×2=4 unit faces. The front has 2×1=2, and the right has 2×1=2. These are different physical faces, so total visible faces=4+2+2=8.",
+      "6 counts the 4 top faces plus only one of the two visible side surfaces."
+    ],
+    "rationale": "A. Incorrect. 12 counts additional faces not visible from the specified viewpoint. The back, left and underside are hidden.\n\nB. Incorrect. 4 counts only the top unit faces and misses both visible side surfaces.\n\nC. Correct. The top has 2×2=4 unit faces. The front has 2×1=2, and the right has 2×1=2. These are different physical faces, so total visible faces=4+2+2=8.\n\nD. Incorrect. 6 counts the 4 top faces plus only one of the two visible side surfaces.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether a positive total is divisible by ten from its two stated addends under separate insufficient statements",
+    "difficulty": "medium",
+    "text": "Two positive whole numbers P and Q are unknown. Is P+Q divisible by 10? I. P ends in 7. II. Q ends in 3. Which statements are sufficient?",
+    "options": [
+      "Both statements together, but neither alone",
+      "Neither even together",
+      "II alone",
+      "I alone"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Multiples of ten end in 0. I alone fixes P's unit digit but not Q's; II alone has the reverse limitation. Together the last digits sum to 7+3=10, so P+Q ends in 0 and the answer is definitely yes.",
+      "Together the statements determine the unit digit of P+Q as 0 despite not identifying P or Q exactly.",
+      "Knowing Q ends in 3 does not determine P's unit digit. P=7 yields 10 but P=8 yields 11.",
+      "Knowing P ends in 7 does not determine Q's unit digit. For P=7, Q=3 gives 10 while Q=4 gives 11."
+    ],
+    "rationale": "A. Correct. Multiples of ten end in 0. I alone fixes P's unit digit but not Q's; II alone has the reverse limitation. Together the last digits sum to 7+3=10, so P+Q ends in 0 and the answer is definitely yes.\n\nB. Incorrect. Together the statements determine the unit digit of P+Q as 0 despite not identifying P or Q exactly.\n\nC. Incorrect. Knowing Q ends in 3 does not determine P's unit digit. P=7 yields 10 but P=8 yields 11.\n\nD. Incorrect. Knowing P ends in 7 does not determine Q's unit digit. For P=7, Q=3 gives 10 while Q=4 gives 11.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Infer the number of uninspected distinct items from a list of repeated inspection counts",
+    "difficulty": "medium",
+    "text": "A rack has 12 different numbered bottles. A technician makes 11 inspections. Bottle 2 is inspected three times, bottle 7 twice, and every other inspected bottle exactly once. How many bottles on the rack have not been inspected?",
+    "options": [
+      "1",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Subtracting 11 from 12 treats every inspection as a different bottle, ignoring the three repeat inspections.",
+      "The three inspections of bottle 2 include two repeats; the two inspections of bottle 7 include one repeat. Therefore 11−2−1=8 distinct bottles were inspected. There are 12 bottles, so 12−8=4 were not inspected.",
+      "5 subtracts all the inspections of one repeated bottle rather than just the extra visits. Exactly eight distinct bottles were inspected.",
+      "3 counts the repeated inspections (2+1), not the bottles that were never inspected."
+    ],
+    "rationale": "A. Incorrect. Subtracting 11 from 12 treats every inspection as a different bottle, ignoring the three repeat inspections.\n\nB. Correct. The three inspections of bottle 2 include two repeats; the two inspections of bottle 7 include one repeat. Therefore 11−2−1=8 distinct bottles were inspected. There are 12 bottles, so 12−8=4 were not inspected.\n\nC. Incorrect. 5 subtracts all the inspections of one repeated bottle rather than just the extra visits. Exactly eight distinct bottles were inspected.\n\nD. Incorrect. 3 counts the repeated inspections (2+1), not the bottles that were never inspected.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Determine whether a sequence of required task durations can meet a fixed deadline from its earliest permitted start",
+    "difficulty": "medium",
+    "text": "A student must arrive for an appointment by 10:30 a.m. and needs 25 minutes of preparation followed by a 15-minute walk. Preparation cannot begin before 9:55 a.m. Which statement is correct?",
+    "options": [
+      "Starting at 9:50 a.m. is allowed and meets the deadline.",
+      "Starting at 10:00 a.m. meets the deadline.",
+      "Preparation may be reduced to 20 minutes without breaking the rule.",
+      "It is impossible to arrive by 10:30 a.m."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "9:50 would permit arrival at 10:30, but it is earlier than the allowed start 9:55.",
+      "10:00+25 minutes=10:25; plus 15 minutes gives 10:40, too late.",
+      "The required preparation duration is explicitly 25 minutes; reducing it to 20 violates the stated rule.",
+      "Earliest allowed preparation start=9:55. Preparation finishes at 10:20, then the walk finishes at 10:35. That misses 10:30 by 5 minutes, so no permitted start can satisfy the deadline."
+    ],
+    "rationale": "A. Incorrect. 9:50 would permit arrival at 10:30, but it is earlier than the allowed start 9:55.\n\nB. Incorrect. 10:00+25 minutes=10:25; plus 15 minutes gives 10:40, too late.\n\nC. Incorrect. The required preparation duration is explicitly 25 minutes; reducing it to 20 violates the stated rule.\n\nD. Correct. Earliest allowed preparation start=9:55. Preparation finishes at 10:20, then the walk finishes at 10:35. That misses 10:30 by 5 minutes, so no permitted start can satisfy the deadline.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Apply a stated exception to one requirement without extending it to a separate explicitly universal requirement",
+    "difficulty": "medium",
+    "text": "A notice says: 'Members do not pay the entry fee on Tuesdays. Everyone, including members, must show a valid entry card.' A member comes on Tuesday without a valid entry card. Which reasoning correctly applies the notice?",
+    "options": [
+      "The fee is waived, but the entry-card requirement still applies.",
+      "The member is exempt from both requirements.",
+      "The member must pay the entry fee because the entry card is missing.",
+      "The entry-card requirement applies only to nonmembers."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The Tuesday exception waives only the fee for members. The separate card rule explicitly includes members, so the card is still required.",
+      "The notice does not waive the entry-card requirement. Extending the fee exception to the card is unjustified.",
+      "The Tuesday fee waiver is stated independently of possession of a card. A missing card does not cancel that waiver.",
+      "The phrase everyone, including members, explicitly excludes this interpretation."
+    ],
+    "rationale": "A. Correct. The Tuesday exception waives only the fee for members. The separate card rule explicitly includes members, so the card is still required.\n\nB. Incorrect. The notice does not waive the entry-card requirement. Extending the fee exception to the card is unjustified.\n\nC. Incorrect. The Tuesday fee waiver is stated independently of possession of a card. A missing card does not cancel that waiver.\n\nD. Incorrect. The phrase everyone, including members, explicitly excludes this interpretation.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count distinct four-position numeric labels with alternating parity and a fixed first digit",
+    "difficulty": "difficult",
+    "text": "A four-digit label starts with 2. Each remaining digit comes from {2,4,5,7,9}, no digit repeats and neighbouring digits must have opposite parity. How many labels are possible?",
+    "options": [
+      "3",
+      "12",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "3 counts only the first odd choice and ignores the two possibilities for the final digit.",
+      "12 would incorrectly allow 2 choices for the third even position, including the already-used 2.",
+      "The parity pattern is even, odd, even, odd. Position 2 has 3 choices (5,7,9); position 3 must be 4 because 2 is used; position 4 has 2 remaining odd choices. Total=3×1×2=6.",
+      "9 treats the final odd position as having 3 choices even after one odd digit is used."
+    ],
+    "rationale": "A. Incorrect. 3 counts only the first odd choice and ignores the two possibilities for the final digit.\n\nB. Incorrect. 12 would incorrectly allow 2 choices for the third even position, including the already-used 2.\n\nC. Correct. The parity pattern is even, odd, even, odd. Position 2 has 3 choices (5,7,9); position 3 must be 4 because 2 is used; position 4 has 2 remaining odd choices. Total=3×1×2=6.\n\nD. Incorrect. 9 treats the final odd position as having 3 choices even after one odd digit is used.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Prove a maximum number of marked cells in a two-row grid when no complete two-by-two block may be marked",
+    "difficulty": "difficult",
+    "text": "A grid has two rows and four columns. Any cells may be marked, but no block of two adjacent columns may have all four of its cells marked. What is the greatest number of marked cells possible?",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "7 marks leave only one unmarked cell among eight. At least three columns would be full, forcing two neighbouring full columns.",
+      "8 marks make every column full and violate the rule in all adjacent-column blocks.",
+      "5 can be achieved but is not maximum; the example with 6 works.",
+      "A fully marked column contains 2 marks. Two neighbouring columns cannot both be full. Among 4 columns at most 2 can be full; the other 2 can have at most 1 mark each. This gives 2×2+2×1=6. It is achievable with columns 1 and 3 full and columns 2 and 4 each having one mark."
+    ],
+    "rationale": "A. Incorrect. 7 marks leave only one unmarked cell among eight. At least three columns would be full, forcing two neighbouring full columns.\n\nB. Incorrect. 8 marks make every column full and violate the rule in all adjacent-column blocks.\n\nC. Incorrect. 5 can be achieved but is not maximum; the example with 6 works.\n\nD. Correct. A fully marked column contains 2 marks. Two neighbouring columns cannot both be full. Among 4 columns at most 2 can be full; the other 2 can have at most 1 mark each. This gives 2×2+2×1=6. It is achievable with columns 1 and 3 full and columns 2 and 4 each having one mark.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find a smallest blind-draw count guaranteeing two objects of each of three distinct colours despite worst-case draw order",
+    "difficulty": "difficult",
+    "text": "A box contains 5 red, 4 blue and 3 green buttons. A person takes buttons without looking or replacing them. What is the smallest number of buttons that must be taken to guarantee at least two of every colour?",
+    "options": [
+      "6",
+      "11",
+      "10",
+      "12"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Six is the minimum number needed if the distribution happens to be exactly two of each, but a blind draw of six could contain five red and one blue.",
+      "To guarantee two green buttons, allow the worst case of drawing all 5 red and 4 blue first (9 non-green), then two green: 11. To guarantee two blue, there are 5+3=8 non-blue, so 10 suffice; to guarantee two red, there are 4+3=7 non-red, so 9 suffice. The largest threshold is 11. Ten draws may contain 5 red,4 blue,1 green, so 10 do not guarantee the condition.",
+      "Ten can include only one green button, so the guarantee fails.",
+      "All 12 buttons certainly contain two of each, but 11 already guarantee it. Hence 12 is not the smallest number."
+    ],
+    "rationale": "A. Incorrect. Six is the minimum number needed if the distribution happens to be exactly two of each, but a blind draw of six could contain five red and one blue.\n\nB. Correct. To guarantee two green buttons, allow the worst case of drawing all 5 red and 4 blue first (9 non-green), then two green: 11. To guarantee two blue, there are 5+3=8 non-blue, so 10 suffice; to guarantee two red, there are 4+3=7 non-red, so 9 suffice. The largest threshold is 11. Ten draws may contain 5 red,4 blue,1 green, so 10 do not guarantee the condition.\n\nC. Incorrect. Ten can include only one green button, so the guarantee fails.\n\nD. Incorrect. All 12 buttons certainly contain two of each, but 11 already guarantee it. Hence 12 is not the smallest number.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Find the largest possible number of cubes in a solid-column model consistent with two perpendicular elevation profiles",
+    "difficulty": "difficult",
+    "text": "A model consists of four vertical columns of unit cubes on a 2×2 base, without gaps inside any column. Viewed from the front, the tallest stacks in the left and right base columns are 3 and 2 cubes. Viewed from the left side, the maximum heights for the front and back base rows are 2 and 3 cubes, respectively. What is the greatest possible total number of cubes?",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "12"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "10 exceeds the sum of the four independent upper limits 2,2,3,2, so at least one stack would violate an elevation.",
+      "8 might reproduce the profiles with an unfilled allowed level, but 9 is feasible and larger.",
+      "Let the two base row maxima be 2 and 3, and the column maxima 3 and 2. A stack cannot exceed either its row or column maximum. Taking their smaller value gives heights near-left min(2,3)=2, near-right min(2,2)=2, far-left min(3,3)=3, far-right min(3,2)=2. Sum=2+2+3+2=9. These heights realize both stated profiles, proving 9 is attainable and maximal.",
+      "12 corresponds to all four stacks of height 3, which contradicts the two maxima of 2."
+    ],
+    "rationale": "A. Incorrect. 10 exceeds the sum of the four independent upper limits 2,2,3,2, so at least one stack would violate an elevation.\n\nB. Incorrect. 8 might reproduce the profiles with an unfilled allowed level, but 9 is feasible and larger.\n\nC. Correct. Let the two base row maxima be 2 and 3, and the column maxima 3 and 2. A stack cannot exceed either its row or column maximum. Taking their smaller value gives heights near-left min(2,3)=2, near-right min(2,2)=2, far-left min(3,3)=3, far-right min(3,2)=2. Sum=2+2+3+2=9. These heights realize both stated profiles, proving 9 is attainable and maximal.\n\nD. Incorrect. 12 corresponds to all four stacks of height 3, which contradicts the two maxima of 2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Prove minimum recolourings needed to eliminate equal-neighbour pairs when both ends remain fixed and a third colour is permitted",
+    "difficulty": "difficult",
+    "text": "Six discs in a row have colours R R B B R R (R=red, B=blue). Both end discs must remain red. One action changes the colour of one interior disc to any one of red, blue or green. What is the minimum number of actions needed so that no two adjacent discs have the same colour?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "Impossible"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The equal neighbouring pairs (1,2), (3,4) and (5,6) use disjoint discs. Each pair must have at least one disc changed, requiring at least 3 actions. Achieve exactly 3 by changing position 2 to green, position 4 to green, and position 5 to blue. The new row R G B G B R meets the condition and preserves both red endpoints. Thus the minimum is 3.",
+      "Two actions cannot fix all three disjoint equal-colour pairs; each needs at least one of its own discs changed.",
+      "Four actions are unnecessary because changing positions 2,4,5 alone gives the valid row R G B G B R.",
+      "With green available a valid row exists, as the three-change construction shows. The endpoints are no longer an obstacle."
+    ],
+    "rationale": "A. Correct. The equal neighbouring pairs (1,2), (3,4) and (5,6) use disjoint discs. Each pair must have at least one disc changed, requiring at least 3 actions. Achieve exactly 3 by changing position 2 to green, position 4 to green, and position 5 to blue. The new row R G B G B R meets the condition and preserves both red endpoints. Thus the minimum is 3.\n\nB. Incorrect. Two actions cannot fix all three disjoint equal-colour pairs; each needs at least one of its own discs changed.\n\nC. Incorrect. Four actions are unnecessary because changing positions 2,4,5 alone gives the valid row R G B G B R.\n\nD. Incorrect. With green available a valid row exists, as the three-change construction shows. The endpoints are no longer an obstacle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026 syllabus-aligned mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.2 p21: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  }
+]

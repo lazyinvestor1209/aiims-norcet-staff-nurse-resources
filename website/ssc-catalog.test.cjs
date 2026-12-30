@@ -3,8 +3,8 @@ const S=require('./ssc-catalog.js');
 const empty={schema:1,exam:'ssc',chapters:[],questions:[],mocks:[],questionCount:0};
 assert.equal(S.validate(empty).questionCount,0);
 const reviewed=S.validate(require('./ssc-catalog.json'));
-assert.deepEqual(S.catalogCounts(reviewed),{total:1720,practice:240,mock:1480,chapters:19,practiceChapters:19,mocks:15});
-assert.equal(reviewed.questionCount,1720);assert.equal(reviewed.practiceQuestionCount,240);assert.equal(reviewed.mockQuestionCount,1480);
+assert.deepEqual(S.catalogCounts(reviewed),{total:2010,practice:240,mock:1770,chapters:19,practiceChapters:19,mocks:18});
+assert.equal(reviewed.questionCount,2010);assert.equal(reviewed.practiceQuestionCount,240);assert.equal(reviewed.mockQuestionCount,1770);
 assert.equal(reviewed.mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(reviewed.mocks[0].version,1);
 const p01Ids=Array.from({length:20},(_,i)=>'ssc:arith-p01-'+String(i+1).padStart(3,'0'));
 const p02Ids=[1,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21].map(i=>'ssc:arith-p02-'+String(i).padStart(3,'0'));
@@ -55,8 +55,8 @@ for(const rows of [additions.slice(0,20),additions.slice(20),latest.slice(0,20),
  assert.deepEqual([0,1,2,3].map(answer=>rows.filter(q=>q.answer===answer).length),[5,5,5,5]);
  assert.ok(rows.every(q=>q.reviewed===true&&q.purpose==='practice'&&q.mockId===undefined&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&q.optionRationales.length===4&&q.rationale===q.optionRationales.map((r,i)=>'ABCD'[i]+'. '+(i===q.answer?'Correct.':'Incorrect.')+' '+r).join('\n\n')));
 }
-assert.equal(new Set(reviewed.questions.map(q=>q.objective.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,1720);
-assert.equal(new Set(reviewed.questions.map(q=>q.text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,1720);
+assert.equal(new Set(reviewed.questions.map(q=>q.objective.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,2010);
+assert.equal(new Set(reviewed.questions.map(q=>q.text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,2010);
 assert.deepEqual(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='quant-arithmetic'&&q.topicId==='time-distance').length,11);
 assert.equal(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='quant-arithmetic').length,40);
 assert.equal(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='reasoning-logical').length,40);
@@ -183,6 +183,34 @@ assert.equal(require('node:crypto').createHash('sha256').update(manifestText.sli
 const chsl04ManifestBoundary=manifestText.indexOf('\n    {\n      "id": "chsl-2026-tier1-mock-04"');
 assert.ok(chsl04ManifestBoundary>cgl08ManifestBoundary&&manifestText[chsl04ManifestBoundary-1]===',');
 assert.equal(require('node:crypto').createHash('sha256').update(manifestText.slice(mocksStart,chsl04ManifestBoundary-1)).digest('hex'),'2bd42ab2fffcde4d31cbfc5bb745d8d8a4cae02037305bf66ad362afe933223d');
+// Preserve all previous 1,720 questions/15 manifests and every newly reviewed append in exact dependency order.
+for(const [qid,mid,qhash,mhash] of [
+ [
+  "ssc:mts-2025-m03-q01",
+  "mts-2025-cbe-mock-03",
+  "fa0df5cbb3a5424edc1eb98b8879efcf31d613b6cb8a42c4c427814fc7e7e88a",
+  "102c4417e050bb1fe0b8d52d8e4a27bc82c963108a23c0c5a766698d278ee415"
+ ],
+ [
+  "ssc:cgl-t1-m09-r01",
+  "cgl-2026-tier1-mock-09",
+  "2d5984af3f7227a9c56698f9652108a61f0eca2d8daee686dd7a0798212967d9",
+  "1406a946fbd206442c080dbd0a8081bddbbb43f3f40494d91e4da36b96486393"
+ ],
+ [
+  "ssc:chsl-t1-m05-e01",
+  "chsl-2026-tier1-mock-05",
+  "1275e5a0371f253425b2de440af978033b18cd186f0cdc5b9382509f6f696c4a",
+  "ed5953bba8598d64de86198ecd417182e6d9bb4f88982cd04579d389d5ed091c"
+ ]
+]){
+ const q=manifestText.indexOf('\n    {\n      "id": "'+qid+'"');
+ const m=manifestText.indexOf('\n    {\n      "id": "'+mid+'"');
+ assert.ok(q>chsl04QuestionBoundary&&manifestText[q-1]===',');
+ assert.ok(m>chsl04ManifestBoundary&&manifestText[m-1]===',');
+ assert.equal(require('node:crypto').createHash('sha256').update(manifestText.slice(originalStart,q-1)).digest('hex'),qhash);
+ assert.equal(require('node:crypto').createHash('sha256').update(manifestText.slice(mocksStart,m-1)).digest('hex'),mhash);
+}
 const expectedKey='ADBCBADCACBDABCDABDCADBCA'+'DBACCADBCABDCABDACDBCADBA'+'CADBBDACDABCADBCCBADBACDA'+'DACBBDCADBCAADCBDACBACBDA';
 assert.equal(reviewed.mocks[0].questionIds.length,100);
 const publishedMockQuestions=reviewed.questions.filter(q=>q.purpose==='mock'&&q.mockId===reviewed.mocks[0].id);
@@ -201,7 +229,7 @@ assert.equal(mock02.id,'cgl-2026-tier1-mock-02');assert.equal(mock02.version,1);
 for(const key of ['profileId','seriesId','seriesTitle','stage','questions','minutes','correctMarks','penalty','seriesHref'])assert.equal(mock02[key],reviewed.mocks[0][key]);
 assert.deepEqual(mock02.questionIds,mock02Ids);assert.deepEqual(mock02Qs.map(q=>q.id),mock02Ids);
 assert.ok(mock02Qs.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===mock02.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["cgl-2026-tier1"]'));
-assert.equal(new Set(reviewed.questions.map(q=>q.id)).size,1720);
+assert.equal(new Set(reviewed.questions.map(q=>q.id)).size,2010);
 assert.equal(new Set([...reviewed.mocks[0].questionIds,...mock02.questionIds]).size,200);
 assert.equal(S.practiceQuestions(reviewed).some(q=>mock02.questionIds.includes(q.id)),false);
 for(let i=0;i<4;i++){const rows=mock02Qs.slice(i*25,i*25+25);assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),mock02Keys[i]);assert.deepEqual(['easy','medium','difficult'].map(level=>rows.filter(q=>q.difficulty===level).length),[10,10,5]);}
@@ -217,7 +245,7 @@ assert.equal(mock03.id,'cgl-2026-tier1-mock-03');assert.equal(mock03.version,1);
 for(const k of ['profileId','seriesId','seriesTitle','stage','questions','minutes','correctMarks','penalty','seriesHref'])assert.equal(mock03[k],reviewed.mocks[0][k]);
 assert.deepEqual(mock03.questionIds,mock03Ids);assert.deepEqual(mock03Qs.map(q=>q.id),mock03Ids);
 assert.ok(mock03Qs.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===mock03.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["cgl-2026-tier1"]'));
-assert.equal(new Set(reviewed.mocks.flatMap(m=>m.questionIds)).size,1480);
+assert.equal(new Set(reviewed.mocks.flatMap(m=>m.questionIds)).size,1770);
 assert.equal(S.practiceQuestions(reviewed).some(q=>mock03.questionIds.includes(q.id)),false);
 for(let i=0;i<4;i++){const rows=mock03Qs.slice(i*25,i*25+25);assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),mock03Keys[i]);assert.deepEqual(['easy','medium','difficult'].map(level=>rows.filter(q=>q.difficulty===level).length),[10,10,5]);}
 assert.deepEqual([0,1,2,3].map(a=>mock03Qs.filter(q=>q.answer===a).length),[25,25,25,25]);
@@ -369,6 +397,35 @@ assert.deepEqual(chsl04.questionIds,chsl04IDs);assert.deepEqual(chsl04Rows.map(q
 const chsl04Keys=["BDDABCDBADDAABCBDCCADBCAC","AACBBACBDADDACBACDCCDDABB","BACDDABDDBDABCDCBCAACBACC","CADBBDACBDCBADABCDABDBACC"];for(let i=0;i<4;i++){const rows=chsl04Rows.slice(25*i,25*(i+1));assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),chsl04Keys[i]);assert.deepEqual(['easy','medium','difficult'].map(k=>rows.filter(q=>q.difficulty===k).length),[10,10,5]);assert.ok(rows.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===chsl04.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["chsl-2026-tier1"]'));}
 assert.deepEqual([0,1,2,3].map(k=>chsl04Rows.filter(q=>q.answer===k).length),[25,25,25,25]);assert.equal(S.practiceQuestions(reviewed).some(q=>chsl04IDs.includes(q.id)),false);
 for(const mode of ['strict','flexible']){const a=S.makeAttempt(reviewed,chsl04.id,1000,mode);assert.deepEqual(a.questionOrder.map(q=>q.id),chsl04IDs);assert.deepEqual(a.profileSnapshot.subjects,['english','reasoning','quant','general-awareness']);const selected=mode==='strict'?[0,1]:[98,99];assert.equal(S.canUse(a,99,1000),mode==='flexible');S.choose(a,selected[0],a.questionOrder[selected[0]].answer,1001);S.choose(a,selected[1],(a.questionOrder[selected[1]].answer+1)%4,1002);const r=S.finish(a,1003);assert.deepEqual([r.score,r.right,r.wrong,r.blank],[1.5,1,1,98]);}
+
+ // Three independently reviewed held mocks. Exact IDs/key/order/profile, no practice source reuse.
+ const appendSpecs=[
+  {index:15,from:1720,to:1810,id:'mts-2025-cbe-mock-03',prefix:'mts-2025-m03-',base:mts01,profile:'mts-2025-cbe',subjects:['quant','reasoning','general-awareness','english'],keys:["CBDCDDBCDBAACBACDAAB","CCBCABDDBDBCCDDAABAA","ACBDABDCABCDCABDCABDACBAD","BCADACBDABCBDABDDCACBDBCA"],letters:[23,23,22,22],prefixes:['q','r','g','e'],counts:[20,20,25,25]},
+  {index:16,from:1810,to:1910,id:'cgl-2026-tier1-mock-09',prefix:'cgl-t1-m09-',base:mock08,profile:'cgl-2026-tier1',subjects:['reasoning','general-awareness','quant','english'],keys:["DACAADABDCCABBCCDADBCADBB","BCADBACDBACDBDBACDABCDBAC","DCCABCADBBACABCBCCDDADABD","BCBDABBDACCDADBCBAADCDDAC"],letters:[25,25,25,25],prefixes:['r','g','q','e'],counts:[25,25,25,25]},
+  {index:17,from:1910,to:2010,id:'chsl-2026-tier1-mock-05',prefix:'chsl-t1-m05-',base:chsl04,profile:'chsl-2026-tier1',subjects:['english','reasoning','quant','general-awareness'],keys:["DBABADACDCDCBDCBCABADBACD","ACDBADBCAADBCBDCABDACDBCA","CDCAABCBADDCDCBBDBBCACAAD","ABDCBBADCBACDBCADBCDABACD"],letters:[25,25,25,25],prefixes:['e','r','q','g'],counts:[25,25,25,25]}
+ ];
+ for(const spec of appendSpecs){
+  const mock=reviewed.mocks[spec.index],rows=reviewed.questions.slice(spec.from,spec.to);
+  const ids=spec.prefixes.flatMap((p,i)=>Array.from({length:spec.counts[i]},(_,j)=>'ssc:'+spec.prefix+p+String(j+1).padStart(2,'0')));
+  assert.equal(mock.id,spec.id);assert.equal(mock.version,1);
+  for(const k of ['profileId','seriesId','seriesTitle','stage','questions','minutes','correctMarks','penalty','seriesHref','timedWindows','subjectPenalties'])assert.deepEqual(mock[k],spec.base[k]);
+  assert.deepEqual(mock.questionIds,ids);assert.deepEqual(rows.map(q=>q.id),ids);
+  assert.deepEqual([0,1,2,3].map(a=>rows.filter(q=>q.answer===a).length),spec.letters);
+  assert.ok(rows.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===mock.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)===JSON.stringify([spec.profile])&&q.optionRationales.length===4&&q.optionRationales.every(x=>typeof x==='string'&&x.trim().length>0)&&q.rationale===q.optionRationales.map((r,j)=>'ABCD'[j]+'. '+(j===q.answer?'Correct.':'Incorrect.')+' '+r).join('\n\n')));
+  let offset=0;for(let i=0;i<4;i++){const section=rows.slice(offset,offset+spec.counts[i]);offset+=spec.counts[i];
+   assert.equal(section.map(q=>'ABCD'[q.answer]).join(''),spec.keys[i]);
+   assert.deepEqual(['easy','medium','difficult'].map(k=>section.filter(q=>q.difficulty===k).length),spec.counts[i]===20?[8,8,4]:[10,10,5]);}
+  assert.equal(S.practiceQuestions(reviewed).some(q=>ids.includes(q.id)),false);
+  for(const mode of ['strict','flexible']){
+   const t=1000,a=S.makeAttempt(reviewed,mock.id,t,mode);assert.deepEqual(a.questionOrder.map(q=>q.id),ids);assert.deepEqual(a.profileSnapshot.subjects,spec.subjects);
+   S.choose(a,0,a.questionOrder[0].answer,t+1);S.choose(a,1,(a.questionOrder[1].answer+1)%4,t+2);
+   if(spec.profile==='mts-2025-cbe'){const transition=t+45*60000;const now=mode==='strict'?transition:t+3;
+    assert.equal(S.canUse(a,0,now),mode==='flexible');assert.equal(S.canUse(a,40,now),true);
+    S.choose(a,40,a.questionOrder[40].answer,now);S.choose(a,41,(a.questionOrder[41].answer+1)%4,now+1);
+    const r=S.finish(a,now+2);assert.deepEqual([r.score,r.right,r.wrong,r.blank],[mode==='strict'?2:5,2,2,86]);assert.deepEqual(r.sections.map(x=>x.score),[3,0,2,0]);
+   }else{const r=S.finish(a,t+3);assert.deepEqual([r.score,r.right,r.wrong,r.blank],[1.5,1,1,98]);}
+  }
+ }
 for(const q of reviewed.questions){assert.equal(q.optionRationales.length,4);assert.equal(q.optionRationales.every(x=>typeof x==='string'&&x.trim().length>0),true);assert.equal(q.rationale.includes(String.fromCharCode(65+q.answer)+'. Correct.'),true)}
 for(const p of S.profiles){
  const chapters=p.subjects.map(id=>({id,name:id,subject:id,topics:[{id:'fixture',name:'Test fixture'}]}));
@@ -619,7 +676,7 @@ assert.equal(S.finish(legacy).score,2);assert.equal(legacy.result.elapsedMs,5000
  assert.equal(S.activitySummary(storage,reviewed,day).daily.solved,16);
 }
 // No attempt or synthetic fixture is added to the real catalog.
-assert.equal(require('./ssc-catalog.json').questionCount,1720);assert.equal(require('./ssc-catalog.json').mocks.length,15);assert.equal(require('./ssc-catalog.json').mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(require('./ssc-catalog.json').questions.some(q=>q.id.startsWith('ssc:synthetic-')),false);
+assert.equal(require('./ssc-catalog.json').questionCount,2010);assert.equal(require('./ssc-catalog.json').mocks.length,18);assert.equal(require('./ssc-catalog.json').mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(require('./ssc-catalog.json').questions.some(q=>q.id.startsWith('ssc:synthetic-')),false);
 console.log('SSC mixed catalog, exclusive membership, per-section mix, strict/flexible clocks, immutable results, legacy history and deduplicated activity passed');
 
 // Two-tab revision conflicts, malformed history retention, legacy compatibility.
