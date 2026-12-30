@@ -280,6 +280,14 @@
         {
           "id": "mauryan-administration",
           "name": "Mauryan Administration"
+        },
+        {
+          "id": "mauryan-empire",
+          "name": "Mauryan Empire"
+        },
+        {
+          "id": "european-arrival",
+          "name": "European Arrival"
         }
       ]
     },
@@ -701,6 +709,10 @@
         {
           "id": "chemistry-stoichiometry",
           "name": "Stoichiometry"
+        },
+        {
+          "id": "chemistry-materials",
+          "name": "Chemistry Materials"
         }
       ]
     },
@@ -787,6 +799,10 @@
         {
           "id": "international-observances",
           "name": "International Observances"
+        },
+        {
+          "id": "literary-awards",
+          "name": "Literary Awards"
         }
       ]
     },
@@ -2000,6 +2016,46 @@
       "path": "mocks/chsl-2026-tier1-mock-06/general-awareness.json",
       "count": 25,
       "sha256": "cf537e592cb3655c63385a1a047a75428da0bd5b1127f5c038806dad701a97fb"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/reasoning.json",
+      "count": 25,
+      "sha256": "764d7ad64f25b8c88f7fd85a7d19f45c89c24025e7e77d5bd0d1e5697e2bdb4b"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/general-awareness.json",
+      "count": 25,
+      "sha256": "2a85babd821f0314c1bfaa7ee1e23224e5c5883df1fbb7dbbea7a80b0d8414c1"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/quant.json",
+      "count": 25,
+      "sha256": "12269aaee5e7bd48388cc8b7df6294a0e27531b2119fe0489d944068c2900ec7"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/english.json",
+      "count": 25,
+      "sha256": "3deb3e99338d219d20431e44d6d10fca1accd4ab810d4dbb376ca273ede26a76"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/english.json",
+      "count": 25,
+      "sha256": "ddfb70d99fc0fbf06ed807150d50ef3b282d855f1ce4bb4baae3b7ec78c590aa"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/reasoning.json",
+      "count": 25,
+      "sha256": "5977c7b85299f2aafa24c5d3f37de4a73b817512d55aff9e6fbb0e645aaec37c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/quant.json",
+      "count": 25,
+      "sha256": "676498f5a36a0d21ecb8befcfa714f550eacd2e98773a3912095a35da00554c3"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/general-awareness.json",
+      "count": 25,
+      "sha256": "cb9d5729a810c62db70ad082fbfd26d53f4607595e4be9f8b72c21842073ee21"
     }
   ],
   "mockManifests": [
@@ -2102,12 +2158,22 @@
       "path": "mocks/chsl-2026-tier1-mock-06/manifest.json",
       "count": 1,
       "sha256": "ccc98ff4e2439f64d8737dccf2c2f97b46de898977907bfebf995c525d1a3615"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-11/manifest.json",
+      "count": 1,
+      "sha256": "44ad1f1d6d790eb74a51cff88eb3889057fb27a3f6187c6d2427e1a8fc92a5e6"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-07/manifest.json",
+      "count": 1,
+      "sha256": "791dbd01808784ed618f4b9984df7022245254b1011cf372daa758cc2dfbf153"
     }
   ],
   "expectedCounts": {
-    "questionCount": 2210,
+    "questionCount": 2410,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 1970,
-    "mockCount": 20
+    "mockQuestionCount": 2170,
+    "mockCount": 22
   }
 }
