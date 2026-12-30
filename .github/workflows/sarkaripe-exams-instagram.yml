@@ -1,4 +1,5 @@
 name: SarkariPe Exams Instagram automation
+run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
 on:
   pull_request:
     paths:
@@ -121,6 +122,7 @@ jobs:
         id: event
         env:
           PYTHONPATH: social_carousel
+          RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 886 && startsWith(github.event.comment.body, 'exams-recover ') && github.token || '' }}
           MANUAL_READ_TOKEN: ${{ contains(fromJSON('["mcq","concept","visual","quiz","reel"]'), github.event.comment.body) && github.token || '' }}
         run: /usr/bin/python3 social_exams/exams_recovery_event.py
 
@@ -154,6 +156,7 @@ jobs:
           EXAMS_GEMINI_ENABLED: ${{ vars.EXAMS_GEMINI_ENABLED || 'true' }}
           EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
           EXAMS_OWNER_MODE: ${{ needs.owner-gate.outputs.mode }}
+          RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 886 && startsWith(github.event.comment.body, 'exams-recover ') && github.token || '' }}
           MANUAL_READ_TOKEN: ${{ needs.owner-gate.outputs.mode == 'manual' && github.token || '' }}
         run: |
           if [ "$EXAMS_OWNER_MODE" = "manual" ]; then

@@ -78,10 +78,10 @@ def validate(payload,now,environ,*,initial=True):
         raise ValueError("Daily Reel recovery owner authorization rejected.")
     body=comment.get("body")
     match=re.fullmatch(r"reel-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (07|20|22)",body) if isinstance(body,str) else None
-    if not match or match[1]!=day.isoformat(): raise ValueError("Daily Reel recovery command rejected.")
-    hour=int(match[2])
-    if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=WINDOW_SECONDS[hour]:
-        raise ValueError("Daily Reel outside the current nominal delivery window.")
+    if not match: raise ValueError("Daily Reel recovery command rejected.")
+    try: day=dt.date.fromisoformat(match[1]);hour=int(match[2])
+    except ValueError:raise ValueError("Daily Reel recovery date rejected.") from None
+    start=dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)
     created=comment.get("created_at")
     if not isinstance(created,str) or comment.get("updated_at")!=created:
         raise ValueError("Recovery comment must be newly created and unchanged.")
@@ -90,17 +90,22 @@ def validate(payload,now,environ,*,initial=True):
         age=(now-timestamp).total_seconds()
     except (TypeError,ValueError):
         raise ValueError("Daily Reel recovery timestamp rejected.") from None
-    if not 0<=age<=600: raise ValueError("Daily Reel recovery comment expired.")
+    if day<FIRST_DAY or not start<=timestamp<=now: raise ValueError("Daily Reel recovery slot predates plan, is future, or comment predates slot.")
     return Trigger(day,hour,"recover",comment["id"],run_id)
 
-def event_trigger(now,environ=None,*,initial=True):
+def event_trigger(now,environ=None,*,initial=True,check_live=False):
     env=os.environ if environ is None else environ
     with Path(env["GITHUB_EVENT_PATH"]).open(encoding="utf-8") as f:
-        return validate(json.load(f),now,env,initial=initial)
+        payload=json.load(f)
+    trigger=validate(payload,now,env,initial=initial)
+    if check_live and trigger.mode=="recover":
+        from manual_publish_event import verify_live_recovery
+        verify_live_recovery(payload,ISSUE,env)
+    return trigger
 
 if __name__=="__main__":
     now=dt.datetime.now(TZ)
-    trigger=event_trigger(now)
+    trigger=event_trigger(now,check_live=True)
     if trigger.mode=="manual":
         from manual_publish_event import manual_event,verify_live_manual
         verify_live_manual(manual_event("nursing",now))

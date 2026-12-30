@@ -34,13 +34,15 @@ class ExamsRecoveryTests(unittest.TestCase):
         for key,value in [("GITHUB_RUN_ATTEMPT","2"),("GITHUB_REF","refs/heads/other"),("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_REPOSITORY_ID","999")]:
             with self.subTest(key=key),self.assertRaises(ValueError):r.validate(payload,at(10,10),dict(env,**{key:value}))
 
-    def test_freshness_and_window(self):
-        for body,created,now in [("exams-recover 2026-12-29 10",at(9,59),at(10,0)),("exams-recover 2026-12-29 10",at(10,1),at(10,12)),("exams-recover 2026-12-29 10",at(11,25),at(11,31)),("exams-recover 2026-12-29 06",at(7,31),at(7,31)),("exams-recover 2026-12-29 13",at(13),at(13)),("exams-recover 2026-12-28 10",at(10),at(10)),("exams-recover 2026-12-29 10\n",at(10),at(10))]:
+    def test_delayed_recovery_and_nominal_key(self):
+        for body,created,now in [("exams-recover 2026-12-29 10",at(9,59),at(10,0)),("exams-recover 2026-12-29 13",at(13),at(13)),("exams-recover 2026-12-27 10",at(10),at(10)),("exams-recover 2026-12-29 10\n",at(10),at(10)),("exams-recover 2026-12-30 10",at(10),at(10)+dt.timedelta(days=1))]:
             payload,env=fixture(body,created)
             with self.subTest(body=body,now=now),self.assertRaises(ValueError):r.validate(payload,now,env)
         payload,env=fixture("exams-recover 2026-12-29 10",at(10,1))
-        self.assertEqual(r.validate(payload,at(10,25),env,initial=False)[0],"recover")
-        with self.assertRaises(ValueError):r.validate(payload,at(10,32),env,initial=False)
+        for now in (at(10,25),at(12),at(10)+dt.timedelta(days=5)):
+            self.assertEqual(r.validate(payload,now,env),("recover","2026-12-29-1000",10))
+        payload,env=fixture("exams-recover 2026-12-28 10",at(10))
+        self.assertEqual(r.validate(payload,at(10),env,initial=False),("recover","2026-12-28-1000",10))
 
     def test_fixed_one_time_extra(self):
         payload,env=fixture("exams-publish-now 2026-12-29",at(7,25))
@@ -68,6 +70,6 @@ class ExamsRecoveryTests(unittest.TestCase):
             with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"shared"},clear=True),self.assertRaises(RuntimeError):p.authorize_owner(at(8))
             event.assert_not_called()
             with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True):self.assertEqual(p.authorize_owner(at(8)),("2026-12-29-extra",6))
-            event.assert_called_once_with(at(8),initial=False)
+            event.assert_called_once_with(at(8),initial=False,check_live=True)
 
 if __name__=="__main__":unittest.main()

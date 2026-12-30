@@ -5,51 +5,67 @@ export const REPO_ID = 1471139370;
 export const OWNER = "lazyinvestor1209";
 export const OWNER_ID = 360935507;
 export const FIRST_MINUTE = 10;
-// Last five-minute ticks +25/+60, with at most two minutes of wall-clock grace.
-// The existing publisher still needs time for its gate and generation (15/20 min job limits).
-export const LAST_MINUTE_SHORT = 27;
-export const LAST_MINUTE_LONG = 62;
+// Permanent catch-up starts at the owner-approved current IST cutover; no expiry.
+export const CUTOVER_DAY = "2026-12-30";
+export const CUTOVER = Date.parse(CUTOVER_DAY+"T00:00:00+05:30");
+export const HELPER_SHA = "3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6";
 export const ASSET_IDS = Object.freeze({nursing:"17841425951616122",exams:"17841476010893269"});
 const make = (id, account, issue, prefix, branch, kind, hours, workflow, workflowSha, gate, gateSha) =>
   Object.freeze({id, account, issue, prefix, branch, kind, hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
 export const ROUTES = Object.freeze([
   make("nursing-carousel", "nursing", 800, "recover", "sarkaripe-social-publisher-state",
-    "carousel", [6,13,18], "sarkaripe-instagram-carousels.yml", "4bd3bcdc8976dcd45b3f042e5e2dcb9a730feaf4",
-    "social_carousel/recovery_event.py", "c864ef3bf665748a815b86795910e1dc3e1ef1eb"),
+    "carousel", [6,13,18], "sarkaripe-instagram-carousels.yml", "d317ddbae80e1934eca135d79ea2a3f128b920c3",
+    "social_carousel/recovery_event.py", "643a2abe2df86a1afe2937fbca6a37a85fd200a0"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
-    "reel", [7,20,22], "sarkaripe-instagram-daily-reels.yml", "14579bb92859014f1986fb70dc93e648ddf70de7",
-    "social_carousel/daily_reel_event.py", "65ab69557f2ba932af43e8b4434e8a21d374e95a"),
+    "reel", [7,20,22], "sarkaripe-instagram-daily-reels.yml", "26f20be2dc967ced1488ea504f79ba62ad19465a",
+    "social_carousel/daily_reel_event.py", "eb95b96bfccbc8dc1621c90f9a7f897f3fc1c33a"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
-    "mixed", [6,10,14,18], "sarkaripe-exams-instagram.yml", "5edff894d1d9a3a4c8c86beb37e0f8112c16358c",
-    "social_exams/exams_recovery_event.py", "4a83ae3523175f26d974e3545b75d16cc7b1b9d3"),
+    "mixed", [6,10,14,18], "sarkaripe-exams-instagram.yml", "b10cfefaf0b3be1dbe800fbd527f04ec584780c0",
+    "social_exams/exams_recovery_event.py", "833b4e5ecbddb92f414170aa094ed088fcd231dc"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
-export function dueSlots(now) {
-  if (!Number.isFinite(now)) return [];
-  const istOffset = 330*60_000;
-  const currentHour = Math.floor((now+istOffset)/3_600_000)*3_600_000-istOffset;
-  // A long slot's +60 tick is in the next clock hour; keep the previous
-  // nominal hour explicitly rather than silently dropping that recovery.
-  return [currentHour,currentHour-3_600_000].flatMap(nominal => {
-    const shifted = new Date(nominal+istOffset);
-    const day = shifted.toISOString().slice(0,10);
-    const hour = shifted.getUTCHours();
-    const elapsed = (now-nominal)/60_000;
-    return ROUTES.filter(r => r.hours.includes(hour)).flatMap(r => {
-      const publishWindow=r.account==="nursing" && [6,7].includes(hour)?45:90;
-      const latest=publishWindow===45?LAST_MINUTE_SHORT:LAST_MINUTE_LONG;
-      if(elapsed<FIRST_MINUTE || elapsed>latest)return [];
-      const hh=String(hour).padStart(2,"0");
-      const nominalKey=r.account==="exams"?day+"-"+hh+"00":
-        (r.kind==="reel"?"reel-":"")+day+"-"+hh;
-      const recoveryKey=REPO_ID+":"+r.id+":"+nominalKey;
-      return [{route:r,day,hour,nominal,nominalKey,recoveryKey,
-        cutoff:nominal+latest*60_000,publishWindow,
-        command:r.prefix+" "+day+" "+hh}];
-    });
-  });
+const OFFSET=330*60_000,DAY_MS=86_400_000;
+export const ACCOUNTS=Object.freeze(["nursing","exams"]);
+function slotFor(route,day,hour){
+  const hh=String(hour).padStart(2,"0");
+  const nominal=Date.parse(day+"T"+hh+":00:00+05:30");
+  if(!Number.isFinite(nominal)||new Date(nominal+OFFSET).toISOString().slice(0,10)!==day||nominal<CUTOVER||!route.hours.includes(hour))return null;
+  const nominalKey=route.account==="exams"?day+"-"+hh+"00":(route.kind==="reel"?"reel-":"")+day+"-"+hh;
+  return {route,day,hour,nominal,nominalKey,recoveryKey:REPO_ID+":"+route.id+":"+nominalKey,
+    publishWindow:route.account==="nursing"&&[6,7].includes(hour)?45:90,command:route.prefix+" "+day+" "+hh};
 }
-export function isDue(slot,now) {
-  return dueSlots(now).some(s=>s.recoveryKey===slot.recoveryKey);
+export function slotFromKey(key){
+ if(typeof key!=="string")return null;
+ const parts=key.split(":");
+ if(parts.length!==3||parts[0]!==String(REPO_ID))return null;
+ const route=ROUTES.find(r=>r.id===parts[1]);
+ if(!route)return null;
+ const match=/^(?:reel-)?(\d{4}-\d{2}-\d{2})-(\d\d)(?:00)?$/.exec(parts[2]);
+ if(!match)return null;
+ const slot=slotFor(route,match[1],Number(match[2]));
+ return slot?.recoveryKey===key?slot:null;
+}
+export function isDue(slot,now){
+ const exact=slotFromKey(slot?.recoveryKey);
+ return !!exact&&Number.isFinite(now)&&exact.nominal===slot.nominal&&now>=exact.nominal+FIRST_MINUTE*60_000;
+}
+// Bounded chronological enumeration. Cursor is the inclusive next nominal
+// timestamp; only durable ledger-verified publication advances it.
+export function catchupSlots(account,from,now,limit=32){
+ if(!ACCOUNTS.includes(account)||!Number.isFinite(from)||from<CUTOVER||!Number.isFinite(now)||from>now||!Number.isSafeInteger(limit)||limit<1||limit>32)return [];
+ const slots=[],routes=ROUTES.filter(r=>r.account===account);
+ for(let start=Math.floor((from+OFFSET)/DAY_MS)*DAY_MS-OFFSET;start<=now&&slots.length<limit;start+=DAY_MS){
+  const day=new Date(start+OFFSET).toISOString().slice(0,10);
+  for(const slot of routes.flatMap(r=>r.hours.map(h=>slotFor(r,day,h))).filter(Boolean).sort((a,b)=>a.nominal-b.nominal)){
+   if(slot.nominal>=from&&isDue(slot,now))slots.push(slot);
+   if(slots.length===limit)break;
+  }
+ }
+ return slots;
+}
+export function dueSlots(now){
+ if(!Number.isFinite(now))return [];
+ const start=Math.floor((now+OFFSET)/DAY_MS)*DAY_MS-OFFSET;
+ return ACCOUNTS.flatMap(a=>catchupSlots(a,Math.max(start,CUTOVER),now));
 }
 export const isSha = value => typeof value==="string" && SHA.test(value);

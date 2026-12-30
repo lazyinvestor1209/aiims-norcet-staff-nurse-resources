@@ -67,13 +67,14 @@ class DailyGateTests(unittest.TestCase):
                          ("issue.locked",False),("issue.state","closed"),("issue.pull_request",{}),
                          ("sender.id",1),("sender.login","other"),("comment.user.id",1),
                          ("comment.user.login","other"),("comment.author_association","MEMBER"),
-                         ("comment.body","reel-recover 2026-12-28 20"),("comment.body","reel-recover 2026-12-29 20 "),
+                         ("comment.body","reel-recover 2026-12-27 20"),("comment.body","reel-recover 2026-12-30 20"),("comment.body","reel-recover 2026-12-29 20 "),
                          ("comment.updated_at","changed"),("comment.id",True)):
             data=recovery();x=data;parts=path.split(".")
             for k in parts[:-1]:x=x[k]
             x[parts[-1]]=val
             with self.subTest(path=path),self.assertRaises(ValueError):validate(data,NOW,RECOVER_ENV)
-        with self.assertRaises(ValueError):validate(recovery(),NOW+dt.timedelta(seconds=601),RECOVER_ENV)
+        self.assertEqual(validate(recovery(),NOW+dt.timedelta(days=2),RECOVER_ENV).slot,"reel-2026-12-29-20")
+        with self.assertRaises(ValueError):validate(recovery(),NOW-dt.timedelta(seconds=1),RECOVER_ENV)
 
 class FactGuardTests(unittest.TestCase):
     def test_fact_pool_exact_and_duplicate_guard(self):

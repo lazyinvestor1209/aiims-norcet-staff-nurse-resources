@@ -12,6 +12,7 @@ OWNER_ID=360935507
 OWNER_LOGIN="lazyinvestor1209"
 ISSUE=886
 HOURS=(6,10,14,18)
+FIRST_DAY=dt.date(2026,12,28)
 TZ=ZoneInfo("Asia/Kolkata")
 EXTRA_DAY=dt.date(2026,12,29)
 EXTRA_START=dt.datetime.combine(EXTRA_DAY,dt.time(7,25),tzinfo=TZ)
@@ -45,12 +46,10 @@ def validate(payload,now,environ,initial=True):
         elapsed=(now-stamp).total_seconds()
     except (ValueError,TypeError):
         raise ValueError("Exams owner command timestamp rejected.") from None
-    if not 0<=elapsed<=(10 if initial else 30)*60:
-        raise ValueError("Exams owner command expired.")
     body=comment.get("body")
     local=now.astimezone(TZ)
     if body=="exams-publish-now 2026-12-29":
-        if not EXTRA_START<=stamp<=local<=EXTRA_END:
+        if not 0<=elapsed<=(10 if initial else 30)*60 or not EXTRA_START<=stamp<=local<=EXTRA_END:
             raise ValueError("One-off Exams command outside approved window.")
         return ("extra",EXTRA_DAY.isoformat()+"-extra",6)
     match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|18)",body) if isinstance(body,str) else None
@@ -59,14 +58,19 @@ def validate(payload,now,environ,initial=True):
     try: day=dt.date.fromisoformat(match.group(1)); hour=int(match.group(2))
     except ValueError: raise ValueError("Exams recovery date rejected.") from None
     start=dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)
-    if local.date()!=day or not start<=stamp<=local<=start+dt.timedelta(minutes=90):
-        raise ValueError("Exams recovery outside nominal window.")
+    if day<FIRST_DAY or not start<=stamp<=local:
+        raise ValueError("Exams recovery slot predates plan, is future, or comment predates slot.")
     return ("recover",f"{day.isoformat()}-{hour:02d}00",hour)
 
-def event_mode(now,environ=None,initial=True):
+def event_mode(now,environ=None,initial=True,*,check_live=False):
     env=os.environ if environ is None else environ
     with Path(env["GITHUB_EVENT_PATH"]).open(encoding="utf-8") as fh:
-        return validate(json.load(fh),now,env,initial)
+        payload=json.load(fh)
+    result=validate(payload,now,env,initial)
+    if check_live and result[0]=="recover":
+        from manual_publish_event import verify_live_recovery
+        verify_live_recovery(payload,ISSUE,env)
+    return result
 
 if __name__=="__main__":
     import sys
@@ -75,7 +79,7 @@ if __name__=="__main__":
     now=dt.datetime.now(TZ)
     manual=manual_event("exams",now)
     if manual:verify_live_manual(manual)
-    mode="manual" if manual else event_mode(now)[0]
+    mode="manual" if manual else event_mode(now,check_live=True)[0]
     # Fixed enum only. Never pass the body, timestamp or user fields to shell.
     with Path(os.environ["GITHUB_OUTPUT"]).open("a",encoding="utf-8") as fh:
         fh.write("mode="+mode+"\n")

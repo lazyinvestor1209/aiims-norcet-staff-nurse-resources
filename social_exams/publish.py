@@ -125,7 +125,7 @@ def authorize_owner(now):
     main_context("issue_comment")
     if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true" or os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
         raise RuntimeError("Exams publishing disabled or dedicated token not selected.")
-    _,slot,hour=event_mode(now,initial=False)
+    _,slot,hour=event_mode(now,initial=False,check_live=True)
     return slot,hour
 
 def authorize_manual(now,initial=False):
@@ -362,7 +362,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                 questions,images,cap,mode=build_manual(event,state.data["used_ids"],state.data["used_stems"])
                 kind=manual_content.KINDS[event.command]
             else:
-                questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
+                questions,images,cap,mode=build(hour,dt.date.fromisoformat(slot[:10]) if trigger=="owner_recovery" else now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
                 kind=SLOTS[hour]
         if kind!="carousel":
             folder=Path(reel_tmp.name)
@@ -394,7 +394,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         entry.update(status="publishing",creation_id=container)
         intent_started=True
         state.save("Record Exams publish intent "+slot)
-        if manual and not same_authorization():raise RuntimeError("Manual authorization changed after intent.")
+        if (manual or trigger=="owner_recovery") and not same_authorization():raise RuntimeError("Owner authorization changed after intent.")
         mid=api.publish(user,container)
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)

@@ -14,9 +14,9 @@ class TestRecoveryEvent(unittest.TestCase):
           "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-28 13",
                      "created_at":"2026-12-28T07:39:00Z","updated_at":"2026-12-28T07:39:00Z"}}
     def test_probe_and_recover(self):
-        self.assertEqual(validate(self.payload,self.now,self.env),("probe",13))
+        self.assertEqual(validate(self.payload,self.now,self.env),("probe","2026-12-28",13))
         self.payload["comment"]["body"]="recover 2026-12-28 13"
-        self.assertEqual(validate(self.payload,self.now,self.env),("recover",13))
+        self.assertEqual(validate(self.payload,self.now,self.env),("recover","2026-12-28",13))
     def test_all_slots_on_future_calendar_date(self):
         for hour in (6,13,18):
             with self.subTest(hour=hour):
@@ -25,13 +25,14 @@ class TestRecoveryEvent(unittest.TestCase):
                 candidate["comment"]["body"]=f"recover 2027-01-01 {hour:02d}"
                 stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
                 candidate["comment"]["created_at"]=candidate["comment"]["updated_at"]=stamp
-                self.assertEqual(validate(candidate,now,self.env),("recover",hour))
-    def test_morning_recovery_closes_before_paired_reel(self):
+                self.assertEqual(validate(candidate,now,self.env),("recover","2027-01-01",hour))
+    def test_morning_recovery_never_expires_and_retains_nominal_day(self):
         now=dt.datetime(2026,12,29,6,46,tzinfo=TZ)
         data=copy.deepcopy(self.payload);data["comment"]["body"]="recover 2026-12-29 06"
         stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
         data["comment"]["created_at"]=data["comment"]["updated_at"]=stamp
-        with self.assertRaises(ValueError): validate(data,now,self.env)
+        self.assertEqual(validate(data,now,self.env),("recover","2026-12-29",6))
+        self.assertEqual(validate(data,now+dt.timedelta(days=2),self.env),("recover","2026-12-29",6))
     def test_reject_malformed_and_untrusted_events(self):
         for path,key,value in [
             ((),"action","edited"), (("repository",),"full_name","untrusted/repo"),
@@ -68,7 +69,7 @@ class TestRecoveryEvent(unittest.TestCase):
     def test_one_time_manual_windows(self):
         for hour,minute in [(7,25),(8,0),(9,30)]:
             now=dt.datetime(2026,12,29,hour,minute,tzinfo=TZ)
-            self.assertEqual(validate(self.manual_payload(now),now,self.env),("manual_once",13))
+            self.assertEqual(validate(self.manual_payload(now),now,self.env),("manual_once","2026-12-29",13))
         for now in (dt.datetime(2026,12,29,7,24,tzinfo=TZ),
                     dt.datetime(2026,12,29,9,31,tzinfo=TZ),
                     dt.datetime(2026,12,28,8,0,tzinfo=TZ),
@@ -98,3 +99,23 @@ class TestRecoveryEvent(unittest.TestCase):
         stale["comment"]["created_at"]=stale["comment"]["updated_at"]=stamp
         with self.assertRaises(ValueError): validate(stale,now,self.env)
         with self.assertRaises(ValueError): validate(self.manual_payload(now),now,dict(self.env,GITHUB_RUN_ATTEMPT="2"))
+
+    def test_delayed_recover_is_immutable_and_not_future(self):
+        data=copy.deepcopy(self.payload);data["comment"]["body"]="recover 2026-12-28 13"
+        self.assertEqual(validate(data,self.now+dt.timedelta(days=10),self.env),("recover","2026-12-28",13))
+        for body in ("recover 2026-12-27 13","recover 2026-12-29 13","recover 2026-12-28 18"):
+            data["comment"]["body"]=body
+            with self.assertRaises(ValueError):validate(data,self.now+dt.timedelta(days=10),self.env)
+
+    def test_live_comment_readback_rejects_edit_or_deleted(self):
+        from unittest.mock import patch
+        from manual_publish_event import verify_live_recovery
+        comment=copy.deepcopy(self.payload["comment"]);comment["issue_url"]="https://api.github.com/repos/lazyinvestor1209/aiims-norcet-staff-nurse-resources/issues/800"
+        issue=copy.deepcopy(self.payload["issue"])
+        env={"RECOVERY_READ_TOKEN":"offline-fixture"}
+        with patch("manual_publish_event._read_manual_json",side_effect=[comment,issue]):
+            verify_live_recovery(self.payload,800,env)
+        for changed in ({**comment,"body":"other"},{**comment,"updated_at":"changed"},{**comment,"id":99}):
+            with patch("manual_publish_event._read_manual_json",side_effect=[changed,issue]),self.assertRaises(ValueError):
+                verify_live_recovery(self.payload,800,env)
+        with self.assertRaises(ValueError):verify_live_recovery(self.payload,800,{})
