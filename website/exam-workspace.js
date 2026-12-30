@@ -77,9 +77,6 @@
    else facts.append(n('span','Resource totals are temporarily unavailable.','muted exam-family-detail'));
    const action=link(row.upcoming?'View exam workspace':'Open '+f.name,E.href(f.id),'panel-text-link personal-preview-link exam-family-action');action.append(n('span',' ›','exam-action-arrow'));
    body.append(facts,action);article.append(body);
-   if(id==='all'&&view==='home'&&f.id==='ssc'){
-    const guides=n('nav','','chapter-links');guides.setAttribute('aria-label','SSC public study resources');guides.append(link('SSC study guides','./ssc/','panel-text-link'),link('SSC mock test directory','./ssc/mock-tests/','panel-text-link'));article.append(guides);
-   }
    grid.append(article);
   }return grid
  }

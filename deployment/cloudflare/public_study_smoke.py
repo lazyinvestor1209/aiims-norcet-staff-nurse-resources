@@ -251,22 +251,44 @@ def main():
                     check_page(page, width, base + target, canonical)
                 response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
-                    link = page.locator(f'#exam-main a[href="{href}"]')
-                    assert link.count() == 1 and link.is_visible() and link.inner_text() == label, href
+                # Home cards should lead directly to the workspaces, not duplicate native SEO directories.
+                for href in ("./ssc/", "./ssc/mock-tests/"):
+                    assert page.locator(f'#exam-main a[href="{href}"]').count() == 0, href
+                assert page.get_by_role("link", name="Open SSC workspace", exact=True).is_visible()
+                response = page.goto(base + "/study-directory.html", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                brand = page.get_by_role("link", name="JustMockAI Nursing home", exact=True)
+                assert brand.is_visible() and brand.get_attribute("href") == "./?exam=nursing"
                 context.close()
-                # Verify the same public links in the actual interactive All exams home without modifying state.
+                # Verify actual interactive home and exam-filter controls without modifying study state.
                 context = browser.new_context(viewport={"width": width, "height": 900})
                 context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base)
                               else route.abort())
                 page = context.new_page()
                 response = page.goto(base + "/exams.html?exam=all", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                nav = page.get_by_role("navigation", name="SSC public study resources")
-                nav.wait_for(state="visible", timeout=30000)
-                for href, label in (("./ssc/", "SSC study guides"), ("./ssc/mock-tests/", "SSC mock test directory")):
-                    link = nav.get_by_role("link", name=label, exact=True)
-                    assert link.get_attribute("href") == href and link.bounding_box()["height"] >= 44
+                page.get_by_role("link", name="Open SSC ›", exact=True).wait_for(state="visible", timeout=30000)
+                for href in ("./ssc/", "./ssc/mock-tests/"):
+                    assert page.locator(f'#exam-main a[href="{href}"]').count() == 0, href
+                assert page.get_by_role("link", name="Open Nursing ›", exact=True).is_visible()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                response = page.goto(base + "/exams.html?exam=all&mocks=1", wait_until="domcontentloaded")
+                assert response and response.status == 200
+                filters = page.get_by_role("group", name="Filter by exam")
+                filters.wait_for(state="visible", timeout=30000)
+                for name in ("All exams", "SSC", "Nursing"):
+                    control = filters.get_by_role("button", name=name, exact=True)
+                    assert control.is_visible() and control.bounding_box()["height"] >= 44
+                    assert control.locator('svg[aria-hidden="true"][focusable="false"]').count() == 1
+                filters.get_by_role("button", name="Nursing", exact=True).click()
+                assert filters.get_by_role("button", name="Nursing", exact=True).get_attribute("aria-pressed") == "true"
+                assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0
+                assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() >= 1
+                ssc = filters.get_by_role("button", name="SSC", exact=True)
+                ssc.press("Enter")
+                assert ssc.get_attribute("aria-pressed") == "true"
+                assert page.locator('.ts-card img[src="./exam-icon-ssc.svg?v=2-violet-book-check"]').count() >= 1
+                assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() == 0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 context.close()
             check_fresh_home_inventory(browser, base)
