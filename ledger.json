@@ -185,6 +185,7 @@
       },
       "comment_id": 8206658756,
       "content_type": "quiz",
+      "creation_id": "17891255214533697",
       "kind": "mcq_reel",
       "media_commit": "14a9d8a632a2132f520b69e9a928c0d8582b2fb4",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-manual-exams-8206658756",
@@ -194,7 +195,7 @@
         "math-ratio-9"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Ratio and proportion": [
           "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2825-09-2024%29-shift-2.pdf",
