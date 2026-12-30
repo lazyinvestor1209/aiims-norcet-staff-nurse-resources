@@ -1,0 +1,27 @@
+{
+  "count": 30,
+  "comparisonRows": 2775,
+  "issues": [],
+  "source": "CEN09/2025 §14.1 p28, §16.3(d) p31",
+  "status": "author checked, independent bilingual review pending",
+  "optionDistinctPolicy": "Exact NFKC with case and punctuation preserved for symbolic and case-sensitive reasoning items; all four distinct",
+  "englishRationales": 120,
+  "hindiRationales": 120,
+  "difficulty": {
+    "easy": 15,
+    "medium": 12,
+    "difficult": 3
+  },
+  "answerKeys": {
+    "A": 7,
+    "B": 7,
+    "C": 8,
+    "D": 8
+  },
+  "sourceUrls": [
+    "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28",
+    "https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28",
+    "https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31"
+  ],
+  "sha256": "39eedb472a9430d9d5e8c0eeb6624cbce786625f71bed89cca83ac43bd758a06"
+}
