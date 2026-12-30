@@ -1650,8 +1650,10 @@ def verify_exam_switcher(browser):
             page.get_by_role("link",name="Arithmetic",exact=False).first.click()
             expect(page.locator("#ssc-question-reader")).to_be_visible()
             expect(page.locator("#ssc-question-reader")).to_contain_text("Question 1 / 40")
+            page.evaluate("""()=>{window.sscPracticeEvents=0;window.railwayPracticeEvents=0;window.addEventListener('ssc-study-progress-change',()=>window.sscPracticeEvents++);window.addEventListener('railway-study-progress-change',()=>window.railwayPracticeEvents++)}""")
             page.locator("#ssc-question-reader input[type=radio]").nth(2).check()
             page.get_by_role("button",name="Check answer",exact=True).click()
+            assert page.evaluate("()=>[window.sscPracticeEvents,window.railwayPracticeEvents]")==[1,0]
             expect(page.locator("#ssc-question-reader .quiz-feedback")).to_contain_text("Correct")
             assert page.evaluate("()=>JSON.parse(localStorage.getItem('sarkaripe-exam:ssc:practice:v1')).some(r=>r.id==='ssc:arith-p01-001'&&r.correct)")
             assert page.evaluate("localStorage.getItem('nursing-routine-v1')")==fixture["routine"]
@@ -2626,7 +2628,9 @@ def verify_railway_bilingual_mock(browser):
             expect(active.locator('.ssc-mock-stem')).to_have_attribute('lang','hi')
             expect(active.locator('.ssc-option-text[lang=hi]')).to_have_count(4)
             expect(page.locator('option[value=hi]')).to_have_attribute('lang','hi')
+            page.evaluate("""()=>{window.sscTestEvents=0;window.railwayTestEvents=0;window.addEventListener('ssc-study-progress-change',()=>window.sscTestEvents++);window.addEventListener('railway-study-progress-change',()=>window.railwayTestEvents++)}""")
             active.locator('input[name=ssc-mock-choice]').nth(q['answer']).check()
+            assert page.evaluate("()=>[window.sscTestEvents,window.railwayTestEvents]")==[0,1]
             page.get_by_role('combobox',name='Question language').select_option('en')
             expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
             expect(active.locator('.ssc-mock-stem[lang=hi]')).to_have_count(0)

@@ -27,7 +27,7 @@ function mountPractice(host,data,chapterId,topicId,difficulty='all'){
    if(!saved.correct){options[selected].classList.add('wrong-choice');outcomes[selected].textContent='✕ Your answer';outcomes[selected].hidden=false}
    feedback.replaceChildren(el('strong',saved.correct?'Correct':'Incorrect. Correct answer: '+String.fromCharCode(65+q.answer)+'. '+q.options[q.answer]),el('p',q.rationale));
    check.disabled=true;inputs.forEach(input=>input.disabled=true);retry.hidden=false;
-   g.dispatchEvent(new CustomEvent(family+'-study-progress-change'))
+   g.dispatchEvent(new CustomEvent('ssc-study-progress-change'))
   });check.className='ssc-practice-action';check.disabled=true;
   const retry=button('Try again',()=>{
    selected=null;inputs.forEach(input=>{input.disabled=false;input.checked=false});options.forEach(option=>option.classList.remove('correct-choice','wrong-choice'));outcomes.forEach(outcome=>{outcome.hidden=true;outcome.textContent=''});feedback.replaceChildren();delete feedback.dataset.outcome;check.disabled=true;retry.hidden=true;inputs[0].focus()
@@ -205,7 +205,7 @@ function mountMock(host,data,mockId,storage,options={}){
  function updateAnswer(value){
   if(blocked)return;
   try{const now=Date.now(),w=S.attemptWindow(attempt,now);if(w.expired){showResult();return}if(w.section!==examUI.section){displayExam(w,true);return}if(w.paused||!S.canUse(attempt,index,now)){refreshChoices();return}
-   S.choose(attempt,index,value,now);if(value!==null)S.recordMockActivity(storage,attempt,index,now);if(protectedSave()){refreshChoices();if(value!==null)g.dispatchEvent(new CustomEvent('ssc-study-progress-change'))}
+   S.choose(attempt,index,value,now);if(value!==null)S.recordMockActivity(storage,attempt,index,now);if(protectedSave()){refreshChoices();if(value!==null)g.dispatchEvent(new CustomEvent(family+'-study-progress-change'))}
   }catch{fail('Could not save this answer. Reopen your saved attempt to continue.')}
  }
  function paintQuestion(focus){
