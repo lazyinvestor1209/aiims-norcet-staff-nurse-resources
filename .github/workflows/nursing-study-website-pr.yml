@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 0 # Required only in source-admission build, never a provider-side fetch.
       - name: Check exact deployed Nursing homepage brand contract
         run: |
           bash deployment/verify-published-homepage.sh website/index.html
@@ -28,6 +29,11 @@ jobs:
               exit 1
             fi
           done
+      - name: Verify reviewed Nursing composite source provenance
+        run: |
+          node deployment/nursing/verify-reuse-source-history.test.cjs
+          node deployment/nursing/verify-reuse-source-history.cjs
+          node website/master-mocks.test.cjs
       - name: Generate and validate reviewed SSC catalog
         run: |
           node deployment/ssc/build-catalog.cjs
