@@ -35,22 +35,22 @@
     "id": "ssc:chsl-t1-m08-q02",
     "chapterId": "quant-arithmetic",
     "topicId": "percentages",
-    "objective": "Express absolute measurement error as a percentage of a known exact value",
+    "objective": "Compare the larger of two quantities with the smaller as the percentage reference when their ratio is given",
     "difficulty": "easy",
-    "text": "A measuring instrument reports 102 cm for an object whose exact length is 100 cm. What is the absolute percentage error relative to the exact length?",
+    "text": "The ratio of red beads to blue beads is 5:4. By what percentage does the number of red beads exceed the number of blue beads?",
     "options": [
-      "−2%",
-      "50%",
-      "102%",
-      "2%"
+      "20%",
+      "80%",
+      "125%",
+      "25%"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. An absolute error is nonnegative.\n\nB. Incorrect. 50% does not follow from the 2 cm difference relative to 100 cm.\n\nC. Incorrect. 102% is the measured length divided by exact length, not the error percentage.\n\nD. Correct. Absolute error=|102−100|=2 cm. Relative percentage error=2÷100×100=2%.",
+    "rationale": "A. Incorrect. 20% uses the larger red count as the denominator (1÷5×100). The question asks how much red exceeds blue, so blue is the reference.\n\nB. Incorrect. 80% is the blue count as a percentage of the red count.\n\nC. Incorrect. 125% is red expressed as a percentage of blue, including the original 100%. It is not the percentage excess.\n\nD. Correct. The excess is 5−4=1 ratio unit. Relative to blue, 1÷4×100=25%.",
     "optionRationales": [
-      "An absolute error is nonnegative.",
-      "50% does not follow from the 2 cm difference relative to 100 cm.",
-      "102% is the measured length divided by exact length, not the error percentage.",
-      "Absolute error=|102−100|=2 cm. Relative percentage error=2÷100×100=2%."
+      "20% uses the larger red count as the denominator (1÷5×100). The question asks how much red exceeds blue, so blue is the reference.",
+      "80% is the blue count as a percentage of the red count.",
+      "125% is red expressed as a percentage of blue, including the original 100%. It is not the percentage excess.",
+      "The excess is 5−4=1 ratio unit. Relative to blue, 1÷4×100=25%."
     ],
     "reviewed": false,
     "source": {
@@ -258,23 +258,23 @@
   {
     "id": "ssc:chsl-t1-m08-q09",
     "chapterId": "quant-trigonometry",
-    "topicId": "standard-ratios",
-    "objective": "Find secant of sixty degrees using the reciprocal of a known standard cosine",
+    "topicId": "angle-measurement",
+    "objective": "Convert a sub-degree angle in sexagesimal minutes to a decimal degree value",
     "difficulty": "easy",
-    "text": "What is sec 60°?",
+    "text": "Convert 24 angular minutes (24′) to degrees. One degree equals 60 angular minutes.",
     "options": [
-      "1/2",
-      "1/√3",
-      "√3",
-      "2"
+      "0.24°",
+      "2.4°",
+      "40°",
+      "0.4°"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 1/2 is cos60°, not sec60°.\n\nB. Incorrect. 1/√3 is cot60°.\n\nC. Incorrect. √3 is tan60°.\n\nD. Correct. Secant is the reciprocal of cosine. Cos60°=1/2, so sec60°=1/(1/2)=2.",
+    "rationale": "A. Incorrect. Angular minutes use base 60, not base 100; 24 minutes do not equal 0.24 degrees.\n\nB. Incorrect. 2.4 degrees equals 144 minutes, not 24.\n\nC. Incorrect. 40 degrees equals 2,400 minutes.\n\nD. Correct. Divide angular minutes by 60 to convert to degrees: 24÷60=0.4 degrees.",
     "optionRationales": [
-      "1/2 is cos60°, not sec60°.",
-      "1/√3 is cot60°.",
-      "√3 is tan60°.",
-      "Secant is the reciprocal of cosine. Cos60°=1/2, so sec60°=1/(1/2)=2."
+      "Angular minutes use base 60, not base 100; 24 minutes do not equal 0.24 degrees.",
+      "2.4 degrees equals 144 minutes, not 24.",
+      "40 degrees equals 2,400 minutes.",
+      "Divide angular minutes by 60 to convert to degrees: 24÷60=0.4 degrees."
     ],
     "reviewed": false,
     "source": {
@@ -354,23 +354,23 @@
   {
     "id": "ssc:chsl-t1-m08-q12",
     "chapterId": "quant-arithmetic",
-    "topicId": "profit-loss",
-    "objective": "Compute effective unit price reduction when a free extra item is included in a fixed-price bundle",
+    "topicId": "time-distance",
+    "objective": "Recover the time during which unequal speeds increase an initial separation between two travellers moving in the same direction",
     "difficulty": "medium",
-    "text": "A shop sells identical notebooks at ₹75 each. Under an offer, a customer pays for three and receives a fourth free. Compared with buying four at the ordinary price, what percentage is saved?",
+    "text": "Two cyclists travel in the same direction at constant speeds. The faster cyclist ahead travels at 18 km/h; the slower cyclist behind travels at 12 km/h. Initially their separation is 300 m. After how many minutes will their separation be 900 m?",
     "options": [
-      "75%",
-      "20%",
-      "25%",
-      "33⅓%"
+      "2 min",
+      "3 min",
+      "6 min",
+      "9 min"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 75% is the percentage of ordinary price paid, not saved.\n\nB. Incorrect. 20% would be a saving of ₹60 on the normal four-item price of₹300.\n\nC. Correct. Normal cost=4×75=₹300. Offer cost=3×75=₹225. Saving=₹75. Saving percentage=75÷300×100=25%.\n\nD. Incorrect. 33⅓% divides the saving by the offer price, not the ordinary price.",
+    "rationale": "A. Incorrect. Relative separation increases at 6 km/h, which is 100 m/min. In 2 minutes it increases by 200 m to 500 m.\n\nB. Incorrect. In 3 minutes the separation increases by 300 m, becoming 600 m.\n\nC. Correct. The required increase is 900−300=600 m. Relative speed is 18−12=6 km/h=6,000 m/60 min=100 m/min. Time=600÷100=6 min.\n\nD. Incorrect. 900÷100=9 minutes uses the entire final gap, overlooking the initial 300 m separation.",
     "optionRationales": [
-      "75% is the percentage of ordinary price paid, not saved.",
-      "20% would be a saving of ₹60 on the normal four-item price of₹300.",
-      "Normal cost=4×75=₹300. Offer cost=3×75=₹225. Saving=₹75. Saving percentage=75÷300×100=25%.",
-      "33⅓% divides the saving by the offer price, not the ordinary price."
+      "Relative separation increases at 6 km/h, which is 100 m/min. In 2 minutes it increases by 200 m to 500 m.",
+      "In 3 minutes the separation increases by 300 m, becoming 600 m.",
+      "The required increase is 900−300=600 m. Relative speed is 18−12=6 km/h=6,000 m/60 min=100 m/min. Time=600÷100=6 min.",
+      "900÷100=9 minutes uses the entire final gap, overlooking the initial 300 m separation."
     ],
     "reviewed": false,
     "source": {
@@ -451,22 +451,22 @@
     "id": "ssc:chsl-t1-m08-q15",
     "chapterId": "quant-arithmetic",
     "topicId": "ratio-proportion",
-    "objective": "Find break-even usage between two plans with different fixed fees and different variable per-unit rates",
+    "objective": "Apply compound direct and inverse proportion to a quantity varying with both workforce and total work",
     "difficulty": "medium",
-    "text": "Two delivery plans charge a fixed fee plus a per-kilometre rate. Plan A costs ₹150 plus ₹2 for each kilometre. Plan B costs ₹50 plus ₹4 for each kilometre. At what distance do the plans cost the same?",
+    "text": "A team needs 12 days to complete 360 identical forms when 5 workers process forms at the same fixed rate. At that rate, how many days will 8 workers need to complete 480 forms?",
     "options": [
-      "25 km",
-      "50 km",
-      "75 km",
-      "100 km"
+      "8 days",
+      "10 days",
+      "12 days",
+      "16 days"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. At25 km A costs₹200 and B costs₹150, not equal.\n\nB. Correct. Let d be kilometres. Equal costs require150+2d=50+4d. Subtract50 and2d:100=2d, so d=50 km. Both then cost₹250.\n\nC. Incorrect. At75 km A costs₹300 and B costs₹350.\n\nD. Incorrect. At100 km A costs₹350 and B costs₹450.",
+    "rationale": "A. Incorrect. Eight days gives 8×8×6=384 forms, not 480.\n\nB. Correct. Each worker processes 360÷(5×12)=6 forms per day. Eight workers process 48 forms per day. Required days=480÷48=10. Alternatively, 12×(480/360)×(5/8)=10.\n\nC. Incorrect. This retains the old duration despite changes in both amount of work and workforce.\n\nD. Incorrect. 16 days scales only with forms from 360 to 480 and ignores the increase in workers.",
     "optionRationales": [
-      "At25 km A costs₹200 and B costs₹150, not equal.",
-      "Let d be kilometres. Equal costs require150+2d=50+4d. Subtract50 and2d:100=2d, so d=50 km. Both then cost₹250.",
-      "At75 km A costs₹300 and B costs₹350.",
-      "At100 km A costs₹350 and B costs₹450."
+      "Eight days gives 8×8×6=384 forms, not 480.",
+      "Each worker processes 360÷(5×12)=6 forms per day. Eight workers process 48 forms per day. Required days=480÷48=10. Alternatively, 12×(480/360)×(5/8)=10.",
+      "This retains the old duration despite changes in both amount of work and workforce.",
+      "16 days scales only with forms from 360 to 480 and ignores the increase in workers."
     ],
     "reviewed": false,
     "source": {
@@ -483,9 +483,9 @@
     "id": "ssc:chsl-t1-m08-q16",
     "chapterId": "quant-algebra",
     "topicId": "algebraic-identities",
-    "objective": "Recover the product of roots of a nonmonic quadratic using constant and leading coefficients",
+    "objective": "Compare constant coefficients after expanding a stated factorisation of a quadratic expression",
     "difficulty": "medium",
-    "text": "If α and β are the roots of 3x²−11x+10=0, what is αβ?",
+    "text": "The identity 3(x−a)(x−b)=3x²−11x+10 holds for every real number x. What is the value of ab?",
     "options": [
       "11/3",
       "−11/3",
@@ -493,12 +493,12 @@
       "10/3"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 11/3 is the sum of the roots, since −b/a=11/3.\n\nB. Incorrect. −11/3 is the signed coefficient of x divided by the leading coefficient; it is not the product.\n\nC. Incorrect. The constant term is +10, so the product is positive10/3.\n\nD. Correct. For ax²+bx+c=a(x−α)(x−β), the constant term is aαβ. Therefore αβ=c/a=10/3.",
+    "rationale": "A. Incorrect. The coefficient of x is −3(a+b)=−11, so 11/3 is the sum a+b, not the product.\n\nB. Incorrect. −11/3 is the signed coefficient of x divided by 3, not the constant coefficient.\n\nC. Incorrect. Expanding (x−a)(x−b) gives a positive constant term ab because (−a)(−b)=ab. The identity has constant +10.\n\nD. Correct. Expand the left side: 3x²−3(a+b)x+3ab. Comparing the constant terms gives 3ab=10, so ab=10/3.",
     "optionRationales": [
-      "11/3 is the sum of the roots, since −b/a=11/3.",
-      "−11/3 is the signed coefficient of x divided by the leading coefficient; it is not the product.",
-      "The constant term is +10, so the product is positive10/3.",
-      "For ax²+bx+c=a(x−α)(x−β), the constant term is aαβ. Therefore αβ=c/a=10/3."
+      "The coefficient of x is −3(a+b)=−11, so 11/3 is the sum a+b, not the product.",
+      "−11/3 is the signed coefficient of x divided by 3, not the constant coefficient.",
+      "Expanding (x−a)(x−b) gives a positive constant term ab because (−a)(−b)=ab. The identity has constant +10.",
+      "Expand the left side: 3x²−3(a+b)x+3ab. Comparing the constant terms gives 3ab=10, so ab=10/3."
     ],
     "reviewed": false,
     "source": {

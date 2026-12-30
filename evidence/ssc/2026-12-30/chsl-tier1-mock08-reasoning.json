@@ -451,7 +451,7 @@
     "id": "ssc:chsl-t1-m08-r15",
     "chapterId": "reasoning-logical",
     "topicId": "paper-folding",
-    "objective": "Recover reflected position after successive folds along perpendicular axes with noncentral second fold",
+    "objective": "Track successive perpendicular reflections when the second reflection axis crosses the already reflected mark",
     "difficulty": "medium",
     "text": "A square coordinate grid has rows and columns 1 to5. First reflect a marked position (row4,column2) in the horizontal line through row3. Then reflect the resulting position in the vertical line through column2. Where is the mark finally located?",
     "options": [
