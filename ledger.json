@@ -541,6 +541,41 @@
       ],
       "trigger": "recover"
     },
+    "reel-2026-12-30-22": {
+      "asset_sha256": {
+        "cover.jpg": "93f32b344ee923c7220ad36358f5f50b6f53b14b9c82f7bb92d844881e0e287b",
+        "reel.mp4": "b800c47a95356ab433d8097adc48a16c28f948de87a1c7eaaa7c24aa79c36b7b"
+      },
+      "caption": "Nursing concept revision | The journey of lymph\n\n1. Collect excess tissue fluid: Lymphatic vessels collect extra fluid found in the spaces between cells. This extra fluid becomes lymph, helping maintain proper fluid balance in the body. Remember: Collected fluid is lymph.\n2. Move fluid toward nodes: Lymph moves toward a lymph node using specific vessels that carry it inward. Afferent vessels are the channels that bring lymph into the node for processing. Remember: Afferent means entering a node.\n3. Filter within nodes: Lymph flows through open spaces inside the node where it gets filtered. After moving through these internal spaces, the cleaned lymph exits through an efferent vessel. Remember: Efferent means leaving a node.\n4. Return toward the blood: Two main ducts return lymph back into the blood system. The right lymphatic duct drains the upper right region, while the large thoracic duct drains the rest of the body. Remember: Two main ducts return lymph.\n5. Remember the wider roles: The lymphatic system does more than just drain fluid. It also performs vital jobs like absorbing dietary fats and helping the body defend itself against diseases. Remember: Not just a fluid drainage system.\n\nEducational source: NIH/NCI SEER\nhttps://training.seer.cancer.gov/anatomy/lymphatic/review.html\n\nComment one key point about The journey of lymph you will remember. Save this for your next revision; follow @justmockai.nursing for free daily nursing practice. Free practice: https://www.justmockai.com/ (link in bio).\n#NORCET #NursingConcepts #StaffNurse #JustMockAINursing",
+      "concept_id": "reel-concept-lymph-return-v1",
+      "concept_reel_id": "reel-concept-lymph-return-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite"
+      },
+      "content_mode": "concept_reel",
+      "evidence": [
+        {
+          "duration_seconds": 50,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/lymphatic/review.html"
+          ],
+          "source": "NIH/NCI SEER"
+        }
+      ],
+      "github_run_id": "52793038054",
+      "local_date": "2026-12-30",
+      "nominal_ist": "22:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8227557880,
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "The journey of lymph",
+      "trigger": "recover"
+    },
     "reel-2026-12-30-manual-nursing-8206665636": {
       "asset_sha256": {
         "cover.jpg": "82ba27d7639e0769868b923b3462305fd2c1c2ab90e6212d22f4d8e108324b84",
