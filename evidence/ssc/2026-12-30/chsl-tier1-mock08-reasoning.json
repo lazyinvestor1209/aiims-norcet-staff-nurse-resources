@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m08-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a written reference resource to the kind of entries it organizes",
+    "difficulty": "easy",
+    "text": "Atlas : Maps :: Dictionary : ?",
+    "options": [
+      "Road signs",
+      "Words",
+      "Tables of train times",
+      "Number sequences"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Road signs are not the defining entries of a dictionary.\n\nB. Correct. An atlas organizes maps, and a dictionary organizes words and their meanings.\n\nC. Incorrect. Train timetables are separate reference resources.\n\nD. Incorrect. A dictionary is not primarily a list of number sequences.",
+    "optionRationales": [
+      "Road signs are not the defining entries of a dictionary.",
+      "An atlas organizes maps, and a dictionary organizes words and their meanings.",
+      "Train timetables are separate reference resources.",
+      "A dictionary is not primarily a list of number sequences."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Classify numerals by whether the final digit is the arithmetic mean of the first two digits",
+    "difficulty": "easy",
+    "text": "Which three-digit number has its last digit equal to the average of its first two digits?",
+    "options": [
+      "472",
+      "846",
+      "895",
+      "263"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Average of4 and7 is5.5, not2.\n\nB. Correct. Average of8 and4 is(8+4)÷2=6, which equals the final digit.\n\nC. Incorrect. Average of8 and9 is8.5, not5.\n\nD. Incorrect. Average of2 and6 is4, not3.",
+    "optionRationales": [
+      "Average of4 and7 is5.5, not2.",
+      "Average of8 and4 is(8+4)÷2=6, which equals the final digit.",
+      "Average of8 and9 is8.5, not5.",
+      "Average of2 and6 is4, not3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Continue a series of first-letter weekday abbreviations while skipping alternate days",
+    "difficulty": "easy",
+    "text": "Starting on Monday, a list records the first letter of every second day: M, W, F, S, T, ___. What comes next?",
+    "options": [
+      "T",
+      "M",
+      "F",
+      "W"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The days are Monday, Wednesday, Friday, Sunday, Tuesday, Thursday. Thursday begins with T.\n\nB. Incorrect. After Tuesday, skipping Wednesday leads to Thursday, not Monday.\n\nC. Incorrect. Friday is three days after Tuesday, not two.\n\nD. Incorrect. Wednesday is one day after Tuesday, not two.",
+    "optionRationales": [
+      "The days are Monday, Wednesday, Friday, Sunday, Tuesday, Thursday. Thursday begins with T.",
+      "After Tuesday, skipping Wednesday leads to Thursday, not Monday.",
+      "Friday is three days after Tuesday, not two.",
+      "Wednesday is one day after Tuesday, not two."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word by counting letters in odd-numbered alphabet positions",
+    "difficulty": "easy",
+    "text": "Use A=1,B=2,…,Z=26. The code for COLD is2 because C=3 and O=15 are odd while L and D are even. What is the code for NURSE?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Four would imply only one even-position letter, but N and R are both even.\n\nB. Incorrect. 2 would omit one of the odd-position letters U,S,E.\n\nC. Correct. N14, U21, R18, S19, E5. Odd positions are21,19,5: three letters.\n\nD. Incorrect. All five are not odd; N and R are even.",
+    "optionRationales": [
+      "Four would imply only one even-position letter, but N and R are both even.",
+      "2 would omit one of the odd-position letters U,S,E.",
+      "N14, U21, R18, S19, E5. Odd positions are21,19,5: three letters.",
+      "All five are not odd; N and R are even."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Recognise a step-parent's child as a step-sibling when no biological parent is shared",
+    "difficulty": "easy",
+    "text": "Leena's father marries a woman who already has a daughter, Mira, from an earlier marriage. Leena and Mira share no biological parent. What is their relationship?",
+    "options": [
+      "First cousins",
+      "Step-sisters",
+      "Mother and daughter",
+      "Biological sisters"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. First cousins are children of siblings, not children linked by this marriage.\n\nB. Correct. Their parents marry, joining the two children into a step-family. They share no biological parent, so they are step-sisters.\n\nC. Incorrect. Neither is the other's parent.\n\nD. Incorrect. Biological siblings share at least one biological parent, which is excluded.",
+    "optionRationales": [
+      "First cousins are children of siblings, not children linked by this marriage.",
+      "Their parents marry, joining the two children into a step-family. They share no biological parent, so they are step-sisters.",
+      "Neither is the other's parent.",
+      "Biological siblings share at least one biological parent, which is excluded."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Identify direction of a landmark from a known facing direction and a left-hand reference",
+    "difficulty": "easy",
+    "text": "Vikram faces west. A sign stands directly to his left. In which compass direction from Vikram is the sign?",
+    "options": [
+      "West",
+      "North",
+      "South",
+      "East"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. West is directly ahead, not to his left.\n\nB. Incorrect. North is on his right when he faces west.\n\nC. Correct. A person facing west has south on their left, so the sign is south of Vikram.\n\nD. Incorrect. East is behind him.",
+    "optionRationales": [
+      "West is directly ahead, not to his left.",
+      "North is on his right when he faces west.",
+      "A person facing west has south on their left, so the sign is south of Vikram.",
+      "East is behind him."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Recognise a plane shape with exactly one pair of parallel sides under the exclusive trapezium definition",
+    "difficulty": "easy",
+    "text": "Which figure has exactly one pair of parallel opposite sides?",
+    "options": [
+      "A square",
+      "A parallelogram",
+      "A regular pentagon",
+      "A trapezium with unequal parallel bases and nonparallel legs"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A square has two pairs of parallel opposite sides.\n\nB. Incorrect. A parallelogram also has two pairs.\n\nC. Incorrect. A pentagon has five sides; a regular pentagon has no parallel sides.\n\nD. Correct. The stated trapezium has parallel bases but nonparallel legs, giving exactly one pair.",
+    "optionRationales": [
+      "A square has two pairs of parallel opposite sides.",
+      "A parallelogram also has two pairs.",
+      "A pentagon has five sides; a regular pentagon has no parallel sides.",
+      "The stated trapezium has parallel bases but nonparallel legs, giving exactly one pair."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue descending squares of consecutive positive even integers",
+    "difficulty": "easy",
+    "text": "Complete 100,64,36,16, ___",
+    "options": [
+      "8",
+      "12",
+      "0",
+      "4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 8 is not the square of an integer.\n\nB. Incorrect. 12 is not the next square of a consecutive even root.\n\nC. Incorrect. 0 would follow4 if the even roots continued to0, not directly after16.\n\nD. Correct. The roots are10,8,6,4, then2. The next term is2²=4.",
+    "optionRationales": [
+      "8 is not the square of an integer.",
+      "12 is not the next square of a consecutive even root.",
+      "0 would follow4 if the even roots continued to0, not directly after16.",
+      "The roots are10,8,6,4, then2. The next term is2²=4."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify a word that contains each of the five standard English vowels exactly once",
+    "difficulty": "easy",
+    "text": "Which word contains A,E,I,O,U exactly once each?",
+    "options": [
+      "EDUCATION",
+      "BEAUTIFUL",
+      "ELEVATION",
+      "QUESTION"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. EDUCATION contains E,U,A,I,O once each.\n\nB. Incorrect. BEAUTIFUL contains E,A,U,I,U, repeating U and missing O.\n\nC. Incorrect. ELEVATION repeats E and lacks U.\n\nD. Incorrect. QUESTION contains U,E,I,O, missing A.",
+    "optionRationales": [
+      "EDUCATION contains E,U,A,I,O once each.",
+      "BEAUTIFUL contains E,A,U,I,U, repeating U and missing O.",
+      "ELEVATION repeats E and lacks U.",
+      "QUESTION contains U,E,I,O, missing A."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Interpret an explicit no-more-than limit as allowing its boundary condition",
+    "difficulty": "easy",
+    "text": "A lift may carry no more than six passengers. It already holds five passengers. If only passenger count is considered, which is allowed?",
+    "options": [
+      "Two more passengers enter.",
+      "Three more passengers enter.",
+      "One more passenger enters.",
+      "Four more passengers enter."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Five plus two is seven, above the limit.\n\nB. Incorrect. Five plus three is eight, exceeding six.\n\nC. Correct. Five plus one equals six, which meets the no-more-than-six limit.\n\nD. Incorrect. Five plus four is nine, above the limit.",
+    "optionRationales": [
+      "Five plus two is seven, above the limit.",
+      "Five plus three is eight, exceeding six.",
+      "Five plus one equals six, which meets the no-more-than-six limit.",
+      "Five plus four is nine, above the limit."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply a mapping that multiplies input by digit count and adds its digit sum",
+    "difficulty": "medium",
+    "text": "A code maps a number n to n multiplied by its number of decimal digits, then adds its digit sum. What is the code for 124?",
+    "options": [
+      "379",
+      "372",
+      "248",
+      "127"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 124 has3 digits and digit sum1+2+4=7. Code=124×3+7=372+7=379.\n\nB. Incorrect. 372 correctly multiplies by3 but omits the added digit sum.\n\nC. Incorrect. 248 multiplies by2 rather than3 and omits the digit sum.\n\nD. Incorrect. 127 would add3 to124 without multiplying by the number of digits or using correct digit sum.",
+    "optionRationales": [
+      "124 has3 digits and digit sum1+2+4=7. Code=124×3+7=372+7=379.",
+      "372 correctly multiplies by3 but omits the added digit sum.",
+      "248 multiplies by2 rather than3 and omits the digit sum.",
+      "127 would add3 to124 without multiplying by the number of digits or using correct digit sum."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Recover each original digit by reversing a position-dependent addition rule modulo ten",
+    "difficulty": "medium",
+    "text": "A four-digit code adds 1,2,3,4 to the original digits in that order. If a result reaches10 or more, retain only its units digit. The encoded label is 3210. What was the original label?",
+    "options": [
+      "2096",
+      "2106",
+      "2996",
+      "2086"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A third digit9 would give9+3=12→2, not the encoded third digit1.\n\nB. Incorrect. This does not correctly undo the third digit's wrap-around.\n\nC. Incorrect. The second original digit must be0 because0+2=2, not9.\n\nD. Correct. Decode by subtracting each position modulo10:3−1=2;2−2=0;1−3≡8;0−4≡6. Original2086. Check2+1=3,0+2=2,8+3=11→1,6+4=10→0.",
+    "optionRationales": [
+      "A third digit9 would give9+3=12→2, not the encoded third digit1.",
+      "This does not correctly undo the third digit's wrap-around.",
+      "The second original digit must be0 because0+2=2, not9.",
+      "Decode by subtracting each position modulo10:3−1=2;2−2=0;1−3≡8;0−4≡6. Original2086. Check2+1=3,0+2=2,8+3=11→1,6+4=10→0."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Apply an exception activated only by the joint presence of two specified conditions",
+    "difficulty": "medium",
+    "text": "An office's only automatic rejection rule is: reject a request if both the address is missing and the identification number is invalid. A request has a missing address but a valid identification number. What follows from the stated rule?",
+    "options": [
+      "This request is not automatically rejected under that rule.",
+      "This request is automatically rejected.",
+      "The identification number is invalid.",
+      "The request must have a complete address."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Both conditions must be present. Address is missing but identification is valid, so the automatic rejection rule is not triggered. This does not establish any other review outcome.\n\nB. Incorrect. The rule requires both failures, not just one.\n\nC. Incorrect. The identification number is explicitly valid.\n\nD. Incorrect. The scenario explicitly says the address is missing.",
+    "optionRationales": [
+      "Both conditions must be present. Address is missing but identification is valid, so the automatic rejection rule is not triggered. This does not establish any other review outcome.",
+      "The rule requires both failures, not just one.",
+      "The identification number is explicitly valid.",
+      "The scenario explicitly says the address is missing."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Recalculate competition rank after all occupants of a tied earlier score group withdraw",
+    "difficulty": "medium",
+    "text": "In a competition, scores are ranked using standard competition ranking (for example ranks 1,2,2,4). S has rank5. Two competitors tied at rank2 withdraw, while nobody else changes score. What is S's new rank?",
+    "options": [
+      "4th",
+      "3rd",
+      "5th",
+      "2nd"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rank4 would arise if only one individual ahead were removed.\n\nB. Correct. Rank5 means four individuals are ahead of S. Removing the two tied at rank2 leaves two ahead. New rank=2+1=3.\n\nC. Incorrect. Rank5 would leave the rank unchanged despite two people ahead withdrawing.\n\nD. Incorrect. Removing two people ahead reduces rank5 by2, not3.",
+    "optionRationales": [
+      "Rank4 would arise if only one individual ahead were removed.",
+      "Rank5 means four individuals are ahead of S. Removing the two tied at rank2 leaves two ahead. New rank=2+1=3.",
+      "Rank5 would leave the rank unchanged despite two people ahead withdrawing.",
+      "Removing two people ahead reduces rank5 by2, not3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Recover reflected position after successive folds along perpendicular axes with noncentral second fold",
+    "difficulty": "medium",
+    "text": "A square coordinate grid has rows and columns 1 to5. First reflect a marked position (row4,column2) in the horizontal line through row3. Then reflect the resulting position in the vertical line through column2. Where is the mark finally located?",
+    "options": [
+      "(2,2)",
+      "(4,4)",
+      "(4,2)",
+      "(2,4)"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Horizontal reflection through row3 changes row4 to row2 and keeps column2. The next reflection through column2 leaves this point unchanged. Final=(2,2).\n\nB. Incorrect. The first reflection changes row4 to row2, not row4.\n\nC. Incorrect. This ignores the first horizontal reflection.\n\nD. Incorrect. The second reflection is through column2, on which the mark already lies, so it cannot move to column4.",
+    "optionRationales": [
+      "Horizontal reflection through row3 changes row4 to row2 and keeps column2. The next reflection through column2 leaves this point unchanged. Final=(2,2).",
+      "The first reflection changes row4 to row2, not row4.",
+      "This ignores the first horizontal reflection.",
+      "The second reflection is through column2, on which the mark already lies, so it cannot move to column4."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Apply both a half-turn rotation and colour inversion to a two-by-two binary pattern",
+    "difficulty": "medium",
+    "text": "A 2×2 pattern is top row black-white, bottom row white-white. Rotate the whole pattern 180°, then exchange black and white. Which final pattern results?",
+    "options": [
+      "Top black-black; bottom white-black",
+      "Top black-white; bottom white-black",
+      "Top white-white; bottom white-black",
+      "Top black-black; bottom black-white"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. After inversion the sole white cell is bottom-right, not bottom-left.\n\nB. Incorrect. The rotation moves the single black cell to bottom-right; inversion makes every other cell black, so top-left and top-right must both be black.\n\nC. Incorrect. The top row should be entirely black after inversion, not white.\n\nD. Correct. A 180° turn moves the original top-left black cell to bottom-right. Then invert colours: bottom-right becomes white and all other cells become black. Final top black-black, bottom black-white.",
+    "optionRationales": [
+      "After inversion the sole white cell is bottom-right, not bottom-left.",
+      "The rotation moves the single black cell to bottom-right; inversion makes every other cell black, so top-left and top-right must both be black.",
+      "The top row should be entirely black after inversion, not white.",
+      "A 180° turn moves the original top-left black cell to bottom-right. Then invert colours: bottom-right becomes white and all other cells become black. Final top black-black, bottom black-white."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Choose supply plan satisfying a daily minimum when surpluses can carry forward but future deliveries cannot satisfy earlier needs",
+    "difficulty": "medium",
+    "text": "A clinic needs eight supply units at the start of each of two consecutive days. Any unused units carry forward. It begins with no stock. Plan A supplies9 before day1 and7 before day2; B supplies7 then9; C supplies8 then7; D supplies6 then11. Which plan meets both days' needs?",
+    "options": [
+      "Plan D",
+      "Plan A",
+      "Plan C",
+      "Plan B"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. D lacks enough on day1; a later delivery cannot repair a past shortage.\n\nB. Correct. A has9 before day1, uses8 and retains1. Before day2 it receives7 more, giving8. Both days are covered.\n\nC. Incorrect. C satisfies day1 with8 but has only7 on day2.\n\nD. Incorrect. B has only7 before day1 and fails that day's minimum even though total supply is16.",
+    "optionRationales": [
+      "D lacks enough on day1; a later delivery cannot repair a past shortage.",
+      "A has9 before day1, uses8 and retains1. Before day2 it receives7 more, giving8. Both days are covered.",
+      "C satisfies day1 with8 but has only7 on day2.",
+      "B has only7 before day1 and fails that day's minimum even though total supply is16."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Identify an unsupported population-wide conclusion from a single observation of one member",
+    "difficulty": "medium",
+    "text": "One customer reports receiving a late delivery from a courier. A manager concludes that every delivery by the courier is late. What is the problem?",
+    "options": [
+      "The customer cannot describe their own experience.",
+      "One late delivery proves all deliveries are late.",
+      "A single observation does not establish a universal conclusion.",
+      "A late delivery is impossible."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A customer can report their own experience; the unsupported generalization is the problem.\n\nB. Incorrect. One case cannot establish that all cases share the same property.\n\nC. Correct. The report is evidence of one late delivery. A universal claim about every delivery needs more representative or complete evidence.\n\nD. Incorrect. An isolated late delivery may occur; it is not impossible.",
+    "optionRationales": [
+      "A customer can report their own experience; the unsupported generalization is the problem.",
+      "One case cannot establish that all cases share the same property.",
+      "The report is evidence of one late delivery. A universal claim about every delivery needs more representative or complete evidence.",
+      "An isolated late delivery may occur; it is not impossible."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Infer the maximum number of complete evenly spaced clock signals within a bounded interval including the initial signal",
+    "difficulty": "medium",
+    "text": "A monitor sends its first signal exactly at 08:03 and repeats every 7 minutes. How many signals occur from 08:03 through 08:45 inclusive?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Elapsed42 minutes. There are42÷7=6 full intervals, so including the first signal gives6+1=7. Times:08:03,10,17,24,31,38,45.\n\nB. Incorrect. Five omits two of the scheduled signals.\n\nC. Incorrect. Six counts the intervals from 08:03 to08:45 but not the initial signal.\n\nD. Incorrect. Eight signals would require seven intervals covering49 minutes, ending at08:52.",
+    "optionRationales": [
+      "Elapsed42 minutes. There are42÷7=6 full intervals, so including the first signal gives6+1=7. Times:08:03,10,17,24,31,38,45.",
+      "Five omits two of the scheduled signals.",
+      "Six counts the intervals from 08:03 to08:45 but not the initial signal.",
+      "Eight signals would require seven intervals covering49 minutes, ending at08:52."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine a hidden two-symbol label from separate symbol identity and ordering information",
+    "difficulty": "medium",
+    "text": "A two-letter label contains two different letters selected from A,B,C. What is the label? I: Both letters are A and C. II: The first letter comes later in the alphabet than the second. Which statement is sufficient?",
+    "options": [
+      "II alone",
+      "Neither statement even together",
+      "I alone",
+      "Both together, but neither alone"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. II allows several descending labels, such as BA, CA and CB.\n\nB. Incorrect. Together I and II select CA uniquely, so the combined statements are sufficient.\n\nC. Incorrect. I identifies the letters but leaves either AC or CA possible.\n\nD. Correct. I restricts to AC or CA. II requires the first letter later in alphabet. C comes after A, so CA is the unique label. Neither alone is enough.",
+    "optionRationales": [
+      "II allows several descending labels, such as BA, CA and CB.",
+      "Together I and II select CA uniquely, so the combined statements are sufficient.",
+      "I identifies the letters but leaves either AC or CA possible.",
+      "I restricts to AC or CA. II requires the first letter later in alphabet. C comes after A, so CA is the unique label. Neither alone is enough."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count arrangements of two ordered adjacent blocks and two unrestricted individuals with a relative block precedence rule",
+    "difficulty": "difficult",
+    "text": "Six people A,B,C,D,E,F stand in a row. A must stand immediately before B, and C immediately before D. The AB block must appear somewhere before the CD block. How many arrangements satisfy these rules?",
+    "options": [
+      "6",
+      "48",
+      "12",
+      "24"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 6 undercounts the four-unit permutations satisfying precedence.\n\nB. Incorrect. 48 exceeds the unrestricted number of arrangements of the four fixed-order units.\n\nC. Correct. Treat AB and CD as ordered blocks; E and F are separate. Four distinct units have4!=24 permutations. Exactly half have AB before CD, by swapping the block positions. Therefore24/2=12.\n\nD. Incorrect. 24 includes both possible relative orders of the two blocks.",
+    "optionRationales": [
+      "6 undercounts the four-unit permutations satisfying precedence.",
+      "48 exceeds the unrestricted number of arrangements of the four fixed-order units.",
+      "Treat AB and CD as ordered blocks; E and F are separate. Four distinct units have4!=24 permutations. Exactly half have AB before CD, by swapping the block positions. Therefore24/2=12.",
+      "24 includes both possible relative orders of the two blocks."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count unit cubes with at least two painted faces in a rectangular solid painted on five faces but not its bottom",
+    "difficulty": "difficult",
+    "text": "A solid 4×5×3 rectangular block of unit cubes is painted on its top and all four vertical side faces, but not on its bottom. It is then separated into unit cubes. How many cubes have at least two painted faces?",
+    "options": [
+      "22",
+      "28",
+      "14",
+      "30"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Top-layer boundary cube count=4×5−(4−2)(5−2)=20−6=14; each has top and side paint. In each of the other two layers, only the four corners have two painted side faces. Total=14+2×4=22.\n\nB. Incorrect. 28 overcounts cubes that have only one painted side face away from a corner.\n\nC. Incorrect. 14 counts the top-layer perimeter, but lower-layer corner cubes have two painted side faces and must also count.\n\nD. Incorrect. 30 does not follow from the top boundary and the two lower-layer corner counts.",
+    "optionRationales": [
+      "Top-layer boundary cube count=4×5−(4−2)(5−2)=20−6=14; each has top and side paint. In each of the other two layers, only the four corners have two painted side faces. Total=14+2×4=22.",
+      "28 overcounts cubes that have only one painted side face away from a corner.",
+      "14 counts the top-layer perimeter, but lower-layer corner cubes have two painted side faces and must also count.",
+      "30 does not follow from the top boundary and the two lower-layer corner counts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Recover exactly-two membership count from total summed memberships, union size and triple membership without any pairwise totals",
+    "difficulty": "difficult",
+    "text": "For three clubs X,Y,Z, the sum of the three individual membership counts is75. There are45 distinct students in at least one club, and5 students belong to all three. How many students belong to exactly two clubs?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "25"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 10 is the total extra count contributed by the five triple members, not the number with exactly two memberships.\n\nB. Correct. Let a,b,c be counts in exactly1,2,3 clubs. a+b+c=45; a+2b+3c=75. Subtract: b+2c=30. Since c=5, b=30−10=20.\n\nC. Incorrect. 30 is the excess of summed membership count over distinct students. This includes both double and triple membership extra counts.\n\nD. Incorrect. 25 subtracts one set of5 triple members from the extra membership count, but each triple member contributes two extra counts.",
+    "optionRationales": [
+      "10 is the total extra count contributed by the five triple members, not the number with exactly two memberships.",
+      "Let a,b,c be counts in exactly1,2,3 clubs. a+b+c=45; a+2b+3c=75. Subtract: b+2c=30. Since c=5, b=30−10=20.",
+      "30 is the excess of summed membership count over distinct students. This includes both double and triple membership extra counts.",
+      "25 subtracts one set of5 triple members from the extra membership count, but each triple member contributes two extra counts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count schedules with two identical marked tasks in opposite halves and a distinct task strictly between them",
+    "difficulty": "difficult",
+    "text": "A six-slot schedule contains three identical A tasks, two identical B tasks and one C task. Exactly one B must be in slots1–3 and the other in slots4–6. C must occur strictly between the two B tasks. How many schedules meet both constraints?",
+    "options": [
+      "15",
+      "9",
+      "12",
+      "18"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Fifteen is less than the full sum of allowable interior positions across the nine B pairs.\n\nB. Incorrect. Nine is the number of ways to choose both B positions without considering the possible C positions.\n\nC. Incorrect. Twelve undercounts the choices of C between some widely separated B positions.\n\nD. Correct. Let first B at i∈{1,2,3} and second B at j∈{4,5,6}. C can occupy j−i−1 interior slots. For i=1 the choices over j are2+3+4=9; for i=2,1+2+3=6; for i=3,0+1+2=3. Total9+6+3=18. The remaining slots are A.",
+    "optionRationales": [
+      "Fifteen is less than the full sum of allowable interior positions across the nine B pairs.",
+      "Nine is the number of ways to choose both B positions without considering the possible C positions.",
+      "Twelve undercounts the choices of C between some widely separated B positions.",
+      "Let first B at i∈{1,2,3} and second B at j∈{4,5,6}. C can occupy j−i−1 interior slots. For i=1 the choices over j are2+3+4=9; for i=2,1+2+3=6; for i=3,0+1+2=3. Total9+6+3=18. The remaining slots are A."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Minimise maximum number of tasks allocated to a worker under pairwise incompatibility constraints",
+    "difficulty": "difficult",
+    "text": "Three workers can each perform any of five tasks A,B,C,D,E. Each task must be assigned to one worker. Tasks A and B cannot be assigned to the same worker, and C and D cannot be assigned to the same worker. What is the smallest possible maximum workload assigned to any worker?",
+    "options": [
+      "1 task",
+      "3 tasks",
+      "2 tasks",
+      "4 tasks"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. At most1 task each would allocate at most3 tasks, insufficient for five.\n\nB. Incorrect. A maximum of3 is feasible but not minimal because a valid maximum2 assignment exists.\n\nC. Correct. Five tasks spread over three workers require some worker to receive at least ceil(5/3)=2 tasks. This lower bound is achievable: worker1 A,C; worker2 B,D; worker3 E. All conflicts are separated, so the minimum maximum is2.\n\nD. Incorrect. Four is not minimal; the valid balanced assignment has maximum2.",
+    "optionRationales": [
+      "At most1 task each would allocate at most3 tasks, insufficient for five.",
+      "A maximum of3 is feasible but not minimal because a valid maximum2 assignment exists.",
+      "Five tasks spread over three workers require some worker to receive at least ceil(5/3)=2 tasks. This lower bound is achievable: worker1 A,C; worker2 B,D; worker3 E. All conflicts are separated, so the minimum maximum is2.",
+      "Four is not minimal; the valid balanced assignment has maximum2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, general intelligence syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  }
+]

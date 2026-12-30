@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m08-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Distinguish immediate checkout payment from effective expense after a separate cashback credit",
+    "difficulty": "easy",
+    "text": "An item priced at ₹500 has no discount at checkout, but the buyer receives a cashback credit equal to 8% of the price later. What is the effective expense after receiving the credit?",
+    "options": [
+      "₹500",
+      "₹540",
+      "₹460",
+      "₹40"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹500 is the payment before receiving cashback, not the effective expense.\n\nB. Incorrect. ₹540 adds the cashback to the expense rather than subtracting it.\n\nC. Correct. Cashback=500×8÷100=₹40. Effective expense=500−40=₹460.\n\nD. Incorrect. ₹40 is the cashback alone.",
+    "optionRationales": [
+      "₹500 is the payment before receiving cashback, not the effective expense.",
+      "₹540 adds the cashback to the expense rather than subtracting it.",
+      "Cashback=500×8÷100=₹40. Effective expense=500−40=₹460.",
+      "₹40 is the cashback alone."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Express absolute measurement error as a percentage of a known exact value",
+    "difficulty": "easy",
+    "text": "A measuring instrument reports 102 cm for an object whose exact length is 100 cm. What is the absolute percentage error relative to the exact length?",
+    "options": [
+      "−2%",
+      "50%",
+      "102%",
+      "2%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. An absolute error is nonnegative.\n\nB. Incorrect. 50% does not follow from the 2 cm difference relative to 100 cm.\n\nC. Incorrect. 102% is the measured length divided by exact length, not the error percentage.\n\nD. Correct. Absolute error=|102−100|=2 cm. Relative percentage error=2÷100×100=2%.",
+    "optionRationales": [
+      "An absolute error is nonnegative.",
+      "50% does not follow from the 2 cm difference relative to 100 cm.",
+      "102% is the measured length divided by exact length, not the error percentage.",
+      "Absolute error=|102−100|=2 cm. Relative percentage error=2÷100×100=2%."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Find the arithmetic mean efficiently by averaging signed deviations from a chosen reference value",
+    "difficulty": "easy",
+    "text": "Find the arithmetic mean of 49, 51, 52 and 48 using 50 as the reference value.",
+    "options": [
+      "50",
+      "48",
+      "200",
+      "52"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Deviations from 50 are −1,+1,+2,−2; their sum is zero. Mean=50+0÷4=50.\n\nB. Incorrect. 48 is the smallest value, not the mean.\n\nC. Incorrect. 200 is the sum of all four numbers, not their mean.\n\nD. Incorrect. 52 is the largest value, not the mean.",
+    "optionRationales": [
+      "Deviations from 50 are −1,+1,+2,−2; their sum is zero. Mean=50+0÷4=50.",
+      "48 is the smallest value, not the mean.",
+      "200 is the sum of all four numbers, not their mean.",
+      "52 is the largest value, not the mean."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q04",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Identify the prime factorization of a composite integer as a product of prime powers",
+    "difficulty": "easy",
+    "text": "Which is the prime factorization of 72?",
+    "options": [
+      "2³×9²",
+      "2²×3²",
+      "2³×3²",
+      "2×3³"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 9 is not prime and this expression equals648.\n\nB. Incorrect. 2²×3²=4×9=36, not72.\n\nC. Correct. Divide72 by2 repeatedly:72=2×36=2²×18=2³×9. Then9=3². Thus72=2³×3².\n\nD. Incorrect. 2×3³=54, not72.",
+    "optionRationales": [
+      "9 is not prime and this expression equals648.",
+      "2²×3²=4×9=36, not72.",
+      "Divide72 by2 repeatedly:72=2×36=2²×18=2³×9. Then9=3². Thus72=2³×3².",
+      "2×3³=54, not72."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q05",
+    "chapterId": "quant-number-system",
+    "topicId": "rational-numbers",
+    "objective": "Identify division by zero as undefined rather than confusing it with zero divided by a nonzero number",
+    "difficulty": "easy",
+    "text": "Which expression is undefined in ordinary real-number arithmetic?",
+    "options": [
+      "9÷0",
+      "9÷9",
+      "9÷1",
+      "0÷9"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Dividing 9 by0 would require a number whose product with0 equals9. This is impossible, so it is undefined.\n\nB. Incorrect. 9÷9=1.\n\nC. Incorrect. 9÷1=9.\n\nD. Incorrect. 0÷9=0 is defined because the denominator is nonzero.",
+    "optionRationales": [
+      "Dividing 9 by0 would require a number whose product with0 equals9. This is impossible, so it is undefined.",
+      "9÷9=1.",
+      "9÷1=9.",
+      "0÷9=0 is defined because the denominator is nonzero."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q06",
+    "chapterId": "quant-algebra",
+    "topicId": "monomials",
+    "objective": "Simplify a two-variable polynomial when the variables are known to be equal",
+    "difficulty": "easy",
+    "text": "If y=x, simplify 3x²+2xy−y².",
+    "options": [
+      "2x²",
+      "4x",
+      "4x²",
+      "6x²"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 2x² does not use the correct sum of the coefficients3+2−1.\n\nB. Incorrect. Every term is quadratic after substitution, so the result cannot be 4x.\n\nC. Correct. Replace y by x:3x²+2x×x−x²=(3+2−1)x²=4x².\n\nD. Incorrect. 6x² adds 1 rather than subtracting it.",
+    "optionRationales": [
+      "2x² does not use the correct sum of the coefficients3+2−1.",
+      "Every term is quadratic after substitution, so the result cannot be 4x.",
+      "Replace y by x:3x²+2x×x−x²=(3+2−1)x²=4x².",
+      "6x² adds 1 rather than subtracting it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q07",
+    "chapterId": "quant-geometry",
+    "topicId": "parallelogram-diagonals",
+    "objective": "Recognise that the diagonals of a rhombus meet at ninety degrees",
+    "difficulty": "easy",
+    "text": "What is the angle between the diagonals of a rhombus at their intersection?",
+    "options": [
+      "30°",
+      "60°",
+      "90°",
+      "180°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The diagonals are perpendicular, not separated by30°.\n\nB. Incorrect. 60° is not the intersection angle of rhombus diagonals.\n\nC. Correct. A rhombus has four equal sides, and its diagonals intersect at right angles. The angle is90°.\n\nD. Incorrect. 180° would put both diagonals on the same line, which does not form a nondegenerate rhombus.",
+    "optionRationales": [
+      "The diagonals are perpendicular, not separated by30°.",
+      "60° is not the intersection angle of rhombus diagonals.",
+      "A rhombus has four equal sides, and its diagonals intersect at right angles. The angle is90°.",
+      "180° would put both diagonals on the same line, which does not form a nondegenerate rhombus."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q08",
+    "chapterId": "quant-mensuration",
+    "topicId": "triangle-areas",
+    "objective": "Calculate an isosceles triangle perimeter from its stated equal side length and known base",
+    "difficulty": "easy",
+    "text": "The two equal sides of an isosceles triangle are 9 cm each and the base is 10 cm. What is its perimeter?",
+    "options": [
+      "18 cm",
+      "90 cm",
+      "19 cm",
+      "28 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 18 cm omits the base.\n\nB. Incorrect. 90 multiplies side lengths instead of adding perimeter lengths.\n\nC. Incorrect. 19 cm counts only one equal side and the base.\n\nD. Correct. Perimeter=sum of all sides=9+9+10=28 cm.",
+    "optionRationales": [
+      "18 cm omits the base.",
+      "90 multiplies side lengths instead of adding perimeter lengths.",
+      "19 cm counts only one equal side and the base.",
+      "Perimeter=sum of all sides=9+9+10=28 cm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q09",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Find secant of sixty degrees using the reciprocal of a known standard cosine",
+    "difficulty": "easy",
+    "text": "What is sec 60°?",
+    "options": [
+      "1/2",
+      "1/√3",
+      "√3",
+      "2"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1/2 is cos60°, not sec60°.\n\nB. Incorrect. 1/√3 is cot60°.\n\nC. Incorrect. √3 is tan60°.\n\nD. Correct. Secant is the reciprocal of cosine. Cos60°=1/2, so sec60°=1/(1/2)=2.",
+    "optionRationales": [
+      "1/2 is cos60°, not sec60°.",
+      "1/√3 is cot60°.",
+      "√3 is tan60°.",
+      "Secant is the reciprocal of cosine. Cos60°=1/2, so sec60°=1/(1/2)=2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q10",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Find the range of category values after excluding the unique highest and lowest bar values",
+    "difficulty": "easy",
+    "text": "A bar chart shows five daily visitor counts: Monday 24, Tuesday 40, Wednesday 31, Thursday 16, Friday 35. After excluding the highest and lowest days, what is the range of the remaining counts?",
+    "options": [
+      "5",
+      "24",
+      "11",
+      "15"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 5 is 40−35, comparing a discarded count with the next highest.\n\nB. Incorrect. 24 is the full range 40−16 before excluding extremes.\n\nC. Correct. After removing 40 and16, remaining counts are24,31,35. Range=35−24=11.\n\nD. Incorrect. 15 is31−16, including a discarded value.",
+    "optionRationales": [
+      "5 is 40−35, comparing a discarded count with the next highest.",
+      "24 is the full range 40−16 before excluding extremes.",
+      "After removing 40 and16, remaining counts are24,31,35. Range=35−24=11.",
+      "15 is31−16, including a discarded value."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Compute final invoice from separate taxable categories with distinct tax rates and exempt items",
+    "difficulty": "medium",
+    "text": "A bill contains ₹600 of products taxed at 5%, ₹800 taxed at 12%, and ₹200 tax-exempt. There are no discounts or other charges. What is the amount payable?",
+    "options": [
+      "₹1,792",
+      "₹1,726",
+      "₹1,696",
+      "₹1,600"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹1792 incorrectly applies12% to the entire bill.\n\nB. Correct. Subtotal=600+800+200=₹1600. Tax=600×5/100+800×12/100+0=30+96=₹126. Amount=1600+126=₹1726.\n\nC. Incorrect. ₹1696 includes only the12% tax on ₹800.\n\nD. Incorrect. ₹1600 omits tax.",
+    "optionRationales": [
+      "₹1792 incorrectly applies12% to the entire bill.",
+      "Subtotal=600+800+200=₹1600. Tax=600×5/100+800×12/100+0=30+96=₹126. Amount=1600+126=₹1726.",
+      "₹1696 includes only the12% tax on ₹800.",
+      "₹1600 omits tax."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compute effective unit price reduction when a free extra item is included in a fixed-price bundle",
+    "difficulty": "medium",
+    "text": "A shop sells identical notebooks at ₹75 each. Under an offer, a customer pays for three and receives a fourth free. Compared with buying four at the ordinary price, what percentage is saved?",
+    "options": [
+      "75%",
+      "20%",
+      "25%",
+      "33⅓%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 75% is the percentage of ordinary price paid, not saved.\n\nB. Incorrect. 20% would be a saving of ₹60 on the normal four-item price of₹300.\n\nC. Correct. Normal cost=4×75=₹300. Offer cost=3×75=₹225. Saving=₹75. Saving percentage=75÷300×100=25%.\n\nD. Incorrect. 33⅓% divides the saving by the offer price, not the ordinary price.",
+    "optionRationales": [
+      "75% is the percentage of ordinary price paid, not saved.",
+      "20% would be a saving of ₹60 on the normal four-item price of₹300.",
+      "Normal cost=4×75=₹300. Offer cost=3×75=₹225. Saving=₹75. Saving percentage=75÷300×100=25%.",
+      "33⅓% divides the saving by the offer price, not the ordinary price."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find the required proportional reduction in working time after a given improvement in output rate",
+    "difficulty": "medium",
+    "text": "A production team can complete a fixed order in 15 days at its current constant rate. After changing its procedure its daily output increases by 25%, with no change in the total order. How many days will it take?",
+    "options": [
+      "12 days",
+      "18.75 days",
+      "11.25 days",
+      "10 days"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. New rate=1.25×initial rate. Time for unchanged work is inversely proportional to rate. New time=15÷1.25=12 days.\n\nB. Incorrect. 18.75 days increases time even though the team's output rate rises.\n\nC. Incorrect. 11.25 days reduces time by25%; the inverse relationship requires dividing by1.25 instead.\n\nD. Incorrect. 10 days would require a 50% increase in output rate, not25%.",
+    "optionRationales": [
+      "New rate=1.25×initial rate. Time for unchanged work is inversely proportional to rate. New time=15÷1.25=12 days.",
+      "18.75 days increases time even though the team's output rate rises.",
+      "11.25 days reduces time by25%; the inverse relationship requires dividing by1.25 instead.",
+      "10 days would require a 50% increase in output rate, not25%."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Recover mixture concentration when equal-volume solutions contribute unequal mass because densities differ",
+    "difficulty": "medium",
+    "text": "One litre of solution A has mass 1.2 kg and contains 10% solute by mass. One litre of solution B has mass 0.8 kg and contains 30% solute by mass. After mixing with no loss, what is the concentration by mass?",
+    "options": [
+      "22%",
+      "15%",
+      "18%",
+      "20%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 22% gives too much weight to the less dense solution B.\n\nB. Incorrect. 15% does not match the total solute divided by combined mass.\n\nC. Correct. A supplies1.2×0.10=0.12 kg solute. B supplies0.8×0.30=0.24 kg. Total solute=0.36 kg and total mass=2 kg. Concentration=0.36÷2×100=18%.\n\nD. Incorrect. 20% is the unweighted average of concentrations; the solution masses are not equal.",
+    "optionRationales": [
+      "22% gives too much weight to the less dense solution B.",
+      "15% does not match the total solute divided by combined mass.",
+      "A supplies1.2×0.10=0.12 kg solute. B supplies0.8×0.30=0.24 kg. Total solute=0.36 kg and total mass=2 kg. Concentration=0.36÷2×100=18%.",
+      "20% is the unweighted average of concentrations; the solution masses are not equal."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Find break-even usage between two plans with different fixed fees and different variable per-unit rates",
+    "difficulty": "medium",
+    "text": "Two delivery plans charge a fixed fee plus a per-kilometre rate. Plan A costs ₹150 plus ₹2 for each kilometre. Plan B costs ₹50 plus ₹4 for each kilometre. At what distance do the plans cost the same?",
+    "options": [
+      "25 km",
+      "50 km",
+      "75 km",
+      "100 km"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. At25 km A costs₹200 and B costs₹150, not equal.\n\nB. Correct. Let d be kilometres. Equal costs require150+2d=50+4d. Subtract50 and2d:100=2d, so d=50 km. Both then cost₹250.\n\nC. Incorrect. At75 km A costs₹300 and B costs₹350.\n\nD. Incorrect. At100 km A costs₹350 and B costs₹450.",
+    "optionRationales": [
+      "At25 km A costs₹200 and B costs₹150, not equal.",
+      "Let d be kilometres. Equal costs require150+2d=50+4d. Subtract50 and2d:100=2d, so d=50 km. Both then cost₹250.",
+      "At75 km A costs₹300 and B costs₹350.",
+      "At100 km A costs₹350 and B costs₹450."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q16",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Recover the product of roots of a nonmonic quadratic using constant and leading coefficients",
+    "difficulty": "medium",
+    "text": "If α and β are the roots of 3x²−11x+10=0, what is αβ?",
+    "options": [
+      "11/3",
+      "−11/3",
+      "−10/3",
+      "10/3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 11/3 is the sum of the roots, since −b/a=11/3.\n\nB. Incorrect. −11/3 is the signed coefficient of x divided by the leading coefficient; it is not the product.\n\nC. Incorrect. The constant term is +10, so the product is positive10/3.\n\nD. Correct. For ax²+bx+c=a(x−α)(x−β), the constant term is aαβ. Therefore αβ=c/a=10/3.",
+    "optionRationales": [
+      "11/3 is the sum of the roots, since −b/a=11/3.",
+      "−11/3 is the signed coefficient of x divided by the leading coefficient; it is not the product.",
+      "The constant term is +10, so the product is positive10/3.",
+      "For ax²+bx+c=a(x−α)(x−β), the constant term is aαβ. Therefore αβ=c/a=10/3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q17",
+    "chapterId": "quant-geometry",
+    "topicId": "rectangle-properties",
+    "objective": "Find a rectangle's diagonal from its area and known length by recovering its width first",
+    "difficulty": "medium",
+    "text": "A rectangle has area 96 cm² and length 12 cm. What is the diagonal length?",
+    "options": [
+      "4√13 cm",
+      "2√13 cm",
+      "16 cm",
+      "20 cm"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Width=96÷12=8 cm. Diagonal=√(12²+8²)=√(144+64)=√208=4√13 cm.\n\nB. Incorrect. 2√13 has squared value52, not208.\n\nC. Incorrect. 16 cm is twice its width, not the diagonal.\n\nD. Incorrect. 20 cm adds length and width rather than finding the hypotenuse.",
+    "optionRationales": [
+      "Width=96÷12=8 cm. Diagonal=√(12²+8²)=√(144+64)=√208=4√13 cm.",
+      "2√13 has squared value52, not208.",
+      "16 cm is twice its width, not the diagonal.",
+      "20 cm adds length and width rather than finding the hypotenuse."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q18",
+    "chapterId": "quant-mensuration",
+    "topicId": "spheres",
+    "objective": "Find sphere surface area from the circumference of a great circle",
+    "difficulty": "medium",
+    "text": "A sphere's great circle has circumference 44 cm. What is the sphere's surface area using π=22/7?",
+    "options": [
+      "616 cm²",
+      "462 cm²",
+      "154 cm²",
+      "308 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Great-circle circumference=2πr, so r=44÷(44/7)=7 cm. Spherical surface area=4πr²=4×22/7×49=616 cm².\n\nB. Incorrect. 462 cm² is three times the disc area, not four.\n\nC. Incorrect. 154 cm² is the area of one great-circle disc, not the spherical surface.\n\nD. Incorrect. 308 cm² is twice the disc area, but a whole sphere has surface area four times its great-circle disc area.",
+    "optionRationales": [
+      "Great-circle circumference=2πr, so r=44÷(44/7)=7 cm. Spherical surface area=4πr²=4×22/7×49=616 cm².",
+      "462 cm² is three times the disc area, not four.",
+      "154 cm² is the area of one great-circle disc, not the spherical surface.",
+      "308 cm² is twice the disc area, but a whole sphere has surface area four times its great-circle disc area."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q19",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Determine sheet area needed for a cone with a seam-overlap allowance stated as a percentage of curved area",
+    "difficulty": "medium",
+    "text": "A conical shade has base radius 7 cm and slant height 10 cm. Its curved surface is made of sheet material with a 10% extra sheet allowance for the seam. It has no base. Use π=22/7. How much sheet is required?",
+    "options": [
+      "220 cm²",
+      "242 cm²",
+      "374 cm²",
+      "154 cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 220 cm² omits the seam allowance.\n\nB. Correct. Curved area=πrl=(22/7)×7×10=220 cm². Extra=220×10/100=22 cm². Total sheet=220+22=242 cm².\n\nC. Incorrect. 374 cm² includes the circular base area, which the shade does not have, and omits the allowance.\n\nD. Incorrect. 154 cm² is the base area πr², not the curved shade area.",
+    "optionRationales": [
+      "220 cm² omits the seam allowance.",
+      "Curved area=πrl=(22/7)×7×10=220 cm². Extra=220×10/100=22 cm². Total sheet=220+22=242 cm².",
+      "374 cm² includes the circular base area, which the shade does not have, and omits the allowance.",
+      "154 cm² is the base area πr², not the curved shade area."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q20",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Express tan and cosecant product using trigonometric ratio substitution and identify the resulting function",
+    "difficulty": "medium",
+    "text": "For acute θ, simplify tan θ × cosec θ.",
+    "options": [
+      "cos θ",
+      "cot θ",
+      "sin θ",
+      "sec θ"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The result is the reciprocal of cosine, not cosine.\n\nB. Incorrect. Cotangent=cosθ/sinθ, which is not the simplified product.\n\nC. Incorrect. The sine factors cancel: tanθ=sinθ/cosθ and cosecθ=1/sinθ.\n\nD. Correct. Product=(sinθ/cosθ)×(1/sinθ)=1/cosθ=secθ, since sinθ is nonzero for acute θ.",
+    "optionRationales": [
+      "The result is the reciprocal of cosine, not cosine.",
+      "Cotangent=cosθ/sinθ, which is not the simplified product.",
+      "The sine factors cancel: tanθ=sinθ/cosθ and cosecθ=1/sinθ.",
+      "Product=(sinθ/cosθ)×(1/sinθ)=1/cosθ=secθ, since sinθ is nonzero for acute θ."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Recover a boat's still-water speed from linked upstream and downstream travel times and distances",
+    "difficulty": "difficult",
+    "text": "A boat travels 42 km downstream and then 20 km upstream in exactly 5 hours. The current is constant at 2 km/h. What is the boat's speed in still water?",
+    "options": [
+      "10 km/h",
+      "14 km/h",
+      "11 km/h",
+      "12 km/h"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. At still speed10, total time=42/12+20/8=3.5+2.5=6 hours.\n\nB. Incorrect. At v=14, total time=42/16+20/12=2.625+1.667≈4.292 hours, less than5.\n\nC. Incorrect. At still speed11, total time=42/13+20/9, which is greater than5 hours.\n\nD. Correct. Let still-water speed v>2. Downstream speed v+2; upstream v−2. Thus 42/(v+2)+20/(v−2)=5. Multiply by (v+2)(v−2):42(v−2)+20(v+2)=5(v²−4). Expand:62v−44=5v²−20. Rearrange5v²−62v+24=0=(5v−2)(v−12). Hence v=0.4 or12; v must exceed2, so v=12 km/h. Check42/14+20/10=3+2=5 hours.",
+    "optionRationales": [
+      "At still speed10, total time=42/12+20/8=3.5+2.5=6 hours.",
+      "At v=14, total time=42/16+20/12=2.625+1.667≈4.292 hours, less than5.",
+      "At still speed11, total time=42/13+20/9, which is greater than5 hours.",
+      "Let still-water speed v>2. Downstream speed v+2; upstream v−2. Thus 42/(v+2)+20/(v−2)=5. Multiply by (v+2)(v−2):42(v−2)+20(v+2)=5(v²−4). Expand:62v−44=5v²−20. Rearrange5v²−62v+24=0=(5v−2)(v−12). Hence v=0.4 or12; v must exceed2, so v=12 km/h. Check42/14+20/10=3+2=5 hours."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Recover a scale factor for two known relative ingredient masses after adding a third ingredient to reach a target concentration",
+    "difficulty": "difficult",
+    "text": "Liquids A and B have solute concentrations 20% and 50% by mass and are mixed in mass ratio 2:1. Then 6 kg of pure solute is added. The resulting mixture is 50% solute by mass. What mass of liquid A was initially used?",
+    "options": [
+      "12 kg",
+      "10 kg",
+      "8 kg",
+      "18 kg"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. If A were12 kg, B would be6 kg, giving final solute concentration below50%.\n\nB. Correct. Let A=2x and B=x kg. Initial solute=.2×2x+.5×x=.9x. Final solute=.9x+6 and total=3x+6. Set (.9x+6)/(3x+6)=.5. Thus .9x+6=1.5x+3; .6x=3; x=5. Mass A=2x=10 kg.\n\nC. Incorrect. If A were8 kg, B would be4 kg and the final concentration would exceed50%.\n\nD. Incorrect. If A were18 kg, B would be9 kg, producing an even lower final concentration.",
+    "optionRationales": [
+      "If A were12 kg, B would be6 kg, giving final solute concentration below50%.",
+      "Let A=2x and B=x kg. Initial solute=.2×2x+.5×x=.9x. Final solute=.9x+6 and total=3x+6. Set (.9x+6)/(3x+6)=.5. Thus .9x+6=1.5x+3; .6x=3; x=5. Mass A=2x=10 kg.",
+      "If A were8 kg, B would be4 kg and the final concentration would exceed50%.",
+      "If A were18 kg, B would be9 kg, producing an even lower final concentration."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q23",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Find a coefficient in a third line through the known intersection of two other linear graphs",
+    "difficulty": "difficult",
+    "text": "Lines x+y=9 and 2x−y=6 meet at one point. A third line kx−2y=3 passes through the same point. Find k.",
+    "options": [
+      "5/11",
+      "11/5",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 5/11 is the reciprocal of the correct coefficient and does not satisfy the third equation at (5,4).\n\nB. Correct. Add the first two equations:3x=15, so x=5. Then y=9−5=4. Substitute into kx−2y=3:5k−8=3, hence5k=11 and k=11/5.\n\nC. Incorrect. k=3 gives15−8=7, not3.\n\nD. Incorrect. k=1 gives5−8=−3, not3.",
+    "optionRationales": [
+      "5/11 is the reciprocal of the correct coefficient and does not satisfy the third equation at (5,4).",
+      "Add the first two equations:3x=15, so x=5. Then y=9−5=4. Substitute into kx−2y=3:5k−8=3, hence5k=11 and k=11/5.",
+      "k=3 gives15−8=7, not3.",
+      "k=1 gives5−8=−3, not3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q24",
+    "chapterId": "quant-geometry",
+    "topicId": "parallelogram-diagonals",
+    "objective": "Recover parallelogram area from unequal diagonal lengths and the included angle at their intersection",
+    "difficulty": "difficult",
+    "text": "The diagonals of a parallelogram measure 10 cm and 24 cm and intersect at an acute angle of 30°. What is the area of the parallelogram?",
+    "options": [
+      "60 cm²",
+      "240 cm²",
+      "120 cm²",
+      "30 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Diagonals bisect each other into5 cm and12 cm. Each of the four triangles formed has area (1/2)×5×12×sin30° or sin150°, both 1/2. Thus each area=15 cm² and total=60 cm². Equivalently A=(1/2)d₁d₂sinθ.\n\nB. Incorrect. 240 cm² simply multiplies the diagonals without applying the geometric area factors.\n\nC. Incorrect. 120 cm² omits the sine factor or counts twice the actual area.\n\nD. Incorrect. 30 cm² is the area of only two of these triangles.",
+    "optionRationales": [
+      "Diagonals bisect each other into5 cm and12 cm. Each of the four triangles formed has area (1/2)×5×12×sin30° or sin150°, both 1/2. Thus each area=15 cm² and total=60 cm². Equivalently A=(1/2)d₁d₂sinθ.",
+      "240 cm² simply multiplies the diagonals without applying the geometric area factors.",
+      "120 cm² omits the sine factor or counts twice the actual area.",
+      "30 cm² is the area of only two of these triangles."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:chsl-t1-m08-q25",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Find open-top box volume and discarded sheet fraction after equal square corner cuts and folding",
+    "difficulty": "difficult",
+    "text": "A 30 cm × 22 cm rectangular sheet has equal 4 cm squares cut from all four corners. The sides are folded upward to form an open box with no overlap. What is its volume, and what fraction of the original sheet was removed?",
+    "options": [
+      "1848 cm³;16/165",
+      "1232 cm³;16/165",
+      "1232 cm³;4/165",
+      "1848 cm³;4/165"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 1848 uses an incorrect base/height product; the removal fraction is correct.\n\nB. Correct. Base length=30−2×4=22 cm; width=22−2×4=14 cm; height=4 cm. Volume=22×14×4=1232 cm³. Removed area=4×4²=64 cm². Original area=30×22=660 cm². Fraction=64/660=16/165.\n\nC. Incorrect. 1232 cm³ is correct, but 4/165 counts only one 16 cm² corner square out of660.\n\nD. Incorrect. Neither the volume nor the fraction matches all four removed corners and the resulting folded base.",
+    "optionRationales": [
+      "1848 uses an incorrect base/height product; the removal fraction is correct.",
+      "Base length=30−2×4=22 cm; width=22−2×4=14 cm; height=4 cm. Volume=22×14×4=1232 cm³. Removed area=4×4²=64 cm². Original area=30×22=660 cm². Fraction=64/660=16/165.",
+      "1232 cm³ is correct, but 4/165 counts only one 16 cm² corner square out of660.",
+      "Neither the volume nor the fraction matches all four removed corners and the resulting folded base."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-08"
+  }
+]
