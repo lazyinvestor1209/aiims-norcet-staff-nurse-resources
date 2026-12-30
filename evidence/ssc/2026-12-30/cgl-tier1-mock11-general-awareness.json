@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m11-g01",
+    "chapterId": "ga-polity",
+    "topicId": "rights",
+    "objective": "Identify Article 300A as the constitutional guarantee against deprivation of property without authority of law",
+    "difficulty": "easy",
+    "text": "Which constitutional provision specifically protects a person from being deprived of property without legal authority?",
+    "options": [
+      "Article 21A",
+      "Article 300A",
+      "Article 32",
+      "Article 51A"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Article 21A concerns free and compulsory education for children in the specified age group, not deprivation of property.\n\nB. Correct. Article 300A protects property against deprivation unless the law authorizes it. It appears outside Part III, so it is a constitutional right rather than a listed fundamental right.\n\nC. Incorrect. Article 32 provides a route to enforce fundamental rights, but it is not the provision that defines the specific property protection.\n\nD. Incorrect. Article 51A lists fundamental duties of citizens. The property guarantee is in Article 300A.",
+    "optionRationales": [
+      "Article 21A concerns free and compulsory education for children in the specified age group, not deprivation of property.",
+      "Article 300A protects property against deprivation unless the law authorizes it. It appears outside Part III, so it is a constitutional right rather than a listed fundamental right.",
+      "Article 32 provides a route to enforce fundamental rights, but it is not the provision that defines the specific property protection.",
+      "Article 51A lists fundamental duties of citizens. The property guarantee is in Article 300A."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India (2026 edition), Article 300A, PDF p201: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=201. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g02",
+    "chapterId": "ga-history",
+    "topicId": "mauryan-empire",
+    "objective": "Identify Chandragupta Maurya as the ruler whose overthrow of the Nanda dynasty established Mauryan power",
+    "difficulty": "easy",
+    "text": "Which ruler brought Nanda rule in Magadha to an end and established the Mauryan dynasty?",
+    "options": [
+      "Bindusara",
+      "Ashoka",
+      "Samudragupta",
+      "Chandragupta Maurya"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Bindusara succeeded Chandragupta in the Mauryan dynasty. The dynasty already existed when he became ruler.\n\nB. Incorrect. Ashoka was a later Mauryan ruler. He did not establish the dynasty by replacing the Nandas.\n\nC. Incorrect. Samudragupta belonged to the much later Gupta dynasty, not the founding generation of the Mauryas.\n\nD. Correct. Chandragupta Maurya ended the Nanda dynasty's rule in Magadha and established Mauryan power. He preceded Bindusara and Ashoka.",
+    "optionRationales": [
+      "Bindusara succeeded Chandragupta in the Mauryan dynasty. The dynasty already existed when he became ruler.",
+      "Ashoka was a later Mauryan ruler. He did not establish the dynasty by replacing the Nandas.",
+      "Samudragupta belonged to the much later Gupta dynasty, not the founding generation of the Mauryas.",
+      "Chandragupta Maurya ended the Nanda dynasty's rule in Magadha and established Mauryan power. He preceded Bindusara and Ashoka."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT, Exploring Society: India and Beyond, rise of Chandragupta Maurya, Hindi edition reprint 2026–27 PDF pp18–19: https://ncert.nic.in/textbook/pdf/ghes105.pdf#page=18. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g03",
+    "chapterId": "ga-culture",
+    "topicId": "buddhist-architecture",
+    "objective": "Distinguish chaitya prayer halls from vihara monastic residences",
+    "difficulty": "easy",
+    "text": "In a Buddhist rock-cut cave complex, a chaitya hall was primarily used for which purpose?",
+    "options": [
+      "Prayer and worship",
+      "Permanent royal tax collection",
+      "Military training drills",
+      "Monks' sleeping cells as its main function"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A chaitya served as a worship or prayer hall. It often provided space for Buddhist devotional activity; a vihara was instead associated with monastic living.\n\nB. Incorrect. Tax collection is an administrative activity. The archaeological description distinguishes chaitya halls by their religious purpose, not tax administration.\n\nC. Incorrect. A chaitya was not a drill ground. Its worship function is the feature that distinguishes it from other kinds of space.\n\nD. Incorrect. Residential cells are associated with a vihara. A chaitya hall primarily served devotional and communal prayer functions.",
+    "optionRationales": [
+      "A chaitya served as a worship or prayer hall. It often provided space for Buddhist devotional activity; a vihara was instead associated with monastic living.",
+      "Tax collection is an administrative activity. The archaeological description distinguishes chaitya halls by their religious purpose, not tax administration.",
+      "A chaitya was not a drill ground. Its worship function is the feature that distinguishes it from other kinds of space.",
+      "Residential cells are associated with a vihara. A chaitya hall primarily served devotional and communal prayer functions."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Archaeological Survey of India, protected monument documentation, architectural value of chaityas and viharas, PDF p15: https://asi.nic.in/admin/whatsnew/download/993#page=15. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g04",
+    "chapterId": "ga-science",
+    "topicId": "cell-biology",
+    "objective": "Identify the Golgi apparatus as the cell organelle that sorts and packages proteins for secretion",
+    "difficulty": "easy",
+    "text": "A gland cell produces proteins and prepares them in vesicles for release. Which organelle mainly modifies and sorts these proteins before packaging them?",
+    "options": [
+      "Nucleus",
+      "Mitochondrion",
+      "Golgi apparatus",
+      "Ribosome"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The nucleus contains genetic information and controls gene activity, but it is not the main organelle performing the stated packaging step.\n\nB. Incorrect. Mitochondria supply much of a cell's ATP through respiration. Their main role is energy production rather than sorting proteins for secretion.\n\nC. Correct. The Golgi apparatus processes, sorts and packages proteins into vesicles. This makes it especially important when a cell releases substances outside its cell membrane.\n\nD. Incorrect. A ribosome assembles proteins from amino acids. The question concerns a later processing and packaging step, which is performed mainly by the Golgi apparatus.",
+    "optionRationales": [
+      "The nucleus contains genetic information and controls gene activity, but it is not the main organelle performing the stated packaging step.",
+      "Mitochondria supply much of a cell's ATP through respiration. Their main role is energy production rather than sorting proteins for secretion.",
+      "The Golgi apparatus processes, sorts and packages proteins into vesicles. This makes it especially important when a cell releases substances outside its cell membrane.",
+      "A ribosome assembles proteins from amino acids. The question concerns a later processing and packaging step, which is performed mainly by the Golgi apparatus."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Grade 9 Exploration, Cell: The Building Block of Life, Golgi apparatus, PDF p10: https://www.ncert.nic.in/textbook/pdf/iesc102.pdf#page=10. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g05",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Recognise why sound requires a material medium and cannot propagate through an ideal vacuum",
+    "difficulty": "easy",
+    "text": "Two astronauts are separated by an ideal vacuum and use no communication device. Why can't ordinary sound from one astronaut travel directly to the other?",
+    "options": [
+      "Sound requires bright light to travel",
+      "There are no material particles to carry the mechanical vibration",
+      "A vacuum always changes sound into visible light",
+      "Sound travels only through liquids"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Light is not needed for sound transmission. Sound can travel in complete darkness whenever a material medium is present.\n\nB. Correct. Sound is a mechanical wave. It transfers energy through vibrations in matter, so an ideal vacuum lacks the medium needed for its propagation.\n\nC. Incorrect. Lack of a medium stops ordinary sound propagation. It does not convert mechanical sound waves into visible light.\n\nD. Incorrect. Sound travels through solids, liquids and gases. The important condition is the presence of a material medium, not necessarily a liquid.",
+    "optionRationales": [
+      "Light is not needed for sound transmission. Sound can travel in complete darkness whenever a material medium is present.",
+      "Sound is a mechanical wave. It transfers energy through vibrations in matter, so an ideal vacuum lacks the medium needed for its propagation.",
+      "Lack of a medium stops ordinary sound propagation. It does not convert mechanical sound waves into visible light.",
+      "Sound travels through solids, liquids and gases. The important condition is the presence of a material medium, not necessarily a liquid."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT, Creating Effective Inclusive Upper Primary Classrooms, Science sound extract, PDF p105: https://www.ncert.nic.in/pdf/publication/otherpublications/tiicsnups101.pdf#page=105. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g06",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Identify Geneva as the location of the World Health Organization headquarters",
+    "difficulty": "easy",
+    "text": "An Indian public-health delegation is scheduled to attend a meeting at the global headquarters of the World Health Organization. Which city is its destination?",
+    "options": [
+      "Paris",
+      "Geneva",
+      "New York",
+      "Rome"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Paris is not the location of WHO's global headquarters. WHO identifies Geneva as its central headquarters.\n\nB. Correct. WHO's global headquarters are in Geneva, Switzerland. This is distinct from its regional and national offices.\n\nC. Incorrect. New York hosts the UN headquarters and WHO has representation there, but the global WHO headquarters is in Geneva.\n\nD. Incorrect. Rome hosts other international organizations; WHO's official headquarters address is in Geneva.",
+    "optionRationales": [
+      "Paris is not the location of WHO's global headquarters. WHO identifies Geneva as its central headquarters.",
+      "WHO's global headquarters are in Geneva, Switzerland. This is distinct from its regional and national offices.",
+      "New York hosts the UN headquarters and WHO has representation there, but the global WHO headquarters is in Geneva.",
+      "Rome hosts other international organizations; WHO's official headquarters address is in Geneva."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. World Health Organization, official contact page (global headquarters): https://www.who.int/about/contact-us. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g07",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-capitals",
+    "objective": "Recognise Dhaka as the constitutionally designated capital of Bangladesh",
+    "difficulty": "easy",
+    "text": "Article 5 of Bangladesh's Constitution names which city as the capital of the republic?",
+    "options": [
+      "Chattogram",
+      "Khulna",
+      "Sylhet",
+      "Dhaka"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Chattogram is an important Bangladeshi port city, but the Constitution designates Dhaka as the capital.\n\nB. Incorrect. Khulna is another major city in Bangladesh. It is not the capital specified in Article 5.\n\nC. Incorrect. Sylhet is an important city of Bangladesh, but Article 5 names Dhaka, not Sylhet.\n\nD. Correct. Article 5(1) names Dhaka as the capital. The constitutional provision identifies the city rather than merely describing its economic importance.",
+    "optionRationales": [
+      "Chattogram is an important Bangladeshi port city, but the Constitution designates Dhaka as the capital.",
+      "Khulna is another major city in Bangladesh. It is not the capital specified in Article 5.",
+      "Sylhet is an important city of Bangladesh, but Article 5 names Dhaka, not Sylhet.",
+      "Article 5(1) names Dhaka as the capital. The constitutional provision identifies the city rather than merely describing its economic importance."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Bangladesh Ministry of Law, Constitution Article 5(1): https://bdlaws.minlaw.gov.bd/act-print-367/section-print-24553.html. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g08",
+    "chapterId": "ga-geography",
+    "topicId": "natural-heritage",
+    "objective": "Identify Rajasthan as the location of Keoladeo National Park renowned for wetland birds",
+    "difficulty": "easy",
+    "text": "A birdwatching tour visits UNESCO-listed Keoladeo National Park, known for migratory and resident waterbirds. In which Indian state is the park?",
+    "options": [
+      "Assam",
+      "Kerala",
+      "Rajasthan",
+      "West Bengal"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Assam has important protected habitats, but the named Keoladeo National Park is located in Rajasthan.\n\nB. Incorrect. Kerala contains other protected areas and wetlands. Keoladeo is not one of the state's national parks.\n\nC. Correct. Keoladeo is in Rajasthan. UNESCO identifies it as an important habitat for waterbirds within a varied wetland and grassland landscape.\n\nD. Incorrect. West Bengal has valuable wetlands and reserves, but UNESCO identifies Keoladeo's location as Rajasthan.",
+    "optionRationales": [
+      "Assam has important protected habitats, but the named Keoladeo National Park is located in Rajasthan.",
+      "Kerala contains other protected areas and wetlands. Keoladeo is not one of the state's national parks.",
+      "Keoladeo is in Rajasthan. UNESCO identifies it as an important habitat for waterbirds within a varied wetland and grassland landscape.",
+      "West Bengal has valuable wetlands and reserves, but UNESCO identifies Keoladeo's location as Rajasthan."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO World Heritage Centre, Keoladeo National Park, site description: https://whc.unesco.org/en/list/340. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g09",
+    "chapterId": "ga-static",
+    "topicId": "literary-awards",
+    "objective": "Identify Kannada as the original language of Heart Lamp, the 2025 International Booker Prize winner",
+    "difficulty": "easy",
+    "text": "Heart Lamp, the Banu Mushtaq work that won the International Booker Prize in 2025, was translated into English by Deepa Bhasthi from which language?",
+    "options": [
+      "Kannada",
+      "Malayalam",
+      "Bengali",
+      "Marathi"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The prize organization identifies Heart Lamp as Banu Mushtaq's work translated from Kannada by Deepa Bhasthi. The award concerns the English translation of the original literature.\n\nB. Incorrect. Malayalam is another Indian literary language, but the prize announcement identifies Kannada as the source language of this work.\n\nC. Incorrect. The original work was not Bengali. Its translation into English was from Kannada.\n\nD. Incorrect. Marathi is not the original language named in the official award announcement. The author wrote this collection in Kannada.",
+    "optionRationales": [
+      "The prize organization identifies Heart Lamp as Banu Mushtaq's work translated from Kannada by Deepa Bhasthi. The award concerns the English translation of the original literature.",
+      "Malayalam is another Indian literary language, but the prize announcement identifies Kannada as the source language of this work.",
+      "The original work was not Bengali. Its translation into English was from Kannada.",
+      "Marathi is not the original language named in the official award announcement. The author wrote this collection in Kannada."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. The Booker Prizes, official winner announcement 20 May 2025: https://thebookerprizes.com/media-centre/press-releases/heart-lamp-wins-the-international-booker-prize-2025. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g10",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Identify Spain as winner of the 2026 men's FIFA World Cup",
+    "difficulty": "easy",
+    "text": "Which national team won the men's FIFA World Cup in 2026?",
+    "options": [
+      "Argentina",
+      "England",
+      "France",
+      "Spain"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Argentina reached the final, but Spain defeated it. Argentina therefore finished as runner-up, not champion.\n\nB. Incorrect. England finished third according to the official FIFA standings. It did not play in the championship final.\n\nC. Incorrect. France contested the bronze-final stage against England, not the title-winning final. Spain won the championship.\n\nD. Correct. Spain won the championship after defeating Argentina in the final. The question asks for the winner, not the host countries or the runner-up.",
+    "optionRationales": [
+      "Argentina reached the final, but Spain defeated it. Argentina therefore finished as runner-up, not champion.",
+      "England finished third according to the official FIFA standings. It did not play in the championship final.",
+      "France contested the bronze-final stage against England, not the title-winning final. Spain won the championship.",
+      "Spain won the championship after defeating Argentina in the final. The question asks for the winner, not the host countries or the runner-up."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. FIFA, official final tournament standings, 2026: https://www.fifa.com/en/tournaments/mens/worldcup/2026/articles/final-tournament-standings. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g11",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-crafts",
+    "objective": "Recognise Bidriware from silver inlay on a blackened zinc-copper alloy",
+    "difficulty": "medium",
+    "text": "A craft exhibition describes decorative pieces cast from a zinc–copper alloy, with a dark surface contrasting with fine silver inlay. Which traditional craft is being described?",
+    "options": [
+      "Chikankari",
+      "Madhubani painting",
+      "Bidriware",
+      "Kalamkari"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Chikankari is a textile embroidery tradition rather than decoration inlaid into cast metal. It does not fit the alloy-and-silver technique.\n\nB. Incorrect. Madhubani is a painting tradition. It does not refer to the described dark metalware with silver inlay.\n\nC. Correct. Bidriware, associated with Bidar in Karnataka, uses a dark alloy base made chiefly of zinc with copper, decorated with contrasting silver inlay. The material and finishing technique match the description.\n\nD. Incorrect. Kalamkari is associated with decorating cloth by painting or printing. The stated process instead describes metal inlay.",
+    "optionRationales": [
+      "Chikankari is a textile embroidery tradition rather than decoration inlaid into cast metal. It does not fit the alloy-and-silver technique.",
+      "Madhubani is a painting tradition. It does not refer to the described dark metalware with silver inlay.",
+      "Bidriware, associated with Bidar in Karnataka, uses a dark alloy base made chiefly of zinc with copper, decorated with contrasting silver inlay. The material and finishing technique match the description.",
+      "Kalamkari is associated with decorating cloth by painting or printing. The stated process instead describes metal inlay."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Development Commissioner (Handicrafts), official GI compendium, Bidriware entry p37: https://handicrafts.nic.in/CmsUpload/12222017102212GI%20BOOK%20FINAL%202-5-17_resized.pdf#page=37. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g12",
+    "chapterId": "ga-history",
+    "topicId": "ancient-education",
+    "objective": "Associate historic Vikramshila Buddhist learning institution with the patronage of the Pala dynasty",
+    "difficulty": "medium",
+    "text": "The archaeological remains of Vikramshila near Bhagalpur represent an important Buddhist centre of learning. Which dynasty supported this institution during its establishment?",
+    "options": [
+      "Pala",
+      "Chola",
+      "Mughal",
+      "Khalji"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Vikramshila was associated with the Pala rulers of eastern India. The official district account connects its establishment with Pala royal patronage.\n\nB. Incorrect. The Cholas were a major southern dynasty. The establishment of this Buddhist institution in eastern India is associated with the Palas.\n\nC. Incorrect. The Mughal Empire arose many centuries after Vikramshila's early medieval foundation. It is not the patron dynasty identified for its establishment.\n\nD. Incorrect. The Khalji rulers belonged to the Delhi Sultanate. Vikramshila's original royal support came from the earlier Pala dynasty.",
+    "optionRationales": [
+      "Vikramshila was associated with the Pala rulers of eastern India. The official district account connects its establishment with Pala royal patronage.",
+      "The Cholas were a major southern dynasty. The establishment of this Buddhist institution in eastern India is associated with the Palas.",
+      "The Mughal Empire arose many centuries after Vikramshila's early medieval foundation. It is not the patron dynasty identified for its establishment.",
+      "The Khalji rulers belonged to the Delhi Sultanate. Vikramshila's original royal support came from the earlier Pala dynasty."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. District Bhagalpur official About District, Vikramshila University and Pala patronage: https://bhagalpur.nic.in/about-district/ ; official Places of Interest: https://bhagalpur.nic.in/places-of-interest/. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g13",
+    "chapterId": "ga-history",
+    "topicId": "colonial-legal-reforms",
+    "objective": "Associate Charter Act 1853 with opening civil service recruitment to competitive selection instead of Company patronage",
+    "difficulty": "medium",
+    "text": "Which British-era Charter Act marked the shift away from Company directors' civil-service appointment patronage toward recruitment through competitive examination?",
+    "options": [
+      "Regulating Act of 1773",
+      "Charter Act of 1853",
+      "Charter Act of 1813",
+      "Government of India Act of 1935"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The 1773 Act introduced important controls over Company administration, but it was not the Charter Act that replaced civil-service patronage with competitive recruitment.\n\nB. Correct. The 1853 Act marked the move toward competitive recruitment rather than appointment through Company patronage. The competitive selection system was institutionalized in the following years, with exams beginning in 1855.\n\nC. Incorrect. The 1813 Act is associated with changes to Company trade and educational provisions. The competitive civil-service recruitment shift occurred under the 1853 Act.\n\nD. Incorrect. The 1935 Act concerns the later constitutional structure of British India. The civil-service recruitment reform described occurred about eight decades earlier.",
+    "optionRationales": [
+      "The 1773 Act introduced important controls over Company administration, but it was not the Charter Act that replaced civil-service patronage with competitive recruitment.",
+      "The 1853 Act marked the move toward competitive recruitment rather than appointment through Company patronage. The competitive selection system was institutionalized in the following years, with exams beginning in 1855.",
+      "The 1813 Act is associated with changes to Company trade and educational provisions. The competitive civil-service recruitment shift occurred under the 1853 Act.",
+      "The 1935 Act concerns the later constitutional structure of British India. The civil-service recruitment reform described occurred about eight decades earlier."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UPSC, official centenary address on significance of Public Service Commissions, historical account of Charter Act 1853, PDF p2: https://upsc.gov.in/uploads/2026/10/UPSC_NITI_VC_Significance_of_PSCs_FINAL.pdf#page=2 ; UPSC history: https://www.upsc.gov.in/about-us/. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g14",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Apply Article 20(1) prohibition against increasing criminal punishment retrospectively beyond the law at commission",
+    "difficulty": "medium",
+    "text": "At the time a person committed a criminal offence, the applicable law allowed a maximum sentence of two years. A later amendment raised the maximum to five years. Under Article 20(1), what is the relevant maximum for that earlier offence?",
+    "options": [
+      "Five years because the trial occurs after the amendment",
+      "Seven years by adding the old and new maximums",
+      "No punishment can be imposed if the law is amended",
+      "Two years under the law in force when the offence was committed"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The date of trial does not allow retrospective increase of the maximum punishment. Article 20(1) uses the law in force at the time of commission.\n\nB. Incorrect. The two statutory maximums are alternatives in different periods, not amounts that a court adds together. The earlier maximum remains the relevant ceiling.\n\nC. Incorrect. The constitutional protection concerns retrospective conviction and greater retrospective punishment. It does not automatically erase liability for an act that was already an offence.\n\nD. Correct. Article 20(1) prevents imposition of a heavier penalty than the law permitted when the offence occurred. The later increase cannot raise the maximum for that earlier act to five years.",
+    "optionRationales": [
+      "The date of trial does not allow retrospective increase of the maximum punishment. Article 20(1) uses the law in force at the time of commission.",
+      "The two statutory maximums are alternatives in different periods, not amounts that a court adds together. The earlier maximum remains the relevant ceiling.",
+      "The constitutional protection concerns retrospective conviction and greater retrospective punishment. It does not automatically erase liability for an act that was already an offence.",
+      "Article 20(1) prevents imposition of a heavier penalty than the law permitted when the offence occurred. The later increase cannot raise the maximum for that earlier act to five years."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India (2026 edition), Article 20(1), PDF p42: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g15",
+    "chapterId": "ga-polity",
+    "topicId": "supreme-court-jurisdiction",
+    "objective": "Apply Article 131 original Supreme Court jurisdiction to a qualifying Union–State dispute involving legal rights",
+    "difficulty": "medium",
+    "text": "Subject to constitutional exceptions, a dispute arises directly between the Government of India and a State government concerning the extent of a legal right. Which court has exclusive original jurisdiction under Article 131?",
+    "options": [
+      "High Court of the affected State",
+      "District civil court",
+      "Supreme Court of India",
+      "National Green Tribunal"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. High Courts have important constitutional jurisdiction, but Article 131 assigns exclusive original jurisdiction for the stated qualifying Union–State dispute to the Supreme Court.\n\nB. Incorrect. The dispute is between governments within Article 131's specified categories, rather than an ordinary civil claim filed first in a district court.\n\nC. Correct. Article 131 grants the Supreme Court original jurisdiction in the specified intergovernmental disputes that involve a question about the existence or extent of a legal right. Such a qualifying dispute can begin there without an appeal from a lower court.\n\nD. Incorrect. The Tribunal has a specialized statutory environmental role. The question describes the constitutional intergovernmental dispute jurisdiction under Article 131.",
+    "optionRationales": [
+      "High Courts have important constitutional jurisdiction, but Article 131 assigns exclusive original jurisdiction for the stated qualifying Union–State dispute to the Supreme Court.",
+      "The dispute is between governments within Article 131's specified categories, rather than an ordinary civil claim filed first in a district court.",
+      "Article 131 grants the Supreme Court original jurisdiction in the specified intergovernmental disputes that involve a question about the existence or extent of a legal right. Such a qualifying dispute can begin there without an appeal from a lower court.",
+      "The Tribunal has a specialized statutory environmental role. The question describes the constitutional intergovernmental dispute jurisdiction under Article 131."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India (2026 edition), Article 131, PDF p92: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=92. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g16",
+    "chapterId": "ga-economy",
+    "topicId": "production-costs",
+    "objective": "Distinguish a short-run fixed factor of production from a variable input using inability to change it",
+    "difficulty": "medium",
+    "text": "For the next month, a bakery cannot change the number of ovens it has leased, but can change the number of workers' shifts and the flour purchased. Which input is a fixed factor for this stated period?",
+    "options": [
+      "Number of workers' shifts",
+      "Number of leased ovens",
+      "Quantity of flour purchased",
+      "Both shifts and flour purchases"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The bakery is explicitly able to adjust shifts. That makes labour shifts variable for this period.\n\nB. Correct. A short-run fixed factor is an input whose quantity cannot be changed within the stated period. Here, the number of ovens is fixed even though labour and materials can be varied.\n\nC. Incorrect. Flour purchases can rise or fall as production changes, so the stem identifies flour as variable.\n\nD. Incorrect. Both are adjustable in the stated period. Neither meets the definition of a fixed factor in this example.",
+    "optionRationales": [
+      "The bakery is explicitly able to adjust shifts. That makes labour shifts variable for this period.",
+      "A short-run fixed factor is an input whose quantity cannot be changed within the stated period. Here, the number of ovens is fixed even though labour and materials can be varied.",
+      "Flour purchases can rise or fall as production changes, so the stem identifies flour as variable.",
+      "Both are adjustable in the stated period. Neither meets the definition of a fixed factor in this example."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Microeconomics, Production and Costs §3.2, PDF p3: https://ncert.nic.in/textbook/pdf/leec203.pdf#page=3. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g17",
+    "chapterId": "ga-economy",
+    "topicId": "banking",
+    "objective": "Recognise RBI's lender-of-last-resort function in a solvent bank's temporary liquidity shortage",
+    "difficulty": "medium",
+    "text": "A solvent commercial bank faces a temporary shortage of cash and cannot obtain the necessary liquidity elsewhere. Which central-bank function describes emergency support to such a bank?",
+    "options": [
+      "Lender of last resort",
+      "Issuing coins for retail transactions",
+      "Collecting income tax directly from bank customers",
+      "Setting the selling price of every bank deposit"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The RBI describes this function as providing needed liquidity to a solvent bank experiencing temporary funding difficulties when other credit is unavailable. It supports financial stability without meaning every institution is automatically rescued.\n\nB. Incorrect. Coin issue concerns currency circulation, not emergency liquidity assistance to a solvent commercial bank.\n\nC. Incorrect. Income-tax collection is not the central-bank emergency lending function described.\n\nD. Incorrect. Banks offer deposit products on applicable terms; the scenario specifically describes backup central-bank liquidity, not universal deposit pricing.",
+    "optionRationales": [
+      "The RBI describes this function as providing needed liquidity to a solvent bank experiencing temporary funding difficulties when other credit is unavailable. It supports financial stability without meaning every institution is automatically rescued.",
+      "Coin issue concerns currency circulation, not emergency liquidity assistance to a solvent commercial bank.",
+      "Income-tax collection is not the central-bank emergency lending function described.",
+      "Banks offer deposit products on applicable terms; the scenario specifically describes backup central-bank liquidity, not universal deposit pricing."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Reserve Bank of India, official Banker to Banks overview, Lender of Last Resort: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2758. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g18",
+    "chapterId": "ga-geography",
+    "topicId": "atmospheric-processes",
+    "objective": "Distinguish the cyclone eye from surrounding eyewall by weather and pressure conditions",
+    "difficulty": "medium",
+    "text": "During a mature tropical cyclone, a researcher identifies a central region with relatively calm winds and limited rain surrounded by intense storm clouds. What is this central region called?",
+    "options": [
+      "Eyewall",
+      "Outer spiral rainband",
+      "Eye",
+      "Landfall"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The eyewall surrounds the eye and contains intense convection and winds. It does not match the relatively calm central region described.\n\nB. Incorrect. Rainbands curve around the cyclone farther from the central eye. They are not the calm central region.\n\nC. Correct. The eye is the central, comparatively calm region of a mature tropical cyclone. The strongest surface winds are generally associated with the surrounding eyewall, not the exact centre.\n\nD. Incorrect. Landfall refers to the storm crossing the coastline. It is an event/location, not the cyclone's calm central structure.",
+    "optionRationales": [
+      "The eyewall surrounds the eye and contains intense convection and winds. It does not match the relatively calm central region described.",
+      "Rainbands curve around the cyclone farther from the central eye. They are not the calm central region.",
+      "The eye is the central, comparatively calm region of a mature tropical cyclone. The strongest surface winds are generally associated with the surrounding eyewall, not the exact centre.",
+      "Landfall refers to the storm crossing the coastline. It is an event/location, not the cyclone's calm central structure."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. India Meteorological Department, Cyclone FAQ Q17, PDF p8: https://mausam.imd.gov.in/imd_latest/contents/pdf/cyclonefaq.pdf#page=8. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g19",
+    "chapterId": "ga-static",
+    "topicId": "international-observances",
+    "objective": "Associate UN General Assembly resolution 76/253 with the International Year of Rangelands and Pastoralists in 2026",
+    "difficulty": "medium",
+    "text": "UN General Assembly resolution 76/253 designated 2026 as an international year to raise awareness of which land-management and livelihood theme?",
+    "options": [
+      "Cooperatives",
+      "Camelids",
+      "Sustainable and resilient tourism",
+      "Rangelands and pastoralists"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The United Nations designated 2025 as an International Year of Cooperatives. The particular resolution in the stem is A/RES/76/253, addressing another theme.\n\nB. Incorrect. The International Year of Camelids was in 2024. Resolution 76/253 instead concerns the 2026 focus on rangelands and pastoralists.\n\nC. Incorrect. The UN designation for sustainable and resilient tourism is associated with 2027, not this specific 2026 resolution.\n\nD. Correct. Resolution 76/253 designates 2026 for attention to sustainable rangeland management and pastoral livelihoods. Its stated aim is to improve awareness of their importance to development.",
+    "optionRationales": [
+      "The United Nations designated 2025 as an International Year of Cooperatives. The particular resolution in the stem is A/RES/76/253, addressing another theme.",
+      "The International Year of Camelids was in 2024. Resolution 76/253 instead concerns the 2026 focus on rangelands and pastoralists.",
+      "The UN designation for sustainable and resilient tourism is associated with 2027, not this specific 2026 resolution.",
+      "Resolution 76/253 designates 2026 for attention to sustainable rangeland management and pastoral livelihoods. Its stated aim is to improve awareness of their importance to development."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. United Nations General Assembly, resolution A/RES/76/253, title and operative points, PDF pp1–3: https://digitallibrary.un.org/record/3965711/files/A_RES_76_253-EN.pdf#page=3 UN official list of other international years: https://www.un.org/en/observances/international-years. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g20",
+    "chapterId": "ga-science",
+    "topicId": "space-research",
+    "objective": "Identify the civil positioning navigation and timing service restored by NVS-03 operationalisation in December 2026",
+    "difficulty": "medium",
+    "text": "ISRO reported that NVS-03 became operational on 3 December 2026. Which civil satellite-service category was strengthened by this satellite?",
+    "options": [
+      "Mapping the lunar south pole from a surface rover",
+      "Regional positioning, navigation and timing (NavIC)",
+      "Observing solar flares from a solar observatory",
+      "Detecting gravitational waves using an orbiting interferometer"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A lunar rover serves a different type of exploration mission. NVS-03 supports regional navigation and timing services.\n\nB. Correct. ISRO's December update states that operationalisation restored the positioning, navigation and timing service, and the annual achievements describe it as part of NavIC. This is a civil navigation satellite service, not a scientific telescope.\n\nC. Incorrect. Solar observation missions investigate the Sun. The stated NVS-03 satellite belongs to the navigation service category.\n\nD. Incorrect. Gravitational-wave measurement would be an astronomy mission. ISRO describes NVS-03's function as navigation-related positioning and timing.",
+    "optionRationales": [
+      "A lunar rover serves a different type of exploration mission. NVS-03 supports regional navigation and timing services.",
+      "ISRO's December update states that operationalisation restored the positioning, navigation and timing service, and the annual achievements describe it as part of NavIC. This is a civil navigation satellite service, not a scientific telescope.",
+      "Solar observation missions investigate the Sun. The stated NVS-03 satellite belongs to the navigation service category.",
+      "Gravitational-wave measurement would be an astronomy mission. ISRO describes NVS-03's function as navigation-related positioning and timing."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. ISRO, official NVS-03 mission update (4 Dec 2026): https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html ; Department of Space 2026 achievements, NavIC service: https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g21",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-composition",
+    "objective": "Apply both Article 83(2) constraints on an emergency extension of the Lok Sabha term",
+    "difficulty": "difficult",
+    "text": "Assume a Proclamation of Emergency is operating and the ordinary Lok Sabha term is about to expire. Parliament proposes by law to extend the term for 18 months at one time, with the possibility of a further extension lasting one year after the Emergency ceases. Which assessment follows Article 83(2)?",
+    "options": [
+      "Only the 18-month extension is invalid; one year after cessation is permitted",
+      "Both aspects exceed the constitutional limits",
+      "Only the post-cessation extension is invalid; 18 months at once is allowed",
+      "Both are valid whenever the initial extension is approved during an Emergency"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Eighteen months at a time exceeds the one-year limit, but a year after the Emergency ceases also violates the separate six-month outer limit.\n\nB. Correct. During an emergency Parliament may extend the ordinary term by law, but each extension cannot exceed one year at a time. In any case the extended term cannot continue beyond six months after the Proclamation ends. Eighteen months at once and one year after cessation both exceed those separate limits.\n\nC. Incorrect. The proposed one-year post-cessation period is too long, but the Constitution also prohibits a single extension exceeding one year.\n\nD. Incorrect. The initial emergency allows Parliament to consider an extension, not to ignore either express time limit. Both proposed durations contravene the proviso.",
+    "optionRationales": [
+      "Eighteen months at a time exceeds the one-year limit, but a year after the Emergency ceases also violates the separate six-month outer limit.",
+      "During an emergency Parliament may extend the ordinary term by law, but each extension cannot exceed one year at a time. In any case the extended term cannot continue beyond six months after the Proclamation ends. Eighteen months at once and one year after cessation both exceed those separate limits.",
+      "The proposed one-year post-cessation period is too long, but the Constitution also prohibits a single extension exceeding one year.",
+      "The initial emergency allows Parliament to consider an extension, not to ignore either express time limit. Both proposed durations contravene the proviso."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India (2026 edition), Article 83(2) proviso, PDF p70: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=70. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g22",
+    "chapterId": "ga-economy",
+    "topicId": "foreign-exchange",
+    "objective": "Calculate real exchange price ratio across two periods using nominal exchange rate and matched basket prices",
+    "difficulty": "difficult",
+    "text": "The nominal rate is ₹80 per foreign currency unit in Year 1 and ₹90 in Year 2. A matching basket costs 10 foreign units and ₹1,000 domestically in Year 1; in Year 2 it costs 12 foreign units and ₹1,200 domestically. Define the real exchange ratio as the rupee cost of the foreign basket divided by the domestic basket price. By what percentage did this ratio change?",
+    "options": [
+      "Increased by 12.5%",
+      "Increased by 10%",
+      "Increased by 35%",
+      "Did not change"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Year 1 foreign basket costs ₹80×10=₹800, so ratio=800/1000=0.8. Year 2 costs ₹90×12=₹1,080, so ratio=1080/1200=0.9. Change relative to Year 1 is (0.9−0.8)/0.8×100=12.5%. The price-level changes must be included before comparing ratios.\n\nB. Incorrect. The absolute change is 0.1 (10 percentage points if shown as percentages of the domestic basket), but percentage change divides by the original 0.8: 0.1/0.8×100=12.5%.\n\nC. Incorrect. The rupee cost of the foreign basket alone rises from 800 to 1080, or 35%. That ignores the domestic basket price increase, which is required in the defined ratio.\n\nD. Incorrect. Foreign and domestic basket prices both rise 20% in their own currencies, but the nominal rate rises from 80 to 90. After using both basket prices, the ratio rises from 0.8 to 0.9.",
+    "optionRationales": [
+      "Year 1 foreign basket costs ₹80×10=₹800, so ratio=800/1000=0.8. Year 2 costs ₹90×12=₹1,080, so ratio=1080/1200=0.9. Change relative to Year 1 is (0.9−0.8)/0.8×100=12.5%. The price-level changes must be included before comparing ratios.",
+      "The absolute change is 0.1 (10 percentage points if shown as percentages of the domestic basket), but percentage change divides by the original 0.8: 0.1/0.8×100=12.5%.",
+      "The rupee cost of the foreign basket alone rises from 800 to 1080, or 35%. That ignores the domestic basket price increase, which is required in the defined ratio.",
+      "Foreign and domestic basket prices both rise 20% in their own currencies, but the nominal rate rises from 80 to 90. After using both basket prices, the ratio rises from 0.8 to 0.9."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. IMF, Real Exchange Rates: What Money Can Buy, equation RER=eP*/P: https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/real-exchange-rates. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g23",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Derive mixed-circuit equivalent resistance and power dissipated through one parallel branch",
+    "difficulty": "difficult",
+    "text": "An ideal 18 V source supplies a 3 Ω resistor in series with a parallel combination of 6 Ω and 12 Ω resistors. What power is dissipated in the 6 Ω resistor?",
+    "options": [
+      "8.82 W (approximately)",
+      "54 W",
+      "46.29 W (approximately)",
+      "17.63 W (approximately)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Using the 12 Ω resistance instead of 6 Ω gives (72/7)²/12≈8.82 W. That is the other parallel branch's power, not the 6 Ω branch.\n\nB. Incorrect. Using 18²/6 gives 54 W, but the 6 Ω resistor is not directly across the full source because the 3 Ω series resistor has a voltage drop.\n\nC. Incorrect. This is close to total source power V×I=18×18/7≈46.29 W. It is the power supplied to the entire circuit, not power through the individual 6 Ω branch.\n\nD. Correct. First combine the 6 Ω and 12 Ω parallel resistors: 1/Rₚ=1/6+1/12=3/12, so Rₚ=4 Ω. Add the 3 Ω series resistor: R_total=7 Ω. Source current=18/7 A. Voltage across the parallel group=(18/7)×4=72/7 V, the same across both branches. Power in the 6 Ω branch=P=V²/R=(72/7)²/6≈17.63 W.",
+    "optionRationales": [
+      "Using the 12 Ω resistance instead of 6 Ω gives (72/7)²/12≈8.82 W. That is the other parallel branch's power, not the 6 Ω branch.",
+      "Using 18²/6 gives 54 W, but the 6 Ω resistor is not directly across the full source because the 3 Ω series resistor has a voltage drop.",
+      "This is close to total source power V×I=18×18/7≈46.29 W. It is the power supplied to the entire circuit, not power through the individual 6 Ω branch.",
+      "First combine the 6 Ω and 12 Ω parallel resistors: 1/Rₚ=1/6+1/12=3/12, so Rₚ=4 Ω. Add the 3 Ω series resistor: R_total=7 Ω. Source current=18/7 A. Voltage across the parallel group=(18/7)×4=72/7 V, the same across both branches. Power in the 6 Ω branch=P=V²/R=(72/7)²/6≈17.63 W."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Science, Electricity, parallel equivalent resistance, PDF p17; heating/electric power p18: https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=17. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g24",
+    "chapterId": "ga-science",
+    "topicId": "thermal-physics",
+    "objective": "Apply calorimetry energy conservation to find equilibrium temperature including non-negligible vessel heat capacity",
+    "difficulty": "difficult",
+    "text": "Inside an insulated vessel, 0.30 kg of water at 60°C is mixed with 0.20 kg of water at 20°C. The vessel initially has a temperature of 20°C and heat capacity 420 J/K. Take water's specific heat capacity as 4200 J/(kg·K), with no heat loss or phase change. What is the final equilibrium temperature?",
+    "options": [
+      "44°C",
+      "20°C",
+      "40°C",
+      "50°C"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This results from using only water masses: (0.30×60+0.20×20)/0.50=44°C. It ignores the cooler vessel, which also absorbs heat.\n\nB. Incorrect. The hot water transfers energy into the cooler water and vessel. With no external heat loss, the final temperature must be above 20°C.\n\nC. Correct. Heat capacity of hot water=0.30×4200=1260 J/K. Cold water capacity=0.20×4200=840 J/K, plus vessel=420 J/K, totaling1260. Set heat lost equal to gained: 1260(60−T)=1260(T−20). Divide by1260, giving 60−T=T−20, so T=40°C.\n\nD. Incorrect. If the final temperature were 50°C, the hot side would lose 1260×10=12,600 J while the cold side would gain 1260×30=37,800 J. The heat balance would not hold.",
+    "optionRationales": [
+      "This results from using only water masses: (0.30×60+0.20×20)/0.50=44°C. It ignores the cooler vessel, which also absorbs heat.",
+      "The hot water transfers energy into the cooler water and vessel. With no external heat loss, the final temperature must be above 20°C.",
+      "Heat capacity of hot water=0.30×4200=1260 J/K. Cold water capacity=0.20×4200=840 J/K, plus vessel=420 J/K, totaling1260. Set heat lost equal to gained: 1260(60−T)=1260(T−20). Divide by1260, giving 60−T=T−20, so T=40°C.",
+      "If the final temperature were 50°C, the hot side would lose 1260×10=12,600 J while the cold side would gain 1260×30=37,800 J. The heat balance would not hold."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Class XI Physics, Thermal Properties of Matter §10.7 Calorimetry, PDF pp8–9: https://ncert.nic.in/textbook/pdf/keph203.pdf#page=8. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-g25",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Recognise western disturbances' winter origin and regional agricultural significance in northwestern India",
+    "difficulty": "difficult",
+    "text": "Consider these statements about western disturbances during India's winter: I. They generally arrive from the west or northwest, with disturbances originating in the Mediterranean region. II. Their precipitation in the northwestern plains can benefit rabi crops. III. They are primarily the southwest summer monsoon winds crossing the Equator. Which combination is correct?",
+    "options": [
+      "I and II only",
+      "I only",
+      "II and III only",
+      "I, II and III"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The winter disturbances travel from the west toward northwestern India, and the rain they bring can support rabi cultivation. They are distinct from the southwest summer monsoon circulation, so III is incorrect.\n\nB. Incorrect. I is true, but II is also supported: winter precipitation is beneficial for rabi crops in the northwestern plains.\n\nC. Incorrect. II is true, but III confuses a winter disturbance with a seasonal summer monsoon. It also wrongly excludes the true origin statement I.\n\nD. Incorrect. I and II are correct. Including III incorrectly classifies western disturbances as the southwest summer monsoon.",
+    "optionRationales": [
+      "The winter disturbances travel from the west toward northwestern India, and the rain they bring can support rabi cultivation. They are distinct from the southwest summer monsoon circulation, so III is incorrect.",
+      "I is true, but II is also supported: winter precipitation is beneficial for rabi crops in the northwestern plains.",
+      "II is true, but III confuses a winter disturbance with a seasonal summer monsoon. It also wrongly excludes the true origin statement I.",
+      "I and II are correct. Including III incorrectly classifies western disturbances as the southwest summer monsoon."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India: Physical Environment, Climate, winter depressions and rabi rainfall, PDF p7: https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=7. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  }
+]
