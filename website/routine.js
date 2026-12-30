@@ -206,7 +206,7 @@ function quickItems(d,p,items,mode,day=localDay()){
 function currentRevisionCount(record,d,day=localDay()){const saved=d.banks[record.path]?.questions||{};return Array.isArray(record.questionKeys)?[...new Set(record.questionKeys)].filter(k=>saved[k]?.due&&saved[k].due<=day).length:bankProgress(d,record.path,day).due}
 function topicLabel(p){const s=bankProgress(loadRoutine(),p);if(!s.checked)return '';return s.due?s.due+' due for revision':s.checked+' / '+s.total+' practised'}
 function studyLabel(p){const label=topicLabel(p);if(!label)return null;return node('span',label,'personal-topic-label')}
-function drawRoutine(data){
+function drawRoutine(data,recommendationState='ready',retry=null){
  const panel=document.getElementById('daily-study');if(!panel)return;const weeklyWasOpen=panel.querySelector('.daily-week-details')?.open??true;panel.replaceChildren();
  const d=loadRoutine(),marks=currentStudyMarks(),today=localDay(),daily=dailyStudyStats(d,marks,today),count=daily.total,goal=DAILY_MCQ_GOAL,completed=count>=goal,feedback=dailyGoalFeedback(count);
  const header=node('div',undefined,'daily-header'),heading=node('div');heading.append(node('p','YOUR DAILY STUDY','kicker'),node('h2',feedback.title),node('p',new Date(today+'T12:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}),'daily-calendar-date'),node('p',feedback.message,'muted daily-encouragement'));
@@ -243,6 +243,11 @@ function drawRoutine(data){
  }
  weekly.append(node('h3','Day-by-day activity','week-breakdown-title'),week,node('p','Accuracy uses answers with saved results. Unanswered means questions left blank in submitted tests. Studied also includes questions you marked done.','study-week-note'));
 
+ if(recommendationState!=='ready'){
+  const notice=node('div',undefined,'daily-actions'),message=node('p',recommendationState==='loading'?'Loading your personal practice recommendations…':'Personal recommendations could not load. Your saved progress is unchanged.','muted');message.setAttribute('role','status');notice.append(message);
+  if(recommendationState==='unavailable'&&typeof retry==='function'){const button=node('button','Retry recommendations','quiet-action');button.type='button';button.onclick=retry;notice.append(button)}
+  const progressLink=node('a','View my chapter and topic progress →','daily-progress-link');progressLink.href='./?progress=1';panel.append(notice,weekly,progressLink);return
+ }
  const records=(data?.chapters||[]).flatMap(c=>c.records).filter(f=>f.scoreable>0&&!data.resources?.[f.path]?.draft);
  const allowed=new Map(records.map(f=>[f.path,f]));const recent=getRecent().find(x=>allowed.has(x.path)&&allowed.get(x.path).category!=='mock');
  const unfinished=f=>f.category!=='mock'&&(!marks[f.path]||marks[f.path].mode==='pending')&&(!f.questionKeys?.length||f.questionKeys.some(k=>!Object.hasOwn(d.banks[f.path]?.questions||{},k)));const recentBank=recent&&allowed.get(recent.path);const next=(recentBank&&unfinished(recentBank)?recentBank.path:null)||records.find(f=>f.path.includes('/Nursing-Foundations/MCQs/')&&unfinished(f))?.path||records.find(unfinished)?.path||recent?.path||records[0]?.path;

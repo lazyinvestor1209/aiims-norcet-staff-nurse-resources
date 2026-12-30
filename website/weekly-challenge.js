@@ -42,7 +42,7 @@ function mountWeeklyChallenge(){
   else card.append(node('p','No completed attempts this week.','muted'));
   const link=node('a','Open full-syllabus mock series →','panel-text-link');link.href=window.SarkariPeExams?.masterPublicHref(paper)||'./norcet/mock-tests/';card.append(link);card.append(node('p','Personal results stay on this browser. Shared national leaderboard and percentile are not available yet.','muted'));
  }
- render();Promise.resolve(getHomeMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{metrics={};render()});
+ render();Promise.resolve(getHomeDisplayMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{metrics={};render()});
  document.addEventListener('study-history-change',render);window.addEventListener('focus',render);window.addEventListener('storage',render);
 }
 if(typeof module!=='undefined')module.exports=WeeklyChallenge;

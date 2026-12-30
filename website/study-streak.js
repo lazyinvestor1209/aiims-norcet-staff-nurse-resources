@@ -64,12 +64,42 @@
  function mergeRecordedAnswers(routine={},store){
   const rows=readRecordedAnswers(store);if(!rows.length)return routine;
   const merged={...routine,days:{...routine.days},outcomes:{...routine.outcomes},streakDeferred:{...routine.streakDeferred}};
-  for(const row of rows){const {day,path,fingerprint,outcome}=row;
-   const dayRows=merged.days[day]={...merged.days[day]};dayRows[path]=[...new Set([...(Array.isArray(dayRows[path])?dayRows[path]:[]),fingerprint])];
-   if(outcome){const dayOut=merged.outcomes[day]={...merged.outcomes[day]},bank=dayOut[path]={...dayOut[path]};
-    if(path.startsWith('Mock-Tests/')||!bank[fingerprint]||bank[fingerprint]==='skipped')bank[fingerprint]=outcome}
-   if(Array.isArray(merged.streakDeferred[day]?.[path])){const deferred=merged.streakDeferred[day]={...merged.streakDeferred[day]};deferred[path]=deferred[path].filter(k=>k!==fingerprint)}
+  // Each invocation is a fresh storage snapshot. Clone touched days/banks once;
+  // preserve insertion order, all untouched fields and the original inputs.
+  const dayMaps=new Map(),outMaps=new Map(),deferredMaps=new Map();
+  function bucket(maps,target,day){
+   let state=maps.get(day);
+   if(!state){state={row:target[day]={...target[day]},banks:new Map()};maps.set(day,state)}
+   return state;
   }
+  for(const {day,path,fingerprint,outcome} of rows){
+   const d=bucket(dayMaps,merged.days,day);
+   let bank=d.banks.get(path);
+   if(!bank){
+    // Set retains every original value and its first-occurrence position,
+    // including unknown legacy entries. Only touched arrays are deduplicated.
+    const set=new Set(Array.isArray(d.row[path])?d.row[path]:[]);
+    bank={ids:[...set],set};d.row[path]=bank.ids;d.banks.set(path,bank);
+   }
+   if(!bank.set.has(fingerprint)){bank.set.add(fingerprint);bank.ids.push(fingerprint)}
+   if(outcome){
+    const out=bucket(outMaps,merged.outcomes,day);
+    let answers=out.banks.get(path);
+    if(!answers){answers=out.row[path]={...out.row[path]};out.banks.set(path,answers)}
+    // Keep the original chronological application and historical precedence:
+    // master rows overwrite, chapter rows fill missing/skipped outcomes only.
+    if(path.startsWith('Mock-Tests/')||!answers[fingerprint]||answers[fingerprint]==='skipped')answers[fingerprint]=outcome;
+   }
+   if(Array.isArray(merged.streakDeferred[day]?.[path])){
+    const defer=bucket(deferredMaps,merged.streakDeferred,day);
+    let remove=defer.banks.get(path);
+    if(!remove){remove=new Set();defer.banks.set(path,remove)}
+    remove.add(fingerprint);
+   }
+  }
+  // Filtering once is equivalent to sequential removals and leaves unrelated
+  // values/other day and bank fields untouched.
+  for(const {row,banks} of deferredMaps.values())for(const [path,remove] of banks)row[path]=row[path].filter(k=>!remove.has(k));
   return merged;
  }
 
