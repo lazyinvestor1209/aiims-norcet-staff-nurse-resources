@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rrb:level1-cbt-m03-s01",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Calculate focal length magnitude from spherical mirror curvature radius",
+    "difficulty": "easy",
+    "text": "A shallow spherical mirror has a radius of curvature of magnitude 36 cm. What is the magnitude of its focal length in the school paraxial approximation?",
+    "options": [
+      "36 cm",
+      "72 cm",
+      "18 cm",
+      "9 cm"
+    ],
+    "optionRationales": [
+      "36 cm is the curvature radius, not the half-radius focal length.",
+      "This doubles the radius instead of halving it.",
+      "For a spherical mirror, |f|=|R|/2. Thus 36/2=18 cm.",
+      "This halves twice; the mirror relation requires one division by 2."
+    ],
+    "rationale": "A. Incorrect. 36 cm is the curvature radius, not the half-radius focal length.\n\nB. Incorrect. This doubles the radius instead of halving it.\n\nC. Correct. For a spherical mirror, |f|=|R|/2. Thus 36/2=18 cm.\n\nD. Incorrect. This halves twice; the mirror relation requires one division by 2.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=26, focal length and radius relation. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक उथले गोलीय दर्पण की वक्रता त्रिज्या का परिमाण 36 सेमी है। विद्यालयी निकट-अक्षीय सन्निकटन में उसकी फोकस दूरी का परिमाण क्या होगा?",
+        "options": [
+          "36 सेमी",
+          "72 सेमी",
+          "18 सेमी",
+          "9 सेमी"
+        ],
+        "optionRationales": [
+          "36 सेमी वक्रता त्रिज्या है, उसकी आधी फोकस दूरी नहीं।",
+          "इसमें त्रिज्या को आधा करने के बजाय दोगुना किया गया है।",
+          "गोलीय दर्पण में |f|=|R|/2। इसलिए 36/2=18 सेमी।",
+          "इसमें दो बार आधा किया गया है; दर्पण संबंध में 2 से केवल एक बार भाग देना है।"
+        ],
+        "rationale": "A. गलत। 36 सेमी वक्रता त्रिज्या है, उसकी आधी फोकस दूरी नहीं।\n\nB. गलत। इसमें त्रिज्या को आधा करने के बजाय दोगुना किया गया है।\n\nC. सही। गोलीय दर्पण में |f|=|R|/2। इसलिए 36/2=18 सेमी।\n\nD. गलत। इसमें दो बार आधा किया गया है; दर्पण संबंध में 2 से केवल एक बार भाग देना है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s02",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-carbon",
+    "objective": "Identify tetravalency of neutral carbon in ordinary covalent compounds",
+    "difficulty": "easy",
+    "text": "A model of a neutral carbon atom in an ordinary covalent organic molecule shows four single bonds. Which property of carbon does this illustrate?",
+    "options": [
+      "Tetravalency.",
+      "Divalency.",
+      "Zero valency.",
+      "Monovalency."
+    ],
+    "optionRationales": [
+      "Carbon commonly forms four covalent bonds, giving it valency four in such molecules.",
+      "Divalency is two bonding units, not the four shown.",
+      "Zero valency is inconsistent with four covalent bonds already shown in the model.",
+      "Monovalency would mean one bond, not four."
+    ],
+    "rationale": "A. Correct. Carbon commonly forms four covalent bonds, giving it valency four in such molecules.\n\nB. Incorrect. Divalency is two bonding units, not the four shown.\n\nC. Incorrect. Zero valency is inconsistent with four covalent bonds already shown in the model.\n\nD. Incorrect. Monovalency would mean one bond, not four.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc104.pdf, Class X Carbon and its Compounds, tetravalency. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक सामान्य सहसंयोजक कार्बनिक अणु में उदासीन कार्बन परमाणु का मॉडल चार एकल बंध दिखाता है। यह कार्बन का कौन-सा गुण दर्शाता है?",
+        "options": [
+          "चतुःसंयोजकता।",
+          "द्विसंयोजकता।",
+          "शून्य संयोजकता।",
+          "एकसंयोजकता।"
+        ],
+        "optionRationales": [
+          "कार्बन ऐसे अणुओं में सामान्यतः चार सहसंयोजक बंध बनाता है, इसलिए उसकी संयोजकता चार होती है।",
+          "द्विसंयोजकता दो बंध इकाइयों का संकेत है, यहाँ चार हैं।",
+          "शून्य संयोजकता मॉडल में दिखाए गए चार सहसंयोजक बंधों से मेल नहीं खाती।",
+          "एकसंयोजकता का अर्थ एक बंध है, चार नहीं।"
+        ],
+        "rationale": "A. सही। कार्बन ऐसे अणुओं में सामान्यतः चार सहसंयोजक बंध बनाता है, इसलिए उसकी संयोजकता चार होती है।\n\nB. गलत। द्विसंयोजकता दो बंध इकाइयों का संकेत है, यहाँ चार हैं।\n\nC. गलत। शून्य संयोजकता मॉडल में दिखाए गए चार सहसंयोजक बंधों से मेल नहीं खाती।\n\nD. गलत। एकसंयोजकता का अर्थ एक बंध है, चार नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s03",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify cardiac valve function as preventing reverse flow",
+    "difficulty": "easy",
+    "text": "What is the main function of valves between chambers of a healthy human heart?",
+    "options": [
+      "Digest food nutrients.",
+      "Produce red blood cells.",
+      "Carry oxygen directly into lung air spaces.",
+      "Prevent blood flowing backward."
+    ],
+    "optionRationales": [
+      "Digestion is the work of the digestive system, unrelated to valve function.",
+      "Blood cell production occurs chiefly in bone marrow, not the heart valves.",
+      "Gas exchange occurs at lung surfaces; cardiac valves guide blood flow through the heart.",
+      "The valves open and close in response to pressure changes so blood flows mainly in the intended direction."
+    ],
+    "rationale": "A. Incorrect. Digestion is the work of the digestive system, unrelated to valve function.\n\nB. Incorrect. Blood cell production occurs chiefly in bone marrow, not the heart valves.\n\nC. Incorrect. Gas exchange occurs at lung surfaces; cardiac valves guide blood flow through the heart.\n\nD. Correct. The valves open and close in response to pressure changes so blood flows mainly in the intended direction.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=14, heart chamber valves. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "स्वस्थ मानव हृदय के कक्षों के बीच कपाटों का मुख्य काम क्या है?",
+        "options": [
+          "खाद्य पोषक तत्वों का पाचन करना।",
+          "लाल रक्त कोशिकाएँ बनाना।",
+          "ऑक्सीजन को सीधे फेफड़ों के वायु स्थानों में पहुँचाना।",
+          "रक्त को पीछे बहने से रोकना।"
+        ],
+        "optionRationales": [
+          "पाचन पाचन तंत्र का काम है, कपाटों के कार्य से संबंधित नहीं।",
+          "रक्त कोशिकाएँ मुख्यतः अस्थि मज्जा में बनती हैं, हृदय कपाटों में नहीं।",
+          "गैसों का आदान-प्रदान फेफड़ों की सतह पर होता है; हृदय कपाट रक्त की दिशा नियंत्रित करते हैं।",
+          "दाब के परिवर्तन से कपाट खुलते और बंद होते हैं, ताकि रक्त मुख्यतः उचित दिशा में बहे।"
+        ],
+        "rationale": "A. गलत। पाचन पाचन तंत्र का काम है, कपाटों के कार्य से संबंधित नहीं।\n\nB. गलत। रक्त कोशिकाएँ मुख्यतः अस्थि मज्जा में बनती हैं, हृदय कपाटों में नहीं।\n\nC. गलत। गैसों का आदान-प्रदान फेफड़ों की सतह पर होता है; हृदय कपाट रक्त की दिशा नियंत्रित करते हैं।\n\nD. सही। दाब के परिवर्तन से कपाट खुलते और बंद होते हैं, ताकि रक्त मुख्यतः उचित दिशा में बहे।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s04",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Predict emergent ray parallelism and lateral displacement in rectangular transparent slab",
+    "difficulty": "medium",
+    "text": "An oblique ray passes from air through a rectangular glass slab with parallel faces and then back into air. Ignore internal reflections. Which describes the emergent ray?",
+    "options": [
+      "Perpendicular to the incident direction.",
+      "Parallel to the incident direction, generally shifted sideways.",
+      "Always exactly on its incident line, with no shift.",
+      "Permanently bent towards the normal at both interfaces."
+    ],
+    "optionRationales": [
+      "The two interfaces restore the original direction, rather than turning it through 90°.",
+      "The second refraction reverses the first angular deviation because the interfaces are parallel and the surrounding medium is identical. The ray is displaced laterally.",
+      "Parallel direction does not guarantee the same line. With oblique incidence there is generally lateral displacement.",
+      "The air-to-glass ray bends toward the normal; glass-to-air bends away, compensating the angular change."
+    ],
+    "rationale": "A. Incorrect. The two interfaces restore the original direction, rather than turning it through 90°.\n\nB. Correct. The second refraction reverses the first angular deviation because the interfaces are parallel and the surrounding medium is identical. The ray is displaced laterally.\n\nC. Incorrect. Parallel direction does not guarantee the same line. With oblique incidence there is generally lateral displacement.\n\nD. Incorrect. The air-to-glass ray bends toward the normal; glass-to-air bends away, compensating the angular change.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=26, rectangular glass slab. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक तिरछी किरण वायु से समांतर सतहों वाले आयताकार काँच के स्लैब में प्रवेश करके फिर वायु में निकलती है। आंतरिक परावर्तन नगण्य मानें। निर्गत किरण कैसी होगी?",
+        "options": [
+          "आपतित दिशा से लंबवत।",
+          "आपतित दिशा के समांतर, सामान्यतः पार्श्व दिशा में खिसकी हुई।",
+          "हमेशा उसी आपतित रेखा पर, बिना विस्थापन के।",
+          "दोनों सीमाओं पर स्थायी रूप से अभिलंब की ओर मुड़ी।"
+        ],
+        "optionRationales": [
+          "दो सीमाएँ मूल दिशा वापस लाती हैं, 90° नहीं घुमातीं।",
+          "समांतर सीमाओं और समान बाहरी माध्यम के कारण दूसरा अपवर्तन पहले के कोणीय विचलन को उलट देता है। किरण पार्श्व दिशा में विस्थापित होती है।",
+          "समांतर दिशा का मतलब वही रेखा नहीं है। तिरछे आपतन में सामान्यतः पार्श्व विस्थापन होता है।",
+          "वायु से काँच में किरण अभिलंब की ओर और काँच से वायु में अभिलंब से दूर मुड़ती है, इसलिए कोणीय परिवर्तन संतुलित होता है।"
+        ],
+        "rationale": "A. गलत। दो सीमाएँ मूल दिशा वापस लाती हैं, 90° नहीं घुमातीं।\n\nB. सही। समांतर सीमाओं और समान बाहरी माध्यम के कारण दूसरा अपवर्तन पहले के कोणीय विचलन को उलट देता है। किरण पार्श्व दिशा में विस्थापित होती है।\n\nC. गलत। समांतर दिशा का मतलब वही रेखा नहीं है। तिरछे आपतन में सामान्यतः पार्श्व विस्थापन होता है।\n\nD. गलत। वायु से काँच में किरण अभिलंब की ओर और काँच से वायु में अभिलंब से दूर मुड़ती है, इसलिए कोणीय परिवर्तन संतुलित होता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s05",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-carbon",
+    "objective": "Identify products of ethanol and ethanoic acid esterification",
+    "difficulty": "medium",
+    "text": "A written reaction equation shows ethanol reacting with ethanoic acid under esterification conditions. Which pair represents the products?",
+    "options": [
+      "Ethyl ethanoate and water.",
+      "Sodium ethanoate and oxygen.",
+      "Methanol and carbon dioxide.",
+      "Ethene and hydrogen."
+    ],
+    "optionRationales": [
+      "An alcohol and a carboxylic acid combine to form an ester and water; these reactants specifically give ethyl ethanoate.",
+      "No sodium source is present and esterification does not release oxygen gas as its ordinary product.",
+      "Esterification of these molecules does not remove carbon atoms as carbon dioxide or produce methanol.",
+      "Ethene can arise from a different ethanol reaction, but this esterification forms an ester and water."
+    ],
+    "rationale": "A. Correct. An alcohol and a carboxylic acid combine to form an ester and water; these reactants specifically give ethyl ethanoate.\n\nB. Incorrect. No sodium source is present and esterification does not release oxygen gas as its ordinary product.\n\nC. Incorrect. Esterification of these molecules does not remove carbon atoms as carbon dioxide or produce methanol.\n\nD. Incorrect. Ethene can arise from a different ethanol reaction, but this esterification forms an ester and water.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science%28hindi%29/jhlm102.pdf#page=64, esterification theory. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक लिखित अभिक्रिया समीकरण में एथेनॉल और एथेनोइक अम्ल एस्टरीकरण की परिस्थितियों में अभिक्रिया करते हैं। कौन-सा युग्म उत्पादों को दर्शाता है?",
+        "options": [
+          "एथिल एथेनोएट और पानी।",
+          "सोडियम एथेनोएट और ऑक्सीजन।",
+          "मेथेनॉल और कार्बन डाइऑक्साइड।",
+          "एथीन और हाइड्रोजन।"
+        ],
+        "optionRationales": [
+          "ऐल्कोहॉल और कार्बोक्सिलिक अम्ल मिलकर एस्टर और पानी बनाते हैं; इन अभिकारकों से एथिल एथेनोएट बनता है।",
+          "सोडियम का कोई स्रोत नहीं है और एस्टरीकरण का सामान्य उत्पाद ऑक्सीजन गैस नहीं है।",
+          "इन अणुओं के एस्टरीकरण में कार्बन परमाणु कार्बन डाइऑक्साइड के रूप में नहीं निकलते और मेथेनॉल नहीं बनता।",
+          "एथीन एथेनॉल की दूसरी अभिक्रिया से बन सकती है, लेकिन इस एस्टरीकरण में एस्टर और पानी बनते हैं।"
+        ],
+        "rationale": "A. सही। ऐल्कोहॉल और कार्बोक्सिलिक अम्ल मिलकर एस्टर और पानी बनाते हैं; इन अभिकारकों से एथिल एथेनोएट बनता है।\n\nB. गलत। सोडियम का कोई स्रोत नहीं है और एस्टरीकरण का सामान्य उत्पाद ऑक्सीजन गैस नहीं है।\n\nC. गलत। इन अणुओं के एस्टरीकरण में कार्बन परमाणु कार्बन डाइऑक्साइड के रूप में नहीं निकलते और मेथेनॉल नहीं बनता।\n\nD. गलत। एथीन एथेनॉल की दूसरी अभिक्रिया से बन सकती है, लेकिन इस एस्टरीकरण में एस्टर और पानी बनते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s06",
+    "chapterId": "ga-science",
+    "topicId": "genetics",
+    "objective": "Use typical human XX/XY inheritance to compute expected number of XY zygotes under equal random gamete probabilities",
+    "difficulty": "medium",
+    "text": "Under the usual school XX/XY model, 120 eggs carrying X are fertilised independently by randomly selected sperm. Half the sperm available carry X and half carry Y. Approximately how many XY zygotes are expected?",
+    "options": [
+      "0",
+      "120",
+      "30",
+      "60"
+    ],
+    "optionRationales": [
+      "Y-bearing sperm are available and can combine with X-bearing eggs; XY zygotes are not impossible.",
+      "Not every sperm carries Y; the stated Y probability is only one half.",
+      "This wrongly applies another independent half probability to the egg, although every egg carries X.",
+      "Every egg supplies X. An XY zygote forms if the fertilising sperm supplies Y, a probability of 1/2 under the stated model. Expected count=120×1/2=60, not a guaranteed exact count."
+    ],
+    "rationale": "A. Incorrect. Y-bearing sperm are available and can combine with X-bearing eggs; XY zygotes are not impossible.\n\nB. Incorrect. Not every sperm carries Y; the stated Y probability is only one half.\n\nC. Incorrect. This wrongly applies another independent half probability to the egg, although every egg carries X.\n\nD. Correct. Every egg supplies X. An XY zygote forms if the fertilising sperm supplies Y, a probability of 1/2 under the stated model. Expected count=120×1/2=60, not a guaranteed exact count.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc108.pdf#page=5, standard XX/XY model Fig.8.6. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "सामान्य विद्यालयी XX/XY मॉडल में X ले जाने वाले 120 अंडाणुओं का स्वतंत्र रूप से यादृच्छिक चुने गए शुक्राणुओं द्वारा निषेचन होता है। उपलब्ध शुक्राणुओं में आधे X और आधे Y वाले हैं। लगभग कितने XY युग्मनज अपेक्षित हैं?",
+        "options": [
+          "0",
+          "120",
+          "30",
+          "60"
+        ],
+        "optionRationales": [
+          "Y वाले शुक्राणु उपलब्ध हैं और X वाले अंडाणु से जुड़ सकते हैं; XY युग्मनज असंभव नहीं।",
+          "हर शुक्राणु Y नहीं ले जाता; दी गई Y की संभावना केवल आधी है।",
+          "इसमें अंडाणु पर भी गलत तरीके से आधी स्वतंत्र संभावना लगाई गई है, जबकि हर अंडाणु X देता है।",
+          "हर अंडाणु X देता है। निषेचन करने वाला शुक्राणु Y दे तो XY युग्मनज बनता है, जिसकी दिए मॉडल में संभावना 1/2 है। अपेक्षित संख्या=120×1/2=60, ठीक इतनी संख्या की गारंटी नहीं।"
+        ],
+        "rationale": "A. गलत। Y वाले शुक्राणु उपलब्ध हैं और X वाले अंडाणु से जुड़ सकते हैं; XY युग्मनज असंभव नहीं।\n\nB. गलत। हर शुक्राणु Y नहीं ले जाता; दी गई Y की संभावना केवल आधी है।\n\nC. गलत। इसमें अंडाणु पर भी गलत तरीके से आधी स्वतंत्र संभावना लगाई गई है, जबकि हर अंडाणु X देता है।\n\nD. सही। हर अंडाणु X देता है। निषेचन करने वाला शुक्राणु Y दे तो XY युग्मनज बनता है, जिसकी दिए मॉडल में संभावना 1/2 है। अपेक्षित संख्या=120×1/2=60, ठीक इतनी संख्या की गारंटी नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s07",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Distinguish alternating current from direct current by change of direction",
+    "difficulty": "easy",
+    "text": "A simple current recorder shows that charge in a wire repeatedly reverses its direction of flow. Which type of current does this indicate?",
+    "options": [
+      "Steady direct current.",
+      "A constant static charge.",
+      "Alternating current.",
+      "Zero current throughout."
+    ],
+    "optionRationales": [
+      "Steady direct current flows in one direction with unchanged magnitude.",
+      "A static charge remains at rest, unlike charge repeatedly moving through a wire.",
+      "Alternating current periodically changes direction; reversal is the defining clue.",
+      "Reversal implies flow in different directions at different moments, not no flow throughout."
+    ],
+    "rationale": "A. Incorrect. Steady direct current flows in one direction with unchanged magnitude.\n\nB. Incorrect. A static charge remains at rest, unlike charge repeatedly moving through a wire.\n\nC. Correct. Alternating current periodically changes direction; reversal is the defining clue.\n\nD. Incorrect. Reversal implies flow in different directions at different moments, not no flow throughout.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://ncert.nic.in/vocational/pdf/ieft101.pdf#page=10, current classifications; jesc112.pdf, AC and DC. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक साधारण धारा रिकॉर्डर दिखाता है कि तार में आवेश के प्रवाह की दिशा बार-बार उलटती है। यह किस प्रकार की धारा है?",
+        "options": [
+          "स्थिर दिष्ट धारा।",
+          "स्थिर विद्युत आवेश।",
+          "प्रत्यावर्ती धारा।",
+          "हर समय शून्य धारा।"
+        ],
+        "optionRationales": [
+          "स्थिर दिष्ट धारा एक ही दिशा में समान परिमाण से बहती है।",
+          "स्थिर आवेश रुका रहता है, जबकि यहाँ तार से आवेश बार-बार बह रहा है।",
+          "प्रत्यावर्ती धारा समय-समय पर दिशा बदलती है; दिशा उलटना मुख्य संकेत है।",
+          "दिशा उलटने का मतलब अलग समय में अलग दिशा में बहना है, हर समय धारा न होना नहीं।"
+        ],
+        "rationale": "A. गलत। स्थिर दिष्ट धारा एक ही दिशा में समान परिमाण से बहती है।\n\nB. गलत। स्थिर आवेश रुका रहता है, जबकि यहाँ तार से आवेश बार-बार बह रहा है।\n\nC. सही। प्रत्यावर्ती धारा समय-समय पर दिशा बदलती है; दिशा उलटना मुख्य संकेत है।\n\nD. गलत। दिशा उलटने का मतलब अलग समय में अलग दिशा में बहना है, हर समय धारा न होना नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s08",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-metal-properties",
+    "objective": "Identify metallic element mercury as liquid at ordinary indoor temperature",
+    "difficulty": "easy",
+    "text": "Which metallic element is liquid at 25°C under ordinary atmospheric pressure?",
+    "options": [
+      "Copper.",
+      "Mercury.",
+      "Aluminium.",
+      "Iron."
+    ],
+    "optionRationales": [
+      "Copper is also a solid metal at 25°C, with a much higher melting point.",
+      "Mercury melts below ordinary room temperature (about −39°C), so it is liquid at 25°C.",
+      "Aluminium remains solid at 25°C, well below its melting point.",
+      "Iron has a high melting temperature and is solid at 25°C."
+    ],
+    "rationale": "A. Incorrect. Copper is also a solid metal at 25°C, with a much higher melting point.\n\nB. Correct. Mercury melts below ordinary room temperature (about −39°C), so it is liquid at 25°C.\n\nC. Incorrect. Aluminium remains solid at 25°C, well below its melting point.\n\nD. Incorrect. Iron has a high melting temperature and is solid at 25°C.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc103.pdf, Class X Metals and Non-metals, physical exceptions. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "सामान्य वायुमंडलीय दाब और 25°C पर कौन-सा धात्विक तत्व द्रव है?",
+        "options": [
+          "ताँबा।",
+          "पारा।",
+          "ऐलुमिनियम।",
+          "लोहा।"
+        ],
+        "optionRationales": [
+          "ताँबा भी 25°C पर ठोस धातु है; उसका गलनांक काफी ज्यादा है।",
+          "पारे का गलनांक सामान्य कमरे के तापमान से कम (लगभग −39°C) है, इसलिए 25°C पर द्रव है।",
+          "ऐलुमिनियम 25°C पर अपने गलनांक से काफी नीचे है और ठोस रहता है।",
+          "लोहे का गलनांक अधिक है और 25°C पर वह ठोस है।"
+        ],
+        "rationale": "A. गलत। ताँबा भी 25°C पर ठोस धातु है; उसका गलनांक काफी ज्यादा है।\n\nB. सही। पारे का गलनांक सामान्य कमरे के तापमान से कम (लगभग −39°C) है, इसलिए 25°C पर द्रव है।\n\nC. गलत। ऐलुमिनियम 25°C पर अपने गलनांक से काफी नीचे है और ठोस रहता है।\n\nD. गलत। लोहे का गलनांक अधिक है और 25°C पर वह ठोस है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s09",
+    "chapterId": "ga-science",
+    "topicId": "human-digestion",
+    "objective": "Recognise stomach mucus as protective barrier against gastric acid",
+    "difficulty": "easy",
+    "text": "Which secretion normally helps shield the inner stomach lining from its acidic contents?",
+    "options": [
+      "Insulin.",
+      "Hydrochloric acid.",
+      "Mucus.",
+      "Pepsin."
+    ],
+    "optionRationales": [
+      "Insulin is a hormone regulating blood glucose, not a protective digestive secretion.",
+      "The hydrochloric acid itself creates the acidic conditions; it is not the protective barrier.",
+      "A mucus layer forms a protective barrier at the stomach surface, limiting harmful contact with acid.",
+      "Pepsin digests proteins under acidic conditions and is not the protective mucous secretion."
+    ],
+    "rationale": "A. Incorrect. Insulin is a hormone regulating blood glucose, not a protective digestive secretion.\n\nB. Incorrect. The hydrochloric acid itself creates the acidic conditions; it is not the protective barrier.\n\nC. Correct. A mucus layer forms a protective barrier at the stomach surface, limiting harmful contact with acid.\n\nD. Incorrect. Pepsin digests proteins under acidic conditions and is not the protective mucous secretion.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=7, gastric gland mucus. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा स्राव सामान्यतः आमाशय की अंदरूनी परत को उसके अम्लीय पदार्थ से बचाने में मदद करता है?",
+        "options": [
+          "इंसुलिन।",
+          "हाइड्रोक्लोरिक अम्ल।",
+          "श्लेष्मा (म्यूकस)।",
+          "पेप्सिन।"
+        ],
+        "optionRationales": [
+          "इंसुलिन रक्त ग्लूकोज़ का नियंत्रण करने वाला हार्मोन है, सुरक्षात्मक पाचक स्राव नहीं।",
+          "हाइड्रोक्लोरिक अम्ल स्वयं अम्लीय स्थिति बनाता है; वह सुरक्षात्मक बाधा नहीं है।",
+          "श्लेष्मा की परत आमाशय की सतह पर सुरक्षात्मक बाधा बनाती है और अम्ल से हानिकारक संपर्क घटाती है।",
+          "पेप्सिन अम्लीय स्थिति में प्रोटीन का पाचन करता है, सुरक्षात्मक श्लेष्मा नहीं है।"
+        ],
+        "rationale": "A. गलत। इंसुलिन रक्त ग्लूकोज़ का नियंत्रण करने वाला हार्मोन है, सुरक्षात्मक पाचक स्राव नहीं।\n\nB. गलत। हाइड्रोक्लोरिक अम्ल स्वयं अम्लीय स्थिति बनाता है; वह सुरक्षात्मक बाधा नहीं है।\n\nC. सही। श्लेष्मा की परत आमाशय की सतह पर सुरक्षात्मक बाधा बनाती है और अम्ल से हानिकारक संपर्क घटाती है।\n\nD. गलत। पेप्सिन अम्लीय स्थिति में प्रोटीन का पाचन करता है, सुरक्षात्मक श्लेष्मा नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s10",
+    "chapterId": "ga-science",
+    "topicId": "physics-motion",
+    "objective": "Identify action-reaction forces on different interacting bodies",
+    "difficulty": "medium",
+    "text": "A person pushes a stationary wall horizontally with a force of 30 N. In the same instant, what is the Newton's third-law partner of that force?",
+    "options": [
+      "The person's weight acts on the person.",
+      "The wall applies 60 N to the person.",
+      "No reaction acts because the wall does not move.",
+      "The wall pushes the person in the opposite direction with 30 N."
+    ],
+    "optionRationales": [
+      "Weight is gravitational force, not the partner of the horizontal contact force.",
+      "The two interaction forces have equal magnitude, not twice the applied force.",
+      "Newton's third law concerns interactions, not whether a body moves. Other forces can keep the wall stationary.",
+      "The interaction pair has equal magnitudes and opposite directions, acting on different bodies: person on wall and wall on person."
+    ],
+    "rationale": "A. Incorrect. Weight is gravitational force, not the partner of the horizontal contact force.\n\nB. Incorrect. The two interaction forces have equal magnitude, not twice the applied force.\n\nC. Incorrect. Newton's third law concerns interactions, not whether a body moves. Other forces can keep the wall stationary.\n\nD. Correct. The interaction pair has equal magnitudes and opposite directions, acting on different bodies: person on wall and wall on person.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/iesc106.pdf#page=15, Grade 9 Exploration Newton's third law. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक व्यक्ति स्थिर दीवार पर क्षैतिज दिशा में 30 N का बल लगाता है। उसी क्षण न्यूटन के तीसरे नियम के अनुसार उस बल का प्रतिक्रिया बल कौन-सा है?",
+        "options": [
+          "व्यक्ति का भार व्यक्ति पर लगता है।",
+          "दीवार व्यक्ति पर 60 N लगाती है।",
+          "दीवार नहीं चलती, इसलिए प्रतिक्रिया बल नहीं लगता।",
+          "दीवार व्यक्ति को विपरीत दिशा में 30 N से धकेलती है।"
+        ],
+        "optionRationales": [
+          "भार गुरुत्वाकर्षण बल है, क्षैतिज संपर्क बल का प्रतिक्रिया बल नहीं।",
+          "दोनों पारस्परिक बलों का परिमाण बराबर होता है, लगाए गए बल का दोगुना नहीं।",
+          "न्यूटन का तीसरा नियम पारस्परिक बलों के बारे में है, वस्तु चले या नहीं इससे नहीं। अन्य बल दीवार को स्थिर रख सकते हैं।",
+          "पारस्परिक बल समान परिमाण और विपरीत दिशा के होते हैं तथा अलग वस्तुओं पर लगते हैं: व्यक्ति का दीवार पर और दीवार का व्यक्ति पर।"
+        ],
+        "rationale": "A. गलत। भार गुरुत्वाकर्षण बल है, क्षैतिज संपर्क बल का प्रतिक्रिया बल नहीं।\n\nB. गलत। दोनों पारस्परिक बलों का परिमाण बराबर होता है, लगाए गए बल का दोगुना नहीं।\n\nC. गलत। न्यूटन का तीसरा नियम पारस्परिक बलों के बारे में है, वस्तु चले या नहीं इससे नहीं। अन्य बल दीवार को स्थिर रख सकते हैं।\n\nD. सही। पारस्परिक बल समान परिमाण और विपरीत दिशा के होते हैं तथा अलग वस्तुओं पर लगते हैं: व्यक्ति का दीवार पर और दीवार का व्यक्ति पर।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s11",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-corrosion",
+    "objective": "Explain protection of aluminium by deliberately thickened oxide film rather than sacrificial metal",
+    "difficulty": "medium",
+    "text": "An aluminium component is anodised to improve corrosion resistance. What is the primary protective change at its surface?",
+    "options": [
+      "All oxygen atoms are removed from the surface permanently.",
+      "A thicker protective aluminium oxide layer is formed.",
+      "An outer zinc layer sacrifices itself as on galvanised steel.",
+      "The entire component turns into pure iron."
+    ],
+    "optionRationales": [
+      "The intended surface is an oxide, which contains oxygen.",
+      "Aluminium naturally develops an oxide film; anodising deliberately increases the protective layer thickness.",
+      "That describes galvanising a different material; anodised aluminium is protected mainly by its own oxide layer.",
+      "Anodising changes the surface layer, not the elemental identity of aluminium."
+    ],
+    "rationale": "A. Incorrect. The intended surface is an oxide, which contains oxygen.\n\nB. Correct. Aluminium naturally develops an oxide film; anodising deliberately increases the protective layer thickness.\n\nC. Incorrect. That describes galvanising a different material; anodised aluminium is protected mainly by its own oxide layer.\n\nD. Incorrect. Anodising changes the surface layer, not the elemental identity of aluminium.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jhsc103.pdf#page=7, anodising aluminium. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक ऐलुमिनियम घटक को संक्षारण प्रतिरोध बढ़ाने के लिए ऐनोडीकृत किया जाता है। उसकी सतह पर मुख्य सुरक्षात्मक परिवर्तन क्या है?",
+        "options": [
+          "सतह से सभी ऑक्सीजन परमाणु स्थायी रूप से हटा दिए जाते हैं।",
+          "सुरक्षात्मक ऐलुमिनियम ऑक्साइड की अधिक मोटी परत बनती है।",
+          "जस्ती इस्पात की तरह बाहरी जिंक परत खुद खर्च होती है।",
+          "पूरा घटक शुद्ध लोहे में बदलता है।"
+        ],
+        "optionRationales": [
+          "उद्देश्य ऑक्साइड सतह बनाना है, जिसमें ऑक्सीजन होती है।",
+          "ऐलुमिनियम पर प्राकृतिक रूप से ऑक्साइड परत बनती है; ऐनोडीकरण से सुरक्षात्मक परत की मोटाई जानबूझकर बढ़ाई जाती है।",
+          "यह दूसरे पदार्थ के यशदलेपन का वर्णन है; ऐनोडीकृत ऐलुमिनियम मुख्यतः अपनी ऑक्साइड परत से सुरक्षित रहता है।",
+          "ऐनोडीकरण सतह की परत बदलता है, ऐलुमिनियम की तात्विक पहचान नहीं।"
+        ],
+        "rationale": "A. गलत। उद्देश्य ऑक्साइड सतह बनाना है, जिसमें ऑक्सीजन होती है।\n\nB. सही। ऐलुमिनियम पर प्राकृतिक रूप से ऑक्साइड परत बनती है; ऐनोडीकरण से सुरक्षात्मक परत की मोटाई जानबूझकर बढ़ाई जाती है।\n\nC. गलत। यह दूसरे पदार्थ के यशदलेपन का वर्णन है; ऐनोडीकृत ऐलुमिनियम मुख्यतः अपनी ऑक्साइड परत से सुरक्षित रहता है।\n\nD. गलत। ऐनोडीकरण सतह की परत बदलता है, ऐलुमिनियम की तात्विक पहचान नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s12",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Infer unequal tendril growth direction from physical support contact",
+    "difficulty": "medium",
+    "text": "A climbing plant's tendril touches a narrow support on one side and slowly coils around it. What growth pattern explains the coiling?",
+    "options": [
+      "The side away from the support grows faster than the touching side.",
+      "The tendril uses animal-type voluntary muscle.",
+      "Both sides always grow at exactly the same rate.",
+      "The contact side grows faster than the opposite side."
+    ],
+    "optionRationales": [
+      "Unequal growth bends the tendril toward the slower-growing contact side. It wraps around the support.",
+      "Plants lack animal muscle tissue; this slow motion is caused by differential growth.",
+      "Equal growth would not produce this touch-directed bending by unequal elongation.",
+      "If the contact side elongated more, the tendril would bend away from it rather than around the support as stated."
+    ],
+    "rationale": "A. Correct. Unequal growth bends the tendril toward the slower-growing contact side. It wraps around the support.\n\nB. Incorrect. Plants lack animal muscle tissue; this slow motion is caused by differential growth.\n\nC. Incorrect. Equal growth would not produce this touch-directed bending by unequal elongation.\n\nD. Incorrect. If the contact side elongated more, the tendril would bend away from it rather than around the support as stated.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=7, §6.2.2 tendril touch-dependent growth. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक चढ़ने वाले पौधे की प्रतान (टेंड्रिल) एक ओर पतले सहारे को छूती है और धीरे-धीरे उसके चारों ओर लिपट जाती है। किस वृद्धि पैटर्न से यह समझ आता है?",
+        "options": [
+          "सहारे से दूर वाला भाग छूने वाले भाग से तेजी से बढ़ता है।",
+          "प्रतान पशु जैसी ऐच्छिक पेशी का उपयोग करती है।",
+          "दोनों भाग हमेशा बिल्कुल समान दर से बढ़ते हैं।",
+          "संपर्क वाला भाग विपरीत भाग से तेजी से बढ़ता है।"
+        ],
+        "optionRationales": [
+          "असमान वृद्धि से प्रतान धीमी गति से बढ़ रहे संपर्क वाले भाग की ओर मुड़ती है और सहारे पर लिपटती है।",
+          "पौधों में पशु जैसी पेशी नहीं होती; यह धीमी गति अलग-अलग वृद्धि दरों से होती है।",
+          "समान वृद्धि से यह स्पर्श-दिशित असमान लंबाई वाला मोड़ नहीं बनेगा।",
+          "संपर्क वाला भाग अधिक लंबा होता तो प्रतान उससे दूर मुड़ती, दिए गए अनुसार सहारे के चारों ओर नहीं।"
+        ],
+        "rationale": "A. सही। असमान वृद्धि से प्रतान धीमी गति से बढ़ रहे संपर्क वाले भाग की ओर मुड़ती है और सहारे पर लिपटती है।\n\nB. गलत। पौधों में पशु जैसी पेशी नहीं होती; यह धीमी गति अलग-अलग वृद्धि दरों से होती है।\n\nC. गलत। समान वृद्धि से यह स्पर्श-दिशित असमान लंबाई वाला मोड़ नहीं बनेगा।\n\nD. गलत। संपर्क वाला भाग अधिक लंबा होता तो प्रतान उससे दूर मुड़ती, दिए गए अनुसार सहारे के चारों ओर नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s13",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Recognise approximately uniform central magnetic field inside long ideal solenoid",
+    "difficulty": "easy",
+    "text": "A long finite, tightly wound current-carrying solenoid approximates an ideal solenoid. Where is its nonzero magnetic field nearly uniform?",
+    "options": [
+      "Only at the outer tips.",
+      "Only very far outside it.",
+      "Inside, near its central axis and well away from the ends.",
+      "At every point around it."
+    ],
+    "optionRationales": [
+      "At the ends, the field spreads and is not nearly as uniform as the central interior.",
+      "Far outside a finite solenoid, the field is weak and spatially varying, not its nearly uniform working interior.",
+      "In the central region of a long solenoid, field lines are nearly parallel and equally spaced, indicating a nearly uniform field.",
+      "The field changes with position near the ends and outside; uniformity is an approximation for the central interior."
+    ],
+    "rationale": "A. Incorrect. At the ends, the field spreads and is not nearly as uniform as the central interior.\n\nB. Incorrect. Far outside a finite solenoid, the field is weak and spatially varying, not its nearly uniform working interior.\n\nC. Correct. In the central region of a long solenoid, field lines are nearly parallel and equally spaced, indicating a nearly uniform field.\n\nD. Incorrect. The field changes with position near the ends and outside; uniformity is an approximation for the central interior.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jhsc112.pdf#page=8, §12.2.4 field due to solenoid. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक लंबी सीमित, पास-पास लिपटी विद्युत धारावाही परिनालिका आदर्श परिनालिका का सन्निकटन है। उसका अशून्य चुंबकीय क्षेत्र लगभग समान कहाँ होता है?",
+        "options": [
+          "केवल बाहरी सिरों पर।",
+          "केवल उससे बहुत दूर बाहर।",
+          "अंदर, मध्य अक्ष के पास और सिरों से पर्याप्त दूर।",
+          "उसके चारों ओर हर बिंदु पर।"
+        ],
+        "optionRationales": [
+          "सिरों पर क्षेत्र फैलता है और अंदर के मध्य क्षेत्र जितना समान नहीं रहता।",
+          "सीमित लंबाई वाली परिनालिका से बहुत दूर क्षेत्र कमजोर और स्थान के अनुसार बदलता है।",
+          "लंबी परिनालिका के मध्य क्षेत्र में क्षेत्र रेखाएँ लगभग समांतर और समान अंतर पर होती हैं, इसलिए क्षेत्र लगभग समान होता है।",
+          "सिरों के पास और बाहर क्षेत्र स्थान के साथ बदलता है; समरूपता मध्य अंदरूनी क्षेत्र का सन्निकटन है।"
+        ],
+        "rationale": "A. गलत। सिरों पर क्षेत्र फैलता है और अंदर के मध्य क्षेत्र जितना समान नहीं रहता।\n\nB. गलत। सीमित लंबाई वाली परिनालिका से बहुत दूर क्षेत्र कमजोर और स्थान के अनुसार बदलता है।\n\nC. सही। लंबी परिनालिका के मध्य क्षेत्र में क्षेत्र रेखाएँ लगभग समांतर और समान अंतर पर होती हैं, इसलिए क्षेत्र लगभग समान होता है।\n\nD. गलत। सिरों के पास और बाहर क्षेत्र स्थान के साथ बदलता है; समरूपता मध्य अंदरूनी क्षेत्र का सन्निकटन है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s14",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Recognise light-driven decomposition of silver chloride",
+    "difficulty": "easy",
+    "text": "A chemistry report states that light exposure converts white silver chloride into silver and chlorine. Which class of reaction does the report describe?",
+    "options": [
+      "Neutralisation.",
+      "Crystallisation.",
+      "Combination.",
+      "Photochemical decomposition."
+    ],
+    "optionRationales": [
+      "Neutralisation involves acid-base reaction, not decomposition by light.",
+      "Crystallisation changes how a substance is arranged or separated; here a chemical compound changes into different substances.",
+      "Combination joins substances to form a product, whereas silver chloride separates into products.",
+      "One compound breaks down into simpler substances using light energy. This is photochemical decomposition."
+    ],
+    "rationale": "A. Incorrect. Neutralisation involves acid-base reaction, not decomposition by light.\n\nB. Incorrect. Crystallisation changes how a substance is arranged or separated; here a chemical compound changes into different substances.\n\nC. Incorrect. Combination joins substances to form a product, whereas silver chloride separates into products.\n\nD. Correct. One compound breaks down into simpler substances using light energy. This is photochemical decomposition.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jhsc101.pdf#page=10, photochemical decomposition. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक रसायन रिपोर्ट बताती है कि प्रकाश पड़ने से सफेद सिल्वर क्लोराइड सिल्वर और क्लोरीन में बदलता है। रिपोर्ट किस प्रकार की अभिक्रिया का वर्णन करती है?",
+        "options": [
+          "उदासीनीकरण।",
+          "क्रिस्टलीकरण।",
+          "संयोजन।",
+          "प्रकाश-रासायनिक वियोजन।"
+        ],
+        "optionRationales": [
+          "उदासीनीकरण अम्ल-क्षार अभिक्रिया है, प्रकाश से वियोजन नहीं।",
+          "क्रिस्टलीकरण पदार्थ की व्यवस्था या पृथक्करण बदलता है; यहाँ रासायनिक यौगिक अलग पदार्थों में बदलता है।",
+          "संयोजन में पदार्थ जुड़कर उत्पाद बनाते हैं, यहाँ सिल्वर क्लोराइड अलग उत्पादों में टूटता है।",
+          "एक यौगिक प्रकाश ऊर्जा से सरल पदार्थों में टूटता है। यह प्रकाश-रासायनिक वियोजन है।"
+        ],
+        "rationale": "A. गलत। उदासीनीकरण अम्ल-क्षार अभिक्रिया है, प्रकाश से वियोजन नहीं।\n\nB. गलत। क्रिस्टलीकरण पदार्थ की व्यवस्था या पृथक्करण बदलता है; यहाँ रासायनिक यौगिक अलग पदार्थों में बदलता है।\n\nC. गलत। संयोजन में पदार्थ जुड़कर उत्पाद बनाते हैं, यहाँ सिल्वर क्लोराइड अलग उत्पादों में टूटता है।\n\nD. सही। एक यौगिक प्रकाश ऊर्जा से सरल पदार्थों में टूटता है। यह प्रकाश-रासायनिक वियोजन है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s15",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Associate medulla oblongata with vital involuntary brainstem control",
+    "difficulty": "easy",
+    "text": "Which part of the brainstem is strongly involved in regulating vital involuntary functions such as breathing and blood pressure?",
+    "options": [
+      "Olfactory bulb.",
+      "Medulla oblongata.",
+      "Occipital visual cortex.",
+      "Pituitary gland."
+    ],
+    "optionRationales": [
+      "It is associated with smell processing rather than breathing and blood pressure regulation.",
+      "The medulla contains important autonomic control centres that contribute to breathing and cardiovascular regulation.",
+      "The visual cortex mainly processes visual information, rather than these brainstem autonomic functions.",
+      "The pituitary mainly releases regulatory hormones; it is not the named brainstem centre."
+    ],
+    "rationale": "A. Incorrect. It is associated with smell processing rather than breathing and blood pressure regulation.\n\nB. Correct. The medulla contains important autonomic control centres that contribute to breathing and cardiovascular regulation.\n\nC. Incorrect. The visual cortex mainly processes visual information, rather than these brainstem autonomic functions.\n\nD. Incorrect. The pituitary mainly releases regulatory hormones; it is not the named brainstem centre.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=5, hindbrain and medulla. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "मस्तिष्क स्तंभ का कौन-सा भाग श्वसन और रक्तचाप जैसी आवश्यक अनैच्छिक क्रियाओं के नियंत्रण में महत्वपूर्ण है?",
+        "options": [
+          "घ्राण कंद।",
+          "मेडुला ऑब्लोंगाटा (लंबमज्जा)।",
+          "पश्चकपाल दृश्य प्रांतस्था।",
+          "पीयूष ग्रंथि।"
+        ],
+        "optionRationales": [
+          "यह गंध पहचान से जुड़ा है, श्वसन और रक्तचाप नियंत्रण से नहीं।",
+          "लंबमज्जा में महत्वपूर्ण स्वायत्त नियंत्रण केंद्र होते हैं जो श्वसन और हृदय-रक्तवाहिका नियंत्रण में योगदान करते हैं।",
+          "दृश्य प्रांतस्था मुख्यतः दृश्य जानकारी को संसाधित करती है, मस्तिष्क स्तंभ की इन स्वायत्त क्रियाओं को नहीं।",
+          "पीयूष ग्रंथि मुख्यतः नियामक हार्मोन छोड़ती है; यह बताया गया मस्तिष्क स्तंभ केंद्र नहीं है।"
+        ],
+        "rationale": "A. गलत। यह गंध पहचान से जुड़ा है, श्वसन और रक्तचाप नियंत्रण से नहीं।\n\nB. सही। लंबमज्जा में महत्वपूर्ण स्वायत्त नियंत्रण केंद्र होते हैं जो श्वसन और हृदय-रक्तवाहिका नियंत्रण में योगदान करते हैं।\n\nC. गलत। दृश्य प्रांतस्था मुख्यतः दृश्य जानकारी को संसाधित करती है, मस्तिष्क स्तंभ की इन स्वायत्त क्रियाओं को नहीं।\n\nD. गलत। पीयूष ग्रंथि मुख्यतः नियामक हार्मोन छोड़ती है; यह बताया गया मस्तिष्क स्तंभ केंद्र नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s16",
+    "chapterId": "ga-science",
+    "topicId": "physics-gravitation",
+    "objective": "Compare acceleration of two different masses in ideal simultaneous free fall",
+    "difficulty": "medium",
+    "text": "Two small objects of masses 200 g and 800 g are released together from rest at the same height in an evacuated chamber. Which statement describes their initial downward acceleration?",
+    "options": [
+      "Both have the same acceleration.",
+      "The heavier object has four times the acceleration.",
+      "The lighter object has four times the acceleration.",
+      "Both initially have zero acceleration because their speed is zero."
+    ],
+    "optionRationales": [
+      "With air resistance absent, F=mg and a=F/m=g for each object. Mass cancels.",
+      "Its gravitational force is four times greater, but its inertia is also four times greater.",
+      "A smaller mass receives proportionally smaller gravitational force, so the acceleration remains g.",
+      "An object can have zero instantaneous velocity and nonzero acceleration; gravity acts immediately on release."
+    ],
+    "rationale": "A. Correct. With air resistance absent, F=mg and a=F/m=g for each object. Mass cancels.\n\nB. Incorrect. Its gravitational force is four times greater, but its inertia is also four times greater.\n\nC. Incorrect. A smaller mass receives proportionally smaller gravitational force, so the acceleration remains g.\n\nD. Incorrect. An object can have zero instantaneous velocity and nonzero acceleration; gravity acts immediately on release.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=5, NCERT Grade 9 Science 2025–26 edition §9.2 free fall acceleration independent of object mass. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "निर्वात कक्ष में 200 ग्राम और 800 ग्राम की दो छोटी वस्तुएँ समान ऊँचाई से एक साथ विराम से छोड़ी जाती हैं। उनका प्रारंभिक नीचे की ओर त्वरण कैसा होगा?",
+        "options": [
+          "दोनों का त्वरण समान होगा।",
+          "भारी वस्तु का त्वरण चार गुना है।",
+          "हल्की वस्तु का त्वरण चार गुना है।",
+          "दोनों का आरंभिक त्वरण शून्य है क्योंकि चाल शून्य है।"
+        ],
+        "optionRationales": [
+          "वायु प्रतिरोध न होने पर F=mg और a=F/m=g है। द्रव्यमान कट जाता है, इसलिए दोनों का त्वरण समान है।",
+          "उसका गुरुत्वीय बल चार गुना है, लेकिन उसका जड़त्व भी चार गुना है।",
+          "कम द्रव्यमान पर उसी अनुपात में कम गुरुत्वीय बल लगता है, इसलिए त्वरण g ही रहता है।",
+          "वस्तु का तात्कालिक वेग शून्य और त्वरण अशून्य हो सकता है; छोड़ते ही गुरुत्वाकर्षण लगता है।"
+        ],
+        "rationale": "A. सही। वायु प्रतिरोध न होने पर F=mg और a=F/m=g है। द्रव्यमान कट जाता है, इसलिए दोनों का त्वरण समान है।\n\nB. गलत। उसका गुरुत्वीय बल चार गुना है, लेकिन उसका जड़त्व भी चार गुना है।\n\nC. गलत। कम द्रव्यमान पर उसी अनुपात में कम गुरुत्वीय बल लगता है, इसलिए त्वरण g ही रहता है।\n\nD. गलत। वस्तु का तात्कालिक वेग शून्य और त्वरण अशून्य हो सकता है; छोड़ते ही गुरुत्वाकर्षण लगता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s17",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-metal-properties",
+    "objective": "Relate low-melting solder alloy to joining metal components without melting them",
+    "difficulty": "medium",
+    "text": "An electrical repair specification requires a joining material that melts at a temperature well below those of the metal parts it connects. Why is an appropriate solder alloy suitable for this purpose?",
+    "options": [
+      "All alloys are electrical insulators.",
+      "It prevents the connected metals from ever expanding with temperature.",
+      "It can melt and flow into the joint while the main components remain solid.",
+      "It necessarily has a higher melting point than both components."
+    ],
+    "optionRationales": [
+      "Many metallic alloys conduct electricity, and solder is chosen to provide a usable conductive joint.",
+      "Temperature expansion can still occur; low melting temperature is the relevant joining property.",
+      "A suitable solder has a lower melting range than the parts, allowing a joint to form when it cools without melting the parts.",
+      "A higher melting point would defeat the stated low-temperature joining requirement."
+    ],
+    "rationale": "A. Incorrect. Many metallic alloys conduct electricity, and solder is chosen to provide a usable conductive joint.\n\nB. Incorrect. Temperature expansion can still occur; low melting temperature is the relevant joining property.\n\nC. Correct. A suitable solder has a lower melting range than the parts, allowing a joint to form when it cools without melting the parts.\n\nD. Incorrect. A higher melting point would defeat the stated low-temperature joining requirement.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jhsc103.pdf#page=20, alloy solder low melting point. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक विद्युत मरम्मत निर्देश में ऐसी जोड़ने वाली सामग्री चाहिए जो जुड़े धातु भागों के गलनांक से काफी कम तापमान पर पिघल जाए। उपयुक्त सोल्डर मिश्रधातु इस काम के लिए क्यों उपयोगी है?",
+        "options": [
+          "सभी मिश्रधातुएँ विद्युतरोधी होती हैं।",
+          "वह जुड़ी धातुओं को ताप से कभी फैलने नहीं देता।",
+          "वह पिघलकर जोड़ में बह सकता है जबकि मुख्य भाग ठोस रहते हैं।",
+          "उसका गलनांक दोनों भागों से अनिवार्य रूप से अधिक होता है।"
+        ],
+        "optionRationales": [
+          "कई धात्विक मिश्रधातुएँ विद्युत का संचालन करती हैं और सोल्डर उपयोगी विद्युत चालक जोड़ के लिए चुना जाता है।",
+          "तापीय प्रसार फिर भी हो सकता है; जोड़ने के लिए कम गलन तापमान महत्वपूर्ण गुण है।",
+          "उपयुक्त सोल्डर का गलन तापमान भागों से कम होता है, इसलिए भाग पिघलाए बिना ठंडा होकर जोड़ बनता है।",
+          "अधिक गलनांक दिए गए कम तापमान पर जोड़ने की जरूरत के विपरीत होगा।"
+        ],
+        "rationale": "A. गलत। कई धात्विक मिश्रधातुएँ विद्युत का संचालन करती हैं और सोल्डर उपयोगी विद्युत चालक जोड़ के लिए चुना जाता है।\n\nB. गलत। तापीय प्रसार फिर भी हो सकता है; जोड़ने के लिए कम गलन तापमान महत्वपूर्ण गुण है।\n\nC. सही। उपयुक्त सोल्डर का गलन तापमान भागों से कम होता है, इसलिए भाग पिघलाए बिना ठंडा होकर जोड़ बनता है।\n\nD. गलत। अधिक गलनांक दिए गए कम तापमान पर जोड़ने की जरूरत के विपरीत होगा।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s18",
+    "chapterId": "ga-science",
+    "topicId": "cell-biology",
+    "objective": "Classify budding in Hydra and binary fission in Amoeba from distinct cell patterns",
+    "difficulty": "medium",
+    "text": "Organism P forms a small outgrowth which develops and eventually detaches from the parent. Organism Q is a single cell that divides into two separate similar daughter organisms. Which classification fits P and Q?",
+    "options": [
+      "P: budding; Q: binary fission.",
+      "Both require fertilisation of an egg.",
+      "P: binary fission; Q: budding.",
+      "Both are pollination."
+    ],
+    "optionRationales": [
+      "Budding develops a new individual from an outgrowth. Binary fission divides one organism into two daughter individuals.",
+      "The stated patterns are asexual reproductive methods; fusion of sex cells is not required.",
+      "The two descriptions have been reversed: the outgrowth is budding, whereas splitting into two is fission.",
+      "Pollination is pollen transfer in flowering plants. Neither description involves pollen or a flower."
+    ],
+    "rationale": "A. Correct. Budding develops a new individual from an outgrowth. Binary fission divides one organism into two daughter individuals.\n\nB. Incorrect. The stated patterns are asexual reproductive methods; fusion of sex cells is not required.\n\nC. Incorrect. The two descriptions have been reversed: the outgrowth is budding, whereas splitting into two is fission.\n\nD. Incorrect. Pollination is pollen transfer in flowering plants. Neither description involves pollen or a flower.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=3 and https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=5, fission and budding. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "जीव P में एक छोटा उभार बनता है जो विकसित होकर अंत में जनक से अलग होता है। जीव Q एक कोशिका है जो दो अलग समान संतति जीवों में बाँटती है। P और Q का सही वर्गीकरण क्या है?",
+        "options": [
+          "P: मुकुलन; Q: द्विखंडन।",
+          "दोनों में अंडाणु का निषेचन आवश्यक है।",
+          "P: द्विखंडन; Q: मुकुलन।",
+          "दोनों परागण हैं।"
+        ],
+        "optionRationales": [
+          "मुकुलन में उभार से नया जीव विकसित होता है। द्विखंडन एक जीव को दो संतति जीवों में बाँटता है।",
+          "बताए गए दोनों तरीके अलैंगिक जनन हैं; जनन कोशिकाओं का संलयन जरूरी नहीं।",
+          "दोनों वर्णन उलट दिए गए हैं: उभार मुकुलन है जबकि दो में बाँटना द्विखंडन है।",
+          "परागण पुष्पी पौधों में पराग का स्थानांतरण है। किसी वर्णन में पराग या फूल नहीं है।"
+        ],
+        "rationale": "A. सही। मुकुलन में उभार से नया जीव विकसित होता है। द्विखंडन एक जीव को दो संतति जीवों में बाँटता है।\n\nB. गलत। बताए गए दोनों तरीके अलैंगिक जनन हैं; जनन कोशिकाओं का संलयन जरूरी नहीं।\n\nC. गलत। दोनों वर्णन उलट दिए गए हैं: उभार मुकुलन है जबकि दो में बाँटना द्विखंडन है।\n\nD. गलत। परागण पुष्पी पौधों में पराग का स्थानांतरण है। किसी वर्णन में पराग या फूल नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s19",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Distinguish motion of medium particles from travelling mechanical sound disturbance",
+    "difficulty": "medium",
+    "text": "A short sound pulse travels along air inside a long tube. A marked group of air molecules is initially halfway along the tube. In ordinary small-amplitude sound, what happens as the pulse passes?",
+    "options": [
+      "The molecules travel with the pulse to the far end permanently.",
+      "The molecules are stationary at every instant.",
+      "The molecules disappear as the pulse goes through them.",
+      "The molecules oscillate locally while the disturbance travels onward."
+    ],
+    "optionRationales": [
+      "Ordinary sound propagation is not bulk transport of all the air.",
+      "The local particle motion creates compressions and rarefactions; zero motion would not carry the pulse.",
+      "Sound changes local pressure and density temporarily, not the existence of the molecules.",
+      "A sound wave transfers a pressure disturbance and energy; air particles move around their mean positions rather than being carried to the far end."
+    ],
+    "rationale": "A. Incorrect. Ordinary sound propagation is not bulk transport of all the air.\n\nB. Incorrect. The local particle motion creates compressions and rarefactions; zero motion would not carry the pulse.\n\nC. Incorrect. Sound changes local pressure and density temporarily, not the existence of the molecules.\n\nD. Correct. A sound wave transfers a pressure disturbance and energy; air particles move around their mean positions rather than being carried to the far end.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=21, sound propagation. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक लंबी नली में हवा से छोटी ध्वनि तरंग गुजरती है। वायु अणुओं का एक चिह्नित समूह शुरू में नली के बीच है। सामान्य छोटे आयाम वाली ध्वनि गुजरने पर क्या होगा?",
+        "options": [
+          "अणु तरंग के साथ स्थायी रूप से दूर के सिरे तक पहुँचेंगे।",
+          "अणु हर क्षण स्थिर रहते हैं।",
+          "तरंग गुजरते ही अणु गायब हो जाएँगे।",
+          "अणु स्थानीय रूप से दोलन करेंगे जबकि विक्षोभ आगे बढ़ेगा।"
+        ],
+        "optionRationales": [
+          "सामान्य ध्वनि संचरण पूरी वायु का समग्र परिवहन नहीं है।",
+          "स्थानीय कण गति संपीड़न और विरलन बनाती है; गति न होने पर तरंग नहीं चलेगी।",
+          "ध्वनि स्थानीय दाब और घनत्व को कुछ समय बदलती है, अणुओं का अस्तित्व नहीं।",
+          "ध्वनि तरंग दाब विक्षोभ और ऊर्जा आगे ले जाती है; वायु कण दूर के सिरे तक जाने के बजाय अपनी माध्य स्थिति के आसपास गति करते हैं।"
+        ],
+        "rationale": "A. गलत। सामान्य ध्वनि संचरण पूरी वायु का समग्र परिवहन नहीं है।\n\nB. गलत। स्थानीय कण गति संपीड़न और विरलन बनाती है; गति न होने पर तरंग नहीं चलेगी।\n\nC. गलत। ध्वनि स्थानीय दाब और घनत्व को कुछ समय बदलती है, अणुओं का अस्तित्व नहीं।\n\nD. सही। ध्वनि तरंग दाब विक्षोभ और ऊर्जा आगे ले जाती है; वायु कण दूर के सिरे तक जाने के बजाय अपनी माध्य स्थिति के आसपास गति करते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s20",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-common-salts",
+    "objective": "Explain clearing of cloudy limewater on excess carbon dioxide by soluble bicarbonate formation",
+    "difficulty": "medium",
+    "text": "A report describes initially cloudy limewater that becomes clear after continued exposure to excess carbon dioxide. Why does the cloudiness disappear?",
+    "options": [
+      "The cloudy solid changes into sodium carbonate.",
+      "Insoluble calcium carbonate is converted into soluble calcium hydrogencarbonate.",
+      "All carbonate atoms evaporate without any chemical reaction.",
+      "Calcium carbonate turns into metallic calcium."
+    ],
+    "optionRationales": [
+      "There is no sodium source in the stated system; the compounds contain calcium.",
+      "First calcium carbonate forms as a suspension. With excess CO₂ and water, CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂(aq), removing the visible solid.",
+      "The clearing is due to conversion into a dissolved compound, not evaporation of atoms.",
+      "This aqueous acid-base change does not produce metallic calcium."
+    ],
+    "rationale": "A. Incorrect. There is no sodium source in the stated system; the compounds contain calcium.\n\nB. Correct. First calcium carbonate forms as a suspension. With excess CO₂ and water, CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂(aq), removing the visible solid.\n\nC. Incorrect. The clearing is due to conversion into a dissolved compound, not evaporation of atoms.\n\nD. Incorrect. This aqueous acid-base change does not produce metallic calcium.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=5, excess carbon dioxide and limewater. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक रिपोर्ट में चूने के पानी के पहले दूधिया होने और अतिरिक्त कार्बन डाइऑक्साइड के संपर्क में रहने पर फिर साफ होने का वर्णन है। दूधियापन क्यों गायब होता है?",
+        "options": [
+          "दूधिया ठोस सोडियम कार्बोनेट में बदल जाता है।",
+          "अघुलनशील कैल्शियम कार्बोनेट घुलनशील कैल्शियम हाइड्रोजनकार्बोनेट में बदलता है।",
+          "सारे कार्बोनेट परमाणु किसी अभिक्रिया के बिना वाष्पित हो जाते हैं।",
+          "कैल्शियम कार्बोनेट कैल्शियम धातु बन जाता है।"
+        ],
+        "optionRationales": [
+          "दिए गए तंत्र में सोडियम का स्रोत नहीं है; यौगिकों में कैल्शियम है।",
+          "पहले कैल्शियम कार्बोनेट निलंबित ठोस बनता है। अतिरिक्त CO₂ और पानी से CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂(aq), जिससे दिखने वाला ठोस हट जाता है।",
+          "साफ होने का कारण घुले यौगिक में बदलना है, परमाणुओं का वाष्पन नहीं।",
+          "यह जलीय अम्ल-क्षार परिवर्तन कैल्शियम धातु नहीं बनाता।"
+        ],
+        "rationale": "A. गलत। दिए गए तंत्र में सोडियम का स्रोत नहीं है; यौगिकों में कैल्शियम है।\n\nB. सही। पहले कैल्शियम कार्बोनेट निलंबित ठोस बनता है। अतिरिक्त CO₂ और पानी से CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂(aq), जिससे दिखने वाला ठोस हट जाता है।\n\nC. गलत। साफ होने का कारण घुले यौगिक में बदलना है, परमाणुओं का वाष्पन नहीं।\n\nD. गलत। यह जलीय अम्ल-क्षार परिवर्तन कैल्शियम धातु नहीं बनाता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s21",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify typical site of human fertilisation in oviduct",
+    "difficulty": "easy",
+    "text": "After an ovum is released from a human ovary, where does fertilisation usually occur if it takes place?",
+    "options": [
+      "Cervix.",
+      "Uterine lining.",
+      "Fallopian tube (oviduct).",
+      "Urinary bladder."
+    ],
+    "optionRationales": [
+      "The cervix connects the uterus with the vagina but is not the usual fertilisation site.",
+      "The uterine lining is the usual site of implantation later, not the usual site of fertilisation.",
+      "Fertilisation usually occurs in the oviduct, commonly its ampullary region, before the developing embryo moves toward the uterus.",
+      "The bladder stores urine and is not part of the reproductive tract."
+    ],
+    "rationale": "A. Incorrect. The cervix connects the uterus with the vagina but is not the usual fertilisation site.\n\nB. Incorrect. The uterine lining is the usual site of implantation later, not the usual site of fertilisation.\n\nC. Correct. Fertilisation usually occurs in the oviduct, commonly its ampullary region, before the developing embryo moves toward the uterus.\n\nD. Incorrect. The bladder stores urine and is not part of the reproductive tract.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=14, human reproduction and fertilisation. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "मानव अंडाशय से अंडाणु निकलने के बाद, यदि निषेचन होता है, तो सामान्यतः कहाँ होता है?",
+        "options": [
+          "गर्भाशय ग्रीवा।",
+          "गर्भाशय की अंदरूनी परत।",
+          "डिंबवाहिनी (फैलोपियन ट्यूब)।",
+          "मूत्राशय।"
+        ],
+        "optionRationales": [
+          "गर्भाशय ग्रीवा गर्भाशय और योनि को जोड़ती है, लेकिन निषेचन का सामान्य स्थान नहीं है।",
+          "गर्भाशय की परत बाद में आरोपण का सामान्य स्थान है, निषेचन का सामान्य स्थान नहीं।",
+          "निषेचन सामान्यतः डिंबवाहिनी में, अक्सर उसके ऐम्पुला भाग में होता है। इसके बाद विकसित होता भ्रूण गर्भाशय की ओर जाता है।",
+          "मूत्राशय मूत्र जमा करता है और जनन मार्ग का हिस्सा नहीं है।"
+        ],
+        "rationale": "A. गलत। गर्भाशय ग्रीवा गर्भाशय और योनि को जोड़ती है, लेकिन निषेचन का सामान्य स्थान नहीं है।\n\nB. गलत। गर्भाशय की परत बाद में आरोपण का सामान्य स्थान है, निषेचन का सामान्य स्थान नहीं।\n\nC. सही। निषेचन सामान्यतः डिंबवाहिनी में, अक्सर उसके ऐम्पुला भाग में होता है। इसके बाद विकसित होता भ्रूण गर्भाशय की ओर जाता है।\n\nD. गलत। मूत्राशय मूत्र जमा करता है और जनन मार्ग का हिस्सा नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s22",
+    "chapterId": "ga-science",
+    "topicId": "physics-motion",
+    "objective": "Explain forward motion of passenger relative to suddenly stopping vehicle by inertia",
+    "difficulty": "medium",
+    "text": "A passenger is sitting in a moving bus. The bus slows abruptly and the passenger tends to move forward relative to the seat. Which property explains this initial tendency?",
+    "options": [
+      "Inertia of rest.",
+      "A new forward gravitational force.",
+      "An increase in the passenger's mass.",
+      "Inertia of motion."
+    ],
+    "optionRationales": [
+      "The body was already moving relative to the ground, so this describes resistance to a change of motion, not remaining at rest.",
+      "Gravity acts mainly vertically downward here; it does not suddenly supply a horizontal forward force.",
+      "The tendency occurs because velocity resists change, not because body mass increases.",
+      "The passenger's body tends to keep its previous forward velocity while the bus slows. A restraint/contact force is needed to slow the body."
+    ],
+    "rationale": "A. Incorrect. The body was already moving relative to the ground, so this describes resistance to a change of motion, not remaining at rest.\n\nB. Incorrect. Gravity acts mainly vertically downward here; it does not suddenly supply a horizontal forward force.\n\nC. Incorrect. The tendency occurs because velocity resists change, not because body mass increases.\n\nD. Correct. The passenger's body tends to keep its previous forward velocity while the bus slows. A restraint/contact force is needed to slow the body.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/iesc106.pdf#page=7, Grade 9 Exploration §6.4 inertia and Newton's first law. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक यात्री चलती बस में बैठा है। बस अचानक धीमी पड़ती है और यात्री सीट के सापेक्ष आगे की ओर बढ़ता महसूस करता है। इस प्रारंभिक प्रवृत्ति को कौन-सा गुण समझाता है?",
+        "options": [
+          "विराम का जड़त्व।",
+          "नया आगे की ओर गुरुत्वाकर्षण बल।",
+          "यात्री के द्रव्यमान में वृद्धि।",
+          "गति का जड़त्व।"
+        ],
+        "optionRationales": [
+          "शरीर जमीन के सापेक्ष पहले से चल रहा था, इसलिए यह गति बदलने का विरोध है, विराम बनाए रखना नहीं।",
+          "यहाँ गुरुत्वाकर्षण मुख्यतः नीचे की ओर है; अचानक आगे का क्षैतिज बल नहीं देता।",
+          "यह वेग बदलने के विरोध से होता है, शरीर का द्रव्यमान बढ़ने से नहीं।",
+          "बस धीमी होती है लेकिन शरीर पहले का आगे वाला वेग बनाए रखना चाहता है। शरीर को धीमा करने के लिए संपर्क या रोकने वाला बल चाहिए।"
+        ],
+        "rationale": "A. गलत। शरीर जमीन के सापेक्ष पहले से चल रहा था, इसलिए यह गति बदलने का विरोध है, विराम बनाए रखना नहीं।\n\nB. गलत। यहाँ गुरुत्वाकर्षण मुख्यतः नीचे की ओर है; अचानक आगे का क्षैतिज बल नहीं देता।\n\nC. गलत। यह वेग बदलने के विरोध से होता है, शरीर का द्रव्यमान बढ़ने से नहीं।\n\nD. सही। बस धीमी होती है लेकिन शरीर पहले का आगे वाला वेग बनाए रखना चाहता है। शरीर को धीमा करने के लिए संपर्क या रोकने वाला बल चाहिए।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s23",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Derive reflected ray angular change from mirror normal rotation and fixed incident direction",
+    "difficulty": "difficult",
+    "text": "A plane mirror is initially positioned so a stationary incident ray makes an angle of 40° with the normal. The mirror is turned by 10° in the plane of incidence, making the new angle of incidence 30°. By how many degrees does the reflected ray's direction turn relative to its initial direction?",
+    "options": [
+      "30°",
+      "70°",
+      "20°",
+      "10°"
+    ],
+    "optionRationales": [
+      "30° is the new incidence angle, not the difference between reflected ray directions.",
+      "Adding incidence angles gives 70°, which is unrelated to the required change. Compare twice each angle instead.",
+      "For a fixed incoming ray, the reflected ray is symmetric about the normal. Initially the angle between the incident segment directed back toward the source and reflected ray is 2×40=80°. After rotation it is 2×30=60°. Difference=20°.",
+      "10° is the mirror's rotation and incidence-angle change. Reflection changes the ray direction by twice that amount."
+    ],
+    "rationale": "A. Incorrect. 30° is the new incidence angle, not the difference between reflected ray directions.\n\nB. Incorrect. Adding incidence angles gives 70°, which is unrelated to the required change. Compare twice each angle instead.\n\nC. Correct. For a fixed incoming ray, the reflected ray is symmetric about the normal. Initially the angle between the incident segment directed back toward the source and reflected ray is 2×40=80°. After rotation it is 2×30=60°. Difference=20°.\n\nD. Incorrect. 10° is the mirror's rotation and incidence-angle change. Reflection changes the ray direction by twice that amount.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=1, laws of reflection; plane mirror geometry original application. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक समतल दर्पण में स्थिर आपतित किरण अभिलंब से 40° का कोण बनाती है। दर्पण को आपतन तल में 10° घुमाने पर नया आपतन कोण 30° हो जाता है। परावर्तित किरण अपनी शुरुआती दिशा के सापेक्ष कितने अंश घूमती है?",
+        "options": [
+          "30°",
+          "70°",
+          "20°",
+          "10°"
+        ],
+        "optionRationales": [
+          "30° नया आपतन कोण है, दोनों परावर्तित दिशाओं का अंतर नहीं।",
+          "आपतन कोण जोड़कर 70° मिलता है, जिसका माँगे गए बदलाव से संबंध नहीं। प्रत्येक कोण का दोगुना लेकर अंतर निकालें।",
+          "स्थिर आपतित किरण में परावर्तित किरण अभिलंब के बारे में सममित है। शुरू में स्रोत की ओर निर्देशित आपतित खंड और परावर्तित किरण का कोण 2×40=80° है। बाद में 2×30=60°। अंतर=20°।",
+          "10° दर्पण का घुमाव और आपतन कोण का बदलाव है। परावर्तित किरण की दिशा इससे दोगुनी बदलती है।"
+        ],
+        "rationale": "A. गलत। 30° नया आपतन कोण है, दोनों परावर्तित दिशाओं का अंतर नहीं।\n\nB. गलत। आपतन कोण जोड़कर 70° मिलता है, जिसका माँगे गए बदलाव से संबंध नहीं। प्रत्येक कोण का दोगुना लेकर अंतर निकालें।\n\nC. सही। स्थिर आपतित किरण में परावर्तित किरण अभिलंब के बारे में सममित है। शुरू में स्रोत की ओर निर्देशित आपतित खंड और परावर्तित किरण का कोण 2×40=80° है। बाद में 2×30=60°। अंतर=20°।\n\nD. गलत। 10° दर्पण का घुमाव और आपतन कोण का बदलाव है। परावर्तित किरण की दिशा इससे दोगुनी बदलती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s24",
+    "chapterId": "ga-science",
+    "topicId": "atomic-structure",
+    "objective": "Determine electron and neutron numbers in charged species from proton mass number and ionic charge",
+    "difficulty": "difficult",
+    "text": "A hypothetical ion X³⁻ has mass number 34 and 16 protons. A second ion Y²⁺ has 19 electrons and 22 neutrons. Which pair correctly gives X³⁻ electron count and Y²⁺ mass number respectively?",
+    "options": [
+      "16 and 43.",
+      "19 and 43.",
+      "13 and 39.",
+      "19 and 41."
+    ],
+    "optionRationales": [
+      "The second value is correct, but X is negatively charged and has 19 electrons, not the neutral atom's 16.",
+      "X³⁻ gains 3 electrons relative to its 16 protons: 16+3=19 electrons. Y²⁺ has lost 2 electrons, so protons=19+2=21. Mass number=21+22=43.",
+      "This reverses both charge adjustments. Negative charge adds electrons; positive charge means more protons than electrons.",
+      "The first value is correct, but 41 adds Y's electrons rather than its 21 protons to 22 neutrons."
+    ],
+    "rationale": "A. Incorrect. The second value is correct, but X is negatively charged and has 19 electrons, not the neutral atom's 16.\n\nB. Correct. X³⁻ gains 3 electrons relative to its 16 protons: 16+3=19 electrons. Y²⁺ has lost 2 electrons, so protons=19+2=21. Mass number=21+22=43.\n\nC. Incorrect. This reverses both charge adjustments. Negative charge adds electrons; positive charge means more protons than electrons.\n\nD. Incorrect. The first value is correct, but 41 adds Y's electrons rather than its 21 protons to 22 neutrons.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=22, Grade 9 Exploration Atomic Foundations of Matter, ion electron and nucleon counts; original derived scenario. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक काल्पनिक आयन X³⁻ की द्रव्यमान संख्या 34 और प्रोटॉन 16 हैं। दूसरे आयन Y²⁺ में 19 इलेक्ट्रॉन और 22 न्यूट्रॉन हैं। क्रमशः X³⁻ के इलेक्ट्रॉन और Y²⁺ की द्रव्यमान संख्या का सही युग्म क्या है?",
+        "options": [
+          "16 और 43।",
+          "19 और 43।",
+          "13 और 39।",
+          "19 और 41।"
+        ],
+        "optionRationales": [
+          "दूसरा मान सही है, लेकिन X ऋणावेशित है और उसमें 19 इलेक्ट्रॉन हैं, उदासीन परमाणु जैसे 16 नहीं।",
+          "X³⁻ में 16 प्रोटॉन की तुलना में 3 इलेक्ट्रॉन अधिक हैं: 16+3=19। Y²⁺ ने 2 इलेक्ट्रॉन खोए हैं, इसलिए प्रोटॉन=19+2=21। द्रव्यमान संख्या=21+22=43।",
+          "इसमें दोनों आवेश समायोजन उलटे हैं। ऋणात्मक आवेश में इलेक्ट्रॉन अधिक होते हैं; धनात्मक आवेश में इलेक्ट्रॉन से प्रोटॉन अधिक होते हैं।",
+          "पहला मान सही है, लेकिन 41 में Y के 21 प्रोटॉन की बजाय 19 इलेक्ट्रॉन को 22 न्यूट्रॉन में जोड़ा गया है।"
+        ],
+        "rationale": "A. गलत। दूसरा मान सही है, लेकिन X ऋणावेशित है और उसमें 19 इलेक्ट्रॉन हैं, उदासीन परमाणु जैसे 16 नहीं।\n\nB. सही। X³⁻ में 16 प्रोटॉन की तुलना में 3 इलेक्ट्रॉन अधिक हैं: 16+3=19। Y²⁺ ने 2 इलेक्ट्रॉन खोए हैं, इसलिए प्रोटॉन=19+2=21। द्रव्यमान संख्या=21+22=43।\n\nC. गलत। इसमें दोनों आवेश समायोजन उलटे हैं। ऋणात्मक आवेश में इलेक्ट्रॉन अधिक होते हैं; धनात्मक आवेश में इलेक्ट्रॉन से प्रोटॉन अधिक होते हैं।\n\nD. गलत। पहला मान सही है, लेकिन 41 में Y के 21 प्रोटॉन की बजाय 19 इलेक्ट्रॉन को 22 न्यूट्रॉन में जोड़ा गया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-s25",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Choose controlled paired observations to isolate carbon dioxide availability in photosynthesis",
+    "difficulty": "difficult",
+    "text": "A class studies photosynthetic oxygen production by identical healthy aquatic plant samples. Four trial conditions are: P: light and ample dissolved CO₂; Q: light and very low dissolved CO₂; R: darkness and ample CO₂; S: darkness and very low CO₂. Temperature, plant mass and observation time are identical. Which comparison best isolates the effect of CO₂ availability while light is present?",
+    "options": [
+      "P with Q.",
+      "P with R.",
+      "Q with R.",
+      "R with S."
+    ],
+    "optionRationales": [
+      "Both have light, and all other stated variables are matched. CO₂ availability alone differs, so the comparison isolates its effect in light.",
+      "Both have ample CO₂ but light differs. This comparison investigates light, not the effect of CO₂ while light is present.",
+      "Both light and CO₂ availability change, so their effects cannot be isolated from this pair.",
+      "Both trials lack light. They vary CO₂ in darkness, not in the light condition required by the question."
+    ],
+    "rationale": "A. Correct. Both have light, and all other stated variables are matched. CO₂ availability alone differs, so the comparison isolates its effect in light.\n\nB. Incorrect. Both have ample CO₂ but light differs. This comparison investigates light, not the effect of CO₂ while light is present.\n\nC. Incorrect. Both light and CO₂ availability change, so their effects cannot be isolated from this pair.\n\nD. Incorrect. Both trials lack light. They vary CO₂ in darkness, not in the light condition required by the question.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=4 and https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=5, photosynthesis and CO₂ requirement; independently designed controlled comparison. Original independently authored question and explanation; independent bilingual content review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक कक्षा समान स्वस्थ जलीय पौधों में प्रकाश संश्लेषण से ऑक्सीजन बनने का अध्ययन करती है। चार परीक्षण स्थितियाँ हैं: P: प्रकाश और पर्याप्त घुला CO₂; Q: प्रकाश और बहुत कम घुला CO₂; R: अंधेरा और पर्याप्त CO₂; S: अंधेरा और बहुत कम CO₂। तापमान, पौधे का द्रव्यमान और निरीक्षण समय समान हैं। प्रकाश की उपस्थिति में CO₂ उपलब्धता के प्रभाव को अलग से जाँचने के लिए कौन-सी तुलना सबसे अच्छी है?",
+        "options": [
+          "P की Q से तुलना।",
+          "P की R से तुलना।",
+          "Q की R से तुलना।",
+          "R की S से तुलना।"
+        ],
+        "optionRationales": [
+          "दोनों में प्रकाश है और बाकी बताई गई स्थितियाँ समान हैं। केवल CO₂ उपलब्धता बदलती है, इसलिए प्रकाश में उसका प्रभाव अलग से जाँचा जाता है।",
+          "दोनों में पर्याप्त CO₂ है लेकिन प्रकाश अलग है। इससे प्रकाश का प्रभाव जाँचा जाता है, प्रकाश में CO₂ का नहीं।",
+          "प्रकाश और CO₂ उपलब्धता दोनों बदलते हैं, इसलिए इस युग्म से अलग-अलग प्रभाव नहीं पता चलते।",
+          "दोनों परीक्षण अंधेरे में हैं। इनमें CO₂ अंधेरे में बदलता है, प्रश्न की आवश्यक प्रकाश स्थिति में नहीं।"
+        ],
+        "rationale": "A. सही। दोनों में प्रकाश है और बाकी बताई गई स्थितियाँ समान हैं। केवल CO₂ उपलब्धता बदलती है, इसलिए प्रकाश में उसका प्रभाव अलग से जाँचा जाता है।\n\nB. गलत। दोनों में पर्याप्त CO₂ है लेकिन प्रकाश अलग है। इससे प्रकाश का प्रभाव जाँचा जाता है, प्रकाश में CO₂ का नहीं।\n\nC. गलत। प्रकाश और CO₂ उपलब्धता दोनों बदलते हैं, इसलिए इस युग्म से अलग-अलग प्रभाव नहीं पता चलते।\n\nD. गलत। दोनों परीक्षण अंधेरे में हैं। इनमें CO₂ अंधेरे में बदलता है, प्रश्न की आवश्यक प्रकाश स्थिति में नहीं।"
+      }
+    }
+  }
+]
