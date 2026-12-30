@@ -147,7 +147,9 @@ test("all twelve account/format combinations are audit-only by default",async()=
 test("real Cron uses per-account scanners, preserved oldest-slot cursor and no public route",async()=>{
   const originalFetch=globalThis.fetch,originalNow=Date.now;
   const s=due("exams",10),ctx=fake(s); Date.now=()=>at(10);
-  globalThis.fetch=ctx.fetch;const objects=new Map();
+  // Real Workers native fetch rejects a receiver other than globalThis.
+  // This exercises the actual default constructor, scanner and slot object.
+  globalThis.fetch=function(...args){assert.equal(this,globalThis,"native fetch receiver");return ctx.fetch(...args)};const objects=new Map();
   try{
     const env={GH_RECOVERY_TOKEN:"test-only-owner-token",RECOVERY_COORDINATOR:{
       idFromName:key=>key,get:key=>({fetch:async(url,init)=>{
@@ -169,6 +171,33 @@ test("real Cron uses per-account scanners, preserved oldest-slot cursor and no p
     assert.equal(later.find(v=>v.route==="exams")?.slot,s.nominalKey);
     assert.equal(ctx.posts.length,0);
   }finally{Date.now=originalNow;globalThis.fetch=originalFetch;}
+});
+test("default global fetch uses the global receiver; GET errors expose only fixed safe codes",async()=>{
+  const original=globalThis.fetch;
+  const fixtures=[
+    [async()=>new Response("private fixture payload",{status:404}),"github-read-not-found"],
+    [async()=>new Response("private fixture payload",{status:503}),"github-read-server-error"],
+    [async()=>{throw Error("private fixture transport detail")},"github-read-transport"],
+    [async()=>new Response("{private fixture invalid JSON"),"github-read-invalid-json"],
+    [async()=>new Response(Uint8Array.of(0xff)),"github-read-invalid-utf8"],
+    [async()=>new Response(new ReadableStream({start(c){c.error(Error("private fixture stream detail"))}})),"github-read-response-failed"]
+  ];
+  try{
+    for(const [response,code] of fixtures){
+      globalThis.fetch=function(input,init){
+        assert.equal(this,globalThis);assert.equal(new URL(input).origin,"https://api.github.com");
+        assert.equal(init.method,"GET");return response();
+      };
+      const client=new GitHub("test-only-owner-token");
+      await assert.rejects(client.get("/user"),e=>e.code===code&&e.message===code);
+    }
+    // Transport or malformed successful POST body remains unconfirmed, never
+    // a retryable GET classification (the slot claim must remain uncertain).
+    for(const responder of [async()=>{throw Error("private fixture transport")},async()=>new Response("{invalid",{status:201})]){
+      globalThis.fetch=function(){assert.equal(this,globalThis);return responder()};
+      await assert.rejects(new GitHub("test-only-owner-token").request("/test",{method:"POST",body:{body:"fixture"}}),e=>e.code==="comment-response-unconfirmed"&&e.message===e.code);
+    }
+  }finally{globalThis.fetch=original;}
 });
 test("one atomic claim under concurrent Cron invocations and exact comment readback",async()=>{
   const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();
