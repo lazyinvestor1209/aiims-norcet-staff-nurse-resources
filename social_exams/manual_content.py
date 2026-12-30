@@ -1,11 +1,11 @@
 """Reviewed, comment-keyed Exams content; no scheduled-slot side effects."""
 import random
 from collections import Counter
-from bank import indexed_bank, original_id
+from bank import indexed_bank, original_id, choose_quiz_pair
 from priority import TOPICS, eligible
 from renewable import variant, TOPIC_KEYS, KEY_TOPICS
 from reels import RULES, concept_plan, timed_plan, reel_caption
-from render import mcq_carousel, page, promo, fit, calculation_panel, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE
+from render import mcq_carousel, page, promo, fit, calculation_panel, revealed_answer_notes, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE
 from branding import NAME, DOMAIN, current_handle
 import approved_template as t
 
@@ -23,6 +23,7 @@ DIAGRAMS={
 
 def select(command,key,used,prior_stems):
     count=COUNTS[command]
+    if command=="quiz":return choose_quiz_pair(None,used,prior_stems,manual_key=key)
     rng=random.Random("exams-manual-v1:"+key)
     used=set(used)
     stems=set(prior_stems)
@@ -100,10 +101,11 @@ def renderer(command):
 def manual_caption(questions,command):
     if command in ("quiz","reel"):return reel_caption(questions,KINDS[command])
     topic=questions[0].topic
-    lead=({"mcq":"Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3.",
+    lead=({"mcq":"Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3: A, B, C or D. Save this for your next revision.",
            "concept":f"Read the simple concept and two worked examples. Comment one {topic.lower()} rule you will remember. Save this for revision.",
            "visual":f"Follow the illustrated method and two worked examples. Comment which {topic.lower()} step you would use first."}[command])
+    notes=revealed_answer_notes(questions[:2],questions[2] if command=="mcq" and len(questions)>2 else None)
     return (f"SSC CGL-style {topic} | Past-exam topic • Original practice\n\n"
-            f"{lead} Follow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
+            f"{lead}\n\n{notes}\n\nFollow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
             "Original practice, not an official previous-year paper. Independent exam preparation.\n"
             "#SSC #SSCCGL #SSCCHSL #GovernmentExams #JustMockAI #ExamPreparation")
