@@ -285,6 +285,14 @@ console.log('PUBLICATION HOLD:',JSON.stringify(heldSummary));
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
 const output={schema:1,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
+// Master series needs the complete reviewed paper/archives metadata, not every
+// chapter question key, resource or video. Exact projection of the same build.
+const masterInventory={schema:output.schema,sourceCommit:output.sourceCommit,generatedAt:output.generatedAt,masterSeries:output.masterSeries};
+const masterBytes=JSON.stringify(masterInventory);
+assert.deepEqual(masterInventory.masterSeries,output.masterSeries);
+assert(Buffer.byteLength(masterBytes)<Buffer.byteLength(JSON.stringify(output)),'Master inventory must be smaller than full inventory');
+fs.writeFileSync(path.join(__dirname,'master-series-catalog.json'),masterBytes);
+console.log('MASTER SERIES INVENTORY:',JSON.stringify({bytes:Buffer.byteLength(masterBytes),fullBytes:Buffer.byteLength(JSON.stringify(output))}));
 // Fresh Home views only need count, title and video-ID metadata. Keep the exact
 // full inventory for readers, practice, personal progress and detailed insights.
 const homeRecord=({questionKeys,cacheFingerprint,...record})=>record;

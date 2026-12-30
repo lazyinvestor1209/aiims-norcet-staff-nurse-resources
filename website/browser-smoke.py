@@ -742,7 +742,7 @@ def verify_master_series(page, inventory):
                 added=next((r for r in records if r["number"]==9),dict(initial[-1],path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md",number=9,title="Synthetic test only"))
                 payload=dict(inventory)
                 payload["masterSeries"]=dict(masters, records=initial)
-                week_page.route("**/study-metrics.json", lambda route: route.fulfill(json=payload))
+                week_page.route("**/master-series-catalog.json", lambda route: route.fulfill(json={k:payload[k] for k in ("schema","sourceCommit","generatedAt","masterSeries")}))
                 week_page.clock.set_fixed_time(datetime(2026,12,27,18,29,59,tzinfo=timezone.utc))
                 week_page.goto(base+"master-series.html")
                 featured=week_page.locator(".weekly-card-grid [data-paper]")
@@ -1121,7 +1121,7 @@ def verify_master_series(page, inventory):
                 previous=dict(rec,archived=True,successor=v2["path"],title=rec["title"]+" (Previous version)")
                 payload=dict(inventory)
                 payload["masterSeries"]=dict(masters,records=[v2 if r["path"]==rec["path"] else r for r in masters["records"]],archives=[previous])
-                archived_page.route("**/study-metrics.json",lambda route:route.fulfill(json=payload))
+                archived_page.route("**/master-series-catalog.json", lambda route: route.fulfill(json={k:payload[k] for k in ("schema","sourceCommit","generatedAt","masterSeries")}))
                 archived_page.route("**/source-cache/"+v2["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=fixture["source"]))
                 initial_result=dict(saved,id="fixture-original-completed")
                 old_key="nursing-master-series-v1:active:"+rec["path"]
@@ -1209,7 +1209,7 @@ def verify_master_series(page, inventory):
                 flex_payload=dict(inventory)
                 flex_payload["masterSeries"]=dict(masters,records=[flex_version if r["path"]==flex_rec["path"] else r for r in masters["records"]])
                 flex_source={"bytes":fixture["source"]}
-                flex_page.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
+                flex_page.route("**/master-series-catalog.json", lambda route: route.fulfill(json={k:flex_payload[k] for k in ("schema","sourceCommit","generatedAt","masterSeries")}))
                 flex_page.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
                 flex_page.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
                 flex_page.route("**/media-cache/"+asset,lambda route:route.fulfill(content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120"><circle cx="110" cy="60" r="40" fill="none" stroke="black"/><path d="M80 90L140 30" stroke="black"/></svg>'))
@@ -1251,7 +1251,7 @@ def verify_master_series(page, inventory):
                 flex_page.get_by_role("button",name="Mark for Review",exact=True).click()
                 peer=flex_ctx.new_page()
                 try:
-                    peer.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
+                    peer.route("**/master-series-catalog.json", lambda route: route.fulfill(json={k:flex_payload[k] for k in ("schema","sourceCommit","generatedAt","masterSeries")}))
                     peer.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
                     peer.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
                     peer.route("**/media-cache/"+asset,lambda route:route.fulfill(content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120"><circle cx="110" cy="60" r="40" fill="none" stroke="black"/></svg>'))
@@ -3035,7 +3035,7 @@ def verify_centered_route_data_gate(browser):
         ("?exam=nursing&progress=1", "metrics", "#progress-filter-toggle"),
         ("?exam=nursing&metrics=1", "metrics", "#metrics-totals"),
         ("?exam=nursing&resume=1", "metrics", "#resume-page"),
-        ("master-series.html", "metrics", "#catalog .series-overview"),
+        ("master-series.html", "master_inventory", "#catalog .series-overview"),
         ("exams.html?exam=all", "home_metrics", "#home .exam-family-grid"),
         ("exams.html?exam=ssc", "manifest", "#home.ssc-workspace"),
         ("exams.html?exam=ssc&library=1", "manifest", "#library.ssc-workspace .chapter"),
@@ -3058,7 +3058,7 @@ def verify_centered_route_data_gate(browser):
                   window.fetch=(input,init)=>{
                     const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
                     const manifest=path.endsWith('/ssc-data/v2/manifest.json');
-                    const matches=mode==='metrics'?path.endsWith('/study-metrics.json'):mode==='home_metrics'?path.endsWith('/study-home-metrics.json'):mode==='manifest'?manifest:path.includes('/ssc-data/v2/')&&!manifest;
+                    const matches=mode==='metrics'?path.endsWith('/study-metrics.json'):mode==='home_metrics'?path.endsWith('/study-home-metrics.json'):mode==='master_inventory'?path.endsWith('/master-series-catalog.json'):mode==='manifest'?manifest:path.includes('/ssc-data/v2/')&&!manifest;
                     if(!matches)return original(input,init);
                     window.__routeDataRequests++;
                     return gate.then(()=>original(input,init));
@@ -3090,7 +3090,7 @@ def verify_centered_route_data_gate(browser):
                     expect(page.locator(".completion-chapter").first).to_be_visible()
                 if "ts-open" in ready:
                     expect(page.locator(ready)).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
-                if kind in ("metrics","home_metrics"):
+                if kind in ("metrics","home_metrics","master_inventory"):
                     assert page.evaluate("window.__routeDataRequests")==1, route
                 if kind=="shard":
                     expect(page.get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible()

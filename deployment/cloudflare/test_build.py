@@ -30,6 +30,10 @@ class PackagingTest(unittest.TestCase):
                 p.write_text(json.dumps({"sourceCommit": "candidate"}) if
                              p.suffix == ".json" else "exact source", encoding="utf-8")
             (site / "study-home-metrics.json").write_text(json.dumps({"sourceCommit": "candidate", "homeSummary": True}),encoding="utf-8")
+            inventory={"schema":1,"sourceCommit":"candidate","generatedAt":"fixture","masterSeries":{"profiles":{},"records":[],"archives":[]}}
+            (site / "study-metrics.json").write_text(json.dumps(inventory),encoding="utf-8")
+            (site / "master-series-catalog.json").write_text(json.dumps(inventory),encoding="utf-8")
+            (site / "study-home-metrics.json").write_text(json.dumps({**inventory,"homeSummary":True}),encoding="utf-8")
             (site / "quiz.js").write_text("runtime")
             (site / "quiz.test.cjs").write_text("test code")
             (site / "build-site-data.py").write_text("build code")
@@ -59,6 +63,7 @@ class PackagingTest(unittest.TestCase):
             self.assertIn("X-Frame-Options: DENY", headers)
             self.assertIn("camera=(self), fullscreen=(self), microphone=(), geolocation=()", headers)
             self.assertIn("/study-home-metrics.json\n  Cache-Control: no-cache", headers)
+            self.assertIn("/master-series-catalog.json\n  Cache-Control: no-cache", headers)
             missing = (output / "404.html").read_text(encoding="utf-8")
             self.assertIn('name="robots" content="noindex, follow"', missing)
             for route in ('/exams?exam=all', '/exams?exam=ssc', '/?exam=nursing', '/contact'):
@@ -84,7 +89,7 @@ class PackagingTest(unittest.TestCase):
                     self.assertIsNotNone(rule, (host, path))
                     self.assertIn(rule + "\n  ! X-Robots-Tag\n", headers)
                 for private in ("source-cache/Chapters/example.md", "study-backup.html",
-                                "master-series", "ssc-data/v2/manifest.json",
+                                "master-series", "master-series-catalog.json", "ssc-data/v2/manifest.json",
                                 "_static/" + "a" * 64 + "/studio.css",
                                 "nursing/hidden/nested/", "ssc/chapters/hidden/private/",
                                 "nursing/hidden/file.html", "unrecognized-path"):
@@ -108,6 +113,13 @@ class PackagingTest(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "Home inventory does not match"):
                 package(site, output, "candidate")
             summary_path.write_bytes(original)
+            master_path=site/"master-series-catalog.json"
+            saved_master=master_path.read_bytes()
+            master=json.loads(saved_master);master["masterSeries"]["records"].append({"path":"unexpected"})
+            master_path.write_text(json.dumps(master))
+            with self.assertRaisesRegex(RuntimeError, "Master series inventory does not match"):
+                package(site, output, "candidate")
+            master_path.write_bytes(saved_master)
             (site / REQUIRED[-1]).unlink()
             with self.assertRaisesRegex(RuntimeError, "Missing required"):
                 package(site, output, "candidate")
@@ -195,6 +207,10 @@ class StartupPackagingTest(unittest.TestCase):
                 p.write_text(json.dumps({"sourceCommit": "candidate"}) if
                              p.suffix == ".json" else "source fixture", encoding="utf-8")
             (site / "study-home-metrics.json").write_text(json.dumps({"sourceCommit": "candidate", "homeSummary": True}),encoding="utf-8")
+            inventory={"schema":1,"sourceCommit":"candidate","generatedAt":"fixture","masterSeries":{"profiles":{},"records":[],"archives":[]}}
+            (site / "study-metrics.json").write_text(json.dumps(inventory),encoding="utf-8")
+            (site / "master-series-catalog.json").write_text(json.dumps(inventory),encoding="utf-8")
+            (site / "study-home-metrics.json").write_text(json.dumps({**inventory,"homeSummary":True}),encoding="utf-8")
             for name in set(entries + HTML_FILES + assets) - {"404.html"}:
                 (site/name).write_bytes((source/name).read_bytes())
             package(site, output, "candidate")

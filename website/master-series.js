@@ -3,6 +3,7 @@
  const byId=id=>document.getElementById(id);
  const catalog=byId('catalog'),exam=byId('exam'),results=byId('results'),status=byId('status');
  const prefix='nursing-master-series-v1:',labels='ABCD';
+ let masterFrame=null;
  let opening=false,completionPending=false,series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,shownQuestion=-1,activeMode='strict',paperImages=new Map(),visit=null,lastTimingSave=0,linkedPaper=new URLSearchParams(location.search).get('paper');
  function node(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
  function btn(txt,cb,cls){const b=node('button',txt,cls);b.type='button';b.addEventListener('click',cb);return b}
@@ -12,10 +13,10 @@
  function durationLabel(ms){if(!Number.isFinite(ms)||ms<0)return 'Not recorded';const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor((s%3600)/60);return (h?h+'h ':'')+m+'m '+s%60+'s'}
  function clock(ms){const s=Math.max(0,Math.ceil(ms/1000));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
  function updateRing(ring,time,ms,p,flexible=false){
-  const left=Math.max(0,ms),fraction=Math.min(1,left/((flexible?p.minutes:p.sectionMinutes)*60000));ring.style.setProperty('--remaining',String(fraction*100)+'%');ring.dataset.urgent=String(left<=5*60000);time.textContent=clock(left)
+  const left=Math.max(0,ms),fraction=Math.min(1,left/((flexible?p.minutes:p.sectionMinutes)*60000)),fill=String(fraction*100)+'%',urgent=String(left<=5*60000),label=clock(left);if(ring.style.getPropertyValue('--remaining')!==fill)ring.style.setProperty('--remaining',fill);if(ring.dataset.urgent!==urgent)ring.dataset.urgent=urgent;if(time.textContent!==label)time.textContent=label;
  }
  function seriesLabel(){return series?.records?.length&&series.records.every(r=>String(r.profile).startsWith('norcet-'))?'NORCET':'Exam practice'}
- function view(target){if(target!==exam)window.SarkariPeExamInstructions?.dismissAction?.(exam);if(target===exam)window.SarkariPeExamInstructions?.beginSession?.();else window.SarkariPeExamInstructions?.endSession?.();const name=seriesLabel();document.querySelector('main h1').textContent=target===exam?(activeMode==='flexible'?'Flexible practice':name+' timed mock'):target===results?(activeMode==='flexible'?'Flexible practice result':'Mock test result'):name==='NORCET'?'NORCET mock test series':'Full mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;document.body.dataset.masterScreen=target.id;const more=document.querySelector('.master-mobile-nav');if(more)more.open=false;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
+ function view(target){if(target!==exam){masterFrame=null;window.SarkariPeExamInstructions?.dismissAction?.(exam);}if(target===exam)window.SarkariPeExamInstructions?.beginSession?.();else window.SarkariPeExamInstructions?.endSession?.();const name=seriesLabel();document.querySelector('main h1').textContent=target===exam?(activeMode==='flexible'?'Flexible practice':name+' timed mock'):target===results?(activeMode==='flexible'?'Flexible practice result':'Mock test result'):name==='NORCET'?'NORCET mock test series':'Full mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;document.body.dataset.masterScreen=target.id;const more=document.querySelector('.master-mobile-nav');if(more)more.open=false;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
  function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';const fallback=byId('theme');if(fallback)fallback.textContent=dark?'Light mode':'Dark mode'}
  const themeSlot=byId('theme-slot'),sharedThemes=window.SarkariPeThemes;
  if(themeSlot&&typeof sharedThemes?.mount==='function'){
@@ -212,7 +213,7 @@
  function drawPaused(){
   if(!isPaused(attempt))return;
   window.SarkariPeExamInstructions?.stopCamera?.();
-  visit=null;shownSection=-1;shownQuestion=-1;exam.dataset.paused='true';exam.replaceChildren();
+  visit=null;shownSection=-1;shownQuestion=-1;exam.dataset.paused='true';masterFrame=null;exam.replaceChildren();
   const panel=node('section',undefined,'result-card'),heading=node('h2','Practice paused');panel.style.gridColumn='1 / -1';heading.tabIndex=-1;
   const time=node('p','Time remaining · '+clock(remaining(attempt,profile)),'timer');time.setAttribute('aria-label','Paused time remaining');time.setAttribute('role','timer');
   const note=node('p','Your answers and remaining time are saved. Questions are hidden until you resume. You can leave this page while paused.','muted'),actions=node('div',undefined,'buttons');
@@ -241,23 +242,57 @@
  function updateSectionEnd(s){const t=byId('section-end-clock'),summary=byId('section-end-count');if(!t||!summary||s.index!==shownSection)return;const left=clock(s.deadline-elapsed(attempt));if(t.textContent!==left)t.textContent=left;let answered=0,marked=0;for(let i=s.first;i<=s.last;i++){const id=bank[i].id;if(attempt.answers[id])answered++;if(attempt.marked[id])marked++}const label=answered+' / '+profile.sectionQuestions+' answered · '+marked+' marked for review';if(summary.textContent!==label)summary.textContent=label}
  function reviewSection(expectedSection){if(!sync()||isPaused(attempt))return;const s=sectionAt(attempt,profile);if(!s||s.index!==shownSection||s.index!==expectedSection){tick();return}const indexes=Array.from({length:s.last-s.first+1},(_,i)=>s.first+i),target=indexes.find(i=>attempt.marked[bank[i].id])??indexes.find(i=>!attempt.answers[bank[i].id])??s.first;navigate(target,s.index);if(!exam.hidden)focusQuestion()}
  function navigate(i,expectedSection=shownSection){if(!sync()||isPaused(attempt))return;const s=sectionAt(attempt,profile);if(s&&s.index===shownSection&&s.index===expectedSection&&Number.isInteger(i)&&(modeOf(attempt)==='flexible'?i>=0&&i<profile.questions:i>=s.first&&i<=s.last)){endVisit(elapsed(attempt),true);current=i;updateAttempt();drawQuestion();if(modeOf(attempt)==='flexible'&&!exam.hidden)focusQuestion()}else tick()}
+ function newMasterFrame(s,flexible){
+  const header=node('div',undefined,'exam-header'),section=node('strong','Section '+(s.index+1)+' of '+profile.sections);
+  const clocks=node('div',undefined,'clock-group'),ring=node('div',undefined,'countdown-ring'),face=node('div',undefined,'countdown-face'),st=node('span',undefined,'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');ring.id='section-ring';ring.setAttribute('role','timer');ring.setAttribute('aria-label',flexible?'Overall practice time remaining':'Section time remaining');st.id='section-clock';tt.id='total-clock';face.append(st);ring.append(face);updateRing(ring,st,s.deadline-elapsed(attempt),profile,flexible);const sectionTimer=node('div',undefined,'section-countdown');sectionTimer.append(ring,node('span',flexible?'Overall time':'Section time','clock-caption'));clocks.append(sectionTimer);if(!flexible){const total=node('div',undefined,'total-countdown');total.setAttribute('role','timer');total.setAttribute('aria-label','Total exam time remaining');total.append(node('span','Total exam time','clock-caption'),tt);clocks.append(total)}else clocks.append(node('span','Flexible practice · not official format','flex-timer-label'));
+  const leave=node('div',undefined,'save-leave');const save=btn('Save and Leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small',flexible?'Overall timer keeps running.':'Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);if(flexible)leave.append(btn('Pause Timer',pauseFlexible));if(!flexible&&flexibleRecord(record))leave.append(btn('Switch to Flexible Practice',convertToFlexible));header.append(section,clocks,leave);const focusControls=window.SarkariPeExamInstructions?.focusControls?.();if(focusControls)header.append(focusControls);
+
+  const sidebar=node('aside',undefined,'exam-palette-sidebar');sidebar.setAttribute('aria-label','Question navigation and submission');const guest=window.SarkariPeExamInstructions?.guest?.(true);if(guest)sidebar.append(guest);
+  const navigationLabel=flexible?'Question navigation · section '+(s.index+1)+' of '+profile.sections:'Question navigation · current section only',nav=window.SarkariPeExamInstructions?.paletteDisclosure?.(navigationLabel,'review-panel')||node('details',undefined,'review-panel');nav.open=true;if(!nav.children.length)nav.append(node('summary',navigationLabel));nav.append(node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');nav.append(palette);sidebar.append(nav);
+  const foot=node('div',undefined,'buttons');foot.append(btn('Submit Test',submitTest,'primary exam-action-accent'));sidebar.append(foot);
+  return {attemptId:attempt.id,mode:modeOf(attempt),header,section,ring,st,tt,sidebar,nav,palette,box:null,paletteSection:-1};
+ }
+ function updateMasterFrame(frame,s,flexible){
+  const label='Section '+(s.index+1)+' of '+profile.sections;
+  if(frame.section.textContent!==label)frame.section.textContent=label;
+  updateRing(frame.ring,frame.st,s.deadline-elapsed(attempt),profile,flexible);
+  const total=clock(remaining(attempt,profile));if(frame.tt.textContent!==total)frame.tt.textContent=total;
+  if(frame.paletteSection!==s.index){
+   const summary=frame.nav.querySelector('summary'),navigationLabel=flexible?'Question navigation · section '+(s.index+1)+' of '+profile.sections:'Question navigation · current section only';
+   if(summary&&summary.textContent!==navigationLabel)summary.textContent=navigationLabel;
+   const buttons=[];for(let i=s.first;i<=s.last;i++)buttons.push(btn(String(i+1),()=>navigate(i,s.index)));
+   frame.palette.replaceChildren(...buttons);frame.paletteSection=s.index;
+  }
+  for(let i=s.first;i<=s.last;i++){
+   const b=frame.palette.children[i-s.first],qi=bank[i],state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';
+   if(b.dataset.state!==state)b.dataset.state=state;
+   const label='Question '+(i+1)+' '+state;if(b.getAttribute('aria-label')!==label)b.setAttribute('aria-label',label);
+   if(i===current){if(b.getAttribute('aria-current')!=='true')b.setAttribute('aria-current','true')}else if(b.hasAttribute('aria-current'))b.removeAttribute('aria-current');
+  }
+ }
  function drawQuestion(){
   if(isPaused(attempt)){drawPaused();return}delete exam.dataset.paused;
   const s=sectionAt(attempt,profile);if(!s){finish();return}shownSection=s.index;const flexible=modeOf(attempt)==='flexible';
   if(current<s.first||current>s.last)current=s.first;shownQuestion=current;
-  startVisit(s);exam.replaceChildren();const header=node('div',undefined,'exam-header'),section=node('strong','Section '+(s.index+1)+' of '+profile.sections);
-  const clocks=node('div',undefined,'clock-group'),ring=node('div',undefined,'countdown-ring'),face=node('div',undefined,'countdown-face'),st=node('span',undefined,'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');ring.id='section-ring';ring.setAttribute('role','timer');ring.setAttribute('aria-label',flexible?'Overall practice time remaining':'Section time remaining');st.id='section-clock';tt.id='total-clock';face.append(st);ring.append(face);updateRing(ring,st,s.deadline-elapsed(attempt),profile,flexible);const sectionTimer=node('div',undefined,'section-countdown');sectionTimer.append(ring,node('span',flexible?'Overall time':'Section time','clock-caption'));clocks.append(sectionTimer);if(!flexible){const total=node('div',undefined,'total-countdown');total.setAttribute('role','timer');total.setAttribute('aria-label','Total exam time remaining');total.append(node('span','Total exam time','clock-caption'),tt);clocks.append(total)}else clocks.append(node('span','Flexible practice · not official format','flex-timer-label'));
-  const leave=node('div',undefined,'save-leave');const save=btn('Save and Leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small',flexible?'Overall timer keeps running.':'Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);if(flexible)leave.append(btn('Pause Timer',pauseFlexible));if(!flexible&&flexibleRecord(record))leave.append(btn('Switch to Flexible Practice',convertToFlexible));header.append(section,clocks,leave);const focusControls=window.SarkariPeExamInstructions?.focusControls?.();if(focusControls)header.append(focusControls);exam.append(header);
+  startVisit(s);
+  // Retain the timer, camera preview, focus controls, palette and its disclosure on
+  // ordinary navigation. Replace only question content, prepared off the live DOM.
+  const reuse=masterFrame&&masterFrame.attemptId===attempt.id&&masterFrame.mode===modeOf(attempt)&&masterFrame.header.parentNode===exam&&masterFrame.box?.parentNode===exam&&masterFrame.sidebar.parentNode===exam;
+  const frame=reuse?masterFrame:newMasterFrame(s,flexible);
+  const previous=frame.box,focused=reuse&&previous.contains(document.activeElement)?document.activeElement.dataset.masterAction:null;
   const questionIndex=current,q=bank[questionIndex],box=node('article',undefined,'question'),questionHeading=node('h3',q.stem);questionHeading.id='master-question-heading';questionHeading.tabIndex=-1;box.append(node('p','Question '+(current+1)+' of '+profile.questions,'muted'),questionHeading);appendPromptImages(box,q);const choices=node('fieldset',undefined,'choices');choices.append(node('legend','Select one answer'));
   for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>{if(input.checked)edit(q=>attempt.answers[q.id]=input.value,'answer',s.index,questionIndex)};lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
-  const controls=node('div',undefined,'buttons');const prev=btn('Previous Question',()=>navigate(questionIndex-1,s.index));prev.disabled=flexible?current===0:current===s.first;const atSectionEnd=current===s.last;const reviewAtEnd=(!flexible&&atSectionEnd)||(flexible&&current===profile.questions-1);const next=btn(reviewAtEnd?'Review Section':'Next Question',()=>reviewAtEnd?reviewSection(s.index):navigate(questionIndex+1,s.index),'primary exam-action-accent');if(atSectionEnd&&!flexible)next.setAttribute('aria-describedby','section-end-note');const clear=btn('Clear Answer',()=>edit(q=>delete attempt.answers[q.id],undefined,s.index,questionIndex));clear.id='clear-answer';clear.disabled=!attempt.answers[q.id];const review=btn(attempt.marked[q.id]?'Remove Review Mark':'Mark for Review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true},undefined,s.index,questionIndex));review.id='mark-review';review.setAttribute('aria-pressed',String(!!attempt.marked[q.id]));controls.append(prev,next,clear,review);box.append(controls);
-  if(flexible){const sectionNav=node('div',undefined,'buttons flex-section-controls');const back=btn('Previous Section',()=>navigate(s.first-profile.sectionQuestions,s.index));back.disabled=s.index===0;const forward=btn('Next Section',()=>navigate(s.last+1,s.index));forward.disabled=s.index===profile.sections-1;sectionNav.append(back,forward);box.append(sectionNav)}
+  const controls=node('div',undefined,'buttons');const prev=btn('Previous Question',()=>navigate(questionIndex-1,s.index));prev.dataset.masterAction='previous';prev.disabled=flexible?current===0:current===s.first;const atSectionEnd=current===s.last;const reviewAtEnd=(!flexible&&atSectionEnd)||(flexible&&current===profile.questions-1);const next=btn(reviewAtEnd?'Review Section':'Next Question',()=>reviewAtEnd?reviewSection(s.index):navigate(questionIndex+1,s.index),'primary exam-action-accent');next.dataset.masterAction='next';if(atSectionEnd&&!flexible)next.setAttribute('aria-describedby','section-end-note');const clear=btn('Clear Answer',()=>edit(q=>delete attempt.answers[q.id],undefined,s.index,questionIndex));clear.dataset.masterAction='clear';clear.id='clear-answer';clear.disabled=!attempt.answers[q.id];const review=btn(attempt.marked[q.id]?'Remove Review Mark':'Mark for Review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true},undefined,s.index,questionIndex));review.dataset.masterAction='review';review.id='mark-review';review.setAttribute('aria-pressed',String(!!attempt.marked[q.id]));controls.append(prev,next,clear,review);box.append(controls);
+  if(flexible){const sectionNav=node('div',undefined,'buttons flex-section-controls');const back=btn('Previous Section',()=>navigate(s.first-profile.sectionQuestions,s.index));back.dataset.masterAction='previous-section';back.disabled=s.index===0;const forward=btn('Next Section',()=>navigate(s.last+1,s.index));forward.dataset.masterAction='next-section';forward.disabled=s.index===profile.sections-1;sectionNav.append(back,forward);box.append(sectionNav)}
   if(atSectionEnd&&!flexible){const finalSection=s.index===profile.sections-1,boundary=node('section',undefined,'section-end-note');boundary.id='section-end-note';boundary.setAttribute('aria-label','End of current section');const title=node('strong',finalSection?'Last question of the final section':'End of section '+(s.index+1)),count=node('p',undefined,'section-end-count');count.id='section-end-count';const message=node('p'),endClock=node('span',undefined,'section-end-clock');endClock.id='section-end-clock';endClock.setAttribute('role','timer');endClock.setAttribute('aria-label',finalSection?'Time until automatic exam submission':'Time until next section opens');message.append(node('span',finalSection?'The exam submits automatically in ':'Section '+(s.index+2)+' opens automatically in '),endClock,node('span','. Earlier sections stay locked. You can review this section until the timer ends.'));boundary.append(title,count,message);box.append(boundary)}
-  exam.append(box);updateSectionEnd(s);
-  const sidebar=node('aside',undefined,'exam-palette-sidebar');sidebar.setAttribute('aria-label','Question navigation and submission');const guest=window.SarkariPeExamInstructions?.guest?.(true);if(guest)sidebar.append(guest);
-  const navigationLabel=flexible?'Question navigation · section '+(s.index+1)+' of '+profile.sections:'Question navigation · current section only',nav=window.SarkariPeExamInstructions?.paletteDisclosure?.(navigationLabel,'review-panel')||node('details',undefined,'review-panel');nav.open=true;if(!nav.children.length)nav.append(node('summary',navigationLabel));nav.append(node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');for(let i=s.first;i<=s.last;i++){const qi=bank[i],b=btn(String(i+1),()=>navigate(i,s.index));b.dataset.state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';b.setAttribute('aria-label','Question '+(i+1)+' '+b.dataset.state);if(i===current)b.setAttribute('aria-current','true');palette.append(b)}nav.append(palette);sidebar.append(nav);
-  const foot=node('div',undefined,'buttons');foot.append(btn('Submit Test',submitTest,'primary exam-action-accent'));sidebar.append(foot);window.SarkariPeExamInstructions?.decorateSimulator?.(exam,header,box,sidebar);exam.append(sidebar)
+
+  updateMasterFrame(frame,s,flexible);
+  window.SarkariPeExamInstructions?.decorateSimulator?.(exam,frame.header,box,frame.sidebar);
+  if(reuse)previous.replaceWith(box);else exam.replaceChildren(frame.header,box,frame.sidebar);
+  frame.box=box;masterFrame=frame;updateSectionEnd(s);
+  if(focused&&document.visibilityState!=='hidden'){const equivalent=box.querySelector('[data-master-action="'+focused+'"]');if(equivalent&&!equivalent.disabled)equivalent.focus({preventScroll:true});else questionHeading.focus({preventScroll:true});}
  }
+
  async function submitTest(){
   if(!attempt||attempt.finishedAt||completionPending||exam.hidden||!sync())return;
   const id=attempt.id,accepted=await window.SarkariPeExamInstructions?.confirmAction?.({owner:exam,title:'Submit Test?',message:'Your test will end. Answers and explanations will become available. Unanswered questions receive zero.',confirmLabel:'Submit Test'});
@@ -271,7 +306,7 @@
   if(showCompletion&&window.SarkariPeExamInstructions?.completedAction){
    if(timer)clearInterval(timer);timer=null;visit=null;completionPending=true;
    const finished=attempt;window.SarkariPeExamInstructions.dismissAction?.(exam);window.SarkariPeExamInstructions.endSession?.();
-   exam.replaceChildren(node('p','Test completed. Your results are ready.','result-card'));
+   masterFrame=null;exam.replaceChildren(node('p','Test completed. Your results are ready.','result-card'));
    window.SarkariPeExamInstructions.completedAction({owner:exam}).then(()=>{completionPending=false;if(attempt?.id===finished.id&&!exam.hidden)showSummary(finished)});return
   }
   showSummary(attempt)
@@ -343,7 +378,15 @@
  addEventListener('storage',e=>{if(record&&e.key===liveKey(record,modeOf(attempt))&&!exam.hidden)tick()});
  document.addEventListener('visibilitychange',()=>{if(!attempt||attempt.finishedAt||exam.hidden)return;if(document.visibilityState==='hidden'){if(sync()){endVisit(elapsed(attempt),true);updateAttempt()}}else{tick();const s=sectionAt(attempt,profile);if(!exam.hidden&&!visit&&s)startVisit(s)}});
  addEventListener('pagehide',()=>{if(attempt&&!attempt.finishedAt&&!exam.hidden){const saved=get(liveKey(record,modeOf(attempt)),null);if(!saved||saved.id===attempt.id&&!saved.finishedAt&&clockRevision(saved)===clockRevision(attempt)&&saved.lastSeen<=attempt.lastSeen){endVisit(elapsed(attempt),true);updateAttempt()}}});
- async function init(){try{const r=await fetch('./study-metrics.json',{cache:'no-cache'});if(!r.ok)throw Error('Mock catalog unavailable.');const data=await r.json();series=data.masterSeries||{profiles:{},records:[]};drawCatalog()}catch(e){say(e.message,true)}}
+ async function init(){try{
+  let r=await fetch('./master-series-catalog.json',{cache:'no-cache'});
+  // Old deploys without the generated shard retain the exact full inventory fallback.
+  if(r.status===404)r=await fetch('./study-metrics.json',{cache:'no-cache'});
+  if(!r.ok)throw Error('Mock catalog unavailable.');
+  const data=await r.json(),next=data?.masterSeries;
+  if(data?.schema!==1||typeof data.sourceCommit!=='string'||!next||!next.profiles||!Array.isArray(next.records)||!Array.isArray(next.archives))throw Error('Mock catalog unavailable. Please refresh and try again.');
+  series=next;drawCatalog();
+ }catch(e){say(e.message,true)}}
  const releaseStartup=window.SarkariPeExams?.beginStartupWork?.();
  init().finally(()=>releaseStartup?.())
 })();
