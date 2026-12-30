@@ -788,7 +788,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=5, NCERT Grade 9 Science 2025–26 edition §9.2 free fall acceleration independent of object mass. Original independently authored question and explanation; independent bilingual content review pending."
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://ncert.nic.in/textbook/pdf/iesc106.pdf#page=11, NCERT Grade 9 Science 2026 edition, gravitational acceleration independent of object mass. Original independently authored question and explanation; independent bilingual content review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1035,15 +1035,15 @@
     "optionRationales": [
       "The cervix connects the uterus with the vagina but is not the usual fertilisation site.",
       "The uterine lining is the usual site of implantation later, not the usual site of fertilisation.",
-      "Fertilisation usually occurs in the oviduct, commonly its ampullary region, before the developing embryo moves toward the uterus.",
+      "Fertilisation usually occurs in the oviduct before the developing embryo moves toward the uterus.",
       "The bladder stores urine and is not part of the reproductive tract."
     ],
-    "rationale": "A. Incorrect. The cervix connects the uterus with the vagina but is not the usual fertilisation site.\n\nB. Incorrect. The uterine lining is the usual site of implantation later, not the usual site of fertilisation.\n\nC. Correct. Fertilisation usually occurs in the oviduct, commonly its ampullary region, before the developing embryo moves toward the uterus.\n\nD. Incorrect. The bladder stores urine and is not part of the reproductive tract.",
+    "rationale": "A. Incorrect. The cervix connects the uterus with the vagina but is not the usual fertilisation site.\n\nB. Incorrect. The uterine lining is the usual site of implantation later, not the usual site of fertilisation.\n\nC. Correct. Fertilisation usually occurs in the oviduct before the developing embryo moves toward the uterus.\n\nD. Incorrect. The bladder stores urine and is not part of the reproductive tract.",
     "answer": 2,
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=14, human reproduction and fertilisation. Original independently authored question and explanation; independent bilingual content review pending."
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc107.pdf#page=12, human reproduction and fertilisation. Original independently authored question and explanation; independent bilingual content review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1063,10 +1063,10 @@
         "optionRationales": [
           "गर्भाशय ग्रीवा गर्भाशय और योनि को जोड़ती है, लेकिन निषेचन का सामान्य स्थान नहीं है।",
           "गर्भाशय की परत बाद में आरोपण का सामान्य स्थान है, निषेचन का सामान्य स्थान नहीं।",
-          "निषेचन सामान्यतः डिंबवाहिनी में, अक्सर उसके ऐम्पुला भाग में होता है। इसके बाद विकसित होता भ्रूण गर्भाशय की ओर जाता है।",
+          "निषेचन सामान्यतः डिंबवाहिनी में होता है। इसके बाद विकसित होता भ्रूण गर्भाशय की ओर जाता है।",
           "मूत्राशय मूत्र जमा करता है और जनन मार्ग का हिस्सा नहीं है।"
         ],
-        "rationale": "A. गलत। गर्भाशय ग्रीवा गर्भाशय और योनि को जोड़ती है, लेकिन निषेचन का सामान्य स्थान नहीं है।\n\nB. गलत। गर्भाशय की परत बाद में आरोपण का सामान्य स्थान है, निषेचन का सामान्य स्थान नहीं।\n\nC. सही। निषेचन सामान्यतः डिंबवाहिनी में, अक्सर उसके ऐम्पुला भाग में होता है। इसके बाद विकसित होता भ्रूण गर्भाशय की ओर जाता है।\n\nD. गलत। मूत्राशय मूत्र जमा करता है और जनन मार्ग का हिस्सा नहीं है।"
+        "rationale": "A. गलत। गर्भाशय ग्रीवा गर्भाशय और योनि को जोड़ती है, लेकिन निषेचन का सामान्य स्थान नहीं है।\n\nB. गलत। गर्भाशय की परत बाद में आरोपण का सामान्य स्थान है, निषेचन का सामान्य स्थान नहीं।\n\nC. सही। निषेचन सामान्यतः डिंबवाहिनी में होता है। इसके बाद विकसित होता भ्रूण गर्भाशय की ओर जाता है।\n\nD. गलत। मूत्राशय मूत्र जमा करता है और जनन मार्ग का हिस्सा नहीं है।"
       }
     }
   },
@@ -1145,7 +1145,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=1, laws of reflection; plane mirror geometry original application. Original independently authored question and explanation; independent bilingual content review pending."
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question or a confirmed CEN 10/2026 or 2027 exam pattern. Official CEN 09/2025 §14.1 p28 (Class 10 level) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28 and §16.3(d) p31 (permitted question languages) https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT concept reference: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=2, laws of reflection; plane mirror geometry original application. Original independently authored question and explanation; independent bilingual content review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1176,7 +1176,7 @@
     "id": "rrb:level1-cbt-m03-s24",
     "chapterId": "ga-science",
     "topicId": "atomic-structure",
-    "objective": "Determine electron and neutron numbers in charged species from proton mass number and ionic charge",
+    "objective": "Determine electron count and mass number of charged species from proton, electron and neutron counts and ionic charge",
     "difficulty": "difficult",
     "text": "A hypothetical ion X³⁻ has mass number 34 and 16 protons. A second ion Y²⁺ has 19 electrons and 22 neutrons. Which pair correctly gives X³⁻ electron count and Y²⁺ mass number respectively?",
     "options": [
