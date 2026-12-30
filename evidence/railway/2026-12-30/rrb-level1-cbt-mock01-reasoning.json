@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "rrb:level1-cbt-m01-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate a ladder's rung to its whole as a wheel's spoke to its whole",
+    "difficulty": "easy",
+    "text": "Rung : Ladder :: Spoke : ?",
+    "options": [
+      "Gate",
+      "Wheel",
+      "Rope",
+      "Handle"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A rung is part of a ladder, not the counterpart of a gate.",
+      "A rung is a component of a ladder; a spoke is a component of a wheel.",
+      "A rope is not normally composed of spokes.",
+      "A handle is not the whole object containing spokes."
+    ],
+    "rationale": "A. Incorrect. A rung is part of a ladder, not the counterpart of a gate.\n\nB. Correct. A rung is a component of a ladder; a spoke is a component of a wheel.\n\nC. Incorrect. A rope is not normally composed of spokes.\n\nD. Incorrect. A handle is not the whole object containing spokes.",
+    "translations": {
+      "hi": {
+        "text": "पायदान : सीढ़ी :: तीली (स्पोक) : ?",
+        "options": [
+          "फाटक",
+          "पहिया",
+          "रस्सी",
+          "हैंडल"
+        ],
+        "optionRationales": [
+          "पायदान सीढ़ी का हिस्सा है, फाटक का समतुल्य नहीं।",
+          "पायदान सीढ़ी का एक भाग है और स्पोक पहिए का एक भाग है।",
+          "रस्सी स्पोक से नहीं बनी होती।",
+          "हैंडल वह पूरा उपकरण नहीं है जिसमें स्पोक लगे हों।"
+        ],
+        "rationale": "A. गलत। पायदान सीढ़ी का हिस्सा है, फाटक का समतुल्य नहीं।\n\nB. सही। पायदान सीढ़ी का एक भाग है और स्पोक पहिए का एक भाग है।\n\nC. गलत। रस्सी स्पोक से नहीं बनी होती।\n\nD. गलत। हैंडल वह पूरा उपकरण नहीं है जिसमें स्पोक लगे हों।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Distinguish information about departures from documents showing payment for travel",
+    "difficulty": "easy",
+    "text": "Which item normally gives departure times rather than showing that a fare has been paid?",
+    "options": [
+      "Paid bus ticket",
+      "Paid railway ticket",
+      "Paid ferry ticket",
+      "Departure timetable"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A paid bus ticket normally records payment for travel.",
+      "A paid rail ticket shows a fare was paid.",
+      "A paid ferry ticket also shows payment for travel.",
+      "A timetable lists departure times; possessing it does not show that anyone paid a fare."
+    ],
+    "rationale": "A. Incorrect. A paid bus ticket normally records payment for travel.\n\nB. Incorrect. A paid rail ticket shows a fare was paid.\n\nC. Incorrect. A paid ferry ticket also shows payment for travel.\n\nD. Correct. A timetable lists departure times; possessing it does not show that anyone paid a fare.",
+    "translations": {
+      "hi": {
+        "text": "कौन-सी वस्तु सामान्यतः प्रस्थान का समय बताती है, किराया चुकाने का प्रमाण नहीं होती?",
+        "options": [
+          "भुगतान किया हुआ बस टिकट",
+          "भुगतान किया हुआ रेल टिकट",
+          "भुगतान किया हुआ नौका टिकट",
+          "प्रस्थान की समय-सारणी"
+        ],
+        "optionRationales": [
+          "भुगतान किया हुआ बस टिकट यात्रा का किराया चुकाने का प्रमाण होता है।",
+          "भुगतान किया हुआ रेल टिकट किराया भरने का प्रमाण है।",
+          "भुगतान किया हुआ नौका टिकट भी किराए का प्रमाण है।",
+          "समय-सारणी प्रस्थान के समय बताती है; इसे रखने का मतलब किराया भरना नहीं है।"
+        ],
+        "rationale": "A. गलत। भुगतान किया हुआ बस टिकट यात्रा का किराया चुकाने का प्रमाण होता है।\n\nB. गलत। भुगतान किया हुआ रेल टिकट किराया भरने का प्रमाण है।\n\nC. गलत। भुगतान किया हुआ नौका टिकट भी किराए का प्रमाण है।\n\nD. सही। समय-सारणी प्रस्थान के समय बताती है; इसे रखने का मतलब किराया भरना नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue successive differences repeating a three-step addition cycle",
+    "difficulty": "easy",
+    "text": "Complete: 4, 7, 10, 17, 20, 23, ?",
+    "options": [
+      "30",
+      "26",
+      "33",
+      "27"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The differences repeat +3, +3, +7. After 23, add 7 to obtain 30.",
+      "Adding 3 gives 26, but the two +3 steps have already occurred in this cycle.",
+      "There is no +10 step in the repeated pattern.",
+      "Adding 4 does not follow the +3,+3,+7 cycle."
+    ],
+    "rationale": "A. Correct. The differences repeat +3, +3, +7. After 23, add 7 to obtain 30.\n\nB. Incorrect. Adding 3 gives 26, but the two +3 steps have already occurred in this cycle.\n\nC. Incorrect. There is no +10 step in the repeated pattern.\n\nD. Incorrect. Adding 4 does not follow the +3,+3,+7 cycle.",
+    "translations": {
+      "hi": {
+        "text": "श्रृंखला पूरी कीजिए: 4, 7, 10, 17, 20, 23, ?",
+        "options": [
+          "30",
+          "26",
+          "33",
+          "27"
+        ],
+        "optionRationales": [
+          "अंतर बार-बार +3, +3, +7 है। 23 के बाद 7 जोड़ने पर 30 मिलता है।",
+          "3 जोड़ने पर 26 मिलता है, लेकिन इस चक्र के दोनों +3 चरण हो चुके हैं।",
+          "+10 का चरण इस क्रम में नहीं है।",
+          "4 जोड़ना +3,+3,+7 चक्र के अनुसार नहीं है।"
+        ],
+        "rationale": "A. सही। अंतर बार-बार +3, +3, +7 है। 23 के बाद 7 जोड़ने पर 30 मिलता है।\n\nB. गलत। 3 जोड़ने पर 26 मिलता है, लेकिन इस चक्र के दोनों +3 चरण हो चुके हैं।\n\nC. गलत। +10 का चरण इस क्रम में नहीं है।\n\nD. गलत। 4 जोड़ना +3,+3,+7 चक्र के अनुसार नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Encode a Latin-letter word using vowel versus consonant membership, with explicit vowel set",
+    "difficulty": "easy",
+    "text": "In a code, replace A, E, I, O, U with V and every other English letter with C. What is the code for FROST?",
+    "options": [
+      "CVCCC",
+      "CCCCC",
+      "CCVCC",
+      "CVVCC"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "R in position 2 is a consonant, not a vowel.",
+      "O in position 3 belongs to the given vowel set, so not all symbols are C.",
+      "F and R are consonants, O is a vowel, S and T are consonants: C C V C C.",
+      "Only O is a vowel; R cannot also be written V."
+    ],
+    "rationale": "A. Incorrect. R in position 2 is a consonant, not a vowel.\n\nB. Incorrect. O in position 3 belongs to the given vowel set, so not all symbols are C.\n\nC. Correct. F and R are consonants, O is a vowel, S and T are consonants: C C V C C.\n\nD. Incorrect. Only O is a vowel; R cannot also be written V.",
+    "translations": {
+      "hi": {
+        "text": "एक कूट में अंग्रेज़ी के अक्षर A, E, I, O, U की जगह V और बाकी हर अक्षर की जगह C लिखते हैं। FROST का कूट क्या है?",
+        "options": [
+          "CVCCC",
+          "CCCCC",
+          "CCVCC",
+          "CVVCC"
+        ],
+        "optionRationales": [
+          "दूसरे स्थान का R व्यंजन है, स्वर नहीं।",
+          "तीसरे स्थान का O दिए गए स्वरों में है, इसलिए सभी चिह्न C नहीं होंगे।",
+          "F और R व्यंजन, O स्वर, तथा S और T व्यंजन हैं: C C V C C।",
+          "केवल O स्वर है; R को V नहीं लिख सकते।"
+        ],
+        "rationale": "A. गलत। दूसरे स्थान का R व्यंजन है, स्वर नहीं।\n\nB. गलत। तीसरे स्थान का O दिए गए स्वरों में है, इसलिए सभी चिह्न C नहीं होंगे।\n\nC. सही। F और R व्यंजन, O स्वर, तथा S और T व्यंजन हैं: C C V C C।\n\nD. गलत। केवल O स्वर है; R को V नहीं लिख सकते।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Count distinct grandchildren from explicitly different children and nonoverlapping family branches",
+    "difficulty": "easy",
+    "text": "Bina has two children, Raj and Leela. Raj has two children and Leela has one child. All three children are different people. How many grandchildren does Bina have?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Two counts only Raj's children and omits Leela's child.",
+      "One counts only Leela's child and omits Raj's two children.",
+      "Bina's grandchildren are the children of Raj and Leela. They are distinct, so 2+1=3.",
+      "Five counts Bina's own children as well as her grandchildren, which is not requested."
+    ],
+    "rationale": "A. Incorrect. Two counts only Raj's children and omits Leela's child.\n\nB. Incorrect. One counts only Leela's child and omits Raj's two children.\n\nC. Correct. Bina's grandchildren are the children of Raj and Leela. They are distinct, so 2+1=3.\n\nD. Incorrect. Five counts Bina's own children as well as her grandchildren, which is not requested.",
+    "translations": {
+      "hi": {
+        "text": "बीना के दो बच्चे राज और लीला हैं। राज के दो बच्चे और लीला का एक बच्चा है। ये तीनों बच्चे अलग-अलग हैं। बीना के कुल कितने पोते-पोतियाँ और नाती-नातिन हैं?",
+        "options": [
+          "2",
+          "1",
+          "3",
+          "5"
+        ],
+        "optionRationales": [
+          "दो में केवल राज के बच्चे गिने गए हैं, लीला का बच्चा छूटा है।",
+          "एक में केवल लीला का बच्चा गिना गया है, राज के दो बच्चे छूटे हैं।",
+          "बीना के पोते-पोतियाँ या नाती-नातिन राज और लीला के बच्चे हैं। सभी अलग हैं, इसलिए 2+1=3।",
+          "पाँच में बीना के खुद के बच्चे भी गिने हैं, जबकि सिर्फ उनके बच्चों के बच्चे पूछे हैं।"
+        ],
+        "rationale": "A. गलत। दो में केवल राज के बच्चे गिने गए हैं, लीला का बच्चा छूटा है।\n\nB. गलत। एक में केवल लीला का बच्चा गिना गया है, राज के दो बच्चे छूटे हैं।\n\nC. सही। बीना के पोते-पोतियाँ या नाती-नातिन राज और लीला के बच्चे हैं। सभी अलग हैं, इसलिए 2+1=3।\n\nD. गलत। पाँच में बीना के खुद के बच्चे भी गिने हैं, जबकि सिर्फ उनके बच्चों के बच्चे पूछे हैं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Distinguish travel distance along two perpendicular route segments from straight-line separation",
+    "difficulty": "easy",
+    "text": "A worker walks 3 metres north and then 4 metres east without retracing any steps. How many metres does the worker actually walk along the two segments?",
+    "options": [
+      "7 metres",
+      "5 metres",
+      "1 metre",
+      "12 metres"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Add the distances of both segments: 3+4=7 metres walked.",
+      "Five metres is the straight-line displacement between the start and finish (√(3²+4²)=5), not the walked route.",
+      "Subtracting 4−3 does not represent the total distance travelled.",
+      "Multiplying 3×4 does not give the length of the two-part route."
+    ],
+    "rationale": "A. Correct. Add the distances of both segments: 3+4=7 metres walked.\n\nB. Incorrect. Five metres is the straight-line displacement between the start and finish (√(3²+4²)=5), not the walked route.\n\nC. Incorrect. Subtracting 4−3 does not represent the total distance travelled.\n\nD. Incorrect. Multiplying 3×4 does not give the length of the two-part route.",
+    "translations": {
+      "hi": {
+        "text": "एक कर्मचारी 3 मीटर उत्तर की ओर और फिर 4 मीटर पूर्व की ओर चलता है। वह वापस नहीं लौटता। उसने दोनों रास्तों पर वास्तव में कुल कितनी दूरी तय की?",
+        "options": [
+          "7 मीटर",
+          "5 मीटर",
+          "1 मीटर",
+          "12 मीटर"
+        ],
+        "optionRationales": [
+          "दोनों रास्तों की दूरी जोड़ें: 3+4=7 मीटर।",
+          "5 मीटर आरंभ से अंत की सीधी दूरी है (√(3²+4²)=5), चली हुई कुल दूरी नहीं।",
+          "4−3 करना कुल चली दूरी नहीं बताता।",
+          "3×4 करने से दोनों रास्तों की लंबाई नहीं मिलती।"
+        ],
+        "rationale": "A. सही। दोनों रास्तों की दूरी जोड़ें: 3+4=7 मीटर।\n\nB. गलत। 5 मीटर आरंभ से अंत की सीधी दूरी है (√(3²+4²)=5), चली हुई कुल दूरी नहीं।\n\nC. गलत। 4−3 करना कुल चली दूरी नहीं बताता।\n\nD. गलत। 3×4 करने से दोनों रास्तों की लंबाई नहीं मिलती।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "nonverbal-reasoning",
+    "objective": "Identify the only arrangement where two marked card edges face each other when set side by side",
+    "difficulty": "easy",
+    "text": "Two square cards lie side by side with a small gap. Each has a black band on exactly one edge. Which pair of marked edges faces the gap from both cards?",
+    "options": [
+      "Top edge of left card and top edge of right card",
+      "Left edge of left card and right edge of right card",
+      "Bottom edge of left card and top edge of right card",
+      "Right edge of left card and left edge of right card"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Both bands face upward, not toward the gap.",
+      "These bands are on the two outside edges, away from the gap.",
+      "These are horizontal edges, not the two facing vertical edges.",
+      "The two closest vertical edges are the left card's right edge and the right card's left edge."
+    ],
+    "rationale": "A. Incorrect. Both bands face upward, not toward the gap.\n\nB. Incorrect. These bands are on the two outside edges, away from the gap.\n\nC. Incorrect. These are horizontal edges, not the two facing vertical edges.\n\nD. Correct. The two closest vertical edges are the left card's right edge and the right card's left edge.",
+    "translations": {
+      "hi": {
+        "text": "दो वर्गाकार कार्ड थोड़े अंतर के साथ बगल-बगल रखे हैं। प्रत्येक के केवल एक किनारे पर काली पट्टी है। कौन-से चिह्नित किनारे दोनों कार्डों से बीच के अंतर की ओर हैं?",
+        "options": [
+          "बाएँ कार्ड का ऊपरी किनारा और दाएँ कार्ड का ऊपरी किनारा",
+          "बाएँ कार्ड का बायाँ किनारा और दाएँ कार्ड का दायाँ किनारा",
+          "बाएँ कार्ड का निचला किनारा और दाएँ कार्ड का ऊपरी किनारा",
+          "बाएँ कार्ड का दायाँ किनारा और दाएँ कार्ड का बायाँ किनारा"
+        ],
+        "optionRationales": [
+          "दोनों पट्टियाँ ऊपर की ओर हैं, बीच के अंतर की ओर नहीं।",
+          "ये बाहरी किनारे हैं, बीच के अंतर से दूर।",
+          "ये क्षैतिज किनारे हैं, आमने-सामने वाले खड़े किनारे नहीं।",
+          "बाएँ कार्ड का दायाँ और दाएँ कार्ड का बायाँ किनारा एक-दूसरे के सबसे पास है।"
+        ],
+        "rationale": "A. गलत। दोनों पट्टियाँ ऊपर की ओर हैं, बीच के अंतर की ओर नहीं।\n\nB. गलत। ये बाहरी किनारे हैं, बीच के अंतर से दूर।\n\nC. गलत। ये क्षैतिज किनारे हैं, आमने-सामने वाले खड़े किनारे नहीं।\n\nD. सही। बाएँ कार्ड का दायाँ और दाएँ कार्ड का बायाँ किनारा एक-दूसरे के सबसे पास है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "order-ranking",
+    "objective": "Find the number of people strictly between two ranks counted from opposite ends of a known queue",
+    "difficulty": "easy",
+    "text": "There are 20 people in one queue. P is fourth from the front. Q is fifth from the back. How many people stand strictly between P and Q?",
+    "options": [
+      "12",
+      "11",
+      "10",
+      "15"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Q is sixteenth from the front. The difference 16−4=12 includes one endpoint.",
+      "Q is 20−5+1=16th from the front. Positions 5 through 15 lie strictly between P and Q: 16−4−1=11.",
+      "Ten omits one of the intervening positions.",
+      "Fifteen is not the difference between their positions; it includes people outside the interval."
+    ],
+    "rationale": "A. Incorrect. Q is sixteenth from the front. The difference 16−4=12 includes one endpoint.\n\nB. Correct. Q is 20−5+1=16th from the front. Positions 5 through 15 lie strictly between P and Q: 16−4−1=11.\n\nC. Incorrect. Ten omits one of the intervening positions.\n\nD. Incorrect. Fifteen is not the difference between their positions; it includes people outside the interval.",
+    "translations": {
+      "hi": {
+        "text": "एक कतार में 20 लोग हैं। P आगे से चौथे स्थान पर है। Q पीछे से पाँचवें स्थान पर है। P और Q के ठीक बीच कितने लोग हैं?",
+        "options": [
+          "12",
+          "11",
+          "10",
+          "15"
+        ],
+        "optionRationales": [
+          "Q आगे से 16वाँ है। 16−4=12 में एक छोर भी गिना जाता है।",
+          "Q आगे से 20−5+1=16वाँ है। P और Q के बीच स्थान 5 से 15 हैं: 16−4−1=11।",
+          "दस करने पर बीच का एक स्थान छूट जाता है।",
+          "पंद्रह दोनों स्थानों का अंतर नहीं है; उससे बाहर के लोग भी गिने जाते हैं।"
+        ],
+        "rationale": "A. गलत। Q आगे से 16वाँ है। 16−4=12 में एक छोर भी गिना जाता है।\n\nB. सही। Q आगे से 20−5+1=16वाँ है। P और Q के बीच स्थान 5 से 15 हैं: 16−4−1=11।\n\nC. गलत। दस करने पर बीच का एक स्थान छूट जाता है।\n\nD. गलत। पंद्रह दोनों स्थानों का अंतर नहीं है; उससे बाहर के लोग भी गिने जाते हैं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Apply two successive universal inclusion statements to infer a universal conclusion",
+    "difficulty": "easy",
+    "text": "All safety helmets are protective equipment. All protective equipment is checked before use. Which conclusion must follow?",
+    "options": [
+      "Everything checked before use is a helmet",
+      "No safety helmet is checked before use",
+      "All protective equipment is a safety helmet",
+      "All safety helmets are checked before use"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Checking does not prove that an item is a helmet; other equipment may be checked.",
+      "This contradicts both statements taken together.",
+      "Helmets are one kind of protective equipment; other kinds may exist.",
+      "Helmets are included in protective equipment. All members of that larger group are checked before use. Therefore all safety helmets are checked."
+    ],
+    "rationale": "A. Incorrect. Checking does not prove that an item is a helmet; other equipment may be checked.\n\nB. Incorrect. This contradicts both statements taken together.\n\nC. Incorrect. Helmets are one kind of protective equipment; other kinds may exist.\n\nD. Correct. Helmets are included in protective equipment. All members of that larger group are checked before use. Therefore all safety helmets are checked.",
+    "translations": {
+      "hi": {
+        "text": "सभी सुरक्षा हेलमेट सुरक्षात्मक उपकरण हैं। उपयोग से पहले सभी सुरक्षात्मक उपकरणों की जाँच होती है। कौन-सा निष्कर्ष निश्चित है?",
+        "options": [
+          "उपयोग से पहले जाँची गई हर वस्तु हेलमेट है",
+          "किसी सुरक्षा हेलमेट की उपयोग से पहले जाँच नहीं होती",
+          "सभी सुरक्षात्मक उपकरण सुरक्षा हेलमेट हैं",
+          "सभी सुरक्षा हेलमेटों की उपयोग से पहले जाँच होती है"
+        ],
+        "optionRationales": [
+          "जाँच होने से वस्तु हेलमेट सिद्ध नहीं होती; अन्य उपकरण भी जाँचे जा सकते हैं।",
+          "यह दोनों कथनों के संयुक्त निष्कर्ष के विपरीत है।",
+          "हेलमेट सुरक्षात्मक उपकरण का एक प्रकार है; अन्य प्रकार भी हो सकते हैं।",
+          "हेलमेट सुरक्षात्मक उपकरणों में आते हैं। उस पूरे समूह की उपयोग से पहले जाँच होती है। इसलिए सभी सुरक्षा हेलमेट जाँचे जाते हैं।"
+        ],
+        "rationale": "A. गलत। जाँच होने से वस्तु हेलमेट सिद्ध नहीं होती; अन्य उपकरण भी जाँचे जा सकते हैं।\n\nB. गलत। यह दोनों कथनों के संयुक्त निष्कर्ष के विपरीत है।\n\nC. गलत। हेलमेट सुरक्षात्मक उपकरण का एक प्रकार है; अन्य प्रकार भी हो सकते हैं।\n\nD. सही। हेलमेट सुरक्षात्मक उपकरणों में आते हैं। उस पूरे समूह की उपयोग से पहले जाँच होती है। इसलिए सभी सुरक्षा हेलमेट जाँचे जाते हैं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply a digit-count comparison based on even digits within a four-digit label",
+    "difficulty": "easy",
+    "text": "A label earns one point for each even digit, including zero. Which label earns exactly three points?",
+    "options": [
+      "7135",
+      "2468",
+      "2085",
+      "4217"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "All four digits are odd, so it earns zero points.",
+      "All four digits are even, giving four points.",
+      "2, 0 and 8 are even; 5 is odd. It earns exactly three points.",
+      "4 and 2 are even; 1 and 7 are odd, giving two points."
+    ],
+    "rationale": "A. Incorrect. All four digits are odd, so it earns zero points.\n\nB. Incorrect. All four digits are even, giving four points.\n\nC. Correct. 2, 0 and 8 are even; 5 is odd. It earns exactly three points.\n\nD. Incorrect. 4 and 2 are even; 1 and 7 are odd, giving two points.",
+    "translations": {
+      "hi": {
+        "text": "किसी लेबल में हर सम अंक (शून्य सहित) के लिए एक अंक मिलता है। किस लेबल को ठीक तीन अंक मिलेंगे?",
+        "options": [
+          "7135",
+          "2468",
+          "2085",
+          "4217"
+        ],
+        "optionRationales": [
+          "चारों अंक विषम हैं, इसलिए कोई अंक नहीं मिलेगा।",
+          "चारों अंक सम हैं, इसलिए चार अंक मिलेंगे।",
+          "2, 0 और 8 सम हैं; 5 विषम है। ठीक तीन अंक मिलेंगे।",
+          "4 और 2 सम हैं; 1 और 7 विषम हैं, इसलिए दो अंक मिलेंगे।"
+        ],
+        "rationale": "A. गलत। चारों अंक विषम हैं, इसलिए कोई अंक नहीं मिलेगा।\n\nB. गलत। चारों अंक सम हैं, इसलिए चार अंक मिलेंगे।\n\nC. सही। 2, 0 और 8 सम हैं; 5 विषम है। ठीक तीन अंक मिलेंगे।\n\nD. गलत। 4 और 2 सम हैं; 1 और 7 विषम हैं, इसलिए दो अंक मिलेंगे।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Choose a valid candidate from explicit time and ticket rules with both criteria required",
+    "difficulty": "easy",
+    "text": "A room may be used only by holders of a valid pass who arrive before 10:00. Who may use it?",
+    "options": [
+      "No pass, arrives 09:30",
+      "Valid pass, arrives 09:55",
+      "Valid pass, arrives 10:05",
+      "No pass, arrives 10:00"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Arriving early is not enough without a valid pass.",
+      "The person has a valid pass and arrives before 10:00, meeting both requirements.",
+      "A valid pass alone is not enough; 10:05 is later than the cutoff.",
+      "This person lacks a pass and does not arrive before 10:00."
+    ],
+    "rationale": "A. Incorrect. Arriving early is not enough without a valid pass.\n\nB. Correct. The person has a valid pass and arrives before 10:00, meeting both requirements.\n\nC. Incorrect. A valid pass alone is not enough; 10:05 is later than the cutoff.\n\nD. Incorrect. This person lacks a pass and does not arrive before 10:00.",
+    "translations": {
+      "hi": {
+        "text": "कमरे का उपयोग केवल वैध पास रखने वाले और 10:00 से पहले पहुँचने वाले लोग कर सकते हैं। कौन इसका उपयोग कर सकता है?",
+        "options": [
+          "पास नहीं, 09:30 पर पहुँचता है",
+          "वैध पास, 09:55 पर पहुँचता है",
+          "वैध पास, 10:05 पर पहुँचता है",
+          "पास नहीं, 10:00 पर पहुँचता है"
+        ],
+        "optionRationales": [
+          "वैध पास के बिना जल्दी पहुँचना पर्याप्त नहीं है।",
+          "वैध पास है और 10:00 से पहले पहुँचा है; दोनों शर्तें पूरी हैं।",
+          "केवल पास पर्याप्त नहीं है; 10:05 निर्धारित समय के बाद है।",
+          "इस व्यक्ति के पास पास नहीं है और वह 10:00 से पहले भी नहीं पहुँचा।"
+        ],
+        "rationale": "A. गलत। वैध पास के बिना जल्दी पहुँचना पर्याप्त नहीं है।\n\nB. सही। वैध पास है और 10:00 से पहले पहुँचा है; दोनों शर्तें पूरी हैं।\n\nC. गलत। केवल पास पर्याप्त नहीं है; 10:05 निर्धारित समय के बाद है।\n\nD. गलत। इस व्यक्ति के पास पास नहीं है और वह 10:00 से पहले भी नहीं पहुँचा।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Recognise two letter strings with exactly the same letters including repeated multiplicity",
+    "difficulty": "easy",
+    "text": "Which group can be rearranged to make the letter group TREAT, using every letter exactly once?",
+    "options": [
+      "TATER",
+      "TRATEE",
+      "TREES",
+      "TREAD"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "TREAT contains T twice, and R,E,A once each. TATER contains exactly the same letters and counts.",
+      "This contains six letters and two E's, while TREAT has five letters and only one E.",
+      "TREES has two E's and S, but lacks A and the second T.",
+      "TREAD contains D instead of the second T."
+    ],
+    "rationale": "A. Correct. TREAT contains T twice, and R,E,A once each. TATER contains exactly the same letters and counts.\n\nB. Incorrect. This contains six letters and two E's, while TREAT has five letters and only one E.\n\nC. Incorrect. TREES has two E's and S, but lacks A and the second T.\n\nD. Incorrect. TREAD contains D instead of the second T.",
+    "translations": {
+      "hi": {
+        "text": "किस समूह के अक्षरों को पुनः व्यवस्थित करके TREAT बनाया जा सकता है, जिसमें हर दिया अक्षर ठीक एक बार इस्तेमाल हो?",
+        "options": [
+          "TATER",
+          "TRATEE",
+          "TREES",
+          "TREAD"
+        ],
+        "optionRationales": [
+          "TREAT में T दो बार तथा R,E,A एक-एक बार हैं। TATER में वही अक्षर और उतनी ही बार हैं।",
+          "इसमें छह अक्षर और दो E हैं, जबकि TREAT में पाँच अक्षर और केवल एक E है।",
+          "TREES में दो E और S हैं, लेकिन A और दूसरा T नहीं हैं।",
+          "TREAD में दूसरे T की जगह D है।"
+        ],
+        "rationale": "A. सही। TREAT में T दो बार तथा R,E,A एक-एक बार हैं। TATER में वही अक्षर और उतनी ही बार हैं।\n\nB. गलत। इसमें छह अक्षर और दो E हैं, जबकि TREAT में पाँच अक्षर और केवल एक E है।\n\nC. गलत। TREES में दो E और S हैं, लेकिन A और दूसरा T नहीं हैं।\n\nD. गलत। TREAD में दूसरे T की जगह D है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Encode how many times the middle character occurs in an odd-length label",
+    "difficulty": "easy",
+    "text": "A code is the number of times the third letter of a five-letter label appears in that entire label. What is the code for ABACA?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A is not present just once; it appears at three positions.",
+      "The third letter A occurs three times, not twice.",
+      "The third letter is A. It occurs at positions 1, 3 and 5, so the code is 3.",
+      "Five is the length of the entire label, not the frequency of A."
+    ],
+    "rationale": "A. Incorrect. A is not present just once; it appears at three positions.\n\nB. Incorrect. The third letter A occurs three times, not twice.\n\nC. Correct. The third letter is A. It occurs at positions 1, 3 and 5, so the code is 3.\n\nD. Incorrect. Five is the length of the entire label, not the frequency of A.",
+    "translations": {
+      "hi": {
+        "text": "किसी पाँच अक्षरों के लेबल का कूट उस पूरे लेबल में तीसरे अक्षर के आने की संख्या है। ABACA का कूट क्या है?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "optionRationales": [
+          "A केवल एक बार नहीं है; वह तीन स्थानों पर है।",
+          "तीसरा अक्षर A तीन बार आता है, दो बार नहीं।",
+          "तीसरा अक्षर A है। वह 1, 3 और 5 स्थानों पर आता है, इसलिए कूट 3 है।",
+          "पाँच पूरे लेबल की लंबाई है, A की आवृत्ति नहीं।"
+        ],
+        "rationale": "A. गलत। A केवल एक बार नहीं है; वह तीन स्थानों पर है।\n\nB. गलत। तीसरा अक्षर A तीन बार आता है, दो बार नहीं।\n\nC. सही। तीसरा अक्षर A है। वह 1, 3 और 5 स्थानों पर आता है, इसलिए कूट 3 है।\n\nD. गलत। पाँच पूरे लेबल की लंबाई है, A की आवृत्ति नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify a closed three-sided shape from its boundary description, not its orientation",
+    "difficulty": "easy",
+    "text": "Which description cannot refer to a triangle?",
+    "options": [
+      "A closed shape with three straight sides",
+      "A shape with three corners",
+      "A triangle turned upside down",
+      "A closed shape with four straight sides"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A triangle is a closed shape of three straight sides.",
+      "A triangle has three corners.",
+      "Turning a triangle does not change its number of sides.",
+      "A closed polygon with four straight sides is a quadrilateral, not a triangle."
+    ],
+    "rationale": "A. Incorrect. A triangle is a closed shape of three straight sides.\n\nB. Incorrect. A triangle has three corners.\n\nC. Incorrect. Turning a triangle does not change its number of sides.\n\nD. Correct. A closed polygon with four straight sides is a quadrilateral, not a triangle.",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा वर्णन त्रिभुज के लिए संभव नहीं है?",
+        "options": [
+          "तीन सीधी भुजाओं वाली बंद आकृति",
+          "तीन कोनों वाली आकृति",
+          "उलटा घुमाया गया त्रिभुज",
+          "चार सीधी भुजाओं वाली बंद आकृति"
+        ],
+        "optionRationales": [
+          "त्रिभुज तीन सीधी भुजाओं वाली बंद आकृति है।",
+          "त्रिभुज के तीन कोने होते हैं।",
+          "त्रिभुज को घुमाने से उसकी भुजाओं की संख्या नहीं बदलती।",
+          "चार सीधी भुजाओं वाली बंद बहुभुज आकृति चतुर्भुज है, त्रिभुज नहीं।"
+        ],
+        "rationale": "A. गलत। त्रिभुज तीन सीधी भुजाओं वाली बंद आकृति है।\n\nB. गलत। त्रिभुज के तीन कोने होते हैं।\n\nC. गलत। त्रिभुज को घुमाने से उसकी भुजाओं की संख्या नहीं बदलती।\n\nD. सही। चार सीधी भुजाओं वाली बंद बहुभुज आकृति चतुर्भुज है, त्रिभुज नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Decide sufficiency of individual statements specifying a specific quantity or only a total",
+    "difficulty": "easy",
+    "text": "How many blue tokens are in a box? Statement I: The box contains 12 tokens in total. Statement II: Seven tokens in the box are blue. Which statement alone is sufficient?",
+    "options": [
+      "I only",
+      "II only",
+      "Both together are necessary",
+      "Neither is sufficient"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The total does not tell us how many of the tokens are blue.",
+      "Statement II directly gives seven blue tokens, so it alone is enough.",
+      "Statement I adds no necessary information because II supplies the exact number.",
+      "II alone gives the answer, so it is not true that neither is sufficient."
+    ],
+    "rationale": "A. Incorrect. The total does not tell us how many of the tokens are blue.\n\nB. Correct. Statement II directly gives seven blue tokens, so it alone is enough.\n\nC. Incorrect. Statement I adds no necessary information because II supplies the exact number.\n\nD. Incorrect. II alone gives the answer, so it is not true that neither is sufficient.",
+    "translations": {
+      "hi": {
+        "text": "डिब्बे में कितने नीले टोकन हैं? कथन I: डिब्बे में कुल 12 टोकन हैं। कथन II: डिब्बे में 7 नीले टोकन हैं। कौन-सा कथन अकेले पर्याप्त है?",
+        "options": [
+          "केवल I",
+          "केवल II",
+          "दोनों साथ आवश्यक हैं",
+          "कोई भी पर्याप्त नहीं है"
+        ],
+        "optionRationales": [
+          "कुल संख्या से नीले टोकनों की संख्या पता नहीं चलती।",
+          "कथन II सीधे सात नीले टोकन बताता है, इसलिए अकेले पर्याप्त है।",
+          "कथन I आवश्यक नहीं है क्योंकि II ठीक संख्या देता है।",
+          "II अकेले उत्तर देता है, इसलिए 'कोई भी पर्याप्त नहीं' गलत है।"
+        ],
+        "rationale": "A. गलत। कुल संख्या से नीले टोकनों की संख्या पता नहीं चलती।\n\nB. सही। कथन II सीधे सात नीले टोकन बताता है, इसलिए अकेले पर्याप्त है।\n\nC. गलत। कथन I आवश्यक नहीं है क्योंकि II ठीक संख्या देता है।\n\nD. गलत। II अकेले उत्तर देता है, इसलिए 'कोई भी पर्याप्त नहीं' गलत है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Complete nonoverlapping pairs where the second term is the first term divided by two and pair starts increase by four",
+    "difficulty": "medium",
+    "text": "Complete: 8, 4, 12, 6, 16, 8, 20, ?",
+    "options": [
+      "12",
+      "24",
+      "10",
+      "16"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "12 is not half of 20.",
+      "24 would be the first term of the next pair, not the second term of the current pair.",
+      "Group as (8,4), (12,6), (16,8), (20,?). Each second term is half the first, and first terms increase by 4. So 20÷2=10.",
+      "16 is the first term of the previous pair, not half of 20."
+    ],
+    "rationale": "A. Incorrect. 12 is not half of 20.\n\nB. Incorrect. 24 would be the first term of the next pair, not the second term of the current pair.\n\nC. Correct. Group as (8,4), (12,6), (16,8), (20,?). Each second term is half the first, and first terms increase by 4. So 20÷2=10.\n\nD. Incorrect. 16 is the first term of the previous pair, not half of 20.",
+    "translations": {
+      "hi": {
+        "text": "श्रृंखला पूरी कीजिए: 8, 4, 12, 6, 16, 8, 20, ?",
+        "options": [
+          "12",
+          "24",
+          "10",
+          "16"
+        ],
+        "optionRationales": [
+          "12, 20 का आधा नहीं है।",
+          "24 अगली जोड़ी का पहला पद होगा, वर्तमान जोड़ी का दूसरा नहीं।",
+          "जोड़ियाँ (8,4), (12,6), (16,8), (20,?) हैं। हर दूसरा पद पहले का आधा है और पहले पद 4-4 बढ़ते हैं। 20÷2=10।",
+          "16 पिछली जोड़ी का पहला पद है, 20 का आधा नहीं।"
+        ],
+        "rationale": "A. गलत। 12, 20 का आधा नहीं है।\n\nB. गलत। 24 अगली जोड़ी का पहला पद होगा, वर्तमान जोड़ी का दूसरा नहीं।\n\nC. सही। जोड़ियाँ (8,4), (12,6), (16,8), (20,?) हैं। हर दूसरा पद पहले का आधा है और पहले पद 4-4 बढ़ते हैं। 20÷2=10।\n\nD. गलत। 16 पिछली जोड़ी का पहला पद है, 20 का आधा नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "order-ranking",
+    "objective": "Identify the middle position from two separate immediate-neighbour constraints in a five-object line",
+    "difficulty": "medium",
+    "text": "Five tools P,Q,R,S,T are placed left to right. Q is immediately left of R, S immediately right of R, and T is at the right end. P is at the left end. Which tool is in the middle?",
+    "options": [
+      "R",
+      "Q",
+      "S",
+      "T"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "With P and T at the ends, Q,R,S must occupy positions 2,3,4 in that order; R is in the middle.",
+      "Q is second, immediately before R.",
+      "S is fourth, immediately after R.",
+      "T is fifth, the right end."
+    ],
+    "rationale": "A. Correct. With P and T at the ends, Q,R,S must occupy positions 2,3,4 in that order; R is in the middle.\n\nB. Incorrect. Q is second, immediately before R.\n\nC. Incorrect. S is fourth, immediately after R.\n\nD. Incorrect. T is fifth, the right end.",
+    "translations": {
+      "hi": {
+        "text": "पाँच उपकरण P,Q,R,S,T बाएँ से दाएँ रखे हैं। Q ठीक R के बाएँ, S ठीक R के दाएँ, T दाएँ छोर पर और P बाएँ छोर पर है। बीच में कौन-सा उपकरण है?",
+        "options": [
+          "R",
+          "Q",
+          "S",
+          "T"
+        ],
+        "optionRationales": [
+          "P और T छोरों पर हैं। Q,R,S क्रम से 2,3,4 स्थान पर होंगे। बीच में R है।",
+          "Q दूसरे स्थान पर, R के ठीक पहले है।",
+          "S चौथे स्थान पर, R के ठीक बाद है।",
+          "T पाँचवें स्थान पर, दाएँ छोर पर है।"
+        ],
+        "rationale": "A. सही। P और T छोरों पर हैं। Q,R,S क्रम से 2,3,4 स्थान पर होंगे। बीच में R है।\n\nB. गलत। Q दूसरे स्थान पर, R के ठीक पहले है।\n\nC. गलत। S चौथे स्थान पर, R के ठीक बाद है।\n\nD. गलत। T पाँचवें स्थान पर, दाएँ छोर पर है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Count a child's first cousins across two explicitly distinct parental sibling branches",
+    "difficulty": "medium",
+    "text": "Kavita has one child, Nikhil. Kavita has two biological sisters. One sister has two children and the other has three. All five children are distinct and Nikhil's father has no siblings. How many first cousins does Nikhil have?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Two counts only one maternal aunt's children, omitting the other aunt's children.",
+      "Three counts only the other maternal aunt's children.",
+      "Six includes Nikhil himself, who is not his own cousin.",
+      "The children of both of Nikhil's maternal aunts are his first cousins: 2+3=5, and his father has no siblings."
+    ],
+    "rationale": "A. Incorrect. Two counts only one maternal aunt's children, omitting the other aunt's children.\n\nB. Incorrect. Three counts only the other maternal aunt's children.\n\nC. Incorrect. Six includes Nikhil himself, who is not his own cousin.\n\nD. Correct. The children of both of Nikhil's maternal aunts are his first cousins: 2+3=5, and his father has no siblings.",
+    "translations": {
+      "hi": {
+        "text": "कविता का एक बच्चा निखिल है। कविता की दो सगी बहनें हैं। एक बहन के दो और दूसरी के तीन बच्चे हैं। पाँचों बच्चे अलग हैं और निखिल के पिता का कोई भाई-बहन नहीं है। निखिल के कुल कितने ममेरे, मौसेरे, चचेरे या फुफेरे भाई-बहन (प्रथम कज़िन) हैं?",
+        "options": [
+          "2",
+          "3",
+          "6",
+          "5"
+        ],
+        "optionRationales": [
+          "दो में केवल एक मौसी के बच्चे गिने हैं, दूसरी के बच्चे छूट गए हैं।",
+          "तीन में केवल दूसरी मौसी के बच्चे गिने हैं।",
+          "छह में खुद निखिल भी जुड़ जाता है, जो अपना कज़िन नहीं है।",
+          "निखिल की दोनों मौसियों के बच्चे उसके मौसेरे भाई-बहन हैं: 2+3=5। पिता का कोई भाई-बहन नहीं है।"
+        ],
+        "rationale": "A. गलत। दो में केवल एक मौसी के बच्चे गिने हैं, दूसरी के बच्चे छूट गए हैं।\n\nB. गलत। तीन में केवल दूसरी मौसी के बच्चे गिने हैं।\n\nC. गलत। छह में खुद निखिल भी जुड़ जाता है, जो अपना कज़िन नहीं है।\n\nD. सही। निखिल की दोनों मौसियों के बच्चे उसके मौसेरे भाई-बहन हैं: 2+3=5। पिता का कोई भाई-बहन नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "direction-sense",
+    "objective": "Infer final facing direction after a backward movement that does not turn the body",
+    "difficulty": "medium",
+    "text": "A person facing east turns left through 90°, walks 6 steps backward without turning, then turns right through 90°. Which direction is the person facing now?",
+    "options": [
+      "North",
+      "West",
+      "South",
+      "East"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "North is the facing direction after the first turn, before the final right turn.",
+      "The final turn does not turn north into west; it turns north into east.",
+      "Backward movement changes position, not the direction the body faces.",
+      "East turned left becomes north. Walking backward keeps the face north. Turning right from north gives east."
+    ],
+    "rationale": "A. Incorrect. North is the facing direction after the first turn, before the final right turn.\n\nB. Incorrect. The final turn does not turn north into west; it turns north into east.\n\nC. Incorrect. Backward movement changes position, not the direction the body faces.\n\nD. Correct. East turned left becomes north. Walking backward keeps the face north. Turning right from north gives east.",
+    "translations": {
+      "hi": {
+        "text": "एक व्यक्ति पूर्व की ओर मुँह करके खड़ा है। वह 90° बाएँ मुड़ता है, बिना घूमे 6 कदम पीछे चलता है, फिर 90° दाएँ मुड़ता है। अब उसका मुँह किस दिशा में है?",
+        "options": [
+          "उत्तर",
+          "पश्चिम",
+          "दक्षिण",
+          "पूर्व"
+        ],
+        "optionRationales": [
+          "पहले बाएँ मोड़ के बाद मुँह उत्तर में था, अंतिम दाएँ मोड़ से पहले।",
+          "उत्तर से दाएँ मुड़ने पर पश्चिम नहीं, पूर्व होता है।",
+          "पीछे चलने से स्थान बदलता है, मुँह की दिशा नहीं।",
+          "पूर्व से बाएँ मुड़कर उत्तर, पीछे चलने पर भी उत्तर, फिर उत्तर से दाएँ मुड़ने पर पूर्व।"
+        ],
+        "rationale": "A. गलत। पहले बाएँ मोड़ के बाद मुँह उत्तर में था, अंतिम दाएँ मोड़ से पहले।\n\nB. गलत। उत्तर से दाएँ मुड़ने पर पश्चिम नहीं, पूर्व होता है।\n\nC. गलत। पीछे चलने से स्थान बदलता है, मुँह की दिशा नहीं।\n\nD. सही। पूर्व से बाएँ मुड़कर उत्तर, पीछे चलने पर भी उत्तर, फिर उत्तर से दाएँ मुड़ने पर पूर्व।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding-decoding",
+    "objective": "Decode a two-part numeric letter-position code using twice the alphabet index",
+    "difficulty": "medium",
+    "text": "A=1, B=2, ..., Z=26. A code writes twice the alphabet position of the first letter, followed by the unchanged position of the second. Which two letters give the code 10-3?",
+    "options": [
+      "JC",
+      "EC",
+      "ED",
+      "CE"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "J has position 10, so the first code number would be 20.",
+      "The first position is 10÷2=5, which is E; the second is 3, which is C. EC gives 10-3.",
+      "D has position 4, so ED would produce 10-4.",
+      "C has position 3 and E position 5, producing 6-5."
+    ],
+    "rationale": "A. Incorrect. J has position 10, so the first code number would be 20.\n\nB. Correct. The first position is 10÷2=5, which is E; the second is 3, which is C. EC gives 10-3.\n\nC. Incorrect. D has position 4, so ED would produce 10-4.\n\nD. Incorrect. C has position 3 and E position 5, producing 6-5.",
+    "translations": {
+      "hi": {
+        "text": "A=1, B=2, ..., Z=26। कूट पहले अक्षर के वर्णक्रम स्थान का दोगुना और फिर दूसरे अक्षर का मूल स्थान लिखता है। 10-3 किस दो अक्षरों का कूट है?",
+        "options": [
+          "JC",
+          "EC",
+          "ED",
+          "CE"
+        ],
+        "optionRationales": [
+          "J का स्थान 10 है, इसलिए पहले कूट अंक 20 होता।",
+          "पहला स्थान 10÷2=5 यानी E, दूसरा 3 यानी C है। EC से 10-3 मिलता है।",
+          "D का स्थान 4 है, इसलिए ED से 10-4 बनता।",
+          "C का स्थान 3 और E का 5 है, इसलिए 6-5 बनता।"
+        ],
+        "rationale": "A. गलत। J का स्थान 10 है, इसलिए पहले कूट अंक 20 होता।\n\nB. सही। पहला स्थान 10÷2=5 यानी E, दूसरा 3 यानी C है। EC से 10-3 मिलता है।\n\nC. गलत। D का स्थान 4 है, इसलिए ED से 10-4 बनता।\n\nD. गलत। C का स्थान 3 और E का 5 है, इसलिए 6-5 बनता।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Use two independent linear conditions to determine counts of two token colours",
+    "difficulty": "medium",
+    "text": "How many red tokens are there? I: Red and green tokens total 18. II: There are four more red tokens than green tokens. Which information is sufficient?",
+    "options": [
+      "I alone",
+      "II alone",
+      "Both together, neither alone",
+      "Neither, even together"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Many red and green pairs sum to 18, such as 10 and 8 or 11 and 7.",
+      "A difference of four can occur with many totals, such as 5 and 1 or 11 and 7.",
+      "Let red be R and green G. R+G=18 and R−G=4. Add: 2R=22, hence R=11. Neither statement alone fixes R.",
+      "Both equations give the unique answer 11, so they are sufficient."
+    ],
+    "rationale": "A. Incorrect. Many red and green pairs sum to 18, such as 10 and 8 or 11 and 7.\n\nB. Incorrect. A difference of four can occur with many totals, such as 5 and 1 or 11 and 7.\n\nC. Correct. Let red be R and green G. R+G=18 and R−G=4. Add: 2R=22, hence R=11. Neither statement alone fixes R.\n\nD. Incorrect. Both equations give the unique answer 11, so they are sufficient.",
+    "translations": {
+      "hi": {
+        "text": "लाल टोकनों की संख्या कितनी है? I: लाल और हरे टोकन कुल 18 हैं। II: लाल टोकन हरे से चार अधिक हैं। कौन-सी जानकारी पर्याप्त है?",
+        "options": [
+          "केवल I",
+          "केवल II",
+          "दोनों साथ, कोई अकेला नहीं",
+          "दोनों साथ भी पर्याप्त नहीं"
+        ],
+        "optionRationales": [
+          "लाल और हरे की कई जोड़ियाँ 18 होती हैं, जैसे 10 और 8 या 11 और 7।",
+          "चार का अंतर कई कुल संख्याओं में हो सकता है, जैसे 5 और 1 या 11 और 7।",
+          "लाल R और हरे G मानें। R+G=18 और R−G=4। जोड़ने पर 2R=22, इसलिए R=11। अकेला कोई कथन R तय नहीं करता।",
+          "दोनों समीकरणों से ठीक 11 मिलता है, इसलिए पर्याप्त हैं।"
+        ],
+        "rationale": "A. गलत। लाल और हरे की कई जोड़ियाँ 18 होती हैं, जैसे 10 और 8 या 11 और 7।\n\nB. गलत। चार का अंतर कई कुल संख्याओं में हो सकता है, जैसे 5 और 1 या 11 और 7।\n\nC. सही। लाल R और हरे G मानें। R+G=18 और R−G=4। जोड़ने पर 2R=22, इसलिए R=11। अकेला कोई कथन R तय नहीं करता।\n\nD. गलत। दोनों समीकरणों से ठीक 11 मिलता है, इसलिए पर्याप्त हैं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Derive a necessary particular conclusion from an existential member and a universal exclusion",
+    "difficulty": "medium",
+    "text": "Some drivers are instructors. No instructor is a trainee. Which conclusion necessarily follows?",
+    "options": [
+      "Some drivers are not trainees",
+      "All drivers are trainees",
+      "All drivers are instructors",
+      "No driver is a trainee"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "At least one driver is an instructor; no instructor is a trainee, so at least one driver is not a trainee.",
+      "That conflicts with the drivers who are instructors.",
+      "Some does not mean all; other drivers need not be instructors.",
+      "Drivers who are not instructors may be trainees. The statements exclude only the instructor group."
+    ],
+    "rationale": "A. Correct. At least one driver is an instructor; no instructor is a trainee, so at least one driver is not a trainee.\n\nB. Incorrect. That conflicts with the drivers who are instructors.\n\nC. Incorrect. Some does not mean all; other drivers need not be instructors.\n\nD. Incorrect. Drivers who are not instructors may be trainees. The statements exclude only the instructor group.",
+    "translations": {
+      "hi": {
+        "text": "कुछ चालक प्रशिक्षक हैं। कोई प्रशिक्षक प्रशिक्षु नहीं है। कौन-सा निष्कर्ष निश्चित रूप से निकलता है?",
+        "options": [
+          "कुछ चालक प्रशिक्षु नहीं हैं",
+          "सभी चालक प्रशिक्षु हैं",
+          "सभी चालक प्रशिक्षक हैं",
+          "कोई चालक प्रशिक्षु नहीं है"
+        ],
+        "optionRationales": [
+          "कम-से-कम एक चालक प्रशिक्षक है। कोई प्रशिक्षक प्रशिक्षु नहीं है, इसलिए कम-से-कम एक चालक प्रशिक्षु नहीं है।",
+          "यह उन चालकों के अस्तित्व के विरुद्ध है जो प्रशिक्षक हैं।",
+          "कुछ का मतलब सभी नहीं; अन्य चालक प्रशिक्षक न भी हों।",
+          "जो चालक प्रशिक्षक नहीं हैं वे प्रशिक्षु हो सकते हैं। कथन केवल प्रशिक्षक समूह को बाहर करते हैं।"
+        ],
+        "rationale": "A. सही। कम-से-कम एक चालक प्रशिक्षक है। कोई प्रशिक्षक प्रशिक्षु नहीं है, इसलिए कम-से-कम एक चालक प्रशिक्षु नहीं है।\n\nB. गलत। यह उन चालकों के अस्तित्व के विरुद्ध है जो प्रशिक्षक हैं।\n\nC. गलत। कुछ का मतलब सभी नहीं; अन्य चालक प्रशिक्षक न भी हों।\n\nD. गलत। जो चालक प्रशिक्षक नहीं हैं वे प्रशिक्षु हो सकते हैं। कथन केवल प्रशिक्षक समूह को बाहर करते हैं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "nonverbal-reasoning",
+    "objective": "Track a black dot relative to the horizontal midline after reflection and a half-turn",
+    "difficulty": "medium",
+    "text": "A square card has a black dot near its upper-left corner. First reflect the card's pattern across its horizontal centre line (top exchanges with bottom, left stays left). Then rotate the reflected pattern 180°. Where is the dot now?",
+    "options": [
+      "Bottom-right",
+      "Bottom-left",
+      "Upper-left",
+      "Upper-right"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The first reflection moves the point downward. The half-turn then moves it back upward, not down.",
+      "This is the position after the reflection alone.",
+      "The half-turn changes both top/bottom and left/right; the left side does not remain left.",
+      "Upper-left reflects to bottom-left. A 180° turn changes bottom to top and left to right, giving upper-right."
+    ],
+    "rationale": "A. Incorrect. The first reflection moves the point downward. The half-turn then moves it back upward, not down.\n\nB. Incorrect. This is the position after the reflection alone.\n\nC. Incorrect. The half-turn changes both top/bottom and left/right; the left side does not remain left.\n\nD. Correct. Upper-left reflects to bottom-left. A 180° turn changes bottom to top and left to right, giving upper-right.",
+    "translations": {
+      "hi": {
+        "text": "एक वर्गाकार कार्ड के ऊपरी-बाएँ कोने के पास काला बिंदु है। पहले क्षैतिज मध्य रेखा में इसका प्रतिबिंब बनाएं (ऊपर-नीचे बदलें, बायाँ वहीं रहे)। फिर प्रतिबिंब को 180° घुमाएँ। बिंदु अब कहाँ है?",
+        "options": [
+          "निचला-दायाँ",
+          "निचला-बायाँ",
+          "ऊपरी-बायाँ",
+          "ऊपरी-दायाँ"
+        ],
+        "optionRationales": [
+          "पहला प्रतिबिंब बिंदु को नीचे ले जाता है। आधा घुमाव उसे फिर ऊपर लाता है, नीचे नहीं।",
+          "यह केवल प्रतिबिंब के बाद की स्थिति है।",
+          "180° घुमाने पर ऊपर-नीचे और बाएँ-दाएँ दोनों बदलते हैं; बायाँ नहीं रहता।",
+          "ऊपरी-बायाँ बिंदु प्रतिबिंब से निचले-बाएँ जाता है। 180° घुमाव से नीचे-ऊपर और बाएँ-दाएँ बदलकर ऊपरी-दायाँ मिलता है।"
+        ],
+        "rationale": "A. गलत। पहला प्रतिबिंब बिंदु को नीचे ले जाता है। आधा घुमाव उसे फिर ऊपर लाता है, नीचे नहीं।\n\nB. गलत। यह केवल प्रतिबिंब के बाद की स्थिति है।\n\nC. गलत। 180° घुमाने पर ऊपर-नीचे और बाएँ-दाएँ दोनों बदलते हैं; बायाँ नहीं रहता।\n\nD. सही। ऊपरी-बायाँ बिंदु प्रतिबिंब से निचले-बाएँ जाता है। 180° घुमाव से नीचे-ऊपर और बाएँ-दाएँ बदलकर ऊपरी-दायाँ मिलता है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Select the earliest departure meeting a minimum connection interval",
+    "difficulty": "medium",
+    "text": "A passenger arrives at 12:40 and needs at least 15 minutes for a safe connection. Services leave at 12:45, 12:55, 13:05 and 13:15. Which is the earliest service the passenger can take under this rule?",
+    "options": [
+      "12:45",
+      "12:55",
+      "13:05",
+      "13:15"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Only five minutes are available, less than 15.",
+      "12:40+15 minutes=12:55. This is the first departure meeting the minimum interval.",
+      "This allows 25 minutes, but an earlier eligible service exists at 12:55.",
+      "This allows 35 minutes, but it is not the earliest eligible departure."
+    ],
+    "rationale": "A. Incorrect. Only five minutes are available, less than 15.\n\nB. Correct. 12:40+15 minutes=12:55. This is the first departure meeting the minimum interval.\n\nC. Incorrect. This allows 25 minutes, but an earlier eligible service exists at 12:55.\n\nD. Incorrect. This allows 35 minutes, but it is not the earliest eligible departure.",
+    "translations": {
+      "hi": {
+        "text": "एक यात्री 12:40 पर पहुँचता है और सुरक्षित दूसरी सेवा पकड़ने के लिए कम-से-कम 15 मिनट चाहिए। सेवाएँ 12:45, 12:55, 13:05 और 13:15 पर चलती हैं। इस नियम के अनुसार सबसे पहली कौन-सी सेवा वह ले सकता है?",
+        "options": [
+          "12:45",
+          "12:55",
+          "13:05",
+          "13:15"
+        ],
+        "optionRationales": [
+          "केवल 5 मिनट हैं, 15 से कम।",
+          "12:40+15 मिनट=12:55। यह न्यूनतम अंतर पूरा करने वाली पहली सेवा है।",
+          "25 मिनट मिलते हैं, लेकिन 12:55 की पहले वाली सेवा भी योग्य है।",
+          "35 मिनट मिलते हैं, लेकिन यह सबसे पहली योग्य सेवा नहीं है।"
+        ],
+        "rationale": "A. गलत। केवल 5 मिनट हैं, 15 से कम।\n\nB. सही। 12:40+15 मिनट=12:55। यह न्यूनतम अंतर पूरा करने वाली पहली सेवा है।\n\nC. गलत। 25 मिनट मिलते हैं, लेकिन 12:55 की पहले वाली सेवा भी योग्य है।\n\nD. गलत। 35 मिनट मिलते हैं, लेकिन यह सबसे पहली योग्य सेवा नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "analytical-reasoning",
+    "objective": "Identify a valid distribution where each completed bundle needs one object from each of three types and one type limits output",
+    "difficulty": "medium",
+    "text": "A worker packs one red clip, one green clip and one blue clip in each packet. There are 13 red, 9 green and 11 blue clips. What is the maximum number of complete packets that can be packed?",
+    "options": [
+      "13",
+      "11",
+      "9",
+      "33"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Thirteen packets would require thirteen green and thirteen blue clips, but only 9 and 11 are available.",
+      "Eleven packets would need eleven green clips, but available green clips are only nine.",
+      "Each packet uses one of each colour. The limiting stock is 9 green clips; nine packets use nine of each, which are available.",
+      "33 is total clips, not complete packets. Three clips of different colours are needed per packet."
+    ],
+    "rationale": "A. Incorrect. Thirteen packets would require thirteen green and thirteen blue clips, but only 9 and 11 are available.\n\nB. Incorrect. Eleven packets would need eleven green clips, but available green clips are only nine.\n\nC. Correct. Each packet uses one of each colour. The limiting stock is 9 green clips; nine packets use nine of each, which are available.\n\nD. Incorrect. 33 is total clips, not complete packets. Three clips of different colours are needed per packet.",
+    "translations": {
+      "hi": {
+        "text": "एक कर्मचारी हर पैकेट में एक लाल, एक हरी और एक नीली क्लिप रखता है। लाल 13, हरी 9 और नीली 11 क्लिप हैं। अधिकतम कितने पूरे पैकेट बन सकेंगे?",
+        "options": [
+          "13",
+          "11",
+          "9",
+          "33"
+        ],
+        "optionRationales": [
+          "तेरह पैकेटों के लिए 13 हरी और 13 नीली क्लिप चाहिए, पर 9 और 11 ही हैं।",
+          "ग्यारह पैकेटों के लिए 11 हरी क्लिप चाहिए, पर केवल 9 हैं।",
+          "हर पैकेट में हर रंग की एक क्लिप चाहिए। हरी क्लिप की न्यूनतम उपलब्ध संख्या 9 है; नौ पैकेटों के लिए सभी रंगों की नौ-नौ क्लिप उपलब्ध हैं।",
+          "33 सभी क्लिपों का कुल है, पूरे पैकेट नहीं। हर पैकेट में तीन अलग रंग चाहिए।"
+        ],
+        "rationale": "A. गलत। तेरह पैकेटों के लिए 13 हरी और 13 नीली क्लिप चाहिए, पर 9 और 11 ही हैं।\n\nB. गलत। ग्यारह पैकेटों के लिए 11 हरी क्लिप चाहिए, पर केवल 9 हैं।\n\nC. सही। हर पैकेट में हर रंग की एक क्लिप चाहिए। हरी क्लिप की न्यूनतम उपलब्ध संख्या 9 है; नौ पैकेटों के लिए सभी रंगों की नौ-नौ क्लिप उपलब्ध हैं।\n\nD. गलत। 33 सभी क्लिपों का कुल है, पूरे पैकेट नहीं। हर पैकेट में तीन अलग रंग चाहिए।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r26",
+    "chapterId": "reasoning-logical",
+    "topicId": "order-ranking",
+    "objective": "Find an item position after moving an item forward while preserving the order of all others",
+    "difficulty": "medium",
+    "text": "Six files are ordered K,L,M,N,P,Q from front to back. Move P to the second position, keeping the relative order of all other files. Which file is fourth?",
+    "options": [
+      "M",
+      "N",
+      "L",
+      "P"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Remove P first: K,L,M,N,Q. Insert P second: K,P,L,M,N,Q; M is fourth.",
+      "N moves to fifth after P is inserted earlier.",
+      "L is third, after P.",
+      "P is explicitly moved to position two."
+    ],
+    "rationale": "A. Correct. Remove P first: K,L,M,N,Q. Insert P second: K,P,L,M,N,Q; M is fourth.\n\nB. Incorrect. N moves to fifth after P is inserted earlier.\n\nC. Incorrect. L is third, after P.\n\nD. Incorrect. P is explicitly moved to position two.",
+    "translations": {
+      "hi": {
+        "text": "छह फाइलें आगे से पीछे K,L,M,N,P,Q क्रम में हैं। P को दूसरे स्थान पर ले जाएँ और बाकी फाइलों का आपसी क्रम वही रखें। चौथे स्थान पर कौन-सी फाइल होगी?",
+        "options": [
+          "M",
+          "N",
+          "L",
+          "P"
+        ],
+        "optionRationales": [
+          "पहले P हटाएँ: K,L,M,N,Q। P को दूसरे स्थान पर डालें: K,P,L,M,N,Q। M चौथे स्थान पर है।",
+          "P को पहले डालने के बाद N पाँचवें स्थान पर है।",
+          "L तीसरे स्थान पर P के बाद है।",
+          "P को स्पष्ट रूप से दूसरे स्थान पर ले जाया गया है।"
+        ],
+        "rationale": "A. सही। पहले P हटाएँ: K,L,M,N,Q। P को दूसरे स्थान पर डालें: K,P,L,M,N,Q। M चौथे स्थान पर है।\n\nB. गलत। P को पहले डालने के बाद N पाँचवें स्थान पर है।\n\nC. गलत। L तीसरे स्थान पर P के बाद है।\n\nD. गलत। P को स्पष्ट रूप से दूसरे स्थान पर ले जाया गया है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r27",
+    "chapterId": "reasoning-logical",
+    "topicId": "analytical-reasoning",
+    "objective": "Identify an observation not sufficient to establish a claimed causal direction when an alternative cause is explicit",
+    "difficulty": "medium",
+    "text": "A notice states that a machine stops only if its timer ends or its emergency switch is pressed (or both). The machine has stopped. Which conclusion is justified without checking either control?",
+    "options": [
+      "The timer necessarily ended",
+      "At least one of the two stated causes occurred, but the exact cause is unknown",
+      "The emergency switch necessarily was pressed",
+      "Both events necessarily occurred"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The emergency switch alone could have caused the stop.",
+      "The given rule lists two possible causes. Knowing only that the machine stopped establishes at least one occurred but does not tell which.",
+      "The timer alone could have caused the stop.",
+      "Either cause alone suffices; both are not necessary."
+    ],
+    "rationale": "A. Incorrect. The emergency switch alone could have caused the stop.\n\nB. Correct. The given rule lists two possible causes. Knowing only that the machine stopped establishes at least one occurred but does not tell which.\n\nC. Incorrect. The timer alone could have caused the stop.\n\nD. Incorrect. Either cause alone suffices; both are not necessary.",
+    "translations": {
+      "hi": {
+        "text": "सूचना में लिखा है कि मशीन केवल तब रुकती है जब उसका टाइमर खत्म हो या आपातकालीन स्विच दबाया जाए (या दोनों हों)। मशीन रुक गई है। दोनों नियंत्रणों को जाँचे बिना कौन-सा निष्कर्ष उचित है?",
+        "options": [
+          "टाइमर निश्चित रूप से खत्म हुआ",
+          "दो बताए कारणों में कम-से-कम एक हुआ, पर निश्चित कारण नहीं पता",
+          "आपातकालीन स्विच निश्चित रूप से दबाया गया",
+          "दोनों घटनाएँ निश्चित रूप से हुईं"
+        ],
+        "optionRationales": [
+          "केवल आपातकालीन स्विच से भी मशीन रुक सकती थी।",
+          "दिए नियम में दो संभावित कारण हैं। केवल रुकना जानने से कम-से-कम एक कारण सिद्ध होता है, कौन-सा यह नहीं।",
+          "केवल टाइमर से भी मशीन रुक सकती थी।",
+          "कोई एक कारण पर्याप्त है; दोनों आवश्यक नहीं।"
+        ],
+        "rationale": "A. गलत। केवल आपातकालीन स्विच से भी मशीन रुक सकती थी।\n\nB. सही। दिए नियम में दो संभावित कारण हैं। केवल रुकना जानने से कम-से-कम एक कारण सिद्ध होता है, कौन-सा यह नहीं।\n\nC. गलत। केवल टाइमर से भी मशीन रुक सकती थी।\n\nD. गलत। कोई एक कारण पर्याप्त है; दोनों आवश्यक नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r28",
+    "chapterId": "reasoning-logical",
+    "topicId": "analytical-reasoning",
+    "objective": "Determine which original two switch states are uniquely forced by successive conditional operations and their final state",
+    "difficulty": "difficult",
+    "text": "Two switches A and B can be ON or OFF. First toggle A if B is ON. Then toggle B if A is now OFF. After these two operations both switches are ON. What were their initial states?",
+    "options": [
+      "A ON, B ON",
+      "A ON, B OFF",
+      "A OFF, B ON",
+      "A OFF, B OFF"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A ON,B ON: first A changes OFF, then B changes OFF. Both finish OFF.",
+      "A ON,B OFF: no change in either step because B is OFF and A is ON. Final ON,OFF.",
+      "A OFF,B ON: A changes to ON in step one. A is now ON so B stays ON. Final ON,ON.",
+      "A OFF,B OFF: A stays OFF, then B changes ON. Final OFF,ON."
+    ],
+    "rationale": "A. Incorrect. A ON,B ON: first A changes OFF, then B changes OFF. Both finish OFF.\n\nB. Incorrect. A ON,B OFF: no change in either step because B is OFF and A is ON. Final ON,OFF.\n\nC. Correct. A OFF,B ON: A changes to ON in step one. A is now ON so B stays ON. Final ON,ON.\n\nD. Incorrect. A OFF,B OFF: A stays OFF, then B changes ON. Final OFF,ON.",
+    "translations": {
+      "hi": {
+        "text": "दो स्विच A और B चालू (ON) या बंद (OFF) हो सकते हैं। पहले यदि B चालू है तो A की स्थिति उलटें। फिर यदि A अब बंद है तो B की स्थिति उलटें। दोनों चरणों के बाद दोनों स्विच चालू हैं। शुरुआत में उनकी स्थिति क्या थी?",
+        "options": [
+          "A चालू, B चालू",
+          "A चालू, B बंद",
+          "A बंद, B चालू",
+          "A बंद, B बंद"
+        ],
+        "optionRationales": [
+          "A चालू,B चालू: पहले A बंद होता है, फिर B बंद। दोनों बंद रहते हैं।",
+          "A चालू,B बंद: B बंद है और A चालू है, इसलिए दोनों चरणों में बदलाव नहीं। अंतिम चालू,बंद।",
+          "A बंद,B चालू: पहले A चालू होगा। अब A चालू है, इसलिए B नहीं बदलता। दोनों चालू।",
+          "A बंद,B बंद: A बंद रहता है, फिर B चालू होता है। अंतिम बंद,चालू।"
+        ],
+        "rationale": "A. गलत। A चालू,B चालू: पहले A बंद होता है, फिर B बंद। दोनों बंद रहते हैं।\n\nB. गलत। A चालू,B बंद: B बंद है और A चालू है, इसलिए दोनों चरणों में बदलाव नहीं। अंतिम चालू,बंद।\n\nC. सही। A बंद,B चालू: पहले A चालू होगा। अब A चालू है, इसलिए B नहीं बदलता। दोनों चालू।\n\nD. गलत। A बंद,B बंद: A बंद रहता है, फिर B चालू होता है। अंतिम बंद,चालू।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r29",
+    "chapterId": "reasoning-logical",
+    "topicId": "ordering-arrangement",
+    "objective": "Count five-task line orders using an ordered adjacent pair, a separate precedence rule and an item forbidden at both ends",
+    "difficulty": "difficult",
+    "text": "Five different tasks A,B,C,D,E must each be done once. A must be before B, C must be immediately before D, and E cannot be first or last. How many orders meet all rules?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "24"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Treat CD as one fixed block. There are four objects A,B,CD,E. Half of 4!=24 orders have A before B, giving 12. If E is first there are 3!/2=3 such orders; if E is last there are also 3. Exclude these disjoint sets: 12−3−3=6.",
+      "9 excludes only one of E-first or E-last, not both.",
+      "12 enforces A before B and CD adjacency but ignores E's forbidden end positions.",
+      "24 counts all block orders without applying the A-before-B requirement or E's restrictions."
+    ],
+    "rationale": "A. Correct. Treat CD as one fixed block. There are four objects A,B,CD,E. Half of 4!=24 orders have A before B, giving 12. If E is first there are 3!/2=3 such orders; if E is last there are also 3. Exclude these disjoint sets: 12−3−3=6.\n\nB. Incorrect. 9 excludes only one of E-first or E-last, not both.\n\nC. Incorrect. 12 enforces A before B and CD adjacency but ignores E's forbidden end positions.\n\nD. Incorrect. 24 counts all block orders without applying the A-before-B requirement or E's restrictions.",
+    "translations": {
+      "hi": {
+        "text": "पाँच अलग कार्य A,B,C,D,E प्रत्येक एक बार करने हैं। A, B से पहले होना चाहिए, C ठीक D से पहले होना चाहिए और E पहले या अंतिम स्थान पर नहीं हो सकता। कितने क्रम सभी नियमों को पूरा करते हैं?",
+        "options": [
+          "6",
+          "9",
+          "12",
+          "24"
+        ],
+        "optionRationales": [
+          "CD को एक स्थिर समूह मानें। चार वस्तुएँ A,B,CD,E हैं। 4!=24 क्रमों में आधे में A, B से पहले आता है: 12। E पहला हो तो 3!/2=3 ऐसे क्रम; E अंतिम हो तो भी 3। दोनों अलग समूह हटाएँ: 12−3−3=6।",
+          "9 में E पहले या अंतिम में से केवल एक निषेध लागू हुआ है, दोनों नहीं।",
+          "12 में A पहले B और CD साथ है, लेकिन E के छोर पर न होने की शर्त नहीं है।",
+          "24 सभी समूह क्रम हैं; A पहले B और E की शर्तें नहीं लगाई गईं।"
+        ],
+        "rationale": "A. सही। CD को एक स्थिर समूह मानें। चार वस्तुएँ A,B,CD,E हैं। 4!=24 क्रमों में आधे में A, B से पहले आता है: 12। E पहला हो तो 3!/2=3 ऐसे क्रम; E अंतिम हो तो भी 3। दोनों अलग समूह हटाएँ: 12−3−3=6।\n\nB. गलत। 9 में E पहले या अंतिम में से केवल एक निषेध लागू हुआ है, दोनों नहीं।\n\nC. गलत। 12 में A पहले B और CD साथ है, लेकिन E के छोर पर न होने की शर्त नहीं है।\n\nD. गलत। 24 सभी समूह क्रम हैं; A पहले B और E की शर्तें नहीं लगाई गईं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-r30",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-interpretation",
+    "objective": "Compare successive percentage increases of accepted quantities after subtracting rejects from daily receipts",
+    "difficulty": "difficult",
+    "text": "A depot recorded received parcels and rejected parcels: Monday 25 received, 5 rejected; Tuesday 28, 3; Wednesday 38, 3; Thursday 45, 3. Accepted = received minus rejected. On which day did accepted parcels increase by the largest percentage compared with the preceding day?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Same on all three days",
+      "Wednesday"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Accepted counts are 20 and 25 on Monday and Tuesday. Increase=(25−20)/20×100=25%, less than Wednesday.",
+      "Accepted counts are 35 and 42 on Wednesday and Thursday. Increase=(42−35)/35×100=20%, not largest.",
+      "Accepted counts 20,25,35,42 yield increases 25%,40%,20%, not equal.",
+      "Subtract rejects: Mon 25−5=20; Tue 28−3=25; Wed 38−3=35; Thu 45−3=42. Percent increases 5/20×100=25%,10/25×100=40%,7/35×100=20%. Wednesday is largest."
+    ],
+    "rationale": "A. Incorrect. Accepted counts are 20 and 25 on Monday and Tuesday. Increase=(25−20)/20×100=25%, less than Wednesday.\n\nB. Incorrect. Accepted counts are 35 and 42 on Wednesday and Thursday. Increase=(42−35)/35×100=20%, not largest.\n\nC. Incorrect. Accepted counts 20,25,35,42 yield increases 25%,40%,20%, not equal.\n\nD. Correct. Subtract rejects: Mon 25−5=20; Tue 28−3=25; Wed 38−3=35; Thu 45−3=42. Percent increases 5/20×100=25%,10/25×100=40%,7/35×100=20%. Wednesday is largest.",
+    "translations": {
+      "hi": {
+        "text": "गोदाम में प्राप्त और अस्वीकृत पार्सल दर्ज किए गए: सोमवार 25 प्राप्त, 5 अस्वीकृत; मंगलवार 28,3; बुधवार 38,3; गुरुवार 45,3। स्वीकृत = प्राप्त − अस्वीकृत। पिछले दिन की तुलना में किस दिन स्वीकृत पार्सलों में सबसे अधिक प्रतिशत वृद्धि हुई?",
+        "options": [
+          "मंगलवार",
+          "गुरुवार",
+          "तीनों दिन समान",
+          "बुधवार"
+        ],
+        "optionRationales": [
+          "सोमवार और मंगलवार को स्वीकृत संख्या 20 और 25 है। वृद्धि=(25−20)/20×100=25%, बुधवार से कम।",
+          "बुधवार और गुरुवार की स्वीकृत संख्या 35 और 42 है। वृद्धि=(42−35)/35×100=20%, सबसे अधिक नहीं।",
+          "स्वीकृत संख्या 20,25,35,42 से प्रतिशत वृद्धि 25%,40%,20% है, समान नहीं।",
+          "अस्वीकृत घटाएँ: सोम 25−5=20; मंगल 28−3=25; बुध 38−3=35; गुरु 45−3=42। वृद्धि क्रमशः 5/20×100=25%,10/25×100=40%,7/35×100=20%। बुधवार अधिकतम।"
+        ],
+        "rationale": "A. गलत। सोमवार और मंगलवार को स्वीकृत संख्या 20 और 25 है। वृद्धि=(25−20)/20×100=25%, बुधवार से कम।\n\nB. गलत। बुधवार और गुरुवार की स्वीकृत संख्या 35 और 42 है। वृद्धि=(42−35)/35×100=20%, सबसे अधिक नहीं।\n\nC. गलत। स्वीकृत संख्या 20,25,35,42 से प्रतिशत वृद्धि 25%,40%,20% है, समान नहीं।\n\nD. सही। अस्वीकृत घटाएँ: सोम 25−5=20; मंगल 28−3=25; बुध 38−3=35; गुरु 45−3=42। वृद्धि क्रमशः 5/20×100=25%,10/25×100=40%,7/35×100=20%। बुधवार अधिकतम।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original Railway RRB Level 1 CBT preparation, not PYQ. Official CEN 09/2025 §14.1 p28 (indicative syllabus and pattern) https://www.rrbguwahati.gov.in/documents/Final-Detailed%20CEN%2009-2025%20Level-1.pdf#page=28 ; §16.3(d) p31 (English/Hindi medium permitted). Original bilingual author-created item; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  }
+]
