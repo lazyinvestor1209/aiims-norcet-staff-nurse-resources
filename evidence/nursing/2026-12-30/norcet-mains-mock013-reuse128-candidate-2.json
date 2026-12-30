@@ -490,29 +490,29 @@
     },
     {
       "selectionId": "reuse-050",
-      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/02-Electrolyte-Assessment-and-Management-32-MCQs.md",
-      "sourceBlob": "383f15ec8b6ec368536f4148386cd328b17d581f",
-      "sourceFileDigest": "e95b68313f7a318c0826c026c63aa12e24a60093d2b1aa687c82d24d4528bc61",
-      "sourceQuestionDigest": "f18cb1dc8dce6c9d408b166c12e3807d7bba0ea3d867512352f08a91e5be18e5",
-      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/05A-Preterm-IVH-and-Neuroimaging-20-MCQs.md",
+      "sourceBlob": "b8c37c9342bb3abd1c213c2d5a0dc190bcfe1928",
+      "sourceFileDigest": "909ac3bb4c31e3f0f82b7e6f4254a5e9cc1ca1ffc446f9cf0af496dc9f7168d4",
+      "sourceQuestionDigest": "592b46c0b43d7353a0a7703d7687835fa78c5f0996945fa37e6b1cbecbfc4515",
+      "chapter": "Neonatal-Nursing",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"
+        "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.618236/full"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "48-23",
-        "stem": "A patient receiving digoxin has newly identified hypokalemia. Which concern is most important?",
-        "extra": "**Question ID:** FEA-B01-048 | **Difficulty:** Medium | **Priority:** High | **Topic:** Hypokalemia and digoxin | **Provenance:** Original practice (HP Staff Nurse / NORCET-oriented)",
+        "id": "10-9",
+        "stem": "Under contemporary classification, a scan shows germinal matrix bleeding confined outside the ventricular cavity. Which grade is most consistent?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
         "options": [
-          "Low potassium guarantees that digoxin is ineffective",
-          "Low potassium can increase susceptibility to digoxin-related arrhythmias",
-          "Digoxin always corrects potassium deficiency",
-          "Low potassium makes cardiac assessment unnecessary"
+          "Grade 3 IVH with distension",
+          "Grade 1 GMH",
+          "Total retinal detachment",
+          "Post-hemorrhagic ventricular dilatation"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. Low potassium can increase susceptibility to digoxin-related arrhythmias**\n\n**A. Incorrect:** Low potassium does not necessarily make digoxin ineffective. The more relevant concern is increased risk of toxicity.\n\n**B. Correct:** Potassium and digoxin have related effects on the cardiac sodium-potassium pump. Hypokalemia can increase digoxin-related toxicity and rhythm disturbance. Review and report the result and symptoms urgently.\n\n**C. Incorrect:** Digoxin is not a potassium replacement medicine. Treat potassium deficiency according to a separate clinical plan.\n\n**D. Incorrect:** Low potassium can increase electrical instability in the heart, making ECG and clinical assessment especially important during digoxin treatment.\n\n**Exam clue:** Digoxin with low potassium raises toxicity risk.\n\n**Clinical reference:** [Clinical source for this learning objective](https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia).\n\n**Related YouTube practice:** [Fluid Electrolytes Imbalance MCQ Sessions #02 — Ritika Mam, VS Nursing Academy](https://www.youtube.com/watch?v=K55DcDIdgo8) — publisher description indexes sodium, potassium, calcium and magnesium, acid-base and IV fluid topics. Related chapter practice only, not a verified exact-question or timestamp mapping."
+        "explanation": "**Correct answer: B. Grade 1 GMH**\n\n- **A — Incorrect:** Grade 3 mein intraventricular blood ke saath distension hoti hai.\n- **B — Correct:** Confined germinal matrix bleed grade 1 pattern hai; specialist image classify karega.\n- **C — Incorrect:** Retinal detachment ocular condition hai.\n- **D — Incorrect:** PHVD later ventricular enlargement complication hai.\n\n**Exam clue:** Grade 1 is confined GMH.\n\n**Reference:** [Clinical source](https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.618236/full) · [Concept guide](../Concepts/05A-Preterm-IVH-and-Neuroimaging.md)\n\n**YouTube MCQ practice:** Individual coverage verification pending."
       }
     },
     {
@@ -680,29 +680,29 @@
     },
     {
       "selectionId": "reuse-057",
-      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/20-Anticoagulation-and-Safe-Nursing-Management-32-MCQs.md",
-      "sourceBlob": "a562397c33c1d9621c9b6f87d477dbc66b7ecdf1",
-      "sourceFileDigest": "aceee5e39904151bd0ff45f9d5e4cb7e92945177115d17f7f877a8102fa7b6fc",
-      "sourceQuestionDigest": "c6dddb5940b6a04911fc12527d5ac6fe6dcce18b8cd206bf094074a3ef103fa7",
-      "chapter": "Hematology-and-Blood-Disorders",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceFileDigest": "301d0a542af1bac7ee61eae4c189c2ab075ca713f59739e0d3554f36caf594d4",
+      "sourceQuestionDigest": "31216f48f87f67cfa692bc4abf9282539eb19dcd3c851e488b65dc88666090b9",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.nams-india.in/anams/2024/NAMS%20task%20force%20report%20on%20Venous%20thromboembolism.pdf"
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
       "question": {
-        "id": "14-13",
-        "stem": "A stable VTE patient taking warfarin has a documented target INR of 2.0–3.0 and a measured INR of 1.6. Which interpretation is correct?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original practice",
+        "id": "21-0",
+        "stem": "A healthy 49-year-old has new hot flushes and increasingly irregular cycles. She is not using hormonal contraception and has no features suggesting another illness. Under NICE NG23, which diagnostic approach is appropriate?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · **Evidence:** Original practice · **Exam focus:** NORCET / Staff Nurse / CHO",
         "options": [
-          "Below the stated target, requiring adherence, interaction and authorized dosing review",
-          "Above target, requiring immediate vitamin K",
-          "Therapeutic because it exceeds the usual untreated INR",
-          "An indication to double the next dose independently"
+          "Identify perimenopause clinically without routine hormone testing",
+          "Require a single estradiol measurement before any counselling",
+          "Require pelvic MRI to confirm ovarian aging",
+          "Measure AMH routinely as a mandatory test"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Below the stated target, requiring adherence, interaction and authorized dosing review**\n\n- **A (Correct):** INR 1.6 target lower boundary se neeche hai, toh clot prevention inadequate ho sakti hai. Nurse recent dose history aur interacting factors review karke prescriber se plan clarify karegi.\n- **B (Incorrect):** Numeric INR 1.6 actually 2.0 se kam hai. Vitamin K warfarin effect further reduce kar sakta hai, so automatic reversal yahan appropriate nahi hai.\n- **C (Incorrect):** Baseline untreated INR aur therapeutic INR alag hote hain. Patient-specific target se comparison required hai.\n- **D (Incorrect):** Low INR ka cause missed dose, diet ya other interaction ho sakta hai. Unauthorized doubling delayed excessive effect create kar sakti hai.\n\n**Exam clue:** INR ko patient ke documented indication-specific target se compare karo.\n\n**Clinical reference:** [Source](https://www.nams-india.in/anams/2024/NAMS%20task%20force%20report%20on%20Venous%20thromboembolism.pdf) · [Related concept](../Concepts/20-Anticoagulation-and-Safe-Nursing-Management.md#warfarin)\n\n**▶️ [Dedicated anticoagulant MCQ practice](https://www.youtube.com/watch?v=3TV0TiXshLo).** Indexed description specifically lists INR and HIT. Related topic lead only, exact item and playback pending."
+        "explanation": "**Correct: A. Identify perimenopause clinically without routine hormone testing**\n\n- **A kyun sahi hai:** 45 saal ya usse zyada age mein typical hot flushes aur cycle changes se perimenopause clinically identify kar sakte hain. Routine hormonal test ki zarurat nahi hoti. Atypical symptoms ho toh alag assessment chahiye.\n- **B kyun galat hai:** Estradiol transition mein fluctuate karta hai. Ek value se diagnosis reliably establish nahi hota.\n- **C kyun galat hai:** MRI structural pelvic problems ke liye useful ho sakta hai, lekin typical menopausal transition confirm karne ka routine test nahi hai.\n- **D kyun galat hai:** AMH ovarian reserve se related hai. NICE typical menopause identify karne ke liye routine AMH recommend nahi karta.\n\n**Exam clue:** 45 or older plus typical symptoms: clinical identification.\n\n**Clinical reference:** [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/recommendations)\n\n**YouTube MCQ practice:** Exact matching video verification pending. [Menopause Gynecology MCQ question practice — indexed topic lead](https://www.youtube.com/watch?v=Gvp062WOhGo). Title and description retrieved, channel and question-level playback not verified."
       }
     },
     {
@@ -895,24 +895,10 @@
       }
     }
   ],
-  "revision": 3,
+  "revision": 4,
   "changedSelectionIds": [
-    "reuse-036",
-    "reuse-038",
-    "reuse-040",
-    "reuse-041",
-    "reuse-045",
-    "reuse-046",
-    "reuse-048",
     "reuse-050",
-    "reuse-053",
-    "reuse-057",
-    "reuse-058",
-    "reuse-059",
-    "reuse-072",
-    "reuse-074",
-    "reuse-076",
-    "reuse-080"
+    "reuse-057"
   ],
   "part": 2
 }
