@@ -193,3 +193,17 @@ assert.equal(videoCreatorLabel({id:"U83QqnRFuq8"}),"Adda247 Nursing");assert.equ
 assert.equal(videoCreatorLabel({id:"9u34GUxB5cc"}),"Adda247 Nursing");assert.equal(videoProviderBadge({id:"9u34GUxB5cc"}),"Adda247 Nursing");
 assert.equal(videoCreatorLabel({id:"4ngvErUP9a0"}),"Iram fatima");assert.equal(videoProviderBadge({id:"4ngvErUP9a0"}),"");
 assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equal(videoProviderBadge({id:"hTBOsskvCSc"}),"Nursing Wallah");
+
+// Returning-user refreshes share exactly one synchronous snapshot; detached and ordinary callbacks do not read it.
+{
+ const {refreshProgressEntries}=require('./progress.js');
+ const entries=new Map();let reads=0,ordinary=0,source={marks:{},routine:{banks:{[p]:{questions:{a:{}}}}}},seen=[];
+ const read=()=>{reads++;return JSON.parse(JSON.stringify(source))};
+ for(let i=0;i<240;i++)entries.set({isConnected:true},{usesSnapshot:true,fn:snap=>seen.push([snap,completionState({path:p,slots:2,scoreable:2,questionKeys:['a','b']},snap.marks,snap.routine).checked])});
+ entries.set({isConnected:true},{usesSnapshot:false,fn:(...args)=>{assert.equal(args.length,0);ordinary++}});
+ const removed={isConnected:false};entries.set(removed,{usesSnapshot:true,fn:()=>assert.fail('Detached callback invoked')});
+ refreshProgressEntries(entries,read);assert.equal(reads,1);assert.equal(ordinary,1);assert.equal(entries.has(removed),false);assert.equal(seen.length,240);assert(seen.every(([snap,checked])=>snap===seen[0][0]&&checked===1));
+ const first=seen[0][0];source.routine.banks[p].questions.b={};source.marks[p]={slots:2};seen=[];refreshProgressEntries(entries,read);
+ assert.equal(reads,2);assert.equal(ordinary,2);assert(seen.every(([snap,checked])=>snap!==first&&snap===seen[0][0]&&checked===2));assert.equal(Object.keys(first.routine.banks[p].questions).length,1);
+ refreshProgressEntries(new Map([[{isConnected:true},{usesSnapshot:false,fn:()=>{}}]]),read);assert.equal(reads,2);
+}

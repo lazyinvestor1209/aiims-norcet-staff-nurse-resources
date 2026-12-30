@@ -167,12 +167,31 @@
   if(practiceMode==='flexible'&&!flexibleRecord(r)){say('Flexible practice is available for Mains papers only.',true);return}
   if(r.archived===true&&mode!=='resume'&&(mode!=='history'||!row||!archivedHistory(r,practiceMode).some(a=>a.id===row.id&&a.signature===r.signature))){say('This earlier paper is kept only for your saved results and existing attempts.',true);return}
   opening=true;activeMode=practiceMode;say('Loading test…');
+  // The instruction dialog has just closed. Acquire the existing centered
+  // startup cover synchronously, before awaiting the approved paper or images.
+  // A new timed attempt is still created only after that load (and consent).
+  const trigger=document.activeElement,releaseLoading=window.SarkariPeExams?.beginStartupWork?.(true);
+  let confirmationView=null,focusAfterLoad=false;
   try{await loadPaper(r);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
    const saved=get(liveKey(r,practiceMode),null);
    if(mode==='resume'){if(!validState(saved,r,practiceMode)||saved.finishedAt||saved.convertedToFlexible){drawCatalog();return}attempt=saved;attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(saved.answerActivity,bank,saved.answers)||{};initTiming(attempt,true)}
-   else{if(validState(saved,r,practiceMode)&&!saved.finishedAt&&!saved.convertedToFlexible){if(!remaining(saved,profile)){attempt=saved;finish();return}const id=saved.id,confirmed=await window.SarkariPeExamInstructions?.confirmAction?.({owner:catalog,title:'Replace Unfinished Attempt?',message:'Your completed results are retained, but your current unfinished attempt will be replaced.',confirmLabel:'Replace Attempt'});if(!confirmed)return;const latest=get(liveKey(r,practiceMode),null);if(!validState(latest,r,practiceMode)||latest.id!==id||latest.finishedAt||latest.convertedToFlexible){say('The saved attempt changed. Reopen the mock before starting again.',true);return}}const now=Date.now();current=0;attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},answerActivity:{},marked:{},...(practiceMode==='flexible'?{mode:'flexible'}:{})};initTiming(attempt);updateAttempt()}
-   shownSection=-1;shownQuestion=-1;const sect=sectionAt(attempt,profile);if(!sect){finish();return}const savedPosition=Number.isInteger(attempt.current)&&attempt.current>=sect.first&&attempt.current<=sect.last;current=savedPosition?attempt.current:sect.first;view(exam);drawQuestion();if(mode==='resume'&&!savedPosition&&!exam.hidden){say('Section '+(shownSection+1)+' is open.'+(activeMode==='strict'?' Earlier sections are locked.':''));focusQuestion()}timer=exam.hidden?null:setInterval(tick,500)
-  }catch(e){say(e.message||'Unable to open mock test.',true)}finally{opening=false}
+   else{if(validState(saved,r,practiceMode)&&!saved.finishedAt&&!saved.convertedToFlexible){if(!remaining(saved,profile)){attempt=saved;finish();return}const id=saved.id;
+    // Do not apply the network startup timeout to a learner's decision.
+    // Keep catalogue cards out of view during the explicit replacement prompt.
+    confirmationView={catalog:catalog.hidden,guide:nativeGuide?.hidden};catalog.hidden=true;if(nativeGuide)nativeGuide.hidden=true;
+    const decision=window.SarkariPeExamInstructions?.confirmAction?.({owner:catalog,title:'Replace Unfinished Attempt?',message:'Your completed results are retained, but your current unfinished attempt will be replaced.',confirmLabel:'Replace Attempt'});
+    releaseLoading?.();const confirmed=await decision;if(!confirmed)return;const latest=get(liveKey(r,practiceMode),null);if(!validState(latest,r,practiceMode)||latest.id!==id||latest.finishedAt||latest.convertedToFlexible){say('The saved attempt changed. Reopen the mock before starting again.',true);return}}const now=Date.now();current=0;attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},answerActivity:{},marked:{},...(practiceMode==='flexible'?{mode:'flexible'}:{})};initTiming(attempt);updateAttempt()}
+   shownSection=-1;shownQuestion=-1;const sect=sectionAt(attempt,profile);if(!sect){finish();return}const savedPosition=Number.isInteger(attempt.current)&&attempt.current>=sect.first&&attempt.current<=sect.last;current=savedPosition?attempt.current:sect.first;view(exam);drawQuestion();focusAfterLoad=!exam.hidden;if(mode==='resume'&&!savedPosition&&!exam.hidden){say('Section '+(shownSection+1)+' is open.'+(activeMode==='strict'?' Earlier sections are locked.':''));focusQuestion()}timer=exam.hidden?null:setInterval(tick,500)
+  }catch(e){say(e.message||'Unable to open mock test.',true)}finally{
+   if(confirmationView&&exam.hidden&&results.hidden){catalog.hidden=confirmationView.catalog;if(nativeGuide)nativeGuide.hidden=confirmationView.guide}
+   releaseLoading?.();opening=false;
+   // The existing view focus ran while the cover was visible. Restore focus
+   // only after the actual question is ready, without touching the clock.
+   if(focusAfterLoad&&!exam.hidden&&document.visibilityState!=='hidden'){
+    if(exam.dataset.paused==='true')(exam.querySelector('h2')||exam).focus({preventScroll:true});
+    else if(byId('master-question-heading'))focusQuestion();else exam.focus({preventScroll:true});
+   }else if(!results.hidden)results.focus({preventScroll:true});else if(!catalog.hidden&&trigger?.isConnected)trigger.focus({preventScroll:true});
+  }
  }
  function sync(){
   const saved=get(liveKey(record,modeOf(attempt)),null);
