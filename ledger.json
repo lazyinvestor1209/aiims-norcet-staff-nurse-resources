@@ -482,6 +482,60 @@
       "topic": "How hormone signals work",
       "trigger": "recover"
     },
+    "reel-2026-12-30-20": {
+      "asset_sha256": {
+        "cover.jpg": "b4781af3e85e1bbac71ad76854e1656ad873319f1a2f3ed745f7fb3d3e4007b5",
+        "reel.mp4": "3a3bda73ba614b45aa01c820d25382ed65737661fb4170930d954e0771768dc7"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Nervous System\n\nQuestion 1: Which structure usually carries a nerve impulse away from its cell body?\n1. Correct answer: B. Axon\n2. Why this is right: The axon conducts signals outward from the neuron toward other cells.\n3. Remember: Axon sends signals away.\nOther choices (A. Nucleus; C. Dendrite; D. Meninges) do not satisfy the specific clue in this question. Compare them with the reason above.\nReviewed source(s): https://training.seer.cancer.gov/anatomy/nervous/review.html\n\nYour turn \u2014 comment A, B, C or D for question 2. No answer reveal for question 2.\nSave this for your next revision; follow for free daily nursing practice. Free nursing mock tests: https://www.justmockai.com/ (link in bio). Follow @justmockai.nursing for more.\nOriginal exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #JustMockAINursing",
+      "content_mode": "daily_reel",
+      "eligible_reel_candidates_remaining": 72,
+      "evidence": [
+        {
+          "answer_reveal_seconds": 15,
+          "difficulty": "Easy",
+          "duration_seconds": 53,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/nervous/review.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv",
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:neuro-axon"
+        },
+        {
+          "answer_revealed": false,
+          "difficulty": "Medium",
+          "question_seconds": 15,
+          "question_start_seconds": 30,
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:skeletal-ossification"
+        }
+      ],
+      "github_run_id": "52771141596",
+      "local_date": "2026-12-30",
+      "nominal_ist": "20:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8224181546,
+      "permalink_verified": false,
+      "question_generation": {
+        "origin": "verified-bank",
+        "reason": "Gemini HTTP 503"
+      },
+      "questions": [
+        "fact:neuro-axon",
+        "fact:skeletal-ossification"
+      ],
+      "second_question_generation": {
+        "answer_revealed": false,
+        "origin": "verified-bank"
+      },
+      "status": "reserved",
+      "stems": [
+        "e3e910ef2172ba54c4f3cea6f68c124ce152e662025376190e72034ea68804d1",
+        "7ae40dd3ae37bed79b2b97cf921d645604c79eb178d30472f900f0e350c614a9"
+      ],
+      "trigger": "recover"
+    },
     "reel-2026-12-30-manual-nursing-8206665636": {
       "asset_sha256": {
         "cover.jpg": "82ba27d7639e0769868b923b3462305fd2c1c2ab90e6212d22f4d8e108324b84",
@@ -575,7 +629,9 @@
     "f710faaf5ae6d21ff649355f6096dd15f0b45d0afa900ac5e0367d42258469c8",
     "fact:neuro-ventricle",
     "fact:neuro-cns",
-    "fact:neuro-pia"
+    "fact:neuro-pia",
+    "fact:neuro-axon",
+    "fact:skeletal-ossification"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -586,10 +642,12 @@
     "the central nervous system consists of which two structures",
     "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
     "what is the name for the connected fluid filled spaces located inside the brain",
+    "what type of ossification replaces a hyaline cartilage model with bone",
     "which is the innermost layer of the meninges that lies directly on the brain and spinal cord",
     "which meningeal layer is closely attached to the surface of the brain",
     "which pair makes up the central nervous system",
     "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
+    "which structure usually carries a nerve impulse away from its cell body",
     "which term describes the fluid filled interconnected cavities inside the brain",
     "which type of lung cell makes surfactant the substance that helps keep a newborn s air sacs open"
   ],
@@ -607,7 +665,9 @@
     "bf2273100c2253fbaa3578870fbb58e05a34c46b457dece9ccdb13646b94d160",
     "4624e7a2aaec2bd826cc98f43c011b202ef1369f1b6b46751670ac8e2de6b75b",
     "20e9174e3d1bde64572bec801d23c3f84365dea8eba14e3d9d48cdbe72277205",
-    "4bcafd45bd75a473f4f4c9aa5fe51cba57ececbba7cee564074140b0311e4896"
+    "4bcafd45bd75a473f4f4c9aa5fe51cba57ececbba7cee564074140b0311e4896",
+    "e3e910ef2172ba54c4f3cea6f68c124ce152e662025376190e72034ea68804d1",
+    "7ae40dd3ae37bed79b2b97cf921d645604c79eb178d30472f900f0e350c614a9"
   ],
   "version": 1
 }
