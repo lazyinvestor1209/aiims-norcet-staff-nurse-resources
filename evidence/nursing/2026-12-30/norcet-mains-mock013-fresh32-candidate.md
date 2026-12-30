@@ -600,26 +600,26 @@ Clinical reference: [Source](https://www.nhs.uk/tests-and-treatments/home-oxygen
 
 </details>
 
-## Q27. An adult presenting with persistent heavy menstrual bleeding is undergoing evaluation under NICE NG88. Which blood investigation is recommended for all patients in this situation, in parallel with management?
+## Q27. During assessment of an adult with abnormal vaginal bleeding, the clinician documents a cervical appearance consistent with possible cervical cancer. Under NICE NG12, which referral should the nurse help arrange?
 Chapter: Gynecological-and-Reproductive-Nursing
 Difficulty: Easy
 Priority: High yield
 
-- A. Full blood count
-- B. Serum amylase
-- C. Routine arterial blood gas
-- D. Serum troponin
+- A. Suspected cancer pathway referral for specialist assessment.
+- B. Routine screening at the next scheduled invitation as the only action.
+- C. Pelvic-floor physiotherapy before any diagnostic assessment.
+- D. Routine review for menstrual discomfort without addressing the cervical finding.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: A
 
-- A. A full blood count assesses anaemia and helps identify the clinical effect of heavy bleeding. NICE NG88 recommends it for all women presenting with heavy menstrual bleeding.
-- B. Amylase is not a standard test for the blood loss associated with heavy menstrual bleeding.
-- C. Arterial blood gas is not routine in this presentation without a separate clinical indication.
-- D. Troponin evaluates myocardial injury, not the routine consequences of menstrual blood loss.
+- A. NG12 recommends considering suspected cancer pathway referral when examination shows an appearance consistent with cervical cancer. This is a concern requiring assessment, not a confirmed diagnosis.
+- B. Routine screening is intended for screening populations and does not substitute for assessment of a clinically suspicious cervical finding.
+- C. Physiotherapy may be relevant to some pelvic-floor problems, but it does not evaluate the suspicious lesion.
+- D. Routine symptom review alone does not address the documented possibility of cervical cancer.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng88/resources/heavy-menstrual-bleedingassessment-and-management-pdf-1837701412549#page=6)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer)
 
 </details>
 

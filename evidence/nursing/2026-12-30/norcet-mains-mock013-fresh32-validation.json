@@ -98,5 +98,9 @@
   "optionRationales": 128,
   "distinctSources": 32,
   "reviewGate": "Independent clinical and source verification, active chapter practice corpus semantic and exact deduplication and final M013 reuse candidate check. No reviewed=true or release until passed.",
-  "revision": 1
+  "revision": 2,
+  "revisedQuestionNumbers": [
+    27
+  ],
+  "revisionNotes": "Replaced Q27 to remove independently detected duplicate of heavy menstrual bleeding full blood count objective; same chapter, Easy, key A, new source-verified suspected cervical cancer referral. All other items unchanged."
 }
