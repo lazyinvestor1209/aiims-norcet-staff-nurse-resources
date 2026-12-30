@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m11-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate a measurement instrument to its reading unit by analogy",
+    "difficulty": "easy",
+    "text": "Ruler : centimetre :: Thermometer : ?",
+    "options": [
+      "Kilogram",
+      "Minute",
+      "Degree Celsius",
+      "Litre"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Kilogram measures mass, not temperature.\n\nB. Incorrect. Minute measures time, not temperature.\n\nC. Correct. A ruler commonly measures length in centimetres. A thermometer measures temperature, commonly in degrees Celsius. The pairs connect instruments to an appropriate unit of their readings.\n\nD. Incorrect. Litre measures volume, not temperature.",
+    "optionRationales": [
+      "Kilogram measures mass, not temperature.",
+      "Minute measures time, not temperature.",
+      "A ruler commonly measures length in centimetres. A thermometer measures temperature, commonly in degrees Celsius. The pairs connect instruments to an appropriate unit of their readings.",
+      "Litre measures volume, not temperature."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify the measurement unit that belongs to a different physical quantity class than three mass units",
+    "difficulty": "easy",
+    "text": "Which item belongs to a different class from the other three: gram, kilogram, metre, tonne?",
+    "options": [
+      "Gram",
+      "Kilogram",
+      "Tonne",
+      "Metre"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Gram is a mass unit, like kilogram and tonne.\n\nB. Incorrect. Kilogram measures mass and belongs with gram and tonne.\n\nC. Incorrect. Tonne measures mass, so it belongs to the same class as gram and kilogram.\n\nD. Correct. Metre is a unit of length. The other three are units of mass, so metre is the odd item.",
+    "optionRationales": [
+      "Gram is a mass unit, like kilogram and tonne.",
+      "Kilogram measures mass and belongs with gram and tonne.",
+      "Tonne measures mass, so it belongs to the same class as gram and kilogram.",
+      "Metre is a unit of length. The other three are units of mass, so metre is the odd item."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a letter series that traverses the alphabet backward in steps of three",
+    "difficulty": "easy",
+    "text": "Find the next letter: Y, V, S, P, M, ?",
+    "options": [
+      "K",
+      "I",
+      "L",
+      "J"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. K is position 11, a backward step of 2.\n\nB. Incorrect. I is position 9, a backward step of 4.\n\nC. Incorrect. L is position 12, a backward step of only 1.\n\nD. Correct. Alphabet positions are 25,22,19,16,13; each term moves backward exactly 3. The next position is 10, corresponding to J.",
+    "optionRationales": [
+      "K is position 11, a backward step of 2.",
+      "I is position 9, a backward step of 4.",
+      "L is position 12, a backward step of only 1.",
+      "Alphabet positions are 25,22,19,16,13; each term moves backward exactly 3. The next position is 10, corresponding to J."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Replace each decimal digit of a code by its complement to nine preserving leading zero characters",
+    "difficulty": "easy",
+    "text": "A code replaces each digit d by 9−d and leaves positions unchanged. What is the code for 9013?",
+    "options": [
+      "0986",
+      "9013",
+      "0896",
+      "1987"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The replacements are 9−9=0, 9−0=9, 9−1=8, 9−3=6. In order the resulting code is 0986; the first zero remains part of the four-character code.\n\nB. Incorrect. This leaves every digit unchanged and does not perform the required substitution.\n\nC. Incorrect. This misplaces the middle digit complements 9 and 8.\n\nD. Incorrect. This uses incorrect complements; each input-output digit pair must sum to nine.",
+    "optionRationales": [
+      "The replacements are 9−9=0, 9−0=9, 9−1=8, 9−3=6. In order the resulting code is 0986; the first zero remains part of the four-character code.",
+      "This leaves every digit unchanged and does not perform the required substitution.",
+      "This misplaces the middle digit complements 9 and 8.",
+      "This uses incorrect complements; each input-output digit pair must sum to nine."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify a great-grandparent by tracing three explicit parent-child generations",
+    "difficulty": "easy",
+    "text": "Neel is the father of Sita. Sita is the mother of Kavya. Kavya is the mother of Jay. How is Neel related to Jay?",
+    "options": [
+      "Great-grandfather",
+      "Grandfather",
+      "Father",
+      "Uncle"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Trace upward from Jay to his mother Kavya, then to her mother Sita, then to Sita's father Neel. There are three parent-child steps; Neel is Jay's great-grandfather.\n\nB. Incorrect. A grandfather is two parent-child steps above Jay; Neel is three steps above.\n\nC. Incorrect. A father is only one parent-child step above Jay.\n\nD. Incorrect. An uncle is a parent's brother or corresponding relative by marriage, not a direct ancestor in this chain.",
+    "optionRationales": [
+      "Trace upward from Jay to his mother Kavya, then to her mother Sita, then to Sita's father Neel. There are three parent-child steps; Neel is Jay's great-grandfather.",
+      "A grandfather is two parent-child steps above Jay; Neel is three steps above.",
+      "A father is only one parent-child step above Jay.",
+      "An uncle is a parent's brother or corresponding relative by marriage, not a direct ancestor in this chain."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Infer the relative horizontal displacement label after two eastward and westward moves on a line",
+    "difficulty": "easy",
+    "text": "Starting at a post, a walker moves 8 m east and then 3 m west. On which side of the post is the walker now?",
+    "options": [
+      "South",
+      "East",
+      "West",
+      "North"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Neither movement has a southward component.\n\nB. Correct. The opposing movements are along the same east-west line. Net movement=8−3=5 m toward east because the eastward walk was longer.\n\nC. Incorrect. The westward movement is smaller; it does not take the walker back past the post.\n\nD. Incorrect. Neither movement has a northward component.",
+    "optionRationales": [
+      "Neither movement has a southward component.",
+      "The opposing movements are along the same east-west line. Net movement=8−3=5 m toward east because the eastward walk was longer.",
+      "The westward movement is smaller; it does not take the walker back past the post.",
+      "Neither movement has a northward component."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Identify the shape with two congruent parallel circular end faces",
+    "difficulty": "easy",
+    "text": "Which solid has two congruent parallel circular flat faces and a curved surface joining them?",
+    "options": [
+      "Cone",
+      "Square pyramid",
+      "Sphere",
+      "Cylinder"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A cone has one circular base and an apex, not two circular end faces.\n\nB. Incorrect. A square pyramid has a square base and triangular faces.\n\nC. Incorrect. A sphere has a fully curved surface and no flat circular faces.\n\nD. Correct. A right circular cylinder has two equal circular ends in parallel planes and a connected curved lateral surface.",
+    "optionRationales": [
+      "A cone has one circular base and an apex, not two circular end faces.",
+      "A square pyramid has a square base and triangular faces.",
+      "A sphere has a fully curved surface and no flat circular faces.",
+      "A right circular cylinder has two equal circular ends in parallel planes and a connected curved lateral surface."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Identify a pair of consecutive calendar months that both contain thirty-one days",
+    "difficulty": "easy",
+    "text": "Which pair of consecutive months each has 31 days in every Gregorian year?",
+    "options": [
+      "April and May",
+      "September and October",
+      "July and August",
+      "June and July"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. April has 30 days although May has 31.\n\nB. Incorrect. September has 30 days and October has 31.\n\nC. Correct. July has 31 days and the immediately following month August also has 31, so this pair meets both conditions.\n\nD. Incorrect. June has 30 days and July has 31.",
+    "optionRationales": [
+      "April has 30 days although May has 31.",
+      "September has 30 days and October has 31.",
+      "July has 31 days and the immediately following month August also has 31, so this pair meets both conditions.",
+      "June has 30 days and July has 31."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Recognise a row with an explicitly prescribed sequence of unequal filled and blank group lengths",
+    "difficulty": "easy",
+    "text": "Here ● means filled and ○ means blank. Which row has exactly three filled cells, then two blank cells, then two filled cells, and no other cells?",
+    "options": [
+      "●●●○○○●",
+      "●●●○○●●",
+      "●●●○●●○",
+      "●●○○●●●"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This has three central blanks and just one final filled cell.\n\nB. Correct. The first group has three filled cells, the central group has two blanks, and the last group has two filled cells, exactly as requested.\n\nC. Incorrect. This has only one blank between the filled groups and an extra blank at the end.\n\nD. Incorrect. This has two initial filled cells and three final filled cells, reversing the filled-group lengths.",
+    "optionRationales": [
+      "This has three central blanks and just one final filled cell.",
+      "The first group has three filled cells, the central group has two blanks, and the last group has two filled cells, exactly as requested.",
+      "This has only one blank between the filled groups and an extra blank at the end.",
+      "This has two initial filled cells and three final filled cells, reversing the filled-group lengths."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "objective": "Choose an appropriate acknowledgement after a misunderstanding has been discovered in shared written instructions",
+    "difficulty": "easy",
+    "text": "A group task was delayed because your written instruction was ambiguous. A teammate points out the ambiguity calmly. What is the best response?",
+    "options": [
+      "Blame the teammate for asking questions.",
+      "Repeat the same wording without clarification.",
+      "Hide the original instruction and deny any problem.",
+      "Acknowledge the ambiguity, clarify the instruction and check shared understanding."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This discourages useful feedback and does not clarify the instruction.\n\nB. Incorrect. Repeating an ambiguous message may preserve the misunderstanding.\n\nC. Incorrect. Denying an identified problem prevents correction and damages trust.\n\nD. Correct. Acknowledging the misunderstanding and replacing it with clear instructions addresses the problem without assigning unfair blame. Checking understanding helps prevent recurrence.",
+    "optionRationales": [
+      "This discourages useful feedback and does not clarify the instruction.",
+      "Repeating an ambiguous message may preserve the misunderstanding.",
+      "Denying an identified problem prevents correction and damages trust.",
+      "Acknowledging the misunderstanding and replacing it with clear instructions addresses the problem without assigning unfair blame. Checking understanding helps prevent recurrence."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Apply alternating arithmetic and digit-reversal operations to determine a later sequence term",
+    "difficulty": "medium",
+    "text": "A sequence uses this repeated cycle: add 5 to the current two-digit number, then reverse its two digits. Starting with 24, the terms begin 24, 29, 92, 97, 79. What is the next term?",
+    "options": [
+      "84",
+      "97",
+      "89",
+      "74"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The operations alternate add 5, reverse, add 5, reverse. Last shown operation reversed 97 to 79. Next add 5:79+5=84.\n\nB. Incorrect. 97 is the reversal of 79, repeating the reversal too early.\n\nC. Incorrect. This adds 10 to 79; the addition step is exactly 5.\n\nD. Incorrect. Subtracting 5 is not the prescribed operation.",
+    "optionRationales": [
+      "The operations alternate add 5, reverse, add 5, reverse. Last shown operation reversed 97 to 79. Next add 5:79+5=84.",
+      "97 is the reversal of 79, repeating the reversal too early.",
+      "This adds 10 to 79; the addition step is exactly 5.",
+      "Subtracting 5 is not the prescribed operation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Determine possible original letter pair from a symmetric alphabet-distance code and an independent order restriction",
+    "difficulty": "medium",
+    "text": "A letter is coded by the smaller of its usual alphabet position and its reverse alphabet position (A and Z both code 1, B and Y both code 2, etc.). A two-letter label has code 3,4. If both original letters are in the first half A–M, what are they?",
+    "options": [
+      "C W",
+      "C D",
+      "X D",
+      "X W"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. W lies outside A–M, so the pair fails the restriction.\n\nB. Correct. Code 3 can represent C or X, and code 4 can represent D or W. The first-half restriction A–M excludes X and W. Therefore C and D are the unique original letters.\n\nC. Incorrect. X lies outside A–M, so the pair fails the restriction.\n\nD. Incorrect. X and W have the right code but are both outside the allowed first half.",
+    "optionRationales": [
+      "W lies outside A–M, so the pair fails the restriction.",
+      "Code 3 can represent C or X, and code 4 can represent D or W. The first-half restriction A–M excludes X and W. Therefore C and D are the unique original letters.",
+      "X lies outside A–M, so the pair fails the restriction.",
+      "X and W have the right code but are both outside the allowed first half."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Distinguish two parenthesizations of a non-associative custom operation by applying inner operations first",
+    "difficulty": "medium",
+    "text": "Define a ★ b=2a+b. Which is the value of (3 ★ 4) ★ 5 minus 3 ★ (4 ★ 5)?",
+    "options": [
+      "0",
+      "12",
+      "6",
+      "−6"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Zero would mean the two bracketings give equal results; they give 25 and 19.\n\nB. Incorrect. 12 doubles the actual difference and does not follow the two evaluations.\n\nC. Correct. Compute left:3★4=2×3+4=10, then 10★5=20+5=25. Right:4★5=8+5=13, then 3★13=6+13=19. Difference=25−19=6. The custom operation is not associative.\n\nD. Incorrect. −6 reverses the order of the requested subtraction.",
+    "optionRationales": [
+      "Zero would mean the two bracketings give equal results; they give 25 and 19.",
+      "12 doubles the actual difference and does not follow the two evaluations.",
+      "Compute left:3★4=2×3+4=10, then 10★5=20+5=25. Right:4★5=8+5=13, then 3★13=6+13=19. Difference=25−19=6. The custom operation is not associative.",
+      "−6 reverses the order of the requested subtraction."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Find the earliest possible seat position using a required gap and a fixed predecessor count",
+    "difficulty": "medium",
+    "text": "Seven seats numbered 1 to 7 are in a row. A must sit to the left of B, with exactly two empty or occupied seat positions between them. C must sit at a lower-numbered seat than A. What is the earliest possible seat number for B?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The two intervening positions require B's position=A+3. C needs a smaller number, so A cannot occupy seat 1. Choose the earliest possible positions C=1, A=2 and B=5. Thus B cannot be earlier than 5 and 5 is feasible.\n\nB. Incorrect. 7 is later than the feasible minimum 5.\n\nC. Incorrect. 6 is feasible with A=3 and C earlier, but B=5 is also feasible.\n\nD. Incorrect. B=4 forces A=1, leaving no lower-numbered seat for C.",
+    "optionRationales": [
+      "The two intervening positions require B's position=A+3. C needs a smaller number, so A cannot occupy seat 1. Choose the earliest possible positions C=1, A=2 and B=5. Thus B cannot be earlier than 5 and 5 is feasible.",
+      "7 is later than the feasible minimum 5.",
+      "6 is feasible with A=3 and C earlier, but B=5 is also feasible.",
+      "B=4 forces A=1, leaving no lower-numbered seat for C."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Rotate a rectangular marked grid through one clockwise right angle using coordinate transformation",
+    "difficulty": "medium",
+    "text": "A 2-row by 3-column grid has marks at top-left (row 1,column 1) and bottom-middle (row 2,column 2). Rotate the entire grid 90° clockwise. In the resulting 3-row by 2-column grid, where are the marks?",
+    "options": [
+      "(2,1) and (3,2)",
+      "(1,2) and (2,1)",
+      "(1,1) and (2,2)",
+      "(3,1) and (2,2)"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The mark from old top-left must land in the first row, which this pair omits.\n\nB. Correct. After clockwise rotation, old column c becomes new row c, and old row r becomes new column 3−r. Thus (1,1) maps to (1,2), and (2,2) maps to (2,1).\n\nC. Incorrect. This does not apply the coordinate change from the rectangular rotation.\n\nD. Incorrect. The top-left mark should move to top-right in a clockwise rotation, not bottom-left.",
+    "optionRationales": [
+      "The mark from old top-left must land in the first row, which this pair omits.",
+      "After clockwise rotation, old column c becomes new row c, and old row r becomes new column 3−r. Thus (1,1) maps to (1,2), and (2,2) maps to (2,1).",
+      "This does not apply the coordinate change from the rectangular rotation.",
+      "The top-left mark should move to top-right in a clockwise rotation, not bottom-left."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Determine the extra blank reverse sides from separately beginning odd-length sections on fresh double-sided sheets",
+    "difficulty": "medium",
+    "text": "A two-section booklet has 17 pages in its first section and 21 pages in its second. Both sections must start on a fresh physical sheet. Each sheet can hold at most two consecutive pages, one on each side. How many more sheets are required than if all 38 pages were printed continuously without the fresh-sheet rule?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. It requires one extra sheet because each odd-length section leaves a separate blank side.\n\nB. Incorrect. Two is the number of blank sides across both presented sections; together they represent one extra sheet, not two.\n\nC. Correct. Section 1 needs ⌈17/2⌉=9 sheets, with one blank reverse. Section 2 needs ⌈21/2⌉=11 sheets, also leaving one blank reverse. Total separate=20. Continuous printing uses 38/2=19 sheets exactly. Difference=20−19=1 extra sheet.\n\nD. Incorrect. Three extra sheets are not needed; the precise sheet counts are 20 versus 19.",
+    "optionRationales": [
+      "It requires one extra sheet because each odd-length section leaves a separate blank side.",
+      "Two is the number of blank sides across both presented sections; together they represent one extra sheet, not two.",
+      "Section 1 needs ⌈17/2⌉=9 sheets, with one blank reverse. Section 2 needs ⌈21/2⌉=11 sheets, also leaving one blank reverse. Total separate=20. Continuous printing uses 38/2=19 sheets exactly. Difference=20−19=1 extra sheet.",
+      "Three extra sheets are not needed; the precise sheet counts are 20 versus 19."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether an unknown two-digit number has identical digits using independent digit-sum and explicit product constraints",
+    "difficulty": "medium",
+    "text": "A two-digit positive integer has digits a and b. Are its two digits equal? Statement I: a+b=10. Statement II: ab=25. Which statement or combination is sufficient?",
+    "options": [
+      "I alone is sufficient; II alone is not.",
+      "II alone is sufficient; I alone is not.",
+      "Only both together are sufficient.",
+      "Neither statement nor their combination is sufficient."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. I permits unequal digits such as 4 and 6, so it cannot guarantee equality.\n\nB. Correct. I permits equal digits 5,5 or unequal digits 4,6, so it is insufficient. Under II the only factor pair of 25 using digits 0–9 is 5×5; 1×25 is not a pair of decimal digits. Thus II alone guarantees equality.\n\nC. Incorrect. II already uniquely gives digits 5 and 5; I is unnecessary.\n\nD. Incorrect. II alone settles the yes/no question by forcing equality.",
+    "optionRationales": [
+      "I permits unequal digits such as 4 and 6, so it cannot guarantee equality.",
+      "I permits equal digits 5,5 or unequal digits 4,6, so it is insufficient. Under II the only factor pair of 25 using digits 0–9 is 5×5; 1×25 is not a pair of decimal digits. Thus II alone guarantees equality.",
+      "II already uniquely gives digits 5 and 5; I is unnecessary.",
+      "II alone settles the yes/no question by forcing equality."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Assign a limited resource using an explicitly stated priority for applicants who have not previously received it",
+    "difficulty": "medium",
+    "text": "One training seat remains. The stated rule gives priority to applicants who have never attended training; among those applicants select the earliest registration. K: attended before, registered 1 May. L: never attended, 3 May. M: never attended, 2 May. N: attended before, registered 30 April. Who receives the seat?",
+    "options": [
+      "K",
+      "L",
+      "M",
+      "N"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. K has previously attended, so K is not in the highest-priority group.\n\nB. Incorrect. L is in the priority group but registered later than M.\n\nC. Correct. Remove K and N from priority consideration because both attended before. Among L and M, M registered 2 May, earlier than L on 3 May. M gets the seat.\n\nD. Incorrect. N registered earliest overall but has attended before; the first priority rule excludes N while never-attended applicants exist.",
+    "optionRationales": [
+      "K has previously attended, so K is not in the highest-priority group.",
+      "L is in the priority group but registered later than M.",
+      "Remove K and N from priority consideration because both attended before. Among L and M, M registered 2 May, earlier than L on 3 May. M gets the seat.",
+      "N registered earliest overall but has attended before; the first priority rule excludes N while never-attended applicants exist."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Count whole days between corresponding dates across February 29 in a stated leap year",
+    "difficulty": "medium",
+    "text": "How many full calendar days elapse from the start of 27 February 2032 to the start of 3 March 2032?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Three misses the leap day and at least one additional day boundary.\n\nB. Incorrect. Four would apply if February lacked a 29th day, but 2032 is leap.\n\nC. Incorrect. Six counts both date labels inclusively, not elapsed days.\n\nD. Correct. 2032 is leap. From 27 February to 28, 29, 1 March, 2 March, and 3 March are five successive day boundaries. So five full days elapse.",
+    "optionRationales": [
+      "Three misses the leap day and at least one additional day boundary.",
+      "Four would apply if February lacked a 29th day, but 2032 is leap.",
+      "Six counts both date labels inclusively, not elapsed days.",
+      "2032 is leap. From 27 February to 28, 29, 1 March, 2 March, and 3 March are five successive day boundaries. So five full days elapse."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Identify reverse-causation as a plausible alternative explanation for a measured association without temporal evidence",
+    "difficulty": "medium",
+    "text": "A survey finds that students who use revision reminders often also spend more time studying. The survey does not determine which behaviour began first. Which alternative explanation directly reverses the claimed causal direction that reminders cause more study?",
+    "options": [
+      "The observed association proves reminders cause increased study.",
+      "Every student using reminders must study exactly the same number of hours.",
+      "Students who already study more may choose to use revision reminders more often.",
+      "The reminder app might have different font sizes."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A measured association alone does not establish cause or its direction.\n\nB. Incorrect. The survey describes a group-level association, not identical hours for every student.\n\nC. Correct. Reverse causation means the proposed result could instead influence the supposed cause. Already studying more could encourage greater use of reminders. The survey has no temporal evidence to distinguish that from reminders causing more study.\n\nD. Incorrect. Font size is not an explanation of the specified reverse direction without further evidence.",
+    "optionRationales": [
+      "A measured association alone does not establish cause or its direction.",
+      "The survey describes a group-level association, not identical hours for every student.",
+      "Reverse causation means the proposed result could instead influence the supposed cause. Already studying more could encourage greater use of reminders. The survey has no temporal evidence to distinguish that from reminders causing more study.",
+      "Font size is not an explanation of the specified reverse direction without further evidence."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count committees meeting two independent exactly-one pair rules and a separate prohibited pair",
+    "difficulty": "difficult",
+    "text": "A four-person committee is selected from seven people A, B, C, D, E, F, G. Exactly one of A and B and exactly one of C and D must be selected. E and F cannot both be selected. How many committees are possible?",
+    "options": [
+      "16",
+      "4",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Sixteen would require four possible final pairs, but only EG and FG are permitted.\n\nB. Incorrect. Four counts the first two pair selections but omits the two possible final pairs.\n\nC. Incorrect. This includes all three possible pairs from E,F,G, including forbidden EF:2×2×3=12.\n\nD. Correct. Choose one from A,B (2 choices), and one from C,D (2 choices). Exactly two more members must come from E,F,G. The pair EF is forbidden, leaving EG or FG (2 choices). Multiply independent choices:2×2×2=8.",
+    "optionRationales": [
+      "Sixteen would require four possible final pairs, but only EG and FG are permitted.",
+      "Four counts the first two pair selections but omits the two possible final pairs.",
+      "This includes all three possible pairs from E,F,G, including forbidden EF:2×2×3=12.",
+      "Choose one from A,B (2 choices), and one from C,D (2 choices). Exactly two more members must come from E,F,G. The pair EF is forbidden, leaving EG or FG (2 choices). Multiply independent choices:2×2×2=8."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Track how relocation of unit cubes changes combined occupied cells in perpendicular silhouettes rather than the total cube count",
+    "difficulty": "difficult",
+    "text": "A model stands on a 3×3 grid with stack heights by rows near to far: [2,0,1], [1,3,1], [0,2,0]. A front view records the maximum height in each column; a right view records the maximum height in each row. Move two cubes from the centre stack, placing one on the front-right stack and one on the back-middle stack. How does the sum of occupied square cells in the two silhouettes change?",
+    "options": [
+      "It remains unchanged.",
+      "It increases by 1.",
+      "It increases by 2.",
+      "It decreases by 2."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Initially front maxima are 2,3,1 (total 6) and right maxima 2,3,2 (total 7): combined13. After moving, grid rows are [2,0,2], [1,1,1], [0,3,0]. New front maxima 2,3,2 (total7), right maxima 2,1,3 (total6): combined13. The total is unchanged even though the two silhouettes redistribute one cell each.\n\nB. Incorrect. The front alone increases by one; adding the right-view change gives zero.\n\nC. Incorrect. The front increases by one while the right decreases by one, net zero, not +2.\n\nD. Incorrect. The right decreases by one but the front increases by one, not a combined −2.",
+    "optionRationales": [
+      "Initially front maxima are 2,3,1 (total 6) and right maxima 2,3,2 (total 7): combined13. After moving, grid rows are [2,0,2], [1,1,1], [0,3,0]. New front maxima 2,3,2 (total7), right maxima 2,1,3 (total6): combined13. The total is unchanged even though the two silhouettes redistribute one cell each.",
+      "The front alone increases by one; adding the right-view change gives zero.",
+      "The front increases by one while the right decreases by one, net zero, not +2.",
+      "The right decreases by one but the front increases by one, not a combined −2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count valid 24-hour clock times made from four specified distinct digits exactly once",
+    "difficulty": "difficult",
+    "text": "A digital 24-hour clock displays HH:MM, including leading zeros. Using the digits 0,1,2,5 exactly once, how many valid times are possible?",
+    "options": [
+      "12",
+      "16",
+      "24",
+      "14"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 12 omits the valid 20:xx and 21:xx cases.\n\nB. Correct. Count by hour tens digit. If 0, the second digit can be 1,2,5 and the remaining two digits can form minutes in either order:3×2=6. If 1, likewise 6. If 2, hour units can be 0 or 1 (25 is invalid), with two minute orders each:4. If 5, the hour is invalid. Since all minute tens digits are below 6, no remaining arrangements are excluded. Total=6+6+4=16.\n\nC. Incorrect. 24=4! counts every permutation, including invalid 25 hours and all hour prefixes starting with 5.\n\nD. Incorrect. 14 is too small: the 0 and 1 hour-tens groups contribute 12, and there are four valid times with hour-tens 2.",
+    "optionRationales": [
+      "12 omits the valid 20:xx and 21:xx cases.",
+      "Count by hour tens digit. If 0, the second digit can be 1,2,5 and the remaining two digits can form minutes in either order:3×2=6. If 1, likewise 6. If 2, hour units can be 0 or 1 (25 is invalid), with two minute orders each:4. If 5, the hour is invalid. Since all minute tens digits are below 6, no remaining arrangements are excluded. Total=6+6+4=16.",
+      "24=4! counts every permutation, including invalid 25 hours and all hour prefixes starting with 5.",
+      "14 is too small: the 0 and 1 hour-tens groups contribute 12, and there are four valid times with hour-tens 2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count routes containing exactly one toll across a three-by-three layered network by enumerating independent stage pairs",
+    "difficulty": "difficult",
+    "text": "From S to T, a route uses exactly one station from A,B,C followed by exactly one from D,E,F. All edges from S to A/B/C, between those two station groups, and from D/E/F to T exist. Toll edges are S→A, B→E, C→D, D→T and F→T. All others are toll-free. How many of the nine possible routes cross exactly one toll edge?",
+    "options": [
+      "5",
+      "9",
+      "6",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For A, the routes via D,E,F have toll counts 2,1,2 respectively, giving one qualifying route. For B, the routes via D,E,F each have one toll (D→T, B→E, F→T), giving three. For C, the toll counts via D,E,F are 2,0,1, giving one. Total=1+3+1=5.\n\nB. Incorrect. Nine counts every possible route without enforcing the toll condition.\n\nC. Incorrect. Six includes an extra route with either two tolls (A-D, A-F, C-D) or none (C-E).\n\nD. Incorrect. Four omits one of the qualifying routes A-E, B-D, B-E, B-F or C-F.",
+    "optionRationales": [
+      "For A, the routes via D,E,F have toll counts 2,1,2 respectively, giving one qualifying route. For B, the routes via D,E,F each have one toll (D→T, B→E, F→T), giving three. For C, the toll counts via D,E,F are 2,0,1, giving one. Total=1+3+1=5.",
+      "Nine counts every possible route without enforcing the toll condition.",
+      "Six includes an extra route with either two tolls (A-D, A-F, C-D) or none (C-E).",
+      "Four omits one of the qualifying routes A-E, B-D, B-E, B-F or C-F."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find minimum simultaneous switch tests needed to identify a one-to-one switch-to-lamp wiring correspondence",
+    "difficulty": "difficult",
+    "text": "Four labelled switches each control exactly one of four distinct labelled lamps, but the one-to-one correspondence is unknown. For each test, you can choose any subset of switches to turn on simultaneously and observe which lamps illuminate. All lamps and switches work; each test begins with all switches off. What is the minimum number of tests that guarantees identification of all four connections?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each lamp has an on/off pattern across the tests. One test gives only two patterns and cannot distinguish four switches. Two tests give four patterns 00,01,10,11. Assign each switch a distinct pattern: test1 turns on switches 3 and 4; test2 turns on 2 and 4. Each lamp's observed pattern identifies its corresponding switch uniquely, including the lamp dark in both tests. Thus two tests suffice and one cannot.\n\nB. Incorrect. One test divides switches into only on and off groups, so at least two switches share an indistinguishable pattern.\n\nC. Incorrect. Four individually tested switches are unnecessary: the two simultaneous subset tests guarantee the full mapping.\n\nD. Incorrect. Three tests could work, but two already distinguish all four using four distinct binary patterns.",
+    "optionRationales": [
+      "Each lamp has an on/off pattern across the tests. One test gives only two patterns and cannot distinguish four switches. Two tests give four patterns 00,01,10,11. Assign each switch a distinct pattern: test1 turns on switches 3 and 4; test2 turns on 2 and 4. Each lamp's observed pattern identifies its corresponding switch uniquely, including the lamp dark in both tests. Thus two tests suffice and one cannot.",
+      "One test divides switches into only on and off groups, so at least two switches share an indistinguishable pattern.",
+      "Four individually tested switches are unnecessary: the two simultaneous subset tests guarantee the full mapping.",
+      "Three tests could work, but two already distinguish all four using four distinct binary patterns."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  }
+]

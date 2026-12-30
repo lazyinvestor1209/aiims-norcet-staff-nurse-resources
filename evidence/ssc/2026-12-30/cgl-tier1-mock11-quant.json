@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m11-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Recognise direct divisibility by nine using the sum of decimal digits",
+    "difficulty": "easy",
+    "text": "Which number is divisible by 9?",
+    "options": [
+      "5,473",
+      "5,472",
+      "5,474",
+      "5,471"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Its digit sum is 19, not divisible by 9.\n\nB. Correct. Add the digits 5+4+7+2=18. Since 18 is divisible by 9, the full number 5472 is divisible by 9.\n\nC. Incorrect. Its digit sum is 20, not divisible by 9.\n\nD. Incorrect. Its digit sum is 17, not divisible by 9.",
+    "optionRationales": [
+      "Its digit sum is 19, not divisible by 9.",
+      "Add the digits 5+4+7+2=18. Since 18 is divisible by 9, the full number 5472 is divisible by 9.",
+      "Its digit sum is 20, not divisible by 9.",
+      "Its digit sum is 17, not divisible by 9."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Recognise the signed product of an integer and its additive inverse",
+    "difficulty": "easy",
+    "text": "What is the value of (−12)×12?",
+    "options": [
+      "−144",
+      "144",
+      "−24",
+      "0"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Multiplying integers with opposite signs gives a negative result. The absolute product is 12×12=144, so the product is −144.\n\nB. Incorrect. 144 would apply to two factors with the same sign.\n\nC. Incorrect. This is the sum of two copies of −12, not the multiplication.\n\nD. Incorrect. The two numbers add to zero, but the question asks for their product.",
+    "optionRationales": [
+      "Multiplying integers with opposite signs gives a negative result. The absolute product is 12×12=144, so the product is −144.",
+      "144 would apply to two factors with the same sign.",
+      "This is the sum of two copies of −12, not the multiplication.",
+      "The two numbers add to zero, but the question asks for their product."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "rational-numbers",
+    "objective": "Recognise two rational values with equal magnitude but opposite signs using absolute value",
+    "difficulty": "easy",
+    "text": "Which number has absolute value equal to that of −7/5 but is positive?",
+    "options": [
+      "7/5",
+      "5/7",
+      "−5/7",
+      "−7/5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Absolute value gives the unsigned distance from zero. The distance of −7/5 is 7/5; the required positive value is 7/5.\n\nB. Incorrect. This is the positive reciprocal, with a different magnitude.\n\nC. Incorrect. This is both negative and of a different magnitude.\n\nD. Incorrect. The magnitude is correct but this number is negative, violating the positive condition.",
+    "optionRationales": [
+      "Absolute value gives the unsigned distance from zero. The distance of −7/5 is 7/5; the required positive value is 7/5.",
+      "This is the positive reciprocal, with a different magnitude.",
+      "This is both negative and of a different magnitude.",
+      "The magnitude is correct but this number is negative, violating the positive condition."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q04",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Recover a square's area directly from its known perimeter",
+    "difficulty": "easy",
+    "text": "A square has perimeter 52 cm. Find its area.",
+    "options": [
+      "676 cm²",
+      "104 cm²",
+      "52 cm²",
+      "169 cm²"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 676 is 26², as if the perimeter had only two equal sides.\n\nB. Incorrect. Doubling the perimeter is not the area formula.\n\nC. Incorrect. 52 is the given perimeter, not the area.\n\nD. Correct. For a square P=4s, so its side is s=52/4=13 cm. Area=s²=13²=169 cm².",
+    "optionRationales": [
+      "676 is 26², as if the perimeter had only two equal sides.",
+      "Doubling the perimeter is not the area formula.",
+      "52 is the given perimeter, not the area.",
+      "For a square P=4s, so its side is s=52/4=13 cm. Area=s²=13²=169 cm²."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q05",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Compare a cone and cylinder's volumes with exactly equal circular bases and perpendicular heights",
+    "difficulty": "easy",
+    "text": "A right circular cone and a cylinder have the same base radius and the same perpendicular height. What is the ratio of the cone's volume to the cylinder's volume?",
+    "options": [
+      "1:1",
+      "3:1",
+      "1:3",
+      "1:2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Equal bases and heights do not make these two different shapes' volumes equal.\n\nB. Incorrect. This reverses the cone-to-cylinder order.\n\nC. Correct. Cylinder volume=πr²h. Cone volume=(1/3)πr²h. Cancel the common πr²h factor to get 1/3, so the requested ratio is 1:3.\n\nD. Incorrect. A cone has one-third, not one-half, of the corresponding cylinder's volume.",
+    "optionRationales": [
+      "Equal bases and heights do not make these two different shapes' volumes equal.",
+      "This reverses the cone-to-cylinder order.",
+      "Cylinder volume=πr²h. Cone volume=(1/3)πr²h. Cancel the common πr²h factor to get 1/3, so the requested ratio is 1:3.",
+      "A cone has one-third, not one-half, of the corresponding cylinder's volume."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q06",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Identify an acute angle from the cotangent standard value root three",
+    "difficulty": "easy",
+    "text": "For an acute angle θ, cot θ=√3. Which is θ?",
+    "options": [
+      "60°",
+      "90°",
+      "30°",
+      "45°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Cot60°=1/√3, not √3.\n\nB. Incorrect. 90° is not acute; cot90°=0.\n\nC. Correct. Cotangent is adjacent/opposite, so for a 30° angle of a half-equilateral right triangle it is √3/1=√3. Among the acute angles, cot decreases from very large values toward zero, so 30° is the unique standard angle that fits.\n\nD. Incorrect. Cot45°=1 because the opposite and adjacent legs are equal.",
+    "optionRationales": [
+      "Cot60°=1/√3, not √3.",
+      "90° is not acute; cot90°=0.",
+      "Cotangent is adjacent/opposite, so for a 30° angle of a half-equilateral right triangle it is √3/1=√3. Among the acute angles, cot decreases from very large values toward zero, so 30° is the unique standard angle that fits.",
+      "Cot45°=1 because the opposite and adjacent legs are equal."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q07",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Evaluate a one-variable linear tariff expression with a fixed intercept and a known number of units",
+    "difficulty": "easy",
+    "text": "A rental service charges a fixed ₹75 plus ₹12 per hour. How much does a 7-hour rental cost?",
+    "options": [
+      "₹525",
+      "₹159",
+      "₹84",
+      "₹87"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This multiplies the fixed charge by the number of hours; it is paid once.\n\nB. Correct. The variable charge is 12×7=₹84. Add the fixed charge once:75+84=₹159.\n\nC. Incorrect. This omits the fixed ₹75 charge.\n\nD. Incorrect. This adds the fixed charge and only one hour of variable charge.",
+    "optionRationales": [
+      "This multiplies the fixed charge by the number of hours; it is paid once.",
+      "The variable charge is 12×7=₹84. Add the fixed charge once:75+84=₹159.",
+      "This omits the fixed ₹75 charge.",
+      "This adds the fixed charge and only one hour of variable charge."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "frequency-polygons",
+    "objective": "Recognise the horizontal coordinate of a frequency polygon as class midpoint rather than class boundary",
+    "difficulty": "easy",
+    "text": "In a frequency polygon, a class interval spans 40 to 50. What x-coordinate represents this class?",
+    "options": [
+      "10",
+      "50",
+      "45",
+      "40"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10 is the class width, not its midpoint.\n\nB. Incorrect. 50 is the upper boundary.\n\nC. Correct. A frequency-polygon point uses class midpoint on the x-axis. Midpoint=(lower boundary+upper boundary)/2=(40+50)/2=45.\n\nD. Incorrect. 40 is the lower class boundary, not the midpoint.",
+    "optionRationales": [
+      "10 is the class width, not its midpoint.",
+      "50 is the upper boundary.",
+      "A frequency-polygon point uses class midpoint on the x-axis. Midpoint=(lower boundary+upper boundary)/2=(40+50)/2=45.",
+      "40 is the lower class boundary, not the midpoint."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q09",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Determine an unknown constant from a stated solution of a single linear equation",
+    "difficulty": "easy",
+    "text": "The equation 4x+k=27 is true when x=5. Find k.",
+    "options": [
+      "7",
+      "47",
+      "−7",
+      "20"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Substitute x=5:4×5+k=27, so 20+k=27. Subtract 20 from both sides to obtain k=7.\n\nB. Incorrect. Adding 20 to 27 moves the term in the wrong direction.\n\nC. Incorrect. This is the negative of the value that makes the equation true.\n\nD. Incorrect. 20 is the value of 4x, not k.",
+    "optionRationales": [
+      "Substitute x=5:4×5+k=27, so 20+k=27. Subtract 20 from both sides to obtain k=7.",
+      "Adding 20 to 27 moves the term in the wrong direction.",
+      "This is the negative of the value that makes the equation true.",
+      "20 is the value of 4x, not k."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q10",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-lengths",
+    "objective": "Recover circle diameter from its exact circumference in terms of pi",
+    "difficulty": "easy",
+    "text": "A circle has circumference 18π cm. What is its diameter?",
+    "options": [
+      "9 cm",
+      "18π cm",
+      "36 cm",
+      "18 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 9 cm is the radius, half of the diameter.\n\nB. Incorrect. 18π cm is the circumference itself.\n\nC. Incorrect. 36 cm is twice the diameter, not the diameter.\n\nD. Correct. Circumference C=πd. Divide both sides by π: d=18π/π=18 cm.",
+    "optionRationales": [
+      "9 cm is the radius, half of the diameter.",
+      "18π cm is the circumference itself.",
+      "36 cm is twice the diameter, not the diameter.",
+      "Circumference C=πd. Divide both sides by π: d=18π/π=18 cm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Recover the number of correct answers needed within a fixed additional attempt block to reach an overall accuracy target",
+    "difficulty": "medium",
+    "text": "A learner has answered 40 questions so far, of which 26 were correct. After 20 more questions, the learner wants exactly 75% of all 60 answers to be correct. How many of the next 20 must be correct?",
+    "options": [
+      "45",
+      "15",
+      "19",
+      "14"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 45 is the required combined number correct, not the number needed among the next 20.\n\nB. Incorrect. 15 would be 75% of the next 20 alone. That would give 41 correct out of 60, below target.\n\nC. Correct. The target combined total correct=75/100×60=45. Already correct=26. Needed in the next block=45−26=19. Thus 19 correct out of 20 gives 45 out of 60, exactly 75%.\n\nD. Incorrect. 14 would raise the total to 40 correct, or 66⅔% of 60.",
+    "optionRationales": [
+      "45 is the required combined number correct, not the number needed among the next 20.",
+      "15 would be 75% of the next 20 alone. That would give 41 correct out of 60, below target.",
+      "The target combined total correct=75/100×60=45. Already correct=26. Needed in the next block=45−26=19. Thus 19 correct out of 20 gives 45 out of 60, exactly 75%.",
+      "14 would raise the total to 40 correct, or 66⅔% of 60."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Infer the missing second item sale receipt from a target combined margin measured on total revenue",
+    "difficulty": "medium",
+    "text": "Two items cost a seller ₹360 and ₹240. He sells the first for ₹350. He wants the total profit to equal 20% of total selling revenue. For how much should he sell the second item?",
+    "options": [
+      "₹750",
+      "₹370",
+      "₹400",
+      "₹450"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹750 is the target combined revenue, not the price of only the second item.\n\nB. Incorrect. ₹370 would make total revenue ₹720, with profit ₹120; ₹120 is only 16⅔% of ₹720.\n\nC. Correct. Total cost=360+240=600. Let total selling revenue R. Profit R−600 is 20% of R. Then R−600=0.2R, so 0.8R=600, R=750. The second item's selling price must be 750−350=₹400.\n\nD. Incorrect. ₹450 would make revenue ₹800 and profit ₹200, which is 25% of revenue.",
+    "optionRationales": [
+      "₹750 is the target combined revenue, not the price of only the second item.",
+      "₹370 would make total revenue ₹720, with profit ₹120; ₹120 is only 16⅔% of ₹720.",
+      "Total cost=360+240=600. Let total selling revenue R. Profit R−600 is 20% of R. Then R−600=0.2R, so 0.8R=600, R=750. The second item's selling price must be 750−350=₹400.",
+      "₹450 would make revenue ₹800 and profit ₹200, which is 25% of revenue."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Compute total average speed for two explicitly unequal time intervals with known segment speeds",
+    "difficulty": "medium",
+    "text": "A bus travels for 45 minutes at an average speed of 48 km/h and for 1 hour 15 minutes at 64 km/h. What is its average speed over the whole trip, without any stops?",
+    "options": [
+      "112 km/h",
+      "60 km/h",
+      "56 km/h",
+      "58 km/h"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Adding the two speeds does not produce the average.\n\nB. Incorrect. 60 does not equal total distance divided by total time; the weighted calculation gives 58.\n\nC. Incorrect. 56 is the unweighted average of 48 and 64, but the durations differ.\n\nD. Correct. First duration=45/60=0.75 h; distance=48×0.75=36 km. Second duration=1.25 h; distance=64×1.25=80 km. Total distance=116 km; total time=2 h. Average=116/2=58 km/h.",
+    "optionRationales": [
+      "Adding the two speeds does not produce the average.",
+      "60 does not equal total distance divided by total time; the weighted calculation gives 58.",
+      "56 is the unweighted average of 48 and 64, but the durations differ.",
+      "First duration=45/60=0.75 h; distance=48×0.75=36 km. Second duration=1.25 h; distance=64×1.25=80 km. Total distance=116 km; total time=2 h. Average=116/2=58 km/h."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q14",
+    "chapterId": "quant-number-system",
+    "topicId": "parity",
+    "objective": "Determine how parity constrains a quotient when dividing an even integer by an odd exact factor",
+    "difficulty": "medium",
+    "text": "An even positive integer N is exactly divisible by 7. Which statement must be true about N/7?",
+    "options": [
+      "It is odd.",
+      "It is even.",
+      "It is equal to 7.",
+      "It is divisible by 7."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. An odd quotient multiplied by the odd divisor 7 yields an odd dividend, contradicting the given fact.\n\nB. Correct. Write N=7k with k an integer. Since 7 is odd, multiplying it by an odd k would produce an odd N. N is even, so k must be even.\n\nC. Incorrect. N=28 gives quotient 4, so the quotient need not equal 7.\n\nD. Incorrect. N=14 gives quotient 2, which is not divisible by 7.",
+    "optionRationales": [
+      "An odd quotient multiplied by the odd divisor 7 yields an odd dividend, contradicting the given fact.",
+      "Write N=7k with k an integer. Since 7 is odd, multiplying it by an odd k would produce an odd N. N is even, so k must be even.",
+      "N=28 gives quotient 4, so the quotient need not equal 7.",
+      "N=14 gives quotient 2, which is not divisible by 7."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "factorisation",
+    "objective": "Factor a sum of two cubic monomials using the sum-of-cubes identity with coefficients",
+    "difficulty": "medium",
+    "text": "Which expression is equal to 8x³+27y³ for all x and y?",
+    "options": [
+      "(2x+3y)(4x²−9y²)",
+      "(2x−3y)(4x²+6xy+9y²)",
+      "(2x+3y)(4x²+6xy+9y²)",
+      "(2x+3y)(4x²−6xy+9y²)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The second factor must have three terms 4x²−6xy+9y². The proposed difference of squares does not expand to the given sum.\n\nB. Incorrect. This is the factorization of (2x)³−(3y)³, or 8x³−27y³, not the sum.\n\nC. Incorrect. The middle term must be negative. With both signs positive, unwanted mixed terms remain on expansion.\n\nD. Correct. The sum-of-cubes formula is a³+b³=(a+b)(a²−ab+b²). Use a=2x,b=3y. This gives (2x+3y)(4x²−6xy+9y²); the mixed terms cancel when expanded.",
+    "optionRationales": [
+      "The second factor must have three terms 4x²−6xy+9y². The proposed difference of squares does not expand to the given sum.",
+      "This is the factorization of (2x)³−(3y)³, or 8x³−27y³, not the sum.",
+      "The middle term must be negative. With both signs positive, unwanted mixed terms remain on expansion.",
+      "The sum-of-cubes formula is a³+b³=(a+b)(a²−ab+b²). Use a=2x,b=3y. This gives (2x+3y)(4x²−6xy+9y²); the mixed terms cancel when expanded."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q16",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-congruence",
+    "objective": "Use angle-side-angle congruence to map a side between differently labelled corresponding vertices",
+    "difficulty": "medium",
+    "text": "In triangle ABC, ∠A=40°, ∠B=75°, AB=6 cm, and AC=8 cm. In triangle PQR, ∠P=75°, ∠Q=40° and PQ=6 cm. What is QR?",
+    "options": [
+      "6 cm",
+      "Not enough information",
+      "14 cm",
+      "8 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 6 cm is QP, which corresponds to AB, not QR.\n\nB. Incorrect. The given two corresponding angles and equal included side are sufficient by ASA; the question is determined.\n\nC. Incorrect. Adding the two given side lengths does not determine the corresponding side. Congruence establishes QR=AC.\n\nD. Correct. Map equal angles: A corresponds to Q, B to P, so C corresponds to R. Equal included sides AB and QP have length 6 cm. ASA therefore proves correspondence and congruence. AC corresponds to QR, so QR=8 cm.",
+    "optionRationales": [
+      "6 cm is QP, which corresponds to AB, not QR.",
+      "The given two corresponding angles and equal included side are sufficient by ASA; the question is determined.",
+      "Adding the two given side lengths does not determine the corresponding side. Congruence establishes QR=AC.",
+      "Map equal angles: A corresponds to Q, B to P, so C corresponds to R. Equal included sides AB and QP have length 6 cm. ASA therefore proves correspondence and congruence. AC corresponds to QR, so QR=8 cm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "rectangular-surfaces",
+    "objective": "Compute the area of paper covering only two different-size cuboid faces per orientation",
+    "difficulty": "medium",
+    "text": "A closed rectangular carton measures 30 cm by 20 cm by 10 cm. A decorative sheet covers its two 30×20 faces and its two 20×10 faces, leaving the remaining pair uncovered. How much area is covered?",
+    "options": [
+      "1600 cm²",
+      "2200 cm²",
+      "800 cm²",
+      "1200 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Two large faces cover 2×30×20=1200 cm². Two 20×10 faces cover 2×20×10=400 cm². Add 1200+400=1600 cm². The two 30×10 faces remain uncovered.\n\nB. Incorrect. 2200 cm² is total surface area of all six faces, including the uncovered pair.\n\nC. Incorrect. 800 adds only one face of each chosen size, instead of both pairs.\n\nD. Incorrect. 1200 counts only the two largest faces and omits the two smaller ones.",
+    "optionRationales": [
+      "Two large faces cover 2×30×20=1200 cm². Two 20×10 faces cover 2×20×10=400 cm². Add 1200+400=1600 cm². The two 30×10 faces remain uncovered.",
+      "2200 cm² is total surface area of all six faces, including the uncovered pair.",
+      "800 adds only one face of each chosen size, instead of both pairs.",
+      "1200 counts only the two largest faces and omits the two smaller ones."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Derive the hypotenuse from the opposite leg and a given cosecant value",
+    "difficulty": "medium",
+    "text": "In a right triangle, an acute angle θ has cosec θ=5/3. The side opposite θ is 12 cm. What is the hypotenuse?",
+    "options": [
+      "7.2 cm",
+      "36 cm",
+      "20 cm",
+      "15 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 7.2 comes from multiplying 12 by 3/5, reversing the correct ratio; it would also be shorter than the leg.\n\nB. Incorrect. 36 multiplies 12 by 3 but omits the numerator and ratio structure.\n\nC. Correct. Cosec θ=hypotenuse/opposite. Substitute 5/3=h/12. Multiply by 12: h=12×5/3=20 cm.\n\nD. Incorrect. 15 does not give the specified ratio 5/3 when divided by 12.",
+    "optionRationales": [
+      "7.2 comes from multiplying 12 by 3/5, reversing the correct ratio; it would also be shorter than the leg.",
+      "36 multiplies 12 by 3 but omits the numerator and ratio structure.",
+      "Cosec θ=hypotenuse/opposite. Substitute 5/3=h/12. Multiply by 12: h=12×5/3=20 cm.",
+      "15 does not give the specified ratio 5/3 when divided by 12."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Compare mean and median after including an extreme value in a small ordered bar-chart dataset",
+    "difficulty": "medium",
+    "text": "A bar chart represents seven daily counts: 5, 6, 6, 7, 8, 9 and 29. How much greater is the arithmetic mean than the median?",
+    "options": [
+      "22",
+      "3",
+      "10",
+      "7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 22 is 29−7, the gap between maximum and median, not mean and median.\n\nB. Correct. The values are already ordered. Median is the fourth value, 7. Their total is 5+6+6+7+8+9+29=70; mean=70/7=10. Difference=10−7=3. The extreme high count increases the mean more than the median.\n\nC. Incorrect. 10 is the mean itself, before subtracting the median.\n\nD. Incorrect. 7 is the median alone.",
+    "optionRationales": [
+      "22 is 29−7, the gap between maximum and median, not mean and median.",
+      "The values are already ordered. Median is the fourth value, 7. Their total is 5+6+6+7+8+9+29=70; mean=70/7=10. Difference=10−7=3. The extreme high count increases the mean more than the median.",
+      "10 is the mean itself, before subtracting the median.",
+      "7 is the median alone."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Determine the earliest whole-year compounding duration needed to exceed a specified growth threshold",
+    "difficulty": "medium",
+    "text": "A positive deposit earns compound interest at 8% annually. What is the smallest whole number of years after which its balance strictly exceeds 125% of the initial deposit?",
+    "options": [
+      "3 years",
+      "2 years",
+      "5 years",
+      "4 years"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Compute growth factors: after 1 year, 1.08; after 2, 1.08²=1.1664; after 3, 1.1664×1.08=1.259712. The required threshold is 1.25. Two years is below it while three is above, so three is the earliest whole-year duration.\n\nB. Incorrect. The two-year amount is 116.64% of the original, below 125%.\n\nC. Incorrect. Five years is later than the first qualifying year and is not the smallest duration.\n\nD. Incorrect. Four years would also exceed 125%, but the threshold is already exceeded after three.",
+    "optionRationales": [
+      "Compute growth factors: after 1 year, 1.08; after 2, 1.08²=1.1664; after 3, 1.1664×1.08=1.259712. The required threshold is 1.25. Two years is below it while three is above, so three is the earliest whole-year duration.",
+      "The two-year amount is 116.64% of the original, below 125%.",
+      "Five years is later than the first qualifying year and is not the smallest duration.",
+      "Four years would also exceed 125%, but the threshold is already exceeded after three."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recover the size of one subgroup from two means, combined total count and combined mean",
+    "difficulty": "difficult",
+    "text": "The arithmetic mean of Group X is 42 and of Group Y is 30. Together the groups contain 50 observations with combined mean 38.4. How many observations are in Group X?",
+    "options": [
+      "33",
+      "38",
+      "40",
+      "35"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. With n=33, combined sum=42×33+30×17=1896; mean=37.92.\n\nB. Incorrect. With n=38, combined sum=42×38+30×12=1956; mean=39.12.\n\nC. Incorrect. With n=40, combined sum=42×40+30×10=1980; mean=39.6.\n\nD. Correct. Let X contain n, so Y contains 50−n. Combined total=42n+30(50−n)=38.4×50=1920. Expand:42n+1500−30n=1920, so 12n=420 and n=35. Check: X contributes 1470 and Y contributes 450; total1920.",
+    "optionRationales": [
+      "With n=33, combined sum=42×33+30×17=1896; mean=37.92.",
+      "With n=38, combined sum=42×38+30×12=1956; mean=39.12.",
+      "With n=40, combined sum=42×40+30×10=1980; mean=39.6.",
+      "Let X contain n, so Y contains 50−n. Combined total=42n+30(50−n)=38.4×50=1920. Expand:42n+1500−30n=1920, so 12n=420 and n=35. Check: X contributes 1470 and Y contributes 450; total1920."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q22",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Count unordered pairs of coprime positive factors having a specified product via prime-power allocation",
+    "difficulty": "difficult",
+    "text": "How many unordered pairs of positive integers have product 540 and HCF exactly 1?",
+    "options": [
+      "6",
+      "4",
+      "12",
+      "8"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6 would include extra pairs sharing a prime divisor or omit the exact ordered-to-unordered division.\n\nB. Correct. Prime factorisation:540=2²×3³×5. To be coprime, each entire prime power must lie in one factor only. Allocate each of the three prime powers independently to the first or the second factor:2³=8 ordered assignments. Since the product is greater than 1, the factors cannot be equal and coprime at the same time. Each unordered pair is counted twice. Therefore 8/2=4. They are {1,540},{4,135},{5,108},{20,27}.\n\nC. Incorrect. 12 is neither the unordered coprime pair count nor the number of valid prime-power allocations; splitting a prime power across factors violates HCF=1.\n\nD. Incorrect. 8 counts ordered factor pairs, including both directions of the same unordered pair.",
+    "optionRationales": [
+      "6 would include extra pairs sharing a prime divisor or omit the exact ordered-to-unordered division.",
+      "Prime factorisation:540=2²×3³×5. To be coprime, each entire prime power must lie in one factor only. Allocate each of the three prime powers independently to the first or the second factor:2³=8 ordered assignments. Since the product is greater than 1, the factors cannot be equal and coprime at the same time. Each unordered pair is counted twice. Therefore 8/2=4. They are {1,540},{4,135},{5,108},{20,27}.",
+      "12 is neither the unordered coprime pair count nor the number of valid prime-power allocations; splitting a prime power across factors violates HCF=1.",
+      "8 counts ordered factor pairs, including both directions of the same unordered pair."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q23",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-medians",
+    "objective": "Recover original triangle area when two medians are perpendicular and both median lengths are known",
+    "difficulty": "difficult",
+    "text": "In triangle ABC, medians AM and BN intersect at centroid G and are perpendicular to each other. AM=15 cm and BN=12 cm. What is the area of ABC?",
+    "options": [
+      "90 cm²",
+      "180 cm²",
+      "120 cm²",
+      "40 cm²"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 90 cm² is ½×15×12, using entire median lengths as though they were the two sides of ABC.\n\nB. Incorrect. 180 cm² is 15×12 without the correct centroid division and area relationship.\n\nC. Correct. A centroid divides each median in the ratio 2:1, measured from the vertex. AG=(2/3)×15=10 and BG=(2/3)×12=8. Since AG and BG are perpendicular, area ABG=½×10×8=40 cm². The three triangles ABG, BCG, CAG have equal area (the centroid splits the original triangle into six equal-area smaller triangles). Hence ABC=3×40=120 cm².\n\nD. Incorrect. 40 cm² is only triangle ABG, not the entire triangle.",
+    "optionRationales": [
+      "90 cm² is ½×15×12, using entire median lengths as though they were the two sides of ABC.",
+      "180 cm² is 15×12 without the correct centroid division and area relationship.",
+      "A centroid divides each median in the ratio 2:1, measured from the vertex. AG=(2/3)×15=10 and BG=(2/3)×12=8. Since AG and BG are perpendicular, area ABG=½×10×8=40 cm². The three triangles ABG, BCG, CAG have equal area (the centroid splits the original triangle into six equal-area smaller triangles). Hence ABC=3×40=120 cm².",
+      "40 cm² is only triangle ABG, not the entire triangle."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Infer uniform material thickness of a closed hollow cube from outer side and material volume",
+    "difficulty": "difficult",
+    "text": "A closed hollow metal cube has outer edge 12 cm. Its inner cavity is also a cube with uniform wall thickness. The metal volume is 1,216 cm³. What is the wall thickness?",
+    "options": [
+      "2 cm",
+      "8 cm",
+      "1 cm",
+      "4 cm"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The outer cube volume=12³=1728 cm³. Cavity volume=1728−1216=512 cm³. Since 8³=512, cavity side=8 cm. Two opposite walls account for the difference 12−8=4 cm. Uniform thickness=4/2=2 cm.\n\nB. Incorrect. 8 cm is the inner cavity side length, not wall thickness.\n\nC. Incorrect. A thickness of 1 cm would leave cavity side 10 cm with volume 1000, giving metal volume728, not1216.\n\nD. Incorrect. 4 cm is the combined thickness of two opposite walls, not one wall.",
+    "optionRationales": [
+      "The outer cube volume=12³=1728 cm³. Cavity volume=1728−1216=512 cm³. Since 8³=512, cavity side=8 cm. Two opposite walls account for the difference 12−8=4 cm. Uniform thickness=4/2=2 cm.",
+      "8 cm is the inner cavity side length, not wall thickness.",
+      "A thickness of 1 cm would leave cavity side 10 cm with volume 1000, giving metal volume728, not1216.",
+      "4 cm is the combined thickness of two opposite walls, not one wall."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  },
+  {
+    "id": "ssc:cgl-t1-m11-q25",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Derive tangent minus cotangent from a sine-cosine sum and an acute angle's known side of forty-five degrees",
+    "difficulty": "difficult",
+    "text": "For 45°<θ<90°, sinθ+cosθ=7/5. Find tanθ−cotθ.",
+    "options": [
+      "1/5",
+      "7/12",
+      "−7/12",
+      "12/7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 1/5 is sinθ−cosθ, not tanθ−cotθ.\n\nB. Correct. Square the given sum:49/25=sin²θ+cos²θ+2sinθcosθ=1+2sinθcosθ. Thus sinθcosθ=(49/25−1)/2=12/25. Next (sinθ−cosθ)²=1−2×12/25=1/25. Since θ>45°, sinθ>cosθ, so sinθ−cosθ=1/5. Then sin²θ−cos²θ=(1/5)(7/5)=7/25. Finally tanθ−cotθ=(sin²θ−cos²θ)/(sinθcosθ)=(7/25)/(12/25)=7/12.\n\nC. Incorrect. The expression is positive because sinθ>cosθ at the stated angle.\n\nD. Incorrect. 12/7 is the reciprocal of the correct difference.",
+    "optionRationales": [
+      "1/5 is sinθ−cosθ, not tanθ−cotθ.",
+      "Square the given sum:49/25=sin²θ+cos²θ+2sinθcosθ=1+2sinθcosθ. Thus sinθcosθ=(49/25−1)/2=12/25. Next (sinθ−cosθ)²=1−2×12/25=1/25. Since θ>45°, sinθ>cosθ, so sinθ−cosθ=1/5. Then sin²θ−cos²θ=(1/5)(7/5)=7/25. Finally tanθ−cotθ=(sin²θ−cos²θ)/(sinθcosθ)=(7/25)/(12/25)=7/12.",
+      "The expression is positive because sinθ>cosθ at the stated angle.",
+      "12/7 is the reciprocal of the correct difference."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-11"
+  }
+]
