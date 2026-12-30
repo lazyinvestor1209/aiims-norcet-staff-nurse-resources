@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m07-g01",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Recognise the ICC men's T20 champion in 2026",
+    "difficulty": "easy",
+    "text": "Which national team won the ICC Men's T20 World Cup in 2026?",
+    "options": [
+      "New Zealand",
+      "South Africa",
+      "England",
+      "India"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. New Zealand was second, having lost to India in the final.\n\nB. Incorrect. South Africa reached the semifinal, where it lost to New Zealand.\n\nC. Incorrect. England reached the semifinal but did not reach the final.\n\nD. Correct. India defeated New Zealand in the final and secured its third title in the tournament.",
+    "optionRationales": [
+      "New Zealand was second, having lost to India in the final.",
+      "South Africa reached the semifinal, where it lost to New Zealand.",
+      "England reached the semifinal but did not reach the final.",
+      "India defeated New Zealand in the final and secured its third title in the tournament."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. ICC tournament result, 11 March 2026 https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/prize-money-distribution-for-men-s-t20wc-2026-announced. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g02",
+    "chapterId": "ga-history",
+    "topicId": "delhi-sultanate",
+    "objective": "Identify Iltutmish's daughter who became Sultan in 1236",
+    "difficulty": "easy",
+    "text": "Who succeeded to the Delhi Sultanate throne in 1236 and was the daughter of Iltutmish?",
+    "options": [
+      "Raziyya",
+      "Nur Jahan",
+      "Chand Bibi",
+      "Rani Durgavati"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Raziyya became Sultan in 1236 and was the daughter of Iltutmish.\n\nB. Incorrect. Nur Jahan was associated with the Mughal court of Jahangir several centuries later.\n\nC. Incorrect. Chand Bibi was associated with the Deccan sultanates in the sixteenth century, not the 1236 Delhi succession.\n\nD. Incorrect. Rani Durgavati ruled Gondwana in the sixteenth century and was not Iltutmish's daughter.",
+    "optionRationales": [
+      "Raziyya became Sultan in 1236 and was the daughter of Iltutmish.",
+      "Nur Jahan was associated with the Mughal court of Jahangir several centuries later.",
+      "Chand Bibi was associated with the Deccan sultanates in the sixteenth century, not the 1236 Delhi succession.",
+      "Rani Durgavati ruled Gondwana in the sixteenth century and was not Iltutmish's daughter."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Our Pasts II, Delhi Sultans https://www.ncert.nic.in/textbook/pdf/gess103.pdf#page=3. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g03",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Identify the chairperson prescribed by Article 279A for GST Council",
+    "difficulty": "medium",
+    "text": "Under Article 279A of the Indian Constitution, who chairs the Goods and Services Tax Council?",
+    "options": [
+      "Reserve Bank Governor",
+      "Prime Minister",
+      "Comptroller and Auditor General",
+      "Union Finance Minister"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The RBI Governor manages an important monetary institution but is not the constitutional chair of the GST Council.\n\nB. Incorrect. The Prime Minister heads the Union government, but Article 279A assigns this council's chair to the Union Finance Minister.\n\nC. Incorrect. The CAG audits public finances and is not the council's chairperson.\n\nD. Correct. Article 279A makes the Union Finance Minister the chairperson of the GST Council.",
+    "optionRationales": [
+      "The RBI Governor manages an important monetary institution but is not the constitutional chair of the GST Council.",
+      "The Prime Minister heads the Union government, but Article 279A assigns this council's chair to the Union Finance Minister.",
+      "The CAG audits public finances and is not the council's chairperson.",
+      "Article 279A makes the Union Finance Minister the chairperson of the GST Council."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Constitution of India Article 279A(2)(a) https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=191. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g04",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Recognise vitamin K's role in synthesis of normal clotting proteins",
+    "difficulty": "easy",
+    "text": "Which vitamin is required for the normal function of several proteins involved in blood clotting?",
+    "options": [
+      "Vitamin C",
+      "Vitamin B1",
+      "Vitamin A",
+      "Vitamin K"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Vitamin C is particularly important for collagen formation and tissue integrity; it is not the specific clotting-protein vitamin asked about.\n\nB. Incorrect. Vitamin B1 (thiamine) is involved in energy metabolism, not the vitamin K-dependent activation of clotting proteins.\n\nC. Incorrect. Vitamin A supports vision, growth and immune function rather than the specific clotting-protein process asked about.\n\nD. Correct. Vitamin K is needed for chemical modification of several proteins so that they can function normally in clot formation.",
+    "optionRationales": [
+      "Vitamin C is particularly important for collagen formation and tissue integrity; it is not the specific clotting-protein vitamin asked about.",
+      "Vitamin B1 (thiamine) is involved in energy metabolism, not the vitamin K-dependent activation of clotting proteins.",
+      "Vitamin A supports vision, growth and immune function rather than the specific clotting-protein process asked about.",
+      "Vitamin K is needed for chemical modification of several proteins so that they can function normally in clot formation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NIH Office of Dietary Supplements vitamin K fact sheet https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g05",
+    "chapterId": "ga-economy",
+    "topicId": "money-banking",
+    "objective": "Identify money's unit-of-account function as common value measurement",
+    "difficulty": "easy",
+    "text": "A grocer records the prices of rice, soap and oil in rupees so their monetary values can be compared directly. Which function of money is illustrated?",
+    "options": [
+      "Store of value",
+      "Unit of account",
+      "Medium for making a payment",
+      "Source of production"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A store of value refers to preserving purchasing power for future use, not the act of measuring prices in one unit.\n\nB. Correct. A unit of account provides a common measurement of value. Expressing different goods in rupees allows consistent comparisons.\n\nC. Incorrect. Making a payment uses money as a medium of exchange, but the example describes recording and comparing prices before payment.\n\nD. Incorrect. Money measures or facilitates transactions; it does not itself produce the listed physical goods.",
+    "optionRationales": [
+      "A store of value refers to preserving purchasing power for future use, not the act of measuring prices in one unit.",
+      "A unit of account provides a common measurement of value. Expressing different goods in rupees allows consistent comparisons.",
+      "Making a payment uses money as a medium of exchange, but the example describes recording and comparing prices before payment.",
+      "Money measures or facilitates transactions; it does not itself produce the listed physical goods."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Money and Banking, functions of money https://ncert.nic.in/textbook/pdf/leec103.pdf. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g06",
+    "chapterId": "ga-geography",
+    "topicId": "fluvial-landforms",
+    "objective": "Identify Brahmaputra as the river system containing Majuli",
+    "difficulty": "easy",
+    "text": "The river island district of Majuli in Assam belongs to which river system?",
+    "options": [
+      "Narmada",
+      "Mahanadi",
+      "Brahmaputra",
+      "Periyar"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The Narmada flows across central and western India; it does not form Majuli.\n\nB. Incorrect. The Mahanadi flows towards the eastern coast through central-eastern India, not Assam's Majuli.\n\nC. Correct. Majuli is in the Brahmaputra river system in Assam, formed by the river's changing channels and deposits.\n\nD. Incorrect. The Periyar is in Kerala, not the river system of Majuli.",
+    "optionRationales": [
+      "The Narmada flows across central and western India; it does not form Majuli.",
+      "The Mahanadi flows towards the eastern coast through central-eastern India, not Assam's Majuli.",
+      "Majuli is in the Brahmaputra river system in Assam, formed by the river's changing channels and deposits.",
+      "The Periyar is in Kerala, not the river system of Majuli."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Government of Assam, Majuli District https://majuli.assam.gov.in/about-us/about-district. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g07",
+    "chapterId": "ga-static",
+    "topicId": "international-observances",
+    "objective": "Recall the annual International Literacy Day date",
+    "difficulty": "easy",
+    "text": "International Literacy Day is observed on which date?",
+    "options": [
+      "5 June",
+      "8 September",
+      "21 February",
+      "10 December"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 5 June is World Environment Day, not International Literacy Day.\n\nB. Correct. UNESCO's annual literacy observance falls on 8 September.\n\nC. Incorrect. 21 February is International Mother Language Day, a different observance.\n\nD. Incorrect. 10 December is Human Rights Day, not the literacy observance.",
+    "optionRationales": [
+      "5 June is World Environment Day, not International Literacy Day.",
+      "UNESCO's annual literacy observance falls on 8 September.",
+      "21 February is International Mother Language Day, a different observance.",
+      "10 December is Human Rights Day, not the literacy observance."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. UNESCO International Literacy Day https://www.unesco.org/en/days/literacy. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g08",
+    "chapterId": "ga-history",
+    "topicId": "european-arrival",
+    "objective": "Associate Vasco da Gama's 1498 arrival with Kozhikode",
+    "difficulty": "easy",
+    "text": "Which port region on India's western coast is associated with Vasco da Gama's arrival in 1498?",
+    "options": [
+      "Kozhikode (Calicut)",
+      "Surat",
+      "Mumbai",
+      "Kandla"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Kozhikode, historically called Calicut, is the port region associated with the 1498 arrival. The precise landing place nearby is debated, so the question asks the region.\n\nB. Incorrect. Surat was a major trading centre later associated with European companies, but it is not the region asked about.\n\nC. Incorrect. Mumbai is a western coastal city, but it was not the port region of this 1498 arrival.\n\nD. Incorrect. Kandla, in Gujarat, is not the port region associated with da Gama's 1498 arrival.",
+    "optionRationales": [
+      "Kozhikode, historically called Calicut, is the port region associated with the 1498 arrival. The precise landing place nearby is debated, so the question asks the region.",
+      "Surat was a major trading centre later associated with European companies, but it is not the region asked about.",
+      "Mumbai is a western coastal city, but it was not the port region of this 1498 arrival.",
+      "Kandla, in Gujarat, is not the port region associated with da Gama's 1498 arrival."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Kerala Tourism, Kozhikode and Kappad https://www.keralatourism.org/malabar/kappad-beach/91. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g09",
+    "chapterId": "ga-science",
+    "topicId": "biomolecules",
+    "objective": "Interpret a controlled iodine assay to infer starch rather than sugar or protein",
+    "difficulty": "difficult",
+    "text": "Four samples are tested with the same dilute iodine reagent. Sample P turns blue-black, Q remains yellow-brown, R remains yellow-brown, and S is a water control that remains yellow-brown. Which conclusion follows from this test alone?",
+    "options": [
+      "Q must contain only glucose because it did not change colour",
+      "R must contain only protein because it did not change colour",
+      "P gives a positive starch test; the negative samples are not identified as specific other nutrients",
+      "S proves every tested sample contains starch"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A negative iodine result does not establish glucose or its purity; a separate appropriate sugar test would be necessary.\n\nB. Incorrect. The same negative result does not establish protein. A separate protein test would be needed.\n\nC. Correct. The blue-black change is the characteristic positive iodine reaction for starch. The water control shows the ordinary colour without starch. No positive reaction occurs for Q or R, but a negative iodine test alone cannot identify which other nutrients they contain.\n\nD. Incorrect. The water control remains yellow-brown. That is the negative comparison, not proof that other samples contain starch.",
+    "optionRationales": [
+      "A negative iodine result does not establish glucose or its purity; a separate appropriate sugar test would be necessary.",
+      "The same negative result does not establish protein. A separate protein test would be needed.",
+      "The blue-black change is the characteristic positive iodine reaction for starch. The water control shows the ordinary colour without starch. No positive reaction occurs for Q or R, but a negative iodine test alone cannot identify which other nutrients they contain.",
+      "The water control remains yellow-brown. That is the negative comparison, not proof that other samples contain starch."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Biology Laboratory Manual, iodine test https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/biology/kelm312.pdf#page=13. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g10",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Identify Tamil Nadu as the other state in 2025 Maratha World Heritage inscription",
+    "difficulty": "medium",
+    "text": "The UNESCO property inscribed in 2025 as the Maratha Military Landscapes of India includes sites in Maharashtra and which other state?",
+    "options": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Goa",
+      "Gujarat"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Karnataka is not the state containing the sole component outside Maharashtra in this inscription.\n\nB. Correct. The property comprises twelve component sites: eleven in Maharashtra and one in Tamil Nadu.\n\nC. Incorrect. Goa does not contain that component of the UNESCO-listed property.\n\nD. Incorrect. Gujarat is not the second state represented in the listed property.",
+    "optionRationales": [
+      "Karnataka is not the state containing the sole component outside Maharashtra in this inscription.",
+      "The property comprises twelve component sites: eleven in Maharashtra and one in Tamil Nadu.",
+      "Goa does not contain that component of the UNESCO-listed property.",
+      "Gujarat is not the second state represented in the listed property."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. UNESCO World Heritage List entry 1739, 2025 https://whc.unesco.org/en/list/1739/. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g11",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Recognise Article 39A as the directive for equal justice and free legal aid",
+    "difficulty": "medium",
+    "text": "Which Directive Principle concerns making legal assistance available so that economic or other disabilities do not prevent access to justice?",
+    "options": [
+      "Article 39A",
+      "Article 44",
+      "Article 48A",
+      "Article 51A"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 39A concerns equal justice and free legal aid. It directs the State to ensure access to justice despite economic or other disabilities.\n\nB. Incorrect. Article 44 addresses the endeavour towards a uniform civil code, not the legal aid directive.\n\nC. Incorrect. Article 48A addresses environmental and wildlife protection, not legal assistance.\n\nD. Incorrect. Article 51A sets out citizens' Fundamental Duties, not the Directive Principle on access to justice.",
+    "optionRationales": [
+      "Article 39A concerns equal justice and free legal aid. It directs the State to ensure access to justice despite economic or other disabilities.",
+      "Article 44 addresses the endeavour towards a uniform civil code, not the legal aid directive.",
+      "Article 48A addresses environmental and wildlife protection, not legal assistance.",
+      "Article 51A sets out citizens' Fundamental Duties, not the Directive Principle on access to justice."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Constitution of India Articles 39A, 44, 48A, 51A https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=53. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g12",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-materials",
+    "objective": "Interpret the porous material recognised by 2025 Chemistry Nobel",
+    "difficulty": "difficult",
+    "text": "The 2025 Nobel Prize in Chemistry recognised metal-organic frameworks. Which description best explains why these materials can be designed to capture particular molecules?",
+    "options": [
+      "Metal particles are compressed into a completely pore-free solid",
+      "All metal ions are replaced with nonporous rubber chains",
+      "Every material has the same fixed cavity size regardless of its building blocks",
+      "Metal-containing nodes and organic linkers create a tunable porous network"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A completely dense material lacks the accessible internal spaces that explain this important MOF application.\n\nB. Incorrect. Removing the metal components and making the result nonporous does not describe the structure recognised by the award.\n\nC. Incorrect. The framework can be tuned by selecting its components; a universal unchangeable cavity size contradicts that design principle.\n\nD. Correct. The interconnected metal-containing units and organic molecules create spaces inside the framework. Changing the building blocks changes properties such as pore size and chemical interactions, so particular molecules can be captured.",
+    "optionRationales": [
+      "A completely dense material lacks the accessible internal spaces that explain this important MOF application.",
+      "Removing the metal components and making the result nonporous does not describe the structure recognised by the award.",
+      "The framework can be tuned by selecting its components; a universal unchangeable cavity size contradicts that design principle.",
+      "The interconnected metal-containing units and organic molecules create spaces inside the framework. Changing the building blocks changes properties such as pore size and chemical interactions, so particular molecules can be captured."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Nobel Prize 2025 chemistry announcement https://www.nobelprize.org/uploads/2025/10/press-chemistryprize2025.pdf#page=1. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g13",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Distinguish a retirement pension transfer from a factor payment",
+    "difficulty": "medium",
+    "text": "In a basic national-income accounting example, which payment is a transfer rather than remuneration for a current contribution to production?",
+    "options": [
+      "Wages paid for current factory work",
+      "Government pension paid to a retired worker",
+      "Rent paid for current use of land",
+      "Interest paid for borrowed productive capital"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Wages here compensate current labour and therefore constitute a factor payment.\n\nB. Correct. The pension is received without providing a current production service in this example. It adds to personal income as a transfer.\n\nC. Incorrect. Rent paid for using land currently is remuneration for the use of a factor of production.\n\nD. Incorrect. Interest on productive capital here is the remuneration for the use of capital, so it is a factor payment.",
+    "optionRationales": [
+      "Wages here compensate current labour and therefore constitute a factor payment.",
+      "The pension is received without providing a current production service in this example. It adds to personal income as a transfer.",
+      "Rent paid for using land currently is remuneration for the use of a factor of production.",
+      "Interest on productive capital here is the remuneration for the use of capital, so it is a factor payment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT National Income Accounting pp6 and18 https://ncert.nic.in/textbook/pdf/leec102.pdf#page=18. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g14",
+    "chapterId": "ga-culture",
+    "topicId": "ancient-literature",
+    "objective": "Recognise the Rigveda as the earliest Vedic collection",
+    "difficulty": "easy",
+    "text": "Among the four Vedic collections, which is generally regarded as the earliest?",
+    "options": [
+      "Samaveda",
+      "Yajurveda",
+      "Rigveda",
+      "Atharvaveda"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The Samaveda is a collection of chants closely linked with ritual singing; it is not regarded as the earliest collection.\n\nB. Incorrect. The Yajurveda contains sacrificial formulae and ritual material, but it is not the earliest among the listed texts.\n\nC. Correct. The Rigveda is generally identified as the earliest Vedic collection. It contains hymns composed in early Vedic Sanskrit.\n\nD. Incorrect. The Atharvaveda includes hymns and other material and is generally regarded as a later Vedic collection.",
+    "optionRationales": [
+      "The Samaveda is a collection of chants closely linked with ritual singing; it is not regarded as the earliest collection.",
+      "The Yajurveda contains sacrificial formulae and ritual material, but it is not the earliest among the listed texts.",
+      "The Rigveda is generally identified as the earliest Vedic collection. It contains hymns composed in early Vedic Sanskrit.",
+      "The Atharvaveda includes hymns and other material and is generally regarded as a later Vedic collection."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Themes in Indian History I https://ncert.nic.in/textbook/pdf/lehs101.pdf#page=23. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g15",
+    "chapterId": "ga-geography",
+    "topicId": "india-islands",
+    "objective": "Recognise the geographic setting of Barren Island's active volcano",
+    "difficulty": "easy",
+    "text": "Barren Island, known for its active volcano, is located in which island territory of India?",
+    "options": [
+      "Andaman and Nicobar Islands",
+      "Lakshadweep",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Puducherry"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Barren Island is part of the Andaman and Nicobar Islands in the Andaman Sea.\n\nB. Incorrect. Lakshadweep is an island group in the Arabian Sea, not the location of Barren Island.\n\nC. Incorrect. The western union territory of Dadra and Nagar Haveli and Daman and Diu is not Barren Island's territory.\n\nD. Incorrect. Puducherry comprises separate coastal enclaves, not this Andaman volcanic island.",
+    "optionRationales": [
+      "Barren Island is part of the Andaman and Nicobar Islands in the Andaman Sea.",
+      "Lakshadweep is an island group in the Arabian Sea, not the location of Barren Island.",
+      "The western union territory of Dadra and Nagar Haveli and Daman and Diu is not Barren Island's territory.",
+      "Puducherry comprises separate coastal enclaves, not this Andaman volcanic island."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Geological Survey of India Rock Texture Atlas https://gsi.gov.in/RockTextureAtlas/TexturesInPyroclasticRocks/. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g16",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Identify the regional union represented by Costa and von der Leyen at January 2026 India summit",
+    "difficulty": "medium",
+    "text": "At the 27 January 2026 summit in New Delhi, António Costa and Ursula von der Leyen represented which grouping?",
+    "options": [
+      "African Union",
+      "ASEAN",
+      "SAARC",
+      "European Union"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The African Union brings together African countries; these leaders represented European institutions.\n\nB. Incorrect. ASEAN is a Southeast Asian organisation and was not the grouping represented by these two leaders.\n\nC. Incorrect. SAARC is a South Asian regional organisation. It was not the counterpart at this summit.\n\nD. Correct. Costa represented the European Council and von der Leyen the European Commission. Both are institutions of the European Union.",
+    "optionRationales": [
+      "The African Union brings together African countries; these leaders represented European institutions.",
+      "ASEAN is a Southeast Asian organisation and was not the grouping represented by these two leaders.",
+      "SAARC is a South Asian regional organisation. It was not the counterpart at this summit.",
+      "Costa represented the European Council and von der Leyen the European Commission. Both are institutions of the European Union."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. European Council, 27 January 2026 summit https://www.consilium.europa.eu/en/meetings/international-summit/2026/01/27/. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g17",
+    "chapterId": "ga-science",
+    "topicId": "physics-pressure",
+    "objective": "Apply Pascal's law and volume conservation in ideal hydraulic lift",
+    "difficulty": "difficult",
+    "text": "An ideal hydraulic lift has piston areas 5 cm² and 80 cm². A force of 30 N pushes the smaller piston downward by 16 cm. Neglect height differences, friction and fluid compression. What upward force and displacement are produced at the larger piston?",
+    "options": [
+      "480 N and 16 cm",
+      "480 N and 1 cm",
+      "30 N and 1 cm",
+      "60 N and 8 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 480 N is the correct force, but equal displacements would move sixteen times as much fluid at the larger piston. The large piston moves 1 cm, not 16 cm.\n\nB. Correct. Pascal's law gives equal transmitted pressure: F₁/A₁ = F₂/A₂. The area ratio is 80 ÷ 5 = 16, so F₂ = 30 × 16 = 480 N. Incompressible fluid volume also gives A₁d₁ = A₂d₂. Thus 5 × 16 = 80 × d₂, so d₂ = 1 cm. The larger force is paired with a shorter displacement, not free energy.\n\nC. Incorrect. The large-piston displacement is 1 cm, but equal transmitted pressure is not equal force when piston areas differ. Force increases sixteenfold to 480 N.\n\nD. Incorrect. This pair assumes an area ratio of two. The actual area ratio is 80/5 = 16, so neither value is correct.",
+    "optionRationales": [
+      "480 N is the correct force, but equal displacements would move sixteen times as much fluid at the larger piston. The large piston moves 1 cm, not 16 cm.",
+      "Pascal's law gives equal transmitted pressure: F₁/A₁ = F₂/A₂. The area ratio is 80 ÷ 5 = 16, so F₂ = 30 × 16 = 480 N. Incompressible fluid volume also gives A₁d₁ = A₂d₂. Thus 5 × 16 = 80 × d₂, so d₂ = 1 cm. The larger force is paired with a shorter displacement, not free energy.",
+      "The large-piston displacement is 1 cm, but equal transmitted pressure is not equal force when piston areas differ. Force increases sixteenfold to 480 N.",
+      "This pair assumes an area ratio of two. The actual area ratio is 80/5 = 16, so neither value is correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT senior secondary Physics syllabus, properties of bulk matter https://www.ncert.nic.in/desm/pdf/desm_s_physics.pdf#page=4. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g18",
+    "chapterId": "ga-culture",
+    "topicId": "temple-architecture",
+    "objective": "Recognise Chandella patronage of Khajuraho group",
+    "difficulty": "medium",
+    "text": "The Khajuraho Group of Monuments is principally associated with which historical dynasty?",
+    "options": [
+      "Chola",
+      "Pala",
+      "Chandella",
+      "Kakatiya"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The Cholas are associated with major temples in southern India, including those in Tamil Nadu, rather than the Khajuraho group.\n\nB. Incorrect. The Pala rulers are strongly associated with eastern India; they are not the dynasty responsible for Khajuraho's group.\n\nC. Correct. The temples were constructed under the Chandella rulers, whose power was centred in the Bundelkhand region during their period of greatest prominence.\n\nD. Incorrect. The Kakatiya dynasty is associated with the Deccan, not the specified monuments in Bundelkhand.",
+    "optionRationales": [
+      "The Cholas are associated with major temples in southern India, including those in Tamil Nadu, rather than the Khajuraho group.",
+      "The Pala rulers are strongly associated with eastern India; they are not the dynasty responsible for Khajuraho's group.",
+      "The temples were constructed under the Chandella rulers, whose power was centred in the Bundelkhand region during their period of greatest prominence.",
+      "The Kakatiya dynasty is associated with the Deccan, not the specified monuments in Bundelkhand."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. UNESCO Khajuraho Group of Monuments https://whc.unesco.org/en/list/240/. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g19",
+    "chapterId": "ga-science",
+    "topicId": "space-research",
+    "objective": "Recognise Aryabhata as the first satellite of India",
+    "difficulty": "easy",
+    "text": "Which spacecraft, launched in 1975, was India's first satellite?",
+    "options": [
+      "Aryabhata",
+      "Bhaskara-I",
+      "Rohini RS-1",
+      "INSAT-1A"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Aryabhata was India's first satellite, launched on 19 April 1975. It is named after the Indian mathematician and astronomer.\n\nB. Incorrect. Bhaskara-I came later, in 1979; it was used for experimental Earth observation.\n\nC. Incorrect. Rohini RS-1 was placed in orbit in 1980, after Aryabhata.\n\nD. Incorrect. INSAT-1A was launched in 1982 as a communications and meteorological satellite, later than Aryabhata.",
+    "optionRationales": [
+      "Aryabhata was India's first satellite, launched on 19 April 1975. It is named after the Indian mathematician and astronomer.",
+      "Bhaskara-I came later, in 1979; it was used for experimental Earth observation.",
+      "Rohini RS-1 was placed in orbit in 1980, after Aryabhata.",
+      "INSAT-1A was launched in 1982 as a communications and meteorological satellite, later than Aryabhata."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. ISRO Aryabhata https://www.isro.gov.in/aryabhata_1.html?timeline=timeline and mission list https://www.isro.gov.in/SpacecraftMissions.html. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g20",
+    "chapterId": "ga-economy",
+    "topicId": "demand",
+    "objective": "Infer elastic demand using total expenditure test rather than direct elasticity formula",
+    "difficulty": "difficult",
+    "text": "At ₹50 each consumers buy 200 units of a good. All other demand factors stay unchanged while the price falls to ₹45 and consumption rises to 260 units. What does the total expenditure test show about demand over this price interval?",
+    "options": [
+      "Demand is inelastic and expenditure falls by ₹1,000",
+      "Demand is unit elastic and expenditure stays unchanged",
+      "Demand is perfectly inelastic and quantity stays at 200",
+      "Demand is elastic and expenditure rises by ₹1,700"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A fall in price with a fall in total expenditure would indicate inelastic demand under this test. Here expenditure actually rises. ₹1,000 ignores the 60 extra units bought.\n\nB. Incorrect. Unit elastic demand implies unchanged total expenditure. The two products are ₹10,000 and ₹11,700, so expenditure is not unchanged.\n\nC. Incorrect. Perfectly inelastic demand means quantity does not respond to price. Quantity changes from 200 to 260, so that case is ruled out.\n\nD. Correct. Original expenditure = price × quantity = 50 × 200 = ₹10,000. New expenditure = 45 × 260 = ₹11,700. The price falls but total expenditure rises by ₹1,700. This inverse movement is the total expenditure sign of elastic demand over the observed interval. Compare the complete products, not just one factor.",
+    "optionRationales": [
+      "A fall in price with a fall in total expenditure would indicate inelastic demand under this test. Here expenditure actually rises. ₹1,000 ignores the 60 extra units bought.",
+      "Unit elastic demand implies unchanged total expenditure. The two products are ₹10,000 and ₹11,700, so expenditure is not unchanged.",
+      "Perfectly inelastic demand means quantity does not respond to price. Quantity changes from 200 to 260, so that case is ruled out.",
+      "Original expenditure = price × quantity = 50 × 200 = ₹10,000. New expenditure = 45 × 260 = ₹11,700. The price falls but total expenditure rises by ₹1,700. This inverse movement is the total expenditure sign of elastic demand over the observed interval. Compare the complete products, not just one factor."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Theory of Consumer Behaviour, elasticity and expenditure https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=26. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g21",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Recognise the country holding G20 presidency in 2026",
+    "difficulty": "medium",
+    "text": "Which country held the G20 presidency during 2026?",
+    "options": [
+      "India",
+      "United States",
+      "Brazil",
+      "South Africa"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. India held the presidency in 2023, not 2026.\n\nB. Correct. The United States had the presidency in 2026, as confirmed by its G20 ministerial statements that year.\n\nC. Incorrect. Brazil held the presidency in 2024, not 2026.\n\nD. Incorrect. South Africa held the presidency in 2025, the year before the period asked about.",
+    "optionRationales": [
+      "India held the presidency in 2023, not 2026.",
+      "The United States had the presidency in 2026, as confirmed by its G20 ministerial statements that year.",
+      "Brazil held the presidency in 2024, not 2026.",
+      "South Africa held the presidency in 2025, the year before the period asked about."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. US Department of State, 2026 G20 chair statement https://www.state.gov/releases/office-of-the-spokesman/2026/09/g20-chairs-statement-ebola-ministerial-on-accelerating-collective-action-to-defeat-ebola. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g22",
+    "chapterId": "ga-geography",
+    "topicId": "river-systems",
+    "objective": "Explain contrasting perennial Himalayan river flow from rainfall and seasonal snowmelt",
+    "difficulty": "medium",
+    "text": "Why do many major Himalayan rivers continue to flow outside the main rainy season?",
+    "options": [
+      "Their water supply includes rainfall and melting high-altitude snow and ice",
+      "They obtain all water from ocean tides",
+      "They are supplied exclusively by rainfall during one month",
+      "They begin in artificial reservoirs rather than mountain catchments"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Many Himalayan rivers receive water from rainfall and melting snow or glaciers. The additional meltwater supply helps sustain flow at times when rainfall is limited.\n\nB. Incorrect. Ocean tides can influence lower reaches near the sea but do not supply mountain catchments with the fresh water that sustains these rivers.\n\nC. Incorrect. Depending exclusively on a single rainy month would not explain sustained flow through other seasons.\n\nD. Incorrect. Reservoirs can regulate flows but the major Himalayan rivers arise from natural catchments, often snow- or glacier-fed.",
+    "optionRationales": [
+      "Many Himalayan rivers receive water from rainfall and melting snow or glaciers. The additional meltwater supply helps sustain flow at times when rainfall is limited.",
+      "Ocean tides can influence lower reaches near the sea but do not supply mountain catchments with the fresh water that sustains these rivers.",
+      "Depending exclusively on a single rainy month would not explain sustained flow through other seasons.",
+      "Reservoirs can regulate flows but the major Himalayan rivers arise from natural catchments, often snow- or glacier-fed."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Exploring Society India and Beyond, Himalayas https://ncert.nic.in/textbook/pdf/gees101.pdf#page=4. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g23",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Distinguish badminton net height at the centre from post height",
+    "difficulty": "medium",
+    "text": "Under the BWF May 2017 Laws of Badminton, what is the prescribed height of the top of the net at the centre of the court?",
+    "options": [
+      "1.55 m",
+      "1.20 m",
+      "1.524 m",
+      "1.80 m"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 1.55 metres is the prescribed height at the posts or doubles sidelines, not the centre.\n\nB. Incorrect. 1.20 metres is too low and is not the centre height prescribed by the cited law.\n\nC. Correct. The prescribed centre height is 1.524 metres. The centre is slightly lower than the height at the doubles sidelines.\n\nD. Incorrect. 1.80 metres is too high for the badminton net under the cited law.",
+    "optionRationales": [
+      "1.55 metres is the prescribed height at the posts or doubles sidelines, not the centre.",
+      "1.20 metres is too low and is not the centre height prescribed by the cited law.",
+      "The prescribed centre height is 1.524 metres. The centre is slightly lower than the height at the doubles sidelines.",
+      "1.80 metres is too high for the badminton net under the cited law."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Badminton World Federation, May 2017 laws clauses 1.4 and 1.10 https://system.bwfbadminton.com/documents/folder_1_81/Regulations/Laws/Part%20II%20Section%201A%20-%20Laws%20of%20Badminton%20-%20May%202017.pdf#page=1. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g24",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-composition",
+    "objective": "Apply separate age requirements for each House under Article 84",
+    "difficulty": "difficult",
+    "text": "A 28-year-old Indian citizen satisfies all non-age requirements to contest either House of Parliament. Under Article 84, which House or Houses meet the minimum-age condition?",
+    "options": [
+      "Rajya Sabha only",
+      "Lok Sabha only",
+      "Both Houses",
+      "Neither House"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Rajya Sabha minimum is 30. The hypothetical person is only 28 and cannot pass this age test.\n\nB. Correct. The Lok Sabha minimum is 25 years, so 28 satisfies that condition. The Rajya Sabha minimum is 30, so 28 does not satisfy that condition. Therefore the age test is passed only for the Lok Sabha.\n\nC. Incorrect. The Lok Sabha age condition is satisfied, but the Rajya Sabha condition is not. Both is incorrect.\n\nD. Incorrect. The individual already exceeds the 25-year minimum for Lok Sabha, so neither is incorrect.",
+    "optionRationales": [
+      "The Rajya Sabha minimum is 30. The hypothetical person is only 28 and cannot pass this age test.",
+      "The Lok Sabha minimum is 25 years, so 28 satisfies that condition. The Rajya Sabha minimum is 30, so 28 does not satisfy that condition. Therefore the age test is passed only for the Lok Sabha.",
+      "The Lok Sabha age condition is satisfied, but the Rajya Sabha condition is not. Both is incorrect.",
+      "The individual already exceeds the 25-year minimum for Lok Sabha, so neither is incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Constitution of India Article 84(b) https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=71. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-g25",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Explain transpiration pull as water loss that drives xylem transport",
+    "difficulty": "medium",
+    "text": "In a well-watered tree during the day, which process provides a major pulling force for water to move upward through the xylem?",
+    "options": [
+      "Absorption of carbohydrate from the ground",
+      "The downward transport of sugars only",
+      "Evaporation of water from the leaves",
+      "The conversion of oxygen into water in roots"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Roots absorb water and minerals, not sugar as the source of this pulling force.\n\nB. Incorrect. Sugar movement in phloem is different from the upward water movement in xylem; it does not explain the transpiration pull.\n\nC. Correct. As water evaporates from leaf surfaces, water is pulled along the continuous xylem pathway. This transpiration pull helps lift water and dissolved minerals from the roots.\n\nD. Incorrect. Root respiration uses oxygen but this does not provide the major upward pulling mechanism described.",
+    "optionRationales": [
+      "Roots absorb water and minerals, not sugar as the source of this pulling force.",
+      "Sugar movement in phloem is different from the upward water movement in xylem; it does not explain the transpiration pull.",
+      "As water evaporates from leaf surfaces, water is pulled along the continuous xylem pathway. This transpiration pull helps lift water and dissolved minerals from the roots.",
+      "Root respiration uses oxygen but this does not provide the major upward pulling mechanism described."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Class X Science Life Processes https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=17. Author factual and solution checks complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  }
+]
