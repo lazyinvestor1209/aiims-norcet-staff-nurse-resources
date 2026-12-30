@@ -86,6 +86,10 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   if(main!==second.main||state!==second.state)throw new Closed("state-changed");
   if(proof&&proof.workflowId!==ids[slot.route.id])throw new Closed("retry-workflow-id-mismatch");
   if(!isDue(slot,clock()))throw new Closed("not-yet-due");
+  // The request counter is stable after all awaited GETs. A budget failure
+  // here is demonstrably pre-POST; only the subsequent actual request path
+  // can create an ambiguous durable sending claim.
+  github.ensurePostBudget();
   postAttempted=true;
   const commentId=await github.postRecovery(slot,clock);
   await storage.put("claim",{key:slot.recoveryKey,status:"sent",attempt,commentId,

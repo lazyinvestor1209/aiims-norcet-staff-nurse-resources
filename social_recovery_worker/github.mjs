@@ -248,8 +248,9 @@ export class GitHub {
     }
     return Object.fromEntries(history.map(h=>[h.route.id,h.id]));
   }
+  ensurePostBudget(){if(this.calls>46)fail("github-request-budget")}
   async postRecovery(slot,clock=Date.now) {
-    if(this.calls>46)fail("github-request-budget");
+    this.ensurePostBudget();
     const {value}=await this.request(repoPath+"/issues/"+slot.route.issue+"/comments",
       {method:"POST",body:{body:slot.command}});
     const stamp=ts(value?.created_at), observed=clock();

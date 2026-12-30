@@ -442,3 +442,14 @@ test("long comment history is parked for reconciliation without starving newer i
  const later=await scanAccount({account:"exams",github:new GitHub("fixture",ctx.fetch),storage,clock:()=>at(14,15),runSlot:async slot=>{seen.push(slot.hour);return {slot:slot.nominalKey,status:"audit-would-recover"}}});
  assert.equal(later.slot,DAY+"-1400");assert.deepEqual(seen,[10,14]);
 });
+
+test("47 GET budget exhaustion before POST is provably stopped-before-post and can safely retry",async()=>{
+ const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage(),github=new GitHub("test-only-owner-token",ctx.fetch);
+ const original=github.assertNoPrimary.bind(github);let checks=0;
+ github.assertNoPrimary=async(...args)=>{const result=await original(...args);if(++checks===2)github.calls=47;return result};
+ const first=await runRecovery({slot:s,github,storage,clock:()=>at(10,10),armed:true});
+ assert.equal(first.status,"github-request-budget");assert.equal((await storage.get("claim")).status,"stopped-before-post");
+ assert.equal(ctx.posts.length,0);
+ ctx.commentStamp=new Date(at(10,20)).toISOString();
+ assert.equal((await run(s,ctx,{storage,clock:()=>at(10,20)})).status,"recovery-comment-confirmed");assert.equal(ctx.posts.length,1);
+});
