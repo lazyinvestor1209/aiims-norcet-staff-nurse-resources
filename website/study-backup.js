@@ -56,7 +56,7 @@ const StudyBackup=(()=>{
  const distinct=(x,key)=>new Set(x.map(key)).size===x.length;
  const safeId=s=>typeof s==='string'&&/^[a-z0-9][a-z0-9-]{0,95}$/.test(s);
  const sscQuestionId=s=>typeof s==='string'&&/^ssc:[a-z0-9][a-z0-9-]{0,95}$/.test(s);
- const knownTheme=['system','sky','mint','sand','midnight','forest'];
+ const knownTheme=['system','sky','mint','sand','midnight','forest','ember'];
  const sscPracticeRow=r=>object(r)&&sscQuestionId(r.id)&&date(r.day)&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<4&&typeof r.correct==='boolean'&&(!own(r,'chapterId')||safeId(r.chapterId))&&(!own(r,'topicId')||safeId(r.topicId))&&Object.keys(r).every(k=>['id','day','answer','correct','chapterId','topicId'].includes(k));
  function sscAttemptRow(r){
   if(!SSC||!object(r)||!Object.keys(r).every(k=>['schema','family','id','profileId','mockId','mockTitle','title','mockVersion','mode','profileSnapshot','startedAt','revision','updatedAt','elapsedMs','activeSince','activeBaseMs','pausedAt','lastIndex','questionOrder','answers','marked','answerDays','lastAnswerDay','completedAt','result'].includes(k)))return false;
@@ -117,7 +117,7 @@ const StudyBackup=(()=>{
  function decode(raw){if(typeof raw!=='string'||byteSize(raw)>MAX_BYTES)throw Error('Backup is too large.');let file;try{file=JSON.parse(raw)}catch{throw Error('Choose a valid JustMockAI study backup.')}if(!object(file)||file.schema!==SCHEMA||![1,VERSION].includes(file.version)||!Array.isArray(file.entries)||file.entries.length>MAX_ENTRIES||typeof file.origin!=='string'||file.origin.length>512||!validOrigin(file.origin)||typeof file.createdAt!=='string'||!Number.isFinite(Date.parse(file.createdAt)))throw Error('Unsupported backup format.');clean(file);if(!Number.isSafeInteger(file.omitted??0)||(file.omitted??0)<0||Object.keys(file).some(k=>!['schema','version','createdAt','origin','entries','omitted'].includes(k)))throw Error('Unsupported backup metadata.');const seen=new Set();for(const e of file.entries){if(!object(e)||typeof e.key!=='string'||e.key.length>8192||seen.has(e.key)||Object.keys(e).some(k=>!['key','value'].includes(k)))throw Error('Duplicate or invalid study record.');parse(e.key,e.value);seen.add(e.key)}return file}
  const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
  // Keep legacy and current theme preferences coherent across mixed-generation browsers.
- const themeScheme=t=>['midnight','forest'].includes(t)?'dark':['sky','mint','sand'].includes(t)?'light':null;
+ const themeScheme=t=>['midnight','forest','ember'].includes(t)?'dark':['sky','mint','sand'].includes(t)?'light':null;
  function merge(stored,incoming,k){let conflicts=0;
   const select=(a,b)=>{if(!equal(a,b))conflicts++;return a};
   const arr=(a,b,key)=>{const result=[...a],seen=new Map(a.map(x=>[key(x),x]));for(const x of b){const id=key(x);if(seen.has(id)){if(!equal(seen.get(id),x))conflicts++}else{result.push(x);seen.set(id,x)}}return result};

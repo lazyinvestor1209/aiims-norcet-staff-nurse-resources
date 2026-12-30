@@ -842,7 +842,7 @@ def verify_master_series(page, inventory):
         theme_picker.click()
         expect(theme_picker).to_have_attribute("aria-expanded","true")
         expect(theme_menu).to_be_visible()
-        expect(theme_menu.locator('[role="menuitemradio"]')).to_have_count(6)
+        expect(theme_menu.locator('[role="menuitemradio"]')).to_have_count(7)
         expect(theme_menu.locator('[role="menuitemradio"][aria-checked="true"]')).to_have_count(1)
         box=theme_menu.bounding_box()
         assert box["x"]>=0 and box["x"]+box["width"]<=exam.viewport_size["width"]+2
@@ -4455,6 +4455,22 @@ try:
             expect(mobile.locator('#theme .theme-preset-menu [data-theme-option="forest"]')).to_have_attribute("aria-checked","true")
             mobile.keyboard.press("Escape")
             expect(mobile.locator("#theme .theme-preset-menu")).to_be_hidden()
+            mobile.locator("#theme .theme-preset-trigger").tap()
+            ember_option=mobile.locator('#theme .theme-preset-menu [data-theme-option="ember"]')
+            assert ember_option.bounding_box()["height"]>=44
+            ember_option.tap()
+            expect(mobile.locator("html")).to_have_attribute("data-theme-preset","ember")
+            expect(mobile.locator("html")).to_have_attribute("data-theme","dark")
+            assert mobile.locator("#library-link").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(63, 42, 32)"
+            assert mobile.locator("#library-link").evaluate("e=>getComputedStyle(e).color")=="rgb(255, 175, 117)"
+            mobile.reload()
+            expect(mobile.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
+            expect(mobile.locator("html")).to_have_attribute("data-theme-preset","ember")
+            assert mobile.evaluate("SarkariPeThemes.get().preference")=="ember"
+            mobile.locator("#theme .theme-preset-trigger").tap()
+            expect(mobile.locator('#theme .theme-preset-menu [data-theme-option="ember"]')).to_have_attribute("aria-checked","true")
+            mobile.locator('#theme .theme-preset-menu [data-theme-option="forest"]').tap()
+            expect(mobile.locator("html")).to_have_attribute("data-theme-preset","forest")
             no_overflow(mobile)
             mobile.goto(base + "?" + urlencode({"doc": sample}))
             ready(mobile)

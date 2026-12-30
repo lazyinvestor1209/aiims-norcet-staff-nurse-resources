@@ -109,9 +109,9 @@ def verify_native_theme_picker(page, selector, old_toggle):
         expect(menu).to_have_attribute("role","menu")
         expect(menu).to_have_attribute("id",picker.get_attribute("aria-controls"))
         items=menu.locator("[role=menuitemradio]")
-        expect(items).to_have_count(6)
+        expect(items).to_have_count(7)
         ids=["system","sky","mint","sand","midnight","forest","ember"]
-        labels=["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
+        labels=["System","Sky","Mint","Warm sand","Midnight","Forest dark","Ember Dark"]
         assert items.evaluate_all("els=>els.map(e=>e.dataset.themeOption)")==ids
         for label in labels:
             expect(menu.get_by_role("menuitemradio",name=label,exact=True)).to_have_count(1)
@@ -145,7 +145,7 @@ def verify_native_theme_picker(page, selector, old_toggle):
     expect(page.get_by_role("combobox",name="Theme",exact=True)).to_have_count(1)
     expect(page.locator(old_toggle)).to_have_count(0)
     assert picker.bounding_box()["height"]>=44
-    assert picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
+    assert picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark","Ember Dark"]
     assert picker.locator("option").evaluate_all("els=>els.map(e=>e.value)")==["system","sky","mint","sand","midnight","forest","ember"]
     return picker
 
