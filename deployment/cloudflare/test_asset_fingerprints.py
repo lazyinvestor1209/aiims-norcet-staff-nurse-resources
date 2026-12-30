@@ -72,6 +72,11 @@ class AssetTests(unittest.TestCase):
             for entry in norcet_entries:
                 dest=root/entry;dest.parent.mkdir(parents=True,exist_ok=True)
                 dest.write_text(master.replace("<head>",'<head><base href="'+"../"*(len(Path(entry).parts)-1)+'">').replace("</head>",'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+            native_route="/nursing/example/study/mcqs/bank-0123456789abcdef/"
+            reader_entry=native_route.lstrip("/")+"index.html"
+            reader=root/reader_entry;reader.parent.mkdir(parents=True)
+            reader.write_text((root/"index.html").read_text().replace("<head>",'<head><base href="../../../../../"><meta name="nursing-native-source" content="Chapters/Example/MCQs/Bank.md"><meta name="robots" content="noindex, follow">'))
+            (root/"native-nursing-study-routes.json").write_text('{"schema":1,"routes":{"'+native_route+'":"Chapters/Example/MCQs/Bank.md"}}')
             result=fingerprint_assets(root,frozenset({"a.css","a.js"}))
             self.assertEqual(len(result),3)
             shared=[v for _,_,v in AssetTags((root/"exams.html").read_text()).refs[:2]]
@@ -83,7 +88,17 @@ class AssetTests(unittest.TestCase):
                 parsed=AssetTags((root/entry).read_text())
                 self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
                 self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
+            rendered_reader=AssetTags(reader.read_text())
+            self.assertEqual(rendered_reader.bases,["../../../../../"])
+            self.assertEqual([value for _,_,value in rendered_reader.refs[:2]],shared)
+            self.assertIn('name="nursing-native-source"',reader.read_text())
+            self.assertIn('content="noindex, follow"',reader.read_text())
             self.assertEqual(fingerprint_assets(root,frozenset({"a.css","a.js"})),result)
+            unowned=reader.parent.parent/"unowned-0123456789abcdef"/"index.html"
+            unowned.parent.mkdir();unowned.write_text(reader.read_text())
+            with self.assertRaisesRegex(ValueError,"Unexpected Nursing reader cache entries"):
+                fingerprint_assets(root,frozenset({"a.css","a.js"}))
+            unowned.unlink()
             broken=root/entries[-1]
             broken.write_text(broken.read_text().replace('<base href="../../../">','<base href="../">'))
             with self.assertRaisesRegex(ValueError,"Unexpected SSC cache entry base"):

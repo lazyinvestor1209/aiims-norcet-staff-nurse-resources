@@ -49,3 +49,57 @@ function roundtrip(dir){
 }
 roundtrip(root);assert(checked>1000,'Expected real chapter source inventory');
 console.log('Study route roundtrips:',checked,'actual chapter paths; legacy query/hash preservation and rejection tests PASS');
+
+// Native routes are display aliases, not source IDs. The old query forms stay
+// byte-for-byte reversible, and current shell sources must match the path.
+const pathFor=routes.nativePath(sample);
+assert.match(pathFor,/^\/nursing\/nursing-foundations\/study\/mcqs\/04b-patient-identification-and-procedure-safety-28-mcqs-[a-f0-9]{16}\/$/);
+assert.ok(!pathFor.includes('.md')&&!pathFor.includes('?'));
+assert.notEqual(routes.nativePath(sample.toLowerCase().replace('chapters/','Chapters/')),pathFor);
+assert.equal(routes.nativeHref(sample,'&session=saved&question=Q%20one#section'),'.'+pathFor+'?session=saved&question=Q%20one#section');
+assert.equal(routes.nativeRoute('/aiims-norcet-staff-nurse-resources'+pathFor),pathFor);
+assert.equal(routes.nativeRoute('/wrong-prefix'+pathFor),null);
+assert.equal(routes.nativeRoute(pathFor+'index.html'),pathFor);
+const native=new URL('https://www.justmockai.com'+pathFor+'?session=saved#section');
+const doc=source=>({querySelectorAll:()=>[{getAttribute:()=>source}]});
+assert.equal(routes.nativeSourceFromDocument(native,doc(sample)),sample);
+assert.equal(routes.nativeSourceFromDocument(native,doc('Chapters/Other/README.md')),null);
+assert.equal(routes.nativeSourceFromDocument(native,{querySelectorAll:()=>[]}),null);
+assert.equal(routes.sourceFromURL(native),sample); // Link emission registered its exact source identity.
+assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+routes.nativePath('Chapters/Unknown/README.md'))),null);
+assert.equal(routes.registerSourcePaths([sample,'Chapters/']),2);
+assert.equal(routes.sourceFromURL(native),sample);
+assert.equal(routes.sourceFromURL(native,doc('Chapters/Other/README.md')),null);
+assert.equal(routes.sourceFromURL(new URL(native.href+'&doc=wrong')),sample); // hash is not a query parameter
+assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+pathFor+'?doc='+encodeURIComponent(sample))),null);
+assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com/nursing/nursing-foundations/study/unknown/?doc='+encodeURIComponent(sample))),null);
+assert.throws(()=>routes.nativeHref(sample,'&doc=other'),TypeError);
+assert.throws(()=>routes.nativeHref(sample,'&study=other'),TypeError);
+assert.equal(routes.sourceFromURL(old),sample);
+const nativeSet=new Map();
+function nativeRoundtrip(dir){
+  for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
+    if(entry.isSymbolicLink())continue;
+    const full=path.join(dir,entry.name);
+    if(entry.isDirectory()||entry.isFile()&&entry.name.endsWith('.md')){
+      const source='Chapters/'+path.relative(root,full).split(path.sep).join('/')+(entry.isDirectory()?'/':'');
+      const route=routes.nativePath(source);assert.ok(route,source);
+      assert.ok(!nativeSet.has(route),'Native route collision '+source);
+      nativeSet.set(route,source);
+      if(entry.isDirectory())nativeRoundtrip(full);
+    }
+  }
+}
+nativeRoundtrip(root);
+assert.equal(nativeSet.size,checked);
+assert.equal(routes.registerSourcePaths(nativeSet.values()),nativeSet.size);
+for(const [route,source] of nativeSet)assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+route)),source);
+console.log('Native route aliases:',nativeSet.size,'exact source paths; no identity mutation or legacy loss');
+
+// Learner links must pass query tails into the adapter, never append an old
+// &session or &question directly to a native directory URL.
+for(const file of ['app.js','routine.js','study-ui.js','quiz.js','learning-insights.js','media.js','progress.js']){
+  const source=fs.readFileSync(path.join(__dirname,file),'utf8');
+  assert.doesNotMatch(source,/\broute\([^,;\n]*?\)\s*\+\s*['"`][?&]/,file);
+  assert.doesNotMatch(source,/\broute\([^,;\n]*?\)\s*\+\s*\([^;\n]*?['"`][?&]/,file);
+}

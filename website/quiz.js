@@ -127,7 +127,7 @@ function mountStudyInsights(host){
  const weakCount=summary(weak,'Weak topics / study banks'),historyCount=summary(historyPanel,'Past MCQ & mock test results');
  const weakBody=node('div',undefined,'study-panel-body'),historyBody=node('div',undefined,'study-panel-body');weak.append(weakBody);historyPanel.append(historyBody);host.append(weak,historyPanel);
  const title=p=>typeof knownTitle==='function'?knownTitle(p):p.split('/').pop().replace(/\.md$/i,'').replace(/-/g,' ');
- const link=(p,label,query='')=>{const a=node('a',label,'panel-text-link');a.href='?doc='+encodeURIComponent(p)+query;return a};
+ const link=(p,label,query='')=>{const a=node('a',label,'panel-text-link');a.href=route(p,query);return a};
  const metric=(value,tone)=>{const mark=node('span',value,'insight-metric');mark.dataset.tone=tone;return mark};
  const scoreTone=p=>p>=80?'green':p>=60?'teal':p>=40?'amber':'rose';
  const cardFor=(row,meta,marks,action)=>{const card=node('article',undefined,'insight-card'),copy=node('div',undefined,'insight-copy'),metrics=node('div',undefined,'insight-metrics');copy.append(node('strong',title(row.path)),node('p',meta,'insight-meta'));metrics.append(...marks);copy.append(metrics);card.append(copy,action);return card};
