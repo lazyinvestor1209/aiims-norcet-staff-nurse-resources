@@ -186,6 +186,8 @@
       "comment_id": 8206658756,
       "content_type": "quiz",
       "kind": "mcq_reel",
+      "media_commit": "14a9d8a632a2132f520b69e9a928c0d8582b2fb4",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-manual-exams-8206658756",
       "publishing_source": "owner_manual",
       "questions": [
         "math-ratio-5",
