@@ -5,9 +5,9 @@
   "sourceBaseline": "933f571024fe13c65611bfcb91a00da57aef3d27",
   "existingActiveMockStems": 1760,
   "previousApprovedCandidateM012": 160,
-  "currentProvisionalReuseM013": 128,
+  "currentProvisionalReuseM013": "128, final revision requires recheck against exact current packet",
   "priorMockAndProvisionalStems": 2048,
-  "exactNormalizedMockAndProvisionalStemCollisions": 0,
+  "exactNormalizedMockAndProvisionalStemCollisions": null,
   "exactNormalizedCandidateStems": 32,
   "difficulty": {
     "Easy": 12,
@@ -97,10 +97,18 @@
   "questionCount": 32,
   "optionRationales": 128,
   "distinctSources": 32,
-  "reviewGate": "Independent clinical and source verification, active chapter practice corpus semantic and exact deduplication and final M013 reuse candidate check. No reviewed=true or release until passed.",
-  "revision": 2,
+  "reviewGate": "Independent clinical and source verification, exact active chapter practice corpus and prior/selected semantic recheck of new Q29/Q32, final M013 reuse candidate check. No reviewed=true or release until passed.",
+  "revision": 3,
   "revisedQuestionNumbers": [
-    27
+    1,
+    6,
+    10,
+    14,
+    20,
+    28,
+    29,
+    30,
+    32
   ],
-  "revisionNotes": "Replaced Q27 to remove independently detected duplicate of heavy menstrual bleeding full blood count objective; same chapter, Easy, key A, new source-verified suspected cervical cancer referral. All other items unchanged."
+  "revisionNotes": "Independent reviewer identified plausible-distractor calibration and two duplicate learning objectives. Q6/14/20/28/30 alternatives revised without changing stems/keys/difficulty; Q29 replaced with source-specific pulsatile tinnitus imaging and Q32 with recorded sodium input less measured urinary output. Q1/Q10/Q14 exact official source locator precision. All keys/difficulty/block totals unchanged. Both new objectives require current reuse/active corpus semantic recheck and exact final independent clinical review before admission."
 }

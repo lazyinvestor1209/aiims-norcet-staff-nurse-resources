@@ -21,7 +21,7 @@ Correct answer: C
 - C. Pulse pressure = systolic − diastolic = 128 − 76 = 52 mmHg.
 - D. Adding systolic and diastolic pressures gives 204, not pulse pressure.
 
-Clinical reference: [Source](https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/2/2017/2017_AHA_ACC_Hypertenson_Clinical_Guidelines_ucm_497372.pdf#page=6)
+Clinical reference: [Source](https://www.heart.org/en/-/media/Files/Professional/Quality%20Improvement/Pain%20Management/Pathophysiology%20of%20Hypertension%20and%20Pain%20Management#page=20)
 
 </details>
 
@@ -122,21 +122,21 @@ Chapter: Musculoskeletal-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Routine long-term strong opioid treatment.
-- B. Oral NSAID first in every patient regardless of other conditions.
-- C. Stop therapeutic exercise while any pain medicine is used.
+- A. Start a regular course of oral paracetamol as the first analgesic before trying a topical NSAID.
+- B. Start an oral NSAID with gastroprotection despite topical treatment being suitable.
+- C. Arrange an intra-articular corticosteroid injection as the standard first pharmacological step.
 - D. Offer a topical NSAID alongside non-drug treatment.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: D
 
-- A. Strong opioids are not appropriate routine osteoarthritis treatment under this guidance.
-- B. An oral NSAID may be considered when topical treatment is ineffective or unsuitable, with individual risk review, not automatically first.
-- C. Non-drug measures and therapeutic exercise remain important; medicines support rather than replace them.
-- D. NICE NG226 recommends topical NSAIDs for knee osteoarthritis, using the lowest effective dose for the shortest necessary time alongside non-drug management.
+- A. NICE does not recommend routine paracetamol for osteoarthritis. Infrequent short-term use may be considered when other treatments are ineffective, contraindicated or not tolerated.
+- B. Oral NSAIDs with individual risk review and gastroprotection are considered when topical medicines are ineffective or unsuitable, which is not the situation described.
+- C. Intra-articular corticosteroids may provide short-term relief in selected circumstances, such as when other medicine approaches are ineffective or unsuitable or to support therapeutic exercise. They are not the standard first NSAID approach here.
+- D. NG226 1.4.1–1.4.4 recommends topical NSAIDs for knee osteoarthritis, alongside exercise and other non-drug care, at the lowest effective dose for the shortest necessary time.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management-pdf-66143839026373#page=12)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157#page=1)
 
 </details>
 
@@ -228,7 +228,7 @@ Correct answer: C
 - C. The WHO surgical hand-rubbing guidance specifies allowing hands to dry before sterile surgical clothing and gloves are put on.
 - D. Rinsing after the completed alcohol rub is not the described technique and can compromise hand preparation.
 
-Clinical reference: [Source](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/clean-hands-2016/hh-surgicala3.pdf#page=1)
+Clinical reference: [Source](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/ssi/poster/hh-surgicala3.pdf#page=1)
 
 </details>
 
@@ -306,21 +306,21 @@ Chapter: Endocrine-System
 Difficulty: Medium
 Priority: High yield
 
-- A. A urine protein dipstick instead of glucose monitoring.
+- A. Monitor capillary glucose more frequently, but omit ketone monitoring if glucose readings are available.
 - B. Blood or urine ketone monitoring in addition to glucose monitoring.
-- C. Daily HbA1c as a substitute for immediate readings.
-- D. Only routine weight measurement until the illness settles.
+- C. Record fluid intake and urine output in place of ketone testing.
+- D. Use continuous glucose monitor trend arrows as a substitute for ketone readings.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: B
 
-- A. Urine protein assesses a different problem and cannot indicate ketone accumulation.
-- B. Illness can increase insulin needs and risk of ketosis. NG17 recommendation 1.10.1 advises considering blood or urine ketone monitoring as part of sick-day rules; follow the individual plan and seek urgent help for concerning symptoms.
-- C. HbA1c reflects longer-term glycaemia, not acute metabolic changes during illness.
-- D. Weight alone cannot identify hyperglycaemia or ketosis.
+- A. More frequent glucose testing may be useful within the sick-day plan but does not measure ketones; high readings during illness require attention to ketosis risk.
+- B. Illness can increase insulin needs and risk of ketosis. NICE NG17 1.10.1 advises considering blood or urine ketone monitoring as part of individualized sick-day rules for hyperglycaemia; follow the plan and seek urgent help for concerning symptoms.
+- C. Fluid intake and output may help assess hydration but cannot establish whether ketones are accumulating. They are not a substitute for ketone monitoring.
+- D. Continuous glucose monitoring shows interstitial glucose trends rather than ketones. A glucose trend alone cannot establish whether ketosis is developing.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng17/resources/type-1-diabetes-in-adults-diagnosis-and-management-1837276469701#page=40)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng17/resources/type-1-diabetes-in-adults-diagnosis-and-%20management-1837276469701#page=40)
 
 </details>
 
@@ -444,19 +444,19 @@ Chapter: Neonatal-Nursing
 Difficulty: Medium
 Priority: High yield
 
-- A. Wait until the first antibiotic course proves ineffective before taking a blood culture.
-- B. Take a routine skin swab instead of blood culture despite no localized skin infection.
+- A. Administer the first dose promptly, then collect the initial blood culture just afterward.
+- B. Measure baseline C-reactive protein before the first dose and omit the blood culture.
 - C. Obtain a blood culture before the first antibiotic dose.
-- D. Wait for the final blood culture result before administering prescribed antibiotics.
+- D. Collect cerebrospinal fluid instead of blood culture whenever antibiotics are started.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. Antibiotics can reduce culture yield. Waiting for failure misses the initial opportunity to identify an organism.
-- B. A skin swab without localized signs does not replace the recommended blood culture.
-- C. NG195 recommendation 1.13.1 specifies a blood culture before the first antibiotic dose; collecting it should not create inappropriate treatment delay.
-- D. Culture results take time. Treatment for possible serious neonatal infection is initiated promptly rather than awaiting final results.
+- A. Prompt treatment is important, but the stem states a blood culture can be collected without delaying the first dose. Collecting it afterward may reduce organism detection.
+- B. Baseline C-reactive protein can support subsequent assessment, but it is an inflammatory marker and does not replace blood culture for identifying the infecting organism.
+- C. NG195 1.13.1 recommends obtaining a blood culture before the first antibiotic dose when starting antibiotic treatment for possible neonatal infection. Do not introduce inappropriate treatment delay.
+- D. Lumbar puncture may be indicated when specifically assessing possible meningitis and when safe. It is not an alternative to the routinely recommended blood culture.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng195/resources/neonatal-infection-antibiotics-for-prevention-and-treatment-pdf-66142083827653#page=28)
 
@@ -628,44 +628,44 @@ Chapter: Infection-Control-and-Microbiology
 Difficulty: Medium
 Priority: High yield
 
-- A. Leave it until the routine seven-day change because the insertion date is recent.
-- B. Reinforce the damp dressing at the loose edge and wait until routine review.
+- A. Keep the routine transparent dressing change at seven days because the site is currently asymptomatic.
+- B. Reinforce the loose edge with sterile tape and leave the damp transparent dressing in place.
 - C. Replace the damp, loose dressing using the appropriate aseptic technique.
-- D. Remove the catheter automatically because the dressing is wet.
+- D. Place sterile gauze over the existing damp transparent dressing until the next dressing review.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. The routine schedule does not override loss of dressing integrity; damp or loosened dressings should be replaced.
-- B. Leaving a damp dressing and merely reinforcing an edge does not restore appropriate site protection.
-- C. CDC recommends replacing a catheter-site dressing when it becomes damp, loose or visibly soiled, using appropriate infection-prevention technique.
-- D. A wet dressing alone does not mandate catheter removal; replace the compromised dressing and assess the site and clinical need.
+- A. A scheduled seven-day change for an intact transparent dressing does not override a loss of dressing integrity.
+- B. Reinforcing the edge may seem to restore adhesion but it leaves the moist, compromised dressing at the insertion site. It does not meet CDC replacement guidance.
+- C. CDC recommends replacing a catheter-site dressing when it becomes damp, loose or visibly soiled, with correct infection-prevention technique.
+- D. Adding gauze over the existing dressing can conceal the site and does not remove the compromised layer. The damp dressing itself should be replaced.
 
 Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html)
 
 </details>
 
-## Q29. An adult developed sudden unilateral hearing loss over 24 hours, beginning five days ago. Otoscopy does not explain it by an outer or middle-ear condition. Under NICE NG98, what referral timing should be arranged?
+## Q29. An adult reports a rhythmic noise in one ear that follows the heartbeat. Clinical and audiological assessments are normal, no middle-ear or bony lesion is suspected and MRI is suitable. Under NICE NG155, which next investigative approach is appropriate?
 Chapter: Eye-and-ENT-Nursing
 Difficulty: Medium
 Priority: High yield
 
-- A. Routine hearing-aid consultation in two months.
-- B. Wait another 30 days to see whether it resolves.
-- C. Nonurgent audiometry at the next annual screening.
-- D. Immediate referral to ENT or an emergency department, to be seen within 24 hours.
+- A. Use the no-imaging pathway because audiological findings are normal.
+- B. Request temporal-bone CT specifically for suspected bony or middle-ear disease even though neither is suspected.
+- C. Arrange hearing-aid fitting as the initial investigation despite normal hearing assessment.
+- D. Offer cause-directed imaging, such as MRI or magnetic resonance angiography, via the appropriate specialist pathway.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: D
 
-- A. Sudden unexplained hearing loss has a time-sensitive referral pathway and should not wait for routine hearing-aid assessment.
-- B. The timing criterion concerns sudden onset within the preceding 30 days, not a 30-day delay.
-- C. A routine annual screen would delay assessment of potentially serious sudden hearing loss.
-- D. NG98 specifies immediate referral, to be seen within 24 hours, when unexplained sudden hearing loss develops over three days or less within the past 30 days.
+- A. Normal examination does not remove the indication for imaging in pulsatile tinnitus. The no-imaging pathway in NICE applies to a different pattern: symmetric non-pulsatile tinnitus without associated findings.
+- B. Temporal-bone contrast CT is considered for a suspected bony or middle-ear abnormality. The stem does not identify such a suspicion and MRI is not contraindicated.
+- C. Hearing amplification may be relevant where hearing loss is present, but it does not investigate the possible vascular or structural causes of pulse-synchronous tinnitus.
+- D. NG155 1.4.9 recommends offering imaging for pulsatile tinnitus; synchronized pulsatile tinnitus with normal clinical and audiological findings may warrant MRI or MRA of the relevant regions. The clinician selects the appropriate investigation.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng98/resources/hearing-loss-in-adults-assessment-and-management-pdf-1837761878725#page=6)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng155/resources/tinnitus-assessment-and-management-pdf-66141841962949#page=15)
 
 </details>
 
@@ -674,19 +674,19 @@ Chapter: Nervous-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Observe for another ten minutes before calling for help.
+- A. Activate emergency response but bypass the individual plan and use the usual IV lorazepam pathway if IV access exists.
 - B. Activate emergency response, support resuscitation and use the immediately available individualized plan according to local protocol.
-- C. Wait for EEG confirmation before beginning emergency care.
-- D. Arrange routine outpatient review when the convulsion ends.
+- C. Activate emergency response and choose the community buccal midazolam pathway regardless of what the available inpatient plan specifies.
+- D. Activate emergency response and select IV levetiracetam as a routine initial medication before using the emergency plan.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: B
 
-- A. A convulsive seizure lasting five minutes or more needs immediate emergency treatment; further observation alone is inappropriate.
-- B. The threshold for convulsive status epilepticus is five minutes. NG217 recommends immediate resuscitation and emergency care, using an available individualized plan for medication under appropriate clinical procedures.
-- C. A prolonged convulsive seizure is a clinical emergency; treatment should not wait for EEG confirmation.
-- D. Routine follow-up is not an appropriate response to an ongoing emergency.
+- A. IV lorazepam is a standard hospital first-line option when an individual emergency plan is not immediately available and access and resuscitation facilities exist. The stem specifically provides an available plan.
+- B. An ongoing generalized convulsion of five minutes or longer requires immediate resuscitation and emergency treatment. NICE NG217 7.1.1–7.1.2 prioritizes medication as detailed in an immediately available individual emergency plan, through trained staff and local protocol.
+- C. Buccal midazolam is a common first-line community option when an individualized plan is not immediately available. The nurse should not override the existing inpatient plan merely to use a default community route.
+- D. Levetiracetam is among second-line options after an inadequate response to two benzodiazepine doses, with expert clinical guidance. It is not a reason to bypass the initial available plan.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=118)
 
@@ -715,25 +715,25 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/cg151/resources/ne
 
 </details>
 
-## Q32. A frail older inpatient weighs 60 kg. Following assessment, the clinician selects the lower routine maintenance allowance of 20 mL/kg/day under NICE CG174. The patient is not being resuscitated and will receive 240 mL/day from other prescribed IV medicines, with no additional fluid intake. If the remaining volume is delivered evenly over 24 hours, what pump rate corresponds to this specific prescription?
+## Q32. During a nurse’s review of one recorded interval, a patient received 600 mL of prescribed IV fluid labelled 154 mmol sodium/L, 350 mL of another prescribed fluid labelled 77 mmol sodium/L, and 12 mmol recorded oral sodium. Measured urine was 1.1 L with a sodium concentration of 35 mmol/L. What is the recorded sodium input minus the measured urinary sodium output for this interval (not total-body sodium balance)?
 Chapter: Fluids-Electrolytes-and-Acid-Base
 Difficulty: Difficult
 Priority: High yield
 
-- A. 50 mL/hour
-- B. 60 mL/hour
-- C. 40 mL/hour
-- D. 65 mL/hour
+- A. 131.35 mmol
+- B. 80.85 mmol
+- C. 92.85 mmol
+- D. 169.85 mmol
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. 20 × 60 = 1,200 mL/day; 1,200 ÷ 24 = 50 mL/hour ignores the other 240 mL/day.
-- B. 60 mL/hour would give 1,440 mL/day as maintenance alone, exceeding the selected total allowance.
-- C. Total target = 20 × 60 = 1,200 mL/day. Subtract other IV medicine fluid: 1,200 − 240 = 960 mL/day. Rate = 960 ÷ 24 = 40 mL/hour. This calculation implements the stated clinician-selected plan, not an independent prescribing decision.
-- D. 65 mL/hour would provide 1,560 mL/day before other fluids, above the selected allowance. Actual fluid management requires reassessment of patient status and losses.
+- A. 600 mL = 0.6 L; 0.6 × 154 = 92.4 mmol. 350 mL = 0.35 L; 0.35 × 77 = 26.95 mmol. Adding oral 12 gives total recorded input 131.35 mmol; this does not subtract urinary output.
+- B. 92.4 + 26.95 − (1.1 × 35) = 80.85 mmol. This misses the recorded oral 12 mmol input.
+- C. IV sodium input = (0.6 × 154) + (0.35 × 77) = 92.4 + 26.95 = 119.35 mmol. Add 12 mmol oral = 131.35 mmol recorded input. Measured urine sodium output = 1.1 × 35 = 38.5 mmol. Recorded input minus measured urinary output = 131.35 − 38.5 = 92.85 mmol. This arithmetic is not a fluid prescription or an estimate of total-body sodium because other losses and clinical factors are not included.
+- D. 131.35 + 38.5 = 169.85 mmol incorrectly adds measured urinary sodium to intake. Output should be subtracted.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/cg174/chapter/Recommendations)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669#page=17)
 
 </details>
