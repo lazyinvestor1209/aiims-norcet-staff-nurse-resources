@@ -105,7 +105,7 @@ def check_fresh_home_inventory(browser, base):
               window.fetch=(input,init)=>{
                 const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
                 if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$/.test(path))
-                  window.__inventoryRequests.push({path,boot:document.documentElement.dataset.workspaceBoot||null});
+                  window.__inventoryRequests.push({path,boot:document.documentElement.dataset.workspaceBoot||null,ready:document.readyState});
                 if(path.endsWith('/study-metrics.json'))return hold.then(()=>original(input,init));
                 return original(input,init);
               };
@@ -116,6 +116,7 @@ def check_fresh_home_inventory(browser, base):
             assert not page.locator("#workspace-startup").count(),target
             requested=page.evaluate("window.__inventoryRequests")
             assert sum(row["path"].endswith("/study-home-metrics.json") for row in requested)==1,requested
+            assert next(row for row in requested if row["path"].endswith("/study-home-metrics.json"))["ready"]=="loading",requested
             assert not any(row["path"].endswith("/study-metrics.json") and row["boot"] for row in requested),requested
             assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
             if "exam=nursing" in target:
