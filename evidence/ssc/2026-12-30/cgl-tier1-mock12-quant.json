@@ -66,23 +66,23 @@
   {
     "id": "ssc:cgl-t1-m12-q03",
     "chapterId": "quant-number-system",
-    "topicId": "repeating-decimals",
-    "objective": "Convert a pure recurring two-digit decimal to an exact fraction and reduce it",
+    "topicId": "factors",
+    "objective": "Recognise the positive integer one as neither prime nor composite",
     "difficulty": "easy",
-    "text": "Express 0.272727… (27 repeats forever) as a fraction in lowest terms.",
+    "text": "Which positive integer is neither prime nor composite?",
     "options": [
-      "27/100",
-      "27/90",
-      "3/10",
-      "3/11"
+      "2",
+      "9",
+      "11",
+      "1"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 27/100 equals terminating 0.27, not the recurring decimal.\n\nB. Incorrect. 27/90 reduces to 3/10, which is 0.3.\n\nC. Incorrect. 3/10 equals 0.3.\n\nD. Correct. Let x=0.272727…. Then 100x=27.272727…. Subtract x:99x=27. Hence x=27/99=3/11.",
+    "rationale": "A. Incorrect. 2 has exactly two positive factors,1 and2, so it is prime.\n\nB. Incorrect. 9 has more than two positive factors (1,3,9), so it is composite.\n\nC. Incorrect. 11 has exactly two positive factors,1 and11, so it is prime.\n\nD. Correct. 1 has only one positive factor, itself. A prime has exactly two positive factors and a composite integer has more than two. Hence 1 is neither.",
     "optionRationales": [
-      "27/100 equals terminating 0.27, not the recurring decimal.",
-      "27/90 reduces to 3/10, which is 0.3.",
-      "3/10 equals 0.3.",
-      "Let x=0.272727…. Then 100x=27.272727…. Subtract x:99x=27. Hence x=27/99=3/11."
+      "2 has exactly two positive factors,1 and2, so it is prime.",
+      "9 has more than two positive factors (1,3,9), so it is composite.",
+      "11 has exactly two positive factors,1 and11, so it is prime.",
+      "1 has only one positive factor, itself. A prime has exactly two positive factors and a composite integer has more than two. Hence 1 is neither."
     ],
     "reviewed": false,
     "source": {
@@ -322,23 +322,23 @@
   {
     "id": "ssc:cgl-t1-m12-q11",
     "chapterId": "quant-arithmetic",
-    "topicId": "mixture-alligation",
-    "objective": "Recover concentration of one ingredient from a known weighted mixture concentration and known other concentration",
+    "topicId": "averages",
+    "objective": "Calculate effective monthly contract expense after a free month, one-time fee and returned refundable deposit",
     "difficulty": "medium",
-    "text": "A chemist combines 12 kg of a liquid containing 15% solute with 8 kg of a second liquid. The resulting 20 kg mixture contains 23% solute. What was the percentage of solute in the second liquid?",
+    "text": "A 12-month rental contract charges ₹15,000 monthly, but the first month's rent is waived. A one-time nonrefundable setup fee is ₹6,000. A separate ₹30,000 security deposit is returned in full at the end. Ignoring time value of money, what is the effective monthly expense over all 12 months?",
     "options": [
-      "25%",
-      "38%",
-      "35%",
-      "30%"
+      "₹13,750",
+      "₹16,750",
+      "₹14,250",
+      "₹15,500"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 25% supplies 2 kg, giving 19% solute overall.\n\nB. Incorrect. 38% supplies 3.04 kg, giving 24.2% solute overall, not 23%.\n\nC. Correct. Total solute=20×0.23=4.6 kg. First liquid supplies 12×0.15=1.8 kg. Second liquid supplies 4.6−1.8=2.8 kg. Concentration=2.8÷8×100=35%.\n\nD. Incorrect. At 30%, the second liquid supplies 2.4 kg, giving only 4.2 kg of solute in total, or 21%.",
+    "rationale": "A. Incorrect. ₹13,750 averages the eleven rent payments alone, omitting the setup fee.\n\nB. Incorrect. ₹16,750 includes the returned ₹30,000 deposit as though it were a permanent expense.\n\nC. Correct. Rent paid=11×15000=₹165000. Add nonrefundable fee6000: total net expense₹171000. Deposit is fully returned, so it adds zero net expense. Average=171000÷12=₹14250.\n\nD. Incorrect. ₹15,500 includes the setup fee but ignores the first month's waiver.",
     "optionRationales": [
-      "25% supplies 2 kg, giving 19% solute overall.",
-      "38% supplies 3.04 kg, giving 24.2% solute overall, not 23%.",
-      "Total solute=20×0.23=4.6 kg. First liquid supplies 12×0.15=1.8 kg. Second liquid supplies 4.6−1.8=2.8 kg. Concentration=2.8÷8×100=35%.",
-      "At 30%, the second liquid supplies 2.4 kg, giving only 4.2 kg of solute in total, or 21%."
+      "₹13,750 averages the eleven rent payments alone, omitting the setup fee.",
+      "₹16,750 includes the returned ₹30,000 deposit as though it were a permanent expense.",
+      "Rent paid=11×15000=₹165000. Add nonrefundable fee6000: total net expense₹171000. Deposit is fully returned, so it adds zero net expense. Average=171000÷12=₹14250.",
+      "₹15,500 includes the setup fee but ignores the first month's waiver."
     ],
     "reviewed": false,
     "source": {

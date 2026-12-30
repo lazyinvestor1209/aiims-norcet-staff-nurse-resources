@@ -99,22 +99,22 @@
     "id": "ssc:cgl-t1-m12-r04",
     "chapterId": "reasoning-logical",
     "topicId": "coding",
-    "objective": "Encode a word by exchanging its first and last letters without changing the middle",
+    "objective": "Encode each letter by membership in the first or second half of the alphabet",
     "difficulty": "easy",
-    "text": "In a code, the first and last letters exchange positions and all middle letters stay in their places. How is BRICK written?",
+    "text": "In a code, letters A through M are replaced by L and letters N through Z by R. How is MANGO encoded?",
     "options": [
-      "KCIRB",
-      "KRBIC",
-      "BRIKC",
-      "KRICB"
+      "LRRLR",
+      "LLRRL",
+      "RLRLR",
+      "LLRLR"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This reverses the entire word, including the middle letters.\n\nB. Incorrect. This rearranges the middle letters rather than preserving RIC.\n\nC. Incorrect. This exchanges the last two letters rather than the first and last.\n\nD. Correct. BRICK has first B and last K. Exchange them while keeping RIC in place: KRICB.",
+    "rationale": "A. Incorrect. A lies in A–M and must be L, not the second R shown.\n\nB. Incorrect. G lies in A–M and O lies in N–Z, so positions4 and5 must be L,R, not R,L.\n\nC. Incorrect. M belongs to A–M and must begin with L.\n\nD. Correct. M→L, A→L, N→R, G→L, O→R. Keeping the original order gives LLRLR.",
     "optionRationales": [
-      "This reverses the entire word, including the middle letters.",
-      "This rearranges the middle letters rather than preserving RIC.",
-      "This exchanges the last two letters rather than the first and last.",
-      "BRICK has first B and last K. Exchange them while keeping RIC in place: KRICB."
+      "A lies in A–M and must be L, not the second R shown.",
+      "G lies in A–M and O lies in N–Z, so positions4 and5 must be L,R, not R,L.",
+      "M belongs to A–M and must begin with L.",
+      "M→L, A→L, N→R, G→L, O→R. Keeping the original order gives LLRLR."
     ],
     "reviewed": false,
     "source": {
@@ -386,23 +386,23 @@
   {
     "id": "ssc:cgl-t1-m12-r13",
     "chapterId": "reasoning-logical",
-    "topicId": "syllogism",
-    "objective": "Propagate failure through a two-step chain of necessary conditions",
+    "topicId": "statement-inference",
+    "objective": "Infer the third statement is false when the first two statements are exact negations and exactly one of all three is true",
     "difficulty": "medium",
-    "text": "A digital record is finalised only if it is checked. A record can be checked only if it is signed. Record X is unsigned. What must be true?",
+    "text": "A box has exactly one paint colour. Exactly one of the following three statements is true: I. The box is red. II. The box is not red. III. The box is blue. What is necessarily true?",
     "options": [
-      "X is checked but not finalised.",
-      "X is not checked and is not finalised.",
-      "X is finalised but not checked.",
-      "X must be finalised because it exists."
+      "The box is red.",
+      "The box is not blue.",
+      "The box is blue.",
+      "All statements are false."
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. X cannot be checked without signing; this contradicts its required condition.\n\nB. Correct. Checking requires signing. X is unsigned, so it cannot be checked. Finalisation requires checking, hence it cannot be finalised either.\n\nC. Incorrect. Finalisation requires checking, and neither is permitted here.\n\nD. Incorrect. Existence alone does not fulfil the two required conditions.",
+    "rationale": "A. Incorrect. Statements I and II are exact opposites, so either one may be the true statement; red is not forced.\n\nB. Correct. Exactly one of I and II must be true because they are logical opposites. Since only one of all three statements is allowed to be true, III must be false. Thus the box is not blue.\n\nC. Incorrect. If III were true, II would also be true, violating the exactly-one condition.\n\nD. Incorrect. At least one of I and II is necessarily true, so all three cannot be false.",
     "optionRationales": [
-      "X cannot be checked without signing; this contradicts its required condition.",
-      "Checking requires signing. X is unsigned, so it cannot be checked. Finalisation requires checking, hence it cannot be finalised either.",
-      "Finalisation requires checking, and neither is permitted here.",
-      "Existence alone does not fulfil the two required conditions."
+      "Statements I and II are exact opposites, so either one may be the true statement; red is not forced.",
+      "Exactly one of I and II must be true because they are logical opposites. Since only one of all three statements is allowed to be true, III must be false. Thus the box is not blue.",
+      "If III were true, II would also be true, violating the exactly-one condition.",
+      "At least one of I and II is necessarily true, so all three cannot be false."
     ],
     "reviewed": false,
     "source": {
