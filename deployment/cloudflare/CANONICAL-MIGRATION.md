@@ -33,3 +33,7 @@ delete either or redirect learner sessions to a different origin.
 
 Rollback: revert the narrowly scoped canonical release and restore its prior
 deployment; do not modify DNS, erase the old site, or clear learner storage.
+
+## Planned legacy address retirement: 20 January 2027
+
+The owner-confirmed legacy HTTPS origin `https://sarkaripe.pages.dev` alone receives a prominent red move notice from the Cloudflare finalizer. The destination is the fixed primary homepage `https://www.justmockai.com/`, not an arbitrary or private deep link; the original address also links directly to its existing local study backup page. No query, attempt ID, referrer, browser storage or learner data is sent to the new site. The notice is hidden during active test/practice focus, and modern custom-domain, preview and GitHub Pages views are unchanged. The website remains accessible and no automatic redirect, deletion, DNS change or closure runs on the stated date in this release. A separate owner-confirmed host-only retirement review is required, including preservation of supported export and import.

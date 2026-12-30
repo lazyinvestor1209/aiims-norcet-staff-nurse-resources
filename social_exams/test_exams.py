@@ -7,7 +7,7 @@ from pathlib import Path
 
 # Load shared dependencies exactly as production entrypoint does.
 import publish as p
-from bank import bank,choose,CRONS,SLOTS,subject_for
+from bank import bank,choose,CRONS,SLOTS,NEW_SLOTS,SCHEDULE_CUTOVER,slots_for,format_for,subject_for
 from priority import TOPICS,eligible
 from reels import timed_plan,concept_plan,QUESTION_SECONDS,ANSWER_SECONDS,CHALLENGE_SECONDS,PROMO_SECONDS
 from ai import prepare,CHECKS
@@ -121,7 +121,11 @@ class ExamsTests(unittest.TestCase):
             os.environ["GITHUB_RUN_ATTEMPT"]="2"
             with self.assertRaises(RuntimeError): p.authorize(now)
         with self.assertRaises(RuntimeError):p.slot_for(now-dt.timedelta(minutes=1),"30 0 * * *")
-        self.assertEqual(len(CRONS),4)
+        self.assertEqual(set(CRONS.values()),set(NEW_SLOTS))
+        for hour in (20,22):
+            cron=next(k for k,v in CRONS.items() if v==hour)
+            with self.assertRaises(RuntimeError):p.slot_for(dt.datetime(2026,12,30,hour,tzinfo=p.TZ),cron)
+            self.assertEqual(p.slot_for(dt.datetime(2026,12,31,hour,tzinfo=p.TZ),cron),(f"2026-12-31-{hour:02d}00",hour))
     def test_ledger_independent_and_ambiguous_intent_blocks(self):
         self.assertNotEqual(p.STATE_BRANCH,"sarkaripe-social-publisher-state")
         self.assertTrue(p.MEDIA_PREFIX.startswith("refs/heads/sarkaripe-exams-"))
@@ -199,13 +203,14 @@ class ExamsTests(unittest.TestCase):
         from collections import Counter
         used=set(); subjects=Counter()
         for offset in range(8):
-            day=DAY-dt.timedelta(days=DAY.toordinal()%4)+dt.timedelta(days=offset)
+            day=DAY-dt.timedelta(days=20+DAY.toordinal()%4)+dt.timedelta(days=offset)
             seen=set()
             for h,kind in SLOTS.items():
                 qs=choose(h,day,used)
                 self.assertEqual(len(qs),{"carousel":3,"concept_reel":1,"mcq_reel":2}[kind])
-                self.assertEqual(len({q.topic for q in qs}),1)
-                self.assertTrue(all(eligible(q) and q.difficulty=="Easy" for q in qs))
+                self.assertEqual(len({q.topic for q in qs}),2 if kind=="mcq_reel" else 1)
+                self.assertTrue(all(eligible(q) and q.difficulty in (("Easy","Medium") if kind=="mcq_reel" else ("Easy",)) for q in qs))
+                if kind=="mcq_reel":self.assertNotEqual(qs[0].correct.casefold(),qs[1].correct.casefold())
                 self.assertFalse(used.intersection(q.id for q in qs))
                 self.assertNotIn(qs[0].subject,seen)
                 seen.add(qs[0].subject);subjects[h,qs[0].subject]+=1
@@ -220,23 +225,32 @@ class ExamsTests(unittest.TestCase):
         with patch("reels.question_frame",side_effect=lambda q,remaining=None,challenge=False:(q.id,remaining,challenge)),patch("reels.answer_frame",side_effect=lambda q:("answer",q.id)),patch("reels.promo_frame",return_value="promo"):
             qs=choose(18,DAY,set())
             plan=timed_plan(qs)
-            self.assertEqual(plan.seconds,51)
-            self.assertEqual(plan.durations,[1]*15+[17,15,4])
+            self.assertEqual(plan.seconds,53)
+            self.assertEqual(plan.durations,[1]*15+[15]+[1]*15+[8])
             self.assertEqual([r[1] for r in plan.frames[:15]],list(range(15,0,-1)))
-            self.assertEqual(plan.frames[-3],("answer",qs[0].id))
-            self.assertEqual(plan.frames[-2],(qs[1].id,None,True))
+            self.assertEqual(plan.frames[15],("answer",qs[0].id))
+            self.assertEqual(plan.frames[16:31],[(qs[1].id,n,True) for n in range(15,0,-1)])
             self.assertEqual(plan.frames[-1],"promo")
+            self.assertNotEqual(qs[0].topic,qs[1].topic)
+            self.assertEqual(qs[0].subject,qs[1].subject)
+            self.assertNotEqual(qs[0].fingerprint,qs[1].fingerprint)
+            with self.assertRaises(ValueError):timed_plan([qs[0],qs[0]])
+            from dataclasses import replace
+            with self.assertRaises(ValueError):timed_plan([replace(qs[0],explanation=qs[1].correct),qs[1]])
         with patch("reels.concept_frame",return_value="concept"),patch("reels.promo_frame",return_value="promo"):
             plan=concept_plan(choose(10,DAY,set()))
             self.assertEqual(plan.durations,[11,12,17,12,4]);self.assertEqual(plan.seconds,56)
     def test_reel_render_fit_and_original_audio_metadata(self):
         for h in (10,18):
-            qs=choose(h,DAY,set());plan=p.renderer_for(h)(qs)
+            qs=choose(h,DAY,set());plan=p.renderer_for(h,DAY)(qs)
             self.assertTrue(all(i.size==(1080,1920) for i in plan.frames))
         from reels import reel_caption
         qs=choose(18,DAY,set());caption=reel_caption(qs,"mcq_reel")
         self.assertNotIn(qs[1].stem,caption)
         self.assertIn("15 seconds",caption)
+        self.assertIn("Save this for your next revision",caption)
+        self.assertNotIn(qs[1].explanation,caption)
+        self.assertNotIn(qs[1].tip,caption)
     def test_reel_container_requires_finished_and_exact_account(self):
         api=Mock();api.call.side_effect=[{"id":"111"},{"status_code":"FINISHED"}]
         u={"reel.mp4":"https://example/video","cover.jpg":"https://example/cover"}
@@ -254,11 +268,22 @@ class ExamsTests(unittest.TestCase):
         state=Mock(data=p.fresh());fake=Mock(verified_username=p.ACCOUNT);fake.verify.return_value="17841476010893269";fake.publish.return_value="303"
         host=Mock();host.ref="refs/heads/sarkaripe-exams-social-media/2026-12-28-1800";host.commit="a"*40
         qs=choose(18,DAY,set())
+        def save(message):
+            if message.startswith("Reserve Exams slot"):
+                self.assertEqual(state.data["slots"]["2026-12-28-1800"]["status"],"reserved")
+                self.assertEqual(state.data["slots"]["2026-12-28-1800"]["questions"],[q.id for q in qs])
+                self.assertEqual(state.data["used_ids"],[q.id for q in qs])
+                self.assertEqual(state.data["used_stems"],[q.fingerprint for q in qs])
+                fake.publish.assert_not_called()
+        state.save.side_effect=save
         with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"17841476010893269"}),patch.object(p,"authorize",return_value=("2026-12-28-1800",18)),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta",return_value=fake),patch.object(p,"build",return_value=(qs,"plan","caption","gemini")),patch.object(p,"encode",return_value={"reel.mp4":"digest","cover.jpg":"digest"}),patch.object(p,"TemporaryReelMedia",return_value=host),patch.object(p,"validate_public_reel"),patch.object(p,"build_reel",return_value="111"),patch.object(p,"verified_reel_permalink",return_value="https://www.instagram.com/reel/abc/"):
             p.live()
         self.assertEqual(fake.verify.call_count,3);self.assertEqual(fake.verify_quota.call_count,3)
         fake.publish.assert_called_once_with("17841476010893269","111")
         self.assertEqual(state.data["slots"]["2026-12-28-1800"]["kind"],"mcq_reel")
+        self.assertEqual(state.data["slots"]["2026-12-28-1800"]["questions"],[q.id for q in qs])
+        self.assertEqual(state.data["used_ids"],[q.id for q in qs])
+        self.assertEqual(state.data["used_stems"],[q.fingerprint for q in qs])
         self.assertTrue(state.data["slots"]["2026-12-28-1800"]["permalink_verified"])
     def test_no_live_publish_on_account_auth_failure(self):
         state=Mock(data=p.fresh())

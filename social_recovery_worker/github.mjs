@@ -1,9 +1,17 @@
 import {CONTRACTS,contractPaths,contractDigest} from "./contract.mjs";
-import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA} from "./registry.mjs";
+import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA, SCHEDULE_CUTOVER_DAY} from "./registry.mjs";
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
 const object=x=>x && typeof x==="object" && !Array.isArray(x);
 export const approvalKey=route=>[route.workflowSha,route.gateSha,HELPER_SHA,...contractPaths(route.account).map(path=>CONTRACTS[path].digest)].join(":");
+// Only the immediately preceding reviewed v3 contract may identify an old confirmed comment.
+// Current live pins, original exact run head, terminal failure and durable ledger are still mandatory.
+export const LEGACY_APPROVAL_KEYS=Object.freeze({
+  "nursing-carousel": "d317ddbae80e1934eca135d79ea2a3f128b920c3:643a2abe2df86a1afe2937fbca6a37a85fd200a0:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:1d8eedc001726a029710d1feecafef399f307fbbf72fe2bdf63254775f15939c:95218988f743b16beb9245e39a12c507aa4dcd1ab55b8d00750f7d4372c8ff20:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799",
+  "nursing-reel": "26f20be2dc967ced1488ea504f79ba62ad19465a:eb95b96bfccbc8dc1621c90f9a7f897f3fc1c33a:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:1d8eedc001726a029710d1feecafef399f307fbbf72fe2bdf63254775f15939c:95218988f743b16beb9245e39a12c507aa4dcd1ab55b8d00750f7d4372c8ff20:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799",
+  "exams": "b10cfefaf0b3be1dbe800fbd527f04ec584780c0:833b4e5ecbddb92f414170aa094ed088fcd231dc:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:f447d0cf20e1d60c4690b02b16a9b1a5179c3df7207b6358803e9ed39f3416de:74cf870d44b0a946be3e2afb41c1a8e4ec6ed4b7b3c446c465c67fb303343749:05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
+});
+export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
 export class Closed extends Error {
   constructor(code) { super(code); this.code=code; }
 }
@@ -144,7 +152,7 @@ export class GitHub {
     return this.retryProof(slot,latest,prior);
   }
   async retryProof(slot,comment,prior){
-    if(!isSha(prior?.approvedMain)||prior?.contractVersion!==3||prior?.approvalKey!==approvalKey(slot.route))fail("retry-original-contract-unconfirmed");
+    if(!isSha(prior?.approvedMain)||prior?.contractVersion!==3||!approvedPriorKey(slot,prior?.approvalKey))fail("retry-original-contract-unconfirmed");
     // The v3 run-name is generated from the immutable numeric GitHub comment
     // ID; do not infer linkage from creation time alone or a generic failure.
     const created=ts(comment.created_at);

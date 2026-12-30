@@ -27,7 +27,7 @@
   return nursingPatterns.map(pattern=>{
    // Active, scoreable records only. Historical/held versions are never counted.
    const active=records?new Set(records.filter(r=>r.profile===pattern.id&&r.scoreable===pattern.questions&&typeof r.path==='string').map(r=>r.path)).size:null;
-   return {...pattern,family:row.f.id,familyName:row.f.name,count:active,status:active===null?'unavailable':active?'available':'upcoming',href:active?'./master-series.html':null};
+   return {...pattern,family:row.f.id,familyName:row.f.name,count:active,status:active===null?'unavailable':active?'available':'upcoming',href:active?'./norcet/mock-tests/':null};
   });
  }
  function publishedRows(row){
@@ -74,7 +74,7 @@
  }
  function familyIcon(doc,id){
   if(id!=='nursing'&&id!=='ssc')return null;
-  const img=doc.createElement('img');img.className='ts-family-image';img.src='./exam-icon-'+id+'.svg';img.alt='';img.width=44;img.height=44;img.decoding='async';return img;
+  const img=doc.createElement('img');img.className='ts-family-image';img.src='./exam-icon-'+id+'.svg'+(id==='ssc'?'?v=2-violet-book-check':'');img.alt='';img.width=44;img.height=44;img.decoding='async';return img;
  }
  const formatPenalty=value=>Math.abs(value-1/3)<1e-9?'⅓':String(value);
  function render(surface,rows){
@@ -86,9 +86,19 @@
   section.append(hero);const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)section.append(rank);
   const controls=n('div','','ts-controls'),searchLabel=n('label','Search test series','ts-search-label'),search=n('input','','ts-search');
   search.type='search';search.placeholder='Search exam, stage or subject';search.autocomplete='off';searchLabel.append(search);controls.append(searchLabel);
-  const tabs=n('div','','ts-filters');tabs.setAttribute('aria-label','Filter by exam');
+  const tabs=n('div','','ts-filters');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Filter by exam');
+  function filterIcon(id){
+   const paths={all:['M3 3h7v7H3z','M14 3h7v7h-7z','M3 14h7v7H3z','M14 14h7v7h-7z'],ssc:['M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1z','M12 6v14','M15 10h3','M6 10h3','m15 14 1.5 1.5 2.5-3'],nursing:['M7 3v5a5 5 0 0 0 10 0V3','M5 3h4m6 0h4','M12 13v3a4 4 0 0 0 8 0v-1','M20 11a2 2 0 1 1 0 4a2 2 0 1 1 0-4']};
+   const icon=doc.createElementNS('http://www.w3.org/2000/svg','svg');icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('width','16');icon.setAttribute('height','16');icon.setAttribute('fill','none');icon.setAttribute('stroke','currentColor');icon.setAttribute('stroke-width','1.8');icon.setAttribute('stroke-linecap','round');icon.setAttribute('stroke-linejoin','round');icon.setAttribute('aria-hidden','true');icon.setAttribute('focusable','false');
+   for(const d of (paths[id]||paths.all)){const path=doc.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',d);icon.append(path)}
+   return icon;
+  }
   let selected='all';const families=[...new Map(rows.map(x=>[x.f.id,x.f.name])).entries()].sort((a,b)=>Number(b[0]==='ssc')-Number(a[0]==='ssc'));
-  if(families.length>1){for(const [id,name] of [['all','All exams'],...families]){const b=n('button',name,'ts-filter');b.type='button';b.dataset.family=id;b.setAttribute('aria-pressed',String(id===selected));b.onclick=()=>{selected=id;for(const item of tabs.children)item.setAttribute('aria-pressed',String(item.dataset.family===selected));draw()};tabs.append(b)}controls.append(tabs)}
+  if(families.length>1){
+   const group=n('div','','ts-filter-group'),caption=n('span','Filter by exam','ts-filter-label');caption.setAttribute('aria-hidden','true');group.append(caption,tabs);
+   for(const [id,name] of [['all','All exams'],...families]){const b=n('button','','ts-filter');b.type='button';b.append(filterIcon(id),n('span',name));b.dataset.family=id;b.setAttribute('aria-pressed',String(id===selected));b.onclick=()=>{selected=id;for(const item of tabs.children)item.setAttribute('aria-pressed',String(item.dataset.family===selected));draw()};tabs.append(b)}
+   controls.append(group)
+  }
   section.append(controls);
   const result=n('p','','ts-result muted');result.setAttribute('role','status');const grid=n('div','','ts-grid');section.append(result,grid);
   function card(item){

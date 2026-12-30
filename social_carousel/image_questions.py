@@ -120,7 +120,29 @@ def choose_image(items,ledger,history,near_duplicate):
     if len(candidates)-1<3: print(f"IMAGE_RESERVE_LOW: {len(candidates)-1} unused eligible diagrams after selection.",flush=True)
     return candidates[0]
 
-def render_image_question(item):
+# Broad, neutral topic names; never identify the answer in the heading.
+IMAGE_TOPICS = {
+    "social-image-fowler-position-v1": "Patient positioning",
+    "social-image-tracheostomy-v1": "Airway equipment",
+    "social-image-chest-drain-level-v1": "Chest drainage",
+    "social-image-colostomy-v1": "Stoma care",
+    "social-image-foley-balloon-v1": "Urinary equipment",
+    "social-image-gallbladder-v1": "Abdominal anatomy",
+    "social-image-pulse-oximeter-v1": "Bedside monitoring",
+    "social-image-sagittal-plane-v1": "Body planes",
+    "social-image-reservoir-mask-v1": "Oxygen equipment",
+    "social-image-blood-pressure-arm-v1": "Vital signs",
+}
+
+def image_topic(item):
+    q=item.question
+    topic="Surgical instruments" if q.id.startswith("site-image-") else IMAGE_TOPICS[q.id]
+    answer=normalized_stem(q.options["ABCD".index(q.letter)])
+    if not answer or (" "+answer+" ") in (" "+normalized_stem(topic)+" "):
+        raise ValueError("Image topic discloses the answer.")
+    return topic
+
+def render_image_question(item, *, topic=None):
     q=item.question
     # Only exact pinned source-approved vector content is rendered; no network.
     validate_svg(item.data)
@@ -128,7 +150,7 @@ def render_image_question(item):
                        stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,check=True,timeout=10)
     graphic=Image.open(BytesIO(out.stdout)).convert("RGB")
     if graphic.size!=(1280,600): raise ValueError("Diagram renderer size mismatch.")
-    im=theme.bg(); d=ImageDraw.Draw(im); theme.header(im,d,q.subject)
+    im=theme.bg(); d=ImageDraw.Draw(im); theme.header(im,d,topic or q.subject)
     theme.exam_label(d,q.label);theme.tx(d,(1016,202),"IMAGE QUESTION",20,theme.MUTED,True,"rt")
     theme.difficulty_badge(d,q.difficulty,243)
     for size in (42,38,34):

@@ -18,7 +18,7 @@ def main():
         assert question_frame(design.background(),anchor,15).size==(1080,1920)
         assert answer_frame(design.background(),anchor).size==(1080,1920)
     for i in range(len(PAIRS)):
-        day=dt.date(2026,12,29)+dt.timedelta(days=i)
+        day=dt.date(2026,12,29)-dt.timedelta(days=i)
         for hour in ((6,13,18) if i<10 else (6,)):
             q,slides,cap,meta,evidence=prepare_slot(bank,ledger,hour,day,ROOT)
             assert not q and len(slides)==6 and all(im.size==(1080,1350) for im in slides)
@@ -34,6 +34,16 @@ def main():
                 remember_questions(ledger,[question],bank)
                 ledger["slots"]["reel-"+day.isoformat()+"-07"]={"status":"published","questions":[question.id],"stems":[question.stem_hash]}
     assert len(ledger["used_ids"])==len(PAIRS) and len(used)==len(PAIRS)+20
+    # New profile preview is independent of any old 06 parent.
+    from schedule_profile import SCHEDULE_CUTOVER
+    new=fresh_state()
+    for h in (7,13):
+        qs,slides,caption,meta,evidence=prepare_slot(bank,new,h,SCHEDULE_CUTOVER,ROOT)
+        assert len(slides)==6 and all(im.size==(1080,1350) for im in slides) and len(caption)<=2200
+        assert "paired_question_id" not in meta
+        assert (not qs and meta["content_mode"]=="concept") if h==7 else (len(qs)==3 and meta["content_mode"] in ("image","practice"))
+        if qs: remember_questions(new,qs,bank)
+        new["slots"][f"{SCHEDULE_CUTOVER.isoformat()}-{h:02d}"]={"status":"published",**meta}
     from concept_reel_preview import REEL_LESSONS,teaching_frame
     import reel_preview as design
     seen=set(used)

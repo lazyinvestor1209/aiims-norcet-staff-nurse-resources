@@ -1,5 +1,6 @@
 """Content-addressed, same-origin browser assets for the Cloudflare artifact only."""
 import hashlib
+import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
@@ -75,6 +76,7 @@ class AssetTags(HTMLParser):
         for match in re.finditer("\n", html):
             self.lines.append(match.end())
         self.refs = []
+        self.bases = []
         self.feed(html)
         self.close()
 
@@ -83,6 +85,8 @@ class AssetTags(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "base":
+            self.bases.append(attrs.get("href"))
         attr = "src" if tag == "script" else "href" if tag == "link" and attrs.get("rel", "").lower() == "stylesheet" else None
         if not attr or not attrs.get(attr):
             return
@@ -121,12 +125,67 @@ def _candidate(ref, allowed):
     return path
 
 
+def native_ssc_entries(root):
+    # The reviewed native generator has one explicit root, one mock catalogue,
+    # and a chapter page per catalogued safe ID. No arbitrary nested HTML gets
+    # the root-relative asset-rewriting contract.
+    if not (root / "ssc").exists():
+        return ()
+    catalog = json.loads((root / "ssc-catalog.json").read_text(encoding="utf-8"))
+    ids = [chapter["id"] for chapter in catalog["chapters"]]
+    if catalog.get("schema") != 1 or catalog.get("exam") != "ssc" or len(set(ids)) != len(ids) or not all(
+            re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", cid) for cid in ids):
+        raise ValueError("Invalid SSC cache entry inventory")
+    entries = ("ssc/index.html", "ssc/mock-tests/index.html",
+               *(f"ssc/chapters/{cid}/index.html" for cid in sorted(ids)))
+    actual = {path.relative_to(root).as_posix() for path in (root / "ssc").rglob("*.html")}
+    if actual != set(entries):
+        raise ValueError("Unexpected or missing SSC cache entry")
+    for entry in entries:
+        path = root / entry
+        if not path.is_file() or path.is_symlink() or any(parent.is_symlink() for parent in path.parents if parent != root.parent):
+            raise ValueError("Unsafe SSC cache entry: " + entry)
+        # The shared asset references are intentionally rooted through this
+        # exact depth-relative base on native SSC documents.
+        if AssetTags(path.read_text(encoding="utf-8")).bases != ["../" * (len(Path(entry).parts)-1)]:
+            raise ValueError("Unexpected SSC cache entry base: " + entry)
+    return entries
+
+
+def native_norcet_entries(root):
+    if not (root/"norcet").exists():
+        return ()
+    series=json.loads((root/"study-metrics.json").read_text(encoding="utf-8"))["masterSeries"]
+    ids=set()
+    for row in series["records"]:
+        profile=row["profile"]
+        mains=profile=="norcet-mains-practice"
+        if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+            raise ValueError("Invalid NORCET cache paper identity")
+        ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
+        if ident in ids:raise ValueError("Duplicate NORCET cache paper identity")
+        ids.add(ident)
+    entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)))
+    actual={p.relative_to(root).as_posix() for p in (root/"norcet").rglob("*.html")}
+    if actual!=set(entries):raise ValueError("Unexpected NORCET native cache entries")
+    for entry in entries:
+        path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):
+            raise ValueError("Unsafe NORCET native cache entry")
+        if AssetTags(path.read_text(encoding="utf-8")).bases!=["../"*(len(Path(entry).parts)-1)]:
+            raise ValueError("Unexpected NORCET native cache entry base")
+    return entries
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root)
+    if native:
+        allowed = allowed | {"public-study.css"}
     planned = {}
     rewritten = {}
     seen = set()
-    for entry in ENTRIES:
+    for entry in (*ENTRIES, *native):
         html = (root / entry).read_text(encoding="utf-8")
         replacements = []
         for start, end, ref in AssetTags(html).refs:

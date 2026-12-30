@@ -109,7 +109,7 @@ def verify_neutral_result_theme(page):
     # developing state shares the same cascade; probe its CSS without modifying scores.
     previous=page.evaluate("SarkariPeThemes.get().preference")
     try:
-        for preset in ("system","sky","mint","sand","midnight","forest"):
+        for preset in ("system","sky","mint","sand","midnight","forest","ember"):
             page.evaluate("p=>SarkariPeThemes.set(p)",preset)
             for state in ("review","developing"):
                 hero.evaluate("(e,p)=>e.dataset.performance=p",state)
@@ -298,11 +298,11 @@ def verify_compact_challenges(page):
     expect(telegram).to_be_visible()
     assert telegram.bounding_box()["height"]>=44
     expect(page.locator("footer a[href='https://t.me/sarkaripenursing']")).to_be_visible()
-    instagram=page.locator("#home .home-community-links a[href='https://instagram.com/sarkaripe.nursing']")
+    instagram=page.locator("#home .home-community-links a[href='https://instagram.com/justmockai.nursing']")
     expect(instagram).to_be_visible()
     assert instagram.bounding_box()["height"]>=44
     expect(instagram.locator("svg")).to_have_attribute("aria-hidden","true")
-    expect(page.locator("footer a[href='https://instagram.com/sarkaripe.nursing']")).to_be_visible()
+    expect(page.locator("footer a[href='https://instagram.com/justmockai.nursing']")).to_be_visible()
     expect(page.locator("footer .site-community-links a")).to_have_count(2)
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
@@ -842,7 +842,7 @@ def verify_master_series(page, inventory):
         theme_picker.click()
         expect(theme_picker).to_have_attribute("aria-expanded","true")
         expect(theme_menu).to_be_visible()
-        expect(theme_menu.locator('[role="menuitemradio"]')).to_have_count(6)
+        expect(theme_menu.locator('[role="menuitemradio"]')).to_have_count(7)
         expect(theme_menu.locator('[role="menuitemradio"][aria-checked="true"]')).to_have_count(1)
         box=theme_menu.bounding_box()
         assert box["x"]>=0 and box["x"]+box["width"]<=exam.viewport_size["width"]+2
@@ -1629,9 +1629,9 @@ def verify_exam_switcher(browser):
             expect(page.locator("#library .study-area-panel")).to_have_count(expected_study_areas)
             cards=page.locator("#library .ssc-library-grid .chapter")
             expect(cards).to_have_count(len(expected_chapter_ids))
-            actual_chapter_ids=cards.evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('chapter'))")
+            actual_chapter_ids=cards.evaluate_all("els=>els.map(e=>window.SarkariPeExams.routeParams(new URL(e.href)).get('chapter'))")
             assert len(actual_chapter_ids)==len(set(actual_chapter_ids)) and set(actual_chapter_ids)==expected_chapter_ids, "Library must expose each published practice chapter exactly once"
-            assert cards.evaluate_all("els=>els.every(e=>new URL(e.href).searchParams.get('exam')==='ssc')")
+            assert cards.evaluate_all("""els=>els.every(e=>{const u=new URL(e.href);return u.origin===location.origin&&!u.search&&!u.hash&&/^\\/ssc\\/chapters\\/[a-z0-9-]+\\/$/.test(u.pathname)&&window.SarkariPeExams.routeParams(u).get('exam')==='ssc'})""")
             assert page.locator("#library .study-area-panel").evaluate_all("els=>els.every(e=>e.open)")
             assert page.locator("#library .study-area-panel>summary").evaluate_all("els=>els.every(e=>getComputedStyle(e,'::after').content!=='none')"), "Study groups need the shared disclosure indicator"
             first_group=page.locator("#library .study-area-panel").first
@@ -2877,7 +2877,7 @@ def verify_held_ssc_mocks(browser):
     data=json.loads((site/'ssc-catalog.json').read_bytes())
     rows={q['id']:q for q in data['questions']}
     attempt_key='sarkaripe-exam:ssc:attempts:v1'
-    for mock_id in ('mts-2025-cbe-mock-03','cgl-2026-tier1-mock-09','chsl-2026-tier1-mock-05','cgl-2026-tier1-mock-10','chsl-2026-tier1-mock-06'):
+    for mock_id in ('mts-2025-cbe-mock-03','cgl-2026-tier1-mock-09','chsl-2026-tier1-mock-05','cgl-2026-tier1-mock-10','chsl-2026-tier1-mock-06','cgl-2026-tier1-mock-11','chsl-2026-tier1-mock-07','cgl-2026-tier1-mock-12'):
         mock=next(m for m in data['mocks'] if m['id']==mock_id)
         grouped=mock['profileId']=='mts-2025-cbe'
         mode='flexible' if grouped else 'strict'
@@ -3230,7 +3230,7 @@ try:
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"]
         expect(page.locator("#nav-more")).to_have_count(0)
-        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
+        expect(page.locator(".hero-mock-series")).to_have_attribute("href","./norcet/mock-tests/")
         expect(page.locator(".hero-mock-series")).to_be_visible()
         expect(page.locator(".topbar .brand-mark img")).to_have_attribute("src","./favicon.svg?v=3-justmockai")
         expect(page.locator("footer a[href*=study-backup]")).to_have_count(0)
@@ -3384,6 +3384,10 @@ try:
         page.locator("#library-link").click()
         expect(cards).to_have_count(count,timeout=30000)
         assert page.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
+        toolbar=page.locator("#library-results .library-results-toolbar")
+        expect(toolbar.locator("#count")).to_be_visible()
+        expect(toolbar.locator("#master-series-entry")).to_be_visible()
+        assert toolbar.evaluate("""e=>{const h=e.querySelector('h2').getBoundingClientRect(),c=e.querySelector('#count').getBoundingClientRect(),a=e.querySelector('#master-series-entry').getBoundingClientRect(),r=e.getBoundingClientRect();return Math.abs((h.top+h.height/2)-(c.top+c.height/2))<3&&Math.abs((c.top+c.height/2)-(a.top+a.height/2))<3&&r.height<=60}"""), "Library result heading/count/series should share a compact aligned desktop row"
         print("V12.5 desktop dedicated Library, legacy route and expanded Home passed.",flush=True)
         assert page.locator('.chapter-card').filter(has_text='Nursing Foundations').get_by_text('Revision',exact=True).count()==0
         expect(page.locator("#library-filters")).to_be_hidden()
@@ -3418,7 +3422,7 @@ try:
         theme_picker.press("Enter")
         expect(theme_menu).to_be_visible()
         expect(theme_picker).to_have_attribute("aria-expanded","true")
-        assert theme_menu.locator('[role="menuitemradio"]').evaluate_all("items=>items.map(e=>e.dataset.themeOption)")==["system","sky","mint","sand","midnight","forest"]
+        assert theme_menu.locator('[role="menuitemradio"]').evaluate_all("items=>items.map(e=>e.dataset.themeOption)")==["system","sky","mint","sand","midnight","forest","ember"]
         page.keyboard.press("Escape")
         expect(theme_menu).to_be_hidden()
         expect(theme_picker).to_be_focused()
@@ -3437,7 +3441,8 @@ try:
             ("mint","light","#eff7f3","#eaf6ef","#196550","rgb(234, 246, 239)","#f9fefa","#f0faf4","#e0f2e9"),
             ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)","#fffcf6","#fff8ec","#f3e7d4"),
             ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)","#1b293d","#17243a","#2b4160"),
-            ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)","#1d3329","#1a3026","#304e3d")):
+            ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)","#1d3329","#1a3026","#304e3d"),
+            ("ember","dark","#151310","#151310","#ffaf75","rgb(21, 19, 16)","#211e1b","#1c1916","#3f2a20")):
             theme_picker.click()
             expect(theme_menu).to_be_visible()
             option=theme_menu.locator(f'[role="menuitemradio"][data-theme-option="{preset}"]')
@@ -3452,11 +3457,21 @@ try:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
                 actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-                action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+                action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22","ember":"#29180f"}[preset],accent)
                 assert actual==[root_color,bg,canvas,accent,action,action,on_action,border,scheme], (preset,actual)
             rgb=lambda value: "rgb("+", ".join(str(int(value[i:i+2],16)) for i in (1,3,5))+")"
             role_colors=page.evaluate("""()=>{const q=s=>getComputedStyle(document.querySelector(s));return [q('.topbar').backgroundColor,q('.studio-nav').backgroundColor,q('#library-link').backgroundColor,q('#library-link').color,q('#library-link').borderTopColor,q('.chapter-card').backgroundColor]}""")
             assert role_colors==[rgb(nav_surface),rgb(nav_surface),rgb(active_tint),rgb(accent),rgb(border),rgb(paper)], (preset,role_colors)
+            if preset=="ember":
+                contrast=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement),v=k=>s.getPropertyValue(k).trim(),lum=c=>{const rgb=c.slice(1).match(/../g).map(h=>parseInt(h,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722},ratio=(a,b)=>{const [x,y]=[lum(v(a)),lum(v(b))].sort((a,b)=>b-a);return (x+.05)/(y+.05)};return [ratio('--ink','--paper'),ratio('--muted','--paper'),ratio('--accent','--accent-bg'),ratio('--theme-on-action','--theme-action'),ratio('--theme-on-action','--theme-action-hover'),ratio('--focus','--paper')]}""")
+                assert min(contrast)>=4.5, contrast
+                patterned=page.locator("#library .chapter-card").first
+                assert "radial-gradient" in patterned.evaluate("el=>getComputedStyle(el).backgroundImage")
+                assert patterned.evaluate("""el=>{document.body.dataset.mockSession='active';try{return getComputedStyle(el).backgroundImage==='none'}finally{delete document.body.dataset.mockSession}}""")
+                theme_picker.press("ArrowDown")
+                page.keyboard.press("Escape")
+                expect(theme_picker).to_be_focused()
+                assert theme_picker.evaluate("el=>getComputedStyle(el).outlineColor")=="rgb(255, 186, 134)"
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
         expect(theme_menu).to_be_hidden()
@@ -4385,6 +4400,10 @@ try:
                 print(f"V12 compact mobile library and independent panels passed at {width}x{height}.",flush=True)
             assert mobile.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
             assert mobile.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
+            toolbar=mobile.locator("#library-results .library-results-toolbar")
+            expect(toolbar.locator("#count")).to_be_visible()
+            expect(toolbar.locator("#master-series-entry")).to_be_visible()
+            assert toolbar.evaluate("""e=>{const r=e.getBoundingClientRect(),h=e.querySelector('h2').getBoundingClientRect(),c=e.querySelector('#count').getBoundingClientRect(),a=e.querySelector('#master-series-entry').getBoundingClientRect();return [h,c,a].every(b=>b.left>=r.left-1&&b.right<=r.right+1)&&r.height<=160&&a.height>=44}"""), "Compact library results controls must remain visible and contained on mobile"
             print(f"V12.5 separate Library and expanded Home passed at {width}x{height}.",flush=True)
             if mobile.locator("#library-filters").is_hidden():
                 mobile.locator("#library-search-toggle").tap()
@@ -4436,6 +4455,22 @@ try:
             expect(mobile.locator('#theme .theme-preset-menu [data-theme-option="forest"]')).to_have_attribute("aria-checked","true")
             mobile.keyboard.press("Escape")
             expect(mobile.locator("#theme .theme-preset-menu")).to_be_hidden()
+            mobile.locator("#theme .theme-preset-trigger").tap()
+            ember_option=mobile.locator('#theme .theme-preset-menu [data-theme-option="ember"]')
+            assert ember_option.bounding_box()["height"]>=44
+            ember_option.tap()
+            expect(mobile.locator("html")).to_have_attribute("data-theme-preset","ember")
+            expect(mobile.locator("html")).to_have_attribute("data-theme","dark")
+            assert mobile.locator("#library-link").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(63, 42, 32)"
+            assert mobile.locator("#library-link").evaluate("e=>getComputedStyle(e).color")=="rgb(255, 175, 117)"
+            mobile.reload()
+            expect(mobile.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
+            expect(mobile.locator("html")).to_have_attribute("data-theme-preset","ember")
+            assert mobile.evaluate("SarkariPeThemes.get().preference")=="ember"
+            mobile.locator("#theme .theme-preset-trigger").tap()
+            expect(mobile.locator('#theme .theme-preset-menu [data-theme-option="ember"]')).to_have_attribute("aria-checked","true")
+            mobile.locator('#theme .theme-preset-menu [data-theme-option="forest"]').tap()
+            expect(mobile.locator("html")).to_have_attribute("data-theme-preset","forest")
             no_overflow(mobile)
             mobile.goto(base + "?" + urlencode({"doc": sample}))
             ready(mobile)
@@ -4743,8 +4778,10 @@ try:
                 expect(native_page.locator(".study-example").get_by_role("link",name=item["source"],exact=True)).to_have_attribute("href",item["url"])
                 no_overflow(native_page)
             native_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
-            expect(native_page.locator("h1")).to_have_text("Free NORCET mock tests")
-            expect(native_page.locator("a[href*='master-series.html?paper=']")).to_have_count(native_inventory["masterSeries"]["banks"])
+            expect(native_page.locator("main h1")).to_have_text("Free NORCET Full Mock Tests")
+            expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
+            expect(native_page.locator("#norcet-native-guide")).to_be_visible()
+            expect(native_page.locator("#catalog .public-study-card")).to_have_count(0)
             expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")
             no_overflow(native_page)
             native_page.goto(base+"master-series.html",wait_until="domcontentloaded")
