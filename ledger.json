@@ -555,6 +555,7 @@
         "review_model": "gemini-3.1-flash-lite"
       },
       "content_mode": "concept_reel",
+      "creation_id": "18136174894865054",
       "evidence": [
         {
           "duration_seconds": 50,
@@ -573,7 +574,7 @@
       "owner_comment_id": 8227557880,
       "permalink_verified": false,
       "questions": [],
-      "status": "reserved",
+      "status": "publishing",
       "stems": [],
       "topic": "The journey of lymph",
       "trigger": "recover"
