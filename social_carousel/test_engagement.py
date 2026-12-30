@@ -38,10 +38,32 @@ class NursingContentTests(unittest.TestCase):
                 self.assertIn("Comment one key point",concept_caption(lesson))
         self.assertEqual((SECONDS,TEACH_SECONDS,QUESTION_SECONDS),(50,9,15))
 
+    def test_current_full_platform_promotion_and_timing(self):
+        import datetime as dt
+        from daily_reel_preview import daily_promo,SECONDS as QUIZ_SECONDS,ANSWER_SECONDS,SECOND_QUESTION_SECONDS,PROMO_SECONDS,tx,WARM_CTA
+        from publisher import stats_for
+        fresh=dt.date(2026,12,30)
+        stats=stats_for(fresh)
+        self.assertEqual((stats["scoreable_questions"],stats["mock_sets"],stats["topic_mocks"],stats["full_mocks"]),(37949,137,126,11))
+        self.assertEqual((QUESTION_SECONDS,ANSWER_SECONDS,SECOND_QUESTION_SECONDS,PROMO_SECONDS,QUIZ_SECONDS),(15,15,15,8,53))
+        with patch("daily_reel_preview.tx",wraps=tx) as drawn:
+            self.assertEqual(daily_promo(design.background(),fresh).size,(1080,1920))
+            labels=[call.args[2] for call in drawn.call_args_list]
+            for label in ("37,000+","100+","FREE MOCK TESTS","Topic-wise + full mocks","Free full and chapter/topic mocks","Daily study streaks","Accuracy and performance","Daily and weekly study history"):
+                self.assertIn(label,labels)
+            drawn.reset_mock()
+            daily_promo(design.background(),fresh+dt.timedelta(days=8))
+            labels=[call.args[2] for call in drawn.call_args_list]
+            self.assertNotIn("37,000+",labels)
+            self.assertNotIn("100+",labels)
+        self.assertEqual(theme.promo(stats=stats).size,(1080,1350))
+        self.assertIn("follow for free daily nursing practice",WARM_CTA)
+
     def test_all_carousel_education_captions_have_topic_prompt(self):
         for lesson in (*LESSONS,*MORNING_LESSONS):
             cap=lesson_caption(lesson)
             self.assertIn("Comment one key point about "+lesson["topic"],cap)
+            for card in lesson["cards"]:self.assertIn(card[2],cap)
             self.assertLessEqual(len(cap),2200)
             if lesson["id"] in REVISION_EXAMPLES:
                 cap=_revision_caption(lesson)
@@ -50,6 +72,7 @@ class NursingContentTests(unittest.TestCase):
         for lesson in VISUAL_LESSONS:
             cap=_visual_caption(lesson)
             self.assertIn("Comment which detail about "+lesson["topic"],cap)
+            for card in lesson["cards"]:self.assertIn(card[2],cap)
             self.assertLessEqual(len(cap),2200)
 
 if __name__=="__main__":unittest.main()

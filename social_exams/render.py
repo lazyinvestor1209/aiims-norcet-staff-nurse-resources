@@ -3,6 +3,8 @@ Every card uses the same fixed template family; Nursing artwork is untouched.
 """
 from PIL import Image,ImageDraw
 from hashlib import sha256
+from pathlib import Path
+import json
 import approved_template as t
 from bank import subject_for
 from priority import eligible
@@ -13,6 +15,54 @@ PROVENANCE="ORIGINAL PRACTICE"
 NAVY="#102B3D"; IVORY="#F9F6EE"; WHITE="#FFFFFF"; MUTED="#56636D"
 AMBER="#F2B645"; AMBER_DARK="#8D5400"; MINT="#D8F1DF"; GREEN="#146746"; LINE="#DADDD7"
 SOFT="#ECEDE7"; DEEP="#244456"
+
+def published_ssc_counts(index_path=None):
+    """Only the current reviewed SSC public source registry; never a Nursing count."""
+    try:
+        p=index_path or Path(__file__).resolve().parents[1]/"content"/"ssc"/"source-index.json"
+        data=json.loads(Path(p).read_text(encoding="utf-8"))
+        c=data["expectedCounts"]; batches=data["questionBatches"]; manifests=data["mockManifests"]
+        q,practice,exam,mocks=(c[k] for k in ("questionCount","practiceQuestionCount","mockQuestionCount","mockCount"))
+        if data["schema"]!=1 or data["exam"]!="ssc" or any(type(v) is not int or v<=0 for v in (q,practice,exam,mocks)):
+            return None
+        if q!=practice+exam or q!=sum(b["count"] for b in batches) or mocks!=len(manifests) or any(m["count"]!=1 for m in manifests):
+            return None
+        if len({b["path"] for b in batches})!=len(batches) or len({m["path"] for m in manifests})!=mocks:
+            return None
+        if sum(b["count"] for b in batches if b["path"].startswith("practice/"))!=practice:
+            return None
+        if sum(b["count"] for b in batches if b["path"].startswith("mocks/"))!=exam:
+            return None
+        return q,mocks
+    except (OSError,ValueError,KeyError,TypeError,AttributeError):
+        return None
+
+def does_not_disclose(text,unanswered):
+    if unanswered is None:return True
+    from bank import _quiz_words
+    answer=_quiz_words(unanswered.correct)
+    return bool(answer) and (" "+answer+" ") not in (" "+_quiz_words(text)+" ")
+
+def revealed_answer_notes(questions,unanswered=None):
+    """Only pass publicly revealed questions. Preserve whole checked source
+    explanations. If a bonus Q3 would be spoiled, omit only its conflicting
+    optional detail or the affected answer block; the existing carousel still
+    contains that reviewed answer slide, and selection/ledger remain unchanged."""
+    notes=[]
+    for i,q in enumerate(questions,1):
+        lines=[f"Q{i} answer: {q.answer}. {q.correct}"]
+        if q.calculation:
+            lines.extend(f"{j}. {step}" for j,step in enumerate(q.calculation,1))
+            contrast="The other options ("+", ".join(option for i,option in enumerate(q.options) if "ABCD"[i]!=q.answer)+") do not equal the calculated result, "+q.correct+"."
+        else:
+            lines.append(q.explanation)
+            contrast="Use this rule to rule out the other choices."
+        primary="\n".join(lines)
+        if not does_not_disclose("\n\n".join([*notes,primary]),unanswered):continue
+        for extra in (contrast,"Remember: "+q.tip):
+            if does_not_disclose("\n\n".join([*notes,"\n".join([*lines,extra])]),unanswered):lines.append(extra)
+        notes.append("\n".join(lines))
+    return "\n\n".join(notes)
 
 def page(number,topic=None):
     im=Image.new("RGB",(1080,1350),IVORY); d=ImageDraw.Draw(im)
@@ -131,14 +181,16 @@ def promo(prompt="Comment your Q3 answer: A, B, C or D!"):
     w=int(t.tw(d,text,22,True))+36
     t.rr(d,(1020-w,784,1020,827),14,AMBER)
     t.tx(d,(1002,795),text,22,NAVY,True,"rt")
-    for i,(ico,label) in enumerate([("book","Free MCQs & full mock tests"),("calendar","Daily question practice"),("chart","Accuracy & practice history")]):
+    counts=published_ssc_counts()
+    count_label=f"{counts[0]:,} SSC questions · {counts[1]} full mocks" if counts else "Free MCQs & full mock tests"
+    for i,(ico,label) in enumerate([("book",count_label),("calendar","Daily & weekly study activity"),("chart","Accuracy & mock history")]):
         y=846+i*79
         t.rr(d,(60,y,1020,y+68),16,WHITE,LINE,2)
         t.icon(d,86,y+17,ico,34,WORDMARK_NAVY,3)
         t.tx(d,(142,y+18),label,31,NAVY,True)
     t.rr(d,(60,1095,1020,1193),19,NAVY)
     fit(d,88,1109,prompt,843,43,(30,28,26,24),WHITE,True,1.13)
-    t.tx(d,(88,1154),f"Follow and try free mocks on {NAME}.",23,"#DCEAF1")
+    t.tx(d,(88,1154),"Save · Follow for free daily practice",23,"#DCEAF1")
     t.icon(d,946,1127,"arrow",34,AMBER,4)
     return im
 
@@ -178,17 +230,27 @@ def render(questions):
     if formula_mode(questions):return formula_carousel(questions)
     return mcq_carousel(questions)
 
-def caption(questions,hour,day=None):
+def caption(questions,hour,day=None,*,forced_mode=None):
+    # Historical callers also use this helper to inspect revision provenance
+    # of a short Reel selection. Route that shape safely instead of assuming
+    # a third question exists or revealing an unmarked second answer.
+    if len(questions) in (1,2):
+        from reels import reel_caption
+        return reel_caption(questions,"mcq_reel" if len(questions)==2 else "concept_reel")
+    if len(questions)!=3:raise ValueError("Expected one concept, two Reel questions, or three carousel questions.")
     from datetime import date
     day=day or date.today()
+    if forced_mode not in (None,"formula","mcq"):raise ValueError("Invalid carousel caption format.")
+    formula=forced_mode=="formula" or (forced_mode is None and formula_mode(questions))
+    if formula and (not all(q.calculation and q.topic==questions[0].topic for q in questions) or questions[0].topic not in FORMULAS):raise ValueError("Formula caption requires reviewed calculations.")
     revision=any(q.revision_of for q in questions)
     provenance="Spaced revision" if revision else "Original practice"
     lead=(f"Learn the {questions[0].topic.lower()} formula, when to use it and three worked calculations. Comment: which step comes first? "
-          if formula_mode(questions) else
+          if formula else
           "Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3: A, B, C or D. ")
     return (f"SSC CGL-style {subject_for(hour,day).lower()} | Past-exam topics • {provenance}\n\n"
-        +lead+
-        f"Save this post to revise later and follow {current_handle()} for more. Visit {DOMAIN} to explore the free {NAME} study workspace.\n\n"
+        +lead+"\n\n"+revealed_answer_notes(questions if formula else questions[:2],None if formula else questions[2])+"\n\n"+
+        f"Save this for your next revision. Follow {current_handle()} for more. Visit {DOMAIN} to explore the free {NAME} study workspace.\n\n"
         f"{provenance}, not an official previous-year paper. The topics are selected from reported past patterns and the SSC syllabus. "
         "Independent exam preparation.\n"
         "#SSC #SSCCGL #SSCCHSL #GovernmentExams #JustMockAI #ExamPreparation")

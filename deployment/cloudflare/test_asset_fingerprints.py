@@ -54,6 +54,41 @@ class AssetTests(unittest.TestCase):
             self.assertEqual(fingerprint_assets(root,allowed),inventory)
             self.assertEqual((root/"media.js").read_text(),"import('./vendor/demo.mjs')")
 
+    def test_native_ssc_shell_reuses_exact_content_addressed_assets(self):
+        with TemporaryDirectory() as temp:
+            root=self.fixture(temp)
+            (root/"ssc-catalog.json").write_text('{"schema":1,"exam":"ssc","chapters":[{"id":"quant-geometry"}]}')
+            (root/"public-study.css").write_text("article { color: inherit }")
+            shell=(root/"exams.html").read_text()
+            entries=("ssc/index.html","ssc/mock-tests/index.html","ssc/chapters/quant-geometry/index.html")
+            for entry in entries:
+                dest=root/entry
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                base="../"*(len(Path(entry).parts)-1)
+                dest.write_text(shell.replace("<head>",f'<head><base href="{base}">').replace("</head>",'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+            (root/"study-metrics.json").write_text('{"masterSeries":{"records":[{"profile":"norcet-mains-practice","number":4}]}}')
+            norcet_entries=("norcet/mock-tests/index.html","norcet/mock-tests/mock-004/index.html")
+            master=(root/"master-series.html").read_text()
+            for entry in norcet_entries:
+                dest=root/entry;dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_text(master.replace("<head>",'<head><base href="'+"../"*(len(Path(entry).parts)-1)+'">').replace("</head>",'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+            result=fingerprint_assets(root,frozenset({"a.css","a.js"}))
+            self.assertEqual(len(result),3)
+            shared=[v for _,_,v in AssetTags((root/"exams.html").read_text()).refs[:2]]
+            for entry in entries:
+                parsed=AssetTags((root/entry).read_text())
+                self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
+                self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
+            for entry in norcet_entries:
+                parsed=AssetTags((root/entry).read_text())
+                self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
+                self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
+            self.assertEqual(fingerprint_assets(root,frozenset({"a.css","a.js"})),result)
+            broken=root/entries[-1]
+            broken.write_text(broken.read_text().replace('<base href="../../../">','<base href="../">'))
+            with self.assertRaisesRegex(ValueError,"Unexpected SSC cache entry base"):
+                fingerprint_assets(root,frozenset({"a.css","a.js"}))
+
     def test_changed_release_has_different_url(self):
         with TemporaryDirectory() as a, TemporaryDirectory() as b:
             R=self.fixture(a);S=self.fixture(b,b"body { color: red }")

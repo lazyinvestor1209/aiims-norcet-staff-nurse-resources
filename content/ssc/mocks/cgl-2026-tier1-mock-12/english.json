@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m12-e01",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Identify a stated accessible alternative entrance for visitors while normal route is closed",
+    "difficulty": "easy",
+    "text": "Read: 'The main entrance to the health centre is closed for painting today. Visitors should enter through the side gate beside the pharmacy. Appointments continue as scheduled.' Which route should visitors use?",
+    "options": [
+      "The side gate beside the pharmacy",
+      "The closed main entrance",
+      "A new gate behind the railway station",
+      "No entrance is available"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The notice explicitly identifies the side gate beside the pharmacy as the alternative route.",
+      "The main entrance is closed for painting today.",
+      "No railway-station gate is mentioned.",
+      "The notice clearly provides an available entrance and states appointments continue."
+    ],
+    "rationale": "A. Correct. The notice explicitly identifies the side gate beside the pharmacy as the alternative route.\n\nB. Incorrect. The main entrance is closed for painting today.\n\nC. Incorrect. No railway-station gate is mentioned.\n\nD. Incorrect. The notice clearly provides an available entrance and states appointments continue.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e02",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Preserve recipient in passive construction using explicit to-phrase for transfer verb",
+    "difficulty": "medium",
+    "text": "Choose the passive sentence that places the object being transferred first: 'The technician sent the replacement part to the engineer.'",
+    "options": [
+      "The engineer sent the replacement part to the technician.",
+      "The replacement part is sent to the engineer by the technician.",
+      "The replacement part was sent by the engineer to the technician.",
+      "The replacement part was sent to the engineer by the technician."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This remains active and reverses sender and recipient.",
+      "Is sent changes the past action to a present-tense event.",
+      "This reverses the sender and recipient.",
+      "The replacement part becomes the passive subject; was sent retains the past tense, to the engineer retains the recipient, and by the technician identifies the sender."
+    ],
+    "rationale": "A. Incorrect. This remains active and reverses sender and recipient.\n\nB. Incorrect. Is sent changes the past action to a present-tense event.\n\nC. Incorrect. This reverses the sender and recipient.\n\nD. Correct. The replacement part becomes the passive subject; was sent retains the past tense, to the engineer retains the recipient, and by the technician identifies the sender.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify benevolent as kind and willing to help others",
+    "difficulty": "easy",
+    "text": "The benevolent neighbour frequently helped families in difficulty. What does benevolent mean?",
+    "options": [
+      "Cruel and hostile",
+      "Kind and helpful",
+      "Weak and tired",
+      "Quiet and distant"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Cruel and hostile describes harmful behaviour, unlike helping people.",
+      "Benevolent means kindly disposed towards others; helping families shows this quality.",
+      "Weak and tired describes physical condition, not willingness to help.",
+      "Quiet and distant describes social manner, not generosity."
+    ],
+    "rationale": "A. Incorrect. Cruel and hostile describes harmful behaviour, unlike helping people.\n\nB. Correct. Benevolent means kindly disposed towards others; helping families shows this quality.\n\nC. Incorrect. Weak and tired describes physical condition, not willingness to help.\n\nD. Incorrect. Quiet and distant describes social manner, not generosity.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e04",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Arrange original argument from a proposed rule to its unintended effect and revised rule",
+    "difficulty": "medium",
+    "text": "Arrange these sentences. P: A park proposed a ban on all bicycles to reduce collisions. Q: Residents pointed out that the rule would also prevent children from using an empty practice area. R: The council therefore reconsidered the blanket restriction. S: It designated a separate bicycle area away from the main walking path.",
+    "options": [
+      "QSPR",
+      "RPQS",
+      "PQRS",
+      "PSRQ"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Q refers to the rule before P introduces it, and S precedes the reconsideration.",
+      "R begins with therefore before the reason in Q has been presented.",
+      "P introduces the proposal, Q identifies an unintended effect of the rule, R responds by reconsidering it, and S presents the revised arrangement.",
+      "S introduces the revised arrangement before Q explains the problem and R describes reconsideration."
+    ],
+    "rationale": "A. Incorrect. Q refers to the rule before P introduces it, and S precedes the reconsideration.\n\nB. Incorrect. R begins with therefore before the reason in Q has been presented.\n\nC. Correct. P introduces the proposal, Q identifies an unintended effect of the rule, R responds by reconsidering it, and S presents the revised arrangement.\n\nD. Incorrect. S introduces the revised arrangement before Q explains the problem and R describes reconsideration.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret run out of as exhaust a supply",
+    "difficulty": "easy",
+    "text": "We ran out of drinking water before reaching the next town. What does ran out of mean?",
+    "options": [
+      "Ran away from",
+      "Refilled the supply of",
+      "Measured the quantity of",
+      "Used up the supply of"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Running away from water concerns movement, not exhausting a supply.",
+      "Refilling would increase the available water rather than exhaust it.",
+      "Measuring water does not necessarily use it all.",
+      "Run out of something means have no more of it left after using the available supply."
+    ],
+    "rationale": "A. Incorrect. Running away from water concerns movement, not exhausting a supply.\n\nB. Incorrect. Refilling would increase the available water rather than exhaust it.\n\nC. Incorrect. Measuring water does not necessarily use it all.\n\nD. Correct. Run out of something means have no more of it left after using the available supply.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e06",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Determine agreement of an embedded relative clause with a plural antecedent despite singular outer subject",
+    "difficulty": "difficult",
+    "text": "Choose the correct completion: I spoke to one of the engineers who ___ responsible for maintaining all three lifts; each engineer shares that duty.",
+    "options": [
+      "is",
+      "are",
+      "has been",
+      "was"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Is would treat the relative clause as referring only to one engineer, contrary to the explicit context.",
+      "Who refers here to the plural engineers, as each shares the duty; the relative-clause verb must be plural are.",
+      "Has been is singular, conflicting with the plural antecedent.",
+      "Was is singular and changes the stated present responsibility to past time."
+    ],
+    "rationale": "A. Incorrect. Is would treat the relative clause as referring only to one engineer, contrary to the explicit context.\n\nB. Correct. Who refers here to the plural engineers, as each shares the duty; the relative-clause verb must be plural are.\n\nC. Incorrect. Has been is singular, conflicting with the plural antecedent.\n\nD. Incorrect. Was is singular and changes the stated present responsibility to past time.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e07",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling miscellaneous",
+    "difficulty": "easy",
+    "text": "Select the correctly spelled word for a varied collection of items.",
+    "options": [
+      "miscellaneous",
+      "miscelaneous",
+      "miscellanious",
+      "miscellaneus"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Miscellaneous is spelled with double l and the ending -aneous.",
+      "Miscelaneous incorrectly has one l.",
+      "Miscellanious replaces the e in the ending with i.",
+      "Miscellaneus omits the o from the ending -eous."
+    ],
+    "rationale": "A. Correct. Miscellaneous is spelled with double l and the ending -aneous.\n\nB. Incorrect. Miscelaneous incorrectly has one l.\n\nC. Incorrect. Miscellanious replaces the e in the ending with i.\n\nD. Incorrect. Miscellaneus omits the o from the ending -eous.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e08",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Use adjective responsible plus for followed by gerund identifying a duty",
+    "difficulty": "medium",
+    "text": "Choose the correct completion: The officer is responsible ___ checking every submitted form.",
+    "options": [
+      "to",
+      "with",
+      "for",
+      "by"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Responsible to can identify a superior or authority, not the assigned activity in this construction.",
+      "With is not the standard preposition introducing the duty after responsible.",
+      "Responsible for followed by an -ing form identifies the duty assigned to the officer.",
+      "By would describe means or agency rather than the area of responsibility."
+    ],
+    "rationale": "A. Incorrect. Responsible to can identify a superior or authority, not the assigned activity in this construction.\n\nB. Incorrect. With is not the standard preposition introducing the duty after responsible.\n\nC. Correct. Responsible for followed by an -ing form identifies the duty assigned to the officer.\n\nD. Incorrect. By would describe means or agency rather than the area of responsibility.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e09",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret all ears as listening attentively and eagerly",
+    "difficulty": "easy",
+    "text": "When the coach began explaining the new strategy, the players were all ears. What does the idiom mean?",
+    "options": [
+      "Completely exhausted",
+      "Speaking together",
+      "Ignoring advice",
+      "Listening attentively"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The idiom does not describe tiredness.",
+      "Listening is the focus, not simultaneous speaking.",
+      "Ignoring advice contradicts attentive listening.",
+      "All ears means ready and eager to listen carefully."
+    ],
+    "rationale": "A. Incorrect. The idiom does not describe tiredness.\n\nB. Incorrect. Listening is the focus, not simultaneous speaking.\n\nC. Incorrect. Ignoring advice contradicts attentive listening.\n\nD. Correct. All ears means ready and eager to listen carefully.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e10",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer why an original public guide separately marks routes reopened temporarily and permanently",
+    "difficulty": "medium",
+    "text": "Read: 'The map uses a dotted green line for a trail that is open only during the festival and a solid green line for a permanently reopened route. Both lines are green, but the key explains how long walkers can use each trail.' Why is the distinction needed?",
+    "options": [
+      "To prevent walkers assuming a temporary opening continues after the festival.",
+      "To indicate that only solid trails are safe to walk on.",
+      "To show which trails have green vegetation.",
+      "To suggest that the festival has been cancelled."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Dotted and solid lines indicate different durations of access; the key prevents mistaken assumptions of permanent opening.",
+      "The passage distinguishes duration, not safety ratings.",
+      "The green line is a map symbol for access, not vegetation.",
+      "Nothing states that the festival is cancelled."
+    ],
+    "rationale": "A. Correct. Dotted and solid lines indicate different durations of access; the key prevents mistaken assumptions of permanent opening.\n\nB. Incorrect. The passage distinguishes duration, not safety ratings.\n\nC. Incorrect. The green line is a map symbol for access, not vegetation.\n\nD. Incorrect. Nothing states that the festival is cancelled.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e11",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise active as contextual opposite of dormant describing growth or activity",
+    "difficulty": "easy",
+    "text": "Choose the opposite of dormant in 'a dormant seed that has stopped growing temporarily'.",
+    "options": [
+      "Inactive",
+      "Active",
+      "Resting",
+      "Asleep"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Inactive is a close meaning of dormant.",
+      "Active means functioning or growing, opposite to temporary inactivity.",
+      "Resting suggests temporary inactivity, not the opposite.",
+      "Asleep is similar to dormant when used figuratively."
+    ],
+    "rationale": "A. Incorrect. Inactive is a close meaning of dormant.\n\nB. Correct. Active means functioning or growing, opposite to temporary inactivity.\n\nC. Incorrect. Resting suggests temporary inactivity, not the opposite.\n\nD. Incorrect. Asleep is similar to dormant when used figuratively.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e12",
+    "chapterId": "english-grammar",
+    "topicId": "subjunctive",
+    "objective": "Use plain-form active subjunctive in a formal that-clause after suggestion with singular subject",
+    "difficulty": "medium",
+    "text": "Choose the completion that uses the formal mandative subjunctive: The coordinator suggested that one trainee ___ a short rehearsal before the event.",
+    "options": [
+      "to conduct",
+      "conducts",
+      "conduct",
+      "conducting"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The required that-clause cannot be completed by the to-infinitive.",
+      "Conducts is the ordinary indicative form, not the explicitly requested mandative subjunctive.",
+      "The formal mandative subjunctive after suggested uses the plain form conduct even with singular one trainee.",
+      "Conducting alone does not complete the that-clause."
+    ],
+    "rationale": "A. Incorrect. The required that-clause cannot be completed by the to-infinitive.\n\nB. Incorrect. Conducts is the ordinary indicative form, not the explicitly requested mandative subjunctive.\n\nC. Correct. The formal mandative subjunctive after suggested uses the plain form conduct even with singular one trainee.\n\nD. Incorrect. Conducting alone does not complete the that-clause.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e13",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use beyond to express location farther than a named boundary",
+    "difficulty": "easy",
+    "text": "The last hut lies just ___ the village boundary, outside the village.",
+    "options": [
+      "within",
+      "among",
+      "beyond",
+      "beneath"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Within means inside the boundary, the opposite of the intended position.",
+      "Among refers to a position within a group, not past a boundary.",
+      "Beyond means farther than the boundary, consistent with being outside.",
+      "Beneath indicates a lower physical position."
+    ],
+    "rationale": "A. Incorrect. Within means inside the boundary, the opposite of the intended position.\n\nB. Incorrect. Among refers to a position within a group, not past a boundary.\n\nC. Correct. Beyond means farther than the boundary, consistent with being outside.\n\nD. Incorrect. Beneath indicates a lower physical position.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e14",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify ameliorate as make an existing undesirable condition better",
+    "difficulty": "difficult",
+    "text": "The new drainage channel was built to ameliorate flooding in the market. What does ameliorate mean?",
+    "options": [
+      "Predict accurately",
+      "Hide from view",
+      "Cause to begin",
+      "Make less severe"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Prediction concerns forecasting, not improving a condition.",
+      "Hiding flooding would not improve it.",
+      "Causing flooding would worsen rather than ameliorate the problem.",
+      "Ameliorate means improve an undesirable situation, so the channel should reduce the severity of flooding."
+    ],
+    "rationale": "A. Incorrect. Prediction concerns forecasting, not improving a condition.\n\nB. Incorrect. Hiding flooding would not improve it.\n\nC. Incorrect. Causing flooding would worsen rather than ameliorate the problem.\n\nD. Correct. Ameliorate means improve an undesirable situation, so the channel should reduce the severity of flooding.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e15",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Sequence an original narrative using a mistaken inference resolved by a direct visual observation",
+    "difficulty": "medium",
+    "text": "Arrange the sentences. P: From far away, I thought a blue patch in the field was a small pond. Q: As I walked closer, I noticed that the patch had straight edges. R: A breeze lifted one of those edges. S: I realised that it was a sheet of cloth, not water.",
+    "options": [
+      "QPSR",
+      "PQRS",
+      "RSPQ",
+      "PSQR"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Q describes the patch before P introduces the narrator's impression, and S occurs before the additional evidence R.",
+      "P gives the initial impression, Q adds a contradictory visual clue, R refers to those edges and supplies further evidence, and S resolves the mistaken inference.",
+      "R refers to edges not yet described and starts in the middle of the narrative.",
+      "S reveals the conclusion before Q and R establish the evidence."
+    ],
+    "rationale": "A. Incorrect. Q describes the patch before P introduces the narrator's impression, and S occurs before the additional evidence R.\n\nB. Correct. P gives the initial impression, Q adds a contradictory visual clue, R refers to those edges and supplies further evidence, and S resolves the mistaken inference.\n\nC. Incorrect. R refers to edges not yet described and starts in the middle of the narrative.\n\nD. Incorrect. S reveals the conclusion before Q and R establish the evidence.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify pseudonym as a name used instead of a person's real name",
+    "difficulty": "easy",
+    "text": "What is a name deliberately used by a writer instead of their real name called?",
+    "options": [
+      "Pseudonym",
+      "Biography",
+      "Bibliography",
+      "Signature"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A pseudonym is an assumed name, often used by authors.",
+      "A biography is an account of a person's life.",
+      "A bibliography lists references or publications.",
+      "A signature is a person's written mark used to authenticate something."
+    ],
+    "rationale": "A. Correct. A pseudonym is an assumed name, often used by authors.\n\nB. Incorrect. A biography is an account of a person's life.\n\nC. Incorrect. A bibliography lists references or publications.\n\nD. Incorrect. A signature is a person's written mark used to authenticate something.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e17",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Use in case to express precaution against a possible event rather than prediction",
+    "difficulty": "medium",
+    "text": "Choose the connector: Carry a spare battery ___ the torch stops working later.",
+    "options": [
+      "because of",
+      "even though",
+      "therefore",
+      "in case"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Because of takes a noun phrase, not the complete clause the torch stops working later.",
+      "Even though expresses concession and would not explain preparation for a potential future event.",
+      "Therefore introduces a result and cannot directly connect the two clauses in this grammatical structure.",
+      "In case introduces a precaution against a possible occurrence; the battery is carried before the torch may fail."
+    ],
+    "rationale": "A. Incorrect. Because of takes a noun phrase, not the complete clause the torch stops working later.\n\nB. Incorrect. Even though expresses concession and would not explain preparation for a potential future event.\n\nC. Incorrect. Therefore introduces a result and cannot directly connect the two clauses in this grammatical structure.\n\nD. Correct. In case introduces a precaution against a possible occurrence; the battery is carried before the torch may fail.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e18",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Recognise emphatic construction far from plus gerund to reject an assumed action",
+    "difficulty": "difficult",
+    "text": "Select the grammatical completion: Far from ___ the issue, the hurried repair made it worse.",
+    "options": [
+      "solve",
+      "to solve",
+      "solving",
+      "solved"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "After the preposition from, a bare infinitive solve does not fit.",
+      "A to-infinitive is not the normal complement of far from in this construction.",
+      "Far from followed by a gerund rejects the assumed action: the repair did not solve the issue.",
+      "Solved is a past/past-participle form and cannot stand as the required gerund here."
+    ],
+    "rationale": "A. Incorrect. After the preposition from, a bare infinitive solve does not fit.\n\nB. Incorrect. A to-infinitive is not the normal complement of far from in this construction.\n\nC. Correct. Far from followed by a gerund rejects the assumed action: the repair did not solve the issue.\n\nD. Incorrect. Solved is a past/past-participle form and cannot stand as the required gerund here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Interpret illegible as unreadable handwriting in a receipt context",
+    "difficulty": "medium",
+    "text": "The handwriting on the receipt is illegible. What does illegible mean?",
+    "options": [
+      "Qualified for a benefit",
+      "Too difficult to read",
+      "Expensive to replace",
+      "Written in another language"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Eligible means meeting conditions or qualifications, not unreadable.",
+      "Illegible means that writing cannot be read clearly; the sentence explicitly describes handwriting.",
+      "Cost is not indicated by the term illegible.",
+      "Writing in another language might still be legible to someone who knows it; illegible concerns readability."
+    ],
+    "rationale": "A. Incorrect. Eligible means meeting conditions or qualifications, not unreadable.\n\nB. Correct. Illegible means that writing cannot be read clearly; the sentence explicitly describes handwriting.\n\nC. Incorrect. Cost is not indicated by the term illegible.\n\nD. Incorrect. Writing in another language might still be legible to someone who knows it; illegible concerns readability.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Distinguish an author's preservation-priority criterion from a separate criterion for scheduling work",
+    "difficulty": "difficult",
+    "text": "Read: 'The town has funds to repair only one historic building this year. A popular building should not automatically receive the money simply because it attracts more visitors. The repair priority should depend on how likely the building is to suffer permanent damage if work is delayed. Visitor numbers still matter, but chiefly when choosing the least disruptive dates for carrying out the selected repair.' Which decision is most consistent with the author's reasoning?",
+    "options": [
+      "Select a less visited building if delayed repair threatens permanent damage there, then consider visitor numbers when scheduling the repairs.",
+      "Choose the most visited building first because visitor numbers determine both the priority and the dates.",
+      "Select the building most at risk of permanent damage, but disregard visitor numbers entirely when planning the work.",
+      "Allocate the funds according to which building can be closed on the most convenient dates, then assess the possibility of permanent damage."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The author separates the two decisions: danger of permanent damage determines which repair gets the funds, while visitor numbers help determine when that work is carried out.",
+      "This uses popularity as the main selection criterion, which the author explicitly rejects.",
+      "This gets the selection criterion right but discards visitor numbers even for scheduling, contrary to the final sentence.",
+      "This makes convenient scheduling the criterion for allocating funds, reversing the roles the author assigns to damage risk and visitor information."
+    ],
+    "rationale": "A. Correct. The author separates the two decisions: danger of permanent damage determines which repair gets the funds, while visitor numbers help determine when that work is carried out.\n\nB. Incorrect. This uses popularity as the main selection criterion, which the author explicitly rejects.\n\nC. Incorrect. This gets the selection criterion right but discards visitor numbers even for scheduling, contrary to the final sentence.\n\nD. Incorrect. This makes convenient scheduling the criterion for allocating funds, reversing the roles the author assigns to damage risk and visitor information.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e21",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct denial of prior receipt using denied that and preserved actor perspective",
+    "difficulty": "medium",
+    "text": "The driver said, 'I did not receive the delivery form.' Choose the report that retains his explicit denial and correctly refers to the driver.",
+    "options": [
+      "The driver denied that he will receive the delivery form.",
+      "The driver denied that the customer had received the delivery form.",
+      "The driver denied to receive the delivery form.",
+      "The driver denied that he had received the delivery form."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Will receive concerns a future event, not the denied past receipt.",
+      "It changes the person whose receipt is denied from the driver to the customer.",
+      "Denied does not take the to-infinitive in this sense; it can take a that-clause or an -ing form.",
+      "Denied that he had received reports the driver's rejection of the claim that he received it, with the completed earlier action backshifted in a past report."
+    ],
+    "rationale": "A. Incorrect. Will receive concerns a future event, not the denied past receipt.\n\nB. Incorrect. It changes the person whose receipt is denied from the driver to the customer.\n\nC. Incorrect. Denied does not take the to-infinitive in this sense; it can take a that-clause or an -ing form.\n\nD. Correct. Denied that he had received reports the driver's rejection of the claim that he received it, with the completed earlier action backshifted in a past report.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e22",
+    "chapterId": "english-grammar",
+    "topicId": "subjunctive",
+    "objective": "Use past simple after would rather with a separate subject to express present or future preference",
+    "difficulty": "difficult",
+    "text": "Choose the standard form expressing a preference about someone else's future action: I'd rather you ___ the original records at the office tomorrow.",
+    "options": [
+      "had kept",
+      "kept",
+      "will have kept",
+      "keeps"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Had kept expresses a preference about an earlier unfulfilled past action, inconsistent with tomorrow.",
+      "With would rather followed by a separate subject, the conventional past-tense form kept expresses the speaker's preference for tomorrow, not past time.",
+      "Will have kept is a future perfect construction, not the conventional subordinate form after would rather in this preference.",
+      "Keeps is present third-person singular and does not agree with you or express the requested construction."
+    ],
+    "rationale": "A. Incorrect. Had kept expresses a preference about an earlier unfulfilled past action, inconsistent with tomorrow.\n\nB. Correct. With would rather followed by a separate subject, the conventional past-tense form kept expresses the speaker's preference for tomorrow, not past time.\n\nC. Incorrect. Will have kept is a future perfect construction, not the conventional subordinate form after would rather in this preference.\n\nD. Incorrect. Keeps is present third-person singular and does not agree with you or express the requested construction.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose sorted as the action of separating scattered objects into groups in an original cloze",
+    "difficulty": "easy",
+    "text": "Cloze passage: The local sports club noticed that its equipment cupboard was difficult to use. Members (1) ___ the scattered equipment into separate baskets. Each basket received a clear label so items could be returned to the correct place. The club also asked members to (2) ___ any missing items to the caretaker immediately. The change was inexpensive; (3) ___, it made preparation much faster. Select the word for blank (1).",
+    "options": [
+      "poured",
+      "boiled",
+      "ignored",
+      "sorted"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Poured normally describes transferring liquid or loose material, not organising sports equipment by category.",
+      "Boiled means heated liquid or food to boiling, unrelated to the storage change.",
+      "Ignored means paid no attention to the equipment, opposite to addressing the problem.",
+      "Sorted means arranged into groups, matching the separate baskets."
+    ],
+    "rationale": "A. Incorrect. Poured normally describes transferring liquid or loose material, not organising sports equipment by category.\n\nB. Incorrect. Boiled means heated liquid or food to boiling, unrelated to the storage change.\n\nC. Incorrect. Ignored means paid no attention to the equipment, opposite to addressing the problem.\n\nD. Correct. Sorted means arranged into groups, matching the separate baskets.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose report to convey missing equipment to a caretaker in an original cloze",
+    "difficulty": "easy",
+    "text": "Cloze passage: The local sports club noticed that its equipment cupboard was difficult to use. Members (1) ___ the scattered equipment into separate baskets. Each basket received a clear label so items could be returned to the correct place. The club also asked members to (2) ___ any missing items to the caretaker immediately. The change was inexpensive; (3) ___, it made preparation much faster. Select the word for blank (2).",
+    "options": [
+      "hide",
+      "lend",
+      "report",
+      "polish"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Hide means conceal; the club wants the caretaker to learn which items are missing.",
+      "Lend means give for temporary use, which is not possible for items that are missing.",
+      "Report means inform someone about an event or problem; members should tell the caretaker about missing equipment.",
+      "Polish means clean or shine an object, not tell the caretaker that it is missing."
+    ],
+    "rationale": "A. Incorrect. Hide means conceal; the club wants the caretaker to learn which items are missing.\n\nB. Incorrect. Lend means give for temporary use, which is not possible for items that are missing.\n\nC. Correct. Report means inform someone about an event or problem; members should tell the caretaker about missing equipment.\n\nD. Incorrect. Polish means clean or shine an object, not tell the caretaker that it is missing.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose nevertheless as contrast between low cost and substantial benefit in original cloze passage",
+    "difficulty": "medium",
+    "text": "Cloze passage: The local sports club noticed that its equipment cupboard was difficult to use. Members (1) ___ the scattered equipment into separate baskets. Each basket received a clear label so items could be returned to the correct place. The club also asked members to (2) ___ any missing items to the caretaker immediately. The change was inexpensive; (3) ___, it made preparation much faster. Select the word for blank (3).",
+    "options": [
+      "nevertheless",
+      "otherwise",
+      "beforehand",
+      "instead of"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Nevertheless means in spite of that, contrasting inexpensive change with a substantial benefit.",
+      "Otherwise means if not or in different circumstances; the sentence gives no alternative condition.",
+      "Beforehand means earlier, whereas the benefit follows the change.",
+      "Instead of requires a noun phrase or an -ing expression and does not connect this complete sentence."
+    ],
+    "rationale": "A. Correct. Nevertheless means in spite of that, contrasting inexpensive change with a substantial benefit.\n\nB. Incorrect. Otherwise means if not or in different circumstances; the sentence gives no alternative condition.\n\nC. Incorrect. Beforehand means earlier, whereas the benefit follows the change.\n\nD. Incorrect. Instead of requires a noun phrase or an -ing expression and does not connect this complete sentence.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  }
+]

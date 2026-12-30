@@ -3,8 +3,8 @@
 .ts-heading{margin:4px 0 16px}.ts-heading h1{margin:3px 0 6px;font-size:clamp(24px,3vw,34px);line-height:1.15;color:var(--ink)}.ts-heading p{max-width:70ch;margin:4px 0}
 .ts-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:8px}.ts-controls label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:650;color:var(--ink);margin:0}
 .ts-search-label{flex:1 1 220px}.ts-controls input,.ts-controls select{width:100%;min-height:44px;margin:0;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit}.ts-status-label{flex:0 0 155px}
-.ts-filters{display:flex;gap:5px;flex-wrap:wrap}.ts-filter{position:relative;isolation:isolate;min-height:44px;padding:6px 10px;border:0;border-radius:9px;background:transparent;color:var(--ink);font:inherit;font-size:12px;font-weight:650;cursor:pointer}.ts-filter::before{content:"";position:absolute;inset:6px 0;z-index:-1;border:1px solid var(--line);border-radius:9px;background:var(--paper);pointer-events:none}
-.ts-filter[aria-pressed=true]{color:var(--ds-on-action,#fff)}.ts-filter[aria-pressed=true]::before{background:var(--ds-action,var(--accent));border-color:var(--ds-action-border,var(--accent))}
+.ts-filter-group{display:flex;flex-direction:column;gap:5px;min-width:0;max-width:100%;align-self:flex-end}.ts-filter-label{font-size:12px;font-weight:650;color:var(--ink)}
+.ts-filters{display:flex;gap:5px;flex-wrap:wrap}.ts-filter{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;min-width:0;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit;font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap}.ts-filter svg{flex:0 0 16px;width:16px;height:16px;display:block}.ts-filter[aria-pressed=true]{color:var(--ds-on-action,#fff);background:var(--ds-action,var(--accent));border-color:var(--ds-action-border,var(--accent))}
 .ts-controls :is(input,select,button):focus-visible,.ts-actions a:focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:3px}
 .ts-result{margin:8px 0 10px;font-size:12px}
 .ts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,275px),1fr));gap:12px;align-items:stretch}
@@ -19,9 +19,9 @@
 .ts-open{display:inline-flex;align-items:center;justify-content:center;position:relative;isolation:isolate;min-height:44px;padding:6px 12px;border-radius:8px;background:transparent;color:var(--ds-on-action,#fff);font-weight:700;text-decoration:none}
 .ts-open::before{content:"";position:absolute;inset:6px 0;pointer-events:none;z-index:-1;background:var(--ds-action,var(--accent));border:1px solid var(--ds-action-border,var(--accent));border-radius:8px}.ts-source{display:inline-flex;align-items:center;min-height:44px;color:var(--link);text-decoration:underline}
 .ts-home-entry{margin:8px 0 14px}
-@media(hover:hover) and (pointer:fine){.ts-card[data-status=available]:hover{border-color:var(--ds-action-border,var(--accent));background:var(--surface-elevated,var(--paper))}.ts-open:hover::before{background:var(--ds-action-hover,var(--accent))}.ts-filter:hover::before{border-color:var(--ds-focus,var(--accent))}}
+@media(hover:hover) and (pointer:fine){.ts-card[data-status=available]:hover{border-color:var(--ds-action-border,var(--accent));background:var(--surface-elevated,var(--paper))}.ts-open:hover::before{background:var(--ds-action-hover,var(--accent))}.ts-filter:hover{border-color:var(--ds-focus,var(--accent))}}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.ts-card[data-status=available]:hover{transform:translateY(-2px)}}
-@media(max-width:700px){.ts-controls{gap:8px}.ts-search-label{flex-basis:100%}.ts-status-label{flex:1 1 130px}.ts-filter,.ts-controls input,.ts-controls select,.ts-open,.ts-source{min-height:44px}.ts-card{padding:12px}.ts-grid{gap:10px}}
+@media(max-width:700px){.ts-controls{gap:8px}.ts-search-label{flex-basis:100%}.ts-filter-group{flex:1 1 100%}.ts-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,76px),1fr))}.ts-filter{padding-inline:6px;white-space:normal}.ts-status-label{flex:1 1 130px}.ts-filter,.ts-controls input,.ts-controls select,.ts-open,.ts-source{min-height:44px}.ts-card{padding:12px}.ts-grid{gap:10px}}
 @media(prefers-reduced-motion:reduce){.ts-card{transition:none}}
 
 /* Small local illustrations, decorative because the adjacent text names each family. */

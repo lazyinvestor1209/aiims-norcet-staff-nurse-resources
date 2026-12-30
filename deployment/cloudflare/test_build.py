@@ -210,7 +210,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.7-early-home-inventory",
+                for ref in ("exam-registry.js?v=1.9-native-norcet-and-ssc",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -349,7 +349,7 @@ boot(serving,'/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
 boot(serving,'/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
 boot(serving,'/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
 boot(serving,'/?saved=1','nursing',origin+'/?exam=nursing',true,false);
-boot(serving,'/exams?exam=ssc','shared',origin+'/exams?exam=ssc',true,false);
+boot(serving,'/exams?exam=ssc','shared',origin+'/ssc/',true,false);
 boot(serving,'/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origin+'/exams?exam=ssc&library=1',true,false);
 boot(serving,'/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
@@ -362,9 +362,50 @@ for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.
   global.location={href:serving+'/?exam=ssc&mocks=1&series=series-1&mock=mock-1&attempt=existing-attempt',replace(value){destination=new URL(value)}};
   E.boot('nursing');
   assert.equal(destination.origin,serving);
+  assert.equal(destination.pathname,'/exams.html');
+  assert.equal(E.routeParams(destination).get('mock'),'mock-1');
+  assert.equal(E.routeParams(destination).get('attempt'),'existing-attempt');
   assert.equal(destination.searchParams.get('attempt'),'existing-attempt');
   assert.equal(destination.searchParams.get('series'),'series-1');
+  for (const [path,view,chapter] of [['/ssc/index.html','home',null],['/ssc/mock-tests/index.html','mocks',null],['/ssc/chapters/quant-geometry/index.html','library','quant-geometry']]) {
+    const u=new URL(serving+path+'?topic=triangle-midsegments');
+    const r=E.resolve(u,'nursing');assert.equal(r.id,'ssc');assert.equal(r.view,view);assert.equal(r.native.path,path.replace(/index[.]html$/,''));
+    assert.equal(E.routeParams(u).get('chapter'),chapter);if(chapter)assert.equal(E.routeParams(u).get('topic'),'triangle-midsegments');
+  }
 }
+const project='https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/';
+for (const [suffix,view,chapter] of [['ssc/','home',null],['ssc/mock-tests/','mocks',null],['ssc/chapters/quant-geometry/index.html','library','quant-geometry']]) {
+  const u=new URL(suffix+'?topic=triangle-midsegments',project);
+  const r=E.resolve(u,'nursing');
+  assert.equal(r.id,'ssc');assert.equal(r.view,view);
+  assert.equal(r.native.path,'/'+suffix.replace(/index[.]html$/,''));
+  const p=E.routeParams(u);
+  assert.equal(p.get('chapter'),chapter);if(chapter)assert.equal(p.get('topic'),'triangle-midsegments');
+}
+assert.equal(E.resolve(new URL('/unknown/ssc/',project),'nursing').native,undefined);
+for(const root of [origin+'/',project]){
+ const direct=new URL('norcet/mock-tests/',root),selected=E.resolve(direct,'ssc');
+ assert.equal(selected.id,'nursing');assert.equal(selected.view,'mocks');assert.equal(selected.native.path,'/norcet/mock-tests/');
+ const paper=E.resolve(new URL('norcet/mock-tests/mock-004/?exam=ssc',root),'ssc');
+ assert.equal(paper.id,'nursing');assert.equal(paper.native.paperId,'mock-004');
+ assert.equal(new URL('../../',direct).href,root);
+}
+const active={path:'Mock-Tests/NORCET-Mains-Test-Series-004-160-v2.md',profile:'norcet-mains-practice',number:4};
+assert.equal(E.masterPublicId(active),'mock-004');
+assert.equal(E.masterPublicHref(active),'./norcet/mock-tests/mock-004/');
+assert.equal(E.masterPublicId({...active,path:'Mock-Tests/NORCET-Mains-Test-Series-004-160.md'}),'mock-004');
+assert.equal(E.masterPublicId({...active,archived:true}),null);
+assert.equal(E.masterPublicId({...active,number:5}),null);
+assert.equal(E.masterPublicId({...active,path:'../private.md'}),null);
+assert.equal(E.resolve(new URL('/norcet/mock-tests/mock-000/',origin),'ssc').native,undefined);
+let projectDestination;
+global.document={head:null,documentElement:{dataset:{}}};
+global.location={href:project+'?exam=ssc&mocks=1&series=series-1&mock=mock-1&attempt=existing-attempt',replace(value){projectDestination=new URL(value)}};
+E.boot('nursing');
+assert.equal(projectDestination.pathname,'/aiims-norcet-staff-nurse-resources/exams.html');
+assert.equal(E.routeParams(projectDestination).get('series'),'series-1');
+assert.equal(E.routeParams(projectDestination).get('mock'),'mock-1');
+assert.equal(E.routeParams(projectDestination).get('attempt'),'existing-attempt');
 ''', str(script)], check=True)
 
 
@@ -405,21 +446,30 @@ class SscLandingTest(unittest.TestCase):
             self.assertEqual(first, {p.relative_to(site).as_posix(): p.read_bytes()
                                      for p in (site/"ssc").rglob("*.html")})
             all_html = "".join(x.decode() for x in first.values())
-            self.assertEqual(all_html.count('class="study-example"'), 57)
+            self.assertEqual(all_html.count('class="study-example"'), 0)
             self.assertNotIn("source-cache", all_html)
             self.assertNotIn("github.com/", all_html)
             for chapter in guides:
                 html = first[f"ssc/chapters/{chapter}/index.html"].decode()
-                self.assertEqual(html.count('class="study-example"'), 3)
+                self.assertNotIn('class="study-example"', html)
+                self.assertNotIn('Answer and explanation', html)
+                self.assertIn(guides[chapter]['intro'], unescape(html))
+                self.assertIn(guides[chapter]['revision'], unescape(html))
+                self.assertIn(guides[chapter]['mistake'], unescape(html))
+                self.assertIn('Available practice topics', html)
+                self.assertIn('Reviewed references:', html)
                 for qid in guides[chapter]["sampleIds"]:
                     q = by_id[qid]
                     self.assertEqual(q["chapterId"], chapter)
                     self.assertTrue(q["reviewed"])
                     self.assertEqual(q["source"]["kind"], "original")
-                    self.assertIn(q["text"], unescape(html))
-                    self.assertIn("ABCD"[q["answer"]]+". "+q["options"][q["answer"]], unescape(html))
-                    for option in q["options"] + q["optionRationales"]:
-                        self.assertIn(option, unescape(html))
+                    self.assertNotIn(q["text"], unescape(html))
+                    self.assertNotIn("ABCD"[q["answer"]]+". "+q["options"][q["answer"]], unescape(html))
+                    for reason in q['optionRationales']:
+                        self.assertNotIn(reason, unescape(html))
+                    for url, label in builder.reviewed_references(q):
+                        self.assertIn(url, unescape(html))
+                        self.assertIn(label, unescape(html))
             self.assertEqual(first["ssc/mock-tests/index.html"].decode().count("mocks=1&amp;series="), len(mocks))
             mts_mocks = [m for m in mocks if m["profileId"] == "mts-2025-cbe"]
             self.assertTrue(mts_mocks, "Reviewed MTS grouped-session candidate is required")
@@ -437,7 +487,7 @@ class SscLandingTest(unittest.TestCase):
             for href in ("https://www.rrbcdg.gov.in/", "https://www.ibps.in/",
                          "https://sbi.co.in/web/careers", "https://uppbpb.gov.in/"):
                 self.assertIn(f'href="{href}" rel="noopener noreferrer"', home_html)
-            self.assertIn('href="chapters/quant-data-interpretation/"', home_html)
+            self.assertIn('href="./ssc/chapters/quant-data-interpretation/"', home_html)
             self.assertNotIn("NEET mock test", home_html)
             self.assertNotIn("JEE mock test", home_html)
             self.assertIn("Session I: no negative marking; Session II: −1 incorrect", mock_html)
