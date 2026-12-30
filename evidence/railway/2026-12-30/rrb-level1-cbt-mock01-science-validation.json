@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "status": "candidate; independent clinical/science, Hindi, syllabus, source and dedup review required",
+  "profile": "rrb-level1-cen09-2025-cbt",
+  "mock": "rrb-level1-cen09-2025-cbt-mock-01",
+  "sourceCommit": "9fc533686607dbb63549f8dbbf710901ee7ce83a",
+  "officialSyllabus": {
+    "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28",
+    "locator": "§14.1 page28, official indexed notice verified: Class 10 CBSE Physics, Chemistry and Life Sciences, 25 Science indicative, 100 overall/90 min, +1/−1/3 per wrong."
+  },
+  "sourcePolicy": {
+    "referenceOnly": "NCERT text/figures/questions not reproduced. Official textbook policy requires written permission for public hyperlinks; this internal evidence contains locators/URLs only, learner-facing source strings have textual chapter locators without NCERT links.",
+    "policyUrl": "https://www.ncert.nic.in/textbook.php",
+    "directAccessCaveat": "Some chapter URLs were inaccessible to the web tool; cite exact chapter/heading as reference, not a claim of independent live direct verification. Five items need exact direct factual locator corroboration at peer review."
+  },
+  "candidateSha256": "c0bb5f62810e3dbdb833d9018ecd3b2768f45be3d31f420cbb973b5e4963c30d",
+  "count": 25,
+  "subjectMix": {
+    "physics": 9,
+    "chemistry": 8,
+    "lifeScience": 8
+  },
+  "difficulty": {
+    "easy": 11,
+    "medium": 11,
+    "difficult": 3
+  },
+  "keys": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6
+  },
+  "language": {
+    "en": 25,
+    "hi": 25,
+    "fourOptionRationalesPerLanguage": true,
+    "stableKey": true
+  },
+  "normalizedDuplicateComparison": {
+    "activeSSC": 2510,
+    "heldCHSL08AndGDQR": 140,
+    "nursingActiveMainsStems": 2080,
+    "exactMatches": 0,
+    "semantic": "Targeted near-match sweep; S20 changed from ginger vegetative propagation to distinct fragmentation to avoid CHSL08 GA15. Final peer must confirm remaining held GD GA/E and coauthors."
+  },
+  "sourceLocators": [
+    {
+      "id": "rrb:level1-cbt-m01-s01",
+      "ncertChapter": 9,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc109.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=15",
+      "observation": "NCERT indexed section verified refractive index and speed; normal-incidence inference from ray geometry."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s02",
+      "ncertChapter": 9,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc109.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=22",
+      "observation": "NCERT indexed exact image property."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s03",
+      "ncertChapter": 11,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=1",
+      "observation": "NCERT indexed conventional and electron flow directions."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s04",
+      "ncertChapter": 12,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc112.pdf",
+      "reviewSource": "https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm105.pdf#page=26",
+      "observation": "NCERT Class X laboratory manual results field-line nonintersection; no experiment reproduced."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s05",
+      "ncertChapter": 9,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc109.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=22",
+      "observation": "NCERT indexed figure 9.16(e), emergent rays parallel."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s06",
+      "ncertChapter": 10,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc110.pdf",
+      "reviewSource": null,
+      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s07",
+      "ncertChapter": 11,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=1",
+      "observation": "NCERT current definition verified; original arithmetic."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s08",
+      "ncertChapter": 11,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=17",
+      "observation": "NCERT parallel branch rule; original deduction."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s09",
+      "ncertChapter": 11,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19",
+      "observation": "NCERT Joule heating and power; original ideal circuit comparison."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s10",
+      "ncertChapter": 1,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc101.pdf",
+      "reviewSource": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+      "observation": "Direct textbook corroboration of precipitation and double displacement; NCERT chapter direct PDF access unavailable."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s11",
+      "ncertChapter": 2,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc102.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=6",
+      "observation": "NCERT indexed nonmetal oxide plus base."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s12",
+      "ncertChapter": 3,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc103.pdf",
+      "reviewSource": "https://ncert.nic.in/textbook/pdf/iesc109.pdf#page=17",
+      "observation": "NCERT ionic mobility source indexed Class IX prerequisite; Class X chapter locator requires peer direct readback."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s13",
+      "ncertChapter": 4,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc104.pdf",
+      "reviewSource": null,
+      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s14",
+      "ncertChapter": 2,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc102.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=8",
+      "observation": "NCERT indexed dilution ionic concentration; pH classification p18."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s15",
+      "ncertChapter": 3,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc103.pdf",
+      "reviewSource": null,
+      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s16",
+      "ncertChapter": 4,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc104.pdf",
+      "reviewSource": "https://www.ncert.nic.in/pdf/publication/otherpublications/HUSTAG2.pdf#page=174",
+      "observation": "NCERT secondary stage explanatory resource confirms micelle orientation."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s17",
+      "ncertChapter": 4,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc104.pdf",
+      "reviewSource": null,
+      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s18",
+      "ncertChapter": 6,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc106.pdf",
+      "reviewSource": null,
+      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s19",
+      "ncertChapter": 5,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc105.pdf",
+      "reviewSource": "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen",
+      "observation": "Direct textbook corroboration of yeast ethanol and carbon dioxide; Class X direct chapter readback pending."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s20",
+      "ncertChapter": 7,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc107.pdf",
+      "reviewSource": "https://ncert.nic.in/textbook/pdf/jesc107.pdf#page=4",
+      "observation": "NCERT direct indexed fragmentation section."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s21",
+      "ncertChapter": 5,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc105.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=5",
+      "observation": "NCERT direct indexed guard cell turgor mechanism."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s22",
+      "ncertChapter": 5,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc105.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=7",
+      "observation": "NCERT direct indexed peristaltic muscular movement."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s23",
+      "ncertChapter": 13,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc113.pdf",
+      "reviewSource": "https://ncert.nic.in/pdf/publication/journalsandperiodicals/schoolscience/SchoolSchienceDecember2017.pdf#page=62",
+      "observation": "NCERT journal indexed confirms stratospheric ozone UV protection; direct chapter readback pending."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s24",
+      "ncertChapter": 6,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc106.pdf",
+      "reviewSource": "https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=3",
+      "observation": "NCERT direct indexed reflex arc mechanism."
+    },
+    {
+      "id": "rrb:level1-cbt-m01-s25",
+      "ncertChapter": 8,
+      "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc108.pdf",
+      "reviewSource": "https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=3",
+      "observation": "NCERT direct indexed TT and Tt tall/tt short; original conditional proportion."
+    }
+  ]
+}
