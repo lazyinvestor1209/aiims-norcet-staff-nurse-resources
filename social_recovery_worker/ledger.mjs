@@ -34,7 +34,7 @@ export function slotStatus(ledger,slot) {
   if (account==="exams") keys.push(slot.nominalKey.slice(0,-2)+"30");
   if (account==="nursing" && slot.nominalKey==="2026-12-28-11") keys.push("2026-12-28-10");
   for (const key of keys) if(Object.hasOwn(ledger.slots,key))
-    return verified(key,ledger.slots[key],account)?"already-published":"slot-occupied";
+    return verified(key,ledger.slots[key],account)?"already-published":knownFailure(key,ledger.slots[key],account)?"slot-known-preintent-failure":"slot-occupied";
   for (const [key,entry] of Object.entries(ledger.slots)) {
     if (!obj(entry) || (!verified(key,entry,account) && !knownFailure(key,entry,account)))
       return "unresolved-ledger";

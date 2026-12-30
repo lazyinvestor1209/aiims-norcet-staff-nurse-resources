@@ -3,6 +3,7 @@ import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA} fr
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
 const object=x=>x && typeof x==="object" && !Array.isArray(x);
+export const approvalKey=route=>[route.workflowSha,route.gateSha,HELPER_SHA,...contractPaths(route.account).map(path=>CONTRACTS[path].digest)].join(":");
 export class Closed extends Error {
   constructor(code) { super(code); this.code=code; }
 }
@@ -134,14 +135,16 @@ export class GitHub {
     // ID and all earlier confirmed retry IDs match the authoritative history.
     // A manually created or pre-v3 comment is deliberately not auto-replayed.
     const ids=prior?.commentIds??(prior?.commentId?[prior.commentId]:[]);
-    if(!ids.length||matching.length!==ids.length||new Set(matching.map(c=>c.id)).size!==ids.length||
-       matching.some(c=>!ids.includes(c.id)))fail("owner-recovery-already-requested");
+    if(!ids.length)fail("owner-recovery-already-requested");
+    if(matching.length!==ids.length||new Set(matching.map(c=>c.id)).size!==ids.length||
+       matching.some(c=>!ids.includes(c.id)))fail("retry-comment-history-mismatch");
     const latest=matching.find(c=>c.id===prior.commentId);
     if(!latest)fail("owner-recovery-already-requested");
     if(proof){if(proof.commentId!==latest.id||proof.created!==latest.created_at)fail("owner-recovery-changed");return proof}
-    return this.retryProof(slot,latest);
+    return this.retryProof(slot,latest,prior);
   }
-  async retryProof(slot,comment){
+  async retryProof(slot,comment,prior){
+    if(!isSha(prior?.approvedMain)||prior?.contractVersion!==3||prior?.approvalKey!==approvalKey(slot.route))fail("retry-original-contract-unconfirmed");
     // The v3 run-name is generated from the immutable numeric GitHub comment
     // ID; do not infer linkage from creation time alone or a generic failure.
     const created=ts(comment.created_at);
@@ -152,7 +155,7 @@ export class GitHub {
     const matches=value.workflow_runs.filter(run=>run.display_title==="Owner comment "+comment.id);
     if(matches.length!==1)fail("retry-run-unconfirmed");
     const run=matches[0];
-    if(run.event!=="issue_comment"||run.head_branch!=="main"||run.run_attempt!==1||run.status!=="completed"||
+    if(run.head_sha!==prior.approvedMain||run.event!=="issue_comment"||run.head_branch!=="main"||run.run_attempt!==1||run.status!=="completed"||
        !Number.isSafeInteger(run.id)||!Number.isSafeInteger(run.workflow_id)||ts(run.created_at)<created-60_000||
        !["failure","cancelled","timed_out","skipped"].includes(run.conclusion))fail("retry-run-not-proven-failed");
     const jobs=await this.request(repoPath+"/actions/runs/"+run.id+"/jobs?filter=latest&per_page=100");
@@ -162,7 +165,7 @@ export class GitHub {
        !["skipped","failure","cancelled","timed_out"].includes(publish[0].conclusion))fail("retry-publish-not-proven-failed");
     // The exact pinned publisher requires durable reservation and intent
     // before any Meta publication. Snapshot independently requires missing ledger.
-    return {commentId:comment.id,created:comment.created_at,runId:run.id,workflowId:run.workflow_id};
+    return {commentId:comment.id,created:comment.created_at,runId:run.id,workflowId:run.workflow_id,head:run.head_sha};
   }
   async runs(route,workflowId,now,slot=null) {
     // Main branch only, with a bounded 24h history. Reject truncation, never

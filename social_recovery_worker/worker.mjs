@@ -1,5 +1,5 @@
 import {ACCOUNTS,CUTOVER,ROUTES,catchupSlots,slotFromKey,isDue} from "./registry.mjs";
-import {GitHub,Closed} from "./github.mjs";
+import {GitHub,Closed,approvalKey} from "./github.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 const CRON="*/5 * * * *",INTERNAL="https://recovery.internal/run",SCAN="https://recovery.internal/scan";
@@ -30,9 +30,10 @@ async function snapshot(github,slot,clock,prior=null,retry=null){
  if(prior&&(main!==prior.main||state!==prior.state))throw new Closed("state-changed");
  const ledger=await github.ledger(slot.route.branch,state),status=slotStatus(ledger,slot);
  if(status!=="missing")throw new Closed(status);
- const [,,proof,ids]=await Promise.all([github.variables(slot.route),github.issue(slot.route.issue),
-   github.comments(slot,retry,prior?.proof??null),github.assertNoPrimary(slot,main,clock(),prior?.ids??null)]);
- if(proof&&proof.workflowId!==ids[slot.route.id])throw new Closed("retry-workflow-id-mismatch");
+ const [,,ids]=await Promise.all([github.variables(slot.route),github.issue(slot.route.issue),
+   github.assertNoPrimary(slot,main,clock(),prior?.ids??null)]);
+ const proof=await github.comments(slot,retry,prior?.proof??null);
+ if(proof&&(proof.workflowId!==ids[slot.route.id]||proof.head!==retry?.approvedMain))throw new Closed("retry-workflow-id-mismatch");
  return {main,state,ids,proof};
 }
 async function claim(storage,slot,clock,prior){
@@ -41,7 +42,7 @@ async function claim(storage,slot,clock,prior){
   if(!isDue(slot,now)||JSON.stringify(actual)!==JSON.stringify(prior))return 0;
   const number=nextAttempt(actual,slot,now);if(!number)return 0;
   await txn.put("claim",{key:slot.recoveryKey,status:"sending",attempt:number,
-    commentId:prior?.commentId??null,commentIds:previousIds(prior),at:new Date(now).toISOString()});
+    commentId:prior?.commentId??null,commentIds:previousIds(prior),approvedMain:prior?.approvedMain??null,contractVersion:prior?.contractVersion??null,approvalKey:prior?.approvalKey??null,at:new Date(now).toISOString()});
   return number;
  });
  if(attempt)await storage.sync();return attempt;
@@ -51,9 +52,20 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
  try{
   if(!isDue(slot,clock()))return result(slot,"not-yet-due");
   prior=await storage.get("claim");
-  if(armed&&!nextAttempt(prior,slot,clock()))return result(slot,"already-claimed-or-backoff");
+  if(prior&&["sending","uncertain"].includes(prior.status))return result(slot,"comment-outcome-unknown");
+  if(prior){
+   const ids=previousIds(prior),n=prior.attempt??1;
+   if(!["stopped-before-post","sent"].includes(prior.status)||prior.key!==slot.recoveryKey||
+      !Number.isSafeInteger(n)||n<1||!Number.isFinite(Date.parse(prior.at))||!Array.isArray(ids)||
+      new Set(ids).size!==ids.length||ids.some(id=>!Number.isSafeInteger(id)||id<=0)||
+      (prior.commentId&&!ids.includes(prior.commentId))||(prior.status==="sent"&&!prior.commentId))
+     return result(slot,"claim-invalid");
+  }
+  // A backoff can be parked only after clean live ledger, active-run and
+  // exact prior-comment checks; never equate a confirmed POST with failure.
   const first=await snapshot(github,slot,clock,null,prior);
   if(!armed)return result(slot,"audit-would-recover");
+  if(!nextAttempt(prior,slot,clock()))return result(slot,"retry-backoff");
   const second=await snapshot(github,slot,clock,first,prior);
   if(first.main!==second.main||first.state!==second.state)throw new Closed("state-changed");
   attempt=await claim(storage,slot,clock,prior);
@@ -70,46 +82,75 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   postAttempted=true;
   const commentId=await github.postRecovery(slot,clock);
   await storage.put("claim",{key:slot.recoveryKey,status:"sent",attempt,commentId,
-    commentIds:[...previousIds(prior),commentId],at:new Date(clock()).toISOString()});
+    commentIds:[...previousIds(prior),commentId],approvedMain:second.main,contractVersion:3,approvalKey:approvalKey(slot.route),at:new Date(clock()).toISOString()});
   await storage.sync();
   return result(slot,"recovery-comment-confirmed",{commentId});
  }catch(error){
   const code=stopped(error);
   if(attempt){try{
    await storage.put("claim",{key:slot.recoveryKey,status:postAttempted?"uncertain":"stopped-before-post",
-    reason:code,attempt,commentId:prior?.commentId??null,commentIds:previousIds(prior),at:new Date(clock()).toISOString()});
+    reason:code,attempt,commentId:prior?.commentId??null,commentIds:previousIds(prior),approvedMain:prior?.approvedMain??null,contractVersion:prior?.contractVersion??null,approvalKey:prior?.approvalKey??null,at:new Date(clock()).toISOString()});
    await storage.sync();
   }catch{/* Sending claim remains; never infer absence. */}}
   return result(slot,postAttempted?"comment-outcome-unknown":code);
  }
 }
+// A frontier records which nominal slots were examined. A pending record
+// is NEVER an expiry or a completed slot: only verified media removes it.
+// Known no-publication blockers are parked so later independent work can
+// proceed; actual publication uncertainty or active work is an account hold.
+const PARKABLE=Object.freeze({"slot-known-preintent-failure":1440,"paired-parent-missing":15,
+ "retry-backoff":30,"owner-recovery-already-requested":60});
 async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=false}){
  if(!ACCOUNTS.includes(account))throw new Closed("account-invalid");
- const now=clock(),cursor=await storage.get("cursor")??CUTOVER;
- if(!Number.isSafeInteger(cursor)||cursor<CUTOVER||cursor>now+1)throw new Closed("cursor-invalid");
- const slots=catchupSlots(account,cursor,now);
- if(!slots.length)return {account,status:"no-due-slot"};
+ const now=clock(),cursor=await storage.get("cursor")??CUTOVER,pending=await storage.get("pending")??[];
+ if(!Number.isSafeInteger(cursor)||cursor<CUTOVER||cursor>now+1||!Array.isArray(pending)||
+    pending.some(p=>!p||typeof p.key!=="string"||slotFromKey(p.key)?.route.account!==account||!Number.isSafeInteger(p.next)||!Object.hasOwn(PARKABLE,p.reason)))throw new Closed("cursor-invalid");
+ const slots=catchupSlots(account,cursor,now),pendingRows=pending.filter(p=>p.next<=now).sort((a,b)=>a.next-b.next||slotFromKey(a.key).nominal-slotFromKey(b.key).nominal);
+ if(!slots.length&&!pendingRows.length)return {account,status:"no-due-slot",pending:pending.length};
  await github.identity();
  const route=ROUTES.find(r=>r.account===account),state=await github.ref(route.branch),ledger=await github.ledger(route.branch,state);
- for(const slot of slots){
-  const status=slotStatus(ledger,slot);
-  if(status==="already-published"){
-   // Advance only past exact verified media evidence, never a missing,
-   // failed, unclear or expired slot. Concurrent scanner writes monotonic.
-   await storage.transaction(async txn=>{
-    const current=await txn.get("cursor")??CUTOVER;
-    if(current<=slot.nominal)await txn.put("cursor",slot.nominal+1);
-   });
-   continue;
-  }
-  if(status!=="missing")return result(slot,status);
-  // Slot-scoped durable claim identity stays exactly as deployed v1/v2.
-  return runSlot(slot);
+ async function advance(slot,reason=null){
+  await storage.transaction(async txn=>{
+   const current=await txn.get("cursor")??CUTOVER,old=await txn.get("pending")??[];
+   const updated=old.filter(p=>p.key!==slot.recoveryKey);
+   if(reason)updated.push({key:slot.recoveryKey,next:now+PARKABLE[reason]*MINUTE,reason});
+   // Bound stored backlog for operator visibility, not eviction.
+   if(updated.length>4096)throw new Closed("pending-capacity-reconcile");
+   await txn.put("pending",updated);
+   if(current<=slot.nominal)await txn.put("cursor",slot.nominal+1);
+  });
  }
- return {account,status:"verified-cursor-advanced"};
+ async function examine(slot){
+  const status=slotStatus(ledger,slot);
+  if(status==="already-published"){await advance(slot);return null}
+  if(Object.hasOwn(PARKABLE,status)){await advance(slot,status);return result(slot,status,{pending:true})}
+  if(status!=="missing")return result(slot,status);
+  const outcome=await runSlot(slot);
+  const reason=outcome?.status;
+  if(Object.hasOwn(PARKABLE,reason)){await advance(slot,reason);return {...outcome,pending:true}}
+  // Fresh ledger proof will be needed on the following tick. No advance
+  // on successful comment, uncertain outcome, active workflow or unknown.
+  return outcome;
+ }
+ // At most one pending recheck, then one frontier dispatch if that
+ // predecessor is safely parked/verified. Never send two comments per wake.
+ let parked=null;
+ if(pendingRows.length){
+  const p=pendingRows[0],slot=slotFromKey(p.key);
+  const outcome=await examine(slot);
+  if(outcome&&!outcome.pending)return outcome;
+  if(outcome)parked=outcome;
+ }
+ for(const slot of slots){
+  if(pendingRows[0]?.key===slot.recoveryKey)continue;
+  const outcome=await examine(slot);
+  if(outcome)return parked?{...outcome,parkedSlot:parked.slot,parkedStatus:parked.status}:outcome;
+ }
+ return parked??{account,status:"verified-cursor-advanced"};
 }
 export class RecoveryCoordinator {
- constructor(ctx,env){this.ctx=ctx;this.env=env;}
+ constructor(ctx,env){this.ctx=ctx;this.env=env;this.scanning=false;}
  async fetch(request){
   if(![INTERNAL,SCAN].includes(request.url)||request.method!=="POST")return new Response("Not found",{status:404});
   try{
@@ -119,6 +160,8 @@ export class RecoveryCoordinator {
    let outcome;
    if(request.url===SCAN){
     if(!ACCOUNTS.includes(body.account))return new Response("Bad request",{status:400});
+    if(this.scanning)return Response.json({account:body.account,status:"account-scan-active"});
+    this.scanning=true;
     try{
      const github=new GitHub(this.env.GH_RECOVERY_TOKEN);
      outcome=await scanAccount({account:body.account,github,storage:this.ctx.storage,armed,
@@ -129,7 +172,7 @@ export class RecoveryCoordinator {
        if(!response.ok)throw new Closed("coordinator-unavailable");
        return response.json();
       }});
-    }catch(error){outcome={account:body.account,status:stopped(error)}}
+    }catch(error){outcome={account:body.account,status:stopped(error)}}finally{this.scanning=false}
    }else{
     const slot=slotFromKey(body.key);
     if(!slot||!isDue(slot,Date.now()))return Response.json({status:"not-yet-due"});

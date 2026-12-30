@@ -163,7 +163,7 @@ test("one atomic claim under concurrent Cron invocations and exact comment readb
   assert.equal(ctx.posts.length,1);
   assert.ok(out.some(x=>x.status==="recovery-comment-confirmed"));
   assert.equal((await storage.get("claim")).status,"sent");
-  assert.equal((await run(s,ctx,{storage})).status,"already-claimed-or-backoff");
+  assert.equal((await run(s,ctx,{storage})).status,"retry-run-unconfirmed");
   assert.equal(ctx.posts.length,1);
 });
 test("all three exact recovery routes write only their own command",async()=>{
@@ -244,7 +244,7 @@ test("unknown POST result or missing exact readback is not retried",async()=>{
     const ctx=fake(s),storage=new MemoryStorage();ctx[field]=true;
     assert.equal((await run(s,ctx,{storage})).status,"comment-outcome-unknown");
     assert.equal((await storage.get("claim")).status,"uncertain");
-    assert.equal((await run(s,ctx,{storage})).status,"already-claimed-or-backoff");
+    assert.equal((await run(s,ctx,{storage})).status,"comment-outcome-unknown");
     assert.equal(ctx.posts.length,1);
   }
 });
@@ -267,7 +267,7 @@ test("out-of-window or future POST creation timestamp stays uncertain and never 
     const ctx=fake(s),storage=new MemoryStorage();ctx.commentStamp=new Date(stamp).toISOString();
     assert.equal((await run(s,ctx,{storage})).status,"comment-outcome-unknown");
     assert.equal((await storage.get("claim")).status,"uncertain");
-    assert.equal((await run(s,ctx,{storage})).status,"already-claimed-or-backoff");assert.equal(ctx.posts.length,1);
+    assert.equal((await run(s,ctx,{storage})).status,"comment-outcome-unknown");assert.equal(ctx.posts.length,1);
   }
 });
 
@@ -297,7 +297,7 @@ test("a provable stopped-before-post can reclaim only on a later tick after fres
   const first=await storage.get("claim");
   assert.equal(first.status,"stopped-before-post");assert.equal(first.attempt,1);assert.equal(ctx.posts.length,0);
   ctx.drift=false;
-  assert.equal((await run(s,ctx,{storage,clock:()=>at(10,10)})).status,"already-claimed-or-backoff");
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(10,10)})).status,"retry-backoff");
   ctx.commentStamp=new Date(at(10,20)).toISOString();
   const out=await Promise.all([run(s,ctx,{storage,clock:()=>at(10,20)}),run(s,ctx,{storage,clock:()=>at(10,20)})]);
   assert.ok(out.some(x=>x.status==="recovery-comment-confirmed"));assert.equal(ctx.posts.length,1);
@@ -323,7 +323,8 @@ test("durable ambiguous/malformed/backoff claims never reclaim; pre-POST retry s
     {key:"wrong",status:"stopped-before-post",attempt:1,at:stamp}
   ]){
     const ctx=fake(s),storage=new MemoryStorage();await storage.put("claim",prior);
-    assert.equal((await run(s,ctx,{storage,clock:()=>at(10,30)})).status,"already-claimed-or-backoff");
+    const status=(await run(s,ctx,{storage,clock:()=>at(10,30)})).status;
+    assert.ok(["comment-outcome-unknown","claim-invalid","retry-backoff"].includes(status),status);
     assert.equal(ctx.posts.length,0);
   }
   const ctx=fake(s),storage=new MemoryStorage();
@@ -368,15 +369,37 @@ test("confirmed failed exact owner-comment run retries with backoff; ambiguous, 
  const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();
  assert.equal((await run(s,ctx,{storage})).status,"recovery-comment-confirmed");
  const first=await storage.get("claim");
- assert.equal((await run(s,ctx,{storage,clock:()=>at(10,25)})).status,"already-claimed-or-backoff");
- ctx.runs[s.route.id]=[{...workflowRun(ctx,s.route,"completed","failure","issue_comment"),display_title:"Owner comment "+first.commentId,created_at:new Date(at(10,10)).toISOString()}];
+ assert.equal((await run(s,ctx,{storage,clock:()=>at(10,25)})).status,"retry-run-unconfirmed");
+ ctx.runs[s.route.id]=[{...workflowRun(ctx,s.route,"completed","failure","issue_comment"),head_sha:main,display_title:"Owner comment "+first.commentId,created_at:new Date(at(10,10)).toISOString()}];
  ctx.jobs.jobs[0].conclusion="failure";
+ assert.equal((await run(s,ctx,{storage,clock:()=>at(10,25)})).status,"retry-backoff");
  ctx.commentStamp=new Date(at(10,45)).toISOString();
  assert.equal((await run(s,ctx,{storage,clock:()=>at(10,45)})).status,"recovery-comment-confirmed");
  assert.equal(ctx.posts.length,2);assert.deepEqual((await storage.get("claim")).commentIds,[9001,9002]);
  for(const [title,status,conclusion,wanted] of [["other","completed","failure","retry-run-unconfirmed"],["Owner comment 9001","completed","success","retry-run-not-proven-failed"],["Owner comment 9001","queued",null,"retry-run-not-proven-failed"]]){
    const c=fake(s),mem=new MemoryStorage();c.comments=ctx.comments.slice(0,1);await mem.put("claim",first);
-   c.runs[s.route.id]=[{...workflowRun(c,s.route,status,conclusion,"issue_comment"),display_title:title,created_at:new Date(at(10,10)).toISOString()}];
+   c.runs[s.route.id]=[{...workflowRun(c,s.route,status,conclusion,"issue_comment"),head_sha:main,display_title:title,created_at:new Date(at(10,10)).toISOString()}];
    const out=await run(s,c,{storage:mem,clock:()=>at(10,45)});assert.ok(out.status===wanted||(status==="queued"&&out.status==="publisher-active"),JSON.stringify(out));assert.equal(c.posts.length,0);
  }
+});
+
+test("historical run head must match the durable pinned main at the original send",async()=>{
+ const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();
+ assert.equal((await run(s,ctx,{storage})).status,"recovery-comment-confirmed");
+ const first=await storage.get("claim");
+ assert.equal(first.approvedMain,main);assert.equal(first.contractVersion,3);assert.ok(first.approvalKey.includes(s.route.workflowSha));
+ ctx.runs[s.route.id]=[{...workflowRun(ctx,s.route,"completed","failure","issue_comment"),head_sha:"e".repeat(40),display_title:"Owner comment "+first.commentId,created_at:new Date(at(10,10)).toISOString()}];
+ assert.equal((await run(s,ctx,{storage,clock:()=>at(10,45)})).status,"retry-run-not-proven-failed");
+ assert.equal(ctx.posts.length,1);
+});
+test("known blocked predecessor persists pending but later slots proceed; uncertainty blocks account",async()=>{
+ const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();await storage.put("cursor",s.nominal);
+ const chosen=[],scan=(now,reason)=>scanAccount({account:"exams",github:new GitHub("fixture",ctx.fetch),storage,clock:()=>now,runSlot:async slot=>{chosen.push(slot.hour);return {slot:slot.nominalKey,status:reason}}});
+ const first=await scan(at(14,10),"owner-recovery-already-requested");assert.equal(first.pending,true);
+ assert.equal((await storage.get("pending"))[0].key,s.recoveryKey);
+ const next=await scan(at(14,15),"recovery-comment-confirmed");assert.equal(next.status,"recovery-comment-confirmed");
+ assert.equal(next.slot,DAY+"-1400");assert.ok(chosen.includes(14));
+ ctx.ledger.slots[DAY+"-1400"]={status:"publishing"};
+ const blocked=await scan(at(14,20),"recovery-comment-confirmed");assert.ok(["slot-occupied","unresolved-ledger"].includes(blocked.status));
+ assert.equal((await storage.get("pending")).length,1);
 });
