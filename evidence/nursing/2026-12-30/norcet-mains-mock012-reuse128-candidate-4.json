@@ -125,30 +125,30 @@
     },
     {
       "selectionId": "reuse-101",
-      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
-      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
-      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
-      "sourceQuestionDigest": "8b6333e9a37c0610a59a4c0ab48b7a084808d10fdf656a999dae251de11c5f64",
-      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "8b20fcd7bd3c7ef76f991ba1e447c36be6203f2f8a872068ce8c40f1e5ce9f8d",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://hl7.org/fhir/observation-definitions.html"
+        "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
-      "replacesSourceQuestionDigest": "ad88fc91590c717114f87841df265e5999952240fb348c8eae52f1f978dfa065",
+      "replacesSourceQuestionDigest": "8b6333e9a37c0610a59a4c0ab48b7a084808d10fdf656a999dae251de11c5f64",
       "question": {
-        "id": "12-11",
-        "stem": "A device failed to obtain a scheduled measurement and the electronic form has a field for the reason a value is absent. What should the nurse enter?",
-        "extra": "**Difficulty:** Medium | **Topic:** Missing results versus measured zero | **Priority:** High | **Provenance:** Original practice",
+        "id": "6-5",
+        "stem": "During glycogen breakdown, phosphorylase stops near an alpha-1,6 branch point. Which enzyme activity releases the remaining branch-point glucose as free glucose?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "The accurate reason that the measurement was not obtained",
-          "A normal result chosen from the previous shift",
-          "An invented average from nearby beds",
-          "A value of zero to complete the field"
+          "Amylo-alpha-1,6-glucosidase activity of glycogen debranching enzyme",
+          "Glycogen synthase",
+          "Phosphoglucomutase",
+          "Hexokinase"
         ],
         "key": "A",
-        "explanation": "**Correct: A. The accurate reason that the measurement was not obtained**\n\n- **A. Kyun sahi?** Nurse ko accurately record karna chahiye ki measurement obtain nahi hui aur kyun nahi hui. Patient ki condition ke hisaab se measurement dobara lena ya issue escalate karna zaroori ho sakta hai. Electronic missing-data reason actual zero se alag meaning rakhta hai.\n\n- **B. Kyun galat?** Previous shift ka normal value abhi ki missing measurement prove nahi karta. Purana result copy karne se change in condition miss ho sakta hai.\n\n- **C. Kyun galat?** Nearby bed ke patients ki values is patient ki measurement nahi hoti. Average invent karna clinical data ko unreliable bana deta hai.\n\n- **D. Kyun galat?** Zero ek actual numeric result hota hai. Jab measurement hui hi nahi, toh zero likhne se false finding create ho sakti hai.\n\n**Exam clue:** Not measured aur measured zero alag cheezein hain. Blank ko guess se fill mat karo.\n\n**Academic references:** [HL7 observation definitions](https://hl7.org/fhir/observation-definitions.html).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
+        "explanation": "**Correct: A. Amylo-alpha-1,6-glucosidase activity of glycogen debranching enzyme**\n\n- **A.** Glycogen phosphorylase branch point ke paas ruk jata hai. Debranching enzyme pehle glucose residues transfer karta hai aur phir apni alpha-1,6-glucosidase activity se bacha hua branch bond todta hai. Is step mein free glucose release hota hai.\n- **B.** Glycogen synthase glucose units ko growing glycogen chain mein jodta hai. Yeh stored glycogen ke branch bond ko hydrolyze nahi karta.\n- **C.** Phosphoglucomutase glucose-1-phosphate aur glucose-6-phosphate ke beech conversion karta hai. Yeh glycogen ke alpha-1,6 branch bond ko nahi todta.\n- **D.** Hexokinase free glucose ko phosphorylate karta hai. Glycogen debranching ke liye required alpha-1,6-glucosidase activity alag enzyme mein hoti hai.\n\n**Clinical reference:** [Relevant mechanism](https://www.ncbi.nlm.nih.gov/books/NBK549820/). Indexed source evidence. Independent review pending.\n\n**MCQ practice video:** Exact item mapping pending."
       }
     },
     {
@@ -835,31 +835,30 @@
     },
     {
       "selectionId": "reuse-127",
-      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/04-Health-Data-Security-and-Cybersecurity-Safeguards-16-MCQs.md",
-      "sourceBlob": "e34e1cf42f16bfdb4c27b432a06e89541ab880f8",
-      "sourceFileDigest": "c760c0d315099276e1b53da0be40d923c7052eee91fd8285091afacd47055722",
-      "sourceQuestionDigest": "4b11ba36ed964fcb4408447a30a05717f81eb32d9923f0f6a989b8f11ee49d05",
-      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "ae5669239be4b938ab4a47c0071490ca88c62d8dd889909695fdb92e96e9092b",
+      "chapter": "Mental-Health-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.nrces.in/standards/ehr-standards-for-india",
-        "https://hhscyber.hhs.gov/cybersecurity-performance-goals.html"
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
-      "replacesSourceQuestionDigest": "148ad13c46f35b62fa079d87344c214815372f29648463aa04e5f1dc3ed43d81",
+      "replacesSourceQuestionDigest": "4b11ba36ed964fcb4408447a30a05717f81eb32d9923f0f6a989b8f11ee49d05",
       "question": {
-        "id": "10-9",
-        "stem": "A hospital is sending clinical information to an authorized external service through a network. Which safeguard most directly protects information against unauthorized reading while it travels across the network?",
-        "extra": "**Difficulty:** Medium | **Topic:** Transport protection | **Priority:** High | **Provenance:** Original practice",
+        "id": "18-17",
+        "stem": "A patient shifts from smiling to crying to anger within minutes. Which descriptor is most accurate?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Original nursing exam practice",
         "options": [
-          "A larger database",
-          "A printed cover sheet",
-          "Approved encryption in transit",
-          "A longer record retention period"
+          "Restricted affect",
+          "Flat affect",
+          "Labile affect",
+          "Euthymic mood"
         ],
         "key": "C",
-        "explanation": "**Correct: C. Approved encryption in transit**\n\n- **A. Kyun galat?** Database size storage capacity se related hai. Data network par travel karte waqt confidentiality ko directly protect nahi karta.\n\n- **B. Kyun galat?** Printed cover sheet electronic transmission ko secure nahi karti. Paper communication aur network security alag safeguards use karte hain.\n\n- **C. Kyun sahi?** Encryption in transit data ko transfer ke dauran protected form mein rakhti hai. Approved secure connection aur correct receiving service verification important hain. Isse network par intercepted information readable hone ka risk kam hota hai.\n\n- **D. Kyun galat?** Record retention decide karta hai information kitne samay preserve hogi. Ye transmission ke waqt unauthorized reading prevent karne ka specific control nahi hai.\n\n**Exam clue:** At rest = stored data. In transit = network par moving data.\n\n**Academic references:** [NRCeS EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india) · [HHS Healthcare Cybersecurity Performance Goals](https://hhscyber.hhs.gov/cybersecurity-performance-goals.html).\n\n**Related video lead:** [Health Nursing Informatics & Technology Question paper l Bsc Nursing 2nd sem 2023](https://www.youtube.com/watch?v=xHAZKwH9YIA). Indexed related nursing paper-discussion lead. Channel, original paper, exact question, playback and timestamp not verified.\n\n**Exam evidence:** No authenticated matching exam paper or official key established. Exact-question video evidence remains a gap."
+        "explanation": "**Correct answer: C. Labile affect**\n\n**Kyun sahi hai?** Labile affect mein visible emotion quickly aur markedly change hoti hai. Nurse context aur duration note karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Restricted affect mein expression ki range kam hoti hai. Yahan rapid changes hain.\n- **B.** Flat affect mein visible expression almost absent hoti hai.\n- **D.** Euthymic mood relatively normal stable mood hai. Stem rapid visible changes describe karta hai.\n\n**Exam clue:** Labile ka clue rapid emotional change hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
       }
     },
     {
@@ -891,50 +890,12 @@
       }
     }
   ],
-  "revision": 2,
+  "revision": 3,
   "changedSelectionIds": [
-    "reuse-002",
-    "reuse-004",
-    "reuse-007",
-    "reuse-013",
-    "reuse-014",
-    "reuse-019",
-    "reuse-020",
-    "reuse-026",
-    "reuse-027",
-    "reuse-028",
-    "reuse-040",
-    "reuse-041",
-    "reuse-042",
-    "reuse-043",
-    "reuse-044",
     "reuse-045",
-    "reuse-049",
-    "reuse-050",
-    "reuse-051",
-    "reuse-052",
-    "reuse-055",
-    "reuse-057",
-    "reuse-058",
-    "reuse-059",
     "reuse-060",
-    "reuse-061",
-    "reuse-063",
-    "reuse-067",
-    "reuse-068",
-    "reuse-074",
-    "reuse-075",
-    "reuse-095",
-    "reuse-096",
     "reuse-101",
-    "reuse-104",
-    "reuse-105",
-    "reuse-113",
-    "reuse-114",
-    "reuse-125",
-    "reuse-126",
-    "reuse-127",
-    "reuse-128"
+    "reuse-127"
   ],
   "part": 4
 }

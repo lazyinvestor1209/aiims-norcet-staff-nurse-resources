@@ -350,30 +350,30 @@
     },
     {
       "selectionId": "reuse-045",
-      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
-      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
-      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
-      "sourceQuestionDigest": "fe7951e2624c7708310094d0913dca6aa6f7f8fa811e41f72ebecd6dcdf2a834",
-      "chapter": "Respiratory-System",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "30bd31607b88f7f8b1cd441daef6d75fb38a774e602257d386ae6c8c51f278f3",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://publications.ersnet.org/content/erj/60/1/2101499"
+        "https://www.ncbi.nlm.nih.gov/books/NBK556002/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
-      "replacesSourceQuestionDigest": "02791b09c72c903e181641aa5e09bb3aa3dd41684a2340fc83b796c955b817c9",
+      "replacesSourceQuestionDigest": "fe7951e2624c7708310094d0913dca6aa6f7f8fa811e41f72ebecd6dcdf2a834",
       "question": {
-        "id": "27-26",
-        "stem": "A reduced FEV₁/FVC is most suggestive of:",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse (All India)",
+        "id": "5-4",
+        "stem": "What is the major biochemical role of the carnitine shuttle in mitochondrial lipid oxidation?",
+        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Airflow obstruction",
-          "Purely normal testing",
-          "Confirmed restrictive disease",
-          "Pulmonary edema by itself"
+          "Transport of long-chain fatty acyl groups into the mitochondrial matrix",
+          "Transport of glucose into the nucleus",
+          "Export of ketone bodies from red cells",
+          "Hydrolysis of dietary triglycerides in the intestine"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Airflow obstruction**\n\n**Kyun sahi hai?** FEV₁/FVC appropriate lower limit of normal se kam ho toh obstructive ventilatory pattern suggest hota hai. Diagnosis ke liye test quality, history aur condition-specific criteria bhi chahiye.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Reduced ratio ko automatically normal nahi maan sakte.\n- **C.** Restriction confirm karne ke liye TLC kam hona chahiye.\n- **D.** Pulmonary edema ka diagnosis sirf ratio se nahi hota.\n\n**Exam trick:** Fixed 70% universal cutoff mat samajhna; age-dependent reference values important.\n\n[Clinical reference](https://publications.ersnet.org/content/erj/60/1/2101499)\n\n**YouTube MCQ practice: verification pending**.\n\n[Concept teaching — Geeky Medics spirometry](https://www.youtube.com/watch?v=qW8ujyrLZxk) — NDLI description confirms interpretation teaching, not a dedicated MCQ video.\n\n[📖 Concept detail se padho](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📚 Paper-linked questions](../Previous-Year-Questions/README.md)"
+        "explanation": "**Correct: A. Transport of long-chain fatty acyl groups into the mitochondrial matrix**\n\n- **A.** Long-chain fatty acyl-CoA mitochondrial inner membrane ko directly cross nahi kar sakta. Carnitine shuttle fatty acyl group ko matrix tak pahunchane mein help karta hai, jahan beta-oxidation hoti hai.\n- **B.** Glucose ko cells ke andar laane ke liye glucose transporters hote hain. Carnitine shuttle ka specific role fatty acyl groups ki mitochondrial transport mein hai.\n- **C.** Mature RBC mein mitochondria nahi hote, isliye woh ketone bodies ka major producer nahi hai. Carnitine shuttle RBC se ketone export ka mechanism nahi hai.\n- **D.** Dietary triglycerides ki hydrolysis digestive lipases karti hain. Carnitine shuttle absorbed fatty acids ke intracellular metabolism mein kaam karta hai, intestinal digestion mein nahi.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK556002/). Indexed source-level evidence. Full item-specific independent review remains pending.\n\n**MCQ practice video:** Verified exact item mapping pending."
       }
     },
     {
@@ -766,30 +766,30 @@
     },
     {
       "selectionId": "reuse-060",
-      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/02-Preoperative-Assessment-and-Preparation-20-MCQs.md",
-      "sourceBlob": "b704b22c55039083b52df36de2704954ba93522c",
-      "sourceFileDigest": "0ecaf2df0d7354e012fad318a8f7af7bc49f9e551144e9102d99914bdc7c9650",
-      "sourceQuestionDigest": "06642c0386c37d3bfd1029126f8f654c90eb7b9ad1ae272d214ff132c2a14e32",
-      "chapter": "Perioperative-Nursing",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "b72730ddd50c6bbceb4703deba16beff7a40de0ecb44b9b57af89936d79a2a3f",
+      "chapter": "Respiratory-System",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities"
+        "https://www.msdmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-patient-with-pulmonary-issues"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
-      "replacesSourceQuestionDigest": "a3c4813bea5170609da22fa30260c17c36bf18c73f6aacd092f41aa0ce1be822",
+      "replacesSourceQuestionDigest": "06642c0386c37d3bfd1029126f8f654c90eb7b9ad1ae272d214ff132c2a14e32",
       "question": {
-        "id": "8-7",
-        "stem": "A patient has a documented right foot drop before a lower-limb procedure. Why is the nurse's preoperative neurological assessment particularly important?",
-        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "id": "6-5",
+        "stem": "Tactile fremitus may increase with:",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse (All India)",
         "options": [
-          "It eliminates the need for postoperative neurological checks",
-          "It establishes that every later deficit is unrelated to surgery",
-          "It provides a baseline for recognizing new postoperative deficits",
-          "It replaces the surgeon's operative assessment"
+          "Pleural effusion",
+          "Pneumothorax",
+          "Lung consolidation with open bronchus",
+          "Large airway obstruction"
         ],
         "key": "C",
-        "explanation": "**Correct: C. It provides a baseline for recognizing new postoperative deficits**\n\n- **A.** Baseline assessment ke baad bhi postoperative checks karne hote hain. Naye symptoms develop ho sakte hain.\n\n- **B.** Baseline se comparison help hoti hai, lekin har later deficit ka cause automatically decide nahi hota. Naya change independently evaluate karna padta hai.\n\n- **C.** Existing weakness ko clearly record karne se operation ke baad comparison possible hota hai. Nurse new change aur pre-existing finding mein difference samajh kar appropriate escalation kar sakti hai.\n\n- **D.** Nursing neurological assessment surgeon ki evaluation ko complement karti hai. Yeh unki clinical assessment replace nahi karti.\n\n**Exam clue:** Baseline ka purpose later comparison hai, diagnosis ka shortcut nahi.\n\n**Clinical reference:** [OpenStax 25.2 — preoperative priorities](https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+        "explanation": "**Correct answer: C. Lung consolidation with open bronchus**\n\n**Kyun sahi hai?** Consolidated lung tissue voice vibration ko air-filled lung se better conduct kar sakta hai jab bronchus patent ho. Isliye fremitus increase ho sakta hai. Finding alone pneumonia confirm nahi karti.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Pleural fluid vibration transmission reduce kar sakta hai.\n- **B.** Pleural air chest wall tak transmission reduce kar sakti hai.\n- **D.** Obstructed airway voice transmission reduce kar sakta hai.\n\n**Exam trick:** Increased = consolidation (open airway); decreased = fluid/air around lung.\n\n[Clinical reference](https://www.msdmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-patient-with-pulmonary-issues)\n\n[📖 Concept detail se padho](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📚 Paper-linked questions](../Previous-Year-Questions/README.md)"
       }
     },
     {
@@ -903,50 +903,12 @@
       }
     }
   ],
-  "revision": 2,
+  "revision": 3,
   "changedSelectionIds": [
-    "reuse-002",
-    "reuse-004",
-    "reuse-007",
-    "reuse-013",
-    "reuse-014",
-    "reuse-019",
-    "reuse-020",
-    "reuse-026",
-    "reuse-027",
-    "reuse-028",
-    "reuse-040",
-    "reuse-041",
-    "reuse-042",
-    "reuse-043",
-    "reuse-044",
     "reuse-045",
-    "reuse-049",
-    "reuse-050",
-    "reuse-051",
-    "reuse-052",
-    "reuse-055",
-    "reuse-057",
-    "reuse-058",
-    "reuse-059",
     "reuse-060",
-    "reuse-061",
-    "reuse-063",
-    "reuse-067",
-    "reuse-068",
-    "reuse-074",
-    "reuse-075",
-    "reuse-095",
-    "reuse-096",
     "reuse-101",
-    "reuse-104",
-    "reuse-105",
-    "reuse-113",
-    "reuse-114",
-    "reuse-125",
-    "reuse-126",
-    "reuse-127",
-    "reuse-128"
+    "reuse-127"
   ],
   "part": 2
 }
