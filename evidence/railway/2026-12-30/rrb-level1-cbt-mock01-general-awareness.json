@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "rrb:level1-cbt-m01-g01",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Identify first Vande Bharat Sleeper route introduced January 2026",
+    "difficulty": "easy",
+    "text": "Indian Railways introduced its first Vande Bharat Sleeper service in January 2026. Which two places did that first route connect?",
+    "options": [
+      "Varanasi and Delhi",
+      "Mumbai and Bengaluru",
+      "Howrah and Kamakhya (Guwahati)",
+      "Chennai and Mysuru"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The Varanasi–Delhi sleeper service started in October 2026, after the first route.\n\nB. Incorrect. Mumbai–Bengaluru joined the sleeper network in November 2026, not January.\n\nC. Correct. The initial overnight service linked Howrah in West Bengal with Kamakhya in Guwahati, Assam, in January 2026.\n\nD. Incorrect. Chennai–Mysuru is not the first sleeper corridor identified in the Railways announcement.",
+    "optionRationales": [
+      "The Varanasi–Delhi sleeper service started in October 2026, after the first route.",
+      "Mumbai–Bengaluru joined the sleeper network in November 2026, not January.",
+      "The initial overnight service linked Howrah in West Bengal with Kamakhya in Guwahati, Assam, in January 2026.",
+      "Chennai–Mysuru is not the first sleeper corridor identified in the Railways announcement."
+    ],
+    "translations": {
+      "hi": {
+        "text": "भारतीय रेल ने जनवरी 2026 में पहली वंदे भारत स्लीपर सेवा शुरू की। यह पहली सेवा किन दो स्थानों के बीच चली?",
+        "options": [
+          "वाराणसी और दिल्ली",
+          "मुंबई और बेंगलुरु",
+          "हावड़ा और कामाख्या (गुवाहाटी)",
+          "चेन्नई और मैसूर"
+        ],
+        "optionRationales": [
+          "वाराणसी–दिल्ली स्लीपर सेवा अक्टूबर 2026 में शुरू हुई, पहली सेवा के बाद।",
+          "मुंबई–बेंगलुरु स्लीपर सेवा नवंबर 2026 में जुड़ी, जनवरी में नहीं।",
+          "पहली रात की स्लीपर सेवा जनवरी 2026 में पश्चिम बंगाल के हावड़ा और असम के गुवाहाटी स्थित कामाख्या के बीच शुरू हुई।",
+          "रेल मंत्रालय की घोषणा के अनुसार चेन्नई–मैसूर पहली स्लीपर सेवा का मार्ग नहीं था।"
+        ],
+        "rationale": "A. गलत. वाराणसी–दिल्ली स्लीपर सेवा अक्टूबर 2026 में शुरू हुई, पहली सेवा के बाद।\n\nB. गलत. मुंबई–बेंगलुरु स्लीपर सेवा नवंबर 2026 में जुड़ी, जनवरी में नहीं।\n\nC. सही. पहली रात की स्लीपर सेवा जनवरी 2026 में पश्चिम बंगाल के हावड़ा और असम के गुवाहाटी स्थित कामाख्या के बीच शुरू हुई।\n\nD. गलत. रेल मंत्रालय की घोषणा के अनुसार चेन्नई–मैसूर पहली स्लीपर सेवा का मार्ग नहीं था।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Ministry of Railways PIB 5 Dec 2026, first/later routes, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345903&lang=1&reg=1. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g02",
+    "chapterId": "ga-culture",
+    "topicId": "buddhist-architecture",
+    "section": "general-awareness",
+    "objective": "Recognise Sarnath as Indian site inscribed on UNESCO World Heritage List July 2026",
+    "difficulty": "easy",
+    "text": "At the UNESCO World Heritage Committee's 48th session in July 2026, which Indian archaeological site was newly inscribed on the World Heritage List?",
+    "options": [
+      "Ancient Buddhist Site of Sarnath",
+      "Group of Monuments at Hampi",
+      "Group of Monuments at Mahabalipuram",
+      "Buddhist Monuments at Sanchi"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. UNESCO's decision at Busan on 25 July 2026 concerned the ancient Buddhist site in Varanasi, Uttar Pradesh, called Sarnath.\n\nB. Incorrect. Hampi is a different World Heritage property and was not the Indian property newly inscribed in this decision.\n\nC. Incorrect. Mahabalipuram's monument group is an existing property in Tamil Nadu, not the property named in the July 2026 decision.\n\nD. Incorrect. Sanchi is another existing Buddhist heritage property in Madhya Pradesh; the newly inscribed site was Sarnath.",
+    "optionRationales": [
+      "UNESCO's decision at Busan on 25 July 2026 concerned the ancient Buddhist site in Varanasi, Uttar Pradesh, called Sarnath.",
+      "Hampi is a different World Heritage property and was not the Indian property newly inscribed in this decision.",
+      "Mahabalipuram's monument group is an existing property in Tamil Nadu, not the property named in the July 2026 decision.",
+      "Sanchi is another existing Buddhist heritage property in Madhya Pradesh; the newly inscribed site was Sarnath."
+    ],
+    "translations": {
+      "hi": {
+        "text": "जुलाई 2026 में यूनेस्को की विश्व धरोहर समिति के 48वें सत्र में किस भारतीय पुरातात्त्विक स्थल को पहली बार विश्व धरोहर सूची में शामिल किया गया?",
+        "options": [
+          "सारनाथ का प्राचीन बौद्ध स्थल",
+          "हम्पी के स्मारकों का समूह",
+          "महाबलीपुरम के स्मारकों का समूह",
+          "सांची के बौद्ध स्मारक"
+        ],
+        "optionRationales": [
+          "25 जुलाई 2026 को बुसान में यूनेस्को का निर्णय उत्तर प्रदेश के वाराणसी स्थित सारनाथ के प्राचीन बौद्ध स्थल के बारे में था।",
+          "हम्पी पहले से विश्व धरोहर का एक अलग स्थल है; इस निर्णय में उसे नया शामिल नहीं किया गया।",
+          "तमिलनाडु के महाबलीपुरम के स्मारक पहले से सूची में हैं; जुलाई 2026 के इस निर्णय में उनका नाम नहीं था।",
+          "मध्य प्रदेश का सांची पहले से एक बौद्ध विश्व धरोहर स्थल है; नया शामिल स्थल सारनाथ था।"
+        ],
+        "rationale": "A. सही. 25 जुलाई 2026 को बुसान में यूनेस्को का निर्णय उत्तर प्रदेश के वाराणसी स्थित सारनाथ के प्राचीन बौद्ध स्थल के बारे में था।\n\nB. गलत. हम्पी पहले से विश्व धरोहर का एक अलग स्थल है; इस निर्णय में उसे नया शामिल नहीं किया गया।\n\nC. गलत. तमिलनाडु के महाबलीपुरम के स्मारक पहले से सूची में हैं; जुलाई 2026 के इस निर्णय में उनका नाम नहीं था।\n\nD. गलत. मध्य प्रदेश का सांची पहले से एक बौद्ध विश्व धरोहर स्थल है; नया शामिल स्थल सारनाथ था।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. UNESCO World Heritage Committee Decision 48 COM 8B, https://whc.unesco.org/en/decisions/9171/; UNESCO statement 25 July 2026 https://www.unesco.org/en/articles/ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list?hl=en-IN. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g03",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "section": "general-awareness",
+    "objective": "Identify Uzbekistan as host country of September 2026 46th FIDE Chess Olympiad",
+    "difficulty": "easy",
+    "text": "The 46th FIDE Chess Olympiad concluded in Samarkand in September 2026. In which country is this host city?",
+    "options": [
+      "Kazakhstan",
+      "Georgia",
+      "Hungary",
+      "Uzbekistan"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Kazakhstan is a Central Asian country but Samarkand is not located there.\n\nB. Incorrect. Georgia is in the Caucasus region, not the location of Samarkand.\n\nC. Incorrect. Hungary hosted the previous Chess Olympiad in Budapest in 2024, not the 2026 tournament in Samarkand.\n\nD. Correct. Samarkand is a historic city in Uzbekistan. FIDE's 2026 event took place there.",
+    "optionRationales": [
+      "Kazakhstan is a Central Asian country but Samarkand is not located there.",
+      "Georgia is in the Caucasus region, not the location of Samarkand.",
+      "Hungary hosted the previous Chess Olympiad in Budapest in 2024, not the 2026 tournament in Samarkand.",
+      "Samarkand is a historic city in Uzbekistan. FIDE's 2026 event took place there."
+    ],
+    "translations": {
+      "hi": {
+        "text": "46वाँ फिडे शतरंज ओलंपियाड सितंबर 2026 में समरकंद में संपन्न हुआ। यह मेजबान शहर किस देश में है?",
+        "options": [
+          "कजाखस्तान",
+          "जॉर्जिया",
+          "हंगरी",
+          "उज्बेकिस्तान"
+        ],
+        "optionRationales": [
+          "कजाखस्तान मध्य एशिया का देश है, लेकिन समरकंद वहाँ नहीं है।",
+          "जॉर्जिया काकेशस क्षेत्र में है; समरकंद वहाँ नहीं है।",
+          "हंगरी के बुडापेस्ट में पिछला 2024 शतरंज ओलंपियाड हुआ था, 2026 का समरकंद आयोजन नहीं।",
+          "समरकंद उज्बेकिस्तान का ऐतिहासिक शहर है। 2026 का फिडे आयोजन वहीं हुआ।"
+        ],
+        "rationale": "A. गलत. कजाखस्तान मध्य एशिया का देश है, लेकिन समरकंद वहाँ नहीं है।\n\nB. गलत. जॉर्जिया काकेशस क्षेत्र में है; समरकंद वहाँ नहीं है।\n\nC. गलत. हंगरी के बुडापेस्ट में पिछला 2024 शतरंज ओलंपियाड हुआ था, 2026 का समरकंद आयोजन नहीं।\n\nD. सही. समरकंद उज्बेकिस्तान का ऐतिहासिक शहर है। 2026 का फिडे आयोजन वहीं हुआ।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. FIDE invitation 2026 https://www.fide.com/invitation-46th-chess-olympiad-3rd-fide-chess-olympiad-for-people-with-disabilities-fide-congress-2026/; event closing report https://www.fide.com/fireworks-drones-and-champions-samarkands-grand-olympiad-finale/. Additional FIDE prior event comparison https://www.fide.com/team-line-ups-confirmed-for-46th-fide-chess-olympiad/. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g04",
+    "chapterId": "ga-economy",
+    "topicId": "agricultural-development",
+    "section": "general-awareness",
+    "objective": "Identify PM-KISAN 2026 continuation as three equal direct income-support instalments",
+    "difficulty": "medium",
+    "text": "On 31 July 2026, the Union Cabinet approved the continuation of PM-KISAN for 2026–27 to 2030–31. Which describes the annual benefit for an eligible landholding farmer family under that approval?",
+    "options": [
+      "₹6,000 as one repayable loan",
+      "₹6,000 direct income support in three equal instalments",
+      "₹6,000 only as reimbursement of machinery bills",
+      "₹6,000 as compensation restricted to a crop-loss claim"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A repayable loan must be returned to the lender; PM-KISAN income assistance is not such a loan.\n\nB. Correct. The annual support is ₹6,000, sent directly to the eligible family's bank account in three payments of ₹2,000 each.\n\nC. Incorrect. The stated scheme is direct income support, not a reimbursement programme limited to machinery purchases.\n\nD. Incorrect. Crop-loss compensation is a different purpose. PM-KISAN's eligible annual support does not depend on making a crop-loss claim.",
+    "optionRationales": [
+      "A repayable loan must be returned to the lender; PM-KISAN income assistance is not such a loan.",
+      "The annual support is ₹6,000, sent directly to the eligible family's bank account in three payments of ₹2,000 each.",
+      "The stated scheme is direct income support, not a reimbursement programme limited to machinery purchases.",
+      "Crop-loss compensation is a different purpose. PM-KISAN's eligible annual support does not depend on making a crop-loss claim."
+    ],
+    "translations": {
+      "hi": {
+        "text": "31 जुलाई 2026 को केंद्रीय मंत्रिमंडल ने पीएम-किसान योजना को 2026–27 से 2030–31 तक जारी रखने की मंजूरी दी। इस निर्णय के अनुसार पात्र भूमिधारक किसान परिवार को सालाना कौन-सा लाभ मिलता है?",
+        "options": [
+          "₹6,000 का एक बार लिया गया और वापस चुकाने वाला ऋण",
+          "तीन बराबर किस्तों में ₹6,000 की सीधी आय सहायता",
+          "केवल मशीनरी खरीद के बिल पर ₹6,000 की प्रतिपूर्ति",
+          "केवल फसल नुकसान का दावा करने पर ₹6,000 मुआवजा"
+        ],
+        "optionRationales": [
+          "ऋण वापस करना होता है; पीएम-किसान की आय सहायता ऐसा ऋण नहीं है।",
+          "पात्र परिवार के बैंक खाते में सालाना ₹6,000 सीधे भेजे जाते हैं। तीन किस्तों में हर बार ₹2,000 मिलते हैं।",
+          "यह सीधी आय सहायता है, केवल मशीनरी खरीद के खर्च की प्रतिपूर्ति की योजना नहीं।",
+          "फसल नुकसान का मुआवजा अलग उद्देश्य की सहायता है। पात्र पीएम-किसान परिवार का वार्षिक लाभ फसल नुकसान का दावा करने पर निर्भर नहीं है।"
+        ],
+        "rationale": "A. गलत. ऋण वापस करना होता है; पीएम-किसान की आय सहायता ऐसा ऋण नहीं है।\n\nB. सही. पात्र परिवार के बैंक खाते में सालाना ₹6,000 सीधे भेजे जाते हैं। तीन किस्तों में हर बार ₹2,000 मिलते हैं।\n\nC. गलत. यह सीधी आय सहायता है, केवल मशीनरी खरीद के खर्च की प्रतिपूर्ति की योजना नहीं।\n\nD. गलत. फसल नुकसान का मुआवजा अलग उद्देश्य की सहायता है। पात्र पीएम-किसान परिवार का वार्षिक लाभ फसल नुकसान का दावा करने पर निर्भर नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Cabinet PIB 31 July 2026 continuation and payment structure https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292437&lang=1&reg=6. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g05",
+    "chapterId": "ga-geography",
+    "topicId": "indian-wetlands",
+    "section": "general-awareness",
+    "objective": "Identify Arunachal Pradesh as state whose first Ramsar Site Glaw Lake designation was announced 3 Aug 2026",
+    "difficulty": "easy",
+    "text": "On 3 August 2026, Glaw Lake was announced as the first Ramsar Site of which Indian state?",
+    "options": [
+      "Sikkim",
+      "Arunachal Pradesh",
+      "Nagaland",
+      "Mizoram"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Sikkim is a Himalayan state, but the dated announcement identifies Glaw Lake in another state.\n\nB. Correct. Glaw Lake lies in Arunachal Pradesh's Kamlang Tiger Reserve and Wildlife Sanctuary. It was announced as that state's first Ramsar Site.\n\nC. Incorrect. Nagaland is in northeastern India, but Glaw Lake is not located there.\n\nD. Incorrect. Mizoram is another northeastern state, not the state named in the Glaw Lake announcement.",
+    "optionRationales": [
+      "Sikkim is a Himalayan state, but the dated announcement identifies Glaw Lake in another state.",
+      "Glaw Lake lies in Arunachal Pradesh's Kamlang Tiger Reserve and Wildlife Sanctuary. It was announced as that state's first Ramsar Site.",
+      "Nagaland is in northeastern India, but Glaw Lake is not located there.",
+      "Mizoram is another northeastern state, not the state named in the Glaw Lake announcement."
+    ],
+    "translations": {
+      "hi": {
+        "text": "3 अगस्त 2026 को ग्लॉ झील को किस भारतीय राज्य का पहला रामसर स्थल घोषित किया गया?",
+        "options": [
+          "सिक्किम",
+          "अरुणाचल प्रदेश",
+          "नागालैंड",
+          "मिजोरम"
+        ],
+        "optionRationales": [
+          "सिक्किम हिमालयी राज्य है, लेकिन उस दिन की घोषणा में ग्लॉ झील दूसरे राज्य में बताई गई है।",
+          "ग्लॉ झील अरुणाचल प्रदेश के कामलांग टाइगर रिजर्व और वन्यजीव अभयारण्य में है। इसे उस राज्य का पहला रामसर स्थल घोषित किया गया।",
+          "नागालैंड पूर्वोत्तर भारत में है, लेकिन ग्लॉ झील वहाँ नहीं है।",
+          "मिजोरम भी पूर्वोत्तर का राज्य है, पर ग्लॉ झील की घोषणा में उसका नाम नहीं था।"
+        ],
+        "rationale": "A. गलत. सिक्किम हिमालयी राज्य है, लेकिन उस दिन की घोषणा में ग्लॉ झील दूसरे राज्य में बताई गई है।\n\nB. सही. ग्लॉ झील अरुणाचल प्रदेश के कामलांग टाइगर रिजर्व और वन्यजीव अभयारण्य में है। इसे उस राज्य का पहला रामसर स्थल घोषित किया गया।\n\nC. गलत. नागालैंड पूर्वोत्तर भारत में है, लेकिन ग्लॉ झील वहाँ नहीं है।\n\nD. गलत. मिजोरम भी पूर्वोत्तर का राज्य है, पर ग्लॉ झील की घोषणा में उसका नाम नहीं था।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Ministry of Environment, Forest and Climate Change PIB 3 Aug 2026 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294036&lang=15&reg=24. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g06",
+    "chapterId": "ga-static",
+    "topicId": "current-affairs",
+    "section": "general-awareness",
+    "objective": "Identify Gujarat location of Sanand CG SEMI OSAT commercial production July 2026",
+    "difficulty": "medium",
+    "text": "A Ministry of Electronics and IT announcement on 4 July 2026 reported that the CG SEMI semiconductor assembly and testing facility at Sanand began commercial production. Which state contains Sanand?",
+    "options": [
+      "Odisha",
+      "Karnataka",
+      "Maharashtra",
+      "Gujarat"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Odisha was not the state named for this specific facility.\n\nB. Incorrect. Karnataka is an electronics hub, but the Sanand plant in the announcement is not in Karnataka.\n\nC. Incorrect. Maharashtra has industrial centres, but Sanand is outside Maharashtra.\n\nD. Correct. Sanand is in Gujarat, and the July announcement specifically identified the CG SEMI facility located there.",
+    "optionRationales": [
+      "Odisha was not the state named for this specific facility.",
+      "Karnataka is an electronics hub, but the Sanand plant in the announcement is not in Karnataka.",
+      "Maharashtra has industrial centres, but Sanand is outside Maharashtra.",
+      "Sanand is in Gujarat, and the July announcement specifically identified the CG SEMI facility located there."
+    ],
+    "translations": {
+      "hi": {
+        "text": "4 जुलाई 2026 को इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने बताया कि साणंद में सीजी सेमी की सेमीकंडक्टर असेंबली और परीक्षण इकाई ने व्यावसायिक उत्पादन शुरू किया। साणंद किस राज्य में है?",
+        "options": [
+          "ओडिशा",
+          "कर्नाटक",
+          "महाराष्ट्र",
+          "गुजरात"
+        ],
+        "optionRationales": [
+          "इस विशेष इकाई के लिए घोषणा में ओडिशा का नाम नहीं था।",
+          "कर्नाटक इलेक्ट्रॉनिक्स का एक प्रमुख केंद्र है, लेकिन घोषणा में बताई गई साणंद इकाई कर्नाटक में नहीं है।",
+          "महाराष्ट्र में औद्योगिक केंद्र हैं, लेकिन साणंद महाराष्ट्र में नहीं है।",
+          "साणंद गुजरात में है। जुलाई की घोषणा में इसी स्थान की सीजी सेमी इकाई की जानकारी दी गई थी।"
+        ],
+        "rationale": "A. गलत. इस विशेष इकाई के लिए घोषणा में ओडिशा का नाम नहीं था।\n\nB. गलत. कर्नाटक इलेक्ट्रॉनिक्स का एक प्रमुख केंद्र है, लेकिन घोषणा में बताई गई साणंद इकाई कर्नाटक में नहीं है।\n\nC. गलत. महाराष्ट्र में औद्योगिक केंद्र हैं, लेकिन साणंद महाराष्ट्र में नहीं है।\n\nD. सही. साणंद गुजरात में है। जुलाई की घोषणा में इसी स्थान की सीजी सेमी इकाई की जानकारी दी गई थी।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. MeitY PIB 4 July 2026 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281174&lang=2&reg=48. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g07",
+    "chapterId": "ga-science",
+    "topicId": "space-research",
+    "section": "general-awareness",
+    "objective": "Identify AIIMS New Delhi as ISRO space medicine research MoU partner March 2026",
+    "difficulty": "medium",
+    "text": "ISRO announced a joint research agreement on 10 March 2026 to study human health and performance during space missions. Which medical institution signed the agreement with ISRO?",
+    "options": [
+      "AIIMS, New Delhi",
+      "ICAR headquarters",
+      "National Dairy Research Institute",
+      "Indian Council of Forestry Research and Education"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. ISRO and AIIMS New Delhi signed the framework agreement to study medical challenges and human well-being in space.\n\nB. Incorrect. ICAR coordinates agricultural research, not the medical institution named in the agreement.\n\nC. Incorrect. The dairy research institute focuses on dairy science and is not the partner named in the space medicine agreement.\n\nD. Incorrect. The forestry research council focuses on forests rather than the space medicine agreement stated in the announcement.",
+    "optionRationales": [
+      "ISRO and AIIMS New Delhi signed the framework agreement to study medical challenges and human well-being in space.",
+      "ICAR coordinates agricultural research, not the medical institution named in the agreement.",
+      "The dairy research institute focuses on dairy science and is not the partner named in the space medicine agreement.",
+      "The forestry research council focuses on forests rather than the space medicine agreement stated in the announcement."
+    ],
+    "translations": {
+      "hi": {
+        "text": "10 मार्च 2026 को इसरो ने अंतरिक्ष अभियानों के दौरान मानव स्वास्थ्य और कार्यक्षमता के अध्ययन के लिए संयुक्त शोध समझौते की घोषणा की। किस चिकित्सा संस्थान ने इसरो के साथ यह समझौता किया?",
+        "options": [
+          "एम्स, नई दिल्ली",
+          "आईसीएआर मुख्यालय",
+          "राष्ट्रीय डेयरी अनुसंधान संस्थान",
+          "भारतीय वानिकी अनुसंधान और शिक्षा परिषद"
+        ],
+        "optionRationales": [
+          "इसरो और एम्स नई दिल्ली ने अंतरिक्ष के चिकित्सा संबंधी जोखिमों और मानव स्वास्थ्य के अध्ययन का समझौता किया।",
+          "आईसीएआर कृषि अनुसंधान का समन्वय करता है; यह समझौते में बताया गया चिकित्सा संस्थान नहीं है।",
+          "डेयरी अनुसंधान संस्थान दुग्ध विज्ञान पर काम करता है; वह अंतरिक्ष चिकित्सा समझौते का साझेदार नहीं है।",
+          "वानिकी अनुसंधान परिषद वनों से जुड़े विषयों पर काम करती है; घोषणा का अंतरिक्ष चिकित्सा समझौता उससे नहीं हुआ था।"
+        ],
+        "rationale": "A. सही. इसरो और एम्स नई दिल्ली ने अंतरिक्ष के चिकित्सा संबंधी जोखिमों और मानव स्वास्थ्य के अध्ययन का समझौता किया।\n\nB. गलत. आईसीएआर कृषि अनुसंधान का समन्वय करता है; यह समझौते में बताया गया चिकित्सा संस्थान नहीं है।\n\nC. गलत. डेयरी अनुसंधान संस्थान दुग्ध विज्ञान पर काम करता है; वह अंतरिक्ष चिकित्सा समझौते का साझेदार नहीं है।\n\nD. गलत. वानिकी अनुसंधान परिषद वनों से जुड़े विषयों पर काम करती है; घोषणा का अंतरिक्ष चिकित्सा समझौता उससे नहीं हुआ था।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. ISRO release 10 March 2026 https://new1.isro.gov.in/ISRO_EN/ISRO_AIIMS_NewDelhi_signs_Framework_Memorandum.html; year-end official corroboration https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g08",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "section": "general-awareness",
+    "objective": "Identify 1925 as year of Kakori incident in Indian freedom struggle",
+    "difficulty": "easy",
+    "text": "The Kakori incident, an episode in India's freedom struggle near Lucknow, took place in which year?",
+    "options": [
+      "1919",
+      "1922",
+      "1925",
+      "1930"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 1919 is associated with the Jallianwala Bagh tragedy and was earlier than the Kakori incident.\n\nB. Incorrect. 1922 was associated with the Chauri Chaura incident and withdrawal of the Non-Cooperation Movement, not Kakori.\n\nC. Correct. The official 2025 centenary commemoration confirms that the Kakori incident took place in 1925.\n\nD. Incorrect. 1930 was the year of Gandhi's Salt March, after the Kakori incident.",
+    "optionRationales": [
+      "1919 is associated with the Jallianwala Bagh tragedy and was earlier than the Kakori incident.",
+      "1922 was associated with the Chauri Chaura incident and withdrawal of the Non-Cooperation Movement, not Kakori.",
+      "The official 2025 centenary commemoration confirms that the Kakori incident took place in 1925.",
+      "1930 was the year of Gandhi's Salt March, after the Kakori incident."
+    ],
+    "translations": {
+      "hi": {
+        "text": "लखनऊ के पास हुई काकोरी घटना, जो भारत के स्वतंत्रता संघर्ष से जुड़ी थी, किस वर्ष हुई थी?",
+        "options": [
+          "1919",
+          "1922",
+          "1925",
+          "1930"
+        ],
+        "optionRationales": [
+          "1919 जलियाँवाला बाग त्रासदी से जुड़ा है और काकोरी घटना से पहले का वर्ष था।",
+          "1922 चौरी-चौरा घटना और असहयोग आंदोलन की वापसी से जुड़ा है, काकोरी से नहीं।",
+          "2025 में हुए आधिकारिक शताब्दी स्मरण समारोह से पुष्टि होती है कि काकोरी घटना 1925 में हुई थी।",
+          "1930 गांधीजी के नमक मार्च का वर्ष था, काकोरी घटना के बाद का।"
+        ],
+        "rationale": "A. गलत. 1919 जलियाँवाला बाग त्रासदी से जुड़ा है और काकोरी घटना से पहले का वर्ष था।\n\nB. गलत. 1922 चौरी-चौरा घटना और असहयोग आंदोलन की वापसी से जुड़ा है, काकोरी से नहीं।\n\nC. सही. 2025 में हुए आधिकारिक शताब्दी स्मरण समारोह से पुष्टि होती है कि काकोरी घटना 1925 में हुई थी।\n\nD. गलत. 1930 गांधीजी के नमक मार्च का वर्ष था, काकोरी घटना के बाद का।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. PIB 9 Aug 2025 centenary announcement https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154621&lang=2&reg=3; PIB New India Samachar August 2025 historical timeline p2 https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2025/Aug/M202508011.pdf#page=2. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g09",
+    "chapterId": "ga-history",
+    "topicId": "company-expansion",
+    "section": "general-awareness",
+    "objective": "Recognise Company financial and land-revenue authority from 1765 Diwani grant",
+    "difficulty": "medium",
+    "text": "In 1765 the Mughal emperor granted the East India Company the Diwani of Bengal. What did this new position mainly enable the Company to do?",
+    "options": [
+      "Administer the territory's finances and collect revenue",
+      "Elect the Mughal emperor by a public vote",
+      "Replace every village's local language with English",
+      "Abolish all taxes on land without collecting revenue"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Diwani made the Company a major financial administrator. It could organise land-revenue collection, a source of income for Company activities.\n\nB. Incorrect. The grant concerned financial authority, not a public election of the emperor.\n\nC. Incorrect. Diwani was a revenue arrangement. It did not establish a forced replacement of local languages.\n\nD. Incorrect. Abolishing all land revenue would contradict the Company's new financial and revenue-collection role.",
+    "optionRationales": [
+      "Diwani made the Company a major financial administrator. It could organise land-revenue collection, a source of income for Company activities.",
+      "The grant concerned financial authority, not a public election of the emperor.",
+      "Diwani was a revenue arrangement. It did not establish a forced replacement of local languages.",
+      "Abolishing all land revenue would contradict the Company's new financial and revenue-collection role."
+    ],
+    "translations": {
+      "hi": {
+        "text": "1765 में मुगल सम्राट ने ईस्ट इंडिया कंपनी को बंगाल की दीवानी दी। इस नई भूमिका से कंपनी को मुख्य रूप से क्या अधिकार मिला?",
+        "options": [
+          "क्षेत्र की वित्त व्यवस्था संभालना और राजस्व वसूलना",
+          "जनता के मतदान से मुगल सम्राट चुनना",
+          "हर गाँव की स्थानीय भाषा को अंग्रेजी में बदलना",
+          "राजस्व वसूले बिना भूमि के सभी कर समाप्त करना"
+        ],
+        "optionRationales": [
+          "दीवानी से कंपनी क्षेत्र की प्रमुख वित्त प्रशासक बनी। वह भू-राजस्व वसूली की व्यवस्था कर सकती थी, जिससे कंपनी के कामों के लिए आय होती थी।",
+          "यह अधिकार वित्त व्यवस्था से जुड़ा था, सम्राट के सार्वजनिक चुनाव से नहीं।",
+          "दीवानी राजस्व से जुड़ी व्यवस्था थी। इससे स्थानीय भाषाओं को जबरदस्ती बदलने का अधिकार नहीं मिला।",
+          "सभी भू-राजस्व समाप्त करना कंपनी की नई वित्त और राजस्व वसूली की भूमिका के विपरीत होता।"
+        ],
+        "rationale": "A. सही. दीवानी से कंपनी क्षेत्र की प्रमुख वित्त प्रशासक बनी। वह भू-राजस्व वसूली की व्यवस्था कर सकती थी, जिससे कंपनी के कामों के लिए आय होती थी।\n\nB. गलत. यह अधिकार वित्त व्यवस्था से जुड़ा था, सम्राट के सार्वजनिक चुनाव से नहीं।\n\nC. गलत. दीवानी राजस्व से जुड़ी व्यवस्था थी। इससे स्थानीय भाषाओं को जबरदस्ती बदलने का अधिकार नहीं मिला।\n\nD. गलत. सभी भू-राजस्व समाप्त करना कंपनी की नई वित्त और राजस्व वसूली की भूमिका के विपरीत होता।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT Ruling the Countryside p1 https://www.ncert.nic.in/textbook/pdf/hess203.pdf#page=1. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g10",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "section": "general-awareness",
+    "objective": "Apply Article 26(b) right of religious denomination to manage religious affairs subject to public order morality health",
+    "difficulty": "medium",
+    "text": "Subject to public order, morality and health, a religious denomination wants to manage its own religious ceremonies and affairs. Which constitutional clause directly protects managing its own affairs in matters of religion?",
+    "options": [
+      "Article 16(1)",
+      "Article 21A",
+      "Article 32(1)",
+      "Article 26(b)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Article 16(1) provides equal opportunity in public employment, not this group-specific religious freedom.\n\nB. Incorrect. Article 21A concerns free and compulsory education for children of the specified ages.\n\nC. Incorrect. Article 32(1) protects the right to approach the Supreme Court for enforcing fundamental rights; it is not the specific substantive right described.\n\nD. Correct. Article 26(b) grants a religious denomination the right to manage its religious affairs, subject to the stated constitutional limits.",
+    "optionRationales": [
+      "Article 16(1) provides equal opportunity in public employment, not this group-specific religious freedom.",
+      "Article 21A concerns free and compulsory education for children of the specified ages.",
+      "Article 32(1) protects the right to approach the Supreme Court for enforcing fundamental rights; it is not the specific substantive right described.",
+      "Article 26(b) grants a religious denomination the right to manage its religious affairs, subject to the stated constitutional limits."
+    ],
+    "translations": {
+      "hi": {
+        "text": "लोक व्यवस्था, सदाचार और स्वास्थ्य की शर्तों के अधीन एक धार्मिक संप्रदाय अपने धार्मिक अनुष्ठान और कार्य स्वयं संचालित करना चाहता है। धर्म संबंधी अपने कार्य स्वयं चलाने के इस अधिकार को कौन-सा संवैधानिक खंड सीधे सुरक्षित करता है?",
+        "options": [
+          "अनुच्छेद 16(1)",
+          "अनुच्छेद 21A",
+          "अनुच्छेद 32(1)",
+          "अनुच्छेद 26(b)"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 16(1) सरकारी रोजगार में समान अवसर देता है; यह धार्मिक संप्रदाय की बताई गई स्वतंत्रता नहीं है।",
+          "अनुच्छेद 21A निर्धारित आयु के बच्चों की निःशुल्क और अनिवार्य शिक्षा से जुड़ा है।",
+          "अनुच्छेद 32(1) मौलिक अधिकार लागू करवाने के लिए उच्चतम न्यायालय जाने का अधिकार देता है; यह प्रश्न में बताया गया विशेष धार्मिक अधिकार नहीं है।",
+          "अनुच्छेद 26(b) धार्मिक संप्रदाय को बताई गई संवैधानिक सीमाओं के अधीन धर्म संबंधी अपने काम स्वयं चलाने का अधिकार देता है।"
+        ],
+        "rationale": "A. गलत. अनुच्छेद 16(1) सरकारी रोजगार में समान अवसर देता है; यह धार्मिक संप्रदाय की बताई गई स्वतंत्रता नहीं है।\n\nB. गलत. अनुच्छेद 21A निर्धारित आयु के बच्चों की निःशुल्क और अनिवार्य शिक्षा से जुड़ा है।\n\nC. गलत. अनुच्छेद 32(1) मौलिक अधिकार लागू करवाने के लिए उच्चतम न्यायालय जाने का अधिकार देता है; यह प्रश्न में बताया गया विशेष धार्मिक अधिकार नहीं है।\n\nD. सही. अनुच्छेद 26(b) धार्मिक संप्रदाय को बताई गई संवैधानिक सीमाओं के अधीन धर्म संबंधी अपने काम स्वयं चलाने का अधिकार देता है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Constitution of India Article 26(b), Part III pp45–46 in official PDF https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=46. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g11",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "section": "general-awareness",
+    "objective": "Apply Article49 State obligation to protect Parliament-designated monuments of national importance",
+    "difficulty": "medium",
+    "text": "An old monument has been declared to be of national importance under a law made by Parliament. Which Directive Principle specifically requires the State to protect it against damage, removal or export?",
+    "options": [
+      "Article 40",
+      "Article 47",
+      "Article 49",
+      "Article 50"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Article 40 concerns organising village panchayats, not monument protection.\n\nB. Incorrect. Article 47 concerns nutrition, living standards and public health.\n\nC. Correct. Article 49 requires the State to protect artistic or historic monuments, places and objects of national importance declared under parliamentary law, including against damage or removal.\n\nD. Incorrect. Article 50 deals with separating the judiciary from the executive in State public services.",
+    "optionRationales": [
+      "Article 40 concerns organising village panchayats, not monument protection.",
+      "Article 47 concerns nutrition, living standards and public health.",
+      "Article 49 requires the State to protect artistic or historic monuments, places and objects of national importance declared under parliamentary law, including against damage or removal.",
+      "Article 50 deals with separating the judiciary from the executive in State public services."
+    ],
+    "translations": {
+      "hi": {
+        "text": "संसद द्वारा बनाए गए कानून के अंतर्गत एक पुराने स्मारक को राष्ट्रीय महत्त्व का घोषित किया गया है। कौन-सा नीति-निर्देशक तत्व राज्य को उसे क्षति, हटाए जाने या निर्यात से बचाने का विशेष दायित्व देता है?",
+        "options": [
+          "अनुच्छेद 40",
+          "अनुच्छेद 47",
+          "अनुच्छेद 49",
+          "अनुच्छेद 50"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 40 ग्राम पंचायतों के गठन से संबंधित है, स्मारकों की सुरक्षा से नहीं।",
+          "अनुच्छेद 47 पोषण, जीवन स्तर और जन स्वास्थ्य से संबंधित है।",
+          "अनुच्छेद 49 संसद के कानून के तहत राष्ट्रीय महत्त्व वाले घोषित कलात्मक या ऐतिहासिक स्मारकों, स्थलों और वस्तुओं को क्षति या हटाए जाने से बचाने का राज्य को दायित्व देता है।",
+          "अनुच्छेद 50 राज्य की लोक सेवाओं में न्यायपालिका को कार्यपालिका से अलग करने से संबंधित है।"
+        ],
+        "rationale": "A. गलत. अनुच्छेद 40 ग्राम पंचायतों के गठन से संबंधित है, स्मारकों की सुरक्षा से नहीं।\n\nB. गलत. अनुच्छेद 47 पोषण, जीवन स्तर और जन स्वास्थ्य से संबंधित है।\n\nC. सही. अनुच्छेद 49 संसद के कानून के तहत राष्ट्रीय महत्त्व वाले घोषित कलात्मक या ऐतिहासिक स्मारकों, स्थलों और वस्तुओं को क्षति या हटाए जाने से बचाने का राज्य को दायित्व देता है।\n\nD. गलत. अनुच्छेद 50 राज्य की लोक सेवाओं में न्यायपालिका को कार्यपालिका से अलग करने से संबंधित है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Constitution of India Article49 https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=105. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g12",
+    "chapterId": "ga-economy",
+    "topicId": "economic-institutions",
+    "section": "general-awareness",
+    "objective": "Identify NABARD as rural credit and agriculture development institution",
+    "difficulty": "easy",
+    "text": "Which Indian institution was established in 1982 with the main purpose of supporting agriculture and rural development, including refinance for rural financial institutions?",
+    "options": [
+      "SEBI",
+      "NABARD",
+      "IRDAI",
+      "TRAI"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. SEBI regulates the securities market; it was not established as a rural development credit institution.\n\nB. Correct. NABARD was established in 1982 to support agriculture and rural prosperity, including credit support to regional rural and cooperative banks.\n\nC. Incorrect. IRDAI regulates the insurance sector rather than rural credit refinancing.\n\nD. Incorrect. TRAI regulates telecommunications, not agriculture and rural development finance.",
+    "optionRationales": [
+      "SEBI regulates the securities market; it was not established as a rural development credit institution.",
+      "NABARD was established in 1982 to support agriculture and rural prosperity, including credit support to regional rural and cooperative banks.",
+      "IRDAI regulates the insurance sector rather than rural credit refinancing.",
+      "TRAI regulates telecommunications, not agriculture and rural development finance."
+    ],
+    "translations": {
+      "hi": {
+        "text": "किस भारतीय संस्था की स्थापना 1982 में कृषि और ग्रामीण विकास के लिए की गई थी, जिसमें ग्रामीण वित्तीय संस्थाओं को पुनर्वित्त सहायता देना भी शामिल है?",
+        "options": [
+          "सेबी",
+          "नाबार्ड",
+          "आईआरडीएआई",
+          "ट्राई"
+        ],
+        "optionRationales": [
+          "सेबी प्रतिभूति बाजार का नियमन करता है; यह ग्रामीण विकास ऋण संस्था के रूप में स्थापित नहीं हुआ।",
+          "नाबार्ड की स्थापना 1982 में कृषि और ग्रामीण समृद्धि के लिए हुई। इसकी भूमिकाओं में क्षेत्रीय ग्रामीण और सहकारी बैंकों को ऋण सहायता देना शामिल है।",
+          "आईआरडीएआई बीमा क्षेत्र का नियमन करता है, ग्रामीण ऋण पुनर्वित्त का नहीं।",
+          "ट्राई दूरसंचार सेवाओं का नियमन करता है, कृषि और ग्रामीण वित्त का नहीं।"
+        ],
+        "rationale": "A. गलत. सेबी प्रतिभूति बाजार का नियमन करता है; यह ग्रामीण विकास ऋण संस्था के रूप में स्थापित नहीं हुआ।\n\nB. सही. नाबार्ड की स्थापना 1982 में कृषि और ग्रामीण समृद्धि के लिए हुई। इसकी भूमिकाओं में क्षेत्रीय ग्रामीण और सहकारी बैंकों को ऋण सहायता देना शामिल है।\n\nC. गलत. आईआरडीएआई बीमा क्षेत्र का नियमन करता है, ग्रामीण ऋण पुनर्वित्त का नहीं।\n\nD. गलत. ट्राई दूरसंचार सेवाओं का नियमन करता है, कृषि और ग्रामीण वित्त का नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NABARD official functions and duties p1 https://www.nabard.org/auth/writereaddata/File/Particulars%20of%20its%20Organization%2C%20Functions%20and%20its%20Duties.pdf#page=1. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g13",
+    "chapterId": "ga-economy",
+    "topicId": "agricultural-development",
+    "section": "general-awareness",
+    "objective": "Identify Food Corporation of India's procurement and storage role in national foodgrain buffer stock",
+    "difficulty": "medium",
+    "text": "The government keeps stocks of wheat and rice so that foodgrains can be made available in times of shortage. Which institution is primarily associated with procuring and storing these national foodgrain buffer stocks?",
+    "options": [
+      "Reserve Bank of India",
+      "Securities and Exchange Board of India",
+      "Telecom Regulatory Authority of India",
+      "Food Corporation of India"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. RBI manages monetary and banking functions, not the procurement and storage of grain.\n\nB. Incorrect. SEBI regulates securities markets; it does not maintain the national reserve of wheat and rice.\n\nC. Incorrect. TRAI's work concerns telecommunications, not the food supply.\n\nD. Correct. FCI procures, stores and moves foodgrains. Maintaining buffer stocks helps ensure availability when supplies are disrupted or insufficient.",
+    "optionRationales": [
+      "RBI manages monetary and banking functions, not the procurement and storage of grain.",
+      "SEBI regulates securities markets; it does not maintain the national reserve of wheat and rice.",
+      "TRAI's work concerns telecommunications, not the food supply.",
+      "FCI procures, stores and moves foodgrains. Maintaining buffer stocks helps ensure availability when supplies are disrupted or insufficient."
+    ],
+    "translations": {
+      "hi": {
+        "text": "सरकार गेहूँ और चावल का भंडार रखती है ताकि कमी के समय अनाज उपलब्ध कराया जा सके। इन राष्ट्रीय खाद्यान्न सुरक्षित भंडारों के लिए अनाज खरीद और भंडारण से मुख्य रूप से कौन-सी संस्था जुड़ी है?",
+        "options": [
+          "भारतीय रिजर्व बैंक",
+          "भारतीय प्रतिभूति और विनिमय बोर्ड",
+          "भारतीय दूरसंचार विनियामक प्राधिकरण",
+          "भारतीय खाद्य निगम"
+        ],
+        "optionRationales": [
+          "आरबीआई मुद्रा और बैंकिंग का काम करता है, अनाज की खरीद और भंडारण का नहीं।",
+          "सेबी प्रतिभूति बाजार का नियमन करता है; वह गेहूँ और चावल का राष्ट्रीय भंडार नहीं संभालता।",
+          "ट्राई दूरसंचार से जुड़े काम करता है, खाद्य आपूर्ति से नहीं।",
+          "भारतीय खाद्य निगम अनाज खरीदता है, उसका भंडारण और परिवहन करता है। सुरक्षित भंडार से कमी या आपूर्ति बाधित होने के समय उपलब्धता सुनिश्चित करने में मदद मिलती है।"
+        ],
+        "rationale": "A. गलत. आरबीआई मुद्रा और बैंकिंग का काम करता है, अनाज की खरीद और भंडारण का नहीं।\n\nB. गलत. सेबी प्रतिभूति बाजार का नियमन करता है; वह गेहूँ और चावल का राष्ट्रीय भंडार नहीं संभालता।\n\nC. गलत. ट्राई दूरसंचार से जुड़े काम करता है, खाद्य आपूर्ति से नहीं।\n\nD. सही. भारतीय खाद्य निगम अनाज खरीदता है, उसका भंडारण और परिवहन करता है। सुरक्षित भंडार से कमी या आपूर्ति बाधित होने के समय उपलब्धता सुनिश्चित करने में मदद मिलती है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. FCI 2024–25 Annual Report p17 https://fci.gov.in/fci-storage/storage/app/uploads/693a5c5db48ed1765432413.pdf#page=17; NCERT Food Security in India p6 https://www.ncert.nic.in/textbook/pdf/iess204.pdf#page=6. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g14",
+    "chapterId": "ga-neighbours",
+    "topicId": "island-geography",
+    "section": "general-awareness",
+    "objective": "Recognise Palk Strait as narrow sea passage separating India and Sri Lanka",
+    "difficulty": "easy",
+    "text": "A sea map shows a narrow water passage between the southeastern coast of India and northern Sri Lanka. Which strait is situated here?",
+    "options": [
+      "Palk Strait",
+      "Strait of Hormuz",
+      "Strait of Malacca",
+      "Bering Strait"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Palk Strait is between India and Sri Lanka, near the Tamil Nadu coast.\n\nB. Incorrect. Hormuz connects the Persian Gulf with the Gulf of Oman, not India and Sri Lanka.\n\nC. Incorrect. Malacca lies between the Malay Peninsula and Sumatra in Southeast Asia.\n\nD. Incorrect. The Bering Strait separates Alaska and northeastern Asia, far north of India.",
+    "optionRationales": [
+      "The Palk Strait is between India and Sri Lanka, near the Tamil Nadu coast.",
+      "Hormuz connects the Persian Gulf with the Gulf of Oman, not India and Sri Lanka.",
+      "Malacca lies between the Malay Peninsula and Sumatra in Southeast Asia.",
+      "The Bering Strait separates Alaska and northeastern Asia, far north of India."
+    ],
+    "translations": {
+      "hi": {
+        "text": "समुद्री मानचित्र में भारत के दक्षिण-पूर्वी तट और उत्तरी श्रीलंका के बीच एक संकरा समुद्री मार्ग दिख रहा है। यहाँ कौन-सा जलडमरूमध्य है?",
+        "options": [
+          "पाक जलडमरूमध्य",
+          "होर्मुज जलडमरूमध्य",
+          "मलक्का जलडमरूमध्य",
+          "बेरिंग जलडमरूमध्य"
+        ],
+        "optionRationales": [
+          "पाक जलडमरूमध्य भारत और श्रीलंका के बीच, तमिलनाडु के तट के पास है।",
+          "होर्मुज फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है, भारत और श्रीलंका के बीच नहीं है।",
+          "मलक्का दक्षिण-पूर्व एशिया में मलय प्रायद्वीप और सुमात्रा के बीच है।",
+          "बेरिंग जलडमरूमध्य अलास्का और उत्तर-पूर्वी एशिया के बीच, भारत से बहुत दूर उत्तर में है।"
+        ],
+        "rationale": "A. सही. पाक जलडमरूमध्य भारत और श्रीलंका के बीच, तमिलनाडु के तट के पास है।\n\nB. गलत. होर्मुज फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है, भारत और श्रीलंका के बीच नहीं है।\n\nC. गलत. मलक्का दक्षिण-पूर्व एशिया में मलय प्रायद्वीप और सुमात्रा के बीच है।\n\nD. गलत. बेरिंग जलडमरूमध्य अलास्का और उत्तर-पूर्वी एशिया के बीच, भारत से बहुत दूर उत्तर में है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. High Commission of India, Colombo, national geography fact sheet https://www.hcicolombo.gov.in/page/fact-sheet-india/. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g15",
+    "chapterId": "ga-geography",
+    "topicId": "physiography",
+    "section": "general-awareness",
+    "objective": "Recognise Palakkad Gap as low route between Nilgiri and Anaimalai hills facilitating Kerala Tamil Nadu transport",
+    "difficulty": "medium",
+    "text": "A railway geography map shows a low corridor in the Western Ghats with the Nilgiri Hills to the north and the Anaimalai Hills to the south. It links Kerala with Tamil Nadu. What is this natural gap called?",
+    "options": [
+      "Thal Ghat",
+      "Palakkad Gap",
+      "Bhor Ghat",
+      "Nathu La"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Thal Ghat is a mountain crossing in Maharashtra, well north of the corridor described.\n\nB. Correct. The Palakkad Gap lies between the Nilgiri and Anaimalai ranges. The low corridor allows road and railway connections between Kerala and Tamil Nadu.\n\nC. Incorrect. Bhor Ghat is associated with transport across the Western Ghats in Maharashtra, not the stated southern gap.\n\nD. Incorrect. Nathu La is a Himalayan pass in Sikkim, not a Western Ghats corridor.",
+    "optionRationales": [
+      "Thal Ghat is a mountain crossing in Maharashtra, well north of the corridor described.",
+      "The Palakkad Gap lies between the Nilgiri and Anaimalai ranges. The low corridor allows road and railway connections between Kerala and Tamil Nadu.",
+      "Bhor Ghat is associated with transport across the Western Ghats in Maharashtra, not the stated southern gap.",
+      "Nathu La is a Himalayan pass in Sikkim, not a Western Ghats corridor."
+    ],
+    "translations": {
+      "hi": {
+        "text": "रेल भूगोल के मानचित्र में पश्चिमी घाट की एक नीची घाटी दिखाई गई है। इसके उत्तर में नीलगिरि और दक्षिण में अन्नामलाई पहाड़ियाँ हैं तथा यह केरल को तमिलनाडु से जोड़ती है। इस प्राकृतिक दर्रे का नाम क्या है?",
+        "options": [
+          "थल घाट",
+          "पालक्काड दर्रा",
+          "भोर घाट",
+          "नाथू ला"
+        ],
+        "optionRationales": [
+          "थल घाट महाराष्ट्र का पर्वतीय मार्ग है, जो बताए गए दक्षिणी मार्ग से बहुत उत्तर में है।",
+          "पालक्काड दर्रा नीलगिरि और अन्नामलाई पर्वत श्रेणियों के बीच है। इस नीची घाटी से केरल और तमिलनाडु के बीच सड़क और रेल संपर्क संभव होता है।",
+          "भोर घाट महाराष्ट्र में पश्चिमी घाट के यातायात से जुड़ा है, बताए गए दक्षिणी दर्रे से नहीं।",
+          "नाथू ला सिक्किम का हिमालयी दर्रा है, पश्चिमी घाट का रास्ता नहीं।"
+        ],
+        "rationale": "A. गलत. थल घाट महाराष्ट्र का पर्वतीय मार्ग है, जो बताए गए दक्षिणी मार्ग से बहुत उत्तर में है।\n\nB. सही. पालक्काड दर्रा नीलगिरि और अन्नामलाई पर्वत श्रेणियों के बीच है। इस नीची घाटी से केरल और तमिलनाडु के बीच सड़क और रेल संपर्क संभव होता है।\n\nC. गलत. भोर घाट महाराष्ट्र में पश्चिमी घाट के यातायात से जुड़ा है, बताए गए दक्षिणी दर्रे से नहीं।\n\nD. गलत. नाथू ला सिक्किम का हिमालयी दर्रा है, पश्चिमी घाट का रास्ता नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Kerala Government Kerala Calling geographical account, Palakkad Gap https://keralacalling.kerala.gov.in/palakkad-gap-the-geographical-marvel-of-kerala/; WII regional gaps https://c2c.wii.gov.in/western-ghats-india. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g16",
+    "chapterId": "ga-culture",
+    "topicId": "festivals",
+    "section": "general-awareness",
+    "objective": "Identify Nagaland as host of 27th Hornbill Festival held December 2026 at Kisama",
+    "difficulty": "easy",
+    "text": "The 27th Hornbill Festival ended on 10 December 2026 at Naga Heritage Village, Kisama. Which Indian state hosted it?",
+    "options": [
+      "Assam",
+      "Manipur",
+      "Nagaland",
+      "Tripura"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Assam is a neighbouring northeastern state, but Kisama belongs to Nagaland.\n\nB. Incorrect. Manipur is another northeastern state, not the host of this festival at Kisama.\n\nC. Correct. Nagaland hosted the cultural festival at Kisama near Kohima. It celebrates the state's different communities and traditions.\n\nD. Incorrect. Tripura is in northeastern India, but it did not host the festival named in the question.",
+    "optionRationales": [
+      "Assam is a neighbouring northeastern state, but Kisama belongs to Nagaland.",
+      "Manipur is another northeastern state, not the host of this festival at Kisama.",
+      "Nagaland hosted the cultural festival at Kisama near Kohima. It celebrates the state's different communities and traditions.",
+      "Tripura is in northeastern India, but it did not host the festival named in the question."
+    ],
+    "translations": {
+      "hi": {
+        "text": "27वाँ हॉर्नबिल महोत्सव 10 दिसंबर 2026 को किसामा के नागा विरासत गाँव में संपन्न हुआ। किस भारतीय राज्य ने इसका आयोजन किया?",
+        "options": [
+          "असम",
+          "मणिपुर",
+          "नागालैंड",
+          "त्रिपुरा"
+        ],
+        "optionRationales": [
+          "असम पूर्वोत्तर का पड़ोसी राज्य है, लेकिन किसामा नागालैंड में है।",
+          "मणिपुर भी पूर्वोत्तर का राज्य है, पर किसामा में हुए इस महोत्सव का मेजबान नहीं था।",
+          "नागालैंड ने कोहिमा के पास किसामा में सांस्कृतिक महोत्सव का आयोजन किया। यह राज्य के विभिन्न समुदायों और परंपराओं का उत्सव है।",
+          "त्रिपुरा पूर्वोत्तर भारत में है, लेकिन प्रश्न में बताए गए महोत्सव का मेजबान नहीं था।"
+        ],
+        "rationale": "A. गलत. असम पूर्वोत्तर का पड़ोसी राज्य है, लेकिन किसामा नागालैंड में है।\n\nB. गलत. मणिपुर भी पूर्वोत्तर का राज्य है, पर किसामा में हुए इस महोत्सव का मेजबान नहीं था।\n\nC. सही. नागालैंड ने कोहिमा के पास किसामा में सांस्कृतिक महोत्सव का आयोजन किया। यह राज्य के विभिन्न समुदायों और परंपराओं का उत्सव है।\n\nD. गलत. त्रिपुरा पूर्वोत्तर भारत में है, लेकिन प्रश्न में बताए गए महोत्सव का मेजबान नहीं था।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Nagaland Department of Information and Public Relations closing report 10 Dec 2026 https://ipr.nagaland.gov.in/niis-news/ten-days-countless-memories-27th-hornbill-festival-concludes-with-grandeur. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g17",
+    "chapterId": "ga-geography",
+    "topicId": "irrigation-methods",
+    "section": "general-awareness",
+    "objective": "Explain water-efficient plant-root delivery in traditional bamboo drip irrigation",
+    "difficulty": "medium",
+    "text": "A farmer uses a network of bamboo channels to carry water from a small hill stream. At the final outlet, water reaches each plant slowly near its roots instead of flooding the field. Which method does this illustrate?",
+    "options": [
+      "Flood irrigation",
+      "Sprinkler irrigation",
+      "Drip irrigation",
+      "Subsurface pipe drainage"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Flood irrigation covers a wider area with water instead of slowly supplying individual roots.\n\nB. Incorrect. Sprinkler systems spread water as a spray over plants and soil, not through slow root outlets.\n\nC. Correct. Drip irrigation delivers small quantities of water near the roots. The bamboo-channel method is a traditional example of directed water delivery.\n\nD. Incorrect. Subsurface drainage removes excess water from soil; it does not describe the slow supply of water to plant roots.",
+    "optionRationales": [
+      "Flood irrigation covers a wider area with water instead of slowly supplying individual roots.",
+      "Sprinkler systems spread water as a spray over plants and soil, not through slow root outlets.",
+      "Drip irrigation delivers small quantities of water near the roots. The bamboo-channel method is a traditional example of directed water delivery.",
+      "Subsurface drainage removes excess water from soil; it does not describe the slow supply of water to plant roots."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक किसान छोटी पहाड़ी धारा से पानी लाने के लिए बाँस की नालियों का जाल इस्तेमाल करता है। नाली के अंतिम सिरे से हर पौधे की जड़ों के पास धीरे-धीरे पानी पहुँचता है, पूरे खेत में पानी नहीं भरा जाता। यह किस सिंचाई विधि का उदाहरण है?",
+        "options": [
+          "बाढ़ सिंचाई",
+          "फव्वारा सिंचाई",
+          "टपक सिंचाई",
+          "भूमिगत पाइप द्वारा जल निकासी"
+        ],
+        "optionRationales": [
+          "बाढ़ सिंचाई में बड़े हिस्से में पानी फैलाया जाता है, हर पौधे की जड़ तक धीरे-धीरे नहीं दिया जाता।",
+          "फव्वारा सिंचाई में पानी पौधों और मिट्टी पर छिड़का जाता है, धीरे-धीरे जड़ के पास नहीं पहुँचाया जाता।",
+          "टपक सिंचाई में जड़ों के पास थोड़ी-थोड़ी मात्रा में पानी दिया जाता है। बाँस की नालियों वाली पारंपरिक विधि इसका उदाहरण है।",
+          "भूमिगत जल निकासी मिट्टी से अतिरिक्त पानी बाहर निकालती है; यह पौधों की जड़ों के पास धीरे-धीरे पानी देने की विधि नहीं है।"
+        ],
+        "rationale": "A. गलत. बाढ़ सिंचाई में बड़े हिस्से में पानी फैलाया जाता है, हर पौधे की जड़ तक धीरे-धीरे नहीं दिया जाता।\n\nB. गलत. फव्वारा सिंचाई में पानी पौधों और मिट्टी पर छिड़का जाता है, धीरे-धीरे जड़ के पास नहीं पहुँचाया जाता।\n\nC. सही. टपक सिंचाई में जड़ों के पास थोड़ी-थोड़ी मात्रा में पानी दिया जाता है। बाँस की नालियों वाली पारंपरिक विधि इसका उदाहरण है।\n\nD. गलत. भूमिगत जल निकासी मिट्टी से अतिरिक्त पानी बाहर निकालती है; यह पौधों की जड़ों के पास धीरे-धीरे पानी देने की विधि नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NCERT natural resources and irrigation p17 https://ncert.nic.in/textbook/pdf/gees201.pdf#page=17. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g18",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "section": "general-awareness",
+    "objective": "Associate Birsa Munda with Ulgulan tribal movement",
+    "difficulty": "easy",
+    "text": "Which tribal leader is associated with Ulgulan, the movement for tribal land rights and resistance to colonial rule at the end of the nineteenth century?",
+    "options": [
+      "Sidhu Murmu",
+      "Birsa Munda",
+      "Alluri Sitarama Raju",
+      "Tilka Manjhi"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Sidhu Murmu is associated with the Santhal rebellion, not the later Ulgulan movement.\n\nB. Correct. Birsa Munda led Ulgulan in 1899–1900, defending tribal rights and resisting colonial exploitation.\n\nC. Incorrect. Alluri Sitarama Raju is linked to the Rampa rebellion in the twentieth century, not Ulgulan.\n\nD. Incorrect. Tilka Manjhi was an earlier tribal resistance figure, not the leader of the Ulgulan movement.",
+    "optionRationales": [
+      "Sidhu Murmu is associated with the Santhal rebellion, not the later Ulgulan movement.",
+      "Birsa Munda led Ulgulan in 1899–1900, defending tribal rights and resisting colonial exploitation.",
+      "Alluri Sitarama Raju is linked to the Rampa rebellion in the twentieth century, not Ulgulan.",
+      "Tilka Manjhi was an earlier tribal resistance figure, not the leader of the Ulgulan movement."
+    ],
+    "translations": {
+      "hi": {
+        "text": "उन्नीसवीं सदी के अंत में आदिवासी भूमि अधिकारों और अंग्रेजी शासन के विरोध में हुए उलगुलान आंदोलन से कौन-से आदिवासी नेता जुड़े हैं?",
+        "options": [
+          "सिद्धू मुर्मू",
+          "बिरसा मुंडा",
+          "अल्लूरी सीताराम राजू",
+          "तिलका मांझी"
+        ],
+        "optionRationales": [
+          "सिद्धू मुर्मू संथाल विद्रोह से जुड़े हैं, बाद के उलगुलान आंदोलन से नहीं।",
+          "बिरसा मुंडा ने 1899–1900 में उलगुलान का नेतृत्व किया, आदिवासी अधिकारों की रक्षा की और औपनिवेशिक शोषण का विरोध किया।",
+          "अल्लूरी सीताराम राजू बीसवीं सदी के रम्पा विद्रोह से जुड़े हैं, उलगुलान से नहीं।",
+          "तिलका मांझी पहले के आदिवासी प्रतिरोध के नेता थे, उलगुलान के नेता नहीं।"
+        ],
+        "rationale": "A. गलत. सिद्धू मुर्मू संथाल विद्रोह से जुड़े हैं, बाद के उलगुलान आंदोलन से नहीं।\n\nB. सही. बिरसा मुंडा ने 1899–1900 में उलगुलान का नेतृत्व किया, आदिवासी अधिकारों की रक्षा की और औपनिवेशिक शोषण का विरोध किया।\n\nC. गलत. अल्लूरी सीताराम राजू बीसवीं सदी के रम्पा विद्रोह से जुड़े हैं, उलगुलान से नहीं।\n\nD. गलत. तिलका मांझी पहले के आदिवासी प्रतिरोध के नेता थे, उलगुलान के नेता नहीं।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Tribal Affairs PIB official account https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156019&lang=1&reg=3; PIB on other movements https://www.pib.gov.in/PressReleasePage.aspx?PRID=1876217&lang=2&reg=48. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g19",
+    "chapterId": "ga-polity",
+    "topicId": "official-language",
+    "section": "general-awareness",
+    "objective": "Differentiate Article350A mother tongue instruction facilities and Article350B Special Officer investigation/reporting safeguard",
+    "difficulty": "difficult",
+    "text": "Consider two constitutional measures. I: A State and its local authorities should endeavour to provide primary-stage mother-tongue instruction facilities for children belonging to linguistic minorities. II: A Special Officer appointed by the President investigates safeguards for linguistic minorities and reports to the President. Which article pairing is correct?",
+    "options": [
+      "I–Article 351; II–Article 350A",
+      "I–Article 350B; II–Article 350A",
+      "I–Article 350A; II–Article 351",
+      "I–Article 350A; II–Article 350B"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Article 351 concerns promotion and development of Hindi, not the measure in I. Article 350A describes the facilities in I.\n\nB. Incorrect. This pairing reverses the provisions. Article 350A concerns primary-stage instruction; Article 350B concerns the Special Officer.\n\nC. Incorrect. The first pairing is right, but Article 351 does not establish the Special Officer and reporting arrangement.\n\nD. Correct. Article 350A describes the endeavour to provide primary instruction facilities in the mother tongue. Article 350B provides the Special Officer, appointed by the President, and the investigation/reporting duties.",
+    "optionRationales": [
+      "Article 351 concerns promotion and development of Hindi, not the measure in I. Article 350A describes the facilities in I.",
+      "This pairing reverses the provisions. Article 350A concerns primary-stage instruction; Article 350B concerns the Special Officer.",
+      "The first pairing is right, but Article 351 does not establish the Special Officer and reporting arrangement.",
+      "Article 350A describes the endeavour to provide primary instruction facilities in the mother tongue. Article 350B provides the Special Officer, appointed by the President, and the investigation/reporting duties."
+    ],
+    "translations": {
+      "hi": {
+        "text": "दो संवैधानिक उपायों पर विचार करें। I: राज्य और उसके स्थानीय प्राधिकारी भाषाई अल्पसंख्यक वर्ग के बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा की पर्याप्त सुविधा देने का प्रयास करें। II: राष्ट्रपति द्वारा नियुक्त विशेष अधिकारी भाषाई अल्पसंख्यकों के संवैधानिक सुरक्षा उपायों की जाँच करे और राष्ट्रपति को रिपोर्ट दे। कौन-सी अनुच्छेद जोड़ी सही है?",
+        "options": [
+          "I–अनुच्छेद 351; II–अनुच्छेद 350A",
+          "I–अनुच्छेद 350B; II–अनुच्छेद 350A",
+          "I–अनुच्छेद 350A; II–अनुच्छेद 351",
+          "I–अनुच्छेद 350A; II–अनुच्छेद 350B"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 351 हिन्दी के प्रचार और विकास से संबंधित है, उपाय I से नहीं। अनुच्छेद 350A उपाय I की शिक्षा सुविधाओं का वर्णन करता है।",
+          "इसमें दोनों प्रावधान उलट गए हैं। अनुच्छेद 350A प्राथमिक शिक्षा सुविधा से और 350B विशेष अधिकारी से संबंधित है।",
+          "पहली जोड़ी सही है, लेकिन अनुच्छेद 351 विशेष अधिकारी और उसकी रिपोर्टिंग व्यवस्था स्थापित नहीं करता।",
+          "अनुच्छेद 350A मातृभाषा में प्राथमिक शिक्षा की सुविधा देने के प्रयास से जुड़ा है। अनुच्छेद 350B राष्ट्रपति द्वारा नियुक्त विशेष अधिकारी और उसकी जाँच तथा रिपोर्ट देने के दायित्व से जुड़ा है।"
+        ],
+        "rationale": "A. गलत. अनुच्छेद 351 हिन्दी के प्रचार और विकास से संबंधित है, उपाय I से नहीं। अनुच्छेद 350A उपाय I की शिक्षा सुविधाओं का वर्णन करता है।\n\nB. गलत. इसमें दोनों प्रावधान उलट गए हैं। अनुच्छेद 350A प्राथमिक शिक्षा सुविधा से और 350B विशेष अधिकारी से संबंधित है।\n\nC. गलत. पहली जोड़ी सही है, लेकिन अनुच्छेद 351 विशेष अधिकारी और उसकी रिपोर्टिंग व्यवस्था स्थापित नहीं करता।\n\nD. सही. अनुच्छेद 350A मातृभाषा में प्राथमिक शिक्षा की सुविधा देने के प्रयास से जुड़ा है। अनुच्छेद 350B राष्ट्रपति द्वारा नियुक्त विशेष अधिकारी और उसकी जाँच तथा रिपोर्ट देने के दायित्व से जुड़ा है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Constitution of India Articles350A and 350B, official Seventh Amendment insertion p16 https://www.legislative.gov.in/static/uploads/2025/07/7f6bac8249d681944c3218b11ef4d62a.pdf#page=16; Article351 consolidated official text p469 https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=469. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  },
+  {
+    "id": "rrb:level1-cbt-m01-g20",
+    "chapterId": "ga-polity",
+    "topicId": "statutory-bodies",
+    "section": "general-awareness",
+    "objective": "Classify NHRC as statutory body established under Protection of Human Rights Act 1993",
+    "difficulty": "medium",
+    "text": "A student is classifying the National Human Rights Commission (NHRC) of India. Which basis correctly explains its status as a statutory body?",
+    "options": [
+      "It is established under the Protection of Human Rights Act, 1993.",
+      "It is directly established by Article 324 of the Constitution.",
+      "It is established under the Reserve Bank of India Act, 1934.",
+      "It is constituted as a ministry by the annual Union Budget."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A statutory body is created under legislation. The NHRC was established under the Protection of Human Rights Act, 1993, as subsequently amended.\n\nB. Incorrect. Article 324 concerns election supervision and the Election Commission, not the NHRC.\n\nC. Incorrect. The Reserve Bank of India Act provides the legal basis of RBI, not the NHRC.\n\nD. Incorrect. The Budget provides financial information and allocations; it is not the statute creating the NHRC as an independent commission.",
+    "optionRationales": [
+      "A statutory body is created under legislation. The NHRC was established under the Protection of Human Rights Act, 1993, as subsequently amended.",
+      "Article 324 concerns election supervision and the Election Commission, not the NHRC.",
+      "The Reserve Bank of India Act provides the legal basis of RBI, not the NHRC.",
+      "The Budget provides financial information and allocations; it is not the statute creating the NHRC as an independent commission."
+    ],
+    "translations": {
+      "hi": {
+        "text": "एक विद्यार्थी भारत के राष्ट्रीय मानवाधिकार आयोग (एनएचआरसी) का वर्गीकरण कर रहा है। कौन-सा आधार इसे वैधानिक संस्था के रूप में सही पहचानता है?",
+        "options": [
+          "यह मानव अधिकार संरक्षण अधिनियम, 1993 के तहत स्थापित है।",
+          "यह संविधान के अनुच्छेद 324 से सीधे स्थापित है।",
+          "यह भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत स्थापित है।",
+          "यह वार्षिक केंद्रीय बजट द्वारा मंत्रालय के रूप में गठित है।"
+        ],
+        "optionRationales": [
+          "वैधानिक संस्था कानून के तहत बनाई जाती है। एनएचआरसी की स्थापना मानव अधिकार संरक्षण अधिनियम, 1993 के तहत हुई, जिसमें बाद में संशोधन भी हुए।",
+          "अनुच्छेद 324 निर्वाचन के नियंत्रण और निर्वाचन आयोग से संबंधित है, एनएचआरसी से नहीं।",
+          "भारतीय रिजर्व बैंक अधिनियम आरबीआई का कानूनी आधार है, एनएचआरसी का नहीं।",
+          "बजट वित्तीय जानकारी और धन आवंटन बताता है। वह एनएचआरसी को स्वतंत्र आयोग के रूप में स्थापित करने वाला कानून नहीं है।"
+        ],
+        "rationale": "A. सही. वैधानिक संस्था कानून के तहत बनाई जाती है। एनएचआरसी की स्थापना मानव अधिकार संरक्षण अधिनियम, 1993 के तहत हुई, जिसमें बाद में संशोधन भी हुए।\n\nB. गलत. अनुच्छेद 324 निर्वाचन के नियंत्रण और निर्वाचन आयोग से संबंधित है, एनएचआरसी से नहीं।\n\nC. गलत. भारतीय रिजर्व बैंक अधिनियम आरबीआई का कानूनी आधार है, एनएचआरसी का नहीं।\n\nD. गलत. बजट वित्तीय जानकारी और धन आवंटन बताता है। वह एनएचआरसी को स्वतंत्र आयोग के रूप में स्थापित करने वाला कानून नहीं है।"
+      }
+    },
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Group D CBT practice, not an actual PYQ. RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. NHRC official organization page https://nhrc.nic.in/about-the-organisation; Protection of Human Rights Act 1993 (amended) pp6–7 https://nhrc.nic.in/assets/uploads/publication/PHRA_1993_2019_2023.pdf#page=6. Author source/solution and Hindi meaning check completed; independent review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01"
+  }
+]
