@@ -109,9 +109,9 @@ def verify_native_theme_picker(page, selector, old_toggle):
         expect(menu).to_have_attribute("role","menu")
         expect(menu).to_have_attribute("id",picker.get_attribute("aria-controls"))
         items=menu.locator("[role=menuitemradio]")
-        expect(items).to_have_count(6)
-        ids=["system","sky","mint","sand","midnight","forest"]
-        labels=["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
+        expect(items).to_have_count(7)
+        ids=["system","sky","mint","sand","midnight","forest","ember"]
+        labels=["System","Sky","Mint","Warm sand","Midnight","Forest dark","Ember Dark"]
         assert items.evaluate_all("els=>els.map(e=>e.dataset.themeOption)")==ids
         for label in labels:
             expect(menu.get_by_role("menuitemradio",name=label,exact=True)).to_have_count(1)
@@ -145,8 +145,8 @@ def verify_native_theme_picker(page, selector, old_toggle):
     expect(page.get_by_role("combobox",name="Theme",exact=True)).to_have_count(1)
     expect(page.locator(old_toggle)).to_have_count(0)
     assert picker.bounding_box()["height"]>=44
-    assert picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark"]
-    assert picker.locator("option").evaluate_all("els=>els.map(e=>e.value)")==["system","sky","mint","sand","midnight","forest"]
+    assert picker.locator("option").all_text_contents()==["System","Sky","Mint","Warm sand","Midnight","Forest dark","Ember Dark"]
+    assert picker.locator("option").evaluate_all("els=>els.map(e=>e.value)")==["system","sky","mint","sand","midnight","forest","ember"]
     return picker
 
 def theme_control(page, host):
@@ -178,7 +178,7 @@ def verify_picker_palette(page, picker, preset, scheme, bg, accent):
     expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
     expect(page.locator("html")).to_have_attribute("data-theme",scheme)
     actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-    action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+    action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22","ember":"#29180f"}[preset],accent)
     assert actual==[bg,accent,action,action,on_action,border,scheme], (preset,actual)
     assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")==preset
     assert page.evaluate("localStorage.getItem('nursing-theme')")==scheme
@@ -1179,20 +1179,21 @@ with sync_playwright() as p:
                 ("mint","light","#eff7f3","#eaf6ef" if THEME_MENU_EXPECTED else "#f2f7f6","#196550","rgb(234, 246, 239)" if THEME_MENU_EXPECTED else "rgb(242, 247, 246)"),
                 ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
                 ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
-                ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)")):
+                ("forest","dark","#14241e","#14241e","#a0e1bc","rgb(20, 36, 30)"),
+                ("ember","dark","#151310","#151310","#ffaf75","rgb(21, 19, 16)")):
                 verify_picker_palette(page,picker,preset,scheme,bg,accent)
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
                 assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--workspace-canvas').trim().toLowerCase()")==canvas
                 if THEME_MENU_EXPECTED:
-                    tokens={"sky":("#ffffff","#edf6ff","#dcecff"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
+                    tokens={"sky":("#ffffff","#edf6ff","#dcecff"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d"),"ember":("#211e1b","#1c1916","#3f2a20")}
                     paper,nav,tint=tokens[preset]
                     assert page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return ['--paper','--theme-nav-surface','--accent-bg'].map(v=>s.getPropertyValue(v).trim().toLowerCase())}""")==[paper,nav,tint]
                     assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--ds-action-border)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button,'::before').backgroundColor===resolve('var(--theme-action)')}""")
             page.reload(wait_until="domcontentloaded")
             expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
-            expect_theme_preference(page,"#theme","forest")
-            expect(page.locator("html")).to_have_attribute("data-theme-preset","forest")
+            expect_theme_preference(page,"#theme","ember")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","ember")
             page.emulate_media(color_scheme="light")
             select_theme(page,picker,"system")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")

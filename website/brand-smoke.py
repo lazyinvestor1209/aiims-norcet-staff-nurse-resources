@@ -118,7 +118,7 @@ try:
                 for url in ("exams.html?exam=all","?exam=nursing","exams.html?exam=ssc&library=1","master-series.html"):
                     page.goto(base+url,wait_until="domcontentloaded")
                     expect(page.locator("header .brand").first).to_be_visible(timeout=30000)
-                    for preset in ("system","sky","mint","sand","midnight","forest"):
+                    for preset in ("system","sky","mint","sand","midnight","forest","ember"):
                         page.evaluate("t=>SarkariPeThemes.set(t)",preset)
                         check_brand(page,"header .brand")
                         check_brand(page,"footer .footer-wordmark")
