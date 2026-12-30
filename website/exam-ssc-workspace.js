@@ -204,7 +204,7 @@
      const addTopic=(name,count,params,active)=>{const item=card(name,count+' reviewed questions',E.href('ssc','library',params),'library');if(active){const anchor=item.matches('a')?item:item.querySelector('a');anchor?.setAttribute('aria-current','page');item.classList.add('ssc-topic-current')}topics.append(item)};
      addTopic('All topics',allCount,{chapter:chapter.id},!topic);
      for(const t of chapter.topics){const count=topicCountFor(chapter,t);if(count)addTopic(t.name,count,{chapter:chapter.id,topic:t.id},topic===t.id)}
-     chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);mountVerified(reader,()=>row.loader.practice(row.catalog,chapter.id),data=>root.SarkariPeSSCReader.mountPractice(reader,data,chapter.id,topic));return host
+     chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);mountVerified(reader,()=>row.loader.practice(row.catalog,chapter.id),data=>{root.SarkariPeSSCReader.mountPractice(reader,data,chapter.id,topic);api.onPracticeReady?.()});return host
     }
     // Reuse the Nursing library's study-area panels and chapter cards.
     // Only published, nonempty SSC chapters are listed; their links are unchanged.
