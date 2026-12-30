@@ -1,0 +1,525 @@
+{
+  "schema": 1,
+  "selectionCommit": "aa75afcab5d4fee621b6d31df88317627df1e598",
+  "part": 2,
+  "status": "English rationale draft; independent factual, calibration and source readback required",
+  "rows": [
+    {
+      "selectionId": "reuse-033",
+      "sourceQuestionDigest": "48af031beeaed343b6d94940f71d0193d3f910c0fcef78a3883f6247606e97e2",
+      "key": "A",
+      "optionRationales": {
+        "A": "Recovery varies over weeks to months and some weakness can persist. New arm weakness or speech difficulty needs emergency stroke assessment.",
+        "B": "Recovery within 48 hours is not guaranteed.",
+        "C": "Many people improve without facial nerve surgery.",
+        "D": "Many patients regain some or all facial movement, so permanent weakness is not inevitable."
+      },
+      "references": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy",
+        "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16",
+        "https://www.nice.org.uk/guidance/ng128/chapter/Recommendations",
+        "https://www.nhs.uk/conditions/bells-palsy/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-034",
+      "sourceQuestionDigest": "90e6c3b81163c03a49a871bc428ad779f1b3d536e3272ad971e7696f7e956f77",
+      "key": "D",
+      "optionRationales": {
+        "A": "Low blood glucose is not the universal cause of trigeminal neuralgia in multiple sclerosis.",
+        "B": "Dental disease is a separate possible cause of facial pain.",
+        "C": "Multiple sclerosis does not establish the presence of a brain tumour.",
+        "D": "Demyelination can affect trigeminal nerve pathways and cause secondary trigeminal neuralgia; appropriate assessment remains important."
+      },
+      "references": [
+        "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-035",
+      "sourceQuestionDigest": "86d937b7f21bc99af20b32285ce758ef1c54a009547c69a6210372c897c47826",
+      "key": "B",
+      "optionRationales": {
+        "A": "The auditory tube connects the middle ear to the throat and equalizes pressure.",
+        "B": "The external auditory canal conducts sound from the outer ear to the tympanic membrane.",
+        "C": "The cochlear duct is an inner-ear structure involved in sound transduction.",
+        "D": "The semicircular canals detect rotational motion for balance."
+      },
+      "references": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-036",
+      "sourceQuestionDigest": "f1582c3cc0c6fb12565880a0c30b0284d6e6559aec53fb285f979c4403386404",
+      "key": "C",
+      "optionRationales": {
+        "A": "Bone marrow occupies internal bone spaces.",
+        "B": "Articular cartilage covers joint surfaces rather than enclosing the cavity.",
+        "C": "The fibrous capsule encloses the synovial joint and attaches to the bones, supporting the joint and containing its cavity.",
+        "D": "A tendon sheath surrounds a tendon, not the entire synovial cavity."
+      },
+      "references": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-037",
+      "sourceQuestionDigest": "d526625219dccc274f73dd9c8dd8b408f089dc5665a22e08d2f5264c896e4265",
+      "key": "D",
+      "optionRationales": {
+        "A": "Endomysium surrounds individual muscle fibers.",
+        "B": "Perimysium surrounds fascicles, or bundles of fibers.",
+        "C": "Sarcolemma is the plasma membrane of a muscle fiber.",
+        "D": "Epimysium is the connective tissue surrounding the whole muscle."
+      },
+      "references": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-038",
+      "sourceQuestionDigest": "0217baf4b318d96e8d05891048c9504ce83b94cbb986b092379aa8a8a397411a",
+      "key": "C",
+      "optionRationales": {
+        "A": "Myoglobin in muscle cells binds oxygen; that is not adipocytes’ main function.",
+        "B": "Bone mineral stores calcium and phosphate.",
+        "C": "Adipocytes store energy as triglycerides that can be mobilized when needed.",
+        "D": "Digestive enzymes are secreted by specialized pancreatic cells."
+      },
+      "references": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-039",
+      "sourceQuestionDigest": "e858ae8ab1ba5982e5b828788ce77d603461b9f3ec1c69116b0ff0a8287f714f",
+      "key": "B",
+      "optionRationales": {
+        "A": "Skipping meals creates the long gaps the guidance recommends avoiding.",
+        "B": "Regular meals and avoiding long intervals between them are part of NICE's general dietary advice for adult IBS.",
+        "C": "Eating only during severe symptoms does not provide a regular meal pattern.",
+        "D": "Sweetened drinks do not provide complete balanced nutrition."
+      },
+      "references": [
+        "https://www.nice.org.uk/guidance/cg61/chapter/Recommendations"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-040",
+      "sourceQuestionDigest": "b80715b6405605e897d665ff421e808958d82892c53cc8a80535a92cb48c5710",
+      "key": "A",
+      "optionRationales": {
+        "A": "VLDL carries triglycerides synthesized in the liver to peripheral tissues; lipoprotein lipase releases fatty acids from the circulating particles.",
+        "B": "Chylomicrons transport mainly dietary triglycerides from the intestine.",
+        "C": "HDL participates in cholesterol transport rather than serving as the main hepatic triglyceride carrier.",
+        "D": "LDL is relatively cholesterol-rich and can arise after VLDL metabolism; it is not the primary carrier of hepatic triglycerides."
+      },
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK305896/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-041",
+      "sourceQuestionDigest": "cae91fb767c1d2ad57b65c0c4f42aef87268d6412ab56192d76b71135a58e676",
+      "key": "C",
+      "optionRationales": {
+        "A": "Glucose-6-phosphatase removes phosphate to produce free glucose.",
+        "B": "Glycogen phosphorylase releases glucose-1-phosphate from glycogen.",
+        "C": "PFK-1 transfers a phosphate from ATP to fructose-6-phosphate to form fructose-1,6-bisphosphate, a regulatory committed step of glycolysis.",
+        "D": "Lactate dehydrogenase interconverts pyruvate and lactate."
+      },
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541081/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-042",
+      "sourceQuestionDigest": "58bdf148ee5aa5948ac28e714582155df7d4786ac92323e56b31e5514dec46f4",
+      "key": "D",
+      "optionRationales": {
+        "A": "Chest radiography does not record respiratory events during sleep.",
+        "B": "A daytime ECG alone does not characterize sleep-related respiratory events.",
+        "C": "Blood glucose does not diagnose OSAHS.",
+        "D": "NICE NG202 recommends home respiratory polygraphy as the initial test for suspected OSAHS; the sleep service can arrange an alternative when appropriate."
+      },
+      "references": [
+        "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=11"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-043",
+      "sourceQuestionDigest": "e003b0a092b23365aa5b5379ee3f25b79d3094e005b7ea031a1757fa8f32a28c",
+      "key": "A",
+      "optionRationales": {
+        "A": "Allergic contact dermatitis is a delayed type IV T-cell-mediated reaction; a sensitized person can develop localized inflammation after nickel exposure.",
+        "B": "Complement-mediated haemolysis damages red blood cells, not the characteristic delayed localized rash.",
+        "C": "Bacterial infection can cause inflammation, but the sensitization and exposure pattern favor contact allergy.",
+        "D": "IgE-mediated reactions are typically immediate; this delayed localized eczema does not establish anaphylaxis."
+      },
+      "references": [
+        "https://dermnetnz.org/topics/allergic-contact-dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-044",
+      "sourceQuestionDigest": "096560091577effea92b3772250a39fa01e2fe831ec85376611f0d82592201fa",
+      "key": "B",
+      "optionRationales": {
+        "A": "Phenomenology emphasizes the meaning of lived experiences.",
+        "B": "Ethnography observes and interprets group culture, shared norms and practices in their natural setting.",
+        "C": "A randomized crossover trial assigns treatments over different periods; no treatments are assigned here.",
+        "D": "A case-control design compares prior exposures between groups selected on outcome status."
+      },
+      "references": [
+        "https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-045",
+      "sourceQuestionDigest": "30bd31607b88f7f8b1cd441daef6d75fb38a774e602257d386ae6c8c51f278f3",
+      "key": "A",
+      "optionRationales": {
+        "A": "The carnitine shuttle transports long-chain fatty acyl groups across the inner mitochondrial membrane into the matrix, where beta-oxidation occurs.",
+        "B": "Glucose transport into the nucleus is not a function of carnitine.",
+        "C": "Red blood cells lack mitochondria; the shuttle does not export ketone bodies from them.",
+        "D": "Pancreatic lipase hydrolyzes dietary triglycerides in the intestine, rather than the carnitine shuttle."
+      },
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK556002/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-046",
+      "sourceQuestionDigest": "781eb800cd8a090ef9b28ffb8db2d164a53078879be7eb4961491478177ae1a4",
+      "key": "B",
+      "optionRationales": {
+        "A": "GLIM includes a short-duration severe reduction branch and a longer-duration branch for reduced intake; not all cases must fall below 50%.",
+        "B": "The patient’s intake fell from meeting estimated needs to 70% for three weeks. This is a reduction lasting more than two weeks, meeting the etiologic intake criterion even though intake exceeds half of requirements. GLIM diagnosis also requires a phenotypic criterion.",
+        "C": "Low BMI is one possible phenotypic criterion, not a prerequisite for assessing reduced intake.",
+        "D": "Three weeks exceeds the two-week duration used in the longer reduction branch."
+      },
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12053077/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-047",
+      "sourceQuestionDigest": "845da28066f23a2210836c59f4dba3bad31d4c57987a12b7369ebdd558648eda",
+      "key": "C",
+      "optionRationales": {
+        "A": "Alcohol is unsuitable for treating hypothermia.",
+        "B": "An alert person who can swallow safely may drink; oral intake is not universally prohibited.",
+        "C": "A warm nonalcoholic drink and suitable carbohydrate snack may help an alert person with safe swallowing while medical help is arranged.",
+        "D": "An ice-cold drink is not an appropriate warming measure."
+      },
+      "references": [
+        "https://www.nhs.uk/conditions/hypothermia/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-048",
+      "sourceQuestionDigest": "18ff769bb21c5010b35565c58d42e00863c65fa61c2828f18b31c94d5e102145",
+      "key": "D",
+      "optionRationales": {
+        "A": "A superficial abrasion would not explain continuing cognitive difficulty.",
+        "B": "Hair growth variation does not explain memory impairment.",
+        "C": "Learning difficulty following significant oxygen deprivation should not be assumed to be a normal developmental milestone.",
+        "D": "Severe hypoxia from drowning can injure the brain, causing persistent cognitive or neurological impairment."
+      },
+      "references": [
+        "https://iris.who.int/bitstream/handle/10665/364455/9789290210115-eng.pdf#page=67"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-049",
+      "sourceQuestionDigest": "203d508318525c02b28c5d0b9c40ea3359838771fae7b87ca16f82fb3239298b",
+      "key": "C",
+      "optionRationales": {
+        "A": "The person's report and observed expression differ, so recording both as cheerful loses important information.",
+        "B": "This reverses subjective mood and observed affect.",
+        "C": "Mood is the person's reported emotional state; affect is the emotional expression observed during assessment. Document both separately.",
+        "D": "Both the report and observational information are available."
+      },
+      "references": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-050",
+      "sourceQuestionDigest": "f86f7a65cc054928adf62c00d374ff1de7fb8dfd689cbc622aae95e2f217a7b4",
+      "key": "A",
+      "optionRationales": {
+        "A": "Following a spoken request without a gesture samples comprehension, or receptive language. Hearing, familiarity and willingness can affect the response.",
+        "B": "Naming a picture requires producing a word, an expressive-language task.",
+        "C": "Counting spoken words samples expressive vocabulary rather than comprehension.",
+        "D": "Imitating an animal sound samples vocal output and imitation, not direct understanding of a spoken instruction."
+      },
+      "references": [
+        "https://www.cdc.gov/act-early/milestones/18-months.html"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-051",
+      "sourceQuestionDigest": "e89b850e9475de4d30b315668414f050649b948dd999700b843353cd7a6dd8c2",
+      "key": "D",
+      "optionRationales": {
+        "A": "Frequent handwashing can cause cumulative irritation without an IgE-mediated allergy.",
+        "B": "Melanocyte loss typically affects pigmentation, not the characteristic dry, fissured hand skin.",
+        "C": "Fungal infection is a differential diagnosis, but wet-work dermatitis is not necessarily fungal.",
+        "D": "Repeated wet work and detergents can damage the skin barrier, producing irritant contact dermatitis even without sensitization."
+      },
+      "references": [
+        "https://dermnetnz.org/topics/irritant-contact-dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-052",
+      "sourceQuestionDigest": "50d619ebf98a14aab0ae988b37118c0d10ecafcee7d8381d7639ceb9917207b8",
+      "key": "C",
+      "optionRationales": {
+        "A": "The difference between the estimated due date at 40 weeks and birth at 32 weeks is eight weeks, approximately two months; that is the correction, not the corrected age.",
+        "B": "Six months is chronological age, before correcting for prematurity.",
+        "C": "Estimated prematurity = 40 − 32 = 8 weeks, about 2 months. Corrected age = 6 months − about 2 months = about 4 months. Use actual dates or weeks for precise assessment.",
+        "D": "Adding rather than subtracting the prematurity interval incorrectly gives eight months."
+      },
+      "references": [
+        "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-053",
+      "sourceQuestionDigest": "a927e488d46578a3694fa9a0b6d28d2db559ef81fdfad78bef44b73bd49e4bc9",
+      "key": "B",
+      "optionRationales": {
+        "A": "Adequate depth does not make an excessive compression rate acceptable.",
+        "B": "AHA adult BLS recommends 100–120 compressions per minute with adequate depth and full recoil. Coach the rescuer toward that range.",
+        "C": "Sixty compressions per minute is substantially below the recommended adult range.",
+        "D": "One hundred eighty per minute exceeds the recommended target and may compromise quality."
+      },
+      "references": [
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-054",
+      "sourceQuestionDigest": "3cef01059339a5d998d41a3eb5bfc4d741d130c78c4af5d440c60d03c52f5048",
+      "key": "A",
+      "optionRationales": {
+        "A": "Persistent intrusive memories may signal trauma-related distress and warrant assessment and referral for appropriate support.",
+        "B": "ICU recovery can involve psychological as well as physical symptoms.",
+        "C": "Flashbacks alone are insufficient to establish a diagnosis of PTSD.",
+        "D": "Physical rehabilitation may help function but cannot replace assessment of trauma-related symptoms."
+      },
+      "references": [
+        "https://www.nice.org.uk/guidance/cg83/chapter/Recommendations"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-055",
+      "sourceQuestionDigest": "95a6b30a14b73d977fe56dc24628d873e1db6ae66b59de389814e446a9b4c034",
+      "key": "B",
+      "optionRationales": {
+        "A": "Factorial designs can assign participants to combinations of interventions in parallel; not everyone must receive every treatment sequentially.",
+        "B": "A factorial design evaluates main effects and whether one intervention's effect changes in the presence of another, called an interaction.",
+        "C": "Qualitative saturation addresses whether additional qualitative data add new insights.",
+        "D": "Census sampling concerns recruitment, not assignment of intervention combinations."
+      },
+      "references": [
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-056",
+      "sourceQuestionDigest": "eba2efc7ab9f825ffdfdd88db975ee4d8c62894684806f8bce9af76e780694e6",
+      "key": "B",
+      "optionRationales": {
+        "A": "Ancylostoma duodenale has prominent teeth in the buccal capsule.",
+        "B": "Necator americanus has characteristic cutting plates in the buccal capsule.",
+        "C": "Ascaris is a different intestinal nematode.",
+        "D": "Trichuris is whipworm."
+      },
+      "references": [
+        "https://www.cdc.gov/dpdx/hookworm/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-057",
+      "sourceQuestionDigest": "d9a2f842fc5ae6b262ed2394686a1a1a9cc375e00ef74584751b64d83e51ec20",
+      "key": "D",
+      "optionRationales": {
+        "A": "GLUT4 supports insulin-stimulated glucose uptake in tissues such as skeletal muscle and adipose tissue, not the main apical intestinal sodium-glucose transport.",
+        "B": "The sodium-potassium ATPase maintains the sodium gradient that powers SGLT1; it does not itself cotransport glucose.",
+        "C": "Aquaporin-2 regulates water permeability in renal collecting ducts.",
+        "D": "SGLT1 uses the sodium gradient to cotransport glucose and galactose from the intestinal lumen across the apical enterocyte membrane."
+      },
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK545201/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-058",
+      "sourceQuestionDigest": "9cf28688f1ae87678c488f800e7d3f8548b897655d2531082c7f8a219b89a9c7",
+      "key": "A",
+      "optionRationales": {
+        "A": "Glucagon signals the liver to break down stored glycogen during fasting, supporting circulating glucose.",
+        "B": "Insulin favors glucose uptake and glycogen synthesis after feeding.",
+        "C": "Calcitonin is involved in calcium regulation.",
+        "D": "Aldosterone mainly regulates renal sodium and potassium handling."
+      },
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-059",
+      "sourceQuestionDigest": "903524840f4c3fbcf07f5a79800d3ad44c4a61d9ad4d38aeb0910b5536934359",
+      "key": "D",
+      "optionRationales": {
+        "A": "A ratio around 0.8 is a typical teaching estimate for overall ventilation/perfusion, not this obstructed unit.",
+        "B": "An idealized unit with ventilation but no perfusion represents dead space, with a ratio tending to infinity.",
+        "C": "A ratio of 1 represents matched ventilation and perfusion.",
+        "D": "Here ventilation V = 0 and perfusion Q is positive. V/Q = 0/Q = 0, the idealized shunt condition."
+      },
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090562/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-060",
+      "sourceQuestionDigest": "b72730ddd50c6bbceb4703deba16beff7a40de0ecb44b9b57af89936d79a2a3f",
+      "key": "C",
+      "optionRationales": {
+        "A": "Pleural fluid can dampen transmission of palpable vocal vibrations to the chest wall.",
+        "B": "Air in the pleural space can reduce transmitted fremitus.",
+        "C": "Consolidated lung tissue can transmit vocal vibrations better than aerated lung when its bronchus is patent, increasing tactile fremitus.",
+        "D": "An obstructed supplying bronchus can reduce transmission of vocal vibrations."
+      },
+      "references": [
+        "https://www.msdmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-patient-with-pulmonary-issues"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-061",
+      "sourceQuestionDigest": "589d9e4f43ad901b988b21c45330244d30ba03a3dcf87f1d7622942e08baf567",
+      "key": "A",
+      "optionRationales": {
+        "A": "Photodynamic therapy uses a photosensitizing medicine activated by targeted light to treat selected abnormal macular vessels under specialist care.",
+        "B": "Ultrasound fragmentation of the lens is phacoemulsification for cataract.",
+        "C": "Topical beta blockers reduce aqueous production and intraocular pressure, not through photodynamic therapy.",
+        "D": "Photodynamic therapy does not regenerate all lost photoreceptors."
+      },
+      "references": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/treatments-wet-amd-advanced-neovascular-amd"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-062",
+      "sourceQuestionDigest": "9a0b2cca87f4892187ca5ca0c446fd449fa519cb30119b5a1b43fd3350bc73cf",
+      "key": "D",
+      "optionRationales": {
+        "A": "Residual analgesia does not explain new fever, tenderness and progressively abnormal bowel control several days after epidural discontinuation.",
+        "B": "A normal surgical wound cannot exclude infection around the neuraxial structures.",
+        "C": "New sphincter dysfunction with fever is an emergency warning sign, not routine constipation.",
+        "D": "Possible epidural infection or compressive pathology requires urgent emergency clinical assessment because delayed intervention may risk permanent neurological injury."
+      },
+      "references": [
+        "https://www.cuh.nhs.uk/patient-information/post-epidural-infusioninjection-discharge-instructions/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-063",
+      "sourceQuestionDigest": "6c998121fd87ae4e719806f96a9a54767a0040d7eb69c597edfa8090fa95d22c",
+      "key": "B",
+      "optionRationales": {
+        "A": "A confounder is a common cause of exposure and outcome; the proposed walking behavior occurs after the intervention.",
+        "B": "Walking frequency is a proposed mediator, an intermediate variable through which the program may affect independence. Establishing mediation requires appropriate causal assumptions and evidence.",
+        "C": "A sampling frame lists eligible units; walking frequency is a measured behavior.",
+        "D": "A randomization sequence determines group allocation rather than describing an intermediate behavioral response."
+      },
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3139764/"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    },
+    {
+      "selectionId": "reuse-064",
+      "sourceQuestionDigest": "82872913ac8e2a2e8e0bb94e0d9373059f8cb8dbafd18d5142d6ec1f1f191a7f",
+      "key": "C",
+      "optionRationales": {
+        "A": "Vitamin C does not directly turn into fat in the stool and increase fecal fat measurements.",
+        "B": "Guaiac test interference does not directly increase microscopic parasite egg counts.",
+        "C": "As a reducing agent, vitamin C can inhibit the oxidation that produces the color change in guaiac testing, creating a false-negative result; follow test-specific preparation guidance.",
+        "D": "FIT detects human hemoglobin through antibodies; vitamin C does not synthesize globin to produce the proposed false-positive mechanism."
+      },
+      "references": [
+        "https://medlineplus.gov/ency/article/003393.htm"
+      ],
+      "clinicalReview": "pending",
+      "difficultyReview": "pending"
+    }
+  ]
+}
