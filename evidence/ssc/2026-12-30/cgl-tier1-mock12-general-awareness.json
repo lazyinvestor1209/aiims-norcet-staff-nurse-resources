@@ -450,28 +450,28 @@
   {
     "id": "ssc:cgl-t1-m12-g15",
     "chapterId": "ga-science",
-    "topicId": "plant-reproduction",
-    "objective": "Apply vegetative propagation principle to potato eyes and Bryophyllum leaf-margin buds",
+    "topicId": "evolution",
+    "objective": "Infer analogy and convergent evolution from independently evolved flight structures in bird and dragonfly",
     "difficulty": "medium",
-    "text": "A gardener wishes to grow new plants without seeds. She has potato pieces with visible eyes and Bryophyllum leaves with tiny buds along the margins. Which explanation connects the two suitable plant materials?",
+    "text": "A student compares a dragonfly wing with a bird wing. Both help the animals fly, but the dragonfly has a thin, veined wing without forelimb bones and the bird has a wing formed from a modified vertebrate forelimb. Which conclusion best explains the similarity in function?",
     "options": [
-      "Both produce new plants only after pollen fertilises an ovule",
-      "Both need a newly formed seed inside every piece before a shoot can grow",
-      "The potato uses root hairs and Bryophyllum uses pollen grains to produce new plants",
-      "Both have buds in vegetative structures that can develop into new plants under suitable conditions"
+      "They are homologous flight structures from a common ancestral wing",
+      "They demonstrate divergent evolution of one shared wing structure",
+      "Both structures are vestigial remnants without a present function",
+      "They are analogous flight structures produced by convergent evolution"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This describes a route involving sexual reproduction. Potato eyes and Bryophyllum leaf-margin buds can grow without pollen fertilising an ovule.\n\nB. Incorrect. Neither method depends on a new seed forming first. They use an existing part of the plant containing a bud.\n\nC. Incorrect. Root hairs absorb water and dissolved minerals. Pollen participates in sexual reproduction. Neither explains the buds described in the potato tuber and Bryophyllum leaf.\n\nD. Correct. A potato tuber is a modified stem with buds in its eyes. Bryophyllum can develop vegetative buds along the margins of its leaves. Under suitable growing conditions these buds can generate shoots and new plants without seed production.",
+    "rationale": "A. Incorrect. Homologous structures share a basic anatomical origin, even when their functions differ. The two wings described have different underlying structural origins; their similar use does not establish homology as wings.\n\nB. Incorrect. Divergent evolution is the development of different forms from a shared ancestral structure under different selection pressures. The described resemblance developed in structures with different origins, rather than representing divergence of a single shared wing structure.\n\nC. Incorrect. Vestigial structures are reduced remnants of structures that were functional in ancestors. Both of these wings retain the active flight function, so that description does not fit.\n\nD. Correct. A bird wing is a modified bony forelimb, while the dragonfly has a thin wing with supporting veins rather than that bony arrangement. Both enable flight, but their anatomical origins differ. This shared function arising independently is convergent evolution, and the wings are analogous structures.",
     "optionRationales": [
-      "This describes a route involving sexual reproduction. Potato eyes and Bryophyllum leaf-margin buds can grow without pollen fertilising an ovule.",
-      "Neither method depends on a new seed forming first. They use an existing part of the plant containing a bud.",
-      "Root hairs absorb water and dissolved minerals. Pollen participates in sexual reproduction. Neither explains the buds described in the potato tuber and Bryophyllum leaf.",
-      "A potato tuber is a modified stem with buds in its eyes. Bryophyllum can develop vegetative buds along the margins of its leaves. Under suitable growing conditions these buds can generate shoots and new plants without seed production."
+      "Homologous structures share a basic anatomical origin, even when their functions differ. The two wings described have different underlying structural origins; their similar use does not establish homology as wings.",
+      "Divergent evolution is the development of different forms from a shared ancestral structure under different selection pressures. The described resemblance developed in structures with different origins, rather than representing divergence of a single shared wing structure.",
+      "Vestigial structures are reduced remnants of structures that were functional in ancestors. Both of these wings retain the active flight function, so that description does not fit.",
+      "A bird wing is a modified bony forelimb, while the dragonfly has a thin wing with supporting veins rather than that bony arrangement. Both enable flight, but their anatomical origins differ. This shared function arising independently is convergent evolution, and the wings are analogous structures."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Reproduction in Plants, vegetative propagation, physical p2 https://ncert.nic.in/textbook/pdf/gesc108.pdf#page=2; NCERT science kit microscopy, card 137 Potato and Bryophyllum physical p173 https://ncert.nic.in/division/dek/pdf/SSSK_with_Microscope.pdf#page=173. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Biology Evolution, physical pp5–6 https://ncert.nic.in/textbook/pdf/lebo106.pdf#page=6; NCERT Biology laboratory manual, exercise 25 physical p3, dragonfly and bird wing example https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXII/biology/lelm215.pdf#page=3. Independently composed question and explanations; independent peer review pending."
     },
     "examProfiles": [
       "cgl-2026-tier1"
