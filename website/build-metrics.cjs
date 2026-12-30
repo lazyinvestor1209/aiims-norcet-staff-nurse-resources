@@ -97,7 +97,7 @@ function writeQuestionBankCache(rel,md,bank){
  return payload.cacheFingerprint;
 }
 // Count scoreable active stems only; option order, draft records and superseded banks do not earn mission credit.
-const missionStems=new Set();
+const missionStems=new Set(),chapterMockStems=new Set();
 const publicationHolds=JSON.parse(fs.readFileSync(path.join(root,'deployment/publication-holds.json'),'utf8'));
 assert.equal(publicationHolds.schema,1);
 const heldPaths=new Map(publicationHolds.entries.map(row=>[row.path,row]));
@@ -157,7 +157,7 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature,cacheFingerprint};
   if(successorBankPath(rel)){historicalRecords.push({...record,successor:successorBankPath(rel)});continue}
   if(meta.draft||meta.type==='Draft question set'){draftRecords.push(record);continue}
-  for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem){missionStems.add(stem);if(exclusiveVersionedStemCounts.has(stem))exclusiveVersionedStemCounts.set(stem,exclusiveVersionedStemCounts.get(stem)+1)}}
+  for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem){missionStems.add(stem);if(kind==='mock')chapterMockStems.add(stem);if(exclusiveVersionedStemCounts.has(stem))exclusiveVersionedStemCounts.set(stem,exclusiveVersionedStemCounts.get(stem)+1)}}
   records.push(record);totals[kind]+=slots;banks[kind]++;
  }
  records.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
@@ -259,13 +259,36 @@ const masterDir=path.join(root,'Mock-Tests');
 const masterFiles=walk(masterDir).map(f=>({path:path.relative(root,f).split(path.sep).join('/'),markdown:fs.readFileSync(f,'utf8')})).filter(f=>masterPaperProfile(f.path));
 const reviewedDigests=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-releases.json'),'utf8'));
 const masterArchiveManifest=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-archives.json'),'utf8'));
-const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex')},[...missionStems],masterArchiveManifest);
+const masterComposites=JSON.parse(fs.readFileSync(path.join(root,'deployment/master-mock-composites.json'),'utf8'));
+assert.equal(masterComposites.schema,1,'Composite provenance schema');
+assert(masterComposites.papers&&typeof masterComposites.papers==='object'&&!Array.isArray(masterComposites.papers),'Composite provenance manifest map');
+const sourceRecords=new Map(chapters.flatMap(c=>c.records).map(r=>[r.path,r]));
+const sourceLookup=row=>{
+ const record=sourceRecords.get(row.sourcePath),historical=historicalRecords.find(r=>r.path===row.sourcePath);
+ // Never use a held draft or a published chapter mock as a reuse source.
+ if(heldPaths.has(row.sourcePath)||(!record&&!historical)||((record||historical).category!=='mcq'))return null;
+ let raw=fs.readFileSync(path.join(root,row.sourcePath)),blob=createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex');
+ if(blob!==row.sourceBlob){
+  // A later source edit may retain an explicitly review-pinned immutable source snapshot.
+  // This private deployment evidence cannot be included in study inventory.
+  const snapshot=path.join(root,'deployment/nursing/reuse-snapshots',row.sourceBlob+'.md');
+  if(!fs.existsSync(snapshot))return null;
+  raw=fs.readFileSync(snapshot);blob=createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex');
+ }
+ const md=raw.toString('utf8'),found=parseBank(md).items.filter(q=>q.id===row.sourceId);
+ if(found.length!==1)return null;
+ const q=found[0],active=missionStems.has(normalizeMissionStem(q.stem));
+ if(record&&active&&!record.questionKeys.includes(practiceKey(q)))return null;
+ return {q,category:'mcq',reviewable:true,blob,digest:createHash('sha256').update(raw).digest('hex'),active};
+};
+const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex'),sourceLookup,chapterMockStems},[...missionStems],masterArchiveManifest,masterComposites.papers);
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
  const file=masterFiles.find(f=>f.path===record.path);
  for(const item of parseBank(file.markdown).items)missionStems.add(normalizeMissionStem(item.stem));
 }
-assert.equal(missionStems.size-beforeMaster,masterSeries.slots,'Master series must add one distinct active stem per scored question');
+const reusedActive=masterSeries.records.reduce((n,r)=>n+(r.composition?.activeReusedQuestions??0),0);
+assert.equal(missionStems.size-beforeMaster,masterSeries.slots-reusedActive,'Master series adds every fresh stem and only previously inactive reused stems');
 const activeRecords=[...chapters.flatMap(c=>c.records),...masterSeries.records];
 const activeSlots=cats.reduce((sum,k)=>sum+totals[k],0)+masterSeries.slots;
 const scoreableOccurrences=activeRecords.reduce((sum,r)=>sum+r.scoreable,0);

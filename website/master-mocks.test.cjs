@@ -128,3 +128,38 @@ assert.deepEqual(actual(livePath,liveMd,liveDigest).records[0].difficulty,{easy:
 assert.throws(()=>actual(livePath,liveMd+'\n',digest(liveMd+'\n')),/Immutable legacy difficulty pin differs/);
 assert.throws(()=>actual('Mock-Tests/NORCET-Mains-Test-Series-099-160.md',liveMd,liveDigest),/Expected 64 easy/);
 console.log('New 40/40/20 master difficulty, section balance and immutable migration pins passed.');
+
+// Transparent reuse exception: only exact reviewed original practice items;
+// a synthetic fixture never appears in active study source or learner history.
+{
+ const {questionDigest,sha}=require('./master-composite.cjs');
+ const bank=parseBank(mainsMd), sourceRows=new Map(), reused=[],fresh=[],activeStems=[];
+ const excluded=new Set([0,1,2,17,18,19,32,35]);
+ for(const [i,item] of bank.items.entries()){
+  if(excluded.has(i%40)){fresh.push({position:i+1,questionDigest:questionDigest(item),reviewer:'synthetic independent review'});continue}
+  const source={...item,id:'8-'+i},sourcePath='Chapters/'+chapters[i%35]+'/MCQs/Fixture-'+i+'.md',sourceBlob='a'.repeat(40),sourceFileDigest='b'.repeat(64);
+  const row={position:i+1,sourcePath,sourceId:source.id,sourceBlob,sourceFileDigest,sourceQuestionDigest:questionDigest(source),sourcePracticeKey:practiceKey(source),mockRationaleDigest:sha(item.explanation),difficulty:questionDifficulty(source),reviewer:'synthetic independent review',primaryReferences:['https://example.invalid/synthetic-only']};
+  reused.push(row);activeStems.push(item.stem);sourceRows.set(sourcePath,{q:source,category:'mcq',reviewable:true,blob:sourceBlob,digest:sourceFileDigest,active:true});
+ }
+ const entry={schema:1,sourceCommit:'c'.repeat(40),paperDigest:digest(mainsMd),reused,fresh,reviewDigest:sha(JSON.stringify([reused,fresh]))};
+ const h={...helpers,sourceLookup:row=>sourceRows.get(row.sourcePath),chapterMockStems:new Set()};
+ const runComposite=(e=entry,hs=h,stems=activeStems,files=[{path:mainsPath,markdown:mainsMd}],release={[mainsPath]:digest(mainsMd)})=>buildMasterCatalog(files,chapters,release,hs,stems,{},e?{[mainsPath]:e}:{});
+ const resign=e=>({...e,reviewDigest:sha(JSON.stringify([e.reused,e.fresh]))});
+ const mutate=(i,fields)=>resign({...entry,reused:entry.reused.map((r,j)=>j===i?{...r,...fields}:r)});
+ const cat=runComposite();assert.equal(cat.slots,160);assert.deepEqual(cat.records[0].composition,{reusedQuestions:128,newQuestions:32,activeReusedQuestions:128});
+ assert.equal(new Set([...activeStems,...bank.items.map(q=>q.stem)]).size-activeStems.length,32);
+ assert.throws(()=>runComposite(null),/Duplicate normalized stem/);
+ assert.throws(()=>runComposite({...entry,reviewDigest:'f'.repeat(64)}),/composite provenance/);
+ assert.throws(()=>runComposite(mutate(0,{sourcePracticeKey:'forged'})),/Source bytes/);
+ assert.throws(()=>runComposite(mutate(0,{sourceQuestionDigest:'d'.repeat(64)})),/Source bytes/);
+ assert.throws(()=>runComposite(mutate(0,{sourceId:'not-original'})),/Source bytes/);
+ assert.throws(()=>runComposite(mutate(0,{sourcePath:'Chapters/'+chapters[0]+'/Mock-Tests/Fixture.md'})),/Malformed/);
+ assert.throws(()=>runComposite(mutate(0,{sourceBlob:'d'.repeat(40)})),/Source bytes/);
+ assert.throws(()=>runComposite(entry,{...h,chapterMockStems:new Set([normalizedStem(activeStems[0])])}),/chapter-mock/);
+ assert.throws(()=>runComposite(entry,{...h,sourceLookup:()=>null}),/Source bytes/);
+ assert.throws(()=>runComposite(entry,h,[...activeStems,bank.items[0].stem]),/Duplicate normalized stem/);
+ const second=mainsPath.replace('012','013');assert.throws(()=>runComposite(entry,h,activeStems,[{path:mainsPath,markdown:mainsMd},{path:second,markdown:mainsMd}],{[mainsPath]:digest(mainsMd),[second]:digest(mainsMd)}),/Duplicate normalized stem/);
+ const archivedSource=new Map(sourceRows);const first=reused[0];archivedSource.set(first.sourcePath,{...archivedSource.get(first.sourcePath),active:false});
+ assert.deepEqual(runComposite(entry,{...h,sourceLookup:r=>archivedSource.get(r.sourcePath)},activeStems.slice(1)).records[0].composition,{reusedQuestions:128,newQuestions:32,activeReusedQuestions:127});
+ console.log('Reviewed composite reuse: exact provenance, 128/32 count, duplicate and archived-source regressions passed.');
+}
