@@ -74,9 +74,11 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           git rev-parse --verify "$BASE_SHA^{commit}" >/dev/null
-          if ! git diff --quiet "$BASE_SHA" HEAD -- deployment/nursing/structured-bank-pilot/; then
+          if ! git diff --quiet "$BASE_SHA" HEAD -- deployment/nursing/structured-bank-pilot/ content/nursing/; then
             node deployment/nursing/structured-bank-pilot/verify.cjs --verify-built
             node deployment/nursing/structured-bank-pilot/shadow.cjs
+            node deployment/nursing/structured-bank-pilot/verify-canonical-cohort.cjs --verify-built
+            node deployment/nursing/structured-bank-pilot/verify-canonical-reader-preview.cjs
           fi
       - name: JustMockAI branding across generated public pages and responsive themes
         run: python website/brand-smoke.py
@@ -84,5 +86,7 @@ jobs:
         run: python website/ssc-progress-polish-smoke.py
       - name: Study backup transfer across isolated browser origins
         run: python website/study-backup-smoke.py
+      - name: Bounded Nursing JSON-first native and legacy reader parity
+        run: python website/nursing-canonical-reader-smoke.py
       - name: Browser integration at desktop and mobile widths
         run: python website/browser-smoke.py

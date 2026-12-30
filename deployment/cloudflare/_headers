@@ -7,6 +7,8 @@
   X-Robots-Tag: noindex
 /source-cache/*
   Cache-Control: no-cache
+/nursing-canonical-cache/*
+  Cache-Control: no-cache
 /study-metrics.json
   Cache-Control: no-cache
 /study-home-metrics.json

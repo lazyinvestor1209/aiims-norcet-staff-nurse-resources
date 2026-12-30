@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "nursing-json-first-release",
+  "state": "enabled-after-reviewed-runtime-build",
+  "manifestSha256": "80fa1e6b4c21471cb132d389df8394c2a7e86c26365714f8a003ee8e14e64443",
+  "enabledBankIds": [
+    "nursing:anatomy-physiology:body-organization-homeostasis:v1",
+    "nursing:endocrine:medullary-anaplastic-thyroid:v1"
+  ],
+  "legacyFallback": "exact-reviewed-source-digest"
+}

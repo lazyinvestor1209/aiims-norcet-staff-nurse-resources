@@ -59,6 +59,8 @@ class PackagingTest(unittest.TestCase):
             self.assertIn("X-Frame-Options: DENY", headers)
             self.assertIn("camera=(self), fullscreen=(self), microphone=(), geolocation=()", headers)
             self.assertIn("/study-home-metrics.json\n  Cache-Control: no-cache", headers)
+            self.assertIn("/nursing-canonical-cache/*\n  Cache-Control: no-cache", headers)
+            self.assertNotIn("/nursing-canonical-cache/*\n  ! X-Robots-Tag", headers)
             missing = (output / "404.html").read_text(encoding="utf-8")
             self.assertIn('name="robots" content="noindex, follow"', missing)
             for route in ('/exams?exam=all', '/exams?exam=ssc', '/?exam=nursing', '/contact'):
