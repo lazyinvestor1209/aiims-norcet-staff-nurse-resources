@@ -179,6 +179,7 @@
       "verified_at": "2026-12-29T02:20:22.873052+00:00"
     },
     "2026-12-30-0600": {
+      "creation_id": "17891318259533697",
       "kind": "carousel",
       "media_commit": "6f035a3b7c35649cfe9d16367ae66cea8de01174",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-0600",
@@ -188,7 +189,7 @@
         "math-profit-51"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Profit and loss": [
           "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2825-09-2024%29-shift-2.pdf"
