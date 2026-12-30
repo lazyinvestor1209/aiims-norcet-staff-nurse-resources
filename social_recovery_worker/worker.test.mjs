@@ -3,8 +3,8 @@ import {CONTRACTS} from "./contract.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker,{RecoveryCoordinator,runRecovery,scanAccount} from "./worker.mjs";
-import {GitHub} from "./github.mjs";
-import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
+import {GitHub,approvalKey} from "./github.mjs";
+import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 const BASE="https://api.github.com/repos/"+REPO;
@@ -452,4 +452,59 @@ test("47 GET budget exhaustion before POST is provably stopped-before-post and c
  assert.equal(ctx.posts.length,0);
  ctx.commentStamp=new Date(at(10,20)).toISOString();
  assert.equal((await run(s,ctx,{storage,clock:()=>at(10,20)})).status,"recovery-comment-confirmed");assert.equal(ctx.posts.length,1);
+});
+
+test("owner's exact cutover-day Exams 06 and 10 waivers never comment while later slots and next days remain eligible",async()=>{
+ const time=Date.parse("2026-12-30T14:10:00+05:30"),slots=catchupSlots("exams",CUTOVER,time);
+ const [early,morning,later]=slots;
+ assert.deepEqual(Object.keys(OWNER_WAIVERS),[early.recoveryKey,morning.recoveryKey]);
+ assert.equal(ownerWaiver(early),"owner-requested-no-backfill-2026-12-30");
+ assert.equal(ownerWaiver(morning),ownerWaiver(early));assert.equal(ownerWaiver(later),null);
+ assert.equal(ownerWaiver(catchupSlots("exams",time+86400000-8*60*60000,time+86400000)[0]),null);
+ assert.ok(catchupSlots("nursing",CUTOVER,time).every(s=>ownerWaiver(s)===null));
+ for(const slot of [early,morning]){
+  const ctx=fake(slot),storage=new MemoryStorage();
+  const out=await run(slot,ctx,{storage,clock:()=>time});
+  assert.equal(out.status,"owner-waived-no-recovery");assert.equal(ctx.posts.length,0);assert.equal(await storage.get("claim"),undefined);
+  ctx.runs[slot.route.id]=[{...workflowRun(ctx,slot.route,"in_progress",null,"issue_comment"),created_at:new Date(time-60000).toISOString()}];
+  assert.equal((await run(slot,ctx,{storage,clock:()=>time})).status,"publisher-active");
+  assert.equal(ctx.posts.length,0);ctx.runs={};
+  ctx.ledger.slots[slot.nominalKey]={status:"publishing"};
+  assert.equal((await run(slot,ctx,{storage,clock:()=>time})).status,"slot-occupied");
+  delete ctx.ledger.slots[slot.nominalKey];
+  await storage.put("claim",{key:slot.recoveryKey,status:"uncertain",attempt:1,at:new Date(time).toISOString()});
+  assert.equal((await run(slot,ctx,{storage,clock:()=>time})).status,"comment-outcome-unknown");
+  assert.equal(ctx.posts.length,0);
+  ctx.ledger.slots[slot.nominalKey]=publishEntry(slot.route,slot);
+  assert.equal(slotStatus(ctx.ledger,slot),"already-published");
+  assert.equal((await run(slot,ctx,{storage:new MemoryStorage(),clock:()=>time})).status,"already-published");
+ }
+ const ctx=fake(early),storage=new MemoryStorage(),slotStores=new Map(),chosen=[];
+ const scan=()=>scanAccount({account:"exams",github:new GitHub("fixture",ctx.fetch),storage,clock:()=>time,runSlot:async slot=>{
+  chosen.push(slot.hour);if(!ownerWaiver(slot))return {route:slot.route.id,slot:slot.nominalKey,status:"audit-would-recover"};
+  const mem=slotStores.get(slot.recoveryKey)??new MemoryStorage();slotStores.set(slot.recoveryKey,mem);
+  return run(slot,ctx,{storage:mem,clock:()=>time});
+ }});
+ assert.equal((await scan()).status,"owner-waived-no-recovery");
+ assert.equal((await scan()).status,"owner-waived-no-recovery");
+ assert.equal((await scan()).slot,later.nominalKey);
+ assert.deepEqual(chosen,[6,10,14]);assert.deepEqual(Object.keys(await storage.get("waived")),Object.keys(OWNER_WAIVERS));
+ assert.deepEqual(await storage.get("pending"),[]);assert.equal(ctx.posts.length,0);
+ assert.deepEqual(ctx.ledger.slots,{});
+});
+
+test("waiver never advances a stopped-before-POST retry with unresolved previous confirmed comment",async()=>{
+ const now=Date.parse("2026-12-30T14:10:00+05:30"),s=catchupSlots("exams",CUTOVER,now)[1],ctx=fake(s),storage=new MemoryStorage(),created=new Date(s.nominal+10*60000).toISOString();
+ const prior={key:s.recoveryKey,status:"stopped-before-post",attempt:2,commentId:9001,commentIds:[9001],approvedMain:main,contractVersion:3,approvalKey:approvalKey(s.route),at:new Date(now-60000).toISOString()};
+ ctx.comments=[{id:9001,body:s.command,user:person,author_association:"OWNER",issue_url:BASE+"/issues/"+s.route.issue,created_at:created,updated_at:created}];
+ await storage.put("claim",prior);
+ assert.equal((await run(s,ctx,{storage,clock:()=>now})).status,"retry-run-unconfirmed");
+ ctx.runs[s.route.id]=[{...workflowRun(ctx,s.route,"completed","success","issue_comment"),head_sha:main,display_title:"Owner comment 9001",created_at:created}];
+ assert.equal((await run(s,ctx,{storage,clock:()=>now})).status,"retry-run-not-proven-failed");
+ ctx.runs[s.route.id][0].conclusion="failure";ctx.jobs.jobs[0].conclusion="failure";
+ assert.equal((await run(s,ctx,{storage,clock:()=>now})).status,"owner-waived-no-recovery");
+ assert.deepEqual(await storage.get("claim"),prior);assert.equal(ctx.posts.length,0);
+ await storage.put("claim",{...prior,commentId:null});
+ assert.equal((await run(s,ctx,{storage,clock:()=>now})).status,"claim-invalid");
+ assert.equal(ctx.posts.length,0);
 });

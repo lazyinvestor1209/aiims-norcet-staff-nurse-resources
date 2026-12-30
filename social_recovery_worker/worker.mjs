@@ -1,4 +1,4 @@
-import {ACCOUNTS,CUTOVER,ROUTES,catchupSlots,slotFromKey,isDue} from "./registry.mjs";
+import {ACCOUNTS,CUTOVER,ROUTES,catchupSlots,slotFromKey,isDue,ownerWaiver} from "./registry.mjs";
 import {GitHub,Closed,approvalKey} from "./github.mjs";
 import {slotStatus} from "./ledger.mjs";
 
@@ -61,6 +61,26 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
       (prior.commentId&&!ids.includes(prior.commentId))||(prior.status==="sent"&&!prior.commentId))
      return result(slot,"claim-invalid");
   }
+  const waiver=ownerWaiver(slot);
+  if(waiver){
+   // Owner explicitly waived recovery, never create or retry any comment.
+   // A previously started publication may finish: don't fabricate a ledger
+   // result and don't bypass a genuine outstanding publishing uncertainty.
+   await github.identity();
+   const [main,state]=await Promise.all([github.ref("main"),github.ref(slot.route.branch)]);
+   const status=slotStatus(await github.ledger(slot.route.branch,state),slot);
+   if(status==="already-published")return result(slot,status);
+   if(!["missing","slot-known-preintent-failure"].includes(status))return result(slot,status);
+   const ids=await github.assertNoPrimary(slot,main,clock());
+   if(previousIds(prior).length){
+    if(!prior?.commentId)throw new Closed("claim-invalid");
+    const proof=await github.comments(slot,prior,null);
+    if(!proof||proof.workflowId!==ids[slot.route.id]||proof.head!==prior.approvedMain)throw new Closed("retry-run-unconfirmed");
+   }
+   const [latestMain,latestState]=await Promise.all([github.ref("main"),github.ref(slot.route.branch)]);
+   if(main!==latestMain||state!==latestState)throw new Closed("state-changed");
+   return result(slot,"owner-waived-no-recovery",{reason:waiver});
+  }
   // A backoff can be parked only after clean live ledger, active-run and
   // exact prior-comment checks; never equate a confirmed POST with failure.
   const first=await snapshot(github,slot,clock,null,prior);
@@ -121,11 +141,17 @@ async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=
  if(!slots.length&&!pendingRows.length)return {account,status:"no-due-slot",pending:pending.length};
  await github.identity();
  const route=ROUTES.find(r=>r.account===account),state=await github.ref(route.branch),ledger=await github.ledger(route.branch,state);
- async function advance(slot,reason=null){
+ async function advance(slot,reason=null,waiver=null){
   await storage.transaction(async txn=>{
    const current=await txn.get("cursor")??CUTOVER,old=await txn.get("pending")??[];
    const updated=old.filter(p=>p.key!==slot.recoveryKey);
    if(reason)updated.push({key:slot.recoveryKey,next:now+PARKABLE[reason]*MINUTE,reason});
+   if(waiver){
+    if(waiver!==ownerWaiver(slot))throw new Closed("waiver-invalid");
+    const waived=await txn.get("waived")??{};
+    if(!waived||typeof waived!=="object"||Array.isArray(waived)||Object.keys(waived).some(k=>ownerWaiver(slotFromKey(k))!==waived[k]?.reason))throw new Closed("waiver-audit-invalid");
+    await txn.put("waived",{...waived,[slot.recoveryKey]:waived[slot.recoveryKey]??{reason:waiver,recordedAt:new Date(now).toISOString()}});
+   }
    // Bound stored backlog for operator visibility, not eviction.
    if(updated.length>4096)throw new Closed("pending-capacity-reconcile");
    await txn.put("pending",updated);
@@ -135,10 +161,15 @@ async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=
  async function examine(slot){
   const status=slotStatus(ledger,slot);
   if(status==="already-published"){await advance(slot);return null}
-  if(Object.hasOwn(PARKABLE,status)){await advance(slot,status);return result(slot,status,{pending:true})}
-  if(status!=="missing")return result(slot,status);
+  const waiver=ownerWaiver(slot);
+  if(Object.hasOwn(PARKABLE,status)&&!waiver){await advance(slot,status);return result(slot,status,{pending:true})}
+  if(status!=="missing"&&!(waiver&&status==="slot-known-preintent-failure"))return result(slot,status);
   const outcome=await runSlot(slot);
   const reason=outcome?.status;
+  if(reason==="owner-waived-no-recovery"){
+   if(!waiver||outcome?.slot!==slot.nominalKey||outcome?.reason!==waiver)throw new Closed("waiver-invalid");
+   await advance(slot,null,waiver);return outcome;
+  }
   if(Object.hasOwn(PARKABLE,reason)){await advance(slot,reason);return {...outcome,pending:true}}
   // Fresh ledger proof will be needed on the following tick. No advance
   // on successful comment, uncertain outcome, active workflow or unknown.

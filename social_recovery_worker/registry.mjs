@@ -8,6 +8,13 @@ export const FIRST_MINUTE = 10;
 // Permanent catch-up starts at the owner-approved current IST cutover; no expiry.
 export const CUTOVER_DAY = "2026-12-30";
 export const CUTOVER = Date.parse(CUTOVER_DAY+"T00:00:00+05:30");
+// Explicit owner request at 13:09 IST on this single cutover day, not an
+// expiry, recurring exception, publication claim, or mutable scheduler input.
+export const OWNER_WAIVERS=Object.freeze({
+ "1471139370:exams:2026-12-30-0600":"owner-requested-no-backfill-2026-12-30",
+ "1471139370:exams:2026-12-30-1000":"owner-requested-no-backfill-2026-12-30"
+});
+export function ownerWaiver(slot){const exact=slotFromKey(slot?.recoveryKey);return exact&&exact.nominal===slot.nominal&&Object.hasOwn(OWNER_WAIVERS,exact.recoveryKey)?OWNER_WAIVERS[exact.recoveryKey]:null}
 export const HELPER_SHA = "3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6";
 export const ASSET_IDS = Object.freeze({nursing:"17841425951616122",exams:"17841476010893269"});
 const make = (id, account, issue, prefix, branch, kind, hours, workflow, workflowSha, gate, gateSha) =>
