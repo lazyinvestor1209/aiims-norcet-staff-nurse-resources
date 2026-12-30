@@ -380,7 +380,7 @@
     ],
     "translations": {
       "hi": {
-        "text": "एक दौड़ का ट्रैक समान त्रिज्या वाले दो अर्धवृत्ताकार सिरों और 40 मीटर लंबी दो सीधी भुजाओं से बना है। इसकी कुल परिमाप 168 मीटर है। π=22/7 लेकर प्रत्येक अर्धवृत्त की त्रिज्या ज्ञात करें।",
+        "text": "एक दौड़ का ट्रैक समान त्रिज्या वाले दो अर्धवृत्ताकार सिरों और 40 मीटर लंबी दो सीधी भुजाओं से बना है। इसका कुल परिमाप 168 मीटर है। π=22/7 लेकर प्रत्येक अर्धवृत्त की त्रिज्या ज्ञात करें।",
         "options": [
           "7 मीटर",
           "14 मीटर",
@@ -512,47 +512,47 @@
   {
     "id": "rrb:level1-cbt-m01-q11",
     "section": "quant",
-    "chapterId": "quant-arithmetic",
-    "topicId": "percentages",
-    "objective": "Express a known salary increase as a fraction of the new salary rather than the original salary",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Recognise the HCF of two positive integers when one is an exact multiple of the other",
     "difficulty": "easy",
-    "text": "A salary of ₹20,000 increases by ₹2,000. What fraction of the NEW salary is the increase?",
+    "text": "Find the highest common factor (HCF) of 18 and 54.",
     "options": [
-      "1/11",
-      "1/10",
-      "1/9",
-      "1/2"
+      "18",
+      "3",
+      "54",
+      "108"
     ],
     "answer": 0,
-    "rationale": "A. Correct. New salary=20,000+2,000=22,000. Increase/new salary=2,000/22,000=1/11.\n\nB. Incorrect. 1/10 uses the original salary rather than the new salary.\n\nC. Incorrect. 1/9 would use ₹18,000, which is a decreased salary.\n\nD. Incorrect. 1/2 suggests that the increase equals half of the new salary, which is not true.",
+    "rationale": "A. Correct. 54=18×3, so 18 divides both 18 and 54. No common factor can exceed the smaller number 18. Hence HCF=18.\n\nB. Incorrect. 3 divides both numbers, but a larger common factor 18 also divides both.\n\nC. Incorrect. 54 is greater than 18 and does not divide 18.\n\nD. Incorrect. 108 is greater than both numbers and divides neither.",
     "optionRationales": [
-      "New salary=20,000+2,000=22,000. Increase/new salary=2,000/22,000=1/11.",
-      "1/10 uses the original salary rather than the new salary.",
-      "1/9 would use ₹18,000, which is a decreased salary.",
-      "1/2 suggests that the increase equals half of the new salary, which is not true."
+      "54=18×3, so 18 divides both 18 and 54. No common factor can exceed the smaller number 18. Hence HCF=18.",
+      "3 divides both numbers, but a larger common factor 18 also divides both.",
+      "54 is greater than 18 and does not divide 18.",
+      "108 is greater than both numbers and divides neither."
     ],
     "translations": {
       "hi": {
-        "text": "₹20,000 के वेतन में ₹2,000 की वृद्धि होती है। यह वृद्धि नए वेतन का कौन-सा अंश है?",
+        "text": "18 और 54 का महत्तम समापवर्तक (म.स.प.) ज्ञात कीजिए।",
         "options": [
-          "1/11",
-          "1/10",
-          "1/9",
-          "1/2"
+          "18",
+          "3",
+          "54",
+          "108"
         ],
         "optionRationales": [
-          "नया वेतन=20,000+2,000=22,000। वृद्धि/नया वेतन=2,000/22,000=1/11।",
-          "1/10 में नए वेतन के बजाय पुराना वेतन आधार है।",
-          "1/9 के लिए घटा हुआ ₹18,000 वेतन लेना पड़ेगा।",
-          "1/2 का अर्थ वृद्धि नए वेतन की आधी है, जो सही नहीं है।"
+          "54=18×3, इसलिए 18, दोनों संख्याओं 18 और 54 को विभाजित करता है। कोई साझा गुणनखंड छोटी संख्या 18 से बड़ा नहीं हो सकता। अतः म.स.प.=18।",
+          "3 दोनों को विभाजित करता है, लेकिन उससे बड़ा साझा गुणनखंड 18 भी दोनों को विभाजित करता है।",
+          "54, 18 से बड़ा है और 18 को विभाजित नहीं करता।",
+          "108 दोनों संख्याओं से बड़ा है और दोनों में से किसी को विभाजित नहीं करता।"
         ],
-        "rationale": "A. सही. नया वेतन=20,000+2,000=22,000। वृद्धि/नया वेतन=2,000/22,000=1/11।\n\nB. गलत. 1/10 में नए वेतन के बजाय पुराना वेतन आधार है।\n\nC. गलत. 1/9 के लिए घटा हुआ ₹18,000 वेतन लेना पड़ेगा।\n\nD. गलत. 1/2 का अर्थ वृद्धि नए वेतन की आधी है, जो सही नहीं है।"
+        "rationale": "A. सही. 54=18×3, इसलिए 18, दोनों संख्याओं 18 और 54 को विभाजित करता है। कोई साझा गुणनखंड छोटी संख्या 18 से बड़ा नहीं हो सकता। अतः म.स.प.=18।\n\nB. गलत. 3 दोनों को विभाजित करता है, लेकिन उससे बड़ा साझा गुणनखंड 18 भी दोनों को विभाजित करता है।\n\nC. गलत. 54, 18 से बड़ा है और 18 को विभाजित नहीं करता।\n\nD. गलत. 108 दोनों संख्याओं से बड़ा है और दोनों में से किसी को विभाजित नहीं करता।"
       }
     },
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original RRB Level-1 CBT 2027 preparation, based on officially published CEN 09/2025 pattern; not PYQ and not a claim of confirmed CEN 10/2026 scheme. Official RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; Language §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Author worked through English and Hindi; independent review pending."
+      "reference": "Original RRB Level-1 CBT 2027 preparation, based on officially published CEN 09/2025 pattern; not PYQ and not a claim of confirmed CEN 10/2026 scheme. Official RRB CEN 09/2025 §14.1 p28 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28; Language §16.3(d) p31 https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=31. Author worked through English and Hindi; independent review pending. Corroborating official mirrors: RRB Bilaspur §14.1 p28 https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28; WCR §16.3(d) p31 https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -593,11 +593,11 @@
         ],
         "optionRationales": [
           "80 हेक्टेयर=0.8 किमी², जो दिए गए क्षेत्रफल से दस गुना है।",
-          "0.8 दस गुना कम है क्योंकि 0.08×100=8।",
+          "0.8, सही मान का दसवाँ हिस्सा है क्योंकि 0.08×100=8।",
           "0.08 परिवर्तन से पहले वर्ग किलोमीटर का मान है।",
           "100 से गुणा करें: 0.08×100=8 हेक्टेयर।"
         ],
-        "rationale": "A. गलत. 80 हेक्टेयर=0.8 किमी², जो दिए गए क्षेत्रफल से दस गुना है।\n\nB. गलत. 0.8 दस गुना कम है क्योंकि 0.08×100=8।\n\nC. गलत. 0.08 परिवर्तन से पहले वर्ग किलोमीटर का मान है।\n\nD. सही. 100 से गुणा करें: 0.08×100=8 हेक्टेयर।"
+        "rationale": "A. गलत. 80 हेक्टेयर=0.8 किमी², जो दिए गए क्षेत्रफल से दस गुना है।\n\nB. गलत. 0.8, सही मान का दसवाँ हिस्सा है क्योंकि 0.08×100=8।\n\nC. गलत. 0.08 परिवर्तन से पहले वर्ग किलोमीटर का मान है।\n\nD. सही. 100 से गुणा करें: 0.08×100=8 हेक्टेयर।"
       }
     },
     "reviewed": false,
