@@ -44,30 +44,30 @@
     },
     {
       "selectionId": "reuse-002",
-      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
-      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
-      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
-      "sourceQuestionDigest": "b0f1fe7f08790cb394a1b2f548cded3bea471c52dce9700fc9082c50049789a4",
-      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "05f5998e2303d12f8ff7585863104c87c07427199bfb95e9e2078836091fc50f",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://healthit.gov/resources/2025-safer-guide-test-results-reporting-and-follow-up/",
-        "https://ecqi.healthit.gov/cds/about"
+        "https://www.ncbi.nlm.nih.gov/books/NBK1424/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "b0f1fe7f08790cb394a1b2f548cded3bea471c52dce9700fc9082c50049789a4",
       "question": {
-        "id": "15-14",
-        "stem": "A laboratory confirms that an urgent result was finalized, but the ward's electronic inbox did not receive it because of an interface problem. What is the safest next action?",
-        "extra": "**Difficulty:** Difficult | **Topic:** Closed-loop result communication | **Priority:** High | **Provenance:** Original practice",
+        "id": "20-19",
+        "stem": "A child with a fatty acid oxidation disorder develops hypoglycemia with unexpectedly low ketones during fasting. Which mechanism best explains this pattern?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault",
-          "Assume the result was normal because no alert arrived",
-          "Wait until the next shift for the electronic inbox to refresh",
-          "Ask the patient to interpret the laboratory result"
+          "Impaired generation of acetyl-CoA from fatty acids limits ketogenesis",
+          "Excessive ketogenesis consumes all circulating glucose",
+          "Increased glycogen storage directly produces ketones",
+          "Increased hepatic beta-oxidation suppresses all ketone production"
         ],
         "key": "A",
-        "explanation": "**Correct: A. Use the approved alternative communication route, verify receipt by the responsible clinician and report the interface fault**\n\n- **A. Kyun sahi?** Closed-loop communication mein information sirf bhejna kaafi nahi hai. Nurse approved route se urgent result communicate karti hai, responsible clinician ke receipt ko confirm karti hai aur required patient assessment aur escalation karti hai. Interface fault bhi report hota hai taaki doosre patients ke results miss na hon.\n\n- **B. Kyun galat?** Alert nahi aana normal result ka proof nahi hai. Interface problem ke kaaran important report bhi screen par nahi aa sakti.\n\n- **C. Kyun galat?** Next shift tak wait karne se urgent result par action delay ho sakta hai. Electronic delivery fail ho chuki hai, isliye alternative route abhi use karna important hai.\n\n- **D. Kyun galat?** Patient ko result interpret karne ki responsibility dena safe clinical workflow nahi hai. Urgent report qualified care team tak pahunchni chahiye.\n\n**Exam clue:** Sent aur received ek jaise nahi hain. Urgent result ke liye confirmed receipt aur action pathway yaad rakho.\n\n**Academic references:** [SAFER result reporting](https://healthit.gov/resources/2025-safer-guide-test-results-reporting-and-follow-up/) · [Clinical decision support](https://ecqi.healthit.gov/cds/about).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
+        "explanation": "**Correct: A. Impaired generation of acetyl-CoA from fatty acids limits ketogenesis**\n\n- **A.** Jab fatty acid oxidation impaired hoti hai, toh fasting mein liver ko ATP aur acetyl-CoA ka support kam mil sakta hai. Gluconeogenesis aur ketone formation dono disturb ho sakte hain, isliye hypoglycemia ke saath relatively low ketones mil sakte hain. Yeh serious metabolic decompensation ka clue hai aur urgent assessment chahiye.\n- **B.** Is scenario mein ketone level unexpectedly low hai. Excessive ketogenesis is pattern ko explain nahi karti, aur fatty acid oxidation defect ka relevant mechanism substrate aur energy ki kami hai.\n- **C.** Glycogen glucose storage form hai aur ketone production fatty acid-derived acetyl-CoA se related hai. Glycogen storage directly ketone bodies produce nahi karti.\n- **D.** Fasting hepatic beta-oxidation ketone synthesis ke liye acetyl-CoA provide karti hai. Increased beta-oxidation se all ketone production suppress hone ka explanation described disorder se match nahi karta.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK1424/). Indexed source-level evidence. Full item-specific independent review remains pending.\n\n**MCQ practice video:** Verified exact item mapping pending."
       }
     },
     {
@@ -99,29 +99,30 @@
     },
     {
       "selectionId": "reuse-004",
-      "sourcePath": "Chapters/Respiratory-System/MCQs/Respiratory-Advanced-Topic-Wise-32.md",
-      "sourceBlob": "b1417a65d7faba01753d1088baf88c170608ad46",
-      "sourceFileDigest": "134816bb02f2ad08113d7fffa58f1f24235706df8530186f9c7f40aa05d04d11",
-      "sourceQuestionDigest": "7c7b2267da1a4add87a4060ae9a72a1a82b6ee5987fa013720f6f74954b96397",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "9c270047da0a827d629bcc22cd620f2cc145b4cb1569232fa01d6d2f3151f624",
       "chapter": "Respiratory-System",
       "difficulty": "difficult",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3681336/"
+        "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "7c7b2267da1a4add87a4060ae9a72a1a82b6ee5987fa013720f6f74954b96397",
       "question": {
-        "id": "28-27",
-        "stem": "A ventilated patient develops simultaneous increases in peak and plateau pressure. Which cause should be considered?",
-        "extra": "**Difficulty:** Difficult | **Priority:** 🟡 IMPORTANT — critical care enrichment | **Exam focus:** NORCET / Staff Nurse",
+        "id": "53-52",
+        "stem": "In metabolic acidosis, HCO3 is 16 mEq/L. By Winter's formula, which PaCO2 range is expected?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟡 IMPORTANT · NORCET / HP Staff Nurse / PGIMER (original) · Revision overlap",
         "options": [
-          "A simple circuit leak",
-          "An isolated loose connection",
-          "A completely deflated reservoir bag on a face mask",
-          "Reduced respiratory-system compliance"
+          "14–18 mmHg",
+          "40–44 mmHg",
+          "50–54 mmHg",
+          "30–34 mmHg"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Reduced respiratory-system compliance**\n\n**Kyun sahi hai?** Agar tidal volume, flow aur PEEP comparable hain aur peak aur plateau dono pressure badh rahe hain, toh respiratory system ki compliance kam ho sakti hai. ARDS, edema ya chest wall problems jaise causes consider kiye ja sakte hain. Patient ki breathing, oxygenation aur hemodynamic status assess karo. Pressure pattern alone definitive diagnosis nahi hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Simple leak se aam taur par pressure ya volume loss hota hai.\n- **B.** Loose connection typical simultaneous pressure rise ka explanation nahi hai.\n- **C.** Face mask reservoir invasive ventilation pressure measurements ka direct cause nahi hai.\n\n**Exam trick:** Both pressures rise with poor compliance.\n\n**Clinical reference:** [Clinical guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC3681336/)"
+        "explanation": "**Correct answer: D. 30–34 mmHg**\n\n**Kyun sahi hai?** Winter formula expected PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2 hai. 1.5 × 16 + 8 = 32, range 30–34 mmHg. Ye advanced ABG enrichment hai, exact exam depth established nahi hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 14–18 formula ka result nahi hai.\n- **B.** 40–44 expected range se higher hai.\n- **C.** 50–54 aur higher hai, expected compensation nahi.\n\n**Exam trick:** 1.\n\n[Clinical reference](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation)\n\n**▶️ [YouTube MCQ practice — Ambition Nursing Classes, ABG](https://www.youtube.com/watch?v=G_2-0P9EfAg)** — description tags indicate ABG/acid-base practice, exact subtopic and item playback not verified.\n\n**Revision mapping:** Advanced Q5 Winter formula method. Preserve learner history; do not count this as new unique authorship without reconciliation."
       }
     },
     {
@@ -180,30 +181,30 @@
     },
     {
       "selectionId": "reuse-007",
-      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
-      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
-      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
-      "sourceQuestionDigest": "cba6b6014c192d7ec93ecffe930c984db7e661983099ab10ea9e1a7ff1d66ae7",
-      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "8e93e0ee08a71b5669cfedf0c7eecfaa5fdd0a9504eb11340598463b7fe70af1",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "medium",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2017129&lang=2&reg=48",
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537"
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "cba6b6014c192d7ec93ecffe930c984db7e661983099ab10ea9e1a7ff1d66ae7",
       "question": {
-        "id": "10-9",
-        "stem": "A patient wants to use an authorized personal health record application to view and manage linked digital health records. Which function best matches that application?",
-        "extra": "**Difficulty:** Medium | **Topic:** Patient-held digital records | **Priority:** High | **Provenance:** Original practice",
+        "id": "11-10",
+        "stem": "A researcher records blood group as A, B, AB or O. Which measurement level best describes this variable?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "Changing all hospital staff access rights",
-          "Helping the patient access and manage their own health records",
-          "Automatically rewriting a clinician's diagnosis",
-          "Replacing all hospital clinical documentation"
+          "Ordinal",
+          "Nominal",
+          "Interval",
+          "Ratio"
         ],
         "key": "B",
-        "explanation": "**Correct: B. Helping the patient access and manage their own health records**\n\n- **A. Kyun galat?** Hospital staff ke access rights institution aur authorized administrators manage karte hain. Personal health record app ka kaam sabhi staff permissions control karna nahi hai.\n\n- **B. Kyun sahi?** Personal health record app patient ko apne linked records dekhne aur manage karne mein madad kar sakti hai. ABDM environment mein authorized sharing ke options bhi ho sakte hain. Isse patient follow-up ke waqt purane reports access kar sakta hai.\n\n- **C. Kyun galat?** Patient app se report dekh sakta hai, lekin clinician ki diagnosis ko silently rewrite karna iska purpose nahi hai. Correction ke liye proper clinical process zaroori hai.\n\n- **D. Kyun galat?** Hospital ki clinical documentation care delivery ka essential record hai. Patient-held application usse poori tarah replace nahi karti.\n\n**Exam clue:** Personal health record ko patient ki record access aur management se jodo, hospital administrator ki power se nahi.\n\n**Academic references:** [Government of India ABDM personal records](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2017129&lang=2&reg=48) · [Government of India ABDM update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
+        "explanation": "**Correct: B. Nominal**\n\n- **A. Incorrect:** Ordinal categories have an intrinsic order, such as mild, moderate and severe. Blood groups do not have this order.\n\n- **B. Correct:** Blood groups are categories without a natural rank. Assigning numbers as labels does not change the measurement level.\n\n- **C. Incorrect:** An interval scale has meaningful, equal numerical distances. Blood group categories have no numerical spacing.\n\n- **D. Incorrect:** A ratio scale has a meaningful zero and meaningful ratios between values. Blood group labels lack these features.\n\n**Exam clue:** An unordered category is nominal.\n\n**Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
@@ -344,56 +345,58 @@
     },
     {
       "selectionId": "reuse-013",
-      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/10C-Diarrhoea-Dietary-Care-20-MCQs.md",
-      "sourceBlob": "2e6996172c7fbe372b3952b4aa392f955cc06a95",
-      "sourceFileDigest": "32690bbe0a8be3181d77db555f97ed3678ea089b334a5ae2e15ee19fdcdd1f4f",
-      "sourceQuestionDigest": "85d673d7ffeb56d216ac821b5e002dfe6782cfe2078033ebfdc4bc88dd624380",
-      "chapter": "Nutrition-and-Dietetics",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "13eb5c423ad5512f9c9f9fd63d19c6d383a72a57f849b631523780ee31cfebae",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf"
+        "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "85d673d7ffeb56d216ac821b5e002dfe6782cfe2078033ebfdc4bc88dd624380",
       "question": {
-        "id": "18-17",
-        "stem": "For a medically assessed 9-kg child over six months receiving Diet A, the team is using the 2023 F-IMNCI module’s stated minimum 110 kcal/kg/day. Recorded intake across the six feeds is 810 kcal. What is the mathematical gap to report for clinical review?",
-        "extra": "**Difficulty:** 🔴 Difficult | **Priority:** Exam relevance provisional | **Topic:** Prescribed Diet A energy reconciliation | **Type:** Original practice",
+        "id": "5-4",
+        "stem": "A hospital introduces an education program in one existing unit while another existing unit continues usual practice. Knowledge is measured in both units before and after the program, without random allocation. Which design is most appropriate?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "180 kcal below the stated minimum",
-          "90 kcal below the stated minimum",
-          "180 kcal above the stated minimum",
-          "990 kcal below the stated minimum"
+          "Non-equivalent comparison-group pretest-posttest quasi-experiment",
+          "True randomized experiment",
+          "One-group posttest-only design",
+          "Purely descriptive cross-sectional study"
         ],
         "key": "A",
-        "explanation": "**Correct: A. 180 kcal below the stated minimum**\n\n- **A. Correct:** 9 × 110 = 990 kcal/day. 990 − 810 = 180 kcal shortfall hai. Nurse actual intake and tolerance report kare. team safe adjustment decide kare.\n- **B. Incorrect:** 90 kcal shortfall tab hota agar target 900 kcal hota. Named target 110 kcal/kg/day hai, so 990 kcal required by given plan.\n- **C. Incorrect:** 810 kcal actual intake 990 kcal target se less hai. Difference deficit hai, surplus nahi.\n- **D. Incorrect:** 990 kcal full calculated target hai. Actual 810 kcal contribution ko subtract karna zaroori hai.\n\n**Exam clue:** Specified target 110 × kg se actual intake subtract karo, without autonomous feed escalation.\n\n**Evidence:** [MoHFW, F-IMNCI Participant Module 2023, section 6.9 and boxes 6.6–6.7, printed pp. 119–123](https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf). [Concept guide](../Concepts/30-Diarrhoea-Dietary-Care.md).\n\n**YouTube MCQ practice:** Specific item verification pending."
+        "explanation": "**Correct: A. Non-equivalent comparison-group pretest-posttest quasi-experiment**\n\n- **A.** Correct: The researcher introduces an intervention and includes a comparison unit, but the units are not randomly assigned. Baseline measurements help identify initial differences, although confounding may remain.\n- **B.** Incorrect: A true randomised experiment requires random allocation. Having a comparison group and pretest does not replace randomisation.\n- **C.** Incorrect: A one-group posttest-only design usually measures one group after the intervention. Here two units are measured both before and after.\n- **D.** Incorrect: A descriptive cross-sectional snapshot does not involve a planned intervention and comparison over time. This scenario describes a pretest-posttest design.\n\n**Exam clue:** Look for before-and-after comparison together with nonrandom allocation.\n\n**Related concept reference:** [CDC analytic study designs](https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
       "selectionId": "reuse-014",
-      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
-      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
-      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
-      "sourceQuestionDigest": "f59840e8dd88572280eb7fcba8d6250e918c18fb5013dbad1f6d0c96fb283e59",
-      "chapter": "Integumentary-System-and-Burns",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "1e7ba8d2ec2faa16fe61790a9f68208a4c32f4249e3ac1bd17e53507ce1680aa",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "f59840e8dd88572280eb7fcba8d6250e918c18fb5013dbad1f6d0c96fb283e59",
       "question": {
-        "id": "10-9",
-        "stem": "A patient with psoriasis reports prolonged morning stiffness and swollen finger joints. Which response is best?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "id": "20-19",
+        "stem": "Which reaction bypasses the irreversible pyruvate kinase step during gluconeogenesis?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Arrange assessment for possible psoriatic arthritis",
-          "Reassure that psoriasis affects only epidermis",
-          "Recommend stronger topical steroid for all joints",
-          "Advise complete immobility without assessment"
+          "Pyruvate to oxaloacetate to phosphoenolpyruvate",
+          "Pyruvate directly to glucose-6-phosphate",
+          "Lactate directly to glycogen",
+          "Acetyl-CoA directly to pyruvate"
         ],
         "key": "A",
-        "explanation": "**Correct: A. Arrange assessment for possible psoriatic arthritis**\n\nPsoriasis ke saath inflammatory arthritis bhi ho sakti hai. Morning stiffness aur joint swelling ko early assess karna joint damage prevention ke liye important hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Psoriasis skin ke alawa joints ko bhi affect kar sakti hai. Sirf skin disease maan kar symptoms ignore karna unsafe hai.\n- **C.** Topical skin steroid joint inflammation ka adequate treatment nahi hai. Joint assessment aur appropriate management chahiye.\n- **D.** Bina cause assess kiye complete immobility recommend karna function ko affect kar sakta hai. First step appropriate evaluation hai.\n\n**Clinical reference:** [DermNet clinical reference](https://dermnetnz.org/topics/psoriasis) · [OpenStax integumentary disorders](https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders). **YouTube MCQ practice:** specific coverage verification pending. Broad indexed [integumentary MCQ session](https://www.youtube.com/watch?v=A5ffPLsCkjk) is not a verified exact match."
+        "explanation": "**Correct: A. Pyruvate to oxaloacetate to phosphoenolpyruvate**\n\n- **A.** Glycolysis mein pyruvate kinase ka step physiologically irreversible hai. Gluconeogenesis mein pyruvate carboxylase pyruvate ko oxaloacetate banata hai aur PEP carboxykinase usse phosphoenolpyruvate banata hai. Dono milkar bypass provide karte hain.\n- **B.** Pyruvate se glucose-6-phosphate tak pahunchne ke liye kai reactions chahiye. Direct one-step conversion nahi hota.\n- **C.** Lactate pehle pyruvate mein convert ho sakta hai aur phir gluconeogenesis mein enter karta hai. Lactate se glycogen ka direct conversion pyruvate kinase bypass nahi hai.\n- **D.** Pyruvate dehydrogenase ki reaction physiologically irreversible hai. Human body acetyl-CoA ko directly pyruvate mein reverse karke yeh bypass complete nahi karti.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
       }
     },
     {
@@ -506,10 +509,10 @@
     },
     {
       "selectionId": "reuse-019",
-      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
-      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
-      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
-      "sourceQuestionDigest": "70ed9126c40206fa65cb5a89d9ec261e0d61be8e823b80f3bbea41648fd7bed2",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "3a9c1ac798a4e2bde937fc5cb858ddb8628038a91e6761df0703c558a8fdd93f",
       "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "difficult",
       "requiresEnglishTranslation": false,
@@ -517,45 +520,47 @@
         "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "70ed9126c40206fa65cb5a89d9ec261e0d61be8e823b80f3bbea41648fd7bed2",
       "question": {
-        "id": "20-19",
-        "stem": "After a nonrandomized staffing intervention, falls decline. During the same period the hospital also introduces a separate fall-prevention bundle. Which interpretation is most defensible?",
+        "id": "6-5",
+        "stem": "A reminder intervention has a much larger effect on adherence in patients with low baseline health literacy than in those with high literacy. Which concept describes this pattern if the difference is supported by an interaction analysis?",
         "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "The staffing effect cannot be isolated from the concurrent bundle without further evidence",
-          "The staffing intervention alone caused the entire reduction",
-          "The separate bundle must have had no effect because staffing changed first",
-          "The decline proves that randomization occurred"
+          "Effect modification by health literacy",
+          "Measurement precision alone",
+          "A universal treatment effect",
+          "A dependent variable without subgroup information"
         ],
         "key": "A",
-        "explanation": "**Correct: A. The staffing effect cannot be isolated from the concurrent bundle without further evidence**\n\n- **A.** Correct: When another important change occurs alongside an intervention, it is difficult to attribute an improvement confidently to one cause. An appropriate comparison and information on time trends can help assess alternative explanations.\n- **B.** Incorrect: Falls declined, but the concurrent prevention bundle may also affect falls. Giving staffing all the credit is not justified without distinguishing their effects.\n- **C.** Incorrect: The timing of one intervention does not rule out an effect from the other. Compare timing, implementation and outcome information carefully.\n- **D.** Incorrect: An outcome change is not evidence of random assignment. Randomisation is an allocation procedure established by protocol and study records.\n\n**Exam clue:** Separate the effect of concurrent changes before attributing a result to one intervention.\n\n**Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
+        "explanation": "**Correct: A. Effect modification by health literacy**\n\n- **A. Correct:** Effect modification means an intervention effect differs across subgroups. Here, literacy may modify the effect on adherence. Interpretation depends on the chosen effect scale and uncertainty around the interaction.\n\n- **B. Incorrect:** Precision concerns uncertainty in estimates. A difference in effects across subgroups is not simply precision.\n\n- **C. Incorrect:** A universal effect would ignore differences among subgroups. Interaction evidence suggests that the effect magnitude may differ.\n\n- **D. Incorrect:** Adherence is the outcome, but comparing intervention effects by literacy adds an interaction question. Ignoring that distinction can miss an important finding.\n\n**Exam clue:** Effect modification can depend on the chosen effect scale.\n\n**Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
       "selectionId": "reuse-020",
-      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/08-Elder-Abuse-and-Safeguarding-20-MCQs.md",
-      "sourceBlob": "1cb772cd41ec0f118f8fa2d2469aa753a2d27304",
-      "sourceFileDigest": "7f84b48face656324513c6af0564e7ed1ace67fca402adf62ad91508c344b3ea",
-      "sourceQuestionDigest": "610d032483e3d0aefa9c94e7724055e2035ac51cee46fdadc56f52bacefb3aed",
-      "chapter": "Geriatric-Nursing",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "74865968656441dd2c885807e1836e11719015ff8d7eb079b406c24d0694ba50",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "difficult",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/ng189/chapter/Recommendations"
+        "https://www.ncbi.nlm.nih.gov/books/NBK333439/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "610d032483e3d0aefa9c94e7724055e2035ac51cee46fdadc56f52bacefb3aed",
       "question": {
-        "id": "11-10",
-        "stem": "An older adult with decision-making capacity refuses a proposed non-emergency social service referral after safeguarding discussion. What should the nurse do?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse / CHO — Original practice",
+        "id": "18-17",
+        "stem": "A child develops hypoglycemia and vomiting after fructose-containing foods because of hereditary fructose intolerance. Which enzyme is deficient?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Override the refusal solely because of age",
-          "Delete the concern and cease follow-up",
-          "Explore reasons and safety, respect informed choices within applicable duties, document and seek advice",
-          "Obtain a relative's signature to replace the person's valid refusal"
+          "Aldolase A",
+          "Lactase",
+          "Aldolase B",
+          "Pyruvate kinase"
         ],
         "key": "C",
-        "explanation": "**Correct answer: C. Explore reasons and safety, respect informed choices within applicable duties, document and seek advice**\n\n**Kyun sahi hai?** Specific decision ko samajhkar choice karne wale patient ki autonomy respect karo. Nurse reasons aur risk explore karti hai, applicable safeguarding advice leti hai aur plan document karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Age alone se capacity khatam nahi hoti. Bina lawful reason refusal override karna autonomy harm karta hai.\n- **B.** Refusal ke baad bhi safety concern aur follow-up record karna important hai. Record delete karna unsafe hai.\n- **D.** Relative ki signature capacity rakhne wale patient ke valid refusal ko automatically replace nahi karti. Local legal process follow karo.\n\n[Clinical or programme reference](https://www.nice.org.uk/guidance/ng189/chapter/Recommendations)\n\n**YouTube MCQ practice:** Dedicated question-specific video evidence pending hai."
+        "explanation": "**Correct: C. Aldolase B**\n\n- **A.** Aldolase A glycolysis mein fructose-1,6-bisphosphate ko split karne mein kaam karta hai. Hereditary fructose intolerance ka specific defect aldolase B mein hota hai.\n- **B.** Lactase doodh ki sugar lactose digest karta hai. Fructose khane ke baad hypoglycemia ka inherited metabolic mechanism lactase deficiency se explain nahi hota.\n- **C.** Aldolase B ki kami mein fructose-1-phosphate jama ho sakta hai. Isse phosphate aur ATP balance bigadta hai aur liver ki glucose production disturb ho sakti hai. Isliye fructose ya sucrose exposure ke baad vomiting aur hypoglycemia ho sakti hai.\n- **D.** Pyruvate kinase glycolysis ke last ATP-producing step mein kaam karta hai. Fructose-1-phosphate metabolism ka inherited defect aldolase B se related hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK333439/). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
       }
     },
     {
@@ -696,84 +701,86 @@
     },
     {
       "selectionId": "reuse-026",
-      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01-Nursing-Process-and-Clinical-Judgment-20-MCQs.md",
-      "sourceBlob": "bb7126ad1bad471255469e0b5afc626c42fa0723",
-      "sourceFileDigest": "9ea72c35ae30b980819dcc1bebb1333bd16ac4bca0955b790f31d9865b8eb42c",
-      "sourceQuestionDigest": "1624aece2f9547d528774e122175574f073af42561a2c975382e63618605a47e",
-      "chapter": "Nursing-Foundations",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "bf27f6559362dd2d23aac78ea8ebd8c48cb42c8b5f234ddd2bde8f31858fba4b",
+      "chapter": "Mental-Health-Nursing",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "1624aece2f9547d528774e122175574f073af42561a2c975382e63618605a47e",
       "question": {
-        "id": "18-17",
-        "stem": "Which outcome is best suited to evaluation of a pressure injury prevention plan?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Clinical application",
+        "id": "2-1",
+        "stem": "A patient gives lengthy unnecessary details but eventually answers the original question. What is this thought pattern?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
         "options": [
-          "The patient's heels remain intact without new nonblanchable discoloration during the shift",
-          "The nurse is always busy",
-          "The patient receives a diagnosis of hypertension",
-          "The patient never needs assessment again"
+          "Circumstantiality",
+          "Tangentiality",
+          "Thought blocking",
+          "Mutism"
         ],
         "key": "A",
-        "explanation": "**Correct: A. The patient's heels remain intact without new nonblanchable discoloration during the shift**\n\n<!-- job5-rationale -->\nEvaluation of pressure injury prevention checks whether skin integrity has been maintained and whether new warning signs have developed. Intact heels without new nonblanchable discoloration during the shift provide a specific observable outcome to compare with the prevention goal.\n\n**Option-by-option reasoning**\n\n- **A:** This describes patient skin status and a defined evaluation period.\n- **B:** The nurse's workload does not directly measure the patient's skin integrity.\n- **C:** Hypertension diagnosis is unrelated to this prevention outcome.\n- **D:** Ongoing risk and skin assessment may still be necessary even when prevention succeeds.\n\n**Exam clue:** Evaluate a prevention plan using specific findings related to the problem it addresses.\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Historical exam match not established. Further verification pending.\n\n**Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#evaluation-and-clinical-example) · [Learning reference](https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process)\n<!-- /job4-metadata -->\n\n<!-- job4-link-addition -->\n**Mock revision:** [Mock 5, Q99](../Mock-Tests/Nursing-Foundations-Mock-05-120.md) (same original stem, shuffled options).\n\n**▶️ [YouTube MCQ practice — Nursing process introduction, BSN Graduates](https://www.youtube.com/watch?v=deAKEtiEWNY)** · Dedicated topic practice indexed; exact item/playback pending. [Additional Indian exam practice — Iram Fatima](https://www.youtube.com/watch?v=9jVmMFtv9Mg) (description lists nursing process, individual question coverage not established).\n<!-- /job4-link-addition -->"
+        "explanation": "**Correct answer: A. Circumstantiality**\n\n**Kyun sahi hai?** Circumstantiality mein patient bahut extra details deta hai lekin aakhir mein original point par aa jaata hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Tangentiality mein patient original question se hatkar answer tak wapas nahi pahunchta.\n- **C.** Thought blocking mein thought ka flow achanak ruk jaata hai. Yahan patient continuously bol raha hai.\n- **D.** Mutism mein speech absent ya markedly reduced hoti hai. Yahan patient details de raha hai.\n\n**Exam clue:** Answer tak pahunchna circumstantiality ka clue hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
       }
     },
     {
       "selectionId": "reuse-027",
-      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01B-Clinical-Judgment-and-Reasoning-27-MCQs.md",
-      "sourceBlob": "7eb870d0eb72faccd5dd11a08d83bee90dddb329",
-      "sourceFileDigest": "0d1d06c3c35daee71fcf5228107f563eb5aac834b4eaa601b6127bb1e687c229",
-      "sourceQuestionDigest": "bc9078ff6a495ccc812320215fca7909662d2943bb7cf36e122ddbfa2279c4e4",
-      "chapter": "Nursing-Foundations",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "b7651d5697fcff2e0d408ed4857ede2df248fbe0c2fff55f6c9519dd3f5bea2d",
+      "chapter": "Respiratory-System",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model",
-        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model"
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "bc9078ff6a495ccc812320215fca7909662d2943bb7cf36e122ddbfa2279c4e4",
       "question": {
-        "id": "25-24",
-        "stem": "A nursing student correctly recalls a guideline but cannot apply it when several patient cues conflict. What learning approach is most suitable?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical scenario",
+        "id": "44-43",
+        "stem": "During vigorous exercise, tissue CO2 and temperature rise. Which oxygen-hemoglobin curve change favors oxygen delivery?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / HP Staff Nurse / PGIMER (original)",
         "options": [
-          "Judge competence only by speed of answer",
-          "Guided case reasoning with feedback on cue interpretation and decisions",
-          "Memorize additional isolated definitions only",
-          "Avoid all clinical scenarios until graduation"
+          "Leftward shift with increased hemoglobin affinity",
+          "Rightward shift with increased oxygen unloading",
+          "No change is possible",
+          "Complete loss of hemoglobin production"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. Guided case reasoning with feedback on cue interpretation and decisions**\n\n<!-- job5-rationale -->\nRemembering a guideline and applying it appropriately to a patient's situation are different skills. A student may recall facts but struggle to interpret conflicting findings. In guided case reasoning, the educator provides a scenario and the student identifies cues, compares possible explanations, chooses an action and explains why. Feedback identifies confusion in reasoning. Practicing varied cases may help apply knowledge in new clinical situations.\n\n**Option-by-option reasoning**\n\n- **A:** A quick answer does not prove safe reasoning. Assess how clues were interpreted and why a decision was made.\n- **B:** Guided cases and specific feedback address the actual difficulty of applying knowledge to clinical decisions. B is correct.\n- **C:** Definitions support basic knowledge, but memorizing isolated facts does not automatically teach how to connect patient findings.\n- **D:** Avoiding cases until graduation misses supervised practice and feedback opportunities.\n\n**Exam clue:** Recall means remembering knowledge; application means using it in the patient's actual situation.\n\n**Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Exact historical appearance not established. Verification pending.\n\n**Related study:** [Concept](../Concepts/01B-Clinical-Judgment-and-Reasoning.md#nursing-role-and-examples) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n\n**YouTube MCQ practice: verification pending** — dedicated coverage of this specific reasoning, communication, ethics or cognitive-bias topic not established.\n<!-- /job4-metadata -->"
+        "explanation": "**Correct answer: B. Rightward shift with increased oxygen unloading**\n\n**Kyun sahi hai?** Exercise ke time CO2 aur temperature badhne se hemoglobin ki oxygen affinity kam ho sakti hai aur curve right shift hoti hai. Isse tissues mein oxygen unloading facilitate hoti hai. CO2/pH effect ko Bohr effect kehte hain, temperature ka effect separately bhi contribute karta hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Left shift affinity badhata hai aur unloading difficult kar sakta hai.\n- **C.** Physiological changes curve ko shift kar sakte hain.\n- **D.** Acute exercise hemoglobin production ko completely stop nahi karti.\n\n**Exam trick:** High CO2/temperature shift curve right, Hb unloads O2 easier (Bohr effect for CO2/pH).\n\n[Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases)"
       }
     },
     {
       "selectionId": "reuse-028",
-      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01-Nursing-Process-and-Clinical-Judgment-20-MCQs.md",
-      "sourceBlob": "bb7126ad1bad471255469e0b5afc626c42fa0723",
-      "sourceFileDigest": "9ea72c35ae30b980819dcc1bebb1333bd16ac4bca0955b790f31d9865b8eb42c",
-      "sourceQuestionDigest": "e40b3a7cff95ac13532424b6cff75e003b612429ffa784e3690f78c643cbac29",
-      "chapter": "Nursing-Foundations",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "c3605095eac5d630a57fcb52d676bf53fe27578d7e28b35784f6e728a09ed5ee",
+      "chapter": "Mental-Health-Nursing",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "e40b3a7cff95ac13532424b6cff75e003b612429ffa784e3690f78c643cbac29",
       "question": {
-        "id": "9-8",
-        "stem": "Which action is an independent nursing intervention within the nurse's competence and facility policy?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Clinical application",
+        "id": "3-2",
+        "stem": "A patient abruptly stops in mid-sentence and says the thought has disappeared. Which finding fits best?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
         "options": [
-          "Independently prescribe a new antibiotic",
-          "Change the surgeon's operative plan",
-          "Order a new anesthetic without authorization",
-          "Reposition an immobile patient according to the individualized prevention plan"
+          "Pressured speech",
+          "Circumstantial speech",
+          "Dysarthria",
+          "Thought blocking"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Reposition an immobile patient according to the individualized prevention plan**\n\n<!-- job5-rationale -->\nIndependent nursing actions are those permitted within the nurse's competence, scope and policy without a new independent prescriber decision. Repositioning according to an individualized prevention plan is part of routine nursing care, with attention to mobility restrictions and patient safety.\n\n**Option-by-option reasoning**\n\n- **A:** Prescribing a new antibiotic requires appropriate prescribing authority.\n- **B:** The surgeon's operative plan is not independently changed by the bedside nurse.\n- **C:** A new anesthetic order requires appropriate clinical authority.\n- **D:** Repositioning under the established prevention plan is a nursing intervention within scope.\n\n**Exam clue:** Distinguish independent bedside care from actions requiring prescribing authority.\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Historical exam match not established. Further verification pending.\n\n**Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#diagnosis-planning-and-implementation) · [Learning reference](https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process)\n<!-- /job4-metadata -->\n\n<!-- job4-link-addition -->\n**Mock revision:** [Mock 3, Q71](../Mock-Tests/Nursing-Foundations-Mock-03-120.md) (same original stem, shuffled options).\n\n**▶️ [YouTube MCQ practice — Nursing process introduction, BSN Graduates](https://www.youtube.com/watch?v=deAKEtiEWNY)** · Dedicated topic practice indexed; exact item/playback pending. [Additional Indian exam practice — Iram Fatima](https://www.youtube.com/watch?v=9jVmMFtv9Mg) (description lists nursing process, individual question coverage not established).\n<!-- /job4-link-addition -->"
+        "explanation": "**Correct answer: D. Thought blocking**\n\n**Kyun sahi hai?** Thought blocking mein soch ka flow achanak rukta hai. Nurse patient ke exact words aur pause document karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Pressured speech mein speech rapid aur interrupt karna mushkil hota hai. Yahan speech ruk gayi hai.\n- **B.** Circumstantial speech mein patient extra details deta hai aur original point par pahunchta hai.\n- **C.** Dysarthria mein speech muscles ki problem se words clearly pronounce nahi hote. Yahan thought continuity ki problem hai.\n\n**Exam clue:** Thought ka achanak rukna thought blocking ho sakta hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
       }
     },
     {
@@ -886,6 +893,51 @@
         "explanation": "**Correct: C. This is neuropathic pain, for which ordinary painkillers often provide limited relief**\n\n- **A.** Incorrect: A fracture is not an explanation for typical trigeminal neuralgia.\n- **B.** Incorrect: Common painkillers are not reliably effective for this disorder.\n- **C.** Correct: Trigeminal neuralgia involves abnormal nerve pain signaling. Common analgesics are often ineffective for this kind of pain, and the clinician may use nerve-pain medicines instead.\n- **D.** Incorrect: Doubling doses independently can be dangerous.\n\n**Clinical reference:** [NHS trigeminal neuralgia treatment](https://www.nhs.uk/conditions/trigeminal-neuralgia/treatment/) · [NIH/NINDS trigeminal neuralgia](https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia)."
       }
     }
+  ],
+  "revision": 2,
+  "changedSelectionIds": [
+    "reuse-002",
+    "reuse-004",
+    "reuse-007",
+    "reuse-013",
+    "reuse-014",
+    "reuse-019",
+    "reuse-020",
+    "reuse-026",
+    "reuse-027",
+    "reuse-028",
+    "reuse-040",
+    "reuse-041",
+    "reuse-042",
+    "reuse-043",
+    "reuse-044",
+    "reuse-045",
+    "reuse-049",
+    "reuse-050",
+    "reuse-051",
+    "reuse-052",
+    "reuse-055",
+    "reuse-057",
+    "reuse-058",
+    "reuse-059",
+    "reuse-060",
+    "reuse-061",
+    "reuse-063",
+    "reuse-067",
+    "reuse-068",
+    "reuse-074",
+    "reuse-075",
+    "reuse-095",
+    "reuse-096",
+    "reuse-101",
+    "reuse-104",
+    "reuse-105",
+    "reuse-113",
+    "reuse-114",
+    "reuse-125",
+    "reuse-126",
+    "reuse-127",
+    "reuse-128"
   ],
   "part": 1
 }

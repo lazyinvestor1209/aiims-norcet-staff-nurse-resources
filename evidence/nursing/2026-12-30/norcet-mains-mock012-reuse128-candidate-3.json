@@ -71,57 +71,58 @@
     },
     {
       "selectionId": "reuse-067",
-      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01-Nursing-Process-and-Clinical-Judgment-20-MCQs.md",
-      "sourceBlob": "bb7126ad1bad471255469e0b5afc626c42fa0723",
-      "sourceFileDigest": "9ea72c35ae30b980819dcc1bebb1333bd16ac4bca0955b790f31d9865b8eb42c",
-      "sourceQuestionDigest": "29ab1b0c3799c8253b7d86d06e1e2775af63b01d1218d3641c586a601c2ece48",
-      "chapter": "Nursing-Foundations",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "8c2fb3fab370efe996074584ae36f729d9d1d69e1cd6ebf80c66ee807e888bc4",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "difficult",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process"
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "29ab1b0c3799c8253b7d86d06e1e2775af63b01d1218d3641c586a601c2ece48",
       "question": {
-        "id": "14-13",
-        "stem": "A patient with limited English proficiency nods during teaching but cannot explain the medication schedule. Which action best evaluates understanding?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Clinical application",
+        "id": "11-10",
+        "stem": "A nurse tests whether a new reminder reduces missed observations. The next treatment assignment is visible to the recruiter before a patient is enrolled. Which design protection is directly compromised?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "Assume nodding confirms understanding",
-          "Repeat the same instructions louder",
-          "Ask an unrelated visitor to decide whether the patient understood",
-          "Use a qualified interpreter and ask the patient to explain the schedule in their own words"
+          "Blinding of outcome assessors only",
+          "External validity only",
+          "Sample size calculation",
+          "Allocation concealment"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Use a qualified interpreter and ask the patient to explain the schedule in their own words**\n\n<!-- job5-rationale -->\nNodding may indicate politeness or an attempt to cooperate rather than understanding. Use a qualified interpreter and ask the patient to explain the medication schedule in their own words. Correct misunderstandings and repeat teach-back in a supportive manner.\n\n**Option-by-option reasoning**\n\n- **A:** Nodding alone does not verify comprehension.\n- **B:** Speaking louder does not solve a language barrier.\n- **C:** An unrelated visitor is not an appropriate substitute for qualified interpretation and patient assessment.\n- **D:** Interpreter-supported teach-back checks how the patient actually understands the instructions.\n\n**Exam clue:** Teach-back asks the patient to explain or demonstrate the information, not just agree.\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Historical exam match not established. Further verification pending.\n\n**Related study:** [Concept](../Concepts/01A-Nursing-Process-and-Care-Planning.md#evaluation-and-clinical-example) · [Learning reference](https://openstax.org/books/clinical-nursing-skills/pages/1-3-nursing-process)\n<!-- /job4-metadata -->\n\n<!-- job4-link-addition -->\n**Mock revision:** [Mock 4, Q56](../Mock-Tests/Nursing-Foundations-Mock-04-120.md) (same original stem, shuffled options).\n\n**▶️ [YouTube MCQ practice — Nursing process introduction, BSN Graduates](https://www.youtube.com/watch?v=deAKEtiEWNY)** · Dedicated topic practice indexed; exact item/playback pending. [Additional Indian exam practice — Iram Fatima](https://www.youtube.com/watch?v=9jVmMFtv9Mg) (description lists nursing process, individual question coverage not established).\n<!-- /job4-link-addition -->"
+        "explanation": "**Correct: D. Allocation concealment**\n\n- **A.** Incorrect: Blinding outcome assessors reduces measurement bias at assessment. Here the next assignment is visible before enrolment, which is a different problem.\n- **B.** Incorrect: External validity concerns whether findings apply elsewhere. Revealing allocations in advance also threatens the internal validity of the group comparison.\n- **C.** Incorrect: Sample size estimation determines how many people are needed. It does not conceal upcoming allocations or directly resolve recruitment bias.\n- **D.** Correct: If recruiters know the next assignment, they may intentionally or unintentionally select particular patients. Concealment hides upcoming group assignments at enrolment and reduces selection bias.\n\n**Exam clue:** Conceal assignment before enrolment; blinding at outcome assessment is a separate safeguard.\n\n**Related concept reference:** [Cochrane Handbook chapter 8, RoB 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
       "selectionId": "reuse-068",
-      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01B-Clinical-Judgment-and-Reasoning-27-MCQs.md",
-      "sourceBlob": "7eb870d0eb72faccd5dd11a08d83bee90dddb329",
-      "sourceFileDigest": "0d1d06c3c35daee71fcf5228107f563eb5aac834b4eaa601b6127bb1e687c229",
-      "sourceQuestionDigest": "6fff8de62058df2b4d964006a6ebe8768e84b6f5116e82ff447e03cd70986ade",
-      "chapter": "Nursing-Foundations",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "aa6e2cda2386f8a61f166f89fca0654d72f9bb2e7c045eebb132c9106ab72933",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "difficult",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation",
-        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091901/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "6fff8de62058df2b4d964006a6ebe8768e84b6f5116e82ff447e03cd70986ade",
       "question": {
-        "id": "6-5",
-        "stem": "Following a nursing intervention, a measured clinical variable improves but the patient's symptoms worsen. What is the best reasoning response?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Patient safety · Clinical application",
+        "id": "10-9",
+        "stem": "A study first identifies low vaccination acceptance using a numerical survey and then interviews selected respondents to explain the survey results. Which mixed-methods design is used?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "Repeat the same intervention automatically without assessing harm",
-          "Reassess both findings and reconsider whether the overall intended outcome has been achieved",
-          "Declare success from the improved number alone",
-          "Declare every measurement inaccurate"
+          "Exploratory sequential mixed methods",
+          "Explanatory sequential mixed methods",
+          "Convergent parallel mixed methods",
+          "Purely quantitative correlational design"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. Reassess both findings and reconsider whether the overall intended outcome has been achieved**\n\n<!-- job5-rationale -->\nA measurement may improve after intervention while the patient feels worse. One better number does not establish overall treatment success. For example, oxygen saturation may improve despite greater breathing effort. Assess measurement validity and patient symptoms together. Escalate for urgent help if new danger signs appear. Evaluation considers benefit, adverse effects and overall condition.\n\n**Option-by-option reasoning**\n\n- **A:** Repeating the same intervention without reassessment may worsen adverse effects or deterioration. Understand the actual response first.\n- **B:** Reassessing both the improved number and worsening symptoms determines whether the intended overall outcome was achieved. B is correct.\n- **C:** One better number does not establish overall improvement. Ignoring worsening symptoms may be unsafe.\n- **D:** Assuming every measurement is wrong is not evidence-based validation. Verify relevant readings with appropriate technique.\n\n**Exam clue:** Assess clinical condition alongside measurements. A monitor number alone does not prove treatment success.\n\n**Supporting reference:** [Clinical or nursing concept](https://openstax.org/books/fundamentals-nursing/pages/14-3-the-nurses-role-in-evaluation)\n<!-- /job5-rationale -->\n\n<!-- job4-metadata -->\n**Exam evidence:** ⚪ Original practice. Exact historical appearance not established. Verification pending.\n\n**Related study:** [Concept](../Concepts/01B-Clinical-Judgment-and-Reasoning.md#clinical-judgment-and-reasoning) · [Learning reference](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model)\n\n**▶️ [YouTube MCQ practice — Clinical reasoning and nursing-process scenarios, ADAPT NCLEX REVIEW](https://www.youtube.com/watch?v=Nczi2xT76QA)** · Published description confirms critical-thinking question practice and clinical prioritization chapters; supplementary NCLEX topic practice, exact item/playback pending.\n\n**🎬 [Teaching — Clinical Judgment Measurement Model](https://www.youtube.com/watch?v=V_5xgAx-07Q)** · Center for Medical Education, indexed description explains model components; teaching only, not counted as question practice.\n<!-- /job4-metadata -->"
+        "explanation": "**Correct: B. Explanatory sequential mixed methods**\n\n- **A.** Incorrect: Exploratory sequential designs usually begin with qualitative exploration and then use a quantitative phase to test or measure findings. The sequence here is the reverse.\n- **B.** Correct: The quantitative survey identifies a numerical pattern, and later qualitative interviews explore why that pattern occurred. Integration of both phases is characteristic of explanatory sequential mixed methods.\n- **C.** Incorrect: Convergent designs usually collect both qualitative and quantitative evidence in roughly the same period and then integrate it. Here the survey results guide the later interview phase.\n- **D.** Incorrect: A numerical survey alone might be correlational. In this study, interviews also help explain the findings, so the qualitative phase must not be ignored.\n\n**Exam clue:** Quantitative results followed by explanatory qualitative interviews indicate an explanatory sequence.\n\n**Related concept reference:** [Mixed methods nursing research](https://pmc.ncbi.nlm.nih.gov/articles/PMC13091901/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
@@ -263,56 +264,58 @@
     },
     {
       "selectionId": "reuse-074",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02C-Cognitive-Screening-MMSE-30-MCQs.md",
-      "sourceBlob": "9f0e28adc0f760cf6184bffcdcb6e7fcb1550e08",
-      "sourceFileDigest": "29f6a0545d76889125bcaba197a7a6dbb9d14a6a0c597b32dc1c2c59c29e3302",
-      "sourceQuestionDigest": "a8d1119d7106639116fa1f68ccb7edcfe9fb978b130f8db5ad9152f83bcfe832",
-      "chapter": "Mental-Health-Nursing",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "216514a9036277d7eed6a365e0656352b72f50d33e68d19806ba5464b32955b1",
+      "chapter": "Respiratory-System",
       "difficulty": "difficult",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations"
+        "https://www.ncbi.nlm.nih.gov/books/NBK442016/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "a8d1119d7106639116fa1f68ccb7edcfe9fb978b130f8db5ad9152f83bcfe832",
       "question": {
-        "id": "27-26",
-        "stem": "At a community clinic, a patient has a positive cognitive screen and no acute safety concerns. What should the nurse arrange next?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT · Original nursing exam practice",
+        "id": "41-40",
+        "stem": "Patient A breathes 12/min with tidal volume 500 mL; patient B breathes 24/min with tidal volume 250 mL. Assuming dead space 150 mL, which statement is correct?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · NORCET / HP Staff Nurse / PGIMER (original) · Revision overlap",
         "options": [
-          "Immediate dementia medication without clinician review",
-          "A definitive dementia subtype label in the register",
-          "Appropriate clinical follow-up to evaluate causes, function and support needs",
-          "No follow-up until the patient becomes dependent"
+          "Both have equal alveolar ventilation",
+          "B has alveolar ventilation 6 L/min",
+          "Both have minute ventilation 6 L/min, but A has greater alveolar ventilation",
+          "A has alveolar ventilation 1.2 L/min"
         ],
         "key": "C",
-        "explanation": "**Correct answer: C. Appropriate clinical follow-up to evaluate causes, function and support needs**\n\n**Kyun sahi hai?** Positive screen further evaluation ki need suggest karta hai. Nurse physical health, medications, daily function aur community referral ki practical planning mein help karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Medication diagnostic review aur prescription ke bina start nahi karni chahiye.\n- **B.** Subtype screening score se establish nahi hota.\n- **D.** Early evaluation ko dependency tak delay karna useful nahi hai.\n\n**Exam clue:** Positive screen se referral pathway activate karo.\n\n[📚 Concepts](../Concepts/02C-Cognitive-Screening-MMSE.md) · [Clinical reference](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations) · **YouTube MCQ practice: verification pending.**"
+        "explanation": "**Correct answer: C. Both have minute ventilation 6 L/min, but A has greater alveolar ventilation**\n\n**Kyun sahi hai?** A ka MV 12 × 500 = 6000 mL/min aur B ka MV 24 × 250 = 6000 mL/min hai. A ki alveolar ventilation = (500 − 150) × 12 = 4.2 L/min. B ki = (250 − 150) × 24 = 2.4 L/min. Diye gaye simplified assumptions mein A ki alveolar ventilation greater hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Alveolar ventilation equal nahi hai.\n- **B.** B ka total MV 6 L/min hai, alveolar ventilation 2.4 L/min hai.\n- **D.** A ki alveolar ventilation 4.2 L/min hai, 1.2 nahi.\n\n**Exam trick:** MV A/B both 6.\n\n[Clinical reference 1](https://www.ncbi.nlm.nih.gov/books/NBK442016/)\n\n**Revision mapping:** Advanced Q2 overlapping numerical scenario. Retained for learner history. Do not count as a new unique question without semantic reconciliation."
       }
     },
     {
       "selectionId": "reuse-075",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
-      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
-      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
-      "sourceQuestionDigest": "022fb9cf875bd14ad63f340d6837de12fca060fcafafc04debfd397ed6f1fea9",
-      "chapter": "Mental-Health-Nursing",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/01-Applied-Sociology-Culture-Groups-Roles-and-Mobility-16-MCQs.md",
+      "sourceBlob": "a9bdd8bc12967cfd2892b1cb06deac770b37c6b0",
+      "sourceFileDigest": "68e4a336012c3e35236f11b70d2caf3f84d20e8da2e6ab83104ad97c2ef74d26",
+      "sourceQuestionDigest": "bdd3e1e71013c8a94571b313b1fb668ec46cdb88197d283c69d9515d4f4a4a4e",
+      "chapter": "Psychology-and-Sociology",
       "difficulty": "difficult",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+        "https://openstax.org/books/introduction-sociology-3e/pages/5-section-summary"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "022fb9cf875bd14ad63f340d6837de12fca060fcafafc04debfd397ed6f1fea9",
       "question": {
-        "id": "26-25",
-        "stem": "A patient describes a spiritual belief shared by their cultural community. What should the nurse do before classifying it as a delusion?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "id": "16-15",
+        "stem": "A long-serving worker enters a new organization where old informal workplace routines are explicitly replaced by a different set of professional expectations. Which process is most directly illustrated?",
+        "extra": "**Difficulty:** Difficult | **Topic:** Resocialization | **Priority:** High | **Provenance:** Original practice",
         "options": [
-          "Explore cultural context, flexibility, distress and functional impact",
-          "Classify every unusual belief as psychosis",
-          "Avoid discussing beliefs",
-          "Document absent judgment"
+          "Resocialization",
+          "Anticipatory socialization only",
+          "Intergenerational mobility",
+          "Material culture alone"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Explore cultural context, flexibility, distress and functional impact**\n\n**Kyun sahi hai?** Respectful exploration se belief ka meaning, context aur function par impact samajh aata hai. Nurse isolated belief se diagnosis nahi lagati.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Har unusual belief pathological nahi hota. Culture ke bina psychosis label galat ho sakta hai.\n- **C.** Belief discuss na karne se important patient experience aur needs miss ho sakti hain.\n- **D.** Judgment decision-making ka domain hai, spiritual belief alone impaired judgment prove nahi karta.\n\n**Exam clue:** Cultural context thought content assessment ka important hissa hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+        "explanation": "**Correct: A. Resocialization**\n\n- **A. Kyun sahi?** Resocialization mein previously learned behavior aur expectations ko new setting ke rules se replace ya revise kiya jata hai. Nursing practice mein old unsafe habits ko evidence-based routines se replace karna important ho sakta hai.\n\n- **B. Kyun galat?** Anticipatory socialization entry se pehle future role ki preparation hai. Yahan person new organization enter karke old routines actively replace kar raha hai.\n\n- **C. Kyun galat?** Intergenerational mobility generations ke social rank differences ko describe karti hai. Routine replacement ka term nahi.\n\n- **D. Kyun galat?** Material culture physical objects hai. Expectations aur routines nonmaterial behavior patterns bhi include karte hain.\n\n**Exam clue:** Re-socialization = relearn and replace old norms.\n\n**Academic reference:** [OpenStax Introduction to Sociology 3e — Resocialization](https://openstax.org/books/introduction-sociology-3e/pages/5-section-summary).\n\n**Related practice video:** [SOCIALIZATION - MCQ - For Applied Sociology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=iWCoxGcThmI) and [SOCIAL SYSTEM AND SOCIAL ORGANIZATION - MCQ - For Applied Sociology for Nurses](https://www.youtube.com/watch?v=xJME3OJimZM). Indexed related practice titles; channel, exact-question coverage, playback and timestamps not independently verified.\n\n**Exam evidence:** Original practice. No authenticated matching staff nurse paper, official key, shift or question number; exact video timestamp unavailable."
       }
     },
     {
@@ -834,62 +837,106 @@
     },
     {
       "selectionId": "reuse-095",
-      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
-      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
-      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
-      "sourceQuestionDigest": "aaf33fa0b9d72420fb9d73457dfd4aaeafd2d42577471b6fb11e3039fddacb6f",
-      "chapter": "Communicable-and-Tropical-Diseases",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "5691a9486a41cb04dc2822959a31d155245756558a4f658e9b2faa4b064957b9",
+      "chapter": "Respiratory-System",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/dpdx/hookworm/",
-        "https://www.cdc.gov/sth/hcp/clinical-care/",
-        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK138652/?report=printable",
+        "https://testbook.com/question-answer/identify-the-procedure-being-performed-in-the-imag--6171640c721aa8f143c00d16"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "aaf33fa0b9d72420fb9d73457dfd4aaeafd2d42577471b6fb11e3039fddacb6f",
       "question": {
-        "id": "12-11",
-        "stem": "Which advice directly reduces percutaneous hookworm exposure?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "id": "55-54",
+        "stem": "Before radial arterial sampling, the clinician performs a modified Allen test. What circulation is primarily being assessed?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🔴 MOST IMPORTANT · NORCET / HP Staff Nurse / PGIMER (original) · **⚪ AIIMS NORCET 2020 — related ABG source, Allen test appearance unverified**",
         "options": [
-          "Avoid all cooked vegetables",
-          "Wear suitable footwear and avoid bare-skin contact with contaminated soil",
-          "Rely solely on a mosquito net",
-          "Drink sweetened water"
+          "Pulmonary arterial perfusion directly",
+          "Collateral hand perfusion through the ulnar artery",
+          "Coronary artery patency directly",
+          "Venous oxygen saturation"
         ],
         "key": "B",
-        "explanation": "**Correct: B. Wear suitable footwear and avoid bare-skin contact with contaminated soil**\n\n- **A.** Incorrect: Avoiding cooked vegetables is not required for this purpose.\n- **B.** Correct: Footwear and skin protection reduce exposure to infective larvae in soil.\n- **C.** Incorrect: Mosquito nets do not prevent skin contact with contaminated soil.\n- **D.** Incorrect: Sweetened water does not reduce percutaneous exposure.\n\n**Exam clue:** Protect feet and exposed skin."
+        "explanation": "**Correct answer: B. Collateral hand perfusion through the ulnar artery**\n\n**Kyun sahi hai?** Modified Allen test radial blood sampling se pehle ulnar artery ke through collateral hand perfusion assess karne ke liye use ho sakta hai. Test perfect predictor nahi hai. Local policy, trained assessment aur alternate site decision follow karo.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Pulmonary arterial circulation test nahi hoti.\n- **C.** Coronary artery patency assess nahi hoti.\n- **D.** Venous oxygen saturation measure nahi hoti.\n\n**Exam trick:** Collateral hand blood flow via ulnar artery.\n\n[Clinical reference](https://www.ncbi.nlm.nih.gov/sites/books/NBK138652/?report=printable)\n\n**YouTube MCQ practice: verification pending**.\n\n[Reported NORCET 2020 source](https://testbook.com/question-answer/identify-the-procedure-being-performed-in-the-imag--6171640c721aa8f143c00d16) — 1 September 2020 memory-based ABG procedure identification. Allen test is explained in source solution, not independently established as the original tested item. Official key unverified."
       }
     },
     {
       "selectionId": "reuse-096",
-      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
-      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
-      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
-      "sourceQuestionDigest": "0adf66a0fd0f99cfa43ccdb3b26d7589b2608143f5f0c3caf41020f683314f62",
-      "chapter": "Communicable-and-Tropical-Diseases",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "164503b77ea0c58e2a1852ba2ac248122c4e92dc36836d30560e6f326cf97877",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "medium",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/dpdx/hookworm/",
-        "https://www.cdc.gov/sth/hcp/clinical-care/",
-        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "0adf66a0fd0f99cfa43ccdb3b26d7589b2608143f5f0c3caf41020f683314f62",
       "question": {
-        "id": "10-9",
-        "stem": "A patient completes deworming but remains iron deficient. What should follow-up include?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "id": "12-11",
+        "stem": "A single patient satisfaction item has response choices very dissatisfied, dissatisfied, neutral, satisfied and very satisfied. What is its measurement level?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "Stop follow-up after parasite treatment",
-          "Prescribe unlimited iron without assessment",
-          "Assessment and management of iron replacement and haemoglobin recovery",
-          "Assume treatment instantly restores iron stores"
+          "Nominal",
+          "Interval",
+          "Ordinal",
+          "Ratio"
         ],
         "key": "C",
-        "explanation": "**Correct: C. Assessment and management of iron replacement and haemoglobin recovery**\n\n- **A.** Incorrect: Persistent anemia needs follow-up.\n- **B.** Incorrect: Iron dosing must follow clinical assessment.\n- **C.** Correct: Parasite clearance can reduce blood loss, but depleted iron stores need separate management.\n- **D.** Incorrect: Iron stores do not recover immediately.\n\n**Exam clue:** Treat parasite and iron deficit."
+        "explanation": "**Correct: C. Ordinal**\n\n- **A. Incorrect:** Nominal categories have no meaningful order, whereas these responses run from dissatisfied to satisfied.\n\n- **B. Incorrect:** An interval scale requires equal spacing between values. A single ordered item does not establish that spacing.\n\n- **C. Correct:** The response options have a meaningful order, but distances between adjoining categories are not established as equal. Treat the single item as ordinal.\n\n- **D. Incorrect:** A ratio scale requires a meaningful zero and meaningful ratios. Satisfaction categories do not meet those requirements.\n\n**Exam clue:** A single ordered satisfaction response item is ordinal.\n\n**Related concept reference:** [OpenStax levels of measurement, section 1.3](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     }
+  ],
+  "revision": 2,
+  "changedSelectionIds": [
+    "reuse-002",
+    "reuse-004",
+    "reuse-007",
+    "reuse-013",
+    "reuse-014",
+    "reuse-019",
+    "reuse-020",
+    "reuse-026",
+    "reuse-027",
+    "reuse-028",
+    "reuse-040",
+    "reuse-041",
+    "reuse-042",
+    "reuse-043",
+    "reuse-044",
+    "reuse-045",
+    "reuse-049",
+    "reuse-050",
+    "reuse-051",
+    "reuse-052",
+    "reuse-055",
+    "reuse-057",
+    "reuse-058",
+    "reuse-059",
+    "reuse-060",
+    "reuse-061",
+    "reuse-063",
+    "reuse-067",
+    "reuse-068",
+    "reuse-074",
+    "reuse-075",
+    "reuse-095",
+    "reuse-096",
+    "reuse-101",
+    "reuse-104",
+    "reuse-105",
+    "reuse-113",
+    "reuse-114",
+    "reuse-125",
+    "reuse-126",
+    "reuse-127",
+    "reuse-128"
   ],
   "part": 3
 }

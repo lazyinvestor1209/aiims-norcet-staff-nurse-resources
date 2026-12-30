@@ -125,29 +125,30 @@
     },
     {
       "selectionId": "reuse-101",
-      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Physiology-Urine-Formation-and-Regulation-30-MCQs.md",
-      "sourceBlob": "be98ca73e3940e69c57f08c3ae681081149700cc",
-      "sourceFileDigest": "521640601c7fcbe7869373fe63e4db608284d3b24c0711575183b297a7a60f3c",
-      "sourceQuestionDigest": "ad88fc91590c717114f87841df265e5999952240fb348c8eae52f1f978dfa065",
-      "chapter": "Renal-and-Urinary-System",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
+      "sourceQuestionDigest": "8b6333e9a37c0610a59a4c0ab48b7a084808d10fdf656a999dae251de11c5f64",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function"
+        "https://hl7.org/fhir/observation-definitions.html"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "ad88fc91590c717114f87841df265e5999952240fb348c8eae52f1f978dfa065",
       "question": {
-        "id": "22-21",
-        "stem": "A patient has deficient ADH action at the kidney. Which change is expected if other factors are unchanged?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD",
+        "id": "12-11",
+        "stem": "A device failed to obtain a scheduled measurement and the electronic form has a field for the reason a value is absent. What should the nurse enter?",
+        "extra": "**Difficulty:** Medium | **Topic:** Missing results versus measured zero | **Priority:** High | **Provenance:** Original practice",
         "options": [
-          "Large volume of dilute urine",
-          "Small volume of highly concentrated urine",
-          "Complete absence of urine production in every case",
-          "Increased collecting duct aquaporin-2 insertion"
+          "The accurate reason that the measurement was not obtained",
+          "A normal result chosen from the previous shift",
+          "An invented average from nearby beds",
+          "A value of zero to complete the field"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Large volume of dilute urine**\n\n**Kyun sahi hai?** ADH action kam hone se collecting duct water permeability kam ho sakti hai. Zyada paani urine mein nikalta hai aur urine dilute hota hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Concentrated low-volume urine strong ADH effect ke saath zyada consistent hai.\n- **C.** ADH deficiency filtration ko har case mein completely stop nahi karti.\n- **D.** ADH normally aquaporin-2 insertion promote karta hai. Deficiency mein insertion kam ho sakti hai.\n\n**Exam clue:** DI physiology: water loss and dilute urine.\n\n[📖 Related concept](../Concepts/Renal-Physiology-Urine-Formation-and-Regulation.md#3-adh-raas-aur-renal-endocrine-functions) · [Clinical reference](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function)\n\n**YouTube MCQ practice: verification pending**"
+        "explanation": "**Correct: A. The accurate reason that the measurement was not obtained**\n\n- **A. Kyun sahi?** Nurse ko accurately record karna chahiye ki measurement obtain nahi hui aur kyun nahi hui. Patient ki condition ke hisaab se measurement dobara lena ya issue escalate karna zaroori ho sakta hai. Electronic missing-data reason actual zero se alag meaning rakhta hai.\n\n- **B. Kyun galat?** Previous shift ka normal value abhi ki missing measurement prove nahi karta. Purana result copy karne se change in condition miss ho sakta hai.\n\n- **C. Kyun galat?** Nearby bed ke patients ki values is patient ki measurement nahi hoti. Average invent karna clinical data ko unreliable bana deta hai.\n\n- **D. Kyun galat?** Zero ek actual numeric result hota hai. Jab measurement hui hi nahi, toh zero likhne se false finding create ho sakti hai.\n\n**Exam clue:** Not measured aur measured zero alag cheezein hain. Blank ko guess se fill mat karo.\n\n**Academic references:** [HL7 observation definitions](https://hl7.org/fhir/observation-definitions.html).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
       }
     },
     {
@@ -206,62 +207,58 @@
     },
     {
       "selectionId": "reuse-104",
-      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/29-VAP-and-Surgical-Site-Infection-Prevention-40-MCQs.md",
-      "sourceBlob": "a4bcfd1620cb84403c1a95c3fa7405d29ad3f0c4",
-      "sourceFileDigest": "407d8b81d5d184d9e9ba44099a57f68deb55e401ad49414eb775a1b1adcccecb",
-      "sourceQuestionDigest": "eba856077b7f04518ecbcc4a3bb779e0651fccc2592d7765fbb836b385638526",
-      "chapter": "Infection-Control-and-Microbiology",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "e175b79b65a4b2bd2526ec25f1be0d90aad751b24a511f7cdfbcc37c278477af",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "difficult",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903147/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867741/",
-        "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
-        "https://www.cdc.gov/nhsn/psc/"
+        "https://epoc.cochrane.org/sites/epoc.cochrane.org/files/uploads/EPOC%20Study%20Designs%20About.pdf"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "eba856077b7f04518ecbcc4a3bb779e0651fccc2592d7765fbb836b385638526",
       "question": {
-        "id": "11-10",
-        "stem": "A ventilated patient develops thick secretions and declining oxygen saturation. What is the priority?",
-        "extra": "**Difficulty:** Difficult | **Priority:** High",
+        "id": "6-5",
+        "stem": "An infection-prevention team collects monthly catheter-associated infection rates for 18 months before and 18 months after a policy change. Which approach best assesses a change in level or trend at the intervention point?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "Wait until fixed suction time",
-          "Instill saline routinely before every suction",
-          "Increase enteral feeding",
-          "Assess airway patency and suction when indicated"
+          "A single post-intervention survey",
+          "A case report of one infected patient",
+          "A paired comparison of only the first and last month",
+          "Interrupted time-series analysis"
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. Assess airway patency and suction when indicated**\n\n**Why this is correct:** Falling oxygen saturation with thick secretions may indicate impaired airflow or obstruction. Assess the airway and oxygenation immediately, and perform suction when indicated as part of the clinical response.\n\n**Why are the other options incorrect?**\n\n- **A.** A fixed suction schedule must not delay assessment of acute deterioration.\n- **B.** Routine saline instillation is generally not recommended for every suction episode.\n- **C.** Increasing feeds cannot resolve suspected airway obstruction."
+        "explanation": "**Correct: D. Interrupted time-series analysis**\n\n- **A.** Incorrect: A single survey after the intervention shows no prior trend. It is difficult to distinguish the policy effect from changes already occurring.\n- **B.** Incorrect: A case report provides information about one individual, not changes in trends across repeated hospital rates.\n- **C.** Incorrect: Comparing only two months ignores the remaining time-series information. Short-term fluctuations might be mistaken for a policy effect.\n- **D.** Correct: With repeated measurements before and after an intervention, the earlier trend can be compared with a change in level or slope after the policy. Seasonal trends and other concurrent changes should also be considered.\n\n**Exam clue:** Look for several observations on both sides of the intervention point.\n\n**Related concept reference:** [Cochrane EPOC study designs](https://epoc.cochrane.org/sites/epoc.cochrane.org/files/uploads/EPOC%20Study%20Designs%20About.pdf). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
       "selectionId": "reuse-105",
-      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30-Environmental-IPC-Outbreak-Investigation-and-Surveillance-Calculations-40-MCQs.md",
-      "sourceBlob": "2c5f4a866a27371ee4b4d0b15e78d60f9ce310fe",
-      "sourceFileDigest": "88f8c37c6228e918f3a8d7465f5bd262241ab1b0e7bcdb3739e77de2bcfc0222",
-      "sourceQuestionDigest": "d3775b51c9654dc872b4f5a133dad58241e5cb191b0dc4bc136cc6a7bdf67648",
-      "chapter": "Infection-Control-and-Microbiology",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "330dfe9ec69e8137c15e8e69fe42e900512f0ad56d1263a536663f0d91b7d37f",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "difficult",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html",
-        "https://www.cdc.gov/field-epi-manual/php/chapters/healthcare-settings.html",
-        "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html",
-        "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html"
+        "https://www.ncbi.nlm.nih.gov/books/NBK532447/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "d3775b51c9654dc872b4f5a133dad58241e5cb191b0dc4bc136cc6a7bdf67648",
       "question": {
-        "id": "40-39",
-        "stem": "No new outbreak-associated cases have been detected after interventions. What should guide declaration of outbreak closure?",
-        "extra": "**Difficulty:** Difficult | **Priority:** High",
+        "id": "1-0",
+        "stem": "An infant with fat malabsorption and very low circulating apoB-containing lipoproteins has confirmed abetalipoproteinemia. Which protein defect directly impairs assembly of both intestinal chylomicrons and hepatic VLDL?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Immediate closure the day of first intervention",
-          "A fixed universal interval for every organism",
-          "Pathogen-specific observation period, evidence that transmission risks are controlled and a follow-up surveillance plan",
-          "A single negative environmental culture alone"
+          "Lipoprotein lipase",
+          "LCAT",
+          "Microsomal triglyceride transfer protein",
+          "Cholesteryl ester transfer protein"
         ],
         "key": "C",
-        "explanation": "**Correct answer: C. Pathogen-specific observation period, evidence that transmission risks are controlled and a follow-up surveillance plan**\n\n**Why this is correct:** Outbreak closure requires evidence that transmission risk is controlled and no new related cases have appeared during a suitable pathogen-specific observation period. Plan follow-up surveillance and document findings to help detect recurrence.\n\n**Why are the other options incorrect?**\n\n- **A.** Closing immediately after intervention is premature.\n- **B.** Different organisms and settings require different monitoring periods.\n- **D.** One negative environmental culture cannot establish that transmission has stopped."
+        "explanation": "**Correct: C. Microsomal triglyceride transfer protein**\n\n- **A.** Lipoprotein lipase circulating triglycerides ko hydrolyze karta hai. Abetalipoproteinemia mein problem particles banne aur secrete hone ke step par hai, unke blood mein breakdown par nahi.\n- **B.** LCAT circulating lipoproteins mein cholesterol esterification mein help karta hai. Yeh intestine aur liver mein apoB-containing particles ki initial assembly ka required transfer protein nahi hai.\n- **C.** Microsomal triglyceride transfer protein, yani MTP, apoB-containing particles ko lipid load karne mein help karta hai. MTTP gene defect se chylomicrons aur VLDL ki assembly aur secretion impair ho sakti hai. Suspected inherited metabolic disorder mein specialist evaluation chahiye.\n- **D.** CETP lipoproteins ke beech cholesteryl esters aur triglycerides exchange karne mein help karta hai. Yeh apoB-containing particles banane ka initial intracellular assembly factor nahi hai.\n\n**Clinical reference:** [Relevant mechanism](https://www.ncbi.nlm.nih.gov/books/NBK532447/). Indexed source evidence. Independent review pending.\n\n**MCQ practice video:** Exact item mapping pending."
       }
     },
     {
@@ -456,56 +453,58 @@
     },
     {
       "selectionId": "reuse-113",
-      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-04-Ventilation-Artificial-Airways-Suction-VAP.md",
-      "sourceBlob": "2c30cad192126f9360fc634e13dfec091c6e613f",
-      "sourceFileDigest": "5c2ae74d95e8304cbacb67ba9700b0c05830aca05e257f4cf7c1adab9bd93a6a",
-      "sourceQuestionDigest": "0c47d114401fcd206184dbbfcb2387a2a42dfb603c3bd7c89223257f7f962379",
-      "chapter": "Respiratory-System",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "sourceFileDigest": "21f50ef57b913c69235d0f57ab855f9b30fa3cee34711411fa787ba5d090dae3",
+      "sourceQuestionDigest": "2cd29b1dbdc58018124fff1a1971ea36c78688450693cf7e1c83e42da11105ae",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://pubmed.ncbi.nlm.nih.gov/38443142/"
+        "https://www.nrces.in/ndhm/fhir/r4/index.html"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "0c47d114401fcd206184dbbfcb2387a2a42dfb603c3bd7c89223257f7f962379",
       "question": {
-        "id": "10-9",
-        "stem": "What is the purpose of a spontaneous breathing trial?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style",
+        "id": "7-6",
+        "stem": "A laboratory creates a patient's diagnostic report and makes it available through an ABDM-compliant system. In this exchange, what is the laboratory's role?",
+        "extra": "**Difficulty:** Medium | **Topic:** Provider role in ABDM | **Priority:** High | **Provenance:** Original practice",
         "options": [
-          "Prove every patient can immediately be extubated",
-          "Measure only temperature",
-          "Replace airway protection assessment",
-          "Assess ability to breathe with reduced ventilatory assistance"
+          "Health Information User receiving the report",
+          "Health Facility Registry",
+          "Health Information Exchange and Consent Manager",
+          "Health Information Provider"
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. Assess ability to breathe with reduced ventilatory assistance**\n\n**Kyun sahi hai?** Spontaneous breathing trial (SBT) mein team dekhti hai ki patient reduced ya minimal ventilator assistance ke saath adequate breathing maintain kar sakta hai ya nahi. SBT pass karne ke baad bhi cough, secretions, airway protection aur clinical stability check karni hoti hai. 2024 AARC guidance mein SBT with or without pressure support possible hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** SBT success automatic extubation clearance nahi hoti.\n- **B.** Temperature alone breathing readiness establish nahi karti.\n- **C.** Airway protection assessment SBT ke baad bhi zaroori hai.\n\n**Exam trick:** SBT tests ventilation readiness.\n\n[Clinical reference 1](https://pubmed.ncbi.nlm.nih.gov/38443142/)\n\n**Revision mapping:** Clinical Mock Q18 related SBT. Do not automatically count related revision as distinct authorship.\n\n**YouTube MCQ practice: verification pending.**"
+        "explanation": "**Correct: D. Health Information Provider**\n\n- **A. Kyun galat?** Health Information User report dekhna ya receive karna chahta hai. Is case mein laboratory report bana rahi hai, isliye iska current role receiver wala nahi hai.\n\n- **B. Kyun galat?** Health Facility Registry mein facilities ki identity ka record ho sakta hai. Laboratory ka report create karke share karna ek registry ka function nahi hai.\n\n- **C. Kyun galat?** Health Information Exchange and Consent Manager consent-based exchange facilitate karta hai. Report banana aur exchange ke consent workflow ko facilitate karna alag functions hain.\n\n- **D. Kyun sahi?** Health Information Provider, ya HIP, digital health information generate karta hai aur compliant process se usse share karne ke liye ready rakhta hai. Is example mein laboratory source hai. Nurse ko source identify karna aana chahiye taaki report ke origin par doubt ho toh sahi facility se clarification li ja sake.\n\n**Exam clue:** Jis entity ne record banaya aur available kiya, us exchange mein use provider samjho. Receiver ka role alag hai.\n\n**Academic references:** [NRCeS ABDM FHIR guide](https://www.nrces.in/ndhm/fhir/r4/index.html).\n\n**YouTube practice:** [Computer & Nursing Informatics MCQs || Nursing Exam || Hospital Naukri](https://www.youtube.com/watch?v=4N0E1Xfn9A0) (related practice lead. Hospital Naukri is named in indexed title. Playback, exact question coverage and timestamps not independently verified).\n\n**Exam evidence:** Original practice. No authentic matching paper or official answer key identified. Exact-question video and timestamp remain unverified."
       }
     },
     {
       "selectionId": "reuse-114",
-      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
-      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
-      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
-      "sourceQuestionDigest": "3682b07e4039a58abfcf05d4385441891afc482515903213f55ea9417d1b8fd3",
-      "chapter": "Respiratory-System",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceFileDigest": "acb2292673f9d2f31d05ab00f6423e7bae82622b15d1124c13e7a0725bb6c056",
+      "sourceQuestionDigest": "92ddabc760d099ae37794c9dfa91c88f041fbfea1bbb67ffc5e49ec852fa3549",
+      "chapter": "Eye-and-ENT-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+        "https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/about-areds-and-areds2"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "3682b07e4039a58abfcf05d4385441891afc482515903213f55ea9417d1b8fd3",
       "question": {
-        "id": "38-37",
-        "stem": "Total minute ventilation increases from 7.2 L/min to 9.0 L/min. What is the percentage increase?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · NORCET / Staff Nurse (All India) · Revision overlap",
+        "id": "21-20",
+        "stem": "Why was copper included in the zinc-containing AREDS and AREDS2 supplement formulations?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application",
         "options": [
-          "20%",
-          "25%",
-          "30%",
-          "40%"
+          "To increase aqueous humor production",
+          "To reduce the risk of zinc-associated copper deficiency",
+          "To replace lutein and zeaxanthin in the retina",
+          "To provide a treatment for retinal vascular occlusion"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. 25%**\n\n**Kyun sahi hai?** Increase = 9.0 − 7.2 = 1.8 L/min. Old value 7.2 se divide karo: 1.8 ÷ 7.2 × 100 = 25%.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 20% new denominator use karne se aata hai.\n- **C.** 30% correct fraction se match nahi karta.\n- **D.** 40% bhi correct calculation nahi hai.\n\n**Exam trick:** Percent increase: Old MV base.\n\n[Clinical reference 1](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing)\n\n**Revision mapping:** Q30 same percentage calculation. Retained for learner history. Do not count as a new unique question without semantic reconciliation.\n\n[📖 Poora concept phir se padho](../Concepts/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Related Previous Year Questions](../Previous-Year-Questions/README.md)"
+        "explanation": "**Correct answer: B. To reduce the risk of zinc-associated copper deficiency**\n\n**Kyun sahi hai:** High-dose zinc copper absorption interfere kar sakta hai. AREDS aur AREDS2 trials mein zinc-containing formulations ke saath copper add kiya gaya tha taaki deficiency ka risk reduce ho. Patient independently ingredients ya dose change na kare.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Aqueous humor production badhana copper addition ka purpose nahi hai.\n- **C.** Copper mineral hai. Lutein aur zeaxanthin carotenoids hain aur unka role different hai.\n- **D.** Copper supplementation retinal artery ya vein occlusion ka acute treatment nahi hai.\n\n**Revision:** [Related concept](../Concepts/Age-Related-Macular-Degeneration-and-Nursing.md#treatment) · [NEI AREDS2 trial information](https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/about-areds-and-areds2).\n\n**YouTube MCQ practice: verification pending.**"
       }
     },
     {
@@ -780,112 +779,162 @@
     },
     {
       "selectionId": "reuse-125",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
-      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
-      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
-      "sourceQuestionDigest": "c463857574e1242cb28a6e74de7772e3e29f918505ea24af86155704fc7256fd",
-      "chapter": "Mental-Health-Nursing",
-      "difficulty": "medium",
-      "requiresEnglishTranslation": false,
-      "sourceReferenceCandidates": [
-        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
-      ],
-      "reviewStatus": "pending_independent_clinical_and_semantic_review",
-      "question": {
-        "id": "26-25",
-        "stem": "A patient cannot identify what improved symptoms during a previous admission. Which question is most useful?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
-        "options": [
-          "What changes in routine, therapy or medication did you notice before improvement?",
-          "Which ward had the best paint color?",
-          "Was improvement definitely caused by one specific tablet?",
-          "Can we assume all previous interventions worked?"
-        ],
-        "key": "A",
-        "explanation": "**Correct answer: A. What changes in routine, therapy or medication did you notice before improvement?**\n\n**Why this is correct:** This neutral question invites the patient to describe possible helpful changes without assuming a single cause. The team can then verify the reported associations.\n\n**Why the other options are incorrect:**\n\n- **B.** Ward paint does not establish what helped the symptoms.\n- **C.** The question suggests a particular medication as the cause without evidence.\n- **D.** Improvement does not prove that every intervention was helpful.\n\n**Exam clue:** Use open questions about what helped previously.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health assessment](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · **YouTube MCQ practice: verification pending.**"
-      }
-    },
-    {
-      "selectionId": "reuse-126",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
-      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
-      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
-      "sourceQuestionDigest": "cda14abcf15c0389454e6ddd48f6f801714df8a84ed9f989efdd4cf8e4ec88b6",
-      "chapter": "Mental-Health-Nursing",
-      "difficulty": "medium",
-      "requiresEnglishTranslation": false,
-      "sourceReferenceCandidates": [
-        "https://openstax.org/books/psychiatric-mental-health/pages/1-2-risk-and-protective-factors-of-mental-health"
-      ],
-      "reviewStatus": "pending_independent_clinical_and_semantic_review",
-      "question": {
-        "id": "11-10",
-        "stem": "A patient has a first-degree relative with a psychiatric diagnosis. How should the nurse interpret this history?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
-        "options": [
-          "It rules out environmental influences",
-          "It is one risk factor that must be interpreted with other findings",
-          "It proves the patient has the same disorder",
-          "It establishes that treatment cannot help"
-        ],
-        "key": "B",
-        "explanation": "**Correct answer: B. It is one risk factor that must be interpreted with other findings**\n\n**Why this is correct:** A family history is one factor that may suggest vulnerability. It must be interpreted with the patient's symptoms, environment and other history.\n\n**Why the other options are incorrect:**\n\n- **A.** Family history does not exclude environmental or social factors.\n- **C.** A relative's diagnosis does not establish the patient's diagnosis.\n- **D.** Family history does not mean treatment will fail.\n\n**Exam clue:** Risk factors are not diagnoses.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [Mental health risk and protective factors](https://openstax.org/books/psychiatric-mental-health/pages/1-2-risk-and-protective-factors-of-mental-health) · **YouTube MCQ practice: verification pending.**"
-      }
-    },
-    {
-      "selectionId": "reuse-127",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02A-Psychiatric-History-Taking-30-MCQs.md",
-      "sourceBlob": "59e23ef3b4b2708361d6740f7589ab792f3ba91e",
-      "sourceFileDigest": "fa5077f4be904472d21c535d9684def6ca52d22ff54a71fdf296a18e47c0daa4",
-      "sourceQuestionDigest": "148ad13c46f35b62fa079d87344c214815372f29648463aa04e5f1dc3ed43d81",
-      "chapter": "Mental-Health-Nursing",
-      "difficulty": "medium",
-      "requiresEnglishTranslation": false,
-      "sourceReferenceCandidates": [
-        "https://www.ahrq.gov/patient-safety/settings/hospital/match/figure-9.html"
-      ],
-      "reviewStatus": "pending_independent_clinical_and_semantic_review",
-      "question": {
-        "id": "8-7",
-        "stem": "A patient takes several herbal products but does not consider them medicines. Which action improves medication history?",
-        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
-        "options": [
-          "Ask the patient to discontinue all products independently",
-          "Ignore products without a printed label",
-          "Ask about all prescription, nonprescription and complementary products",
-          "List prescription medicines only"
-        ],
-        "key": "C",
-        "explanation": "**Correct answer: C. Ask about all prescription, nonprescription and complementary products**\n\n**Why this is correct:** A full medicine history includes prescribed, over-the-counter and complementary products because products may interact or cause symptoms. Record names and available labels.\n\n**Why the other options are incorrect:**\n\n- **A.** The nurse should not advise stopping every product without an appropriate clinical review.\n- **B.** Unlabelled products can still be relevant to safety; document what is known.\n- **D.** Listing prescriptions only misses possible interactions and adverse effects.\n\n**Exam clue:** Include all medicines and supplements in medication reconciliation.\n\n[📚 Concepts](../Concepts/02A-Psychiatric-History-Taking.md) · [Clinical assessment reference](https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment) · [AHRQ medication history interview](https://www.ahrq.gov/patient-safety/settings/hospital/match/figure-9.html) · **YouTube MCQ practice: verification pending.**"
-      }
-    },
-    {
-      "selectionId": "reuse-128",
-      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/02E-Electroencephalogram-EEG-30-MCQs.md",
-      "sourceBlob": "4cef219cb8cce56a33e1fe172179d16d6a3421c0",
-      "sourceFileDigest": "b6b9b62b362e12a1a0daaeb57a02ae921bf87d4fa3aab1af5ace7cd13feb4f86",
-      "sourceQuestionDigest": "ca4c1d895bccf7f242d0812102521c5d0e74517b57aec947b6d9620b50b6d0c9",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "e66c91b65a16df52edf44beea97b7836888ff012b9885b313cbe5f03647a96f6",
       "chapter": "Mental-Health-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.nhs.uk/tests-and-treatments/electroencephalogram/"
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "c463857574e1242cb28a6e74de7772e3e29f918505ea24af86155704fc7256fd",
       "question": {
-        "id": "3-2",
-        "stem": "Which patient preparation most directly improves contact between routine scalp EEG electrodes and the scalp?",
+        "id": "7-6",
+        "stem": "A patient firmly believes ordinary television broadcasts contain personal messages specifically for them despite contrary evidence and no shared cultural explanation. Which finding fits?",
         "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
         "options": [
-          "Apply a thick layer of hair oil",
-          "Cover the scalp with an adhesive cosmetic product",
-          "Avoid all hair washing for several days",
-          "Wash the hair and avoid oils, gels and sprays as instructed"
+          "Delusion of reference",
+          "Phobia",
+          "Obsession",
+          "Compulsion"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Delusion of reference**\n\n**Kyun sahi hai?** Delusion of reference mein ordinary events ko patient apne liye special message maanta hai. Nurse distress assess karti hai aur belief ko reinforce nahi karti.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Phobia kisi situation ya object ka excessive fear hota hai.\n- **C.** Obsession unwanted recurring thought hota hai. Yahan neutral event ko personal message maana ja raha hai.\n- **D.** Compulsion repeated action ya mental ritual hota hai. Yahan ritual describe nahi hua.\n\n**Exam clue:** Thought content mein belief aur cultural context dono assess karo.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-126",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "35569f0b9604f9dbfcb9e32b456e10a9fa1914208e037866eb8c9cadd29f5c4e",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "cda14abcf15c0389454e6ddd48f6f801714df8a84ed9f989efdd4cf8e4ec88b6",
+      "question": {
+        "id": "4-3",
+        "stem": "A patient rapidly shifts topics through associations that the nurse can still follow. Which term describes the thought form?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Word salad",
+          "Flight of ideas",
+          "Thought insertion",
+          "Flat affect"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Flight of ideas**\n\n**Kyun sahi hai?** Flight of ideas mein thoughts quickly shift karte hain aur kuch connections samajh aate hain. Ye mania mein mil sakta hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Word salad mein words ke meaningful connections samajhna mushkil ho jaata hai. Yahan connections follow ho rahe hain.\n- **C.** Thought insertion ek belief hai ki thoughts kisi aur ne mind mein daale hain. Yahan aisa belief nahi diya.\n- **D.** Flat affect emotion ke visible expression se related hai, thought speed se nahi.\n\n**Exam clue:** Flight of ideas thought form hai aur insertion thought content hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
+      }
+    },
+    {
+      "selectionId": "reuse-127",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/04-Health-Data-Security-and-Cybersecurity-Safeguards-16-MCQs.md",
+      "sourceBlob": "e34e1cf42f16bfdb4c27b432a06e89541ab880f8",
+      "sourceFileDigest": "c760c0d315099276e1b53da0be40d923c7052eee91fd8285091afacd47055722",
+      "sourceQuestionDigest": "4b11ba36ed964fcb4408447a30a05717f81eb32d9923f0f6a989b8f11ee49d05",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://www.nrces.in/standards/ehr-standards-for-india",
+        "https://hhscyber.hhs.gov/cybersecurity-performance-goals.html"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "148ad13c46f35b62fa079d87344c214815372f29648463aa04e5f1dc3ed43d81",
+      "question": {
+        "id": "10-9",
+        "stem": "A hospital is sending clinical information to an authorized external service through a network. Which safeguard most directly protects information against unauthorized reading while it travels across the network?",
+        "extra": "**Difficulty:** Medium | **Topic:** Transport protection | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "A larger database",
+          "A printed cover sheet",
+          "Approved encryption in transit",
+          "A longer record retention period"
+        ],
+        "key": "C",
+        "explanation": "**Correct: C. Approved encryption in transit**\n\n- **A. Kyun galat?** Database size storage capacity se related hai. Data network par travel karte waqt confidentiality ko directly protect nahi karta.\n\n- **B. Kyun galat?** Printed cover sheet electronic transmission ko secure nahi karti. Paper communication aur network security alag safeguards use karte hain.\n\n- **C. Kyun sahi?** Encryption in transit data ko transfer ke dauran protected form mein rakhti hai. Approved secure connection aur correct receiving service verification important hain. Isse network par intercepted information readable hone ka risk kam hota hai.\n\n- **D. Kyun galat?** Record retention decide karta hai information kitne samay preserve hogi. Ye transmission ke waqt unauthorized reading prevent karne ka specific control nahi hai.\n\n**Exam clue:** At rest = stored data. In transit = network par moving data.\n\n**Academic references:** [NRCeS EHR Standards for India](https://www.nrces.in/standards/ehr-standards-for-india) · [HHS Healthcare Cybersecurity Performance Goals](https://hhscyber.hhs.gov/cybersecurity-performance-goals.html).\n\n**Related video lead:** [Health Nursing Informatics & Technology Question paper l Bsc Nursing 2nd sem 2023](https://www.youtube.com/watch?v=xHAZKwH9YIA). Indexed related nursing paper-discussion lead. Channel, original paper, exact question, playback and timestamp not verified.\n\n**Exam evidence:** No authenticated matching exam paper or official key established. Exact-question video evidence remains a gap."
+      }
+    },
+    {
+      "selectionId": "reuse-128",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "ee47cda9ca25db5604f0b95c49daeb3e57eab5f8f2a84e43585bb88932631f1a",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": true,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "ca4c1d895bccf7f242d0812102521c5d0e74517b57aec947b6d9620b50b6d0c9",
+      "question": {
+        "id": "6-5",
+        "stem": "A patient says the surroundings feel unreal but knows the room is actually present. Which experience is described?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟡 IMPORTANT · Original nursing exam practice",
+        "options": [
+          "Thought broadcasting",
+          "Grandiose delusion",
+          "Visual hallucination",
+          "Derealization"
         ],
         "key": "D",
-        "explanation": "**Correct answer: D. Wash the hair and avoid oils, gels and sprays as instructed**\n\n**Kyun sahi hai?** Clean scalp par electrode contact establish karna easier hota hai. Hair products contact aur recording quality ko interfere kar sakte hain.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Thick oil electrode contact disturb kar sakta hai.\n- **B.** Cosmetic adhesive approved electrode material ka replacement nahi hai.\n- **C.** Washing avoid karna scalp preparation ka recommended goal nahi hai.\n\n**Exam clue:** Clean hair aur no styling products yaad rakho.\n\n[📚 Concepts](../Concepts/02E-Electroencephalogram-EEG.md) · [Clinical reference](https://www.nhs.uk/tests-and-treatments/electroencephalogram/) · **YouTube MCQ practice: verification pending.**"
+        "explanation": "**Correct answer: D. Derealization**\n\n**Kyun sahi hai?** Derealization mein environment dream-like ya unreal feel ho sakta hai, lekin reality testing preserved reh sakti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Thought broadcasting mein patient believe karta hai ki doosre uske thoughts jaan rahe hain.\n- **B.** Grandiose delusion mein apni power ya importance ke baare mein fixed unrealistic belief hota hai.\n- **C.** Visual hallucination mein bina corresponding external stimulus ke kuch dikhai deta hai. Yahan room present hai.\n\n**Exam clue:** Derealization environment se detached feeling hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
       }
     }
+  ],
+  "revision": 2,
+  "changedSelectionIds": [
+    "reuse-002",
+    "reuse-004",
+    "reuse-007",
+    "reuse-013",
+    "reuse-014",
+    "reuse-019",
+    "reuse-020",
+    "reuse-026",
+    "reuse-027",
+    "reuse-028",
+    "reuse-040",
+    "reuse-041",
+    "reuse-042",
+    "reuse-043",
+    "reuse-044",
+    "reuse-045",
+    "reuse-049",
+    "reuse-050",
+    "reuse-051",
+    "reuse-052",
+    "reuse-055",
+    "reuse-057",
+    "reuse-058",
+    "reuse-059",
+    "reuse-060",
+    "reuse-061",
+    "reuse-063",
+    "reuse-067",
+    "reuse-068",
+    "reuse-074",
+    "reuse-075",
+    "reuse-095",
+    "reuse-096",
+    "reuse-101",
+    "reuse-104",
+    "reuse-105",
+    "reuse-113",
+    "reuse-114",
+    "reuse-125",
+    "reuse-126",
+    "reuse-127",
+    "reuse-128"
   ],
   "part": 4
 }

@@ -209,173 +209,171 @@
     },
     {
       "selectionId": "reuse-040",
-      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
-      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
-      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
-      "sourceQuestionDigest": "af3608ebb4a780f6956394baa56e3c34314756ceb8f4f6b3096590ca88768a3c",
-      "chapter": "Gastrointestinal-System",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "b80715b6405605e897d665ff421e808958d82892c53cc8a80535a92cb48c5710",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "easy",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+        "https://www.ncbi.nlm.nih.gov/books/NBK305896/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "af3608ebb4a780f6956394baa56e3c34314756ceb8f4f6b3096590ca88768a3c",
       "question": {
-        "id": "009-8",
-        "stem": "During assessment of possible IBS, an adult reports a small amount of clear mucus with stool but no blood. Which interpretation is appropriate under NICE CG61?",
-        "extra": "**Question ID:** GI-IBS-20261228-009\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Mucus as accompanying symptom",
+        "id": "2-1",
+        "stem": "Which lipoprotein primarily transports triglycerides synthesized by the liver to peripheral tissues?",
+        "extra": "**Difficulty:** Easy | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Passage of mucus can be one of the accompanying symptoms, but it does not establish IBS by itself",
-          "Mucus alone proves colorectal cancer",
-          "Mucus alone establishes a bacterial infection",
-          "Mucus means that the clinician should stop taking a symptom history"
+          "VLDL",
+          "Chylomicron",
+          "HDL",
+          "LDL"
         ],
         "key": "A",
-        "explanation": "**Correct: A. Passage of mucus can be one of the accompanying symptoms, but it does not establish IBS by itself**\n\n- **A.** Correct: Passage of mucus is one possible accompanying IBS symptom. A clinician considers the whole symptom pattern, examination and alarm features before making the diagnosis.\n- **B.** Incorrect: Mucus alone does not establish cancer.\n- **C.** Incorrect: It does not identify a bacterial infection on its own.\n- **D.** Incorrect: Further history remains important.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.1.1.4."
+        "explanation": "**Correct: A. VLDL**\n\n- **A.** Liver apne banaye triglycerides ko VLDL mein pack karke blood mein bhejta hai. Peripheral tissues capillary enzymes ki madad se is triglyceride se fatty acids le sakte hain.\n- **B.** Chylomicrons intestinal cells mein bante hain aur dietary fat ko transport karte hain. Question liver ke endogenous triglycerides ke baare mein hai.\n- **C.** HDL cholesterol transport aur exchange mein important hai. Liver se triglycerides export karne ka main particle VLDL hai.\n- **D.** LDL cholesterol-rich particle hai jo VLDL metabolism ke baad ban sakta hai. Hepatic triglyceride export ka primary particle LDL nahi hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK305896/). Indexed source-level evidence. Full item-specific independent review remains pending.\n\n**MCQ practice video:** Verified exact item mapping pending."
       }
     },
     {
       "selectionId": "reuse-041",
-      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
-      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
-      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
-      "sourceQuestionDigest": "128397c7c3a8e7857e57e2b873236f6152303a191a9ed55d85bf5a2afe3c8523",
-      "chapter": "Gastrointestinal-System",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "cae91fb767c1d2ad57b65c0c4f42aef87268d6412ab56192d76b71135a58e676",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "easy",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+        "https://www.ncbi.nlm.nih.gov/books/NBK482303/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "128397c7c3a8e7857e57e2b873236f6152303a191a9ed55d85bf5a2afe3c8523",
       "question": {
-        "id": "010-9",
-        "stem": "An adult with IBS drinks six cups of caffeinated tea each day. What general adjustment does NICE CG61 recommend?",
-        "extra": "**Question ID:** GI-IBS-20261228-010\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Caffeine intake",
+        "id": "4-3",
+        "stem": "Which enzyme catalyzes the committed regulatory step from fructose-6-phosphate to fructose-1,6-bisphosphate?",
+        "extra": "**Difficulty:** Easy | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Increase caffeinated drinks to replace meals",
-          "Avoid all water and rely on tea",
-          "Limit tea and coffee to no more than three cups per day",
-          "Drink extra coffee whenever abdominal cramps occur"
+          "Glucose-6-phosphatase",
+          "Glycogen phosphorylase",
+          "Phosphofructokinase-1",
+          "Lactate dehydrogenase"
         ],
         "key": "C",
-        "explanation": "**Correct: C. Limit tea and coffee to no more than three cups per day**\n\n- **A.** Incorrect: Replacing meals with caffeinated drinks is not balanced care.\n- **B.** Incorrect: Water is generally appropriate unless an individual restriction applies.\n- **C.** Correct: NICE recommends restricting tea and coffee to no more than three cups daily as part of lifestyle advice. The person can choose water or suitable non-caffeinated drinks instead.\n- **D.** Incorrect: More coffee is not a standard response to cramps.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.2.1.4."
+        "explanation": "**Correct: C. Phosphofructokinase-1**\n\n- **A.** Glucose-6-phosphatase glucose se phosphate hatakar free glucose banata hai. Yeh glycolysis ka fructose-6-phosphate wala step nahi karta.\n- **B.** Glycogen phosphorylase stored glycogen se glucose-1-phosphate nikalta hai. Iska kaam fructose par phosphate lagana nahi hai.\n- **C.** PFK-1 fructose-6-phosphate par ATP ki madad se ek aur phosphate lagata hai. Yeh glycolysis ka important committed control step hai, jahan glucose ke breakdown ki direction regulate hoti hai.\n- **D.** LDH pyruvate aur lactate ke beech conversion karta hai. Yeh glycolysis ke shuru ke fructose phosphorylation step se alag reaction hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK482303/). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
       }
     },
     {
       "selectionId": "reuse-042",
-      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
-      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
-      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
-      "sourceQuestionDigest": "3a3de397f1d6426ce110308fa869e7720c71dbbeeb1b7b7140c4173b63fe3b00",
-      "chapter": "Gastrointestinal-System",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "58bdf148ee5aa5948ac28e714582155df7d4786ac92323e56b31e5514dec46f4",
+      "chapter": "Respiratory-System",
       "difficulty": "easy",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+        "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=11"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "3a3de397f1d6426ce110308fa869e7720c71dbbeeb1b7b7140c4173b63fe3b00",
       "question": {
-        "id": "012-11",
-        "stem": "A clinician recommends adjusting fibre in an adult with IBS. If additional fibre is considered appropriate, which type does NICE favour?",
-        "extra": "**Question ID:** GI-IBS-20261228-012\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Soluble vs insoluble fibre",
+        "id": "008-7",
+        "stem": "Under the named NICE NG202 guideline, which initial sleep investigation is offered to a suitable adult with suspected obstructive sleep apnea/hypopnea syndrome?",
+        "extra": "**Question ID:** RESP-OSA-20261228-008\n\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n\n**Topic:** Initial home respiratory polygraphy",
         "options": [
-          "Large doses of wheat bran regardless of symptoms",
-          "Only coarse insoluble fibre",
-          "Fibre should always be eliminated completely",
-          "Soluble fibre such as ispaghula, adjusted to symptoms"
+          "Routine chest radiography alone",
+          "A daytime ECG alone",
+          "A routine blood glucose test alone",
+          "Home respiratory polygraphy"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Soluble fibre such as ispaghula, adjusted to symptoms**\n\n- **A.** Incorrect: Large amounts of bran can worsen symptoms in some people.\n- **B.** Incorrect: NICE discourages insoluble bran in IBS.\n- **C.** Incorrect: Complete elimination is not the standard advice.\n- **D.** Correct: Soluble fibre can absorb water and form a gel. NICE advises reviewing and adjusting intake according to symptoms and choosing soluble rather than insoluble fibre if an increase is advised.\n\n**Clinical reference:** [NICE CG61](https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829) — 1.2.1.5."
+        "explanation": "**Correct: D. Home respiratory polygraphy**\n\n- **A.** Incorrect: A chest radiograph cannot record breathing disturbances during sleep.\n- **B.** Incorrect: A daytime ECG does not characterize the required sleep-related respiratory events.\n- **C.** Incorrect: Blood glucose is not the diagnostic sleep test.\n- **D.** Correct: NICE recommends home respiratory polygraphy as the initial investigation for people with suspected OSAHS. The sleep service decides whether an alternative is required based on individual circumstances and local resources.\n\n**Clinical reference:** [NICE NG202 investigations](https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=11)."
       }
     },
     {
       "selectionId": "reuse-043",
-      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30-Environmental-IPC-Outbreak-Investigation-and-Surveillance-Calculations-40-MCQs.md",
-      "sourceBlob": "2c5f4a866a27371ee4b4d0b15e78d60f9ce310fe",
-      "sourceFileDigest": "88f8c37c6228e918f3a8d7465f5bd262241ab1b0e7bcdb3739e77de2bcfc0222",
-      "sourceQuestionDigest": "3b33b563d90c86eba39e68320010725db11d50cbe2a94df12ff8135c61a2843d",
-      "chapter": "Infection-Control-and-Microbiology",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "e003b0a092b23365aa5b5379ee3f25b79d3094e005b7ea031a1757fa8f32a28c",
+      "chapter": "Integumentary-System-and-Burns",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html",
-        "https://www.cdc.gov/field-epi-manual/php/chapters/healthcare-settings.html",
-        "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html",
-        "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html"
+        "https://dermnetnz.org/topics/allergic-contact-dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "3b33b563d90c86eba39e68320010725db11d50cbe2a94df12ff8135c61a2843d",
       "question": {
-        "id": "19-18",
-        "stem": "Which information belongs in an operational outbreak case definition?",
-        "extra": "**Difficulty:** Medium | **Priority:** High",
+        "id": "3-2",
+        "stem": "A rash develops at the site of a nickel-containing belt buckle two days after exposure in a sensitized patient. Which mechanism is likely?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
         "options": [
-          "Clinical or laboratory criteria plus relevant person, place and time parameters",
-          "Names of all staff regardless of exposure",
-          "Only the investigator's preferred diagnosis",
-          "Treatment cost alone"
+          "Delayed T-cell-mediated hypersensitivity",
+          "Immediate complement-mediated haemolysis",
+          "Direct bacterial invasion",
+          "IgE-mediated anaphylaxis in every exposure"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Clinical or laboratory criteria plus relevant person, place and time parameters**\n\n**Why this is correct:** A case definition sets consistent criteria for deciding who belongs in an investigation. It typically includes clinical or laboratory findings and relevant characteristics of the affected person, location and time interval.\n\n**Why are the other options incorrect?**\n\n- **B.** An unrelated list of staff does not define a case.\n- **C.** A preferred diagnosis alone can miss cases and introduce bias.\n- **D.** Treatment cost does not identify who has the outbreak-related illness."
+        "explanation": "**Correct: A. Delayed T-cell-mediated hypersensitivity**\n\nAllergic contact dermatitis mein sensitized T cells delayed inflammation produce karte hain. Rash exposure site par hours se days ke baad aa sakta hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Haemolysis red blood cells ke destruction se related hai. Local eczematous rash ka yeh mechanism nahi hai.\n- **C.** Bacterial invasion infection produce kar sakti hai. Specific nickel exposure aur delayed rash allergy ko support karte hain.\n- **D.** IgE-mediated anaphylaxis rapidly systemic symptoms de sakti hai. Local delayed contact dermatitis type IV reaction hai.\n\n**Clinical reference:** [DermNet clinical reference](https://dermnetnz.org/topics/allergic-contact-dermatitis) · [OpenStax integumentary disorders](https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders). **YouTube MCQ practice:** specific coverage verification pending. Broad indexed [integumentary MCQ session](https://www.youtube.com/watch?v=A5ffPLsCkjk) is not a verified exact match."
       }
     },
     {
       "selectionId": "reuse-044",
-      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/29-VAP-and-Surgical-Site-Infection-Prevention-40-MCQs.md",
-      "sourceBlob": "a4bcfd1620cb84403c1a95c3fa7405d29ad3f0c4",
-      "sourceFileDigest": "407d8b81d5d184d9e9ba44099a57f68deb55e401ad49414eb775a1b1adcccecb",
-      "sourceQuestionDigest": "45752f13b68e8be88f588ece2e3dbfbec878c85324505450135878304c2c5cb5",
-      "chapter": "Infection-Control-and-Microbiology",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "096560091577effea92b3772250a39fa01e2fe831ec85376611f0d82592201fa",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "medium",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903147/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867741/",
-        "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations",
-        "https://www.cdc.gov/nhsn/psc/"
+        "https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "45752f13b68e8be88f588ece2e3dbfbec878c85324505450135878304c2c5cb5",
       "question": {
-        "id": "6-5",
-        "stem": "A clean ventilator circuit is functioning normally. When should it be replaced?",
-        "extra": "**Difficulty:** Medium | **Priority:** High",
+        "id": "8-7",
+        "stem": "A researcher spends several months observing how a group of community midwives shares informal birth-support practices and develops professional norms. Which design best fits this aim?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "Never even when damaged",
-          "When soiled, malfunctioning or otherwise indicated by instructions",
-          "Every shift routinely",
-          "During every oral care episode"
+          "Phenomenology",
+          "Ethnography",
+          "Randomized crossover trial",
+          "Case-control study"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. When soiled, malfunctioning or otherwise indicated by instructions**\n\n**Why this is correct:** Changing a clean, functioning circuit unnecessarily creates opportunities for contamination and interrupting ventilation. Replace it when visibly soiled, malfunctioning or otherwise required by the equipment instructions and local protocol.\n\n**Why are the other options incorrect?**\n\n- **A.** A damaged circuit must be assessed and replaced when necessary.\n- **C.** Routine shift-based changes are not recommended solely to prevent pneumonia.\n- **D.** Oral care does not require circuit replacement."
+        "explanation": "**Correct: B. Ethnography**\n\n- **A.** Incorrect: Phenomenology focuses on the meaning of individual lived experience. Here shared professional culture and group practices are the main interests.\n- **B.** Correct: Ethnography explores a group's daily practices, beliefs and shared norms in its natural setting. Extended observations help explain their cultural context.\n- **C.** Incorrect: A crossover trial assigns different conditions to participants. Observing midwives' practices does not require assigning experimental treatments.\n- **D.** Incorrect: Case-control designs select groups by outcomes and compare exposure histories. Studying cultural practices is not their primary aim.\n\n**Exam clue:** Shared group culture is a key clue for ethnography.\n\n**Related concept reference:** [Nursing qualitative methodologies](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
       "selectionId": "reuse-045",
-      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30-Environmental-IPC-Outbreak-Investigation-and-Surveillance-Calculations-40-MCQs.md",
-      "sourceBlob": "2c5f4a866a27371ee4b4d0b15e78d60f9ce310fe",
-      "sourceFileDigest": "88f8c37c6228e918f3a8d7465f5bd262241ab1b0e7bcdb3739e77de2bcfc0222",
-      "sourceQuestionDigest": "02791b09c72c903e181641aa5e09bb3aa3dd41684a2340fc83b796c955b817c9",
-      "chapter": "Infection-Control-and-Microbiology",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "fe7951e2624c7708310094d0913dca6aa6f7f8fa811e41f72ebecd6dcdf2a834",
+      "chapter": "Respiratory-System",
       "difficulty": "medium",
-      "requiresEnglishTranslation": false,
+      "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html",
-        "https://www.cdc.gov/field-epi-manual/php/chapters/healthcare-settings.html",
-        "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html",
-        "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html"
+        "https://publications.ersnet.org/content/erj/60/1/2101499"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "02791b09c72c903e181641aa5e09bb3aa3dd41684a2340fc83b796c955b817c9",
       "question": {
-        "id": "16-15",
-        "stem": "Soiled linen needs transport from an isolation room. Which handling is appropriate?",
-        "extra": "**Difficulty:** Medium | **Priority:** High",
+        "id": "27-26",
+        "stem": "A reduced FEV₁/FVC is most suggestive of:",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse (All India)",
         "options": [
-          "Contain at point of use and avoid shaking or unnecessary handling",
-          "Shake linen to remove dust",
-          "Carry uncovered against uniform",
-          "Sort contaminated linen on patient bed"
+          "Airflow obstruction",
+          "Purely normal testing",
+          "Confirmed restrictive disease",
+          "Pulmonary edema by itself"
         ],
         "key": "A",
-        "explanation": "**Correct answer: A. Contain at point of use and avoid shaking or unnecessary handling**\n\n**Why this is correct:** Contain used linen where it is removed and handle it as little as possible. Avoiding shaking limits dispersal of microorganisms and using an appropriate bag prevents contamination during transport.\n\n**Why are the other options incorrect?**\n\n- **B.** Shaking can spread particles into the air.\n- **C.** Uncovered linen can contaminate the worker's clothing or surrounding area.\n- **D.** Sorting on a patient bed exposes the environment unnecessarily."
+        "explanation": "**Correct answer: A. Airflow obstruction**\n\n**Kyun sahi hai?** FEV₁/FVC appropriate lower limit of normal se kam ho toh obstructive ventilatory pattern suggest hota hai. Diagnosis ke liye test quality, history aur condition-specific criteria bhi chahiye.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Reduced ratio ko automatically normal nahi maan sakte.\n- **C.** Restriction confirm karne ke liye TLC kam hona chahiye.\n- **D.** Pulmonary edema ka diagnosis sirf ratio se nahi hota.\n\n**Exam trick:** Fixed 70% universal cutoff mat samajhna; age-dependent reference values important.\n\n[Clinical reference](https://publications.ersnet.org/content/erj/60/1/2101499)\n\n**YouTube MCQ practice: verification pending**.\n\n[Concept teaching — Geeky Medics spirometry](https://www.youtube.com/watch?v=qW8ujyrLZxk) — NDLI description confirms interpretation teaching, not a dedicated MCQ video.\n\n[📖 Concept detail se padho](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📚 Paper-linked questions](../Previous-Year-Questions/README.md)"
       }
     },
     {
@@ -462,112 +460,115 @@
     },
     {
       "selectionId": "reuse-049",
-      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/01-Routine-Adult-Triage-and-Reassessment-20-MCQs.md",
-      "sourceBlob": "0523bdd2b37c19d95cef6823e80082e4cc75be3f",
-      "sourceFileDigest": "a4ecbeb8264884a935deddb8f7baf875d194e73d65854486552be876c534edb4",
-      "sourceQuestionDigest": "60775856960ba30e040741af2f5e0c4899de0b2ce3d8b5d3efe95075e38f385f",
-      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "203d508318525c02b28c5d0b9c40ea3359838771fae7b87ca16f82fb3239298b",
+      "chapter": "Mental-Health-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs",
-        "https://www.who.int/tools/triage"
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "60775856960ba30e040741af2f5e0c4899de0b2ce3d8b5d3efe95075e38f385f",
       "question": {
-        "id": "03-2",
-        "stem": "At shift change, a triage nurse has verbally assigned categories but none appears in the patient records. Which improvement is most appropriate?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Routine adult triage",
+        "id": "1-0",
+        "stem": "A patient reports feeling cheerful but looks tearful during the interview. Which entry best separates the two findings?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
         "options": [
-          "Record only the eventual discharge diagnosis",
-          "Use bed numbers as substitutes for triage categories",
-          "Document each category in the clinical record and communicate it during handover",
-          "Record the category only if a patient is admitted"
+          "Both mood and affect cheerful",
+          "Mood tearful, affect cheerful",
+          "Mood cheerful by report, affect tearful",
+          "Neither can be assessed"
         ],
         "key": "C",
-        "explanation": "**Correct: C. Document each category in the clinical record and communicate it during handover**\n\n- **A.** Discharge diagnosis baad mein milta hai. Usse initial priority ka reliable record nahi banta.\n- **B.** Bed number location batata hai, patient ki clinical urgency nahi.\n- **C.** Category likhne se agli nurse ko patient ki initial urgency samajh aati hai. Isse reassessment aur audit mein bhi madad milti hai.\n- **D.** Discharge hone wale patient ki bhi initial urgency aur waiting care record honi chahiye.\n\n**Reference:** [WHO IITT FAQ 6](https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/iitt/iitt-faq.pdf?sfvrsn=cc11cf12_5) · [Scope and tool](https://www.who.int/tools/triage).\n\n**YouTube MCQ practice:** verification pending for this specific learning task."
+        "explanation": "**Correct answer: C. Mood cheerful by report, affect tearful**\n\n**Kyun sahi hai?** Mood patient ki batayi hui feeling hai aur affect emotion ka observed expression hai. Dono findings ko alag likhne se team ko mismatch samajh aata hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Patient ki report cheerful hai lekin expression tearful hai, isliye dono ko cheerful nahi likhna chahiye.\n- **B.** Ismein reported feeling aur observed expression ulat diye gaye hain.\n- **D.** Nurse ko patient ki report aur apni observation dono mil chuki hain.\n\n**Exam clue:** Mood ko patient batata hai aur affect ko nurse observe karti hai.\n\n[📚 Concepts](../Concepts/01-Mental-Status-Examination.md) · [Clinical assessment reference](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) · [▶️ MSE MCQ practice — Voogly, topic-level lead](https://www.youtube.com/watch?v=L2-XhdUbGKs). Exact item verification pending."
       }
     },
     {
       "selectionId": "reuse-050",
-      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/19-Critical-Care-Infusion-Device-Safety-20-MCQs.md",
-      "sourceBlob": "5119a7cf02336baed93f2e8c742344d76f9a53ac",
-      "sourceFileDigest": "46f5e742f4891d56580167e9bcb38175f3ba3b44f1a06a5c177a0e855a62e665",
-      "sourceQuestionDigest": "73a77abce398d3cd53bdfabbce0fd4db1743a0140cb14da7fddc733f2c735243",
-      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
+      "sourceQuestionDigest": "f86f7a65cc054928adf62c00d374ff1de7fb8dfd689cbc622aae95e2f217a7b4",
+      "chapter": "Child-Health-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians"
+        "https://www.cdc.gov/act-early/milestones/18-months.html"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "73a77abce398d3cd53bdfabbce0fd4db1743a0140cb14da7fddc733f2c735243",
       "question": {
-        "id": "09-8",
-        "stem": "During programming a high-risk infusion, the hospital requires an independent double-check. Which workflow fulfills the independence requirement?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Critical-care infusion device safety",
+        "id": "9-8",
+        "stem": "During an 18-month assessment, which task specifically tests receptive language rather than expressive speech?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🔴 High | **Topic:** Developmental surveillance | **Type:** Original",
         "options": [
-          "Two clinicians separately check the order and programmed parameters, then compare findings",
-          "One clinician reads the intended settings aloud while the other simply agrees",
-          "Both clinicians sign without examining the pump",
-          "One clinician verifies only the drug name while the other signs for all parameters"
+          "Ask the child to hand over a toy using a spoken instruction without pointing",
+          "Ask the child to name a picture aloud",
+          "Observe how many words the child spontaneously says",
+          "Listen to the child imitate an animal sound"
         ],
         "key": "A",
-        "explanation": "**Correct: A. Two clinicians separately check the order and programmed parameters, then compare findings**\n\n- **A.** Separate checks confirmation bias reduce kar sakte hain. Findings compare karke discrepancy resolve karo.\n- **B.** Read-aloud agreement independent calculation ya verification nahi hai.\n- **C.** Signature alone verification prove nahi karti. Actual parameters check karo.\n- **D.** Partial drug-name check all required settings ka independent review nahi hai.\n\n**Exam clue:** Independent means separate verification before comparison.\n\n**Reference:** [FDA pump risk reduction](https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-risk-reduction-strategies-clinicians).\n\n**YouTube MCQ practice:** exact item verification pending."
+        "explanation": "**Correct: A. Ask the child to hand over a toy using a spoken instruction without pointing**\n\n- **A.** Jab nurse familiar language mein toy dene ko kehti hai aur gesture use nahi karti, toh child ko instruction ke words samajhkar action karna padta hai. Isliye comprehension ka sample milta hai. Hearing, familiarity aur willingness bhi response affect kar sakte hain.\n- **B.** Picture ko aloud name karne ke liye child ko word ya sound produce karna hota hai. Is task ka main focus expressive language hai, sirf spoken instruction samajhna nahi.\n- **C.** Spontaneously bole gaye words ki count child ki expressive vocabulary ka idea deti hai. Receptive vocabulary usse alag ho sakti hai, isliye instruction-following separately assess karna chahiye.\n- **D.** Animal sound imitate karne mein child vocal output produce karta hai. Yeh imitation aur speech practice observe kar sakta hai, lekin spoken request samajhkar purposeful action karne ka direct test nahi hai.\n\n**Exam clue:** Receptive language mein child samajhta hai, expressive language mein child message produce karta hai.\n\n**Reference:** [CDC developmental milestones](https://www.cdc.gov/act-early/milestones/18-months.html)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
       }
     },
     {
       "selectionId": "reuse-051",
-      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/01-Routine-Adult-Triage-and-Reassessment-20-MCQs.md",
-      "sourceBlob": "0523bdd2b37c19d95cef6823e80082e4cc75be3f",
-      "sourceFileDigest": "a4ecbeb8264884a935deddb8f7baf875d194e73d65854486552be876c534edb4",
-      "sourceQuestionDigest": "94b996ad5e01b915107f68cc4d7f7339394084c2a740b12c37253259795c3c1a",
-      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "e89b850e9475de4d30b315668414f050649b948dd999700b843353cd7a6dd8c2",
+      "chapter": "Integumentary-System-and-Burns",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs",
-        "https://www.who.int/tools/triage"
+        "https://dermnetnz.org/topics/irritant-contact-dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "94b996ad5e01b915107f68cc4d7f7339394084c2a740b12c37253259795c3c1a",
       "question": {
-        "id": "12-11",
-        "stem": "A nurse uses an IITT red category as proof that an adult must be admitted to the ICU. Which correction is best?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Routine adult triage",
+        "id": "2-1",
+        "stem": "A healthcare worker develops dry fissured hands after frequent wet work without a specific allergy history. Which mechanism is most likely?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
         "options": [
-          "Automatically admit every red patient to ICU",
-          "Use the category as the final diagnosis",
-          "Use the category as the sole basis for referral",
-          "Use triage to set urgency, then determine admission after clinical evaluation"
+          "Immediate IgE response to all soaps",
+          "Autoimmune destruction of melanocytes",
+          "Dermatophyte invasion in every case",
+          "Cumulative irritant damage to the skin barrier"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Use triage to set urgency, then determine admission after clinical evaluation**\n\n- **A.** Kuch red patients emergency treatment ke baad stabilize ho sakte hain. ICU admission separate clinical decision hai.\n- **B.** Color se disease ka naam pata nahi chalta. Diagnosis ke liye proper assessment chahiye.\n- **C.** Referral ka decision services aur clinical needs par bhi depend karta hai. Color akela kaafi nahi hai.\n- **D.** Red urgency batata hai. Treatment ke baad patient ki actual condition, diagnosis aur zaroorat ke hisaab se admission ka decision liya jaata hai.\n\n**Reference:** [WHO IITT FAQ 14](https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/iitt/iitt-faq.pdf?sfvrsn=cc11cf12_5) · [Scope and tool](https://www.who.int/tools/triage).\n\n**YouTube MCQ practice:** verification pending for this specific learning task."
+        "explanation": "**Correct: D. Cumulative irritant damage to the skin barrier**\n\nRepeated wet work aur detergents surface barrier lipids ko damage kar sakte hain. Isliye bina specific allergy ke bhi irritant dermatitis ho sakti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** IgE response immediate allergic symptoms de sakta hai. Frequent soap use se cumulative irritation ko hamesha IgE allergy nahi maana jaata.\n- **B.** Melanocyte destruction pigment loss se related hai. Dry fissures ka typical mechanism yeh nahi hai.\n- **C.** Fungal infection differential mein aa sakta hai, lekin har wet-work dermatitis fungal nahi hoti. Exposure history barrier damage ko support karti hai.\n\n**Clinical reference:** [DermNet clinical reference](https://dermnetnz.org/topics/irritant-contact-dermatitis) · [OpenStax integumentary disorders](https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders). **YouTube MCQ practice:** specific coverage verification pending. Broad indexed [integumentary MCQ session](https://www.youtube.com/watch?v=A5ffPLsCkjk) is not a verified exact match."
       }
     },
     {
       "selectionId": "reuse-052",
-      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/19-Critical-Care-Infusion-Device-Safety-20-MCQs.md",
-      "sourceBlob": "5119a7cf02336baed93f2e8c742344d76f9a53ac",
-      "sourceFileDigest": "46f5e742f4891d56580167e9bcb38175f3ba3b44f1a06a5c177a0e855a62e665",
-      "sourceQuestionDigest": "273ae5350ab2994ef31a60b35c5a3bbe18eabad92885c3a3401fcf7e84ca6c1c",
-      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceFileDigest": "536734d05b5f05fcf6f792f5ff413c7056fddf829845e52ff59187a91c4aac2c",
+      "sourceQuestionDigest": "50d619ebf98a14aab0ae988b37118c0d10ecafcee7d8381d7639ceb9917207b8",
+      "chapter": "Child-Health-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.fda.gov/medical-devices/infusion-pumps/examples-reported-infusion-pump-problems"
+        "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "273ae5350ab2994ef31a60b35c5a3bbe18eabad92885c3a3401fcf7e84ca6c1c",
       "question": {
-        "id": "10-9",
-        "stem": "A pump requires a weight value in kilograms. The verified dosing weight is displayed in pounds in an external record. What is safest before entering the value?",
-        "extra": "**Difficulty:** Medium | **Priority:** High | **Type:** Original practice | **Topic:** Critical-care infusion device safety",
+        "id": "19-18",
+        "stem": "An infant born at 32 weeks' gestation is now six months old chronologically. Approximately what corrected age should guide early milestone interpretation when the follow-up protocol uses correction?",
+        "extra": "**Difficulty:** Medium | **Priority:** 🔴 High | **Topic:** Developmental surveillance | **Type:** Original",
         "options": [
-          "Enter the pound value unchanged",
-          "Enter the number with a decimal chosen to make it look typical",
-          "Verify the authorized dosing weight in the required unit and reconcile any discrepancy",
-          "Select the patient's age instead of weight"
+          "Two months",
+          "Six months",
+          "Four months",
+          "Eight months"
         ],
         "key": "C",
-        "explanation": "**Correct: C. Verify the authorized dosing weight in the required unit and reconcile any discrepancy**\n\n- **A.** Pound value directly kg field mein enter karne se large dose error ho sakta hai.\n- **B.** Typical-looking number actual verified weight ka substitute nahi.\n- **C.** Pounds aur kilograms different units hain. Correct unit conversion aur ordered dosing weight check karo.\n- **D.** Age weight-based dosing parameter nahi hai.\n\n**Exam clue:** Always match the unit to the pump field.\n\n**Reference:** [FDA reported pump problems](https://www.fda.gov/medical-devices/infusion-pumps/examples-reported-infusion-pump-problems).\n\n**YouTube MCQ practice:** exact item verification pending."
+        "explanation": "**Correct: C. Four months**\n\n- **A.** 32-week birth mein estimated 40-week due date se eight weeks ka difference hai, jo lagbhag two months hai. Yeh prematurity correction amount hai. Corrected age nikalne ke liye is amount ko actual age se subtract karna hota hai.\n- **B.** Six months birth se elapsed time hai, yani chronological age. Question corrected age pooch raha hai, isliye preterm birth ka difference account karna hai.\n- **C.** Estimated due date ke liye 40 weeks use karte hain. Baby 32 weeks par born hua, toh eight weeks early tha. Six months chronological age se lagbhag two months subtract karne par about four months corrected age milti hai. Exact calculation weeks ya actual dates se karo aur follow-up protocol follow karo.\n- **D.** Eight months tab milenge jab prematurity difference ko actual age mein add karoge. Corrected age mein early birth ka difference subtract hota hai, add nahi, kyunki expected due date se development interpret karna hota hai.\n\n**Exam clue:** Corrected age ke liye chronological age se 40 weeks ke estimated due date tak ki prematurity subtract karo.\n\n**Reference:** [AAP corrected age for premature babies](https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx)\n\n**MCQ-practice evidence:** [NORCET 8 Growth and Development MCQ series](https://www.youtube.com/watch?v=f_7Tlq2-Kqc), title-level lead only. Specific question match and playback pending."
       }
     },
     {
@@ -626,29 +627,30 @@
     },
     {
       "selectionId": "reuse-055",
-      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/Vitreous-Hemorrhage-30-MCQs.md",
-      "sourceBlob": "1deae3e2f5f4863892c57284fbc53284c036da6e",
-      "sourceFileDigest": "108a9b425d72a0dc8c7af9522822d36fa163464a49cc2413276acee9e00372b5",
-      "sourceQuestionDigest": "5367c96210072b0ccbdd46b7047cf1dfd058fe622ce207d1e81437ed16842789",
-      "chapter": "Eye-and-ENT-Nursing",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "95a6b30a14b73d977fe56dc24628d873e1db6ae66b59de389814e446a9b4c034",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.ncbi.nlm.nih.gov/books/NBK559131/"
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "5367c96210072b0ccbdd46b7047cf1dfd058fe622ce207d1e81437ed16842789",
       "question": {
-        "id": "13-12",
-        "stem": "An examination shows a boat-shaped hemorrhage immediately anterior to the macula. Which interpretation is appropriate?",
-        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original clinical practice",
+        "id": "15-14",
+        "stem": "A factorial trial compares a text reminder, a telephone reminder, both reminders together and neither reminder. What additional question can this design address beyond the separate main effects?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "The appearance proves blood is exclusively inside the anterior chamber",
-          "A premacular preretinal collection is possible and its precise plane needs specialist assessment",
-          "The appearance proves a full-thickness macular hole",
-          "All premacular hemorrhages have the same anatomic plane and treatment"
+          "Whether all participants experienced every intervention in sequence",
+          "Whether the effect of one reminder depends on the presence of the other",
+          "Whether qualitative interview saturation has occurred",
+          "Whether the entire hospital population was recruited by census"
         ],
         "key": "B",
-        "explanation": "**Correct answer: B. A premacular preretinal collection is possible and its precise plane needs specialist assessment**\n\n**Kyun sahi hai:** Blood subhyaloid ya sub-internal limiting membrane space mein collect ho sakta hai. OCT if adequate view helps localize the plane. Location treatment decision affect karti hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** Anterior chamber lens ke front mein hoti hai.\n- **C.** Blood collection macular hole establish nahi karti.\n- **D.** Different planes aur causes ke management vary karte hain.\n\n**Revision:** [Related concept](../Concepts/Vitreous-Hemorrhage-and-Nursing.md#assessment) · [Clinical reference](https://www.ncbi.nlm.nih.gov/books/NBK559131/).\n\n**YouTube MCQ practice: verification pending.**"
+        "explanation": "**Correct: B. Whether the effect of one reminder depends on the presence of the other**\n\n- **A.** Incorrect: A factorial trial can assign groups to different combinations; each person need not receive every condition in sequence. A crossover design uses the sequence approach.\n- **B.** Correct: A factorial design tests combinations of interventions. An interaction analysis examines whether the effect of one reminder changes when the other is present.\n- **C.** Incorrect: Saturation concerns whether more qualitative data add useful information. This numerical factorial trial compares intervention effects and interactions.\n- **D.** Incorrect: Factorial allocation does not mean recruiting the entire population. Sampling and recruitment are separate from how intervention combinations are allocated.\n\n**Exam clue:** A factorial design assesses interactions between interventions as well as main effects.\n\n**Related concept reference:** [Cochrane Handbook chapter 23](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23). Indexed source lead. Full detail review pending. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
@@ -680,87 +682,86 @@
     },
     {
       "selectionId": "reuse-057",
-      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
-      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
-      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
-      "sourceQuestionDigest": "e01b515dc1dc1b998e2f3238d77bc0d42e872aa3fce7ba79936f771e49b83e9e",
-      "chapter": "Communicable-and-Tropical-Diseases",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "d9a2f842fc5ae6b262ed2394686a1a1a9cc375e00ef74584751b64d83e51ec20",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "easy",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/dpdx/hookworm/",
-        "https://www.cdc.gov/sth/hcp/clinical-care/",
-        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+        "https://www.ncbi.nlm.nih.gov/books/NBK545201/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "e01b515dc1dc1b998e2f3238d77bc0d42e872aa3fce7ba79936f771e49b83e9e",
       "question": {
-        "id": "4-3",
-        "stem": "Where do adult intestinal hookworms usually reside?",
-        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "id": "15-14",
+        "stem": "Which intestinal transporter primarily cotransports glucose with sodium across the apical enterocyte membrane?",
+        "extra": "**Difficulty:** Easy | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Urinary bladder",
-          "Brain ventricles",
-          "Red blood cells",
-          "Small intestine"
+          "GLUT4",
+          "Na+/K+-ATPase",
+          "Aquaporin-2",
+          "SGLT1"
         ],
         "key": "D",
-        "explanation": "**Correct: D. Small intestine**\n\n- **A.** Incorrect: The bladder is not the usual habitat.\n- **B.** Incorrect: Brain ventricles are not the usual adult habitat.\n- **C.** Incorrect: Red blood cells are targeted by malaria parasites, not adult hookworm.\n- **D.** Correct: Adult worms attach to the small intestinal mucosa.\n\n**Exam clue:** Adult worms attach to intestinal mucosa."
+        "explanation": "**Correct: D. SGLT1**\n\n- **A.** GLUT4 insulin-responsive transporter hai jo skeletal muscle aur adipose tissue mein glucose uptake support karta hai. Intestinal apical sodium-glucose cotransport ka main transporter SGLT1 hai.\n- **B.** Na+/K+-ATPase sodium gradient banaye rakhta hai. Yeh gradient SGLT1 ko indirectly support karta hai, lekin pump khud glucose cotransport nahi karta.\n- **C.** Aquaporin-2 kidney ke collecting duct mein water permeability regulate karta hai. Intestinal glucose absorption uska kaam nahi hai.\n- **D.** SGLT1 sodium gradient ka fayda uthakar intestinal lumen se glucose aur galactose ko enterocyte ke andar laata hai. Isi tarah glucose absorption mein sodium-coupled transport important hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK545201/). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
       }
     },
     {
       "selectionId": "reuse-058",
-      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
-      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
-      "sourceFileDigest": "391c06d957e63adf95e0a78de09a2d01885e107686fa78f25e6135d8e0c1afd9",
-      "sourceQuestionDigest": "220a500336a4f508a39d7111c6237d939e36220e56ce1e40d4bd8bf729258a75",
-      "chapter": "Communicable-and-Tropical-Diseases",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "9cf28688f1ae87678c488f800e7d3f8548b897655d2531082c7f8a219b89a9c7",
+      "chapter": "Biochemistry-and-Pathology",
       "difficulty": "easy",
       "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.cdc.gov/dpdx/hookworm/",
-        "https://www.cdc.gov/sth/hcp/clinical-care/",
-        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+        "https://www.ncbi.nlm.nih.gov/books/NBK549820/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "220a500336a4f508a39d7111c6237d939e36220e56ce1e40d4bd8bf729258a75",
       "question": {
-        "id": "3-2",
-        "stem": "Which nutritional deficiency is particularly associated with chronic heavy hookworm infection?",
-        "extra": "**Difficulty:** Easy | **Priority:** Medium | **Topic:** Intestinal Hookworm — Clinical Nursing | **Type:** Original practice",
+        "id": "9-8",
+        "stem": "After an overnight fast, which hormone promotes hepatic glycogen breakdown?",
+        "extra": "**Difficulty:** Easy | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
         "options": [
-          "Iron deficiency",
-          "Vitamin C deficiency exclusively",
-          "Iodine excess",
-          "Vitamin D toxicity"
+          "Glucagon",
+          "Insulin",
+          "Calcitonin",
+          "Aldosterone"
         ],
         "key": "A",
-        "explanation": "**Correct: A. Iron deficiency**\n\n- **A.** Correct: Chronic intestinal blood loss depletes iron stores.\n- **B.** Incorrect: Vitamin C deficiency is not the main specific complication.\n- **C.** Incorrect: Excess iodine affects thyroid function.\n- **D.** Incorrect: Vitamin D toxicity is not an expected effect.\n\n**Exam clue:** Hookworm causes chronic blood loss."
+        "explanation": "**Correct: A. Glucagon**\n\n- **A.** Fasting mein glucagon liver ko signal deta hai ki stored glycogen todkar glucose release kare. Isse meals ke beech blood glucose maintain karne mein madad milti hai.\n- **B.** Insulin meal ke baad glucose uptake aur glycogen storage ko badhava deta hai. Fasting ke dauran hepatic glycogen breakdown badhane wala hormone glucagon hai.\n- **C.** Calcitonin calcium metabolism se related hormone hai. Yeh fasting hepatic glycogen breakdown ka main signal nahi hai.\n- **D.** Aldosterone kidney mein sodium aur potassium handling regulate karta hai. Yeh liver glycogen breakdown ka main fasting hormone nahi hai.\n\n**Clinical reference:** [Relevant biochemical mechanism](https://www.ncbi.nlm.nih.gov/books/NBK549820/). Source-depth review remains pending where direct full text was unavailable.\n\n**MCQ practice video:** [Carbohydrate metabolism question-solving lead](https://www.youtube.com/watch?v=1V6H6BQf5p4). Previously indexed only. Exact item coverage and playback are not verified."
       }
     },
     {
       "selectionId": "reuse-059",
-      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/01-Surgical-Safety-Checklist-20-MCQs.md",
-      "sourceBlob": "220544959351e7350b9c39627b865b26cd26cd7b",
-      "sourceFileDigest": "69e79aab740f96ca520941b4a75c2f5036ae14e04588721fdb650875219d4364",
-      "sourceQuestionDigest": "383adc832cbd2081e830cfb5a6dd297545d2041566f42cf3d6a326d65042a82a",
-      "chapter": "Perioperative-Nursing",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "903524840f4c3fbcf07f5a79800d3ad44c4a61d9ad4d38aeb0910b5536934359",
+      "chapter": "Respiratory-System",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.who.int/publications/i/item/9789241598590"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090562/"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "383adc832cbd2081e830cfb5a6dd297545d2041566f42cf3d6a326d65042a82a",
       "question": {
-        "id": "14-13",
-        "stem": "The planned laparoscopic procedure was converted to an open operation. Which procedure information should be confirmed during sign out?",
-        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "id": "42-41",
+        "stem": "A perfused alveolus is completely obstructed and receives no fresh gas. What is its V/Q ratio?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / HP Staff Nurse / PGIMER (original)",
         "options": [
-          "Only the originally scheduled procedure",
-          "Only the duration of anesthesia",
-          "Only the billing code entered before admission",
-          "The actual operation performed, including the conversion"
+          "Approximately 0.8",
+          "Infinity",
+          "Exactly 1",
+          "Zero"
         ],
         "key": "D",
-        "explanation": "**Correct: D. The actual operation performed, including the conversion**\n\n- **A.** Schedule initial plan dikhata hai. Jab actual operation change ho gaya hai toh recovery team ko performed procedure pata hona chahiye.\n\n- **B.** Anesthesia duration useful hai lekin actual surgery ko describe nahi karti. Dono types ki information recovery planning mein alag kaam karti hain.\n\n- **C.** Billing code initial administrative entry ho sakti hai. Clinical record mein actual performed operation verify karna zaroori hai.\n\n- **D.** Conversion se wound, pain aur recovery requirements change ho sakti hain. Nurse sign out mein actual operation confirm karke accurate handover aur record ensure karti hai.\n\n**Exam clue:** Sign out planned procedure nahi, actually performed procedure confirm karta hai.\n\n**Clinical reference:** [WHO manual, sign out](https://www.who.int/publications/i/item/9789241598590)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+        "explanation": "**Correct answer: D. Zero**\n\n**Kyun sahi hai?** Perfusion present hai lekin ventilation zero hai. V/Q = 0, jo idealized shunt unit ko represent karta hai.\n\n**Baaki options kyun galat hain?**\n\n- **A.** 0.8 whole-lung average ka common teaching estimate hai, is unit ka nahi.\n- **B.** Infinity absent perfusion aur present ventilation wale idealized dead space se associated hai.\n- **C.** Exactly 1 ka matlab matching ventilation aur perfusion hai.\n\n**Exam trick:** V=0 and Q>0, so shunt V/Q=0.\n\n[Clinical reference 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090562/)"
       }
     },
     {
@@ -768,7 +769,7 @@
       "sourcePath": "Chapters/Perioperative-Nursing/MCQs/02-Preoperative-Assessment-and-Preparation-20-MCQs.md",
       "sourceBlob": "b704b22c55039083b52df36de2704954ba93522c",
       "sourceFileDigest": "0ecaf2df0d7354e012fad318a8f7af7bc49f9e551144e9102d99914bdc7c9650",
-      "sourceQuestionDigest": "a3c4813bea5170609da22fa30260c17c36bf18c73f6aacd092f41aa0ce1be822",
+      "sourceQuestionDigest": "06642c0386c37d3bfd1029126f8f654c90eb7b9ad1ae272d214ff132c2a14e32",
       "chapter": "Perioperative-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
@@ -776,45 +777,47 @@
         "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "a3c4813bea5170609da22fa30260c17c36bf18c73f6aacd092f41aa0ce1be822",
       "question": {
-        "id": "18-17",
-        "stem": "During transfer to the operating room, a preoperative nurse discovers that an important abnormal test result has not been included in the electronic handoff. What should the nurse do?",
+        "id": "8-7",
+        "stem": "A patient has a documented right foot drop before a lower-limb procedure. Why is the nurse's preoperative neurological assessment particularly important?",
         "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
         "options": [
-          "Rely on the receiving nurse to find it later",
-          "Send only a copy of the original normal result",
-          "Communicate the current abnormal result directly and confirm receipt during handoff",
-          "Remove the test from the chart to prevent confusion"
+          "It eliminates the need for postoperative neurological checks",
+          "It establishes that every later deficit is unrelated to surgery",
+          "It provides a baseline for recognizing new postoperative deficits",
+          "It replaces the surgeon's operative assessment"
         ],
         "key": "C",
-        "explanation": "**Correct: C. Communicate the current abnormal result directly and confirm receipt during handoff**\n\n- **A.** Receiving nurse busy ho sakti hai aur important information miss ho sakti hai. Direct handoff critical result ke liye useful hai.\n\n- **B.** Purana normal result current abnormality ko represent nahi karta. Dono ka clinical relevance alag ho sakta hai.\n\n- **C.** Critical information transfer ke waqt clearly communicate aur acknowledge karna continuity of care ko improve karta hai. Nurse accurate current result record bhi preserve karti hai.\n\n- **D.** Test remove karne se record incomplete ho jayega. Confusion ko clarification aur accurate documentation se address karte hain.\n\n**Exam clue:** Handoff mein critical new information ko actively communicate karo.\n\n**Clinical reference:** [OpenStax 25.2 — preoperative priorities](https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+        "explanation": "**Correct: C. It provides a baseline for recognizing new postoperative deficits**\n\n- **A.** Baseline assessment ke baad bhi postoperative checks karne hote hain. Naye symptoms develop ho sakte hain.\n\n- **B.** Baseline se comparison help hoti hai, lekin har later deficit ka cause automatically decide nahi hota. Naya change independently evaluate karna padta hai.\n\n- **C.** Existing weakness ko clearly record karne se operation ke baad comparison possible hota hai. Nurse new change aur pre-existing finding mein difference samajh kar appropriate escalation kar sakti hai.\n\n- **D.** Nursing neurological assessment surgeon ki evaluation ko complement karti hai. Yeh unki clinical assessment replace nahi karti.\n\n**Exam clue:** Baseline ka purpose later comparison hai, diagnosis ka shortcut nahi.\n\n**Clinical reference:** [OpenStax 25.2 — preoperative priorities](https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
       }
     },
     {
       "selectionId": "reuse-061",
-      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/01-Surgical-Safety-Checklist-20-MCQs.md",
-      "sourceBlob": "220544959351e7350b9c39627b865b26cd26cd7b",
-      "sourceFileDigest": "69e79aab740f96ca520941b4a75c2f5036ae14e04588721fdb650875219d4364",
-      "sourceQuestionDigest": "5a0721525665be1adce3e8dd1506cd1a00643d4bc88b6fcdd7e8549dd6599206",
-      "chapter": "Perioperative-Nursing",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceFileDigest": "acb2292673f9d2f31d05ab00f6423e7bae82622b15d1124c13e7a0725bb6c056",
+      "sourceQuestionDigest": "589d9e4f43ad901b988b21c45330244d30ba03a3dcf87f1d7622942e08baf567",
+      "chapter": "Eye-and-ENT-Nursing",
       "difficulty": "medium",
       "requiresEnglishTranslation": true,
       "sourceReferenceCandidates": [
-        "https://www.who.int/publications/i/item/9789241598590"
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/treatments-wet-amd-advanced-neovascular-amd"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "5a0721525665be1adce3e8dd1506cd1a00643d4bc88b6fcdd7e8549dd6599206",
       "question": {
-        "id": "20-19",
-        "stem": "A hospital appoints a circulating nurse as checklist coordinator. Which statement correctly describes the coordinator's role?",
-        "extra": "**Difficulty:** Medium | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+        "id": "24-23",
+        "stem": "Which description distinguishes photodynamic therapy for selected neovascular AMD from a routine anti-VEGF injection?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical application",
         "options": [
-          "The coordinator leads the checks and ensures unresolved safety concerns are addressed before progression",
-          "The coordinator independently determines the surgical and anesthesia plan",
-          "The coordinator alone performs every safety action without consulting other team members",
-          "The coordinator may sign the checklist without confirming the individual steps"
+          "A photosensitizing drug is activated by targeted light to affect abnormal vessels",
+          "It uses ultrasound to fragment the natural lens",
+          "It uses a topical beta blocker to reduce pressure",
+          "It restores all atrophic photoreceptors through nutritional replacement"
         ],
         "key": "A",
-        "explanation": "**Correct: A. The coordinator leads the checks and ensures unresolved safety concerns are addressed before progression**\n\n- **A.** Ek designated person process ko organized rakhta hai. Circulating nurse team ke saath checks confirm karke missing action raise karti hai, taaki applicable safety concerns address ho sakein.\n\n- **B.** Coordinator checklist process lead karti hai, lekin surgical aur anesthesia clinical decisions relevant qualified team members lete hain. Role collaboration ka hai.\n\n- **C.** Safety tasks different team members ki responsibilities hoti hain. Coordinator unki actual completion confirm karti hai, sab roles khud replace nahi karti.\n\n- **D.** Signature alone se omitted steps identify nahi hote. Coordinator ko appropriate team members ke saath confirmation karna chahiye.\n\n**Exam clue:** Checklist coordinator process ka leader hai, poori clinical team ka replacement nahi.\n\n**Clinical reference:** [WHO manual, checklist coordinator](https://www.who.int/publications/i/item/9789241598590)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+        "explanation": "**Correct answer: A. A photosensitizing drug is activated by targeted light to affect abnormal vessels**\n\n**Kyun sahi hai:** PDT mein verteporfin jaise photosensitizer ko targeted light activate karti hai. Selected vascular lesions treat ho sakti hain. Specialist case choose karta hai.\n\n**Baaki options kyun galat hain?**\n\n- **B.** Ultrasound lens fragmentation phacoemulsification hai.\n- **C.** Beta blocker aqueous production reduce kar sakta hai.\n- **D.** PDT lost photoreceptors restore karne ka method nahi.\n\n**Revision:** [Related concept](../Concepts/Age-Related-Macular-Degeneration-and-Nursing.md#treatment) · [Clinical reference](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/treatments-wet-amd-advanced-neovascular-amd).\n\n**YouTube MCQ practice: verification pending.**"
       }
     },
     {
@@ -846,29 +849,30 @@
     },
     {
       "selectionId": "reuse-063",
-      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/22-Suture-Materials-Needles-and-Closure-Safety-20-MCQs.md",
-      "sourceBlob": "a6c02e295fd3142dfd627ce5b952e4b3486d6957",
-      "sourceFileDigest": "3c2b832d2cbf0b2443b687f099e64f0f401650a175c1dc727f8378f9f7009cca",
-      "sourceQuestionDigest": "4a8d662b52c43f4712db4a4529b1357e1710134e213a21d2fc1c42f6d6a03396",
-      "chapter": "Perioperative-Nursing",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "6c998121fd87ae4e719806f96a9a54767a0040d7eb69c597edfa8090fa95d22c",
+      "chapter": "Nursing-Research-and-Statistics",
       "difficulty": "difficult",
-      "requiresEnglishTranslation": true,
+      "requiresEnglishTranslation": false,
       "sourceReferenceCandidates": [
-        "https://www.ncbi.nlm.nih.gov/sites/books/NBK470598/"
+        "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
       ],
       "reviewStatus": "pending_independent_clinical_and_semantic_review",
+      "replacesSourceQuestionDigest": "4a8d662b52c43f4712db4a4529b1357e1710134e213a21d2fc1c42f6d6a03396",
       "question": {
-        "id": "17-16",
-        "stem": "A patient has a wound under considerable tension and the skin edges are becoming pale after approximation. What concern should the nurse communicate?",
-        "extra": "**Difficulty:** Difficult | **Priority:** IMPORTANT | **Exam focus:** NORCET / HPRCA HP Staff Nurse original practice",
+        "id": "5-4",
+        "stem": "A mobility program increases walking frequency, which in turn contributes to improved functional independence. In the proposed pathway, what role does walking frequency play?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
         "options": [
-          "Pallor confirms optimal wound oxygen delivery",
-          "Excessive tension may impair local cutaneous perfusion and requires reassessment",
-          "Increase tightening solely to make the wound look flatter",
-          "Wound edge color is unrelated to closure safety"
+          "Baseline confounder",
+          "Mediator",
+          "Sampling frame",
+          "Randomization sequence"
         ],
         "key": "B",
-        "explanation": "**Correct: B. Excessive tension may impair local cutaneous perfusion and requires reassessment**\n\n- **A.** Pallor reduced perfusion ka possible clue hai, optimal oxygenation proof nahi.\n\n- **B.** Tight closure tissue blood flow compromise kar sakti hai. Surgeon tension distribution aur repair plan reassess karega.\n\n- **C.** Additional tension ischemia aur tissue cut-through worsen kar sakti hai.\n\n- **D.** Color clinical tissue perfusion assessment ka ek useful component hai.\n\n**Exam clue:** Closure should approximate without excessive tissue tension.\n\n**Clinical reference:** [NCBI wound closure techniques](https://www.ncbi.nlm.nih.gov/sites/books/NBK470598/)\n\n**Dedicated MCQ video:** Exact mapping pending."
+        "explanation": "**Correct: B. Mediator**\n\n- **A. Incorrect:** A confounder may be a common cause present before the exposure. Walking frequency may instead change as a result of the program.\n\n- **B. Correct:** Walking frequency is a possible intermediate mechanism between the mobility program and functional independence. Mediation analysis requires additional causal assumptions.\n\n- **C. Incorrect:** A sampling frame lists eligible study units. Walking frequency is a behavioral measure, not a participant list.\n\n- **D. Incorrect:** A randomization sequence determines group assignment; walking frequency is observed after the intervention.\n\n**Exam clue:** A mediator lies in the causal pathway between the exposure and the outcome.\n\n**Related concept reference:** [CDC analysis and interpretation](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html). Direct HTML retrieved. Exact item-specific source depth remains subject to review.\n\n**YouTube MCQ practice:** verification pending."
       }
     },
     {
@@ -898,6 +902,51 @@
         "explanation": "**Correct: C. A falsely negative guaiac reaction from inhibition of oxidation**\n\n- **A.** Vitamin C lipid mein directly convert hokar stool fat assay ko is tarah alter nahi karta.\n- **B.** Parasite egg count microscopy se assess hota hai. Guaiac chemistry interference egg count increase ka direct mechanism nahi hai.\n- **C.** Vitamin C reducing agent hai aur guaiac color-producing oxidation ko inhibit kar sakta hai. Isliye test instructions ke hisaab se intake document karna important hai.\n- **D.** FIT antibody-based detection hai. Vitamin C human globin synthesize karke is mechanism se false positive nahi banata.\n\n**Exam clue:** Vitamin C oxidation ko inhibit karke false-negative guaiac result de sakta hai.\n\n**Clinical reference:** [Laboratory method and interpretation](https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/)\n\n**YouTube MCQ practice:** verification pending."
       }
     }
+  ],
+  "revision": 2,
+  "changedSelectionIds": [
+    "reuse-002",
+    "reuse-004",
+    "reuse-007",
+    "reuse-013",
+    "reuse-014",
+    "reuse-019",
+    "reuse-020",
+    "reuse-026",
+    "reuse-027",
+    "reuse-028",
+    "reuse-040",
+    "reuse-041",
+    "reuse-042",
+    "reuse-043",
+    "reuse-044",
+    "reuse-045",
+    "reuse-049",
+    "reuse-050",
+    "reuse-051",
+    "reuse-052",
+    "reuse-055",
+    "reuse-057",
+    "reuse-058",
+    "reuse-059",
+    "reuse-060",
+    "reuse-061",
+    "reuse-063",
+    "reuse-067",
+    "reuse-068",
+    "reuse-074",
+    "reuse-075",
+    "reuse-095",
+    "reuse-096",
+    "reuse-101",
+    "reuse-104",
+    "reuse-105",
+    "reuse-113",
+    "reuse-114",
+    "reuse-125",
+    "reuse-126",
+    "reuse-127",
+    "reuse-128"
   ],
   "part": 2
 }
