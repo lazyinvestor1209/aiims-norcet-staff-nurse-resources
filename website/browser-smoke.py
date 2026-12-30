@@ -293,16 +293,15 @@ def verify_compact_challenges(page):
         expect(page.locator("#master-series-nav > svg")).to_be_hidden()
         assert page.locator("#master-series-nav").evaluate("e=>getComputedStyle(e,'::before').maskImage!=='none'")
         expect(page.locator("#progress-link > svg")).to_be_visible()
-    telegram=page.locator("#home .home-community-links a[href='https://t.me/sarkaripenursing']")
+    expect(page.locator("#home .home-community-links")).to_have_count(0)
+    expect(page.locator("#home a[href='https://t.me/sarkaripenursing'], #home a[href='https://instagram.com/justmockai.nursing']")).to_have_count(0)
+    telegram=page.locator("footer a[href='https://t.me/sarkaripenursing']")
     expect(telegram).to_have_attribute("href","https://t.me/sarkaripenursing")
     expect(telegram).to_be_visible()
-    assert telegram.bounding_box()["height"]>=44
-    expect(page.locator("footer a[href='https://t.me/sarkaripenursing']")).to_be_visible()
-    instagram=page.locator("#home .home-community-links a[href='https://instagram.com/justmockai.nursing']")
+    instagram=page.locator("footer a[href='https://instagram.com/justmockai.nursing']")
+    expect(instagram).to_have_attribute("href","https://instagram.com/justmockai.nursing")
     expect(instagram).to_be_visible()
-    assert instagram.bounding_box()["height"]>=44
     expect(instagram.locator("svg")).to_have_attribute("aria-hidden","true")
-    expect(page.locator("footer a[href='https://instagram.com/justmockai.nursing']")).to_be_visible()
     expect(page.locator("footer .site-community-links a")).to_have_count(2)
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
@@ -2189,6 +2188,36 @@ def verify_ssc_v2_network_and_offline(browser):
             assert requested(urls)==[],requested(urls)
             unchanged(page,saved['raw'])
             assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).map(k=>[k,localStorage.getItem(k)]))""")==nursing_before
+            # Shared Saved/Resume never loads the full Nursing inventory or
+            # an SSC manifest/shard; the existing snapshot IDs remain usable.
+            # Nursing Resume alone reads the small title/hidden-flags projection.
+            summary=json.loads((site/'study-home-metrics.json').read_bytes())
+            bank=next(r for c in summary['chapters'] for r in c['records'] if r.get('category')=='mcq' and r.get('scoreable',0)>0)
+            resource=summary['resources'][bank['path']]
+            hidden=next((p for p,m in summary['resources'].items() if p.endswith('-Topic-Coverage-Map.md') and m.get('type')=='Study guide' and m.get('slots')==0 and not m.get('draft') and not m.get('historical')),None)
+            assert hidden, "Expected a verified non-learning editorial map in the built projection"
+            local_snapshot=page.evaluate("""({p,hidden})=>{const marks=JSON.stringify([{path:p,stem:'Cross-exam saved fixture',questionKey:'fixture-key'}]),recent=JSON.stringify([{path:hidden},{path:p}]);localStorage.setItem('nursing-marks-v1',marks);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-last',p);return [marks,recent,p]}""",{"p":bank['path'],"hidden":hidden})
+            page.route(base+'study-metrics.json',unavailable)
+            def local_history_unchanged():
+                unchanged(page,saved['raw'])
+                assert page.evaluate("""()=>['nursing-marks-v1','nursing-recent-v1','nursing-last'].map(k=>localStorage.getItem(k))""")==local_snapshot
+            urls.clear()
+            page.goto(base+'exams.html?exam=all&saved=1',wait_until='domcontentloaded')
+            expect(page.locator('#saved-page .saved-stem')).to_have_text('Cross-exam saved fixture')
+            expect(page.locator('#workspace-startup')).to_have_count(0)
+            assert page.locator('#saved-page .saved-practice-link').evaluate("""a=>{const p=new URL(a.href).searchParams;return p.get('session')==='saved'&&p.get('questionKey')==='fixture-key'}""")
+            assert requested(urls)==[] and not any(u.split('?')[0].endswith('/study-metrics.json') or u.split('?')[0].endswith('/study-home-metrics.json') for u in urls),urls
+            local_history_unchanged();no_overflow(page)
+            urls.clear()
+            page.goto(base+'exams.html?exam=all&resume=1',wait_until='domcontentloaded')
+            expect(page.locator('#resume-page .recent-entry')).to_have_count(3)
+            expect(page.locator('#resume-page .recent-title').filter(has_text=resource['title'])).to_have_count(1)
+            expect(page.locator('#resume-page .recent-title').filter(has_text=summary['resources'][hidden]['title'])).to_have_count(0)
+            expect(page.locator('#workspace-startup')).to_have_count(0)
+            assert page.locator('#resume-page .recent-card').evaluate_all("""as=>as.map(a=>new URL(a.href).searchParams.get('attempt')).filter(Boolean).sort()""")==sorted([saved['active'],saved['done']])
+            assert requested(urls)==[] and not any(u.split('?')[0].endswith('/study-metrics.json') for u in urls),urls
+            assert sum(u.split('?')[0].endswith('/study-home-metrics.json') for u in urls)==1,urls
+            local_history_unchanged();no_overflow(page)
             print(f'SSC v2 {width}x{height}: metadata-only overview, selected shards, corrupt/missing failure, retry, snapshot-only offline resume/results passed.',flush=True)
 
 def verify_ssc_published_mock(browser):

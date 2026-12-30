@@ -69,6 +69,19 @@
   let collapsed=false;try{collapsed=localStorage.getItem('nursing-studio-rail')==='1'}catch{}update(collapsed);
   rail.onclick=()=>{collapsed=!collapsed;update(collapsed);try{localStorage.setItem('nursing-studio-rail',collapsed?'1':'0')}catch{}};
  }
+ // Cross-family history consumes exact browser records, not current question
+ // bodies, progress totals or SSC catalog inventory. Only Nursing Resume needs
+ // public resource metadata for the existing editorial-hide/title rules.
+ async function historyInventory(f){
+  if(f.adapter!=='legacy-nursing'||view==='saved')return {f};
+  const recent=read('nursing-recent-v1',[]);
+  let last=null;try{last=localStorage.getItem('nursing-last')}catch{}
+  if(!(Array.isArray(recent)&&recent.some(entry=>nursingPath(entry?.path)))&&!nursingPath(last))return {f};
+  // If the small projection is unavailable, preserve the previous exact
+  // metadata request as a recovery path. Never synthesize an inventory.
+  const data=await getHomeDisplayMetrics()||await getMetrics();
+  return {f,historyDetailsUnavailable:!data};
+ }
  async function inventory(f){
   if(f.adapter==='legacy-nursing'){
    const homeOnly=id==='all'&&view==='home',data=await(homeOnly?getHomeDisplayMetrics():getMetrics());if(!data)return {f,loaded:false,questions:null,chapters:null,mocks:null};
@@ -159,6 +172,7 @@
   }
   search.oninput=()=>{page=0;draw()};prev.onclick=()=>{page--;draw();if(prev.disabled)next.focus()};next.onclick=()=>{page++;draw();if(next.disabled)prev.focus()};
   const nursing=rows.find(row=>row.f.adapter==='legacy-nursing');
+  if(nursing?.historyDetailsUnavailable){const notice=n('p','Study resource details could not be checked. Your saved history is unchanged.','muted');notice.setAttribute('role','status');host.append(notice)}
   if(nursing)host.append(link(kind==='saved'?'Manage Nursing saved questions ›':'Open Nursing resume study ›',E.href(nursing.f.id,kind),'panel-text-link'));
   draw();return host
  }
@@ -296,7 +310,8 @@
   // An exact saved SSC attempt is opened from its existing local snapshot. No catalog fetch can block resume.
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){const params=E.routeParams(new URL(location.href));if(params.has('attempt')){let backing=null;try{backing=window.localStorage}catch{}const row={f:selected,loaded:false,questions:null,chapters:null,mocks:null},route=window.SarkariPeSSC.mockRoute?.(row,params,backing);if(route&&!route.invalid&&route.attemptId&&window.SarkariPeSSC.render(surface,row,view,{E,n,link,card,heading,panel,studyArea,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;}}
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
-  const rows=await Promise.all(list.map(inventory));if(!surface.isConnected)return;loading.remove();
+  const crossHistory=id==='all'&&(view==='saved'||view==='resume');
+  const rows=await Promise.all(list.map(crossHistory?historyInventory:inventory));if(!surface.isConnected)return;loading.remove();
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
    let backing=null;try{backing=window.localStorage}catch{}
    const route=window.SarkariPeSSC.mockRoute?.(rows[0],E.routeParams(new URL(location.href)),backing);

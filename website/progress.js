@@ -21,10 +21,16 @@ function countSlots(md){
 }
 
 function completionRecords(data){
- const out=[];for(const c of data?.chapters||[]){
+ const out=[],chapters=data?.chapters||[];
+ if(!chapters.length)return out;
+ const entries=Object.entries(data.resources||{}),byChapter=new Map();
+ for(const entry of entries){const match=/^Chapters\/([^/]+)\//.exec(entry[0]);if(match){if(!byChapter.has(match[1]))byChapter.set(match[1],[]);byChapter.get(match[1]).push(entry)}}
+ for(const c of chapters){
   const banks=new Map(c.records.map(r=>[r.path,r]));
   const prefix='Chapters/'+c.id+'/';
-  for(const [p,m] of Object.entries(data.resources||{})){
+  // Preserve exact prefix semantics for any legacy nonstandard chapter ID.
+  const scoped=(!String(c.id)||String(c.id).includes('/'))?entries:byChapter.get(String(c.id))||[];
+  for(const [p,m] of scoped){
    if(!p.startsWith(prefix)||m.draft||m.historical||m.type==='Draft question set'||typeof isLearnerHiddenDoc==='function'&&isLearnerHiddenDoc(p,m))continue;
    const b=banks.get(p);let kind=b?.category;
    if(m.type==='Theory')kind='theory';else if(m.type==='Revision')kind='revision';
@@ -165,10 +171,10 @@ function sectionResourceText(type,written,videos){
  if(videos)labels.push(videoCountText(videos,type));
  return labels.join(' · ');
 }
-function theoryProgressTag(data,scope){
+function theoryProgressTag(data,scope,snapshot){
  const records=theoryRecords(data,scope),paths=new Set(records.map(r=>r.path)),eligible=(progressCatalog||[]).filter(r=>r.kind==='theory'&&paths.has(r.path));
  const tag=studyTag(theoryCountText(records.length),'theory');tag.dataset.role='theory-count';
- liveProgressRefresh(({marks,routine})=>{const done=completionSummary(eligible,marks,routine).done;tag.textContent=theoryCountText(records.length)+' · '+done+' done'},tag,readProgressSnapshot());
+ liveProgressRefresh(({marks,routine})=>{const done=completionSummary(eligible,marks,routine).done;tag.textContent=theoryCountText(records.length)+' · '+done+' done'},tag,snapshot??readProgressSnapshot());
  return tag;
 }
 
@@ -201,15 +207,15 @@ function resourceProgressPercent(x){return x.done?100:x.slots&&x.checked>0?Math.
 function aggregateProgress(records,marks,routine){const states=records.map(r=>completionState(r,marks,routine)),sum=states.reduce((n,x)=>n+resourceProgressPercent(x),0);const percent=states.length?(states.every(x=>x.done)?100:sum>0?Math.max(0.1,Math.min(99.9,completionPercent(sum,states.length*100))):0):0;return {percent,label:percent===100?'Completed':percent>0?'In progress':'Not started',kind:percent===100?'done':percent>0?'active':'neutral'}}
 function scopeProgressText(records,marks=loadCompletion(),routine=loadRoutine()){const x=aggregateProgress(records,marks,routine);return x.label+' · '+x.percent+'%'}
 function scopedProgressRecords(path){return (progressCatalog||[]).filter(r=>path.endsWith('/')?resourceInScope(r.path,path,studyInventory):path.endsWith('/README.md')&&path.split('/').length===3?r.chapter===path.split('/')[1]:r.path===path)}
-function bindScopeStatus(element,records,prefix=''){liveProgressRefresh(({marks,routine})=>{const x=aggregateProgress(records,marks,routine);element.textContent=prefix+x.label+' · '+x.percent+'%';element.dataset.studyStatus=x.kind},element,readProgressSnapshot());return element}
+function bindScopeStatus(element,records,prefix='',snapshot){liveProgressRefresh(({marks,routine})=>{const x=aggregateProgress(records,marks,routine);element.textContent=prefix+x.label+' · '+x.percent+'%';element.dataset.studyStatus=x.kind},element,snapshot??readProgressSnapshot());return element}
 
 function inventoryText(p){return inventoryLabelParts(p).map(x=>x.text).join(' · ')}
-function addInventoryCount(target,p,{compact=false}={}){
+function addInventoryCount(target,p,{compact=false,snapshot}={}){
  const labels=inventoryLabelParts(p);if(!labels.length)return target;
  // Folder enrichment can run after the tracked status has already been mounted.
  const tracked=target.closest('.tracked-resource-card[data-resource-kind=theory]');
  if(tracked?.querySelector('.tracked-resource-status')){const r=progressCatalog?.find(x=>x.path===p);if(r?.kind==='theory'&&!r.slots)compact=true}
- const wrap=node('span',undefined,'resource-question-count study-labels');for(const item of labels){const tag=item.kind==='theory'&&!compact?theoryProgressTag(studyInventory,p):studyTag(item.text,item.kind);if(item.kind==='theory'&&compact)tag.dataset.role='theory-count';wrap.append(tag)}target.append(wrap);if(p.endsWith('/')){const records=scopedProgressRecords(p);if(records.length){const status=node('small',undefined,'folder-progress-status');if(compact)liveProgressRefresh(({marks,routine})=>{const x=aggregateProgress(records,marks,routine);status.hidden=x.percent===0;status.dataset.studyStatus=x.kind;status.textContent=x.percent===0?'':x.label+' · '+x.percent+'%'},status,readProgressSnapshot());else bindScopeStatus(status,records);target.append(status)}}return target;
+ const wrap=node('span',undefined,'resource-question-count study-labels');for(const item of labels){const tag=item.kind==='theory'&&!compact?theoryProgressTag(studyInventory,p,snapshot??=readProgressSnapshot()):studyTag(item.text,item.kind);if(item.kind==='theory'&&compact)tag.dataset.role='theory-count';wrap.append(tag)}target.append(wrap);if(p.endsWith('/')){const records=scopedProgressRecords(p);if(records.length){const status=node('small',undefined,'folder-progress-status');if(compact)liveProgressRefresh(({marks,routine})=>{const x=aggregateProgress(records,marks,routine);status.hidden=x.percent===0;status.dataset.studyStatus=x.kind;status.textContent=x.percent===0?'':x.label+' · '+x.percent+'%'},status,snapshot??=readProgressSnapshot());else bindScopeStatus(status,records,'',snapshot??=readProgressSnapshot());target.append(status)}}return target;
 }
 const progressRefreshers=new Map();
 // Snapshot arguments exist only for this synchronous render/refresh. Never retain them on a card or expose them to writers.
@@ -229,7 +235,7 @@ function resourceCardWithProgress(anchor,p,options={}){
  const card=node('div',undefined,'tracked-resource-card'),status=node('div',undefined,'tracked-resource-status'),line=node('div',undefined,'tracked-resource-line'),text=node('span'),percent=node('strong'),meter=completionMeter(0,r.title+' progress'),control=completionControl(r,snapshot);
  card.dataset.resourceKind=surfaceKind;
  // A manual theory card already displays its done count in the dedicated status row.
- if(options.count!==false)addInventoryCount(anchor,p,{compact:r.kind==='theory'&&!r.slots});
+ if(options.count!==false)addInventoryCount(anchor,p,{compact:r.kind==='theory'&&!r.slots,snapshot});
  const stateTag=studyTag('Not started');stateTag.dataset.role='status';line.append(text,percent);status.append(stateTag,line,meter,control);card.append(anchor,status);
  const refresh=snapshot=>{const x=snapshotState(r,snapshot),value=resourceProgressPercent(x);
   text.textContent=(r.slots?x.checked+' / '+r.slots+' checked':x.done?'1 / 1 topic done':'0 / 1 topic done')+(x.changed?' · Updated questions — review again':'');
@@ -237,11 +243,11 @@ function resourceCardWithProgress(anchor,p,options={}){
  };
  liveProgressRefresh(refresh,card,snapshot);return card;
 }
-function chapterCardProgress(id){
+function chapterCardProgress(id,snapshot){
  const resources=(progressCatalog||[]).filter(r=>r.chapter===id);if(!resources.length)return null;
  const section=node('div',undefined,'chapter-card-progress'),line=node('div',undefined,'tracked-resource-line'),label=node('span'),percent=node('strong'),meter=completionMeter(0,id+' completion'),link=node('a','Track topics →');
  link.href='./?progress=1&chapter='+encodeURIComponent(id);line.append(label,percent);section.append(line,meter,link);
- liveProgressRefresh(({marks,routine})=>{const s=completionSummary(resources,marks,routine);const a=aggregateProgress(resources,marks,routine);label.textContent=a.label;label.title=s.done+' / '+s.total+' resources done';percent.textContent=a.percent+'%';meter.value=a.percent},section,readProgressSnapshot());
+ liveProgressRefresh(({marks,routine})=>{const s=completionSummary(resources,marks,routine);const a=aggregateProgress(resources,marks,routine);label.textContent=a.label;label.title=s.done+' / '+s.total+' resources done';percent.textContent=a.percent+'%';meter.value=a.percent},section,snapshot??readProgressSnapshot());
  return section;
 }
 
