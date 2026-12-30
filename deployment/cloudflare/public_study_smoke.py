@@ -63,8 +63,13 @@ def check_page(page, width, route, canonical):
         box = link.bounding_box()
         assert box and box["height"] >= 44 and box["x"] >= 0 and box["x"]+box["width"] <= width+1, (route, box)
     if canonical == ORIGIN + "/about":
-        assert page.locator('main a[href="ssc/"]').count() == 1
-        assert page.locator('main a[href="ssc/mock-tests/"]').count() == 1
+        for label, href in (("Open Library", "./exams.html?exam=ssc&library=1"),
+                            ("My Progress", "./exams.html?exam=ssc&progress=1"),
+                            ("View Study Metrics", "./exams.html?exam=ssc&metrics=1"),
+                            ("Open Mock Tests", "./exams.html?exam=all&mocks=1")):
+            link = page.locator("main").get_by_role("link", name=label, exact=True)
+            assert link.count() == 1 and link.is_visible() and link.get_attribute("href") == href, label
+        assert page.locator('main a[href="ssc/"], main a[href="ssc/mock-tests/"], main a[href="./ssc/"], main a[href="./ssc/mock-tests/"]').count() == 0
     detail = page.locator(".study-example details").first
     if detail.count():
         assert not detail.get_attribute("open"), route

@@ -3,8 +3,8 @@ const S=require('./ssc-catalog.js');
 const empty={schema:1,exam:'ssc',chapters:[],questions:[],mocks:[],questionCount:0};
 assert.equal(S.validate(empty).questionCount,0);
 const reviewed=S.validate(require('./ssc-catalog.json'));
-assert.deepEqual(S.catalogCounts(reviewed),{total:2210,practice:240,mock:1970,chapters:19,practiceChapters:19,mocks:20});
-assert.equal(reviewed.questionCount,2210);assert.equal(reviewed.practiceQuestionCount,240);assert.equal(reviewed.mockQuestionCount,1970);
+assert.deepEqual(S.catalogCounts(reviewed),{total:2510,practice:240,mock:2270,chapters:19,practiceChapters:19,mocks:23});
+assert.equal(reviewed.questionCount,2510);assert.equal(reviewed.practiceQuestionCount,240);assert.equal(reviewed.mockQuestionCount,2270);
 assert.equal(reviewed.mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(reviewed.mocks[0].version,1);
 const p01Ids=Array.from({length:20},(_,i)=>'ssc:arith-p01-'+String(i+1).padStart(3,'0'));
 const p02Ids=[1,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21].map(i=>'ssc:arith-p02-'+String(i).padStart(3,'0'));
@@ -55,8 +55,8 @@ for(const rows of [additions.slice(0,20),additions.slice(20),latest.slice(0,20),
  assert.deepEqual([0,1,2,3].map(answer=>rows.filter(q=>q.answer===answer).length),[5,5,5,5]);
  assert.ok(rows.every(q=>q.reviewed===true&&q.purpose==='practice'&&q.mockId===undefined&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&q.optionRationales.length===4&&q.rationale===q.optionRationales.map((r,i)=>'ABCD'[i]+'. '+(i===q.answer?'Correct.':'Incorrect.')+' '+r).join('\n\n')));
 }
-assert.equal(new Set(reviewed.questions.map(q=>q.objective.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,2210);
-assert.equal(new Set(reviewed.questions.map(q=>q.text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,2210);
+assert.equal(new Set(reviewed.questions.map(q=>q.objective.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,2510);
+assert.equal(new Set(reviewed.questions.map(q=>q.text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,2510);
 assert.deepEqual(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='quant-arithmetic'&&q.topicId==='time-distance').length,11);
 assert.equal(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='quant-arithmetic').length,40);
 assert.equal(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='reasoning-logical').length,40);
@@ -229,7 +229,7 @@ assert.equal(mock02.id,'cgl-2026-tier1-mock-02');assert.equal(mock02.version,1);
 for(const key of ['profileId','seriesId','seriesTitle','stage','questions','minutes','correctMarks','penalty','seriesHref'])assert.equal(mock02[key],reviewed.mocks[0][key]);
 assert.deepEqual(mock02.questionIds,mock02Ids);assert.deepEqual(mock02Qs.map(q=>q.id),mock02Ids);
 assert.ok(mock02Qs.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===mock02.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["cgl-2026-tier1"]'));
-assert.equal(new Set(reviewed.questions.map(q=>q.id)).size,2210);
+assert.equal(new Set(reviewed.questions.map(q=>q.id)).size,2510);
 assert.equal(new Set([...reviewed.mocks[0].questionIds,...mock02.questionIds]).size,200);
 assert.equal(S.practiceQuestions(reviewed).some(q=>mock02.questionIds.includes(q.id)),false);
 for(let i=0;i<4;i++){const rows=mock02Qs.slice(i*25,i*25+25);assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),mock02Keys[i]);assert.deepEqual(['easy','medium','difficult'].map(level=>rows.filter(q=>q.difficulty===level).length),[10,10,5]);}
@@ -245,7 +245,7 @@ assert.equal(mock03.id,'cgl-2026-tier1-mock-03');assert.equal(mock03.version,1);
 for(const k of ['profileId','seriesId','seriesTitle','stage','questions','minutes','correctMarks','penalty','seriesHref'])assert.equal(mock03[k],reviewed.mocks[0][k]);
 assert.deepEqual(mock03.questionIds,mock03Ids);assert.deepEqual(mock03Qs.map(q=>q.id),mock03Ids);
 assert.ok(mock03Qs.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===mock03.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["cgl-2026-tier1"]'));
-assert.equal(new Set(reviewed.mocks.flatMap(m=>m.questionIds)).size,1970);
+assert.equal(new Set(reviewed.mocks.flatMap(m=>m.questionIds)).size,2270);
 assert.equal(S.practiceQuestions(reviewed).some(q=>mock03.questionIds.includes(q.id)),false);
 for(let i=0;i<4;i++){const rows=mock03Qs.slice(i*25,i*25+25);assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),mock03Keys[i]);assert.deepEqual(['easy','medium','difficult'].map(level=>rows.filter(q=>q.difficulty===level).length),[10,10,5]);}
 assert.deepEqual([0,1,2,3].map(a=>mock03Qs.filter(q=>q.answer===a).length),[25,25,25,25]);
@@ -428,7 +428,7 @@ for(const mode of ['strict','flexible']){const a=S.makeAttempt(reviewed,chsl04.i
  }
 
 // Preserve exact historical question and mock bytes through the 2,010-question release and first new mock.
-for(const [qid,mid,qhash,mhash] of [["ssc:cgl-t1-m10-r01","cgl-2026-tier1-mock-10","cdf68518898ca6ba6d24ae97abb7cfc18ef523894aa790fe5ad80560441e11ed","fa7a5a15a643f38013a96685475f417cbe2987858f0c16698fcd6e9e81529f50"],["ssc:chsl-t1-m06-e01","chsl-2026-tier1-mock-06","d7909c6837098be80d46e5b23fdb1b2391ab8aa0b7b2736e32d3c11ea1906c53","fa6804afeb5605e603cb0ad9d1fd982d7137e05987033871533dea12a72bf4b4"]]){
+for(const [qid,mid,qhash,mhash] of [["ssc:cgl-t1-m10-r01","cgl-2026-tier1-mock-10","cdf68518898ca6ba6d24ae97abb7cfc18ef523894aa790fe5ad80560441e11ed","fa7a5a15a643f38013a96685475f417cbe2987858f0c16698fcd6e9e81529f50"],["ssc:chsl-t1-m06-e01","chsl-2026-tier1-mock-06","d7909c6837098be80d46e5b23fdb1b2391ab8aa0b7b2736e32d3c11ea1906c53","fa6804afeb5605e603cb0ad9d1fd982d7137e05987033871533dea12a72bf4b4"],["ssc:cgl-t1-m11-r01","cgl-2026-tier1-mock-11","7ceed7e3483e87c33774fa836321aee280d24527ae8a14644fab06e56d5a9b25","3afe7ba924490db70837ad2bd454c92ba9f6148ab3da6065e6b930e2e8aea1cf"],["ssc:chsl-t1-m07-e01","chsl-2026-tier1-mock-07","e2079b29bc10ee15b18b83968f634e4dd3744266ff05c4ae40aad30c9e480171","1316f45d38b5e9785211322f002c3503b8afffda4d906c178976ca2ce5957014"],["ssc:cgl-t1-m12-r01","cgl-2026-tier1-mock-12","66f0fb08f4e0f9f2f07af368f1a225692aaeb5d60b54621ccca9882aaf8ff0d9","fc7bd8857b5b745ea076b18a5061ae7e40df19c479c2e9eb1faa2d5188ffb79e"]]){
  const q=manifestText.indexOf('\n    {\n      "id": "'+qid+'"'),m=manifestText.indexOf('\n    {\n      "id": "'+mid+'"');
  assert.ok(q>originalStart&&manifestText[q-1]===',');assert.ok(m>mocksStart&&manifestText[m-1]===',');
  assert.equal(require('node:crypto').createHash('sha256').update(manifestText.slice(originalStart,q-1)).digest('hex'),qhash);
@@ -691,6 +691,389 @@ for(const spec of [
       "mmdemdmmeedmeemmeedmeedme"
     ]
   }
+,
+  {
+    "index": 20,
+    "from": 2210,
+    "to": 2310,
+    "id": "cgl-2026-tier1-mock-11",
+    "profile": "cgl-2026-tier1",
+    "subjects": [
+      "reasoning",
+      "general-awareness",
+      "quant",
+      "english"
+    ],
+    "questionIds": [
+      "ssc:cgl-t1-m11-r11",
+      "ssc:cgl-t1-m11-r16",
+      "ssc:cgl-t1-m11-r23",
+      "ssc:cgl-t1-m11-r07",
+      "ssc:cgl-t1-m11-r05",
+      "ssc:cgl-t1-m11-r19",
+      "ssc:cgl-t1-m11-r09",
+      "ssc:cgl-t1-m11-r18",
+      "ssc:cgl-t1-m11-r12",
+      "ssc:cgl-t1-m11-r13",
+      "ssc:cgl-t1-m11-r25",
+      "ssc:cgl-t1-m11-r15",
+      "ssc:cgl-t1-m11-r17",
+      "ssc:cgl-t1-m11-r08",
+      "ssc:cgl-t1-m11-r02",
+      "ssc:cgl-t1-m11-r24",
+      "ssc:cgl-t1-m11-r06",
+      "ssc:cgl-t1-m11-r20",
+      "ssc:cgl-t1-m11-r21",
+      "ssc:cgl-t1-m11-r10",
+      "ssc:cgl-t1-m11-r22",
+      "ssc:cgl-t1-m11-r04",
+      "ssc:cgl-t1-m11-r01",
+      "ssc:cgl-t1-m11-r14",
+      "ssc:cgl-t1-m11-r03",
+      "ssc:cgl-t1-m11-g02",
+      "ssc:cgl-t1-m11-g25",
+      "ssc:cgl-t1-m11-g10",
+      "ssc:cgl-t1-m11-g12",
+      "ssc:cgl-t1-m11-g18",
+      "ssc:cgl-t1-m11-g08",
+      "ssc:cgl-t1-m11-g19",
+      "ssc:cgl-t1-m11-g15",
+      "ssc:cgl-t1-m11-g24",
+      "ssc:cgl-t1-m11-g23",
+      "ssc:cgl-t1-m11-g06",
+      "ssc:cgl-t1-m11-g09",
+      "ssc:cgl-t1-m11-g05",
+      "ssc:cgl-t1-m11-g16",
+      "ssc:cgl-t1-m11-g17",
+      "ssc:cgl-t1-m11-g13",
+      "ssc:cgl-t1-m11-g14",
+      "ssc:cgl-t1-m11-g22",
+      "ssc:cgl-t1-m11-g04",
+      "ssc:cgl-t1-m11-g01",
+      "ssc:cgl-t1-m11-g20",
+      "ssc:cgl-t1-m11-g11",
+      "ssc:cgl-t1-m11-g03",
+      "ssc:cgl-t1-m11-g21",
+      "ssc:cgl-t1-m11-g07",
+      "ssc:cgl-t1-m11-q01",
+      "ssc:cgl-t1-m11-q21",
+      "ssc:cgl-t1-m11-q03",
+      "ssc:cgl-t1-m11-q05",
+      "ssc:cgl-t1-m11-q13",
+      "ssc:cgl-t1-m11-q12",
+      "ssc:cgl-t1-m11-q15",
+      "ssc:cgl-t1-m11-q11",
+      "ssc:cgl-t1-m11-q08",
+      "ssc:cgl-t1-m11-q14",
+      "ssc:cgl-t1-m11-q16",
+      "ssc:cgl-t1-m11-q20",
+      "ssc:cgl-t1-m11-q09",
+      "ssc:cgl-t1-m11-q18",
+      "ssc:cgl-t1-m11-q25",
+      "ssc:cgl-t1-m11-q06",
+      "ssc:cgl-t1-m11-q17",
+      "ssc:cgl-t1-m11-q23",
+      "ssc:cgl-t1-m11-q19",
+      "ssc:cgl-t1-m11-q10",
+      "ssc:cgl-t1-m11-q24",
+      "ssc:cgl-t1-m11-q04",
+      "ssc:cgl-t1-m11-q02",
+      "ssc:cgl-t1-m11-q22",
+      "ssc:cgl-t1-m11-q07",
+      "ssc:cgl-t1-m11-e09",
+      "ssc:cgl-t1-m11-e02",
+      "ssc:cgl-t1-m11-e19",
+      "ssc:cgl-t1-m11-e10",
+      "ssc:cgl-t1-m11-e11",
+      "ssc:cgl-t1-m11-e22",
+      "ssc:cgl-t1-m11-e13",
+      "ssc:cgl-t1-m11-e15",
+      "ssc:cgl-t1-m11-e01",
+      "ssc:cgl-t1-m11-e06",
+      "ssc:cgl-t1-m11-e03",
+      "ssc:cgl-t1-m11-e20",
+      "ssc:cgl-t1-m11-e05",
+      "ssc:cgl-t1-m11-e08",
+      "ssc:cgl-t1-m11-e17",
+      "ssc:cgl-t1-m11-e16",
+      "ssc:cgl-t1-m11-e21",
+      "ssc:cgl-t1-m11-e18",
+      "ssc:cgl-t1-m11-e07",
+      "ssc:cgl-t1-m11-e12",
+      "ssc:cgl-t1-m11-e14",
+      "ssc:cgl-t1-m11-e04",
+      "ssc:cgl-t1-m11-e23",
+      "ssc:cgl-t1-m11-e24",
+      "ssc:cgl-t1-m11-e25"
+    ],
+    "keys": [
+      "ACBDADBCBCABBCDABCDDAACAD",
+      "DADACCDCCDBABBABDACBBCABD",
+      "BDACDCDCCBDAACBCACBDADABB",
+      "DACABACADDBBCADBDABCDCBCD"
+    ],
+    "difficulty": [
+      "mmdeememmmdmmeedemdedeeme",
+      "edemmemmddeeemmmmdeemmede",
+      "edeemmmmemmmemdemdmedeede",
+      "dmdmedemedeeeememmmmdmeem"
+    ]
+  },
+  {
+    "index": 21,
+    "from": 2310,
+    "to": 2410,
+    "id": "chsl-2026-tier1-mock-07",
+    "profile": "chsl-2026-tier1",
+    "subjects": [
+      "english",
+      "reasoning",
+      "quant",
+      "general-awareness"
+    ],
+    "questionIds": [
+      "ssc:chsl-t1-m07-e03",
+      "ssc:chsl-t1-m07-e11",
+      "ssc:chsl-t1-m07-e02",
+      "ssc:chsl-t1-m07-e07",
+      "ssc:chsl-t1-m07-e17",
+      "ssc:chsl-t1-m07-e19",
+      "ssc:chsl-t1-m07-e06",
+      "ssc:chsl-t1-m07-e05",
+      "ssc:chsl-t1-m07-e10",
+      "ssc:chsl-t1-m07-e14",
+      "ssc:chsl-t1-m07-e15",
+      "ssc:chsl-t1-m07-e20",
+      "ssc:chsl-t1-m07-e08",
+      "ssc:chsl-t1-m07-e18",
+      "ssc:chsl-t1-m07-e16",
+      "ssc:chsl-t1-m07-e13",
+      "ssc:chsl-t1-m07-e04",
+      "ssc:chsl-t1-m07-e01",
+      "ssc:chsl-t1-m07-e12",
+      "ssc:chsl-t1-m07-e09",
+      "ssc:chsl-t1-m07-e21",
+      "ssc:chsl-t1-m07-e22",
+      "ssc:chsl-t1-m07-e23",
+      "ssc:chsl-t1-m07-e24",
+      "ssc:chsl-t1-m07-e25",
+      "ssc:chsl-t1-m07-r05",
+      "ssc:chsl-t1-m07-r03",
+      "ssc:chsl-t1-m07-r04",
+      "ssc:chsl-t1-m07-r23",
+      "ssc:chsl-t1-m07-r11",
+      "ssc:chsl-t1-m07-r09",
+      "ssc:chsl-t1-m07-r01",
+      "ssc:chsl-t1-m07-r21",
+      "ssc:chsl-t1-m07-r12",
+      "ssc:chsl-t1-m07-r13",
+      "ssc:chsl-t1-m07-r07",
+      "ssc:chsl-t1-m07-r16",
+      "ssc:chsl-t1-m07-r22",
+      "ssc:chsl-t1-m07-r10",
+      "ssc:chsl-t1-m07-r20",
+      "ssc:chsl-t1-m07-r24",
+      "ssc:chsl-t1-m07-r17",
+      "ssc:chsl-t1-m07-r08",
+      "ssc:chsl-t1-m07-r15",
+      "ssc:chsl-t1-m07-r06",
+      "ssc:chsl-t1-m07-r25",
+      "ssc:chsl-t1-m07-r02",
+      "ssc:chsl-t1-m07-r18",
+      "ssc:chsl-t1-m07-r14",
+      "ssc:chsl-t1-m07-r19",
+      "ssc:chsl-t1-m07-q07",
+      "ssc:chsl-t1-m07-q03",
+      "ssc:chsl-t1-m07-q08",
+      "ssc:chsl-t1-m07-q17",
+      "ssc:chsl-t1-m07-q13",
+      "ssc:chsl-t1-m07-q11",
+      "ssc:chsl-t1-m07-q05",
+      "ssc:chsl-t1-m07-q24",
+      "ssc:chsl-t1-m07-q15",
+      "ssc:chsl-t1-m07-q16",
+      "ssc:chsl-t1-m07-q20",
+      "ssc:chsl-t1-m07-q10",
+      "ssc:chsl-t1-m07-q21",
+      "ssc:chsl-t1-m07-q14",
+      "ssc:chsl-t1-m07-q09",
+      "ssc:chsl-t1-m07-q06",
+      "ssc:chsl-t1-m07-q23",
+      "ssc:chsl-t1-m07-q04",
+      "ssc:chsl-t1-m07-q02",
+      "ssc:chsl-t1-m07-q18",
+      "ssc:chsl-t1-m07-q01",
+      "ssc:chsl-t1-m07-q12",
+      "ssc:chsl-t1-m07-q25",
+      "ssc:chsl-t1-m07-q22",
+      "ssc:chsl-t1-m07-q19",
+      "ssc:chsl-t1-m07-g21",
+      "ssc:chsl-t1-m07-g13",
+      "ssc:chsl-t1-m07-g09",
+      "ssc:chsl-t1-m07-g05",
+      "ssc:chsl-t1-m07-g23",
+      "ssc:chsl-t1-m07-g08",
+      "ssc:chsl-t1-m07-g15",
+      "ssc:chsl-t1-m07-g12",
+      "ssc:chsl-t1-m07-g25",
+      "ssc:chsl-t1-m07-g17",
+      "ssc:chsl-t1-m07-g11",
+      "ssc:chsl-t1-m07-g20",
+      "ssc:chsl-t1-m07-g07",
+      "ssc:chsl-t1-m07-g06",
+      "ssc:chsl-t1-m07-g04",
+      "ssc:chsl-t1-m07-g22",
+      "ssc:chsl-t1-m07-g16",
+      "ssc:chsl-t1-m07-g24",
+      "ssc:chsl-t1-m07-g03",
+      "ssc:chsl-t1-m07-g18",
+      "ssc:chsl-t1-m07-g01",
+      "ssc:chsl-t1-m07-g10",
+      "ssc:chsl-t1-m07-g14",
+      "ssc:chsl-t1-m07-g02",
+      "ssc:chsl-t1-m07-g19"
+    ],
+    "keys": [
+      "DCDCDBADBBCCBAADCBACAABDD",
+      "BDBADBAADBABCCAADACDCCBCD",
+      "BCACBCAACADDCADBDBDACDBCB",
+      "BBCBCAADCBADBCDADBDCDBCAA"
+    ],
+    "difficulty": [
+      "emmmdddeememeemdmeemeemmd",
+      "eeedmeedmmemdemdmemedemmm",
+      "eeemmmedmmmedmeedeememddm",
+      "mmdemeedmdmdeeemmdmmemeee"
+    ]
+  }
+,
+{
+  "index": 22,
+  "from": 2410,
+  "to": 2510,
+  "id": "cgl-2026-tier1-mock-12",
+  "profile": "cgl-2026-tier1",
+  "subjects": [
+    "reasoning",
+    "general-awareness",
+    "quant",
+    "english"
+  ],
+  "questionIds": [
+    "ssc:cgl-t1-m12-r08",
+    "ssc:cgl-t1-m12-r23",
+    "ssc:cgl-t1-m12-r14",
+    "ssc:cgl-t1-m12-r12",
+    "ssc:cgl-t1-m12-r11",
+    "ssc:cgl-t1-m12-r22",
+    "ssc:cgl-t1-m12-r02",
+    "ssc:cgl-t1-m12-r10",
+    "ssc:cgl-t1-m12-r05",
+    "ssc:cgl-t1-m12-r18",
+    "ssc:cgl-t1-m12-r19",
+    "ssc:cgl-t1-m12-r03",
+    "ssc:cgl-t1-m12-r06",
+    "ssc:cgl-t1-m12-r01",
+    "ssc:cgl-t1-m12-r16",
+    "ssc:cgl-t1-m12-r20",
+    "ssc:cgl-t1-m12-r09",
+    "ssc:cgl-t1-m12-r24",
+    "ssc:cgl-t1-m12-r13",
+    "ssc:cgl-t1-m12-r15",
+    "ssc:cgl-t1-m12-r17",
+    "ssc:cgl-t1-m12-r25",
+    "ssc:cgl-t1-m12-r04",
+    "ssc:cgl-t1-m12-r07",
+    "ssc:cgl-t1-m12-r21",
+    "ssc:cgl-t1-m12-g11",
+    "ssc:cgl-t1-m12-g18",
+    "ssc:cgl-t1-m12-g04",
+    "ssc:cgl-t1-m12-g19",
+    "ssc:cgl-t1-m12-g08",
+    "ssc:cgl-t1-m12-g10",
+    "ssc:cgl-t1-m12-g23",
+    "ssc:cgl-t1-m12-g12",
+    "ssc:cgl-t1-m12-g06",
+    "ssc:cgl-t1-m12-g03",
+    "ssc:cgl-t1-m12-g02",
+    "ssc:cgl-t1-m12-g13",
+    "ssc:cgl-t1-m12-g16",
+    "ssc:cgl-t1-m12-g09",
+    "ssc:cgl-t1-m12-g01",
+    "ssc:cgl-t1-m12-g21",
+    "ssc:cgl-t1-m12-g17",
+    "ssc:cgl-t1-m12-g20",
+    "ssc:cgl-t1-m12-g25",
+    "ssc:cgl-t1-m12-g24",
+    "ssc:cgl-t1-m12-g22",
+    "ssc:cgl-t1-m12-g07",
+    "ssc:cgl-t1-m12-g05",
+    "ssc:cgl-t1-m12-g15",
+    "ssc:cgl-t1-m12-g14",
+    "ssc:cgl-t1-m12-q02",
+    "ssc:cgl-t1-m12-q04",
+    "ssc:cgl-t1-m12-q06",
+    "ssc:cgl-t1-m12-q12",
+    "ssc:cgl-t1-m12-q09",
+    "ssc:cgl-t1-m12-q25",
+    "ssc:cgl-t1-m12-q03",
+    "ssc:cgl-t1-m12-q17",
+    "ssc:cgl-t1-m12-q08",
+    "ssc:cgl-t1-m12-q14",
+    "ssc:cgl-t1-m12-q21",
+    "ssc:cgl-t1-m12-q22",
+    "ssc:cgl-t1-m12-q20",
+    "ssc:cgl-t1-m12-q16",
+    "ssc:cgl-t1-m12-q18",
+    "ssc:cgl-t1-m12-q07",
+    "ssc:cgl-t1-m12-q10",
+    "ssc:cgl-t1-m12-q24",
+    "ssc:cgl-t1-m12-q01",
+    "ssc:cgl-t1-m12-q11",
+    "ssc:cgl-t1-m12-q05",
+    "ssc:cgl-t1-m12-q13",
+    "ssc:cgl-t1-m12-q19",
+    "ssc:cgl-t1-m12-q15",
+    "ssc:cgl-t1-m12-q23",
+    "ssc:cgl-t1-m12-e15",
+    "ssc:cgl-t1-m12-e11",
+    "ssc:cgl-t1-m12-e05",
+    "ssc:cgl-t1-m12-e07",
+    "ssc:cgl-t1-m12-e17",
+    "ssc:cgl-t1-m12-e09",
+    "ssc:cgl-t1-m12-e08",
+    "ssc:cgl-t1-m12-e18",
+    "ssc:cgl-t1-m12-e20",
+    "ssc:cgl-t1-m12-e19",
+    "ssc:cgl-t1-m12-e21",
+    "ssc:cgl-t1-m12-e10",
+    "ssc:cgl-t1-m12-e03",
+    "ssc:cgl-t1-m12-e06",
+    "ssc:cgl-t1-m12-e01",
+    "ssc:cgl-t1-m12-e02",
+    "ssc:cgl-t1-m12-e04",
+    "ssc:cgl-t1-m12-e16",
+    "ssc:cgl-t1-m12-e12",
+    "ssc:cgl-t1-m12-e14",
+    "ssc:cgl-t1-m12-e13",
+    "ssc:cgl-t1-m12-e22",
+    "ssc:cgl-t1-m12-e23",
+    "ssc:cgl-t1-m12-e24",
+    "ssc:cgl-t1-m12-e25"
+  ],
+  "keys": [
+    "CBBDACABACDCDBDBAABDCADAC",
+    "BCCBCDCABDAACABBDACADDBDB",
+    "ACCDADDCDBABDCDBABBCACABC",
+    "BBDADDCCABDABBADCACDCBDCA"
+  ],
+  "difficulty": [
+    "edmmmdeeemmeeemmedmmmdeed",
+    "meemeddmmeeemmedddmemeemm",
+    "eeemedememddmmmeedememmmd",
+    "meeememddmmmedemmemdedeem"
+  ]
+}
 ]){
  const mock=reviewed.mocks[spec.index],rows=reviewed.questions.slice(spec.from,spec.to),byId=new Map(rows.map(q=>[q.id,q]));
  assert.equal(mock.id,spec.id);assert.equal(mock.version,1);assert.equal(mock.profileId,spec.profile);assert.equal(mock.questions,100);assert.equal(mock.minutes,60);assert.equal(mock.correctMarks,2);assert.equal(mock.penalty,.5);
@@ -954,7 +1337,7 @@ assert.equal(S.finish(legacy).score,2);assert.equal(legacy.result.elapsedMs,5000
  assert.equal(S.activitySummary(storage,reviewed,day).daily.solved,16);
 }
 // No attempt or synthetic fixture is added to the real catalog.
-assert.equal(require('./ssc-catalog.json').questionCount,2210);assert.equal(require('./ssc-catalog.json').mocks.length,20);assert.equal(require('./ssc-catalog.json').mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(require('./ssc-catalog.json').questions.some(q=>q.id.startsWith('ssc:synthetic-')),false);
+assert.equal(require('./ssc-catalog.json').questionCount,2510);assert.equal(require('./ssc-catalog.json').mocks.length,23);assert.equal(require('./ssc-catalog.json').mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(require('./ssc-catalog.json').questions.some(q=>q.id.startsWith('ssc:synthetic-')),false);
 console.log('SSC mixed catalog, exclusive membership, per-section mix, strict/flexible clocks, immutable results, legacy history and deduplicated activity passed');
 
 // Two-tab revision conflicts, malformed history retention, legacy compatibility.

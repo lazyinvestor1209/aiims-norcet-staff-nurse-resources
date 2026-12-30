@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m12-g01",
+    "chapterId": "ga-history",
+    "topicId": "ancient-education",
+    "objective": "Associate Panini with the Sanskrit grammar Ashtadhyayi",
+    "difficulty": "easy",
+    "text": "Which ancient Indian scholar is credited with the Sanskrit grammar work Ashtadhyayi?",
+    "options": [
+      "Charaka",
+      "Panini",
+      "Aryabhata",
+      "Kautilya"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Charaka is associated with the Ayurvedic medical tradition rather than this grammatical work.\n\nB. Correct. Panini is the ancient grammarian traditionally credited with Ashtadhyayi, a systematic treatment of Sanskrit grammar.\n\nC. Incorrect. Aryabhata is associated with mathematics and astronomy, not the authorship of Ashtadhyayi.\n\nD. Incorrect. Kautilya is associated with the Arthashastra and statecraft, not Ashtadhyayi.",
+    "optionRationales": [
+      "Charaka is associated with the Ayurvedic medical tradition rather than this grammatical work.",
+      "Panini is the ancient grammarian traditionally credited with Ashtadhyayi, a systematic treatment of Sanskrit grammar.",
+      "Aryabhata is associated with mathematics and astronomy, not the authorship of Ashtadhyayi.",
+      "Kautilya is associated with the Arthashastra and statecraft, not Ashtadhyayi."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Ancient Education System of India https://www.ncert.nic.in/textbook/pdf/heih108.pdf#page=6. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g02",
+    "chapterId": "ga-culture",
+    "topicId": "intangible-heritage",
+    "objective": "Recognise Deepavali as India's 2025 UNESCO intangible heritage inscription",
+    "difficulty": "easy",
+    "text": "Which Indian festival was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in December 2025?",
+    "options": [
+      "Deepavali",
+      "Onam",
+      "Pongal",
+      "Holi"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Deepavali, also known as Diwali, received this inscription in December 2025. It is recorded as a living social and festive tradition.\n\nB. Incorrect. Onam is a major festival associated with Kerala, but it is not the element inscribed in the specified decision.\n\nC. Incorrect. Pongal is a major harvest festival; however, Deepavali was the subject of the December 2025 inscription.\n\nD. Incorrect. Holi is also a widely celebrated festival; it is not the element in the specified December 2025 inscription.",
+    "optionRationales": [
+      "Deepavali, also known as Diwali, received this inscription in December 2025. It is recorded as a living social and festive tradition.",
+      "Onam is a major festival associated with Kerala, but it is not the element inscribed in the specified decision.",
+      "Pongal is a major harvest festival; however, Deepavali was the subject of the December 2025 inscription.",
+      "Holi is also a widely celebrated festival; it is not the element in the specified December 2025 inscription."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO ICH Deepavali entry https://ich.unesco.org/en/RL/deepavali-02312. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g03",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "Recognise arid soil from saline sandy profile and restrictive calcium-rich kankar horizon",
+    "difficulty": "easy",
+    "text": "A soil survey in a dry part of western India finds sandy soil, little organic matter, salt accumulation and calcium-rich nodules forming a layer below the surface. Which broad Indian soil group is most consistent with these observations?",
+    "options": [
+      "Forest soil",
+      "Alluvial soil",
+      "Laterite soil",
+      "Arid soil"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Forest soils develop under mountain and forest conditions. Their varying texture is not identified by this characteristic combination of dry climate, salinity and calcium-rich lower layer.\n\nB. Incorrect. Alluvial soils are deposited mainly by rivers and other flowing water. The combination of rapid evaporation, accumulated salts and calcium-rich lower layer is more characteristic of arid soil.\n\nC. Incorrect. Laterite soils form where intense weathering and leaching remove many soluble substances; that differs from the dry environment and salt accumulation in the survey.\n\nD. Correct. Arid soils often develop in regions with little rainfall and high evaporation. They are commonly sandy, low in decomposed organic matter and may be saline. Calcium-rich nodules can form a kankar horizon that limits water infiltration.",
+    "optionRationales": [
+      "Forest soils develop under mountain and forest conditions. Their varying texture is not identified by this characteristic combination of dry climate, salinity and calcium-rich lower layer.",
+      "Alluvial soils are deposited mainly by rivers and other flowing water. The combination of rapid evaporation, accumulated salts and calcium-rich lower layer is more characteristic of arid soil.",
+      "Laterite soils form where intense weathering and leaching remove many soluble substances; that differs from the dry environment and salt accumulation in the survey.",
+      "Arid soils often develop in regions with little rainfall and high evaporation. They are commonly sandy, low in decomposed organic matter and may be saline. Calcium-rich nodules can form a kankar horizon that limits water infiltration."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Resources and Development, Arid Soils, p9 https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=9. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g04",
+    "chapterId": "ga-economy",
+    "topicId": "international-trade",
+    "objective": "Identify an import tariff as tax rather than a physical quota",
+    "difficulty": "easy",
+    "text": "A government imposes a tax equal to 10% of the customs value of imported furniture. What is this measure called?",
+    "options": [
+      "Import quota",
+      "Export subsidy",
+      "Import tariff",
+      "Exchange-rate appreciation"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. An import quota limits how much may be imported, rather than charging a tax calculated on customs value.\n\nB. Incorrect. An export subsidy supports exports, not a tax paid on imported goods.\n\nC. Correct. An import tariff is a tax imposed on imported goods. A percentage of import value is an ad valorem form of tariff.\n\nD. Incorrect. Exchange-rate appreciation means a currency becomes more valuable against another currency. It is not a customs tax.",
+    "optionRationales": [
+      "An import quota limits how much may be imported, rather than charging a tax calculated on customs value.",
+      "An export subsidy supports exports, not a tax paid on imported goods.",
+      "An import tariff is a tax imposed on imported goods. A percentage of import value is an ad valorem form of tariff.",
+      "Exchange-rate appreciation means a currency becomes more valuable against another currency. It is not a customs tax."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Indian Economic Development glossary https://ncert.nic.in/textbook/pdf/keec1gl.pdf#page=9. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g05",
+    "chapterId": "ga-science",
+    "topicId": "cell-biology",
+    "objective": "Recognise mitosis as chromosome-number-preserving division for growth and repair",
+    "difficulty": "easy",
+    "text": "A human skin cell divides to replace damaged tissue and produces two daughter cells with the same number of chromosomes as the parent. Which type of division is represented?",
+    "options": [
+      "Meiosis I",
+      "Mitosis",
+      "Meiosis II",
+      "Fertilisation"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Meiosis I reduces chromosome-set number and forms part of gamete production, not ordinary skin-cell repair.\n\nB. Correct. Mitosis produces two daughter cells with the same chromosome number as the parent cell. It supports growth and tissue repair.\n\nC. Incorrect. Meiosis II separates sister chromatids during gamete formation after meiosis I, not the stated skin-cell division.\n\nD. Incorrect. Fertilisation joins gametes to produce a zygote rather than one skin cell dividing into two.",
+    "optionRationales": [
+      "Meiosis I reduces chromosome-set number and forms part of gamete production, not ordinary skin-cell repair.",
+      "Mitosis produces two daughter cells with the same chromosome number as the parent cell. It supports growth and tissue repair.",
+      "Meiosis II separates sister chromatids during gamete formation after meiosis I, not the stated skin-cell division.",
+      "Fertilisation joins gametes to produce a zygote rather than one skin cell dividing into two."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Cell: The Building Block of Life https://www.ncert.nic.in/textbook/pdf/iesc102.pdf#page=14. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g06",
+    "chapterId": "ga-polity",
+    "topicId": "federalism",
+    "objective": "Apply Article 263 President's order to establish Inter-State Council",
+    "difficulty": "medium",
+    "text": "Which constitutional authority may establish an Inter-State Council by order under Article 263 if public interests would be served by it?",
+    "options": [
+      "Chairperson of Finance Commission",
+      "President of India",
+      "Speaker of Lok Sabha",
+      "Chief Justice of India"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Finance Commission concerns fiscal distribution and is not the authority given this power by Article 263.\n\nB. Correct. Article 263 empowers the President to establish such a council by order and specify its organisation, procedures and duties.\n\nC. Incorrect. The Speaker presides over the Lok Sabha. Article 263 does not give the Speaker this power.\n\nD. Incorrect. The Chief Justice leads the judiciary, not this constitutional intergovernmental coordination function.",
+    "optionRationales": [
+      "The Finance Commission concerns fiscal distribution and is not the authority given this power by Article 263.",
+      "Article 263 empowers the President to establish such a council by order and specify its organisation, procedures and duties.",
+      "The Speaker presides over the Lok Sabha. Article 263 does not give the Speaker this power.",
+      "The Chief Justice leads the judiciary, not this constitutional intergovernmental coordination function."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Constitution of India Article 263 https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=181. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g07",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Associate Ishwar Chandra Vidyasagar's Bengal widow-remarriage campaign with the 1856 law",
+    "difficulty": "easy",
+    "text": "Which Bengali social reformer led a prominent campaign drawing on traditional texts to support widow remarriage, contributing to the law permitting it in 1856?",
+    "options": [
+      "Swami Vivekananda",
+      "Jyotirao Phule",
+      "Raja Rammohun Roy",
+      "Ishwar Chandra Vidyasagar"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Vivekananda was born after 1856 and became a major religious reformer later in the nineteenth century. He could not have led the campaign before that law.\n\nB. Incorrect. Phule was an important social reformer in western India, especially in education and opposition to caste discrimination. The question concerns the specific Bengali campaign that helped secure the 1856 widow-remarriage law.\n\nC. Incorrect. Rammohun Roy advocated social reform and opposed sati, but died in 1833, before the particular campaign leading to the 1856 law.\n\nD. Correct. Vidyasagar argued for widow remarriage, using interpretations of traditional texts to challenge opposition in Bengal. The British administration enacted a law permitting widow remarriage in 1856.",
+    "optionRationales": [
+      "Vivekananda was born after 1856 and became a major religious reformer later in the nineteenth century. He could not have led the campaign before that law.",
+      "Phule was an important social reformer in western India, especially in education and opposition to caste discrimination. The question concerns the specific Bengali campaign that helped secure the 1856 widow-remarriage law.",
+      "Rammohun Roy advocated social reform and opposed sati, but died in 1833, before the particular campaign leading to the 1856 law.",
+      "Vidyasagar argued for widow remarriage, using interpretations of traditional texts to challenge opposition in Bengal. The British administration enacted a law permitting widow remarriage in 1856."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Women, Caste and Reform, Widow Remarriage Movement, physical p4 https://ncert.nic.in/textbook/pdf/hess207.pdf#page=4. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g08",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Identify the state hosting the eighth Khelo India Youth Games in December 2026",
+    "difficulty": "easy",
+    "text": "Which Indian state hosted the eighth Khelo India Youth Games in December 2026?",
+    "options": [
+      "Tamil Nadu",
+      "Bihar",
+      "Telangana",
+      "Odisha"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Tamil Nadu is a different southern state; the 2026 edition described was hosted in Telangana.\n\nB. Incorrect. Bihar was not the host of this December 2026 edition.\n\nC. Correct. Telangana was the host state. The opening took place in Hyderabad and the official programme included events across six cities of Telangana.\n\nD. Incorrect. Odisha has hosted major sports events, but it was not the host named for this Youth Games edition.",
+    "optionRationales": [
+      "Tamil Nadu is a different southern state; the 2026 edition described was hosted in Telangana.",
+      "Bihar was not the host of this December 2026 edition.",
+      "Telangana was the host state. The opening took place in Hyderabad and the official programme included events across six cities of Telangana.",
+      "Odisha has hosted major sports events, but it was not the host named for this Youth Games edition."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. PIB Sports Ministry, 9 December 2026 https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347383&lang=1&reg=3. PIB post-event confirmation https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g09",
+    "chapterId": "ga-polity",
+    "topicId": "government-budget-procedure",
+    "objective": "Distinguish Lok Sabha vote on account for advance expenditure under Article 116",
+    "difficulty": "medium",
+    "text": "Which constitutional mechanism allows the Lok Sabha to authorise a grant for part of the financial year while the normal budget grant and appropriation processes are still being completed?",
+    "options": [
+      "Vote on account",
+      "Vote of no confidence",
+      "Motion for adjournment",
+      "Presidential impeachment notice"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 116(1)(a) permits an advance grant covering estimated expenditure for part of a financial year pending completion of the ordinary budget processes.\n\nB. Incorrect. A no-confidence vote tests whether the government retains the Lok Sabha's support; it is not a temporary spending grant.\n\nC. Incorrect. An adjournment motion concerns House proceedings, not the advance grant of money mentioned in Article 116.\n\nD. Incorrect. Presidential impeachment procedures concern the removal of the President and are unrelated to authorising this expenditure.",
+    "optionRationales": [
+      "Article 116(1)(a) permits an advance grant covering estimated expenditure for part of a financial year pending completion of the ordinary budget processes.",
+      "A no-confidence vote tests whether the government retains the Lok Sabha's support; it is not a temporary spending grant.",
+      "An adjournment motion concerns House proceedings, not the advance grant of money mentioned in Article 116.",
+      "Presidential impeachment procedures concern the removal of the President and are unrelated to authorising this expenditure."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Constitution of India Article 116 https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g10",
+    "chapterId": "ga-science",
+    "topicId": "physics-motion",
+    "objective": "Solve vertical motion to a lower level using signed displacement, positive elapsed-time root and final velocity",
+    "difficulty": "difficult",
+    "text": "A ball is thrown vertically upwards from a terrace 25 m above a level courtyard with an initial speed of 20 m/s. Ignore air resistance and take gravitational acceleration as 10 m/s² downwards. How long after release does the ball reach the courtyard, and what is its velocity at that moment?",
+    "options": [
+      "1 s; 10 m/s upwards",
+      "4 s; 20 m/s downwards",
+      "5 s; 30 m/s upwards",
+      "5 s; 30 m/s downwards"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. At t = 1 s, the velocity is indeed 20 − 10 × 1 = 10 m/s upwards. However, the displacement from the terrace at that time is 20 × 1 − 5 × 1² = 15 m upwards, not 25 m downwards.\n\nB. Incorrect. At t = 4 s the displacement is 20 × 4 − 5 × 4² = 80 − 80 = 0 m. The ball has returned to terrace height with a velocity of −20 m/s; it has not yet reached the lower courtyard.\n\nC. Incorrect. The time is 5 s, but upwards is the wrong direction. In an upward-positive coordinate system, v = 20 − 10 × 5 = −30 m/s, and the negative sign means downwards.\n\nD. Correct. Take upwards as positive and the terrace as the starting point. Initial velocity u = +20 m/s, acceleration a = −10 m/s², displacement s = −25 m. Use s = ut + ½at². Substituting: −25 = 20t − 5t². Rearrange: 5t² − 20t − 25 = 0. Divide by 5: t² − 4t − 5 = 0. Factor: (t − 5)(t + 1) = 0. The roots are 5 s and −1 s; discard the negative elapsed time. Use v = u + at = 20 − 10 × 5 = −30 m/s. So the ball reaches the courtyard after 5 s, moving downwards at 30 m/s. A useful check is that it first returns to terrace level at t = 4 s, so the ground time must exceed 4 s.",
+    "optionRationales": [
+      "At t = 1 s, the velocity is indeed 20 − 10 × 1 = 10 m/s upwards. However, the displacement from the terrace at that time is 20 × 1 − 5 × 1² = 15 m upwards, not 25 m downwards.",
+      "At t = 4 s the displacement is 20 × 4 − 5 × 4² = 80 − 80 = 0 m. The ball has returned to terrace height with a velocity of −20 m/s; it has not yet reached the lower courtyard.",
+      "The time is 5 s, but upwards is the wrong direction. In an upward-positive coordinate system, v = 20 − 10 × 5 = −30 m/s, and the negative sign means downwards.",
+      "Take upwards as positive and the terrace as the starting point. Initial velocity u = +20 m/s, acceleration a = −10 m/s², displacement s = −25 m. Use s = ut + ½at². Substituting: −25 = 20t − 5t². Rearrange: 5t² − 20t − 25 = 0. Divide by 5: t² − 4t − 5 = 0. Factor: (t − 5)(t + 1) = 0. The roots are 5 s and −1 s; discard the negative elapsed time. Use v = u + at = 20 − 10 × 5 = −30 m/s. So the ball reaches the courtyard after 5 s, moving downwards at 30 m/s. A useful check is that it first returns to terrace level at t = 4 s, so the ground time must exceed 4 s."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Gravitation, motion under gravity equations (9.10–9.12), physical p5 https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=5. Independently composed scenario. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g11",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Identify Türkiye as host country of COP31 in 2026",
+    "difficulty": "medium",
+    "text": "Which country hosted the United Nations Climate Change Conference COP31 in November 2026?",
+    "options": [
+      "Brazil",
+      "Türkiye",
+      "Egypt",
+      "United Arab Emirates"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Brazil hosted COP30 in 2025, not COP31 in 2026.\n\nB. Correct. COP31 took place in Antalya, Türkiye, according to the UNFCCC conference information.\n\nC. Incorrect. Egypt hosted COP27 in 2022; it was not the 2026 host.\n\nD. Incorrect. The United Arab Emirates hosted COP28 in 2023, not the 2026 conference.",
+    "optionRationales": [
+      "Brazil hosted COP30 in 2025, not COP31 in 2026.",
+      "COP31 took place in Antalya, Türkiye, according to the UNFCCC conference information.",
+      "Egypt hosted COP27 in 2022; it was not the 2026 host.",
+      "The United Arab Emirates hosted COP28 in 2023, not the 2026 conference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNFCCC COP31 official conference https://unfccc.int/cop31. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g12",
+    "chapterId": "ga-culture",
+    "topicId": "bhakti-traditions",
+    "objective": "Associate Chaitanya Mahaprabhu's devotional tradition with Krishna Bhakti",
+    "difficulty": "medium",
+    "text": "The Vaishnava devotional movement associated with Chaitanya Mahaprabhu particularly emphasised devotion to whom?",
+    "options": [
+      "Krishna",
+      "Agni",
+      "Surya",
+      "Indra"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Chaitanya's Vaishnava movement placed devotion to Krishna at the centre of religious practice.\n\nB. Incorrect. Agni is the Vedic deity associated with fire, not the main focus of this movement.\n\nC. Incorrect. Surya is associated with the sun; Chaitanya's devotional tradition centred on Krishna.\n\nD. Incorrect. Indra is an important Vedic deity but was not the central object of Chaitanya's Bhakti movement.",
+    "optionRationales": [
+      "Chaitanya's Vaishnava movement placed devotion to Krishna at the centre of religious practice.",
+      "Agni is the Vedic deity associated with fire, not the main focus of this movement.",
+      "Surya is associated with the sun; Chaitanya's devotional tradition centred on Krishna.",
+      "Indra is an important Vedic deity but was not the central object of Chaitanya's Bhakti movement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT North East India, Manipur https://www.ncert.nic.in/cncl/resources/continuing_education/ncert/new/north_east_india.pdf#page=57. IGNOU, Bhakti Traditions, physical p9 https://egyankosh.ac.in/bitstream/123456789/62890/1/Block-8.pdf#page=9. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g13",
+    "chapterId": "ga-geography",
+    "topicId": "physiography",
+    "objective": "Identify Nilgiri Hills as meeting point of Eastern and Western Ghats",
+    "difficulty": "easy",
+    "text": "At which hill region do the Eastern Ghats and Western Ghats meet?",
+    "options": [
+      "Nilgiri Hills",
+      "Aravalli Hills",
+      "Garo Hills",
+      "Shiwalik Hills"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Eastern and Western Ghats meet at the Nilgiri Hills in southern India.\n\nB. Incorrect. The Aravalli Hills are in northwestern India, separate from the meeting point of the Ghats.\n\nC. Incorrect. Garo Hills lie in Meghalaya in northeastern India and are not the meeting point of the Ghats.\n\nD. Incorrect. The Shiwalik Hills form an outer Himalayan belt, far north of the Ghats.",
+    "optionRationales": [
+      "The Eastern and Western Ghats meet at the Nilgiri Hills in southern India.",
+      "The Aravalli Hills are in northwestern India, separate from the meeting point of the Ghats.",
+      "Garo Hills lie in Meghalaya in northeastern India and are not the meeting point of the Ghats.",
+      "The Shiwalik Hills form an outer Himalayan belt, far north of the Ghats."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India Physical Environment https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=7. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g14",
+    "chapterId": "ga-economy",
+    "topicId": "macroeconomics",
+    "objective": "Recognise a discretionary expansionary fiscal measure during weak aggregate demand",
+    "difficulty": "medium",
+    "text": "In a simple demand-deficient economy, which action is an example of discretionary expansionary fiscal policy, holding other factors unchanged?",
+    "options": [
+      "Raise taxes while reducing public expenditure",
+      "Increase public expenditure while leaving tax rates unchanged",
+      "Increase the central bank's policy interest rate",
+      "Let tax receipts fall automatically when incomes fall without changing policy"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Raising taxes and reducing public expenditure are contractionary rather than expansionary measures in the simple model.\n\nB. Correct. A deliberate increase in government expenditure adds spending to the economy. It is a fiscal measure that is expansionary in a demand-deficient setting, other things equal.\n\nC. Incorrect. Changing the central bank policy rate is a monetary measure, not a discretionary government spending or taxation choice.\n\nD. Incorrect. An automatic decline in tax receipts during a recession can cushion demand, but the question asks for a deliberate fiscal policy change.",
+    "optionRationales": [
+      "Raising taxes and reducing public expenditure are contractionary rather than expansionary measures in the simple model.",
+      "A deliberate increase in government expenditure adds spending to the economy. It is a fiscal measure that is expansionary in a demand-deficient setting, other things equal.",
+      "Changing the central bank policy rate is a monetary measure, not a discretionary government spending or taxation choice.",
+      "An automatic decline in tax receipts during a recession can cushion demand, but the question asks for a deliberate fiscal policy change."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Government Budget and Economy https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=8 (government expenditure at unchanged taxes) and https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=13 (automatic stabilisers versus deliberate policy). Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g15",
+    "chapterId": "ga-science",
+    "topicId": "evolution",
+    "objective": "Infer analogy and convergent evolution from independently evolved flight structures in bird and dragonfly",
+    "difficulty": "medium",
+    "text": "A student compares a dragonfly wing with a bird wing. Both help the animals fly, but the dragonfly has a thin, veined wing without forelimb bones and the bird has a wing formed from a modified vertebrate forelimb. Which conclusion best explains the similarity in function?",
+    "options": [
+      "They are homologous flight structures from a common ancestral wing",
+      "They demonstrate divergent evolution of one shared wing structure",
+      "Both structures are vestigial remnants without a present function",
+      "They are analogous flight structures produced by convergent evolution"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Homologous structures share a basic anatomical origin, even when their functions differ. The two wings described have different underlying structural origins; their similar use does not establish homology as wings.\n\nB. Incorrect. Divergent evolution is the development of different forms from a shared ancestral structure under different selection pressures. The described resemblance developed in structures with different origins, rather than representing divergence of a single shared wing structure.\n\nC. Incorrect. Vestigial structures are reduced remnants of structures that were functional in ancestors. Both of these wings retain the active flight function, so that description does not fit.\n\nD. Correct. A bird wing is a modified bony forelimb, while the dragonfly has a thin wing with supporting veins rather than that bony arrangement. Both enable flight, but their anatomical origins differ. This shared function arising independently is convergent evolution, and the wings are analogous structures.",
+    "optionRationales": [
+      "Homologous structures share a basic anatomical origin, even when their functions differ. The two wings described have different underlying structural origins; their similar use does not establish homology as wings.",
+      "Divergent evolution is the development of different forms from a shared ancestral structure under different selection pressures. The described resemblance developed in structures with different origins, rather than representing divergence of a single shared wing structure.",
+      "Vestigial structures are reduced remnants of structures that were functional in ancestors. Both of these wings retain the active flight function, so that description does not fit.",
+      "A bird wing is a modified bony forelimb, while the dragonfly has a thin wing with supporting veins rather than that bony arrangement. Both enable flight, but their anatomical origins differ. This shared function arising independently is convergent evolution, and the wings are analogous structures."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Biology Evolution, physical pp5–6 https://ncert.nic.in/textbook/pdf/lebo106.pdf#page=6; NCERT Biology laboratory manual, exercise 25 physical p3, dragonfly and bird wing example https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXII/biology/lelm215.pdf#page=3. Independently composed question and explanations; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g16",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Identify World Health Assembly as adopting WHO Pandemic Agreement in May 2025",
+    "difficulty": "medium",
+    "text": "Which body formally adopted the WHO Pandemic Agreement on 20 May 2025?",
+    "options": [
+      "UN Security Council",
+      "International Labour Conference",
+      "World Health Assembly",
+      "World Trade Organization Ministerial Conference"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The UN Security Council deals with international peace and security. It was not the body adopting this health agreement.\n\nB. Incorrect. The International Labour Conference addresses labour matters under the ILO, not adoption of this WHO instrument.\n\nC. Correct. The World Health Assembly, the decision-making body of WHO, adopted the agreement in its 78th session on 20 May 2025. Adoption should not be confused with subsequent processes required to bring an agreement into force.\n\nD. Incorrect. The WTO Ministerial Conference is associated with multilateral trade, not the adoption of this WHO agreement.",
+    "optionRationales": [
+      "The UN Security Council deals with international peace and security. It was not the body adopting this health agreement.",
+      "The International Labour Conference addresses labour matters under the ILO, not adoption of this WHO instrument.",
+      "The World Health Assembly, the decision-making body of WHO, adopted the agreement in its 78th session on 20 May 2025. Adoption should not be confused with subsequent processes required to bring an agreement into force.",
+      "The WTO Ministerial Conference is associated with multilateral trade, not the adoption of this WHO agreement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. WHO official release https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g17",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Apply Article 13(1) partial invalidity of a pre-Constitution inconsistent law",
+    "difficulty": "difficult",
+    "text": "A law enacted before the Constitution came into force has two separable provisions. One is inconsistent with a Fundamental Right and the other is consistent. What does Article 13(1) specifically say about the inconsistent part?",
+    "options": [
+      "The whole law must always remain valid because it is older than the Constitution",
+      "Only the consistent part becomes void",
+      "The inconsistent part becomes a Fundamental Duty automatically",
+      "It is void to the extent of its inconsistency"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Pre-Constitution enactment does not shield a provision from Article 13(1). The inconsistent part is subject to the constitutional rule.\n\nB. Incorrect. The inconsistent part, not the consistent part, is the one Article 13(1) makes void to that extent.\n\nC. Incorrect. The Article does not convert an invalid legal provision into a Fundamental Duty.\n\nD. Correct. Article 13(1) addresses laws in force before commencement. Where such a law conflicts with the Fundamental Rights provisions, it is void to the extent of that conflict. The question specifically states that the provisions are separable.",
+    "optionRationales": [
+      "Pre-Constitution enactment does not shield a provision from Article 13(1). The inconsistent part is subject to the constitutional rule.",
+      "The inconsistent part, not the consistent part, is the one Article 13(1) makes void to that extent.",
+      "The Article does not convert an invalid legal provision into a Fundamental Duty.",
+      "Article 13(1) addresses laws in force before commencement. Where such a law conflicts with the Fundamental Rights provisions, it is void to the extent of that conflict. The question specifically states that the provisions are separable."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Constitution of India Article 13(1) https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf?v=20261127141301#page=69. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g18",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Recognise the taka as Bangladesh currency",
+    "difficulty": "easy",
+    "text": "Which national currency is issued by Bangladesh Bank?",
+    "options": [
+      "Rupee",
+      "Ngultrum",
+      "Taka",
+      "Kyat"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The rupee is used as a currency name by several other countries including India, Nepal and Pakistan, not Bangladesh's national currency.\n\nB. Incorrect. The ngultrum is the currency of Bhutan, not Bangladesh.\n\nC. Correct. The taka is Bangladesh's currency. Bangladesh Bank is the country's central bank.\n\nD. Incorrect. The kyat is Myanmar's currency, not Bangladesh's.",
+    "optionRationales": [
+      "The rupee is used as a currency name by several other countries including India, Nepal and Pakistan, not Bangladesh's national currency.",
+      "The ngultrum is the currency of Bhutan, not Bangladesh.",
+      "The taka is Bangladesh's currency. Bangladesh Bank is the country's central bank.",
+      "The kyat is Myanmar's currency, not Bangladesh's."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Bangladesh Bank currency notes https://www.bb.org.bd/en/index.php/currency/note. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g19",
+    "chapterId": "ga-history",
+    "topicId": "colonial-constitutional-reforms",
+    "objective": "Recognise Board of Control created under Pitt's India Act 1784",
+    "difficulty": "medium",
+    "text": "Which measure established the Board of Control in Britain to supervise East India Company policy in 1784?",
+    "options": [
+      "Government of India Act 1858",
+      "Pitt's India Act",
+      "Indian Councils Act 1861",
+      "Charter Act 1833"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The 1858 Act transferred governance to the Crown, long after the Board of Control was created.\n\nB. Correct. Pitt's India Act of 1784 increased British government supervision of the Company through the Board of Control.\n\nC. Incorrect. The 1861 Act concerned legislative councils during Crown rule, not creation of the Board in 1784.\n\nD. Incorrect. The 1833 Charter Act was a later phase of Company administration and is not the measure creating the Board of Control.",
+    "optionRationales": [
+      "The 1858 Act transferred governance to the Crown, long after the Board of Control was created.",
+      "Pitt's India Act of 1784 increased British government supervision of the Company through the Board of Control.",
+      "The 1861 Act concerned legislative councils during Crown rule, not creation of the Board in 1784.",
+      "The 1833 Charter Act was a later phase of Company administration and is not the measure creating the Board of Control."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UK Parliament historical account https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g20",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Derive personal disposable income from national income by successive deductions and transfers",
+    "difficulty": "difficult",
+    "text": "For a hypothetical economy (₹ crore), national income is 1,000, undistributed profits 60, corporate tax 40, net interest paid by households 20, transfer receipts of households 50, personal taxes 80 and non-tax payments 10. What is personal disposable income?",
+    "options": [
+      "840",
+      "930",
+      "880",
+      "740"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Personal income = 1,000 − 60 − 40 − 20 + 50 = 930. Personal disposable income = 930 − 80 − 10 = 840 crore. First remove income not accruing to households and add transfers; then remove household tax and non-tax obligations.\n\nB. Incorrect. 930 crore is personal income before deducting the two direct household obligations of 80 and 10.\n\nC. Incorrect. 880 crore is obtained from 1,000 − 60 − 40 − 20. It omits transfer receipts and the two final deductions.\n\nD. Incorrect. 740 crore is not the result of the stated sequence. After all national-income adjustments the figure is 930, and the final deductions are just 90, giving 840.",
+    "optionRationales": [
+      "Personal income = 1,000 − 60 − 40 − 20 + 50 = 930. Personal disposable income = 930 − 80 − 10 = 840 crore. First remove income not accruing to households and add transfers; then remove household tax and non-tax obligations.",
+      "930 crore is personal income before deducting the two direct household obligations of 80 and 10.",
+      "880 crore is obtained from 1,000 − 60 − 40 − 20. It omits transfer receipts and the two final deductions.",
+      "740 crore is not the result of the stated sequence. After all national-income adjustments the figure is 930, and the final deductions are just 90, giving 840."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT National Income Accounting https://www.ncert.nic.in/textbook/pdf/leec102.pdf#page=18. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g21",
+    "chapterId": "ga-polity",
+    "topicId": "federalism",
+    "objective": "Apply Article 262 parliamentary law to provide river-dispute adjudication and exclude court jurisdiction",
+    "difficulty": "difficult",
+    "text": "A dispute concerns the distribution of waters of an inter-State river. Which statement accurately expresses the specific powers under Article 262 of the Constitution?",
+    "options": [
+      "Only the affected State legislatures may legislate for adjudication, with no Parliament role",
+      "Parliament may legislate for adjudication and may also provide by law for exclusion of court jurisdiction over that dispute",
+      "The Constitution requires every such dispute to be decided only by the Supreme Court regardless of legislation",
+      "The President can permanently remove court jurisdiction over such disputes by a press statement"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The article expressly grants Parliament the authority to make an adjudication law. A State-only rule contradicts that provision.\n\nB. Correct. Article 262(1) allows Parliament to make laws providing for adjudication of water-distribution disputes between States. Article 262(2) additionally permits Parliament by law to exclude Supreme Court or other court jurisdiction in such cases. Both powers are legislative, not automatic.\n\nC. Incorrect. Article 262(2) expressly allows Parliament to legislate to exclude court jurisdiction, so the assertion of a mandatory Supreme Court forum regardless of law is incorrect.\n\nD. Incorrect. Article 262 authorises Parliament to legislate; a press statement is not a law enacted under the article.",
+    "optionRationales": [
+      "The article expressly grants Parliament the authority to make an adjudication law. A State-only rule contradicts that provision.",
+      "Article 262(1) allows Parliament to make laws providing for adjudication of water-distribution disputes between States. Article 262(2) additionally permits Parliament by law to exclude Supreme Court or other court jurisdiction in such cases. Both powers are legislative, not automatic.",
+      "Article 262(2) expressly allows Parliament to legislate to exclude court jurisdiction, so the assertion of a mandatory Supreme Court forum regardless of law is incorrect.",
+      "Article 262 authorises Parliament to legislate; a press statement is not a law enacted under the article."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Constitution of India Article 262 https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=181. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g22",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-instruments",
+    "objective": "Recognise Gogona as mouth-held reed instrument used in Assam Bihu music",
+    "difficulty": "medium",
+    "text": "In Assamese Bihu music, what type of instrument is the gogona?",
+    "options": [
+      "A large barrel drum",
+      "A bowed string violin",
+      "A frame of struck metal cymbals",
+      "A jaw harp with a vibrating reed"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A large drum is a different percussion instrument, such as a dhol, commonly heard in Bihu music.\n\nB. Incorrect. A violin produces sound by bowing strings; the gogona instead uses a vibrating reed.\n\nC. Incorrect. Cymbals are struck metal discs. A gogona has a reed instead of a pair of discs.\n\nD. Correct. The gogona is a traditional jaw harp. A vibrating reed produces its distinctive sound while the instrument is held near the mouth.",
+    "optionRationales": [
+      "A large drum is a different percussion instrument, such as a dhol, commonly heard in Bihu music.",
+      "A violin produces sound by bowing strings; the gogona instead uses a vibrating reed.",
+      "Cymbals are struck metal discs. A gogona has a reed instead of a pair of discs.",
+      "The gogona is a traditional jaw harp. A vibrating reed produces its distinctive sound while the instrument is held near the mouth."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Government of Assam culture portal https://www.assam.gov.in/about-us/391. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g23",
+    "chapterId": "ga-geography",
+    "topicId": "atmospheric-processes",
+    "objective": "Apply the coastal day-night thermal contrast to surface wind direction",
+    "difficulty": "difficult",
+    "text": "On a calm coast, land heats faster than the adjacent sea during daylight and cools faster after sunset. Which sequence of local surface airflows is generally expected when this thermal effect dominates?",
+    "options": [
+      "Land to sea both day and night",
+      "Sea to land both day and night",
+      "Sea to land by day; land to sea at night",
+      "Land to sea by day; sea to land at night"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Land to sea is the usual night-time direction, but the daytime temperature contrast generally causes the opposite surface flow.\n\nB. Incorrect. Sea to land is the usual daytime direction. Reversal of the temperature contrast at night generally reverses the airflow.\n\nC. Correct. By day, warmer air over the rapidly heated land rises; cooler surface air from the sea moves towards the land. At night the land cools more rapidly and the relatively warmer sea is the region of rising air. Surface air then moves from land towards sea.\n\nD. Incorrect. This option reverses both directions. Surface air flows toward the relatively warm region in this idealised coastal circulation.",
+    "optionRationales": [
+      "Land to sea is the usual night-time direction, but the daytime temperature contrast generally causes the opposite surface flow.",
+      "Sea to land is the usual daytime direction. Reversal of the temperature contrast at night generally reverses the airflow.",
+      "By day, warmer air over the rapidly heated land rises; cooler surface air from the sea moves towards the land. At night the land cools more rapidly and the relatively warmer sea is the region of rising air. Surface air then moves from land towards sea.",
+      "This option reverses both directions. Surface air flows toward the relatively warm region in this idealised coastal circulation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Pressure, Winds, Storms and Cyclones https://www.ncert.nic.in/textbook/pdf/hecu106.pdf#page=10. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g24",
+    "chapterId": "ga-static",
+    "topicId": "awards",
+    "objective": "Connect the 2025 Nobel Peace Prize recipient with Venezuela",
+    "difficulty": "easy",
+    "text": "The 2025 Nobel Peace Prize recipient Maria Corina Machado is associated with democratic rights advocacy in which country?",
+    "options": [
+      "Venezuela",
+      "Chile",
+      "Peru",
+      "Ecuador"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Nobel Committee's announcement identifies her work for democratic rights in Venezuela as the basis of the award.\n\nB. Incorrect. Chile is another South American country, but the official announcement concerns Venezuela.\n\nC. Incorrect. Peru is not the country named in the award citation for Machado's work.\n\nD. Incorrect. Ecuador is not the country associated with her work as described by the Nobel Committee.",
+    "optionRationales": [
+      "The Nobel Committee's announcement identifies her work for democratic rights in Venezuela as the basis of the award.",
+      "Chile is another South American country, but the official announcement concerns Venezuela.",
+      "Peru is not the country named in the award citation for Machado's work.",
+      "Ecuador is not the country associated with her work as described by the Nobel Committee."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Norwegian Nobel Committee, 2025 Peace Prize press release https://www.nobelprize.org/uploads/2025/10/press-peaceprize2025.pdf#page=1. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-g25",
+    "chapterId": "ga-science",
+    "topicId": "ecology",
+    "objective": "Recognise biomagnification from increasing pollutant concentration between trophic levels",
+    "difficulty": "medium",
+    "text": "In a lake survey, the concentration of a persistent pollutant rises from 0.1 mg/kg in algae to 1 mg/kg in small aquatic animals and 9 mg/kg in fish that feed on those animals. What phenomenon best describes the increasing concentration across feeding levels?",
+    "options": [
+      "Photosynthesis",
+      "Nitrogen fixation",
+      "Biomagnification",
+      "Ecological succession"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Photosynthesis is the process of making organic compounds using light energy. It does not describe the increasing pollutant concentrations.\n\nB. Incorrect. Nitrogen fixation transforms atmospheric nitrogen into forms usable by organisms, not the pollutant-concentration pattern.\n\nC. Correct. The measured concentration rises at each successive feeding level. A persistent pollutant can become concentrated when predators eat contaminated prey. Biomagnification is the term for this trophic-level concentration pattern.\n\nD. Incorrect. Succession is change in ecological communities through time. The survey instead compares levels of the same feeding chain.",
+    "optionRationales": [
+      "Photosynthesis is the process of making organic compounds using light energy. It does not describe the increasing pollutant concentrations.",
+      "Nitrogen fixation transforms atmospheric nitrogen into forms usable by organisms, not the pollutant-concentration pattern.",
+      "The measured concentration rises at each successive feeding level. A persistent pollutant can become concentrated when predators eat contaminated prey. Biomagnification is the term for this trophic-level concentration pattern.",
+      "Succession is change in ecological communities through time. The survey instead compares levels of the same feeding chain."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Our Environment, biological magnification, physical p5 https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=5; independently composed scenario, no exercise copied. Author factual and solution checks complete; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  }
+]
