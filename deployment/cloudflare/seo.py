@@ -27,7 +27,7 @@ DESCRIPTIONS = {
     "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
     "/contact": "Contact JustMockAI for study resource feedback, question corrections or technical problems. Find the project's official support and community links.",
     "/study-directory": "Browse free nursing chapter guides for NORCET and Staff Nurse preparation, including revision topics, available practice MCQs and chapter question banks.",
-    "/norcet/mock-tests/": "Practise free full-syllabus NORCET mock tests with timed sections, negative marking, answer explanations and saved results on independent JustMockAI.",
+    "/norcet/mock-tests/": "Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up.",
 }
 
 

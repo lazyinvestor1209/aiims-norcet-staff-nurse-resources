@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from publisher import (TZ, CRONS, SLOTS, LEGACY_SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
+from publisher import (TZ, CRONS, LEGACY_CRONS, SLOTS, LEGACY_SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
                        Meta, stats_for, caption, choose, difficulty_plan, remember_questions,
                        near_duplicate, simple_words, existing_slot, prepare_legacy_slot as prepare_slot,
                        prepare_slot as active_education_slot,unresolved_publication,LEGACY_VERIFIED_CAROUSELS,
@@ -79,13 +79,18 @@ class TestPublisher(unittest.TestCase):
         self.assertFalse(unresolved_publication(state))
 
     def test_slots(self):
-        for cron,h in CRONS.items():
-            t=dt.datetime(2026,12,28,h,5,tzinfo=TZ)
-            self.assertEqual(slot_for(t,cron),(f"2026-12-28-{h:02d}",h))
+        for day,crons in ((dt.date(2026,12,28),LEGACY_CRONS),(dt.date(2026,12,31),CRONS)):
+            for cron,h in crons.items():
+                t=dt.datetime.combine(day,dt.time(h,5),tzinfo=TZ)
+                self.assertEqual(slot_for(t,cron),(f"{day.isoformat()}-{h:02d}",h))
+        for cron,h in LEGACY_CRONS.items():
+            if cron not in CRONS:
+                with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,31,h,5,tzinfo=TZ),cron)
+        with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,30,7,5,tzinfo=TZ),"30 1 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
     def test_only_regular_crons(self):
-        self.assertEqual(SLOTS,[6,13,18])
+        self.assertEqual(SLOTS,[7,13])
         for old in ('30 5 * * *','30 8 * * *','30 16 * * *'):
             with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,29,13,0,tzinfo=TZ),old)
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,29,6,46,tzinfo=TZ),'30 0 * * *')
@@ -93,6 +98,17 @@ class TestPublisher(unittest.TestCase):
             with self.assertRaises(ValueError): active_education_slot([],fresh_state(),h,dt.date(2026,12,29))
         with self.assertRaises(ValueError):
             slot_for(dt.datetime(2026,12,28,10,55,tzinfo=TZ),"25 5 28 12 *")
+    def test_cross_kind_alias_is_exact_same_nominal_time_only(self):
+        data=fresh_state()
+        data["slots"]["2026-12-31-06"]={"status":"published"}
+        self.assertEqual(existing_slot(data,"reel-2026-12-31-06"),"2026-12-31-06")
+        self.assertIsNone(existing_slot(data,"reel-2026-12-30-06"))
+        self.assertIsNone(existing_slot(data,"reel-2026-12-31-20"))
+        self.assertIsNone(existing_slot(data,"reel-2026-12-31-manual-nursing-123"))
+        data["slots"]["reel-2026-12-31-06"]={"status":"reserved"}
+        with self.assertRaisesRegex(RuntimeError,"Multiple same-day"): existing_slot(data,"reel-2026-12-31-06")
+        data["slots"]["reel-2026-12-31-07"]={"status":"publishing"}
+        self.assertEqual(existing_slot(data,"2026-12-31-07"),"reel-2026-12-31-07")
     def test_transition_slot_alias(self):
         data=fresh_state()
         self.assertIsNone(existing_slot(data,"2026-12-28-11"))
@@ -194,6 +210,7 @@ class TestPublisher(unittest.TestCase):
         data=fresh_state()
         slot,h=test_slot_for(dt.datetime(2026,12,28,5,45,tzinfo=TZ))
         self.assertEqual((slot,h),("2026-12-28-06",6))
+        self.assertEqual(test_slot_for(dt.datetime(2026,12,31,6,45,tzinfo=TZ)),("2026-12-31-07",7))
         self.assertFalse(test_confirmed(data))
         data["test_slot"]=slot
         data["slots"][slot]={"status":"publishing"}
@@ -239,7 +256,9 @@ class TestPublisher(unittest.TestCase):
         with patch.object(api,"call",return_value=result):
             self.assertEqual(api.verified_permalink("123"),"https://www.instagram.com/p/abc/")
     def test_stale_stats(self):
-        self.assertIsNotNone(stats_for(dt.date(2026,12,28)))
+        self.assertIsNotNone(stats_for(dt.date(2026,12,30)))
+        self.assertIsNone(stats_for(dt.date(2026,12,29)))
+        self.assertIsNotNone(stats_for(dt.date(2027,1,6)))
         self.assertIsNone(stats_for(dt.date(2027,1,10)))
     def test_empty_bank_fails_closed(self):
         with self.assertRaises(RuntimeError): choose([],fresh_state(),6,dt.date(2026,12,28))
@@ -321,7 +340,7 @@ class TestPublisher(unittest.TestCase):
             children=call.call_args_list[-1].args[1]["children"]
             self.assertEqual(children,"1,2,3,4,5,6")
         from publisher import theme, write_media
-        for st in (stats_for(dt.date(2026,12,28)),None):
+        for st in (stats_for(dt.date(2026,12,30)),None):
             self.assertEqual(theme.promo(6,st).size,(1080,1350))
         with TemporaryDirectory() as temp:
             with self.assertRaises(RuntimeError): write_media([],Path(temp))

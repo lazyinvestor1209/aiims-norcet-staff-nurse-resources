@@ -11,6 +11,7 @@ from pathlib import Path
 
 import build
 from asset_fingerprints import fingerprint_assets
+from legacy_site_notice import apply_legacy_notice
 
 PUBLIC_HOST = "https://www.justmockai.com"
 # Existing public HTML ownership proof issued for the earlier pages.dev URL prefix.
@@ -94,6 +95,7 @@ def add_search_console_verification(site):
 def finalize(site):
     brand(site)
     add_search_console_verification(site)
+    apply_legacy_notice(site)
     # Fingerprint the final served bytes, after every brand/trust/SEO rewrite.
     assets = fingerprint_assets(site)
     count = sum(1 for path in Path(site).rglob("*") if path.is_file())

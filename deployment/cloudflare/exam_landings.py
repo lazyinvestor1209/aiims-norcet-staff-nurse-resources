@@ -30,7 +30,7 @@ def add_exam_landings(site, renderer_path):
     site = Path(site)
     catalog = json.loads((site / "ssc-catalog.json").read_text(encoding="utf-8"))
     mocks = catalog["mocks"]
-    families = {}
+    profiles = {}
     for mock in mocks:
         family = mock["profileId"].split("-", 1)[0]
         if family not in GUIDES:
@@ -38,11 +38,13 @@ def add_exam_landings(site, renderer_path):
         for key in ("id", "seriesId", "profileId"):
             if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", mock[key]):
                 raise ValueError("Unexpected published mock identifier")
-        families.setdefault(family, []).append(mock)
-    if not families:
+        if mock["seriesId"] != mock["profileId"]:
+            raise ValueError("SSC mock profile and series mismatch")
+        profiles.setdefault(mock["profileId"], []).append(mock)
+    if not profiles:
         raise ValueError("Missing published SSC mock inventory")
     renderer = runpy.run_path(str(renderer_path))["render_page"]
-    footer = re.search(r"<footer\b[\s\S]*?</footer>", (site/"exams.html").read_text(encoding="utf-8")).group()
+    shell = (site/"exams.html").read_text(encoding="utf-8")
     sitemap = site / "sitemap.xml"
     tree = ET.parse(sitemap)
     root = tree.getroot()
@@ -52,15 +54,21 @@ def add_exam_landings(site, renderer_path):
         raise ValueError("Refusing to overwrite existing exam preparation pages")
     cards = []
     esc = lambda s: escape(str(s), quote=True)
-    for family, papers in sorted(families.items()):
+    for profile, papers in sorted(profiles.items()):
+        family = profile.split("-", 1)[0]
         label, intro, review = GUIDES[family]
-        route = "/ssc/exam-preparation/" + family + "/"
+        series_title = papers[0]["seriesTitle"]
+        if not series_title.startswith(label) or any(p["seriesTitle"] != series_title for p in papers):
+            raise ValueError("Inconsistent SSC series title: " + profile)
+        route = "/ssc/exam-preparation/" + profile + "/"
         canonical = ORIGIN + route
         if canonical in locs:
             raise ValueError("Duplicate exam landing: " + canonical)
         count = sum(paper["questions"] for paper in papers)
-        description = (f"Prepare for {label} with free original mock tests, timed practice, chapter revision, "
+        description = (f"Prepare for {series_title} with free mock tests, timed practice, chapter revision, "
                        "answer explanations and a study plan on independent JustMockAI.")
+        if len(description) > 160:
+            description = f"Prepare for {series_title} with free mock tests, timed practice, answer explanations and chapter revision on independent JustMockAI."
         if not 130 <= len(description) <= 160:
             raise ValueError("Review exam description length: " + label)
         rows = []
@@ -73,21 +81,21 @@ def add_exam_landings(site, renderer_path):
                 f'<p>{esc(intro)}</p><p>Practise using {len(papers)} published original full mock tests '
                 f'containing {count:,} question slots. Each paper links to its published interactive test and '
                 'displays the exact timing and marking instructions before you start. No account is required.</p>'
-                f'<h2>Available {esc(label)} mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul>'
+                f'<div data-ssc-fallback><h2>Available {esc(series_title)} mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
                 f'<h2>How to prepare and review</h2><p>{esc(review)}</p>'
                 '<p>These independent practice papers are not official previous-year papers. '
                 'Check the applicable SSC notice for the latest syllabus and selection rules.</p>'
                 '<p><a href="../../">Explore SSC chapter practice</a> · '
                 '<a href="../../mock-tests/">Compare all published SSC mock tests</a></p>')
-        html = renderer("../../../", route, f"{label} Free Mock Tests & Practice | JustMockAI",
-                        description, f"{label} mock tests and preparation", body, footer)
-        target = directory / family / "index.html"
+        html = renderer("../../../", route, f"Free {series_title} Mock Tests | JustMockAI",
+                        description, f"{series_title} mock tests and preparation", body, shell)
+        target = directory / profile / "index.html"
         target.parent.mkdir(parents=True)
         target.write_text(html, encoding="utf-8")
         entry = ET.SubElement(root, "{" + NS + "}url")
         ET.SubElement(entry, "{" + NS + "}loc").text = canonical
         locs.add(canonical)
-        cards.append(f'<li class="public-study-card"><a href="../exam-preparation/{family}/"><strong>{esc(label)}</strong>'
+        cards.append(f'<li class="public-study-card"><a href="../exam-preparation/{profile}/"><strong>{esc(series_title)}</strong>'
                      f'<span>{len(papers)} published mock tests · {count:,} question slots</span></a></li>')
     landing = site / "ssc" / "mock-tests" / "index.html"
     original = landing.read_text(encoding="utf-8")
@@ -99,4 +107,13 @@ def add_exam_landings(site, renderer_path):
     ET.register_namespace("", NS)
     ET.indent(tree, space="  ")
     tree.write(sitemap, encoding="utf-8", xml_declaration=True)
-    print(f"SSC EXAM LANDINGS: {len(families)} distinct published exam pages; sitemap now has {len(locs)} URLs.")
+    # Only the Cloudflare artifact contains these additional series documents.
+    # Advertise exact available IDs so normal UI cards can link to the canonical
+    # route without breaking historical source/GitHub Pages deployments.
+    marker = '<meta name="justmockai-public-ssc-series" content="' + ",".join(sorted(profiles)) + '">'
+    for path in [site / "exams.html", *(site / "ssc").rglob("index.html")]:
+        value = path.read_text(encoding="utf-8")
+        if value.count("</head>") != 1 or marker in value:
+            raise ValueError("Unexpected shared series shell: " + str(path))
+        path.write_text(value.replace("</head>", marker + "</head>", 1), encoding="utf-8")
+    print(f"SSC EXAM LANDINGS: {len(profiles)} distinct published exam pages; sitemap now has {len(locs)} URLs.")

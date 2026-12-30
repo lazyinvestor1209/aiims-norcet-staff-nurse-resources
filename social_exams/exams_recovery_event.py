@@ -5,6 +5,7 @@ import os
 import re
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from bank import slots_for
 
 REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
 REPOSITORY_ID=1471139370
@@ -52,13 +53,13 @@ def validate(payload,now,environ,initial=True):
         if not 0<=elapsed<=(10 if initial else 30)*60 or not EXTRA_START<=stamp<=local<=EXTRA_END:
             raise ValueError("One-off Exams command outside approved window.")
         return ("extra",EXTRA_DAY.isoformat()+"-extra",6)
-    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|18)",body) if isinstance(body,str) else None
+    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|18|20|22)",body) if isinstance(body,str) else None
     if match is None:
         raise ValueError("Exams owner command rejected.")
     try: day=dt.date.fromisoformat(match.group(1)); hour=int(match.group(2))
     except ValueError: raise ValueError("Exams recovery date rejected.") from None
     start=dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)
-    if day<FIRST_DAY or not start<=stamp<=local:
+    if day<FIRST_DAY or hour not in slots_for(day) or not start<=stamp<=local:
         raise ValueError("Exams recovery slot predates plan, is future, or comment predates slot.")
     return ("recover",f"{day.isoformat()}-{hour:02d}00",hour)
 

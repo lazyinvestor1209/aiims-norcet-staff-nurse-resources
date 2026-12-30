@@ -191,8 +191,11 @@
   function catalog(kind){
    const host=n('div');
    if(kind==='chapters'&&hasBank){
-    const p=new URLSearchParams(location.search),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');
+    const p=E.routeParams(new URL(location.href)),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');
     if(chapter&&chapterCountFor(chapter)>0){
+     // Legacy query bookmarks continue working; once the actual catalog confirms
+     // the chapter identity, consolidate their indexing to the native chapter.
+     if(!E.resolve(new URL(location.href),E.getPreference()).native){const canonical=document.querySelector('link[rel=canonical]');if(canonical)canonical.href='https://www.justmockai.com/ssc/chapters/'+chapter.id+'/';}
      const selection=chapter.topics.find(t=>t.id===topic);
      const header=n('div','','ssc-chapter-heading');header.append(link('← All SSC chapters',href('library'),'panel-text-link'),n('h2',chapter.name));host.append(header);
      const chooser=n('details','','ssc-topic-chooser'),summary=n('summary'),current=n('span',selection?selection.name:'All topics','ssc-topic-selection');
@@ -201,7 +204,7 @@
      const addTopic=(name,count,params,active)=>{const item=card(name,count+' reviewed questions',E.href('ssc','library',params),'library');if(active){const anchor=item.matches('a')?item:item.querySelector('a');anchor?.setAttribute('aria-current','page');item.classList.add('ssc-topic-current')}topics.append(item)};
      addTopic('All topics',allCount,{chapter:chapter.id},!topic);
      for(const t of chapter.topics){const count=topicCountFor(chapter,t);if(count)addTopic(t.name,count,{chapter:chapter.id,topic:t.id},topic===t.id)}
-     chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);mountVerified(reader,()=>row.loader.practice(row.catalog,chapter.id),data=>root.SarkariPeSSCReader.mountPractice(reader,data,chapter.id,topic));return host
+     chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);mountVerified(reader,()=>row.loader.practice(row.catalog,chapter.id),data=>{root.SarkariPeSSCReader.mountPractice(reader,data,chapter.id,topic);api.onPracticeReady?.()});return host
     }
     // Reuse the Nursing library's study-area panels and chapter cards.
     // Only published, nonempty SSC chapters are listed; their links are unchanged.
@@ -230,7 +233,7 @@
    surface.id='home';
    surface.append(hero(),daily(),sectionPanel('My performance',performance()),sectionPanel('Recent study',history('resume',{preview:true})),sectionPanel('Bookmarked questions',history('saved',{preview:true}),{open:false}),sectionPanel('Your workspace',workspaceCards(),{open:false}));
   }else if(view==='library'){
-   const selectedChapter=row.catalog?.chapters?.some(c=>c.id===new URLSearchParams(location.search).get('chapter'));
+   const selectedChapter=row.catalog?.chapters?.some(c=>c.id===E.routeParams(new URL(location.href)).get('chapter'));
    surface.classList.add('exam-library-view','ssc-library-view');
    const head=heading('Chapters','Browse SSC study topics and practice resources.',false);head.classList.add('exam-library-heading','ssc-library-heading');
    const overview=sectionPanel('Library overview',resources(),{open:!selectedChapter});

@@ -68,6 +68,15 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Build candidate catalog and metrics
         run: python website/build-site-data.py
+      - name: Verify structured Nursing bank pilot and private full shadow (pilot changes only)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git rev-parse --verify "$BASE_SHA^{commit}" >/dev/null
+          if ! git diff --quiet "$BASE_SHA" HEAD -- deployment/nursing/structured-bank-pilot/; then
+            node deployment/nursing/structured-bank-pilot/verify.cjs --verify-built
+            node deployment/nursing/structured-bank-pilot/shadow.cjs
+          fi
       - name: JustMockAI branding across generated public pages and responsive themes
         run: python website/brand-smoke.py
       - name: SSC shared progress, series and button layout at desktop and phone widths

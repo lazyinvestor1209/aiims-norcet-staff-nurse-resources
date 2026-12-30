@@ -4,21 +4,49 @@ Target the existing immutable Exams Instagram account only. Its legacy profile i
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
 ## Owner-approved daily schedule (IST)
-- 06:00: Six-slide MCQ carousel, one high-priority topic; occasional reviewed quantitative formula carousel instead.
-- 10:00: 56-second concept Reel: simple English concept (11s), rule/formula (12s),
-  worked example with every arithmetic step where relevant (17s), memory cue (12s), promotion and specific comment prompt (4s).
-- 14:00: Six-slide MCQ carousel, or occasional reviewed formula carousel, from a different subject/topic.
-- 18:00: 51-second MCQ Reel. One question and visible countdown (15s), answer with
-  simple-English explanation and visible numerical steps (17s), a distinct unanswered question asking viewers to
-  comment A/B/C/D (15s), promotion with explicit comment prompt (4s).
-- No 22:30 post. All four SSC CGL Tier-I sections rotate through the four slots in a seeded randomized four-day cycle, so each day includes Quantitative Aptitude, Reasoning, English and
-  General Awareness. Subject/topic choices use the historically observed topic sources
-  in priority.py and editorial weights, not fabricated official frequencies.
-- An MCQ carousel has exactly three easy MCQs from one chapter/topic: question, answer,
-  question, answer, unanswered comment question, website promotion. Reserve Q IDs
-  across formats; never repeat a published question. Select randomly among equally least-used eligible topics using vetted editorial weights. Formula and grammar rules generate fresh parameter combinations. When a vetted fact or vocabulary corpus is exhausted, explicitly labelled spaced revision may revisit an anchor after at least 14 days. The immutable original ID and dated revision ID stay distinct; fresh stems remain deduplicated.
-- GitHub UTC cron is 00:30, 04:30, 08:30, 12:30. Allow schedule delay up to 90 minutes,
-  no rerun publication, and recognize existing legacy :30 slot entries on migration.
+The date-bound six-slot plan is effective **31 December 2026 IST or later, only after
+coordinated verified release**. If the release misses this cutover, revise the
+effective date in the schedule, event gates and all fallback registries together
+before arming. Never manufacture an earlier nominal slot. Through 30 December
+2026 IST the original four nominal slots and formats are unchanged: 06:00 and
+14:00 carousel (occasionally formula-style), 10:00 concept Reel, 18:00 MCQ Reel.
+Historical recovery uses the original date's format and key. Existing owner waivers
+remain unchanged; no retroactive 20:00 or 22:00 slot.
+
+- 06:00: timed MCQ Reel.
+- 10:00: exactly one six-slide concept carousel. Rotate important Quantitative
+  Aptitude, Reasoning, English and General Awareness topics. Teach the concept
+  and rule with two checked worked examples; occasionally a quantitative
+  formula-only lesson with three exact worked calculations instead. No MCQ
+  question-and-answer swipe carousel in this slot.
+- 14:00: exactly one six-slide MCQ carousel, never a formula-only lesson.
+  Rotate high-yield reviewed topics; numerical answers show formula, substitution,
+  each arithmetic step and result. Two answered questions plus a third unanswered
+  engagement question, then the approved full promo.
+- 18:00: timed MCQ Reel.
+- 20:00: timed mathematical/reasoning challenge Reel.
+- 22:00: 56-second animated concept Reel: simple English concept (11s),
+  rule/formula (12s), worked example with every arithmetic step when relevant
+  (17s), memory cue (12s), promotion and specific comment prompt (4s).
+- The 06/18/20 timed Reels and owner `quiz` use the reviewed 53-second format:
+  Q1 and four visible options/countdown (0–15s), exact answer and plain-English
+  explanation (15–30s), distinct Q2 and all four options with its own countdown
+  and comment prompt (30–45s), full JustMockAI promo (45–53s). Never reveal Q2's
+  answer, answer letter, explanation or tip in any public frame, cover, caption,
+  or metadata. Reserve both IDs/stems together. Prefer fresh distinct topics,
+  occasional reviewed Medium Q1, avoid cross-clues after Gemini rewording.
+  Existing labelled 14-day cooldown revision remains the only historical fallback;
+  owner manual quiz remains fresh-only.
+- Exactly four Reels and two carousels (one concept/formula, one MCQ). All four
+  SSC sections appear through 06/10/14/18 each day; 20 alternates mathematical
+  and reasoning challenges, 22 rotates the remaining subject opportunity.
+  Prefer topics not already published that day when eligible fresh inventory permits,
+  preserving deterministic retry, original IDs and global deduplication. Shared
+  topic coverage may also be useful for other recruitment exams, without claiming
+  an unsupported exam paper or profile.
+- GitHub UTC crons after cutover are 00:30, 04:30, 08:30, 12:30, 14:30, 16:30.
+  Native schedule delay up to 90 minutes, no rerun publication, same nominal
+  ledger key and existing legacy :30 key duplicate prevention. No 22:30 slot.
 
 ## Brand and content
 - Fixed navy, ivory, amber and mint answer panel. Use the official website favicon and JustMockAI wordmark (navy #163B66 JustMock and violet #6D28D9 AI), with white contrast plaque on dark header.
@@ -32,11 +60,11 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
   concept rules/shortcuts are reviewed static teaching anchors. Render only from approved
   templates. Missing/quota-limited/rejected Gemini or unsuitable draft uses the original
   reviewed bank, never Nursing's credentials. Live verify-gemini requires actual AI success.
-- 1,005 eligible original practice items across 16 observed topics are the initial bank, not the long-term limit. Renewable checked exercises generate new parameter combinations at runtime; factual/vocabulary revision is labelled, never counted as a fresh fact. Replenish authoritative source cards regularly for genuinely new GK and vocabulary facts. The five-year inventory simulation exercises 7,308 slots and 16,443 question slots with no API calls; this is not an uptime guarantee. Keep the randomized balanced subject rotation and honest provenance.
+- 1,005 eligible original practice items across 16 observed topics are the initial bank, not the long-term limit. Renewable checked exercises generate new parameter combinations at runtime; factual/vocabulary revision is labelled, never counted as a fresh fact. Replenish authoritative source cards regularly for genuinely new GK and vocabulary facts. The five-year inventory simulation checks the historical and six-slot plans without API calls; this is not an uptime guarantee. Keep the randomized balanced subject rotation and honest provenance.
 - Approved slide 6 makes www.justmockai.com prominent, offers a daily study streak and
   advertises verified available free SSC MCQs, full mocks, daily practice, accuracy and practice
   history without hard-coded question counts. No unverified claims,
-  fake counts or misleading links. Update wording only after verified feature launch.
+  fake counts or misleading links. If registry counts do not reconcile, render generic accurate feature wording rather than guessed counts. Captions include exact checked calculation steps or reviewed simple-English explanations and tips for each revealed answer only (Q1 in MCQ Reel, Q1/Q2 in ordinary carousel, every worked example in a concept/formula lesson). Never invent unsupported distractor facts or reveal the unanswered challenge. Ordinary carousel captions conservatively omit any optional detail or whole answer block containing the unmarked Q3 correct phrase, while preserving original reviewed answer slides and all selection/ledger behavior; formula carousels have no hidden bonus. Update wording only after verified feature launch. For MCQ Reels and carousel captions use “Save this for your next revision. Follow for free daily practice.” Ask for genuine answers, never promise selection, rewards, artificial urgency or misleading engagement.
 - Reels use original procedural soft mallet backing; the timed MCQ adds dry per-second
   ticks and a reveal chime, no external or copyrighted audio. Challenge answer never
   appears in caption or video. Encode H.264/AAC, 30 fps, exact duration and JPEG cover,
@@ -48,10 +76,10 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
    secrets. Set variable `EXAMS_IG_TOKEN_SOURCE=dedicated`; no Nursing/shared token fallback.
 3. Run **verify-dedicated-token** on main; exact ID/allowed current username/available publishing quota,
    no media or ledger writes. Success marker: EXAMS_ACCOUNT_VERIFIED.
-4. Run **verify-gemini** for slots 6, 10, 14, 18 as needed; requires live approved Gemini draft. An exact-main push with [exams-gemini-check] in the commit message also performs a read-only slot-6 verification without an Instagram token. Fixed EXAMS_GEMINI_DRAFT/REVIEW/FINAL categories report safe HTTP, schema, numeric, review and layout failures. At most four API calls across primary, alternate and review; no raw responses/credentials.
+4. Run **verify-gemini** for slots 6, 10, 14, 18, 20, 22 as needed; requires live approved Gemini draft. An exact-main push with [exams-gemini-check] in the commit message also performs a read-only slot-6 verification without an Instagram token. Fixed EXAMS_GEMINI_DRAFT/REVIEW/FINAL categories report safe HTTP, schema, numeric, review and layout failures. At most four API calls across primary, alternate and review; no raw responses/credentials.
    **preview** creates reviewed-bank artifacts without credentials. Inspect before enabling.
 5. EXAMS_IG_PUBLISH_ENABLED=true enables scheduled and approved owner-gated recovery publishing, false pauses.
-   Native schedule remains unchanged. The owner may recover only the exact same nominal slot, within 90 minutes, by creating the fixed command `exams-recover YYYY-MM-DD HH` (HH is 06, 10, 14 or 18) on locked issue #886. Fresh, unchanged owner comment and first run only; native and recovery share the same ledger key and concurrency. No recovery of an expired slot.
+   The owner may recover only an approved exact nominal slot by creating the fixed command `exams-recover YYYY-MM-DD HH` on locked issue #886. Before cutover HH is 06/10/14/18; on or after cutover 20/22 are also valid. Existing durable catch-up and waiver semantics are unchanged. The command must be freshly created at or after the nominal slot, unchanged, owner-only and first run; native and recovery share the same ledger key and concurrency.
    One exceptional owner command `exams-publish-now 2026-12-29` on that issue may publish one extra six-slide carousel between 07:25 and 09:30 IST that day, under a dedicated one-time ledger key. It expires permanently after that window; it does not replace or advance a nominal slot. Workflow dispatch remains preview/verification only. `EXAMS_GEMINI_ENABLED=false` disables AI, not reviewed fallback.
 6. Exact-current-main, account identity and quota checked before drafting, repeated before
    reservation and again before publishing intent. Single separate concurrency group,
@@ -72,8 +100,7 @@ ledger state manually before enabling more posts. Reverify credential access aft
 - Randomize among important syllabus/past-pattern topics while retaining one subject
   per slot and all four per day. Gemini drafts and independently reviews the selected
   evidence-bound content; never ask it to select unverified facts.
-- Occasionally a scheduled quantitative carousel teaches a formula instead of
-  MCQs: definition, valid use case, exact worked examples from the selected reviewed
+- Occasionally the 10:00 concept carousel uses a quantitative formula-only lesson: definition, valid use case, exact worked examples from the selected reviewed
   questions, common mistake, and brand/engagement finale. The five permanent manual
   issue commands remain exact formats: a manual `mcq` never becomes a formula carousel.
 - Every final card/frame asks for a specific response: the unanswered question's

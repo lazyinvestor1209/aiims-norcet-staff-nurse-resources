@@ -114,7 +114,7 @@ def verify_native_canonical_coverage(site, urls):
                 _, target = route_file(site, canonical)
             except ValueError:
                 continue
-            if target == path and canonical not in listed:
+            if (target == path or (urlsplit(canonical).path.endswith(".html") and not urlsplit(canonical).query and site / urlsplit(canonical).path.lstrip("/") == path)) and canonical not in listed:
                 raise ValueError("Public self-canonical HTML omitted from sitemap: " + canonical)
 
 
@@ -157,10 +157,10 @@ def validate_public_index_policy(site):
     catalog_path = site / "ssc-catalog.json"
     if catalog_path.is_file():
         catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
-        families = {mock["profileId"].split("-", 1)[0] for mock in catalog["mocks"]}
-        expected_exam_pages = {"ssc/exam-preparation/" + family + "/index.html" for family in families}
+        profiles = {mock["profileId"] for mock in catalog["mocks"]}
+        expected_exam_pages = {"ssc/exam-preparation/" + profile + "/index.html" for profile in profiles}
         if expected_exam_pages != {p for p in expected_chapters if p.startswith("ssc/exam-preparation/")}:
-            raise ValueError("Published SSC exam family missing from sitemap")
+            raise ValueError("Published SSC exam profile missing from sitemap")
     if actual_chapters != expected_chapters:
         raise ValueError("Packaged chapter inventory differs from public sitemap")
     for p in expected_chapters:
@@ -169,6 +169,27 @@ def validate_public_index_policy(site):
         if head.canonicals != [PRIMARY_ORIGIN + "/" + p.removesuffix("index.html")] or (
                 "noindex" in head.meta.get("robots", "").lower()):
             raise ValueError("Unexpected generated chapter canonical: " + p)
+    # Stable paper launches are intentionally private-to-indexing aliases.
+    # Only the genuine shared catalog is a public canonical page.
+    mock_dir=site/"norcet"/"mock-tests"
+    if mock_dir.exists():
+        series=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["masterSeries"]
+        expected={"index.html"}
+        for row in series["records"]:
+            mains=row["profile"]=="norcet-mains-practice"
+            if not (mains or row["profile"]=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                raise ValueError("Invalid NORCET launch identity")
+            entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
+            if entry in expected:raise ValueError("Duplicate NORCET launch identity")
+            expected.add(entry)
+        actual={p.relative_to(mock_dir).as_posix() for p in mock_dir.rglob("*") if p.is_file()}
+        if actual!=expected:raise ValueError("Packaged NORCET launch inventory differs from active mocks")
+        for entry in sorted(expected-{"index.html"}):
+            path=mock_dir/entry
+            head=Head();head.feed(path.read_text(encoding="utf-8"))
+            route="/norcet/mock-tests/"+entry.removesuffix("index.html")
+            if head.canonicals!=[PRIMARY_ORIGIN+"/norcet/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError("NORCET launch alias must remain noindex: "+entry)
     verify_native_canonical_coverage(site, urls)
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [

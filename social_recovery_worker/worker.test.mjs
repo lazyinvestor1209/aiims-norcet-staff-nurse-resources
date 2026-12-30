@@ -3,8 +3,8 @@ import {CONTRACTS} from "./contract.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker,{RecoveryCoordinator,runRecovery,scanAccount} from "./worker.mjs";
-import {GitHub,approvalKey} from "./github.mjs";
-import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
+import {GitHub,approvalKey,approvedPriorKey,LEGACY_APPROVAL_KEYS} from "./github.mjs";
+import {dueSlots,catchupSlots,slotFromKey,isDue,CUTOVER,SCHEDULE_CUTOVER_DAY,routeHours,OWNER_WAIVERS,ownerWaiver,HELPER_SHA,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 const BASE="https://api.github.com/repos/"+REPO;
@@ -13,13 +13,15 @@ const at=(hour,minute=10)=>Date.parse(DAY+"T"+String(hour).padStart(2,"0")+":00:
 const main="a".repeat(40),state="b".repeat(40);
 const media=(kind="p")=>({status:"published",media_id:"12345",permalink_verified:true,permalink:"https://www.instagram.com/"+kind+"/Example/"});
 const person={login:OWNER,id:OWNER_ID};
-const publishEntry=(r,slot)=>({...media(r.kind==="reel"||(r.account==="exams"&&[10,18].includes(slot.hour))?"reel":"p"),
-  ...(r.account==="exams"?{kind:[10,18].includes(slot.hour)?"concept_reel":"carousel"}:{})});
+const examKind=slot=>slot.day<SCHEDULE_CUTOVER_DAY?({6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"})[slot.hour]:({6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"})[slot.hour];
+const publishEntry=(r,slot)=>({...media(r.kind==="reel"||(r.account==="exams"&&examKind(slot)!=="carousel")?"reel":"p"),
+  ...(r.account==="exams"?{kind:examKind(slot)}:{})});
 function ledgerFor(account) {
   if(account==="exams")return {version:1,account:"sarkaripe.exams",slots:{},used_ids:[],used_stems:[]};
   return {version:1,slots:{"2030-01-01-06":{...media(),test_verified:true},
     "reel-test-2026-12-28":{...media("reel"),content_mode:"reel_test"},
-    [DAY+"-06"]:{...media(),content_mode:"concept",concept_id:"reviewed",paired_question_id:"q1",
+    // A historical proof for an earlier date is not required for new standalone reels.
+    "2026-12-30-06":{...media(),content_mode:"concept",concept_id:"reviewed",paired_question_id:"q1",
       paired_stem_text:"reviewed question",paired_stem_hash:"c".repeat(64)}},
     test_slot:"2030-01-01-06",used_ids:[],used_stems:[]};
 }
@@ -38,7 +40,7 @@ function fake(slot) {
     ledger:ledgerFor(slot.route.account),repo:{id:REPO_ID,full_name:REPO,owner:person,default_branch:"main",archived:false,fork:false,disabled:false},
     owner:person,mainCount:0,issueLocked:true,drift:false,pinMismatch:false,failPost:false,failReadback:false,
     jobs:{total_count:1,jobs:[{name:"publish",status:"completed",conclusion:"skipped"}]},commentStamp:null,commentTruncated:false,workflowReads:0};
-  if(slot.route.account==="nursing"&&slot.hour===6) delete ctx.ledger.slots[DAY+"-06"];
+  if(slot.route.account==="nursing"&&slot.day==="2026-12-30"&&slot.hour===6) delete ctx.ledger.slots["2026-12-30-06"];
   const workflowId=route=>100+ROUTES.indexOf(route);
   const routeByWorkflow=name=>ROUTES.find(r=>r.workflow===name);
   const json=(v,code=200,headers={})=>new Response(JSON.stringify(v),{status:code,headers:{"content-type":"application/json",...headers}});
@@ -50,8 +52,8 @@ function fake(slot) {
       assert.equal(path,"/repos/"+REPO+"/issues/"+slot.route.issue+"/comments");
       const body=JSON.parse(init.body);
       assert.deepEqual(body,{body:slot.command});
-      const stamp=ctx.commentStamp??new Date(at(slot.hour)).toISOString();
-      const c={id:9001+ctx.posts.length,body:body.body,user:person,author_association:"OWNER",issue_url:BASE+"/issues/"+slot.route.issue,
+      const stamp=ctx.commentStamp??new Date(slot.nominal+10*60000).toISOString();
+      const c={id:Math.max(9000,...ctx.comments.map(c=>c.id))+1,body:body.body,user:person,author_association:"OWNER",issue_url:BASE+"/issues/"+slot.route.issue,
         created_at:stamp,updated_at:stamp};
       ctx.posts.push(c);ctx.comments.push(c);
       return ctx.failPost?json({},500):json(c,201);
@@ -116,14 +118,14 @@ function fake(slot) {
   ctx.workflowId=workflowId;
   return ctx;
 }
-const due=(route,hour)=>dueSlots(at(hour)).find(s=>s.route.id===route&&s.hour===hour);
+const due=(route,hour,day=DAY)=>dueSlots(Date.parse(day+'T'+String(hour).padStart(2,'0')+':10:00+05:30')).find(s=>s.route.id===route&&s.hour===hour);
 const run=(slot,ctx,{armed=true,storage=new MemoryStorage(),clock=()=>at(slot.hour)}={})=>
   runRecovery({slot,github:new GitHub("test-only-owner-token",ctx.fetch),storage,clock,armed});
 const workflowRun=(ctx,route,status="in_progress",conclusion=null,event="schedule")=>({id:500,workflow_id:ctx.workflowId(route),
   head_branch:"main",created_at:new Date(at(ctx.slot.hour,0)).toISOString(),event,status,conclusion,run_attempt:1});
 
-test("the exact ten nominal slots; time boundaries in IST",()=>{
-  assert.equal(ROUTES.reduce((n,r)=>n+r.hours.length,0),10);
+test("the exact twelve nominal slots; time boundaries in IST",()=>{
+  assert.equal(ROUTES.reduce((n,r)=>n+r.hours.length,0),12);
   for(const r of ROUTES)for(const h of r.hours) {
     const s=due(r.id,h);assert.ok(s);assert.equal(s.command,r.prefix+" "+DAY+" "+String(h).padStart(2,"0"));
     assert.ok(!dueSlots(at(h,9)).some(x=>x.recoveryKey===s.recoveryKey));
@@ -134,7 +136,7 @@ test("the exact ten nominal slots; time boundaries in IST",()=>{
   }
   assert.deepEqual(dueSlots(at(5)),[]);
 });
-test("all ten account/format combinations are audit-only by default",async()=>{
+test("all twelve account/format combinations are audit-only by default",async()=>{
   for(const route of ROUTES)for(const h of route.hours){
     const s=due(route.id,h),ctx=fake(s),storage=new MemoryStorage();
     const out=await run(s,ctx,{armed:false,storage});
@@ -178,7 +180,7 @@ test("one atomic claim under concurrent Cron invocations and exact comment readb
   assert.equal(ctx.posts.length,1);
 });
 test("all three exact recovery routes write only their own command",async()=>{
-  for(const [id,h] of [["nursing-carousel",13],["nursing-reel",7],["exams",14]]){
+  for(const [id,h] of [["nursing-carousel",13],["nursing-reel",6],["exams",14]]){
     const s=due(id,h),ctx=fake(s);
     assert.equal((await run(s,ctx)).status,"recovery-comment-confirmed");
     assert.equal(ctx.posts[0].body,s.command);
@@ -195,8 +197,11 @@ test("published, aliases, occupied and unresolved ledger remain no-write",async(
     const ctx=fake(s);ctx.ledger.slots[key]=entry;
     assert.equal((await run(s,ctx)).status,wanted);assert.equal(ctx.posts.length,0);
   }
-  const ns=due("nursing-reel",7),ctx=fake(ns);delete ctx.ledger.slots[DAY+"-06"];
-  assert.equal((await run(ns,ctx)).status,"paired-parent-missing");assert.equal(ctx.posts.length,0);
+  const ns=due("nursing-reel",7,"2026-12-30"),ctx=fake(ns);delete ctx.ledger.slots["2026-12-30-06"];
+  assert.equal((await run(ns,ctx,{clock:()=>ns.nominal+10*60000})).status,"paired-parent-missing");assert.equal(ctx.posts.length,0);
+  const newReel=due("nursing-reel",6),newCtx=fake(newReel);assert.equal(slotStatus(newCtx.ledger,newReel),"missing");
+  newCtx.ledger.slots[DAY+"-06"]=media();assert.equal(slotStatus(newCtx.ledger,newReel),"slot-occupied");
+  const newCarousel=due("nursing-carousel",7),newCarouselCtx=fake(newCarousel);newCarouselCtx.ledger.slots["reel-"+DAY+"-07"]=media("reel");assert.equal(slotStatus(newCarouselCtx.ledger,newCarousel),"slot-occupied");
 });
 test("missing owner, disabled, changed workflow, locked issue and pause all fail closed",async()=>{
   const s=due("exams",10);
@@ -232,7 +237,7 @@ test("skipped primary publish job or terminal failed primary with clean ledger a
     const ns=due(id,h),nc=fake(ns);nc.runs[ns.route.id]=[workflowRun(nc,ns.route,"completed","success")];
     assert.equal((await run(ns,nc)).status,"recovery-comment-confirmed");
     assert.equal(nc.posts.length,1);assert.ok(nc.reads.length+nc.posts.length<=48);
-    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py") ).length,6,"workflow/gate, helper and identity-path pins read once across two account routes");
+    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py") ).length,7,"workflow/gate, helper and identity/schedule-path pins read once across two account routes");
   }
 });
 test("previous recovery or edited owner comment prevents another comment",async()=>{
@@ -283,7 +288,7 @@ test("out-of-window or future POST creation timestamp stays uncertain and never 
 });
 
 test("late active primary defers, then clean terminal failure recovers at +20/+45; late success wins",async()=>{
-  for(const [id,h,later] of [["nursing-carousel",6,20],["exams",10,45]]){
+  for(const [id,h,later] of [["nursing-reel",6,20],["exams",10,45]]){
     const s=due(id,h),ctx=fake(s),storage=new MemoryStorage();
     ctx.runs[id]=[workflowRun(ctx,s.route,"in_progress")];
     assert.equal((await run(s,ctx,{storage,clock:()=>at(h,10)})).status,"publisher-active");
@@ -294,7 +299,7 @@ test("late active primary defers, then clean terminal failure recovers at +20/+4
     assert.equal((await run(s,ctx,{storage,clock:()=>at(h,later)})).status,"recovery-comment-confirmed");
     assert.equal(ctx.posts.length,1);
   }
-  const s=due("nursing-carousel",6),ctx=fake(s),storage=new MemoryStorage();
+  const s=due("nursing-reel",6),ctx=fake(s),storage=new MemoryStorage();
   ctx.runs[s.route.id]=[workflowRun(ctx,s.route,"in_progress")];
   assert.equal((await run(s,ctx,{storage,clock:()=>at(6,15)})).status,"publisher-active");
   ctx.ledger.slots[s.nominalKey]=publishEntry(s.route,s);
@@ -507,4 +512,30 @@ test("waiver never advances a stopped-before-POST retry with unresolved previous
  await storage.put("claim",{...prior,commentId:null});
  assert.equal((await run(s,ctx,{storage,clock:()=>now})).status,"claim-invalid");
  assert.equal(ctx.posts.length,0);
+});
+
+test("date cutover preserves all old nominal keys and only new dates receive new slots",()=>{
+ const old=dueSlots(Date.parse("2026-12-30T23:59:00+05:30")),next=dueSlots(Date.parse("2026-12-31T23:59:00+05:30"));
+ assert.deepEqual(old.filter(s=>s.route.account==="nursing").map(s=>[s.hour,s.route.kind]),[[6,"carousel"],[7,"reel"],[13,"carousel"],[18,"carousel"],[20,"reel"],[22,"reel"]]);
+ assert.deepEqual(next.filter(s=>s.route.account==="nursing").map(s=>[s.hour,s.route.kind]),[[6,"reel"],[7,"carousel"],[13,"carousel"],[18,"reel"],[20,"reel"],[22,"reel"]]);
+ assert.deepEqual(old.filter(s=>s.route.account==="exams").map(s=>s.hour),[6,10,14,18]);
+ assert.deepEqual(next.filter(s=>s.route.account==="exams").map(s=>s.hour),[6,10,14,18,20,22]);
+ assert.equal(slotFromKey(REPO_ID+":exams:2026-12-30-2000"),null);
+ assert.equal(slotFromKey(REPO_ID+":nursing-reel:reel-2026-12-30-06"),null);
+ assert.equal(slotFromKey(REPO_ID+":nursing-carousel:2026-12-31-06"),null);
+ for(const slot of old)assert.ok(approvedPriorKey(slot,LEGACY_APPROVAL_KEYS[slot.route.id]));
+ for(const slot of next){assert.ok(!approvedPriorKey(slot,LEGACY_APPROVAL_KEYS[slot.route.id]));assert.ok(approvedPriorKey(slot,approvalKey(slot.route)));}
+});
+
+test("legacy approval pin reconciles only exact pre-cutover terminal failed comment",async()=>{
+ const s=due("exams",14,"2026-12-30"),ctx=fake(s),storage=new MemoryStorage();
+ const oldMain="f".repeat(40),created=new Date(s.nominal+10*60000).toISOString();
+ const prior={key:s.recoveryKey,status:"sent",attempt:1,commentId:9001,commentIds:[9001],approvedMain:oldMain,contractVersion:3,approvalKey:LEGACY_APPROVAL_KEYS.exams,at:created};
+ await storage.put("claim",prior);
+ ctx.comments=[{id:9001,body:s.command,user:person,author_association:"OWNER",issue_url:BASE+"/issues/"+s.route.issue,created_at:created,updated_at:created}];
+ ctx.runs[s.route.id]=[{id:501,workflow_id:ctx.workflowId(s.route),head_branch:"main",head_sha:oldMain,display_title:"Owner comment 9001",created_at:created,event:"issue_comment",status:"completed",conclusion:"failure",run_attempt:1}];
+ ctx.jobs.jobs[0].conclusion="failure";
+ const now=s.nominal+45*60000;ctx.commentStamp=new Date(now).toISOString();
+ assert.equal((await run(s,ctx,{storage,clock:()=>now})).status,"recovery-comment-confirmed");assert.equal(ctx.posts.length,1);assert.equal(ctx.posts[0].id,9002);
+ assert.equal((await storage.get("claim")).approvalKey,approvalKey(s.route));
 });
