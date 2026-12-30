@@ -240,6 +240,7 @@
         "cover.jpg": "c63611466f6f7fc8f0bc57e8c57f26119d103cb74dc692dcd966ce9d7ca4cd25",
         "reel.mp4": "6194ff2baabdc6c14b518ebb0fc56b418ad481e3379cb4a4b103b72077854daf"
       },
+      "creation_id": "17891371734533697",
       "kind": "mcq_reel",
       "media_commit": "3861021fc0a2aa5cc07c0ec3a36e5ff5619cb433",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-1800",
@@ -248,7 +249,7 @@
         "reason-code-7"
       ],
       "source": "reviewed_bank",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Blood relations": [
           "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
