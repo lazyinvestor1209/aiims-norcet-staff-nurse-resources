@@ -178,6 +178,27 @@
       "trigger": "owner_extra",
       "verified_at": "2026-12-29T02:20:22.873052+00:00"
     },
+    "2026-12-30-0600": {
+      "kind": "carousel",
+      "questions": [
+        "math-profit-8",
+        "math-profit-83",
+        "math-profit-51"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Profit and loss": [
+          "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2825-09-2024%29-shift-2.pdf"
+        ]
+      },
+      "topics": [
+        "Profit and loss",
+        "Profit and loss",
+        "Profit and loss"
+      ],
+      "trigger": "owner_recovery"
+    },
     "2026-12-30-manual-exams-8206658756": {
       "asset_sha256": {
         "cover.jpg": "c61a73285e9d7642a84efc737010637d512f45b06010cd4e3c088f874bdc1168",
@@ -231,7 +252,10 @@
     "math-work-84",
     "math-work-55",
     "math-ratio-5",
-    "math-ratio-9"
+    "math-ratio-9",
+    "math-profit-8",
+    "math-profit-83",
+    "math-profit-51"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -250,7 +274,10 @@
     "490b07b004be76c07aeb02066a048fcec4dc0c4dfc600b31028797d89d403efc",
     "45f5db93b24a665cf63e35fd90ddc78a9ba67ed8a37e642d01747aa29cd79db2",
     "b4c7357345edb7faef99d81e7538bd80d74d0458a44983805975a7be4f9e8778",
-    "99c7f498ad2af17986a292deff8cfea70618adf556879c0cb2701c0d717c381b"
+    "99c7f498ad2af17986a292deff8cfea70618adf556879c0cb2701c0d717c381b",
+    "ccfe821898ed499ae00b0b363bac14919b08068ba2f436bd7bd847730c0937d9",
+    "f87431364459ae9197854660b6dd3affa523f9854e5fa0ba17922989ecca616e",
+    "99cb50654da97799d743b6598f9accfa3689eadfc9d25806903a9017f58b9e8b"
   ],
   "version": 1
 }
