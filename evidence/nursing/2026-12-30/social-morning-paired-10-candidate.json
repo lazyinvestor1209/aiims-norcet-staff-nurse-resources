@@ -1,0 +1,634 @@
+{
+  "status": "author-validated — independent clinical, source and semantic review pending; evidence only",
+  "checkedOn": "2026-12-30",
+  "baseline": "7072c455477ee52eca7659f877bcec0923cbfcaf",
+  "sourceMapAdditionsProposedOnly": {
+    "anatomicalterms": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+    "cellfunction": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+    "membranes": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/membranes.html",
+    "boneclassification": "https://training.seer.cancer.gov/anatomy/skeletal/classification.html",
+    "gastricsecretion": "https://training.seer.cancer.gov/anatomy/digestive/regions/stomach.html",
+    "femalecycles": "https://training.seer.cancer.gov/anatomy/reproductive/female/response.html",
+    "cdcsterile": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html"
+  },
+  "existingSocialBank": 459,
+  "independentReserveBlob": "c27e7d588192a48726b429e0a2251ba398593f0c",
+  "independentReserveCount": 48,
+  "ledgerReadCommit": "eac0e637f43574fec66bc09da58969184d95d74c",
+  "validation": "Actual fixture loaded all ten proposed Easy facts using a temporary in-memory additive source map; no duplicate IDs/stems, no existing-code lexical near matches against459 approved social questions, 48 independent reserve candidates, prior ledger and candidate set, no same-answer candidates. All50 concept cards rendered using approved actual template; all10 Q1 answer/question rendered within latest Nursing safe areas; full teaching caption checks passed. Concept IDs checked against current morning, visual, revision and evening concept collections. No clinical treatment/dose advice or official PYQ claims. Independent reviewer must validate claims and semantic objective separation before integration.",
+  "lessons": [
+    {
+      "id": "concept-anatomical-planes-2026-v1",
+      "topic": "Anatomical section planes",
+      "subject": "Anatomy and Physiology",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+      "sourceKey": "anatomicalterms",
+      "cards": [
+        [
+          "Why use anatomical planes?",
+          [
+            "Body",
+            "Imaginary plane"
+          ],
+          "A plane gives a reference for describing a section through the body. Each major plane has a different direction.",
+          "Use the plane name to describe the section."
+        ],
+        [
+          "Sagittal plane",
+          [
+            "Sagittal",
+            "Left and right"
+          ],
+          "A sagittal plane separates left and right portions. It does not have to pass exactly through the middle.",
+          "Sagittal separates left and right."
+        ],
+        [
+          "Median plane",
+          [
+            "Midline",
+            "Equal halves"
+          ],
+          "A sagittal plane passing through the body midline makes left and right halves. This is the median plane.",
+          "Median is a midline sagittal plane."
+        ],
+        [
+          "Coronal plane",
+          [
+            "Coronal",
+            "Front and back"
+          ],
+          "The coronal, or frontal, plane separates the anterior portion from the posterior portion.",
+          "Coronal separates front and back."
+        ],
+        [
+          "Transverse plane",
+          [
+            "Transverse",
+            "Upper and lower"
+          ],
+          "A transverse section runs horizontally, separating the superior section from the inferior section.",
+          "Transverse separates upper and lower."
+        ]
+      ],
+      "pairedFactId": "fact:paired-plane-transverse",
+      "pairedFactSourceLocator": "Planes of the Body",
+      "reviewed": false
+    },
+    {
+      "id": "concept-anatomical-directions-2026-v1",
+      "topic": "Anatomical direction terms",
+      "subject": "Anatomy and Physiology",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+      "sourceKey": "anatomicalterms",
+      "cards": [
+        [
+          "Describe a relative position",
+          [
+            "Reference structure",
+            "Location"
+          ],
+          "Direction words describe the position of one structure relative to another. State the reference point so that the description is clear.",
+          "Anatomical direction is relative."
+        ],
+        [
+          "Superior and inferior",
+          [
+            "Headward",
+            "Superior"
+          ],
+          "Superior means closer toward the head. Inferior means farther toward the lower end of the body.",
+          "Superior is above; inferior is below."
+        ],
+        [
+          "Anterior and posterior",
+          [
+            "Front",
+            "Anterior"
+          ],
+          "Anterior identifies the front side; posterior identifies the back side. These terms describe body location rather than movement.",
+          "Anterior front; posterior back."
+        ],
+        [
+          "Medial and lateral",
+          [
+            "Body midline",
+            "Medial"
+          ],
+          "Medial points toward the middle line of the body. Lateral means away from that line.",
+          "Medial toward middle; lateral away."
+        ],
+        [
+          "Proximal and distal",
+          [
+            "Trunk",
+            "Proximal limb"
+          ],
+          "For a limb, proximal indicates the region nearer the attachment to the trunk, and distal indicates the region farther away.",
+          "Proximal near; distal farther away."
+        ]
+      ],
+      "pairedFactId": "fact:paired-direction-distal",
+      "pairedFactSourceLocator": "Directional Terms",
+      "reviewed": false
+    },
+    {
+      "id": "concept-body-cavities-2026-v1",
+      "topic": "Major body cavities",
+      "subject": "Anatomy and Physiology",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+      "sourceKey": "anatomicalterms",
+      "cards": [
+        [
+          "Organ spaces",
+          [
+            "Body cavity",
+            "Internal organs"
+          ],
+          "A body cavity is a space that holds internal organs. The main cavities are grouped into dorsal and ventral regions.",
+          "Cavities provide spaces for organs."
+        ],
+        [
+          "Two ventral regions",
+          [
+            "Thoracic",
+            "Abdominopelvic"
+          ],
+          "The larger ventral cavity has thoracic and abdominopelvic subdivisions. The diaphragm separates the two regions.",
+          "Diaphragm separates chest and lower cavity."
+        ],
+        [
+          "Thoracic contents",
+          [
+            "Thoracic cavity",
+            "Lungs and more"
+          ],
+          "The thoracic cavity contains lungs, heart, trachea, esophagus and major vessels. Its lower boundary is the diaphragm.",
+          "Thoracic cavity is the chest space."
+        ],
+        [
+          "Abdominal and pelvic",
+          [
+            "Abdominopelvic",
+            "Abdomen / pelvis"
+          ],
+          "Most of the gastrointestinal tract lies in the abdominal part. Pelvic organs and the rectum lie in the lower pelvic region.",
+          "Abdominal and pelvic are subdivisions."
+        ],
+        [
+          "Dorsal cavity",
+          [
+            "Dorsal cavity",
+            "Cranial / spinal"
+          ],
+          "The cranial portion contains the brain; the vertebral canal contains the spinal cord.",
+          "Dorsal cavity houses the central nervous system."
+        ]
+      ],
+      "pairedFactId": "fact:paired-cavity-diaphragm",
+      "pairedFactSourceLocator": "Body Cavities",
+      "reviewed": false
+    },
+    {
+      "id": "concept-cell-membrane-transport-2026-v1",
+      "topic": "Movement across cell membranes",
+      "subject": "Cell Biology",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+      "sourceKey": "cellfunction",
+      "cards": [
+        [
+          "Simple diffusion",
+          [
+            "High concentration",
+            "Low concentration"
+          ],
+          "Particles can spread down their concentration gradient. Simple diffusion does not require movement against that gradient.",
+          "Diffusion follows a concentration gradient."
+        ],
+        [
+          "Osmosis",
+          [
+            "Water",
+            "Selective membrane"
+          ],
+          "When water molecules diffuse across a selectively permeable membrane, the process is osmosis.",
+          "Osmosis specifically describes water movement."
+        ],
+        [
+          "Filtration",
+          [
+            "Pressure",
+            "Membrane passage"
+          ],
+          "Filtration uses a pressure difference to push substances across a membrane.",
+          "Filtration depends on pressure."
+        ],
+        [
+          "Active transport",
+          [
+            "Energy",
+            "Against gradient"
+          ],
+          "Some particles move against a concentration gradient using carrier proteins and energy.",
+          "Active transport uses energy."
+        ],
+        [
+          "Vesicle transport",
+          [
+            "Vesicle forms",
+            "In or out"
+          ],
+          "A cell can enclose material in a vesicle to bring it inside, or release secretory vesicle contents outside.",
+          "Endocytosis in; exocytosis out."
+        ]
+      ],
+      "pairedFactId": "fact:paired-cell-osmosis",
+      "pairedFactSourceLocator": "Movement of substances across the cell membrane",
+      "reviewed": false
+    },
+    {
+      "id": "concept-cell-division-2026-v1",
+      "topic": "Cell division and chromosome number",
+      "subject": "Cell Biology",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+      "sourceKey": "cellfunction",
+      "cards": [
+        [
+          "Why cells divide",
+          [
+            "Existing cell",
+            "New cells"
+          ],
+          "Cell division supplies cells for growth, repair and replacement in tissues where cells can divide.",
+          "Division supports tissue renewal."
+        ],
+        [
+          "Mitosis",
+          [
+            "Parent nucleus",
+            "Two nuclei"
+          ],
+          "Mitosis distributes replicated genetic material into two nuclei. It is the usual nuclear division of dividing somatic cells.",
+          "Mitosis preserves chromosome number."
+        ],
+        [
+          "Stages of mitosis",
+          [
+            "Prophase to",
+            "Telophase"
+          ],
+          "Mitosis progresses through prophase, metaphase, anaphase and telophase. These stages organize and separate chromosome material.",
+          "Remember PMAT in that order."
+        ],
+        [
+          "Cytokinesis",
+          [
+            "Cytoplasm",
+            "Two cell bodies"
+          ],
+          "Cytokinesis divides the cell's cytoplasm, completing physical separation into two new cells.",
+          "Cytokinesis divides cytoplasm."
+        ],
+        [
+          "Meiosis",
+          [
+            "Germ cell",
+            "Half chromosomes"
+          ],
+          "Meiosis forms cells with half the usual chromosome number during gamete production. Human gametes have 23 chromosomes.",
+          "Meiosis reduces the chromosome number."
+        ]
+      ],
+      "pairedFactId": "fact:paired-cell-cytokinesis",
+      "pairedFactSourceLocator": "Cell division",
+      "reviewed": false
+    },
+    {
+      "id": "concept-body-membranes-2026-v1",
+      "topic": "Mucous and serous membranes",
+      "subject": "Tissues",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/membranes.html",
+      "sourceKey": "membranes",
+      "cards": [
+        [
+          "Membrane functions",
+          [
+            "Body lining",
+            "Tissue sheet"
+          ],
+          "A body membrane covers a surface or lines a cavity. Different membrane types have different tissue arrangements and locations.",
+          "Learn the covering and its location."
+        ],
+        [
+          "Mucous membrane",
+          [
+            "External opening",
+            "Mucosa"
+          ],
+          "Mucous membranes line passages that open to the exterior, such as much of the digestive tract.",
+          "Mucosa lines passages open to the outside."
+        ],
+        [
+          "Epithelial support",
+          [
+            "Epithelium",
+            "Connective tissue"
+          ],
+          "The mucous membrane includes an epithelial layer supported by underlying connective tissue.",
+          "Mucosa combines lining and support."
+        ],
+        [
+          "Serous membranes",
+          [
+            "Closed cavity",
+            "Serous membrane"
+          ],
+          "Serous membranes line closed body cavities and cover the organs within them. Their thin fluid layer helps surfaces slide.",
+          "Serous fluid reduces friction."
+        ],
+        [
+          "Pleura",
+          [
+            "Lung",
+            "Pleura"
+          ],
+          "The serous covering of the lungs and lining of the thoracic walls is named pleura.",
+          "Pleura is the serous lung membrane."
+        ]
+      ],
+      "pairedFactId": "fact:paired-membrane-pleura",
+      "pairedFactSourceLocator": "Serous Membranes",
+      "reviewed": false
+    },
+    {
+      "id": "concept-bone-shape-2026-v1",
+      "topic": "Bone classification by shape",
+      "subject": "Skeletal System",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/skeletal/classification.html",
+      "sourceKey": "boneclassification",
+      "cards": [
+        [
+          "Why shape matters",
+          [
+            "Bone shape",
+            "Classification"
+          ],
+          "Anatomists group bones by their overall shape. These categories help describe skeletal structures even when bones differ in size.",
+          "Shape rather than size alone defines the group."
+        ],
+        [
+          "Long bones",
+          [
+            "Femur",
+            "Long bone"
+          ],
+          "A long bone is longer than it is wide. Examples include the bones of the thigh and forearm.",
+          "Long bones have a shaft and ends."
+        ],
+        [
+          "Short bones",
+          [
+            "Wrist bones",
+            "Short bones"
+          ],
+          "Short bones are roughly cube-shaped. Many wrist and ankle bones belong to this group.",
+          "Short bones have similar dimensions."
+        ],
+        [
+          "Flat bones",
+          [
+            "Cranial bones",
+            "Flat bones"
+          ],
+          "Flat bones generally have a thin and flattened form, often with gentle curves. Many skull bones fit this category.",
+          "Flat bones are thin and flattened."
+        ],
+        [
+          "Irregular bones",
+          [
+            "Vertebrae",
+            "Irregular bones"
+          ],
+          "Some bones have complex shapes that do not fit the long, short or flat groups. Vertebrae are an example.",
+          "Vertebrae are irregular bones."
+        ]
+      ],
+      "pairedFactId": "fact:paired-bone-irregular-vertebra",
+      "pairedFactSourceLocator": "Irregular Bones",
+      "reviewed": false
+    },
+    {
+      "id": "concept-gastric-secretion-phases-2026-v1",
+      "topic": "Phases of gastric secretion",
+      "subject": "Digestive System",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/digestive/regions/stomach.html",
+      "sourceKey": "gastricsecretion",
+      "cards": [
+        [
+          "Gastric glands",
+          [
+            "Stomach lining",
+            "Gastric glands"
+          ],
+          "Gastric glands open through small pits in the stomach lining. Different cell types contribute to secretions and regulation.",
+          "Gastric pits lead to stomach glands."
+        ],
+        [
+          "Hormone and juice",
+          [
+            "Endocrine cells",
+            "Blood"
+          ],
+          "Gastrin is a hormone released by endocrine cells into the bloodstream. It helps regulate gastric activity rather than becoming part of the gastric juice.",
+          "Gastrin travels through blood."
+        ],
+        [
+          "Cephalic phase",
+          [
+            "Smell or thought",
+            "Gastric secretion"
+          ],
+          "The thought or smell of food can stimulate secretion before food is present in the stomach.",
+          "Cephalic signals come before gastric contents."
+        ],
+        [
+          "Gastric phase",
+          [
+            "Food in stomach",
+            "Gastric phase"
+          ],
+          "Once food reaches the stomach, its presence stimulates the gastric phase of secretion.",
+          "Gastric phase begins with food in stomach."
+        ],
+        [
+          "Intestinal phase",
+          [
+            "Chyme in intestine",
+            "Intestinal phase"
+          ],
+          "When acidic chyme reaches the small intestine, it begins the intestinal phase of gastric secretion regulation.",
+          "Cephalic, gastric, then intestinal."
+        ]
+      ],
+      "pairedFactId": "fact:paired-gastric-cephalic",
+      "pairedFactSourceLocator": "Regulation of Gastric Secretions",
+      "reviewed": false
+    },
+    {
+      "id": "concept-uterine-cycle-2026-v1",
+      "topic": "Phases of the uterine cycle",
+      "subject": "Maternal Health",
+      "source_name": "NIH/NCI SEER",
+      "source": "https://training.seer.cancer.gov/anatomy/reproductive/female/response.html",
+      "sourceKey": "femalecycles",
+      "cards": [
+        [
+          "Hormonal control",
+          [
+            "Hypothalamus",
+            "Pituitary",
+            "Ovary"
+          ],
+          "Hypothalamic signals stimulate the anterior pituitary to release gonadotropins. These hormones affect ovarian and uterine activity.",
+          "The hypothalamus and pituitary regulate the ovaries."
+        ],
+        [
+          "Parallel cycles",
+          [
+            "Ovarian cycle",
+            "Uterine cycle"
+          ],
+          "Ovarian and uterine cycles occur together. Follicle development, ovulation and luteal changes describe the ovarian cycle.",
+          "Ovarian and uterine terms are different."
+        ],
+        [
+          "Menstrual phase",
+          [
+            "Uterine lining",
+            "Menstruation"
+          ],
+          "The uterine cycle starts with the menstrual phase. The endometrial lining is shed during menstruation.",
+          "Menstrual phase is the shedding phase."
+        ],
+        [
+          "Proliferative phase",
+          [
+            "Endometrium",
+            "Repair and growth"
+          ],
+          "After menstruation, the uterine lining repairs itself during the proliferative phase.",
+          "Proliferation rebuilds the lining."
+        ],
+        [
+          "Secretory phase",
+          [
+            "Endometrium",
+            "Glands and vessels"
+          ],
+          "Glands and blood vessels in the endometrium develop during the secretory phase.",
+          "Remember menstrual, proliferative, secretory."
+        ]
+      ],
+      "pairedFactId": "fact:paired-cycle-proliferative",
+      "pairedFactSourceLocator": "Female Sexual Response & Hormone Control > uterine cycle",
+      "reviewed": false
+    },
+    {
+      "id": "concept-cleaning-disinfection-terms-2026-v1",
+      "topic": "Cleaning, disinfection and sterilization",
+      "subject": "Infection Control",
+      "source_name": "CDC",
+      "source": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html",
+      "sourceKey": "cdcsterile",
+      "cards": [
+        [
+          "First remove soil",
+          [
+            "Visible soil",
+            "Cleaning"
+          ],
+          "CDC defines cleaning as removal of visible soil from a surface or object. Material left behind can interfere with further processing.",
+          "Cleaning removes soil before further processing."
+        ],
+        [
+          "Disinfection",
+          [
+            "Inanimate object",
+            "Disinfection"
+          ],
+          "According to CDC, disinfection destroys many disease-causing microorganisms on objects, but routine disinfection does not reliably eliminate bacterial spores.",
+          "Disinfection is not equivalent to sterilization."
+        ],
+        [
+          "Sterilization",
+          [
+            "Approved process",
+            "All microbial life"
+          ],
+          "Sterilization is a validated process intended to eliminate all forms of microbial life. It includes bacterial spores.",
+          "Sterilization has an absolute microbial target."
+        ],
+        [
+          "Antiseptics",
+          [
+            "Living tissue",
+            "Antiseptic"
+          ],
+          "CDC distinguishes antiseptics, used on living skin or tissue, from disinfectants intended for inanimate objects.",
+          "Antiseptic is for living tissue."
+        ],
+        [
+          "Keep the terms distinct",
+          [
+            "Cleaning first",
+            "Required processing"
+          ],
+          "Cleaning prepares reusable equipment for the disinfection or sterilization method required by its use. Follow the applicable policy and manufacturer instructions.",
+          "Do not treat the three terms as synonyms."
+        ]
+      ],
+      "pairedFactId": "fact:paired-sterile-antiseptic",
+      "pairedFactSourceLocator": "Definition of Terms",
+      "reviewed": false
+    }
+  ],
+  "pairs": {
+    "concept-anatomical-planes-2026-v1": [
+      "fact:paired-plane-transverse"
+    ],
+    "concept-anatomical-directions-2026-v1": [
+      "fact:paired-direction-distal"
+    ],
+    "concept-body-cavities-2026-v1": [
+      "fact:paired-cavity-diaphragm"
+    ],
+    "concept-cell-membrane-transport-2026-v1": [
+      "fact:paired-cell-osmosis"
+    ],
+    "concept-cell-division-2026-v1": [
+      "fact:paired-cell-cytokinesis"
+    ],
+    "concept-body-membranes-2026-v1": [
+      "fact:paired-membrane-pleura"
+    ],
+    "concept-bone-shape-2026-v1": [
+      "fact:paired-bone-irregular-vertebra"
+    ],
+    "concept-gastric-secretion-phases-2026-v1": [
+      "fact:paired-gastric-cephalic"
+    ],
+    "concept-uterine-cycle-2026-v1": [
+      "fact:paired-cycle-proliferative"
+    ],
+    "concept-cleaning-disinfection-terms-2026-v1": [
+      "fact:paired-sterile-antiseptic"
+    ]
+  }
+}
