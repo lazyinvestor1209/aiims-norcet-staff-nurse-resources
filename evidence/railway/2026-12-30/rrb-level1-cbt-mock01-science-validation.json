@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "candidate; independent clinical/science, Hindi, syllabus, source and dedup review required",
+  "status": "candidate; independent substantive science/Hindi review passed; exact source-locator and Hindi correction delta pending final peer review",
   "profile": "rrb-level1-cen09-2025-cbt",
   "mock": "rrb-level1-cen09-2025-cbt-mock-01",
   "sourceCommit": "9fc533686607dbb63549f8dbbf710901ee7ce83a",
@@ -13,7 +13,7 @@
     "policyUrl": "https://www.ncert.nic.in/textbook.php",
     "directAccessCaveat": "Some chapter URLs were inaccessible to the web tool; cite exact chapter/heading as reference, not a claim of independent live direct verification. Five items need exact direct factual locator corroboration at peer review."
   },
-  "candidateSha256": "c0bb5f62810e3dbdb833d9018ecd3b2768f45be3d31f420cbb973b5e4963c30d",
+  "candidateSha256": "bfb899c834e4d8abede4ea2c6e39b3208102739abbeeae5a7efc4c72a5c99c98",
   "count": 25,
   "subjectMix": {
     "physics": 9,
@@ -42,7 +42,15 @@
     "heldCHSL08AndGDQR": 140,
     "nursingActiveMainsStems": 2080,
     "exactMatches": 0,
-    "semantic": "Targeted near-match sweep; S20 changed from ginger vegetative propagation to distinct fragmentation to avoid CHSL08 GA15. Final peer must confirm remaining held GD GA/E and coauthors."
+    "semantic": "Targeted near-match sweep; S20 changed from ginger vegetative propagation to distinct fragmentation to avoid CHSL08 GA15. Final peer must confirm remaining held GD GA/E and coauthors.",
+    "coauthorArtifacts": {
+      "quant": "6277ec49815d5cc831d1578bdbb18af9cbfe978f",
+      "generalAwareness": "a9e911163273cf28d0de60fea3b618cff513e003",
+      "reasoning": "c142a6172cf08d0ceb0dda142de312909dc1e92e",
+      "count": 75,
+      "exactIDStemObjectiveMatches": 0,
+      "semantic": "Reviewed learning objectives: science S07 uses charge/time current definition, unlike quant Q07 production rates; S18 directional hydrotropism distinct from GA17 irrigation delivery; no same objective or cross-answer clue identified by author."
+    }
   },
   "sourceLocators": [
     {
@@ -84,8 +92,8 @@
       "id": "rrb:level1-cbt-m01-s06",
       "ncertChapter": 10,
       "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc110.pdf",
-      "reviewSource": null,
-      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+      "reviewSource": "https://openstax.org/books/college-physics/pages/26-1-physics-of-the-eye",
+      "observation": "Independent peer confirmed OpenStax College Physics §26.1, accommodation: greater lens curvature increases power and reduces focal length for near focus."
     },
     {
       "id": "rrb:level1-cbt-m01-s07",
@@ -133,8 +141,8 @@
       "id": "rrb:level1-cbt-m01-s13",
       "ncertChapter": 4,
       "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc104.pdf",
-      "reviewSource": null,
-      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+      "reviewSource": "https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers",
+      "observation": "Independent peer confirmed the consecutive members of the alkane homologous series differ by CH2."
     },
     {
       "id": "rrb:level1-cbt-m01-s14",
@@ -147,8 +155,8 @@
       "id": "rrb:level1-cbt-m01-s15",
       "ncertChapter": 3,
       "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc103.pdf",
-      "reviewSource": null,
-      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+      "reviewSource": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+      "observation": "Independent peer confirmed amphoteric aluminum oxide reacts with acids and bases."
     },
     {
       "id": "rrb:level1-cbt-m01-s16",
@@ -161,15 +169,15 @@
       "id": "rrb:level1-cbt-m01-s17",
       "ncertChapter": 4,
       "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc104.pdf",
-      "reviewSource": null,
-      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+      "reviewSource": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/equations.php",
+      "observation": "Independent peer confirmed combustion-equation balancing methodology: conserve C, H and O atom counts; original theoretical arithmetic."
     },
     {
       "id": "rrb:level1-cbt-m01-s18",
       "ncertChapter": 6,
       "internalChapterUrl": "https://www.ncert.nic.in/textbook/pdf/jesc106.pdf",
-      "reviewSource": null,
-      "observation": "Official Class X NCERT textbook catalog confirms chapter coverage; direct page fetch/search was inaccessible. Exact source-fact readback pending independent reviewer."
+      "reviewSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4243617/",
+      "observation": "Independent peer confirmed root hydrotropism toward increasing water potential; NCERT Class X Science printed p107 also supports water-directed growth."
     },
     {
       "id": "rrb:level1-cbt-m01-s19",
