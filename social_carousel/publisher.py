@@ -425,6 +425,88 @@ def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
+def prepare_scheduled_mcq_carousel(bank,ledger,day,root=ROOT):
+    """Prepare the reviewed six-slide MCQ carousel, without publishing or changing slots.
+
+    One of every three nominal dates asks an image-identification question when
+    unused pinned first-party diagrams remain. Never re-use a used diagram or
+    a held/future morning pair. The other dates use original nursing MCQs.
+    """
+    from image_questions import image_topic
+    from paired_topics import future_pair_ids,reserved_pair_ids,reserved_pair_hashes,reserved_pair_stems
+    from nursing_copy import does_not_disclose,MAX_CAPTION
+    protected=future_pair_ids(ledger)|reserved_pair_ids(ledger)
+    history=historical_stems(ledger,bank)|reserved_pair_stems(ledger)
+    history.update(normalized_stem(q.stem) for q in bank if q.id in protected)
+    history.update(normalized_stem(row["stem"]) for row in VERIFIED_ROWS)
+    hashes=reserved_pair_hashes(ledger)
+    # Original practice only; previous-year/recall formats and direct image bank
+    # rows remain protected by their own existing reviewed paths.
+    practice=[q for q in bank if q.id not in protected and q.stem_hash not in hashes
+              and q.label=="NORCET-style practice" and q.exam==q.label
+              and q.path!=IMAGE_BANK.as_posix() and q.evidence
+              and re.search(r"\b(?:nurse|nursing|patients?|clients?|care|infants?|children|child|newborns?|medicines?|infection|safety|procedures?|clinical|pregnancy|treatment|medication|blood pressure)\b",q.stem+" "+q.subject,re.I)
+              and all(u.startswith("https://") for u in q.evidence)]
+    item=None
+    initial=None
+    if day.toordinal()%3==0:
+        # A corrupt source/asset must fail closed. Only genuine exhaustion may
+        # fall back to non-image reviewed practice.
+        items=load_images(root)
+        # Rotate the initial reviewed subject as well as the date; the original
+        # selector still checks every exact used ID, stem and asset pin.
+        if items:
+            offset=(day.toordinal()//3)%len(items)
+            items=items[offset:]+items[:offset]
+        try:
+            item=choose_image(items,ledger,history,near_duplicate)
+        except RuntimeError as exc:
+            if str(exc)!="No unused reviewed image questions. No publication.": raise
+            print("IMAGE_RESERVE_EXHAUSTED: using ordinary original MCQ practice.",flush=True)
+        if item is not None:
+            q=item.question
+            topic=image_topic(item)
+            initial=(q,[render_image_question(item,topic=topic),
+                        theme.answer(2,1,q.label,q.letter,q.options["ABCD".index(q.letter)],
+                                     simple_words(q.explanation),simple_words(q.tip),topic,difficulty=q.difficulty)])
+    # The unchanged six-slide layout: Q1, answer, Q2, answer, Q3 comment, promo.
+    # Reject and reselect the final challenge when its answer is inadvertently
+    # named in an earlier question, answer or caption. No selected IDs are
+    # consumed by this pure preparation step.
+    for _ in range(12):
+        chosen,slides=choose(practice,ledger,11 if item else 6,day,initial=initial,reserved=history)
+        q1,q2,challenge=chosen
+        topic=image_topic(item) if item else q1.subject
+        prefix=f"🩺 {topic} | NORCET & Staff Nurse practice"
+        if item: prefix+="\nLook at the original teaching diagram on slide 1."
+        blocks=[]
+        for i,q in enumerate(chosen[:2],1):
+            answer=q.options["ABCD".index(q.letter)]
+            blocks.append(f"Q{i}: {q.letter}. {answer}\n{simple_words(q.explanation)}\nRemember: {simple_words(q.tip)}")
+        tail=(f"Comment your answer to Q3 (A, B, C or D) and tell us why.\n"
+              "Original nursing practice, not an official exam question. "
+              f"Free mock tests and practice: {nursing.URL} (link in bio).\n"
+              f"Follow {nursing.handle()} for daily practice.\n"
+              "Telegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
+        links="\n".join(dict.fromkeys(u for q in chosen[:2] for u in q.evidence))
+        cap=prefix+"\n\n"+"\n\n".join(blocks)+"\n\n"+tail
+        with_links=cap+"\nSources:\n"+links
+        if len(with_links)<=MAX_CAPTION and does_not_disclose(with_links,challenge): cap=with_links
+        early=" ".join(" ".join((q.stem,*q.options,q.explanation,q.tip,q.subject)) for q in (q1,q2))
+        if len(cap)<=MAX_CAPTION and does_not_disclose(cap,challenge) and does_not_disclose(early,challenge): break
+        practice=[q for q in practice if q.id!=challenge.id]
+    else:
+        raise RuntimeError("No distinct non-disclosed original MCQ challenge with a readable caption.")
+    evidence=[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]
+    metadata={"content_mode":"image" if item else "practice","topic":topic,
+              "questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
+              "content_generation":{"origin":"verified-bank"},"evidence":evidence}
+    if item: metadata.update(image_id=item.question.id,image_asset=item.asset.as_posix(),image_asset_blob=item.asset_blob)
+    if len(slides)!=theme.SLIDE_COUNT or any(im.size!=(1080,1350) for im in slides):
+        raise RuntimeError("Invalid reviewed MCQ carousel dimensions.")
+    return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
+
+
 def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False,standalone=False):
     """Only the approved three educational carousel formats are live."""
     if h not in SLOTS: raise ValueError("No active carousel at this hour.")
