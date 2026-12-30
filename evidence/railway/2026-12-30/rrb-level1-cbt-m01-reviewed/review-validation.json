@@ -1,0 +1,112 @@
+{
+  "status": "independently-reviewed content evidence only; no registration or runtime activation",
+  "candidateBlobs": [
+    "1d68dc950358eed7ffbf41159551f3952cdd2a85",
+    "6277ec49815d5cc831d1578bdbb18af9cbfe978f",
+    "c142a6172cf08d0ceb0dda142de312909dc1e92e",
+    "a9e911163273cf28d0de60fea3b618cff513e003"
+  ],
+  "baseComparison": {
+    "canonicalSSC": 2510,
+    "reviewedCHSL08": 100,
+    "heldGDRQ": 40,
+    "RRBNew": 100,
+    "normalizedIdStemObjectiveRationaleCollisions": 0
+  },
+  "reviewedBy": {
+    "science": "mock_ui",
+    "quant": "ssc_progress_polish",
+    "reasoning": "library_ui",
+    "general-awareness": "manual_exams"
+  },
+  "counts": {
+    "0": 25,
+    "1": 25,
+    "2": 25,
+    "3": 25
+  },
+  "diff": {
+    "easy": 45,
+    "medium": 45,
+    "difficult": 10
+  },
+  "sections": [
+    {
+      "id": "science",
+      "count": 25,
+      "candidateBlob": "1d68dc950358eed7ffbf41159551f3952cdd2a85",
+      "sha256": "c26c6cc72072816a15e46b028a09a6d9c9d2f548915a76e2e2c16b23f7ee0a8f",
+      "keyOrder": "ADADBACBCDBBABCACBDCBDADC",
+      "difficultyOrder": "mededmmemmeemmmeedeemmeme"
+    },
+    {
+      "id": "quant",
+      "count": 25,
+      "candidateBlob": "6277ec49815d5cc831d1578bdbb18af9cbfe978f",
+      "sha256": "7a39dca4abba7eba587ce6bd46bb0f33414e93b87ea0c7935111cff7a9e7a4f0",
+      "keyOrder": "ABDDACAADACACACDBBDCBCBBD",
+      "difficultyOrder": "mmmemmmeeemmeemeeeedmmdmd"
+    },
+    {
+      "id": "reasoning",
+      "count": 30,
+      "candidateBlob": "c142a6172cf08d0ceb0dda142de312909dc1e92e",
+      "sha256": "eae2107140d0fbec7b256b389a9b5414ce9ee612782488570c6959eff1ee5230",
+      "keyOrder": "ADBCBCBCBCCADBACABDCDDBADADCDA",
+      "difficultyOrder": "mmeeemmdemmememedmeeedmeeemeem"
+    },
+    {
+      "id": "general-awareness",
+      "count": 20,
+      "candidateBlob": "a9e911163273cf28d0de60fea3b618cff513e003",
+      "sha256": "5524c036fb6b1fa75e1949d6276b2edc5dfd3d59d352af834542485afafda2e9",
+      "keyOrder": "DCBABCABBDAADCCBDACD",
+      "difficultyOrder": "demmeemmeememmeememm"
+    }
+  ],
+  "newTopics": [
+    [
+      "reasoning-logical",
+      "coding-decoding"
+    ],
+    [
+      "reasoning-logical",
+      "direction-sense"
+    ],
+    [
+      "reasoning-logical",
+      "nonverbal-reasoning"
+    ],
+    [
+      "reasoning-logical",
+      "data-interpretation"
+    ],
+    [
+      "reasoning-logical",
+      "analytical-reasoning"
+    ],
+    [
+      "reasoning-logical",
+      "order-ranking"
+    ],
+    [
+      "reasoning-logical",
+      "ordering-arrangement"
+    ],
+    [
+      "ga-static",
+      "current-affairs"
+    ],
+    [
+      "ga-geography",
+      "irrigation-methods"
+    ]
+  ],
+  "options": {
+    "en": 400,
+    "hi": 400
+  },
+  "profileSha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41",
+  "manifestSha256": "b9f7689c09bdefe91c97d0bffefbae0e52d46efd42cd3f806c7ebf046b3b592f",
+  "notes": "Only reviewed, section, purpose, source status metadata normalize; original content and Hindi localization exact. Source terminology and source URLs reviewed by named peers. No GD GA/E were authored so not included. Future active registration requires isolated Railway catalog, actual overall timing and exact one-third grading with history/backup and English/Hindi swap tests; no runtime claim."
+}
