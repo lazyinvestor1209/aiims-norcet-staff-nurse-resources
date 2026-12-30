@@ -241,6 +241,8 @@
         "reel.mp4": "6194ff2baabdc6c14b518ebb0fc56b418ad481e3379cb4a4b103b72077854daf"
       },
       "kind": "mcq_reel",
+      "media_commit": "3861021fc0a2aa5cc07c0ec3a36e5ff5619cb433",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-30-1800",
       "questions": [
         "reason-blood-2",
         "reason-code-7"
