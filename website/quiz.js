@@ -186,7 +186,7 @@ function showStudyCompletionNotice(completion){
  document.querySelector('.study-completion-notice')?.remove();const note=document.createElement('div');note.className='study-completion-notice';note.setAttribute('role','status');note.textContent=completion.message;document.body.append(note);addStudyCelebration(note,true);setTimeout(()=>note.remove(),4200);
 }
 function answerStatus(q,selected){return !selected[q.id]?'skipped':selected[q.id]===q.key?'correct':'incorrect'}
-function mountQuiz(md,path,content,render,route,bank=parseBank(md)){
+function mountQuiz(md,path,content,render,route,bank=parseBank(md),presentation=null){
  if(!bank.total)return;
  const historical=typeof successorBankPath==='function'&&Boolean(successorBankPath(path));
  const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
@@ -200,7 +200,7 @@ function mountQuiz(md,path,content,render,route,bank=parseBank(md)){
  root.dataset.scoreable='true';root.dataset.view='setup';
  const tips=el('p','Learning and quick practice use instant feedback and difficulty filters. Timed practice uses the full bank; answers appear after submission.','study-mode-guide muted');intro.append(tips);
  const config=el('div',undefined,'quiz-config');
- const minutes=el('input');minutes.type='number';minutes.min='1';minutes.max='300';minutes.value=String(Number(md.match(/(?:Suggested time|Time limit)\s*:\s*(\d+)\s*minutes/i)?.[1]||Math.min(bank.items.length,135)));
+ const minutes=el('input');minutes.type='number';minutes.min='1';minutes.max='300';minutes.value=String(Number.isSafeInteger(presentation?.defaultTimerMinutes)&&presentation.defaultTimerMinutes>=1&&presentation.defaultTimerMinutes<=300?presentation.defaultTimerMinutes:Number(md.match(/(?:Suggested time|Time limit)\s*:\s*(\d+)\s*minutes/i)?.[1]||Math.min(bank.items.length,135)));
  const timeLabel=el('label','Timer minutes ');timeLabel.append(minutes);
  const neg=el('input');neg.type='checkbox';neg.checked=true;const negLabel=el('label',' Deduct ⅓ for incorrect answers');negLabel.prepend(neg);config.append(timeLabel,negLabel);root.append(config);
  const actions=el('div',undefined,'practice-start-actions');root.append(actions);
