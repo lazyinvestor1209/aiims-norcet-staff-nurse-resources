@@ -20,7 +20,7 @@ PUBLIC_EXTENSIONS = {
     ".jpeg", ".gif", ".webp", ".avif", ".bmp", ".ico", ".woff", ".woff2",
     ".ttf", ".otf", ".webmanifest", ".txt", ".xml", ".md",
 }
-REQUIRED = ("index.html", "site-catalog.json", "ssc-catalog.json", "study-metrics.json",
+REQUIRED = ("index.html", "site-catalog.json", "ssc-catalog.json", "study-metrics.json", "master-series-catalog.json",
             "study-home-metrics.json", "source-audit.json", "title-audit.json",
             "source-cache/Chapters/NORCET-Full-Chapter-Index.md")
 
@@ -54,6 +54,11 @@ def package(site, destination, source_commit):
     if (home_metrics.get("sourceCommit") != source_commit or home_metrics.get("homeSummary") is not True
             or any(home_metrics.get(key) != metrics.get(key) for key in ("schema", "totals", "banks", "missionGoal"))):
         raise RuntimeError("Home inventory does not match the generated full inventory")
+    master_inventory = json.loads((site / "master-series-catalog.json").read_text(encoding="utf-8"))
+    if (set(master_inventory) != {"schema", "sourceCommit", "generatedAt", "masterSeries"}
+            or master_inventory != {key: metrics.get(key) for key in ("schema", "sourceCommit", "generatedAt", "masterSeries")}
+            or not isinstance(master_inventory["masterSeries"], dict)):
+        raise RuntimeError("Master series inventory does not match the generated full inventory")
     # Validate parseability, not clinical accuracy or independent question counts.
     for name in ("site-catalog.json", "ssc-catalog.json", "source-audit.json", "title-audit.json"):
         json.loads((site / name).read_text(encoding="utf-8"))

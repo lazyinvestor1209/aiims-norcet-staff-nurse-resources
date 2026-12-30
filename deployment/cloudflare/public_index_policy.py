@@ -76,14 +76,14 @@ def verify_header_config(headers):
         raise ValueError("Default noindex/security boundary is missing or changed")
     # Retain existing cache revalidation and noindex rules, no broad exceptions.
     private = {
-        "/*", "/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
+        "/*", "/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/master-series-catalog.json", "/site-catalog.json",
         *(host + "/source-cache/*" for host in PUBLIC_ORIGINS),
     }
     if set(blocks) != expected | private | {"/_static/*"}:
         raise ValueError("Unexpected header rule outside the reviewed public inventory")
     if blocks["/_static/*"] != ["Cache-Control: public, max-age=31536000, immutable"]:
         raise ValueError("Fingerprint cache rule must only set immutable caching")
-    for rule in ("/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
+    for rule in ("/source-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/master-series-catalog.json", "/site-catalog.json"):
         if blocks[rule] != ["Cache-Control: no-cache"]:
             raise ValueError("Missing existing cache revalidation rule")
     for host in PUBLIC_ORIGINS:

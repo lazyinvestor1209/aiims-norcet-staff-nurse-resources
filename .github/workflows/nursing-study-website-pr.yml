@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 2
       - name: Check exact deployed Nursing homepage brand contract
         run: |
           bash deployment/verify-published-homepage.sh website/index.html
@@ -62,6 +63,25 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Build candidate catalog and metrics
         run: python website/build-site-data.py
+      - name: Master Series before/after stable-frame and compact inventory benchmark
+        env:
+          MASTER_PERF_OUTPUT: ${{ runner.temp }}/master-performance
+        run: |
+          # Always retain candidate-only frame/shard assertions. The exact, pinned
+          # baseline runs only when intentionally introduced or updated.
+          export MASTER_PERF_COMPARE=0
+          if git diff --name-only HEAD^1 HEAD -- deployment/test-fixtures/master-series-before-stable-frame-513cc41.js | grep -Fxq 'deployment/test-fixtures/master-series-before-stable-frame-513cc41.js'; then
+            export MASTER_PERF_COMPARE=1
+          fi
+          python website/master-performance-smoke.py
+      - name: Retain Master Series benchmark screenshots and measurements
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: master-series-performance
+          path: ${{ runner.temp }}/master-performance/
+          if-no-files-found: ignore
+          retention-days: 5
       - name: JustMockAI branding across generated public pages and responsive themes
         run: python website/brand-smoke.py
       - name: SSC shared progress, series and button layout at desktop and phone widths
