@@ -105,7 +105,7 @@ function fake(slot) {
   ctx.workflowId=workflowId;
   return ctx;
 }
-const due=(route,hour)=>dueSlots(at(hour)).find(s=>s.route.id===route);
+const due=(route,hour)=>dueSlots(at(hour)).find(s=>s.route.id===route&&s.hour===hour);
 const run=(slot,ctx,{armed=true,storage=new MemoryStorage(),clock=()=>at(slot.hour)}={})=>
   runRecovery({slot,github:new GitHub("test-only-owner-token",ctx.fetch),storage,clock,armed});
 const workflowRun=(ctx,route,status="in_progress",conclusion=null,event="schedule")=>({id:500,workflow_id:ctx.workflowId(route),
