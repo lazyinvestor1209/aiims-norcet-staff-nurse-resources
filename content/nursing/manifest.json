@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "kind": "nursing-canonical-practice-registry",
+  "state": "candidate-not-active",
+  "activeBankIds": [],
+  "candidateBankIds": [
+    "nursing:anatomy-physiology:body-organization-homeostasis:v1",
+    "nursing:endocrine:medullary-anaplastic-thyroid:v1"
+  ],
+  "banks": [
+    {
+      "bankId": "nursing:anatomy-physiology:body-organization-homeostasis:v1",
+      "legacyPath": "Chapters/Anatomy-and-Physiology/MCQs/01-Body-Organization-and-Homeostasis-20-MCQs.md",
+      "path": "banks/c7c3eed6e2cba79e8546f77383154c8765f01c852d73de237912173b1864f83c.json",
+      "sha256": "1d654cb9e67e2e2bd2ce6644192a91504cfe36b60703de4470cf28f56ad2515f",
+      "bytes": 19513,
+      "signature": "f02b9f47-20",
+      "scoreable": 20,
+      "slots": 20
+    },
+    {
+      "bankId": "nursing:endocrine:medullary-anaplastic-thyroid:v1",
+      "legacyPath": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+      "path": "banks/4c41febe0de4ea35b467617e595fd44031e49cb955d07ab9c3bbaa4ba73c1479.json",
+      "sha256": "c1c7a470a1d669c993307a86b5d98afe5d8807a3c5d8fcc4631592e38220a05d",
+      "bytes": 51201,
+      "signature": "5c142aee-20",
+      "scoreable": 20,
+      "slots": 20
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "schema": 1,
+  "kind": "nursing-canonical-practice-bank",
+  "state": "candidate-not-active",
+  "bankId": "nursing:anatomy-physiology:body-organization-homeostasis:v1",
+  "exam": "nursing",
+  "chapterId": "Anatomy-and-Physiology",
+  "purpose": "practice",
+  "locale": "und",
+  "presentation": {
+    "title": "Body organization, anatomical terms and homeostasis — 20 NORCET-style MCQs",
+    "defaultTimerMinutes": 20
+  },
+  "source": {
+    "kind": "legacy-markdown",
+    "commit": "630e9772a0a57de37492f210240b7fb1eecb477e",
+    "path": "Chapters/Anatomy-and-Physiology/MCQs/01-Body-Organization-and-Homeostasis-20-MCQs.md",
+    "blob": "a95e476ecdf06fc1e3404bc12d7e3daa016cdc67",
+    "sourceSha256": "a3735fa4e77bc5318dd419a1bc1aa866b748e48de65856d8f6cf90d7c5a93559",
+    "review": "inherit-existing-publication-only"
+  },
+  "legacy": {
+    "path": "Chapters/Anatomy-and-Physiology/MCQs/01-Body-Organization-and-Homeostasis-20-MCQs.md",
+    "slots": 20,
+    "total": 20,
+    "rejected": [],
+    "signature": "f02b9f47-20",
+    "sourceFingerprint": "3be5230f-16512",
+    "practiceKeys": [
+      "d6097d87-193",
+      "73f88322-172",
+      "f2104bc3-176",
+      "33b8f0be-156",
+      "eea7002-165",
+      "29f382d6-144",
+      "2408faf7-309",
+      "60e21f06-195",
+      "2c53ba99-168",
+      "4a2889f7-137",
+      "586d3dc7-250",
+      "7803dc34-247",
+      "7475dec4-255",
+      "4c205182-167",
+      "6d26978a-194",
+      "1a949117-271",
+      "f175f5fc-154",
+      "ee0c402a-202",
+      "f7e257d4-331",
+      "b0866625-152"
+    ]
+  },
+  "questions": [
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:1-0",
+      "legacyId": "1-0",
+      "stem": "A wound lies closer to the elbow than another wound on the same forearm. Which term describes the first wound relative to the second?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Proximal",
+        "Distal",
+        "Superficial",
+        "Contralateral"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Proximal**\n\nProximal ka matlab limb ke attachment point ke paas hona hai. Elbow ke paas wala wound wrist ke paas wale wound se proximal hai.\n\n**Baaki options kyun sahi nahi hain?** Distal attachment se door hota hai. Superficial skin ke paas hota hai. Contralateral opposite side ko kehte hain.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:2-1",
+      "legacyId": "2-1",
+      "stem": "An imaging report divides the body into anterior and posterior portions. Which plane was used?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Sagittal plane",
+        "Transverse plane",
+        "Oblique plane",
+        "Coronal plane"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Coronal plane**\n\nCoronal plane body ko front aur back portions mein divide karta hai. Is plane mein chest ki front aur back structures ka relation samajh sakte hain.\n\n**Baaki options kyun sahi nahi hain?** Sagittal left-right divide karta hai. Transverse upper-lower divide karta hai. Oblique diagonal direction mein hota hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:3-2",
+      "legacyId": "3-2",
+      "stem": "A CT image shows a horizontal cross-section of the abdomen. Which plane does it represent?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Frontal plane",
+        "Parasagittal plane",
+        "Transverse plane",
+        "Midsagittal plane"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Transverse plane**\n\nTransverse plane body ko upper aur lower parts mein divide karta hai. CT ke axial slices commonly isi orientation mein dikhte hain.\n\n**Baaki options kyun sahi nahi hain?** Midsagittal equal left-right halves banata hai. Frontal front-back divide karta hai. Parasagittal unequal left-right parts banata hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:4-3",
+      "legacyId": "4-3",
+      "stem": "In the standard anatomical position, where is the radius relative to the ulna?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Deep to the ulna",
+        "Lateral",
+        "Medial",
+        "Posterior in every position"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Lateral**\n\nAnatomical position mein palms forward hoti hain. Radius thumb ki taraf hoti hai, jo body midline se door hai. Isliye radius lateral hai.\n\n**Baaki options kyun sahi nahi hain?** Ulna little finger ki taraf medial hai. Posterior aur deep is side-to-side relationship ko describe nahi karte.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:5-4",
+      "legacyId": "5-4",
+      "stem": "A nurse documents a lesion on the same side as a patient's previous injury. Which term is correct?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Intermediate",
+        "Ipsilateral",
+        "Contralateral",
+        "Bilateral"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Ipsilateral**\n\nIpsilateral ka matlab body ki same side hota hai. Agar dono findings right side par hain toh woh ipsilateral hain.\n\n**Baaki options kyun sahi nahi hain?** Contralateral opposite side hai. Bilateral dono sides hai. Intermediate do structures ke beech ka relation hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:6-5",
+      "legacyId": "6-5",
+      "stem": "A patient lies on the back with the face directed upward. Which position is described?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Supine",
+        "Prone",
+        "Left lateral",
+        "Sims position"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Supine**\n\nSupine mein patient peeth ke bal leta hai aur face upar hota hai. Examination aur procedures mein position accurately document karna important hai.\n\n**Baaki options kyun sahi nahi hain?** Prone mein face neeche hota hai. Lateral mein patient side par hota hai. Sims semi-prone side position hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:7-6",
+      "legacyId": "7-6",
+      "stem": "During assessment, a nurse notes that the sternum lies closer to the midline than the nipples. Which relationship is correct?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "The sternum is distal to the nipples",
+        "The sternum is lateral to the nipples",
+        "The sternum is inferior to both nipples by definition",
+        "The sternum is medial to the nipples"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. The sternum is medial to the nipples**\n\nMedial ka matlab body ki center line ke paas hona hai. Sternum chest ke center mein hota hai.\n\n**Baaki options kyun sahi nahi hain?** Distal limb attachment se distance batata hai. Lateral midline se door hota hai. Inferior neeche ki direction hai, jo yahan defining relation nahi hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:8-7",
+      "legacyId": "8-7",
+      "stem": "A penetrating injury reaches the heart but not the lungs. Which serous cavity immediately surrounds the heart?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Peritoneal cavity",
+        "Cranial cavity",
+        "Pericardial cavity",
+        "Pleural cavity"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Pericardial cavity**\n\nHeart ke aas-paas pericardial membranes hoti hain. Inke beech potential space ko pericardial cavity kehte hain.\n\n**Baaki options kyun sahi nahi hain?** Pleural cavity lungs ke around hai. Peritoneal cavity abdomen se related hai. Cranial cavity brain ko contain karti hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:9-8",
+      "legacyId": "9-8",
+      "stem": "A patient has pain in the right lower abdominal quadrant. Which structure is commonly located there?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Gastric fundus",
+        "Left adrenal gland",
+        "Appendix",
+        "Spleen"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Appendix**\n\nAppendix aam taur par cecum se judi hoti hai jo right lower abdomen mein hai. Position vary kar sakti hai, isliye pain location alone diagnosis nahi karti.\n\n**Baaki options kyun sahi nahi hain?** Spleen left upper abdomen mein hai. Gastric fundus upper left side hai. Left adrenal gland left kidney ke upar hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:10-9",
+      "legacyId": "10-9",
+      "stem": "Which anatomical structure separates the thoracic and abdominal cavities?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Pelvic floor",
+        "Diaphragm",
+        "Mediastinum",
+        "Peritoneum"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Diaphragm**\n\nDiaphragm ek dome-shaped muscle hai jo chest aur abdomen ke beech partition banati hai. Ye breathing mein bhi kaam karti hai.\n\n**Baaki options kyun sahi nahi hain?** Mediastinum chest ka central region hai. Peritoneum abdominal serous membrane hai. Pelvic floor pelvis ke neeche support deta hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:11-10",
+      "legacyId": "11-10",
+      "stem": "A patient's body temperature rises and sweating increases until temperature moves toward normal. Which regulatory mechanism is operating?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Negative feedback",
+        "Positive feedback",
+        "Feedforward alone",
+        "Loss of homeostasis without compensation"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Negative feedback**\n\nNegative feedback mein body change ke opposite direction mein response deti hai. Sweating heat loss badhati hai aur temperature normal taraf laati hai.\n\n**Baaki options kyun sahi nahi hain?** Positive feedback initial change ko amplify karta hai. Feedforward anticipated change se pehle response hai. Yahan active compensation ho rahi hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:12-11",
+      "legacyId": "12-11",
+      "stem": "During labor, cervical stretching stimulates oxytocin release, which increases uterine contractions and further stretching. Which mechanism is illustrated?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Negative feedback",
+        "Passive diffusion",
+        "Osmotic equilibrium",
+        "Positive feedback"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Positive feedback**\n\nPositive feedback mein response initial stimulus ko aur badhata hai. Labor mein contractions aur cervical stretching ek doosre ko reinforce karte hain jab tak delivery se cycle end hoti hai.\n\n**Baaki options kyun sahi nahi hain?** Negative feedback change ko oppose karta hai. Diffusion particles ka movement hai. Osmotic equilibrium water balance ka concept hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:13-12",
+      "legacyId": "13-12",
+      "stem": "A patient's blood pressure falls after standing and the heart rate rises within seconds. Which component detects the initial change?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Skeletal muscle motor end plates",
+        "Pancreatic beta cells",
+        "Pulmonary surfactant cells",
+        "Arterial baroreceptors"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Arterial baroreceptors**\n\nBaroreceptors arterial walls ka stretch sense karte hain. BP girne par stretch kam hota hai aur brain autonomic response adjust karta hai.\n\n**Baaki options kyun sahi nahi hain?** Motor end plates muscles activate karti hain. Beta cells glucose sense karti hain. Surfactant cells alveoli ki stability maintain karti hain.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:14-13",
+      "legacyId": "14-13",
+      "stem": "Which structure is the principal integrating center for regulation of core body temperature?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Occipital cortex",
+        "Corpus callosum",
+        "Hypothalamus",
+        "Cerebellum"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Hypothalamus**\n\nHypothalamus temperature signals integrate karta hai aur sweating ya shivering jaise responses activate kar sakta hai.\n\n**Baaki options kyun sahi nahi hain?** Cerebellum coordination karta hai. Occipital cortex vision process karta hai. Corpus callosum hemispheres ko connect karta hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:15-14",
+      "legacyId": "15-14",
+      "stem": "A physiological variable returns toward its normal range after a disturbance. What is this maintenance of internal stability called?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Hemolysis",
+        "Homeostasis",
+        "Metastasis",
+        "Hemostasis"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Homeostasis**\n\nHomeostasis ka matlab body apne internal conditions ko suitable range mein maintain karti hai. Glucose, temperature aur pH iske examples hain.\n\n**Baaki options kyun sahi nahi hain?** Metastasis cancer spread hai. Hemostasis bleeding rokne ka process hai. Hemolysis RBC tootna hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:16-15",
+      "legacyId": "16-15",
+      "stem": "A patient has extensive burns with loss of body water. Which homeostatic response normally helps conserve water?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "Increased ADH release",
+        "Decreased thirst in every case",
+        "Reduced renal water reabsorption",
+        "Complete suppression of aldosterone during volume loss"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Increased ADH release**\n\nVolume ya water loss par ADH kidney ko water retain karne ka signal deta hai. Isse urine mein water loss kam ho sakta hai.\n\n**Baaki options kyun sahi nahi hain?** Thirst usually increase ho sakti hai. Renal water reabsorption badh sakti hai. Volume loss RAAS activate kar sakta hai.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:17-16",
+      "legacyId": "17-16",
+      "stem": "Which level of organization consists of several tissue types working together for a specific function?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Organ",
+        "Organelle",
+        "Cell",
+        "Organ system"
+      ],
+      "key": "A",
+      "explanation": "**Correct: A. Organ**\n\nHeart jaise organ mein muscle, nerves aur connective tissues milkar ek function karte hain. Isi level ko organ kehte hain.\n\n**Baaki options kyun sahi nahi hain?** Organelle cell ke andar structure hai. Cell basic living unit hai. Organ system multiple organs ka group hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:18-17",
+      "legacyId": "18-17",
+      "stem": "A nurse palpates the abdomen for an enlarged liver. In which region is most of the normal liver situated?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Left lower quadrant",
+        "Right lower quadrant",
+        "Left iliac fossa",
+        "Right upper quadrant"
+      ],
+      "key": "D",
+      "explanation": "**Correct: D. Right upper quadrant**\n\nLiver ka bada portion right ribs ke neeche right upper abdomen mein hota hai. Kuch hissa midline cross karta hai.\n\n**Baaki options kyun sahi nahi hain?** Left lower aur iliac region mainly lower bowel se related hain. Right lower quadrant mein cecum aur appendix commonly hote hain.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:19-18",
+      "legacyId": "19-18",
+      "stem": "Why can inflammation of the diaphragm produce pain felt near the shoulder?",
+      "extra": "**Difficulty:** Difficult | **Priority:** High",
+      "options": [
+        "All abdominal organs receive only radial nerve supply",
+        "Shoulder skin directly secretes pleural fluid",
+        "Shared cervical spinal segments receive diaphragmatic and shoulder-region sensory input",
+        "The diaphragm is located inside the shoulder joint"
+      ],
+      "key": "C",
+      "explanation": "**Correct: C. Shared cervical spinal segments receive diaphragmatic and shoulder-region sensory input**\n\nDiaphragm ki sensory supply ka central hissa phrenic nerve C3–C5 se related hai. Shoulder region ke signals bhi overlapping spinal segments tak jaate hain. Brain pain ko shoulder mein feel kar sakta hai.\n\n**Baaki options kyun sahi nahi hain?** Diaphragm shoulder joint mein nahi hai. Radial nerve abdominal organs ki sole supply nahi hai. Skin pleural fluid nahi banati.",
+      "optionRationales": null,
+      "difficulty": "difficult"
+    },
+    {
+      "id": "nursing:anatomy-physiology:body-organization-homeostasis:v1:20-19",
+      "legacyId": "20-19",
+      "stem": "A nurse describes the skin relative to the underlying skeletal muscle. Which term is appropriate?",
+      "extra": "**Difficulty:** Medium | **Priority:** Medium",
+      "options": [
+        "Inferior",
+        "Superficial",
+        "Proximal",
+        "Distal"
+      ],
+      "key": "B",
+      "explanation": "**Correct: B. Superficial**\n\nSuperficial ka matlab body surface ke paas hota hai. Skin muscle se zyada surface par hai.\n\n**Baaki options kyun sahi nahi hain?** Proximal aur distal attachment se distance batate hain. Inferior neeche ki direction batata hai.",
+      "optionRationales": null,
+      "difficulty": "medium"
+    }
+  ]
+}
