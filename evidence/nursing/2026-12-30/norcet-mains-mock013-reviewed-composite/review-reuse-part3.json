@@ -1,0 +1,758 @@
+{
+  "schema": 1,
+  "status": "independent clinical/source, English and difficulty review PASS",
+  "reviewedCandidateCommit": "58041e05dc2a773c1e2e1d3eac33e54657e19b24",
+  "reviewedCandidateBlob": "3ac0a62ca68fd0d50a6328c7a7f22603f9df4cb6",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "target": "NORCET Mains Mock 013",
+  "scope": "reuse-065..096",
+  "canonicalExact": true,
+  "normalizedStemUniqueAmong128": true,
+  "rows": [
+    {
+      "selectionId": "reuse-065",
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
+      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
+      "sourceQuestionDigest": "765e787d85b02326e2f3f338dcc09867467fe7d63595c1a34fa45a61139e8eec",
+      "questionId": "42-17",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.niams.nih.gov/health-topics/reactive-arthritis",
+        "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/reactive-arthritis"
+      ],
+      "sourceLocator": "NIAMS reactive arthritis symptoms: characteristic palm/sole rash",
+      "optionRationales": [
+        "Reactive arthritis can cause thickened crusted skin lesions on the palms and soles, termed keratoderma blennorrhagicum. Report the finding for clinical assessment.",
+        "Malar erythema is redness over the cheeks and nasal bridge, not this plantar eruption.",
+        "Sclerodactyly is tightening of the skin over the fingers, often associated with systemic sclerosis.",
+        "A heliotrope eruption is a violet eyelid rash associated with inflammatory myopathy."
+      ],
+      "rationale": "A. Correct. Reactive arthritis can cause thickened crusted skin lesions on the palms and soles, termed keratoderma blennorrhagicum. Report the finding for clinical assessment.\n\nB. Incorrect. Malar erythema is redness over the cheeks and nasal bridge, not this plantar eruption.\n\nC. Incorrect. Sclerodactyly is tightening of the skin over the fingers, often associated with systemic sclerosis.\n\nD. Incorrect. A heliotrope eruption is a violet eyelid rash associated with inflammatory myopathy.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-066",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/10-Primary-Sclerosing-Cholangitis-20-MCQs.md",
+      "sourceBlob": "44b446e3cd3198711bfe992ea55a0071ec1a39ad",
+      "sourceQuestionDigest": "91a5bca4655eb51eded82b2ac02c924a82324f28c8fe333d235a8d68ffa78c9d",
+      "questionId": "2-1",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=5"
+      ],
+      "sourceLocator": "AASLD PSC practice guidance: diagnostic imaging, alternating strictures and relatively dilated segments",
+      "optionRationales": [
+        "A single cystic duct stone suggests gallstone disease, not the characteristic multifocal duct pattern.",
+        "Several narrowed bile duct segments with normal or dilated segments between them create a beaded appearance. This supports large-duct PSC after other causes are excluded.",
+        "Uniform widening alone lacks the alternating narrowed segments.",
+        "A cyst in the pancreatic tail is not the characteristic biliary imaging finding."
+      ],
+      "rationale": "A. Incorrect. A single cystic duct stone suggests gallstone disease, not the characteristic multifocal duct pattern.\n\nB. Correct. Several narrowed bile duct segments with normal or dilated segments between them create a beaded appearance. This supports large-duct PSC after other causes are excluded.\n\nC. Incorrect. Uniform widening alone lacks the alternating narrowed segments.\n\nD. Incorrect. A cyst in the pancreatic tail is not the characteristic biliary imaging finding.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-067",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/08-Chikungunya-20-MCQs.md",
+      "sourceBlob": "8906ad507116a30111cf3340d0371b86d5ab314d",
+      "sourceQuestionDigest": "269e69f3c4ff2aa2dad9a7394808595e47509cfe9cc2019597ea420bbf61566a",
+      "questionId": "10-9",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/chikungunya/hcp/treatment-prevention/index.html"
+      ],
+      "sourceLocator": "CDC treatment: acetaminophen while dengue has not been excluded",
+      "optionRationales": [
+        "Combining NSAIDs increases adverse effects and bleeding risk; avoid NSAIDs while dengue is possible.",
+        "Anticoagulants are not treatments for viral joint pain and can increase bleeding risk.",
+        "Paracetamol is the preferred fever/pain medicine when appropriate until dengue is excluded. Use as prescribed and arrange clinical assessment.",
+        "Aspirin inhibits platelet function and is unsuitable when dengue-related bleeding is possible."
+      ],
+      "rationale": "A. Incorrect. Combining NSAIDs increases adverse effects and bleeding risk; avoid NSAIDs while dengue is possible.\n\nB. Incorrect. Anticoagulants are not treatments for viral joint pain and can increase bleeding risk.\n\nC. Correct. Paracetamol is the preferred fever/pain medicine when appropriate until dengue is excluded. Use as prescribed and arrange clinical assessment.\n\nD. Incorrect. Aspirin inhibits platelet function and is unsuitable when dengue-related bleeding is possible.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-068",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceQuestionDigest": "d273066b1629b2283290b76e68cfcbe4a5962a46a3147465be6b5525f2edda3e",
+      "questionId": "28-7",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/types-of-hormone-replacement-therapy-hrt/"
+      ],
+      "sourceLocator": "NHS HRT treatment routines: sequential vs continuous combined",
+      "optionRationales": [
+        "Taking both hormones just once yearly is not a usual sequential regimen.",
+        "Estrogen is normally taken regularly throughout the cycle in sequential combined HRT.",
+        "Progestogen protects the uterine lining during systemic estrogen treatment when the uterus is present.",
+        "Sequential combined HRT gives estrogen continuously and progestogen for part of each cycle. A planned withdrawal bleed can follow; unexpected bleeding requires assessment."
+      ],
+      "rationale": "A. Incorrect. Taking both hormones just once yearly is not a usual sequential regimen.\n\nB. Incorrect. Estrogen is normally taken regularly throughout the cycle in sequential combined HRT.\n\nC. Incorrect. Progestogen protects the uterine lining during systemic estrogen treatment when the uterus is present.\n\nD. Correct. Sequential combined HRT gives estrogen continuously and progestogen for part of each cycle. A planned withdrawal bleed can follow; unexpected bleeding requires assessment.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-069",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/08A-Peripheral-IV-Access-and-Maintenance-22-MCQs.md",
+      "sourceBlob": "85ddd901b207aed96fa6d43f8f11ae1431fb6783",
+      "sourceQuestionDigest": "5993b4582af2b15a6ae321fef3df75ac8eac587750b42c5feab25c6e9adc40c2",
+      "questionId": "6-5",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/management_of_peripheral_intravenous_catheters_clinical_care_standard_-_accessible_pdf.pdf#page=23",
+        "https://www.health.qld.gov.au/__data/assets/pdf_file/0021/1450191/Vascular-access-device-clinical-management-for-Infection-Prevention.pdf#page=58"
+      ],
+      "sourceLocator": "Australian PIVC clinical care standard quality statement 4: gauge/length and site for clinical needs; Queensland Health appendix 2 smallest compatible gauge/length",
+      "optionRationales": [
+        "A smaller catheter that still delivers the ordered therapy can avoid unnecessary vessel trauma. Vein, flow and treatment all matter.",
+        "A larger catheter occupies more of a small vein and does not always lessen irritation.",
+        "Any catheter can infiltrate. Inspect the site and assess the patient according to policy.",
+        "Catheter selection must consider the prescribed treatment, flow, vein and expected duration."
+      ],
+      "rationale": "A. Correct. A smaller catheter that still delivers the ordered therapy can avoid unnecessary vessel trauma. Vein, flow and treatment all matter.\n\nB. Incorrect. A larger catheter occupies more of a small vein and does not always lessen irritation.\n\nC. Incorrect. Any catheter can infiltrate. Inspect the site and assess the patient according to policy.\n\nD. Incorrect. Catheter selection must consider the prescribed treatment, flow, vein and expected duration.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-070",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceQuestionDigest": "b60b7dccc5eaa79f9c80a64a07c8ccb8db4a328a69f2cbd099b5880f556fecd1",
+      "questionId": "8-7",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/mesh?LinkName=medgen_mesh&from_uid=108912",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7778149/"
+      ],
+      "sourceLocator": "NLM glycogenolysis MeSH and Carbohydrate Metabolism Figure 9",
+      "optionRationales": [
+        "Glycogen consists of glucose units, not fructose. Phosphorylase does not release fructose.",
+        "Glycogen phosphorylase releases glucose-1-phosphate. Phosphoglucomutase converts it to glucose-6-phosphate, bypassing the ATP-requiring hexokinase step for free glucose.",
+        "Lactose contains glucose and galactose and is not a product of glycogen breakdown.",
+        "Acetyl-CoA is formed in later stages of metabolism, not directly by glycogen phosphorylase."
+      ],
+      "rationale": "A. Incorrect. Glycogen consists of glucose units, not fructose. Phosphorylase does not release fructose.\n\nB. Correct. Glycogen phosphorylase releases glucose-1-phosphate. Phosphoglucomutase converts it to glucose-6-phosphate, bypassing the ATP-requiring hexokinase step for free glucose.\n\nC. Incorrect. Lactose contains glucose and galactose and is not a product of glycogen breakdown.\n\nD. Incorrect. Acetyl-CoA is formed in later stages of metabolism, not directly by glycogen phosphorylase.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-071",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/06-Aplastic-Anemia-30-MCQs.md",
+      "sourceBlob": "5eecda1b63da4e7a453a9c1c2097216def766e0e",
+      "sourceQuestionDigest": "9fd079099c35db66c253c6d137f0e7498b7888efe5bf34be335554b90d4676f6",
+      "questionId": "25-24",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://academic.oup.com/cid/article/52/4/e56/382256",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393468/"
+      ],
+      "sourceLocator": "IDSA neutropenic fever guideline 2010 update, definitions; recent observational study limitations",
+      "optionRationales": [
+        "Tympanic measurement avoids rectal instrumentation; use only when suitable and reliable under local policy.",
+        "Axillary measurement does not injure rectal mucosa but can be less accurate. Follow the local protocol for appropriate temperature route.",
+        "Rectal insertion may damage mucosa, permitting bacterial entry or bleeding. In profound neutropenia with thrombocytopenia, it is generally avoided; follow the patient's monitoring protocol.",
+        "Oral measurement may be suitable if the patient can cooperate and the oral mucosa is not injured. Use an alternative if contraindicated."
+      ],
+      "rationale": "A. Incorrect. Tympanic measurement avoids rectal instrumentation; use only when suitable and reliable under local policy.\n\nB. Incorrect. Axillary measurement does not injure rectal mucosa but can be less accurate. Follow the local protocol for appropriate temperature route.\n\nC. Correct. Rectal insertion may damage mucosa, permitting bacterial entry or bleeding. In profound neutropenia with thrombocytopenia, it is generally avoided; follow the patient's monitoring protocol.\n\nD. Incorrect. Oral measurement may be suitable if the patient can cooperate and the oral mucosa is not injured. Use an alternative if contraindicated.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-072",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/12D-Medullary-and-Anaplastic-Thyroid-Cancer-20-MCQs.md",
+      "sourceBlob": "276db04fbb1c02da928db9b53446f3b3994e54a9",
+      "sourceQuestionDigest": "d4f4fde3aedde2a26bacdd5c29701f8bc04a7616c66065dd0f4452270b5da23c",
+      "questionId": "08-7",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      ],
+      "sourceLocator": "ATA revised medullary thyroid carcinoma guidelines, section N (Recommendation 31): thyroid hormone replacement, not TSH suppression.",
+      "optionRationales": [
+        "High TSH is not used to prevent medullary thyroid carcinoma metastasis. A high TSH can indicate inadequate thyroid hormone replacement.",
+        "TSH targets depend on cancer type and individual risk. Suppression is not recommended routinely for medullary carcinoma, which originates in parafollicular C cells.",
+        "Total thyroidectomy removes the source of thyroid hormone. Levothyroxine replacement is generally required to maintain normal thyroid function.",
+        "Medullary carcinoma arises from parafollicular C cells rather than thyroid follicular cells. These cancer cells do not require routine TSH suppression; levothyroxine is used to maintain normal thyroid function."
+      ],
+      "rationale": "A. Incorrect. High TSH is not used to prevent medullary thyroid carcinoma metastasis. A high TSH can indicate inadequate thyroid hormone replacement.\n\nB. Incorrect. TSH targets depend on cancer type and individual risk. Suppression is not recommended routinely for medullary carcinoma, which originates in parafollicular C cells.\n\nC. Incorrect. Total thyroidectomy removes the source of thyroid hormone. Levothyroxine replacement is generally required to maintain normal thyroid function.\n\nD. Correct. Medullary carcinoma arises from parafollicular C cells rather than thyroid follicular cells. These cancer cells do not require routine TSH suppression; levothyroxine is used to maintain normal thyroid function.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-073",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceQuestionDigest": "1a13ec822b49c8fbd055beed44b711ef45387e0f64533fc425f1179cb81c2018",
+      "questionId": "11-10",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/meconium-aspiration-syndrome",
+        "https://nhm.hp.gov.in/storage/app/media/FBNC%20Training%20module%20updated%2024%20June%202023_compressed.pdf#page=109",
+        "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Meconium-Aspiration-Syndrome-MAS.pdf#page=3"
+      ],
+      "sourceLocator": "NHM Himachal Pradesh FBNC training module p107 (PDF109) Fig11.1; Western Australia neonatal MAS guideline diagnosis p3",
+      "optionRationales": [
+        "Meconium exposure, respiratory distress and patchy radiographic changes with air trapping and collapse support meconium aspiration syndrome. Clinical assessment must also consider other causes.",
+        "Cephalhematoma is a localized scalp collection, not a cause of these pulmonary findings.",
+        "Temporary neonatal breast enlargement does not explain respiratory distress or lung opacities.",
+        "Developmental hip dysplasia affects the hip joints and does not explain the chest radiograph."
+      ],
+      "rationale": "A. Correct. Meconium exposure, respiratory distress and patchy radiographic changes with air trapping and collapse support meconium aspiration syndrome. Clinical assessment must also consider other causes.\n\nB. Incorrect. Cephalhematoma is a localized scalp collection, not a cause of these pulmonary findings.\n\nC. Incorrect. Temporary neonatal breast enlargement does not explain respiratory distress or lung opacities.\n\nD. Incorrect. Developmental hip dysplasia affects the hip joints and does not explain the chest radiograph.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-074",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/11B-Pelvic-Floor-Prolapse-Expansion-Q31-40.md",
+      "sourceBlob": "5e934e5b0f650e9222c0670b71d540a2d93a2643",
+      "sourceQuestionDigest": "fb0131ebc5dcc62d8305b3011376a2d8a1d68bf5125b3aa84eea1ac2c7458c13",
+      "questionId": "35-4",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.rcog.org.uk/media/bqikwcos/pi_pop_updatelarge.pdf#page=11"
+      ],
+      "sourceLocator": "RCOG pelvic organ prolapse information, uterine prolapse surgery and sacrohysteropexy.",
+      "optionRationales": [
+        "Anterior colporrhaphy repairs supporting tissue of the front vaginal wall. It is not the procedure that suspends the uterus to the sacrum.",
+        "Sacrohysteropexy preserves the uterus and anchors it toward the sacrum using mesh. This is a uterus-preserving option; risks and alternatives need specialist discussion.",
+        "Total vaginal hysterectomy removes the uterus, contrary to the patient's wish to preserve it.",
+        "Colpocleisis closes the vaginal canal to treat prolapse. It does not suspend the uterus to the sacrum."
+      ],
+      "rationale": "A. Incorrect. Anterior colporrhaphy repairs supporting tissue of the front vaginal wall. It is not the procedure that suspends the uterus to the sacrum.\n\nB. Correct. Sacrohysteropexy preserves the uterus and anchors it toward the sacrum using mesh. This is a uterus-preserving option; risks and alternatives need specialist discussion.\n\nC. Incorrect. Total vaginal hysterectomy removes the uterus, contrary to the patient's wish to preserve it.\n\nD. Incorrect. Colpocleisis closes the vaginal canal to treat prolapse. It does not suspend the uterus to the sacrum.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-075",
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/07-Inflammatory-Myopathies-and-Spondyloarthritis-24-MCQs.md",
+      "sourceBlob": "244751a86fc314149423239666c5325c4f1cee51",
+      "sourceQuestionDigest": "d706537999aa7fb288906a0ed60a9ac72e035a605b669d05ffb099ad7083b770",
+      "questionId": "35-10",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.niams.nih.gov/health-topics/psoriatic-arthritis",
+        "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/psoriatic-arthritis"
+      ],
+      "sourceLocator": "NIAMS symptoms: possible joint symptoms before rash; scalp and nail changes; family risk",
+      "optionRationales": [
+        "Clear exposed skin does not exclude psoriasis; plaques can occur at hidden sites or follow joint symptoms.",
+        "Dental examination is not the relevant assessment for concealed psoriasis.",
+        "Personal and family history and examination of scalp and nails can identify clues to psoriatic arthritis even without obvious plaques.",
+        "Shoe size does not diagnose inflammatory arthritis. Assess joint, skin and nail findings."
+      ],
+      "rationale": "A. Incorrect. Clear exposed skin does not exclude psoriasis; plaques can occur at hidden sites or follow joint symptoms.\n\nB. Incorrect. Dental examination is not the relevant assessment for concealed psoriasis.\n\nC. Correct. Personal and family history and examination of scalp and nails can identify clues to psoriatic arthritis even without obvious plaques.\n\nD. Incorrect. Shoe size does not diagnose inflammatory arthritis. Assess joint, skin and nail findings.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-076",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/10-Immune-Thrombocytopenia-ITP-30-MCQs.md",
+      "sourceBlob": "e24f78e7c405226dad87b4e6e911f77752dfac1b",
+      "sourceQuestionDigest": "6b08acdabef2c589f6c517950acd2ac07f5f0e3d420100f692cc55f37367723e",
+      "questionId": "6-5",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://ashpublications.org/bloodadvances/article/3/22/3780/428877/Updated-international-consensus-report-on-the"
+      ],
+      "sourceLocator": "Updated international consensus report on ITP, classification by duration.",
+      "optionRationales": [
+        "Newly diagnosed immune thrombocytopenia (ITP) generally covers the first three months after diagnosis. Seven months is beyond that category.",
+        "Chronic ITP lasts longer than twelve months. This patient's seven-month duration is below that threshold.",
+        "Heparin-induced thrombocytopenia (HIT) is a separate immune reaction associated with heparin exposure. Duration alone does not indicate HIT.",
+        "Persistent ITP is the category after the initial three months and through twelve months. Seven months falls within that interval."
+      ],
+      "rationale": "A. Incorrect. Newly diagnosed immune thrombocytopenia (ITP) generally covers the first three months after diagnosis. Seven months is beyond that category.\n\nB. Incorrect. Chronic ITP lasts longer than twelve months. This patient's seven-month duration is below that threshold.\n\nC. Incorrect. Heparin-induced thrombocytopenia (HIT) is a separate immune reaction associated with heparin exposure. Duration alone does not indicate HIT.\n\nD. Correct. Persistent ITP is the category after the initial three months and through twelve months. Seven months falls within that interval.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-077",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceQuestionDigest": "4e9acdd7062b529bfd604092e91c3cc0ff45bb68cd0671b0a06625a04941ae1d",
+      "questionId": "011-10",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+      ],
+      "sourceLocator": "OpenStax 7.2 anterior skull nasal cavity/septum",
+      "optionRationales": [
+        "The nasal septum is the central wall made partly of bone and cartilage that separates the two nasal passages.",
+        "The hard palate forms the bony front of the roof of the mouth, below the nasal cavity.",
+        "The inferior nasal concha projects from the side wall and helps condition inhaled air.",
+        "The vestibule is the initial area inside the nostril, not the central dividing wall."
+      ],
+      "rationale": "A. Correct. The nasal septum is the central wall made partly of bone and cartilage that separates the two nasal passages.\n\nB. Incorrect. The hard palate forms the bony front of the roof of the mouth, below the nasal cavity.\n\nC. Incorrect. The inferior nasal concha projects from the side wall and helps condition inhaled air.\n\nD. Incorrect. The vestibule is the initial area inside the nostril, not the central dividing wall.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-078",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceQuestionDigest": "b13fb2322bd10e30fde2f7c20c31f535fb8a75927e6b0452ba7925f7d39903d1",
+      "questionId": "003-2",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/winter-weather/prevention/"
+      ],
+      "sourceLocator": "CDC hypothermia signs: impaired thinking and movement",
+      "optionRationales": [
+        "Cooling can reduce alertness rather than improve it.",
+        "Low body temperature affects the brain and coordination. The person may not see the danger or be able to move to safety; others should seek help.",
+        "Hypothermia is a fall in core temperature and can affect the brain and other organs, not just skin.",
+        "A person's ability to notice illness may be impaired by the condition."
+      ],
+      "rationale": "A. Incorrect. Cooling can reduce alertness rather than improve it.\n\nB. Correct. Low body temperature affects the brain and coordination. The person may not see the danger or be able to move to safety; others should seek help.\n\nC. Incorrect. Hypothermia is a fall in core temperature and can affect the brain and other organs, not just skin.\n\nD. Incorrect. A person's ability to notice illness may be impaired by the condition.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-079",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceQuestionDigest": "587ca85f6acdb6ee6403ae29d5226beeb3828d7d035f1594db3ed7f70da4372e",
+      "questionId": "015-14",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://cdn.who.int/media/docs/default-source/wash-documents/wash-in-hcf/training-modules-in-health-care-waste-management/module-12---labeling-handling-and-collection-of-health-care-waste.pdf#page=13"
+      ],
+      "sourceLocator": "WHO health-care waste module 12, proper bag closure",
+      "optionRationales": [
+        "An open bag can spill or expose people to contaminated waste.",
+        "Staples may tear plastic bags and introduce a sharp hazard.",
+        "Use an approved tie, knot or sealing device suitable for the bag and local waste procedure.",
+        "A fold alone does not reliably seal the contents for handling or transport."
+      ],
+      "rationale": "A. Incorrect. An open bag can spill or expose people to contaminated waste.\n\nB. Incorrect. Staples may tear plastic bags and introduce a sharp hazard.\n\nC. Correct. Use an approved tie, knot or sealing device suitable for the bag and local waste procedure.\n\nD. Incorrect. A fold alone does not reliably seal the contents for handling or transport.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-080",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/35B-Pancreatic-Fluid-Leakage-Easy-Balancing-Supplement-2-MCQs.md",
+      "sourceBlob": "3d417836bcdecf1aaac63a25e7b9b30df0ca4e25",
+      "sourceQuestionDigest": "bd5f55704478052e59fed531613aefb9146165a4bd3689aa282df354bfdd1b14",
+      "questionId": "1-0",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng104/evidence/full-guideline-pdf-6535536157#page=297"
+      ],
+      "sourceLocator": "NICE pancreatitis full guideline, pancreatic ascites and ascitic fluid amylase.",
+      "optionRationales": [
+        "Alkaline phosphatase is commonly associated with liver and bone disorders. Its elevation is not the characteristic enzyme finding in fluid from a leaking pancreatic duct.",
+        "Creatine kinase-MB is mainly associated with cardiac muscle damage. It is not the characteristic pancreatic digestive enzyme in ascites.",
+        "Acetylcholinesterase breaks down acetylcholine at nerve synapses. It is not a standard marker of pancreatic duct leakage.",
+        "The pancreas releases amylase as a digestive enzyme. If the duct leaks, enzyme-rich pancreatic fluid may enter the abdominal cavity, causing high ascitic amylase. Fluid studies and imaging help confirm a pancreatic leak."
+      ],
+      "rationale": "A. Incorrect. Alkaline phosphatase is commonly associated with liver and bone disorders. Its elevation is not the characteristic enzyme finding in fluid from a leaking pancreatic duct.\n\nB. Incorrect. Creatine kinase-MB is mainly associated with cardiac muscle damage. It is not the characteristic pancreatic digestive enzyme in ascites.\n\nC. Incorrect. Acetylcholinesterase breaks down acetylcholine at nerve synapses. It is not a standard marker of pancreatic duct leakage.\n\nD. Correct. The pancreas releases amylase as a digestive enzyme. If the duct leaks, enzyme-rich pancreatic fluid may enter the abdominal cavity, causing high ascitic amylase. Fluid studies and imaging help confirm a pancreatic leak.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-081",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceQuestionDigest": "100357d736d057026f5659c1c35c38544b30c8c2e49673907854b9f41ddfd2d3",
+      "questionId": "005-4",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy"
+      ],
+      "sourceLocator": "NINDS Bell palsy: cause unknown, inflammation possible",
+      "optionRationales": [
+        "Bell's palsy involves the facial nerve and may involve inflammation or viral reactivation, but the exact cause often remains unknown.",
+        "A herpes test is not positive in every case; there is no single test confirming all Bell's palsy.",
+        "Bacterial meningitis is a separate condition, not the universal cause of Bell's palsy.",
+        "No particular diet is established as the cause of every episode."
+      ],
+      "rationale": "A. Correct. Bell's palsy involves the facial nerve and may involve inflammation or viral reactivation, but the exact cause often remains unknown.\n\nB. Incorrect. A herpes test is not positive in every case; there is no single test confirming all Bell's palsy.\n\nC. Incorrect. Bacterial meningitis is a separate condition, not the universal cause of Bell's palsy.\n\nD. Incorrect. No particular diet is established as the cause of every episode.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-082",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceQuestionDigest": "fae743bb68731f8501770b4e706d8fdb6545d22265cb391982c4e216aec5b250",
+      "questionId": "12-11",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.worcsacute.nhs.uk/leaflets/a-guide-to-assisting-adults-to-feed-and-supporting-the-patient-experience-volunteer-feeding/"
+      ],
+      "sourceLocator": "NHS Trust volunteer feeding guidance: position beside or in front at patient's level",
+      "optionRationales": [
+        "Feeding from behind makes communication and observation difficult.",
+        "Sit at the patient's level, in front or to the side, and follow their safe swallowing and positioning plan. This supports communication and comfort.",
+        "Reaching across the bed makes feeding awkward and can impair safe assistance.",
+        "A doorway position is unsuitable for supervised hands-on feeding assistance."
+      ],
+      "rationale": "A. Incorrect. Feeding from behind makes communication and observation difficult.\n\nB. Correct. Sit at the patient's level, in front or to the side, and follow their safe swallowing and positioning plan. This supports communication and comfort.\n\nC. Incorrect. Reaching across the bed makes feeding awkward and can impair safe assistance.\n\nD. Incorrect. A doorway position is unsuitable for supervised hands-on feeding assistance.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-083",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceQuestionDigest": "7db8908c1dcd3fcd2c371c0e6213f25fc869c369f440c8e7fddcc5f78f73328f",
+      "questionId": "007-6",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/",
+        "https://sps.nhs.uk/articles/managing-problems-when-using-transdermal-patches/"
+      ],
+      "sourceLocator": "NHS SPS applying patch: press and inspect adhesion around edges; avoid intentional removal",
+      "optionRationales": [
+        "Lifting patch edges may weaken adhesion.",
+        "Alcohol can irritate skin or interfere with attachment; it is not a way to check a patch.",
+        "Press the patch as directed for that product and check full contact, especially at the edges, without deliberately lifting it.",
+        "A loose edge can impair reliable medication delivery and increase risk of displacement."
+      ],
+      "rationale": "A. Incorrect. Lifting patch edges may weaken adhesion.\n\nB. Incorrect. Alcohol can irritate skin or interfere with attachment; it is not a way to check a patch.\n\nC. Correct. Press the patch as directed for that product and check full contact, especially at the edges, without deliberately lifting it.\n\nD. Incorrect. A loose edge can impair reliable medication delivery and increase risk of displacement.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-084",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceQuestionDigest": "7f0879bffcad2532f5bcb83108b41d48585f2added6cd0192495b4d716bbb10b",
+      "questionId": "016-15",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      ],
+      "sourceLocator": "OpenStax 19.1 internal heart structures and septa",
+      "optionRationales": [
+        "The interventricular septum separates the lower chambers, the ventricles.",
+        "An atrioventricular valve regulates flow between one atrium and its ventricle.",
+        "Papillary muscles support atrioventricular valve closure through attached cords.",
+        "The interatrial septum separates the right and left upper receiving chambers, the atria."
+      ],
+      "rationale": "A. Incorrect. The interventricular septum separates the lower chambers, the ventricles.\n\nB. Incorrect. An atrioventricular valve regulates flow between one atrium and its ventricle.\n\nC. Incorrect. Papillary muscles support atrioventricular valve closure through attached cords.\n\nD. Correct. The interatrial septum separates the right and left upper receiving chambers, the atria.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-085",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceQuestionDigest": "146bda9746986b6b059d49305f386e632eaa0c4dbf2631cde70861416c937d6e",
+      "questionId": "012-11",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html"
+      ],
+      "sourceLocator": "CDC chemical disinfectants, quaternary ammonium compounds: cotton/gauze adsorption",
+      "optionRationales": [
+        "Some cotton or gauze materials retain active quaternary ammonium compounds, reducing delivery to the surface. Choose a compatible wiping material.",
+        "Cotton may reduce, not increase, the amount of active disinfectant delivered.",
+        "Wiper materials interact differently with disinfectants; compatibility matters.",
+        "The required wet contact time remains essential regardless of the wiping material."
+      ],
+      "rationale": "A. Correct. Some cotton or gauze materials retain active quaternary ammonium compounds, reducing delivery to the surface. Choose a compatible wiping material.\n\nB. Incorrect. Cotton may reduce, not increase, the amount of active disinfectant delivered.\n\nC. Incorrect. Wiper materials interact differently with disinfectants; compatibility matters.\n\nD. Incorrect. The required wet contact time remains essential regardless of the wiping material.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-086",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "sourceBlob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "sourceQuestionDigest": "d48834fac1c387b925cccd08cbb5f9c91615b2901da8ce59fe8b1c6a84f05e2b",
+      "questionId": "020-19",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/drowning/prevention/",
+        "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm"
+      ],
+      "sourceLocator": "CDC drowning prevention, avoid hyperventilation/prolonged underwater breath holding",
+      "optionRationales": [
+        "Rapid breathing does not reliably prevent loss of consciousness.",
+        "Avoid intentional hyperventilation and prolonged underwater breath holding. The swimmer can lose consciousness as oxygen falls and may drown.",
+        "Even experienced swimmers are at risk of underwater blackout.",
+        "This is not a safe exercise for beginners or other swimmers."
+      ],
+      "rationale": "A. Incorrect. Rapid breathing does not reliably prevent loss of consciousness.\n\nB. Correct. Avoid intentional hyperventilation and prolonged underwater breath holding. The swimmer can lose consciousness as oxygen falls and may drown.\n\nC. Incorrect. Even experienced swimmers are at risk of underwater blackout.\n\nD. Incorrect. This is not a safe exercise for beginners or other swimmers.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-087",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceQuestionDigest": "7f58efd13151ba8b697fa82cdfcb9e1ddab47585ac635935eeeac8f10b17743d",
+      "questionId": "011-10",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia"
+      ],
+      "sourceLocator": "NINDS trigeminal neuralgia: fifth cranial nerve",
+      "optionRationales": [
+        "Cranial nerve III is the oculomotor nerve; it controls several eye movements.",
+        "Cranial nerve XII is the hypoglossal nerve, which moves the tongue.",
+        "Trigeminal neuralgia affects cranial nerve V, which carries much of the sensation from the face.",
+        "Cranial nerve XI is the accessory nerve, which helps move the neck and shoulder."
+      ],
+      "rationale": "A. Incorrect. Cranial nerve III is the oculomotor nerve; it controls several eye movements.\n\nB. Incorrect. Cranial nerve XII is the hypoglossal nerve, which moves the tongue.\n\nC. Correct. Trigeminal neuralgia affects cranial nerve V, which carries much of the sensation from the face.\n\nD. Incorrect. Cranial nerve XI is the accessory nerve, which helps move the neck and shoulder.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-088",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/07-Budgeting-and-Financial-Management-24-MCQs.md",
+      "sourceBlob": "0a5b922f372644dab70e61936248558f22433ac8",
+      "sourceQuestionDigest": "a1239cb2985d3b39fc7b2f19d2c088c9d8de9335ca9b9513e9f00901a62bc1eb",
+      "questionId": "28-3",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://ebookbou.edu.bd/Books/Text/SST/BSN/BSN%206323_Nursing%20Administration%20and%20Management.pdf#page=85"
+      ],
+      "sourceLocator": "Bangladesh Open University BSN Nursing Administration and Management, cash budget",
+      "optionRationales": [
+        "A personnel budget forecasts staffing costs, not the timing of all cash flows.",
+        "A capital expenditure list identifies asset purchases; it does not provide the overall timing of expected cash receipts and payments.",
+        "A teaching timetable schedules educational activity, not available money.",
+        "A cash budget estimates when money will be received and paid, helping the organization plan liquidity for its obligations."
+      ],
+      "rationale": "A. Incorrect. A personnel budget forecasts staffing costs, not the timing of all cash flows.\n\nB. Incorrect. A capital expenditure list identifies asset purchases; it does not provide the overall timing of expected cash receipts and payments.\n\nC. Incorrect. A teaching timetable schedules educational activity, not available money.\n\nD. Correct. A cash budget estimates when money will be received and paid, helping the organization plan liquidity for its obligations.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-089",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "sourceBlob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "sourceQuestionDigest": "04aa4f500d418e9230a8485b391d614e6154cac3896bd6da3d131038065eacfb",
+      "questionId": "013-12",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/pavlik-harness-treatment-developmental-dysplasia-hip-patients-guide"
+      ],
+      "sourceLocator": "RNOH guide: ultrasound diagnosis of developing hip before ossification",
+      "optionRationales": [
+        "Ultrasound can assess the developing partly cartilaginous hip before it has fully turned to bone, without ionizing radiation.",
+        "Hip ultrasound does not measure blood glucose.",
+        "It assesses the hip joint rather than lung airflow.",
+        "Proper diagnostic ultrasound does not require forceful dislocation."
+      ],
+      "rationale": "A. Correct. Ultrasound can assess the developing partly cartilaginous hip before it has fully turned to bone, without ionizing radiation.\n\nB. Incorrect. Hip ultrasound does not measure blood glucose.\n\nC. Incorrect. It assesses the hip joint rather than lung airflow.\n\nD. Incorrect. Proper diagnostic ultrasound does not require forceful dislocation.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-090",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceQuestionDigest": "9ef6cb02c7cff91f5720dc8ab456cc592f99975aad6a409f8e9caf58cf1c6b9d",
+      "questionId": "001-0",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts"
+      ],
+      "sourceLocator": "NIDDK IBS definition and disorder of gut-brain interaction",
+      "optionRationales": [
+        "A permanent ulcer is a structural injury, not the defining feature of IBS.",
+        "IBS involves altered gut-brain communication and changes in sensitivity or bowel movement without visible tissue injury caused by IBS itself.",
+        "IBS is not caused by one specific bacterial infection.",
+        "Mechanical blockage requires a different diagnostic assessment and is not IBS."
+      ],
+      "rationale": "A. Incorrect. A permanent ulcer is a structural injury, not the defining feature of IBS.\n\nB. Correct. IBS involves altered gut-brain communication and changes in sensitivity or bowel movement without visible tissue injury caused by IBS itself.\n\nC. Incorrect. IBS is not caused by one specific bacterial infection.\n\nD. Incorrect. Mechanical blockage requires a different diagnostic assessment and is not IBS.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-091",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02B-Systemic-Anticancer-Treatment-and-Medication-Safety-24-MCQs.md",
+      "sourceBlob": "d41844a714348df6509ded6e1e81aedb6fdfc8eb",
+      "sourceQuestionDigest": "f65c2e91a5aee0eb00551e0ad7dbd1a109e6c32a74bf4fd2712c5ae41f9555a5",
+      "questionId": "1-0",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cancer.gov/about-cancer/treatment/types/chemotherapy"
+      ],
+      "sourceLocator": "NCI chemotherapy with other treatments, adjuvant vs neoadjuvant",
+      "optionRationales": [
+        "Diagnostic cytology examines cells and is not post-operative drug treatment.",
+        "Neoadjuvant chemotherapy is given before the primary treatment, for example to shrink a tumor before surgery.",
+        "Adjuvant chemotherapy is given after primary treatment to reduce risk from residual cancer cells, depending on the cancer and patient.",
+        "Radiotherapy simulation plans radiation treatment rather than describing chemotherapy timing."
+      ],
+      "rationale": "A. Incorrect. Diagnostic cytology examines cells and is not post-operative drug treatment.\n\nB. Incorrect. Neoadjuvant chemotherapy is given before the primary treatment, for example to shrink a tumor before surgery.\n\nC. Correct. Adjuvant chemotherapy is given after primary treatment to reduce risk from residual cancer cells, depending on the cancer and patient.\n\nD. Incorrect. Radiotherapy simulation plans radiation treatment rather than describing chemotherapy timing.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-092",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02B-Systemic-Anticancer-Treatment-and-Medication-Safety-24-MCQs.md",
+      "sourceBlob": "d41844a714348df6509ded6e1e81aedb6fdfc8eb",
+      "sourceQuestionDigest": "63caa9ac3d389cfaa48ca677c376e4ed18cdfece521ae066179f8007abb92033",
+      "questionId": "4-3",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq"
+      ],
+      "sourceLocator": "NCI PDQ nausea and vomiting, prophylaxis and emetic risk",
+      "optionRationales": [
+        "Antiemetics are supportive medicines; they do not establish cancer stage.",
+        "Antiemetics address nausea and vomiting, not platelet production.",
+        "Antiemetics do not replace IV access when it is required by the chemotherapy regimen.",
+        "Prescribed antiemetics before chemotherapy help prevent or reduce nausea and vomiting; the regimen depends on the emetic risk and patient."
+      ],
+      "rationale": "A. Incorrect. Antiemetics are supportive medicines; they do not establish cancer stage.\n\nB. Incorrect. Antiemetics address nausea and vomiting, not platelet production.\n\nC. Incorrect. Antiemetics do not replace IV access when it is required by the chemotherapy regimen.\n\nD. Correct. Prescribed antiemetics before chemotherapy help prevent or reduce nausea and vomiting; the regimen depends on the emetic risk and patient.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-093",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceQuestionDigest": "d62a8c401ea0e6120e4b4a3f6df81cc429d5b63bcc5ce151ce0b5b91e1c84eb9",
+      "questionId": "017-16",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://iris.who.int/bitstream/handle/10665/108376/E72035.pdf%3Bsequence%3D1#page=16"
+      ],
+      "sourceLocator": "WHO healthcare waste practical information, step 11 internal transport separate carts",
+      "optionRationales": [
+        "Collect nonhazardous waste separately from infectious waste, including separate collection arrangements and trolleys under the local system.",
+        "A shared cart can cause dangerous mixing and contamination.",
+        "Mixing defeats segregation and can expose staff to infectious material.",
+        "Do not place ordinary waste in opened infectious-waste bags; maintain separate streams."
+      ],
+      "rationale": "A. Correct. Collect nonhazardous waste separately from infectious waste, including separate collection arrangements and trolleys under the local system.\n\nB. Incorrect. A shared cart can cause dangerous mixing and contamination.\n\nC. Incorrect. Mixing defeats segregation and can expose staff to infectious material.\n\nD. Incorrect. Do not place ordinary waste in opened infectious-waste bags; maintain separate streams.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-094",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/14C-Diabetic-Autonomic-Neuropathy-20-MCQs.md",
+      "sourceBlob": "2f601f94d8ed7bdb44edbb0e9f3fbe31c9f5b2e1",
+      "sourceQuestionDigest": "de789ef179fad1e94c987081d0ca1d488840e21a6a17f7443267441521397317",
+      "questionId": "06-5",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/autonomic-neuropathy"
+      ],
+      "sourceLocator": "NIDDK tests for autonomic neuropathy: heart rate changes with deep breathing/standing",
+      "optionRationales": [
+        "A visual acuity test measures eyesight rather than autonomic heart rate response.",
+        "Controlled deep breathing normally changes heart rate. Measuring the response can help assess autonomic nerve control of the heart.",
+        "Dental radiography examines teeth and supporting structures, not cardiovascular autonomic function.",
+        "Grip strength assesses muscle performance rather than this heart rate response."
+      ],
+      "rationale": "A. Incorrect. A visual acuity test measures eyesight rather than autonomic heart rate response.\n\nB. Correct. Controlled deep breathing normally changes heart rate. Measuring the response can help assess autonomic nerve control of the heart.\n\nC. Incorrect. Dental radiography examines teeth and supporting structures, not cardiovascular autonomic function.\n\nD. Incorrect. Grip strength assesses muscle performance rather than this heart rate response.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-095",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "sourceBlob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "sourceQuestionDigest": "b24a63e3610f35ac5f33645c9e47bc15bf70545d6171df41c124ca72358dde96",
+      "questionId": "001-0",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation"
+      ],
+      "sourceLocator": "2025 AHA special circumstances, drowning resuscitation",
+      "optionRationales": [
+        "Fractures may occur but are not the usual cause of cardiac arrest from drowning.",
+        "Shockable rhythms can occur but are not always present after drowning.",
+        "Drowning impairs breathing, and severe lack of oxygen can lead to cardiac arrest. Effective ventilation is especially important in drowning resuscitation.",
+        "High blood glucose is not the universal cause of drowning-related cardiac arrest."
+      ],
+      "rationale": "A. Incorrect. Fractures may occur but are not the usual cause of cardiac arrest from drowning.\n\nB. Incorrect. Shockable rhythms can occur but are not always present after drowning.\n\nC. Correct. Drowning impairs breathing, and severe lack of oxygen can lead to cardiac arrest. Effective ventilation is especially important in drowning resuscitation.\n\nD. Incorrect. High blood glucose is not the universal cause of drowning-related cardiac arrest.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-096",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
+      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
+      "sourceQuestionDigest": "731f97e84e75783a2c5feef5d1808167f9312c03e1ba9f1651c6c91a691fcd65",
+      "questionId": "3-2",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+      ],
+      "sourceLocator": "OpenStax 5.1 stratum basale and keratinocyte life cycle",
+      "optionRationales": [
+        "Mature corneocytes are nondividing terminal cells that are shed from the surface.",
+        "Fibroblasts produce connective tissue in the dermis; they do not normally renew epidermal cells.",
+        "Sebaceous gland cells produce sebum rather than replacing the epidermal surface.",
+        "Basal keratinocytes divide and produce cells that move toward the surface, replacing those lost by normal shedding."
+      ],
+      "rationale": "A. Incorrect. Mature corneocytes are nondividing terminal cells that are shed from the surface.\n\nB. Incorrect. Fibroblasts produce connective tissue in the dermis; they do not normally renew epidermal cells.\n\nC. Incorrect. Sebaceous gland cells produce sebum rather than replacing the epidermal surface.\n\nD. Correct. Basal keratinocytes divide and produce cells that move toward the surface, replacing those lost by normal shedding.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    }
+  ]
+}

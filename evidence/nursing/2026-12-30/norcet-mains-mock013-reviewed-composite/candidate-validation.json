@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "status": "evidence-only; pending independent aggregate integration review, no active registration",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "assemblyCodeRef": "74b44d372d569d12b72748f8ba708060265e8674",
+  "signature": "94fa25b8-160",
+  "paperDigest": "f54731a334d7ba82808fc58eed78b1216d5d8a0ac32c79b223408126965ccc1e",
+  "reviewDigest": "1271c902860135f8a6b7102a77b73ce1f02f059ff8e0c55c262474052820f84a",
+  "sourceQuestions": 128,
+  "freshQuestions": 32,
+  "uniqueStems": 160,
+  "chapterScopes": 35,
+  "sections": [
+    {
+      "questions": 40,
+      "reused": 32,
+      "fresh": 8,
+      "difficulty": {
+        "easy": 16,
+        "medium": 16,
+        "difficult": 8
+      },
+      "key": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    {
+      "questions": 40,
+      "reused": 32,
+      "fresh": 8,
+      "difficulty": {
+        "easy": 16,
+        "medium": 16,
+        "difficult": 8
+      },
+      "key": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    {
+      "questions": 40,
+      "reused": 32,
+      "fresh": 8,
+      "difficulty": {
+        "easy": 16,
+        "medium": 16,
+        "difficult": 8
+      },
+      "key": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    {
+      "questions": 40,
+      "reused": 32,
+      "fresh": 8,
+      "difficulty": {
+        "easy": 16,
+        "medium": 16,
+        "difficult": 8
+      },
+      "key": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    }
+  ],
+  "reviewEvidence": {
+    "reuseParts": [
+      "7487f4414ff278a8e801d45438b2b35a01ecc5b7",
+      "3d1bf870df9ae197d8c59c1164014a587d8cbce9",
+      "e642346de443768cb80c6046b29f7be91ba4de9b",
+      "bf98ddf1a55ee5fd0e3eeaaee267f482eadb0082"
+    ],
+    "replacement001": "d9ceb034d8c97adbf1711148fea65f833d5e812d",
+    "fresh": "cc1c8c715c5b294f9a5a4cf582abb351204e923c",
+    "note": "Original part1 reviewer excludes superseded row reuse-001. Replacement row independently reviewed. Part4 English translation evidence exact final independent readback passed despite retained internal candidate status. All individual clinical/source and rationale review completed; aggregate remains separately gated."
+  }
+}

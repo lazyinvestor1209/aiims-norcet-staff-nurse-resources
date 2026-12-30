@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "status": "independent_clinical_source_PASS",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "reviewerRole": "Independent Nursing clinical and source reviewer",
+  "rows": [
+    {
+      "selectionId": "reuse-001",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/01-Surgical-Safety-Checklist-20-MCQs.md",
+      "sourceBlob": "220544959351e7350b9c39627b865b26cd26cd7b",
+      "sourceQuestionDigest": "129203d9abc4904b137734f77995a9e23d511155e7a8996902655551505d0bff",
+      "questionId": "5-4",
+      "key": "A",
+      "difficulty": "difficult",
+      "reviewedSources": [
+        "https://www.who.int/docs/default-source/patient-safety/9789241598590-eng-checklist.pdf#page=1",
+        "https://www.who.int/docs/default-source/patient-safety/9789241598590-eng.pdf#page=11"
+      ],
+      "sourceLocator": "WHO Surgical Safety Checklist before induction of anaesthesia, estimated blood-loss screen; WHO implementation manual PDF p11, blood loss.",
+      "optionRationales": [
+        "The child-specific threshold is 7 mL/kg × 35 kg = 245 mL. The estimated 300 mL exceeds it, so the screen is positive. Before induction, confirm adequate vascular access and that fluid/resuscitation plans are ready with the anaesthesia team.",
+        "500 mL is the adult checklist threshold; it must not replace the specified weight-based child criterion.",
+        "The checklist is a preoperative safety screen, not a prescription to give packed red cells. Actual loss, haemodynamic status and the clinical team's assessment determine further treatment.",
+        "Anticipated blood loss should be reviewed before induction and incision, not deferred to postoperative observations. Plan access and fluids in advance."
+      ]
+    }
+  ]
+}

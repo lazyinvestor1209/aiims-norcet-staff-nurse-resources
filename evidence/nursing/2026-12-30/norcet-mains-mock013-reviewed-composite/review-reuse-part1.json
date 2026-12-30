@@ -1,0 +1,743 @@
+{
+  "schema": 1,
+  "status": "independent_clinical_and_english_review_pass",
+  "reviewedCandidateCommit": "5426e5938645be3ddc29616a947e03faa33f4748",
+  "reviewedCandidateBlob": "aaead3d090b9e6882c1e0c551d37e4c4c30fa301",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "target": "NORCET Mains Mock 013",
+  "scope": "Part 1 reuse-001 through reuse-032; all 32 source file/blob SHA256, exact stem, four options and key checked against canonical source. 128 individually reviewed English rationales; no source or question mutations. Difficult includes guideline interpretation and multi-step applied calculations; retained canonical difficulty labels, 013/014/015/016 are less demanding than multi-step calculations but appropriate case-oriented knowledge discrimination within Mains mix. Protocol-specific guidance is stated as such, not universal treatment instructions.",
+  "rows": [
+    {
+      "selectionId": "reuse-001",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceQuestionDigest": "06360240acbb93ed1234f9414c0f684b21435216e46a22aac08f342a7f628084",
+      "questionId": "13-12",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1cfe4675-766f-4f1a-b1a8-96bbdacfcfa5"
+      ],
+      "sourceLocator": "DailyMed section 2.1 and 4.2 contraindication ≤30 mL/min; ACG alcohol-associated liver disease guideline",
+      "optionRationales": [
+        "Creatinine clearance of24 mL/min is severe renal impairment. Acamprosate is contraindicated at creatinine clearance 30 mL/min or less; do not initiate without prescriber review. Liver compensation does not remove the renal contraindication.",
+        "Acamprosate is eliminated mainly by the kidneys. Its limited hepatic metabolism does not make usual dosing appropriate in severe renal impairment.",
+        "Doubling the dose would worsen exposure when renal clearance is reduced and is unsafe.",
+        "Acamprosate supports maintenance of abstinence after withdrawal; it is not a treatment for acute withdrawal seizures."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-002",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/06-Continence-and-Bowel-Care-20-MCQs.md",
+      "sourceBlob": "f719f86f77b168830c17301f747df32da53c309b",
+      "sourceQuestionDigest": "7a5b50e517794e31f60b1e0db8c79b16db709bf2803c7dd29a73b371ea62691b",
+      "questionId": "6-5",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.aafp.org/afp/2025/0600/nocturia"
+      ],
+      "sourceLocator": "AAFP 2025 Nocturia; historically >33% in older adults, bladder diary",
+      "optionRationales": [
+        "Nocturnal polyuria index=(nocturnal urine volume÷total 24-hour volume)×100=800÷1800×100≈44.4%. This exceeds the stipulated traditional threshold of33% for older adults and suggests nocturnal polyuria; review the diary and clinical causes.",
+        "22.2% is not the calculated ratio; 800÷1800≈0.444.",
+        "The result is about44.4%, not80%. Global polyuria depends on overall urine output, not just this fraction.",
+        "The calculated fraction exceeds33%, and an elevated nocturnal fraction does not demonstrate urinary retention."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-003",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/06-Aplastic-Anemia-30-MCQs.md",
+      "sourceBlob": "5eecda1b63da4e7a453a9c1c2097216def766e0e",
+      "sourceQuestionDigest": "3f0c6b3d75fdcdf44ac90fd7c59c5f71bcb26b3d9e05d882157d7f29b2fad9be",
+      "questionId": "8-7",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142586/"
+      ],
+      "sourceLocator": "Inherited marrow failure pretransplant evaluation and syndromic features",
+      "optionRationales": [
+        "Congenital anomalies, short stature and a family history of early cytopenias raise suspicion for an inherited bone marrow failure syndrome. Specialist evaluation, including appropriate testing, is important before selecting transplant conditioning because some syndromes require modified approaches.",
+        "Inherited marrow failure can first become clinically apparent in adulthood, so diagnosis at this age does not exclude it.",
+        "Starting a standard regimen without investigating the history and phenotype risks inappropriate treatment for an inherited syndrome.",
+        "Serum iron does not exclude genetic marrow failure syndromes; targeted clinical and genetic evaluation may be needed."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-004",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/07C-Infusion-Rate-and-Drug-Infusion-Calculations-24-MCQs.md",
+      "sourceBlob": "20cfb7a31e8b1452cd86f5d71a0ed608c06f943e",
+      "sourceQuestionDigest": "a4b76c2e43a5b7602c530b8c8ebab2e770b7f9d5c7ee2469bec926f36dbedc46",
+      "questionId": "17-16",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/",
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+      ],
+      "sourceLocator": "OpenStax dimensional analysis mcg/kg/min to mL/hour; fictional order",
+      "optionRationales": [
+        "Rate increase=0.7−0.5=0.2 mcg/kg/min. Multiply by80 kg:16 mcg/min. Convert to hourly mass:16×60=960 mcg/hr. Divide by concentration160 mcg/mL:960÷160=6 mL/hr. This is a fictional calculation; real titration follows an authorized order and required checks.",
+        "21 mL/hr is the new total rate:0.7×80×60÷160, not the increase.",
+        "15 mL/hr is the original rate:0.5×80×60÷160, not the increase.",
+        "0.1 mL/min is the rate increase before converting minutes to hours; the question asks mL/hr."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-005",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/10D-Thyroiditis-and-Amiodarone-20-MCQs.md",
+      "sourceBlob": "39ca6233405eaa444a9c22f6f85cb4bdd13b936a",
+      "sourceQuestionDigest": "b9f709f12eb88252e62cec49d2d62a590b473c58ae7e51ffd7ff9943e540162c",
+      "questionId": "14-13",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/29594056/",
+        "https://pubmed.ncbi.nlm.nih.gov/20525904/"
+      ],
+      "sourceLocator": "ETA guidance and Doppler absent hypervascularity in type2, mixed possible",
+      "optionRationales": [
+        "Absent increased vascularity on color-flow Doppler supports destructive type2 amiodarone-induced thyrotoxicosis in a compatible clinical picture. Overlap or mixed AIT is possible, so integrate thyroid function, imaging, history and specialist assessment.",
+        "A single Doppler feature is not perfectly diagnostic; mixed forms can occur.",
+        "Doppler blood flow does not establish normal thyroid hormone concentrations, and the patient has thyrotoxicosis.",
+        "Thyroid size alone cannot reliably classify AIT. Clinical, biochemical and imaging findings should be interpreted together."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-006",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceQuestionDigest": "12609bd52f0943ebc2ecb0eba5d99a702b2f9ecd79055b8fe8b3bbf2cd5695c7",
+      "questionId": "15-14",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/persistent-pulmonary-hypertension-of-the-newborn-pphn"
+      ],
+      "sourceLocator": "MSD PPHN, right-to-left ductal shunt and pre/postductal saturation",
+      "optionRationales": [
+        "In PPHN, high pulmonary vascular resistance may produce right-to-left ductal shunting. Relatively less oxygenated blood from the pulmonary artery enters the descending aorta beyond the branches supplying the right hand. This can lower postductal foot saturation compared with preductal right-hand saturation.",
+        "The described shunt is pulmonary artery to aorta, not aorta to pulmonary artery.",
+        "The ductus arteriosus connects the pulmonary artery and aorta; an atrial communication is a different fetal structure.",
+        "After birth the right hand receives arterial blood from the aorta via upper-limb branches, not solely from the umbilical vein."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-007",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/11B-Pelvic-Floor-Prolapse-Expansion-Q31-40.md",
+      "sourceBlob": "5e934e5b0f650e9222c0670b71d540a2d93a2643",
+      "sourceQuestionDigest": "76e2f22cb1e1b225855200b0fa6c985ad46f6513280cdc453d68487b91ea70ba",
+      "questionId": "31-0",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng123/chapter/recommendations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10682140/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7078860/"
+      ],
+      "sourceLocator": "International Urogynecology consultation, cough stress test with reduced prolapse; prospective pessary reduction study",
+      "optionRationales": [
+        "Leakage with coughing after reducing prolapse suggests occult stress incontinence; the scenario does not establish a fistula.",
+        "Advanced prolapse may kink or compress the urethra, masking stress urinary leakage. Reducing the prolapse can reveal previously occult leakage when abdominal pressure rises. Report for appropriate assessment.",
+        "A pessary does not imply permanent bladder destruction; the stress-associated leakage pattern has another plausible explanation.",
+        "Cough-related leakage alone does not diagnose infection; assess symptoms and test when indicated."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-008",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/07C-Infusion-Rate-and-Drug-Infusion-Calculations-24-MCQs.md",
+      "sourceBlob": "20cfb7a31e8b1452cd86f5d71a0ed608c06f943e",
+      "sourceQuestionDigest": "86b903462a7e676c6993cfdcdb7251253c2447bee098fba46901ee92d08f599b",
+      "questionId": "22-21",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/",
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+      ],
+      "sourceLocator": "OpenStax dosage/concentration and volume/time calculations; fictional order",
+      "optionRationales": [
+        "These rates do not follow the prescribed dose and concentrations. For1.5 mg/mL the required volume is60 mL and for3 mg/mL it is30 mL.",
+        "Volume=dose÷concentration. First bag90÷1.5=60 mL. Second90÷3=30 mL. The interval is30 min=0.5 hr, so rates are60÷0.5=120 mL/hr and30÷0.5=60 mL/hr, respectively. In actual care verify the approved order, drug and bag.",
+        "60 and30 are solution volumes in mL, not hourly flow rates over half an hour.",
+        "The less concentrated bag requires more volume and a higher rate; these rates reverse that relationship."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-009",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceQuestionDigest": "b6ab75f776e7fd8b090a1a46b401759748f29a063a32aba15f98e5ac1496c8ad",
+      "questionId": "22-1",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations",
+        "https://www.nice.org.uk/guidance/ng23/resources/menopause-diagnosis-and-management-pdf-%201837330217413#page=10"
+      ],
+      "sourceLocator": "NICE NG23 1.3.5, 2026 PDF p10",
+      "optionRationales": [
+        "A low FSH while taking combined hormonal contraception can reflect hormonal suppression, not permanent infertility.",
+        "NICE advises against using FSH to identify menopause while a person is using combined estrogen-progestogen contraception; medication affects gonadotropin levels. Discuss individualized contraceptive advice with the clinician.",
+        "Even a high value must be interpreted in the medication and clinical context; the guideline specifically cautions against this test for combined hormonal contraception.",
+        "An LH result alone cannot establish menopause or contraceptive safety."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-010",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/03-ABG-Sampling-and-Interpretation-32-MCQs.md",
+      "sourceBlob": "71c1bd11c8af740f5a09cc4f4a2ed4a71d0cc3f1",
+      "sourceQuestionDigest": "94c5777f2339db9d57e9f9f3678c94891a3c24185107482614fff6567029cb98",
+      "questionId": "81-24",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs"
+      ],
+      "sourceLocator": "American Thoracic Society ABG interpretation; supplied Henderson-Hasselbalch equation and clinical verification",
+      "optionRationales": [
+        "With the supplied bicarbonate and PaCO2, the equation gives a pH near7.40, not7.15. The values cannot consistently establish isolated metabolic acidosis.",
+        "Calculate 0.03×40=1.2; 24÷1.2=20; pH=6.1+log10(20)=6.1+1.30=7.40. The listed7.15 is inconsistent. Promptly assess the patient, communicate the discrepancy and verify the ABG/specimen or repeat as clinically indicated.",
+        "Internal mismatch cannot be called complete compensation; clinical assessment is needed.",
+        "Do not change a reported value without confirmation. Record and escalate the discrepancy appropriately."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-011",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/07J-WHO-Labour-Care-Guide-20-MCQs.md",
+      "sourceBlob": "deb4fd972452e601f15de0570b5c83ad5a8cc708",
+      "sourceQuestionDigest": "bd0f3b581505f5e44f9a3d5b2746a8e52d07a9debe6b9963d6252519da08b83a",
+      "questionId": "10-9",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/who-labour-care-guide.pdf",
+        "https://iris.who.int/bitstream/handle/10665/337693/9789240017566-eng.pdf#page=26"
+      ],
+      "sourceLocator": "WHO LCG User Manual p26, 7cm ≥3h; 5cm ≥6, 8cm ≥2.5, 9cm ≥2",
+      "optionRationales": [
+        "The standard WHO Labour Care Guide alert at cervical dilation5 cm is unchanged for at least6 hours, not4 hours.",
+        "The WHO Labour Care Guide alert at7 cm is unchanged for at least3 hours. An alert prompts clinical assessment and review with the team, not automatic intervention solely from this threshold.",
+        "At8 cm the standard alert threshold is at least2.5 hours;2 hours does not meet it.",
+        "At9 cm the standard alert threshold is at least2 hours;1 hour does not meet it."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-012",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceQuestionDigest": "95308363ea88afe340b75da125ddfc649c12ccfd3ba4264850869578f646baa1",
+      "questionId": "25-24",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf",
+        "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=26"
+      ],
+      "sourceLocator": "KDIGO 2025 Practice Point1.5.2 p26 repeat biopsy consideration after 2wk",
+      "optionRationales": [
+        "Clearing of visible hematuria does not establish recovery of renal function. Persistent AKI requires reassessment.",
+        "KDIGO 2025 practice point1.5.2 says a repeat kidney biopsy should be considered if kidney function has not improved within two weeks after visible hematuria ceases. The nephrology team determines the investigation in context.",
+        "Ureter removal is not a routine evaluation of this IgAN-associated AKI.",
+        "Kidney function still requires monitoring because the AKI persists."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-013",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/06F-Biophysical-Profile-BPP-20-MCQs.md",
+      "sourceBlob": "22c2f9cddef10c5e6b071cd2782c28d566e0f2ad",
+      "sourceQuestionDigest": "842854ea02b3f0592222781bbb2c1d2ddc01fe2bb1351f30278c107d42556f74",
+      "questionId": "10-9",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/"
+      ],
+      "sourceLocator": "NCBI Antenatal Fetal Surveillance, Biophysical Profile 6/10 at ≥37 weeks; ACOG summarized recommendation",
+      "optionRationales": [
+        "BPP6/10 is equivocal, not an unconditionally reassuring score.",
+        "Term gestation does not make an equivocal fetal surveillance result automatically normal.",
+        "At39 weeks,6/10 is equivocal. Obstetric review is warranted and delivery should be strongly considered at37 weeks or more, guided by the overall maternal-fetal condition, fluid assessment and shared clinical decisions.",
+        "Waiting until42 weeks despite an equivocal result is not the appropriate standard response."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-014",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/03H-Maternal-Skin-Adaptations-19-MCQs.md",
+      "sourceBlob": "828c726f356f30b094cdd5876c5939522446035e",
+      "sourceQuestionDigest": "3ae3d67aae5a67af0f2d8281f52f4139856a067b23e0047e3740138b9a3ef54e",
+      "questionId": "17-16",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK430864/"
+      ],
+      "sourceLocator": "NCBI Dermatoses of Pregnancy; polymorphic eruption vs pemphigoid gestationis",
+      "optionRationales": [
+        "A painless dark midline without rash describes pigmentation, not the pruritic eruption in question.",
+        "Periumbilical involvement and progression to tense blisters are more typical of pemphigoid gestationis.",
+        "Polymorphic eruption of pregnancy commonly starts as itchy urticarial papules in abdominal stretch marks with relative sparing of the umbilicus. The pattern supports the diagnosis but clinical evaluation is needed.",
+        "Diffuse scalp shedding does not describe the abdominal urticarial rash of polymorphic eruption."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-015",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceQuestionDigest": "b5d28d1262f60f63075847fc7951292c6393d7484b7c03b38936de99342bddad",
+      "questionId": "4-3",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+      ],
+      "sourceLocator": "CDC field epidemiology case-control study design, outcome-based selection for rare outcome",
+      "optionRationales": [
+        "A case-control study selects participants by outcome status. The selected number of cases and controls does not directly measure population incidence.",
+        "Recall and selection bias may occur in case-control studies; recruitment does not guarantee unbiased recall.",
+        "For rare outcomes, recruiting known cases and suitable controls from the same source population is generally more efficient than following a very large unaffected cohort to observe enough events.",
+        "Past exposure is observed rather than randomly assigned; a case-control study cannot randomize a historical maternal exposure."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-016",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceQuestionDigest": "7837c1f860e150d7f83676f4768083a8f817b65714ca46b95a54ef3286b334f9",
+      "questionId": "23-2",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations",
+        "https://www.nice.org.uk/guidance/ng23/resources/menopausediagnosis-and-management-1837330217413#page=44"
+      ],
+      "sourceLocator": "NICE NG23 1.7.1–1.7.3 PDF p44, under40 and repeat FSH",
+      "optionRationales": [
+        "Low prolactin alone is not the NICE diagnostic criterion for premature ovarian insufficiency.",
+        "One elevated FSH result alone is insufficient under NICE NG23 for suspected POI in people under40.",
+        "NICE recommends compatible clinical features, including infrequent/absent periods, plus elevated FSH on two samples taken four to six weeks apart in people under40. Other causes should be assessed.",
+        "A normal ultrasound alone cannot establish ovarian endocrine function or diagnose POI."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-017",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceQuestionDigest": "c3aaaaddbc5faac6ccc224b7e9809130a640bc9aad3a8fd07bfb65b014753d5a",
+      "questionId": "24-23",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf",
+        "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=26"
+      ],
+      "sourceLocator": "KDIGO 2025 Practice Point1.5.3 p26 ≥50% decline ≤3mo after exclusions",
+      "optionRationales": [
+        "Absolute eGFR decline=84−38=46. Relative decline=46÷84×100≈54.8%, not15%.",
+        "Eight weeks is within the guideline's three-month interval, so it is not too short to qualify.",
+        "Relative decline=(84−38)÷84×100≈54.8%. KDIGO2025 describes rapidly progressive IgAN as ≥50% eGFR decline over ≤3 months after other RPGN and reversible causes are excluded. This scenario meets that definition and warrants specialist evaluation.",
+        "The decline can be calculated as a percentage of the original eGFR."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-018",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceQuestionDigest": "b9adb2d3cacfdbdcc70cd161c496da41b9faf23545c4089d4f83becc7d743b97",
+      "questionId": "52-51",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation"
+      ],
+      "sourceLocator": "Merck acid-base regulation, chronic respiratory acidosis compensation",
+      "optionRationales": [
+        "PaCO2 of60 and bicarbonate33 are both elevated despite a near-normal pH; not all values are normal.",
+        "Metabolic acidosis involves a lowered bicarbonate as the primary disturbance. Bicarbonate here is elevated.",
+        "Chronic hypoventilation retains CO2, causing respiratory acidosis. Over time the kidneys increase bicarbonate retention, buffering pH toward normal. The pattern is consistent with chronic compensated respiratory acidosis, with clinical interpretation informed by expected compensation.",
+        "Respiratory alkalosis is driven by reduced rather than elevated PaCO2."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-019",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/04D-Meconium-Aspiration-and-PPHN-20-MCQs.md",
+      "sourceBlob": "11e9a36d16cab7a03866eca57a916dfbeb3ea497",
+      "sourceQuestionDigest": "db58eee2d65a8fb521bac9553a70cfa9af4e0a2bc022548ff979983379c8b2c7",
+      "questionId": "19-18",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.msdmanuals.com/professional/pediatrics/respiratory-problems-in-neonates/persistent-pulmonary-hypertension-of-the-newborn-pphn"
+      ],
+      "sourceLocator": "MSD PPHN oxygenation index calculation",
+      "optionRationales": [
+        "2 is obtained by incorrect scaling of the numerator and denominator; the formula is multiplied by100.",
+        "12 is FiO2×mean airway pressure=0.8×15; the remaining formula requires multiplying by100 and dividing by PaO2.",
+        "80 is the oxygen percentage, not the oxygenation index.",
+        "Using the stated formula OI=(0.80×15×100)÷60=1200÷60=20. This summarizes oxygenation severity in context; treatment decisions require the full clinical picture and local protocol."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-020",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/23-Alcohol-Associated-Liver-Disease-20-MCQs.md",
+      "sourceBlob": "cf931a9d2b867cb047a5e47c01749c892ce6693d",
+      "sourceQuestionDigest": "54adf32dd86d1d7dab43a130ff7eb48ae159382df13d7df2c2b72ded2d71498f",
+      "questionId": "4-3",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5287362/"
+      ],
+      "sourceLocator": "ACG Table5 NIAAA probable AH AST50–400 and confounding ischemic hepatitis; NIAAA consensus",
+      "optionRationales": [
+        "AST 2400 U/L after prolonged shock is not the typical enzyme range for isolated alcohol-associated hepatitis; investigate other injuries.",
+        "Marked aminotransferase elevation and jaundice after shock are not sufficient to diagnose uncomplicated steatosis.",
+        "Do not start corticosteroids on this laboratory pattern alone; diagnosis and contraindications require specialist assessment.",
+        "Severe hypoperfusion can cause ischemic hepatic injury with very marked aminotransferase elevations. The recent prolonged shock makes this an important alternative or coexisting diagnosis requiring prompt evaluation."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-021",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/07C-Infusion-Rate-and-Drug-Infusion-Calculations-24-MCQs.md",
+      "sourceBlob": "20cfb7a31e8b1452cd86f5d71a0ed608c06f943e",
+      "sourceQuestionDigest": "1d500e0ae6f455cac24b92332046c1d19610162bca93d01db5345cbfecc62e8b",
+      "questionId": "24-23",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://wtcs.pressbooks.pub/nursingskills/chapter/5-17-multi-step-calculations/",
+        "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations"
+      ],
+      "sourceLocator": "OpenStax dimensional analysis and dosing; fictional loading/maintenance amount",
+      "optionRationales": [
+        "The maintenance dose is12 mg, not6 mg, because it runs for2 hours. Total is36 mg rather than30.",
+        "48 mg would require doubling the stated loading mass or otherwise exceeding the authorized phases.",
+        "36 mg is the correct total mass, but volume is mass÷concentration, not mass×concentration.",
+        "Loading mass=24 mg. Maintenance mass=6 mg/hr×2 hr=12 mg. Total=24+12=36 mg. Volume=36÷2=18 mL. The loading duration is not needed to calculate total mass or volume; actual administration follows authorized checks."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-022",
+      "sourcePath": "Chapters/Hematology-and-Blood-Disorders/MCQs/06-Aplastic-Anemia-30-MCQs.md",
+      "sourceBlob": "5eecda1b63da4e7a453a9c1c2097216def766e0e",
+      "sourceQuestionDigest": "ba4a2edf5348e26963ae2a461e637d42f1224317b099d8ce1c338059d96fb9e8",
+      "questionId": "2-1",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-diagnosis-and-management-of-adult-aplastic-anaemia",
+        "https://ashpublications.org/hematology/article/2016/1/51/21021/Pure-red-cell-aplasia"
+      ],
+      "sourceLocator": "ASH Pure red cell aplasia syndrome severe reticulocytopenia; BSH aplastic anemia differentiation",
+      "optionRationales": [
+        "Generalized aplastic anemia typically causes marrow failure involving multiple lineages. Severe anemia alone does not establish it.",
+        "Immune thrombocytopenia primarily presents with low platelets, which are normal here.",
+        "Isolated neutropenia involves fewer neutrophils; the patient has normal neutrophils.",
+        "Pure red cell aplasia causes marked anemia and reticulocytopenia with relative preservation of granulocytes and platelets. It should be considered and evaluated by the hematology team."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-023",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/03A-Neonatal-Jaundice-and-Phototherapy-20-MCQs.md",
+      "sourceBlob": "406ce8a4ae78a00b9e92d36b659b2abd598a5b94",
+      "sourceQuestionDigest": "6bc0492f0eec8beff6c27b250681393dc890ef086bee05eb744f00433b07297b",
+      "questionId": "15-14",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK553311/",
+        "https://www.nice.org.uk/guidance/cg98/resources/jaundice-in-newborn-babies-under-28-days-pdf-975756073669#page=14"
+      ],
+      "sourceLocator": "NICE CG98 1.4.9 p14 rapid rise >8.5 µmol/L/hr or failure to respond",
+      "optionRationales": [
+        "54 µmol/L is the total rise over six hours, not the hourly rate, and a rapid rise warrants evaluation.",
+        "The calculated rate is9 µmol/L/hr, not3, and increasing bilirubin is not evidence of phototherapy success.",
+        "The second bilirubin measurement is higher, so bilirubin rose rather than fell.",
+        "Increase=234−180=54 µmol/L; hourly rate=54÷6=9 µmol/L/hr. This exceeds NICE CG98's rapid-rise criterion of more than8.5 µmol/L/hr during phototherapy, prompting urgent clinical review and consideration of intensified phototherapy and underlying causes."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-024",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md",
+      "sourceBlob": "0581cf9989f288659587b75a06f1e47df224900f",
+      "sourceQuestionDigest": "82fa621b1287edb9b1c9e73ef73e5c9d9519df007ba481818b351aae58d3a8e7",
+      "questionId": "120-31",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK499929/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101555/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234463/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7121298/pdf/#page=13"
+      ],
+      "sourceLocator": "Blood Products Transfusion p13 acid-base restoration and citrate metabolism; critical care alkalosis",
+      "optionRationales": [
+        "Citrate does not invariably cause acidosis; when appropriately metabolized it contributes bicarbonate and may contribute to alkalosis.",
+        "Citrate metabolism may produce bicarbonate, so it does not prevent every bicarbonate rise.",
+        "Continue electrolyte and acid-base monitoring as clinically indicated; a bicarbonate rise alone does not justify stopping it.",
+        "Citrate can be metabolized to bicarbonate when metabolism and perfusion permit, potentially contributing to metabolic alkalosis. Reduced citrate clearance or other conditions can instead create different acid-base and calcium abnormalities; interpret with clinical monitoring."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-025",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceQuestionDigest": "88ee6086383a0f01e49dee53cd95c4c3cb6ce2bd173caea12b4b0f59591f8c3e",
+      "questionId": "11-10",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "sourceLocator": "OpenStax mental assessment: short-delay recall, not remote memory",
+      "optionRationales": [
+        "Immediate repetition is intact but later retrieval fails; that pattern identifies impaired delayed recall. The result alone does not diagnose its underlying cause.",
+        "Remote memory concerns events in the distant past, not the recently presented words.",
+        "The patient cannot retrieve recently learned words after a delay, so delayed recall is not preserved.",
+        "The patient initially repeats words correctly, so the described deficit is not specifically a speech articulation problem."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-026",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md",
+      "sourceBlob": "27781bf4863cfc5211383ea25a1a88149909cb8f",
+      "sourceQuestionDigest": "864e8ba3bcfda135aba3181e7137428b6019a4f1f4e66607cd2b2ae4377a73e0",
+      "questionId": "11-10",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873297/"
+      ],
+      "sourceLocator": "SVC syndrome upper body venous drainage obstruction",
+      "optionRationales": [
+        "Bile drainage involves the hepatobiliary system, not the facial/neck venous congestion described.",
+        "Superior vena cava obstruction impedes venous return from the head, neck and upper extremities, causing increased upstream venous pressure and swelling.",
+        "Pancreatic enzyme loss does not explain upper-body venous congestion.",
+        "Cerebrospinal fluid production does not account for the characteristic upper-body swelling due to SVC obstruction."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-027",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md",
+      "sourceBlob": "27781bf4863cfc5211383ea25a1a88149909cb8f",
+      "sourceQuestionDigest": "8f01fb676650ffc0314a6196830601f670f3ba1785fc0e1d971cfbf1aaf45cf6",
+      "questionId": "16-15",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cancer.gov/types/childhood-cancers/hp-stem-cell-transplant/car-t-cell-therapy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7745688/"
+      ],
+      "sourceLocator": "SITC clinical guideline ICE scoring and early handwriting/language changes",
+      "optionRationales": [
+        "Language and handwriting checks do not establish malignancy cure.",
+        "These clinical checks evaluate neurological function, not serum uric acid.",
+        "Changes in writing, attention, naming or language may signal evolving CAR T-cell-related neurologic toxicity, including ICANS. Serial assessment helps detect change early alongside the prescribed monitoring protocol.",
+        "Neurologic assessment complements rather than replaces vital signs and other required monitoring."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-028",
+      "sourcePath": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/04-Fluid-Therapy-and-Acid-Base-Application-32-MCQs.md",
+      "sourceBlob": "0581cf9989f288659587b75a06f1e47df224900f",
+      "sourceQuestionDigest": "c4cead0af7b759e795dc5256d7ffe54944b5068f3a41dbff1154ed2e540c3d13",
+      "questionId": "108-19",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis"
+      ],
+      "sourceLocator": "Merck metabolic alkalosis, potassium depletion maintains bicarbonate reabsorption",
+      "optionRationales": [
+        "Potassium status influences renal tubule acid secretion and bicarbonate handling.",
+        "Hypokalemia is associated with mechanisms that can sustain metabolic alkalosis; it does not always cause metabolic acidosis.",
+        "Potassium replacement requires appropriate renal function, monitoring and prescription assessment, not independent administration without checks.",
+        "Potassium depletion promotes renal hydrogen ion secretion and bicarbonate reclamation and can help maintain metabolic alkalosis. Assess potassium, chloride, volume status and kidney function within the clinical plan."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-029",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceQuestionDigest": "18fe2d70af677dd954cd64690da279f3e9704791ac6eae13f1b0aee57c3aec74",
+      "questionId": "7-6",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+      ],
+      "sourceLocator": "NEI AMD, central vision detail with side vision possibly retained",
+      "optionRationales": [
+        "The macula provides fine central vision needed for face recognition and reading. Peripheral vision may remain relatively preserved but cannot fully replace central detail.",
+        "Preserved side vision alone does not establish safe driving; formal visual function and legal/clinical standards matter.",
+        "Central visual loss with relative preservation of peripheral vision is consistent with AMD.",
+        "Peripheral vision cannot guarantee the fine central resolution needed for normal reading."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-030",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/IgA-Nephropathy-30-MCQs.md",
+      "sourceBlob": "65b25316faa593e17f967f14ffd0f7479e8591e2",
+      "sourceQuestionDigest": "a40086beb7eec3d54aa04c3eeee0d7e226ca51f24089b566c0e72e7d94752b73",
+      "questionId": "29-28",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://kdigo.org/wp-content/uploads/2024/08/KDIGO-2025-IgAN-IgAV-Guideline-Key-Takeaways_IgAN.pdf",
+        "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=34"
+      ],
+      "sourceLocator": "KDIGO2025 Figure2 p34 secondary causes including cirrhosis",
+      "optionRationales": [
+        "Cirrhosis does not make IgA-dominant glomerular deposits harmless; kidney findings require assessment.",
+        "KDIGO2025 lists liver cirrhosis among possible secondary associations of IgA-dominant glomerular disease. The history informs etiologic assessment and management of the underlying process; it does not alone prove cause.",
+        "Cirrhosis is a recognized possible association, not an exclusion of IgA-related disease.",
+        "Kidney function, proteinuria and other renal findings remain important despite the liver history."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-031",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/11-Giardiasis-20-MCQs.md",
+      "sourceBlob": "29cff22fff68fd326ab82c4057011ac9e60c4241",
+      "sourceQuestionDigest": "4d7a99a8ca9c8bd633ae066f636c8c949af41c40758c250c4df591404dc5ddbf",
+      "questionId": "12-11",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/dpdx/giardiasis/",
+        "https://www.cdc.gov/giardia/hcp/diagnosis-testing/",
+        "https://www.cdc.gov/giardia/hcp/clinical-care/",
+        "https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-diarrhea.html"
+      ],
+      "sourceLocator": "CDC giardiasis and Yellow Book disaccharidase deficiency after enteric illness",
+      "optionRationales": [
+        "Postinfectious lactose intolerance can be temporary rather than invariably permanent.",
+        "Bloating after milk intake does not by itself confirm recurrent Giardia infection.",
+        "Giardiasis can injure intestinal mucosa and reduce lactase activity. Temporary secondary lactose intolerance may therefore occur after infection; discuss assessment and symptom management.",
+        "Milk allergy cannot be established by bloating alone; intolerance and allergy have different mechanisms."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-032",
+      "sourcePath": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "sourceBlob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "sourceQuestionDigest": "8b5f755efa2cb2a240cc9fea05967c0387c81eab864dd353992a90a63f0c072f",
+      "questionId": "12-11",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/pharmacology/pages/2-2-pharmacokinetics-and-pharmacodynamics",
+        "https://www.msdmanuals.com/professional/multimedia/table/formulas-defining-basic-pharmacokinetic-parameters"
+      ],
+      "sourceLocator": "OpenStax pharmacokinetics, first-order half-life arithmetic",
+      "optionRationales": [
+        "16 mg/L is the concentration after only one six-hour half-life.",
+        "8 mg/L is the concentration after two half-lives (12 hours), not18 hours.",
+        "2 mg/L is the concentration after four half-lives (24 hours).",
+        "18÷6=3 half-lives. With first-order elimination and constant half-life, concentration halves each interval:32→16→8→4 mg/L. Expected concentration after18 hours is4 mg/L in this teaching scenario."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    }
+  ]
+}

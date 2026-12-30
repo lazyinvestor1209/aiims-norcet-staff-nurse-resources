@@ -1,0 +1,741 @@
+{
+  "schema": 1,
+  "status": "Clinical keys and source review passed independently; English translation prepared for separate independent readback, not approved for integration yet.",
+  "reviewedCandidateCommit": "5426e5938645be3ddc29616a947e03faa33f4748",
+  "reviewedCandidateBlob": "95cbb94b683d6ad3ee32c364c900fd31d800e96f",
+  "sourceCommit": "933f571024fe13c65611bfcb91a00da57aef3d27",
+  "target": "NORCET Mains Mock 013",
+  "scope": "Part4 32 retained canonical original-practice items, no stem/options/key/source edits. English candidate rationales.",
+  "rows": [
+    {
+      "selectionId": "reuse-097",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceQuestionDigest": "78be23bca20f356761dfd4409be5fe631a6701d13907a398a19a4c004d9c4fe5",
+      "questionId": "01-0",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cuh.nhs.uk/patient-information/protected-mealtimes-information-for-patients-visitors-and-relatives/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Arrange a suitable replacement meal or snack after checking the diet prescription, swallowing requirements and restrictions, so avoidable nutrition loss is prevented.",
+        "Waiting until the next morning creates an unnecessarily long period without food.",
+        "A spare tray may not match the prescribed diet or allergy restrictions.",
+        "The food chart must reflect actual intake; a missed lunch cannot be recorded as eaten."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-098",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceQuestionDigest": "2e7e420c158ebf1bd6ed1ddb5968690e4a3a3b8415e8d47d327df724f75314b5",
+      "questionId": "003-2",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Fresh oil may reduce patch adhesion or affect drug absorption.",
+        "Choose a clean, dry, product-approved site without fresh moisturiser, following the product instructions.",
+        "Powder may interfere with attachment and is not standard preparation.",
+        "More lotion does not ensure the correct dose or adhesion."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-099",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceQuestionDigest": "478969ff2ccde7dd8ed683efad1b36d68265dff51b36c86a56cc5bf34df60eeb",
+      "questionId": "16-15",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+        "https://www.ncbi.nlm.nih.gov/books/NBK305896/"
+      ],
+      "sourceLocator": "DailyMed atorvastatin section 12.1",
+      "optionRationales": [
+        "HMG-CoA lyase participates in ketone body synthesis. It is not the direct statin target.",
+        "Acetyl-CoA carboxylase forms malonyl-CoA in fatty acid synthesis, a different pathway.",
+        "Statins inhibit HMG-CoA reductase, a key enzyme in hepatic cholesterol synthesis. The liver increases LDL receptor activity, which can lower circulating LDL cholesterol.",
+        "Glycogen synthase helps store glucose as glycogen; it is not the enzyme inhibited by statins."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-100",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/03A-Neonatal-Jaundice-and-Phototherapy-20-MCQs.md",
+      "sourceBlob": "406ce8a4ae78a00b9e92d36b659b2abd598a5b94",
+      "sourceQuestionDigest": "c8f97edf7d02f0ff9f3b9748c04bcd426b4500bf2987e28038aef767b3103468",
+      "questionId": "03-2",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://laboratories.newcastle-hospitals.nhs.uk/test-directory/direct-antiglobulin-test-dat/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK553311/"
+      ],
+      "sourceLocator": "NHS direct antiglobulin laboratory test",
+      "optionRationales": [
+        "Glucose testing measures blood sugar, not immune coating of red cells.",
+        "Platelet count is measured on a blood count, not by DAT.",
+        "The test does not measure hepatic conjugation or enzyme activity.",
+        "The direct antiglobulin test detects immunoglobulin or complement attached to red cells. Interpret the result with the clinical and laboratory context."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-101",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "sourceQuestionDigest": "6d856fc9a618f9132f6192588e8fc0537d6e09e89e6f49691edb7d82161e372c",
+      "questionId": "6-5",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152537",
+        "https://www.nrces.in/ndhm/fhir/r4/index.html"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "The Health Information Exchange and Consent Manager supports consent-based, authorised exchange of health information in ABDM. Electronic availability does not mean unrestricted access.",
+        "The Health Facility Registry identifies participating health facilities; it does not manage record-sharing consent.",
+        "The Healthcare Professionals Registry identifies registered health professionals, rather than facilitating consent-based exchange.",
+        "A Health Information Provider creates or shares a clinical record as a participant, not the central component that facilitates the consent workflow."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-102",
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceQuestionDigest": "2d44946f370f3b763a86c61b85c56ed024dfa776f09b463e2cf4ee21fe2dae18",
+      "questionId": "004-3",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "The acetabulum is the hip socket receiving the femoral head.",
+        "The iliac crest is the upper rim of the broad ilium, a palpable pelvic landmark.",
+        "The pubic symphysis is the joint between the two pubic bones at the front.",
+        "The ischial spine is a smaller projection of the posterior pelvis, not the upper rim."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-103",
+      "sourcePath": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/06F-Biophysical-Profile-BPP-20-MCQs.md",
+      "sourceBlob": "22c2f9cddef10c5e6b071cd2782c28d566e0f2ad",
+      "sourceQuestionDigest": "6368e4d83aa7898357405fe8def565dd7cad476f4f6d3c38df13ebe7d942d202",
+      "questionId": "14-13",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK537123/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Fetal breathing and tone are ultrasound components of the full biophysical profile, not the modified combination.",
+        "Contraction stress testing and placental grading do not constitute a modified BPP.",
+        "The modified BPP combines a nonstress test (short-term fetal heart-rate reactivity) and ultrasound amniotic fluid assessment (a longer-term marker).",
+        "Fundal height and maternal blood pressure are useful clinical assessments but not this modified BPP combination."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-104",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/08-Chikungunya-20-MCQs.md",
+      "sourceBlob": "8906ad507116a30111cf3340d0371b86d5ab314d",
+      "sourceQuestionDigest": "497711e40ca31da303ca66ebf023c5f7874ce4682370731f9b761320a2904cc1",
+      "questionId": "6-5",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/chikungunya/hcp/clinical-signs/index.html",
+        "https://www.cdc.gov/chikungunya/hcp/diagnosis-testing/index.html",
+        "https://www.cdc.gov/chikungunya/hcp/treatment-prevention/index.html"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Persistent joint symptoms do not mean that viraemia continues in every patient.",
+        "Permanent high fever is not a universal outcome of chikungunya.",
+        "Gastrointestinal bleeding is not an obligatory feature of chikungunya.",
+        "Joint pain may persist for months after the acute illness has resolved."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-105",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceQuestionDigest": "aa06695a0364bd46412ae00479762464592640eda02ebc1fae0c44b90e7e1e18",
+      "questionId": "17-16",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://nhm.tn.gov.in/wp-content/uploads/2026/Guidelines/Infrastructure/Guidelines_for_Modern_Kitchen_and_Dietary_Services%20-%20REVISED%20Sep%2015.pdf#page=20"
+      ],
+      "sourceLocator": "NHM Tamil Nadu dietary services guidance PDF p20",
+      "optionRationales": [
+        "Decentralized service moves prepared food to ward serving areas where individual portions are assembled.",
+        "In a centralized individual tray service, trays are usually portioned and assembled in the main dietary area before distribution.",
+        "Parenteral nutrition supplies nutrients intravenously and is unrelated to the meal distribution process.",
+        "An outpatient nutrition clinic provides assessment or advice, not the described inpatient food service."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-106",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceQuestionDigest": "364b543be680e1491058e52e47e4551c8f2b3aff135f00d4a93ca15fc7f86b05",
+      "questionId": "12-11",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://dermnetnz.org/cme/dermatitis/seborrhoeic-dermatitis",
+        "https://dermnetnz.org/topics/dermatitis",
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "sourceLocator": "DermNet clinical features",
+      "optionRationales": [
+        "Morphea causes localized skin thickening and hardening, not typical greasy scales.",
+        "Seborrhoeic dermatitis is associated with an inflammatory response to Malassezia yeast in oily areas; the scalp and nasolabial folds are typical sites with greasy yellowish scaling.",
+        "Cellulitis is a deeper skin infection with pain, warmth and spreading redness, a different pattern.",
+        "Vitiligo causes depigmented patches rather than greasy scales."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-107",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceQuestionDigest": "441db9001dc2a972e05c11f2cbefbe97291c5c247fae2bda3e71672c3d54a1cc",
+      "questionId": "003-2",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/cerebral-palsy/about/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Arm-only stiffness is not the leg-predominant pattern of diplegia.",
+        "One-sided involvement describes a different distribution, often called hemiplegia.",
+        "Spastic diplegia mainly affects both legs more than the arms; hip and leg stiffness may affect walking.",
+        "Face-only involvement is not the typical motor distribution."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-108",
+      "sourcePath": "Chapters/Oncology-and-Palliative-Care/MCQs/03B-Total-Laryngectomy-Nursing-16-MCQs.md",
+      "sourceBlob": "a6b10c9ea0d966af14f80721d55f7ea5cf34d9b9",
+      "sourceQuestionDigest": "cd9359f25c7156ef0933a49be953f67eb7fde63920914e3471127742cea97cc2",
+      "questionId": "20-3",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cuh.nhs.uk/patient-information/caring-for-a-laryngeal-stoma-and-voice-prosthesis-after-a-laryngectomy/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "The nasal cavity and maxillary sinus are not the structures joined for tracheoesophageal voice rehabilitation.",
+        "The pleural space surrounds the lung; the voice puncture is not made through it.",
+        "The external ear is part of hearing, and is not connected to the oral cavity for this procedure.",
+        "The controlled tract connects trachea and esophagus. A specialist-fitted prosthesis redirects exhaled air to support speech."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-109",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "sourceBlob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "sourceQuestionDigest": "b1a950aab0e8ed11ff02bc9470476b2ef92e8e202d3533f66e81d7d4a8972ee5",
+      "questionId": "002-1",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=25"
+      ],
+      "sourceLocator": "WHO Psychological First Aid p25",
+      "optionRationales": [
+        "First check the immediate environment for dangers so the nurse and affected people are not exposed to further harm.",
+        "A family psychiatric history is not the first priority before confirming the site is safe.",
+        "A district-wide volunteer list is not needed for an immediate safety check.",
+        "Do not require a detailed account of a distressing event before establishing safety."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-110",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceQuestionDigest": "55aec7da1423ef51e3892ec66b5b2c619283f94306fcbd247adc6e9b85c5f396",
+      "questionId": "003-2",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+        "https://www.nhs.uk/conditions/sleep-apnoea/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Morning headache alone does not indicate that apnea has resolved.",
+        "Morning headache is a recognised possible symptom of sleep apnea and can accompany disrupted sleep and breathing. New or persistent headaches need assessment for other causes too.",
+        "Many conditions can cause headache on waking; it is not limited to migraine.",
+        "A single headache is not sufficient evidence to independently change prescribed CPAP pressure."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-111",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceQuestionDigest": "a3827ebe0364e6375f1861c021f649444949bc7fb02b4f1aeeb8940e54b11c7b",
+      "questionId": "10-9",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Appropriately prescribed spectacles help vision and are not an established modifiable AMD exposure.",
+        "Adequate task lighting can improve reading function and is not a cause of AMD.",
+        "Tobacco smoking is an important modifiable risk factor for AMD. Offer nonjudgmental cessation support.",
+        "A dilated retinal examination supports detection and clinical review; it is not a harmful exposure."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-112",
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/07B-Menopause-Perimenopause-Clinical-Expansion-Q21-40.md",
+      "sourceBlob": "99b1ad7801710b41d24f073282a4e96368e5eef4",
+      "sourceQuestionDigest": "e222f4c92b65c581d13eb37f20cfb304a752570051c477097f4d399063c6c331",
+      "questionId": "24-3",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+      ],
+      "sourceLocator": "NICE NG23 early menopause age 40–44",
+      "optionRationales": [
+        "Premature ovarian insufficiency generally refers to loss of ovarian function before age 40; age 42 is outside that age category.",
+        "Age 42 is earlier than usual natural menopause, and age-specific bone health and treatment discussion may be appropriate.",
+        "Delayed menopause refers to a later-than-expected transition, not age 42.",
+        "Natural menopause at age 40 to 44 is classified as early menopause. Discuss individual risks and treatment options with the clinical team."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-113",
+      "sourcePath": "Chapters/Community-Health-Nursing/MCQs/08-PMNDP-and-Dialysis-Service-Access-20-MCQs.md",
+      "sourceBlob": "d76075b5d8e71c5dc74239106bbab38ee4ad531d",
+      "sourceQuestionDigest": "f128291a34cf1a8f267eead6a84c863e001522931770f0aebc55393cae047860",
+      "questionId": "3-2",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297506&lang=1&reg=1",
+        "https://pmndp.mohfw.gov.in/en/introduction-of-pradhan-mantri-national-dialysis-program-pmndp",
+        "https://nhsrcindia.org/pradhan-mantri-national-dialysis-program",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2151237&lang=2&reg=3",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1896035&lang=2&reg=3"
+      ],
+      "sourceLocator": "PMNDP original district-level objective and government release",
+      "optionRationales": [
+        "District-level provision aims to improve access to affordable dialysis for poor patients and may reduce financial and travel burdens.",
+        "Kidney transplantation is not automatically indicated or available to every resident.",
+        "Dialysis is a specialist treatment, not a replacement for primary care.",
+        "Routine preventive dialysis is not indicated in healthy adults."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-114",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/03A-Neonatal-Jaundice-and-Phototherapy-20-MCQs.md",
+      "sourceBlob": "406ce8a4ae78a00b9e92d36b659b2abd598a5b94",
+      "sourceQuestionDigest": "3ac9e1d318b298568474286f3bf6b2cc0032edbcd0597b3909e5c62e7eb74719",
+      "questionId": "04-3",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188074",
+        "https://www.ncbi.nlm.nih.gov/books/NBK553311/"
+      ],
+      "sourceLocator": "AAP 2022 KAS3 for infants at least 35 weeks; local protocols may differ",
+      "optionRationales": [
+        "Serum creatinine helps assess renal function, not total bilirubin concentration.",
+        "Total serum bilirubin measures the blood bilirubin concentration; interpret it using the appropriate age-, gestation- and risk-specific treatment guidance.",
+        "Packed cell volume estimates the red-cell fraction and may help assess anemia, but does not quantify bilirubin.",
+        "Serum sodium measures electrolyte status rather than bilirubin."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-115",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/06-Curriculum-and-Instruction-24-MCQs.md",
+      "sourceBlob": "b45409a925145efeaee1043e908bb15fc04cf0fc",
+      "sourceQuestionDigest": "ead6b74c412482ef22c1fcf322ded1c732e9e2ff3aa587217d6eab0269365cce",
+      "questionId": "6-5",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.egyankosh.ac.in/bitstream/123456789/31610/1/Unit-4.pdf#page=11",
+        "https://www.who.int/publications/i/item/nurse-educator-core-competencies"
+      ],
+      "sourceLocator": "IGNOU Nursing Education Unit 4 printed p102/PDF p11",
+      "optionRationales": [
+        "A printed chart displays information on a flat surface rather than physically reproducing depth.",
+        "An audio recording communicates through sound, not a physical three-dimensional shape.",
+        "A model represents an object or anatomical structure in three dimensions, so learners can examine spatial relationships from different angles.",
+        "A written handout supports study and revision but is not a physical three-dimensional representation."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-116",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/11-Giardiasis-20-MCQs.md",
+      "sourceBlob": "29cff22fff68fd326ab82c4057011ac9e60c4241",
+      "sourceQuestionDigest": "5449f15e4805a25cf8f5e971882810373b3bc55c96fb385df54aa0a1e8e535f6",
+      "questionId": "3-2",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/giardia/signs-symptoms/",
+        "https://www.cdc.gov/dpdx/giardiasis/",
+        "https://www.cdc.gov/giardia/hcp/diagnosis-testing/",
+        "https://www.cdc.gov/giardia/hcp/clinical-care/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Black tarry stool suggests gastrointestinal bleeding, not the typical stool pattern of Giardia infection.",
+        "Visible bright red blood is not a characteristic feature of ordinary giardiasis.",
+        "Clay-coloured stools may suggest a biliary issue rather than the usual greasy diarrheal pattern of giardiasis.",
+        "Malabsorption in giardiasis may produce greasy, foul-smelling stool that can be accompanied by bloating."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-117",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceQuestionDigest": "df2845047e09a4497e77127e4a5c9000822150ef2295af6791c2b1f5932132f5",
+      "questionId": "020-19",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nhs.uk/conditions/hypothermia/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Feeling warmer does not establish recovery of core temperature or circulation. Continue safe protection and emergency medical assessment for suspected hypothermia.",
+        "Subjective improvement does not justify cancelling emergency assessment.",
+        "Returning to cold exposure could worsen the condition.",
+        "Waiting until unresponsiveness would delay necessary emergency care."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-118",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceQuestionDigest": "8d68fbd5cc327292acaa99c91663ad36dec8784ca4249d2ffb908069e66e5d7f",
+      "questionId": "004-3",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Ordinary metal foil is not suitable unless specifically validated for the process; it may prevent appropriate gas exposure.",
+        "Use packaging explicitly validated for ethylene oxide penetration, aeration and the intended sterile barrier.",
+        "A wrapper suitable for steam is not automatically compatible with another sterilization method.",
+        "An unvalidated sealed solid container may prevent adequate sterilant penetration."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-119",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceQuestionDigest": "93323db8e8435bb837d7c00f850c0034c67a75745446bcb7b0b296739368fd56",
+      "questionId": "015-14",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng62/evidence/full-guideline-pdf-4357166226#page=35",
+        "https://www.nice.org.uk/guidance/ng62/resources/cerebral-palsy-in-under-25s-assessment-and-management-pdf-1837570402501"
+      ],
+      "sourceLocator": "NICE NG62 p35",
+      "optionRationales": [
+        "Vitamin C and sodium may be relevant to general nutrition but are not the specified bone health pair.",
+        "Iron and B12 are important for blood health, but do not replace calcium and vitamin D assessment.",
+        "Calcium supports bone mineralisation and vitamin D assists calcium use. NICE recommends assessing these nutrients in children with cerebral palsy at risk of low bone mineral density. Arrange any indicated testing or supplementation with the clinical team.",
+        "Potassium and vitamin K do not replace the recommended calcium and vitamin D review."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-120",
+      "sourcePath": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/10-Primary-Sclerosing-Cholangitis-20-MCQs.md",
+      "sourceBlob": "44b446e3cd3198711bfe992ea55a0071ec1a39ad",
+      "sourceQuestionDigest": "76bac879a7991042320cabbc78f29a6584c6fa1337d21ba01e6b07494eea51ca",
+      "questionId": "1-0",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32771",
+        "https://www.aasld.org/liver-fellow-network/core-series/clinical-pearls/primary-sclerosing-cholangitis-management-tips-and",
+        "https://www.niddk.nih.gov/health-information/liver-disease/primary-sclerosing-cholangitis",
+        "https://www.sciencedirect.com/science/article/pii/S0168827822003269"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Pancreatic acini produce digestive enzymes; large-duct PSC primarily affects the biliary tree.",
+        "Disease of the gallbladder mucosa alone does not define PSC.",
+        "The hepatic veins drain blood, not bile, and their obstruction is a different condition.",
+        "Large-duct primary sclerosing cholangitis affects intrahepatic and/or extrahepatic bile ducts through inflammation and fibrosis leading to narrowing."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-121",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03B-Social-Anxiety-Disorder-Easy-20-MCQs.md",
+      "sourceBlob": "9c81f846556612a2f760ab22a034af1a133e4d71",
+      "sourceQuestionDigest": "af330709f7dfc0f65c04e7181df40220824817001626b16206e52aa6f469c5af",
+      "questionId": "005-4",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/cg159/resources/social-anxiety-disorder-recognition-assessment-and-treatment-pdf-35109639699397#page=11",
+        "https://www.nice.org.uk/guidance/cg159"
+      ],
+      "sourceLocator": "CG159 1.2.7 p11",
+      "optionRationales": [
+        "Repeatedly reviewing and judging a social encounter afterwards is post-event processing, a relevant pattern in social anxiety.",
+        "Sleepwalking occurs during sleep, unlike conscious repetitive thinking about a social event.",
+        "Disorientation involves difficulty identifying time, place or person.",
+        "Hallucination is a sensory perception without a corresponding external stimulus, not repetitive self-judgement."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-122",
+      "sourcePath": "Chapters/Endocrine-System/MCQs/14C-Diabetic-Autonomic-Neuropathy-20-MCQs.md",
+      "sourceBlob": "2f601f94d8ed7bdb44edbb0e9f3fbe31c9f5b2e1",
+      "sourceQuestionDigest": "d94d5a7d15fb266687265e667e52d6e1bcba1c348174ebab304c9af62a3232b0",
+      "questionId": "01-0",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies/autonomic-neuropathy"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Sensory nerves convey touch, pain and related information; isolated sensory damage does not define impaired automatic organ control.",
+        "Autonomic nerves regulate functions such as heart rate, bowel and bladder activity without conscious effort. Damage to these nerves is autonomic neuropathy.",
+        "Motor nerves assist voluntary movement rather than primarily regulating internal organs automatically.",
+        "Optic neuritis is inflammation of the optic nerve; it does not describe impaired involuntary control of multiple internal organs."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-123",
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceQuestionDigest": "6af70cd797889ff82aa4f49bc6ce2c4af39ab99f8f80bbe58e6b0c02a44c8b99",
+      "questionId": "004-3",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/cg61/evidence/fullguidance-pdf-196701661#page=37",
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "sourceLocator": "CG61 1.1.1.4 full guideline p37",
+      "optionRationales": [
+        "Arm movement is not a usual bowel-related symptom criterion for IBS.",
+        "Visual acuity does not determine whether abdominal discomfort follows an IBS pattern.",
+        "Under NICE CG61, discomfort relieved by defecation or associated with altered stool frequency or form is a characteristic feature. At least two accompanying features, such as altered stool passage, bloating, worsening after eating or mucus, should also be present. Clinicians assess other findings and alarm features; this one symptom relationship alone does not establish a diagnosis.",
+        "Discomfort disappearing only during sleep is not the defining symptom relationship."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-124",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01A-Preventive-Pediatrics-and-Injury-Prevention-20-MCQs.md",
+      "sourceBlob": "fe866b64917b86128aa24145f1d52dc41f6fe14a",
+      "sourceQuestionDigest": "c0a8ab51d44daf49743338016976a61fc32f46377ac450436765ae53a0684800",
+      "questionId": "11-10",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.aap.org/en/patient-care/safe-sleep/",
+        "https://www.cdc.gov/sudden-infant-death/sleep-safely/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Prone sleeping and soft pillows can increase the risk of airway obstruction and sleep-related death. Routine infant sleep should be on the back.",
+        "An infant can slide or slump in a recliner, which is not a firm, flat infant sleep surface.",
+        "Inclined cushions can allow sliding and soft toys can obstruct the face or trap an infant. Avoid these in the sleep area.",
+        "Place the infant on the back on a firm, flat, non-inclined separate infant sleep surface without loose bedding, pillows or toys. This reduces the risk of suffocation and sleep-related injury."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-125",
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/06C-Neonatal-Referral-Transport-and-Handover-20-MCQs.md",
+      "sourceBlob": "85f62335b269604420bf335bfbe92ef1cdae79ad",
+      "sourceQuestionDigest": "2b90d5cfee52418566fba3269f35265b81cb8a0786a84577d8f530f66a4bd7ae",
+      "questionId": "03-2",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=68",
+        "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf"
+      ],
+      "sourceLocator": "India NHM FBNC2025 Table 19 p68",
+      "optionRationales": [
+        "A pulse oximeter with an appropriate neonatal probe estimates peripheral oxygen saturation. Check signal quality and interpret with the clinical situation.",
+        "A glucometer measures blood glucose, not oxygen saturation.",
+        "A stethoscope supports assessment of breath and heart sounds, but does not quantify oxygen saturation.",
+        "A blood pressure cuff measures pressure, not oxygen saturation."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-126",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceQuestionDigest": "c9305a7f0aecf18348560a800a7ebd21d5e2daf489b61f2c524506ab7cde2386",
+      "questionId": "004-3",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Taste disturbance alone does not prove an intestinal infection.",
+        "The facial nerve carries taste signals as well as controlling facial muscles. Altered taste may accompany Bell's palsy; assess unexpected or concerning findings.",
+        "Altered taste does not establish permanent loss of all sensation.",
+        "The optic nerve carries visual information rather than taste signals."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-127",
+      "sourcePath": "Chapters/Nursing-Management-and-Education/MCQs/07-Budgeting-and-Financial-Management-24-MCQs.md",
+      "sourceBlob": "0a5b922f372644dab70e61936248558f22433ac8",
+      "sourceQuestionDigest": "6c1cd993f6bac657d0480a44196defa8feba6a183f1949943f2802788979b71a",
+      "questionId": "26-1",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK589707/",
+        "https://www.saskoer.ca/nursingleadership/chapter/developing-a-budget/"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "Land is a long-term asset and typically a capital investment.",
+        "Construction creates an asset serving many years and is typically a capital expenditure.",
+        "Recurring monthly electricity charges are day-to-day operating expenses, included in the ward operating budget.",
+        "Acquiring an entire hospital is a major capital investment, not a routine ward operating expense."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    },
+    {
+      "selectionId": "reuse-128",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceQuestionDigest": "affd61968588383a575df75611ed1c49aabdaf5e8ee3675d9470ee85378ba459",
+      "questionId": "03-2",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://mg.salisbury.nhs.uk/media/3781/food-record-chart-new.pdf"
+      ],
+      "sourceLocator": "Independent clinical source reviewer checked issuer/exact core source",
+      "optionRationales": [
+        "This overstates the amount of dal eaten.",
+        "This understates the rice portion and overstates the dal portion.",
+        "This understates the amount of rice.",
+        "Record all the rice and half the dal, matching the observed intake of each component. The dietitian can then estimate nutrient intake more accurately."
+      ],
+      "sourceStatus": "independent clinical source verified",
+      "contentReview": "English candidate pending independent final translation review"
+    }
+  ]
+}

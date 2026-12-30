@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "status": "Independent final clinical, source, difficulty, rationale PASS; aggregate release not yet approved",
+  "candidateCommit": "0329ca1e4b50ceef93e54fe42770e336cc48731c",
+  "candidateBlob": "5ea0bca8b69fa01ceca402944127418f02e71a03",
+  "candidatePath": "evidence/nursing/2026-12-30/norcet-mains-mock013-fresh32-candidate.md",
+  "reviewerRole": "Independent clinical/source reviewer",
+  "reviewScope": "All 32 printed keys and 128 English rationales; named guideline and current source locators checked. Initial calibration and semantic holds Q6/Q14/Q20/Q28/Q29/Q30/Q32 and source Q1/Q10 resolved across exact revisions. Final Q29 clarifies separate normal-exam pulse-synchronous MRA/MRI anatomical coverage vs prior non-synchronous head-only branch; Q32 recorded sodium inputs minus measured urinary output 92.85 mmol, no prescribing claim. Section allocations unchanged. Exact normalized zero overlap against 1,920 prior +128 selected reuse, targeted thematic review.",
+  "reviewedQuestions": [
+    {
+      "sourceId": "1-0",
+      "sourceQuestionDigest": "8078868e5c86a23928133995aaedbcbf05583627e7c0540c9e27f6cd3651efec",
+      "key": "C"
+    },
+    {
+      "sourceId": "2-1",
+      "sourceQuestionDigest": "e3c270450493094646da33eb142b132967393e1b1b524d524e3d2eb47ef219a0",
+      "key": "A"
+    },
+    {
+      "sourceId": "3-2",
+      "sourceQuestionDigest": "b5687d930b498e0d98b2247288e799c0fb12fa16bda2912838f816f8ab7eea88",
+      "key": "D"
+    },
+    {
+      "sourceId": "4-3",
+      "sourceQuestionDigest": "92debb14faeb8cc68a9ba10ccffc5cd1517bf40563d3aa2254ca6cb58043b861",
+      "key": "B"
+    },
+    {
+      "sourceId": "5-4",
+      "sourceQuestionDigest": "3d8267a5efbd42a7eaff3d8a2ad3bfbb46c545b79669f42d6973b38488c1f027",
+      "key": "A"
+    },
+    {
+      "sourceId": "6-5",
+      "sourceQuestionDigest": "140b0d4b3c7e73e95fc7a952d6985e81ed20e387c8f845610fc55d7ff233a1ba",
+      "key": "D"
+    },
+    {
+      "sourceId": "7-6",
+      "sourceQuestionDigest": "4bfeaf8e3caf9350cbc0011d6860bb0765a130fa5367d48786fb0db8f0148459",
+      "key": "B"
+    },
+    {
+      "sourceId": "8-7",
+      "sourceQuestionDigest": "ccc625d8ab66ca66bb998a717b7f0a99d1e2696be11c18ea5d3056110d44ac4b",
+      "key": "C"
+    },
+    {
+      "sourceId": "9-8",
+      "sourceQuestionDigest": "9a6e6c3e068c5e3428ad94ec6ae8cf74de39bccc9a5cf4451dccc95267822ac3",
+      "key": "B"
+    },
+    {
+      "sourceId": "10-9",
+      "sourceQuestionDigest": "796fa2175ad54922f80e7835995ca26452a10017144834192d9dbb2304063b44",
+      "key": "C"
+    },
+    {
+      "sourceId": "11-10",
+      "sourceQuestionDigest": "f05862670579ec2571b4031d632b1595db9a3f09928c2a276d48e5219feee1a1",
+      "key": "A"
+    },
+    {
+      "sourceId": "12-11",
+      "sourceQuestionDigest": "3661351103c7ac0860afc324a0fe2428ebe3be8bad605ced9c5a99aeee31ac09",
+      "key": "D"
+    },
+    {
+      "sourceId": "13-12",
+      "sourceQuestionDigest": "e6d38f4c1cae1047b8e16dedc4010378fc68ddfc37d98710881804a9e1992e39",
+      "key": "C"
+    },
+    {
+      "sourceId": "14-13",
+      "sourceQuestionDigest": "47b9aa7277680cec8203fe40da6fa6c2ef9868739b683557e61418cdce873855",
+      "key": "B"
+    },
+    {
+      "sourceId": "15-14",
+      "sourceQuestionDigest": "ed53068c4db0aed0042de8f9d1eb44f58a3fe8a9ebf0832bf5e180bd13408e2e",
+      "key": "D"
+    },
+    {
+      "sourceId": "16-15",
+      "sourceQuestionDigest": "e1fc61dc0724a7edc2de19e7285577ab7fa913ad7078e7acbd35b759af10ca06",
+      "key": "A"
+    },
+    {
+      "sourceId": "17-16",
+      "sourceQuestionDigest": "234c1379675511ee62d1de2c62ef06523b62547fa9a8ca4f7c7af9c7c068fbf5",
+      "key": "D"
+    },
+    {
+      "sourceId": "18-17",
+      "sourceQuestionDigest": "a884f9d3d1e07c8e82ff4c88f14536ec4a3381e85fa1a56ce887fcb5199da013",
+      "key": "A"
+    },
+    {
+      "sourceId": "19-18",
+      "sourceQuestionDigest": "eacdb145a4fd4837cb3f1015d823ef0bb87f89c40aab10726576b9e85bab6767",
+      "key": "B"
+    },
+    {
+      "sourceId": "20-19",
+      "sourceQuestionDigest": "0b844bec7f9100213c2e6f30519d1961ee292d5466fc7e2d970deae576e021a4",
+      "key": "C"
+    },
+    {
+      "sourceId": "21-20",
+      "sourceQuestionDigest": "828798d7e7fb34867284f9b9eb32fdadd85e91ee8c4943e55105348b0ce4258e",
+      "key": "A"
+    },
+    {
+      "sourceId": "22-21",
+      "sourceQuestionDigest": "91a311342d359b46571fe009b7ff64086e1210de8711645729f082a6c8fe992f",
+      "key": "D"
+    },
+    {
+      "sourceId": "23-22",
+      "sourceQuestionDigest": "1bcda6ae9f6496b2fe9512ae4c8e45e3e35d5d74c5f7e3c66f6c9210496239ec",
+      "key": "C"
+    },
+    {
+      "sourceId": "24-23",
+      "sourceQuestionDigest": "c742619d21862de7cd64f4dbb1c81547d199a51277801195cc7099e5d7432042",
+      "key": "B"
+    },
+    {
+      "sourceId": "25-24",
+      "sourceQuestionDigest": "8e8c8798593fae079d11ff4b398911f29aacb1ce563dd59c7edb5ef642e933b2",
+      "key": "B"
+    },
+    {
+      "sourceId": "26-25",
+      "sourceQuestionDigest": "9509433e516f4da04307a4253c35e0996dc60d87a5da4326426556d00380d3f5",
+      "key": "D"
+    },
+    {
+      "sourceId": "27-26",
+      "sourceQuestionDigest": "fd943d1fe8cfd2240a92b76c04d4c4cf4ffe3a19c5a2bdb7e2a2fb8452766aeb",
+      "key": "A"
+    },
+    {
+      "sourceId": "28-27",
+      "sourceQuestionDigest": "9ef2931cdd55a96d66ed0ad438757da67555bfa4d4c06d692ae6d2ac0318054d",
+      "key": "C"
+    },
+    {
+      "sourceId": "29-28",
+      "sourceQuestionDigest": "2b559dfcb702c5ca9d2dab4a8e4ac8573c6db3df01021497677b1ec6a15642c6",
+      "key": "D"
+    },
+    {
+      "sourceId": "30-29",
+      "sourceQuestionDigest": "4cf70622d21ec4bcd31f873482dadc64229b8e6b19d997391d38cb1b93d7a555",
+      "key": "B"
+    },
+    {
+      "sourceId": "31-30",
+      "sourceQuestionDigest": "548fd0d1a1bc618594f08d2f592aca71847ede105c152c5d702f9556a6366ac4",
+      "key": "A"
+    },
+    {
+      "sourceId": "32-31",
+      "sourceQuestionDigest": "609ac2e7bc4c8a81dbdc4f9f37cfabf16095d5c9f34f45bbc8199bc606ee2208",
+      "key": "C"
+    }
+  ]
+}

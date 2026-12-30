@@ -1,0 +1,27 @@
+{
+  "selectionId": "reuse-001",
+  "sourcePath": "Chapters/Perioperative-Nursing/MCQs/01-Surgical-Safety-Checklist-20-MCQs.md",
+  "sourceBlob": "220544959351e7350b9c39627b865b26cd26cd7b",
+  "sourceFileDigest": "69e79aab740f96ca520941b4a75c2f5036ae14e04588721fdb650875219d4364",
+  "sourceQuestionDigest": "129203d9abc4904b137734f77995a9e23d511155e7a8996902655551505d0bff",
+  "chapter": "Perioperative-Nursing",
+  "difficulty": "difficult",
+  "requiresEnglishTranslation": true,
+  "sourceReferenceCandidates": [
+    "https://www.who.int/publications/i/item/9789241598590"
+  ],
+  "reviewStatus": "pending_independent_clinical_and_semantic_review",
+  "question": {
+    "id": "5-4",
+    "stem": "A 35-kg child is scheduled for an operation with an estimated blood loss of 300 mL. Under the WHO checklist screening criterion of greater than 7 mL/kg in children, what should the nurse conclude?",
+    "extra": "**Difficulty:** Difficult | **Priority:** IMPORTANT | **Exam focus:** NORCET / HP Staff Nurse original practice",
+    "options": [
+      "The blood-loss risk screen is positive and access and fluid plans require confirmation",
+      "The risk screen is negative because the estimate is below 500 mL",
+      "The estimate by itself mandates transfusion of 300 mL of packed cells",
+      "The estimate is irrelevant until postoperative observations"
+    ],
+    "key": "A",
+    "explanation": "**Correct: A. The blood-loss risk screen is positive and access and fluid plans require confirmation**\n\n- **A.** Saat ko 35 se multiply karne par 245 mL milta hai. Expected 300 mL is threshold se zyada hai, isliye team ko vascular access aur resuscitation readiness review karni chahiye.\n\n- **B.** 500 mL adult checklist threshold hai. Child mein weight ke hisaab se risk screen hota hai, isliye adult value lagana galat hoga.\n\n- **C.** Screening value preparation ka signal hai, transfusion prescription nahi. Actual blood loss, hemodynamics aur clinical team assessment se blood replacement decide hota hai.\n\n- **D.** Expected blood loss ka use surgery se pehle preparation ke liye hota hai. PACU mein wait karne se team intraoperative loss ke liye kam prepared rahegi.\n\n**Exam clue:** Pediatric screening mein mL/kg use karo, ise transfusion trigger mat samjho.\n\n**Clinical reference:** [WHO manual, sign in](https://www.who.int/publications/i/item/9789241598590)\n\n**Dedicated MCQ video:** Exact question mapping and playback pending."
+  }
+}
