@@ -76,6 +76,19 @@ function fixture({returning=false,failed=false,invalid=false,delay=false,delayFu
  const malformed=fixture({returning:true,invalidFull:true});assert.equal(await malformed.call('getMetrics'),null);assert.equal(malformed.ctx.studyInventory,null,'malformed HTTP200 is not installed');assert.equal(await malformed.call('getMetrics'),full,'invalid HTTP200 is retryable');
  const earlyRetry=fixture({url:'/?exam=nursing',failedHomeOnce:true});assert.equal(await earlyRetry.call('getHomeDisplayMetrics'),summary);assert.deepEqual(earlyRetry.requests,['./study-home-metrics.json','./study-home-metrics.json']);
  const deadline=fixture();Object.assign(deadline.ctx,{setTimeout,clearTimeout});await assert.rejects(vm.runInContext('inventoryDeadline(new Promise(()=>{}),10)',deadline.ctx),/timed out/);
+ const masterEntry=fs.readFileSync(path.join(__dirname,'master-entry.js'),'utf8'),weeklySource=fs.readFileSync(path.join(__dirname,'weekly-challenge.js'),'utf8');
+ const master={path:'Mock-Tests/NORCET-Mains-Test-Series-001-160.md',profile:'norcet-mains-practice',slots:160,scoreable:160,signature:'fixture-160'};
+ const projection={...summary,masterSeries:{records:[master]}};
+ for(const view of ['home','library']){
+  let displayReads=0,fullReads=0,claims=0;const entry={},doc={getElementById:()=>entry,documentElement:{dataset:{}},querySelector:()=>null,dispatchEvent:()=>{}};
+  const E={resolve:()=>({view}),getPreference:()=>null,beginStartupWork:()=>{claims++;return ()=>claims--}};
+  vm.runInNewContext(masterEntry,{window:{SarkariPeExams:E},document:doc,location:{href:'https://example.com/'},URL,Event:function(){},getHomeDisplayMetrics:()=>{displayReads++;return Promise.resolve(projection)},getMetrics:()=>{fullReads++;return Promise.resolve(projection)}});
+  await new Promise(resolve=>setImmediate(resolve));assert.equal(claims,0,'master entry releases its exact startup claim');
+  assert.equal(displayReads,view==='home'?1:0);assert.equal(fullReads,view==='home'?0:1);assert.match(entry.textContent,/1 test/);
+ }
+ const wm={exports:{}};vm.runInNewContext(weeklySource,{module:wm});const week=wm.exports.weekWindow(Date.UTC(2026,11,30));
+ const fullWeek=wm.exports.choose({...projection,masterSeries:{records:[{...master,questionKeys:['private-fixture']}] }},week,null);
+ const summaryWeek=wm.exports.choose(projection,week,null);assert.equal(summaryWeek.path,fullWeek.path);assert.equal(summaryWeek.signature,fullWeek.signature);
  const unavailable=fixture({returning:true,failed:true});assert.equal(await unavailable.call('getHomeDisplayMetrics'),null);assert.deepEqual(unavailable.requests,['./study-home-metrics.json']);
  const later=fixture({url:'/?exam=nursing',saved:{'nursing-routine-v1':'{}'}});
  assert.equal(await later.call('getHomeMetrics'),summary);
