@@ -1,0 +1,1662 @@
+{
+  "schema": 1,
+  "status": "independent_content_review_pass_with_assembly_order_recommendation",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "candidateCommit": "8363755c95eead7ca8f9c713ab80fe4b97da6c22",
+  "candidateBlob": "022ff6ce1157b4022d1787acc5a89b84bc77654c",
+  "target": "NORCET Mains Mock 012",
+  "part": 1,
+  "reviewedCount": 32,
+  "reviewNotes": [
+    "All 32 stems/options/key preserved exactly; all 128 option rationales independently reviewed and rewritten in English. Sources checked for answer validity and contextual caveats. This is reviewer evidence only, not a publication or external medical certification.",
+    "Arrange 002 and 030, and 026 and 028, in separate sections to reduce thematic cueing; these test distinct objectives. Final full-paper duplicate and order review remains integration gate."
+  ],
+  "rows": [
+    {
+      "selectionId": "reuse-001",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/Vitreomacular-Traction-30-MCQs.md",
+      "sourceBlob": "02fdd354bd0bfe923dafcb7b99c4f9dcbc9e6386",
+      "sourceFileDigest": "2e4cbc918b79023031e7449d9f3d7037c5afba6918d82a737f5fc6dfac7ec991",
+      "sourceQuestionDigest": "066e3137f80f06455e9bcbc78d976395a2e5d1d833a1ce56595037d427a98033",
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11885654/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "4-3",
+        "stem": "Which demographic pattern is reported more commonly in idiopathic VMT, without being diagnostic by itself?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original clinical practice",
+        "options": [
+          "Only newborn male infants",
+          "Only adolescent athletes",
+          "Older adults, particularly women",
+          "Only adults with congenital color blindness"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Older adults, particularly women**\n\n- **A.** The disorder is not limited to newborns.\n- **B.** Adolescent athletic activity is not its defining pattern.\n- **C.** Age-related vitreous changes can produce traction at the macula; older adults, especially women, are more commonly reported. Demographics alone do not establish the diagnosis.\n- **D.** Congenital color blindness is not required for vitreomacular traction.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11885654/) — Epidemiology and demographic risk factors; older adults/women.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "The disorder is not limited to newborns."
+          },
+          {
+            "option": "B",
+            "explanation": "Adolescent athletic activity is not its defining pattern."
+          },
+          {
+            "option": "C",
+            "explanation": "Age-related vitreous changes can produce traction at the macula; older adults, especially women, are more commonly reported. Demographics alone do not establish the diagnosis."
+          },
+          {
+            "option": "D",
+            "explanation": "Congenital color blindness is not required for vitreomacular traction."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11885654/",
+          "locator": "Epidemiology and demographic risk factors; older adults/women."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-002",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "05f5998e2303d12f8ff7585863104c87c07427199bfb95e9e2078836091fc50f",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK1424/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "b0f1fe7f08790cb394a1b2f548cded3bea471c52dce9700fc9082c50049789a4",
+      "question": {
+        "id": "20-19",
+        "stem": "A child with a fatty acid oxidation disorder develops hypoglycemia with unexpectedly low ketones during fasting. Which mechanism best explains this pattern?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "Impaired generation of acetyl-CoA from fatty acids limits ketogenesis",
+          "Excessive ketogenesis consumes all circulating glucose",
+          "Increased glycogen storage directly produces ketones",
+          "Increased hepatic beta-oxidation suppresses all ketone production"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Impaired generation of acetyl-CoA from fatty acids limits ketogenesis**\n\n- **A.** During fasting, defective fatty-acid oxidation restricts available acetyl-CoA for ketone synthesis and reduces energy support for glucose production; low glucose with inadequate ketones is therefore expected.\n- **B.** Excess ketone production would not explain the unexpectedly low ketone level.\n- **C.** Glycogen stores release glucose; they do not directly produce ketone bodies.\n- **D.** Greater hepatic fatty-acid oxidation generally supplies substrate for ketogenesis, not suppression of all ketones.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/books/NBK1424/) — Clinical characteristics and hypoketotic hypoglycemia in fasting.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "During fasting, defective fatty-acid oxidation restricts available acetyl-CoA for ketone synthesis and reduces energy support for glucose production; low glucose with inadequate ketones is therefore expected."
+          },
+          {
+            "option": "B",
+            "explanation": "Excess ketone production would not explain the unexpectedly low ketone level."
+          },
+          {
+            "option": "C",
+            "explanation": "Glycogen stores release glucose; they do not directly produce ketone bodies."
+          },
+          {
+            "option": "D",
+            "explanation": "Greater hepatic fatty-acid oxidation generally supplies substrate for ketogenesis, not suppression of all ketones."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK1424/",
+          "locator": "Clinical characteristics and hypoketotic hypoglycemia in fasting."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-003",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/04-Health-Data-Security-and-Cybersecurity-Safeguards-16-MCQs.md",
+      "sourceBlob": "e34e1cf42f16bfdb4c27b432a06e89541ab880f8",
+      "sourceFileDigest": "c760c0d315099276e1b53da0be40d923c7052eee91fd8285091afacd47055722",
+      "sourceQuestionDigest": "3793ad534e768d5e04ff27206c8916cf3ad0d50912b83bf9a8339206864b04c2",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://hhscyber.hhs.gov/cybersecurity-performance-goals.html"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "Which sign-in method combines two different authentication factor types?",
+        "extra": "**Difficulty:** Easy | **Topic:** Multifactor authentication | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Password and PIN",
+          "Password and an authenticator-generated code",
+          "Two different passwords",
+          "Two security questions"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Password and an authenticator-generated code**\n\n- **A.** A password and PIN are both something the user knows, so they represent the same factor category.\n- **B.** A password is a knowledge factor; a code generated by a registered authenticator proves possession of the authenticator, providing a distinct factor.\n- **C.** Two passwords are two knowledge credentials, not distinct factors.\n- **D.** Security questions and answers are knowledge-based, not two different factor categories.\n\n**Clinical reference:** [Source](https://csrc.nist.gov/glossary/term/Multi_Factor_Authentication) — Definition and separate knowledge/possession/inherence factor categories.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A password and PIN are both something the user knows, so they represent the same factor category."
+          },
+          {
+            "option": "B",
+            "explanation": "A password is a knowledge factor; a code generated by a registered authenticator proves possession of the authenticator, providing a distinct factor."
+          },
+          {
+            "option": "C",
+            "explanation": "Two passwords are two knowledge credentials, not distinct factors."
+          },
+          {
+            "option": "D",
+            "explanation": "Security questions and answers are knowledge-based, not two different factor categories."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://csrc.nist.gov/glossary/term/Multi_Factor_Authentication",
+          "locator": "Definition and separate knowledge/possession/inherence factor categories."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-004",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceFileDigest": "cfc36c75576ec0204ab04f1a614bbf937ed1a88188583086c2ddab2fd603c215",
+      "sourceQuestionDigest": "9c270047da0a827d629bcc22cd620f2cc145b4cb1569232fa01d6d2f3151f624",
+      "chapter": "Respiratory-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "7c7b2267da1a4add87a4060ae9a72a1a82b6ee5987fa013720f6f74954b96397",
+      "question": {
+        "id": "53-52",
+        "stem": "In metabolic acidosis, HCO3 is 16 mEq/L. By Winter's formula, which PaCO2 range is expected?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟡 IMPORTANT · NORCET / HP Staff Nurse / PGIMER (original) · Revision overlap",
+        "options": [
+          "14–18 mmHg",
+          "40–44 mmHg",
+          "50–54 mmHg",
+          "30–34 mmHg"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. 30–34 mmHg**\n\n- **A.** 14–18 mmHg is below the expected range and could indicate additional respiratory alkalosis if measured.\n- **B.** 40–44 mmHg is higher than expected and may indicate an additional respiratory acidosis.\n- **C.** 50–54 mmHg is also higher than predicted; it is not normal compensation for this bicarbonate level.\n- **D.** Winter’s formula predicts PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2. Here 1.5 × 16 = 24; 24 + 8 = 32; 32 ± 2 = 30–34 mmHg.\n\n**Clinical reference:** [Source](https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders) — Metabolic acidosis row, expected compensation (Winter formula).",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "14–18 mmHg is below the expected range and could indicate additional respiratory alkalosis if measured."
+          },
+          {
+            "option": "B",
+            "explanation": "40–44 mmHg is higher than expected and may indicate an additional respiratory acidosis."
+          },
+          {
+            "option": "C",
+            "explanation": "50–54 mmHg is also higher than predicted; it is not normal compensation for this bicarbonate level."
+          },
+          {
+            "option": "D",
+            "explanation": "Winter’s formula predicts PaCO₂ = 1.5 × HCO₃⁻ + 8 ± 2. Here 1.5 × 16 = 24; 24 + 8 = 32; 32 ± 2 = 30–34 mmHg."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.merckmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders",
+          "locator": "Metabolic acidosis row, expected compensation (Winter formula)."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-005",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/07A-Postoperative-Bowel-Recovery-Easy-Top-Up-5-MCQs.md",
+      "sourceBlob": "9360c4a9743ff398bcbaedb560e82ceaa4cd6f15",
+      "sourceFileDigest": "6e148b352673b84f31645b76a0542fe28a7bf1c814cf7dec8b8c55971e64814b",
+      "sourceQuestionDigest": "5be735384e74736fe52109e0bab7ca650af5bb1421fb216752b13f44bed1705f",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "What does ERAS stand for in a perioperative recovery pathway?",
+        "extra": "**Difficulty:** Easy | **Priority:** IMPORTANT | **Exam focus:** NORCET / HPRCA HP Staff Nurse original practice",
+        "options": [
+          "Emergency Resuscitation After Sedation",
+          "Endoscopic Repair of Abdominal Structures",
+          "Enhanced Recovery After Surgery",
+          "Elective Radiology Assessment Service"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Enhanced Recovery After Surgery**\n\n- **A.** Emergency resuscitation is not the meaning of ERAS.\n- **B.** Endoscopic repair is a particular intervention, not the name of this recovery pathway.\n- **C.** ERAS stands for Enhanced Recovery After Surgery, an evidence-based coordinated perioperative approach to support recovery.\n- **D.** Radiology assessment is not the expansion of ERAS.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347/) — Enhanced recovery after colon and rectal surgery clinical practice guideline title and overview.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Emergency resuscitation is not the meaning of ERAS."
+          },
+          {
+            "option": "B",
+            "explanation": "Endoscopic repair is a particular intervention, not the name of this recovery pathway."
+          },
+          {
+            "option": "C",
+            "explanation": "ERAS stands for Enhanced Recovery After Surgery, an evidence-based coordinated perioperative approach to support recovery."
+          },
+          {
+            "option": "D",
+            "explanation": "Radiology assessment is not the expansion of ERAS."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347/",
+          "locator": "Enhanced recovery after colon and rectal surgery clinical practice guideline title and overview."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-006",
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/22-Suture-Materials-Needles-and-Closure-Safety-20-MCQs.md",
+      "sourceBlob": "a6c02e295fd3142dfd627ce5b952e4b3486d6957",
+      "sourceFileDigest": "3c2b832d2cbf0b2443b687f099e64f0f401650a175c1dc727f8378f9f7009cca",
+      "sourceQuestionDigest": "d821130285057b7b80c7def07cb1a1152a29fcb93592de6ea002c96a9b3e77d4",
+      "chapter": "Perioperative-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK539891/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "7-6",
+        "stem": "Which material is a natural absorbable suture?",
+        "extra": "**Difficulty:** Easy | **Priority:** IMPORTANT | **Exam focus:** NORCET / HPRCA HP Staff Nurse original practice",
+        "options": [
+          "Nylon",
+          "Polyester",
+          "Polypropylene",
+          "Plain surgical gut"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Plain surgical gut**\n\n- **A.** Nylon is generally classified as a synthetic nonabsorbable suture.\n- **B.** Polyester is synthetic and generally nonabsorbable.\n- **C.** Polypropylene is synthetic and nonabsorbable.\n- **D.** Plain surgical gut is a natural collagen-based absorbable suture broken down by tissue processes.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/books/NBK539891/?report=printable) — Suture materials, natural absorbable gut versus synthetic nonabsorbable materials.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Nylon is generally classified as a synthetic nonabsorbable suture."
+          },
+          {
+            "option": "B",
+            "explanation": "Polyester is synthetic and generally nonabsorbable."
+          },
+          {
+            "option": "C",
+            "explanation": "Polypropylene is synthetic and nonabsorbable."
+          },
+          {
+            "option": "D",
+            "explanation": "Plain surgical gut is a natural collagen-based absorbable suture broken down by tissue processes."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK539891/?report=printable",
+          "locator": "Suture materials, natural absorbable gut versus synthetic nonabsorbable materials."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-007",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "8e93e0ee08a71b5669cfedf0c7eecfaa5fdd0a9504eb11340598463b7fe70af1",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "cba6b6014c192d7ec93ecffe930c984db7e661983099ab10ea9e1a7ff1d66ae7",
+      "question": {
+        "id": "11-10",
+        "stem": "A researcher records blood group as A, B, AB or O. Which measurement level best describes this variable?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Ordinal",
+          "Nominal",
+          "Interval",
+          "Ratio"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Nominal**\n\n- **A.** Ordinal categories have a meaningful rank; A, B, AB and O do not.\n- **B.** Blood groups are labels without an inherent order or numerical spacing, so the variable is nominal.\n- **C.** Interval measurements have meaningful equal numeric differences, which blood groups do not have.\n- **D.** Ratio measurements have equal intervals and a meaningful zero; blood group categories have neither.\n\n**Clinical reference:** [Source](https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement) — Section 1.3 levels of measurement, nominal vs ordinal/interval/ratio.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Ordinal categories have a meaningful rank; A, B, AB and O do not."
+          },
+          {
+            "option": "B",
+            "explanation": "Blood groups are labels without an inherent order or numerical spacing, so the variable is nominal."
+          },
+          {
+            "option": "C",
+            "explanation": "Interval measurements have meaningful equal numeric differences, which blood groups do not have."
+          },
+          {
+            "option": "D",
+            "explanation": "Ratio measurements have equal intervals and a meaningful zero; blood group categories have neither."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+          "locator": "Section 1.3 levels of measurement, nominal vs ordinal/interval/ratio."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-008",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "aa0a59da87758f43661fabe2a76438e2a6848c1e7491ce48ca0d89c7baf66529",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "3-2",
+        "stem": "A researcher wants to estimate the proportion of current inpatients with a pressure injury on one specified survey day. Which design fits this objective most directly?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Cross-sectional prevalence study",
+          "Prospective incidence cohort",
+          "Randomized controlled trial",
+          "Grounded theory study"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Cross-sectional prevalence study**\n\n- **A.** A cross-sectional survey measures existing cases and the population on the same survey day, enabling point prevalence to be calculated.\n- **B.** A prospective incidence cohort follows participants to observe new cases, not just existing cases at one point.\n- **C.** Random allocation in a controlled trial evaluates an intervention; it is unnecessary for this prevalence objective.\n- **D.** Grounded theory explores qualitative processes and develops theory, rather than directly calculating prevalence.\n\n**Clinical reference:** [Source](https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html) — Cross-sectional study design; point prevalence.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A cross-sectional survey measures existing cases and the population on the same survey day, enabling point prevalence to be calculated."
+          },
+          {
+            "option": "B",
+            "explanation": "A prospective incidence cohort follows participants to observe new cases, not just existing cases at one point."
+          },
+          {
+            "option": "C",
+            "explanation": "Random allocation in a controlled trial evaluates an intervention; it is unnecessary for this prevalence objective."
+          },
+          {
+            "option": "D",
+            "explanation": "Grounded theory explores qualitative processes and develops theory, rather than directly calculating prevalence."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html",
+          "locator": "Cross-sectional study design; point prevalence."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-009",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "f1eba31c6866b7e9b1408930db0496af786cdbcd5a7188c804791109b62418d9",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "8-7",
+        "stem": "Which statement represents the null hypothesis for a comparison of mean knowledge scores between two teaching methods?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "The interactive method has a higher population mean",
+          "The population means are different",
+          "Both groups will complete the same questionnaire",
+          "The population mean knowledge scores are equal for the two methods"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. The population mean knowledge scores are equal for the two methods**\n\n- **A.** A higher mean for one group is a directional alternative hypothesis.\n- **B.** Different population means describe the two-sided alternative rather than the null.\n- **C.** The questionnaire is a measurement procedure, not a hypothesis about population means.\n- **D.** The null hypothesis states that the two population means are equal; equivalently their difference is zero.\n\n**Clinical reference:** [Source](https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses) — Section 9.1 null and alternative hypotheses; equality of population means.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A higher mean for one group is a directional alternative hypothesis."
+          },
+          {
+            "option": "B",
+            "explanation": "Different population means describe the two-sided alternative rather than the null."
+          },
+          {
+            "option": "C",
+            "explanation": "The questionnaire is a measurement procedure, not a hypothesis about population means."
+          },
+          {
+            "option": "D",
+            "explanation": "The null hypothesis states that the two population means are equal; equivalently their difference is zero."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses",
+          "locator": "Section 9.1 null and alternative hypotheses; equality of population means."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-010",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "8ffd2d9bd1b9667f34a2989f4ab67305efb7b40d251b7e1ea1bde9cb3475a713",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2846442/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "Assume that two unrelated factors, a patient's distance from hospital and symptom severity, both influence whether the patient attends a specialist clinic. A researcher studies only clinic attendees and finds an association between distance and severity. Which mechanism could produce this association even if the factors are unrelated in the source population?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Confounding by a common cause of distance and severity",
+          "Mediation of the effect of distance through symptom severity",
+          "Selection bias from conditioning on a common effect",
+          "Random measurement error in a continuous variable"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Selection bias from conditioning on a common effect**\n\n- **A.** The stem specifies no common cause of distance and severity.\n- **B.** Mediation would require a causal path from distance to severity, which is not given.\n- **C.** Clinic attendance is a common effect of distance and severity. By restricting the sample to attendees, the researcher conditions on this collider and can create an association between otherwise unrelated factors.\n- **D.** Measurement error is not the selection mechanism described; conditioning on attendance is the relevant bias.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC2846442/) — Cole et al., Illustrating bias due to conditioning on a collider; common-effect restriction.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "The stem specifies no common cause of distance and severity."
+          },
+          {
+            "option": "B",
+            "explanation": "Mediation would require a causal path from distance to severity, which is not given."
+          },
+          {
+            "option": "C",
+            "explanation": "Clinic attendance is a common effect of distance and severity. By restricting the sample to attendees, the researcher conditions on this collider and can create an association between otherwise unrelated factors."
+          },
+          {
+            "option": "D",
+            "explanation": "Measurement error is not the selection mechanism described; conditioning on attendance is the relevant bias."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2846442/",
+          "locator": "Cole et al., Illustrating bias due to conditioning on a collider; common-effect restriction."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-011",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/02-Inflammatory-Skin-Disorders-20-MCQs.md",
+      "sourceBlob": "f94d56f6cd64f616844c62459ac535e20e931038",
+      "sourceFileDigest": "5d54c7b561e14d25e18d7313da4f9b1496dccd750c3edb7bcd47fbb048e68f11",
+      "sourceQuestionDigest": "801b9510edc411a8f0b2d403594647f5732c91a5691c4bdcb1f3a83e9bbaa37a",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/medical-surgical-nursing/pages/14-1-integumentary-disorders"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "A nurse finds an itchy rash in the flexures of a child with a history of asthma and recurrent dry skin. Which condition is most consistent?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Plaque psoriasis",
+          "Atopic dermatitis",
+          "Seborrhoeic dermatitis",
+          "Allergic urticaria"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Atopic dermatitis**\n\n- **A.** Plaque psoriasis typically causes well-demarcated plaques, and the flexural itch with atopic history is more consistent with another condition.\n- **B.** Itching, flexural involvement, dry skin and a personal history of asthma strongly support atopic dermatitis; clinical assessment remains necessary.\n- **C.** Seborrhoeic dermatitis tends to affect sebum-rich areas, often with greasy scales, rather than this characteristic atopic pattern.\n- **D.** Urticaria usually causes transient raised wheals rather than a recurrent dry flexural rash.\n\n**Clinical reference:** [Source](https://www.nice.org.uk/guidance/cg57/resources/atopic-eczema-in-under-12s-diagnosis-and-management-pdf-975512529349#page=6) — Diagnosis criteria including itchy skin, flexural dermatitis, dry skin and atopic history.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Plaque psoriasis typically causes well-demarcated plaques, and the flexural itch with atopic history is more consistent with another condition."
+          },
+          {
+            "option": "B",
+            "explanation": "Itching, flexural involvement, dry skin and a personal history of asthma strongly support atopic dermatitis; clinical assessment remains necessary."
+          },
+          {
+            "option": "C",
+            "explanation": "Seborrhoeic dermatitis tends to affect sebum-rich areas, often with greasy scales, rather than this characteristic atopic pattern."
+          },
+          {
+            "option": "D",
+            "explanation": "Urticaria usually causes transient raised wheals rather than a recurrent dry flexural rash."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.nice.org.uk/guidance/cg57/resources/atopic-eczema-in-under-12s-diagnosis-and-management-pdf-975512529349#page=6",
+          "locator": "Diagnosis criteria including itchy skin, flexural dermatitis, dry skin and atopic history."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-012",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
+      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
+      "sourceFileDigest": "49c0ddee2163d098946765993a0ded5228c60590627305cf12ecc37fc1f4f8f0",
+      "sourceQuestionDigest": "130787124d2a2121a7da37b0cf7d1912ac98e4e8c04d0d4abb7525d08856bca7",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "4-3",
+        "stem": "A topical solvent removes surface lipids without causing visible deep injury. Which function is most directly impaired?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Production of dermal collagen",
+          "Limitation of transepidermal water loss",
+          "Contraction of arrector pili muscle",
+          "Detection of deep vibration"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Limitation of transepidermal water loss**\n\n- **A.** Dermal collagen is produced by deeper fibroblasts, not directly by surface lipids.\n- **B.** Lipids in the outer epidermal barrier limit evaporation of water through skin; removing them weakens this barrier and increases transepidermal water loss.\n- **C.** Arrector pili contraction depends on smooth muscle in the dermis rather than surface lipids.\n- **D.** Deep vibration is sensed by deeper receptors; superficial lipid removal primarily affects barrier function.\n\n**Clinical reference:** [Source](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system) — Protective barrier and water loss; outer epidermal barrier.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Dermal collagen is produced by deeper fibroblasts, not directly by surface lipids."
+          },
+          {
+            "option": "B",
+            "explanation": "Lipids in the outer epidermal barrier limit evaporation of water through skin; removing them weakens this barrier and increases transepidermal water loss."
+          },
+          {
+            "option": "C",
+            "explanation": "Arrector pili contraction depends on smooth muscle in the dermis rather than surface lipids."
+          },
+          {
+            "option": "D",
+            "explanation": "Deep vibration is sensed by deeper receptors; superficial lipid removal primarily affects barrier function."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+          "locator": "Protective barrier and water loss; outer epidermal barrier."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-013",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "13eb5c423ad5512f9c9f9fd63d19c6d383a72a57f849b631523780ee31cfebae",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "85d673d7ffeb56d216ac821b5e002dfe6782cfe2078033ebfdc4bc88dd624380",
+      "question": {
+        "id": "5-4",
+        "stem": "A hospital introduces an education program in one existing unit while another existing unit continues usual practice. Knowledge is measured in both units before and after the program, without random allocation. Which design is most appropriate?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Non-equivalent comparison-group pretest-posttest quasi-experiment",
+          "True randomized experiment",
+          "One-group posttest-only design",
+          "Purely descriptive cross-sectional study"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Non-equivalent comparison-group pretest-posttest quasi-experiment**\n\n- **A.** Both units have measurements before and after the intervention, and the comparison unit is not randomized. This is a non-equivalent comparison-group pretest-posttest quasi-experiment; baseline differences and concurrent changes must be considered.\n- **B.** A true randomized experiment requires random allocation, which is specifically absent.\n- **C.** A one-group posttest-only design has just one group and no baseline measurement, unlike the stated design.\n- **D.** A descriptive cross-sectional study observes a snapshot, not before-and-after change after an intervention.\n\n**Clinical reference:** [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011057/) — Pre-Post With Non-Equivalent Control Group section; no randomization and baseline comparison.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Both units have measurements before and after the intervention, and the comparison unit is not randomized. This is a non-equivalent comparison-group pretest-posttest quasi-experiment; baseline differences and concurrent changes must be considered."
+          },
+          {
+            "option": "B",
+            "explanation": "A true randomized experiment requires random allocation, which is specifically absent."
+          },
+          {
+            "option": "C",
+            "explanation": "A one-group posttest-only design has just one group and no baseline measurement, unlike the stated design."
+          },
+          {
+            "option": "D",
+            "explanation": "A descriptive cross-sectional study observes a snapshot, not before-and-after change after an intervention."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011057/",
+          "locator": "Pre-Post With Non-Equivalent Control Group section; no randomization and baseline comparison."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-014",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "1e7ba8d2ec2faa16fe61790a9f68208a4c32f4249e3ac1bd17e53507ce1680aa",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=printable"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "f59840e8dd88572280eb7fcba8d6250e918c18fb5013dbad1f6d0c96fb283e59",
+      "question": {
+        "id": "20-19",
+        "stem": "Which reaction bypasses the irreversible pyruvate kinase step during gluconeogenesis?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "Pyruvate to oxaloacetate to phosphoenolpyruvate",
+          "Pyruvate directly to glucose-6-phosphate",
+          "Lactate directly to glycogen",
+          "Acetyl-CoA directly to pyruvate"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Pyruvate to oxaloacetate to phosphoenolpyruvate**\n\n- **A.** Pyruvate carboxylase converts pyruvate to oxaloacetate; phosphoenolpyruvate carboxykinase then converts oxaloacetate to phosphoenolpyruvate. Together they bypass irreversible pyruvate kinase in gluconeogenesis.\n- **B.** Pyruvate cannot directly become glucose-6-phosphate in a single bypass reaction.\n- **C.** Lactate can be converted to pyruvate and then enter gluconeogenesis, but it does not directly become glycogen.\n- **D.** In humans, acetyl-CoA cannot be converted back to pyruvate as a net glucose-producing pathway.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=reader) — Introduction; pyruvate carboxylase and PEPCK gluconeogenesis bypass.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Pyruvate carboxylase converts pyruvate to oxaloacetate; phosphoenolpyruvate carboxykinase then converts oxaloacetate to phosphoenolpyruvate. Together they bypass irreversible pyruvate kinase in gluconeogenesis."
+          },
+          {
+            "option": "B",
+            "explanation": "Pyruvate cannot directly become glucose-6-phosphate in a single bypass reaction."
+          },
+          {
+            "option": "C",
+            "explanation": "Lactate can be converted to pyruvate and then enter gluconeogenesis, but it does not directly become glycogen."
+          },
+          {
+            "option": "D",
+            "explanation": "In humans, acetyl-CoA cannot be converted back to pyruvate as a net glucose-producing pathway."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK541119/?report=reader",
+          "locator": "Introduction; pyruvate carboxylase and PEPCK gluconeogenesis bypass."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-015",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "00e1bd571df394156ab2dfff95dd7ba8e2cfaabfa524520d9de5223fe866ec6a",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "5-4",
+        "stem": "A person can smoothly tie shoelaces through a well-practiced sequence without consciously describing each movement. Which type of memory is primarily illustrated?",
+        "extra": "**Difficulty:** Easy | **Topic:** Procedural memory | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Echoic memory",
+          "Episodic memory",
+          "Semantic memory",
+          "Procedural memory"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Procedural memory**\n\n- **A.** Echoic memory briefly retains auditory sensory information.\n- **B.** Episodic memory stores personally experienced events, not the automatic motor skill itself.\n- **C.** Semantic memory stores facts and meanings; the skill may operate without recalling verbal instructions.\n- **D.** Procedural memory supports learned skills and sequences that can be performed automatically through practice.\n\n**Clinical reference:** [Source](https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions) — Section 8.1; implicit procedural vs explicit semantic and episodic memory.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Echoic memory briefly retains auditory sensory information."
+          },
+          {
+            "option": "B",
+            "explanation": "Episodic memory stores personally experienced events, not the automatic motor skill itself."
+          },
+          {
+            "option": "C",
+            "explanation": "Semantic memory stores facts and meanings; the skill may operate without recalling verbal instructions."
+          },
+          {
+            "option": "D",
+            "explanation": "Procedural memory supports learned skills and sequences that can be performed automatically through practice."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+          "locator": "Section 8.1; implicit procedural vs explicit semantic and episodic memory."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-016",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "f029b4e63a1270abaa744382fd4ea479081ac5b416ce77bd4b15cc57d004f257",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "11-10",
+        "stem": "A student links the concept of diffusion to a familiar example of oxygen movement instead of repeating the definition without meaning. Which technique is illustrated?",
+        "extra": "**Difficulty:** Medium | **Topic:** Elaborative rehearsal | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Retroactive interference",
+          "Maintenance rehearsal alone",
+          "Elaborative rehearsal",
+          "Sensory habituation"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Elaborative rehearsal**\n\n- **A.** Retroactive interference means newer information interferes with recall of earlier material.\n- **B.** Maintenance rehearsal repeats information without necessarily linking it to meaning; the student is doing more than repetition.\n- **C.** Elaborative rehearsal connects new information with existing knowledge and meaning, improving encoding and retrieval.\n- **D.** Habituation is a reduced response after repeated stimulation, not meaningful association in study.\n\n**Clinical reference:** [Source](https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory) — Section 8.4; elaborative rehearsal.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Retroactive interference means newer information interferes with recall of earlier material."
+          },
+          {
+            "option": "B",
+            "explanation": "Maintenance rehearsal repeats information without necessarily linking it to meaning; the student is doing more than repetition."
+          },
+          {
+            "option": "C",
+            "explanation": "Elaborative rehearsal connects new information with existing knowledge and meaning, improving encoding and retrieval."
+          },
+          {
+            "option": "D",
+            "explanation": "Habituation is a reduced response after repeated stimulation, not meaningful association in study."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+          "locator": "Section 8.4; elaborative rehearsal."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-017",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "8b3283bfd31401a97d5cd0932855f579d3171c6107af2730a7dc88a28318d67a",
+      "chapter": "Psychology-and-Sociology",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "9-8",
+        "stem": "A learner remembers a nine-character practice identifier by dividing it into three meaningful groups. Which strategy is being applied?",
+        "extra": "**Difficulty:** Medium | **Topic:** Chunking | **Priority:** High | **Provenance:** Original practice",
+        "options": [
+          "Punishment",
+          "Chunking",
+          "Sensory adaptation",
+          "Response extinction"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Chunking**\n\n- **A.** Punishment is a consequence intended to reduce behavior, not a grouping strategy.\n- **B.** Chunking combines separate units into larger meaningful groups, reducing the number of units working memory must handle.\n- **C.** Sensory adaptation is reduced responsiveness to sustained sensory stimulation.\n- **D.** Extinction refers to a learned response declining when reinforcement or the original association is withdrawn.\n\n**Clinical reference:** [Source](https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory) — Section 8.4; chunking as memory strategy.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Punishment is a consequence intended to reduce behavior, not a grouping strategy."
+          },
+          {
+            "option": "B",
+            "explanation": "Chunking combines separate units into larger meaningful groups, reducing the number of units working memory must handle."
+          },
+          {
+            "option": "C",
+            "explanation": "Sensory adaptation is reduced responsiveness to sustained sensory stimulation."
+          },
+          {
+            "option": "D",
+            "explanation": "Extinction refers to a learned response declining when reinforcement or the original association is withdrawn."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory",
+          "locator": "Section 8.4; chunking as memory strategy."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-018",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/10-Community-Geriatric-Care-and-NPHCE-20-MCQs.md",
+      "sourceBlob": "28ed2228d050420c9c171321c992756c4022bedc",
+      "sourceFileDigest": "e987f2edd033dfb5bdbdbc39188792fd97893abca76415ca44e077d651044dea",
+      "sourceQuestionDigest": "67327b55d4dab77beb15c6caac3e3486bdc99daa8223c8d6eadcd4d71e7d0145",
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://dghs.mohfw.gov.in/national-programme-for-the-health-care-of-the-elderly.php"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "1-0",
+        "stem": "Which Indian public health programme specifically organizes dedicated comprehensive health services for older people?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · NORCET / Staff Nurse / CHO — Original practice",
+        "options": [
+          "National Programme for Control of Blindness and Visual Impairment",
+          "National AIDS Control Programme",
+          "National Tuberculosis Elimination Programme",
+          "National Programme for the Health Care of the Elderly"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. National Programme for the Health Care of the Elderly**\n\n- **A.** This programme addresses blindness and visual impairment across relevant populations, not comprehensive older-person care.\n- **B.** The AIDS control programme focuses on HIV prevention and treatment.\n- **C.** NTEP focuses on tuberculosis prevention, diagnosis and care.\n- **D.** The National Programme for the Health Care of the Elderly was established to provide dedicated older-person health services, including promotive, preventive, curative and rehabilitative care.\n\n**Clinical reference:** [Source](https://dghs.mohfw.gov.in/national-programme-for-the-health-care-of-the-elderly.php) — Programme objectives and comprehensive older-person healthcare.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "This programme addresses blindness and visual impairment across relevant populations, not comprehensive older-person care."
+          },
+          {
+            "option": "B",
+            "explanation": "The AIDS control programme focuses on HIV prevention and treatment."
+          },
+          {
+            "option": "C",
+            "explanation": "NTEP focuses on tuberculosis prevention, diagnosis and care."
+          },
+          {
+            "option": "D",
+            "explanation": "The National Programme for the Health Care of the Elderly was established to provide dedicated older-person health services, including promotive, preventive, curative and rehabilitative care."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://dghs.mohfw.gov.in/national-programme-for-the-health-care-of-the-elderly.php",
+          "locator": "Programme objectives and comprehensive older-person healthcare."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-019",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "3a9c1ac798a4e2bde937fc5cb858ddb8628038a91e6761df0703c558a8fdd93f",
+      "chapter": "Nursing-Research-and-Statistics",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "70ed9126c40206fa65cb5a89d9ec261e0d61be8e823b80f3bbea41648fd7bed2",
+      "question": {
+        "id": "6-5",
+        "stem": "A reminder intervention has a much larger effect on adherence in patients with low baseline health literacy than in those with high literacy. Which concept describes this pattern if the difference is supported by an interaction analysis?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD · Original exam-style practice",
+        "options": [
+          "Effect modification by health literacy",
+          "Measurement precision alone",
+          "A universal treatment effect",
+          "A dependent variable without subgroup information"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Effect modification by health literacy**\n\n- **A.** Different intervention effects across health-literacy groups, supported by interaction analysis, indicate effect modification on the chosen effect scale.\n- **B.** Measurement precision concerns the uncertainty of estimates, not systematic differences in effects between groups.\n- **C.** A universal effect would not vary meaningfully by baseline health literacy as described.\n- **D.** The dependent variable is the outcome; its mere presence does not explain a supported difference in intervention effect across subgroups.\n\n**Clinical reference:** [Source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html) — Effect Modification subsection, different effects between subgroups.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Different intervention effects across health-literacy groups, supported by interaction analysis, indicate effect modification on the chosen effect scale."
+          },
+          {
+            "option": "B",
+            "explanation": "Measurement precision concerns the uncertainty of estimates, not systematic differences in effects between groups."
+          },
+          {
+            "option": "C",
+            "explanation": "A universal effect would not vary meaningfully by baseline health literacy as described."
+          },
+          {
+            "option": "D",
+            "explanation": "The dependent variable is the outcome; its mere presence does not explain a supported difference in intervention effect across subgroups."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html",
+          "locator": "Effect Modification subsection, different effects between subgroups."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-020",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceFileDigest": "ebae4b86fa1297109ed353eea9c27585280e56715b91602721ed325b5a273681",
+      "sourceQuestionDigest": "74865968656441dd2c885807e1836e11719015ff8d7eb079b406c24d0694ba50",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK333439/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "610d032483e3d0aefa9c94e7724055e2035ac51cee46fdadc56f52bacefb3aed",
+      "question": {
+        "id": "18-17",
+        "stem": "A child develops hypoglycemia and vomiting after fructose-containing foods because of hereditary fructose intolerance. Which enzyme is deficient?",
+        "extra": "**Difficulty:** Difficult | **Priority:** High | **Topic:** Carbohydrate metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "Aldolase A",
+          "Lactase",
+          "Aldolase B",
+          "Pyruvate kinase"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Aldolase B**\n\n- **A.** Aldolase A is a different isoenzyme, not the deficient fructose-metabolizing enzyme in hereditary fructose intolerance.\n- **B.** Lactase breaks down lactose; its deficiency causes lactose malabsorption rather than hereditary fructose intolerance.\n- **C.** Aldolase B normally processes fructose-1-phosphate. Its deficiency causes fructose-1-phosphate buildup, impairing glycogen breakdown and gluconeogenesis and potentially causing hypoglycemia after fructose exposure.\n- **D.** Pyruvate kinase catalyzes a late glycolysis reaction; its deficiency is not the cause of hereditary fructose intolerance.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/books/NBK333439/) — GeneReviews molecular pathogenesis; loss of aldolase B inhibits glucose production.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Aldolase A is a different isoenzyme, not the deficient fructose-metabolizing enzyme in hereditary fructose intolerance."
+          },
+          {
+            "option": "B",
+            "explanation": "Lactase breaks down lactose; its deficiency causes lactose malabsorption rather than hereditary fructose intolerance."
+          },
+          {
+            "option": "C",
+            "explanation": "Aldolase B normally processes fructose-1-phosphate. Its deficiency causes fructose-1-phosphate buildup, impairing glycogen breakdown and gluconeogenesis and potentially causing hypoglycemia after fructose exposure."
+          },
+          {
+            "option": "D",
+            "explanation": "Pyruvate kinase catalyzes a late glycolysis reaction; its deficiency is not the cause of hereditary fructose intolerance."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK333439/",
+          "locator": "GeneReviews molecular pathogenesis; loss of aldolase B inhibits glucose production."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-021",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/04C-Atrial-Septal-Defect-20-MCQs.md",
+      "sourceBlob": "036ab9d9a4a607c3c01f614a35dc3e6d7b3fbecc",
+      "sourceFileDigest": "af1270cbd2ba7bd5046edfc7cbf2c3cd4fa3fcdf92b292f5d002fc6b6a1d0bc1",
+      "sourceQuestionDigest": "66ec18dc108944f314e3b961f22307fe2cc914cd787a14e4348586a5dc6290b5",
+      "chapter": "Child-Health-Nursing",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6796629/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "19-18",
+        "stem": "A child has had ASD device closure and follow-up imaging identifies a residual shunt immediately adjacent to the prosthetic device. Which implication should be clarified with cardiology?",
+        "extra": "**Difficulty:** Difficult | **Priority:** 🔴 High | **Topic:** Pediatric atrial septal defect | **Type:** Original",
+        "options": [
+          "Whether ongoing dental endocarditis prophylaxis remains indicated because of the residual adjacent defect",
+          "Whether the device must be ignored because closure was once documented",
+          "Whether every medication should be stopped after six months without review",
+          "Whether a residual shunt guarantees that no infection risk can exist"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Whether ongoing dental endocarditis prophylaxis remains indicated because of the residual adjacent defect**\n\n- **A.** A residual shunt adjacent to prosthetic material after congenital heart repair is a recognized high-risk condition in endocarditis guidance. Cardiology should clarify prophylaxis for qualifying dental procedures involving gingival tissue, the periapical region or oral mucosal perforation, not every dental visit.\n- **B.** A previously documented closure does not make the current residual shunt irrelevant.\n- **C.** Medication decisions must be individualized; six months is not a reason to stop all medicines without assessment.\n- **D.** A residual shunt does not guarantee protection from infective endocarditis.\n\n**Clinical reference:** [Source](https://www.heart.org/~/media/files/health-topics/infective-endocarditis/infective-endocarditis-wallet-card.pdf#page=1) — Qualifying dental procedure prophylaxis; repaired CHD with residual shunt at/adjacent prosthetic material.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A residual shunt adjacent to prosthetic material after congenital heart repair is a recognized high-risk condition in endocarditis guidance. Cardiology should clarify prophylaxis for qualifying dental procedures involving gingival tissue, the periapical region or oral mucosal perforation, not every dental visit."
+          },
+          {
+            "option": "B",
+            "explanation": "A previously documented closure does not make the current residual shunt irrelevant."
+          },
+          {
+            "option": "C",
+            "explanation": "Medication decisions must be individualized; six months is not a reason to stop all medicines without assessment."
+          },
+          {
+            "option": "D",
+            "explanation": "A residual shunt does not guarantee protection from infective endocarditis."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.heart.org/~/media/files/health-topics/infective-endocarditis/infective-endocarditis-wallet-card.pdf#page=1",
+          "locator": "Qualifying dental procedure prophylaxis; repaired CHD with residual shunt at/adjacent prosthetic material."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-022",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Physiology-Urine-Formation-and-Regulation-30-MCQs.md",
+      "sourceBlob": "be98ca73e3940e69c57f08c3ae681081149700cc",
+      "sourceFileDigest": "521640601c7fcbe7869373fe63e4db608284d3b24c0711575183b297a7a60f3c",
+      "sourceQuestionDigest": "d08873776e4ab364e4e937f412c8013f035a1bd29c2f8c8d3ddca5f067061840",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "6-5",
+        "stem": "A patient has renal blood flow 1,000 mL/min, hematocrit 40% and GFR 90 mL/min. What is the filtration fraction?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT",
+        "options": [
+          "9%",
+          "15%",
+          "22.5%",
+          "60%"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. 15%**\n\n- **A.** 9% results from dividing GFR by whole renal blood flow, not renal plasma flow.\n- **B.** Hematocrit is 0.40, so plasma fraction = 1 − 0.40 = 0.60. Renal plasma flow = 1,000 × 0.60 = 600 mL/min. Filtration fraction = GFR/RPF × 100 = 90/600 × 100 = 15%.\n- **C.** 22.5% results from dividing by the red-cell fraction of flow (400 mL/min), not plasma flow.\n- **D.** 60% is the fraction of blood that is plasma in this example; it is not the fraction of plasma filtered.\n\n**Clinical reference:** [Source](https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation) — Section 25.5; renal plasma flow, filtration fraction as GFR divided by plasma flow.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "9% results from dividing GFR by whole renal blood flow, not renal plasma flow."
+          },
+          {
+            "option": "B",
+            "explanation": "Hematocrit is 0.40, so plasma fraction = 1 − 0.40 = 0.60. Renal plasma flow = 1,000 × 0.60 = 600 mL/min. Filtration fraction = GFR/RPF × 100 = 90/600 × 100 = 15%."
+          },
+          {
+            "option": "C",
+            "explanation": "22.5% results from dividing by the red-cell fraction of flow (400 mL/min), not plasma flow."
+          },
+          {
+            "option": "D",
+            "explanation": "60% is the fraction of blood that is plasma in this example; it is not the fraction of plasma filtered."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "locator": "Section 25.5; renal plasma flow, filtration fraction as GFR divided by plasma flow."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-023",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Metabolic-Acidosis-30-MCQs.md",
+      "sourceBlob": "12d51ab7095907dede922dcfea169cf4bc880b14",
+      "sourceFileDigest": "d6bac97a1cef377f26779eab97dd3b612b1ffd05f114b2f5981424ff273e3566",
+      "sourceQuestionDigest": "dfe234533067ba74025d3b2eb0eada6bae068a5c69504961f547d0fb7dedd8ea",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "8-7",
+        "stem": "A patient with CKD and diarrhea has AG 20 and bicarbonate 8 mmol/L. Using reference AG 12 and bicarbonate 24, what does the delta ratio of 0.5 suggest?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🟠 HIGH YIELD",
+        "options": [
+          "Pure metabolic alkalosis",
+          "Additional respiratory acidosis is proven by the ratio",
+          "An additional normal-gap metabolic acidosis may coexist with high-gap acidosis",
+          "No unmeasured anion accumulation"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. An additional normal-gap metabolic acidosis may coexist with high-gap acidosis**\n\n- **A.** The reduced bicarbonate and raised anion gap do not fit pure metabolic alkalosis.\n- **B.** The delta ratio compares changes in anion gap and bicarbonate; it cannot establish a respiratory acidosis without assessment of PaCO₂ and compensation.\n- **C.** Rise in AG = 20 − 12 = 8; fall in HCO₃⁻ = 24 − 8 = 16. Delta ratio = 8/16 = 0.5, which suggests additional normal-gap metabolic acidosis with high-gap acidosis; consider clinical context and albumin when interpreting AG.\n- **D.** A raised AG of 20 relative to 12 does indicate excess unmeasured anions under the stated reference.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/) — Anion Gap and Non-Anion Gap Metabolic Acidosis; delta ratio interpretation.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "The reduced bicarbonate and raised anion gap do not fit pure metabolic alkalosis."
+          },
+          {
+            "option": "B",
+            "explanation": "The delta ratio compares changes in anion gap and bicarbonate; it cannot establish a respiratory acidosis without assessment of PaCO₂ and compensation."
+          },
+          {
+            "option": "C",
+            "explanation": "Rise in AG = 20 − 12 = 8; fall in HCO₃⁻ = 24 − 8 = 16. Delta ratio = 8/16 = 0.5, which suggests additional normal-gap metabolic acidosis with high-gap acidosis; consider clinical context and albumin when interpreting AG."
+          },
+          {
+            "option": "D",
+            "explanation": "A raised AG of 20 relative to 12 does indicate excess unmeasured anions under the stated reference."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/",
+          "locator": "Anion Gap and Non-Anion Gap Metabolic Acidosis; delta ratio interpretation."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-024",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Pharmacology-30-MCQs.md",
+      "sourceBlob": "4ba0942ce87e041945437646b1b4a3d1d3d2ed7e",
+      "sourceFileDigest": "c9a56b2306d311b1a38e038d1014baedc1583d154186447cbeed812a49c5af11",
+      "sourceQuestionDigest": "c9caf8f0fde4eb88f603fc40d8e4959b8efafa98c8e9c0c9b7e57fa04fe89e05",
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "8-7",
+        "stem": "Serum creatinine rises from 1.6 to 2.2 mg/dL within three weeks after an ACE inhibitor dose increase. What percentage rise is recorded and what action is appropriate under KDIGO 2024?",
+        "extra": "**Difficulty:** 🔴 Difficult · **Priority:** 🔴 MOST IMPORTANT",
+        "options": [
+          "27.3% rise, requiring no further assessment",
+          "60% rise, mandating permanent discontinuation without evaluation",
+          "6% rise, proving normal kidney function",
+          "37.5% rise, prompting clinical review for contributing causes and treatment reassessment"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. 37.5% rise, prompting clinical review for contributing causes and treatment reassessment**\n\n- **A.** The rise must be divided by baseline creatinine, not the new value; 27.3% is incorrect.\n- **B.** 60% overstates the change, and permanent discontinuation without evaluation is not the recommended automatic response.\n- **C.** The absolute rise is 0.6 mg/dL, not 6%; the result does not prove normal kidney function.\n- **D.** Increase = 2.2 − 1.6 = 0.6 mg/dL. Percentage rise = 0.6/1.6 × 100 = 37.5%. KDIGO 2024 practice point 3.6.4 identifies a rise exceeding 30% within four weeks of initiation or dose increase as requiring reassessment; evaluate contributing causes with the clinical team.\n\n**Clinical reference:** [Source](https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf#page=11) — Practice Point 3.6.4; rise >30% within four weeks.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "The rise must be divided by baseline creatinine, not the new value; 27.3% is incorrect."
+          },
+          {
+            "option": "B",
+            "explanation": "60% overstates the change, and permanent discontinuation without evaluation is not the recommended automatic response."
+          },
+          {
+            "option": "C",
+            "explanation": "The absolute rise is 0.6 mg/dL, not 6%; the result does not prove normal kidney function."
+          },
+          {
+            "option": "D",
+            "explanation": "Increase = 2.2 − 1.6 = 0.6 mg/dL. Percentage rise = 0.6/1.6 × 100 = 37.5%. KDIGO 2024 practice point 3.6.4 identifies a rise exceeding 30% within four weeks of initiation or dose increase as requiring reassessment; evaluate contributing causes with the clinical team."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf#page=11",
+          "locator": "Practice Point 3.6.4; rise >30% within four weeks."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-025",
+      "sourcePath": "Chapters/Integumentary-System-and-Burns/MCQs/01-Skin-Anatomy-and-Physiology-20-MCQs.md",
+      "sourceBlob": "3da727f017fe3dcddba5814af9ac49cab42f04e5",
+      "sourceFileDigest": "49c0ddee2163d098946765993a0ded5228c60590627305cf12ecc37fc1f4f8f0",
+      "sourceQuestionDigest": "c91697223a89497ab6a72584b06e121c1c9728a63a9f515b4da21fcd39d6d4e9",
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "13-12",
+        "stem": "Which sensation is most closely associated with Pacinian corpuscles in deeper skin tissues?",
+        "extra": "**Difficulty:** 🟢 Easy · **Priority:** 🟡 IMPORTANT · Original NORCET / Staff Nurse practice",
+        "options": [
+          "Skin pigmentation",
+          "Surface temperature regulation",
+          "Vibration and deep pressure",
+          "Sebum production"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. Vibration and deep pressure**\n\n- **A.** Pigmentation is mainly associated with melanin-producing cells, not Pacinian sensory receptors.\n- **B.** Temperature regulation involves vascular, sweating, and thermoreceptor functions, not the main role of Pacinian corpuscles.\n- **C.** Pacinian corpuscles are deep mechanoreceptors especially sensitive to vibration and deep pressure.\n- **D.** Sebum is secreted by sebaceous glands, not sensory corpuscles.\n\n**Clinical reference:** [Source](https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception) — Somatosensation, Pacinian corpuscles and vibration/deep pressure.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Pigmentation is mainly associated with melanin-producing cells, not Pacinian sensory receptors."
+          },
+          {
+            "option": "B",
+            "explanation": "Temperature regulation involves vascular, sweating, and thermoreceptor functions, not the main role of Pacinian corpuscles."
+          },
+          {
+            "option": "C",
+            "explanation": "Pacinian corpuscles are deep mechanoreceptors especially sensitive to vibration and deep pressure."
+          },
+          {
+            "option": "D",
+            "explanation": "Sebum is secreted by sebaceous glands, not sensory corpuscles."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception",
+          "locator": "Somatosensation, Pacinian corpuscles and vibration/deep pressure."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-026",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "bf27f6559362dd2d23aac78ea8ebd8c48cb42c8b5f234ddd2bde8f31858fba4b",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "1624aece2f9547d528774e122175574f073af42561a2c975382e63618605a47e",
+      "question": {
+        "id": "2-1",
+        "stem": "A patient gives lengthy unnecessary details but eventually answers the original question. What is this thought pattern?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Circumstantiality",
+          "Tangentiality",
+          "Thought blocking",
+          "Mutism"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Circumstantiality**\n\n- **A.** Circumstantial speech includes unnecessary details yet finally returns to the question and supplies the answer.\n- **B.** Tangential speech moves away from the question without eventually answering it.\n- **C.** Thought blocking is the abrupt interruption of a train of thought, rather than excessive details with eventual completion.\n- **D.** Mutism means absence or near absence of speech; the patient described speaks at length.\n\n**Clinical reference:** [Source](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) — Mental status examination, thought process and speech assessment.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Circumstantial speech includes unnecessary details yet finally returns to the question and supplies the answer."
+          },
+          {
+            "option": "B",
+            "explanation": "Tangential speech moves away from the question without eventually answering it."
+          },
+          {
+            "option": "C",
+            "explanation": "Thought blocking is the abrupt interruption of a train of thought, rather than excessive details with eventual completion."
+          },
+          {
+            "option": "D",
+            "explanation": "Mutism means absence or near absence of speech; the patient described speaks at length."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+          "locator": "Mental status examination, thought process and speech assessment."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-027",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceFileDigest": "8bc822f1e702e925c421604ede30470401b3b47601efddd9abe62d3165af969a",
+      "sourceQuestionDigest": "b7651d5697fcff2e0d408ed4857ede2df248fbe0c2fff55f6c9519dd3f5bea2d",
+      "chapter": "Respiratory-System",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "bc9078ff6a495ccc812320215fca7909662d2943bb7cf36e122ddbfa2279c4e4",
+      "question": {
+        "id": "44-43",
+        "stem": "During vigorous exercise, tissue CO2 and temperature rise. Which oxygen-hemoglobin curve change favors oxygen delivery?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · NORCET / HP Staff Nurse / PGIMER (original)",
+        "options": [
+          "Leftward shift with increased hemoglobin affinity",
+          "Rightward shift with increased oxygen unloading",
+          "No change is possible",
+          "Complete loss of hemoglobin production"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Rightward shift with increased oxygen unloading**\n\n- **A.** A left shift increases hemoglobin’s oxygen affinity and generally reduces oxygen release to tissues at a given oxygen pressure.\n- **B.** Higher tissue CO₂ and temperature favor a right shift, decreasing oxygen affinity and promoting unloading to active tissues.\n- **C.** The position of the curve can change with temperature, CO₂ and pH.\n- **D.** These physiological changes alter oxygen binding; they do not cause complete loss of hemoglobin production.\n\n**Clinical reference:** [Source](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases) — Figure 22.26; oxygen–hemoglobin dissociation with pH and temperature changes.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "A left shift increases hemoglobin’s oxygen affinity and generally reduces oxygen release to tissues at a given oxygen pressure."
+          },
+          {
+            "option": "B",
+            "explanation": "Higher tissue CO₂ and temperature favor a right shift, decreasing oxygen affinity and promoting unloading to active tissues."
+          },
+          {
+            "option": "C",
+            "explanation": "The position of the curve can change with temperature, CO₂ and pH."
+          },
+          {
+            "option": "D",
+            "explanation": "These physiological changes alter oxygen binding; they do not cause complete loss of hemoglobin production."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+          "locator": "Figure 22.26; oxygen–hemoglobin dissociation with pH and temperature changes."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-028",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceFileDigest": "f63e6a3189f7140ea0ae8242b3aa0588f03dc8d6471682808091a3c05b19d678",
+      "sourceQuestionDigest": "c3605095eac5d630a57fcb52d676bf53fe27578d7e28b35784f6e728a09ed5ee",
+      "chapter": "Mental-Health-Nursing",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "replacesSourceQuestionDigest": "e40b3a7cff95ac13532424b6cff75e003b612429ffa784e3690f78c643cbac29",
+      "question": {
+        "id": "3-2",
+        "stem": "A patient abruptly stops in mid-sentence and says the thought has disappeared. Which finding fits best?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Original nursing exam practice",
+        "options": [
+          "Pressured speech",
+          "Circumstantial speech",
+          "Dysarthria",
+          "Thought blocking"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Thought blocking**\n\n- **A.** Pressured speech is unusually rapid and difficult to interrupt; an abrupt disappearance of thoughts is a different sign.\n- **B.** Circumstantial speech is unnecessarily detailed but eventually reaches its point.\n- **C.** Dysarthria is impaired articulation from speech-muscle or neurological dysfunction; it does not specifically mean loss of a thought.\n- **D.** Thought blocking is sudden interruption of the train of thought, sometimes described as the thought disappearing.\n\n**Clinical reference:** [Source](https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment) — Mental status examination, thought blocking and speech assessment.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Pressured speech is unusually rapid and difficult to interrupt; an abrupt disappearance of thoughts is a different sign."
+          },
+          {
+            "option": "B",
+            "explanation": "Circumstantial speech is unnecessarily detailed but eventually reaches its point."
+          },
+          {
+            "option": "C",
+            "explanation": "Dysarthria is impaired articulation from speech-muscle or neurological dysfunction; it does not specifically mean loss of a thought."
+          },
+          {
+            "option": "D",
+            "explanation": "Thought blocking is sudden interruption of the train of thought, sometimes described as the thought disappearing."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+          "locator": "Mental status examination, thought blocking and speech assessment."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-029",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/01B-Clinical-Judgment-and-Reasoning-27-MCQs.md",
+      "sourceBlob": "7eb870d0eb72faccd5dd11a08d83bee90dddb329",
+      "sourceFileDigest": "0d1d06c3c35daee71fcf5228107f563eb5aac834b4eaa601b6127bb1e687c229",
+      "sourceQuestionDigest": "01fdbbcf6c518ae752e076fb5667d1bd7b687eefe5e8c07e29cd5fa2a7de034c",
+      "chapter": "Nursing-Foundations",
+      "difficulty": "medium",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model",
+        "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "4-3",
+        "stem": "After identifying likely dehydration in a stable patient, the nurse compares appropriate fluid-support options and their restrictions with the team. Which reasoning activity is demonstrated?",
+        "extra": "**Difficulty:** 🟡 Medium · **Priority:** 🟠 HIGH YIELD · Clinical scenario",
+        "options": [
+          "Generating solutions",
+          "Recognizing the initial cue only",
+          "Evaluating an already delivered intervention",
+          "Assigning a definitive medical diagnosis without review"
+        ],
+        "key": "A",
+        "explanation": "**Correct answer: A. Generating solutions**\n\n- **A.** Comparing possible appropriate interventions to address a likely problem is the generating-solutions step of clinical judgment.\n- **B.** Recognizing cues identifies relevant information; that stage has already occurred.\n- **C.** Evaluating outcomes follows an implemented intervention, whereas no intervention has yet been delivered here.\n- **D.** Considering care options collaboratively is not equivalent to assigning a definitive diagnosis without assessment.\n\n**Clinical reference:** [Source](https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model) — Layer 3 clinical judgment cognitive skills; generate solutions.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Comparing possible appropriate interventions to address a likely problem is the generating-solutions step of clinical judgment."
+          },
+          {
+            "option": "B",
+            "explanation": "Recognizing cues identifies relevant information; that stage has already occurred."
+          },
+          {
+            "option": "C",
+            "explanation": "Evaluating outcomes follows an implemented intervention, whereas no intervention has yet been delivered here."
+          },
+          {
+            "option": "D",
+            "explanation": "Considering care options collaboratively is not equivalent to assigning a definitive diagnosis without assessment."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://openstax.org/books/fundamentals-nursing/pages/43-1-clinical-judgment-measure-model",
+          "locator": "Layer 3 clinical judgment cognitive skills; generate solutions."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-030",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceFileDigest": "d87b20d3bd79f2b8dca88857a17164c9df416b06eb6e51d85d74ebadc15af3d1",
+      "sourceQuestionDigest": "d6723b7c277657fd1eb2cca90739c514c17ef3eebc7e44c570c8faac77d81899",
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK554523/"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "10-9",
+        "stem": "During prolonged fasting, which organ is the main site of ketone body production?",
+        "extra": "**Difficulty:** Easy | **Priority:** High | **Topic:** Lipid metabolism | **Exam focus:** NORCET-style original",
+        "options": [
+          "Skeletal muscle",
+          "Liver",
+          "Red blood cells",
+          "Brain"
+        ],
+        "key": "B",
+        "explanation": "**Correct answer: B. Liver**\n\n- **A.** Skeletal muscle can use ketones as a fuel; it is not their main source in fasting.\n- **B.** The liver converts fatty-acid-derived acetyl-CoA to ketone bodies during fasting and releases them for use by other tissues.\n- **C.** Mature red blood cells lack mitochondria, so they cannot carry out mitochondrial ketone production.\n- **D.** The brain can use ketones during prolonged fasting but does not produce most circulating ketone bodies.\n\n**Clinical reference:** [Source](https://www.ncbi.nlm.nih.gov/books/NBK554523/) — Ketogenesis in hepatocyte mitochondria during fasting.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Skeletal muscle can use ketones as a fuel; it is not their main source in fasting."
+          },
+          {
+            "option": "B",
+            "explanation": "The liver converts fatty-acid-derived acetyl-CoA to ketone bodies during fasting and releases them for use by other tissues."
+          },
+          {
+            "option": "C",
+            "explanation": "Mature red blood cells lack mitochondria, so they cannot carry out mitochondrial ketone production."
+          },
+          {
+            "option": "D",
+            "explanation": "The brain can use ketones during prolonged fasting but does not produce most circulating ketone bodies."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK554523/",
+          "locator": "Ketogenesis in hepatocyte mitochondria during fasting."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-031",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "61b53236e2a1401f1f4775e4cca01b8f41a821429dc7e19641fa449a7406a1b9",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "003-2",
+        "stem": "A patient with established Bell's palsy reports that ordinary sounds seem unusually loud in the affected ear. Which symptom should the nurse recognize?",
+        "extra": "**Question ID:** NEU-CN-20261228-003\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Hyperacusis recognition",
+        "options": [
+          "Loss of smell",
+          "Loss of near vision",
+          "A complete loss of touch sensation in both legs",
+          "Increased sensitivity to sound (hyperacusis)"
+        ],
+        "key": "D",
+        "explanation": "**Correct answer: D. Increased sensitivity to sound (hyperacusis)**\n\n- **A.** Loss of smell involves olfactory pathways and does not describe unusually loud sounds.\n- **B.** Loss of near vision is a visual symptom, not sound sensitivity.\n- **C.** Bilateral leg sensory loss is not the described facial nerve-related symptom.\n- **D.** Hyperacusis is increased sound sensitivity. Bell’s palsy can impair facial nerve supply to the stapedius muscle, which normally helps dampen sound.\n\n**Clinical reference:** [Source](https://www.ninds.nih.gov/health-information/disorders/bells-palsy) — Symptoms; sensitivity to sound.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Loss of smell involves olfactory pathways and does not describe unusually loud sounds."
+          },
+          {
+            "option": "B",
+            "explanation": "Loss of near vision is a visual symptom, not sound sensitivity."
+          },
+          {
+            "option": "C",
+            "explanation": "Bilateral leg sensory loss is not the described facial nerve-related symptom."
+          },
+          {
+            "option": "D",
+            "explanation": "Hyperacusis is increased sound sensitivity. Bell’s palsy can impair facial nerve supply to the stapedius muscle, which normally helps dampen sound."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.ninds.nih.gov/health-information/disorders/bells-palsy",
+          "locator": "Symptoms; sensitivity to sound."
+        }
+      ]
+    },
+    {
+      "selectionId": "reuse-032",
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "d377538e24722166777b514cc6df6e56b03b325cb6a9ebacc287314f00d8d598",
+      "chapter": "Neurological-System",
+      "difficulty": "easy",
+      "requiresEnglishTranslation": false,
+      "sourceReferenceCandidates": [
+        "https://www.nhs.uk/conditions/trigeminal-neuralgia/treatment/",
+        "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia"
+      ],
+      "reviewStatus": "independent_clinical_and_content_review_pass",
+      "question": {
+        "id": "016-15",
+        "stem": "A patient with trigeminal neuralgia asks why ordinary painkillers such as paracetamol have provided little relief. Which explanation is appropriate?",
+        "extra": "**Question ID:** NEU-CN-20261228-016\n**Difficulty:** 🟢 Easy · **Priority:** 🟠 HIGH YIELD · Original source-based nursing practice\n**Topic:** Ordinary analgesics often ineffective",
+        "options": [
+          "The pain is always caused by an untreated fracture",
+          "Ordinary painkillers always cure abnormal nerve signaling",
+          "This is neuropathic pain, for which ordinary painkillers often provide limited relief",
+          "The patient should keep doubling the painkiller dose until it works"
+        ],
+        "key": "C",
+        "explanation": "**Correct answer: C. This is neuropathic pain, for which ordinary painkillers often provide limited relief**\n\n- **A.** Trigeminal neuralgia involves trigeminal nerve pain, not necessarily a fracture.\n- **B.** Ordinary analgesics often provide limited relief from this form of neuropathic pain; they do not invariably correct nerve signaling.\n- **C.** Trigeminal neuralgia is neuropathic facial pain. Ordinary analgesics may be ineffective; the treating clinician can evaluate appropriate nerve-pain treatments.\n- **D.** Increasing doses without clinical advice risks harm, and may still not relieve neuropathic pain.\n\n**Clinical reference:** [Source](https://www.nhs.uk/conditions/trigeminal-neuralgia/treatment/) — Treatment; ordinary painkillers generally not effective for trigeminal neuralgia.",
+        "optionRationales": [
+          {
+            "option": "A",
+            "explanation": "Trigeminal neuralgia involves trigeminal nerve pain, not necessarily a fracture."
+          },
+          {
+            "option": "B",
+            "explanation": "Ordinary analgesics often provide limited relief from this form of neuropathic pain; they do not invariably correct nerve signaling."
+          },
+          {
+            "option": "C",
+            "explanation": "Trigeminal neuralgia is neuropathic facial pain. Ordinary analgesics may be ineffective; the treating clinician can evaluate appropriate nerve-pain treatments."
+          },
+          {
+            "option": "D",
+            "explanation": "Increasing doses without clinical advice risks harm, and may still not relieve neuropathic pain."
+          }
+        ]
+      },
+      "sourceReferences": [
+        {
+          "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/treatment/",
+          "locator": "Treatment; ordinary painkillers generally not effective for trigeminal neuralgia."
+        }
+      ]
+    }
+  ]
+}

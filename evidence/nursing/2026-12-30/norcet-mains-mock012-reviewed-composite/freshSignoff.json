@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "status": "Independent final clinical, source, difficulty, rationale PASS; aggregate release not yet approved",
+  "candidateCommit": "19c97105057428a3b97f53d04a6e06f8ad9d3b82",
+  "candidateBlob": "4ab1cc254436df7240f489e40ad57fb809fe454c",
+  "candidatePath": "evidence/nursing/2026-12-30/norcet-mains-mock012-fresh32-candidate.md",
+  "reviewerRole": "Independent clinical/source reviewer",
+  "reviewScope": "32 exact printed keys, 128 option rationales, primary source locators and calibrated difficulty; initial holds Q9/Q11/Q15/Q22/Q24 corrected and independently confirmed on final exact bytes; prior other 27 unchanged",
+  "reviewedQuestions": [
+    {
+      "sourceId": "1-0",
+      "sourceQuestionDigest": "a39b9726b8543fc2d77747afcb63cff76794d2cebbaf7a3510a9a54d1d979988",
+      "key": "C"
+    },
+    {
+      "sourceId": "2-1",
+      "sourceQuestionDigest": "465e9a7899d981f77baed05654876cb23bf66a16514769f3aa60fba0acd74902",
+      "key": "B"
+    },
+    {
+      "sourceId": "3-2",
+      "sourceQuestionDigest": "a377bcbf841e4aaed4fd803b4ce75c7fef5087a1efefd9f478b38375c9f18090",
+      "key": "B"
+    },
+    {
+      "sourceId": "4-3",
+      "sourceQuestionDigest": "d4f493fe1cf913e7138f7358c16e8ec71ac3031d6ad8d60d4792fd925586c2a4",
+      "key": "A"
+    },
+    {
+      "sourceId": "5-4",
+      "sourceQuestionDigest": "1dadad980ed1becc45695a6dbf2dc9141a50b22fe916162220dd0c29852b0724",
+      "key": "C"
+    },
+    {
+      "sourceId": "6-5",
+      "sourceQuestionDigest": "5c4b6ed66c49d95f2c6404d4210e206d8fd8c4dc9552d746c27f5553ae280bcd",
+      "key": "D"
+    },
+    {
+      "sourceId": "7-6",
+      "sourceQuestionDigest": "e7a7f2e4083bcdfd109be1894663b00bdc1deb78add3599a207ec1ff5dab0455",
+      "key": "A"
+    },
+    {
+      "sourceId": "8-7",
+      "sourceQuestionDigest": "cd5c8bc63b6529c6e4e22293f7fd2d2f16816bfe7f64aa3a88d49a2a66111620",
+      "key": "D"
+    },
+    {
+      "sourceId": "9-8",
+      "sourceQuestionDigest": "e38cb8f5667be375f85474f0b75179e4975075974aabab7612001fce6099e683",
+      "key": "C"
+    },
+    {
+      "sourceId": "10-9",
+      "sourceQuestionDigest": "0c0a28bcdc68136b8105ba17db61d8b899866288550d33608f10c53308a69e4c",
+      "key": "A"
+    },
+    {
+      "sourceId": "11-10",
+      "sourceQuestionDigest": "d9f0686c67ddc89f07c561daf13fc3600f541eccebe44af5c7da64e8e6ab9290",
+      "key": "B"
+    },
+    {
+      "sourceId": "12-11",
+      "sourceQuestionDigest": "cb3a1ad75fc01e905ddf00d478a94cfda07a4f0149300f3f6013bcd944f9d837",
+      "key": "C"
+    },
+    {
+      "sourceId": "13-12",
+      "sourceQuestionDigest": "22dafa25dae0b2356d45bd5bae83eaad8e5f80e0b20397a463812efc34d18c81",
+      "key": "A"
+    },
+    {
+      "sourceId": "14-13",
+      "sourceQuestionDigest": "0580c8e21fb6f29e4be4b78509cf124e8ede4c776b9833710edd387be8aa2925",
+      "key": "D"
+    },
+    {
+      "sourceId": "15-14",
+      "sourceQuestionDigest": "6b2eebd9461f7db188f03ea49db173fc06c65cb5fc839c3b57411c1f1547efd9",
+      "key": "D"
+    },
+    {
+      "sourceId": "16-15",
+      "sourceQuestionDigest": "2f8e862a9ed51706f3851cb0a3705f4ddeacff08b0aa08d09c496810e8b69fe4",
+      "key": "B"
+    },
+    {
+      "sourceId": "17-16",
+      "sourceQuestionDigest": "fdd4b1c243ae220e39780ab6fe12fd98937383c617d0068a7f5a3609480cee19",
+      "key": "B"
+    },
+    {
+      "sourceId": "18-17",
+      "sourceQuestionDigest": "09b74bfaa2cfc40d22de55a9498278baf3cd1d3b7e1250e9631f6c4551650149",
+      "key": "A"
+    },
+    {
+      "sourceId": "19-18",
+      "sourceQuestionDigest": "ab0add0341058c9f4f8766c2c954ca9984e0fb168cc85502feebe95034def516",
+      "key": "D"
+    },
+    {
+      "sourceId": "20-19",
+      "sourceQuestionDigest": "13556f347a41f2554760f2c035c79d97768962285143ddc42c8c95b295eb29ee",
+      "key": "C"
+    },
+    {
+      "sourceId": "21-20",
+      "sourceQuestionDigest": "085c6dd2a4f1c75ba87a53da5fcc52e50d74bfa4b03dfbc84dc0cf8eb62b231a",
+      "key": "A"
+    },
+    {
+      "sourceId": "22-21",
+      "sourceQuestionDigest": "9160477d828497891638c03a0e4e59850cdad9c1742d6eebea7fcbe0ff1bd4ff",
+      "key": "B"
+    },
+    {
+      "sourceId": "23-22",
+      "sourceQuestionDigest": "1ffb2ae38e4b68a28d2cec7e4aef3adb3e2fe43d073c3c91d8f7c452407484a8",
+      "key": "C"
+    },
+    {
+      "sourceId": "24-23",
+      "sourceQuestionDigest": "1cdb507bceff69d3800e8605c8276a0b2c48610924b8abc19b68974e3c714bcf",
+      "key": "D"
+    },
+    {
+      "sourceId": "25-24",
+      "sourceQuestionDigest": "74ce9f0f8eabf5d7c5bcab1dc39e40d68a6a70085eb478e1525f8b7ffe1d5c67",
+      "key": "B"
+    },
+    {
+      "sourceId": "26-25",
+      "sourceQuestionDigest": "64bb56b9177d7a7185cf5cef13db47d0f644f868424076edc8c8e9ca94e20f21",
+      "key": "D"
+    },
+    {
+      "sourceId": "27-26",
+      "sourceQuestionDigest": "864a4609ddd5621d48731b3cb604abe32c39a1628ae1d00c1dff83de087f8dbc",
+      "key": "C"
+    },
+    {
+      "sourceId": "28-27",
+      "sourceQuestionDigest": "0e244b8778e4279fba440cf9375025096616dc5ee5693a20888aaa8f0882ecb3",
+      "key": "A"
+    },
+    {
+      "sourceId": "29-28",
+      "sourceQuestionDigest": "247ea1ebb6f019b025ffcddfe3ee0ca8cd52124575f3fb9fda930c6ec9b59ba2",
+      "key": "D"
+    },
+    {
+      "sourceId": "30-29",
+      "sourceQuestionDigest": "8334f8998fa15705cf7e97f7054c4ac081be6fa02a8509e6d511c6179211a99e",
+      "key": "B"
+    },
+    {
+      "sourceId": "31-30",
+      "sourceQuestionDigest": "1060a99e404366afcca3a6d441b2d0a28c80722d822f2e4909dea9954c47f6a6",
+      "key": "C"
+    },
+    {
+      "sourceId": "32-31",
+      "sourceQuestionDigest": "0cc7c94f77c2c068874cf15aae1e4ba20b8b5e85e8d873ab2356a07b3ef2dfb0",
+      "key": "A"
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "schema": 1,
+  "status": "independent_part4_review_complete",
+  "reviewedCandidateCommit": "aa75afcab5d4fee621b6d31df88317627df1e598",
+  "reviewedCandidateBlob": "fae613fe76b7ae98b1161a8b6f829e5b4e4e3abe",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "target": "NORCET Mains Mock 012",
+  "scope": "32 reused canonical questions only; no active files, historic source bytes, IDs, stems, option order, keys or difficulty altered. Source evidence distinguishes official guidance, primary trial/research, and established academic or clinical reference. Proposed plain-English rationales can be used only within new mock.",
+  "canonicalExact": 32,
+  "normalizedStemUniqueAmong128": true,
+  "rows": [
+    {
+      "selectionId": "reuse-097",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "sourceBlob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "sourceQuestionDigest": "73038d318f7b2b68a053960e818907308519ec322f4ac0bce0772c4db7be9638",
+      "questionId": "006-5",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf?sequence=1#page=34"
+      ],
+      "sourceLocator": "WHO PFA field guide, give accurate information",
+      "optionRationales": [
+        "Guaranteeing safety without verification can mislead the parent.",
+        "Explain what is not known and help the parent find verified updates or the appropriate family-tracing service. This avoids false reassurance.",
+        "Unverified hearsay is not reliable evidence of safety.",
+        "The nurse can offer help locating reliable information now; an arbitrary delay is not justified."
+      ],
+      "rationale": "A. Incorrect. Guaranteeing safety without verification can mislead the parent.\n\nB. Correct. Explain what is not known and help the parent find verified updates or the appropriate family-tracing service. This avoids false reassurance.\n\nC. Incorrect. Unverified hearsay is not reliable evidence of safety.\n\nD. Incorrect. The nurse can offer help locating reliable information now; an arbitrary delay is not justified.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-098",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03B-Social-Anxiety-Disorder-Easy-20-MCQs.md",
+      "sourceBlob": "9c81f846556612a2f760ab22a034af1a133e4d71",
+      "sourceQuestionDigest": "ffdb0eb5c118f46288570222e949be042d0f58e021f06284f82661f7024329e8",
+      "questionId": "019-18",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/cg159/resources/social-anxietydisorder-recognition-assessment-and-treatmentpdf-35109639699397#page=23"
+      ],
+      "sourceLocator": "NICE CG159 recommendation 1.5.2, school environment",
+      "optionRationales": [
+        "Removing all activity can promote isolation and undermine gradual therapeutic participation.",
+        "Teachers support agreed goals but do not replace skilled treatment providers.",
+        "Collaborate with the child, caregivers, teachers and care team to support emotional, educational and social goals in school.",
+        "Disclosure without appropriate consent or need breaches privacy and may worsen distress."
+      ],
+      "rationale": "A. Incorrect. Removing all activity can promote isolation and undermine gradual therapeutic participation.\n\nB. Incorrect. Teachers support agreed goals but do not replace skilled treatment providers.\n\nC. Correct. Collaborate with the child, caregivers, teachers and care team to support emotional, educational and social goals in school.\n\nD. Incorrect. Disclosure without appropriate consent or need breaches privacy and may worsen distress.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-099",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Metabolic-Acidosis-30-MCQs.md",
+      "sourceBlob": "12d51ab7095907dede922dcfea169cf4bc880b14",
+      "sourceQuestionDigest": "0983bd095ad244f2eb02bdf979d1df3cc038166526defccafd39a8a971c03171",
+      "questionId": "5-4",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9824071/",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK448090/"
+      ],
+      "sourceLocator": "Figge et al original correction factor; explicit stem uses reference albumin 4 g/dL",
+      "optionRationales": [
+        "Corrected AG = measured AG + 2.5 × (4 − measured albumin). Albumin deficit = 4 − 2 = 2 g/dL. Correction = 2.5 × 2 = 5 mmol/L. Corrected AG = 11 + 5 = 16 mmol/L. Albumin is a negatively charged protein; a low level can conceal an elevated gap.",
+        "6 mmol/L is 11 − 5, incorrectly subtracting the correction.",
+        "13.5 mmol/L adds only 2.5 and uses a one-unit rather than two-unit albumin deficit.",
+        "22 mmol/L doubles the measured gap; that is not the correction formula."
+      ],
+      "rationale": "A. Correct. Corrected AG = measured AG + 2.5 × (4 − measured albumin). Albumin deficit = 4 − 2 = 2 g/dL. Correction = 2.5 × 2 = 5 mmol/L. Corrected AG = 11 + 5 = 16 mmol/L. Albumin is a negatively charged protein; a low level can conceal an elevated gap.\n\nB. Incorrect. 6 mmol/L is 11 − 5, incorrectly subtracting the correction.\n\nC. Incorrect. 13.5 mmol/L adds only 2.5 and uses a one-unit rather than two-unit albumin deficit.\n\nD. Incorrect. 22 mmol/L doubles the measured gap; that is not the correction formula.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-100",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Pharmacology-30-MCQs.md",
+      "sourceBlob": "4ba0942ce87e041945437646b1b4a3d1d3d2ed7e",
+      "sourceQuestionDigest": "8411a1f57b11948c26ea5eb7ebd38fd0662b054655a7f436995f93c486f74a4e",
+      "questionId": "25-24",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nnuh.nhs.uk/publication/download/gentamicin-prescribing-v9/#page=7",
+        "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf#page=17"
+      ],
+      "sourceLocator": "NNUH adult gentamicin protocol timing; KDIGO practice point 4.1.2 contextual medication monitoring",
+      "optionRationales": [
+        "A trough has a specified sampling time before the relevant dose; an arbitrary sample is not automatically a trough.",
+        "An undocumented timing makes a result difficult to interpret; automatically increasing the dose may cause toxicity.",
+        "Impaired clearance makes correct timing and dose history particularly important.",
+        "Confirm the exact drug, regimen, administration and sample times, then obtain clinical or pharmacy review. If the timing cannot be verified, follow the local protocol for an appropriate repeat sample rather than independently changing the dose."
+      ],
+      "rationale": "A. Incorrect. A trough has a specified sampling time before the relevant dose; an arbitrary sample is not automatically a trough.\n\nB. Incorrect. An undocumented timing makes a result difficult to interpret; automatically increasing the dose may cause toxicity.\n\nC. Incorrect. Impaired clearance makes correct timing and dose history particularly important.\n\nD. Correct. Confirm the exact drug, regimen, administration and sample times, then obtain clinical or pharmacy review. If the timing cannot be verified, follow the local protocol for an appropriate repeat sample rather than independently changing the dose.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-101",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceQuestionDigest": "8b20fcd7bd3c7ef76f991ba1e447c36be6203f2f8a872068ce8c40f1e5ce9f8d",
+      "questionId": "6-5",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK549820/",
+        "https://gmch.gov.in/sites/default/files/documents/Glycogen.pdf#page=10"
+      ],
+      "sourceLocator": "Glycogenolysis, debranching activities",
+      "optionRationales": [
+        "Phosphorylase stops near an alpha-1,6 branch. The transferase activity moves remaining glucose residues to another chain. The amylo-alpha-1,6-glucosidase activity then breaks the remaining branch bond and releases one free glucose.",
+        "Glycogen synthase builds glycogen chains. It does not break the alpha-1,6 branch bond.",
+        "Phosphoglucomutase converts glucose-1-phosphate and glucose-6-phosphate into one another; it cannot release the branch-point glucose.",
+        "Hexokinase adds a phosphate group to free glucose. It does not remove glycogen branches."
+      ],
+      "rationale": "A. Correct. Phosphorylase stops near an alpha-1,6 branch. The transferase activity moves remaining glucose residues to another chain. The amylo-alpha-1,6-glucosidase activity then breaks the remaining branch bond and releases one free glucose.\n\nB. Incorrect. Glycogen synthase builds glycogen chains. It does not break the alpha-1,6 branch bond.\n\nC. Incorrect. Phosphoglucomutase converts glucose-1-phosphate and glucose-6-phosphate into one another; it cannot release the branch-point glucose.\n\nD. Incorrect. Hexokinase adds a phosphate group to free glucose. It does not remove glycogen branches.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-102",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Pharmacology-30-MCQs.md",
+      "sourceBlob": "4ba0942ce87e041945437646b1b4a3d1d3d2ed7e",
+      "sourceQuestionDigest": "ec691cea9d934cd58c767b51c69101d151a31de180300014addb911308e102d2",
+      "questionId": "5-4",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf#page=17"
+      ],
+      "sourceLocator": "KDIGO 2024 practice point 4.2.3; high-accuracy drug dosing when eGFRcr unreliable",
+      "optionRationales": [
+        "Low muscle mass can reduce creatinine production, so the creatinine-based estimate may overstate actual kidney function.",
+        "Body weight does not independently measure filtration or drug clearance.",
+        "Because a narrow therapeutic range requires accuracy, discuss a combined creatinine-cystatin C estimate or measured GFR where indicated with the prescribing team. Use drug-level monitoring when appropriate.",
+        "Low creatinine does not eliminate toxicity risk or the need for therapeutic monitoring."
+      ],
+      "rationale": "A. Incorrect. Low muscle mass can reduce creatinine production, so the creatinine-based estimate may overstate actual kidney function.\n\nB. Incorrect. Body weight does not independently measure filtration or drug clearance.\n\nC. Correct. Because a narrow therapeutic range requires accuracy, discuss a combined creatinine-cystatin C estimate or measured GFR where indicated with the prescribing team. Use drug-level monitoring when appropriate.\n\nD. Incorrect. Low creatinine does not eliminate toxicity risk or the need for therapeutic monitoring.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-103",
+      "sourcePath": "Chapters/Renal-and-Urinary-System/MCQs/Renal-Metabolic-Acidosis-30-MCQs.md",
+      "sourceBlob": "12d51ab7095907dede922dcfea169cf4bc880b14",
+      "sourceQuestionDigest": "8ad7f4fedc9896d2d01e059db2c9f73fe2fb79869908d90fbdccf481ffb98fe6",
+      "questionId": "28-27",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=45"
+      ],
+      "sourceLocator": "KDIGO 2024 metabolic acidosis practice point 3.10.2",
+      "optionRationales": [
+        "Further bicarbonate elevation is not a treatment target; exceeding the laboratory range calls for review.",
+        "Report the value and possible overcorrection to the clinical team for assessment and prescribed treatment adjustment. Monitor bicarbonate and other relevant clinical measures as instructed.",
+        "A high bicarbonate level is not automatically protective and may indicate an acid-base disturbance.",
+        "Do not permanently stop unrelated kidney medicines independently; the team should review the specific treatment."
+      ],
+      "rationale": "A. Incorrect. Further bicarbonate elevation is not a treatment target; exceeding the laboratory range calls for review.\n\nB. Correct. Report the value and possible overcorrection to the clinical team for assessment and prescribed treatment adjustment. Monitor bicarbonate and other relevant clinical measures as instructed.\n\nC. Incorrect. A high bicarbonate level is not automatically protective and may indicate an acid-base disturbance.\n\nD. Incorrect. Do not permanently stop unrelated kidney medicines independently; the team should review the specific treatment.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-104",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceQuestionDigest": "e175b79b65a4b2bd2526ec25f1be0d90aad751b24a511f7cdfbcc37c278477af",
+      "questionId": "6-5",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://epoc.cochrane.org/sites/epoc.cochrane.org/files/uploads/Resources-for-authors2017/analysis_in_epoc_reviews.pdf#page=1"
+      ],
+      "sourceLocator": "Cochrane EPOC analysis of interrupted time series, level and slope",
+      "optionRationales": [
+        "One post-policy survey provides no pre-intervention trajectory for comparison.",
+        "One patient's case report cannot describe changes in a long sequence of infection rates.",
+        "Comparing only the first and last months discards the intervening observations and may be distorted by ordinary variation.",
+        "Interrupted time-series analysis compares trends and level before and after the policy at a defined intervention time. Account for seasonal changes, autocorrelation and concurrent interventions; the design does not by itself prove causation."
+      ],
+      "rationale": "A. Incorrect. One post-policy survey provides no pre-intervention trajectory for comparison.\n\nB. Incorrect. One patient's case report cannot describe changes in a long sequence of infection rates.\n\nC. Incorrect. Comparing only the first and last months discards the intervening observations and may be distorted by ordinary variation.\n\nD. Correct. Interrupted time-series analysis compares trends and level before and after the policy at a defined intervention time. Account for seasonal changes, autocorrelation and concurrent interventions; the design does not by itself prove causation.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-105",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/02-Lipid-Metabolism-20-MCQs.md",
+      "sourceBlob": "2ac26443f7c16a7f10055652b4fbb695c3f29066",
+      "sourceQuestionDigest": "330dfe9ec69e8137c15e8e69fe42e900512f0ad56d1263a536663f0d91b7d37f",
+      "questionId": "1-0",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK532447/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK326744/"
+      ],
+      "sourceLocator": "GeneReviews molecular pathogenesis and Endotext lipidation of apoB",
+      "optionRationales": [
+        "Lipoprotein lipase hydrolyses triglycerides in circulating lipoproteins; it is not the initial assembly protein for apoB particles.",
+        "LCAT esterifies cholesterol in circulating lipoproteins. It does not load lipid onto newly formed apoB particles inside intestinal or liver cells.",
+        "Microsomal triglyceride transfer protein (MTP), encoded by MTTP, helps lipidate apoB during formation of intestinal chylomicrons and hepatic VLDL. Defective MTP impairs production and secretion of these particles in abetalipoproteinemia.",
+        "CETP transfers cholesteryl esters and triglycerides among circulating lipoproteins; it is not the intracellular assembly factor."
+      ],
+      "rationale": "A. Incorrect. Lipoprotein lipase hydrolyses triglycerides in circulating lipoproteins; it is not the initial assembly protein for apoB particles.\n\nB. Incorrect. LCAT esterifies cholesterol in circulating lipoproteins. It does not load lipid onto newly formed apoB particles inside intestinal or liver cells.\n\nC. Correct. Microsomal triglyceride transfer protein (MTP), encoded by MTTP, helps lipidate apoB during formation of intestinal chylomicrons and hepatic VLDL. Defective MTP impairs production and secretion of these particles in abetalipoproteinemia.\n\nD. Incorrect. CETP transfers cholesteryl esters and triglycerides among circulating lipoproteins; it is not the intracellular assembly factor.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-106",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceQuestionDigest": "c663ac38da394a4e024c8318e63229a4bdcc4fba9beba741048443fbd9a1928c",
+      "questionId": "018-17",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/"
+      ],
+      "sourceLocator": "NHS SPS application site and consent section",
+      "optionRationales": [
+        "If product guidance permits, the upper back may reduce unintended patch removal. Check the person's preferences, consent or capacity and applicable policy; do not conceal medication without proper authorization.",
+        "Skin folds can interfere with adhesion or absorption and are not automatically appropriate.",
+        "The sole of the foot should not be selected contrary to the product's approved instructions.",
+        "Damaged skin may increase absorption or irritation and should be avoided."
+      ],
+      "rationale": "A. Correct. If product guidance permits, the upper back may reduce unintended patch removal. Check the person's preferences, consent or capacity and applicable policy; do not conceal medication without proper authorization.\n\nB. Incorrect. Skin folds can interfere with adhesion or absorption and are not automatically appropriate.\n\nC. Incorrect. The sole of the foot should not be selected contrary to the product's approved instructions.\n\nD. Incorrect. Damaged skin may increase absorption or irritation and should be avoided.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-107",
+      "sourcePath": "Chapters/Pharmacology/MCQs/14-Safe-Eye-and-Ear-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "cf12dea5416152ce2af2449e2508a9d0a1afa71a",
+      "sourceQuestionDigest": "6026ea19d3981a2db287bebe0258fac4af74a25fc5dcd9fcbf572ef9a78de8c2",
+      "questionId": "012-11",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/alcon-laboratories-issues-voluntary-nationwide-recall-one-1-lot-systane-lubricant-eye-drops-ultra-pf",
+        "https://www.fda.gov/drugs/buying-using-medicine-safely/what-you-should-know-about-eye-drops"
+      ],
+      "sourceLocator": "FDA example lot recall and eye-drop safety",
+      "optionRationales": [
+        "Continuing a recalled contaminated lot may expose the eye before symptoms appear.",
+        "Stop the identified recalled product, follow the specific recall instructions and obtain a suitable replacement. Eye pain, discharge or vision changes require prompt clinical attention.",
+        "Reducing the frequency does not make contaminated contents safe.",
+        "Cleaning the outside cannot remove contamination inside the product."
+      ],
+      "rationale": "A. Incorrect. Continuing a recalled contaminated lot may expose the eye before symptoms appear.\n\nB. Correct. Stop the identified recalled product, follow the specific recall instructions and obtain a suitable replacement. Eye pain, discharge or vision changes require prompt clinical attention.\n\nC. Incorrect. Reducing the frequency does not make contaminated contents safe.\n\nD. Incorrect. Cleaning the outside cannot remove contamination inside the product.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-108",
+      "sourcePath": "Chapters/Pharmacology/MCQs/15-Safe-Rectal-and-Vaginal-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "86574824f5f7e5e57c27d13907c5eadd38a5bd9b",
+      "sourceQuestionDigest": "07efd8f4b9baae699672a64bbc228c48519cf86b4cd80f6854d245619dbf8b90",
+      "questionId": "018-17",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.rightdecisions.scot.nhs.uk/media/1266/clotrimazole-pessary-canesten-m-ex-v2.pdf#page=3"
+      ],
+      "sourceLocator": "NHS Scotland clotrimazole pessary instructions, indexed page 3",
+      "optionRationales": [
+        "Yeast does not become stones during treatment.",
+        "Undissolved fragments do not establish an allergy, let alone allergy to all antifungal medicine.",
+        "Crushing and swallowing a vaginal pessary changes its intended route and is unsafe.",
+        "A pessary needs adequate moisture to dissolve; vaginal dryness can leave undissolved pieces. Follow product instructions and seek advice if the problem recurs or symptoms worsen."
+      ],
+      "rationale": "A. Incorrect. Yeast does not become stones during treatment.\n\nB. Incorrect. Undissolved fragments do not establish an allergy, let alone allergy to all antifungal medicine.\n\nC. Incorrect. Crushing and swallowing a vaginal pessary changes its intended route and is unsafe.\n\nD. Correct. A pessary needs adequate moisture to dissolve; vaginal dryness can leave undissolved pieces. Follow product instructions and seek advice if the problem recurs or symptoms worsen.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-109",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceQuestionDigest": "3339c4e6a212b2319621c2095418a76f8fb33caf4ae3bec420b3d4605062814f",
+      "questionId": "002-1",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://sps.nhs.uk/articles/example-medicines-to-prescribe-by-brand-name/"
+      ],
+      "sourceLocator": "NHS SPS buprenorphine patch wear schedules",
+      "optionRationales": [
+        "Confirm the brand or formulation, dose strength and change schedule with the pharmacy or prescriber. Different formulations can have distinct release schedules.",
+        "Ask the patient about their usual verified schedule, not to choose an unreviewed wear interval.",
+        "Using the old schedule with a different formulation risks a dosing error.",
+        "The same active drug does not guarantee identical delivery duration."
+      ],
+      "rationale": "A. Correct. Confirm the brand or formulation, dose strength and change schedule with the pharmacy or prescriber. Different formulations can have distinct release schedules.\n\nB. Incorrect. Ask the patient about their usual verified schedule, not to choose an unreviewed wear interval.\n\nC. Incorrect. Using the old schedule with a different formulation risks a dosing error.\n\nD. Incorrect. The same active drug does not guarantee identical delivery duration.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-110",
+      "sourcePath": "Chapters/Pharmacology/MCQs/14-Safe-Eye-and-Ear-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "cf12dea5416152ce2af2449e2508a9d0a1afa71a",
+      "sourceQuestionDigest": "4a64608d1f9df0a6277a10e69737cd631f9e731d65e7ac1736c29391e71c7343",
+      "questionId": "017-16",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.royalberkshire.nhs.uk/media/mrhhkjmt/how-to-use-ear-drops-factsheet_pa-22_may26.pdf"
+      ],
+      "sourceLocator": "Royal Berkshire NHS ear-drop factsheet, hearing-aid advice",
+      "optionRationales": [
+        "A hearing aid can obstruct access or be affected by drops.",
+        "Ear drops are intended for the prescribed ear, not for cleaning hearing-aid tubing.",
+        "Remove the hearing aid during instillation; follow the prescribed or device-specific advice on when it may be replaced.",
+        "Temporary removal for treatment does not mean stopping hearing support permanently."
+      ],
+      "rationale": "A. Incorrect. A hearing aid can obstruct access or be affected by drops.\n\nB. Incorrect. Ear drops are intended for the prescribed ear, not for cleaning hearing-aid tubing.\n\nC. Correct. Remove the hearing aid during instillation; follow the prescribed or device-specific advice on when it may be replaced.\n\nD. Incorrect. Temporary removal for treatment does not mean stopping hearing support permanently.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-111",
+      "sourcePath": "Chapters/Pharmacology/MCQs/15-Safe-Rectal-and-Vaginal-Medicine-Administration-Easy-20-MCQs.md",
+      "sourceBlob": "86574824f5f7e5e57c27d13907c5eadd38a5bd9b",
+      "sourceQuestionDigest": "191026527859694289d41c3e4e480b0f5ef1e0d0059b1c0a591f1b27fdfdfb2f",
+      "questionId": "003-2",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nhs.uk/medicines/clotrimazole/"
+      ],
+      "sourceLocator": "NHS clotrimazole treatment, seven-day review",
+      "optionRationales": [
+        "Repeated treatment without assessment may delay finding the true cause.",
+        "Thrush is only one possible cause of vaginal symptoms.",
+        "A prescription intended for another person may be unsuitable.",
+        "Arrange professional review when symptoms have not improved after seven days. The clinician should reassess the diagnosis and decide if a different treatment is needed."
+      ],
+      "rationale": "A. Incorrect. Repeated treatment without assessment may delay finding the true cause.\n\nB. Incorrect. Thrush is only one possible cause of vaginal symptoms.\n\nC. Incorrect. A prescription intended for another person may be unsuitable.\n\nD. Correct. Arrange professional review when symptoms have not improved after seven days. The clinician should reassess the diagnosis and decide if a different treatment is needed.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-112",
+      "sourcePath": "Chapters/Pharmacology/MCQs/13-Safe-Transdermal-Medicine-Patches-Easy-20-MCQs.md",
+      "sourceBlob": "7902e2c2d91e9eb460e1c1cb716b4405beba5c1f",
+      "sourceQuestionDigest": "fb32bf1b47a7176fa4b591deaff284080fb4658be82f112ae4a5434af5124411",
+      "questionId": "005-4",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://sps.nhs.uk/articles/using-transdermal-patches-safely-in-healthcare-settings/"
+      ],
+      "sourceLocator": "NHS SPS checks before applying a patch",
+      "optionRationales": [
+        "Ordinary tape cannot reliably restore a damaged patch's delivery properties.",
+        "Do not apply the visibly damaged medicine patch. Handle and replace it according to the medication procedure and product instructions.",
+        "Cutting a torn patch is not a safe method of restoring it and may alter delivery.",
+        "Waiting for symptoms after administering a known damaged patch does not prevent a medication error."
+      ],
+      "rationale": "A. Incorrect. Ordinary tape cannot reliably restore a damaged patch's delivery properties.\n\nB. Correct. Do not apply the visibly damaged medicine patch. Handle and replace it according to the medication procedure and product instructions.\n\nC. Incorrect. Cutting a torn patch is not a safe method of restoring it and may alter delivery.\n\nD. Incorrect. Waiting for symptoms after administering a known damaged patch does not prevent a medication error.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-113",
+      "sourcePath": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "sourceBlob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "sourceQuestionDigest": "2cd29b1dbdc58018124fff1a1971ea36c78688450693cf7e1c83e42da11105ae",
+      "questionId": "7-6",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://abdm.gov.in/strapicms/uploads/HIP_HIU_Guidelines_f85df336ec.pdf#page=4",
+        "https://abdm.gov.in/strapicms/uploads/HIP_HIU_Guidelines_f85df336ec.pdf#page=8",
+        "https://nrces.in/ndhm/fhir/r4/6.0.0/"
+      ],
+      "sourceLocator": "ABDM HIP/HIU official implementation guidance",
+      "optionRationales": [
+        "A Health Information User accesses another provider's information with the applicable informed consent. The laboratory creates the report in this example.",
+        "The Health Facility Registry identifies healthcare facilities; it is not the provider role of creating the diagnostic report.",
+        "The Health Information Exchange and Consent Manager facilitates consent and data exchange rather than producing this laboratory report.",
+        "A Health Information Provider creates health information and makes it available digitally through the compliant exchange. The laboratory is the HIP in this particular transaction."
+      ],
+      "rationale": "A. Incorrect. A Health Information User accesses another provider's information with the applicable informed consent. The laboratory creates the report in this example.\n\nB. Incorrect. The Health Facility Registry identifies healthcare facilities; it is not the provider role of creating the diagnostic report.\n\nC. Incorrect. The Health Information Exchange and Consent Manager facilitates consent and data exchange rather than producing this laboratory report.\n\nD. Correct. A Health Information Provider creates health information and makes it available digitally through the compliant exchange. The laboratory is the HIP in this particular transaction.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-114",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceQuestionDigest": "92ddabc760d099ae37794c9dfa91c88f041fbfea1bbb67ffc5e49ec852fa3549",
+      "questionId": "21-20",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/about-areds-and-areds2",
+        "https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/aredsareds2-frequently-asked-questions"
+      ],
+      "sourceLocator": "NEI original AREDS/AREDS2 trial formulation and rationale",
+      "optionRationales": [
+        "Copper was not included to stimulate aqueous humour production.",
+        "High zinc intake can interfere with copper availability. Copper was added to zinc-containing AREDS formulations to reduce zinc-related copper deficiency risk; supplement choices should follow appropriate clinical advice.",
+        "Copper is not a substitute for the carotenoids lutein and zeaxanthin.",
+        "Adding copper is not an acute treatment for retinal vascular occlusions."
+      ],
+      "rationale": "A. Incorrect. Copper was not included to stimulate aqueous humour production.\n\nB. Correct. High zinc intake can interfere with copper availability. Copper was added to zinc-containing AREDS formulations to reduce zinc-related copper deficiency risk; supplement choices should follow appropriate clinical advice.\n\nC. Incorrect. Copper is not a substitute for the carotenoids lutein and zeaxanthin.\n\nD. Incorrect. Adding copper is not an acute treatment for retinal vascular occlusions.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-115",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md",
+      "sourceBlob": "8e53010ffd9d606493b1821f23324c9f4a03c356",
+      "sourceQuestionDigest": "286fb485e505783840d67719dc391cea6005d9d4190d2042b35c94543c78344a",
+      "questionId": "7-6",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.who.int/health-topics/pneumonia"
+      ],
+      "sourceLocator": "WHO pneumonia mechanism, fluid or pus limits oxygen intake",
+      "optionRationales": [
+        "Inflammatory fluid and exudate occupy air spaces in affected alveoli, reducing ventilation and oxygen exchange even when blood continues flowing. Assess oxygenation and respiratory effort according to the clinical situation.",
+        "Pleural pressure does not necessarily become atmospheric in pneumonia.",
+        "Haemoglobin production does not immediately stop because of alveolar consolidation.",
+        "Rupture of pulmonary arteries is not the usual reason for reduced oxygenation in consolidation."
+      ],
+      "rationale": "A. Correct. Inflammatory fluid and exudate occupy air spaces in affected alveoli, reducing ventilation and oxygen exchange even when blood continues flowing. Assess oxygenation and respiratory effort according to the clinical situation.\n\nB. Incorrect. Pleural pressure does not necessarily become atmospheric in pneumonia.\n\nC. Incorrect. Haemoglobin production does not immediately stop because of alveolar consolidation.\n\nD. Incorrect. Rupture of pulmonary arteries is not the usual reason for reduced oxygenation in consolidation.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-116",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Respiratory-Advanced-Topic-Wise-32.md",
+      "sourceBlob": "b1417a65d7faba01753d1088baf88c170608ad46",
+      "sourceQuestionDigest": "04a86f1668c29fa0c96405144c043f669a94f4814159d97cb57259085d1c6dd1",
+      "questionId": "24-23",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.brit-thoracic.org.uk/document-library/guidelines/bronchiectasis/bts-guideline-for-bronchiectasis-in-adults/#page=14"
+      ],
+      "sourceLocator": "British Thoracic Society guidance major haemoptysis multidisciplinary escalation",
+      "optionRationales": [
+        "Walking may compromise safety in a dizzy, potentially unstable patient and delay urgent assessment.",
+        "Routine sputum collection is not the priority in possible significant bleeding.",
+        "A substantial increase in haemoptysis with dizziness may compromise ventilation or circulation. Promptly assess airway, breathing and circulation, seek urgent emergency clinical review and follow the facility's escalation procedure.",
+        "Vigorous percussion is not the immediate priority during significant active bleeding."
+      ],
+      "rationale": "A. Incorrect. Walking may compromise safety in a dizzy, potentially unstable patient and delay urgent assessment.\n\nB. Incorrect. Routine sputum collection is not the priority in possible significant bleeding.\n\nC. Correct. A substantial increase in haemoptysis with dizziness may compromise ventilation or circulation. Promptly assess airway, breathing and circulation, seek urgent emergency clinical review and follow the facility's escalation procedure.\n\nD. Incorrect. Vigorous percussion is not the immediate priority during significant active bleeding.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-117",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceQuestionDigest": "9387276ffd8dcfc40b7749ff3e807b4faacc980a0cc45484e3156fed9847f551",
+      "questionId": "001-0",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=48"
+      ],
+      "sourceLocator": "NICE NG202 AHI definition, indexed page 48",
+      "optionRationales": [
+        "Prescribed oxygen flow is a different measurement, not AHI.",
+        "The AHI refers to respiratory events per hour, not weekly sleep duration.",
+        "AHI counts apnoeas, meaning breathing pauses, and hypopnoeas, meaning reductions in breathing, per hour of sleep in a sleep study. Interpret it with clinical findings.",
+        "The number of medicines does not determine AHI."
+      ],
+      "rationale": "A. Incorrect. Prescribed oxygen flow is a different measurement, not AHI.\n\nB. Incorrect. The AHI refers to respiratory events per hour, not weekly sleep duration.\n\nC. Correct. AHI counts apnoeas, meaning breathing pauses, and hypopnoeas, meaning reductions in breathing, per hour of sleep in a sleep study. Interpret it with clinical findings.\n\nD. Incorrect. The number of medicines does not determine AHI.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-118",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceQuestionDigest": "1a9318f4c234b667d245c0d12d4320d3d46977aa3f64f60038ad9e90f3187ae2",
+      "questionId": "010-9",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=11",
+        "https://www.nice.org.uk/guidance/dg62/documents/final-scope-2#page=13"
+      ],
+      "sourceLocator": "NICE NG202 diagnostic pathway corroborated by NICE scope",
+      "optionRationales": [
+        "Difficulty completing home testing should not automatically stop the assessment.",
+        "When home respiratory polygraphy and home oximetry are impractical, NICE advises considering hospital respiratory polygraphy with appropriate support.",
+        "Reported sleep duration alone does not objectively test for obstructive sleep apnoea.",
+        "Sedation without a prescribed plan could be unsafe and is not a solution for managing home testing."
+      ],
+      "rationale": "A. Incorrect. Difficulty completing home testing should not automatically stop the assessment.\n\nB. Correct. When home respiratory polygraphy and home oximetry are impractical, NICE advises considering hospital respiratory polygraphy with appropriate support.\n\nC. Incorrect. Reported sleep duration alone does not objectively test for obstructive sleep apnoea.\n\nD. Incorrect. Sedation without a prescribed plan could be unsafe and is not a solution for managing home testing.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-119",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceQuestionDigest": "a5b9ba0f9687bf7944ee12727afe653450f5d4e43af7807e9f33cda21a4b9cd6",
+      "questionId": "017-16",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.fda.gov/consumers/consumer-updates/do-you-need-device-claims-clean-cpap-machine"
+      ],
+      "sourceLocator": "FDA authorized compatible bacterial reduction add-on and regular cleaning",
+      "optionRationales": [
+        "Ozone or UV products are not universally suitable or proven safe for all models.",
+        "Advertising is not evidence of safety or effectiveness.",
+        "Filter care remains necessary as the CPAP manufacturer directs.",
+        "The FDA distinguishes a limited add-on for bacteria reduction on specific compatible masks and hoses from general cleaning or disinfection. An authorized compatible add-on, if used, cannot replace the recommended regular cleaning routine."
+      ],
+      "rationale": "A. Incorrect. Ozone or UV products are not universally suitable or proven safe for all models.\n\nB. Incorrect. Advertising is not evidence of safety or effectiveness.\n\nC. Incorrect. Filter care remains necessary as the CPAP manufacturer directs.\n\nD. Correct. The FDA distinguishes a limited add-on for bacteria reduction on specific compatible masks and hoses from general cleaning or disinfection. An authorized compatible add-on, if used, cannot replace the recommended regular cleaning routine.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-120",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/30S-Essential-Environmental-Cleaning-Easy-20-MCQs.md",
+      "sourceBlob": "5deecb1c53bf70eb9179b6ab91be240569b6d702",
+      "sourceQuestionDigest": "37d515c6bb540e1a347d5035950935dc3fb6fb6771c55b8fcf19dc2398ae953d",
+      "questionId": "005-4",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/supplies-and-equipment.html",
+        "https://www.cdc.gov/healthcare-associated-infections/media/pdfs/environmental-cleaning-rls-508.pdf#page=40"
+      ],
+      "sourceLocator": "CDC cleaning supplies colour coding prevents cross contamination",
+      "optionRationales": [
+        "Area-specific cloth colours help prevent toilet cloths being used in patient-care areas and reduce cross-contamination. Follow the facility's designated colour scheme.",
+        "Colour alone cannot show that a cloth is sterile or clean.",
+        "Reusable used cloths still need appropriate washing or reprocessing.",
+        "Staff must be trained to understand the designated colours and correct procedures."
+      ],
+      "rationale": "A. Correct. Area-specific cloth colours help prevent toilet cloths being used in patient-care areas and reduce cross-contamination. Follow the facility's designated colour scheme.\n\nB. Incorrect. Colour alone cannot show that a cloth is sterile or clean.\n\nC. Incorrect. Reusable used cloths still need appropriate washing or reprocessing.\n\nD. Incorrect. Staff must be trained to understand the designated colours and correct procedures.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-121",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceQuestionDigest": "799cce278f4012e0b8fee4e7b95dea8499517b24ef75479db20f2e7d87e8a358",
+      "questionId": "018-17",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf#page=46"
+      ],
+      "sourceLocator": "India national IPC guidelines CSSD manager SOP responsibility",
+      "optionRationales": [
+        "Purchasing does not provide the specified infection-control approval.",
+        "Equipment maintenance is a separate technical responsibility.",
+        "The pharmacy and therapeutics committee is not the body named for approval of the CSSD procedure manual.",
+        "India's national IPC guidelines specify that the Hospital Infection Control Committee approves the CSSD procedure manual and that it is reviewed regularly."
+      ],
+      "rationale": "A. Incorrect. Purchasing does not provide the specified infection-control approval.\n\nB. Incorrect. Equipment maintenance is a separate technical responsibility.\n\nC. Incorrect. The pharmacy and therapeutics committee is not the body named for approval of the CSSD procedure manual.\n\nD. Correct. India's national IPC guidelines specify that the Hospital Infection Control Committee approves the CSSD procedure manual and that it is reviewed regularly.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-122",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/18S-Essential-Fungal-Infection-Basics-Easy-20-MCQs.md",
+      "sourceBlob": "415c91b9b60df53c9651361271da2b22e584b469",
+      "sourceQuestionDigest": "6adb31657012cfa97b7e4bfe0e297f09cbabe1a740ed097970fd56f2b92ee77c",
+      "questionId": "016-15",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/histoplasmosis/prevention/"
+      ],
+      "sourceLocator": "CDC prevention, soil and bird/bat droppings exposure",
+      "optionRationales": [
+        "Dry sweeping can aerosolize contaminated material and increase inhalation exposure.",
+        "Avoid disturbing the contaminated soil. A person at increased risk should arrange appropriate safe cleanup; professional services are recommended for large accumulations of droppings.",
+        "Blowing dust with a fan spreads particles, increasing exposure.",
+        "Handling contaminated material without suitable protection increases risk."
+      ],
+      "rationale": "A. Incorrect. Dry sweeping can aerosolize contaminated material and increase inhalation exposure.\n\nB. Correct. Avoid disturbing the contaminated soil. A person at increased risk should arrange appropriate safe cleanup; professional services are recommended for large accumulations of droppings.\n\nC. Incorrect. Blowing dust with a fan spreads particles, increasing exposure.\n\nD. Incorrect. Handling contaminated material without suitable protection increases risk.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-123",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceQuestionDigest": "f8fa34cac3bbb147691233add82c8d8ba304e0eaa97d7b5f09e58f53bde77a1d",
+      "questionId": "009-8",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://cpcb.nic.in/openpdffile.php?id=TGF0ZXN0RmlsZS80NDBfMTc0NDgwMDgzMl9tZWRpYXBob3RvMTA1MjUucGRm#page=31"
+      ],
+      "sourceLocator": "CPCB CBWTF guidelines printed p27, waste cabin items vi–vii, indexed page31",
+      "optionRationales": [
+        "Absorbent material retains moisture and can be difficult to disinfect properly.",
+        "Deep grooves and pores can trap contamination and make cleaning harder.",
+        "CPCB describes a smooth interior designed for easy washing and disinfection with less water retention.",
+        "Unfinished timber can absorb contamination and does not meet the stated cleaning design goal."
+      ],
+      "rationale": "A. Incorrect. Absorbent material retains moisture and can be difficult to disinfect properly.\n\nB. Incorrect. Deep grooves and pores can trap contamination and make cleaning harder.\n\nC. Correct. CPCB describes a smooth interior designed for easy washing and disinfection with less water retention.\n\nD. Incorrect. Unfinished timber can absorb contamination and does not meet the stated cleaning design goal.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-124",
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceQuestionDigest": "359a6b9f4cbc0b3224c11a789e8972c0514eaedbfdacef30e2546fb174df8697",
+      "questionId": "017-16",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html"
+      ],
+      "sourceLocator": "CDC ortho-phthalaldehyde advantages/disadvantages and skin staining",
+      "optionRationales": [
+        "OPA can stain proteins including skin. Manage the exposure according to safety instructions and re-evaluate handling, training and personal protective equipment.",
+        "Staining cannot measure disinfectant concentration or demonstrate suitability for every instrument.",
+        "Staining unprotected skin indicates exposure, not protection by gloves.",
+        "Skin staining is not a validated measure of equipment disinfection."
+      ],
+      "rationale": "A. Correct. OPA can stain proteins including skin. Manage the exposure according to safety instructions and re-evaluate handling, training and personal protective equipment.\n\nB. Incorrect. Staining cannot measure disinfectant concentration or demonstrate suitability for every instrument.\n\nC. Incorrect. Staining unprotected skin indicates exposure, not protection by gloves.\n\nD. Incorrect. Skin staining is not a validated measure of equipment disinfection.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-125",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceQuestionDigest": "e66c91b65a16df52edf44beea97b7836888ff012b9885b313cbe5f03647a96f6",
+      "questionId": "7-6",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment",
+        "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/GetPdf.cgi?id=phd000170.1#page=115"
+      ],
+      "sourceLocator": "MSE reference ideas plus DIGS diagnostic interview differentiating firm delusions",
+      "optionRationales": [
+        "A delusion of reference is a firmly held belief that ordinary events carry a personal message. Here the belief persists despite evidence and is not culturally shared. Assess context, distress and safety without reinforcing the belief.",
+        "A phobia is a marked fear of an object or situation, not this fixed interpretation of neutral broadcasts.",
+        "An obsession is an intrusive recurrent thought or urge rather than a firmly held interpretation of neutral external events as personal messages.",
+        "A compulsion is a repeated behaviour or mental act performed in response to distress or a rule; no such ritual is described."
+      ],
+      "rationale": "A. Correct. A delusion of reference is a firmly held belief that ordinary events carry a personal message. Here the belief persists despite evidence and is not culturally shared. Assess context, distress and safety without reinforcing the belief.\n\nB. Incorrect. A phobia is a marked fear of an object or situation, not this fixed interpretation of neutral broadcasts.\n\nC. Incorrect. An obsession is an intrusive recurrent thought or urge rather than a firmly held interpretation of neutral external events as personal messages.\n\nD. Incorrect. A compulsion is a repeated behaviour or mental act performed in response to distress or a rule; no such ritual is described.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-126",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceQuestionDigest": "35569f0b9604f9dbfcb9e32b456e10a9fa1914208e037866eb8c9cadd29f5c4e",
+      "questionId": "4-3",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "sourceLocator": "OpenStax MSE thought process and speech table",
+      "optionRationales": [
+        "Word salad describes severely disorganized speech without readily understandable associations.",
+        "Flight of ideas describes rapid topic shifts with associations that may still be recognizable. It can occur in mania, but this finding alone is not a diagnosis.",
+        "Thought insertion is a belief that someone else or an outside force has put thoughts into the person's mind; it concerns content, not thought form.",
+        "Flat affect refers to a marked reduction in visible emotional expression, not rapid topic changes."
+      ],
+      "rationale": "A. Incorrect. Word salad describes severely disorganized speech without readily understandable associations.\n\nB. Correct. Flight of ideas describes rapid topic shifts with associations that may still be recognizable. It can occur in mania, but this finding alone is not a diagnosis.\n\nC. Incorrect. Thought insertion is a belief that someone else or an outside force has put thoughts into the person's mind; it concerns content, not thought form.\n\nD. Incorrect. Flat affect refers to a marked reduction in visible emotional expression, not rapid topic changes.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-127",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceQuestionDigest": "ae5669239be4b938ab4a47c0071490ca88c62d8dd889909695fdb92e96e9092b",
+      "questionId": "18-17",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "sourceLocator": "OpenStax Mood and Affect list",
+      "optionRationales": [
+        "Restricted affect has a reduced range of visible emotional expression.",
+        "Flat affect denotes absent or very markedly reduced visible expression.",
+        "Labile affect means visibly expressed emotions shift quickly and markedly. The nurse should document the context, timing and observed changes rather than infer a diagnosis from this alone.",
+        "Euthymic describes a generally appropriate mood or affect, not marked rapid shifts in visible emotion."
+      ],
+      "rationale": "A. Incorrect. Restricted affect has a reduced range of visible emotional expression.\n\nB. Incorrect. Flat affect denotes absent or very markedly reduced visible expression.\n\nC. Correct. Labile affect means visibly expressed emotions shift quickly and markedly. The nurse should document the context, timing and observed changes rather than infer a diagnosis from this alone.\n\nD. Incorrect. Euthymic describes a generally appropriate mood or affect, not marked rapid shifts in visible emotion.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-128",
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/01-Mental-Status-Examination-30-MCQs.md",
+      "sourceBlob": "607754c118c9354e000946125ea57170230e9813",
+      "sourceQuestionDigest": "ee47cda9ca25db5604f0b95c49daeb3e57eab5f8f2a84e43585bb88932631f1a",
+      "questionId": "6-5",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.merckmanuals.com/professional/psychiatric-disorders/dissociative-disorders/depersonalization-derealization-disorder",
+        "https://openstax.org/books/clinical-nursing-skills/pages/20-1-mental-health-assessment"
+      ],
+      "sourceLocator": "Merck diagnostic description: unreality of surroundings with intact reality testing",
+      "optionRationales": [
+        "Thought broadcasting is a belief that others can know or hear one's thoughts.",
+        "A grandiose delusion involves a fixed unrealistic belief about importance, identity or power.",
+        "A visual hallucination is a perception without a corresponding external stimulus. The room is present in the example.",
+        "Derealization is a feeling that surroundings are unreal or dreamlike despite recognizing that they are actually present. It is a symptom here, not by itself a diagnosis."
+      ],
+      "rationale": "A. Incorrect. Thought broadcasting is a belief that others can know or hear one's thoughts.\n\nB. Incorrect. A grandiose delusion involves a fixed unrealistic belief about importance, identity or power.\n\nC. Incorrect. A visual hallucination is a perception without a corresponding external stimulus. The room is present in the example.\n\nD. Correct. Derealization is a feeling that surroundings are unreal or dreamlike despite recognizing that they are actually present. It is a symptom here, not by itself a diagnosis.",
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    }
+  ]
+}

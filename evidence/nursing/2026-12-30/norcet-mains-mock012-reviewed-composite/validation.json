@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "status": "assembled candidate; final independent form and production admission approval pending",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "selectionCommit": "aa75afcab5d4fee621b6d31df88317627df1e598",
+  "freshCommit": "19c97105057428a3b97f53d04a6e06f8ad9d3b82",
+  "reviewArtifacts": {
+    "part1": "67a3465036af1761257189851e2c1f61b4b139a8",
+    "part2": "8e866866113642057464ea04ad265ff6222bc31b",
+    "part3": "892bb2f9d62ff9b945c3ef8bd0db5a16a4314ff6",
+    "part4": "5b9c744626437cff28414b1b2f18e735e33da63c",
+    "freshSource": "4ab1cc254436df7240f489e40ad57fb809fe454c",
+    "freshSignoff": "2734d8c0c5d9fd50fbb192b679ec8f24ade7131a"
+  },
+  "plannedPaperPath": "Mock-Tests/NORCET-Mains-Test-Series-012-160.md",
+  "sha256": "67a55a29c757837fc934cc5f8531d979de97e36dad4a9bbd9df636bf5130919e",
+  "signature": "ac2f788-160",
+  "reviewDigest": "dbb92254e3f4e141b7f1dcff93aef3a849dd7dd90be681392631a3490b42190e",
+  "questions": 160,
+  "reuse": 128,
+  "fresh": 32,
+  "uniqueIncrementExpected": 32,
+  "sections": 4,
+  "questionsPerSection": 40,
+  "minutes": 180,
+  "minutesPerSection": 45,
+  "scoreCorrect": 1,
+  "scoreWrong": -0.3333333333333333,
+  "scoreUnattempted": 0,
+  "difficulty": {
+    "easy": 64,
+    "medium": 64,
+    "difficult": 32
+  },
+  "perSectionDifficulty": {
+    "easy": 16,
+    "medium": 16,
+    "difficult": 8
+  },
+  "perSectionAnswerKeys": {
+    "A": 10,
+    "B": 10,
+    "C": 10,
+    "D": 10
+  },
+  "chapterScopes": 35,
+  "gk": 0,
+  "parserRejected": 0,
+  "oldActiveMockStemComparison": 1760,
+  "normalizedUniqueIncludingOld": 1920
+}

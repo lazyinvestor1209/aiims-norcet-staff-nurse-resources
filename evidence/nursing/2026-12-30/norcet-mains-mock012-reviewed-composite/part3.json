@@ -1,0 +1,723 @@
+{
+  "schema": 1,
+  "status": "independent_clinical_and_english_review_pass",
+  "reviewedCandidateCommit": "aa75afcab5d4fee621b6d31df88317627df1e598",
+  "reviewedCandidateBlob": "2c9f38cddcbb0b010a65413badfffe88632b501c",
+  "sourceCommit": "a340eae3098585d527427afc65a47daf047c2720",
+  "target": "NORCET Mains Mock 012",
+  "scope": "Part 3 reuse-065 through reuse-096; 32 canonical original questions, including six replacements; exact stems/options/key and source blob/file digest checked against canonical; full English rationale rewrite with verified primary or authoritative clinical references. Difficulty reviewed relative to original source labels; no change in source difficulty.",
+  "rows": [
+    {
+      "selectionId": "reuse-065",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/01-Carbohydrate-Metabolism-20-MCQs.md",
+      "sourceBlob": "d5d32ec14c716378735da80c52577ca39144ac72",
+      "sourceQuestionDigest": "261c1fc3b0c1e3084d5388b38c0625f76e0f727a11c8173a9314c556be25ef33",
+      "questionId": "13-12",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6684275/pdf/#page=15"
+      ],
+      "sourceLocator": "Cori cycle net energy cost: six hepatic ATP equivalents minus two glycolytic ATP",
+      "optionRationales": [
+        "A whole-body gain is not possible here: the liver spends six ATP equivalents to recreate glucose while the peripheral tissue gains only two.",
+        "Two ATP is the peripheral glycolysis gain, not the combined whole-body cost.",
+        "Net expenditure = hepatic expenditure minus peripheral gain = 6−2=4 ATP equivalents. Glucose carbon is recycled, but the whole cycle uses energy.",
+        "Recycling lactate does not eliminate the energy needed for hepatic gluconeogenesis."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-066",
+      "sourcePath": "Chapters/Biochemistry-and-Pathology/MCQs/26-Serous-Cavity-Fluid-Laboratory-Interpretation-20-MCQs.md",
+      "sourceBlob": "143387f2f3a0433adf97de8a0cd75b7a4a3a20fa",
+      "sourceQuestionDigest": "cece013243e8731720dc5576cde6b7c73304c9c5b1c3ce52ea98fbf8cb92834c",
+      "questionId": "20-19",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6947734/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6904973/"
+      ],
+      "sourceLocator": "Serous effusion cytology collection, anticoagulation and cell trapping in clots",
+      "optionRationales": [
+        "Cells can become trapped in fibrin strands in the clotted specimen. A cell count from the remaining fluid can then underestimate the true number.",
+        "A clotted sample does not acquire the same composition as peripheral blood.",
+        "Clotting can alter the distribution and recovery of cells, not just the container appearance.",
+        "Clots make representative cell enumeration unreliable; they cannot guarantee recovery of every leukocyte."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-067",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceQuestionDigest": "8c2fb3fab370efe996074584ae36f729d9d1d69e1cd6ebf80c66ee807e888bc4",
+      "questionId": "11-10",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      ],
+      "sourceLocator": "Risk of bias from the randomization process; concealment of allocation sequence",
+      "optionRationales": [
+        "Outcome assessor blinding concerns assessment after treatment assignment. The scenario describes knowledge of the assignment before enrollment.",
+        "External validity concerns applicability to other populations; selection bias in enrollment is the immediate issue here.",
+        "Sample size estimation concerns statistical precision and power, not keeping the next assignment unknown.",
+        "Allocation concealment prevents recruiters from knowing the next group before enrollment, reducing the chance of preferentially enrolling particular patients."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-068",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceQuestionDigest": "aa6e2cda2386f8a61f166f89fca0654d72f9bb2e7c045eebb132c9106ab72933",
+      "questionId": "10-9",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091901/"
+      ],
+      "sourceLocator": "Explanatory sequential mixed methods study, quantitative survey first then qualitative interviews",
+      "optionRationales": [
+        "Exploratory sequential design starts with qualitative exploration before quantitative measurement; this study reverses that order.",
+        "Explanatory sequential design gathers quantitative data first, then uses qualitative interviews to explain those findings.",
+        "Convergent design collects qualitative and quantitative evidence in broadly parallel phases for comparison, rather than using later interviews prompted by earlier results.",
+        "The interviews produce qualitative evidence, so the study is not solely quantitative."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-069",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/08-Elder-Abuse-and-Safeguarding-20-MCQs.md",
+      "sourceBlob": "1cb772cd41ec0f118f8fa2d2469aa753a2d27304",
+      "sourceQuestionDigest": "1e9548360a5ede1ac9645fbd0e3e4de1c06c2de5cf966a8bb19849cfc8ebb0bc",
+      "questionId": "13-12",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people"
+      ],
+      "sourceLocator": "Abuse of older people; societal ageism",
+      "optionRationales": [
+        "Person-centred care respects the older person's preferences and dignity, rather than justifying disrespect.",
+        "Supported decision-making helps individuals exercise autonomy; it does not devalue a person's worth based on age.",
+        "Ageism involves stereotypes, prejudice or discrimination based on age. Treating older people as less worthy because of perceived productivity exemplifies this.",
+        "Healthy ageing concerns maintaining well-being and functional ability, not condoning age-based disrespect."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-070",
+      "sourcePath": "Chapters/Geriatric-Nursing/MCQs/09-Caregiver-Support-and-Care-Continuity-20-MCQs.md",
+      "sourceBlob": "66df9335106db73ebf76392c7234fbacbc9ef863",
+      "sourceQuestionDigest": "43e3a38177ca268394816a4d24cf7be5c00c56b334bf8e6635c60c359b672b7e",
+      "questionId": "7-6",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nice.org.uk/guidance/ng150/chapter/Recommendations"
+      ],
+      "sourceLocator": "Private carer assessment and confidentiality recommendations",
+      "optionRationales": [
+        "Forcing disclosure in front of the person being cared for can inhibit honest discussion and undermine autonomy.",
+        "Distress warrants compassionate assessment, not an unsupported psychiatric diagnosis.",
+        "Automatic sharing violates confidentiality unless there is a lawful or safety-related justification.",
+        "Offer a private opportunity to discuss the caregiver's circumstances, clarify confidentiality and its limits, and respect both individuals' privacy."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-071",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceQuestionDigest": "5cb87759f039f12c685b468dce8a75597ff42036d62303d7274ff7886f574a5f",
+      "questionId": "20-19",
+      "key": "B",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "sourceLocator": "CDC zoonotic hookworm cutaneous larva migrans vs human intestinal hookworm",
+      "optionRationales": [
+        "A skin track alone does not establish adult intestinal infection or gastrointestinal blood loss.",
+        "Animal hookworm larvae can migrate within human skin, causing cutaneous larva migrans. Patent human intestinal hookworm involves mature worms in the intestine; the manifestations are different.",
+        "A creeping eruption supports a skin larval migration diagnosis in this setting; it does not establish adult intestinal infection.",
+        "Zoonotic hookworm larvae generally do not mature into adult intestinal worms in people."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-072",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceQuestionDigest": "3ad67531e7d889f0fad579819b2fb99f58f4c1a9a7ab30a135c6b2bd75cc4c75",
+      "questionId": "18-17",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nei.nih.gov/eye-health-information/clinical-trials/age-related-eye-disease-studies-aredsareds2/aredsareds2-frequently-asked-questions"
+      ],
+      "sourceLocator": "AREDS2 FAQ: late AMD in one eye and eligible intermediate AMD in the fellow eye; supplementation limits",
+      "optionRationales": [
+        "AREDS2 may reduce the risk of progression to late AMD in an appropriately assessed fellow eye with intermediate AMD when the other eye has late AMD. The eye specialist should confirm whether supplementation is indicated.",
+        "The supplements do not regenerate already destroyed retinal cells or reverse established visual damage.",
+        "AREDS2 supplements do not replace prescribed treatment for neovascular AMD, such as indicated anti-VEGF therapy.",
+        "The supplements reduce risk in eligible patients but cannot guarantee equal visual acuity or prevent all progression."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-073",
+      "sourcePath": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "sourceBlob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "sourceQuestionDigest": "09db9366d58ab01d3ca34f60413ce845b63a15e1db0a768f7ec3e1038c758cbf",
+      "questionId": "11-10",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+      ],
+      "sourceLocator": "AMD risk factors and eye examination; family history and smoking",
+      "optionRationales": [
+        "Family history increases risk but does not determine an inevitable onset or severity.",
+        "A first-degree family history is a risk factor, not a certainty. Regular appropriate eye assessment and reducing modifiable risks such as smoking are useful.",
+        "Smoking is an important modifiable AMD risk even when family history is present.",
+        "A normal current examination cannot rule out future age-related disease."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-074",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+      "sourceBlob": "a3edbce6484c139a0984e4bfaf28b17bd6d7024e",
+      "sourceQuestionDigest": "216514a9036277d7eed6a365e0656352b72f50d33e68d19806ba5464b32955b1",
+      "questionId": "41-40",
+      "key": "C",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK482501/"
+      ],
+      "sourceLocator": "Minute ventilation VE=VT×RR; alveolar ventilation VA=(VT−VD)×RR",
+      "optionRationales": [
+        "Equal minute ventilation does not imply equal alveolar ventilation because dead-space volume is subtracted from each breath.",
+        "Patient B's 6 L/min is total minute ventilation, not the alveolar portion. Its alveolar ventilation is 24×(250−150)=2400 mL/min=2.4 L/min.",
+        "Minute ventilation = rate×tidal volume. A:12×500=6000 mL/min; B:24×250=6000 mL/min. Alveolar ventilation=rate×(tidal volume−dead space). A:12×350=4200 mL/min=4.2 L/min; B:24×100=2400 mL/min=2.4 L/min. A has greater alveolar ventilation.",
+        "A has 4.2 L/min alveolar ventilation, not 1.2 L/min. Calculate 12×(500−150)=4200 mL/min."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-075",
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/01-Applied-Sociology-Culture-Groups-Roles-and-Mobility-16-MCQs.md",
+      "sourceBlob": "a9bdd8bc12967cfd2892b1cb06deac770b37c6b0",
+      "sourceQuestionDigest": "bdd3e1e71013c8a94571b313b1fb668ec46cdb88197d283c69d9515d4f4a4a4e",
+      "questionId": "16-15",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/introduction-sociology-3e/pages/5-section-summary"
+      ],
+      "sourceLocator": "Section 5 summary: replacing learned norms in resocialization",
+      "optionRationales": [
+        "Resocialization replaces learned norms and behaviours with new expectations, which is what the workplace example describes.",
+        "Anticipatory socialization involves learning a future role in advance. The person here is already replacing previous work routines.",
+        "Intergenerational mobility refers to social position across generations, not changes in professional norms.",
+        "Material culture refers to tangible objects and artifacts; the example concerns learned behaviour and expectations."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-076",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/17S-Essential-Pain-Rest-and-Sleep-Easy-20-MCQs.md",
+      "sourceBlob": "284cc24ed64ff890e713f9cde4feb1f3e62ad445",
+      "sourceQuestionDigest": "43b2e032f5b9a3ed7cc3088c1a7418e0bb5e8220c2ba9aff4e2d2fc3a7c842e9",
+      "questionId": "002-1",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://medlineplus.gov/ency/patientinstructions/000853.htm"
+      ],
+      "sourceLocator": "Alcohol and sleep disruption",
+      "optionRationales": [
+        "Alcohol can cause initial drowsiness but does not consistently improve sleep quality.",
+        "Alcohol may fragment sleep and contribute to waking later in the night.",
+        "Alcohol is not a recommended long-term treatment for insomnia.",
+        "Explain that alcohol may initially induce sleepiness but can disrupt normal sleep later. Encourage healthier sleep routines and assessment if problems persist."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-077",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/13A-Essential-Personal-Hygiene-and-Comfort-Easy-20-MCQs.md",
+      "sourceBlob": "9f1b276c52473212a427972e990a4dce5935e91e",
+      "sourceQuestionDigest": "acf42671e063fab4699e927c37b7b9eebcf12d3633db33088183cdc0055ba87c",
+      "questionId": "006-5",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/healthcare-associated-infections/hcp/prevention-healthcare/oral-health-pneumonia-toolkit.html"
+      ],
+      "sourceLocator": "Oral health pneumonia toolkit; routine brushing about two minutes",
+      "optionRationales": [
+        "Fifteen seconds is generally too short for thorough tooth surface cleaning.",
+        "Thirty seconds is below the usual recommended duration for a complete brushing session.",
+        "Five seconds is far too brief to brush all surfaces adequately.",
+        "Recommend brushing regularly for about two minutes, using suitable technique and cleaning all tooth surfaces."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-078",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/17S-Essential-Pain-Rest-and-Sleep-Easy-20-MCQs.md",
+      "sourceBlob": "284cc24ed64ff890e713f9cde4feb1f3e62ad445",
+      "sourceQuestionDigest": "fb235b95d83d89efc6cf44ef6980a29f7de9877dc612c6de7fb6e4310916d939",
+      "questionId": "006-5",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects"
+      ],
+      "sourceLocator": "Sleep deficiency, appetite hormones",
+      "optionRationales": [
+        "Inadequate sleep can affect appetite regulation, including increasing ghrelin and hunger in some people.",
+        "Sleep loss does not invariably eliminate hunger and may instead increase it.",
+        "Hormonal regulation of appetite continues and can change during sleep loss.",
+        "Sleep deprivation can affect glucose handling but does not completely stop the body from using glucose."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-079",
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/13A-Essential-Personal-Hygiene-and-Comfort-Easy-20-MCQs.md",
+      "sourceBlob": "9f1b276c52473212a427972e990a4dce5935e91e",
+      "sourceQuestionDigest": "163ab20756aa40529ca4061a832ccbd8d4f29e90e76390e2956fff9d7b839bf9",
+      "questionId": "009-8",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+      ],
+      "sourceLocator": "Grooming and hair care",
+      "optionRationales": [
+        "A fine-toothed comb may snag tightly curled hair and cause uncomfortable pulling.",
+        "A stiff, densely packed brush can snag curls and increase discomfort or breakage.",
+        "A wide-toothed comb allows gentle detangling with less pulling; work carefully from the ends toward the roots.",
+        "Sharp metal tips may injure the scalp and are not appropriate for routine gentle detangling."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-080",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceQuestionDigest": "63a52f3701840fce2f7967a513c018a2eb7cfb02ad20a6ded897c74aeb364e0b",
+      "questionId": "001-0",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/cerebral-palsy/about/"
+      ],
+      "sourceLocator": "Types of cerebral palsy: spastic",
+      "optionRationales": [
+        "Ataxic cerebral palsy primarily involves difficulty with balance and coordination rather than predominantly stiff muscles.",
+        "Spastic cerebral palsy involves abnormally increased muscle tone, causing stiffness that restricts movement.",
+        "Dyskinetic cerebral palsy primarily involves involuntary movements and variable tone.",
+        "Mixed cerebral palsy has features of multiple patterns. The scenario describes dominant spasticity without additional dyskinetic features."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-081",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "sourceBlob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "sourceQuestionDigest": "445a9f9a9644761e0d6005d6f599644fb93c3af5f43aa11a7eeddf9d896a20e8",
+      "questionId": "002-1",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/"
+      ],
+      "sourceLocator": "DDH signs, pain may be absent; follow-up",
+      "optionRationales": [
+        "Developmental dysplasia of the hip can be painless in infancy; absence of crying does not exclude it.",
+        "The confirmed diagnosis warrants specialist follow-up regardless of pain.",
+        "Clinical hip assessment is important even when the infant shows no pain.",
+        "Explain that pain is not required for DDH. Follow the specialist's treatment and monitoring plan to support normal hip development."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-082",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceQuestionDigest": "a3fbb095438ec85baa87e82e365b8acd9f2c1aa83a8e8017c7ca5f62d7faf459",
+      "questionId": "002-1",
+      "key": "A",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/cerebral-palsy/about/"
+      ],
+      "sourceLocator": "Types of cerebral palsy: dyskinetic",
+      "optionRationales": [
+        "Dyskinetic cerebral palsy is characterized by involuntary movements, including slow writhing movements, and tone may fluctuate.",
+        "Pure spastic cerebral palsy is dominated by increased muscle tone and stiffness rather than fluctuating involuntary movements.",
+        "Ataxic cerebral palsy is dominated by impaired balance and coordination.",
+        "A fixed contracture limits movement but does not explain fluctuating tone with uncontrolled writhing movements."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-083",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceQuestionDigest": "a23643d271dbefbb8c5417207d99f2d97edf8a5619a42cf0d2116a3898365d48",
+      "questionId": "16-15",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/act-early/milestones/4-years.html",
+        "https://www.cdc.gov/act-early/about/developmental-monitoring-and-screening.html"
+      ],
+      "sourceLocator": "Age-four developmental milestones and screening guidance",
+      "optionRationales": [
+        "Language and motor performance are different developmental domains; typical language does not guarantee typical gross motor skills.",
+        "A single missed milestone cannot diagnose global developmental delay by itself.",
+        "Assess language and gross motor development separately and use age-appropriate developmental surveillance and screening if concerns persist.",
+        "Assessment should consider all relevant developmental domains, not only the child's strongest skill."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-084",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01A-Preventive-Pediatrics-and-Injury-Prevention-20-MCQs.md",
+      "sourceBlob": "fe866b64917b86128aa24145f1d52dc41f6fe14a",
+      "sourceQuestionDigest": "25eebf2137e0c7e0ac93591ae06cfa4881249885252edab643180f6fa034c142",
+      "questionId": "13-12",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.aap.org/en/patient-care/safe-sleep/"
+      ],
+      "sourceLocator": "AAP safe sleep, sitting devices not routine sleep; transfer to firm flat surface",
+      "optionRationales": [
+        "A car safety seat is designed for transport, not routine overnight sleep outside the vehicle.",
+        "Once travel is over, transfer the baby as soon as practical to a firm, flat, noninclined sleep surface, placed on the back. Keep the sleep area free of pillows and other soft objects.",
+        "Pillows and soft items near an infant's face can obstruct breathing.",
+        "A sofa is not a safe infant sleep surface, and an unattended seat placed on it poses additional risks."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-085",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01B-Developmental-Surveillance-and-Milestones-20-MCQs.md",
+      "sourceBlob": "aeeda1992a8ef833958ff9e7172905c33d0e93d3",
+      "sourceQuestionDigest": "0bf6f1d2dd46b958d6b10a353f23c3681845b375fdc5a753a5929021c0e4abba",
+      "questionId": "10-9",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/act-early/milestones/18-months.html"
+      ],
+      "sourceLocator": "CDC 18-month milestones: points to show interest",
+      "optionRationales": [
+        "Independent dressing involves self-care rather than sharing attention.",
+        "Conservation of volume is a later cognitive ability, not the communication behavior described.",
+        "Joint attention occurs when a child directs another person's attention to an object or event and shares interest, as when pointing and looking at the mother.",
+        "Rooting is a primitive feeding reflex unrelated to intentionally sharing interest."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-086",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/01A-Preventive-Pediatrics-and-Injury-Prevention-20-MCQs.md",
+      "sourceBlob": "fe866b64917b86128aa24145f1d52dc41f6fe14a",
+      "sourceQuestionDigest": "1d1e05569db5da7b7507e176bbe7b59017fb92a1cb1e19cbd77130eaa316c7a0",
+      "questionId": "6-5",
+      "key": "A",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cpsc.gov/safety-education/safety-guides/kids-and-babies/Childproofing-Your-Home?language=en"
+      ],
+      "sourceLocator": "CPSC furniture tip-over prevention",
+      "optionRationales": [
+        "Suitable furniture anchors secure the chest to the wall and reduce the risk that it will tip over when climbed.",
+        "Heavy objects on top can increase the risk or severity of a tip-over and should not replace anchoring.",
+        "Open drawers provide climbing opportunities and may make furniture less stable.",
+        "A rug alone cannot prevent the chest from tipping or protect against crushing injury."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-087",
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/04E-Pediatric-Hydrocephalus-20-MCQs.md",
+      "sourceBlob": "877aaec792da4d7bcddd23f49f6d7e0c28aee94d",
+      "sourceQuestionDigest": "3881c740ee5c9010dc80046f97f31dda5cc1ee2a58d557e17b448136885cf41a",
+      "questionId": "2-1",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://publications.aap.org/neoreviews/article/19/8/e467/91971/Neonatal-Hydrocephalus"
+      ],
+      "sourceLocator": "AAP neonatal hydrocephalus and trend of head circumference",
+      "optionRationales": [
+        "Even if one measurement is within a reference interval, a consistent upward crossing of percentiles can warrant evaluation.",
+        "An accelerating head circumference trend should prompt clinical evaluation, including consideration of hydrocephalus and other causes of macrocephaly.",
+        "The growth trend is a reason for assessment, not a definitive diagnosis of congenital hydrocephalus.",
+        "Compare serial measurements with appropriate age- and sex-specific pediatric growth charts, not adult values."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-088",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceQuestionDigest": "f565274de5d7611d8ab6f520b8dbe5ac11b1c03651a702b266e958d77faf29d2",
+      "questionId": "16-15",
+      "key": "D",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.worcsacute.nhs.uk/leaflets/a-guide-to-assisting-adults-to-feed-and-supporting-the-patient-experience-volunteer-feeding/"
+      ],
+      "sourceLocator": "Volunteer feeding and supporting patient choice on prescribed diet",
+      "optionRationales": [
+        "Choosing without asking may unnecessarily override the patient's preferences.",
+        "An unrestricted menu may include food unsuitable for the prescribed therapeutic diet.",
+        "Waiting for relatives delays support when the patient can already express preferences.",
+        "Read or explain the approved dietary choices and assist the patient to choose independently within the prescribed diet."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-089",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceQuestionDigest": "56347d097122e008e8b29529c48ad26d718361b7c234e27487ab5a8a94fff78c",
+      "questionId": "05-4",
+      "key": "C",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.qehkl.nhs.uk/Document/training/Nutrition_Training_Workbook_v4.pdf#page=12"
+      ],
+      "sourceLocator": "Nutrition workbook p12: positioning meal/independence",
+      "optionRationales": [
+        "Full feeding assistance is unnecessary when the patient can eat independently with the tray accessible.",
+        "Removing the tray delays the meal and fails to support independence.",
+        "Position the stable overbed table safely within comfortable reach so the patient can feed themselves.",
+        "An unstable surface creates a spill or injury risk and is unnecessary."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-090",
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceQuestionDigest": "b3a1451efbee409a2678ca694c106ab33cfc37cf7f9d092a6930a71d6014e874",
+      "questionId": "04-3",
+      "key": "B",
+      "difficulty": "easy",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.qehkl.nhs.uk/Document/training/Nutrition_Training_Workbook_v4.pdf#page=16"
+      ],
+      "sourceLocator": "Nutrition workbook p16: record food intake",
+      "optionRationales": [
+        "Waiting until the next shift may make it difficult to reconstruct intake accurately after food has been discarded.",
+        "Record or estimate the portions remaining before the tray is cleared, following the intake-chart protocol, so the amount consumed is documented accurately.",
+        "Waiting until discharge loses timely information about nutritional intake.",
+        "Intake recording is linked to each meal, not only to changes in diet orders."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-091",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/20-ICU-End-of-Life-Communication-and-Legal-Safeguards-20-MCQs.md",
+      "sourceBlob": "aec695e7358db2b188d4b466928b2a692cae29c9",
+      "sourceQuestionDigest": "c0cea42d722ee7a9580129706821f225fa124b42efb01f1580afc3b255d0e565",
+      "questionId": "16-15",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf#page=99"
+      ],
+      "sourceLocator": "Supreme Court Harish Rana, para102(a)-(b), pp98–99; written revocation with capacity in prescribed procedure",
+      "optionRationales": [
+        "The Supreme Court framework permits an executor who still has decision-making capacity to withdraw or alter the directive using the prescribed written recording procedure. The clinical team should follow that framework.",
+        "An advance directive is not irrevocable while the executor retains the requisite capacity.",
+        "An unrelated visitor cannot independently revoke the executor's advance directive.",
+        "Changing beds does not automatically revoke a valid advance medical directive."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-092",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/01-Routine-Adult-Triage-and-Reassessment-20-MCQs.md",
+      "sourceBlob": "0523bdd2b37c19d95cef6823e80082e4cc75be3f",
+      "sourceQuestionDigest": "e10890a757372163d1e9228dbde0744c91c3f1bf4bb01d6800a5d1673bac030f",
+      "questionId": "16-15",
+      "key": "D",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/iitt/iitt_adult.pdf",
+        "https://www.who.int/tools/triage"
+      ],
+      "sourceLocator": "WHO routine IITT age ≥12: yellow exposure requiring time-sensitive prophylaxis, absent red/high-risk criteria",
+      "optionRationales": [
+        "Normal vital signs do not exclude a time-sensitive prophylaxis need under the WHO routine IITT framework.",
+        "Waiting for baseline results may delay indicated prophylaxis; expedite clinical assessment.",
+        "Red is reserved for the tool's red criteria; the scenario says none are present. Assess promptly and escalate if high-risk features develop.",
+        "Under WHO routine IITT for age 12 and above, an exposure requiring time-sensitive prophylaxis is a yellow feature when there are no red or other high-risk criteria. Expedite clinical assessment and follow the locally applicable exposure protocol."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-093",
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/19-Critical-Care-Infusion-Device-Safety-20-MCQs.md",
+      "sourceBlob": "5119a7cf02336baed93f2e8c742344d76f9a53ac",
+      "sourceQuestionDigest": "4de0d4701d9832c3989b9588d89d51820c31019bc2f583d18cb44b7b661cf435",
+      "questionId": "18-17",
+      "key": "A",
+      "difficulty": "difficult",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/34878612/"
+      ],
+      "sourceLocator": "Medication delivery delay from downstream dead volume and total flow",
+      "optionRationales": [
+        "The fluid already in the downstream tubing must be displaced before the new concentration arrives. Transit delay depends on shared downstream volume and total flow, so a pump change may not produce an immediate effect.",
+        "The pump setting changes immediately, but the new solution does not necessarily arrive at the patient immediately.",
+        "The pump moves fluid through tubing over time; it does not instantaneously replace all previous downstream fluid.",
+        "A delay can arise from infusion system transit dynamics and does not necessarily indicate pharmacologic resistance."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-094",
+      "sourcePath": "Chapters/Communicable-and-Tropical-Diseases/MCQs/15-Hookworm-20-MCQs-v2.md",
+      "sourceBlob": "ce0c0032abf783ef5ab62089c855307d82d1de28",
+      "sourceQuestionDigest": "a9270ab57573926a840a0b45253d81c386c031dab4a77f84b7f6125c45d9193c",
+      "questionId": "13-12",
+      "key": "D",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.cdc.gov/dpdx/hookworm/",
+        "https://www.cdc.gov/sth/hcp/clinical-care/",
+        "https://www.cdc.gov/zoonotic-hookworm/hcp/clinical-care/index.html"
+      ],
+      "sourceLocator": "CDC hookworm life cycle pulmonary migration and clinical evaluation",
+      "optionRationales": [
+        "Cough and eosinophilia alone cannot establish adult intestinal hookworm infection.",
+        "An early stool sample may be negative before adult intestinal worms produce eggs; one negative test does not exclude every parasitic cause.",
+        "Eosinophilia is not specific to asthma and must be interpreted with the history and clinical findings.",
+        "Hookworm larvae may migrate through the lungs during their life cycle. Pulmonary migration is one consideration in this exposure setting, alongside other respiratory and parasitic causes."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-095",
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+      "sourceBlob": "5d50b41e5c8eeb625d12a2e4fac0fbc549cf6723",
+      "sourceQuestionDigest": "5691a9486a41cb04dc2822959a31d155245756558a4f658e9b2faa4b064957b9",
+      "questionId": "55-54",
+      "key": "B",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK138652/",
+        "https://pubmed.ncbi.nlm.nih.gov/28825257/"
+      ],
+      "sourceLocator": "WHO phlebotomy guidance Annex I modified Allen test; 2017 systematic review limitation",
+      "optionRationales": [
+        "The test does not directly assess perfusion of the pulmonary artery.",
+        "The modified Allen test assesses collateral arterial blood flow through the ulnar artery to the hand while radial flow is temporarily occluded. It is a bedside assessment and does not guarantee absence of ischemic complications.",
+        "It does not directly test the coronary arteries supplying the heart.",
+        "Venous oxygen saturation is a separate measurement and is not assessed by this test."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    },
+    {
+      "selectionId": "reuse-096",
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceQuestionDigest": "164503b77ea0c58e2a1852ba2ac248122c4e92dc36836d30560e6f326cf97877",
+      "questionId": "12-11",
+      "key": "C",
+      "difficulty": "medium",
+      "difficultyReviewed": true,
+      "reviewedSources": [
+        "https://assets.openstax.org/oscms-prodcms/media/documents/IntroductoryStatistics-OP.pdf#page=52"
+      ],
+      "sourceLocator": "OpenStax levels of measurement: ordinal categories ordered, no equal interval",
+      "optionRationales": [
+        "Nominal categories have no inherent ranking; these satisfaction choices do have a natural order.",
+        "Interval measurement requires equal differences between successive values. A single ordered satisfaction item does not establish equal gaps.",
+        "The responses range in order from very dissatisfied to very satisfied, with no demonstrated equal interval between categories. The item is ordinal.",
+        "A ratio scale requires meaningful equal intervals and a true zero; these ordered response categories do not meet those requirements."
+      ],
+      "sourceStatus": "verified",
+      "contentReview": "PASS"
+    }
+  ]
+}
