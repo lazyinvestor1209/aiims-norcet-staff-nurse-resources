@@ -51,7 +51,7 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
  const cf=fixture(),cm=await cf.loader.manifest(),cd=await cf.loader.mock(cm,ch04.id);
  assert.equal(cf.requests.length,5);assert.deepEqual(cd.mocks,[v1.mocks.find(x=>x.id===ch04.id)]);
  assert.deepEqual(S.makeAttempt(cd,ch04.id,1000,'strict').questionOrder,S.makeAttempt(v1,ch04.id,1000,'strict').questionOrder);
- for(const id of ['mts-2025-cbe-mock-03','cgl-2026-tier1-mock-09','chsl-2026-tier1-mock-05','cgl-2026-tier1-mock-10','chsl-2026-tier1-mock-06','cgl-2026-tier1-mock-11','chsl-2026-tier1-mock-07','cgl-2026-tier1-mock-12']){
+ for(const id of ['mts-2025-cbe-mock-03','cgl-2026-tier1-mock-09','chsl-2026-tier1-mock-05','cgl-2026-tier1-mock-10','chsl-2026-tier1-mock-06','cgl-2026-tier1-mock-11','chsl-2026-tier1-mock-07','cgl-2026-tier1-mock-12','chsl-2026-tier1-mock-08']){
   const mockMeta=m.mocks.find(x=>x.id===id);assert.ok(mockMeta,'Held reviewed mock required: '+id);
   const ff=fixture(),mm=await ff.loader.manifest(),dd=await ff.loader.mock(mm,id);
   assert.equal(ff.requests.length,5);assert.deepEqual(dd.mocks,[v1.mocks.find(x=>x.id===id)]);
