@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "rrb:level1-cbt-m03-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate a surface-treatment action to its intended visible effect",
+    "difficulty": "easy",
+    "text": "Polishing makes a suitable surface shiny. Sanding a rough wooden surface has which corresponding intended effect?",
+    "options": [
+      "Makes it smoother",
+      "Makes it longer",
+      "Makes it heavier",
+      "Makes it transparent"
+    ],
+    "optionRationales": [
+      "Sanding removes small irregularities from the wood's surface and makes it smoother, just as polishing improves the surface's shine.",
+      "Sanding removes material rather than increasing length.",
+      "Removing small amounts of wood does not intentionally increase its weight.",
+      "Sanding can smooth wood, but does not turn opaque wood transparent."
+    ],
+    "rationale": "A. Correct. Sanding removes small irregularities from the wood's surface and makes it smoother, just as polishing improves the surface's shine.\n\nB. Incorrect. Sanding removes material rather than increasing length.\n\nC. Incorrect. Removing small amounts of wood does not intentionally increase its weight.\n\nD. Incorrect. Sanding can smooth wood, but does not turn opaque wood transparent.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "पॉलिश करने से उपयुक्त सतह चमकदार होती है। उसी तरह खुरदरी लकड़ी की सतह को रेगमाल से घिसने का मुख्य उद्देश्य क्या है?",
+        "options": [
+          "उसे अधिक चिकना बनाना",
+          "उसे अधिक लंबा बनाना",
+          "उसे अधिक भारी बनाना",
+          "उसे पारदर्शी बनाना"
+        ],
+        "optionRationales": [
+          "रेगमाल सतह की छोटी असमानताएँ हटाकर लकड़ी को चिकना बनाता है, जैसे पॉलिश चमक बढ़ाती है।",
+          "घिसने से थोड़ी सामग्री हटती है; लंबाई बढ़ाना उद्देश्य नहीं है।",
+          "लकड़ी की थोड़ी सामग्री हटाने से उसे जानबूझकर भारी नहीं बनाया जाता।",
+          "घिसने से लकड़ी चिकनी हो सकती है, लेकिन अपारदर्शी लकड़ी पारदर्शी नहीं बनती।"
+        ],
+        "rationale": "A. सही। रेगमाल सतह की छोटी असमानताएँ हटाकर लकड़ी को चिकना बनाता है, जैसे पॉलिश चमक बढ़ाती है।\n\nB. गलत। घिसने से थोड़ी सामग्री हटती है; लंबाई बढ़ाना उद्देश्य नहीं है।\n\nC. गलत। लकड़ी की थोड़ी सामग्री हटाने से उसे जानबूझकर भारी नहीं बनाया जाता।\n\nD. गलत। घिसने से लकड़ी चिकनी हो सकती है, लेकिन अपारदर्शी लकड़ी पारदर्शी नहीं बनती।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify the original given a complete reversal of a fixed four-letter target word",
+    "difficulty": "easy",
+    "text": "Which letter group becomes the word PART when its letters are read in reverse order?",
+    "options": [
+      "TARP",
+      "PATR",
+      "RAPT",
+      "TRAP"
+    ],
+    "optionRationales": [
+      "TARP reverses to PRAT, not PART.",
+      "PATR reverses to RTAP, not PART.",
+      "RAPT reverses to TPAR, not PART.",
+      "TRAP reverses to PART because the letters T R A P become P A R T."
+    ],
+    "rationale": "A. Incorrect. TARP reverses to PRAT, not PART.\n\nB. Incorrect. PATR reverses to RTAP, not PART.\n\nC. Incorrect. RAPT reverses to TPAR, not PART.\n\nD. Correct. TRAP reverses to PART because the letters T R A P become P A R T.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा अक्षर-समूह उलटे क्रम में पढ़ने पर PART शब्द बनता है?",
+        "options": [
+          "TARP",
+          "PATR",
+          "RAPT",
+          "TRAP"
+        ],
+        "optionRationales": [
+          "TARP उलटने पर PRAT बनता है, PART नहीं।",
+          "PATR उलटने पर RTAP बनता है, PART नहीं।",
+          "RAPT उलटने पर TPAR बनता है, PART नहीं।",
+          "TRAP के T R A P उलटने पर P A R T बनता है।"
+        ],
+        "rationale": "A. गलत। TARP उलटने पर PRAT बनता है, PART नहीं।\n\nB. गलत। PATR उलटने पर RTAP बनता है, PART नहीं।\n\nC. गलत। RAPT उलटने पर TPAR बनता है, PART नहीं।\n\nD. सही। TRAP के T R A P उलटने पर P A R T बनता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Classify measuring-display styles by whether values are shown using numerals rather than pointers",
+    "difficulty": "easy",
+    "text": "Which item normally displays a numerical reading directly, rather than using a pointer or liquid column?",
+    "options": [
+      "Analog clock with hands",
+      "Digital weighing scale",
+      "Dial pressure gauge with pointer",
+      "Mercury thermometer with liquid column"
+    ],
+    "optionRationales": [
+      "An analog clock indicates time through the positions of its hands.",
+      "A digital scale displays the measured weight as numerals, without a pointer or liquid column.",
+      "The specified gauge shows a reading through its pointer's position.",
+      "The specified thermometer uses the height of a liquid column rather than a direct digital number."
+    ],
+    "rationale": "A. Incorrect. An analog clock indicates time through the positions of its hands.\n\nB. Correct. A digital scale displays the measured weight as numerals, without a pointer or liquid column.\n\nC. Incorrect. The specified gauge shows a reading through its pointer's position.\n\nD. Incorrect. The specified thermometer uses the height of a liquid column rather than a direct digital number.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा उपकरण सामान्यतः सूई या द्रव-स्तंभ के बजाय सीधे अंकों में माप दिखाता है?",
+        "options": [
+          "सूइयों वाली घड़ी",
+          "डिजिटल वजन मशीन",
+          "सूई वाला डायल दाबमापी",
+          "द्रव-स्तंभ वाला पारे का तापमापी"
+        ],
+        "optionRationales": [
+          "सूइयों वाली घड़ी सूइयों की स्थिति से समय बताती है।",
+          "डिजिटल वजन मशीन मापा हुआ वजन सीधे अंकों में दिखाती है; सूई या द्रव-स्तंभ नहीं होता।",
+          "दिया गया दाबमापी सूई की स्थिति से माप बताता है।",
+          "दिया गया तापमापी सीधे डिजिटल अंक के बजाय द्रव-स्तंभ की ऊँचाई इस्तेमाल करता है।"
+        ],
+        "rationale": "A. गलत। सूइयों वाली घड़ी सूइयों की स्थिति से समय बताती है।\n\nB. सही। डिजिटल वजन मशीन मापा हुआ वजन सीधे अंकों में दिखाती है; सूई या द्रव-स्तंभ नहीं होता।\n\nC. गलत। दिया गया दाबमापी सूई की स्थिति से माप बताता है।\n\nD. गलत। दिया गया तापमापी सीधे डिजिटल अंक के बजाय द्रव-स्तंभ की ऊँचाई इस्तेमाल करता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Transform a label by replacing each punctuation mark with the same prescribed character while preserving letters and digits",
+    "difficulty": "easy",
+    "text": "A code replaces each hyphen (-) with a slash (/) and leaves all letters and digits unchanged. What is the code for K-5-M7?",
+    "options": [
+      "K5/M7",
+      "K/5/M/7",
+      "K/5/M7",
+      "K-5/M7"
+    ],
+    "optionRationales": [
+      "This loses the first separator instead of replacing it.",
+      "This adds an extra separator between M and 7, where there was no hyphen.",
+      "Replace the two hyphens only: K-5-M7 becomes K/5/M7.",
+      "The first hyphen remains, contrary to the instruction to replace every hyphen."
+    ],
+    "rationale": "A. Incorrect. This loses the first separator instead of replacing it.\n\nB. Incorrect. This adds an extra separator between M and 7, where there was no hyphen.\n\nC. Correct. Replace the two hyphens only: K-5-M7 becomes K/5/M7.\n\nD. Incorrect. The first hyphen remains, contrary to the instruction to replace every hyphen.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "एक कूट हर हाइफ़न (-) को स्लैश (/) से बदलता है और अक्षर व अंक वैसे ही रखता है। K-5-M7 का कूट क्या है?",
+        "options": [
+          "K5/M7",
+          "K/5/M/7",
+          "K/5/M7",
+          "K-5/M7"
+        ],
+        "optionRationales": [
+          "पहले चिह्न को बदलने के बजाय हटा दिया गया है।",
+          "M और 7 के बीच अतिरिक्त चिह्न लगाया है, जबकि वहाँ हाइफ़न नहीं था।",
+          "केवल दो हाइफ़न बदलने पर K-5-M7 से K/5/M7 मिलता है।",
+          "पहला हाइफ़न बना रहता है, जबकि हर हाइफ़न बदलना है।"
+        ],
+        "rationale": "A. गलत। पहले चिह्न को बदलने के बजाय हटा दिया गया है।\n\nB. गलत। M और 7 के बीच अतिरिक्त चिह्न लगाया है, जबकि वहाँ हाइफ़न नहीं था।\n\nC. सही। केवल दो हाइफ़न बदलने पर K-5-M7 से K/5/M7 मिलता है।\n\nD. गलत। पहला हाइफ़न बना रहता है, जबकि हर हाइफ़न बदलना है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Identify a simple block letter made with two parallel horizontal strokes joined by one diagonal",
+    "difficulty": "easy",
+    "text": "Consider simple stick-style capital letters with no decorative strokes. Which letter has exactly two parallel horizontal strokes joined by a single diagonal stroke?",
+    "options": [
+      "X",
+      "L",
+      "T",
+      "Z"
+    ],
+    "optionRationales": [
+      "X uses two crossing diagonal strokes but has no horizontal strokes.",
+      "L has one vertical and one horizontal stroke.",
+      "T has a horizontal and a vertical stroke, not two horizontal strokes and a diagonal.",
+      "Z has an upper horizontal stroke, a lower horizontal stroke and one diagonal joining them."
+    ],
+    "rationale": "A. Incorrect. X uses two crossing diagonal strokes but has no horizontal strokes.\n\nB. Incorrect. L has one vertical and one horizontal stroke.\n\nC. Incorrect. T has a horizontal and a vertical stroke, not two horizontal strokes and a diagonal.\n\nD. Correct. Z has an upper horizontal stroke, a lower horizontal stroke and one diagonal joining them.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "बिना सजावटी रेखाओं वाले सीधे बड़े अंग्रेज़ी अक्षरों पर विचार करें। किस अक्षर में दो समानांतर क्षैतिज रेखाएँ एक तिरछी रेखा से जुड़ी हैं?",
+        "options": [
+          "X",
+          "L",
+          "T",
+          "Z"
+        ],
+        "optionRationales": [
+          "X में दो तिरछी रेखाएँ एक-दूसरे को काटती हैं, क्षैतिज रेखा नहीं है।",
+          "L में एक ऊर्ध्व और एक क्षैतिज रेखा है।",
+          "T में एक क्षैतिज व एक ऊर्ध्व रेखा है; दो क्षैतिज व एक तिरछी नहीं।",
+          "Z में ऊपर एक क्षैतिज, नीचे एक क्षैतिज और उन्हें जोड़ने वाली एक तिरछी रेखा है।"
+        ],
+        "rationale": "A. गलत। X में दो तिरछी रेखाएँ एक-दूसरे को काटती हैं, क्षैतिज रेखा नहीं है।\n\nB. गलत। L में एक ऊर्ध्व और एक क्षैतिज रेखा है।\n\nC. गलत। T में एक क्षैतिज व एक ऊर्ध्व रेखा है; दो क्षैतिज व एक तिरछी नहीं।\n\nD. सही। Z में ऊपर एक क्षैतिज, नीचे एक क्षैतिज और उन्हें जोड़ने वाली एक तिरछी रेखा है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Recognise a row with three distinct initial symbols and a final repetition of the first",
+    "difficulty": "easy",
+    "text": "Which row begins with three different symbols and ends by repeating the first symbol?",
+    "options": [
+      "● ● ■ ●",
+      "▲ ■ ▲ ▲",
+      "○ ▲ ■ ○",
+      "■ ○ ▲ ○"
+    ],
+    "optionRationales": [
+      "The first two symbols are the same, so the first three are not different.",
+      "The first and third symbols are both ▲, violating distinctness.",
+      "The first three ○, ▲, ■ are different, and the last ○ repeats the first.",
+      "The first three are different, but the last ○ repeats the second symbol rather than the first."
+    ],
+    "rationale": "A. Incorrect. The first two symbols are the same, so the first three are not different.\n\nB. Incorrect. The first and third symbols are both ▲, violating distinctness.\n\nC. Correct. The first three ○, ▲, ■ are different, and the last ○ repeats the first.\n\nD. Incorrect. The first three are different, but the last ○ repeats the second symbol rather than the first.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "किस क्रम के पहले तीन चिह्न अलग-अलग हैं और अंतिम चिह्न पहले चिह्न की पुनरावृत्ति है?",
+        "options": [
+          "● ● ■ ●",
+          "▲ ■ ▲ ▲",
+          "○ ▲ ■ ○",
+          "■ ○ ▲ ○"
+        ],
+        "optionRationales": [
+          "पहले दो चिह्न समान हैं, इसलिए पहले तीन अलग नहीं हैं।",
+          "पहला और तीसरा दोनों ▲ हैं, इसलिए अलग-अलग होने का नियम टूटता है।",
+          "पहले तीन ○, ▲, ■ अलग हैं और अंतिम ○ पहले चिह्न की पुनरावृत्ति है।",
+          "पहले तीन अलग हैं, लेकिन अंतिम ○ दूसरे चिह्न को दोहराता है, पहले को नहीं।"
+        ],
+        "rationale": "A. गलत। पहले दो चिह्न समान हैं, इसलिए पहले तीन अलग नहीं हैं।\n\nB. गलत। पहला और तीसरा दोनों ▲ हैं, इसलिए अलग-अलग होने का नियम टूटता है।\n\nC. सही। पहले तीन ○, ▲, ■ अलग हैं और अंतिम ○ पहले चिह्न की पुनरावृत्ति है।\n\nD. गलत। पहले तीन अलग हैं, लेकिन अंतिम ○ दूसरे चिह्न को दोहराता है, पहले को नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a forward alphabet step with explicit wraparound after Z",
+    "difficulty": "easy",
+    "text": "Continue the series Y, A, C, E, ? by moving two alphabet positions forward each time, with A immediately following Z.",
+    "options": [
+      "G",
+      "F",
+      "H",
+      "D"
+    ],
+    "optionRationales": [
+      "Y→A crosses Z; A→C and C→E each advance two. E→G is the next two-position step.",
+      "F is only one position after E.",
+      "H is three positions after E.",
+      "D is one position backward from E."
+    ],
+    "rationale": "A. Correct. Y→A crosses Z; A→C and C→E each advance two. E→G is the next two-position step.\n\nB. Incorrect. F is only one position after E.\n\nC. Incorrect. H is three positions after E.\n\nD. Incorrect. D is one position backward from E.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "हर बार वर्णमाला में दो स्थान आगे बढ़ें और Z के तुरंत बाद A मानें। Y, A, C, E, ? पूरा करें।",
+        "options": [
+          "G",
+          "F",
+          "H",
+          "D"
+        ],
+        "optionRationales": [
+          "Y→A में Z पार होता है; A→C और C→E दोनों दो स्थान बढ़ते हैं। E→G अगला दो-स्थान कदम है।",
+          "F, E से केवल एक स्थान आगे है।",
+          "H, E से तीन स्थान आगे है।",
+          "D, E से एक स्थान पीछे है।"
+        ],
+        "rationale": "A. सही। Y→A में Z पार होता है; A→C और C→E दोनों दो स्थान बढ़ते हैं। E→G अगला दो-स्थान कदम है।\n\nB. गलत। F, E से केवल एक स्थान आगे है।\n\nC. गलत। H, E से तीन स्थान आगे है।\n\nD. गलत। D, E से एक स्थान पीछे है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Determine which item is second when priority is stated by a list of three explicit different urgency levels",
+    "difficulty": "easy",
+    "text": "A red slip is urgent, a green slip is routine, and a blue slip has medium urgency. Sort slips from highest to lowest urgency. Which colour is second?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Cannot be determined"
+    ],
+    "optionRationales": [
+      "Red is urgent, so it is first.",
+      "Highest to lowest is red, blue, green. Blue is the middle urgency and is second.",
+      "Green is routine and comes last.",
+      "All three priority levels are stated, so the order is determined."
+    ],
+    "rationale": "A. Incorrect. Red is urgent, so it is first.\n\nB. Correct. Highest to lowest is red, blue, green. Blue is the middle urgency and is second.\n\nC. Incorrect. Green is routine and comes last.\n\nD. Incorrect. All three priority levels are stated, so the order is determined.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "एक लाल पर्ची अत्यावश्यक, हरी सामान्य और नीली मध्यम प्राथमिकता की है। सबसे अधिक से सबसे कम प्राथमिकता के क्रम में दूसरा रंग कौन-सा होगा?",
+        "options": [
+          "लाल",
+          "नीला",
+          "हरा",
+          "निर्धारित नहीं किया जा सकता"
+        ],
+        "optionRationales": [
+          "लाल अत्यावश्यक है, इसलिए पहले है।",
+          "क्रम लाल, नीला, हरा है। नीली की प्राथमिकता बीच की है, इसलिए दूसरी है।",
+          "हरी सामान्य है और अंत में आती है।",
+          "तीनों की प्राथमिकता दी गई है, इसलिए क्रम निश्चित है।"
+        ],
+        "rationale": "A. गलत। लाल अत्यावश्यक है, इसलिए पहले है।\n\nB. सही। क्रम लाल, नीला, हरा है। नीली की प्राथमिकता बीच की है, इसलिए दूसरी है।\n\nC. गलत। हरी सामान्य है और अंत में आती है।\n\nD. गलत। तीनों की प्राथमिकता दी गई है, इसलिए क्रम निश्चित है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify a word ending in the same two-letter suffix as the given word",
+    "difficulty": "easy",
+    "text": "Which word ends with the same two letters in the same order as SPARK?",
+    "options": [
+      "STAMP",
+      "SPEAR",
+      "SHARP",
+      "MARK"
+    ],
+    "optionRationales": [
+      "STAMP ends in MP, not RK.",
+      "SPEAR ends in AR, not RK.",
+      "SHARP ends in RP, not RK.",
+      "SPARK and MARK both end in the ordered suffix RK."
+    ],
+    "rationale": "A. Incorrect. STAMP ends in MP, not RK.\n\nB. Incorrect. SPEAR ends in AR, not RK.\n\nC. Incorrect. SHARP ends in RP, not RK.\n\nD. Correct. SPARK and MARK both end in the ordered suffix RK.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा शब्द SPARK के समान अंतिम दो अक्षरों पर उसी क्रम में समाप्त होता है?",
+        "options": [
+          "STAMP",
+          "SPEAR",
+          "SHARP",
+          "MARK"
+        ],
+        "optionRationales": [
+          "STAMP का अंत MP से है, RK से नहीं।",
+          "SPEAR का अंत AR से है, RK से नहीं।",
+          "SHARP का अंत RP से है, RK से नहीं।",
+          "SPARK और MARK दोनों का अंत उसी क्रम में RK से होता है।"
+        ],
+        "rationale": "A. गलत। STAMP का अंत MP से है, RK से नहीं।\n\nB. गलत। SPEAR का अंत AR से है, RK से नहीं।\n\nC. गलत। SHARP का अंत RP से है, RK से नहीं।\n\nD. सही। SPARK और MARK दोनों का अंत उसी क्रम में RK से होता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify a three-part label consisting of two same numeric components and a different final alphabet component",
+    "difficulty": "easy",
+    "text": "Under a label rule, the first two groups must be the same number and the last group must be a letter. Which is valid?",
+    "options": [
+      "8-9-K",
+      "K-K-8",
+      "6-6-P",
+      "4-4-4"
+    ],
+    "optionRationales": [
+      "The numeric groups are different, 8 and 9.",
+      "The first two groups are letters, not numbers, and the last is numeric.",
+      "Both numeric groups are 6 and the last group P is a letter.",
+      "The first two numbers match, but the last group is a number rather than a letter."
+    ],
+    "rationale": "A. Incorrect. The numeric groups are different, 8 and 9.\n\nB. Incorrect. The first two groups are letters, not numbers, and the last is numeric.\n\nC. Correct. Both numeric groups are 6 and the last group P is a letter.\n\nD. Incorrect. The first two numbers match, but the last group is a number rather than a letter.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "लेबल के नियम में पहले दो समूह समान संख्या होने चाहिए और अंतिम समूह अक्षर होना चाहिए। कौन-सा मान्य है?",
+        "options": [
+          "8-9-K",
+          "K-K-8",
+          "6-6-P",
+          "4-4-4"
+        ],
+        "optionRationales": [
+          "संख्या समूह 8 और 9 अलग हैं।",
+          "पहले दो समूह अक्षर हैं, संख्या नहीं; अंतिम समूह संख्या है।",
+          "दोनों संख्या समूह 6 हैं और अंतिम समूह P अक्षर है।",
+          "पहली दो संख्याएँ समान हैं पर अंतिम समूह अंक है, अक्षर नहीं।"
+        ],
+        "rationale": "A. गलत। संख्या समूह 8 और 9 अलग हैं।\n\nB. गलत। पहले दो समूह अक्षर हैं, संख्या नहीं; अंतिम समूह संख्या है।\n\nC. सही। दोनों संख्या समूह 6 हैं और अंतिम समूह P अक्षर है।\n\nD. गलत। पहली दो संख्याएँ समान हैं पर अंतिम समूह अंक है, अक्षर नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "analogy",
+    "objective": "Match two objects designed for repeated use through replenishment or recharging",
+    "difficulty": "easy",
+    "text": "A refillable bottle is designed for repeated use. Which option shows the same design intention?",
+    "options": [
+      "A rechargeable flashlight",
+      "A used disposable tissue",
+      "A torn single-use ticket",
+      "A spent matchstick"
+    ],
+    "optionRationales": [
+      "A rechargeable flashlight can be used repeatedly after recharging, like the intended repeated use of a refillable bottle.",
+      "A disposable tissue is generally intended for one use.",
+      "A single-use ticket is not designed for repeated admission.",
+      "A spent matchstick cannot normally be reused to strike another flame."
+    ],
+    "rationale": "A. Correct. A rechargeable flashlight can be used repeatedly after recharging, like the intended repeated use of a refillable bottle.\n\nB. Incorrect. A disposable tissue is generally intended for one use.\n\nC. Incorrect. A single-use ticket is not designed for repeated admission.\n\nD. Incorrect. A spent matchstick cannot normally be reused to strike another flame.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "दोबारा भरी जा सकने वाली बोतल बार-बार इस्तेमाल के लिए बनी है। कौन-सी वस्तु का डिज़ाइन भी ऐसा ही है?",
+        "options": [
+          "रीचार्ज होने वाली टॉर्च",
+          "इस्तेमाल किया एकबारगी टिश्यू",
+          "फटा एकबारगी टिकट",
+          "जली माचिस की तीली"
+        ],
+        "optionRationales": [
+          "रीचार्ज होने वाली टॉर्च चार्ज करके बार-बार इस्तेमाल की जा सकती है, जैसे दोबारा भरी जाने वाली बोतल।",
+          "एकबारगी टिश्यू सामान्यतः एक उपयोग के लिए होता है।",
+          "एकबारगी टिकट बार-बार प्रवेश के लिए नहीं बना होता।",
+          "जली हुई तीली से सामान्यतः दोबारा आग नहीं लगाई जा सकती।"
+        ],
+        "rationale": "A. सही। रीचार्ज होने वाली टॉर्च चार्ज करके बार-बार इस्तेमाल की जा सकती है, जैसे दोबारा भरी जाने वाली बोतल।\n\nB. गलत। एकबारगी टिश्यू सामान्यतः एक उपयोग के लिए होता है।\n\nC. गलत। एकबारगी टिकट बार-बार प्रवेश के लिए नहीं बना होता।\n\nD. गलत। जली हुई तीली से सामान्यतः दोबारा आग नहीं लगाई जा सकती।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Recognise the final month of a financial year explicitly defined as April through March",
+    "difficulty": "easy",
+    "text": "A register uses a financial year beginning on 1 April and ending just before the next 1 April. Which is its last month?",
+    "options": [
+      "February",
+      "March",
+      "April",
+      "December"
+    ],
+    "optionRationales": [
+      "February comes before March, so it is not the last month.",
+      "The month immediately before the next April is March; the financial year ends on 31 March.",
+      "April is the first month of the specified year.",
+      "December is the final month of a calendar year but not of the specified April–March year."
+    ],
+    "rationale": "A. Incorrect. February comes before March, so it is not the last month.\n\nB. Correct. The month immediately before the next April is March; the financial year ends on 31 March.\n\nC. Incorrect. April is the first month of the specified year.\n\nD. Incorrect. December is the final month of a calendar year but not of the specified April–March year.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "एक रजिस्टर का वित्त वर्ष 1 अप्रैल से शुरू होकर अगले 1 अप्रैल के ठीक पहले समाप्त होता है। उसका अंतिम महीना कौन-सा है?",
+        "options": [
+          "फरवरी",
+          "मार्च",
+          "अप्रैल",
+          "दिसंबर"
+        ],
+        "optionRationales": [
+          "फरवरी मार्च से पहले आता है, इसलिए अंतिम नहीं है।",
+          "अगले अप्रैल के ठीक पहले मार्च है; वित्त वर्ष 31 मार्च को समाप्त होता है।",
+          "अप्रैल दिए गए वित्त वर्ष का पहला महीना है।",
+          "दिसंबर कैलेंडर वर्ष का अंतिम महीना है, दिए गए अप्रैल–मार्च वर्ष का नहीं।"
+        ],
+        "rationale": "A. गलत। फरवरी मार्च से पहले आता है, इसलिए अंतिम नहीं है।\n\nB. सही। अगले अप्रैल के ठीक पहले मार्च है; वित्त वर्ष 31 मार्च को समाप्त होता है।\n\nC. गलत। अप्रैल दिए गए वित्त वर्ष का पहला महीना है।\n\nD. गलत। दिसंबर कैलेंडर वर्ष का अंतिम महीना है, दिए गए अप्रैल–मार्च वर्ष का नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Recognise a visual sequence alternating shapes while fill state remains unchanged",
+    "difficulty": "easy",
+    "text": "Which symbol comes next: ●, ■, ●, ■, ●, ?",
+    "options": [
+      "○",
+      "▲",
+      "●",
+      "■"
+    ],
+    "optionRationales": [
+      "The shown shapes are filled, and a hollow circle would also break the alternating shape rule.",
+      "A triangle has not appeared in the alternating circle-square sequence.",
+      "The circle has just appeared; the next should be a square.",
+      "Filled circle and filled square alternate. After the filled circle comes ■."
+    ],
+    "rationale": "A. Incorrect. The shown shapes are filled, and a hollow circle would also break the alternating shape rule.\n\nB. Incorrect. A triangle has not appeared in the alternating circle-square sequence.\n\nC. Incorrect. The circle has just appeared; the next should be a square.\n\nD. Correct. Filled circle and filled square alternate. After the filled circle comes ■.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "अगला चिह्न कौन-सा है: ●, ■, ●, ■, ●, ?",
+        "options": [
+          "○",
+          "▲",
+          "●",
+          "■"
+        ],
+        "optionRationales": [
+          "दिए गए चिह्न भरे हैं और खाली वृत्त से आकृति का बारी-बारी वाला नियम टूटेगा।",
+          "वृत्त और वर्ग के बारी-बारी क्रम में त्रिभुज नहीं आया है।",
+          "वृत्त अभी आया है; अगला वर्ग होना चाहिए।",
+          "भरा वृत्त और भरा वर्ग बारी-बारी आते हैं। भरे वृत्त के बाद ■ आता है।"
+        ],
+        "rationale": "A. गलत। दिए गए चिह्न भरे हैं और खाली वृत्त से आकृति का बारी-बारी वाला नियम टूटेगा।\n\nB. गलत। वृत्त और वर्ग के बारी-बारी क्रम में त्रिभुज नहीं आया है।\n\nC. गलत। वृत्त अभी आया है; अगला वर्ग होना चाहिए।\n\nD. सही। भरा वृत्त और भरा वर्ग बारी-बारी आते हैं। भरे वृत्त के बाद ■ आता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Apply an either-but-not-both acceptance rule to two explicit item attributes",
+    "difficulty": "easy",
+    "text": "A sorting rule accepts a tag if it is orange or round, but not if it has both properties. Which tag is accepted?",
+    "options": [
+      "A red square tag",
+      "An orange round tag",
+      "An orange square tag",
+      "A blue square tag"
+    ],
+    "optionRationales": [
+      "It is neither orange nor round, so the rule rejects it.",
+      "It is both orange and round, and the rule excludes tags satisfying both conditions.",
+      "It is orange but not round, so it meets exactly one condition.",
+      "It is neither orange nor round and does not meet any condition."
+    ],
+    "rationale": "A. Incorrect. It is neither orange nor round, so the rule rejects it.\n\nB. Incorrect. It is both orange and round, and the rule excludes tags satisfying both conditions.\n\nC. Correct. It is orange but not round, so it meets exactly one condition.\n\nD. Incorrect. It is neither orange nor round and does not meet any condition.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "छँटाई का नियम नारंगी या गोल टैग स्वीकार करता है, लेकिन दोनों गुण एक साथ होने पर नहीं। कौन-सा टैग स्वीकार होगा?",
+        "options": [
+          "लाल वर्गाकार टैग",
+          "नारंगी गोल टैग",
+          "नारंगी वर्गाकार टैग",
+          "नीला वर्गाकार टैग"
+        ],
+        "optionRationales": [
+          "यह न नारंगी है, न गोल, इसलिए नियम इसे अस्वीकार करता है।",
+          "यह नारंगी और गोल दोनों है; नियम दोनों गुण साथ होने पर स्वीकार नहीं करता।",
+          "यह नारंगी है लेकिन गोल नहीं; ठीक एक शर्त पूरी होती है।",
+          "यह न नारंगी है न गोल, इसलिए कोई शर्त पूरी नहीं होती।"
+        ],
+        "rationale": "A. गलत। यह न नारंगी है, न गोल, इसलिए नियम इसे अस्वीकार करता है।\n\nB. गलत। यह नारंगी और गोल दोनों है; नियम दोनों गुण साथ होने पर स्वीकार नहीं करता।\n\nC. सही। यह नारंगी है लेकिन गोल नहीं; ठीक एक शर्त पूरी होती है।\n\nD. गलत। यह न नारंगी है न गोल, इसलिए कोई शर्त पूरी नहीं होती।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Recognise which word denotes a location for departure rather than a movable means of transport",
+    "difficulty": "easy",
+    "text": "Which one is a place from which a journey may begin, rather than a vehicle used for travel?",
+    "options": [
+      "Bus stand",
+      "Train",
+      "Taxi",
+      "Ferry boat"
+    ],
+    "optionRationales": [
+      "A bus stand is a location where a trip may begin. It is not itself a vehicle.",
+      "A train carries passengers or goods and is a vehicle.",
+      "A taxi is a road vehicle.",
+      "A ferry boat transports passengers or goods across water."
+    ],
+    "rationale": "A. Correct. A bus stand is a location where a trip may begin. It is not itself a vehicle.\n\nB. Incorrect. A train carries passengers or goods and is a vehicle.\n\nC. Incorrect. A taxi is a road vehicle.\n\nD. Incorrect. A ferry boat transports passengers or goods across water.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "कौन-सा यात्रा के लिए वाहन नहीं, बल्कि यात्रा शुरू करने की जगह है?",
+        "options": [
+          "बस अड्डा",
+          "ट्रेन",
+          "टैक्सी",
+          "नौका"
+        ],
+        "optionRationales": [
+          "बस अड्डा वह स्थान है जहाँ से यात्रा शुरू हो सकती है; वह स्वयं वाहन नहीं है।",
+          "ट्रेन यात्री या माल ले जाती है और परिवहन का साधन है।",
+          "टैक्सी सड़क पर चलने वाला वाहन है।",
+          "नौका पानी के रास्ते यात्री या सामान ले जाती है।"
+        ],
+        "rationale": "A. सही। बस अड्डा वह स्थान है जहाँ से यात्रा शुरू हो सकती है; वह स्वयं वाहन नहीं है।\n\nB. गलत। ट्रेन यात्री या माल ले जाती है और परिवहन का साधन है।\n\nC. गलत। टैक्सी सड़क पर चलने वाला वाहन है।\n\nD. गलत। नौका पानी के रास्ते यात्री या सामान ले जाती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Recover two distinctly ordered strings from a code formed by alternately inserting one character from each original string",
+    "difficulty": "medium",
+    "text": "Two three-letter groups are encoded by alternating their letters, starting with the first group. For instance, CAT and DOG give CDAOTG. Which original ordered pair gave PBRUAN?",
+    "options": [
+      "PRA and BUN",
+      "PRU and BAN",
+      "PAB and RUN",
+      "BRA and PUN"
+    ],
+    "optionRationales": [
+      "Odd positions 1,3,5 are P,R,A; even positions 2,4,6 are B,U,N. The original ordered pair is PRA and BUN.",
+      "The odd positions give PRA, not PRU; the even positions give BUN, not BAN.",
+      "Alternating PAB and RUN gives PR A U B N = PRAUBN, not PBRUAN.",
+      "BRA and PUN would start with B, not P."
+    ],
+    "rationale": "A. Correct. Odd positions 1,3,5 are P,R,A; even positions 2,4,6 are B,U,N. The original ordered pair is PRA and BUN.\n\nB. Incorrect. The odd positions give PRA, not PRU; the even positions give BUN, not BAN.\n\nC. Incorrect. Alternating PAB and RUN gives PR A U B N = PRAUBN, not PBRUAN.\n\nD. Incorrect. BRA and PUN would start with B, not P.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "दो तीन-अक्षर समूहों के अक्षर बारी-बारी लिखकर कूट बनाया जाता है, शुरुआत पहले समूह से होती है। जैसे CAT और DOG से CDAOTG मिलता है। PBRUAN किन दो मूल समूहों से बना?",
+        "options": [
+          "PRA और BUN",
+          "PRU और BAN",
+          "PAB और RUN",
+          "BRA और PUN"
+        ],
+        "optionRationales": [
+          "विषम स्थान 1,3,5 पर P,R,A और सम स्थान 2,4,6 पर B,U,N हैं। मूल क्रमित जोड़ा PRA और BUN है।",
+          "विषम स्थान PRA देते हैं, PRU नहीं; सम स्थान BUN देते हैं, BAN नहीं।",
+          "PAB और RUN को बारी-बारी लिखने पर PRAUBN बनता है, PBRUAN नहीं।",
+          "BRA और PUN का कूट B से शुरू होगा, P से नहीं।"
+        ],
+        "rationale": "A. सही। विषम स्थान 1,3,5 पर P,R,A और सम स्थान 2,4,6 पर B,U,N हैं। मूल क्रमित जोड़ा PRA और BUN है।\n\nB. गलत। विषम स्थान PRA देते हैं, PRU नहीं; सम स्थान BUN देते हैं, BAN नहीं।\n\nC. गलत। PAB और RUN को बारी-बारी लिखने पर PRAUBN बनता है, PBRUAN नहीं।\n\nD. गलत। BRA और PUN का कूट B से शुरू होगा, P से नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Read a square grid's boundary cells clockwise from a defined corner excluding the centre",
+    "difficulty": "medium",
+    "text": "A 3×3 grid has rows P Q R / S T U / V W X. Read only the boundary cells clockwise starting at top-left P, initially moving right. Which sequence is obtained?",
+    "options": [
+      "P Q R U X W V S T",
+      "P S V W X U R Q",
+      "P Q R U X W V S",
+      "P Q R T V W X U"
+    ],
+    "optionRationales": [
+      "This has the correct perimeter order but also includes T, the centre, which is excluded.",
+      "This moves down from P and goes anticlockwise rather than initially moving right.",
+      "Follow top P Q R, right U X, bottom W V, then left S. T is excluded.",
+      "T is interior, and the sequence does not follow consecutive boundary cells."
+    ],
+    "rationale": "A. Incorrect. This has the correct perimeter order but also includes T, the centre, which is excluded.\n\nB. Incorrect. This moves down from P and goes anticlockwise rather than initially moving right.\n\nC. Correct. Follow top P Q R, right U X, bottom W V, then left S. T is excluded.\n\nD. Incorrect. T is interior, and the sequence does not follow consecutive boundary cells.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "3×3 ग्रिड की पंक्तियाँ P Q R / S T U / V W X हैं। ऊपर-बाएँ P से शुरू करके पहले दाएँ जाते हुए केवल सीमा के खाने घड़ी की दिशा में पढ़ें। कौन-सा क्रम मिलेगा?",
+        "options": [
+          "P Q R U X W V S T",
+          "P S V W X U R Q",
+          "P Q R U X W V S",
+          "P Q R T V W X U"
+        ],
+        "optionRationales": [
+          "सीमा का क्रम सही है लेकिन बीच का T भी जोड़ दिया है, जिसे छोड़ना है।",
+          "यह P से नीचे जाकर घड़ी की विपरीत दिशा में जाता है, शुरू में दाएँ नहीं।",
+          "ऊपर P Q R, दाएँ U X, नीचे W V, फिर बाएँ S आता है। T नहीं लिया जाता।",
+          "T अंदर है और क्रम सीमा के लगातार खानों का पालन नहीं करता।"
+        ],
+        "rationale": "A. गलत। सीमा का क्रम सही है लेकिन बीच का T भी जोड़ दिया है, जिसे छोड़ना है।\n\nB. गलत। यह P से नीचे जाकर घड़ी की विपरीत दिशा में जाता है, शुरू में दाएँ नहीं।\n\nC. सही। ऊपर P Q R, दाएँ U X, नीचे W V, फिर बाएँ S आता है। T नहीं लिया जाता।\n\nD. गलत। T अंदर है और क्रम सीमा के लगातार खानों का पालन नहीं करता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify the stated sibling-in-law through a parent's only son when the speaker is a daughter",
+    "difficulty": "medium",
+    "text": "Riya says, 'My father has exactly one son, and his wife is Nisha.' Riya is her father's daughter. What relation is Nisha to Riya?",
+    "options": [
+      "Mother",
+      "Brother's wife",
+      "Father's sister",
+      "Daughter"
+    ],
+    "optionRationales": [
+      "Nisha is the wife of the father's son, not the wife of the father.",
+      "Riya's father's son is Riya's brother because Riya is his daughter. Nisha is the brother's wife.",
+      "The father's sister is an aunt; Nisha is married to his son.",
+      "Nothing states that Nisha is Riya's child."
+    ],
+    "rationale": "A. Incorrect. Nisha is the wife of the father's son, not the wife of the father.\n\nB. Correct. Riya's father's son is Riya's brother because Riya is his daughter. Nisha is the brother's wife.\n\nC. Incorrect. The father's sister is an aunt; Nisha is married to his son.\n\nD. Incorrect. Nothing states that Nisha is Riya's child.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "रिया कहती है, 'मेरे पिता का ठीक एक बेटा है और उसकी पत्नी निशा है।' रिया अपने पिता की बेटी है। निशा का रिया से क्या रिश्ता है?",
+        "options": [
+          "माँ",
+          "भाई की पत्नी",
+          "पिता की बहन",
+          "बेटी"
+        ],
+        "optionRationales": [
+          "निशा पिता के बेटे की पत्नी है, पिता की पत्नी नहीं।",
+          "रिया पिता की बेटी है, इसलिए पिता का बेटा रिया का भाई है। निशा भाई की पत्नी है।",
+          "पिता की बहन बुआ होती है; निशा का विवाह पिता के बेटे से हुआ है।",
+          "निशा रिया की संतान है, ऐसा कुछ नहीं बताया गया।"
+        ],
+        "rationale": "A. गलत। निशा पिता के बेटे की पत्नी है, पिता की पत्नी नहीं।\n\nB. सही। रिया पिता की बेटी है, इसलिए पिता का बेटा रिया का भाई है। निशा भाई की पत्नी है।\n\nC. गलत। पिता की बहन बुआ होती है; निशा का विवाह पिता के बेटे से हुआ है।\n\nD. गलत। निशा रिया की संतान है, ऐसा कुछ नहीं बताया गया।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a two-digit label series by advancing each digit independently two steps with wraparound at nine",
+    "difficulty": "medium",
+    "text": "In the label sequence 57, 79, 91, 13, ?, each digit advances two places independently in the cycle 0,1,...,9,0. What is the next label?",
+    "options": [
+      "25",
+      "33",
+      "37",
+      "35"
+    ],
+    "optionRationales": [
+      "The first digit must advance from 1 to 3, not 2.",
+      "The second digit must advance from 3 to 5, not stay 3.",
+      "The second digit advances by 2 from 3, giving 5 rather than 7.",
+      "The first digit advances 1→3 and the second advances 3→5, so the next label is 35."
+    ],
+    "rationale": "A. Incorrect. The first digit must advance from 1 to 3, not 2.\n\nB. Incorrect. The second digit must advance from 3 to 5, not stay 3.\n\nC. Incorrect. The second digit advances by 2 from 3, giving 5 rather than 7.\n\nD. Correct. The first digit advances 1→3 and the second advances 3→5, so the next label is 35.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "लेबल श्रृंखला 57, 79, 91, 13, ? में हर अंक अलग-अलग 0,1,...,9,0 के चक्र में दो स्थान आगे बढ़ता है। अगला लेबल क्या है?",
+        "options": [
+          "25",
+          "33",
+          "37",
+          "35"
+        ],
+        "optionRationales": [
+          "पहला अंक 1 से 3 होना चाहिए, 2 नहीं।",
+          "दूसरा अंक 3 से 5 होना चाहिए, 3 पर नहीं रहना।",
+          "दूसरा अंक 3 से 2 आगे बढ़कर 5 होगा, 7 नहीं।",
+          "पहला अंक 1→3 और दूसरा 3→5 होता है; अगला लेबल 35 है।"
+        ],
+        "rationale": "A. गलत। पहला अंक 1 से 3 होना चाहिए, 2 नहीं।\n\nB. गलत। दूसरा अंक 3 से 5 होना चाहिए, 3 पर नहीं रहना।\n\nC. गलत। दूसरा अंक 3 से 2 आगे बढ़कर 5 होगा, 7 नहीं।\n\nD. सही। पहला अंक 1→3 और दूसरा 3→5 होता है; अगला लेबल 35 है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Determine which one of two reported arrival order claims must be wrong from explicit equal departure and unequal durations",
+    "difficulty": "medium",
+    "text": "Two walkers are recorded as departing together at exactly 8:00, and their verified walking durations to the same checkpoint are Rita 12 minutes and Sita 15 minutes. A log says Rita arrived after Sita. Which conclusion is certain?",
+    "options": [
+      "The reported order is wrong.",
+      "The departure times were different.",
+      "Sita's walking time was shorter.",
+      "Both arrived at exactly the same time."
+    ],
+    "optionRationales": [
+      "From the stated times Rita arrived at 8:12 and Sita at 8:15, so Rita arrived before Sita; the reported order is wrong.",
+      "The departure was explicitly simultaneous, so different departure times contradict the stated facts.",
+      "Sita took 15 minutes, longer than Rita's 12.",
+      "The arrival times differ by 3 minutes; they are not equal."
+    ],
+    "rationale": "A. Correct. From the stated times Rita arrived at 8:12 and Sita at 8:15, so Rita arrived before Sita; the reported order is wrong.\n\nB. Incorrect. The departure was explicitly simultaneous, so different departure times contradict the stated facts.\n\nC. Incorrect. Sita took 15 minutes, longer than Rita's 12.\n\nD. Incorrect. The arrival times differ by 3 minutes; they are not equal.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "दो पैदल यात्रियों का ठीक 8:00 पर साथ निकलना दर्ज है और उसी चौकी तक जाने के सत्यापित समय रीता के 12 तथा सीता के 15 मिनट हैं। रजिस्टर में लिखा है कि रीता सीता के बाद पहुँची। कौन-सा निष्कर्ष निश्चित है?",
+        "options": [
+          "बताया गया पहुँचने का क्रम गलत है।",
+          "दोनों के निकलने का समय अलग था।",
+          "सीता ने कम समय लिया।",
+          "दोनों ठीक एक ही समय पहुँचीं।"
+        ],
+        "optionRationales": [
+          "दिए समय के अनुसार रीता 8:12 और सीता 8:15 पर पहुँची। रीता पहले पहुँची, इसलिए रिपोर्ट का क्रम गलत है।",
+          "स्पष्ट है कि दोनों साथ निकलीं, इसलिए अलग समय कहना तथ्य के विपरीत है।",
+          "सीता ने 15 मिनट लिए, जो रीता के 12 से अधिक हैं।",
+          "पहुँचने के समय में 3 मिनट का अंतर है, समान नहीं हैं।"
+        ],
+        "rationale": "A. सही। दिए समय के अनुसार रीता 8:12 और सीता 8:15 पर पहुँची। रीता पहले पहुँची, इसलिए रिपोर्ट का क्रम गलत है।\n\nB. गलत। स्पष्ट है कि दोनों साथ निकलीं, इसलिए अलग समय कहना तथ्य के विपरीत है।\n\nC. गलत। सीता ने 15 मिनट लिए, जो रीता के 12 से अधिक हैं।\n\nD. गलत। पहुँचने के समय में 3 मिनट का अंतर है, समान नहीं हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Recognise that two rounded readings cannot establish the exact ordering when both round to the same value",
+    "difficulty": "medium",
+    "text": "Two thermometers have readings rounded to the nearest whole degree. Both display 21°C. Which conclusion is justified?",
+    "options": [
+      "Their exact temperatures are certainly identical.",
+      "The displayed readings are equal; exact temperatures might differ.",
+      "The first exact reading must be higher.",
+      "The second exact reading must be higher."
+    ],
+    "optionRationales": [
+      "Different exact values, such as 20.8 and 21.2, both round to 21, so exact equality is not guaranteed.",
+      "The readings agree at the stated precision. Exact values are unknown and may be different.",
+      "Both display 21, so there is no evidence that the first is higher.",
+      "There is equally no evidence that the second is higher."
+    ],
+    "rationale": "A. Incorrect. Different exact values, such as 20.8 and 21.2, both round to 21, so exact equality is not guaranteed.\n\nB. Correct. The readings agree at the stated precision. Exact values are unknown and may be different.\n\nC. Incorrect. Both display 21, so there is no evidence that the first is higher.\n\nD. Incorrect. There is equally no evidence that the second is higher.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "दो तापमापियों के माप निकटतम पूर्ण डिग्री तक गोल किए गए हैं। दोनों 21°C दिखाते हैं। कौन-सा निष्कर्ष उचित है?",
+        "options": [
+          "उनके सटीक तापमान निश्चित रूप से समान हैं।",
+          "दिखाए गए माप समान हैं; सटीक तापमान अलग हो सकते हैं।",
+          "पहला सटीक माप निश्चित रूप से अधिक है।",
+          "दूसरा सटीक माप निश्चित रूप से अधिक है।"
+        ],
+        "optionRationales": [
+          "20.8 और 21.2 जैसे अलग वास्तविक मान दोनों 21 बन सकते हैं, इसलिए पूर्ण समानता निश्चित नहीं।",
+          "दिए गए मापन की सटीकता पर दोनों समान हैं। वास्तविक मान ज्ञात नहीं और अलग हो सकते हैं।",
+          "दोनों 21 दिखाते हैं, इसलिए पहला अधिक होने का प्रमाण नहीं है।",
+          "उसी तरह दूसरा अधिक होने का भी प्रमाण नहीं है।"
+        ],
+        "rationale": "A. गलत। 20.8 और 21.2 जैसे अलग वास्तविक मान दोनों 21 बन सकते हैं, इसलिए पूर्ण समानता निश्चित नहीं।\n\nB. सही। दिए गए मापन की सटीकता पर दोनों समान हैं। वास्तविक मान ज्ञात नहीं और अलग हो सकते हैं।\n\nC. गलत। दोनों 21 दिखाते हैं, इसलिए पहला अधिक होने का प्रमाण नहीं है।\n\nD. गलत। उसी तरह दूसरा अधिक होने का भी प्रमाण नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether an object has a specified position using one statement with relative positions and one direct numerical position",
+    "difficulty": "medium",
+    "text": "Question: Is box T exactly third from the left in a line? Statement I: T is somewhere to the right of P and left of Q. Statement II: Exactly two boxes are to the left of T. Which statement is sufficient?",
+    "options": [
+      "I alone",
+      "Both statements together are necessary",
+      "II alone",
+      "Neither statement is sufficient"
+    ],
+    "optionRationales": [
+      "I gives only a relative order; many positions of T remain possible.",
+      "II settles the exact position alone, so I is not required.",
+      "If exactly two boxes are to the left of T, its position from the left is 2+1=3.",
+      "II provides the needed exact position, so the conclusion can be determined."
+    ],
+    "rationale": "A. Incorrect. I gives only a relative order; many positions of T remain possible.\n\nB. Incorrect. II settles the exact position alone, so I is not required.\n\nC. Correct. If exactly two boxes are to the left of T, its position from the left is 2+1=3.\n\nD. Incorrect. II provides the needed exact position, so the conclusion can be determined.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "प्रश्न: क्या डिब्बा T पंक्ति में बाएँ से ठीक तीसरा है? कथन I: T, P के दाएँ और Q के बाएँ कहीं है। कथन II: T के बाएँ ठीक दो डिब्बे हैं। कौन-सा कथन पर्याप्त है?",
+        "options": [
+          "केवल I",
+          "दोनों कथन साथ आवश्यक हैं",
+          "केवल II",
+          "कोई भी पर्याप्त नहीं है"
+        ],
+        "optionRationales": [
+          "I से केवल आपसी क्रम पता चलता है; T के कई स्थान संभव हैं।",
+          "II अकेले स्थान निश्चित करता है, इसलिए I आवश्यक नहीं है।",
+          "T के बाएँ ठीक दो डिब्बे हैं, इसलिए बाएँ से स्थान 2+1=3 है।",
+          "II आवश्यक सटीक स्थान बताता है, अतः निर्णय किया जा सकता है।"
+        ],
+        "rationale": "A. गलत। I से केवल आपसी क्रम पता चलता है; T के कई स्थान संभव हैं।\n\nB. गलत। II अकेले स्थान निश्चित करता है, इसलिए I आवश्यक नहीं है।\n\nC. सही। T के बाएँ ठीक दो डिब्बे हैं, इसलिए बाएँ से स्थान 2+1=3 है।\n\nD. गलत। II आवश्यक सटीक स्थान बताता है, अतः निर्णय किया जा सकता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Choose a feasible seating choice with adjacency to an entrance and explicit opposite requirement",
+    "difficulty": "medium",
+    "text": "Four chairs are in a square: NW, NE, SW and SE. The entrance is on the north side. A visitor must sit beside the entrance (in either north seat) and opposite diagonally to a staff member in SW. Which seat is required?",
+    "options": [
+      "NW",
+      "SW",
+      "SE",
+      "NE"
+    ],
+    "optionRationales": [
+      "NW is beside the entrance, but it is directly above SW, not diagonally opposite.",
+      "SW is occupied by staff and is not a north seat.",
+      "SE is not on the north side and is directly to the right of SW.",
+      "NE is a north seat and diagonally opposite SW, satisfying both conditions."
+    ],
+    "rationale": "A. Incorrect. NW is beside the entrance, but it is directly above SW, not diagonally opposite.\n\nB. Incorrect. SW is occupied by staff and is not a north seat.\n\nC. Incorrect. SE is not on the north side and is directly to the right of SW.\n\nD. Correct. NE is a north seat and diagonally opposite SW, satisfying both conditions.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "चार कुर्सियाँ वर्गाकार क्रम में NW, NE, SW और SE हैं। प्रवेश उत्तर की ओर है। आगंतुक को प्रवेश के पास (किसी उत्तरी कुर्सी पर) और SW में बैठे कर्मचारी के विकर्णतः विपरीत बैठना है। कौन-सी कुर्सी चाहिए?",
+        "options": [
+          "NW",
+          "SW",
+          "SE",
+          "NE"
+        ],
+        "optionRationales": [
+          "NW प्रवेश के पास है, लेकिन SW के ठीक ऊपर है, विकर्णतः विपरीत नहीं।",
+          "SW में कर्मचारी बैठा है और वह उत्तरी कुर्सी नहीं है।",
+          "SE उत्तर की ओर नहीं है और SW के सीधे दाएँ है।",
+          "NE उत्तरी कुर्सी है तथा SW के विकर्णतः विपरीत है; दोनों शर्तें पूरी हैं।"
+        ],
+        "rationale": "A. गलत। NW प्रवेश के पास है, लेकिन SW के ठीक ऊपर है, विकर्णतः विपरीत नहीं।\n\nB. गलत। SW में कर्मचारी बैठा है और वह उत्तरी कुर्सी नहीं है।\n\nC. गलत। SE उत्तर की ओर नहीं है और SW के सीधे दाएँ है।\n\nD. सही। NE उत्तरी कुर्सी है तथा SW के विकर्णतः विपरीत है; दोनों शर्तें पूरी हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Evaluate two independent custom comparison symbols with a shared middle number to identify a true compound assertion",
+    "difficulty": "medium",
+    "text": "Let x ★ y mean x is less than y, and x ◆ y mean x is equal to or greater than y. Which printed statement is true in both parts?",
+    "options": [
+      "7 ★ 4 and 4 ◆ 2",
+      "3 ★ 5 and 5 ◆ 5",
+      "6 ◆ 8 and 8 ★ 9",
+      "2 ◆ 2 and 2 ★ 1"
+    ],
+    "optionRationales": [
+      "7 is not less than 4, so the first part fails even though 4≥2 is true.",
+      "3<5 and 5≥5 are both true. Equality is allowed by ◆.",
+      "6≥8 is false, although 8<9 is true.",
+      "2≥2 is true, but 2<1 is false."
+    ],
+    "rationale": "A. Incorrect. 7 is not less than 4, so the first part fails even though 4≥2 is true.\n\nB. Correct. 3<5 and 5≥5 are both true. Equality is allowed by ◆.\n\nC. Incorrect. 6≥8 is false, although 8<9 is true.\n\nD. Incorrect. 2≥2 is true, but 2<1 is false.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "x ★ y का अर्थ है x, y से छोटा है और x ◆ y का अर्थ है x, y के बराबर या बड़ा है। किस विकल्प के दोनों भाग सही हैं?",
+        "options": [
+          "7 ★ 4 और 4 ◆ 2",
+          "3 ★ 5 और 5 ◆ 5",
+          "6 ◆ 8 और 8 ★ 9",
+          "2 ◆ 2 और 2 ★ 1"
+        ],
+        "optionRationales": [
+          "7, 4 से छोटा नहीं है, इसलिए पहला भाग गलत है, भले 4≥2 सही है।",
+          "3<5 और 5≥5 दोनों सही हैं। ◆ में बराबरी मान्य है।",
+          "6≥8 गलत है, भले 8<9 सही है।",
+          "2≥2 सही है लेकिन 2<1 गलत है।"
+        ],
+        "rationale": "A. गलत। 7, 4 से छोटा नहीं है, इसलिए पहला भाग गलत है, भले 4≥2 सही है।\n\nB. सही। 3<5 और 5≥5 दोनों सही हैं। ◆ में बराबरी मान्य है।\n\nC. गलत। 6≥8 गलत है, भले 8<9 सही है।\n\nD. गलत। 2≥2 सही है लेकिन 2<1 गलत है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Select the observation that distinguishes continuous presence from separate arrivals and departures using time-stamped logs",
+    "difficulty": "medium",
+    "text": "A hall has exactly 10 people at 9:00 and again at 10:00. Which additional record would establish that the very same 10 people stayed inside throughout the hour?",
+    "options": [
+      "A complete entrance-and-exit record showing nobody entered or left during that hour",
+      "A count of 10 people at 9:30 only",
+      "A list of 10 chairs in the hall",
+      "A photo showing 10 people at 10:00"
+    ],
+    "optionRationales": [
+      "With nobody entering or leaving, the original group must have remained throughout the period.",
+      "The count can stay at 10 even when individuals leave and others enter.",
+      "Number of chairs does not show people's movements.",
+      "A photo at the ending time cannot prove continuous presence during the earlier interval."
+    ],
+    "rationale": "A. Correct. With nobody entering or leaving, the original group must have remained throughout the period.\n\nB. Incorrect. The count can stay at 10 even when individuals leave and others enter.\n\nC. Incorrect. Number of chairs does not show people's movements.\n\nD. Incorrect. A photo at the ending time cannot prove continuous presence during the earlier interval.",
+    "answer": 0,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "एक हॉल में 9:00 पर ठीक 10 और 10:00 पर फिर 10 लोग हैं। कौन-सा अतिरिक्त रिकॉर्ड सिद्ध करेगा कि पूरे घंटे वही 10 लोग अंदर रहे?",
+        "options": [
+          "प्रवेश-निकास का पूरा रिकॉर्ड जिसमें उस घंटे कोई आया या गया नहीं",
+          "केवल 9:30 पर 10 लोगों की गिनती",
+          "हॉल में 10 कुर्सियों की सूची",
+          "10:00 पर 10 लोगों की तस्वीर"
+        ],
+        "optionRationales": [
+          "यदि कोई अंदर आया या बाहर गया नहीं, तो मूल समूह पूरे समय अंदर रहा होगा।",
+          "लोग बदलने पर भी कुल संख्या 10 रह सकती है।",
+          "कुर्सियों की संख्या लोगों का आना-जाना नहीं बताती।",
+          "अंतिम समय की तस्वीर पहले के पूरे समय अंदर रहने का प्रमाण नहीं देती।"
+        ],
+        "rationale": "A. सही। यदि कोई अंदर आया या बाहर गया नहीं, तो मूल समूह पूरे समय अंदर रहा होगा।\n\nB. गलत। लोग बदलने पर भी कुल संख्या 10 रह सकती है।\n\nC. गलत। कुर्सियों की संख्या लोगों का आना-जाना नहीं बताती।\n\nD. गलत। अंतिम समय की तस्वीर पहले के पूरे समय अंदर रहने का प्रमाण नहीं देती।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r26",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Deduce the immediate predecessor of a fixed endpoint from an ordered adjacent pair and forbidden endpoint adjacency",
+    "difficulty": "medium",
+    "text": "Four folders A, B, C, D are arranged left to right, once each. B is immediately before D, C is last, and A is not beside C. Which folder is immediately to the left of C?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionRationales": [
+      "A cannot be beside C by the stated rule.",
+      "B is immediately before D, so it cannot be immediately before C.",
+      "C cannot be immediately to the left of itself.",
+      "The ordered block BD must occupy positions 2 and 3, because A cannot be position 3 and C is position 4. Thus D is immediately before C."
+    ],
+    "rationale": "A. Incorrect. A cannot be beside C by the stated rule.\n\nB. Incorrect. B is immediately before D, so it cannot be immediately before C.\n\nC. Incorrect. C cannot be immediately to the left of itself.\n\nD. Correct. The ordered block BD must occupy positions 2 and 3, because A cannot be position 3 and C is position 4. Thus D is immediately before C.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "चार फोल्डर A, B, C, D बाएँ से दाएँ एक-एक बार रखे हैं। B, D के ठीक पहले है; C अंतिम है; और A, C के बगल में नहीं है। C के ठीक बाएँ कौन है?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "optionRationales": [
+          "दी गई शर्त के अनुसार A, C के बगल में नहीं हो सकता।",
+          "B, D के ठीक पहले है, इसलिए C के ठीक पहले नहीं हो सकता।",
+          "C अपने ही ठीक बाएँ नहीं हो सकता।",
+          "C चौथे स्थान पर है और A तीसरे पर नहीं हो सकता, इसलिए BD का क्रमित जोड़ा दूसरे और तीसरे स्थान पर है। D, C के ठीक पहले है।"
+        ],
+        "rationale": "A. गलत। दी गई शर्त के अनुसार A, C के बगल में नहीं हो सकता।\n\nB. गलत। B, D के ठीक पहले है, इसलिए C के ठीक पहले नहीं हो सकता।\n\nC. गलत। C अपने ही ठीक बाएँ नहीं हो सकता।\n\nD. सही। C चौथे स्थान पर है और A तीसरे पर नहीं हो सकता, इसलिए BD का क्रमित जोड़ा दूसरे और तीसरे स्थान पर है। D, C के ठीक पहले है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r27",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Classify two record changes by an explicit conditional first-character replacement rule",
+    "difficulty": "medium",
+    "text": "A register has fields 'old code' and 'new code'. When a parcel is repaired, the new code is identical to the old code except its first letter becomes R. When it is not repaired, the new code is identical throughout. Parcel P's old code is K42, Q's old code is B65. New code of P is R42 and of Q is B65. What follows?",
+    "options": [
+      "Both P and Q were repaired.",
+      "Neither was repaired.",
+      "P was repaired and Q was not.",
+      "Q was repaired and P was not."
+    ],
+    "optionRationales": [
+      "Q keeps B65 exactly; a repair would have changed B to R.",
+      "P changed the first letter K to R according to the repair rule.",
+      "P changes K42→R42, matching the repair rule. Q remains B65, matching the no-repair rule.",
+      "This reverses the two uniquely indicated outcomes."
+    ],
+    "rationale": "A. Incorrect. Q keeps B65 exactly; a repair would have changed B to R.\n\nB. Incorrect. P changed the first letter K to R according to the repair rule.\n\nC. Correct. P changes K42→R42, matching the repair rule. Q remains B65, matching the no-repair rule.\n\nD. Incorrect. This reverses the two uniquely indicated outcomes.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "रजिस्टर में 'पुराना कूट' और 'नया कूट' है। मरम्मत होने पर कूट का पहला अक्षर R हो जाता है, बाकी समान रहते हैं। मरम्मत न होने पर पूरा कूट समान रहता है। P का पुराना कूट K42, Q का B65 है। नए कूट क्रमशः R42 और B65 हैं। क्या निष्कर्ष है?",
+        "options": [
+          "P और Q दोनों की मरम्मत हुई।",
+          "किसी की मरम्मत नहीं हुई।",
+          "P की मरम्मत हुई, Q की नहीं।",
+          "Q की मरम्मत हुई, P की नहीं।"
+        ],
+        "optionRationales": [
+          "Q का B65 हूबहू है; मरम्मत होती तो B बदलकर R होता।",
+          "P का पहला अक्षर K से R हुआ, जो मरम्मत नियम के अनुसार है।",
+          "P में K42→R42 हुआ, इसलिए मरम्मत हुई। Q का B65 समान रहा, इसलिए मरम्मत नहीं हुई।",
+          "यह दोनों स्पष्ट निष्कर्षों को उलट देता है।"
+        ],
+        "rationale": "A. गलत। Q का B65 हूबहू है; मरम्मत होती तो B बदलकर R होता।\n\nB. गलत। P का पहला अक्षर K से R हुआ, जो मरम्मत नियम के अनुसार है।\n\nC. सही। P में K42→R42 हुआ, इसलिए मरम्मत हुई। Q का B65 समान रहा, इसलिए मरम्मत नहीं हुई।\n\nD. गलत। यह दोनों स्पष्ट निष्कर्षों को उलट देता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r28",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count proper colour assignments around a four-position loop with one colour fixed and three available colours",
+    "difficulty": "difficult",
+    "text": "Four circles form a ring A–B–C–D–A. Each is painted red, green or blue. Neighbouring circles must have different colours. A is fixed red. How many assignments of colours to B, C and D are possible?",
+    "options": [
+      "4",
+      "8",
+      "10",
+      "6"
+    ],
+    "optionRationales": [
+      "Four counts the cases where B and D have the same non-red colour; it omits cases where they differ.",
+      "Eight overcounts; when B and D are different, C has only one possible colour, not two.",
+      "Ten is too many because B and D each cannot be red, and C is restricted by both.",
+      "B and D each choose green or blue. If equal: 2 choices for their common colour, and C has 2 choices, giving 4. If different: 2 orders, and C must be red, giving 2. Total 4+2=6."
+    ],
+    "rationale": "A. Incorrect. Four counts the cases where B and D have the same non-red colour; it omits cases where they differ.\n\nB. Incorrect. Eight overcounts; when B and D are different, C has only one possible colour, not two.\n\nC. Incorrect. Ten is too many because B and D each cannot be red, and C is restricted by both.\n\nD. Correct. B and D each choose green or blue. If equal: 2 choices for their common colour, and C has 2 choices, giving 4. If different: 2 orders, and C must be red, giving 2. Total 4+2=6.",
+    "answer": 3,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "चार वृत्त A–B–C–D–A के बंद चक्र में हैं। हर वृत्त को लाल, हरा या नीला रंग देना है। पड़ोसी वृत्तों का रंग अलग होना चाहिए। A का रंग लाल तय है। B, C और D को कितने तरीकों से रंग सकते हैं?",
+        "options": [
+          "4",
+          "8",
+          "10",
+          "6"
+        ],
+        "optionRationales": [
+          "चार में केवल B और D के समान गैर-लाल रंग वाले मामले गिने गए; अलग रंग वाले छूट गए।",
+          "आठ अधिक है; जब B और D अलग हों, C के लिए एक ही रंग संभव है, दो नहीं।",
+          "दस अधिक है क्योंकि B और D लाल नहीं हो सकते और C पर दोनों की शर्त लागू होती है।",
+          "B और D हरा या नीला चुन सकते हैं। समान हों तो 2 साझा रंग और C के 2 विकल्प, कुल 4। अलग हों तो 2 क्रम तथा C लाल ही होगा, कुल 2। योग 4+2=6।"
+        ],
+        "rationale": "A. गलत। चार में केवल B और D के समान गैर-लाल रंग वाले मामले गिने गए; अलग रंग वाले छूट गए।\n\nB. गलत। आठ अधिक है; जब B और D अलग हों, C के लिए एक ही रंग संभव है, दो नहीं।\n\nC. गलत। दस अधिक है क्योंकि B और D लाल नहीं हो सकते और C पर दोनों की शर्त लागू होती है।\n\nD. सही। B और D हरा या नीला चुन सकते हैं। समान हों तो 2 साझा रंग और C के 2 विकल्प, कुल 4। अलग हों तो 2 क्रम तथा C लाल ही होगा, कुल 2। योग 4+2=6।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r29",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count exact four adjacent-swap command sequences that move a designated item to a specified endpoint",
+    "difficulty": "difficult",
+    "text": "Three cards start in the row A B C. One move L swaps the first two cards; one move R swaps the last two cards. Exactly four moves are made, and any sequence of L/R is allowed. How many sequences leave A at the right end?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "8"
+    ],
+    "optionRationales": [
+      "The valid sequences are LLLR, LRLL, LRRR, RLRL and RRLR. Four omits one of these.",
+      "Six is too high: the 16 possible command sequences divide into five that finish with A at the right, and eleven that do not.",
+      "Group by the first two moves. After LL and RR, A is left and exactly one final pair works for each; after LR, A is right and LL or RR works; after RL, A is middle and only RL works. Total 1+1+2+1=5.",
+      "Eight would assume half of sequences succeed. The direct two-move grouping gives five, not eight."
+    ],
+    "rationale": "A. Incorrect. The valid sequences are LLLR, LRLL, LRRR, RLRL and RRLR. Four omits one of these.\n\nB. Incorrect. Six is too high: the 16 possible command sequences divide into five that finish with A at the right, and eleven that do not.\n\nC. Correct. Group by the first two moves. After LL and RR, A is left and exactly one final pair works for each; after LR, A is right and LL or RR works; after RL, A is middle and only RL works. Total 1+1+2+1=5.\n\nD. Incorrect. Eight would assume half of sequences succeed. The direct two-move grouping gives five, not eight.",
+    "answer": 2,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "तीन कार्डों की शुरुआती पंक्ति A B C है। एक चाल L पहले दो कार्ड बदलती है, और चाल R अंतिम दो कार्ड बदलती है। ठीक चार चालें चलनी हैं तथा L/R का कोई भी क्रम मान्य है। कितने चाल-क्रमों के बाद A दाएँ सिरे पर रहेगा?",
+        "options": [
+          "4",
+          "6",
+          "5",
+          "8"
+        ],
+        "optionRationales": [
+          "मान्य क्रम LLLR, LRLL, LRRR, RLRL और RRLR हैं। चार में एक क्रम छूट जाता है।",
+          "छह अधिक है; 16 संभव क्रमों में पाँच A को दाएँ सिरे पर छोड़ते हैं, बाकी ग्यारह नहीं।",
+          "पहली दो चालों से समूह बनाएँ। LL और RR के बाद A बाएँ है और हर मामले में केवल एक अंतिम जोड़ा काम करता है; LR के बाद A दाएँ है और LL या RR काम करता है; RL के बाद A बीच में है और केवल RL काम करता है। कुल 1+1+2+1=5।",
+          "आठ मानने पर आधे क्रम सही माने जाएँगे। दो चालों के समूह की गणना पाँच देती है, आठ नहीं।"
+        ],
+        "rationale": "A. गलत। मान्य क्रम LLLR, LRLL, LRRR, RLRL और RRLR हैं। चार में एक क्रम छूट जाता है।\n\nB. गलत। छह अधिक है; 16 संभव क्रमों में पाँच A को दाएँ सिरे पर छोड़ते हैं, बाकी ग्यारह नहीं।\n\nC. सही। पहली दो चालों से समूह बनाएँ। LL और RR के बाद A बाएँ है और हर मामले में केवल एक अंतिम जोड़ा काम करता है; LR के बाद A दाएँ है और LL या RR काम करता है; RL के बाद A बीच में है और केवल RL काम करता है। कुल 1+1+2+1=5।\n\nD. गलत। आठ मानने पर आधे क्रम सही माने जाएँगे। दो चालों के समूह की गणना पाँच देती है, आठ नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m03-r30",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Determine the unique four-switch configuration satisfying exactly two active switches, one equivalence and two directional conditions",
+    "difficulty": "difficult",
+    "text": "Exactly two switches A, B, C, D are ON. A and B must be in the same state. If C is ON then D is OFF. If A is OFF then C is ON. Which pair is ON?",
+    "options": [
+      "C and D",
+      "A and B",
+      "A and C",
+      "B and D"
+    ],
+    "optionRationales": [
+      "If C is ON, D must be OFF, so C and D cannot both be ON.",
+      "A and B can both be ON; C and D are then OFF, and both conditional rules are satisfied. If A and B were both OFF, exactly two ON would require C and D, which is impossible.",
+      "A ON and B OFF violates the same-state rule.",
+      "B ON and A OFF also violates the same-state rule."
+    ],
+    "rationale": "A. Incorrect. If C is ON, D must be OFF, so C and D cannot both be ON.\n\nB. Correct. A and B can both be ON; C and D are then OFF, and both conditional rules are satisfied. If A and B were both OFF, exactly two ON would require C and D, which is impossible.\n\nC. Incorrect. A ON and B OFF violates the same-state rule.\n\nD. Incorrect. B ON and A OFF also violates the same-state rule.",
+    "answer": 1,
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original bilingual RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, General Intelligence and Reasoning syllabus; §16.3(d) p31 language scope. Official RRB Chandigarh detailed notice, independently corroborated by RRB Bilaspur p28 and WCR p31. Author solution and Hindi meaning check; independent bilingual review pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-03",
+    "section": "reasoning",
+    "translations": {
+      "hi": {
+        "text": "चार स्विच A, B, C, D में ठीक दो ON हैं। A और B समान स्थिति में होने चाहिए। C ON होने पर D OFF है। A OFF होने पर C ON है। कौन-सा जोड़ा ON है?",
+        "options": [
+          "C और D",
+          "A और B",
+          "A और C",
+          "B और D"
+        ],
+        "optionRationales": [
+          "C ON हो तो D OFF होना चाहिए, इसलिए दोनों साथ ON नहीं हो सकते।",
+          "A और B दोनों ON हो सकते हैं; C और D तब OFF हैं और दोनों सशर्त नियम पूरे हैं। यदि A और B दोनों OFF हों, तो ठीक दो ON के लिए C और D दोनों चाहिए, जो असंभव है।",
+          "A ON और B OFF से समान स्थिति का नियम टूटता है।",
+          "B ON और A OFF से भी समान स्थिति का नियम टूटता है।"
+        ],
+        "rationale": "A. गलत। C ON हो तो D OFF होना चाहिए, इसलिए दोनों साथ ON नहीं हो सकते।\n\nB. सही। A और B दोनों ON हो सकते हैं; C और D तब OFF हैं और दोनों सशर्त नियम पूरे हैं। यदि A और B दोनों OFF हों, तो ठीक दो ON के लिए C और D दोनों चाहिए, जो असंभव है।\n\nC. गलत। A ON और B OFF से समान स्थिति का नियम टूटता है।\n\nD. गलत। B ON और A OFF से भी समान स्थिति का नियम टूटता है।"
+      }
+    }
+  }
+]

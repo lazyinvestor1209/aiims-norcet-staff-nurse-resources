@@ -1,0 +1,26 @@
+{
+  "status": "author checked; independent bilingual peer pending",
+  "comparisonRows": 2850,
+  "normalizedCollisionCount": 0,
+  "count": 30,
+  "difficulty": {
+    "easy": 15,
+    "medium": 12,
+    "difficult": 3
+  },
+  "answerKeys": {
+    "A": 7,
+    "B": 7,
+    "C": 8,
+    "D": 8
+  },
+  "englishRationales": 120,
+  "hindiRationales": 120,
+  "sourceUrls": [
+    "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28",
+    "https://rrbbilaspur.gov.in/file/recruitment/Final-Detailed%20CEN%2009-2025%20Level-1-updated%20on%2030.01.2026%20%285%29.pdf#page=28",
+    "https://wcr.indianrailways.gov.in/wcr-view/HQ/Head%20Quarter/1770725910987-Eng.pdf#page=31"
+  ],
+  "notes": "Exact normalized comparisons retain symbol-sensitive option equality; checked semantic objectives including replacement of blocked-cell route overlap.",
+  "sha256": "02c5d79455acba4f2cc455a93ebb28ffc571414a0d2b12058fa0839fbd811c45"
+}
