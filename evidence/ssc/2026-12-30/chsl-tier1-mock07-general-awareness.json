@@ -535,7 +535,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT senior secondary Physics syllabus, properties of bulk matter https://www.ncert.nic.in/desm/pdf/desm_s_physics.pdf#page=4. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT senior secondary Physics syllabus, properties of bulk matter https://www.ncert.nic.in/desm/pdf/desm_s_physics.pdf#page=4. OpenStax University Physics, Pascal principle and hydraulic system equation https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics and Physics pressure-volume work (volume = area × displacement) https://openstax.org/books/physics/pages/12-2-first-law-of-thermodynamics-thermal-energy-and-work. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "chsl-2026-tier1"
@@ -695,7 +695,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Exploring Society India and Beyond, Himalayas https://ncert.nic.in/textbook/pdf/gees101.pdf#page=4. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. NCERT Exploring Society India and Beyond, Himalayas https://ncert.nic.in/textbook/pdf/gees101.pdf#page=4. National Institute of Hydrology (India), combined rainfall/snow/glacier streamflow https://www.nihroorkee.gov.in/scientific-divisions__climatehydrologydivision__Laboratories-Centre.html and SCERT Telangana Indian Rivers and Water Resources https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20social%20-%20em-%2020.pdf#page=72. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "chsl-2026-tier1"
@@ -739,27 +739,27 @@
     "id": "ssc:chsl-t1-m07-g24",
     "chapterId": "ga-polity",
     "topicId": "parliamentary-composition",
-    "objective": "Apply separate age requirements for each House under Article 84",
+    "objective": "Apply citizenship and separate age requirements for Lok Sabha and Rajya Sabha under Article 84",
     "difficulty": "difficult",
-    "text": "A 28-year-old Indian citizen satisfies all non-age requirements to contest either House of Parliament. Under Article 84, which House or Houses meet the minimum-age condition?",
+    "text": "Four prospective parliamentary candidates are P (24, Indian citizen), Q (28, Indian citizen), R (32, not an Indian citizen), and S (32, Indian citizen). Considering only the citizenship and minimum-age conditions under Article 84, which classification is correct?",
     "options": [
-      "Rajya Sabha only",
-      "Lok Sabha only",
-      "Both Houses",
-      "Neither House"
+      "P meets Lok Sabha conditions; Q and S meet both Houses' conditions",
+      "Q meets Lok Sabha only; S meets both Houses' conditions",
+      "Q and R meet Lok Sabha only; S meets both Houses' conditions",
+      "R and S meet both Houses' conditions; P and Q meet neither"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. The Rajya Sabha minimum is 30. The hypothetical person is only 28 and cannot pass this age test.\n\nB. Correct. The Lok Sabha minimum is 25 years, so 28 satisfies that condition. The Rajya Sabha minimum is 30, so 28 does not satisfy that condition. Therefore the age test is passed only for the Lok Sabha.\n\nC. Incorrect. The Lok Sabha age condition is satisfied, but the Rajya Sabha condition is not. Both is incorrect.\n\nD. Incorrect. The individual already exceeds the 25-year minimum for Lok Sabha, so neither is incorrect.",
+    "rationale": "A. Incorrect. P is below 25, so fails the Lok Sabha age condition. Q is below 30 and therefore does not meet the Rajya Sabha minimum.\n\nB. Correct. The age thresholds are 25 for Lok Sabha and 30 for Rajya Sabha, and Indian citizenship is required. P is too young for either. Q meets citizenship and the Lok Sabha age threshold only. R fails citizenship. S meets citizenship and both age thresholds. Other legal qualifications are outside this question.\n\nC. Incorrect. R is not an Indian citizen and cannot satisfy the stated conditions for either House, even though R is 32.\n\nD. Incorrect. R fails citizenship. Q is an Indian citizen aged 28, so Q satisfies the stated Lok Sabha conditions. The classification therefore incorrectly includes R and excludes Q.",
     "optionRationales": [
-      "The Rajya Sabha minimum is 30. The hypothetical person is only 28 and cannot pass this age test.",
-      "The Lok Sabha minimum is 25 years, so 28 satisfies that condition. The Rajya Sabha minimum is 30, so 28 does not satisfy that condition. Therefore the age test is passed only for the Lok Sabha.",
-      "The Lok Sabha age condition is satisfied, but the Rajya Sabha condition is not. Both is incorrect.",
-      "The individual already exceeds the 25-year minimum for Lok Sabha, so neither is incorrect."
+      "P is below 25, so fails the Lok Sabha age condition. Q is below 30 and therefore does not meet the Rajya Sabha minimum.",
+      "The age thresholds are 25 for Lok Sabha and 30 for Rajya Sabha, and Indian citizenship is required. P is too young for either. Q meets citizenship and the Lok Sabha age threshold only. R fails citizenship. S meets citizenship and both age thresholds. Other legal qualifications are outside this question.",
+      "R is not an Indian citizen and cannot satisfy the stated conditions for either House, even though R is 32.",
+      "R fails citizenship. Q is an Indian citizen aged 28, so Q satisfies the stated Lok Sabha conditions. The classification therefore incorrectly includes R and excludes Q."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Constitution of India Article 84(b) https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=71. Author factual and solution checks complete; independent peer review pending."
+      "reference": "Original mock-exclusive syllabus-aligned practice; no PYQ claim. SSC CHSL 2026 official regional notice §13.10 pp21–22 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Constitution of India Article 84(a) and (b) https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=71. Author factual and solution checks complete; independent peer review pending."
     },
     "examProfiles": [
       "chsl-2026-tier1"
