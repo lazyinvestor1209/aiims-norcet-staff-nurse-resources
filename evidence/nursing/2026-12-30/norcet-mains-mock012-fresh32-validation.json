@@ -102,6 +102,30 @@
   ],
   "questionCount": 32,
   "optionRationales": 128,
-  "distinctSources": 30,
-  "reviewGate": "Independent clinical and source verification, semantic and exact dedup against complete active chapter pool and selected 128; no reviewed=true until pass."
+  "distinctSources": 32,
+  "reviewGate": "Independent clinical and source verification, semantic and exact dedup against complete active chapter pool and selected 128; no reviewed=true until pass.",
+  "revision": 2,
+  "revisedQuestionNumbers": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    16,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    30,
+    32
+  ],
+  "revisionNotes": "Reworked realistic distractors and context-specific decisions for medium/difficult questions. Replaced Q12 prenatal growth, Q13 PD peritonitis, Q30 opioid bowel plan to remove cross-semantic clues; preserved keys and difficulty allocation. Exact primary-source locators refined. Independent peer review required."
 }

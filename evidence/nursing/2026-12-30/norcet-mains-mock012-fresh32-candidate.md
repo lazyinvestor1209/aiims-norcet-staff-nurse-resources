@@ -73,116 +73,116 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/ng31/resources/car
 
 </details>
 
-## Q4. A post-operative adult using prescribed graduated anti-embolism stockings develops a new painful blister under one stocking. Under NICE NG89, which action should the nurse take?
+## Q4. A postoperative patient using prescribed anti-embolism stockings has new painful skin marking over one ankle. The patient remains at significant VTE risk. Under NICE NG89, which plan balances prevention with the new skin finding?
 Chapter: Cardiovascular-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Stop using the stockings, assess the skin and notify the team about an appropriate alternative.
-- B. Wait for the planned daily inspection since the patient is still immobile.
-- C. Apply a smaller stocking to improve the compression gradient.
-- D. Cover the blister with a pad and pull the same stocking tightly over it.
+- A. Stop the stockings, examine the affected skin and discuss suitability of intermittent pneumatic compression.
+- B. Re-measure the limb and refit a stocking immediately over the new painful marking.
+- C. Continue the current stocking with more frequent skin checks until mobility improves.
+- D. Remove both stockings during the day and restart the same garment at night without reassessment.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: A
 
-- A. The guideline recommends stopping these stockings on skin injury or discomfort. The team can consider mechanical alternatives, such as intermittent pneumatic compression, if suitable.
-- B. New pain or skin injury calls for action now, not at a later scheduled inspection.
-- C. A smaller garment can increase harmful local pressure.
-- D. Padding alone does not remove the reason to stop compression when blistering is present.
+- A. NG89 1.3.9 advises discontinuing stockings when marking, blistering, colour change, pain or discomfort occurs. VTE risk remains relevant, so discuss an alternative with the team.
+- B. Re-measuring is useful for changed limb size but does not address the current indication to stop stockings.
+- C. More frequent inspection is useful in high-risk skin, but continuing a garment causing painful marking does not follow this recommendation.
+- D. The important distinction is stopping the implicated device and reassessing, not moving its use to night.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng89/resources/venous-thromboembolism-in-over16s-reducing-the-risk-of-hospitalacquired-deep-vein-thrombosis-or-pulmonary-embolism-pdf-1837703092165#page=12)
 
 </details>
 
-## Q5. A patient with diabetes has a small superficial foot wound. After clinical assessment there is no warmth, spreading redness, swelling, purulent discharge or other evidence of infection. The nurse is asked about antibiotics purely to prevent future diabetic foot infection. Which statement is consistent with NICE NG19?
+## Q5. An adult with diabetes has an assessed, uninfected superficial foot ulcer. The nurse is reviewing prevention advice and the foot-protection referral. Which approach follows NICE NG19?
 Chapter: Endocrine-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Antibiotic treatment is needed until every bacterium on the wound surface is eliminated.
-- B. A preventive antibiotic course is required for every diabetic foot wound.
-- C. Antibiotics are not indicated solely to prevent infection; arrange the appropriate foot-care assessment and safety-netting.
-- D. The absence of infection means foot assessment and follow-up are unnecessary.
+- A. Request a short oral antibiotic course solely because an ulcer is present.
+- B. Request prophylactic topical antibiotic treatment to prevent clinical infection.
+- C. Arrange appropriate foot care, wound assessment and safety-netting, without prophylactic antibiotics for the uninfected ulcer.
+- D. Delay the foot-protection referral until clinical signs of infection emerge.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. Colonisation is not the same as clinical infection and antibiotics are not used simply to sterilise a wound.
-- B. Diabetes does not by itself establish an indication for preventive systemic antibiotics.
-- C. Uninfected wounds still need appropriate protection, assessment and follow-up, but prophylactic antibiotics are not recommended solely to prevent infection.
-- D. A noninfected diabetic wound may still progress or have vascular or neuropathic problems.
+- A. Ulceration alone does not establish an infectious indication for systemic antibiotics.
+- B. The prevention recommendation is against offering antibiotics to prevent diabetic foot infection; local wound care is a separate decision.
+- C. NG19 distinguishes a clinically infected diabetic foot wound from an uninfected one. Antibiotics are not used merely to prevent infection; appropriate foot care and timely review remain important.
+- D. An active diabetic foot problem needs assessment even when there is no current clinical infection.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng19/resources/visual-summary-pdf-6954030109#page=1)
 
 </details>
 
-## Q6. An adult with reduced hearing asks whether a nurse should use a manual ear syringe for removal of obstructing wax. The service follows NICE NG98. Which plan is appropriate?
+## Q6. A trained ear-care nurse is preparing an adult for a first attempt at electronic ear irrigation. The nurse has assessed the ear and excluded relevant contraindications. According to NICE NG98, when can prescribed wax-softening preparation be used?
 Chapter: Eye-and-ENT-Nursing
 Difficulty: Medium
 Priority: High yield
 
-- A. Use the manual syringe if there is no current pain.
-- B. Use a household syringe with warmed water at home.
-- C. Advise inserting a cotton bud deeply as an alternative.
-- D. Refer to a trained practitioner using appropriate available methods after contraindications are considered, rather than manual ear syringing.
+- A. Only after the first irrigation attempt has failed.
+- B. Only after exactly seven days of pretreatment, regardless of the product or assessment.
+- C. Only when the second attempt is unsuccessful, before referral.
+- D. Either immediately before irrigation or during the preceding period of up to five days.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: D
 
-- A. The guideline excludes manual ear syringing even when pain is absent.
-- B. Unsupervised syringing bypasses the necessary assessment and equipment requirements.
-- C. A cotton bud may push material further in or injure the ear canal.
-- D. Suitable methods may include electronic irrigation or microsuction performed by competent staff with appropriate equipment and checks.
+- A. Softener pretreatment can precede the first attempt; it is not restricted to a failed attempt.
+- B. The stated guideline does not require a fixed seven-day course.
+- C. Preparatory treatment is relevant before initial irrigation; two failed attempts require specialist referral.
+- D. For electronic irrigation NICE permits wax softeners just before the procedure or for up to five days in advance. A failed attempt has its own subsequent protocol.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=15)
 
 </details>
 
-## Q7. An adult at high risk of refeeding problems has normal initial serum phosphate and magnesium. Specialist-directed nutrition is started cautiously. Which laboratory plan under NICE CG32 detects early electrolyte depletion despite those initial results?
+## Q7. Two adults are receiving specialist-directed nutrition support under NICE CG32 Table 2. Patient P remains at high risk of refeeding problems during initiation. Patient Q has no ongoing refeeding risk but is still metabolically unstable. Which magnesium and phosphate monitoring schedule best matches the table for these two stages?
 Chapter: Nutrition-and-Dietetics
 Difficulty: Difficult
 Priority: High yield
 
-- A. Check both daily initially while refeeding risk persists, then reduce frequency according to stability.
-- B. Repeat them weekly from the first day because baseline values were normal.
-- C. Measure phosphate and magnesium only if severe weakness occurs.
-- D. Measure only serum sodium to infer whether phosphate and magnesium are falling.
+- A. P: daily; Q: three times per week until stable.
+- B. P: three times per week; Q: daily until stable.
+- C. P: twice weekly; Q: weekly even before stability.
+- D. P: daily; Q: every two to four weeks before stability.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: A
 
-- A. NICE specifies baseline and daily phosphate/magnesium measurements when refeeding risk exists, with reduced frequency after stability. Insulin-driven shifts may reveal depletion after nutrition resumes.
-- B. Initial normal values cannot exclude later intracellular shifts after feeding; weekly testing is too infrequent during the high-risk phase.
-- C. Waiting for severe symptoms may miss a hazardous biochemical change.
-- D. Sodium cannot act as a substitute measurement for either magnesium or phosphate.
+- A. Table 2 distinguishes daily checks when refeeding risk exists from a three-times-weekly schedule before stability, followed by weekly testing once stable. Normal initial values alone do not exclude depletion.
+- B. The higher monitoring intensity belongs to the refeeding-risk phase; the schedules are reversed.
+- C. Twice-weekly measurements refer to another parameter in the table; weekly checks are for after stability.
+- D. Two-to-four-week intervals apply to some trace elements in the monitoring table, not magnesium and phosphate in unstable nutrition support.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/cg32/resources/nutrition-support-for-adults-oral-nutrition-support-enteral-tube-feeding-and-parenteral-nutrition-pdf-975383198917#page=22)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/cg32/chapter/Recommendations)
 
 </details>
 
-## Q8. A patient after bladder surgery has an indwelling urinary catheter and the urologist anticipates clot-related obstruction. Another patient has uncomplicated catheter drainage. Under CDC CAUTI guidance, how should their irrigation plans differ?
+## Q8. A urology ward uses CDC CAUTI guidance. Patient P has a prescribed postoperative catheter and the team expects clot obstruction after bladder surgery. Patient Q needs an ordinary indwelling catheter with free drainage and no anticipated obstruction. Which paired irrigation plan should the nurse verify?
 Chapter: Renal-and-Urinary-System
 Difficulty: Difficult
 Priority: High yield
 
-- A. Use routine open-system antimicrobial irrigation in both patients.
-- B. Do not consider irrigation in either patient, even when blockage is anticipated.
-- C. Disconnect the drainage tubing in the post-surgical patient periodically to irrigate it.
-- D. Use prescribed closed continuous irrigation when obstruction is anticipated; do not routinely irrigate the uncomplicated catheter.
+- A. P: intermittent open irrigation after disconnecting the drainage system; Q: no routine irrigation.
+- B. P: closed continuous irrigation; Q: scheduled antibiotic bladder irrigation for infection prevention.
+- C. P: no irrigation until complete blockage; Q: scheduled closed irrigation to prevent infection.
+- D. P: closed continuous irrigation under the clinical order; Q: no routine bladder irrigation.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: D
 
-- A. Routine antimicrobial bladder irrigation is not recommended and opening systems introduces contamination risk.
-- B. The guidance distinguishes anticipated blockage from uncomplicated drainage, so avoiding all irrigation misses a clinical exception.
-- C. Disconnection breaks the protected collection pathway and is not the recommended closed irrigation approach.
-- D. Anticipated bleeding-related obstruction is a recognised exception. Closed continuous irrigation may be used under the prescribed urology plan; the other patient's catheter should not be irrigated simply as routine infection prevention.
+- A. An open/disconnected system does not follow the closed-continuous exception for anticipated obstruction.
+- B. The first part is appropriate, but routine antimicrobial irrigation in Q is not recommended.
+- C. This reverses the relevant indication: suspected future obstruction justifies the prescribed closed strategy, while uncomplicated drainage does not.
+- D. CDC III.H/H.1 does not recommend routine irrigation but makes an exception for anticipated obstruction; closed continuous irrigation is suggested in that specific context. Routine antimicrobial irrigation is not recommended.
 
 Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html)
 
@@ -257,49 +257,49 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/ng71/resources/par
 
 </details>
 
-## Q12. Immediately after vaginal birth, the midwife needs an objective estimate of blood loss. According to the WHO 2025 postpartum haemorrhage recommendations, which method supports early recognition?
+## Q12. A woman with a singleton pregnancy is 29 weeks pregnant, and she is not already having regular growth scans. The midwife's symphysis-to-fundal-height measurement is now small for gestational age. Under NICE NG201, which additional assessment should the nurse facilitate?
 Chapter: Obstetric-and-Midwifery-Nursing
 Difficulty: Medium
 Priority: High yield
 
-- A. Estimate only from the mother's verbal description.
-- B. Wait until severe pallor is visible before measuring blood loss.
-- C. Use a calibrated collection drape as indicated by the birth-care protocol.
-- D. Rely on the total amount of IV fluids given.
+- A. Routine growth ultrasound only after 36 weeks, because the pregnancy is singleton.
+- B. Repeat the fundal measurement at the next routine appointment without assessing whether an ultrasound is indicated.
+- C. Ultrasound for fetal growth and wellbeing, with urgency based on accompanying clinical findings.
+- D. An ultrasound solely for placental location, without evaluating fetal growth or wellbeing.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. The mother may not be able to estimate the amount of bleeding accurately.
-- B. Pallor may appear after significant loss, so waiting can delay urgent care.
-- C. A calibrated drape collects blood so it can be measured. Objective blood loss assessment supports timely detection together with vital signs.
-- D. IV fluid volume is neither a measurement of blood lost nor a reliable substitute for observation.
+- A. The guidance does not defer an abnormal growth assessment to a fixed later gestation.
+- B. A subsequent measurement may be useful, but it does not substitute for the indicated assessment of fetal growth.
+- C. NG201 1.2.32 identifies a small fundal height as an indication to offer growth and wellbeing ultrasound. Reduced movements or raised maternal BP can affect urgency.
+- D. Placental location alone does not answer the concern about reduced growth.
 
-Clinical reference: [Source](https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941#page=29)
 
 </details>
 
-## Q13. A clinician has ordered a urine culture from a patient with a catheter and a closed drainage system. The urine sampling port is intact. Which collection method follows CDC CAUTI guidance?
+## Q13. An adult receiving continuous ambulatory peritoneal dialysis notices cloudy drained dialysate, but temperature is normal and abdominal pain is mild. Under the Peritoneal Dialysis Society of India consensus, which immediate assessment pathway is appropriate?
 Chapter: Renal-and-Urinary-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Clean the needleless sampling port and withdraw fresh urine aseptically with suitable sterile equipment.
-- B. Pour a sample from the previously accumulated drainage bag urine.
-- C. Collect urine by opening the connection between catheter and bag.
-- D. Disconnect the tubing and wait for urine to drip directly into an open cup.
+- A. Treat the finding as suspected peritonitis: notify the dialysis team promptly, arrange effluent cell count, differential, Gram stain and culture, and support protocol-directed treatment after specimens are collected.
+- B. Wait for both fever and severe abdominal pain before arranging an effluent sample.
+- C. Arrange an effluent culture alone and defer clinical management until its result is available.
+- D. Check the catheter exit site only; if it is normal, continue routine exchanges without peritonitis assessment.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: A
 
-- A. The sampling port provides an aseptic approach to a small fresh sample without breaking the collection system; use the validated port-specific method.
-- B. Old bag urine can reflect microbial growth in the collection system and is not the recommended fresh culture sample.
-- C. Disconnecting an intact system is unnecessary and may introduce contamination.
-- D. This breaks the closed system and increases risks of contamination.
+- A. Cloudy dialysate requires prompt evaluation for peritonitis even if fever is absent. Obtain the appropriate effluent tests and do not delay clinician-directed treatment while awaiting laboratory results.
+- B. Absence of fever or marked pain does not exclude peritonitis; waiting risks delayed treatment.
+- C. Culture is important but a cell count and differential with Gram stain are also recommended; clinical action must not wait for the result.
+- D. An exit-site check is useful, but a normal site does not exclude intraperitoneal infection.
 
-Clinical reference: [Source](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html)
+Clinical reference: [Source](https://indianjnephrol.org/continuous-ambulatory-peritoneal-dialysis-peritonitis-guidelines-consensus-statement-of-peritoneal-dialysis-society-of-india-2020/)
 
 </details>
 
@@ -308,19 +308,19 @@ Chapter: Eye-and-ENT-Nursing
 Difficulty: Medium
 Priority: High yield
 
-- A. Offer a routine outpatient appointment in six months.
-- B. Reassure and recheck at the next annual visit.
-- C. Arrange referral for review within two weeks rather than sooner.
+- A. Refer urgently for review within two weeks.
+- B. Book specialist assessment within seven days.
+- C. Repeat the hearing assessment after 48 hours and arrange referral only if loss persists.
 - D. Refer immediately for specialist or emergency assessment within 24 hours.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: D
 
-- A. Sudden unexplained loss can reflect a rapidly time-sensitive inner-ear problem.
-- B. A year-long wait is inconsistent with urgent evaluation.
-- C. The two-week category applies to certain other presentations, not this recent sudden hearing loss.
-- D. Loss developing within three days and occurring within the previous 30 days qualifies for immediate referral under NICE NG98 when not explained by external or middle-ear causes.
+- A. The two-week pathway applies to specified older-onset or rapidly worsening cases, rather than this recent sudden hearing loss.
+- B. A seven-day delay exceeds the immediate referral time specified.
+- C. Waiting for persistent loss delays referral beyond the specified urgency; causes should be assessed promptly.
+- D. NICE NG98 classifies unexplained sudden hearing loss developing within three days and occurring in the preceding 30 days as needing immediate referral within 24 hours.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng98/resources/hearing-loss-in-adults-assessment-and-management-pdf-1837761878725#page=6)
 
@@ -349,26 +349,26 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/ng148/chapter/Reco
 
 </details>
 
-## Q16. After vaginal birth, objectively collected blood loss is 340 mL and the mother has abnormal vital signs with haemodynamic deterioration. In a service applying the WHO 2025 early postpartum haemorrhage criteria, what should the nurse do?
+## Q16. A maternity team applies the WHO 2025 early PPH criteria. A woman has measured blood loss 340 mL after vaginal birth, pulse 112/min and systolic BP 100 mmHg. Which interpretation correctly uses the shock index (pulse ÷ systolic BP) and early-action threshold?
 Chapter: Obstetric-and-Midwifery-Nursing
 Difficulty: Difficult
 Priority: High yield
 
-- A. Wait until objective measured loss reaches 500 mL before activating the response.
-- B. Activate the postpartum-haemorrhage clinical response now and support the immediate treatment bundle.
-- C. Record only the blood loss and arrange reassessment at the end of the shift.
-- D. Treat only the abnormal vital signs while disregarding ongoing bleeding.
+- A. Shock index 0.89; this falls below 1, so the 300 mL criterion does not apply despite the pulse.
+- B. Shock index 1.12; measured loss ≥300 mL with warning signs meets early-action criteria, so activate the PPH response now.
+- C. Shock index 1.12; the result establishes that the objective criterion still requires 500 mL.
+- D. Shock index 0.12; the objective criterion can be met only when the index exceeds 2.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: B
 
-- A. The updated WHO criteria support early action at 300 mL when there are abnormal vital signs; waiting for a larger loss delays treatment.
-- B. The measured loss is over 300 mL and there are abnormal signs, satisfying the stated early-action context. Alert the team and support protocol-directed measures immediately, including assessment and escalation.
-- C. Haemodynamic deterioration requires immediate assessment and coordinated action, not deferred routine review.
-- D. Both the objective bleeding measurement and physiological changes guide urgent management.
+- A. The ratio is reversed. In addition, pulse above 100/min is itself a warning sign in the named threshold pathway.
+- B. Shock index = 112 ÷ 100 = 1.12. It exceeds 1, and pulse is also above 100/min; measured loss is above 300 mL. The WHO criteria support immediate activation of the clinical response. Clinical judgement may require action even before a numerical threshold is reached.
+- C. The calculated index is right but the 500 mL threshold alone is not required when the measured loss is at least 300 mL with a warning sign.
+- D. Subtracting 1 from the ratio is incorrect, and the threshold described by WHO is above 1, not 2.
 
-Clinical reference: [Source](https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage)
+Clinical reference: [Source](https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/bleeding-after-birth-provider-guide.pdf#page=44)
 
 </details>
 
@@ -437,30 +437,30 @@ Correct answer: D
 - C. Surface hygiene remains important but does not replace airborne infection control.
 - D. Effective ventilation dilutes and removes infectious aerosols; it works with triage, separation, treatment and appropriate respiratory protection.
 
-Clinical reference: [Source](https://tbksp.who.int/en/node/2587)
+Clinical reference: [Source](https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf#page=81)
 
 </details>
 
-## Q20. An adult is admitted with mild acute pancreatitis, is no longer vomiting and has no other identified contraindication to oral intake. The ward practice previously kept every patient with pancreatitis fasting regardless of symptoms. What should the nurse discuss under NICE NG104?
+## Q20. An adult with moderately severe acute pancreatitis cannot meet nutritional needs orally. Enteral nutrition is feasible and has no identified contraindication. Under NICE NG104, which nutrition-support plan should the nurse expect the team to consider?
 Chapter: Hepatobiliary-and-Pancreatic-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Maintain fasting until discharge in every case.
-- B. Start parenteral nutrition routinely despite safe oral intake.
-- C. Discuss appropriate oral intake rather than withholding food automatically.
-- D. Administer IV fluids only until pancreatic enzymes reach normal values regardless of clinical condition.
+- A. Start parenteral nutrition immediately as the preferred route in moderately severe pancreatitis.
+- B. Withhold enteral nutrition until serum pancreatic enzymes return to normal even if feeding is feasible.
+- C. Start enteral nutrition within 72 hours of presentation and work toward meeting requirements; reserve parenteral nutrition for failure or contraindication.
+- D. Begin prescribed enteral nutrition only after seven days of inadequate oral intake.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. Acute pancreatitis alone is not a justification for prolonged fasting.
-- B. Parenteral nutrition is not a routine substitute for safe oral or enteral feeding.
-- C. NICE advises against automatic food withholding in acute pancreatitis unless a clear reason exists, such as ongoing vomiting. Intake is adjusted to clinical status and the team plan.
-- D. Support and monitor hydration, but do not make normal enzyme values a universal precondition for feeding.
+- A. Severity alone does not make parenteral nutrition the first route when enteral feeding is feasible.
+- B. The guideline does not require enzyme normalisation before safe enteral support.
+- C. NG104 1.2.6 and 1.2.7 support early enteral nutrition for moderately severe or severe disease, with parenteral support reserved for instances when the enteral route fails or is contraindicated.
+- D. The specified early window is within 72 hours of presentation, not a seven-day waiting interval.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng104/evidence/full-guideline-pdf-6535536157#page=159)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng104/resources/pancreatitis-pdf-66141537952453#page=9)
 
 </details>
 
@@ -469,90 +469,90 @@ Chapter: Immunology-Allergy-and-Rheumatology
 Difficulty: Medium
 Priority: High yield
 
-- A. Urgent specialist assessment without using the negative laboratory findings to delay referral.
-- B. Discharge from follow-up because rheumatoid arthritis is excluded by both negative antibodies.
-- C. Wait until antibodies become positive before referring.
-- D. Recommend only an annual joint assessment irrespective of ongoing swelling.
+- A. Urgent specialist assessment, with appropriate investigations conducted without delaying referral.
+- B. Arrange hand and foot X-rays first and defer the referral until images confirm erosions.
+- C. Arrange repeat anti-CCP and rheumatoid factor testing before deciding whether a referral is justified.
+- D. Arrange routine non-urgent referral only because acute-phase markers are normal.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: A
 
-- A. Multiple small joints with unexplained persistent synovitis meet the urgent referral context. Negative serology and normal inflammatory markers do not exclude inflammatory joint disease.
-- B. Seronegative inflammatory arthritis is possible; tests must be interpreted in the clinical context.
-- C. Waiting for a laboratory change can delay diagnosis and disease-modifying care.
-- D. Persistent synovitis requires timely assessment rather than routine annual monitoring.
+- A. Multiple small joints with unexplained persistent synovitis qualify for urgent referral in NG100. Investigations can help diagnosis but are not prerequisites to referral; normal markers and negative antibodies do not rule out inflammatory arthritis.
+- B. X-rays may assist investigation but urgent referral should not wait for radiographic damage.
+- C. Serology alone cannot exclude rheumatoid arthritis or justify delaying assessment of persistent synovitis.
+- D. Normal acute-phase markers do not remove the urgent-referral criterion associated with the clinical small-joint pattern.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng100/resources/rheumatoid-arthritis-in-adults-management-pdf-66141531233989#page=6)
 
 </details>
 
-## Q22. A falls-prevention team is reviewing an exercise programme for older adults whose balance and strength vary considerably. One proposal uses the same unchanging exercise intensity for every participant. Under NICE NG249, which modification should the nurse advocate?
+## Q22. A falls-prevention team is comparing exercise plans for older adults whose balance and strength vary. Which plan best matches the complete exercise-programme recommendation in NICE NG249?
 Chapter: Geriatric-Nursing
 Difficulty: Medium
 Priority: High yield
 
-- A. Keep an identical exercise dose for all participants regardless of performance.
-- B. Use trained supervision and tailor progressive balance, coordination and strengthening activities to each person's abilities, with regular review.
-- C. Replace balance exercises with only passive stretching for every participant.
-- D. Increase difficulty by a fixed amount each visit without reassessing safety.
+- A. Trained delivery of a common fixed-intensity functional programme with individual review only at the end.
+- B. Trained delivery, individually tailored progressive functional balance, coordination and strength work, with regular progress reviews.
+- C. Individually chosen functional exercises at an unchanged intensity without progress reviews.
+- D. Individually progressive stretching only, with frequent review but without balance or strength work.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: B
 
-- A. A uniform programme overlooks differences in function, goals and risks.
-- B. The programme should address functional risk factors and progress in response to individual ability. Regular review helps the trained team adjust difficulty safely.
-- C. Stretching alone does not address all relevant functional components, such as balance and strength.
-- D. Progression should follow individual performance and assessment, not an unchanging calendar-based increase.
+- A. Training and functional content are helpful, but identical fixed intensity and no interim review miss individual progression.
+- B. NG249's exercise recommendation combines trained delivery, individual progression, functional components related to falling, and regular review. These safeguards act together.
+- C. Individual choice is useful, but unchanged intensity and absent progress reviews miss the recommended adaptive approach.
+- D. Progression and review alone do not replace the functional components relevant to falling, including balance, coordination, strength and power.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng249/resources/falls-assess-ment-and-prevention-in-older-people-and-in-people-50-and-over-at-higher-risk-pdf-66143964997573#page=12)
 
 </details>
 
-## Q23. A stable adult has an abnormal prothrombin-time ratio of 1.8, no clinical bleeding, no planned procedure with bleeding risk and no need for reversal of a vitamin K antagonist. Fresh frozen plasma is suggested solely to normalise the laboratory result. Under NICE NG24, how should the nurse respond?
+## Q23. Two stable adults have prothrombin-time ratios of 1.8 and no need for vitamin K antagonist reversal. Patient P has no bleeding and no planned invasive procedure carrying bleeding risk. Patient Q has clinically significant bleeding but no major haemorrhage. Under NICE NG24, which paired interpretation of fresh frozen plasma (FFP) is appropriate?
 Chapter: Hematology-and-Blood-Disorders
 Difficulty: Difficult
 Priority: High yield
 
-- A. Give plasma immediately because the ratio is greater than 1.5 regardless of context.
-- B. Use platelets instead whenever the prothrombin time is prolonged.
-- C. Clarify the prescription with the team; this isolated abnormal result without bleeding or a relevant procedure is not an indication for routine fresh frozen plasma.
-- D. Give red cells to correct the prolonged clotting test regardless of haemoglobin.
+- A. P: consider FFP; Q: withhold FFP because the PT ratios are the same.
+- B. P: consider FFP based on the ratio alone; Q: consider FFP only after major haemorrhage develops.
+- C. P: do not offer FFP solely to correct the test; Q: consider FFP as part of assessment and clinician-directed management.
+- D. Neither patient qualifies because a prothrombin-time ratio must exceed 2.0 before FFP is considered.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. The ratio threshold is considered within the clinical bleeding context; it is not a stand-alone trigger for all patients.
-- B. Platelets address platelet-related haemostasis problems, not isolated coagulation-factor test abnormalities simply because a ratio is high.
-- C. NICE excludes plasma just to correct abnormal coagulation in non-bleeding people without a procedure carrying significant bleeding risk. Investigate the cause and reassess individual indications.
-- D. Red cells improve oxygen-carrying capacity and are not used simply to correct the prothrombin-time ratio.
+- A. Identical test values are not identical clinical indications; the current bleeding finding distinguishes the two.
+- B. An abnormal value alone does not justify FFP in P, and Q already meets the specific non-major bleeding consideration pathway.
+- C. The guideline restricts FFP consideration in clinically significant bleeding without major haemorrhage to abnormal coagulation results such as a PT ratio above 1.5, while an isolated abnormal result in a non-bleeding, nonprocedural patient should not be treated solely with FFP.
+- D. A PT ratio above 1.5 is the example threshold in the named recommendation; an arbitrary 2.0 threshold is not stated.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng24/evidence/full-guidance-pdf-2177160733#page=16)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=16)
 
 </details>
 
-## Q24. A vaccine refrigerator temperature record shows a freezing excursion affecting a batch of pentavalent vaccine. The vial monitors still indicate acceptable heat exposure. Under the Indian immunisation cold-chain handbook, what should the nurse recognise before use?
+## Q24. An Indian immunisation cold-chain team has segregated suspect pentavalent vaccine after a freezing excursion. A trained officer performs the approved shake test using an intentionally frozen-and-thawed control vial of the same product, maker and batch. The test vial's sedimentation rate is equal to the frozen control. Its heat-exposure vial monitor is acceptable. Which interpretation is correct?
 Chapter: Community-Health-Nursing
 Difficulty: Difficult
 Priority: High yield
 
-- A. An acceptable vial monitor excludes freezing injury.
-- B. Warm the vials and administer them once they look clear.
-- C. Discard all vaccine brands at the facility without investigating their susceptibility or the incident.
-- D. Segregate the affected batch, report the excursion and follow the authorised freeze-damage assessment procedure before any release.
+- A. The equal sedimentation means the test vial passes because the two samples are comparable.
+- B. The acceptable heat monitor overrides the shake-test finding, so the test vial can be released.
+- C. The equal sedimentation is inconclusive solely because both vials are of the same batch; repeat using another brand.
+- D. The shake test fails; retain the batch out of use and notify the cold-chain supervisor, despite the acceptable heat monitor.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: D
 
-- A. The vial monitor reflects cumulative heat exposure, not damage from freezing.
-- B. Returning the vial to normal temperature does not restore potency already lost from freezing.
-- C. Different products have different freezing sensitivity; assess the actual affected stock under the programme protocol rather than arbitrarily destroying unrelated supplies.
-- D. Pentavalent vaccine is freeze-sensitive. Its heat indicator does not establish safety after freezing; the trained cold-chain team should assess or discard affected stock according to programme instructions, including the applicable shake-test procedure if indicated.
+- A. Matching the rate of the known damaged control indicates failure, not successful recovery.
+- B. Acceptable heat exposure cannot exclude freeze damage and does not overrule the failed test.
+- C. Control and suspect samples should match antigen, manufacturer and batch; changing product would undermine the comparison.
+- D. In the Indian handbook, a suspect vial that settles at the same or a faster rate than the deliberately frozen control fails the test. Vial monitors reflect heat exposure, not freeze injury. Release decisions remain with the authorised cold-chain process.
 
-Clinical reference: [Source](https://cdn.who.int/media/docs/default-source/searo/india/publications/immunization-handbook-107-198-part2.pdf#page=16)
+Clinical reference: [Source](https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Health_Workers-English.pdf#page=84)
 
 </details>
 
@@ -575,7 +575,7 @@ Correct answer: B
 - C. A preventable hazard can be addressed before an actual adverse event occurs.
 - D. Public blame discourages reporting and may reveal confidential information; use the appropriate learning system.
 
-Clinical reference: [Source](https://www.who.int/teams/integrated-health-services/quality-of-care-and-patient-safety/patient-safety-guidance-and-tools)
+Clinical reference: [Source](https://www.who.int/publications/i/item/9789240010338)
 
 </details>
 
@@ -625,72 +625,72 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/ng5/resources/medi
 
 </details>
 
-## Q28. An adult with COPD has a prescribed pressurised metered-dose inhaler with spacer. During teaching, the patient releases three puffs into the spacer at once and then waits before breathing in. Which technique should the nurse demonstrate under NICE NG115?
+## Q28. A patient with COPD has a prescribed pressurised metered-dose inhaler with spacer, and three actuations are prescribed for the observed teaching session. Which delivery technique under NICE NG115 minimises delay and pooling of aerosol in the spacer?
 Chapter: Respiratory-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Release one puff at a time and inhale promptly after each puff; normal tidal breaths can be used as appropriate.
-- B. Release all puffs together, then wait several minutes before inhaling.
-- C. Shake the empty spacer instead of using the prescribed inhaler.
-- D. Hold the spacer away from the mouth while actuating each puff.
+- A. Actuate one puff, inhale promptly, then repeat that process separately for each remaining prescribed puff.
+- B. Deliver all three actuations into the spacer, then breathe through it for three cycles.
+- C. Deliver one puff, wait for the aerosol to settle, then inhale before repeating.
+- D. Deliver three puffs at short intervals while breathing in only after the last actuation.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: A
 
-- A. Separate actuations and prompt inhalation reduce avoidable loss of medicine within the spacer. NICE accepts normal tidal breathing as an option.
-- B. Multiple actuations and a long delay can reduce the effective delivered dose.
-- C. The spacer assists delivery but does not contain medicine by itself.
-- D. Correctly connecting and sealing the spacer is needed for delivery; holding it away defeats the intended technique.
+- A. The guideline advises single actuations with inhalation after each and minimal delay. Normal tidal breaths can be suitable when the patient's device and teaching assessment support them.
+- B. Combining several puffs before inhalation differs from the recommended separate-puff technique.
+- C. Waiting between actuation and inhalation defeats the minimal-delay advice and may increase aerosol loss.
+- D. The recommendation is inhalation after every individual actuation, not only after the final puff.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=28)
 
 </details>
 
-## Q29. After primary elective knee replacement, a patient was given a self-directed home rehabilitation plan. At follow-up the patient has persistent difficulty with everyday activities and is not meeting rehabilitation goals. There is no new acute surgical concern. Under NICE NG157, which rehabilitation option should the nurse facilitate?
+## Q29. After primary elective knee replacement, an adult is undertaking self-directed home rehabilitation. Follow-up confirms ongoing limitations in daily activities and failure to achieve the planned functional goals. There is no new acute surgical concern. According to NICE NG157, which rehabilitation change should the nurse coordinate?
 Chapter: Musculoskeletal-System
 Difficulty: Medium
 Priority: High yield
 
-- A. Discontinue rehabilitation because the initial home programme was ineffective.
-- B. Require the patient to manage without assistance before being allowed further help.
-- C. Repeat the same instructions indefinitely without review.
-- D. Arrange supervised individual or group outpatient rehabilitation suited to the patient's needs.
+- A. Continue self-directed rehabilitation alone with printed reminders but no additional supervised option.
+- B. Wait for a further routine review before offering supervision solely because the initial home programme was tried.
+- C. Provide only a new unsupervised exercise sheet without addressing ongoing daily activity limitations.
+- D. Offer supervised individual or group outpatient rehabilitation tailored to the functional limitations.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: D
 
-- A. Failure of a self-directed programme indicates the need to reassess support, not to abandon rehabilitation.
-- B. Functional limitations are a reason to provide appropriate help, not a barrier to receiving it.
-- C. Unchanged instructions may not address the cause of the difficulty.
-- D. NICE recommends supervised outpatient rehabilitation when functional difficulty persists or the initial self-directed plan does not achieve goals.
+- A. Reminders can help some people, but they do not address the explicit indications for supervised rehabilitation in this case.
+- B. The existing ongoing deficits and unmet goals warrant consideration of supervised care now rather than a blanket delay.
+- C. A sheet alone does not address the need for individually appropriate supervision.
+- D. NG157 1.10.5 recommends supervised outpatient rehabilitation when daily activities remain difficult, functional impairment requires specific care, or self-directed rehabilitation has not met goals.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng157/chapter/Recommendations)
 
 </details>
 
-## Q30. An adult thought to be in the last days of life reports breathlessness. Clinical review finds no known or clinically suspected symptomatic hypoxaemia. The team is planning comfort-focused care under NICE NG31. Which approach to oxygen is supported?
+## Q30. An adult with advanced cancer starts a prescribed strong opioid for persistent pain. The patient currently has no constipation, and oral medication is tolerated. Under NICE CG140, what bowel-care plan should the nurse confirm with the prescriber at initiation?
 Chapter: Oncology-and-Palliative-Care
 Difficulty: Medium
 Priority: High yield
 
-- A. Start oxygen routinely for every report of breathlessness irrespective of assessment.
-- B. Do not start oxygen automatically; assess contributing causes and individual comfort measures.
-- C. Escalate oxygen to maximum flow regardless of comfort or oxygenation.
-- D. Withhold all treatment for breathlessness because the person is dying.
+- A. A laxative prescription only after constipation has already persisted for several days.
+- B. A regular prescribed laxative plan, with counselling about adherence and further review.
+- C. A regular antiemetic instead of a laxative until bowel symptoms become established.
+- D. A plan to switch opioids first if constipation occurs rather than optimising laxative treatment.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: B
 
-- A. Oxygen does not necessarily relieve non-hypoxaemic breathlessness and can burden the person.
-- B. NG31 does not recommend routine oxygen for breathlessness in the absence of symptomatic hypoxaemia. The team should still assess causes and manage distress according to the care plan.
-- C. Oxygen delivery should be based on clinical need, not on an automatic high-flow rule.
-- D. Comfort-focused care actively addresses distress; avoiding unnecessary oxygen does not mean withholding symptom relief.
+- A. Waiting until established constipation misses the prevention recommendation.
+- B. CG140 recommends regular effective laxative treatment when strong opioids are started because constipation is very common. Teach adherence and monitor bowel function; review the actual regimen for the patient.
+- C. Antiemetics address nausea, not opioid-related bowel slowing; they do not replace the initial bowel-care plan.
+- D. The guideline recommends optimising laxative treatment before considering switching opioids for constipation.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng31/resources/care-of-dying-adults-in-the-last-few-days-of-life-pdf-1837387324357#page=16)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/cg140/resources/palliative-care-for-adults-strong-opioids-for-pain-relief-pdf-35109564116677#page=8)
 
 </details>
 
@@ -717,25 +717,25 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/cg174/chapter/Reco
 
 </details>
 
-## Q32. A non-bleeding adult who does not require chronic regular transfusion and has no acute coronary syndrome is managed using a restrictive red-cell strategy under NICE NG24. After the first prescribed red-cell unit, haemoglobin has reached 82 g/L and clinical symptoms have improved. What is the next appropriate team-directed step?
+## Q32. Two non-bleeding adults are being assessed for red-cell transfusion under NICE NG24. Patient P has no major haemorrhage, acute coronary syndrome or chronic regular transfusion requirement; Patient Q has acute coronary syndrome. Which paired guideline threshold and post-transfusion target (g/L) should the nurse recognise for team consideration?
 Chapter: Hematology-and-Blood-Disorders
 Difficulty: Difficult
 Priority: High yield
 
-- A. Clinically reassess and review the haemoglobin before deciding whether any additional units are necessary.
-- B. Automatically give a second unit because every transfusion episode requires two units.
-- C. Transfuse additional units until haemoglobin exceeds 140 g/L irrespective of clinical status.
-- D. Assume the first unit was ineffective because haemoglobin is not within every laboratory's adult reference range.
+- A. P: threshold 70, target 70–90; Q: threshold 80, target 80–100.
+- B. P: threshold 80, target 80–100; Q: threshold 70, target 70–90.
+- C. P: threshold 70, target 70–90; Q: threshold 70, target 70–90.
+- D. P: threshold 80, target 80–100; Q: threshold 80, target 80–100.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: A
 
-- A. NG24 recommends consideration of one unit at a time for non-bleeding adults, followed by clinical and haemoglobin reassessment. For the stated restrictive context, 82 g/L lies within the usual 70–90 g/L target; any additional unit must have a separate clinical rationale.
-- B. Routine multi-unit transfusion can expose patients to unnecessary volume and transfusion risks.
-- C. A normal-reference-range target is not the stated restrictive approach.
-- D. The target of treatment is the individual's clinical need, not automatic normalisation of every laboratory value.
+- A. NG24 1.5.2 proposes 70 g/L with a target of 70–90 for the stated restrictive context; 1.5.3 identifies a different 80 g/L threshold and 80–100 target in acute coronary syndrome. Neither number replaces an individual clinical assessment or authorizes autonomous transfusion.
+- B. The two distinct recommended ranges have been reversed.
+- C. The standard restrictive recommendation excludes acute coronary syndrome; Q has its own stated range.
+- D. The acute coronary syndrome range should not automatically replace the standard restrictive target for P.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=20)
+Clinical reference: [Source](https://www.nice.org.uk/guidance/ng24/resources/blood-transfusion-pdf-1837331897029#page=11)
 
 </details>
