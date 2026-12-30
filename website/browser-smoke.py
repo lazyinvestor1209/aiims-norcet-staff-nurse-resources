@@ -2877,7 +2877,7 @@ def verify_held_ssc_mocks(browser):
     data=json.loads((site/'ssc-catalog.json').read_bytes())
     rows={q['id']:q for q in data['questions']}
     attempt_key='sarkaripe-exam:ssc:attempts:v1'
-    for mock_id in ('mts-2025-cbe-mock-03','cgl-2026-tier1-mock-09','chsl-2026-tier1-mock-05','cgl-2026-tier1-mock-10','chsl-2026-tier1-mock-06'):
+    for mock_id in ('mts-2025-cbe-mock-03','cgl-2026-tier1-mock-09','chsl-2026-tier1-mock-05','cgl-2026-tier1-mock-10','chsl-2026-tier1-mock-06','cgl-2026-tier1-mock-11','chsl-2026-tier1-mock-07','cgl-2026-tier1-mock-12'):
         mock=next(m for m in data['mocks'] if m['id']==mock_id)
         grouped=mock['profileId']=='mts-2025-cbe'
         mode='flexible' if grouped else 'strict'

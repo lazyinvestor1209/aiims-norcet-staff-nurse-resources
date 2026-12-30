@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m07-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a branch or component of a transport network to its associated larger route system",
+    "difficulty": "easy",
+    "text": "Station : Railway network :: Airport : ?",
+    "options": [
+      "Air transport network",
+      "Road repair workshop",
+      "Canal lock",
+      "Seaport harbour"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A station is a node in a railway network. An airport is a node in an air transport network.\n\nB. Incorrect. A road repair workshop is not the corresponding route-system node for an airport.\n\nC. Incorrect. A canal lock belongs to a waterway network.\n\nD. Incorrect. A seaport belongs to maritime transport, not the network served by an airport.",
+    "optionRationales": [
+      "A station is a node in a railway network. An airport is a node in an air transport network.",
+      "A road repair workshop is not the corresponding route-system node for an airport.",
+      "A canal lock belongs to a waterway network.",
+      "A seaport belongs to maritime transport, not the network served by an airport."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Classify three right-hand directional commands and identify an opposite turning direction",
+    "difficulty": "easy",
+    "text": "Which instruction differs from the other three in its direction of rotation?",
+    "options": [
+      "Turn clockwise 45°",
+      "Turn clockwise 90°",
+      "Turn anticlockwise 90°",
+      "Turn clockwise 135°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Clockwise 45° has the same rotational direction as the other clockwise commands.\n\nB. Incorrect. Clockwise 90° is also clockwise.\n\nC. Correct. Anticlockwise rotation is opposite to clockwise rotation; all the other commands specify clockwise motion.\n\nD. Incorrect. Clockwise 135° is also clockwise.",
+    "optionRationales": [
+      "Clockwise 45° has the same rotational direction as the other clockwise commands.",
+      "Clockwise 90° is also clockwise.",
+      "Anticlockwise rotation is opposite to clockwise rotation; all the other commands specify clockwise motion.",
+      "Clockwise 135° is also clockwise."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue alternating ends of a short ordered alphabet interval",
+    "difficulty": "easy",
+    "text": "Which letter comes next: F, K, G, J, H, ?",
+    "options": [
+      "G",
+      "L",
+      "K",
+      "I"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. G has already been used and is not the remaining high endpoint.\n\nB. Incorrect. L is outside the F–K interval.\n\nC. Incorrect. K was the first high endpoint.\n\nD. Correct. The pattern takes the low and high ends of F to K alternately: F,K then G,J then H,I. Thus I is next.",
+    "optionRationales": [
+      "G has already been used and is not the remaining high endpoint.",
+      "L is outside the F–K interval.",
+      "K was the first high endpoint.",
+      "The pattern takes the low and high ends of F to K alternately: F,K then G,J then H,I. Thus I is next."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a digit-letter label when letters represent reverse alphabet positions for a small specified set",
+    "difficulty": "easy",
+    "text": "In a code, A=26, B=25 and C=24. D continues the same rule. What is the code for BAD?",
+    "options": [
+      "2-1-4",
+      "25-26-23",
+      "25-26-24",
+      "26-25-23"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 2-1-4 uses ordinary forward alphabet positions.\n\nB. Correct. Positions count backward from A=26. D=23. Hence B=25, A=26, D=23.\n\nC. Incorrect. The final 24 represents C, not D.\n\nD. Incorrect. The first two codes are swapped.",
+    "optionRationales": [
+      "2-1-4 uses ordinary forward alphabet positions.",
+      "Positions count backward from A=26. D=23. Hence B=25, A=26, D=23.",
+      "The final 24 represents C, not D.",
+      "The first two codes are swapped."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify a great-aunt from the sibling of a stated grandparent",
+    "difficulty": "easy",
+    "text": "Uma is the sister of Riya's grandmother. How is Uma related to Riya?",
+    "options": [
+      "Mother",
+      "Great-aunt",
+      "Grandmother",
+      "Sister"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Uma is a sibling of Riya's grandmother, not Riya's parent.\n\nB. Correct. A grandparent's sister is a great-aunt (also called grandaunt). Thus Uma is Riya's great-aunt.\n\nC. Incorrect. Uma is the grandmother's sister, not the grandmother herself.\n\nD. Incorrect. Uma belongs to the grandparent generation, not Riya's sibling generation.",
+    "optionRationales": [
+      "Uma is a sibling of Riya's grandmother, not Riya's parent.",
+      "A grandparent's sister is a great-aunt (also called grandaunt). Thus Uma is Riya's great-aunt.",
+      "Uma is the grandmother's sister, not the grandmother herself.",
+      "Uma belongs to the grandparent generation, not Riya's sibling generation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Identify a person’s position relative to a landmark using two explicit opposite-facing local references",
+    "difficulty": "easy",
+    "text": "A post is directly in front of Rohan, who faces west. In which compass direction is Rohan from the post?",
+    "options": [
+      "North",
+      "West",
+      "South",
+      "East"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. North is perpendicular to the given east-west line.\n\nB. Incorrect. West is the direction from Rohan to the post, not the reverse.\n\nC. Incorrect. South is also perpendicular to that line.\n\nD. Correct. The post is west of Rohan because he faces west. Relative direction reverses when the reference point changes: Rohan is east of the post.",
+    "optionRationales": [
+      "North is perpendicular to the given east-west line.",
+      "West is the direction from Rohan to the post, not the reverse.",
+      "South is also perpendicular to that line.",
+      "The post is west of Rohan because he faces west. Relative direction reverses when the reference point changes: Rohan is east of the post."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Classify a basic solid by having two different types of nonplanar and plane surfaces",
+    "difficulty": "easy",
+    "text": "Which solid has one flat circular face and a curved dome, with no pointed vertex?",
+    "options": [
+      "Hemisphere",
+      "Cube",
+      "Cylinder",
+      "Cone"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A hemisphere is half a sphere; it has a flat circular face and a rounded dome without a point.\n\nB. Incorrect. A cube has six flat square faces and no curved dome.\n\nC. Incorrect. A cylinder has two circular plane ends, not one.\n\nD. Incorrect. A cone has a circular base and a pointed apex.",
+    "optionRationales": [
+      "A hemisphere is half a sphere; it has a flat circular face and a rounded dome without a point.",
+      "A cube has six flat square faces and no curved dome.",
+      "A cylinder has two circular plane ends, not one.",
+      "A cone has a circular base and a pointed apex."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Identify the month immediately preceding the first month of a named calendar quarter",
+    "difficulty": "easy",
+    "text": "Which month immediately precedes the first month of the fourth quarter of a calendar year?",
+    "options": [
+      "September",
+      "October",
+      "August",
+      "December"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A calendar year's fourth quarter is October–December. September is immediately before October.\n\nB. Incorrect. October starts the quarter and does not precede itself.\n\nC. Incorrect. August is two months before October.\n\nD. Incorrect. December is the last month of the fourth quarter.",
+    "optionRationales": [
+      "A calendar year's fourth quarter is October–December. September is immediately before October.",
+      "October starts the quarter and does not precede itself.",
+      "August is two months before October.",
+      "December is the last month of the fourth quarter."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify a row where a marked cell has exactly two unmarked cells on one side and one on its other side",
+    "difficulty": "easy",
+    "text": "Read a row from left to right. X is marked and O is unmarked. Which four-cell row has exactly two O cells before X and exactly one O after it?",
+    "options": [
+      "O O O X",
+      "O O X O",
+      "X O O O",
+      "O X O O"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This has three O before X and none after.\n\nB. Correct. There are two O cells before X at position 3 and one O after it.\n\nC. Incorrect. This has no O before X and three after.\n\nD. Incorrect. This has only one O before X and two after.",
+    "optionRationales": [
+      "This has three O before X and none after.",
+      "There are two O cells before X at position 3 and one O after it.",
+      "This has no O before X and three after.",
+      "This has only one O before X and two after."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "objective": "Distinguish acknowledging an error from blaming an uninvolved person",
+    "difficulty": "easy",
+    "text": "A class organiser notices that their own schedule list omitted a participant. Which is the most constructive response?",
+    "options": [
+      "Blame the participant for not being listed",
+      "Ignore the omission because the list is already printed",
+      "Acknowledge the omission and correct the list with the participant",
+      "Hide the earlier mistake and deny the omission"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The organiser made the omission; blaming the participant is unsupported.\n\nB. Incorrect. A printed list can still be corrected or supplemented.\n\nC. Correct. Taking responsibility and correcting the omission addresses the concrete issue without unfair blame.\n\nD. Incorrect. Denying an observed mistake prevents transparent correction.",
+    "optionRationales": [
+      "The organiser made the omission; blaming the participant is unsupported.",
+      "A printed list can still be corrected or supplemented.",
+      "Taking responsibility and correcting the omission addresses the concrete issue without unfair blame.",
+      "Denying an observed mistake prevents transparent correction."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Extend a series whose successive increments are descending consecutive even integers",
+    "difficulty": "medium",
+    "text": "Find the next term: 11, 21, 29, 35, 39, ?",
+    "options": [
+      "45",
+      "43",
+      "40",
+      "41"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 45 adds 6, reversing the progression.\n\nB. Incorrect. 43 adds 4 again rather than reducing to 2.\n\nC. Incorrect. 40 adds 1 instead of the next even increment.\n\nD. Correct. Differences are +10,+8,+6,+4. The added even numbers decrease by 2 each time. Next difference +2 gives 39+2=41.",
+    "optionRationales": [
+      "45 adds 6, reversing the progression.",
+      "43 adds 4 again rather than reducing to 2.",
+      "40 adds 1 instead of the next even increment.",
+      "Differences are +10,+8,+6,+4. The added even numbers decrease by 2 each time. Next difference +2 gives 39+2=41."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a string by reversing the order of pairs while preserving the order within each pair",
+    "difficulty": "medium",
+    "text": "A code takes a six-letter word, divides it into consecutive pairs, and reverses the order of the pairs without reversing the letters inside them. What is the code for PLANET?",
+    "options": [
+      "TENALP",
+      "ETNAPL",
+      "PLANTE",
+      "ETANPL"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This reverses all six individual letters, changing each pair too.\n\nB. Incorrect. This changes AN into NA, although letters within pairs must stay in order.\n\nC. Incorrect. This retains early pair order and reverses final letters; not the given rule.\n\nD. Correct. Pairs are PL, AN, ET. Reverse pair order to ET, AN, PL. Concatenation gives ETANPL.",
+    "optionRationales": [
+      "This reverses all six individual letters, changing each pair too.",
+      "This changes AN into NA, although letters within pairs must stay in order.",
+      "This retains early pair order and reverses final letters; not the given rule.",
+      "Pairs are PL, AN, ET. Reverse pair order to ET, AN, PL. Concatenation gives ETANPL."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Detect inconsistency between one universal inclusion and an existential assertion excluding the same membership",
+    "difficulty": "medium",
+    "text": "Statements: Every violin is an instrument. Some violin is not an instrument. What follows about these two statements together?",
+    "options": [
+      "Both statements merely say some instruments are violins",
+      "They cannot both be true",
+      "They are guaranteed both true",
+      "Their truth depends on whether any piano exists"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The second explicitly asserts exclusion, not simply overlap.\n\nB. Correct. The first requires all violins to be instruments. The second asserts a counterexample, a violin outside instruments. They contradict and cannot both be true.\n\nC. Incorrect. A direct contradiction cannot satisfy both statements.\n\nD. Incorrect. Information about pianos cannot resolve the stated contradictory violin claims.",
+    "optionRationales": [
+      "The second explicitly asserts exclusion, not simply overlap.",
+      "The first requires all violins to be instruments. The second asserts a counterexample, a violin outside instruments. They contradict and cannot both be true.",
+      "A direct contradiction cannot satisfy both statements.",
+      "Information about pianos cannot resolve the stated contradictory violin claims."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Find the latest possible position under two independent precedence rules in an ordered list",
+    "difficulty": "medium",
+    "text": "Five tasks A,B,C,D,E occupy five distinct positions. A must be before B, and C must be after B. What is the latest position B can occupy?",
+    "options": [
+      "2nd",
+      "3rd",
+      "4th",
+      "5th"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Second is feasible but not the latest.\n\nB. Incorrect. Third is feasible, but fourth is later and feasible.\n\nC. Correct. C has to be after B, so B cannot be fifth. A must precede B. B can be fourth, e.g. A,D,E,B,C. Thus fourth is latest.\n\nD. Incorrect. No position remains for C after fifth.",
+    "optionRationales": [
+      "Second is feasible but not the latest.",
+      "Third is feasible, but fourth is later and feasible.",
+      "C has to be after B, so B cannot be fifth. A must precede B. B can be fourth, e.g. A,D,E,B,C. Thus fourth is latest.",
+      "No position remains for C after fifth."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Determine the correspondence of marked corners after folding a rectangle along the vertical centre line",
+    "difficulty": "medium",
+    "text": "A rectangular sheet is labelled A, B, C, D at top left, top right, bottom right, bottom left respectively. Fold the left half onto the right half along the vertical centre line. Which two labelled corners coincide at the top right?",
+    "options": [
+      "A and C",
+      "B and D",
+      "A and B",
+      "C and D"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A remains in the top row and cannot coincide with bottom-right C.\n\nB. Incorrect. D remains in the bottom row, so it does not coincide with top-right B.\n\nC. Correct. A top left reflects horizontally to B top right. D bottom left reflects to C bottom right. Thus A and B coincide at the top right.\n\nD. Incorrect. C and D coincide at the bottom right, not top right.",
+    "optionRationales": [
+      "A remains in the top row and cannot coincide with bottom-right C.",
+      "D remains in the bottom row, so it does not coincide with top-right B.",
+      "A top left reflects horizontally to B top right. D bottom left reflects to C bottom right. Thus A and B coincide at the top right.",
+      "C and D coincide at the bottom right, not top right."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Recover the missing corner of a two-row grid by requiring equal counts in rows but different marked columns",
+    "difficulty": "medium",
+    "text": "A two-row, three-column grid must have exactly one X in each row, and the X cells may not share a column. Top row is O X O. Bottom row begins O O ?. What completes the grid?",
+    "options": [
+      "Neither X nor O",
+      "X",
+      "Both X and O",
+      "O"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. X meets both constraints, so a completion exists.\n\nB. Correct. Bottom row has two O cells already, so its final cell must be X to reach exactly one mark. It is in column 3, not column 2, satisfying the second rule.\n\nC. Incorrect. Only X works; O violates the count.\n\nD. Incorrect. O leaves the bottom row with zero X cells.",
+    "optionRationales": [
+      "X meets both constraints, so a completion exists.",
+      "Bottom row has two O cells already, so its final cell must be X to reach exactly one mark. It is in column 3, not column 2, satisfying the second rule.",
+      "Only X works; O violates the count.",
+      "O leaves the bottom row with zero X cells."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Compute the net effect of a reversible operation sequence and find an unknown starting value",
+    "difficulty": "medium",
+    "text": "A number is doubled, then 7 is added, and then the result is divided by 3, producing 13. What was the original number?",
+    "options": [
+      "20",
+      "19",
+      "13",
+      "16"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Doubling 20, adding 7, then dividing by 3 gives 47/3, not 13.\n\nB. Incorrect. 19 produces (38+7)/3=15.\n\nC. Incorrect. 13 produces (26+7)/3=11.\n\nD. Correct. Work backwards: before division the value was 13×3=39. Before adding 7 it was 39−7=32. Before doubling it was 32÷2=16.",
+    "optionRationales": [
+      "Doubling 20, adding 7, then dividing by 3 gives 47/3, not 13.",
+      "19 produces (38+7)/3=15.",
+      "13 produces (26+7)/3=11.",
+      "Work backwards: before division the value was 13×3=39. Before adding 7 it was 39−7=32. Before doubling it was 32÷2=16."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Select a candidate meeting disjunctive skill eligibility and a fixed priority among eligible names",
+    "difficulty": "medium",
+    "text": "A volunteer must know either typing or design (or both) and must be available on Friday. Among eligible volunteers choose the one with the earliest alphabetical name. Asha knows design but is unavailable Friday; Bilal knows neither; Charu can type and is free Friday; Deepa knows both and is free Friday. Who is chosen?",
+    "options": [
+      "Bilal",
+      "Charu",
+      "Deepa",
+      "Asha"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Bilal fails the skill requirement.\n\nB. Correct. Charu and Deepa meet the skill and Friday conditions. Charu comes first alphabetically, so choose her.\n\nC. Incorrect. Deepa is eligible but appears alphabetically after Charu.\n\nD. Incorrect. Asha fails the Friday requirement.",
+    "optionRationales": [
+      "Bilal fails the skill requirement.",
+      "Charu and Deepa meet the skill and Friday conditions. Charu comes first alphabetically, so choose her.",
+      "Deepa is eligible but appears alphabetically after Charu.",
+      "Asha fails the Friday requirement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Identify an assumption needed for a proposed remedy to address a stated problem without claiming the remedy guarantees success",
+    "difficulty": "medium",
+    "text": "A classroom is dark because the light switch is off. A student proposes switching it on. Which assumption is needed for that proposal to address the darkness?",
+    "options": [
+      "The switch is painted white",
+      "The classroom has a particular number of desks",
+      "All students prefer natural light",
+      "The light and electrical supply can operate when switched on"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Switch colour does not affect its ability to operate the light.\n\nB. Incorrect. The number of desks has no bearing on whether the switch will produce light.\n\nC. Incorrect. Preferred natural light does not determine whether the electric light works.\n\nD. Correct. The action can increase light only if the connected light and power supply function. This is necessary for the proposed remedy to address darkness.",
+    "optionRationales": [
+      "Switch colour does not affect its ability to operate the light.",
+      "The number of desks has no bearing on whether the switch will produce light.",
+      "Preferred natural light does not determine whether the electric light works.",
+      "The action can increase light only if the connected light and power supply function. This is necessary for the proposed remedy to address darkness."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Identify hour-mark positions traversed by the hour hand over a specified whole-hour interval excluding endpoints",
+    "difficulty": "medium",
+    "text": "An ordinary 12-hour clock reads exactly 8:00 a.m. At exactly 11:00 a.m., which printed hour numerals has the hour hand passed strictly between the start and end readings?",
+    "options": [
+      "9 and 10",
+      "8, 9 and 10",
+      "8 and 11",
+      "9, 10 and 11"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The hour hand moves clockwise from 8 to 11, crossing the printed numerals 9 and 10 in between. Strictly between excludes the endpoints 8 and 11.\n\nB. Incorrect. 8 is the starting endpoint and must be excluded.\n\nC. Incorrect. Both listed numerals are endpoints, not intermediate crossings.\n\nD. Incorrect. 11 is the ending endpoint and must be excluded.",
+    "optionRationales": [
+      "The hour hand moves clockwise from 8 to 11, crossing the printed numerals 9 and 10 in between. Strictly between excludes the endpoints 8 and 11.",
+      "8 is the starting endpoint and must be excluded.",
+      "Both listed numerals are endpoints, not intermediate crossings.",
+      "11 is the ending endpoint and must be excluded."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count ways to allocate two distinct tasks to different people under one individual task exclusion and one simultaneous incompatibility",
+    "difficulty": "difficult",
+    "text": "Four people A,B,C,D can each take at most one of two distinct tasks X and Y. A cannot take X, and B cannot take Y. Additionally C and D cannot both be selected. How many ordered assignments of X and Y are feasible?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. List allowed X choices: B,C,D. If X=B, Y can be A,C,D (3). If X=C, Y can be A only: B disallowed and D would violate the pair (1). If X=D, Y can be A only (1). Total=3+1+1=5.\n\nB. Incorrect. 7 would ignore the C-D incompatibility in two assignments.\n\nC. Incorrect. 9 counts three possible Y choices for each X without respecting the same-person and pair restrictions.\n\nD. Incorrect. 3 counts only assignments where B takes X.",
+    "optionRationales": [
+      "List allowed X choices: B,C,D. If X=B, Y can be A,C,D (3). If X=C, Y can be A only: B disallowed and D would violate the pair (1). If X=D, Y can be A only (1). Total=3+1+1=5.",
+      "7 would ignore the C-D incompatibility in two assignments.",
+      "9 counts three possible Y choices for each X without respecting the same-person and pair restrictions.",
+      "3 counts only assignments where B takes X."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Determine maximum column height after merging two stacked grids of unit blocks without changing column positions",
+    "difficulty": "difficult",
+    "text": "Four marked floor cells have stack heights [2,0;1,3]. Another arrangement on the same four cells has heights [0,3;2,1]. All second-arrangement cubes are placed on their matching first-arrangement cells. What is the height of the tallest final stack?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "12"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3 is the greatest initial individual stack but not the final combined height.\n\nB. Incorrect. No final stack is 5; the greatest listed sum is 4.\n\nC. Correct. Add corresponding heights: top left 2+0=2, top right 0+3=3, bottom left 1+2=3, bottom right 3+1=4. Tallest is 4.\n\nD. Incorrect. 12 is total number of cubes, not the tallest stack.",
+    "optionRationales": [
+      "3 is the greatest initial individual stack but not the final combined height.",
+      "No final stack is 5; the greatest listed sum is 4.",
+      "Add corresponding heights: top left 2+0=2, top right 0+3=3, bottom left 1+2=3, bottom right 3+1=4. Tallest is 4.",
+      "12 is total number of cubes, not the tallest stack."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Use a bounded interval and parity to establish sufficiency only when both statements are combined",
+    "difficulty": "difficult",
+    "text": "A positive integer n is known to be less than 12. Statement I: n is a multiple of 5. Statement II: n is even. Which statements are sufficient to determine n uniquely?",
+    "options": [
+      "Both together, but neither alone",
+      "I alone only",
+      "II alone only",
+      "Either one alone"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Statement I allows 5 or 10. Statement II allows 2,4,6,8,10. Their intersection is 10 only, so both together suffice; neither alone does.\n\nB. Incorrect. I leaves two candidates, so cannot determine n alone.\n\nC. Incorrect. II leaves five candidates, not one.\n\nD. Incorrect. Neither alone determines the value.",
+    "optionRationales": [
+      "Statement I allows 5 or 10. Statement II allows 2,4,6,8,10. Their intersection is 10 only, so both together suffice; neither alone does.",
+      "I leaves two candidates, so cannot determine n alone.",
+      "II leaves five candidates, not one.",
+      "Neither alone determines the value."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Optimise a fixed two-session selection where each session may choose one activity and a cross-session duplicate type is forbidden",
+    "difficulty": "difficult",
+    "text": "A camp offers morning choices A (7 points, art), B (9 points, sport), C (6 points, music), and afternoon choices D (10 points, sport), E (8 points, music), F (5 points, art). Choose exactly one activity each session, with different types. What is the highest total score?",
+    "options": [
+      "17",
+      "18",
+      "15",
+      "19"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Check feasible pair maxima. Morning A (art) can pair D or E, highest 7+10=17. Morning B (sport) can pair E or F, highest 9+8=17. Morning C (music) can pair D or F, highest 6+10=16. Maximum is 17.\n\nB. Incorrect. No feasible pair totals 18: the highest allowed for each morning choice is 17,17,16.\n\nC. Incorrect. 15 is below feasible 17.\n\nD. Incorrect. 19=9+10 chooses both sport, forbidden.",
+    "optionRationales": [
+      "Check feasible pair maxima. Morning A (art) can pair D or E, highest 7+10=17. Morning B (sport) can pair E or F, highest 9+8=17. Morning C (music) can pair D or F, highest 6+10=16. Maximum is 17.",
+      "No feasible pair totals 18: the highest allowed for each morning choice is 17,17,16.",
+      "15 is below feasible 17.",
+      "19=9+10 chooses both sport, forbidden."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Derive a minimum number of weighted item replacements needed to hit an exact target using integer bounds",
+    "difficulty": "difficult",
+    "text": "A box contains ten identical 2 g tokens. You may replace any token by either a 5 g token or an 8 g token. The box must weigh exactly 38 g in tokens. What is the minimum number of replacements?",
+    "options": [
+      "2",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Two replacements cannot increase weight by more than 12 g.\n\nB. Incorrect. Six 5 g replacements also add 18 g, but not minimal.\n\nC. Correct. Initial mass=10×2=20 g. Required increase=18 g. Replacing by 5 g adds 3 g; replacing by 8 g adds 6 g. Two replacements add at most 12 g, too little. Three 8 g replacements add exactly 18 g, so minimum is 3.\n\nD. Incorrect. Four can be feasible, e.g. two 8 g and two 5 g add 18 g, but three already work.",
+    "optionRationales": [
+      "Two replacements cannot increase weight by more than 12 g.",
+      "Six 5 g replacements also add 18 g, but not minimal.",
+      "Initial mass=10×2=20 g. Required increase=18 g. Replacing by 5 g adds 3 g; replacing by 8 g adds 6 g. Two replacements add at most 12 g, too little. Three 8 g replacements add exactly 18 g, so minimum is 3.",
+      "Four can be feasible, e.g. two 8 g and two 5 g add 18 g, but three already work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.2 p21, reasoning syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  }
+]

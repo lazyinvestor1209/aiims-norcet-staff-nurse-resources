@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m12-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Find the break-even sales count from a fixed overhead and per-unit revenue less purchase cost",
+    "difficulty": "easy",
+    "text": "A vendor pays a fixed stall fee of ₹400 and buys each item for ₹30. Each item sells for ₹40. How many items must be sold to cover exactly the stall fee and purchase cost of the sold items?",
+    "options": [
+      "10",
+      "40",
+      "30",
+      "50"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹10 is the contribution per item, not the number needed for break-even.\n\nB. Correct. Each item contributes selling price minus item cost=40−30=₹10 toward the fixed fee. Break-even count=400÷10=40 items.\n\nC. Incorrect. 30 items contribute only ₹300 toward the ₹400 fee.\n\nD. Incorrect. 50 items contribute ₹500, exceeding the fixed fee by ₹100.",
+    "optionRationales": [
+      "₹10 is the contribution per item, not the number needed for break-even.",
+      "Each item contributes selling price minus item cost=40−30=₹10 toward the fixed fee. Break-even count=400÷10=40 items.",
+      "30 items contribute only ₹300 toward the ₹400 fee.",
+      "50 items contribute ₹500, exceeding the fixed fee by ₹100."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Calculate pay with ordinary wages and a stated overtime multiplier for extra hours",
+    "difficulty": "easy",
+    "text": "A machine operator receives ₹120 per normal hour and 1.5 times this rate for overtime. In one shift the operator works 6 normal hours and 2 overtime hours. What is the total pay?",
+    "options": [
+      "₹1,080",
+      "₹1,260",
+      "₹720",
+      "₹960"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Normal pay=6×120=₹720. Overtime rate=1.5×120=₹180. Overtime pay=2×180=₹360. Total=720+360=₹1,080.\n\nB. Incorrect. ₹1,260 is incorrect. The six normal hours earn ₹720 and two overtime hours earn ₹360; combined ₹1,080.\n\nC. Incorrect. ₹720 omits all overtime wages.\n\nD. Incorrect. ₹960 treats all eight hours as ordinary at ₹120 each.",
+    "optionRationales": [
+      "Normal pay=6×120=₹720. Overtime rate=1.5×120=₹180. Overtime pay=2×180=₹360. Total=720+360=₹1,080.",
+      "₹1,260 is incorrect. The six normal hours earn ₹720 and two overtime hours earn ₹360; combined ₹1,080.",
+      "₹720 omits all overtime wages.",
+      "₹960 treats all eight hours as ordinary at ₹120 each."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Recognise the positive integer one as neither prime nor composite",
+    "difficulty": "easy",
+    "text": "Which positive integer is neither prime nor composite?",
+    "options": [
+      "2",
+      "9",
+      "11",
+      "1"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 2 has exactly two positive factors,1 and2, so it is prime.\n\nB. Incorrect. 9 has more than two positive factors (1,3,9), so it is composite.\n\nC. Incorrect. 11 has exactly two positive factors,1 and11, so it is prime.\n\nD. Correct. 1 has only one positive factor, itself. A prime has exactly two positive factors and a composite integer has more than two. Hence 1 is neither.",
+    "optionRationales": [
+      "2 has exactly two positive factors,1 and2, so it is prime.",
+      "9 has more than two positive factors (1,3,9), so it is composite.",
+      "11 has exactly two positive factors,1 and11, so it is prime.",
+      "1 has only one positive factor, itself. A prime has exactly two positive factors and a composite integer has more than two. Hence 1 is neither."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q04",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Identify a positive rational number equal to its own reciprocal",
+    "difficulty": "easy",
+    "text": "Which positive number is equal to its reciprocal?",
+    "options": [
+      "2",
+      "1/4",
+      "1",
+      "1/2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The reciprocal of 2 is 1/2.\n\nB. Incorrect. The reciprocal of 1/4 is 4, which differs from 1/4.\n\nC. Correct. The reciprocal of 1 is 1/1=1, so it is equal to itself.\n\nD. Incorrect. The reciprocal of 1/2 is 2.",
+    "optionRationales": [
+      "The reciprocal of 2 is 1/2.",
+      "The reciprocal of 1/4 is 4, which differs from 1/4.",
+      "The reciprocal of 1 is 1/1=1, so it is equal to itself.",
+      "The reciprocal of 1/2 is 2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q05",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Recognise a two-variable linear equation from first-degree terms and constant coefficients",
+    "difficulty": "easy",
+    "text": "Which equation describes a straight line in the Cartesian plane?",
+    "options": [
+      "3x−2y=12",
+      "y=√x",
+      "x²+y²=12",
+      "xy=12"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Both variables occur only to the first power, without multiplying each other. This equation has the form ax+by=c and describes a straight line.\n\nB. Incorrect. The square root makes y a nonlinear function of x.\n\nC. Incorrect. Squared terms give a nonlinear equation.\n\nD. Incorrect. The product xy is not a linear term.",
+    "optionRationales": [
+      "Both variables occur only to the first power, without multiplying each other. This equation has the form ax+by=c and describes a straight line.",
+      "The square root makes y a nonlinear function of x.",
+      "Squared terms give a nonlinear equation.",
+      "The product xy is not a linear term."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q06",
+    "chapterId": "quant-geometry",
+    "topicId": "parallelogram-angles",
+    "objective": "Infer a diagonally opposite interior angle in a parallelogram from equality of opposite angles",
+    "difficulty": "easy",
+    "text": "ABCD is a parallelogram with ∠A=68°. What is ∠C?",
+    "options": [
+      "136°",
+      "112°",
+      "68°",
+      "34°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Doubling angle A is unnecessary; opposite angles have equal measure.\n\nB. Incorrect. 112° is an angle adjacent to A because adjacent angles are supplementary.\n\nC. Correct. Opposite angles of a parallelogram are equal. A and C are opposite, hence ∠C=68°.\n\nD. Incorrect. No angle-bisecting condition is given, so halving 68° is incorrect.",
+    "optionRationales": [
+      "Doubling angle A is unnecessary; opposite angles have equal measure.",
+      "112° is an angle adjacent to A because adjacent angles are supplementary.",
+      "Opposite angles of a parallelogram are equal. A and C are opposite, hence ∠C=68°.",
+      "No angle-bisecting condition is given, so halving 68° is incorrect."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q07",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Recognise the perpendicular intersection of a radius and tangent at a point of contact",
+    "difficulty": "easy",
+    "text": "A straight line touches a circle at T. O is the centre. What is the angle between OT and the tangent at T?",
+    "options": [
+      "45°",
+      "90°",
+      "60°",
+      "180°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The radius is not at 45° to a tangent.\n\nB. Correct. A radius drawn to the point where a tangent touches a circle is perpendicular to the tangent. The angle is 90°.\n\nC. Incorrect. The tangent is perpendicular, not inclined at 60° to the radius.\n\nD. Incorrect. 180° would put the radius along the tangent, contradicting the perpendicular property.",
+    "optionRationales": [
+      "The radius is not at 45° to a tangent.",
+      "A radius drawn to the point where a tangent touches a circle is perpendicular to the tangent. The angle is 90°.",
+      "The tangent is perpendicular, not inclined at 60° to the radius.",
+      "180° would put the radius along the tangent, contradicting the perpendicular property."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q08",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Calculate lateral surface area of a rectangular box excluding both horizontal faces",
+    "difficulty": "easy",
+    "text": "A cuboidal storage box is 7 m long, 4 m wide and 3 m high. Find the total area of its four vertical faces.",
+    "options": [
+      "28 m²",
+      "84 m²",
+      "122 m²",
+      "66 m²"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 28 m² is one horizontal face only.\n\nB. Incorrect. 84 m² is twice the two long-wall areas; it does not correctly count the short walls.\n\nC. Incorrect. 122 m² includes both horizontal faces (2×7×4=56) in addition to the vertical faces.\n\nD. Correct. The long vertical faces have total area 2×7×3=42 m². The short vertical faces have area 2×4×3=24 m². Together 42+24=66 m².",
+    "optionRationales": [
+      "28 m² is one horizontal face only.",
+      "84 m² is twice the two long-wall areas; it does not correctly count the short walls.",
+      "122 m² includes both horizontal faces (2×7×4=56) in addition to the vertical faces.",
+      "The long vertical faces have total area 2×7×3=42 m². The short vertical faces have area 2×4×3=24 m². Together 42+24=66 m²."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q09",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Recall sine of forty-five degrees from a unit isosceles right triangle",
+    "difficulty": "easy",
+    "text": "What is sin 45°?",
+    "options": [
+      "1/√2",
+      "1/2",
+      "1/√3",
+      "√3/2"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. An isosceles right triangle with legs 1 and 1 has hypotenuse √(1²+1²)=√2. Therefore sin45°=1/√2.\n\nB. Incorrect. 1/2 is sin30°.\n\nC. Incorrect. 1/√3 is tan30°, not sin45°.\n\nD. Incorrect. √3/2 is sin60°.",
+    "optionRationales": [
+      "An isosceles right triangle with legs 1 and 1 has hypotenuse √(1²+1²)=√2. Therefore sin45°=1/√2.",
+      "1/2 is sin30°.",
+      "1/√3 is tan30°, not sin45°.",
+      "√3/2 is sin60°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q10",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "frequency-polygons",
+    "objective": "Find total observations at or above a threshold by summing frequencies of the corresponding values",
+    "difficulty": "easy",
+    "text": "A frequency plot has recorded values 1, 2, 3, 4 and 5 with respective frequencies 4, 6, 7, 8 and 3. How many observations have values at least 4?",
+    "options": [
+      "11",
+      "18",
+      "3",
+      "8"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. At least 4 includes values 4 and 5. Their frequencies are 8 and 3, giving 8+3=11.\n\nB. Incorrect. 18 also includes observations at value 3, which are below the threshold.\n\nC. Incorrect. 3 counts only value 5 and omits value 4.\n\nD. Incorrect. 8 counts only value 4 and omits value 5.",
+    "optionRationales": [
+      "At least 4 includes values 4 and 5. Their frequencies are 8 and 3, giving 8+3=11.",
+      "18 also includes observations at value 3, which are below the threshold.",
+      "3 counts only value 5 and omits value 4.",
+      "8 counts only value 4 and omits value 5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Calculate effective monthly contract expense after a free month, one-time fee and returned refundable deposit",
+    "difficulty": "medium",
+    "text": "A 12-month rental contract charges ₹15,000 monthly, but the first month's rent is waived. A one-time nonrefundable setup fee is ₹6,000. A separate ₹30,000 security deposit is returned in full at the end. Ignoring time value of money, what is the effective monthly expense over all 12 months?",
+    "options": [
+      "₹13,750",
+      "₹16,750",
+      "₹14,250",
+      "₹15,500"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹13,750 averages the eleven rent payments alone, omitting the setup fee.\n\nB. Incorrect. ₹16,750 includes the returned ₹30,000 deposit as though it were a permanent expense.\n\nC. Correct. Rent paid=11×15000=₹165000. Add nonrefundable fee6000: total net expense₹171000. Deposit is fully returned, so it adds zero net expense. Average=171000÷12=₹14250.\n\nD. Incorrect. ₹15,500 includes the setup fee but ignores the first month's waiver.",
+    "optionRationales": [
+      "₹13,750 averages the eleven rent payments alone, omitting the setup fee.",
+      "₹16,750 includes the returned ₹30,000 deposit as though it were a permanent expense.",
+      "Rent paid=11×15000=₹165000. Add nonrefundable fee6000: total net expense₹171000. Deposit is fully returned, so it adds zero net expense. Average=171000÷12=₹14250.",
+      "₹15,500 includes the setup fee but ignores the first month's waiver."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Determine net interest loss when borrowed money is lent for a shorter interval at a higher simple-interest rate",
+    "difficulty": "medium",
+    "text": "A lender borrows ₹8,000 at 7.5% per annum simple interest for 18 months and immediately lends that amount at 10% simple interest for 12 months. The recovered amount earns no interest for the last six months. What is the final net interest gain or loss?",
+    "options": [
+      "₹900 loss",
+      "₹100 gain",
+      "₹800 gain",
+      "₹100 loss"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹900 is the gross interest paid, ignoring the ₹800 received.\n\nB. Incorrect. The interest paid exceeds interest received; the sign is a loss, not a gain.\n\nC. Incorrect. ₹800 is gross interest received, ignoring ₹900 interest owed.\n\nD. Correct. Interest paid=8000×7.5/100×18/12=600×1.5=₹900. Interest received=8000×10/100×12/12=₹800. Net interest=800−900=−₹100, a loss of ₹100.",
+    "optionRationales": [
+      "₹900 is the gross interest paid, ignoring the ₹800 received.",
+      "The interest paid exceeds interest received; the sign is a loss, not a gain.",
+      "₹800 is gross interest received, ignoring ₹900 interest owed.",
+      "Interest paid=8000×7.5/100×18/12=600×1.5=₹900. Interest received=8000×10/100×12/12=₹800. Net interest=800−900=−₹100, a loss of ₹100."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Allocate fixed compensation in proportion to actual separate quantities of work completed",
+    "difficulty": "medium",
+    "text": "A job is split between A and B. A completes 2/5 of the job in 4 days. B completes the rest in 3 days. A fixed payment of ₹1,250 is divided according to the fraction of the job each completed, not time spent. How much does B receive?",
+    "options": [
+      "₹500",
+      "₹535.71",
+      "₹750",
+      "₹625"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹500 is A's payment:2/5×1250.\n\nB. Incorrect. ₹535.71 approximately uses B's time share 3/7 rather than work share.\n\nC. Correct. B's completed fraction=1−2/5=3/5. Payment=1250×3/5=₹750.\n\nD. Incorrect. ₹625 assumes equal work shares, rather than 2/5 and 3/5.",
+    "optionRationales": [
+      "₹500 is A's payment:2/5×1250.",
+      "₹535.71 approximately uses B's time share 3/7 rather than work share.",
+      "B's completed fraction=1−2/5=3/5. Payment=1250×3/5=₹750.",
+      "₹625 assumes equal work shares, rather than 2/5 and 3/5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q14",
+    "chapterId": "quant-algebra",
+    "topicId": "factorisation",
+    "objective": "Factor a polynomial containing a perfect-square trinomial minus another perfect square",
+    "difficulty": "medium",
+    "text": "Which is the complete factorisation of x²−6x+9−y²?",
+    "options": [
+      "(x+3−y)(x+3+y)",
+      "(x−3−y)(x−3+y)",
+      "(x−3)(x−3−y)",
+      "(x−3−y)²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This gives (x+3)²−y², with +6x rather than −6x.\n\nB. Correct. x²−6x+9=(x−3)². Thus the expression is (x−3)²−y². Using a²−b²=(a−b)(a+b), it equals (x−3−y)(x−3+y).\n\nC. Incorrect. This gives (x−3)²−y(x−3), not the required −y².\n\nD. Incorrect. Squaring a difference introduces an unwanted −2y(x−3) term and positive y².",
+    "optionRationales": [
+      "This gives (x+3)²−y², with +6x rather than −6x.",
+      "x²−6x+9=(x−3)². Thus the expression is (x−3)²−y². Using a²−b²=(a−b)(a+b), it equals (x−3−y)(x−3+y).",
+      "This gives (x−3)²−y(x−3), not the required −y².",
+      "Squaring a difference introduces an unwanted −2y(x−3) term and positive y²."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Recover vertical intercept from a known graph point and constant slope",
+    "difficulty": "medium",
+    "text": "A straight line passes through (4,11) and has slope 2. At what point does it cross the y-axis?",
+    "options": [
+      "(0,11)",
+      "(0,3)",
+      "(0,19)",
+      "(3,0)"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 11 is the y-coordinate at x=4, not at x=0.\n\nB. Correct. Write y=2x+c. Substitute (4,11):11=8+c, so c=3. At x=0,y=3. The crossing is (0,3).\n\nC. Incorrect. This adds 8 instead of subtracting it when solving for c.\n\nD. Incorrect. The y-axis requires x=0; (3,0) lies on the x-axis.",
+    "optionRationales": [
+      "11 is the y-coordinate at x=4, not at x=0.",
+      "Write y=2x+c. Substitute (4,11):11=8+c, so c=3. At x=0,y=3. The crossing is (0,3).",
+      "This adds 8 instead of subtracting it when solving for c.",
+      "The y-axis requires x=0; (3,0) lies on the x-axis."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q16",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Use equal angles subtended by one chord in the same circular segment to solve an algebraic angle relation",
+    "difficulty": "medium",
+    "text": "Points P,Q,R,S lie on one circle, with R and S on the same open arc from P to Q. If ∠PRQ=(x+15)° and ∠PSQ=(2x−7)°, what is ∠PRQ?",
+    "options": [
+      "67°",
+      "22°",
+      "37°",
+      "53°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 67° does not satisfy equality of the two angle expressions.\n\nB. Incorrect. 22 is the value of x, not the angle x+15.\n\nC. Correct. Angles subtended by the same chord in the same segment are equal. Thus x+15=2x−7; rearrange x=22. ∠PRQ=22+15=37°.\n\nD. Incorrect. 53° is not the matching value of either expression at x=22.",
+    "optionRationales": [
+      "67° does not satisfy equality of the two angle expressions.",
+      "22 is the value of x, not the angle x+15.",
+      "Angles subtended by the same chord in the same segment are equal. Thus x+15=2x−7; rearrange x=22. ∠PRQ=22+15=37°.",
+      "53° is not the matching value of either expression at x=22."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q17",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-secants",
+    "objective": "Apply the two-external-secant product theorem to recover an internal secant segment",
+    "difficulty": "medium",
+    "text": "From an external point T, a secant meets a circle at A then B, with TA=4 cm and TB=18 cm. Another secant through T meets the circle at C then D, with TC=6 cm. Find the internal segment CD.",
+    "options": [
+      "3 cm",
+      "72 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3 cm does not satisfy the two-secant product relation.\n\nB. Incorrect. 72 cm² is the common product TA×TB, not a length.\n\nC. Correct. For two secants from T, TA×TB=TC×TD. Thus 4×18=6×TD; TD=72÷6=12 cm. The inner part CD=TD−TC=12−6=6 cm.\n\nD. Incorrect. 12 cm is the entire secant length TD, not the inner portion CD.",
+    "optionRationales": [
+      "3 cm does not satisfy the two-secant product relation.",
+      "72 cm² is the common product TA×TB, not a length.",
+      "For two secants from T, TA×TB=TC×TD. Thus 4×18=6×TD; TD=72÷6=12 cm. The inner part CD=TD−TC=12−6=6 cm.",
+      "12 cm is the entire secant length TD, not the inner portion CD."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q18",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-segments",
+    "objective": "Calculate area of a rectangle with two attached semicircular ends using a shared diameter",
+    "difficulty": "medium",
+    "text": "A running track encloses a rectangle 30 m long and 14 m wide with a semicircle attached to each short end. Find the total enclosed area using π=22/7.",
+    "options": [
+      "420 m²",
+      "497 m²",
+      "728 m²",
+      "574 m²"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 420 m² excludes both semicircular ends.\n\nB. Incorrect. 497 m² adds only one semicircle's area of 77 m².\n\nC. Incorrect. 728 m² doubles the area of the combined circle, counting two entire circles rather than two halves.\n\nD. Correct. Rectangle area=30×14=420 m². Both semicircles together make one circle of radius 14÷2=7 m. Circle area=(22/7)×7²=154 m². Total=420+154=574 m².",
+    "optionRationales": [
+      "420 m² excludes both semicircular ends.",
+      "497 m² adds only one semicircle's area of 77 m².",
+      "728 m² doubles the area of the combined circle, counting two entire circles rather than two halves.",
+      "Rectangle area=30×14=420 m². Both semicircles together make one circle of radius 14÷2=7 m. Circle area=(22/7)×7²=154 m². Total=420+154=574 m²."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q19",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Find the value of a sum of reciprocal trigonometric functions from a leg ratio",
+    "difficulty": "medium",
+    "text": "For acute angle θ, tan θ=5/12. Find sec θ+cosec θ.",
+    "options": [
+      "221/60",
+      "13/17",
+      "17/13",
+      "13/60"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Take opposite=5, adjacent=12. Hypotenuse=√(25+144)=13. Sec θ=13/12, cosec θ=13/5. Sum=(65+156)/60=221/60.\n\nB. Incorrect. 13/17 divides the hypotenuse by the sum of legs, rather than adding two reciprocals.\n\nC. Incorrect. 17/13 is the sum of sine and cosine, not secant plus cosecant.\n\nD. Incorrect. 13/60 erroneously divides the hypotenuse by the product of legs without adding the separate fractions.",
+    "optionRationales": [
+      "Take opposite=5, adjacent=12. Hypotenuse=√(25+144)=13. Sec θ=13/12, cosec θ=13/5. Sum=(65+156)/60=221/60.",
+      "13/17 divides the hypotenuse by the sum of legs, rather than adding two reciprocals.",
+      "17/13 is the sum of sine and cosine, not secant plus cosecant.",
+      "13/60 erroneously divides the hypotenuse by the product of legs without adding the separate fractions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q20",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "histograms",
+    "objective": "Determine missing class frequency by differencing cumulative frequency at two known class boundaries",
+    "difficulty": "medium",
+    "text": "A grouped histogram records scores in classes [0,10),[10,20),[20,30),[30,40). The cumulative count below 20 is 28 and below 30 is 47. What is the frequency of [20,30)?",
+    "options": [
+      "28",
+      "75",
+      "47",
+      "19"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 28 counts the observations below 20.\n\nB. Incorrect. 75 adds nested cumulative counts and double counts earlier observations.\n\nC. Incorrect. 47 counts all observations below 30, including earlier classes.\n\nD. Correct. The count below30 comprises the count below20 plus the [20,30) class. The class frequency=47−28=19.",
+    "optionRationales": [
+      "28 counts the observations below 20.",
+      "75 adds nested cumulative counts and double counts earlier observations.",
+      "47 counts all observations below 30, including earlier classes.",
+      "The count below30 comprises the count below20 plus the [20,30) class. The class frequency=47−28=19."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Account for a restocking refund when recovering an overall merchandise profit from original and returned sales",
+    "difficulty": "difficult",
+    "text": "A seller buys 40 identical items at ₹150 each and sells them at ₹200 each. Five customers later return their items for a refund of 90% of the selling price. The seller resells all five returned items at ₹160 each and has no other costs. What is the final profit percentage on total original purchase cost?",
+    "options": [
+      "31⅔%",
+      "33⅓%",
+      "35%",
+      "30%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Original cost=40×150=₹6000. Original revenue=40×200=₹8000. Refund each=0.9×200=₹180, total=₹900. Resale revenue=5×160=₹800. Final net revenue=8000−900+800=₹7900. Profit=₹1900. Profit %=1900/6000×100=31⅔%.\n\nB. Incorrect. 33⅓% is the initial profit before accounting for the returns and resales.\n\nC. Incorrect. 35% would require ₹2100 profit, more than the initial ₹2000 despite a net ₹100 revenue reduction.\n\nD. Incorrect. 30% would require a profit of ₹1800; the actual profit is ₹1900.",
+    "optionRationales": [
+      "Original cost=40×150=₹6000. Original revenue=40×200=₹8000. Refund each=0.9×200=₹180, total=₹900. Resale revenue=5×160=₹800. Final net revenue=8000−900+800=₹7900. Profit=₹1900. Profit %=1900/6000×100=31⅔%.",
+      "33⅓% is the initial profit before accounting for the returns and resales.",
+      "35% would require ₹2100 profit, more than the initial ₹2000 despite a net ₹100 revenue reduction.",
+      "30% would require a profit of ₹1800; the actual profit is ₹1900."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Find meeting time and position when opposing travellers start at different times and one pauses",
+    "difficulty": "difficult",
+    "text": "Two stations A and B are 150 km apart. A cyclist leaves A at 20 km/h at 08:00, stops for 30 minutes at 09:00, then resumes at the same speed. Another cyclist leaves B toward A at 30 km/h at 08:30. When do they meet and how far from A?",
+    "options": [
+      "11:00, 50 km",
+      "11:30, 60 km",
+      "10:30, 50 km",
+      "10:30, 40 km"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. By 11:00 A has travelled 50 km and B 75 km, totaling125 km, not150.\n\nB. Correct. At 09:30 A has travelled 20 km (one hour cycling, then a half-hour stop), and B has travelled 30 km (one hour cycling). Remaining gap=150−20−30=100 km. After 09:30 both move, closing at 20+30=50 km/h. Time to meet=100÷50=2 hours, so they meet at 11:30. A's distance=20+2×20=60 km.\n\nC. Incorrect. By 10:30 the first has travelled 40 km, not 50; the second has travelled 60 km. Their total is only 100 km.\n\nD. Incorrect. At 10:30 their combined journey is 100 km, leaving 50 km between them.",
+    "optionRationales": [
+      "By 11:00 A has travelled 50 km and B 75 km, totaling125 km, not150.",
+      "At 09:30 A has travelled 20 km (one hour cycling, then a half-hour stop), and B has travelled 30 km (one hour cycling). Remaining gap=150−20−30=100 km. After 09:30 both move, closing at 20+30=50 km/h. Time to meet=100÷50=2 hours, so they meet at 11:30. A's distance=20+2×20=60 km.",
+      "By 10:30 the first has travelled 40 km, not 50; the second has travelled 60 km. Their total is only 100 km.",
+      "At 10:30 their combined journey is 100 km, leaving 50 km between them."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q23",
+    "chapterId": "quant-mensuration",
+    "topicId": "spheres",
+    "objective": "Infer hollow sphere inner radius from shell mass and outer radius using volume and density",
+    "difficulty": "difficult",
+    "text": "A hollow sphere of uniform material has outer radius 9 cm, density 3 g/cm³ and mass 2660π grams. What is its inner radius?",
+    "options": [
+      "8 cm",
+      "5 cm",
+      "4 cm",
+      "2 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. An inner radius8 gives729−512=217, not665.\n\nB. Incorrect. An inner radius5 gives 729−125=604, not665.\n\nC. Correct. Material volume=mass÷density=2660π/3 cm³=(4π/3)×665. Shell volume=(4π/3)(R³−r³). Equate cubic factors:9³−r³=665. Thus729−665=64=r³; r=4 cm.\n\nD. Incorrect. An inner radius of 2 cm removes only 2³=8 from the outer cubic factor729, leaving721 rather than665.",
+    "optionRationales": [
+      "An inner radius8 gives729−512=217, not665.",
+      "An inner radius5 gives 729−125=604, not665.",
+      "Material volume=mass÷density=2660π/3 cm³=(4π/3)×665. Shell volume=(4π/3)(R³−r³). Equate cubic factors:9³−r³=665. Thus729−665=64=r³; r=4 cm.",
+      "An inner radius of 2 cm removes only 2³=8 from the outer cubic factor729, leaving721 rather than665."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "volume-units",
+    "objective": "Compare volumes of two cylinders produced by rolling the same rectangular sheet in opposite orientations",
+    "difficulty": "difficult",
+    "text": "A 44 cm by 22 cm rectangle is rolled without overlap into the curved wall of a circular cylinder, first with the 44 cm side as circumference, then with the 22 cm side as circumference. If the cylinders were closed with matching circular ends, using π=22/7 what would be the ratio of the first volume to the second?",
+    "options": [
+      "1:1",
+      "2:1",
+      "4:1",
+      "1:2"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Equal sheet area does not ensure equal cylinder volume.\n\nB. Correct. First radius=44/(2π)=7 cm and height=22 cm. Second radius=22/(2π)=3.5 cm and height=44 cm. Volume ratio=(7²×22)/(3.5²×44)=49×22/(12.25×44)=2:1.\n\nC. Incorrect. The radius doubles so the base area is four times as large, but the first height is half as large. The volume ratio is not 4:1.\n\nD. Incorrect. 1:2 reverses the correct volume ratio.",
+    "optionRationales": [
+      "Equal sheet area does not ensure equal cylinder volume.",
+      "First radius=44/(2π)=7 cm and height=22 cm. Second radius=22/(2π)=3.5 cm and height=44 cm. Volume ratio=(7²×22)/(3.5²×44)=49×22/(12.25×44)=2:1.",
+      "The radius doubles so the base area is four times as large, but the first height is half as large. The volume ratio is not 4:1.",
+      "1:2 reverses the correct volume ratio."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  },
+  {
+    "id": "ssc:cgl-t1-m12-q25",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-distances",
+    "objective": "Compute full object height from elevation and depression angles at an observer above the object's base",
+    "difficulty": "difficult",
+    "text": "From a window 12 m above level ground, the angle of depression to the foot of a vertical flagpole is 30° and the angle of elevation to its top is 45°. The buildings and pole stand on the same level ground. What is the flagpole height?",
+    "options": [
+      "12√3 m",
+      "12(√3−1) m",
+      "24 m",
+      "12(1+√3) m"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 12√3 is the height above the window, excluding the lower 12 m.\n\nB. Incorrect. Subtracting the window height is incorrect because the pole top lies above the window and its base below it.\n\nC. Incorrect. 24 m assumes equal vertical rises for both angles; the angles are 30° and 45°, not both45°.\n\nD. Correct. Let horizontal distance be d. Tan30°=12/d=1/√3, so d=12√3. Height above the window level=d×tan45°=12√3. Add window height12: pole height=12+12√3=12(1+√3) m.",
+    "optionRationales": [
+      "12√3 is the height above the window, excluding the lower 12 m.",
+      "Subtracting the window height is incorrect because the pole top lies above the window and its base below it.",
+      "24 m assumes equal vertical rises for both angles; the angles are 30° and 45°, not both45°.",
+      "Let horizontal distance be d. Tan30°=12/d=1/√3, so d=12√3. Height above the window level=d×tan45°=12√3. Add window height12: pole height=12+12√3=12(1+√3) m."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-12"
+  }
+]
