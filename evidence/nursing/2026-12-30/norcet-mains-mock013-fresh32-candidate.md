@@ -653,8 +653,8 @@ Priority: High yield
 
 - A. Use the no-imaging pathway because audiological findings are normal.
 - B. Request temporal-bone CT specifically for suspected bony or middle-ear disease even though neither is suspected.
-- C. Arrange hearing-aid fitting as the initial investigation despite normal hearing assessment.
-- D. Offer cause-directed imaging, such as MRI or magnetic resonance angiography, via the appropriate specialist pathway.
+- C. Consider MRI of the head only, following the pathway for non-synchronous pulsatile tinnitus.
+- D. Consider magnetic resonance angiography or MRI covering the head, neck, temporal bone and internal auditory meatus via the appropriate specialist pathway.
 
 <details><summary>Answer and explanation</summary>
 
@@ -662,8 +662,8 @@ Correct answer: D
 
 - A. Normal examination does not remove the indication for imaging in pulsatile tinnitus. The no-imaging pathway in NICE applies to a different pattern: symmetric non-pulsatile tinnitus without associated findings.
 - B. Temporal-bone contrast CT is considered for a suspected bony or middle-ear abnormality. The stem does not identify such a suspicion and MRI is not contraindicated.
-- C. Hearing amplification may be relevant where hearing loss is present, but it does not investigate the possible vascular or structural causes of pulse-synchronous tinnitus.
-- D. NG155 1.4.9 recommends offering imaging for pulsatile tinnitus; synchronized pulsatile tinnitus with normal clinical and audiological findings may warrant MRI or MRA of the relevant regions. The clinician selects the appropriate investigation.
+- C. NG155 distinguishes non-synchronous pulsatile tinnitus, such as that caused by palatal myoclonus, where head MRI is considered. Here the noise follows the heartbeat, so the synchronous pathway calls for broader anatomical and vascular assessment.
+- D. NG155 1.4.9 recommends imaging for pulsatile tinnitus. For pulse-synchronous tinnitus with normal clinical and audiological findings, consider MRA or MRI of the head, neck, temporal bone and internal auditory meatus. The specific study is selected by the clinician with the appropriate specialist or radiology team.
 
 Clinical reference: [Source](https://www.nice.org.uk/guidance/ng155/resources/tinnitus-assessment-and-management-pdf-66141841962949#page=15)
 

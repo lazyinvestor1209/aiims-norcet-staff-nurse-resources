@@ -5,9 +5,9 @@
   "sourceBaseline": "933f571024fe13c65611bfcb91a00da57aef3d27",
   "existingActiveMockStems": 1760,
   "previousApprovedCandidateM012": 160,
-  "currentProvisionalReuseM013": "128, final revision requires recheck against exact current packet",
+  "currentProvisionalReuseM013": 128,
   "priorMockAndProvisionalStems": 2048,
-  "exactNormalizedMockAndProvisionalStemCollisions": null,
+  "exactNormalizedMockAndProvisionalStemCollisions": 0,
   "exactNormalizedCandidateStems": 32,
   "difficulty": {
     "Easy": 12,
@@ -97,18 +97,10 @@
   "questionCount": 32,
   "optionRationales": 128,
   "distinctSources": 32,
-  "reviewGate": "Independent clinical and source verification, exact active chapter practice corpus and prior/selected semantic recheck of new Q29/Q32, final M013 reuse candidate check. No reviewed=true or release until passed.",
-  "revision": 3,
+  "reviewGate": "Final independent readback on exact Q29 branch distinction and admission proof. No reviewed=true or release until passed.",
+  "revision": 4,
   "revisedQuestionNumbers": [
-    1,
-    6,
-    10,
-    14,
-    20,
-    28,
-    29,
-    30,
-    32
+    29
   ],
-  "revisionNotes": "Independent reviewer identified plausible-distractor calibration and two duplicate learning objectives. Q6/14/20/28/30 alternatives revised without changing stems/keys/difficulty; Q29 replaced with source-specific pulsatile tinnitus imaging and Q32 with recorded sodium input less measured urinary output. Q1/Q10/Q14 exact official source locator precision. All keys/difficulty/block totals unchanged. Both new objectives require current reuse/active corpus semantic recheck and exact final independent clinical review before admission."
+  "revisionNotes": "Final narrow Q29 option/rationale correction after independent semantic scan: distinguish synchronous pulse-related tinnitus with normal findings (MRA/MRI head, neck, temporal bone, IAM) from non-synchronous head MRI pathway in an earlier paper. Stem/key/Difficulty unchanged; all other31 exact previous revision. Reviewer confirmed prior/selected 2048 normalized stems and Q32 replacement no overlap; Q29 learning-objective readback pending."
 }
