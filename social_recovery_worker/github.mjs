@@ -116,6 +116,7 @@ export class GitHub {
     // fail closed on truncation, never assume a missing comment.
     const since=new Date(slot.nominal-slot.hour*60*60_000).toISOString();
     const matching=[];
+    const ids=prior?.commentIds??(prior?.commentId?[prior.commentId]:[]);
     let next=true;
     for(let page=1;next&&page<=3;page++){
       const res=await this.request(repoPath+"/issues/"+slot.route.issue+"/comments?per_page=100&page="+page+"&since="+enc(since));
@@ -125,7 +126,7 @@ export class GitHub {
         if(!object(c)||!Number.isSafeInteger(c.id)||typeof c.body!=="string"||
            !Number.isFinite(ts(c.created_at))||!Number.isFinite(ts(c.updated_at))||!object(c.user))fail("comment-history-invalid");
         if(c.user.id!==OWNER_ID||c.user.login!==OWNER||c.author_association!=="OWNER")continue;
-        if(c.updated_at!==c.created_at&&ts(c.updated_at)>=slot.nominal-60_000)fail("owner-comment-edited");
+        if(c.updated_at!==c.created_at&&(c.body===slot.command||ids.includes(c.id)))fail("owner-comment-edited");
         if(c.body===slot.command)matching.push(c);
       }
     }
@@ -134,7 +135,6 @@ export class GitHub {
     // A confirmed previous POST may be retried only when its exact comment
     // ID and all earlier confirmed retry IDs match the authoritative history.
     // A manually created or pre-v3 comment is deliberately not auto-replayed.
-    const ids=prior?.commentIds??(prior?.commentId?[prior.commentId]:[]);
     if(!ids.length)fail("owner-recovery-already-requested");
     if(matching.length!==ids.length||new Set(matching.map(c=>c.id)).size!==ids.length||
        matching.some(c=>!ids.includes(c.id)))fail("retry-comment-history-mismatch");
@@ -167,34 +167,49 @@ export class GitHub {
     // before any Meta publication. Snapshot independently requires missing ledger.
     return {commentId:comment.id,created:comment.created_at,runId:run.id,workflowId:run.workflow_id,head:run.head_sha};
   }
-  async runs(route,workflowId,now,slot=null) {
-    // Main branch only, with a bounded 24h history. Reject truncation, never
-    // assume an absent run from an incomplete response. Any active publishing
-    // work for the account (including a sibling Nursing workflow) blocks.
-    const created=">="+new Date(now-24*60*60_000).toISOString();
+  async activeRuns(workflowIds){
+    // Query repository-wide active statuses without a creation-date cutoff.
+    // This catches an older queued/waiting/requested publisher; filter only
+    // exact pinned relevant workflow IDs, main, schedule/issue_comment.
+    const statuses=["queued","in_progress","waiting","pending","requested"];
+    await Promise.all(statuses.map(async status=>{
+      let seen=0,total=null,next=true;
+      for(let page=1;next&&page<=2;page++){
+        const response=await this.request(repoPath+"/actions/runs?branch=main&status="+status+"&per_page=100&page="+page);
+        const value=response.value;next=response.next;
+        if(!object(value)||!Array.isArray(value.workflow_runs)||!Number.isSafeInteger(value.total_count)||
+           value.total_count<0||value.total_count>200||value.workflow_runs.length>100||
+           (total!==null&&total!==value.total_count))fail("active-workflow-history-incomplete");
+        total=value.total_count;seen+=value.workflow_runs.length;
+        for(const run of value.workflow_runs){
+          if(!object(run)||!Number.isSafeInteger(run.workflow_id))fail("active-workflow-history-invalid");
+          if(!workflowIds.includes(run.workflow_id))continue;
+          if(!Number.isSafeInteger(run.id)||run.head_branch!=="main"||typeof run.event!=="string"||typeof run.status!=="string")
+            fail("active-workflow-history-invalid");
+          if(["schedule","issue_comment"].includes(run.event)&&run.status!=="completed")fail("publisher-active");
+        }
+      }
+      if(next||seen!==total)fail("active-workflow-history-incomplete");
+    }));
+  }
+  async runs(route,workflowId,slot){
+    // Only the nominal interval can produce this slot via the unchanged
+    // native cron gate. Active-run checks above are independent of this bound.
+    const range=new Date(slot.nominal-60_000).toISOString()+".."+new Date(slot.nominal+(slot.publishWindow+20)*60_000).toISOString();
     const {value,next}=await this.request(repoPath+"/actions/workflows/"+enc(route.workflow)+
-      "/runs?branch=main&per_page=100&created="+enc(created));
-    if(next||!object(value)||!Array.isArray(value.workflow_runs)||
-      value.total_count!==value.workflow_runs.length||value.workflow_runs.length>=100) fail("workflow-history-incomplete");
+       "/runs?branch=main&event=schedule&per_page=100&created="+enc(range));
+    if(next||!object(value)||!Array.isArray(value.workflow_runs)||value.total_count!==value.workflow_runs.length||value.workflow_runs.length>=100)
+      fail("workflow-history-incomplete");
     const result=[];
-    for(const run of value.workflow_runs) {
-      if(!object(run)||!Number.isSafeInteger(run.id)||run.workflow_id!==workflowId||
-        run.head_branch!=="main"||!Number.isFinite(ts(run.created_at))||typeof run.event!=="string"||
-        typeof run.status!=="string"||!Number.isSafeInteger(run.run_attempt)) fail("workflow-history-invalid");
-      if(!["schedule","issue_comment"].includes(run.event))continue;
+    for(const run of value.workflow_runs){
+      if(!object(run)||!Number.isSafeInteger(run.id)||run.workflow_id!==workflowId||run.head_branch!=="main"||
+         run.event!=="schedule"||!Number.isFinite(ts(run.created_at))||!Number.isSafeInteger(run.run_attempt))fail("workflow-history-invalid");
       if(run.status!=="completed")fail("publisher-active");
       if(!["success","failure","cancelled","timed_out","skipped","neutral","action_required","stale"].includes(run.conclusion))
         fail("workflow-result-unknown");
+      // Fail closed if provider returned a run outside the requested range.
+      if(ts(run.created_at)<slot.nominal-60_000||ts(run.created_at)>slot.nominal+(slot.publishWindow+20)*60_000)fail("workflow-history-invalid");
       result.push(run);
-    }
-    if(slot&&slot.nominal<now-24*60*60_000){
-      const range=new Date(slot.nominal-60_000).toISOString()+".."+new Date(slot.nominal+(slot.publishWindow+20)*60_000).toISOString();
-      const historical=await this.request(repoPath+"/actions/workflows/"+enc(route.workflow)+"/runs?branch=main&event=schedule&per_page=100&created="+enc(range));
-      if(historical.next||!object(historical.value)||!Array.isArray(historical.value.workflow_runs)||historical.value.total_count!==historical.value.workflow_runs.length)fail("workflow-history-incomplete");
-      for(const run of historical.value.workflow_runs){
-        if(!object(run)||run.workflow_id!==workflowId||run.head_branch!=="main"||run.event!=="schedule"||run.status!=="completed"||!Number.isFinite(ts(run.created_at))||!Number.isSafeInteger(run.id)||!Number.isSafeInteger(run.run_attempt))fail("workflow-history-invalid");
-        if(!result.some(r=>r.id===run.id))result.push(run);
-      }
     }
     return result;
   }
@@ -214,9 +229,11 @@ export class GitHub {
       if(ids&&!Number.isSafeInteger(previous))fail("workflow-id-invalid");
       const id=await this.workflow(route,head,previous);
       if(!Number.isSafeInteger(id))fail("workflow-id-invalid");
-      return {route,id,runs:await this.runs(route,id,now,!ids&&route.id===slot.route.id?slot:null)};
+      return {route,id};
     }));
-    const primary=history.find(h=>h.route.id===slot.route.id).runs.filter(r=>r.event==="schedule"&&ts(r.created_at)>=slot.nominal-60_000&&ts(r.created_at)<=slot.nominal+(slot.publishWindow+20)*60_000);
+    await this.activeRuns(history.map(h=>h.id));
+    const selected=history.find(h=>h.route.id===slot.route.id);
+    const primary=await this.runs(selected.route,selected.id,slot);
     // Success without the nominal verified ledger entry is ambiguous. Only
     // an explicitly skipped publish job can be considered a missed trigger.
     for(const run of primary) {

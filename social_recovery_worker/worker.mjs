@@ -66,8 +66,15 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   const first=await snapshot(github,slot,clock,null,prior);
   if(!armed)return result(slot,"audit-would-recover");
   if(!nextAttempt(prior,slot,clock()))return result(slot,"retry-backoff");
-  const second=await snapshot(github,slot,clock,first,prior);
-  if(first.main!==second.main||first.state!==second.state)throw new Closed("state-changed");
+  // Independent pre-claim immutable refs and exact ledger re-read; the
+  // full mutable owner/active/workflow/issue/comment gates are repeated
+  // immediately after the durable claim, within the 48-request budget.
+  const [mainBefore,stateBefore]=await Promise.all([github.ref("main"),github.ref(slot.route.branch)]);
+  if(first.main!==mainBefore||first.state!==stateBefore)throw new Closed("state-changed");
+  const secondLedger=await github.ledger(slot.route.branch,stateBefore);
+  const secondStatus=slotStatus(secondLedger,slot);
+  if(secondStatus!=="missing")throw new Closed(secondStatus);
+  const second=first;
   attempt=await claim(storage,slot,clock,prior);
   if(!attempt)return result(slot,"already-claimed-or-backoff");
   // Final mutable checks. A terminal proven failed linked run must still
@@ -100,7 +107,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
 // Known no-publication blockers are parked so later independent work can
 // proceed; actual publication uncertainty or active work is an account hold.
 const PARKABLE=Object.freeze({"slot-known-preintent-failure":1440,"paired-parent-missing":15,
- "retry-backoff":30,"owner-recovery-already-requested":60});
+ "retry-backoff":30,"owner-recovery-already-requested":60,"comment-history-incomplete":1440,"owner-comment-edited":1440});
 async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=false}){
  if(!ACCOUNTS.includes(account))throw new Closed("account-invalid");
  const now=clock(),cursor=await storage.get("cursor")??CUTOVER,pending=await storage.get("pending")??[];

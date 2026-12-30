@@ -83,11 +83,22 @@ function fake(slot) {
     }
     if(tail==="/actions/variables")return json({total_count:Object.keys(ctx.vars).length,
       variables:Object.entries(ctx.vars).map(([name,value])=>({name,value}))});
+    if(tail==="/actions/runs"){
+      assert.equal(u.searchParams.get("created"),null,"active runs must be independent of creation age");
+      const source=ctx.runsAfterClaim&&ctx.mainCount>=3?{...ctx.runs,...ctx.runsAfterClaim}:ctx.runs;
+      const runs=Object.values(source).flat().filter(run=>run.status===u.searchParams.get("status"));
+      if(ctx.activePage2&&u.searchParams.get("status")==="queued"){
+        const all=[...Array.from({length:100},(_,i)=>({id:2000+i,workflow_id:999,status:"queued",event:"pull_request",head_branch:"main"})),...runs];
+        const page=Number(u.searchParams.get("page"));return json({total_count:all.length,workflow_runs:all.slice((page-1)*100,page*100)},200,page===1&&all.length>100?{link:'<?page=2>; rel="next"'}:{});
+      }
+      return json({total_count:ctx.activeTruncated?101:runs.length,workflow_runs:runs});
+    }
     if(tail.startsWith("/actions/workflows/")) {
       const parts=tail.split("/");const route=routeByWorkflow(parts[3]);assert.ok(route);
       if(parts[4]==="runs"){
         let runs=ctx.runsAfterClaim&&ctx.mainCount>=3?(ctx.runsAfterClaim[route.id]??ctx.runs[route.id]??[]):(ctx.runs[route.id]??[]);
         if(u.searchParams.get("event"))runs=runs.filter(r=>r.event===u.searchParams.get("event"));
+        const range=u.searchParams.get("created")?.split("..");if(range?.length===2)runs=runs.filter(r=>Date.parse(r.created_at)>=Date.parse(range[0])&&Date.parse(r.created_at)<=Date.parse(range[1]));
         return json({total_count:ctx.truncated?101:runs.length,workflow_runs:runs});
       }
       ctx.workflowReads++;
@@ -227,7 +238,7 @@ test("skipped primary publish job or terminal failed primary with clean ledger a
 test("previous recovery or edited owner comment prevents another comment",async()=>{
   const s=due("exams",10),stamp=new Date(at(10)).toISOString();
   for(const [body,updated,wanted] of [[s.command,stamp,"owner-recovery-already-requested"],
-    ["changed",new Date(at(10,11)).toISOString(),"owner-comment-edited"]]){
+    [s.command,new Date(at(10,11)).toISOString(),"owner-comment-edited"]]){
     const ctx=fake(s);ctx.comments.push({id:1,body,user:person,author_association:"OWNER",created_at:stamp,updated_at:updated});
     assert.equal((await run(s,ctx)).status,wanted);assert.equal(ctx.posts.length,0);
   }
@@ -402,4 +413,32 @@ test("known blocked predecessor persists pending but later slots proceed; uncert
  ctx.ledger.slots[DAY+"-1400"]={status:"publishing"};
  const blocked=await scan(at(14,20),"recovery-comment-confirmed");assert.ok(["slot-occupied","unresolved-ledger"].includes(blocked.status));
  assert.equal((await storage.get("pending")).length,1);
+});
+
+test("active run checks cover old queued/waiting/pending/requested publisher events and fail closed on truncation",async()=>{
+ const s=due("nursing-carousel",13);
+ for(const status of ["queued","in_progress","waiting","pending","requested"]){
+  const ctx=fake(s),sibling=ROUTES.find(r=>r.id==="nursing-reel");
+  ctx.runs[sibling.id]=[{...workflowRun(ctx,sibling,status,null,"issue_comment"),created_at:new Date(at(13)-3*86400000).toISOString()}];
+  assert.equal((await run(s,ctx)).status,"publisher-active");assert.equal(ctx.posts.length,0);
+ }
+ const paged=fake(s);paged.activePage2=true;paged.runs[s.route.id]=[{...workflowRun(paged,s.route,"queued",null,"issue_comment"),created_at:new Date(at(13)-3*86400000).toISOString()}];
+ assert.equal((await run(s,paged)).status,"publisher-active");assert.equal(paged.posts.length,0);
+ const ctx=fake(s);ctx.activeTruncated=true;
+ assert.equal((await run(s,ctx)).status,"active-workflow-history-incomplete");assert.equal(ctx.posts.length,0);
+});
+test("unrelated edited owner comments do not block; exact changed recovery and known ID edits still block",async()=>{
+ const s=due("exams",10),ctx=fake(s),stamp=new Date(at(10)).toISOString();
+ ctx.comments.push({id:77,body:"unrelated website note",user:person,author_association:"OWNER",created_at:stamp,updated_at:new Date(at(10,11)).toISOString()});
+ assert.equal((await run(s,ctx)).status,"recovery-comment-confirmed");
+ const exact=fake(s);exact.comments.push({id:77,body:s.command,user:person,author_association:"OWNER",created_at:stamp,updated_at:new Date(at(10,11)).toISOString()});
+ assert.equal((await run(s,exact)).status,"owner-comment-edited");
+});
+test("long comment history is parked for reconciliation without starving newer independent slots",async()=>{
+ const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();await storage.put("cursor",s.nominal);
+ const seen=[],now=()=>at(14,10);
+ const out=await scanAccount({account:"exams",github:new GitHub("fixture",ctx.fetch),storage,clock:now,runSlot:async slot=>{seen.push(slot.hour);return {slot:slot.nominalKey,status:"comment-history-incomplete"}}});
+ assert.equal(out.pending,true);assert.equal((await storage.get("pending"))[0].reason,"comment-history-incomplete");
+ const later=await scanAccount({account:"exams",github:new GitHub("fixture",ctx.fetch),storage,clock:()=>at(14,15),runSlot:async slot=>{seen.push(slot.hour);return {slot:slot.nominalKey,status:"audit-would-recover"}}});
+ assert.equal(later.slot,DAY+"-1400");assert.deepEqual(seen,[10,14]);
 });
