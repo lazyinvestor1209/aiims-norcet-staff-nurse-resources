@@ -109,9 +109,9 @@
       "LLRLR"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. A lies in A–M and must be L, not the second R shown.\n\nB. Incorrect. G lies in A–M and O lies in N–Z, so positions4 and5 must be L,R, not R,L.\n\nC. Incorrect. M belongs to A–M and must begin with L.\n\nD. Correct. M→L, A→L, N→R, G→L, O→R. Keeping the original order gives LLRLR.",
+    "rationale": "A. Incorrect. The second character represents A and must be L, not R as shown.\n\nB. Incorrect. G lies in A–M and O lies in N–Z, so positions4 and5 must be L,R, not R,L.\n\nC. Incorrect. M belongs to A–M and must begin with L.\n\nD. Correct. M→L, A→L, N→R, G→L, O→R. Keeping the original order gives LLRLR.",
     "optionRationales": [
-      "A lies in A–M and must be L, not the second R shown.",
+      "The second character represents A and must be L, not R as shown.",
       "G lies in A–M and O lies in N–Z, so positions4 and5 must be L,R, not R,L.",
       "M belongs to A–M and must begin with L.",
       "M→L, A→L, N→R, G→L, O→R. Keeping the original order gives LLRLR."
