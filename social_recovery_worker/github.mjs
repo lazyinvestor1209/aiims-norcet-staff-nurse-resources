@@ -1,5 +1,5 @@
 import {CONTRACTS,contractPaths,contractDigest} from "./contract.mjs";
-import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS} from "./registry.mjs";
+import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA} from "./registry.mjs";
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
 const object=x=>x && typeof x==="object" && !Array.isArray(x);
@@ -110,22 +110,61 @@ export class GitHub {
        Object.hasOwn(issue,"pull_request")||issue.repository_url!==API+repoPath)
       fail("locked-issue-unavailable");
   }
-  async comments(slot) {
-    // Include every same-IST-day exact owner comment. The legacy Nursing
-    // recovery gate can accept a comment created before the nominal hour.
+  async comments(slot,prior=null,proof=null) {
+    // Old nominal slots can accumulate a large history. Bound each read and
+    // fail closed on truncation, never assume a missing comment.
     const since=new Date(slot.nominal-slot.hour*60*60_000).toISOString();
-    const {value,next}=await this.request(repoPath+"/issues/"+slot.route.issue+"/comments?per_page=100&since="+enc(since));
-    if(next||!Array.isArray(value)||value.length>=100)fail("comment-history-incomplete");
-    for(const c of value) {
-      if(!object(c)||!Number.isSafeInteger(c.id)||typeof c.body!=="string"||
-         !Number.isFinite(ts(c.created_at))||!Number.isFinite(ts(c.updated_at))||
-         !object(c.user))fail("comment-history-invalid");
-      if(c.user.id!==OWNER_ID||c.user.login!==OWNER||c.author_association!=="OWNER")continue;
-      if(c.body===slot.command)fail("owner-recovery-already-requested");
-      if(c.updated_at!==c.created_at&&ts(c.updated_at)>=slot.nominal-60_000)fail("owner-comment-edited");
+    const matching=[];
+    let next=true;
+    for(let page=1;next&&page<=3;page++){
+      const res=await this.request(repoPath+"/issues/"+slot.route.issue+"/comments?per_page=100&page="+page+"&since="+enc(since));
+      next=res.next;
+      if(!Array.isArray(res.value)||res.value.length>100)fail("comment-history-invalid");
+      for(const c of res.value) {
+        if(!object(c)||!Number.isSafeInteger(c.id)||typeof c.body!=="string"||
+           !Number.isFinite(ts(c.created_at))||!Number.isFinite(ts(c.updated_at))||!object(c.user))fail("comment-history-invalid");
+        if(c.user.id!==OWNER_ID||c.user.login!==OWNER||c.author_association!=="OWNER")continue;
+        if(c.updated_at!==c.created_at&&ts(c.updated_at)>=slot.nominal-60_000)fail("owner-comment-edited");
+        if(c.body===slot.command)matching.push(c);
+      }
     }
+    if(next)fail("comment-history-incomplete");
+    if(!matching.length){if(prior?.commentId)fail("owner-recovery-comment-missing");return null}
+    // A confirmed previous POST may be retried only when its exact comment
+    // ID and all earlier confirmed retry IDs match the authoritative history.
+    // A manually created or pre-v3 comment is deliberately not auto-replayed.
+    const ids=prior?.commentIds??(prior?.commentId?[prior.commentId]:[]);
+    if(!ids.length||matching.length!==ids.length||new Set(matching.map(c=>c.id)).size!==ids.length||
+       matching.some(c=>!ids.includes(c.id)))fail("owner-recovery-already-requested");
+    const latest=matching.find(c=>c.id===prior.commentId);
+    if(!latest)fail("owner-recovery-already-requested");
+    if(proof){if(proof.commentId!==latest.id||proof.created!==latest.created_at)fail("owner-recovery-changed");return proof}
+    return this.retryProof(slot,latest);
   }
-  async runs(route,workflowId,now) {
+  async retryProof(slot,comment){
+    // The v3 run-name is generated from the immutable numeric GitHub comment
+    // ID; do not infer linkage from creation time alone or a generic failure.
+    const created=ts(comment.created_at);
+    const range=new Date(created-60_000).toISOString()+".."+new Date(created+24*60*60_000).toISOString();
+    const {value,next}=await this.request(repoPath+"/actions/workflows/"+enc(slot.route.workflow)+
+      "/runs?branch=main&event=issue_comment&per_page=100&created="+enc(range));
+    if(next||!object(value)||!Array.isArray(value.workflow_runs)||value.total_count!==value.workflow_runs.length)fail("retry-history-incomplete");
+    const matches=value.workflow_runs.filter(run=>run.display_title==="Owner comment "+comment.id);
+    if(matches.length!==1)fail("retry-run-unconfirmed");
+    const run=matches[0];
+    if(run.event!=="issue_comment"||run.head_branch!=="main"||run.run_attempt!==1||run.status!=="completed"||
+       !Number.isSafeInteger(run.id)||!Number.isSafeInteger(run.workflow_id)||ts(run.created_at)<created-60_000||
+       !["failure","cancelled","timed_out","skipped"].includes(run.conclusion))fail("retry-run-not-proven-failed");
+    const jobs=await this.request(repoPath+"/actions/runs/"+run.id+"/jobs?filter=latest&per_page=100");
+    if(jobs.next||!object(jobs.value)||!Array.isArray(jobs.value.jobs)||jobs.value.total_count!==jobs.value.jobs.length)fail("retry-jobs-incomplete");
+    const publish=jobs.value.jobs.filter(job=>job.name==="publish");
+    if(publish.length!==1||publish[0].status!=="completed"||
+       !["skipped","failure","cancelled","timed_out"].includes(publish[0].conclusion))fail("retry-publish-not-proven-failed");
+    // The exact pinned publisher requires durable reservation and intent
+    // before any Meta publication. Snapshot independently requires missing ledger.
+    return {commentId:comment.id,created:comment.created_at,runId:run.id,workflowId:run.workflow_id};
+  }
+  async runs(route,workflowId,now,slot=null) {
     // Main branch only, with a bounded 24h history. Reject truncation, never
     // assume an absent run from an incomplete response. Any active publishing
     // work for the account (including a sibling Nursing workflow) blocks.
@@ -145,9 +184,19 @@ export class GitHub {
         fail("workflow-result-unknown");
       result.push(run);
     }
+    if(slot&&slot.nominal<now-24*60*60_000){
+      const range=new Date(slot.nominal-60_000).toISOString()+".."+new Date(slot.nominal+(slot.publishWindow+20)*60_000).toISOString();
+      const historical=await this.request(repoPath+"/actions/workflows/"+enc(route.workflow)+"/runs?branch=main&event=schedule&per_page=100&created="+enc(range));
+      if(historical.next||!object(historical.value)||!Array.isArray(historical.value.workflow_runs)||historical.value.total_count!==historical.value.workflow_runs.length)fail("workflow-history-incomplete");
+      for(const run of historical.value.workflow_runs){
+        if(!object(run)||run.workflow_id!==workflowId||run.head_branch!=="main"||run.event!=="schedule"||run.status!=="completed"||!Number.isFinite(ts(run.created_at))||!Number.isSafeInteger(run.id)||!Number.isSafeInteger(run.run_attempt))fail("workflow-history-invalid");
+        if(!result.some(r=>r.id===run.id))result.push(run);
+      }
+    }
     return result;
   }
   async verifyContracts(account,head) {
+    await this.pin("social_carousel/manual_publish_event.py",HELPER_SHA,head);
     await Promise.all(contractPaths(account).map(async path=>{
       const source=await this.get(repoPath+"/contents/"+path+"?ref="+head,{raw:true,plain:true});
       try{if(await contractDigest(path,source)!==CONTRACTS[path].digest)fail("reviewed-contract-drift");}
@@ -162,9 +211,9 @@ export class GitHub {
       if(ids&&!Number.isSafeInteger(previous))fail("workflow-id-invalid");
       const id=await this.workflow(route,head,previous);
       if(!Number.isSafeInteger(id))fail("workflow-id-invalid");
-      return {route,id,runs:await this.runs(route,id,now)};
+      return {route,id,runs:await this.runs(route,id,now,!ids&&route.id===slot.route.id?slot:null)};
     }));
-    const primary=history.find(h=>h.route.id===slot.route.id).runs.filter(r=>r.event==="schedule"&&ts(r.created_at)>=slot.nominal-60_000);
+    const primary=history.find(h=>h.route.id===slot.route.id).runs.filter(r=>r.event==="schedule"&&ts(r.created_at)>=slot.nominal-60_000&&ts(r.created_at)<=slot.nominal+(slot.publishWindow+20)*60_000);
     // Success without the nominal verified ledger entry is ambiguous. Only
     // an explicitly skipped publish job can be considered a missed trigger.
     for(const run of primary) {
@@ -187,8 +236,7 @@ export class GitHub {
     if(!object(value)||!Number.isSafeInteger(value.id)||value.id<=0||value.body!==slot.command||
        value.user?.id!==OWNER_ID||value.user?.login!==OWNER||value.author_association!=="OWNER"||
        value.issue_url!==API+repoPath+"/issues/"+slot.route.issue||
-       !Number.isFinite(stamp)||stamp<slot.nominal||stamp>slot.cutoff+12_000||
-       stamp>slot.nominal+slot.publishWindow*60_000||stamp>observed+2000||observed-stamp>10*60_000||
+       !Number.isFinite(stamp)||stamp<slot.nominal||stamp>observed+2000||observed-stamp>10*60_000||
        value.created_at!==value.updated_at)
       fail("comment-response-unconfirmed");
     // Exact readback; a failed readback is ambiguous and must never retry POST.

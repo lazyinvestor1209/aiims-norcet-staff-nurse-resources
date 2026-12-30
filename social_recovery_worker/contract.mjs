@@ -1,6 +1,6 @@
-// Reviewed recovery contract v2: exact selected ledger/auth/key functions and
+// Reviewed recovery contract v3: exact selected ledger/auth/key functions and
 // ordered write-ahead markers, NOT whole content generation or renderer files.
-export const CONTRACT_VERSION=2;
+export const CONTRACT_VERSION=3;
 export const CONTRACTS=Object.freeze({
   "social_carousel/publisher.py": {
     blocks:["slot_for","existing_slot","test_confirmed","fresh_state","State",
@@ -10,7 +10,7 @@ export const CONTRACTS=Object.freeze({
     markers:['occupied=existing_slot(state.data,slot)','state.data["slots"][slot]=entry',
       'state.save("Reserve "+slot+" before sending media")','entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)',
       'state.save("Record " + slot + " publish intent")','media_id=meta.publish(user,container)'],
-    digest:"f1dd0fb19d85393256c4a0993126a6ac77837acc60aef489414772e71f1aef4d"
+    digest:"1d8eedc001726a029710d1feecafef399f307fbbf72fe2bdf63254775f15939c"
   },
   "social_carousel/daily_reel_publisher.py": {
     blocks:["reel_bootstrap_confirmed","paired_parent","require_trigger","paused"],
@@ -18,7 +18,7 @@ export const CONTRACTS=Object.freeze({
     markers:['existing=state.data["slots"].get(trigger.slot)','state.data["slots"][trigger.slot]=entry',
       'state.save("Reserve fresh daily Reel "+trigger.slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record daily Reel publish intent "+trigger.slot)','media_id=meta.publish(user,container)'],
-    digest:"d6581645b44bf2352590d3b0484f1468264cbefbf5887e3d8c14c89466f1b1f2"
+    digest:"95218988f743b16beb9245e39a12c507aa4dcd1ab55b8d00750f7d4372c8ff20"
   },
   "social_exams/publish.py": {
     blocks:["slot_for","authorize","authorize_owner","fresh","known_manual_failure","validate_state","State",
@@ -27,19 +27,19 @@ export const CONTRACTS=Object.freeze({
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
       'state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"93522b821dd8124879626844143e26a4b3bc671e2400ee0056dc61f87ded5e5d"
+    digest:"f447d0cf20e1d60c4690b02b16a9b1a5179c3df7207b6358803e9ed39f3416de"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],
     constants:['ACCOUNT_ID = "17841425951616122"','LEGACY_USERNAME = "sarkaripe.nursing"','NEW_USERNAME = "justmockai.nursing"','ALLOWED_USERNAMES = frozenset((LEGACY_USERNAME, NEW_USERNAME))'],
-    markers:[],digest:"916959782fe2ed4352e150189484ad23fa663eeb812c3e1ea170bfa4ea1eeb9c"
+    markers:[],digest:"01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799"
   },
   "social_exams/branding.py": {
     blocks:["permitted_username"],
     constants:['EXACT_EXAMS_ID="17841476010893269"','LEGACY_ACCOUNT="sarkaripe.exams"','RENAMED_ACCOUNT="justmockai.exams"'],
-    markers:[],digest:"7c41c821a0725fde8adb556d2a4262ed3ffedba575f0f5da660d35a79a13e660"
+    markers:[],digest:"05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
   },
-  "social_exams/bank.py": {blocks:[],constants:['CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18}'],markers:[],digest:"04d700289b4f25a2295d6b9d7be39cfb2b7cde295dc86e83b427e5645b3dbad3"}
+  "social_exams/bank.py": {blocks:[],constants:['CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18}'],markers:[],digest:"74cf870d44b0a946be3e2afb41c1a8e4ec6ed4b7b3c446c465c67fb303343749"}
 });
 export const contractPaths=account=>account==="nursing"?
   ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py"]:

@@ -1,4 +1,5 @@
 name: SarkariPe Nursing Instagram carousels
+run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
 
 # UTC times correspond to 06:00 concept, 13:00 visual concept, 18:00 revision Asia/Kolkata.
 # Scheduled execution only occurs after this file is merged to the default branch.
@@ -119,6 +120,7 @@ jobs:
       - name: Verify locked owner command (GitHub read-only; no Instagram credentials)
         id: event
         env:
+          RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && startsWith(github.event.comment.body, 'recover ') && github.token || '' }}
           MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual') && github.token || '' }}
         run: /usr/bin/python3 social_carousel/recovery_event.py
 
@@ -142,6 +144,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
       - name: Publish one scheduled carousel via official Instagram API
         env:
+          RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && startsWith(github.event.comment.body, 'recover ') && github.token || '' }}
           MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual') && github.token || '' }}
           IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}

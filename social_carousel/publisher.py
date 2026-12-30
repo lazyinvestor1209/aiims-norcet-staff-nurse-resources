@@ -544,12 +544,12 @@ def authorized_carousel(now,*,initial=True):
             if manual.kind!="carousel": raise RuntimeError("Not a manual carousel command.")
             verify_live_manual(manual)
             return manual.key, manual.command
-        mode,h=event_mode(now)
+        mode,day,h=event_mode(now,check_live=True)
         if mode=="manual_once":
             # Validator pins date/window, owner, fresh immutable comment and run attempt.
             return "manual-carousel-2026-12-29", 13
         if mode!="recover": raise RuntimeError("Probe cannot publish.")
-        return slot_for(now,next((c for c,hh in CRONS.items() if hh==h),None))
+        return f"{day}-{h:02d}",h
     raise RuntimeError("Live carousel requires schedule or fresh owner recovery.")
 
 def main():
@@ -610,7 +610,7 @@ def main():
         if manual is not None:
             chosen,images,cap,metadata,_=prepare_manual_carousel(bank,state.data,h,manual.created_at.astimezone(TZ).date(),root=opts.root,gemini=True)
         else:
-            chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root,gemini=True)
+            chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,dt.date.fromisoformat(slot[:10]) if re.fullmatch(r"\d{4}-\d{2}-\d{2}-\d{2}",slot) else now.date(),root=opts.root,gemini=True)
         verify_nursing_account(meta,user)
         if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
@@ -646,12 +646,12 @@ def main():
         # Durable write-ahead intent is mandatory before the only media_publish call.
         entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)
         state.save("Record " + slot + " publish intent")
-        if manual is not None:
+        if manual is not None or (os.environ.get("GITHUB_EVENT_NAME")=="issue_comment" and slot!="manual-carousel-2026-12-29"):
             # An edit/deletion after the durable intent must fail closed; retain the intent
             # for reconciliation and never mark it as a safe pre-intent failure.
             check_carousel_checkout(opts.root)
             if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h):
-                raise RuntimeError("Manual carousel authorization changed after intent.")
+                raise RuntimeError("Owner carousel authorization changed after intent.")
         media_id=meta.publish(user,container)
         entry.update(status="published",media_id=media_id)
         state.save("Record confirmed Instagram media " + slot)
