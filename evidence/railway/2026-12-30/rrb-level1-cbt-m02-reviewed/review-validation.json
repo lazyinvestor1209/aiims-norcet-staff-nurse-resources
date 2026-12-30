@@ -1,0 +1,90 @@
+{
+  "status": "independently-reviewed section content evidence; aggregate independent review pending; no registration or runtime activation",
+  "baseCommit": "807f20fd4ec2cd3ab5f197e5c21806a7b404c419",
+  "candidateBlobs": [
+    "eb6e1f847fa84522a956ec578b72f7aa8841e956",
+    "abb2d310c304114e8de7b677ce4cb2bfd6a4c131",
+    "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+    "6a3242b7da8e71dd9cf769def845ac4868c9c48d"
+  ],
+  "baseComparison": {
+    "canonicalSSC": 2510,
+    "reviewedCHSL08": 100,
+    "heldGDRQ": 40,
+    "reviewedRRBMock01": 100,
+    "RRBMock02": 100,
+    "normalizedIdStemObjectiveRationaleAndHindiStemCollisions": 0
+  },
+  "reviewedBy": {
+    "science": "ssc_progress_polish",
+    "quant": "library_ui",
+    "reasoning": "manual_exams",
+    "general-awareness": "ssc_explanations"
+  },
+  "counts": {
+    "B": 25,
+    "D": 25,
+    "A": 25,
+    "C": 25
+  },
+  "diff": {
+    "easy": 45,
+    "medium": 45,
+    "difficult": 10
+  },
+  "sections": [
+    {
+      "id": "science",
+      "count": 25,
+      "candidateCommit": "04035a8a4e0784540eaf8ccb441b042b9afee0c5",
+      "candidateBlob": "eb6e1f847fa84522a956ec578b72f7aa8841e956",
+      "reviewer": "ssc_progress_polish",
+      "sha256": "a486ed57d262ca5e81d46404bdd608ddcfbc892d400c9902e00fd6164b122944",
+      "keyOrder": "BDDCBDABCCADBCAACDBBCACDA",
+      "difficultyOrder": "dmemedmeemeememmmememmdme"
+    },
+    {
+      "id": "quant",
+      "count": 25,
+      "candidateCommit": "4a01eed97dc5693f87269e2d338d26265fbd39ac",
+      "candidateBlob": "abb2d310c304114e8de7b677ce4cb2bfd6a4c131",
+      "reviewer": "library_ui",
+      "sha256": "3e908927c58256eb8a1459ac45fba3473e6edc1f90f05fca5761eee7ca4835c8",
+      "keyOrder": "BDCCDBACAABCADBACABDBACDD",
+      "difficultyOrder": "mdedememmmeemmdeeemmmmeem"
+    },
+    {
+      "id": "reasoning",
+      "count": 30,
+      "candidateCommit": "15be06949bcd100aa0c591ccf5f64989d3a43084",
+      "candidateBlob": "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+      "reviewer": "manual_exams",
+      "sha256": "0e72e27ba66d1e0aad82cfd715b510883832221f6fc2fff7e35ef70f9f926e5e",
+      "keyOrder": "CCACADBABCDADDBCBBDDAACDBDBCCA",
+      "difficultyOrder": "emeemmmeemmmeemeeemedememdmdee"
+    },
+    {
+      "id": "general-awareness",
+      "count": 20,
+      "candidateCommit": "d01c387bfbc2f9342f2d1e43d81a574ef10fc673",
+      "candidateBlob": "6a3242b7da8e71dd9cf769def845ac4868c9c48d",
+      "reviewer": "ssc_explanations",
+      "sha256": "07cac1e676cad938dfd79294806e5ae28a32bf730a72b3da7ca4a9ef1b17a92c",
+      "keyOrder": "ACDABCBDABDBDABACCDB",
+      "difficultyOrder": "emdmeemmmeemmeeemeem"
+    }
+  ],
+  "newTopics": [
+    [
+      "ga-static",
+      "current-affairs"
+    ]
+  ],
+  "options": {
+    "en": 400,
+    "hi": 400
+  },
+  "profileSha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41",
+  "manifestSha256": "d23abbdecf50bd9178dec40d040ced73fc012806b5d1f3096e301e57b46b8300",
+  "notes": "Only reviewed flag and terminal source review-status wording changed from exact independently approved section blobs. Original learner text, options, answer index, four English and four Hindi rationales and source locators remain exact. Profile bytes match reviewed M01. Within-section question order is mixed using seeded shuffle, retains official indicative 25/25/30/20 distribution and one overall 90-minute timer; +1/-1/3, no unsupported 2027 claim. Do not register until aggregate peer PASS and root verifies Railway launch, current catalog and source changes."
+}
