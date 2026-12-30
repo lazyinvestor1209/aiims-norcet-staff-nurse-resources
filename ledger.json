@@ -219,6 +219,30 @@
       "topic": "Four components of blood",
       "trigger": "extra_cron_recovery"
     },
+    "2026-12-30-13": {
+      "caption": "\ud83e\ude7a Nursing visual concept | How the ear hears\n\nFive illustrated teaching cards with simple labels and memory cues. Comment which detail about How the ear hears helps you remember the concept. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NIDCD\nhttps://www.nidcd.nih.gov/health/how-do-we-hear\n\nFree nursing practice: https://www.justmockai.com/ (link in bio). Follow @justmockai.nursing.\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #JustMockAINursing",
+      "concept_id": "visual-hearing-path-v1",
+      "content_generation": {
+        "origin": "verified-bank",
+        "reason": "Gemini network unavailable"
+      },
+      "content_mode": "image_concept",
+      "diagram": "ear",
+      "evidence": [
+        {
+          "links": [
+            "https://www.nidcd.nih.gov/health/how-do-we-hear"
+          ],
+          "source": "NIH NIDCD"
+        }
+      ],
+      "image_concept_id": "visual-hearing-path-v1",
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "How the ear hears"
+    },
     "manual-carousel-2026-12-29": {
       "caption": "\ud83e\ude7a Nursing visual concept | Layers of the skin\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NCI SEER\nhttps://training.seer.cancer.gov/melanoma/anatomy/layers.html\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
       "concept_id": "visual-skin-layers-v1",
