@@ -1,0 +1,107 @@
+{
+  "candidate": "evidence/nursing/2026-12-30/norcet-mains-mock012-fresh32-candidate.md",
+  "reviewed": false,
+  "active": false,
+  "sourceBaseline": "a340eae3098585d527427afc65a47daf047c2720",
+  "existingActiveMains": 11,
+  "existingActiveMockStems": 1760,
+  "exactNormalizedMockStemCollisions": 0,
+  "exactNormalizedCandidateStems": 32,
+  "difficulty": {
+    "Easy": 12,
+    "Medium": 12,
+    "Difficult": 8
+  },
+  "keys": {
+    "A": 8,
+    "B": 8,
+    "C": 8,
+    "D": 8
+  },
+  "blocks": [
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      }
+    },
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      }
+    },
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      }
+    },
+    {
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Difficult": 2
+      },
+      "keys": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      }
+    }
+  ],
+  "chapters": [
+    "Cardiovascular-System",
+    "Child-Health-Nursing",
+    "Communicable-and-Tropical-Diseases",
+    "Community-Health-Nursing",
+    "Endocrine-System",
+    "Eye-and-ENT-Nursing",
+    "Fluids-Electrolytes-and-Acid-Base",
+    "Geriatric-Nursing",
+    "Gynecological-and-Reproductive-Nursing",
+    "Hematology-and-Blood-Disorders",
+    "Hepatobiliary-and-Pancreatic-System",
+    "Immunology-Allergy-and-Rheumatology",
+    "Infection-Control-and-Microbiology",
+    "Integumentary-System-and-Burns",
+    "Mental-Health-Nursing",
+    "Musculoskeletal-System",
+    "Neonatal-Nursing",
+    "Nervous-System",
+    "Nursing-Foundations",
+    "Nursing-Management-and-Education",
+    "Nutrition-and-Dietetics",
+    "Obstetric-and-Midwifery-Nursing",
+    "Oncology-and-Palliative-Care",
+    "Pharmacology",
+    "Renal-and-Urinary-System",
+    "Respiratory-System"
+  ],
+  "questionCount": 32,
+  "optionRationales": 128,
+  "distinctSources": 30,
+  "reviewGate": "Independent clinical and source verification, semantic and exact dedup against complete active chapter pool and selected 128; no reviewed=true until pass."
+}
