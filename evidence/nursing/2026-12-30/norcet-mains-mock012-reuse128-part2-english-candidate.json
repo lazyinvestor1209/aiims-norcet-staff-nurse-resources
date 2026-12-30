@@ -9,7 +9,7 @@
       "sourceQuestionDigest": "48af031beeaed343b6d94940f71d0193d3f910c0fcef78a3883f6247606e97e2",
       "key": "A",
       "optionRationales": {
-        "A": "Recovery varies over weeks to months and some weakness can persist. New arm weakness or speech difficulty needs emergency stroke assessment.",
+        "A": "Recovery varies over weeks to months and some weakness can persist. New arm weakness or speech difficulty needs emergency stroke assessment. Inability to close the eye requires prompt eye protection; eye pain, redness or vision changes require urgent eye assessment.",
         "B": "Recovery within 48 hours is not guaranteed.",
         "C": "Many people improve without facial nerve surgery.",
         "D": "Many patients regain some or all facial movement, so permanent weakness is not inevitable."
@@ -20,7 +20,7 @@
         "https://www.nice.org.uk/guidance/ng128/chapter/Recommendations",
         "https://www.nhs.uk/conditions/bells-palsy/"
       ],
-      "clinicalReview": "pending",
+      "clinicalReview": "independent reviewer PASS contingent safety clause added; exact readback required",
       "difficultyReview": "pending"
     },
     {
