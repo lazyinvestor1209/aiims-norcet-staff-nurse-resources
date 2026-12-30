@@ -57,10 +57,10 @@ class AssetTests(unittest.TestCase):
     def test_native_ssc_shell_reuses_exact_content_addressed_assets(self):
         with TemporaryDirectory() as temp:
             root=self.fixture(temp)
-            (root/"ssc-catalog.json").write_text('{"schema":1,"exam":"ssc","chapters":[{"id":"quant-geometry"}]}')
+            (root/"ssc-catalog.json").write_text('{"schema":1,"exam":"ssc","chapters":[{"id":"quant-geometry"}],"mocks":[{"profileId":"cgl-2026-tier1"}]}')
             (root/"public-study.css").write_text("article { color: inherit }")
             shell=(root/"exams.html").read_text()
-            entries=("ssc/index.html","ssc/mock-tests/index.html","ssc/chapters/quant-geometry/index.html")
+            entries=("ssc/index.html","ssc/mock-tests/index.html","ssc/chapters/quant-geometry/index.html","ssc/exam-preparation/cgl-2026-tier1/index.html")
             for entry in entries:
                 dest=root/entry
                 dest.parent.mkdir(parents=True,exist_ok=True)
@@ -84,6 +84,12 @@ class AssetTests(unittest.TestCase):
                 self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
                 self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
             self.assertEqual(fingerprint_assets(root,frozenset({"a.css","a.js"})),result)
+            unexpected=root/"ssc/exam-preparation/not-published/index.html"
+            unexpected.parent.mkdir()
+            unexpected.write_text("<html></html>")
+            with self.assertRaisesRegex(ValueError,"Unexpected or missing SSC cache entry"):
+                fingerprint_assets(root,frozenset({"a.css","a.js"}))
+            unexpected.unlink()
             broken=root/entries[-1]
             broken.write_text(broken.read_text().replace('<base href="../../../">','<base href="../">'))
             with self.assertRaisesRegex(ValueError,"Unexpected SSC cache entry base"):
@@ -148,3 +154,4 @@ class AssetTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

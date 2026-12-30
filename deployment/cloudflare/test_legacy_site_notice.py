@@ -15,6 +15,7 @@ class LegacyNoticeTest(unittest.TestCase):
             root = Path(temp)
             selected = ("index.html", "exams.html", "study-backup.html", "404.html",
                         "ssc/chapters/ga-history/index.html",
+                        "ssc/exam-preparation/cgl-2026-tier1/index.html",
                         "nursing/nursing-foundations/index.html",
                         "nursing/nursing-foundations/study/mcqs/bank-0123456789abcdef/index.html",
                         "norcet/mock-tests/mock-004/index.html")
@@ -143,3 +144,4 @@ class LegacyNoticeTest(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+

@@ -9,7 +9,7 @@ TOP_LEVEL = frozenset((
 ))
 # Only packaged, already validated learner HTML, never raw source/cache, reports,
 # arbitrary files or previews. Future generated Nursing aliases use this pattern.
-NATIVE = re.compile(r"(?:ssc/(?:index\.html|mock-tests/index\.html|chapters/[a-z0-9-]+/index\.html)|nursing/[a-z0-9-]+/(?:index\.html|study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/index\.html)|norcet/mock-tests/(?:index\.html|(?:prelims-)?mock-[0-9]{3}/index\.html))")
+NATIVE = re.compile(r"(?:ssc/(?:index\.html|mock-tests/index\.html|(?:chapters|exam-preparation)/[a-z0-9-]+/index\.html)|nursing/[a-z0-9-]+/(?:index\.html|study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/index\.html)|norcet/mock-tests/(?:index\.html|(?:prelims-)?mock-[0-9]{3}/index\.html))")
 SCRIPT = r"""<script id="legacy-site-move-script">
 (function () {
   'use strict';
@@ -89,3 +89,4 @@ def apply_legacy_notice(site):
     if not count:
         raise ValueError("No packaged legacy notice targets")
     return count
+

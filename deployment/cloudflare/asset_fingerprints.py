@@ -136,8 +136,12 @@ def native_ssc_entries(root):
     if catalog.get("schema") != 1 or catalog.get("exam") != "ssc" or len(set(ids)) != len(ids) or not all(
             re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", cid) for cid in ids):
         raise ValueError("Invalid SSC cache entry inventory")
+    profiles = {mock["profileId"] for mock in catalog.get("mocks", [])}
+    if not all(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", profile) for profile in profiles):
+        raise ValueError("Invalid SSC profile cache entry inventory")
     entries = ("ssc/index.html", "ssc/mock-tests/index.html",
-               *(f"ssc/chapters/{cid}/index.html" for cid in sorted(ids)))
+               *(f"ssc/chapters/{cid}/index.html" for cid in sorted(ids)),
+               *(f"ssc/exam-preparation/{profile}/index.html" for profile in sorted(profiles)))
     actual = {path.relative_to(root).as_posix() for path in (root / "ssc").rglob("*.html")}
     if actual != set(entries):
         raise ValueError("Unexpected or missing SSC cache entry")
@@ -225,3 +229,4 @@ def fingerprint_assets(root, allowed=ALLOWED):
     for entry, html in rewritten.items():
         (root / entry).write_text(html, encoding="utf-8")
     return {relative: len(raw) for relative, raw in sorted(planned.items())}
+
