@@ -1,0 +1,220 @@
+{
+  "status": "independently-reviewed evidence-only, release pending #950, current-base, aggregate independent review and CI",
+  "comparison": {
+    "baseProspective": 2410,
+    "heldCHSL08": 75,
+    "total": 2485,
+    "normalizedIdStemObjectiveRationaleCollisions": 0,
+    "notes": "CHSL08 QR and GA included; if later E is available before publication, recompute cross-paper dedup. M12 E20 and G15 final replacements distinct from CGL05 reversible trial and CHSL08 vegetative propagation. No active counts."
+  },
+  "added": 100,
+  "expectedCounts": {
+    "questionCount": 2510,
+    "practiceQuestionCount": 240,
+    "mockQuestionCount": 2270,
+    "mockCount": 23
+  },
+  "questionPolicy": "Original only. Candidate fields unchanged except reviewed and source peer-review status. Official profile order R→GA→Q→E; each 25 Q; cloze contiguous E23–25.",
+  "reviewedBy": "Q/R final independent exact peer mock_ui; E/GA final independent exact peer ssc_explanations",
+  "difficultyCounts": {
+    "easy": 40,
+    "medium": 40,
+    "difficult": 20
+  },
+  "answerCounts": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "sections": [
+    {
+      "subject": "reasoning",
+      "candidateBlob": "bfa8a94e9fc8415d46981478c3fddf25d35b4b99",
+      "keyOrder": "CBBDACABACDCDBDBAABDCADAC",
+      "difficultyOrder": "edmmmdeeemmeeemmedmmmdeed",
+      "clozeBlock": []
+    },
+    {
+      "subject": "general-awareness",
+      "candidateBlob": "03e8ac46c55d44964e125533462f5946da25549a",
+      "keyOrder": "BCCBCDCABDAACABBDACADDBDB",
+      "difficultyOrder": "meemeddmmeeemmedddmemeemm",
+      "clozeBlock": []
+    },
+    {
+      "subject": "quant",
+      "candidateBlob": "397b012314706d414f5d3f89420ba66612dd7318",
+      "keyOrder": "ACCDADDCDBABDCDBABBCACABC",
+      "difficultyOrder": "eeemedememddmmmeedememmmd",
+      "clozeBlock": []
+    },
+    {
+      "subject": "english",
+      "candidateBlob": "b79a4f800a6a2b65dacc64a6bc05199e9814df02",
+      "keyOrder": "BBDADDCCABDABBADCACDCBDCA",
+      "difficultyOrder": "meeememddmmmedemmemdedeem",
+      "clozeBlock": [
+        "ssc:cgl-t1-m12-e23",
+        "ssc:cgl-t1-m12-e24",
+        "ssc:cgl-t1-m12-e25"
+      ]
+    }
+  ],
+  "newTopics": [
+    [
+      "quant-geometry",
+      "parallelogram-angles",
+      "Parallelogram Angles"
+    ],
+    [
+      "quant-geometry",
+      "circle-secants",
+      "Circle Secants"
+    ],
+    [
+      "ga-culture",
+      "bhakti-traditions",
+      "Bhakti Traditions"
+    ],
+    [
+      "ga-culture",
+      "traditional-instruments",
+      "Traditional Instruments"
+    ],
+    [
+      "ga-static",
+      "awards",
+      "Awards"
+    ],
+    [
+      "ga-science",
+      "evolution",
+      "Evolution"
+    ]
+  ],
+  "manifest": {
+    "id": "cgl-2026-tier1-mock-12",
+    "version": 1,
+    "title": "SSC CGL Tier I Mock 12",
+    "profileId": "cgl-2026-tier1",
+    "seriesId": "cgl-2026-tier1",
+    "seriesTitle": "SSC CGL Tier I",
+    "stage": "Tier I",
+    "questions": 100,
+    "minutes": 60,
+    "correctMarks": 2,
+    "penalty": 0.5,
+    "seriesHref": "./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",
+    "questionIds": [
+      "ssc:cgl-t1-m12-r08",
+      "ssc:cgl-t1-m12-r23",
+      "ssc:cgl-t1-m12-r14",
+      "ssc:cgl-t1-m12-r12",
+      "ssc:cgl-t1-m12-r11",
+      "ssc:cgl-t1-m12-r22",
+      "ssc:cgl-t1-m12-r02",
+      "ssc:cgl-t1-m12-r10",
+      "ssc:cgl-t1-m12-r05",
+      "ssc:cgl-t1-m12-r18",
+      "ssc:cgl-t1-m12-r19",
+      "ssc:cgl-t1-m12-r03",
+      "ssc:cgl-t1-m12-r06",
+      "ssc:cgl-t1-m12-r01",
+      "ssc:cgl-t1-m12-r16",
+      "ssc:cgl-t1-m12-r20",
+      "ssc:cgl-t1-m12-r09",
+      "ssc:cgl-t1-m12-r24",
+      "ssc:cgl-t1-m12-r13",
+      "ssc:cgl-t1-m12-r15",
+      "ssc:cgl-t1-m12-r17",
+      "ssc:cgl-t1-m12-r25",
+      "ssc:cgl-t1-m12-r04",
+      "ssc:cgl-t1-m12-r07",
+      "ssc:cgl-t1-m12-r21",
+      "ssc:cgl-t1-m12-g11",
+      "ssc:cgl-t1-m12-g18",
+      "ssc:cgl-t1-m12-g04",
+      "ssc:cgl-t1-m12-g19",
+      "ssc:cgl-t1-m12-g08",
+      "ssc:cgl-t1-m12-g10",
+      "ssc:cgl-t1-m12-g23",
+      "ssc:cgl-t1-m12-g12",
+      "ssc:cgl-t1-m12-g06",
+      "ssc:cgl-t1-m12-g03",
+      "ssc:cgl-t1-m12-g02",
+      "ssc:cgl-t1-m12-g13",
+      "ssc:cgl-t1-m12-g16",
+      "ssc:cgl-t1-m12-g09",
+      "ssc:cgl-t1-m12-g01",
+      "ssc:cgl-t1-m12-g21",
+      "ssc:cgl-t1-m12-g17",
+      "ssc:cgl-t1-m12-g20",
+      "ssc:cgl-t1-m12-g25",
+      "ssc:cgl-t1-m12-g24",
+      "ssc:cgl-t1-m12-g22",
+      "ssc:cgl-t1-m12-g07",
+      "ssc:cgl-t1-m12-g05",
+      "ssc:cgl-t1-m12-g15",
+      "ssc:cgl-t1-m12-g14",
+      "ssc:cgl-t1-m12-q02",
+      "ssc:cgl-t1-m12-q04",
+      "ssc:cgl-t1-m12-q06",
+      "ssc:cgl-t1-m12-q12",
+      "ssc:cgl-t1-m12-q09",
+      "ssc:cgl-t1-m12-q25",
+      "ssc:cgl-t1-m12-q03",
+      "ssc:cgl-t1-m12-q17",
+      "ssc:cgl-t1-m12-q08",
+      "ssc:cgl-t1-m12-q14",
+      "ssc:cgl-t1-m12-q21",
+      "ssc:cgl-t1-m12-q22",
+      "ssc:cgl-t1-m12-q20",
+      "ssc:cgl-t1-m12-q16",
+      "ssc:cgl-t1-m12-q18",
+      "ssc:cgl-t1-m12-q07",
+      "ssc:cgl-t1-m12-q10",
+      "ssc:cgl-t1-m12-q24",
+      "ssc:cgl-t1-m12-q01",
+      "ssc:cgl-t1-m12-q11",
+      "ssc:cgl-t1-m12-q05",
+      "ssc:cgl-t1-m12-q13",
+      "ssc:cgl-t1-m12-q19",
+      "ssc:cgl-t1-m12-q15",
+      "ssc:cgl-t1-m12-q23",
+      "ssc:cgl-t1-m12-e15",
+      "ssc:cgl-t1-m12-e11",
+      "ssc:cgl-t1-m12-e05",
+      "ssc:cgl-t1-m12-e07",
+      "ssc:cgl-t1-m12-e17",
+      "ssc:cgl-t1-m12-e09",
+      "ssc:cgl-t1-m12-e08",
+      "ssc:cgl-t1-m12-e18",
+      "ssc:cgl-t1-m12-e20",
+      "ssc:cgl-t1-m12-e19",
+      "ssc:cgl-t1-m12-e21",
+      "ssc:cgl-t1-m12-e10",
+      "ssc:cgl-t1-m12-e03",
+      "ssc:cgl-t1-m12-e06",
+      "ssc:cgl-t1-m12-e01",
+      "ssc:cgl-t1-m12-e02",
+      "ssc:cgl-t1-m12-e04",
+      "ssc:cgl-t1-m12-e16",
+      "ssc:cgl-t1-m12-e12",
+      "ssc:cgl-t1-m12-e14",
+      "ssc:cgl-t1-m12-e13",
+      "ssc:cgl-t1-m12-e22",
+      "ssc:cgl-t1-m12-e23",
+      "ssc:cgl-t1-m12-e24",
+      "ssc:cgl-t1-m12-e25"
+    ]
+  },
+  "sourceDigests": {
+    "mocks/cgl-2026-tier1-mock-12/reasoning.json": "cfa5a6f32e88230220c6d0d19afa909d1364eecef1856683797824b96ffa4bbf",
+    "mocks/cgl-2026-tier1-mock-12/general-awareness.json": "269c009f8d305c6553da6d632fd46b2b1e13eca041dd19d24f1d84d3b164a642",
+    "mocks/cgl-2026-tier1-mock-12/quant.json": "ae4b7c351bd351a6dc32fb2f129f3136e10429bca00b06f5aa3ef626489fa109",
+    "mocks/cgl-2026-tier1-mock-12/english.json": "1041be114d5fb83f99f9682e22a17f693e972f27fab4d844b28819a1606c4ea9",
+    "mocks/cgl-2026-tier1-mock-12/manifest.json": "a85ab39997d2a5dc5efcf050da7716d2c9f6b2fe91d7549d796a977f9700aa32",
+    "source-index.json": "fc045830bb27958a8403bb6ba6b1d0e5bc2fd7aeb35f5fff42e50a41ae44222d"
+  }
+}
