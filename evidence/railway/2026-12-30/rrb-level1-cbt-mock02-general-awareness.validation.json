@@ -16,7 +16,7 @@
     "D": 5
   },
   "keySequence": "BDACBADBCADBCABDACBD",
-  "sha256": "2526bab423e5381cdcfc6220561902219c60526d08e5dce2fd6b72a143ab7caa",
+  "sha256": "4fd2cc021dce3399f51a187aab4228a0e27ab73e054080ff152d858bb52d39a8",
   "provenance": "original not PYQ; official CEN 09/2025 §14.1 p28 and §16.3(d) p31; factual primary references in each row",
   "comparison": {
     "active": 2510,
@@ -28,5 +28,6 @@
   },
   "semantic_review": "Author screened all 655 current SSC GA objectives, 25 held CHSL08 GA and M01 20 GA/25 science; replaced overlapping Article50, Kutiyattam, flag ratio and Lahore 1929. No exact normalized id, stem or objective collision across comparison; no claim of complete semantic independence until peer and coauthor crosscheck.",
   "scope": "Evidence only. 20 English and 20 Hindi stems, 80 option rationales per language; reviewed:false. No active registry changes.",
-  "sourceBase": "17014e2e2fe4598f136c283ddb50d47c13855518"
+  "sourceBase": "17014e2e2fe4598f136c283ddb50d47c13855518",
+  "sourceCorrection": "G17 source locator corrected to verified official KRCL Introduction and home; no learner-facing, key or difficulty change."
 }
