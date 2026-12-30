@@ -59,7 +59,7 @@ class BrandTests(unittest.TestCase):
                             self.assertTrue(all(im.size==(1080,1350) for im in images))
                         else:
                             cap=reels.reel_caption(qs,p.SLOTS[hour])
-                            plan=p.renderer_for(hour)(qs)
+                            plan=p.renderer_for(hour,DAY)(qs)
                             self.assertTrue(all(im.size==(1080,1920) for im in plan.frames))
                         check_caption(cap,name)
                 for command in manual_content.COUNTS:

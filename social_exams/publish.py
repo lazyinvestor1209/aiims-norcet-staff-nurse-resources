@@ -15,12 +15,12 @@ import hashlib
 from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
-from bank import CRONS, SLOTS, choose, history_dates
+from bank import CRONS, SLOTS, NEW_SLOTS, SCHEDULE_CUTOVER, slots_for, format_for, choose, history_dates
 from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
-from render import render,caption
+from render import render,caption,formula_carousel,mcq_carousel
 from branding import EXACT_EXAMS_ID, permitted_username, verified_profile
 from manual_publish_event import manual_event,verify_live_manual
 import manual_content
@@ -100,6 +100,7 @@ def slot_for(now,cron):
     if cron not in CRONS: raise RuntimeError("Unknown Exams cron.")
     hour=CRONS[cron]
     target=now.replace(hour=hour,minute=0,second=0,microsecond=0)
+    if hour not in slots_for(target.date()):raise RuntimeError("Exams slot not approved on this date.")
     if not 0<=(now-target).total_seconds()<=90*60:
         raise RuntimeError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{hour:02d}00",hour
@@ -296,8 +297,17 @@ def verified_reel_permalink(api,user,media_id):
         raise RuntimeError("Exams Reel permalink/account could not be verified.")
     return parse.urlunsplit(url)
 
-def renderer_for(hour):
-    return {"carousel":render,"concept_reel":concept_plan,"mcq_reel":timed_plan}[SLOTS[hour]]
+def renderer_for(hour,day):
+    return {"carousel":render,"concept_carousel":manual_content.teaching,"formula_carousel":formula_carousel,
+            "mcq_carousel":mcq_carousel,"concept_reel":concept_plan,"mcq_reel":timed_plan}[format_for(hour,day)]
+
+def caption_for(questions,hour,day):
+    fmt=format_for(hour,day)
+    if fmt=="concept_carousel":return manual_content.manual_caption(questions,"concept")
+    if fmt=="formula_carousel":return caption(questions,hour,day,forced_mode="formula")
+    if fmt=="mcq_carousel":return caption(questions,hour,day,forced_mode="mcq")
+    if fmt=="carousel":return caption(questions,hour,day)
+    return reel_caption(questions,fmt)
 
 def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None):
     try: originals=choose(hour,date,used,prior_stems,history)
@@ -306,7 +316,7 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
         raise
     key=os.environ.get("EXAMS_GEMINI_API_KEY","")
     enabled=(not preview and os.environ.get("EXAMS_GEMINI_ENABLED","true")=="true")
-    renderer=renderer_for(hour)
+    renderer=renderer_for(hour,date)
     questions,images,mode,model,reviewer=prepare(originals,key,enabled,renderer,require)
     if any(not q.revision_of and q.fingerprint in set(prior_stems) for q in questions):
         if require: raise RuntimeError("Gemini duplicated a prior question.")
@@ -317,7 +327,7 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
         if any(q.revision_of for q in questions): mode="reviewed_revision"
         elif any(q.id.startswith("renew-") for q in questions): mode="validated_generator"
     print("Content source: "+mode,flush=True)
-    return questions,images,(caption(questions,hour,date) if SLOTS[hour]=="carousel" else reel_caption(questions,SLOTS[hour])),mode
+    return questions,images,caption_for(questions,hour,date),mode
 
 def build_manual(event,used,prior_stems=()):
     command=event.command
@@ -362,8 +372,9 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                 questions,images,cap,mode=build_manual(event,state.data["used_ids"],state.data["used_stems"])
                 kind=manual_content.KINDS[event.command]
             else:
-                questions,images,cap,mode=build(hour,dt.date.fromisoformat(slot[:10]) if trigger=="owner_recovery" else now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
-                kind=SLOTS[hour]
+                nominal_day=dt.date.fromisoformat(slot[:10])
+                questions,images,cap,mode=build(hour,nominal_day,state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
+                kind=slots_for(nominal_day)[hour]
         if kind!="carousel":
             folder=Path(reel_tmp.name)
             hashes=encode(images,folder)
@@ -416,7 +427,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("mode",choices=["preview","verify-account","verify-gemini","publish","manual"])
-    ap.add_argument("--slot",type=int,choices=list(SLOTS),default=6)
+    ap.add_argument("--slot",type=int,choices=list(NEW_SLOTS),default=6)
     ap.add_argument("--output",type=Path,default=Path("exams-preview"))
     args=ap.parse_args()
     if args.mode=="verify-account":
@@ -434,8 +445,9 @@ def main():
                 if "[exams-gemini-check]" not in payload.get("head_commit",{}).get("message",""):
                     raise RuntimeError("Gemini verification push marker missing.")
                 current_main(ROOT)
-        q,images,cap,mode=build(args.slot,dt.datetime.now(TZ).date(),[],require=require,preview=not require)
-        if SLOTS[args.slot]=="carousel":write_media(images,args.output)
+        preview_day=max(dt.datetime.now(TZ).date(),SCHEDULE_CUTOVER)
+        q,images,cap,mode=build(args.slot,preview_day,[],require=require,preview=not require)
+        if slots_for(preview_day)[args.slot]=="carousel":write_media(images,args.output)
         else:encode(images,args.output)
         (args.output/"caption.txt").write_text(cap)
         print("Exams preview only; no Instagram access or state changes.")

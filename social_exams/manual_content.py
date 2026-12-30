@@ -105,7 +105,8 @@ def manual_caption(questions,command):
            "concept":f"Read the simple concept and two worked examples. Comment one {topic.lower()} rule you will remember. Save this for revision.",
            "visual":f"Follow the illustrated method and two worked examples. Comment which {topic.lower()} step you would use first."}[command])
     notes=revealed_answer_notes(questions[:2],questions[2] if command=="mcq" and len(questions)>2 else None)
-    return (f"SSC CGL-style {topic} | Past-exam topic • Original practice\n\n"
+    provenance="Spaced revision" if any(q.revision_of for q in questions) else "Original practice"
+    return (f"SSC CGL-style {topic} | Past-exam topic • {provenance}\n\n"
             f"{lead}\n\n{notes}\n\nFollow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
-            "Original practice, not an official previous-year paper. Independent exam preparation.\n"
+            f"{provenance}, not an official previous-year paper. Independent exam preparation.\n"
             "#SSC #SSCCGL #SSCCHSL #GovernmentExams #JustMockAI #ExamPreparation")
