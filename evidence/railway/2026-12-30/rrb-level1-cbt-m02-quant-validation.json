@@ -1,6 +1,6 @@
 {
   "count": 25,
-  "priorCount": 2750,
+  "priorCount": 2795,
   "dimension": {
     "easy": 10,
     "medium": 12,
@@ -15,6 +15,14 @@
   "answerSequence": "ACCDDCABCADBBACADABADBBCD",
   "normalizedCollisions": [],
   "taxonomyOrMappingFailures": [],
-  "reviewStatus": "Author screening only; independent review pending",
-  "sourceBasis": "CEN09/2025 p28/p31"
+  "reviewStatus": "Author correction; final independent review pending",
+  "sourceBasis": "CEN09/2025 p28/p31",
+  "revisionFrom": "d49bc042fc5ed7ed4117144880bd769bee915b0b",
+  "changedRecords": [
+    "rrb:level1-cbt-m02-q02",
+    "rrb:level1-cbt-m02-q06",
+    "rrb:level1-cbt-m02-q10",
+    "rrb:level1-cbt-m02-q25"
+  ],
+  "allOtherRecordsExact": true
 }

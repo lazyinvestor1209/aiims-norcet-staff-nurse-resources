@@ -54,40 +54,40 @@
     "id": "rrb:level1-cbt-m02-q02",
     "section": "quant",
     "chapterId": "quant-number-system",
-    "topicId": "fractions",
-    "objective": "Find the fraction of a whole represented by a specified fraction of a subset",
+    "topicId": "whole-number-computation",
+    "objective": "Convert between Indian lakh units and international millions",
     "difficulty": "easy",
-    "text": "A tank contains 3/5 of its capacity. One third of that water is used. What fraction of the full tank capacity is used?",
+    "text": "How many lakhs are equal to 2.5 million?",
     "options": [
-      "1/3",
-      "4/5",
-      "1/5",
-      "2/5"
+      "2.5 lakh",
+      "250 lakh",
+      "25 lakh",
+      "0.25 lakh"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. One third refers to the water present, not the entire tank.\n\nB. Incorrect. 4/5 is neither the starting filled fraction nor the used fraction.\n\nC. Correct. Multiply the filled fraction by the fraction used: 3/5×1/3=1/5.\n\nD. Incorrect. 2/5 is the remaining water, not the used portion.",
+    "rationale": "A. Incorrect. 2.5 lakh=250,000, one tenth of 2.5 million.\n\nB. Incorrect. 250 lakh=25,000,000, ten times too large.\n\nC. Correct. 1 lakh=100,000 and 1 million=1,000,000=10 lakh. So 2.5 million=2.5×10=25 lakh.\n\nD. Incorrect. 0.25 lakh=25,000, one hundredth of the required value.",
     "optionRationales": [
-      "One third refers to the water present, not the entire tank.",
-      "4/5 is neither the starting filled fraction nor the used fraction.",
-      "Multiply the filled fraction by the fraction used: 3/5×1/3=1/5.",
-      "2/5 is the remaining water, not the used portion."
+      "2.5 lakh=250,000, one tenth of 2.5 million.",
+      "250 lakh=25,000,000, ten times too large.",
+      "1 lakh=100,000 and 1 million=1,000,000=10 lakh. So 2.5 million=2.5×10=25 lakh.",
+      "0.25 lakh=25,000, one hundredth of the required value."
     ],
     "translations": {
       "hi": {
-        "text": "टंकी अपनी क्षमता के 3/5 भाग तक भरी है। उसमें मौजूद पानी का एक तिहाई उपयोग होता है। पूरी क्षमता का कितना भाग इस्तेमाल हुआ?",
+        "text": "2.5 मिलियन कितने लाख के बराबर है?",
         "options": [
-          "1/3",
-          "4/5",
-          "1/5",
-          "2/5"
+          "2.5 लाख",
+          "250 लाख",
+          "25 लाख",
+          "0.25 लाख"
         ],
         "optionRationales": [
-          "एक तिहाई टंकी में मौजूद पानी का है, पूरी टंकी का नहीं।",
-          "4/5 न प्रारंभिक भरा भाग है, न इस्तेमाल हुआ भाग।",
-          "भरे हुए भाग को इस्तेमाल वाले भाग से गुणा करें: 3/5×1/3=1/5।",
-          "2/5 शेष पानी है, इस्तेमाल हुआ भाग नहीं।"
+          "2.5 लाख=250,000, जो 2.5 मिलियन का दसवाँ भाग है।",
+          "250 लाख=25,000,000, यानी दस गुना ज्यादा।",
+          "1 लाख=100,000 और 1 मिलियन=1,000,000=10 लाख। इसलिए 2.5 मिलियन=2.5×10=25 लाख।",
+          "0.25 लाख=25,000, जो आवश्यक मान का सौवाँ भाग है।"
         ],
-        "rationale": "A. गलत। एक तिहाई टंकी में मौजूद पानी का है, पूरी टंकी का नहीं।\n\nB. गलत। 4/5 न प्रारंभिक भरा भाग है, न इस्तेमाल हुआ भाग।\n\nC. सही। भरे हुए भाग को इस्तेमाल वाले भाग से गुणा करें: 3/5×1/3=1/5।\n\nD. गलत। 2/5 शेष पानी है, इस्तेमाल हुआ भाग नहीं।"
+        "rationale": "A. गलत। 2.5 लाख=250,000, जो 2.5 मिलियन का दसवाँ भाग है।\n\nB. गलत। 250 लाख=25,000,000, यानी दस गुना ज्यादा।\n\nC. सही। 1 लाख=100,000 और 1 मिलियन=1,000,000=10 लाख। इसलिए 2.5 मिलियन=2.5×10=25 लाख।\n\nD. गलत। 0.25 लाख=25,000, जो आवश्यक मान का सौवाँ भाग है।"
       }
     },
     "reviewed": false,
@@ -258,40 +258,40 @@
     "id": "rrb:level1-cbt-m02-q06",
     "section": "quant",
     "chapterId": "quant-number-system",
-    "topicId": "fractions",
-    "objective": "Calculate a fractional value stated as a number of equal parts of unequal grouping",
+    "topicId": "square-roots",
+    "objective": "Recognise an impossible ending digit of an integer square",
     "difficulty": "easy",
-    "text": "A sheet is divided into 16 equal pieces. How many pieces represent 3/8 of the sheet?",
+    "text": "Which of these digits cannot be the units digit of the square of an integer?",
     "options": [
-      "8",
-      "3",
       "6",
-      "12"
+      "9",
+      "7",
+      "5"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 8 pieces form one half.\n\nB. Incorrect. 3 would correspond to 3/16 of the sheet.\n\nC. Correct. One eighth is 16÷8=2 pieces; three eighths are 3×2=6 pieces.\n\nD. Incorrect. 12 pieces form three quarters.",
+    "rationale": "A. Incorrect. 4²=16 and 6²=36 show that 6 is a possible final digit.\n\nB. Incorrect. 3²=9 and 7²=49 show that 9 is possible.\n\nC. Correct. Checking units digits 0–9 gives square endings 0,1,4,9,6,5,6,9,4,1. None ends in 7, so 7 is impossible.\n\nD. Incorrect. 5²=25 shows that 5 is possible.",
     "optionRationales": [
-      "8 pieces form one half.",
-      "3 would correspond to 3/16 of the sheet.",
-      "One eighth is 16÷8=2 pieces; three eighths are 3×2=6 pieces.",
-      "12 pieces form three quarters."
+      "4²=16 and 6²=36 show that 6 is a possible final digit.",
+      "3²=9 and 7²=49 show that 9 is possible.",
+      "Checking units digits 0–9 gives square endings 0,1,4,9,6,5,6,9,4,1. None ends in 7, so 7 is impossible.",
+      "5²=25 shows that 5 is possible."
     ],
     "translations": {
       "hi": {
-        "text": "एक शीट को 16 बराबर टुकड़ों में बाँटा गया है। शीट का 3/8 भाग कितने टुकड़ों के बराबर होगा?",
+        "text": "इनमें से कौन-सा अंक किसी पूर्णांक के वर्ग का इकाई अंक नहीं हो सकता?",
         "options": [
-          "8",
-          "3",
           "6",
-          "12"
+          "9",
+          "7",
+          "5"
         ],
         "optionRationales": [
-          "8 टुकड़े आधी शीट हैं।",
-          "3 टुकड़े शीट के 3/16 भाग के बराबर हैं।",
-          "एक आठवाँ भाग=16÷8=2 टुकड़े। तीन आठवें भाग=3×2=6 टुकड़े।",
-          "12 टुकड़े तीन चौथाई शीट हैं।"
+          "4²=16 और 6²=36 से पता चलता है कि 6 अंतिम अंक हो सकता है।",
+          "3²=9 और 7²=49 से 9 का होना संभव है।",
+          "0 से 9 के वर्गों के अंतिम अंक 0,1,4,9,6,5,6,9,4,1 हैं। कोई वर्ग 7 पर समाप्त नहीं होता, इसलिए 7 संभव नहीं।",
+          "5²=25 से 5 का होना संभव है।"
         ],
-        "rationale": "A. गलत। 8 टुकड़े आधी शीट हैं।\n\nB. गलत। 3 टुकड़े शीट के 3/16 भाग के बराबर हैं।\n\nC. सही। एक आठवाँ भाग=16÷8=2 टुकड़े। तीन आठवें भाग=3×2=6 टुकड़े।\n\nD. गलत। 12 टुकड़े तीन चौथाई शीट हैं।"
+        "rationale": "A. गलत। 4²=16 और 6²=36 से पता चलता है कि 6 अंतिम अंक हो सकता है।\n\nB. गलत। 3²=9 और 7²=49 से 9 का होना संभव है।\n\nC. सही। 0 से 9 के वर्गों के अंतिम अंक 0,1,4,9,6,5,6,9,4,1 हैं। कोई वर्ग 7 पर समाप्त नहीं होता, इसलिए 7 संभव नहीं।\n\nD. गलत। 5²=25 से 5 का होना संभव है।"
       }
     },
     "reviewed": false,
@@ -461,41 +461,41 @@
   {
     "id": "rrb:level1-cbt-m02-q10",
     "section": "quant",
-    "chapterId": "quant-algebra",
-    "topicId": "linear-equations",
-    "objective": "Translate a verbal decrease followed by multiplication into a one-step inverse equation",
+    "chapterId": "quant-number-system",
+    "topicId": "division-algorithm",
+    "objective": "Distinguish zero numerator from zero denominator in integer division",
     "difficulty": "easy",
-    "text": "Three times a number after subtracting 4 from it is 24. What is the number?",
+    "text": "Which expression is undefined in ordinary arithmetic?",
     "options": [
-      "12",
-      "28",
-      "8",
-      "20"
+      "8 ÷ 0",
+      "0 ÷ 8",
+      "8 ÷ 8",
+      "0 ÷ 1"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Let the number be x. 3(x−4)=24. Divide by 3: x−4=8. Add 4: x=12.\n\nB. Incorrect. 28 adds 4 directly to 24 without dividing by 3.\n\nC. Incorrect. 8 is the value after subtracting 4; add 4 back.\n\nD. Incorrect. 20 subtracts 4 from 24 without reversing multiplication.",
+    "rationale": "A. Correct. If 8÷0=x existed, then 0×x=8 would need to hold. Zero times any number is zero, so division by zero is undefined.\n\nB. Incorrect. Zero divided by nonzero 8 is 0 because 8×0=0.\n\nC. Incorrect. A nonzero number divided by itself is 1: 8÷8=1.\n\nD. Incorrect. Zero divided by 1 is 0.",
     "optionRationales": [
-      "Let the number be x. 3(x−4)=24. Divide by 3: x−4=8. Add 4: x=12.",
-      "28 adds 4 directly to 24 without dividing by 3.",
-      "8 is the value after subtracting 4; add 4 back.",
-      "20 subtracts 4 from 24 without reversing multiplication."
+      "If 8÷0=x existed, then 0×x=8 would need to hold. Zero times any number is zero, so division by zero is undefined.",
+      "Zero divided by nonzero 8 is 0 because 8×0=0.",
+      "A nonzero number divided by itself is 1: 8÷8=1.",
+      "Zero divided by 1 is 0."
     ],
     "translations": {
       "hi": {
-        "text": "किसी संख्या में से 4 घटाने के बाद उसे तीन से गुणा करने पर 24 मिलता है। संख्या क्या है?",
+        "text": "सामान्य अंकगणित में कौन-सा व्यंजक अपरिभाषित है?",
         "options": [
-          "12",
-          "28",
-          "8",
-          "20"
+          "8 ÷ 0",
+          "0 ÷ 8",
+          "8 ÷ 8",
+          "0 ÷ 1"
         ],
         "optionRationales": [
-          "संख्या x मानें। 3(x−4)=24। 3 से भाग: x−4=8। फिर 4 जोड़ें: x=12।",
-          "28 में 3 से भाग दिए बिना 24 में 4 जोड़ा गया।",
-          "8 संख्या में से 4 घटाने के बाद का मान है; 4 वापस जोड़ना होगा।",
-          "20 में गुणा उलटने से पहले 24 से 4 घटाया गया।"
+          "यदि 8÷0=x का कोई मान होता, तो 0×x=8 होना चाहिए। शून्य को किसी भी संख्या से गुणा करने पर शून्य ही मिलता है, इसलिए शून्य से भाग अपरिभाषित है।",
+          "शून्य को 8 से भाग देने पर 0 मिलता है क्योंकि 8×0=0।",
+          "शून्येतर संख्या को उसी से भाग देने पर 1 मिलता है: 8÷8=1।",
+          "शून्य को 1 से भाग देने पर 0 मिलता है।"
         ],
-        "rationale": "A. सही। संख्या x मानें। 3(x−4)=24। 3 से भाग: x−4=8। फिर 4 जोड़ें: x=12।\n\nB. गलत। 28 में 3 से भाग दिए बिना 24 में 4 जोड़ा गया।\n\nC. गलत। 8 संख्या में से 4 घटाने के बाद का मान है; 4 वापस जोड़ना होगा।\n\nD. गलत। 20 में गुणा उलटने से पहले 24 से 4 घटाया गया।"
+        "rationale": "A. सही। यदि 8÷0=x का कोई मान होता, तो 0×x=8 होना चाहिए। शून्य को किसी भी संख्या से गुणा करने पर शून्य ही मिलता है, इसलिए शून्य से भाग अपरिभाषित है।\n\nB. गलत। शून्य को 8 से भाग देने पर 0 मिलता है क्योंकि 8×0=0।\n\nC. गलत। शून्येतर संख्या को उसी से भाग देने पर 1 मिलता है: 8÷8=1।\n\nD. गलत। शून्य को 1 से भाग देने पर 0 मिलता है।"
       }
     },
     "reviewed": false,
@@ -1230,7 +1230,7 @@
     "topicId": "compound-interest",
     "objective": "Recover original principal from second-year interest when two annual compound rates differ",
     "difficulty": "difficult",
-    "text": "A deposit earns compound interest at 10% in year 1 and 20% in year 2. The interest earned in year 2 alone is ₹880. What was the original deposit?",
+    "text": "A deposit earns compound interest, credited at the end of each year, at 10% in year 1 and 20% in year 2. No deposits or withdrawals occur between these credits. The interest earned in year 2 alone is ₹880. What was the original deposit?",
     "options": [
       "₹8,800",
       "₹4,400",
@@ -1247,7 +1247,7 @@
     ],
     "translations": {
       "hi": {
-        "text": "एक जमा पर पहले साल 10% और दूसरे साल 20% वार्षिक चक्रवृद्धि ब्याज मिलता है। केवल दूसरे साल का ब्याज ₹880 है। प्रारंभिक जमा कितनी थी?",
+        "text": "एक जमा पर पहले साल 10% और दूसरे साल 20% वार्षिक चक्रवृद्धि ब्याज मिलता है। ब्याज हर साल के अंत में जुड़ता है और बीच में कोई जमा या निकासी नहीं होती। केवल दूसरे साल का ब्याज ₹880 है। प्रारंभिक जमा कितनी थी?",
         "options": [
           "₹8,800",
           "₹4,400",
