@@ -15,12 +15,11 @@
   "answerSequence": "DBCABDBACADBCDACAADBBDCCA",
   "normalizedCollisions": [],
   "taxonomyOrMappingFailures": [],
-  "reviewStatus": "Author corrected peer overlap and optimization ambiguity; final peer pending",
+  "reviewStatus": "Author corrected additionally identified Q08 unit-price overlap; independent final review pending",
   "sourceBasis": "CEN09/2025 p28/p31",
-  "revisionFrom": "dc04c10ec03b56e64866c3223101432a8e8b1228",
+  "revisionFrom": "eced3efe7de934cee6cdafb191edf29512328331",
   "changedRecords": [
-    "rrb:level1-cbt-m03-q15",
-    "rrb:level1-cbt-m03-q16"
+    "rrb:level1-cbt-m03-q08"
   ],
   "allOtherRecordsExact": true
 }

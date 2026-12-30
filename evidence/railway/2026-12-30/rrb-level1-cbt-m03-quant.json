@@ -359,41 +359,41 @@
   {
     "id": "rrb:level1-cbt-m03-q08",
     "section": "quant",
-    "chapterId": "quant-arithmetic",
-    "topicId": "ratio-proportion",
-    "objective": "Compare price per identical item across packs of differing quantity",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Find combined covered area of overlapping sheets by counting their common area only once",
     "difficulty": "easy",
-    "text": "Pack A contains 6 identical pens for ₹54. Pack B contains 4 for ₹40. Which offers the lower price per pen?",
+    "text": "Two paper sheets cover areas of 20 cm² and 14 cm². They overlap over 6 cm². What total area is covered by at least one sheet?",
     "options": [
-      "Pack A, ₹9",
-      "Both equal at ₹10",
-      "Pack B, ₹10",
-      "Both equal at ₹9"
+      "28 cm²",
+      "34 cm²",
+      "22 cm²",
+      "40 cm²"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Divide each price by count: A=54/6=₹9, B=40/4=₹10. Pack A is cheaper.\n\nB. Incorrect. Pack A is ₹9 per pen, not ₹10.\n\nC. Incorrect. Pack B costs ₹10 per pen, which is higher than Pack A's ₹9.\n\nD. Incorrect. Pack B is ₹10 per pen, not ₹9.",
+    "rationale": "A. Correct. Adding separate areas counts the overlapping 6 cm² twice. Subtract it once: 20+14−6=28 cm².\n\nB. Incorrect. 34 cm² adds both areas without removing the double-counted overlap.\n\nC. Incorrect. 22 cm² subtracts the overlap twice: 34−12. The shared part is still covered and must count once.\n\nD. Incorrect. 40 cm² adds the overlap again, counting it three times.",
     "optionRationales": [
-      "Divide each price by count: A=54/6=₹9, B=40/4=₹10. Pack A is cheaper.",
-      "Pack A is ₹9 per pen, not ₹10.",
-      "Pack B costs ₹10 per pen, which is higher than Pack A's ₹9.",
-      "Pack B is ₹10 per pen, not ₹9."
+      "Adding separate areas counts the overlapping 6 cm² twice. Subtract it once: 20+14−6=28 cm².",
+      "34 cm² adds both areas without removing the double-counted overlap.",
+      "22 cm² subtracts the overlap twice: 34−12. The shared part is still covered and must count once.",
+      "40 cm² adds the overlap again, counting it three times."
     ],
     "translations": {
       "hi": {
-        "text": "पैक A में 6 समान पेन ₹54 में हैं। पैक B में 4 पेन ₹40 में हैं। प्रति पेन कौन-सा पैक सस्ता है?",
+        "text": "दो कागज़ 20 सेमी² और 14 सेमी² क्षेत्रफल घेरते हैं। 6 सेमी² भाग में दोनों एक-दूसरे पर चढ़े हैं। कम से कम एक कागज़ से ढका कुल क्षेत्रफल कितना है?",
         "options": [
-          "पैक A, ₹9",
-          "दोनों ₹10",
-          "पैक B, ₹10",
-          "दोनों ₹9"
+          "28 सेमी²",
+          "34 सेमी²",
+          "22 सेमी²",
+          "40 सेमी²"
         ],
         "optionRationales": [
-          "कीमत को संख्या से भाग दें: A=54/6=₹9, B=40/4=₹10। पैक A सस्ता है।",
-          "पैक A में प्रति पेन ₹9 है, ₹10 नहीं।",
-          "पैक B में प्रति पेन ₹10 है, जो पैक A के ₹9 से ज्यादा है।",
-          "पैक B में प्रति पेन ₹10 है, ₹9 नहीं।"
+          "अलग-अलग क्षेत्रफल जोड़ने पर साझा 6 सेमी² दो बार गिना जाता है। उसे एक बार घटाएँ: 20+14−6=28 सेमी²।",
+          "34 सेमी² में दोनों क्षेत्रफल जोड़े गए, लेकिन दो बार गिना गया साझा भाग नहीं घटाया।",
+          "22 सेमी² में साझा भाग दो बार घटाया गया: 34−12। साझा भाग भी ढका है, इसलिए एक बार गिनना जरूरी है।",
+          "40 सेमी² में साझा हिस्सा फिर जोड़कर तीन बार गिना गया है।"
         ],
-        "rationale": "A. सही। कीमत को संख्या से भाग दें: A=54/6=₹9, B=40/4=₹10। पैक A सस्ता है।\n\nB. गलत। पैक A में प्रति पेन ₹9 है, ₹10 नहीं।\n\nC. गलत। पैक B में प्रति पेन ₹10 है, जो पैक A के ₹9 से ज्यादा है।\n\nD. गलत। पैक B में प्रति पेन ₹10 है, ₹9 नहीं।"
+        "rationale": "A. सही। अलग-अलग क्षेत्रफल जोड़ने पर साझा 6 सेमी² दो बार गिना जाता है। उसे एक बार घटाएँ: 20+14−6=28 सेमी²।\n\nB. गलत। 34 सेमी² में दोनों क्षेत्रफल जोड़े गए, लेकिन दो बार गिना गया साझा भाग नहीं घटाया।\n\nC. गलत। 22 सेमी² में साझा भाग दो बार घटाया गया: 34−12। साझा भाग भी ढका है, इसलिए एक बार गिनना जरूरी है।\n\nD. गलत। 40 सेमी² में साझा हिस्सा फिर जोड़कर तीन बार गिना गया है।"
       }
     },
     "reviewed": false,
