@@ -109,3 +109,5 @@ slot/date, question IDs, paper language, narration phase language (English quest
 Offline tests: `python3 -m unittest social_voice.test_narration -v` using
 installed Pillow, ffmpeg/ffprobe. Test synthesis fixtures are only synthetic
 tones used for media timing measurement, not real released speech.
+
+Every video must meet the [permanent visual teaching and rights policy](VISUAL_TEACHING_POLICY.md): at least one valid source-reviewed teaching cue, regular Nursing image-ID, original/cleared illustrations, and subtle original nonmusical sounds only in speech gaps. Do not activate until exact script/visual/source QA passes.
