@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "kind": "held-locale-and-difficulty-candidate",
+  "mockId": "chsl-2026-tier1-mock-08",
+  "sourceCommit": "031f7059d73f3f39f5f2ab84c158ce1631221b6f",
+  "sourceFiles": [
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/english.json",
+      "blob": "2c6e636633dc85cba24f4377075e69fedc065d01",
+      "sha256": "a6d82d26a53711d0e77a9a3d9a28b070c5a4361320f5b82cd9ffe99298d7bc88"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/general-awareness.json",
+      "blob": "74e04ecf9ed86f163526b88979016b79f2050783",
+      "sha256": "78bd4abc16f2cd009ed8dfe77599e359dca5410b7d1e1c0bbf5b9ad93531976e"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/manifest.json",
+      "blob": "bdbba315da422d78d76a20d51a570aef668eedea",
+      "sha256": "1833139018d0124ec540b177c99a24ccd959c52189d9582ee0d70ffd51ccc1b5"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/quant.json",
+      "blob": "b8b78daf7be45ee8e5b482e010f50201f3163ec3",
+      "sha256": "4887d41be63c0d1826510fe05a2c71f16e7837cfd21f5393f20d4d7d3f45fe52"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/reasoning.json",
+      "blob": "4aec6dddefbb3e5961a4534efcaa8eea5f3a458f",
+      "sha256": "83b0a3d3da695eb420992566352a836ab7568292e5d90aeabce712a55e588cb0"
+    }
+  ],
+  "reviewStatus": "translation-awaits-independent-review",
+  "releaseState": "held",
+  "profile": {
+    "officialNotice": "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=16",
+    "pattern": "CHSL 2026 Tier I §13.8: 100 questions, 25 per section, 60 min, 15 min each standard-time; +2/−0.5; eligible candidates may receive 20 min per section. Official subject table not in sequence; manifest defines independent practice order.",
+    "eligibleSections": [
+      "reasoning",
+      "quant",
+      "general-awareness"
+    ],
+    "englishOnlySections": [
+      "english"
+    ],
+    "locale": "hi",
+    "plannedModes": [
+      "en",
+      "hi",
+      "bilingual_en_hi"
+    ],
+    "runtimeGate": "Current active SSC reader/catalog has no reviewed per-question translation support. The sidecars are held, not consumed or copied into the published asset tree. Future integration must independently review complete per-ID locale parity, keep English section English, use same question IDs/order/answers/history, and support explicit language choice. No publication from this draft."
+  },
+  "localeFiles": [
+    "locales/hi/reasoning.json",
+    "locales/hi/quant.json",
+    "locales/hi/general-awareness.json"
+  ],
+  "counts": {
+    "total": 100,
+    "englishOnly": 25,
+    "hindiEligible": 75,
+    "hindiDraft": 75,
+    "hindiReviewed": 0,
+    "optionsTranslated": 300,
+    "optionRationalesTranslated": 300
+  },
+  "difficulty": {
+    "schema": 1,
+    "rubric": "weighted-five-factor-v1",
+    "family": "ssc",
+    "sourceId": "chsl-2026-tier1-mock-08",
+    "sourcePath": "content/ssc/mocks/chsl-2026-tier1-mock-08/manifest.json",
+    "sourceDigest": "1833139018d0124ec540b177c99a24ccd959c52189d9582ee0d70ffd51ccc1b5",
+    "sourceFiles": [
+      {
+        "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/english.json",
+        "sha256": "a6d82d26a53711d0e77a9a3d9a28b070c5a4361320f5b82cd9ffe99298d7bc88"
+      },
+      {
+        "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/general-awareness.json",
+        "sha256": "78bd4abc16f2cd009ed8dfe77599e359dca5410b7d1e1c0bbf5b9ad93531976e"
+      },
+      {
+        "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/manifest.json",
+        "sha256": "1833139018d0124ec540b177c99a24ccd959c52189d9582ee0d70ffd51ccc1b5"
+      },
+      {
+        "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/quant.json",
+        "sha256": "4887d41be63c0d1826510fe05a2c71f16e7837cfd21f5393f20d4d7d3f45fe52"
+      },
+      {
+        "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/reasoning.json",
+        "sha256": "83b0a3d3da695eb420992566352a836ab7568292e5d90aeabce712a55e588cb0"
+      }
+    ],
+    "level": "L3",
+    "confidence": "medium",
+    "dimensions": {
+      "conceptualComplexity": 3,
+      "itemDifficulty": 3,
+      "timeDemand": 4,
+      "multiStepReasoning": 3,
+      "distractorComplexity": 3
+    },
+    "weightedScore": 3.2,
+    "evidence": {
+      "items": 100,
+      "itemMix": {
+        "easy": 40,
+        "medium": 40,
+        "difficult": 20
+      },
+      "pattern": "CHSL 2026 Tier I: 100 questions, 25/15 min per section; +2/−0.5/0.",
+      "reviewNotes": [
+        "All 100 stems, answer keys and 400 option explanations reviewed; 25 Quant and 25 Reasoning recalculated, 25 English reviewed for unique best answers, all GA keys evaluated against pinned sources/known facts. Official SSC CHSL notice pattern and English-only language assessment verified. Question order is candidate manifest order, not a claimed official sequence.",
+        "Conceptual complexity 3: mostly standard school arithmetic, algebra, mensuration/trig identities, common grammar, vocabulary, and general knowledge. More substantial R21–R25 and Q21–Q25 constraints/cuboid/mixture/boat/geometry but no specialized concept outside official syllabus.",
+        "Item difficulty 3: early direct recall and single calculations balance later reasoning and numerical work. Several designated difficult English cloze/GA items are actually direct or routine; item mix is existing editorial classification, not evidence alone or a forced quota.",
+        "Time demand 4: 15 min sectional window averages 36 sec/item; R21–R25 and Q21–Q25 contain lengthy constraint enumeration/multi-step calculations distributed throughout the manifest. GA22–25 need computation; English cloze requires reading but repeats a single passage.",
+        "Multi-step reasoning 3: some substantial chained calculations and logic, including R22/R24 and Q21/Q22/Q25, but broad portions need one step or recognition.",
+        "Distractors 3: plausible near-calculation errors R21–R24, Q11/Q13/Q21–Q25, and grammar E17/E20/E25; many basic GA and reasoning distractors easily ruled out.",
+        "Weighted score 3×.30+3×.25+4×.20+3×.15+3×.10=3.20, L3 Moderate. Relative to CHSL review cohorts 01/02/06/07 (L3), with higher time pressure but concept mix similar. Medium editorial confidence, no empirical learner timing/rank or official future-paper claim. Translation review and runtime gating remain separate."
+      ]
+    }
+  },
+  "dedupEvidence": {
+    "comparisonMain": "688eb3ddc87d7d5a25d8575dcadf44812eb705ef",
+    "activeQuestions": 2510,
+    "heldCandidates": [
+      {
+        "pr": 979,
+        "head": "2157a96fc2eb82097a405d7d303d70436433fd41",
+        "questions": 100
+      },
+      {
+        "pr": 1002,
+        "head": "97023e1a9bcefa9b9207b3ff18cb3e64a87547fe",
+        "questions": 100
+      }
+    ],
+    "exactNormalizedStemOrObjectiveMatches": 0,
+    "manualNearMatchReview": "Compared candidate near matches to live and held items; identical-answer Uttarakhand festival vs national games different facts. Repeated cloze passage intentionally tests five distinct blanks; no answer reveal in stems. Re-run when recomposed on current main."
+  }
+}
