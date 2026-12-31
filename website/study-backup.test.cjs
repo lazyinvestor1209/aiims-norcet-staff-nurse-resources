@@ -134,3 +134,18 @@ const restored=S.load(mtsDest);assert.equal(restored.length,3);assert.equal(rest
 const tampered=structuredClone(mtsStrict);tampered.profileSnapshot.timedWindows[0].private='not allowed';assert.throws(()=>B.decode(withEntry({key:sscAttempts,value:J([tampered])})));
 const wrongMts=structuredClone(mtsStrict);wrongMts.profileSnapshot.subjectPenalties[0]=1;assert.throws(()=>B.decode(withEntry({key:sscAttempts,value:J([wrongMts])})));
 console.log('MTS grouped-session backup round-trip and tampered snapshot rejection passed.');
+
+const Rail=require('./railway-catalog.js'),RailBuilder=require('../deployment/railway/build-catalog.cjs'),fs=require('node:fs'),nodePath=require('node:path');
+const railData=JSON.parse(RailBuilder.compose({read:p=>fs.readFileSync(nodePath.join(__dirname,'../content/railway',p),'utf8')}));
+const railStore=store({'nursing-last':path,'sarkaripe-exam-v1':'railway'});
+const rail=Rail.makeAttempt(railData,railData.mocks[0].id,now,'strict','bilingual_en_hi');
+Rail.choose(rail,0,rail.questionOrder[0].answer,now);Rail.choose(rail,1,(rail.questionOrder[1].answer+1)%4,now);Rail.finish(rail,now+2000);Rail.save(railStore,rail);
+const railFile=B.decode(J(B.snapshot(railStore,sourceOrigin,new Date(now)))),railDest=store({'nursing-last':paper});
+B.apply(B.plan(railFile,railDest),railDest);
+assert.equal(railDest.getItem(Rail.storageKey),railStore.getItem(Rail.storageKey));
+assert.equal(railDest.getItem('nursing-last'),paper);
+assert.equal(Rail.load(railDest)[0].result.scoreThirds,2);
+assert.equal(railDest.getItem('sarkaripe-exam-v1'),'railway');
+const railCorrupt=structuredClone(rail);railCorrupt.questionOrder[0].private='not allowed';assert.throws(()=>B.decode(withEntry({key:Rail.storageKey,value:J([railCorrupt])})));
+assert.throws(()=>B.decode(withEntry({key:Rail.storageKey,value:J([rail,rail])})));
+console.log('Railway real bilingual local snapshot backup and duplicate/unknown field rejection passed.');

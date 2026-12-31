@@ -78,14 +78,14 @@ def verify_header_config(headers):
         raise ValueError("Default noindex/security boundary is missing or changed")
     # Retain existing cache revalidation and noindex rules, no broad exceptions.
     private = {
-        "/*", "/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
+        "/*", "/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json", "/railway-manifest.json", "/railway-catalog.json",
         *(host + "/source-cache/*" for host in PUBLIC_ORIGINS),
     }
     if set(blocks) != expected | private | {"/_static/*"}:
         raise ValueError("Unexpected header rule outside the reviewed public inventory")
     if blocks["/_static/*"] != ["Cache-Control: public, max-age=31536000, immutable"]:
         raise ValueError("Fingerprint cache rule must only set immutable caching")
-    for rule in ("/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
+    for rule in ("/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json", "/railway-manifest.json", "/railway-catalog.json"):
         if blocks[rule] != ["Cache-Control: no-cache"]:
             raise ValueError("Missing existing cache revalidation rule")
     for host in PUBLIC_ORIGINS:
@@ -204,6 +204,23 @@ def validate_public_index_policy(site):
             route="/ssc/mock-tests/"+entry.removesuffix("index.html")
             if head.canonicals!=[PRIMARY_ORIGIN+"/ssc/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
                 raise ValueError("SSC private mock route must remain noindex: "+entry)
+    railway_dir=site/"railway"
+    if railway_dir.exists():
+        manifest=json.loads((site/"railway-manifest.json").read_text(encoding="utf-8"))
+        ids=[m.get("id") for m in manifest["mocks"]]
+        if manifest.get("exam")!="railway" or not ids or len(set(ids))!=len(ids) or not all(isinstance(i,str) and re.fullmatch(r"rrb-level1-cen09-2025-cbt-mock-(0[1-9]|[1-9][0-9])",i) for i in ids):
+            raise ValueError("Invalid Railway private identity")
+        expected={"index.html","mock-tests/index.html","mock-tests/saved/index.html",*(f"mock-tests/{i}/index.html" for i in ids),*(f"mock-tests/{i}/result/index.html" for i in ids)}
+        actual={x.relative_to(railway_dir).as_posix() for x in railway_dir.rglob("*") if x.is_file()}
+        if actual!=expected:raise ValueError("Railway private route inventory mismatch")
+        for entry in expected:
+            head=Head();head.feed((railway_dir/entry).read_text(encoding="utf-8"))
+            route="/railway/"+entry.removesuffix("index.html")
+            canonical=PRIMARY_ORIGIN+("/railway/" if entry=="index.html" else "/railway/mock-tests/")
+            if head.canonicals!=[canonical] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+                raise ValueError("Railway route must remain private to indexing: "+entry)
+            match=re.fullmatch(r"mock-tests/(rrb-level1-cen09-2025-cbt-mock-[0-9]{2})/(?:result/)?index.html",entry)
+            if match and head.meta.get("railway-native-paper")!=match[1]:raise ValueError("Railway paper identity mismatch")
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:
