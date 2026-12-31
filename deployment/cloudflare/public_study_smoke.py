@@ -411,6 +411,8 @@ def main():
                     dialog=page.locator("dialog.exam-instructions[open]")
                     dialog.wait_for(state="visible",timeout=10000)
                     dialog.get_by_role("button",name="Cancel",exact=True).click()
+                    # Cancel consumes the same-document history entry before another navigation.
+                    page.wait_for_function("!document.querySelector('#catalog').inert && history.state?.justmockMasterView?.view==='catalog'",timeout=3000)
                     assert page.locator("#exam").is_hidden() and page.locator("#norcet-native-guide").is_visible()
                     record=next(r for r in expected if r["profile"]=="norcet-mains-practice" and r["number"]==4)
                     paper=record["path"]
