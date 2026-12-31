@@ -6,6 +6,7 @@ from pathlib import Path
 from threading import Lock, Thread
 from urllib.parse import urlsplit
 import re
+import json
 import time
 from playwright.sync_api import sync_playwright, expect
 
@@ -60,11 +61,13 @@ def ready(page, selector):
     if selector=="#progress-filter-toggle":
         expect(page.locator("#progress-filter")).to_be_enabled(timeout=30000)
         expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
-        expect(page.locator(".progress-focus-card")).to_have_count(3)
-        expect(page.locator(".progress-focus-card").first).to_be_visible()
+        expected=len(json.loads((ROOT/"study-metrics.json").read_text())["chapters"])
+        expect(page.locator(".progress-chapter-entry")).to_have_count(expected)
+        expect(page.locator(".progress-chapter-entry").first).to_be_visible()
     if selector=="#progress-page.ssc-workspace .ssc-progress-overview":
-        expect(page.locator(".progress-focus-card")).to_have_count(3)
-        expect(page.locator(".progress-focus-card").first).to_be_visible()
+        expected=sum(bool(c.get("practiceIds")) for c in json.loads((ROOT/"ssc-data/v2/manifest.json").read_text())["chapters"])
+        expect(page.locator(".progress-chapter-entry")).to_have_count(expected)
+        expect(page.locator(".progress-chapter-entry").first).to_be_visible()
     page.evaluate("()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
 
 def traffic(page, server, step_name, click, selector):

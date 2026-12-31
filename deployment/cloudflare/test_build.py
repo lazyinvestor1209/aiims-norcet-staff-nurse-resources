@@ -233,7 +233,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=6-library-progress",
+                for ref in ("exam-registry.js?v=7-chapter-first-progress",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -377,6 +377,11 @@ for(const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.d
  assert.deepEqual([...E.progressParams(ssc)],[['progress','1'],['kind','mcq'],['chapter','ga-history']]);
  assert.equal(E.progressParams(new URL(serving+'/ssc-progress/videos/')),null);
  assert.equal(E.progressHref('ssc','mcq',{chapter:'ga-history'}),'./ssc-progress/practice/?chapter=ga-history');
+ assert.equal(E.progressHref('nursing','',{chapter:'Nursing-Foundations'}),'./nursing-progress/chapters/nursing-foundations/');
+ assert.equal(E.progressHref('ssc','',{chapter:'ga-history'}),'./ssc-progress/chapters/ga-history/');
+ assert.equal(E.progressParams(new URL(serving+'/nursing-progress/chapters/nursing-foundations/?chapter=Respiratory-System')).get('chapter'),'Nursing-Foundations');
+ assert.equal(E.progressParams(new URL(serving+'/ssc-progress/chapters/ga-history/?chapter=ga-polity')).get('chapter'),'ga-history');
+ assert.equal(E.progressParams(new URL(serving+'/nursing-progress/chapters/not-real/')),null);
 }
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
   const u=new URL(serving+'/nursing/?q=Respiratory&doc=private&progress=1');

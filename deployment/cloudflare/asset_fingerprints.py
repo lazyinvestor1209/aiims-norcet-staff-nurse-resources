@@ -248,6 +248,15 @@ def native_private_progress_entries(root):
         path=root/(family+"-progress")
         if not path.exists():
             continue
+        source=root/("study-metrics.json" if family=="nursing" else "ssc-catalog.json")
+        chapters=json.loads(source.read_text(encoding="utf-8")).get("chapters",[])
+        ids=[c.get("id") for c in chapters]
+        if not ids or len(ids)>100 or any(not isinstance(i,str) or len(i)>80 or not re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*",i) for i in ids):
+            raise ValueError("Unexpected progress chapter inventory")
+        slugs=[i.lower() for i in ids]
+        if len(slugs)!=len(set(slugs)):
+            raise ValueError("Duplicate progress chapter route")
+        names=(*names,*("chapters/"+slug for slug in slugs))
         entries=tuple((path/slug/"index.html").relative_to(root).as_posix() for slug in names)
         actual={p.relative_to(root).as_posix() for p in path.rglob("*.html")}
         if set(entries)!=actual:
@@ -257,7 +266,7 @@ def native_private_progress_entries(root):
             if file.is_symlink() or any(p.is_symlink() for p in file.parents) or not file.is_file():
                 raise ValueError("Unsafe private progress route")
             text=file.read_text(encoding="utf-8")
-            base="../" if entry==family+"-progress/index.html" else "../../"
+            base="../"*(len(Path(entry).parts)-1)
             if AssetTags(text).bases!=[base] or '<meta name="robots" content="noindex, follow">' not in text:
                 raise ValueError("Private progress must remain noindex")
         all_entries.extend(entries)
