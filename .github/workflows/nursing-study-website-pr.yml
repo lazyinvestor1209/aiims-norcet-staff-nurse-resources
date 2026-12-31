@@ -43,7 +43,7 @@ jobs:
           for script in media titles study-ui build-metrics app progress routine quiz study-routes ssc-catalog ssc-reader ssc-source-v2; do
             node --check "website/$script.js" 2>/dev/null || { test "$script" = build-metrics && node --check website/build-metrics.cjs; }
           done
-          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus study-backup; do
+          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus study-backup study-streak; do
             node "website/$test.test.cjs"
           done
           python -m py_compile website/browser-smoke.py
@@ -69,6 +69,8 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Build candidate catalog and metrics
         run: python website/build-site-data.py
+      - name: Verify published mock practice schedule identities and 48-hour boundaries
+        run: node website/practice-schedule.test.cjs
       - name: Verify structured Nursing bank pilot and private full shadow (pilot changes only)
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}

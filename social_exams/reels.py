@@ -14,7 +14,8 @@ import wave
 from PIL import Image, ImageDraw
 import approved_template as t
 from render import (NAVY, IVORY, AMBER, AMBER_DARK, MINT, GREEN, WHITE, LINE, MUTED,
-                    fit, calculation_panel, published_ssc_counts, revealed_answer_notes)
+                    fit, calculation_panel, published_ssc_counts, revealed_answer_notes, does_not_disclose)
+from carousel_lessons import LESSONS,hindi_fit,translated_question,hindi_answer,answer_detail,source_reference
 from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, wordmark_width, WORDMARK_NAVY
 from priority import eligible
 from bank import quiz_pair_distinct
@@ -83,13 +84,20 @@ def base(q=None, section=""):
 
 def question_frame(q,remaining=None,challenge=False):
     im,d=base(q,"YOUR TURN — COMMENT A/B/C/D" if challenge else "QUICK MCQ")
-    fit(d,64,520,q.stem,872,248,(56,51,46,41,37),NAVY,True,1.18)
+    translation=translated_question(q)
+    if translation:
+        fit(d,64,520,q.stem,872,138,(47,43,40,37,34),NAVY,True,1.18)
+        hindi_fit(d,64,676,translation[0],872,100,(35,32,30,28),NAVY)
+    else:fit(d,64,520,q.stem,872,248,(56,51,46,41,37),NAVY,True,1.18)
     for i,opt in enumerate(q.options):
         y=796+i*120
         t.rr(d,(64,y,944,y+102),18,WHITE,LINE,2)
         t.rr(d,(85,y+22,150,y+80),12,"#ECEDE7")
         t.tx(d,(117,y+51),"ABCD"[i],32,NAVY,True,"mm")
-        fit(d,172,y+23,opt,748,75,(37,34,31,28),NAVY,True,1.12)
+        if translation and translation[1]:
+            fit(d,172,y+12,opt,748,40,(33,30,28),NAVY,True,1.12)
+            hindi_fit(d,172,y+56,translation[1][i],748,40,(29,27,25),MUTED)
+        else:fit(d,172,y+23,opt,748,75,(37,34,31,28),NAVY,True,1.12)
     seconds=CHALLENGE_SECONDS if challenge else QUESTION_SECONDS
     if remaining is None or not 1<=remaining<=seconds:raise ValueError("Invalid countdown.")
     t.rr(d,(64,1320,944,1502),22,NAVY)
@@ -101,27 +109,36 @@ def question_frame(q,remaining=None,challenge=False):
     t.rr(d,(340,1412,340+max(15,round(568*remaining/seconds)),1433),10,AMBER)
     return im
 
-def answer_frame(q):
+def answer_frame(q,unanswered=None):
     im,d=base(q,"ANSWER REVEAL")
     t.rr(d,(64,521,944,744),23,MINT)
     t.tx(d,(93,549),f"CORRECT ANSWER  {q.answer}",29,GREEN,True)
     fit(d,93,608,q.correct,816,117,(57,51,46,40,34),NAVY,True,1.16)
     t.tx(d,(64,795),"STEP-BY-STEP CALCULATION" if q.calculation else "IN SIMPLE ENGLISH",27,AMBER_DARK,True)
+    hindi=hindi_answer(q)
+    show_hindi=bool(hindi and does_not_disclose(hindi,unanswered))
     if q.calculation:
-        calculation_panel(d,q,64,848,872,452,(43,40,37,34,32,30),NAVY)
+        calculation_panel(d,q,64,848,872,355 if show_hindi else 452,(43,40,37,34,32,30),NAVY)
     else:
-        fit(d,64,848,q.explanation,872,452,(44,40,37,34,32),NAVY,False,1.26)
+        detail=answer_detail(q)
+        if not does_not_disclose(detail,unanswered):detail=q.explanation
+        fit(d,64,848,detail,872,335 if show_hindi else 452,(44,40,37,34,32),NAVY,False,1.26)
+    if show_hindi:
+        hindi_fit(d,64,1218 if q.calculation else 1198,hindi,872,85 if q.calculation else 105,(36,34,32,30,28),GREEN,True)
     t.rr(d,(64,1330,944,1540),22,NAVY)
     t.tx(d,(93,1357),"QUICK REVISION",26,AMBER,True)
     fit(d,93,1410,q.tip,821,114,(36,33,30,28),WHITE,True,1.22)
     return im
 
-def concept_frame(q,section,headline,copy,extra=None,worked=False):
+def concept_frame(q,section,headline,copy,extra=None,worked=False,hindi_text=None):
     im,d=base(q,section)
     fit(d,64,518,headline,880,220,(57,52,46,40,36),NAVY,True,1.18)
     t.rr(d,(64,775,944,1314),25,WHITE,LINE,2)
     if worked and q.calculation:
         calculation_panel(d,q,92,823,822,440,(44,40,37,34,32,30),NAVY)
+    elif hindi_text:
+        fit(d,92,811,copy,822,220,(44,40,36,33,30),NAVY,False,1.22)
+        hindi_fit(d,92,1055,hindi_text,822,228,(38,35,32,30),GREEN)
     else:
         fit(d,92,823,copy,822,440,(48,44,40,36,33,30),NAVY,False,1.26)
     if extra:
@@ -157,18 +174,18 @@ def timed_plan(qs):
     if len(qs)!=2 or not quiz_pair_distinct(qs[0],qs[1]):
         raise ValueError("Expected two distinct reviewed MCQs from different topics in the same subject.")
     frames=[question_frame(qs[0],n) for n in range(QUESTION_SECONDS,0,-1)]
-    frames.append(answer_frame(qs[0]))
+    frames.append(answer_frame(qs[0],qs[1]))
     frames.extend(question_frame(qs[1],n,challenge=True) for n in range(CHALLENGE_SECONDS,0,-1))
     frames.append(promo_frame(save_tip=True))
     return Plan("mcq_reel",frames,[1]*QUESTION_SECONDS+[ANSWER_SECONDS]+[1]*CHALLENGE_SECONDS+[PROMO_SECONDS])
 
 def concept_plan(qs):
     if len(qs)!=1:raise ValueError("Expected one reviewed concept example.")
-    q=qs[0];intro,rule=RULES[q.topic]
-    frames=[concept_frame(q,"CONCEPT IN SIMPLE ENGLISH",q.topic,intro),
-            concept_frame(q,"EASY METHOD","The rule to remember",rule),
+    q=qs[0];intro,rule=RULES[q.topic];lesson=LESSONS[q.topic]
+    frames=[concept_frame(q,"TODAY’S CONCEPT",q.topic,intro,hindi_text=lesson.hindi_short or None),
+            concept_frame(q,"EASY METHOD","The rule to remember",rule,hindi_text=lesson.hindi or None),
             concept_frame(q,"WORKED EXAMPLE",q.stem,q.explanation,f"Answer: {q.correct}",worked=True),
-            concept_frame(q,"QUICK TRICK","Before the exam",q.tip),
+            concept_frame(q,"COMMON MISTAKE","Before the exam",lesson.mistake,hindi_text=lesson.hindi_short or None),
             promo_frame("Comment one rule about "+q.topic.lower()+".")]
     return Plan("concept_reel",frames,[11,12,17,12,4])
 
@@ -238,5 +255,9 @@ def verify_video(folder,wanted):
 def reel_caption(qs,kind):
     what=(f"Learn the concept, rule, worked example and memory trick. Comment one {qs[0].topic.lower()} rule you will remember." if kind=="concept_reel" else f"You have {QUESTION_SECONDS} seconds to solve the first question. Read the explanation, then use {CHALLENGE_SECONDS} seconds for your turn: comment A, B, C or D for the second question. Save this for your next revision.")
     provenance="Spaced revision" if any(q.revision_of for q in qs) else "Original practice"
-    notes=revealed_answer_notes(qs[:1])
-    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what}\n\n{notes}\n\nFollow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"
+    lesson=LESSONS[qs[0].topic];bonus=qs[1] if kind=="mcq_reel" and len(qs)>1 else None
+    notes=revealed_answer_notes(qs[:1],bonus)
+    additional=lesson.mistake+("\nआसान हिंदी: "+lesson.hindi if lesson.hindi else "")
+    if does_not_disclose(additional,bonus):notes+="\n\n"+additional
+    citation=source_reference(qs[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
+    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what}\n\n{notes}\n\n{citation}\n\nFollow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"

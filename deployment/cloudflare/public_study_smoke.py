@@ -67,11 +67,13 @@ def check_page(page, width, route, canonical):
         active = metrics["masterSeries"]["records"]
         mains = [r for r in active if r["profile"] == "norcet-mains-practice"]
         assert mains
-        assert page.locator("h1").inner_text() == "Free NORCET Full Mock Tests"
-        assert page.title() == "Free NORCET Full Mock Tests | JustMockAI"
+        assert page.locator("h1").inner_text() == "Free NORCET 12 Mains Mock Tests"
+        assert page.title() == "Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
         main = page.locator("main")
-        summary = f'{len(mains)} full NORCET Mains mock tests are available, with {sum(r["scoreable"] for r in mains):,} scored practice question slots.'
+        summary = f'{len(mains)} full NORCET Mains mock tests are published, with {sum(r["scoreable"] for r in mains):,} scored practice question slots.'
         assert summary in main.inner_text()
+        assert main.get_by_role('heading',name='Published full tests',exact=True).count()==1
+        assert 'Upcoming papers unlock at the published IST start time' in main.inner_text()
         for phrase in ("160 nursing questions", "180 minutes", "four sections of 40 questions",
                        "45 minutes per section", "minus one-third mark", "2027 preparation", "not a claim about a future official notice"):
             assert phrase in main.inner_text(), phrase
@@ -87,7 +89,29 @@ def check_page(page, width, route, canonical):
         assert page.locator("base").get_attribute("href")=="../../"
         assert page.locator(".master-topbar").count()==1
         assert page.locator("#norcet-native-guide").is_visible()
-    if canonical.startswith(ORIGIN + "/nursing/") or canonical == ORIGIN + "/study-directory":
+    if canonical == ORIGIN+"/nursing/":
+        chapters=json.loads((ROOT/"study-metrics.json").read_text())["chapters"]
+        assert page.locator("#library").is_visible() and not page.locator("#home").is_visible()
+        assert page.locator("h1").inner_text()=="Nursing chapter library"
+        expected={"./nursing/"+c["id"].lower()+"/" for c in chapters}
+        observed=set(page.locator("#chapters a").evaluate_all("els=>els.map(el=>el.getAttribute('href'))"))
+        assert expected==observed and len(expected)==36, observed
+        assert page.locator("base").get_attribute("href")=="../"
+    if canonical.startswith(ORIGIN+"/nursing/") and canonical!=ORIGIN+"/nursing/":
+        chapters=json.loads((ROOT/"study-metrics.json").read_text())["chapters"]
+        chapter=next(c for c in chapters if canonical==ORIGIN+"/nursing/"+c["id"].lower()+"/")
+        assert page.title()==chapter["name"]+" | Nursing MCQs & Revision | JustMockAI"
+        intro=page.locator("#chapter-guide-intro")
+        assert intro.is_visible() and len(intro.inner_text())>20
+        assert page.locator(".study-example").count()==0
+        guide=page.locator("#chapter-source-guide")
+        guide.locator("summary").click()
+        if chapter["id"]!="General-Knowledge-and-Aptitude":
+            assert guide.get_by_role("link",name="Practise the original question bank",exact=True).is_visible()
+            assert guide.locator('a[href^="https://"]').first.is_visible()
+        assert guide.locator('a[href^="./nursing/"]').first.is_visible()
+        guide.locator("summary").click()
+    if canonical.startswith(ORIGIN + "/nursing/"):
         links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
         assert links.count() == 1 and links.is_visible()
         assert urlsplit(links.evaluate("e=>e.href")).path == "/norcet/mock-tests/"
@@ -144,7 +168,7 @@ def check_fresh_home_inventory(browser, base):
               window.__inventoryRequests=[];window.__releaseFullInventory=release;
               window.fetch=(input,init)=>{
                 const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
-                if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$/.test(path))
+                if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$|NORCET-Full-Chapter-Index[.]md$/.test(path))
                   window.__inventoryRequests.push({path,boot:document.documentElement.dataset.workspaceBoot||null,ready:document.readyState});
                 if(path.endsWith('/study-metrics.json'))return hold.then(()=>original(input,init));
                 return original(input,init);
@@ -159,6 +183,7 @@ def check_fresh_home_inventory(browser, base):
             assert next(row for row in requested if row["path"].endswith("/study-home-metrics.json"))["ready"]=="loading",requested
             assert not any(row["path"].endswith("/study-metrics.json") and row["boot"] for row in requested),requested
             assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
+            assert not any(row["path"].endswith("/NORCET-Full-Chapter-Index.md") for row in requested),requested
             if "exam=nursing" in target:
                 expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
                 assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
@@ -174,18 +199,72 @@ def check_fresh_home_inventory(browser, base):
         page=context.new_page()
         page.goto(base+"/index.html?exam=nursing",wait_until="domcontentloaded")
         page.locator("#daily-study .daily-progress-label").wait_for(state="visible",timeout=30000)
+        # The Home shell can render its lightweight progress indicator before
+        # the fallback inventory completes; require the actual precise result
+        # within a bounded interval, rather than assuming same-task hydration.
+        page.wait_for_function("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length",timeout=30000)
+        page.locator("#daily-study [data-action-kind=quick]").wait_for(state="visible",timeout=30000)
         assert page.evaluate("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length")
+        expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
+        assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
+        assert not page.locator("#workspace-startup").count()
     # Real inventory keys must still drive returning learner revision.
     record=next(r for c in full["chapters"] for r in c["records"] if r["scoreable"]>5 and r["category"]=="mcq")
     saved={"goal":50,"days":{},"outcomes":{},"banks":{record["path"]:{"questions":{record["questionKeys"][0]:{"right":False,"due":"2020-01-01"}},"total":record["scoreable"],"last":"2020-01-01"}}}
     with browser.new_context(viewport={"width":360,"height":800}) as context:
         context.route("**/*", lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
-        context.add_init_script("localStorage.setItem('nursing-routine-v1',"+json.dumps(json.dumps(saved))+");")
+        # Returning learners now use the same fast public-count projection.
+        # Deliberately hold the full inventory to verify startup and ensure
+        # no personalized recommendation is guessed from missing question keys.
+        routine_bytes=json.dumps(saved)
+        context.add_init_script("localStorage.setItem('nursing-routine-v1',"+json.dumps(routine_bytes)+");")
+        context.add_init_script("""(()=>{
+          const original=window.fetch.bind(window);let release;const hold=new Promise(r=>release=r);
+          window.__inventoryRequests=[];window.__releaseFullInventory=release;
+          window.fetch=(input,init)=>{
+            const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
+            if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$|NORCET-Full-Chapter-Index[.]md$/.test(path))
+              window.__inventoryRequests.push({path,boot:document.documentElement.dataset.workspaceBoot||null,ready:document.readyState});
+            if(path.endsWith('/study-metrics.json'))return hold.then(()=>original(input,init));
+            return original(input,init);
+          };
+        })()""")
         page=context.new_page()
         page.goto(base+"/index.html?exam=nursing",wait_until="domcontentloaded")
-        page.locator("#daily-study [data-action-kind=mistakes]").wait_for(state="visible",timeout=30000)
+        page.locator("#daily-study .daily-progress-label").wait_for(state="visible",timeout=30000)
+        page.get_by_text("Loading your personal practice recommendations…",exact=True).wait_for(state="visible",timeout=30000)
+        page.wait_for_function("window.__inventoryRequests.some(row=>row.path.endsWith('/study-metrics.json'))",timeout=30000)
+        assert not page.locator("#workspace-startup").count()
+        assert page.evaluate("studyInventory?.homeSummary===true")
+        requested=page.evaluate("window.__inventoryRequests")
+        summary_requests=[row for row in requested if row["path"].endswith("/study-home-metrics.json")]
+        full_requests=[row for row in requested if row["path"].endswith("/study-metrics.json")]
+        # A saved routine explicitly disables parser-time preloading. The
+        # summary is requested on demand while the workspace is still held.
+        assert page.evaluate("SarkariPeExams.earlyHomeInventory()===null")
+        assert len(summary_requests)==1 and summary_requests[0]["boot"] and summary_requests[0]["ready"] in ("interactive","complete"),requested
+        assert len(full_requests)==1 and not full_requests[0]["boot"],requested
+        assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
+        assert not any(row["path"].endswith("/NORCET-Full-Chapter-Index.md") for row in requested),requested
+        expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
+        assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
+        assert page.locator("#daily-study [data-action-kind]").count()==0
+        # Read-only Home hydration must preserve the exact saved learner record.
+        # Also reject any new attempt, score history, mark, or completion key.
+        learner_snapshot="""()=>Object.fromEntries(Object.keys(localStorage)
+          .filter(k=>/^(nursing-routine-v1$|nursing-attempt-v1:|nursing-test-history-v1:|nursing-marks-v1$|nursing-completion-v1$)/.test(k))
+          .map(k=>[k,localStorage.getItem(k)]))"""
+        assert page.evaluate(learner_snapshot)=={"nursing-routine-v1":routine_bytes}
+        page.evaluate("window.__releaseFullInventory()")
+        mistakes=page.locator("#daily-study [data-action-kind=mistakes]")
+        mistakes.wait_for(state="visible",timeout=30000)
         assert page.evaluate("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length")
-        assert page.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.endsWith('/study-home-metrics.json'))")
+        assert mistakes.count()==1 and "1 questions to try again" in mistakes.text_content()
+        assert mistakes.evaluate("""(el,path)=>{const url=new URL(el.href);return url.pathname===SarkariPeStudyRoutes.nativePath(path)&&url.searchParams.get('session')==='mistakes'}""",record["path"])
+        revision=page.locator("#daily-study [data-action-kind=revision]")
+        assert revision.count()==1 and "1 questions ready to revise across 1 topics" in revision.text_content()
+        assert revision.evaluate("""(el,path)=>{const url=new URL(el.href);return url.pathname===SarkariPeStudyRoutes.nativePath(path)&&url.searchParams.get('session')==='review'}""",record["path"])
+        assert page.evaluate(learner_snapshot)=={"nursing-routine-v1":routine_bytes}
     print("Fresh Home inventory: exact counts, no blocking full/catalog request, full challenge, summary failure and returning-learner revision passed.",flush=True)
 
 
@@ -263,7 +342,7 @@ def main():
     assert len(ss) == 21
     # Verify existing native Nursing and legal pages along with every new SSC route.
     routes = ss + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
-                   or urlsplit(url).path in ("/norcet/mock-tests/", "/study-directory", "/about",
+                   or urlsplit(url).path in ("/norcet/mock-tests/", "/about",
                                              "/contact", "/editorial", "/privacy", "/terms", "/disclaimer")]
     headers = (ROOT/"_headers").read_text()
     assert "/*\n" in headers and "X-Robots-Tag: noindex" in headers
@@ -299,8 +378,10 @@ def main():
                 assert page.locator('#exam-main a[href="./ssc/mock-tests/"]').count()==0
                 response = page.goto(base + "/study-directory.html", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                brand = page.get_by_role("link", name="JustMockAI Nursing home", exact=True)
-                assert brand.is_visible() and brand.get_attribute("href") == "./?exam=nursing"
+                assert page.locator("#library").is_visible() and page.locator("#chapters a").count()==36
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/nursing/"
+                assert page.locator(".policy-header").count()==0
                 context.close()
                 # Verify actual interactive home and exam-filter controls without modifying study state.
                 context = browser.new_context(viewport={"width": width, "height": 900})
@@ -334,6 +415,70 @@ def main():
                 assert page.locator('.ts-card img[src="./exam-icon-ssc.svg?v=2-violet-book-check"]').count() >= 1
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() == 0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                # Same canonical chapter and real reader when opened directly or
+                # through the current chapter library. Exercise only this isolated browser.
+                anatomy = "/nursing/anatomy-and-physiology/"
+                # Exact clean library route, same native cards and learner identity.
+                page.goto(base+"/nursing/",wait_until="domcontentloaded")
+                page.locator('.chapter-card a[href="./nursing/anatomy-and-physiology/"]').first.wait_for(state="visible",timeout=30000)
+                page.locator("#count",has_text="36 of 36 chapters").wait_for(state="visible",timeout=30000)
+                assert urlsplit(page.url).path=="/nursing/" and page.locator("#library").is_visible()
+                assert not page.locator("#home").is_visible()
+                assert page.locator(".studio-nav a[aria-current=page]").first.inner_text()=="Library"
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/nursing/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==0
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                page.goto(base+"/nursing/?q=Respiratory",wait_until="domcontentloaded")
+                page.locator("#count",has_text="1 of 36 chapters").wait_for(state="visible",timeout=30000)
+                assert page.locator('#chapters .chapter-card a[href="./nursing/respiratory-system/"]').is_visible()
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/nursing/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # Preserve the legacy interactive query entry (not a second UI).
+                page.goto(base+"/?exam=nursing&library=1",wait_until="domcontentloaded")
+                page.locator('.chapter-card a[href="./nursing/anatomy-and-physiology/"]').first.wait_for(state="visible",timeout=30000)
+                before=page.evaluate("""()=>{
+                  const prior="Chapters/Nursing-Foundations/README.md";
+                  localStorage.setItem("nursing-last",prior);
+                  localStorage.setItem("nursing-recent-v1",JSON.stringify([{path:prior}]));
+                  localStorage.setItem("fixture-keep-original","preserve");
+                  return Object.fromEntries(Object.entries(localStorage));
+                }""")
+                page.goto(base+anatomy, wait_until="domcontentloaded")
+                page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
+                assert page.locator("#reader").get_attribute("data-surface") == "overview"
+                assert page.locator('meta[name="nursing-native-source"]').get_attribute("content") == "Chapters/Anatomy-and-Physiology/README.md"
+                assert page.locator('link[rel="canonical"]').get_attribute("href") == ORIGIN+anatomy
+                assert page.locator('meta[name="robots"][content*=noindex]').count() == 0
+                assert page.title()=="Anatomy and Physiology | Nursing MCQs & Revision | JustMockAI"
+                after=page.evaluate("Object.fromEntries(Object.entries(localStorage))")
+                assert after["nursing-last"]=="Chapters/Anatomy-and-Physiology/README.md"
+                assert json.loads(after["nursing-recent-v1"])==[{"path":"Chapters/Anatomy-and-Physiology/README.md"},{"path":"Chapters/Nursing-Foundations/README.md"}]
+                expected={"nursing-last","nursing-recent-v1"}
+                assert {k:v for k,v in after.items() if k not in expected}=={k:v for k,v in before.items() if k not in expected}
+                title=page.locator("#reader-title").inner_text()
+                assert page.locator("#chapter-source-guide").count()==1
+                assert page.locator(".policy-header").count()==0
+                assert page.locator(".topbar").count()==1
+                page.goto(base+"/?exam=nursing&library=1",wait_until="domcontentloaded")
+                target=page.locator('.chapter-card a[href="./nursing/anatomy-and-physiology/"]').first
+                target.wait_for(state="visible",timeout=30000)
+                target.click()
+                page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
+                assert urlsplit(page.url).path==anatomy
+                assert page.title()=="Anatomy and Physiology | Nursing MCQs & Revision | JustMockAI"
+                assert page.locator("#reader-title").inner_text()==title
+                assert page.locator("#chapter-source-guide").count()==1
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                # The generated old hash is still a valid exact source alias;
+                # its verified redirect retains session/search and fragment.
+                manifest=json.loads((ROOT/"native-nursing-study-routes.json").read_text())["routes"]
+                old=next(route for route,source in manifest.items() if source=="Chapters/Respiratory-System/README.md")
+                page.goto(base+old+"?session=saved#chapter",wait_until="domcontentloaded")
+                page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
+                target=urlsplit(page.url)
+                assert target.path=="/nursing/respiratory-system/" and target.query=="session=saved" and target.fragment=="chapter"
+                assert page.locator('meta[name="nursing-native-source"]').get_attribute("content")=="Chapters/Respiratory-System/README.md"
+                assert page.locator('meta[name="robots"][content*=noindex]').count()==1
                 # Direct Nursing mock URL is the existing real master-series
                 # workspace, not a second static directory. No synthetic answers
                 # or camera access are needed for the route parity check.
@@ -344,8 +489,8 @@ def main():
                 actual.first.wait_for(state="visible",timeout=30000)
                 expected=json.loads((ROOT/"study-metrics.json").read_text())["masterSeries"]["records"]
                 assert sorted(actual.evaluate_all("els=>els.map(e=>e.dataset.paper)"))==sorted(r["path"] for r in expected)
-                assert page.url==native_mock and page.title()=="Free NORCET Full Mock Tests | JustMockAI"
-                assert page.locator("main h1").inner_text()=="Free NORCET Full Mock Tests"
+                assert page.url==native_mock and page.title()=="Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
+                assert page.locator("main h1").inner_text()=="Free NORCET 12 Mains Mock Tests"
                 assert page.locator(".master-topbar").is_visible() and page.locator("#norcet-native-guide").is_visible()
                 assert page.locator("#catalog .public-study-card").count()==0
                 assert page.locator("#workspace-startup").count()==0
@@ -358,6 +503,8 @@ def main():
                     dialog=page.locator("dialog.exam-instructions[open]")
                     dialog.wait_for(state="visible",timeout=10000)
                     dialog.get_by_role("button",name="Cancel",exact=True).click()
+                    # Cancel consumes the same-document history entry before another navigation.
+                    page.wait_for_function("!document.querySelector('#catalog').inert && history.state?.justmockMasterView?.view==='catalog'",timeout=3000)
                     assert page.locator("#exam").is_hidden() and page.locator("#norcet-native-guide").is_visible()
                     record=next(r for r in expected if r["profile"]=="norcet-mains-practice" and r["number"]==4)
                     paper=record["path"]

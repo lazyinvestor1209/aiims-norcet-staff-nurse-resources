@@ -15,7 +15,7 @@ class LegacyNoticeTest(unittest.TestCase):
             root = Path(temp)
             selected = ("index.html", "exams.html", "study-backup.html", "404.html",
                         "ssc/chapters/ga-history/index.html",
-                        "nursing/nursing-foundations/index.html",
+                        "nursing/index.html", "nursing/nursing-foundations/index.html",
                         "nursing/nursing-foundations/study/mcqs/bank-0123456789abcdef/index.html",
                         "norcet/mock-tests/mock-004/index.html")
             excluded = ("source-cache/Chapters/source.html", "private/index.html", "nursing/unknown/extra.html")
@@ -46,6 +46,7 @@ class LegacyNoticeTest(unittest.TestCase):
                 self.assertNotIn('id="legacy-site-move-script"',file.read_text(encoding="utf-8"),relative)
         self.assertIn("index.html",selected)
         self.assertIn("norcet/mock-tests/index.html",selected)
+        self.assertIn("nursing/index.html",selected)
 
     def test_host_scope_links_and_active_focus(self):
         from playwright.sync_api import sync_playwright
@@ -98,7 +99,7 @@ class LegacyNoticeTest(unittest.TestCase):
         from playwright.sync_api import sync_playwright
         def serve(route):
             url=urlsplit(route.request.url)
-            if url.scheme!="https" or url.netloc!="sarkaripe.pages.dev":
+            if url.scheme!="https" or url.netloc not in {"sarkaripe.pages.dev","www.justmockai.com"}:
                 return route.abort()
             relative=unquote(url.path).lstrip("/")
             target=(root/relative).resolve()
@@ -137,6 +138,29 @@ class LegacyNoticeTest(unittest.TestCase):
                     self.assertGreaterEqual(b["x"]+1,rail["x"]+rail["width"])
                 self.assertTrue(nav.evaluate("a=>{const r=a.getBoundingClientRect();const x=r.left+r.width/2,y=r.top+r.height/2;const hit=document.elementFromPoint(x,y);return !!hit&&(a===hit||a.contains(hit))}"))
                 self.assertEqual(page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),True)
+                page.goto("https://sarkaripe.pages.dev/nursing/",wait_until="domcontentloaded")
+                page.locator("#legacy-site-move").wait_for(state="visible",timeout=30000)
+                page.locator("#count",has_text="36 of 36 chapters").wait_for(state="visible",timeout=30000)
+                self.assertEqual(page.url,"https://sarkaripe.pages.dev/nursing/")
+                self.assertTrue(page.locator("#library").is_visible())
+                self.assertEqual(page.locator("#legacy-site-move").get_by_role("link",name="Back up study progress").get_attribute("href"),"https://sarkaripe.pages.dev/study-backup.html")
+                before="https://sarkaripe.pages.dev/study-directory.html"
+                page.goto(before,wait_until="domcontentloaded")
+                page.locator("#count",has_text="36 of 36 chapters").wait_for(state="visible",timeout=30000)
+                self.assertEqual(page.url,before)
+                self.assertTrue(page.locator("#legacy-site-move").is_visible())
+                self.assertEqual(page.locator("#legacy-site-move").get_by_role("link",name="Back up study progress").get_attribute("href"),"https://sarkaripe.pages.dev/study-backup.html")
+                self.assertEqual(page.locator("link[rel=canonical]").get_attribute("href"),"https://www.justmockai.com/nursing/")
+                self.assertEqual(page.locator("meta[name=robots]").get_attribute("content"),"noindex, follow")
+                page.goto("https://www.justmockai.com/study-directory.html?q=Respiratory&attempt=synthetic#private",wait_until="domcontentloaded")
+                page.wait_for_url("https://www.justmockai.com/nursing/?q=Respiratory",timeout=30000)
+                page.locator("#count",has_text="1 of 36 chapters").wait_for(state="visible",timeout=30000)
+                self.assertEqual(page.locator("#legacy-site-move").count(),0)
+                self.assertEqual(page.locator("link[rel=canonical]").get_attribute("href"),"https://www.justmockai.com/nursing/")
+                page.goto("https://www.justmockai.com/study-directory",wait_until="domcontentloaded")
+                page.wait_for_url("https://www.justmockai.com/nursing/",timeout=30000)
+                page.locator("#count",has_text="36 of 36 chapters").wait_for(state="visible",timeout=30000)
+                self.assertEqual(page.locator("#legacy-site-move").count(),0)
                 context.close()
             browser.close()
 

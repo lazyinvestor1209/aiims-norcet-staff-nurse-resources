@@ -208,6 +208,30 @@ assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equa
  refreshProgressEntries(new Map([[{isConnected:true},{usesSnapshot:false,fn:()=>{}}]]),read);assert.equal(reads,2);
 }
 
+// Enumerate the public resource index once, retaining exact chapter-prefix and ordering semantics.
+{
+ let enumerations=0;const extra='Chapters/XY/Concepts/Other.md',nested='Chapters/X/Nested/Concepts/Deep.md';
+ const indexed=new Proxy({...data.resources,[extra]:{type:'Theory',title:'Other'},[nested]:{type:'Theory',title:'Deep'},'Other/X/Concepts/Ignore.md':{type:'Theory',title:'Ignore'}},{ownKeys(target){enumerations++;return Reflect.ownKeys(target)}});
+ const input={chapters:[...data.chapters,{id:'XY',records:[]},{id:'X/Nested',records:[]}],resources:indexed};
+ const result=completionRecords(input);assert.equal(enumerations,1);
+ assert.deepEqual(result.filter(r=>r.chapter==='X').map(r=>r.path),[t,nested,p,m]);
+ assert.deepEqual(result.filter(r=>r.chapter==='XY').map(r=>r.path),[extra]);
+ assert.deepEqual(result.filter(r=>r.chapter==='X/Nested').map(r=>r.path),[nested]);
+ assert.equal(result.some(r=>r.path===draft||r.path.startsWith('Other/')),false);
+}
+
+{
+ const {progressCategoryScope}=require('./progress.js');
+ const records=[{path:'A-mock',chapter:'A',kind:'mock'},{path:'A-mcq',chapter:'A',kind:'mcq'},{path:'A-import',chapter:'A',kind:'imported'},{path:'A-embedded',chapter:'A',kind:'embedded'},{path:'B-mock',chapter:'B',kind:'mock'},{path:'A-pyq',chapter:'A',kind:'pyq'},{path:'A-revision',chapter:'A',kind:'revision'}];
+ const assert=require('node:assert/strict');
+ assert.deepEqual(progressCategoryScope(records,'mock','A').map(r=>r.path),['A-mock']);
+ assert.deepEqual(progressCategoryScope(records,'mcq','A').map(r=>r.path),['A-mcq','A-import','A-embedded']);
+ assert.deepEqual(progressCategoryScope(records,'pyq','A').map(r=>r.path),['A-pyq']);
+ assert.deepEqual(progressCategoryScope(records,'other','A').map(r=>r.path),['A-revision']);
+ assert.deepEqual(progressCategoryScope(records,'videos','A'),[]);
+ assert.equal(progressCategoryScope(records,'all','A').length,6);
+}
+
 
  // Library's actual draw and card helpers share one fresh snapshot, including filter redraws.
 {

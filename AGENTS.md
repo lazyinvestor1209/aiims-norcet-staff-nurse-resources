@@ -1,5 +1,9 @@
 # AGENTS.md — instructions for AI assistants working on this repository
 
+## Binding platform-wide workflow rule — 31 December 2026
+
+Develop common learner UI and workflows as shared site-wide features for every supported exam (Nursing and SSC today, Railway and additional exams when available). Preserve exam-specific formats, verified inventory, difficulty, progress/storage identities and unavailable content distinctions. Do not silently implement a common feature for Nursing alone or invent tests, PYQs or counts for another exam. Use the same native workspace and components, test each supported exam and mobile/desktop paths, and explicitly record any pending exam adapter work before release.
+
 ## Binding SarkariPe brand and plain-English rule — 27 December 2026
 
 Use **SarkariPe** as the platform's public brand and **SarkariPe Nursing** for its nursing preparation area. The public site is https://sarkaripe.pages.dev/. Use the approved brand consistently on every learner-facing page, including Home, Library, chapter and topic views, mock tests, PYQs, practice, results, progress, account, navigation, dialogs, document titles, error states and public metadata. Preserve existing repository names, URLs, anchors, storage keys, question IDs, backup formats and learner history. Do not rename official examination authorities, quoted sources, channel names or historical provenance.
@@ -260,3 +264,8 @@ Every new scoreable mock uses **exactly 40% Easy, 40% Medium and 20% Difficult**
 Every public exam, chapter, mock catalog and paper-launch URL must open the same real shared learner workspace and components as normal navigation, with consistent premium responsive design and a stable first meaningful view; no alternate SEO-only directory, crawler-only hidden content or doorway page. Keep useful readable non-JavaScript content and honest published counts, real study/test links and one exact canonical URL; only substantive reviewed public canonical pages belong in the sitemap and host allowlist. Do not index private attempts, history, progress, preview hosts, aliases or empty/unreleased exams. Informational trust/policy pages use the shared branded informational shell. Use stable validated public exam/chapter/paper IDs rather than internal source file paths or Markdown filenames in new learner-facing URLs. Keep historical query bookmarks and exact published/archive identities, scoring, timers, camera consent, saved progress/history and storage keys compatible. Where structured data replaces Markdown sources, require lossless question/answer/rationale/provenance and attempt-signature parity before retiring any old source; never delete or rename source paths merely for URL cleanup. Reuse existing route and rendering infrastructure, avoid duplicate catalogs and white flashes, verify direct URL and ordinary navigation on phone/desktop, and maintain canonical/sitemap/preview and privacy protections through future exam expansion.
 
 New active scored-question storage must use validated structured JSON rather than new Markdown question banks. Markdown remains acceptable for documentation, historical source evidence and legacy compatibility. Migrate existing scored content only through exact parity review, preserving published IDs and attempt compatibility.
+
+
+## Binding learner override — 31 December 2026: platform-wide mock difficulty
+
+Read [Mock Difficulty Standard](.github/MOCK-DIFFICULTY-STANDARD.md) before any mock generation, retrospective review or mock UI work across all exams. The six-level whole-mock classification is mandatory and independent of existing question-level difficulty. Preserve all unrelated rules and learner history.
