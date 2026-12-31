@@ -1,0 +1,184 @@
+"""Prospective source-exact Nursing narration; no import-time network or credentials.
+
+The durable publisher owns dates, authorization, selection and account checks.
+This module only adds the reviewed voice and transparent disclosure.
+"""
+import datetime as dt
+from dataclasses import asdict
+from hashlib import sha256
+import os
+from pathlib import Path
+import sys
+from zoneinfo import ZoneInfo
+
+from PIL import ImageDraw
+
+# Running social_carousel/daily_reel_publisher.py directly places this directory,
+# not necessarily the repository root, on sys.path.
+ROOT=Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0,str(ROOT))
+from social_voice.narration import (MODEL,VOICE,VoiceClient,VoiceError,SpeechPhase,
+                                   CountdownPhase,HoldPhase,assemble_reel)
+
+PACIFIC=ZoneInfo("America/Los_Angeles")
+IST=ZoneInfo("Asia/Kolkata")
+CAP=7
+# Three 100-second provider timeouts plus margin. Deny overlapping reservation
+# windows and avoid spending a previous provider day's reservation after reset.
+RESERVATION_GAP=dt.timedelta(minutes=6)
+DISCLOSURE="AI-generated narration"
+META_AI_BASE="https://graph.facebook.com/v27.0/"
+
+def voice_required(now=None):
+    import schedule_profile
+    cutover=getattr(schedule_profile,"THREE_REELS_CUTOVER",None)
+    now=now if now is not None else dt.datetime.now(dt.timezone.utc)
+    return cutover is not None and now.astimezone(IST).date()>=cutover
+
+def require_voice_evidence(meta,environ=None):
+    env=os.environ if environ is None else environ
+    if env.get("IG_VOICE_FREE_TIER_VERIFIED")!="true" or env.get("IG_VOICE_PROJECT_ISOLATED")!="true":
+        raise VoiceError("NURSING_VOICE_FREE_PROJECT_EVIDENCE_REQUIRED")
+    if getattr(meta,"base",None)!=META_AI_BASE:
+        raise VoiceError("NURSING_VOICE_META_DISCLOSURE_VERSION_REQUIRED")
+
+def reserve_voice_calls(state,trigger,calls,now=None):
+    if type(calls) is not int or calls not in (1,3):
+        raise VoiceError("NURSING_VOICE_CALL_COUNT_INVALID")
+    instant=now if now is not None else dt.datetime.now(dt.timezone.utc)
+    if instant.tzinfo is None:
+        raise VoiceError("NURSING_VOICE_CLOCK_INVALID")
+    instant=instant.astimezone(dt.timezone.utc)
+    local=instant.astimezone(PACIFIC)
+    midnight=dt.datetime.combine(local.date()+dt.timedelta(days=1),dt.time(),PACIFIC)
+    if midnight.astimezone(dt.timezone.utc)-instant<=RESERVATION_GAP:
+        raise VoiceError("NURSING_VOICE_PROVIDER_DAY_BOUNDARY")
+    day=local.date().isoformat()
+    attempts=state.data.setdefault("voice_attempts",{})
+    if not isinstance(attempts,dict):
+        raise VoiceError("NURSING_VOICE_LEDGER_INVALID")
+    total=0
+    previous=None
+    for key,entry in attempts.items():
+        try:
+            if (not isinstance(key,str) or not key or not isinstance(entry,dict)
+                    or entry.get("status")!="reserved" or entry.get("model")!=MODEL
+                    or entry.get("voice")!=VOICE or type(entry.get("calls")) is not int
+                    or entry["calls"] not in (1,3) or not isinstance(entry.get("workflow_run"),str)
+                    or not entry["workflow_run"].isdigit()):
+                raise ValueError
+            when=dt.datetime.fromisoformat(entry["reserved_at"])
+            if when.tzinfo is None or when>instant or when.astimezone(PACIFIC).date().isoformat()!=entry["provider_day"]:
+                raise ValueError
+        except (ValueError,KeyError,TypeError,OverflowError,AttributeError):
+            raise VoiceError("NURSING_VOICE_LEDGER_INVALID") from None
+        if entry["provider_day"]==day:
+            total+=entry["calls"]
+        previous=when if previous is None else max(previous,when)
+    run=str(trigger.run_id)
+    if not run.isdigit() or not isinstance(trigger.slot,str) or not trigger.slot:
+        raise VoiceError("NURSING_VOICE_TRIGGER_INVALID")
+    if trigger.slot in attempts or total+calls>CAP or (previous is not None and instant-previous<RESERVATION_GAP):
+        return False
+    attempts[trigger.slot]={"model":MODEL,"voice":VOICE,"calls":calls,"provider_day":day,
+                            "reserved_at":instant.isoformat(),"workflow_run":run,"status":"reserved"}
+    # State.save is a non-force remote commit/push under the existing publisher
+    # concurrency lock. Never call a provider unless it succeeded.
+    state.save("Reserve Nursing voice calls for "+trigger.slot)
+    return True
+
+def narration_client(meta,state,trigger,environ=None):
+    env=os.environ if environ is None else environ
+    require_voice_evidence(meta,env)
+    return VoiceClient(env.get("GEMINI_API_KEY",""),free_tier_confirmed=True,
+                       reserve_calls=lambda count:reserve_voice_calls(state,trigger,count))
+
+def disclose(frame):
+    # Footer right side is intentionally unused, above device/Reels controls.
+    from daily_reel_preview import tx,tw,rr,DEEP,WHITE
+    frame=frame.copy()
+    d=ImageDraw.Draw(frame)
+    label=DISCLOSURE.upper()
+    width=round(tw(d,label,21,True))+28
+    rr(d,(994-width,1534,994,1581),14,DEEP)
+    tx(d,(994-width/2,1557),label,21,WHITE,True,"mm")
+    return frame
+
+def listening_frame(base,q,second=False):
+    from daily_reel_preview import question_frame,tx,rr,DEEP,WHITE,MINT,GREEN
+    frame=question_frame(base,q,15,second=second)
+    d=ImageDraw.Draw(frame)
+    rr(d,(86,1330,994,1455),23,DEEP)
+    tx(d,(111,1351),"Listen to the question",34,WHITE,True)
+    tx(d,(111,1402),"15-second timer starts after narration",28,MINT,True)
+    return disclose(frame)
+
+def spoken_question(q):
+    if len(q.options)!=4:
+        raise VoiceError("NURSING_VOICE_QUESTION_INVALID")
+    return (q.stem.strip()+" "+" ".join("Option "+letter+". "+option.strip().rstrip(".")+"."
+            for letter,option in zip("ABCD",q.options)))
+
+def spoken_answer(q):
+    if q.letter not in "ABCD" or not q.explanation.strip() or not q.tip.strip():
+        raise VoiceError("NURSING_VOICE_ANSWER_INVALID")
+    return ("The correct answer is option "+q.letter+". "+q.options["ABCD".index(q.letter)].rstrip(".")+". "+
+            q.explanation.strip()+" "+q.tip.strip())
+
+def quiz_plan(q,second,day):
+    from daily_reel_preview import question_frame,answer_frame,daily_promo,design,distinct_second
+    if not distinct_second(q,second):
+        raise VoiceError("NURSING_VOICE_SECOND_QUESTION_NOT_DISTINCT")
+    base=design.background()
+    return (
+        SpeechPhase(spoken_question(q),(listening_frame(base,q),),min_seconds=4),
+        CountdownPhase(tuple(disclose(question_frame(base,q,n)) for n in range(15,0,-1))),
+        SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),min_seconds=6),
+        SpeechPhase(spoken_question(second),(listening_frame(base,second,True),),min_seconds=4),
+        CountdownPhase(tuple(disclose(question_frame(base,second,n,second=True)) for n in range(15,0,-1))),
+        HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
+    )
+
+def concept_plan(lesson,day):
+    from concept_reel_preview import teaching_frame,design,preflight_concept
+    from daily_reel_preview import daily_promo
+    preflight_concept(lesson)
+    if len(lesson["cards"])!=5:
+        raise VoiceError("NURSING_VOICE_CONCEPT_INVALID")
+    base=design.background()
+    # Narrate each complete reviewed explanation and memory tip without AI
+    # rewriting, abbreviating, or adding clinical claims. Visual headings/nodes
+    # remain onscreen. One provider request; weights are approximate cue timing.
+    sections=[explain.strip()+" "+tip.strip() for _,_,explain,tip in lesson["cards"]]
+    spoken=[lesson["topic"].rstrip(".")+". "+sections[0],*sections[1:]]
+    return (
+        SpeechPhase(" ".join(spoken),tuple(disclose(teaching_frame(base,lesson,i,0.0)) for i in range(5)),
+                    min_seconds=30,weights=tuple(len(s.split()) for s in spoken)),
+        HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
+    )
+
+def render_verified(folder,phases,caption,client):
+    from daily_reel_publisher import verify_daily_assets
+    caption=caption.strip()+"\n\n"+DISCLOSURE+"."
+    if len(caption)>2200:
+        raise VoiceError("NURSING_VOICE_CAPTION_TOO_LONG")
+    result=assemble_reel(phases,folder/"reel.mp4",client,cover_path=folder/"cover.jpg")
+    transcripts=tuple(p for p in phases if isinstance(p,SpeechPhase))
+    if (result.model!=MODEL or result.voice!=VOICE or result.speech_requests!=len(transcripts)
+            or len(result.phase_seconds)!=len(phases) or len(result.speech_receipts)!=len(transcripts)
+            or any(p.language!="en" or r.language!="en" or r.transcript_sha256!=sha256(p.transcript.encode()).hexdigest()
+                   for p,r in zip(transcripts,result.speech_receipts))
+            or any(seconds!=15 for p,seconds in zip(phases,result.phase_seconds) if isinstance(p,CountdownPhase))
+            or abs(sum(result.phase_seconds)-result.seconds)>.01):
+        raise VoiceError("NURSING_VOICE_RECEIPT_INVALID")
+    hashes=verify_daily_assets(folder,seconds=result.seconds)
+    if hashes.get("reel.mp4")!=result.video_sha256 or hashes.get("cover.jpg")!=result.cover_sha256:
+        raise VoiceError("NURSING_VOICE_ASSET_HASH_MISMATCH")
+    metadata={"model":result.model,"voice":result.voice,"speech_requests":result.speech_requests,
+              "duration_seconds":result.seconds,"phase_seconds":list(result.phase_seconds),
+              "speech_receipts":[asdict(r) for r in result.speech_receipts],
+              "video_sha256":result.video_sha256,"cover_sha256":result.cover_sha256,
+              "disclosure":DISCLOSURE,"meta_ai_generated":True}
+    (folder/"caption.txt").write_text(caption,encoding="utf-8")
+    return caption,hashes,metadata
