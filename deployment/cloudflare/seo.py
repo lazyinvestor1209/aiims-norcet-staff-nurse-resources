@@ -13,7 +13,7 @@ from xml.etree import ElementTree as ET
 
 ORIGIN = "https://www.justmockai.com"
 SHARE = ORIGIN + "/seo-share.png?v=3-justmockai-violet"
-FAVICON = ORIGIN + "/favicon.svg"
+FAVICON = ORIGIN + "/favicon.png"
 HUBS = {
     "/exams?exam=all": ("exams.html", "Free SSC & NORCET Mock Tests | JustMockAI",
         "Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
@@ -124,6 +124,8 @@ def add_seo_metadata(site):
     site = Path(site)
     if not (site / "seo-share.png").is_file():
         raise ValueError("Missing public social image")
+    if not (site / "favicon.png").is_file():
+        raise ValueError("Missing Google-compatible PNG favicon")
     urls = [p.text for p in ET.parse(site / "sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     if not urls or len(urls) != len(set(urls)):
         raise ValueError("Empty or duplicate sitemap")
@@ -156,7 +158,7 @@ def add_seo_metadata(site):
             raise ValueError("Native landing needs a static canonical")
         # Use a stable, root-level favicon on every public page, independent of base href.
         original = re.sub(r'<link\b(?=[^>]*\brel=["\'](?:shortcut )?icon["\'])[^>]*>', "", original, flags=re.I)
-        tags = [f'<link rel="icon" type="image/svg+xml" sizes="any" href="{FAVICON}">']
+        tags = [f'<link rel="icon" type="image/png" sizes="64x64" href="{FAVICON}">']
         if key in HUBS:
             original = re.sub(r"<title>.*?</title>", lambda _: "<title>" + escape(title) + "</title>", original, count=1, flags=re.S)
         original, count = re.subn(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', original, count=1)
