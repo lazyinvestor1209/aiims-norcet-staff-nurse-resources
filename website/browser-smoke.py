@@ -727,6 +727,7 @@ def verify_master_series(page, inventory):
     try:
         if all(any(r['number']==n for r in records) for n in (10,11,12,13)):
             from datetime import datetime, timezone
+
             week_ctx=page.context.browser.new_context(viewport=page.viewport_size)
             week_page=week_ctx.new_page()
             try:
@@ -2891,6 +2892,76 @@ def verify_cgl_m08_mock(browser):
 
 
 def verify_progress_filter_loading(browser):
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as ctx:
+            page=ctx.new_page()
+            # Native private progress dashboard and focused routes reuse browser-local state.
+            page.goto(base+"nursing-progress/",wait_until="domcontentloaded")
+            expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+            expect(page.locator(".completion-chapter")).to_have_count(0)
+            expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
+            before_dashboard=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            for kind,slug in (("mock","mocks"),("mcq","practice"),("pyq","previous-year")):
+                page.locator(f'.progress-focus-card[data-progress-focus="{kind}"]').click()
+                expect(page.locator(".progress-chapter-card").first).to_be_visible(timeout=30000)
+                assert "/nursing-progress/"+slug+"/" in page.url
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+                page.locator(".progress-chapter-card").first.click()
+                expect(page.locator(".completion-category .completion-resource").first).to_be_visible(timeout=30000)
+                assert "chapter=" in page.url
+                assert page.locator(".completion-resource-link").evaluate_all("els=>els.every(a=>!a.href.includes('.md')&&!a.href.includes('doc='))")
+                page.locator(".progress-dashboard-back").click()
+                expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+                assert "chapter=" in page.url
+                page.goto(base+"nursing-progress/",wait_until="domcontentloaded")
+                expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+            after_dashboard=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            assert before_dashboard==after_dashboard, "Reading progress routes must not change learner storage"
+            from datetime import datetime, timezone
+            page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
+            page.goto(base+"ssc-progress/",wait_until="domcontentloaded")
+            expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+            expect(page.locator(".progress-focus-card[data-progress-focus=pyq]")).to_contain_text("Not available yet")
+            expect(page.locator("a.progress-focus-card[data-progress-focus=pyq]")).to_have_count(0)
+            expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
+            before_ssc=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            for kind,slug in (("mock","mocks"),("mcq","practice")):
+                page.locator(f'.progress-focus-card[data-progress-focus="{kind}"]').click()
+                expect(page.locator(".progress-chapter-card").first).to_be_visible(timeout=30000)
+                assert "/ssc-progress/"+slug+"/" in page.url
+                assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+                if kind=="mock":
+                    upcoming=page.locator('[data-progress-mock="cgl-2026-tier1-mock-10"]')
+                    expect(upcoming.locator(".practice-window")).to_have_attribute("data-practice-phase","upcoming")
+                    expect(upcoming.locator(".practice-window")).to_contain_text("Starts in 2d")
+                    expect(upcoming.locator(".progress-focus-cta")).to_have_text("View release status →")
+                    expect(upcoming.locator(".practice-window-lock")).to_be_visible()
+                    assert before_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "Progress view itself must not write storage"
+                    upcoming.click()
+                    start=page.get_by_role("button",name="Open Mock Test",exact=True)
+                    expect(start).to_be_disabled(timeout=30000)
+                    # Existing explicit exam=ssc landing persists only the family preference.
+                    # No learner data, attempt, or timing key may be changed by opening a locked mock.
+                    expected_ssc=dict(before_ssc)
+                    expected_ssc["sarkaripe-exam-v1"]="ssc"
+                    assert expected_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "Locked mock changed storage beyond the explicit exam preference"
+                    before_ssc=expected_ssc
+                    page.go_back(wait_until="domcontentloaded")
+                    expect(upcoming.locator(".progress-focus-cta")).to_have_text("View release status →")
+                    page.clock.set_fixed_time(datetime(2027,1,2,5,30,tzinfo=timezone.utc))
+                    expect(upcoming.locator(".practice-window")).to_have_attribute("data-practice-phase","live",timeout=10000)
+                    expect(upcoming.locator(".progress-focus-cta")).to_have_text("Open mock →")
+                    expect(upcoming.locator(".practice-window-lock")).to_be_hidden()
+                if kind=="mcq":
+                    page.locator(".progress-chapter-card").first.click()
+                    expect(page.locator(".progress-chapter-card").first).to_be_visible(timeout=30000)
+                    assert "chapter=" in page.url
+                    expect(page.locator(".progress-chapter-card progress")).to_have_count(0)
+                    expect(page.locator(".progress-chapter-card").first).to_contain_text("reviewed practice questions")
+                page.locator(".progress-dashboard-back").click()
+                expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+            assert before_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "SSC progress navigation must not write learner storage"
+
     # Hold the inventory fetch explicitly. No timing/sleep assumptions or shared learner state.
     gate = """(() => {
       const original=window.fetch.bind(window);
@@ -3299,7 +3370,7 @@ def verify_centered_route_data_gate(browser):
                 if ready=="#progress-filter-toggle":
                     expect(page.locator("#progress-filter")).to_be_enabled()
                     expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
-                    expect(page.locator(".completion-chapter").first).to_be_visible()
+                    expect(page.locator(".progress-focus-card")).to_have_count(3)
                 if "ts-open" in ready:
                     expect(page.locator(ready)).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
                 if kind in ("metrics","home_metrics"):
@@ -5040,6 +5111,16 @@ try:
             expect(native_page.locator(".series-overview")).to_contain_text("Tentative AIIMS calendar")
             expect(native_page.locator(".series-overview")).to_contain_text("10 Apr 2027")
             expect(native_page.locator(".series-overview")).to_contain_text("30 Apr 2027")
+            published_chapter_mocks={r["path"] for c in native_inventory["chapters"] for r in c["records"] if r["category"]=="mock" and r["path"].startswith("Chapters/") and "/Mock-Tests/" in r["path"] and r["slots"]>0 and (m:=native_inventory["resources"].get(r["path"],{})).get("type")=="Mock test" and not m.get("draft") and not m.get("historical")}
+            published_practice_keys={key for c in native_inventory["chapters"] for r in c["records"] if r["category"] in ("mcq","imported","embedded") and r["scoreable"]>0 and (m:=native_inventory["resources"].get(r["path"],{})) and not m.get("draft") and not m.get("historical") and m.get("type")!="Draft question set" for key in r["questionKeys"]}
+            chapter_cta=native_page.get_by_role("link",name="Chapter-wise Mock Tests",exact=False)
+            practice_cta=native_page.get_by_role("link",name="Practice Questions by Chapter",exact=False)
+            expect(chapter_cta).to_contain_text(native_page.evaluate("(n)=>n.toLocaleString('en-IN')",len(published_chapter_mocks))+" chapter mock tests")
+            expect(chapter_cta).to_have_attribute("href","./nursing-progress/mocks/")
+            expect(practice_cta).to_contain_text(native_page.evaluate("(n)=>n.toLocaleString('en-IN')",len(published_practice_keys))+" unique answerable questions")
+            expect(practice_cta).to_have_attribute("href","./nursing-progress/practice/")
+            assert native_page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="NORCET 12 2027 preparation · Free practice")).to_have_count(native_inventory["masterSeries"]["banks"])
             expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")

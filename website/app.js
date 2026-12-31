@@ -1,8 +1,8 @@
 'use strict';
 const index='Chapters/NORCET-Full-Chapter-Index.md';
-const $=id=>document.getElementById(id),nativeLibraryParams=window.SarkariPeExams?.libraryParams?.(new URL(location.href)), params=nativeLibraryParams||new URLSearchParams(location.search), path=nativeLibraryParams?null:window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||(window.SarkariPeStudyRoutes.nativeNamespace(location.pathname)||params.has('study')?'invalid':params.get('doc'));
+const $=id=>document.getElementById(id),nativeLibraryParams=window.SarkariPeExams?.libraryParams?.(new URL(location.href)), nativeProgressParams=window.SarkariPeExams?.progressParams?.(new URL(location.href)), params=nativeProgressParams||nativeLibraryParams||new URLSearchParams(location.search), path=nativeProgressParams||nativeLibraryParams?null:window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||(window.SarkariPeStudyRoutes.nativeNamespace(location.pathname)||params.has('study')?'invalid':params.get('doc'));
 // Preserve legacy Library bookmarks without scrolling the Home page.
-if(!nativeLibraryParams&&!path&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library'){params.set('library','1');const u=new URL(location.href);u.search=params.toString();u.hash='';history.replaceState(history.state,'',u.href)}
+if(!nativeProgressParams&&!nativeLibraryParams&&!path&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library'){params.set('library','1');const u=new URL(location.href);u.search=params.toString();u.hash='';history.replaceState(history.state,'',u.href)}
 // Legacy bookmarked Home links now open the independent Saved workspace.
 if(!path&&params.get('progress')!=='1'&&params.get('metrics')!=='1'&&!params.has('library')&&!params.has('resume')&&location.hash==='#bookmarks'){params.set('saved','1');const u=new URL(location.href);u.search=params.toString();u.hash='';history.replaceState(history.state,'',u.href)}
 const standalone=!path&&params.get('progress')!=='1'&&params.get('metrics')!=='1';

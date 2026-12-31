@@ -174,7 +174,7 @@
    top.classList.add('exam-page-heading','ssc-mock-series-heading');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
    top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
-   host.append(top,n('p','Independent practice using the cited exam pattern. Check the latest official SSC notice for any changes.','muted'));const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)host.append(rank);
+   host.append(top,n('p','Independent practice using the cited exam pattern. Check the latest official SSC notice for any changes.','muted'),chapterStudyActions());const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)host.append(rank);
    const shared=root.SarkariPeExamInstructions,calendar=root.SarkariPePracticeSchedule;
    const partition=calendar?calendar.partition(tests,m=>[route.series,m.id]):{live:[],upcoming:[],past:tests.map(record=>({record}))};
    const buckets={};host.append(n('p','Independent 48-hour practice windows. No official ranking. Past papers remain open for practice.','muted'));
@@ -242,7 +242,55 @@
   }
   function progressOverview(){
    const host=n('div','','ssc-progress-overview');host.append(resources(),n('p',sourceEmpty?'No published SSC resources to complete yet.':statusCopy,'muted'));
+   if(!ready||!counts.practice)return host;
    const meter=n('progress');meter.max=100;const pct=hasBank&&counts.practice?Math.round(100*practice().unique/counts.practice):0;meter.value=pct;meter.setAttribute('aria-label','SSC question completion');host.append(n('strong',pct+'% completed · '+practice().unique+' reviewed questions practised'),meter);return host;
+  }
+  const selectedProgress=E.progressView?.(new URL(location.href));
+  const progressParams=E.progressParams?.(new URL(location.href));
+  const focusHref=(kind='',chapter='')=>E.progressHref('ssc',kind,{chapter});
+  const historyState=()=>savedHistoryStatus();
+  function publishedCompletedMocks(){if(!ready)return null;const status=historyState();if(status.parseError||status.unreadable>0)return null;const current=new Map((row.catalog?.mocks||[]).map(m=>[m.id,m.profileId]));return new Set(attempts().filter(a=>a.completedAt!==null&&current.get(a.mockId)===a.profileId).map(a=>a.mockId)).size}
+  function chapterStudyActions(){
+   const nav=n('nav','','master-chapter-actions');nav.setAttribute('aria-label','Chapter-wise study');
+   const practiceLink=link('',focusHref('mcq'),'master-chapter-action studio-action');practiceLink.append(n('strong','Practice Questions by Chapter'),n('small',ready?amount(counts.practice)+' reviewed practice questions':'Count temporarily unavailable'));nav.append(practiceLink);
+   const unavailable=n('div','','master-chapter-action progress-focus-card');unavailable.append(n('strong','Chapter-wise Mock Tests'),n('small',ready?'Coming soon · no separately published chapter mocks':'Availability temporarily unavailable','muted'));nav.append(unavailable);return nav
+  }
+  function sscProgressDashboard(){
+   const grid=n('section','','progress-dashboard-cards');grid.setAttribute('aria-label','Study progress by category');
+   const make=root.JustMockAIProgressCard;if(typeof make!=='function')return empty('Study progress is temporarily unavailable.');
+   for(const [key,title,url] of [['mock','Full mock tests',focusHref('mock')],['mcq','Practice MCQs',focusHref('mcq')],['pyq','Previous-year practice',null]]){
+    const {card:tile,count,meter,detail,cta}=make(n,title,key,url);
+    if(key==='mock'){const done=publishedCompletedMocks();count.textContent=done===null?'Completion unavailable':number(done)+' / '+mockCount+' full mocks completed';detail.textContent=ready?'Chapter-wise mock tests coming soon.':'Mock inventory temporarily unavailable.';meter.value=done!==null&&row.mocks?Math.round(done*100/row.mocks):0;meter.hidden=done===null||!row.mocks}
+    else if(key==='mcq'){count.textContent=ready?number(practice().unique)+' / '+number(counts.practice)+' checked':'Inventory temporarily unavailable';detail.textContent=ready?number(counts.practiceChapters)+' practice chapters':'Try again later';meter.value=ready&&counts.practice?Math.round(practice().unique*100/counts.practice):0;meter.hidden=!ready||!counts.practice}
+    else{count.textContent=ready?'Not available yet':'Inventory temporarily unavailable';detail.textContent='No separately published SSC PYQ practice inventory.';meter.hidden=true;cta.textContent='Coming soon'}
+    grid.append(tile);
+   }return grid
+  }
+  function sscPracticeProgress(){
+   const host=n('section','','ssc-focus-progress'),selected=progressParams?.get('chapter');
+   if(!ready||!dataAPI)return empty('Practice inventory temporarily unavailable.');
+   if(!hasBank||!counts.practice)return empty('No reviewed SSC chapter practice is available yet.');
+   const checked=new Set(dataAPI.practiceRecords(storage).map(r=>r.id));const grid=n('div','','progress-focus-chapters');
+   const idsFor=c=>row.catalog.schema===2?c.practiceIds||[]:dataAPI.practiceQuestions(row.catalog).filter(q=>q.chapterId===c.id).map(q=>q.id);
+   const current=row.catalog.chapters.find(c=>c.id===selected);if(selected&&!current)return empty('This practice chapter is unavailable.');
+   const cards=current?current.topics.map(t=>({name:t.name||t.title||t.id,count:topicCountFor(current,t),href:E.href('ssc','library',{chapter:current.id,topic:t.id})})):row.catalog.chapters.map(c=>({name:c.name,ids:idsFor(c),href:focusHref('mcq',c.id)}));
+   for(const result of cards){if(current){if(!result.count)continue;const a=link('',result.href,'progress-chapter-card');a.append(n('strong',result.name),n('small',number(result.count)+' reviewed practice questions'),n('span','Practise topic →','progress-focus-cta'));grid.append(a);continue;}const ids=new Set(result.ids);if(!ids.size)continue;const done=[...ids].filter(id=>checked.has(id)).length,a=link('',result.href,'progress-chapter-card'),meter=n('progress','','completion-meter');meter.max=100;meter.value=Math.round(done*100/ids.size);meter.setAttribute('aria-label',result.name+' completion');a.append(n('strong',result.name),n('small',number(done)+' / '+number(ids.size)+' checked'),meter,n('span',current?'Practise topic →':'View topics →','progress-focus-cta'));grid.append(a)}
+   if(current)host.append(link('← Practice chapters',focusHref('mcq'),'studio-action'),n('h2',current.name),n('p',number(new Set(idsFor(current)).size)+' reviewed chapter questions','muted'),link('Open chapter practice',E.href('ssc','library',{chapter:current.id}),'panel-text-link'));
+   if(grid.children.length)host.append(grid);else host.append(empty('No reviewed practice topics in this view.'));return host
+  }
+  function sscMockProgress(){
+   const host=n('section','','ssc-focus-progress');host.append(chapterStudyActions(),link('Open full mock series →',href('mocks'),'studio-action'));
+   if(!ready)return host;
+   const status=historyState(),done=publishedCompletedMocks(),grid=n('div','','progress-focus-chapters'),completed=new Set(attempts().filter(a=>a.completedAt!==null).map(a=>a.profileId+'|'+a.mockId));
+   const calendar=root.SarkariPePracticeSchedule,cards=[];
+   function refreshCard({m,cta,lock}){const upcoming=!calendar||calendar.state(m.profileId,m.id).phase==='upcoming';cta.textContent=upcoming?'View release status →':'Open mock →';lock.hidden=!upcoming;lock.textContent=calendar?'Locked for new attempts':'Release status unavailable';}
+   for(const m of row.catalog?.mocks||[]){
+    const a=link('',E.href('ssc','mocks',{series:m.profileId,mock:m.id}),'progress-chapter-card'),cta=n('span','','progress-focus-cta'),lock=n('small','','practice-window-lock');
+    a.dataset.progressMock=m.id;
+    a.append(n('strong',m.title),n('small',done===null?'Completion unavailable':completed.has(m.profileId+'|'+m.id)?'Completed':'Not completed'));
+    if(calendar)a.append(calendar.badge(surface.ownerDocument,m.profileId,m.id));a.append(lock,cta);const card={m,cta,lock};cards.push(card);refreshCard(card);grid.append(a)
+   }
+   if(grid.children.length)host.append(grid);if(status.parseError||status.unreadable)host.append(historyNotice(status));host.append(sectionPanel('Saved mock attempts',history('resume'),{open:false}));calendar?.watch(host,()=>cards.forEach(refreshCard));return host
   }
   if(view==='home'){
    surface.id='home';
@@ -265,7 +313,9 @@
   }else if(view==='mocks'){
    surface.append(heading('SSC full mock series','Practise complete SSC exams when the first tests become available.'));const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)surface.append(rank);surface.append(sectionPanel('Mock test history',history('resume')));
   }else if(view==='progress'){
-   surface.append(heading('My progress','Track SSC study completion, not test scores.'),sectionPanel('Progress overview',progressOverview()),sectionPanel('Daily study streak',dailyStreak()));
+   const type=selectedProgress?.kind||'';
+   if(type){const title=type==='mcq'?'Practice MCQ progress':type==='mock'?'Full mock progress':'Previous-year practice';const head=heading(title,'Track SSC study completion, not test scores.',false);head.append(link('← My progress',focusHref(),'studio-action progress-dashboard-back'));surface.append(head,type==='mcq'?sscPracticeProgress():type==='mock'?sscMockProgress():empty(ready?'No separately published SSC previous-year practice yet.':'Inventory temporarily unavailable.'));}
+   else surface.append(heading('My progress','Track SSC study completion, not test scores.'),sectionPanel('Progress overview',progressOverview()),sscProgressDashboard(),sectionPanel('Daily study streak',dailyStreak()));
   }else if(view==='metrics'){
    surface.append(heading('Study metrics','Personal study activity and available SSC resources.'),sectionPanel('Personal study activity',performance()),sectionPanel('Daily study streak',dailyStreak({annual:true})),sectionPanel('Study resources',resources()));
   }else if(view==='saved'||view==='resume'){

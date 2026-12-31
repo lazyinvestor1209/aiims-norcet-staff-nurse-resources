@@ -251,6 +251,7 @@ subprocess.run(['node',str(root/'deployment/nursing/structured-bank-pilot/build-
 # Publish native indexable chapter landing pages from this exact inventory.
 subprocess.run(['python3',str(site/'build-chapter-landings.py')],check=True)
 subprocess.run(['python3',str(site/'build-nursing-study-routes.py')],check=True)
+subprocess.run(['python3',str(site/'build-progress-routes.py')],check=True)
 
 # Static SSC public guides are derived from the already validated SSC catalog.
 subprocess.run(["python3", str(site/"build-ssc-landings.py")], check=True)
