@@ -369,6 +369,8 @@
     },
     "2026-12-31-1400": {
       "kind": "carousel",
+      "media_commit": "f1a746c0bae29cd9655cfe0602c88f3fff9c09e5",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-1400",
       "questions": [
         "reason-series-40",
         "reason-series-42",
