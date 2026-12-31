@@ -2136,7 +2136,7 @@
   {
     "id": "dsssb:70-26:m001:n042",
     "section": "nursing",
-    "topic": "pregnancy-suspected-b12-active-test",
+    "topic": "mtp-act-5a-identifying-disclosure",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -2144,42 +2144,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A pregnant woman is being investigated for suspected vitamin B12 deficiency. Her laboratory offers total B12 and active B12. Which initial test is preferred specifically in pregnancy under NICE NG239?",
+        "text": "At a hospital in India, an outside association asks a registered medical practitioner for the name and identifiable details of a woman whose pregnancy was terminated under the MTP Act. It provides no legal authority to receive those details. What should the nurse understand about Section 5A of the Act?",
         "options": [
-          "Serum ferritin only",
-          "Total B12 in all circumstances",
-          "Active B12 (holotranscobalamin)",
-          "Serum folate only"
+          "The details can be disclosed whenever the requester claims a social purpose",
+          "The details become public after discharge",
+          "The practitioner must protect the woman's identity; disclosure is limited to a person authorised under law",
+          "The request is sufficient if it is made verbally by a senior member of the association"
         ],
         "optionRationales": [
-          "Ferritin assesses iron stores rather than B12 status.",
-          "The guideline specifically prefers the active fraction during pregnancy.",
-          "Holotranscobalamin identifies the circulating active fraction and is recommended as the initial pregnancy test.",
-          "Folate testing answers a different deficiency question."
+          "A stated purpose is not legal authorisation.",
+          "Discharge does not end the statutory privacy protection.",
+          "Section 5A restricts the practitioner's disclosure of the woman's name and particulars to legally authorised persons.",
+          "An assertion of seniority or a verbal request does not establish legal authorisation."
         ],
-        "rationale": "A. Incorrect: Ferritin assesses iron stores rather than B12 status.\n\nB. Incorrect: The guideline specifically prefers the active fraction during pregnancy.\n\nC. Correct: Holotranscobalamin identifies the circulating active fraction and is recommended as the initial pregnancy test.\n\nD. Incorrect: Folate testing answers a different deficiency question."
+        "rationale": "A. Incorrect: A stated purpose is not legal authorisation.\n\nB. Incorrect: Discharge does not end the statutory privacy protection.\n\nC. Correct: Section 5A restricts the practitioner's disclosure of the woman's name and particulars to legally authorised persons.\n\nD. Incorrect: An assertion of seniority or a verbal request does not establish legal authorisation."
       },
       "hi": {
-        "text": "गर्भवती महिला में विटामिन B12 की कमी की आशंका है। लैब कुल B12 और एक्टिव B12 दोनों जाँच देती है। NICE NG239 के अनुसार गर्भावस्था में पहली पसंद कौन सी है?",
+        "text": "भारत के एक अस्पताल में बाहरी संस्था रजिस्टर्ड डॉक्टर से उस महिला का नाम और पहचान बताने वाली जानकारी माँगती है जिसकी गर्भावस्था MTP अधिनियम के तहत समाप्त की गई थी। संस्था ऐसी जानकारी पाने का कोई कानूनी अधिकार नहीं दिखाती। अधिनियम की धारा 5A के बारे में नर्स को क्या समझना चाहिए?",
         "options": [
-          "सिर्फ सीरम फेरिटिन",
-          "हर परिस्थिति में कुल B12",
-          "एक्टिव B12 (होलोट्रांसकोबालामिन)",
-          "सिर्फ सीरम फोलेट"
+          "सामाजिक उद्देश्य बताने पर जानकारी हमेशा दी जा सकती है",
+          "अस्पताल से छुट्टी के बाद जानकारी सार्वजनिक हो जाती है",
+          "डॉक्टर को महिला की पहचान सुरक्षित रखनी है; जानकारी केवल कानून से अधिकृत व्यक्ति को दी जा सकती है",
+          "संस्था के किसी वरिष्ठ सदस्य का मौखिक अनुरोध ही पर्याप्त है"
         ],
         "optionRationales": [
-          "फेरिटिन शरीर में आयरन के भंडार को दर्शाता है, B12 को नहीं।",
-          "यह मार्गदर्शन गर्भावस्था में एक्टिव भाग की जाँच को प्राथमिकता देता है।",
-          "होलोट्रांसकोबालामिन खून में B12 के सक्रिय भाग को मापता है; इसे पहली जाँच माना गया है।",
-          "फोलेट की जाँच दूसरी कमी के बारे में बताती है।"
+          "बताया गया उद्देश्य कानूनी अधिकार नहीं होता।",
+          "छुट्टी होने से कानून की गोपनीयता सुरक्षा समाप्त नहीं होती।",
+          "धारा 5A डॉक्टर द्वारा महिला का नाम और पहचान की जानकारी देने को कानून से अधिकृत व्यक्ति तक सीमित करती है।",
+          "वरिष्ठ पद का दावा या मौखिक अनुरोध कानूनी अधिकार साबित नहीं करता।"
         ],
-        "rationale": "A. गलत। फेरिटिन शरीर में आयरन के भंडार को दर्शाता है, B12 को नहीं।\n\nB. गलत। यह मार्गदर्शन गर्भावस्था में एक्टिव भाग की जाँच को प्राथमिकता देता है।\n\nC. सही। होलोट्रांसकोबालामिन खून में B12 के सक्रिय भाग को मापता है; इसे पहली जाँच माना गया है।\n\nD. गलत। फोलेट की जाँच दूसरी कमी के बारे में बताती है।"
+        "rationale": "A. गलत। बताया गया उद्देश्य कानूनी अधिकार नहीं होता।\n\nB. गलत। छुट्टी होने से कानून की गोपनीयता सुरक्षा समाप्त नहीं होती।\n\nC. सही। धारा 5A डॉक्टर द्वारा महिला का नाम और पहचान की जानकारी देने को कानून से अधिकृत व्यक्ति तक सीमित करती है।\n\nD. गलत। वरिष्ठ पद का दावा या मौखिक अनुरोध कानूनी अधिकार साबित नहीं करता।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations",
-      "locator": "NG239 1.3.2 initial active B12 in pregnancy",
+      "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_12_13_00006_197134_1517807320428&filename=a1971-34.pdf&type=actfile#page=6",
+      "locator": "Medical Termination of Pregnancy Act, 1971, as amended, §5A(1) protection of privacy",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -2196,7 +2196,7 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A woman being assessed for pre-eclampsia has a spot urine protein:creatinine ratio of 32 mg/mmol. The maternity team has completed the initial assessment but remains uncertain about the diagnosis; there is no immediate indication to delay urgent treatment. Under NICE, which investigation response is supported?",
+        "text": "A woman being assessed for pre-eclampsia has a spot urine protein:creatinine ratio of 32 mg/mmol. The maternity team has completed the initial assessment but remains uncertain about the diagnosis; she is clinically stable and has no findings requiring immediate treatment; urgent treatment must never wait for a repeat sample. Under NICE, which investigation response is supported?",
         "options": [
           "Treat the single ratio as sufficient to establish every aspect of diagnosis",
           "Discard the elevated finding because it is near the cut-off",
@@ -2212,7 +2212,7 @@
         "rationale": "A. Incorrect: Proteinuria must be interpreted with the overall clinical review; it cannot settle every diagnostic issue alone.\n\nB. Incorrect: The result exceeds the 30 mg/mmol significant-proteinuria threshold in this named pathway.\n\nC. Incorrect: NICE does not routinely require 24-hour collection.\n\nD. Correct: For PCR at or above 30 mg/mmol with continuing diagnostic uncertainty, NICE supports repeating a new sample alongside full assessment; urgent needs must not wait."
       },
       "hi": {
-        "text": "प्री-एक्लेम्प्सिया की जाँच वाली महिला के एक पेशाब सैंपल का प्रोटीन:क्रिएटिनिन अनुपात 32 mg/mmol है। प्रसूति टीम की शुरू की जाँच के बाद निदान में अभी भी शक है; जरूरी आपात इलाज में देर नहीं करनी है। NICE के अनुसार जाँच का सही कदम क्या है?",
+        "text": "प्री-एक्लेम्प्सिया की जाँच वाली महिला के एक पेशाब सैंपल का प्रोटीन:क्रिएटिनिन अनुपात 32 mg/mmol है। प्रसूति टीम की शुरू की जाँच के बाद निदान में अभी भी शक है; महिला की स्थिति स्थिर है और तत्काल इलाज की जरूरत वाला कोई लक्षण नहीं है; जरूरी आपात इलाज में नई जाँच के लिए देर नहीं करनी है। NICE के अनुसार जाँच का सही कदम क्या है?",
         "options": [
           "एक अनुपात से निदान की हर बात पक्की मानें",
           "सीमा के पास है इसलिए बढ़ा नतीजा छोड़ दें",
@@ -2250,40 +2250,40 @@
       "en": {
         "text": "A woman with previous gestational diabetes has a fasting plasma glucose of 5.5 mmol/L at her scheduled postnatal assessment. Under the NICE follow-up pathway, which further monitoring advice is appropriate?",
         "options": [
-          "Explain the current result is reassuring, continue lifestyle advice and arrange annual glucose testing",
+          "Explain the current result is reassuring, continue lifestyle advice and arrange annual HbA1c testing",
           "No diabetes testing is ever necessary again",
           "Diagnose type 2 diabetes from this result alone",
           "Arrange testing only if she becomes pregnant again"
         ],
         "optionRationales": [
-          "NICE considers this fasting level a low current probability of diabetes but recommends annual screening because future risk remains.",
+          "NICE considers this fasting level a low current probability of diabetes but recommends annual HbA1c testing because future risk remains.",
           "Normal current glucose does not remove long-term risk.",
           "This result alone is not diagnostic of diabetes.",
           "Monitoring is recommended beyond future pregnancy planning."
         ],
-        "rationale": "A. Correct: NICE considers this fasting level a low current probability of diabetes but recommends annual screening because future risk remains.\n\nB. Incorrect: Normal current glucose does not remove long-term risk.\n\nC. Incorrect: This result alone is not diagnostic of diabetes.\n\nD. Incorrect: Monitoring is recommended beyond future pregnancy planning."
+        "rationale": "A. Correct: NICE considers this fasting level a low current probability of diabetes but recommends annual HbA1c testing because future risk remains.\n\nB. Incorrect: Normal current glucose does not remove long-term risk.\n\nC. Incorrect: This result alone is not diagnostic of diabetes.\n\nD. Incorrect: Monitoring is recommended beyond future pregnancy planning."
       },
       "hi": {
         "text": "पहले गर्भावस्था में मधुमेह वाली महिला की तय प्रसव बाद जाँच में खाली पेट प्लाज्मा शुगर 5.5 mmol/L है। NICE के आगे की निगरानी वाले रास्ते में क्या सलाह सही है?",
         "options": [
-          "अभी का नतीजा ठीक है समझाएँ, स्वस्थ दिनचर्या की सलाह जारी रखें और सालाना शुगर जाँच तय करें",
+          "अभी का नतीजा ठीक है समझाएँ, स्वस्थ दिनचर्या की सलाह जारी रखें और सालाना HbA1c जाँच तय करें",
           "अब कभी मधुमेह की जाँच जरूरी नहीं",
           "इस नतीजे से अकेले टाइप 2 मधुमेह का पक्का निदान लिखें",
           "सिर्फ दोबारा गर्भवती होने पर जाँच करें"
         ],
         "optionRationales": [
-          "NICE इस मान में अभी मधुमेह की संभावना कम मानता है लेकिन आगे खतरा होने से सालाना जाँच कहता है।",
+          "NICE इस मान में अभी मधुमेह की संभावना कम मानता है लेकिन आगे खतरा होने से सालाना HbA1c जाँच कहता है।",
           "अभी सामान्य शुगर से लंबे समय का खतरा खत्म नहीं होता।",
           "इस नतीजे से अकेले मधुमेह पक्का नहीं होता।",
           "आगे की गर्भावस्था योजना से अलग भी निगरानी सुझाई जाती है।"
         ],
-        "rationale": "A. सही। NICE इस मान में अभी मधुमेह की संभावना कम मानता है लेकिन आगे खतरा होने से सालाना जाँच कहता है।\n\nB. गलत। अभी सामान्य शुगर से लंबे समय का खतरा खत्म नहीं होता।\n\nC. गलत। इस नतीजे से अकेले मधुमेह पक्का नहीं होता।\n\nD. गलत। आगे की गर्भावस्था योजना से अलग भी निगरानी सुझाई जाती है।"
+        "rationale": "A. सही। NICE इस मान में अभी मधुमेह की संभावना कम मानता है लेकिन आगे खतरा होने से सालाना HbA1c जाँच कहता है।\n\nB. गलत। अभी सामान्य शुगर से लंबे समय का खतरा खत्म नहीं होता।\n\nC. गलत। इस नतीजे से अकेले मधुमेह पक्का नहीं होता।\n\nD. गलत। आगे की गर्भावस्था योजना से अलग भी निगरानी सुझाई जाती है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng3/resources/diabetes-in-pregnancy-management-of-diabetes-and-its-%20complications-from-preconception-to-the-postnatal-period-%2051038446021#page=30",
-      "locator": "NG3 1.6.12 annual testing despite normal postnatal fasting glucose",
+      "url": "https://www.nice.org.uk/guidance/ng3/resources/diabetes-in-pregnancy-management-from-preconception-to-the-postnatal-period-51038446021#page=31",
+      "locator": "NG3 1.6.12 low current probability and 1.6.14 annual HbA1c after negative postnatal test",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -2596,6 +2596,266 @@
       "kind": "independently-authored-source-based",
       "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=8",
       "locator": "NG25 1.2.5 documented plan for prophylactic cerclage removal",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n051",
+    "section": "nursing",
+    "topic": "extended-pmsma-link-high-risk-to-fru",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A PMSMA clinic in India identifies a woman with a high-risk pregnancy. She receives counselling and is entered on the tracking list. Which additional service linkage should the staff nurse confirm under extended PMSMA?",
+        "options": [
+          "Link the woman to her nearest First Referral Unit for planned safe delivery and complication management",
+          "Remove her from follow-up once her record has been entered",
+          "Ask her to arrange private emergency care without any referral information",
+          "Refer all further maternity care to a routine immunisation session"
+        ],
+        "optionRationales": [
+          "The high-risk tracking model includes a functional referral linkage, not only identification.",
+          "A record alone does not ensure completion of care.",
+          "The programme calls for a link to the nearest suitable FRU rather than leaving arrangements entirely to her.",
+          "Routine immunisation alone cannot replace obstetric follow-up."
+        ],
+        "rationale": "A. Correct: The high-risk tracking model includes a functional referral linkage, not only identification.\n\nB. Incorrect: A record alone does not ensure completion of care.\n\nC. Incorrect: The programme calls for a link to the nearest suitable FRU rather than leaving arrangements entirely to her.\n\nD. Incorrect: Routine immunisation alone cannot replace obstetric follow-up."
+      },
+      "hi": {
+        "text": "भारत के PMSMA क्लिनिक में एक महिला की गर्भावस्था उच्च जोखिम वाली पाई जाती है। उसे सलाह दी गई और उसका नाम निगरानी सूची में लिखा गया। विस्तारित PMSMA के अनुसार स्टाफ नर्स को कौन-सा अतिरिक्त सेवा संपर्क सुनिश्चित करना चाहिए?",
+        "options": [
+          "सुरक्षित प्रसव की तैयारी और जटिलताओं के इलाज के लिए नजदीकी प्रथम रेफरल यूनिट (FRU) से महिला को जोड़ना",
+          "रिकॉर्ड में नाम लिखने के बाद आगे की निगरानी बंद करना",
+          "बिना रेफरल जानकारी के महिला से निजी आपात देखभाल खुद ढूँढने को कहना",
+          "आगे की पूरी प्रसूति देखभाल सामान्य टीकाकरण सत्र पर भेजना"
+        ],
+        "optionRationales": [
+          "उच्च जोखिम वाली गर्भावस्था में केवल पहचान नहीं, काम करने वाला रेफरल संपर्क भी जरूरी है।",
+          "केवल नाम लिखने से पूरी देखभाल सुनिश्चित नहीं होती।",
+          "कार्यक्रम नजदीकी FRU से संपर्क कराने को कहता है, सारी व्यवस्था महिला पर नहीं छोड़ता।",
+          "सामान्य टीकाकरण प्रसूति देखभाल की जगह नहीं ले सकता।"
+        ],
+        "rationale": "A. सही। उच्च जोखिम वाली गर्भावस्था में केवल पहचान नहीं, काम करने वाला रेफरल संपर्क भी जरूरी है।\n\nB. गलत। केवल नाम लिखने से पूरी देखभाल सुनिश्चित नहीं होती।\n\nC. गलत। कार्यक्रम नजदीकी FRU से संपर्क कराने को कहता है, सारी व्यवस्था महिला पर नहीं छोड़ता।\n\nD. गलत। सामान्य टीकाकरण प्रसूति देखभाल की जगह नहीं ले सकता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nhm.gov.in/New_Update-2022-23/MH/GUIDELINES-%20MH/Guidance_Note-Extended_PMSMA_for_tracking_HRPs.pdf#page=3",
+      "locator": "Extended PMSMA guidance note p3 high-risk linking and ASHA follow-up",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n052",
+    "section": "nursing",
+    "topic": "maternal-near-miss-review-survivor",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A woman survives a life-threatening obstetric complication after emergency care. The team prepares her discharge under India's CEmONC service. Which quality-improvement action should not be missed?",
+        "options": [
+          "Exclude her from review because no maternal death occurred",
+          "Check the applicable maternal near-miss criteria and document the event for review if criteria are met",
+          "Classify every uncomplicated delivery as a maternal near miss",
+          "Postpone all quality review until another woman dies"
+        ],
+        "optionRationales": [
+          "Survival does not mean there was no serious safety event to learn from.",
+          "Near-miss ascertainment identifies qualifying severe morbidity among survivors for learning and improvement.",
+          "An uncomplicated birth is not a near-miss event simply because a woman delivered.",
+          "Waiting for a death loses important opportunities to improve emergency services."
+        ],
+        "rationale": "A. Incorrect: Survival does not mean there was no serious safety event to learn from.\n\nB. Correct: Near-miss ascertainment identifies qualifying severe morbidity among survivors for learning and improvement.\n\nC. Incorrect: An uncomplicated birth is not a near-miss event simply because a woman delivered.\n\nD. Incorrect: Waiting for a death loses important opportunities to improve emergency services."
+      },
+      "hi": {
+        "text": "एक महिला प्रसूति की जानलेवा जटिलता में आपात इलाज मिलने के बाद बच जाती है। भारत की CEmONC सेवा में टीम उसे छुट्टी देने की तैयारी कर रही है। गुणवत्ता सुधार का कौन-सा कदम नहीं छूटना चाहिए?",
+        "options": [
+          "मातृ मृत्यु नहीं हुई इसलिए समीक्षा से निकाल दें",
+          "मातृ नियर मिस के लागू मानदंड जाँचें और पूरे हों तो समीक्षा के लिए घटना दर्ज करें",
+          "हर सामान्य प्रसव को मातृ नियर मिस मानें",
+          "दूसरी महिला की मृत्यु तक गुणवत्ता समीक्षा टालें"
+        ],
+        "optionRationales": [
+          "बच जाने से गंभीर घटना से सीखने की जरूरत खत्म नहीं होती।",
+          "नियर मिस पहचान बची हुई महिलाओं में मानदंड पूरा करने वाली गंभीर बीमारी को सीखने और सुधार के लिए दर्ज करती है।",
+          "केवल सामान्य प्रसव को नियर मिस नहीं माना जाता।",
+          "मृत्यु का इंतजार करने से आपात सेवाओं को सुधारने का अवसर खो जाता है।"
+        ],
+        "rationale": "A. गलत। बच जाने से गंभीर घटना से सीखने की जरूरत खत्म नहीं होती।\n\nB. सही। नियर मिस पहचान बची हुई महिलाओं में मानदंड पूरा करने वाली गंभीर बीमारी को सीखने और सुधार के लिए दर्ज करती है।\n\nC. गलत। केवल सामान्य प्रसव को नियर मिस नहीं माना जाता।\n\nD. गलत। मृत्यु का इंतजार करने से आपात सेवाओं को सुधारने का अवसर खो जाता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-2.pdf#page=179",
+      "locator": "MoHFW revised CEmONC 2024 chapter 18 near-miss ascertainment before discharge",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n053",
+    "section": "nursing",
+    "topic": "jssk-interfacility-referral-transport",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A pregnant woman receiving public maternity care requires referral from a community health centre to a government district hospital. Her family says JSSK pays only for transport from home to the first facility. What should the nurse clarify?",
+        "options": [
+          "Only the first journey is included",
+          "Transport between facilities is covered only if the woman buys an insurance policy",
+          "JSSK includes free inter-facility referral transport as well as transport to the facility",
+          "The referral should be abandoned if the family cannot pay a private vehicle"
+        ],
+        "optionRationales": [
+          "The scheme is not limited to the first trip.",
+          "The published transport entitlement is not conditional on purchasing insurance.",
+          "Free travel between facilities for a referral is one of the JSSK entitlements.",
+          "A financial barrier should not be treated as a reason to abandon necessary referral."
+        ],
+        "rationale": "A. Incorrect: The scheme is not limited to the first trip.\n\nB. Incorrect: The published transport entitlement is not conditional on purchasing insurance.\n\nC. Correct: Free travel between facilities for a referral is one of the JSSK entitlements.\n\nD. Incorrect: A financial barrier should not be treated as a reason to abandon necessary referral."
+      },
+      "hi": {
+        "text": "सरकारी प्रसूति देखभाल ले रही गर्भवती महिला को सामुदायिक स्वास्थ्य केंद्र से सरकारी जिला अस्पताल भेजना है। परिवार कहता है कि JSSK केवल घर से पहले स्वास्थ्य केंद्र तक का वाहन देता है। नर्स क्या स्पष्ट करे?",
+        "options": [
+          "केवल पहली यात्रा शामिल है",
+          "दूसरे केंद्र तक वाहन तभी मिलेगा जब महिला बीमा खरीदे",
+          "JSSK में स्वास्थ्य केंद्र तक वाहन और रेफरल पर केंद्रों के बीच मुफ्त वाहन दोनों शामिल हैं",
+          "परिवार निजी वाहन का खर्च न दे पाए तो रेफरल छोड़ दें"
+        ],
+        "optionRationales": [
+          "योजना केवल पहली यात्रा तक सीमित नहीं है।",
+          "बताया गया वाहन लाभ बीमा खरीदने पर निर्भर नहीं है।",
+          "रेफरल में केंद्रों के बीच मुफ्त यात्रा JSSK का लाभ है।",
+          "पैसे की परेशानी जरूरी रेफरल रोकने का कारण नहीं होनी चाहिए।"
+        ],
+        "rationale": "A. गलत। योजना केवल पहली यात्रा तक सीमित नहीं है।\n\nB. गलत। बताया गया वाहन लाभ बीमा खरीदने पर निर्भर नहीं है।\n\nC. सही। रेफरल में केंद्रों के बीच मुफ्त यात्रा JSSK का लाभ है।\n\nD. गलत। पैसे की परेशानी जरूरी रेफरल रोकने का कारण नहीं होनी चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://nhm.gov.in/nammamihaan/index1.php?lang=1&level=3&lid=308&sublinkid=842",
+      "locator": "NHM JSSK free transport home, facility referral and drop-back",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n054",
+    "section": "nursing",
+    "topic": "postpartum-iucd-local-followup-access",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A woman who received postpartum IUCD at a district hospital lives far away and has no warning symptoms. She is worried she cannot travel back for the planned postpartum follow-up. What arrangement is supported by the Indian IUCD reference manual?",
+        "options": [
+          "Tell her she cannot receive postpartum IUCD follow-up elsewhere",
+          "Cancel all postpartum follow-up because no symptoms are reported",
+          "Arrange automatic IUCD removal without her request or assessment",
+          "Help her contact the nearby health facility for follow-up through the ANM or ASHA, and retain advice on when to seek urgent care"
+        ],
+        "optionRationales": [
+          "Follow-up is not restricted to the original insertion facility when she lives far away.",
+          "A planned postpartum assessment still has a role.",
+          "Removal is not automatically indicated by travel difficulty.",
+          "Local service linkage supports access; urgent symptoms remain a reason to seek prompt care."
+        ],
+        "rationale": "A. Incorrect: Follow-up is not restricted to the original insertion facility when she lives far away.\n\nB. Incorrect: A planned postpartum assessment still has a role.\n\nC. Incorrect: Removal is not automatically indicated by travel difficulty.\n\nD. Correct: Local service linkage supports access; urgent symptoms remain a reason to seek prompt care."
+      },
+      "hi": {
+        "text": "एक महिला को जिला अस्पताल में प्रसव के बाद IUCD लगा था। वह दूर रहती है और अभी कोई खतरे का लक्षण नहीं है। उसे चिंता है कि तय प्रसव-बाद जाँच के लिए पुराने अस्पताल नहीं जा सकेगी। भारतीय IUCD संदर्भ पुस्तिका के अनुसार क्या व्यवस्था उचित है?",
+        "options": [
+          "कहें कि दूसरे केंद्र में प्रसव-बाद IUCD जाँच नहीं हो सकती",
+          "लक्षण नहीं हैं इसलिए प्रसव-बाद की सारी जाँच रद्द करें",
+          "महिला की इच्छा या जाँच के बिना IUCD अपने आप निकलवा दें",
+          "ANM या आशा की मदद से पास के स्वास्थ्य केंद्र में जाँच का संपर्क कराएँ और आपात मदद कब लेनी है यह सलाह जारी रखें"
+        ],
+        "optionRationales": [
+          "दूर रहने वाली महिला की जाँच केवल उसी केंद्र में होना जरूरी नहीं है जहाँ IUCD लगाया गया।",
+          "तय प्रसव-बाद देखभाल की अभी भी जरूरत है।",
+          "यात्रा की परेशानी से IUCD निकालना अपने आप जरूरी नहीं हो जाता।",
+          "पास की सेवा से संपर्क जाँच तक पहुँच बढ़ाता है; खतरे के लक्षणों पर तुरंत मदद लेनी है।"
+        ],
+        "rationale": "A. गलत। दूर रहने वाली महिला की जाँच केवल उसी केंद्र में होना जरूरी नहीं है जहाँ IUCD लगाया गया।\n\nB. गलत। तय प्रसव-बाद देखभाल की अभी भी जरूरत है।\n\nC. गलत। यात्रा की परेशानी से IUCD निकालना अपने आप जरूरी नहीं हो जाता।\n\nD. सही। पास की सेवा से संपर्क जाँच तक पहुँच बढ़ाता है; खतरे के लक्षणों पर तुरंत मदद लेनी है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://nhm.gov.in/images/pdf/programmes/family-planing/guidelines/IUCD_Reference_Manual_for_MOs_and_Nursing_Personne_-Final-Sept_2013.pdf#page=92",
+      "locator": "MoHFW IUCD reference manual §10.2 local postpartum follow-up",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n055",
+    "section": "nursing",
+    "topic": "caesarean-standard-dressing-evidence",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "In a unit using NICE NG192, two otherwise comparable women have standard, not negative-pressure, dressings after caesarean birth. One routine protocol proposes removal at 6 hours and the other at 24 hours. Which statement about infection evidence is correct?",
+        "options": [
+          "The 6-hour schedule has been shown to prevent all infections",
+          "A dressing removed at 24 hours always causes infection",
+          "The guideline reports no demonstrated infection-risk difference for these timings; clinical wound assessment is still necessary",
+          "The timing evidence means negative-pressure and standard dressings are interchangeable in every patient"
+        ],
+        "optionRationales": [
+          "No schedule eliminates all infection risk.",
+          "There is no established universal infection from the later timing.",
+          "For standard dressings, this comparison does not establish superiority on infection risk; assess individual wound findings.",
+          "The evidence concerns standard dressings and cannot be extended to every dressing and clinical situation."
+        ],
+        "rationale": "A. Incorrect: No schedule eliminates all infection risk.\n\nB. Incorrect: There is no established universal infection from the later timing.\n\nC. Correct: For standard dressings, this comparison does not establish superiority on infection risk; assess individual wound findings.\n\nD. Incorrect: The evidence concerns standard dressings and cannot be extended to every dressing and clinical situation."
+      },
+      "hi": {
+        "text": "NICE NG192 अपनाने वाली यूनिट में सीजेरियन के बाद दो समान स्थिति वाली महिलाओं के घाव पर साधारण ड्रेसिंग है, नेगेटिव प्रेशर वाली नहीं। एक सामान्य तरीका 6 घंटे और दूसरा 24 घंटे में ड्रेसिंग हटाने का है। संक्रमण के प्रमाण के बारे में कौन-सा कथन सही है?",
+        "options": [
+          "6 घंटे वाला तरीका हर संक्रमण रोकता है, यह साबित हुआ है",
+          "24 घंटे में हटाने वाली ड्रेसिंग हमेशा संक्रमण करती है",
+          "इन समयों में संक्रमण के जोखिम का साबित अंतर नहीं है; घाव की चिकित्सकीय जाँच फिर भी जरूरी है",
+          "समय के इस प्रमाण से हर मरीज में साधारण और नेगेटिव प्रेशर ड्रेसिंग एक जैसी मानी जा सकती है"
+        ],
+        "optionRationales": [
+          "कोई भी समय हर संक्रमण का खतरा खत्म नहीं करता।",
+          "बाद के समय से हर बार संक्रमण होना साबित नहीं है।",
+          "साधारण ड्रेसिंग में इस तुलना से संक्रमण जोखिम में कोई तरीका बेहतर साबित नहीं हुआ; मरीज का घाव देखना जरूरी है।",
+          "प्रमाण साधारण ड्रेसिंग के लिए है, हर ड्रेसिंग और हर स्थिति पर लागू नहीं होता।"
+        ],
+        "rationale": "A. गलत। कोई भी समय हर संक्रमण का खतरा खत्म नहीं करता।\n\nB. गलत। बाद के समय से हर बार संक्रमण होना साबित नहीं है।\n\nC. सही। साधारण ड्रेसिंग में इस तुलना से संक्रमण जोखिम में कोई तरीका बेहतर साबित नहीं हुआ; मरीज का घाव देखना जरूरी है।\n\nD. गलत। प्रमाण साधारण ड्रेसिंग के लिए है, हर ड्रेसिंग और हर स्थिति पर लागू नहीं होता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng192/resources/caesarean-birth-pdf-66142078788805#page=34",
+      "locator": "NG192 §1.7.3 standard not negative-pressure dressings; infection risk 6 versus 24 hours",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
