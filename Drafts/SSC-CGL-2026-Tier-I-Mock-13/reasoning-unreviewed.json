@@ -1,0 +1,809 @@
+{
+  "status": "unreviewed-draft-not-published",
+  "examProfile": "cgl-2026-tier1",
+  "section": "reasoning",
+  "title": "SSC CGL Tier I Mock 13 — Reasoning candidate section",
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m13-r01",
+      "chapterId": "reasoning-logical",
+      "topicId": "analogy",
+      "objective": "match instrument to measured physical quantity in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "Barometer : Atmospheric pressure :: Hygrometer : ?",
+      "options": [
+        "Relative humidity",
+        "Wind speed",
+        "Rainfall",
+        "Altitude"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: a hygrometer measures the moisture content of air, commonly relative humidity.",
+        "Wind speed is measured by an anemometer, not a hygrometer.",
+        "Rainfall is measured by a rain gauge.",
+        "Altitude can be measured using an altimeter."
+      ],
+      "rationale": "Rule: A hygrometer measures humidity; a barometer measures air pressure.\n\nA. Correct: a hygrometer measures the moisture content of air, commonly relative humidity.\n\nB. Wind speed is measured by an anemometer, not a hygrometer.\n\nC. Rainfall is measured by a rain gauge.\n\nD. Altitude can be measured using an altimeter.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r02",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-series",
+      "objective": "identify alternating increment sequence in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "Find the next term: 4, 9, 17, 28, 42, ?",
+      "options": [
+        "57",
+        "59",
+        "60",
+        "61"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "57 would require a difference of 15.",
+        "Correct: 42+17=59 and differences increase by 3.",
+        "60 would require a difference of 18.",
+        "61 would require a difference of 19."
+      ],
+      "rationale": "Rule: Differences are 5,8,11,14; each difference increases by 3, so the next increment is 17 and the next term is 42+17=59.\n\nA. 57 would require a difference of 15.\n\nB. Correct: 42+17=59 and differences increase by 3.\n\nC. 60 would require a difference of 18.\n\nD. 61 would require a difference of 19.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r03",
+      "chapterId": "reasoning-logical",
+      "topicId": "letter-series",
+      "objective": "extend a progressive alphabet skip in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "Find the next letter: B, E, I, N, T, ?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: alphabet position 27 corresponds to A after Z.",
+        "B would be position 28, eight steps after T.",
+        "C is position 29, nine steps after T.",
+        "D is position 30, ten steps after T."
+      ],
+      "rationale": "Rule: Alphabet positions 2,5,9,14,20 differ by 3,4,5,6; add 7 gives 27, wrapping to A.\n\nA. Correct: alphabet position 27 corresponds to A after Z.\n\nB. B would be position 28, eight steps after T.\n\nC. C is position 29, nine steps after T.\n\nD. D is position 30, ten steps after T.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r04",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding-decoding",
+      "objective": "apply a consistent letter shift in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "If GLASS is encoded as HMBTT by shifting every letter forward one place, what is coded form of BRICK?",
+      "options": [
+        "CSJDL",
+        "CRJDL",
+        "CSJCK",
+        "DSJDL"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: each input letter advances once.",
+        "R becomes S, not R.",
+        "C becomes D and K becomes L, not C and K.",
+        "B becomes C, not D."
+      ],
+      "rationale": "Rule: B→C, R→S, I→J, C→D, K→L gives CSJDL.\n\nA. Correct: each input letter advances once.\n\nB. R becomes S, not R.\n\nC. C becomes D and K becomes L, not C and K.\n\nD. B becomes C, not D.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r05",
+      "chapterId": "reasoning-logical",
+      "topicId": "direction-sense",
+      "objective": "calculate final displacement after perpendicular moves in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "A person walks 9 m north, 12 m east, then 9 m south. How far and in which direction are they from the starting point?",
+      "options": [
+        "12 m east",
+        "12 m west",
+        "9 m north",
+        "21 m east"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: net east displacement is 12 m.",
+        "The person never walks west.",
+        "The net north displacement is zero.",
+        "Distances walked do not equal straight-line displacement."
+      ],
+      "rationale": "Rule: North and south displacements cancel; 12 m east remains.\n\nA. Correct: net east displacement is 12 m.\n\nB. The person never walks west.\n\nC. The net north displacement is zero.\n\nD. Distances walked do not equal straight-line displacement.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r06",
+      "chapterId": "reasoning-logical",
+      "topicId": "blood-relation",
+      "objective": "infer family relationship without ambiguity in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "Neha is the daughter of Arun. Arun is the son of Meera. How is Meera related to Neha?",
+      "options": [
+        "Paternal grandmother",
+        "Maternal grandmother",
+        "Sister",
+        "Aunt"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: father's mother is paternal grandmother.",
+        "Maternal grandmother is the mother's mother.",
+        "Meera is a generation older than Arun, not Neha's sister.",
+        "An aunt would be the sibling of a parent."
+      ],
+      "rationale": "Rule: Arun is Neha's father; Meera is Arun's mother, making her Neha's paternal grandmother.\n\nA. Correct: father's mother is paternal grandmother.\n\nB. Maternal grandmother is the mother's mother.\n\nC. Meera is a generation older than Arun, not Neha's sister.\n\nD. An aunt would be the sibling of a parent.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r07",
+      "chapterId": "reasoning-logical",
+      "topicId": "classification",
+      "objective": "identify odd one from mathematical property in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "Which number does not belong with the others: 121, 169, 196, 225?",
+      "options": [
+        "121",
+        "169",
+        "196",
+        "225"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "121 is an odd integer's square.",
+        "169 is an odd integer's square.",
+        "Correct: 196 is the only even integer's square.",
+        "225 is 15², an odd integer's square."
+      ],
+      "rationale": "Rule: 121=11²,169=13²,225=15² are squares of odd integers, while 196=14².\n\nA. 121 is an odd integer's square.\n\nB. 169 is an odd integer's square.\n\nC. Correct: 196 is the only even integer's square.\n\nD. 225 is 15², an odd integer's square.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r08",
+      "chapterId": "reasoning-logical",
+      "topicId": "syllogism",
+      "objective": "evaluate categorical conclusion from universal statements in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "Statements: All violins are instruments. All instruments are objects. Which conclusion necessarily follows?",
+      "options": [
+        "All objects are violins",
+        "All violins are objects",
+        "Some objects are not instruments",
+        "No instrument is a violin"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The statements do not make all objects violins.",
+        "Correct: any violin is necessarily an object.",
+        "Nothing proves objects outside instruments exist.",
+        "All violins being instruments contradicts no-instrument-is-violin under the usual nonempty classes."
+      ],
+      "rationale": "Rule: Set inclusion is transitive: violins ⊆ instruments ⊆ objects.\n\nA. The statements do not make all objects violins.\n\nB. Correct: any violin is necessarily an object.\n\nC. Nothing proves objects outside instruments exist.\n\nD. All violins being instruments contradicts no-instrument-is-violin under the usual nonempty classes.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r09",
+      "chapterId": "reasoning-logical",
+      "topicId": "ranking",
+      "objective": "recover class size from two ranks in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "A student is 13th from the top and 19th from the bottom. How many students are in the class?",
+      "options": [
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "30 subtracts two rather than one for the repeated student.",
+        "Correct: 13+19−1=31.",
+        "32 fails to remove the double count.",
+        "33 overcounts the listed positions."
+      ],
+      "rationale": "Rule: Total students = 13+19−1=31; the student is counted twice.\n\nA. 30 subtracts two rather than one for the repeated student.\n\nB. Correct: 13+19−1=31.\n\nC. 32 fails to remove the double count.\n\nD. 33 overcounts the listed positions.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r10",
+      "chapterId": "reasoning-logical",
+      "topicId": "clock-angle",
+      "objective": "find angle between clock hands at half hour in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "easy",
+      "text": "What is the smaller angle between the hands of a clock at 3:30?",
+      "options": [
+        "60°",
+        "75°",
+        "90°",
+        "105°"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "60° ignores movement of the hour hand.",
+        "Correct: 180°−105°=75°.",
+        "90° is the angle at 3:00, not 3:30.",
+        "105° is the hour hand's direction from 12, not the separation."
+      ],
+      "rationale": "Rule: Minute hand=180°. Hour hand=3×30+30×0.5=105°. Difference=75°.\n\nA. 60° ignores movement of the hour hand.\n\nB. Correct: 180°−105°=75°.\n\nC. 90° is the angle at 3:00, not 3:30.\n\nD. 105° is the hour hand's direction from 12, not the separation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r11",
+      "chapterId": "reasoning-logical",
+      "topicId": "seating-arrangement",
+      "objective": "infer central seat from ordered positions in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "Four people L, M, N and P sit in a row facing north. M is immediately right of L; N is immediately right of M; P is immediately left of L. Who sits second from the left?",
+      "options": [
+        "L",
+        "M",
+        "N",
+        "P"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: L occupies the second position.",
+        "M occupies the third position.",
+        "N occupies the far right.",
+        "P occupies the far left."
+      ],
+      "rationale": "Rule: Unique order left to right is P, L, M, N.\n\nA. Correct: L occupies the second position.\n\nB. M occupies the third position.\n\nC. N occupies the far right.\n\nD. P occupies the far left.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r12",
+      "chapterId": "reasoning-logical",
+      "topicId": "calendar",
+      "objective": "compute day after specified offset in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "If 1 March in a non-leap year is Monday, which day is 15 March?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Sunday is one day before the correct weekday.",
+        "Correct: after two complete weeks it is Monday.",
+        "Tuesday is one day after the correct weekday.",
+        "Wednesday is two days after the correct weekday."
+      ],
+      "rationale": "Rule: 15 March is 14 days after 1 March; 14 is exactly two weeks.\n\nA. Sunday is one day before the correct weekday.\n\nB. Correct: after two complete weeks it is Monday.\n\nC. Tuesday is one day after the correct weekday.\n\nD. Wednesday is two days after the correct weekday.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r13",
+      "chapterId": "reasoning-logical",
+      "topicId": "alphabet-position",
+      "objective": "convert positions with reverse alphabet in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "In a reversed English alphabet (Z=1, Y=2, ..., A=26), what number represents F?",
+      "options": [
+        "6",
+        "19",
+        "20",
+        "21"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "6 is F's normal alphabet position.",
+        "19 corresponds to H in reversed counting.",
+        "20 corresponds to G in reversed counting.",
+        "Correct: F corresponds to 21."
+      ],
+      "rationale": "Rule: F is sixth from the start; reversed position =27−6=21.\n\nA. 6 is F's normal alphabet position.\n\nB. 19 corresponds to H in reversed counting.\n\nC. 20 corresponds to G in reversed counting.\n\nD. Correct: F corresponds to 21.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r14",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-analogy",
+      "objective": "map input by a fixed rule in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "Find the missing result: 5 → 27; 7 → 51; 9 → ?",
+      "options": [
+        "81",
+        "83",
+        "85",
+        "99"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "81 omits the added 2.",
+        "Correct: 9²+2=83.",
+        "85 adds 4 rather than 2.",
+        "99 does not fit n²+2."
+      ],
+      "rationale": "Rule: Rule n²+2: 25+2=27; 49+2=51; 81+2=83.\n\nA. 81 omits the added 2.\n\nB. Correct: 9²+2=83.\n\nC. 85 adds 4 rather than 2.\n\nD. 99 does not fit n²+2.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r15",
+      "chapterId": "reasoning-logical",
+      "topicId": "matrix-reasoning",
+      "objective": "complete a number matrix using row arithmetic in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "In each row the third value equals first×second minus 2. Complete: (3,5,13), (4,6,22), (5,7,?).",
+      "options": [
+        "33",
+        "35",
+        "37",
+        "39"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: 35−2=33.",
+        "35 omits the subtraction.",
+        "37 adds 2 rather than subtracting it.",
+        "39 does not fit the stated rule."
+      ],
+      "rationale": "Rule: 5×7−2=33, matching earlier rows 3×5−2=13 and 4×6−2=22.\n\nA. Correct: 35−2=33.\n\nB. 35 omits the subtraction.\n\nC. 37 adds 2 rather than subtracting it.\n\nD. 39 does not fit the stated rule.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r16",
+      "chapterId": "reasoning-logical",
+      "topicId": "statement-conclusion",
+      "objective": "differentiate possibility and necessity in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "Statement: Every registered candidate submitted an ID proof. Riya submitted an ID proof. What can certainly be concluded?",
+      "options": [
+        "Riya is registered",
+        "Riya may or may not be registered",
+        "Riya is not registered",
+        "No registered candidate is Riya"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Submitting proof does not prove registration.",
+        "Correct: Riya's registration cannot be determined.",
+        "No information excludes Riya from registration.",
+        "The statement does not determine whether Riya is a registered candidate."
+      ],
+      "rationale": "Rule: The rule is registered⇒submitted proof; the converse is not implied.\n\nA. Submitting proof does not prove registration.\n\nB. Correct: Riya's registration cannot be determined.\n\nC. No information excludes Riya from registration.\n\nD. The statement does not determine whether Riya is a registered candidate.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r17",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding-decoding",
+      "objective": "decode word by letter reversal in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "Under a code that reverses the order of letters, how is PLANET written?",
+      "options": [
+        "TENALP",
+        "TENAPL",
+        "TEANLP",
+        "PLANET"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: TENALP lists the original letters in reverse order.",
+        "TENAPL swaps the last two reversed letters.",
+        "TEANLP changes internal positions.",
+        "PLANET leaves the word unchanged."
+      ],
+      "rationale": "Rule: Reversing P-L-A-N-E-T gives T-E-N-A-L-P.\n\nA. Correct: TENALP lists the original letters in reverse order.\n\nB. TENAPL swaps the last two reversed letters.\n\nC. TEANLP changes internal positions.\n\nD. PLANET leaves the word unchanged.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r18",
+      "chapterId": "reasoning-logical",
+      "topicId": "distance",
+      "objective": "calculate straight-line displacement using Pythagoras in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "A walker goes 6 km west and then 8 km north. What is the shortest distance from the starting point?",
+      "options": [
+        "14 km",
+        "12 km",
+        "10 km",
+        "7 km"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "14 km is path distance, not shortest displacement.",
+        "12 km is not √100.",
+        "Correct: 6-8-10 right triangle.",
+        "7 km is shorter than either combined displacement can yield."
+      ],
+      "rationale": "Rule: Displacements form perpendicular legs 6 and 8; distance=√(6²+8²)=10 km.\n\nA. 14 km is path distance, not shortest displacement.\n\nB. 12 km is not √100.\n\nC. Correct: 6-8-10 right triangle.\n\nD. 7 km is shorter than either combined displacement can yield.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r19",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-series",
+      "objective": "extend square-based difference pattern in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "Find the next term: 2, 6, 15, 31, 56, ?",
+      "options": [
+        "86",
+        "90",
+        "92",
+        "94"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "86 adds 30, not 36.",
+        "90 adds 34.",
+        "Correct: add 6²=36.",
+        "94 adds 38."
+      ],
+      "rationale": "Rule: Differences are 4,9,16,25 (2² to 5²); next difference 36, giving 56+36=92.\n\nA. 86 adds 30, not 36.\n\nB. 90 adds 34.\n\nC. Correct: add 6²=36.\n\nD. 94 adds 38.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r20",
+      "chapterId": "reasoning-logical",
+      "topicId": "analogy",
+      "objective": "connect author to created written work in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "medium",
+      "text": "Poet : Poem :: Composer : ?",
+      "options": [
+        "Canvas",
+        "Symphony",
+        "Camera",
+        "Sculpture"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "A canvas is commonly used by visual artists.",
+        "Correct: a symphony is a musical composition.",
+        "A camera is a photographic instrument.",
+        "A sculpture is usually created by a sculptor."
+      ],
+      "rationale": "Rule: A poet creates a poem; a composer creates a symphony.\n\nA. A canvas is commonly used by visual artists.\n\nB. Correct: a symphony is a musical composition.\n\nC. A camera is a photographic instrument.\n\nD. A sculpture is usually created by a sculptor.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r21",
+      "chapterId": "reasoning-logical",
+      "topicId": "seating-arrangement",
+      "objective": "solve circular arrangement with constrained adjacency in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "difficult",
+      "text": "Five friends A, B, C, D and E sit around a circular table facing its centre. In clockwise order from A are B, C, D, E. Who sits immediately anticlockwise of A?",
+      "options": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "B is clockwise from A, not anticlockwise.",
+        "C is two seats away clockwise.",
+        "D is two seats away anticlockwise.",
+        "Correct: E is immediately anticlockwise of A."
+      ],
+      "rationale": "Rule: Clockwise order A→B→C→D→E→A; when moving anticlockwise from A, the next seat is E.\n\nA. B is clockwise from A, not anticlockwise.\n\nB. C is two seats away clockwise.\n\nC. D is two seats away anticlockwise.\n\nD. Correct: E is immediately anticlockwise of A.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r22",
+      "chapterId": "reasoning-logical",
+      "topicId": "syllogism",
+      "objective": "check existential conclusion from two particular premises in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "difficult",
+      "text": "Statements: Some books are journals. All journals are publications. Which conclusion is certain?",
+      "options": [
+        "Some books are publications",
+        "All books are publications",
+        "All publications are journals",
+        "No book is a publication"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Correct: some books are journals, and every journal is a publication.",
+        "Other books may exist outside publications.",
+        "Publication includes journals but need not be limited to them.",
+        "The intersection includes some published books, so this is false."
+      ],
+      "rationale": "Rule: The books that are journals are also publications.\n\nA. Correct: some books are journals, and every journal is a publication.\n\nB. Other books may exist outside publications.\n\nC. Publication includes journals but need not be limited to them.\n\nD. The intersection includes some published books, so this is false.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r23",
+      "chapterId": "reasoning-logical",
+      "topicId": "inequality",
+      "objective": "infer strict relation through mixed comparison in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "difficult",
+      "text": "Given P > Q, Q = R and R ≥ S, what must be true?",
+      "options": [
+        "P = S",
+        "P > S",
+        "S > P",
+        "P < R"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Equality is impossible because P is strictly greater than R.",
+        "Correct: P>S follows from P>R and R≥S.",
+        "S>P contradicts the inequalities.",
+        "P<R contradicts P>Q=R."
+      ],
+      "rationale": "Rule: P>Q=R≥S implies P>S by transitivity.\n\nA. Equality is impossible because P is strictly greater than R.\n\nB. Correct: P>S follows from P>R and R≥S.\n\nC. S>P contradicts the inequalities.\n\nD. P<R contradicts P>Q=R.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r24",
+      "chapterId": "reasoning-logical",
+      "topicId": "data-sufficiency",
+      "objective": "evaluate whether two constraints determine an integer in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "difficult",
+      "text": "Find positive integer n. Statement I: n is divisible by 4. Statement II: n is greater than 10 but less than 14. Which statements are sufficient?",
+      "options": [
+        "I alone",
+        "II alone",
+        "Both together",
+        "Neither even together"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "I alone does not identify one number.",
+        "II alone leaves three possible values.",
+        "Correct: together the unique number is 12.",
+        "The two statements together identify 12."
+      ],
+      "rationale": "Rule: II permits n=11,12,13; I alone allows infinitely many multiples of 4; together n=12.\n\nA. I alone does not identify one number.\n\nB. II alone leaves three possible values.\n\nC. Correct: together the unique number is 12.\n\nD. The two statements together identify 12.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    },
+    {
+      "id": "ssc:cgl-t1-m13-r25",
+      "chapterId": "reasoning-logical",
+      "topicId": "logic-puzzle",
+      "objective": "deduce truth from conditional and negation in an original CGL 2026 mock-13 reasoning problem",
+      "difficulty": "difficult",
+      "text": "Rule: If the device is charging, its indicator is lit. The indicator is not lit. What follows, assuming the rule always holds?",
+      "options": [
+        "The device is charging",
+        "The indicator is faulty",
+        "The device is not charging",
+        "The device has no battery"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Charging would entail a lit indicator.",
+        "No fault has been established by the premises.",
+        "Correct: the contrapositive yields not charging.",
+        "Battery presence is not addressed."
+      ],
+      "rationale": "Rule: By modus tollens, charging⇒lit and not lit imply not charging.\n\nA. Charging would entail a lit indicator.\n\nB. No fault has been established by the premises.\n\nC. Correct: the contrapositive yields not charging.\n\nD. Battery presence is not addressed.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original draft for SSC CGL 2026 Tier I; not an official PYQ. Syllabus https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30"
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-13"
+    }
+  ],
+  "qualityNote": "Independent answer-key and semantic duplicate review pending; content not published."
+}
