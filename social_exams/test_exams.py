@@ -218,11 +218,11 @@ class ExamsTests(unittest.TestCase):
             self.assertEqual(len(seen),4)
         self.assertEqual(set(subjects.values()),{2})
     def test_6_slide_sequence_challenge_unanswered(self):
-        with patch("render.question",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.answer",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.promo",return_value="promo"):
+        with patch("render.question",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.answer",side_effect=lambda q,n,s,bonus=None:(q.id,n,s)),patch("render.promo",return_value="promo"):
             a,b,c=self.questions
             self.assertEqual(mcq_carousel(self.questions),[(a.id,1,1),(a.id,1,2),(b.id,2,3),(b.id,2,4),(c.id,3,5),"promo"])
     def test_reel_timelines_and_challenge(self):
-        with patch("reels.question_frame",side_effect=lambda q,remaining=None,challenge=False:(q.id,remaining,challenge)),patch("reels.answer_frame",side_effect=lambda q:("answer",q.id)),patch("reels.promo_frame",return_value="promo"):
+        with patch("reels.question_frame",side_effect=lambda q,remaining=None,challenge=False:(q.id,remaining,challenge)),patch("reels.answer_frame",side_effect=lambda q,bonus=None:("answer",q.id)),patch("reels.promo_frame",return_value="promo"):
             qs=choose(18,DAY,set())
             plan=timed_plan(qs)
             self.assertEqual(plan.seconds,53)
