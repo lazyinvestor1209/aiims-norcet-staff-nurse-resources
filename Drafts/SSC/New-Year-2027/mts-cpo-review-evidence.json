@@ -119,87 +119,181 @@
     "exactFilePins": [
       {
         "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/quant.json",
-        "sha256": "c39447b84352fd02a223e87778326efb68527b0d57e10511a1b50d034f3b56a4",
+        "sha256": "4d8b4f8b5cbd1906f9af83704517d598a148532301f44f2715a3f80f87896f9d",
         "count": 20
       },
       {
         "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/quant.json",
-        "sha256": "9b51636522127a6e9a855f2fef20c0ab10f6c4f000ad0990ddf26682fc9e1c61",
+        "sha256": "4b520f9d475d13b9270f76e7902411eed8af3e4b63c8ab05de79b5cdd257f04c",
         "sourcePath": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/quant.json",
-        "sourceSha256": "c39447b84352fd02a223e87778326efb68527b0d57e10511a1b50d034f3b56a4",
+        "sourceSha256": "4d8b4f8b5cbd1906f9af83704517d598a148532301f44f2715a3f80f87896f9d",
         "count": 20
       },
       {
         "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/reasoning.json",
-        "sha256": "45eee7498ec801864bca5b30835e63f4cafc2cf114181ee0e159ea19d8957eab",
+        "sha256": "f255e889736e43fee7c585e7501447246cc507f722e1be721200dcb94fa8ff9a",
         "count": 20
       },
       {
         "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/reasoning.json",
-        "sha256": "ecd01eb2717fde88210bd936482af679718f9c50eea8d7353bbff1702f522ad9",
+        "sha256": "64c7dcf4463c6f79e2f8d8ddba13438e5984c56092adb293576bb3a926bf4d83",
         "sourcePath": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/reasoning.json",
-        "sourceSha256": "45eee7498ec801864bca5b30835e63f4cafc2cf114181ee0e159ea19d8957eab",
+        "sourceSha256": "f255e889736e43fee7c585e7501447246cc507f722e1be721200dcb94fa8ff9a",
         "count": 20
       },
       {
         "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/general-awareness.json",
-        "sha256": "307509a0ac53be3c2bc089f34700954806ecf6fc22281b985c6470371db28b30",
+        "sha256": "7d7deacf64a097573317a00e4906e6f3ad66411ba05d08382e5feb6f531d4b54",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/general-awareness.json",
-        "sha256": "faa83b8f97bddc938107e21d569352a98868a19b845ef5eb4a2682822f866a9d",
+        "sha256": "91bfe106bb6f146a00f872134a290e99ba79c677027b59bead9c7266cf8521e6",
         "sourcePath": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/general-awareness.json",
-        "sourceSha256": "307509a0ac53be3c2bc089f34700954806ecf6fc22281b985c6470371db28b30",
+        "sourceSha256": "7d7deacf64a097573317a00e4906e6f3ad66411ba05d08382e5feb6f531d4b54",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/english.json",
-        "sha256": "d3489b1d395ea40bb8860112799b68cca26bbf5be0021fb036909654d4c00b37",
+        "sha256": "16e06bc5dadae9bd82e0611f5508deabcbf7a4677edd86e4555512f36464c931",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/quant.json",
-        "sha256": "c0d4e1e162c0633aaf0e1217cb6d5d8b3055eac3556eba55aefc4e9a79e7a479",
+        "sha256": "a3eef8b50e6db72715069b1788442690d4cd23ae9979537ec1889ee79f235ed1",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/quant.json",
-        "sha256": "4e30ed4338ed44ee1fe1f7ac5b9a2050fad66882d72881897b862091822e5e47",
+        "sha256": "93d084121839421845780240b07017c6c359fc2feba9d4d118a435fc2d6d1db4",
         "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/quant.json",
-        "sourceSha256": "c0d4e1e162c0633aaf0e1217cb6d5d8b3055eac3556eba55aefc4e9a79e7a479",
+        "sourceSha256": "a3eef8b50e6db72715069b1788442690d4cd23ae9979537ec1889ee79f235ed1",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/reasoning.json",
-        "sha256": "b883ce570e5d49856edc8e918069fd854625d93b1a3a3b8094744954d3915e4c",
+        "sha256": "a2213732c4564a1a48079d7f84075726d1914ba5c69ee169431d5ad8e058ff86",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/reasoning.json",
-        "sha256": "e04d5912e4342019a5ce94513416ca510223da937b3060d5206c743d881f0d9d",
+        "sha256": "91aa21a17a8f6b7573842d53d6124d2f9a426c2090b70da5e9d155b490bb193e",
         "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/reasoning.json",
-        "sourceSha256": "b883ce570e5d49856edc8e918069fd854625d93b1a3a3b8094744954d3915e4c",
+        "sourceSha256": "a2213732c4564a1a48079d7f84075726d1914ba5c69ee169431d5ad8e058ff86",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/general-awareness.json",
-        "sha256": "0cb164b439f08e51574732334edb2aeb76236cf8db9e2fef91bf8cced34b031a",
+        "sha256": "933914b14af0045ee1f99b460b091cc28aca8a40f82d1d9b876f73dccdb213f9",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/general-awareness.json",
-        "sha256": "7531fe45bc9c76b2d4321c6874682ec8092673581c3e4c3fd6333e59f451bf5f",
+        "sha256": "1ded2d67014d44240696d171f0f2ef9b5885c4cf0795cf20e26af62174a84fe4",
         "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/general-awareness.json",
-        "sourceSha256": "0cb164b439f08e51574732334edb2aeb76236cf8db9e2fef91bf8cced34b031a",
+        "sourceSha256": "933914b14af0045ee1f99b460b091cc28aca8a40f82d1d9b876f73dccdb213f9",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/english.json",
-        "sha256": "a7203da002aac6d5337b2b1f7e296a721dc5b00b2a383397c6aed7556e588ab8",
+        "sha256": "72a843121e9035e6d7b821cfc425cc18ecd545c0433a53462b1bfc4168d4e3a0",
         "count": 25
       }
-    ]
+    ],
+    "answerOrderAudit": {
+      "base": "66fcf1fc171a84acd3d1b61367cd067981f74a09",
+      "contentHead": "cda4237ed0c14c2647a3aa7c7799f51b48b1a031",
+      "seed": "0x4b1472c1",
+      "changedAnswerPositions": 145,
+      "method": "Seeded balanced correct position permutations per section; reject >2 identical positions consecutively, repeated 4-position cycles and ≥5 consecutive ascending or descending cyclic positions; independent distractor permutation; exact same permutation in both locales.",
+      "sections": {
+        "M": {
+          "quant": {
+            "target": "BCBDBDCADAACACDACBBD",
+            "counts": [
+              5,
+              5,
+              5,
+              5
+            ],
+            "changedAnswerPositions": 15
+          },
+          "reasoning": {
+            "target": "BCABBDACDACADDBCBACD",
+            "counts": [
+              5,
+              5,
+              5,
+              5
+            ],
+            "changedAnswerPositions": 15
+          },
+          "general-awareness": {
+            "target": "ADCCBABBACDACDACABCBDCBDD",
+            "counts": [
+              6,
+              6,
+              7,
+              6
+            ],
+            "changedAnswerPositions": 19
+          },
+          "english": {
+            "target": "ADDADBDAADCBDDCBABCCBABCC",
+            "counts": [
+              6,
+              6,
+              6,
+              7
+            ],
+            "changedAnswerPositions": 19
+          }
+        },
+        "C": {
+          "reasoning": {
+            "target": "BCBADACABABBCCDBCDDADCCAD",
+            "counts": [
+              6,
+              6,
+              7,
+              6
+            ],
+            "changedAnswerPositions": 20
+          },
+          "general-awareness": {
+            "target": "BABDACDCCDCDBAABDAABCDBDC",
+            "counts": [
+              6,
+              6,
+              6,
+              7
+            ],
+            "changedAnswerPositions": 18
+          },
+          "quant": {
+            "target": "BDACCABBCBBCDADBDAACBCDAD",
+            "counts": [
+              6,
+              7,
+              6,
+              6
+            ],
+            "changedAnswerPositions": 19
+          },
+          "english": {
+            "target": "BBDCCBACCDACABACDDAADBBAD",
+            "counts": [
+              7,
+              6,
+              6,
+              6
+            ],
+            "changedAnswerPositions": 20
+          }
+        }
+      },
+      "exactReadback": "190 source rows, 140 locale rows, 0 semantic bijection, field, numeric or key parity errors; no position-dependent option references."
+    }
   },
   "blockers": [
     "Exact independent final approval and paper-level L3 classification remain outstanding. No rows marked reviewed.",
@@ -207,9 +301,9 @@
     "Recheck concurrent content and latest main, complete source-index pins, load bilingual sidecars, test strict/flexible native mock flow, exact timing/scoring and accessibility."
   ],
   "publication": "No dates, no mock source-index changes, no production deployment.",
-  "reviewedQuestionContentHead": "be0e6b3ad899045540a96e0e0754606f53be0045",
+  "reviewedQuestionContentHead": "cda4237ed0c14c2647a3aa7c7799f51b48b1a031",
   "independentReview": {
-    "parentPeer": "Parent independently reviewed final EN delta. Independent Hindi peer detected q18 area choice mismatch, corrected by swapping options B/C in both locales, preserving C as key with 81π and explicit distractor explanations. CPO r07 Hindi option C categorical explanation corrected. Exact final re-verification and native admission pending.",
+    "parentPeer": "Parent independently reviewed final EN delta. Independent Hindi peer detected q18 area choice mismatch, corrected by swapping options B/C in both locales, preserving C as key with 81π and explicit distractor explanations. CPO r07 Hindi option C categorical explanation corrected. Exact final re-verification and native admission pending. Final answer-order shuffle preserves semantic keys, explanations, all stable IDs and source evidence; verified exact fetched readback, pending peer confirmation.",
     "gaPeer": "Final independent GA PASS exact 868aff77c74de2b966f9f54874637dcfe4980515 for all 50 factual answers, source links, Hindi parity and applied revision difficulty. Final MTS g07 force along displacement/pressure×volume derived-unit comparison, g09 three lens statements, CPO g12 mass/radius scaling and force ratio, g21 demand shift new equilibrium. Earlier exact source fact checks remain applicable to unchanged 40 GA items.",
     "globalFlags": "All source and translation rows remain reviewed:false until authorized exact independent review and native admission."
   },
