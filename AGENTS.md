@@ -265,3 +265,7 @@ New active scored-question storage must use validated structured JSON rather tha
 ## Binding learner override — 31 December 2026: platform-wide mock difficulty
 
 Read [Mock Difficulty Standard](.github/MOCK-DIFFICULTY-STANDARD.md) before any mock generation, retrospective review or mock UI work across all exams. The six-level whole-mock classification is mandatory and independent of existing question-level difficulty. Preserve all unrelated rules and learner history.
+
+## Binding learner override — 31 December 2026: SSC 100 complete mocks and JSON-only question storage
+
+Read [.github/SSC-MOCK-CONTENT-AGENTS.md](.github/SSC-MOCK-CONTENT-AGENTS.md) before any SSC content work. The owner prioritizes 100 original full-exam SSC mocks, one completed paper per PR, no standalone/chapter practice generation. Store every new question in structured JSON from first draft onward, never Markdown; keep mock and verified PYQ folders separate. This applies to all new question storage platform-wide; follow the respective exam schema and mandatory review gates. Documentation may remain Markdown. Do not place instructions or Markdown question files inside the strict `content/ssc/` indexed source tree.
