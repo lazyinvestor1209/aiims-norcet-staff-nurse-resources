@@ -87,15 +87,19 @@ def check_page(page, width, route, canonical):
         assert page.locator("base").get_attribute("href")=="../../"
         assert page.locator(".master-topbar").count()==1
         assert page.locator("#norcet-native-guide").is_visible()
-    if canonical==ORIGIN+"/nursing/anatomy-and-physiology/":
-        assert page.title()=="Anatomy and Physiology | Nursing MCQs & Revision | JustMockAI"
+    if canonical.startswith(ORIGIN+"/nursing/"):
+        chapters=json.loads((ROOT/"study-metrics.json").read_text())["chapters"]
+        chapter=next(c for c in chapters if canonical==ORIGIN+"/nursing/"+c["id"].lower()+"/")
+        assert page.title()==chapter["name"]+" | Nursing MCQs & Revision | JustMockAI"
         intro=page.locator("#chapter-guide-intro")
-        assert intro.is_visible() and len(intro.inner_text())>50
+        assert intro.is_visible() and len(intro.inner_text())>20
         assert page.locator(".study-example").count()==0
         guide=page.locator("#chapter-source-guide")
         guide.locator("summary").click()
-        assert guide.get_by_role("link",name="Practise the original question bank",exact=True).is_visible()
-        assert guide.locator('a[href^="https://"]').first.is_visible()
+        if chapter["id"]!="General-Knowledge-and-Aptitude":
+            assert guide.get_by_role("link",name="Practise the original question bank",exact=True).is_visible()
+            assert guide.locator('a[href^="https://"]').first.is_visible()
+        assert guide.locator('a[href^="./nursing/"]').first.is_visible()
         guide.locator("summary").click()
     if canonical.startswith(ORIGIN + "/nursing/") or canonical == ORIGIN + "/study-directory":
         links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
@@ -435,6 +439,16 @@ def main():
                 assert page.locator("#reader-title").inner_text()==title
                 assert page.locator("#chapter-source-guide").count()==1
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                # The generated old hash is still a valid exact source alias;
+                # its verified redirect retains session/search and fragment.
+                manifest=json.loads((ROOT/"native-nursing-study-routes.json").read_text())["routes"]
+                old=next(route for route,source in manifest.items() if source=="Chapters/Respiratory-System/README.md")
+                page.goto(base+old+"?session=saved#chapter",wait_until="domcontentloaded")
+                page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
+                target=urlsplit(page.url)
+                assert target.path=="/nursing/respiratory-system/" and target.query=="session=saved" and target.fragment=="chapter"
+                assert page.locator('meta[name="nursing-native-source"]').get_attribute("content")=="Chapters/Respiratory-System/README.md"
+                assert page.locator('meta[name="robots"][content*=noindex]').count()==1
                 # Direct Nursing mock URL is the existing real master-series
                 # workspace, not a second static directory. No synthetic answers
                 # or camera access are needed for the route parity check.

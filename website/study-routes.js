@@ -73,9 +73,10 @@
   const PROJECT_PREFIX='/aiims-norcet-staff-nurse-resources';
   const nativePattern=/^\/nursing\/[a-z0-9-]+\/study\/[a-z0-9-]+\/[a-z0-9-]+-[0-9a-f]{16}\/$/;
   const sourceByRoute=new Map();
-  const OVERVIEW_SOURCE='Chapters/Anatomy-and-Physiology/README.md';
-  const OVERVIEW_ROUTE='/nursing/anatomy-and-physiology/';
-  const overviewPath=source=>source===OVERVIEW_SOURCE?OVERVIEW_ROUTE:null;
+  const OVERVIEW_IDS=Object.freeze(["Anatomy-and-Physiology","Biochemistry-and-Pathology","Cardiovascular-System","Child-Health-Nursing","Communicable-and-Tropical-Diseases","Community-Health-Nursing","Emergency-and-Critical-Care-Nursing","Endocrine-System","Eye-and-ENT-Nursing","Fluids-Electrolytes-and-Acid-Base","Gastrointestinal-System","General-Knowledge-and-Aptitude","Geriatric-Nursing","Gynecological-and-Reproductive-Nursing","Hematology-and-Blood-Disorders","Hepatobiliary-and-Pancreatic-System","Immunology-Allergy-and-Rheumatology","Infection-Control-and-Microbiology","Integumentary-System-and-Burns","Mental-Health-Nursing","Musculoskeletal-System","Neonatal-Nursing","Nervous-System","Neurological-System","Nursing-Foundations","Nursing-Management-and-Education","Nursing-Research-and-Statistics","Nutrition-and-Dietetics","Obstetric-and-Midwifery-Nursing","Oncology-and-Palliative-Care","Perioperative-Nursing","Pharmacology","Professional-Ethics-Law-and-Informatics","Psychology-and-Sociology","Renal-and-Urinary-System","Respiratory-System"]);
+  const overviewSources=new Map(OVERVIEW_IDS.map(id=>['Chapters/'+id+'/README.md','/nursing/'+id.toLowerCase()+'/']));
+  const overviewRoutes=new Map([...overviewSources].map(([source,route])=>[route,source]));
+  const overviewPath=source=>overviewSources.get(source)||null;
   function slug(value){
     return value.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'')
       .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,72).replace(/-+$/g,'')||'study';
@@ -100,10 +101,10 @@
   function nativeRoute(pathname){
     const path=withoutProjectPrefix(pathname);
     const canonical=typeof path==='string'&&path.endsWith('/index.html')?path.slice(0,-10):path;
-    return typeof canonical==='string'&&(canonical===OVERVIEW_ROUTE||nativePattern.test(canonical))?canonical:null;
+    return typeof canonical==='string'&&(overviewRoutes.has(canonical)||nativePattern.test(canonical))?canonical:null;
   }
   function nativeNamespace(pathname){
-    return nativeRoute(pathname)===OVERVIEW_ROUTE||/^\/nursing\/[^/]+\/study(?:\/|$)/.test(withoutProjectPrefix(pathname)||'');
+    return overviewRoutes.has(nativeRoute(pathname))||/^\/nursing\/[^/]+\/study(?:\/|$)/.test(withoutProjectPrefix(pathname)||'');
   }
   function nativeHref(path,tail=''){
     const route=overviewPath(path)||nativePath(path);
@@ -163,10 +164,10 @@
     if(url.searchParams.has(DOC)||url.searchParams.has(STUDY))return null;
     // Only the generated shell's exact source binding or a registered
     // published path can resolve a native URL. No guessing from slugs.
-    return doc?nativeSourceFromDocument(url,doc):sourceByRoute.get(route===OVERVIEW_ROUTE?nativePath(OVERVIEW_SOURCE):route)||null;
+    return doc?nativeSourceFromDocument(url,doc):sourceByRoute.get(overviewRoutes.has(route)?nativePath(overviewRoutes.get(route)):route)||null;
   }
 
-  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,publishedLegacyDestination,nativePath,nativeHref,nativeRoute,nativeNamespace,overviewPath,isOverviewRoute:path=>nativeRoute(path)===OVERVIEW_ROUTE,registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
+  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,publishedLegacyDestination,nativePath,nativeHref,nativeRoute,nativeNamespace,overviewPath,isOverviewRoute:path=>overviewRoutes.has(nativeRoute(path)),registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
   if (typeof module!=='undefined'&&module.exports) module.exports=api;
   else global.SarkariPeStudyRoutes=api;
 })(typeof window==='undefined'?globalThis:window);
