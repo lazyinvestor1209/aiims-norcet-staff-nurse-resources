@@ -139,10 +139,14 @@ def voice_plan(kind,questions):
     if kind!="concept_reel" or len(questions)!=1:raise RuntimeError("Invalid voice concept.")
     q=questions[0];lang=language_for(q)
     # Frame cues track the matching checked lesson sections, with source text retained.
-    segments=(spoken(q.topic,lang)+". "+spoken(q.tip,lang)+".",
-              spoken(q.explanation,lang)+".",
-              spoken(q.stem,lang)+" "+answer_script(q)[0],
-              spoken(q.tip,lang)+".")
+    worked=" ".join(spoken(step,lang).rstrip(".")+"." for step in q.calculation)
+    tr=translated_question(q) if lang=="hi" else None
+    stem=tr[0] if tr else q.stem
+    correct=tr[1]["ABCD".index(q.answer)] if tr and tr[1] else q.correct
+    segments=(spoken(q.topic,lang)+".",
+              spoken(q.explanation,lang).rstrip(".")+".",
+              spoken(stem,lang)+" "+("जवाब है " if lang=="hi" else "The answer is ")+spoken(correct,lang)+". "+worked,
+              spoken(hindi_answer(q) if lang=="hi" and hindi_answer(q) else q.tip,lang).rstrip(".")+".")
     script=" ".join(segments)
     plan=concept_plan(questions)
     return (SpeechPhase(script,tuple(labeled(f) for f in plan.frames[:-1]),language=lang,
