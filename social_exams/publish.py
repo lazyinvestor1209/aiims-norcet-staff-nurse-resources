@@ -21,7 +21,7 @@ from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
-from voice_reels import (validate_voice_attempts, voice_enabled, reserve_voice_attempt,
+from voice_reels import (validate_voice_attempts, voice_enabled, reserve_voice_attempt, require_voice_epoch,
                          voice_plan, render_voice, DISCLOSURE)
 from render import render,caption,formula_carousel,mcq_carousel
 from branding import EXACT_EXAMS_ID, permitted_username, verified_profile
@@ -328,9 +328,9 @@ def caption_for(questions,hour,day):
     if fmt=="carousel":return caption(questions,hour,day)
     return reel_caption(questions,fmt)
 
-def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None):
+def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None,*,force_quality=False):
     from quality import QUALITY_CUTOVER, accepted
-    try: originals=choose(hour,date,used,prior_stems,history)
+    try: originals=choose(hour,date,used,prior_stems,history,force_quality=True) if force_quality else choose(hour,date,used,prior_stems,history)
     except RuntimeError:
         print("EXAMS_INVENTORY_NO_ELIGIBLE_QUESTIONS: check source coverage and cooldown.")
         raise
@@ -346,7 +346,7 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
     if mode=="reviewed_bank":
         if any(q.revision_of for q in questions): mode="reviewed_revision"
         elif any(q.id.startswith("renew-") for q in questions): mode="validated_generator"
-    if date>=QUALITY_CUTOVER and not all(accepted(q) for q in questions):
+    if (force_quality or date>=QUALITY_CUTOVER) and not all(accepted(q) for q in questions):
         raise RuntimeError("SSC editorial quality gate rejected scheduled content.")
     print("Content source: "+mode,flush=True)
     return questions,images,caption_for(questions,hour,date),mode
@@ -392,9 +392,8 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         username=api.verified_username
         nominal_day=dt.date.fromisoformat(slot[:10])
         planned_kind=manual_content.KINDS[event.command] if event else slots_for(nominal_day)[hour]
-        narrated=planned_kind!="carousel" and voice_enabled(state.data,api,required=now.date()>=THREE_REELS_CUTOVER)
-        if planned_kind!="carousel" and dt.datetime.now(TZ).date()>=THREE_REELS_CUTOVER and not narrated:
-            raise RuntimeError("Required narrated Reel evidence missing; no publication.")
+        narrated=planned_kind!="carousel" and voice_enabled(state.data,api,now=dt.datetime.now(TZ))
+        require_voice_epoch(planned_kind,narrated,dt.datetime.now(TZ))
         if narrated and (slot in state.data.get("voice_attempts",{}) or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data.get("voice_attempts",{}))):
             raise RuntimeError("Voice slot already reserved; reconcile.")
         narration=None
@@ -405,7 +404,9 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                 kind=manual_content.KINDS[event.command]
             else:
                 nominal_day=dt.date.fromisoformat(slot[:10])
-                questions,images,cap,mode=build(hour,nominal_day,state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
+                # Late historical Reels retain nominal key/date/format but use current source-reviewed quality.
+                kwargs={"force_quality":True} if narrated else {}
+                questions,images,cap,mode=build(hour,nominal_day,state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]),**kwargs)
                 kind=slots_for(nominal_day)[hour]
             if kind!=planned_kind:raise RuntimeError("Unexpected content format.")
             if narrated:
@@ -420,6 +421,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                     if not same_authorization():raise RuntimeError("Slot window closed.")
                     if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("Launch gate closed.")
                     current_main(root)
+                    require_voice_epoch(kind,narrated,dt.datetime.now(TZ))
                     reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)
                     state.save("Reserve Exams voice quota "+slot)
                     return True
@@ -429,6 +431,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
+        require_voice_epoch(kind,narrated,dt.datetime.now(TZ))
         entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(dict.fromkeys([*TOPICS[q.topic][2],*(x.evidence for x in questions if x.topic==q.topic and x.evidence)])) for q in questions}}
         if event:entry.update(content_type=event.command,comment_id=event.comment_id,workflow_run=event.run_id,publishing_source="owner_manual")
         if kind!="carousel":entry["asset_sha256"]=hashes
@@ -438,22 +441,28 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         state.data["used_stems"].extend(q.fingerprint for q in questions)
         state.save("Reserve Exams slot "+slot)
         reservation_saved=True
+        require_voice_epoch(kind,narrated,dt.datetime.now(TZ))
         hosted=TemporaryMedia(root,slot,images) if kind=="carousel" else TemporaryReelMedia(root,slot,folder)
         entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
         state.save("Record Exams temporary media "+slot)
+        require_voice_epoch(kind,narrated,dt.datetime.now(TZ))
         urls=hosted.urls()
         if kind=="carousel":
             validate_public_images(urls);container=api.build(user,urls,cap)
         else:
-            validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap,narrated=True) if narrated else build_reel(api,user,urls,cap)
+            validate_public_reel(urls,folder,hashes)
+            require_voice_epoch(kind,narrated,dt.datetime.now(TZ))
+            container=build_reel(api,user,urls,cap,narrated=True) if narrated else build_reel(api,user,urls,cap)
         verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
+        require_voice_epoch(kind,narrated,dt.datetime.now(TZ))
         entry.update(status="publishing",creation_id=container)
         intent_started=True
         state.save("Record Exams publish intent "+slot)
         if (manual or trigger=="owner_recovery") and not same_authorization():raise RuntimeError("Owner authorization changed after intent.")
+        require_voice_epoch(kind,narrated,dt.datetime.now(TZ))
         mid=api.publish(user,container)
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)

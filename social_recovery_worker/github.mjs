@@ -1,5 +1,5 @@
 import {CONTRACTS,contractPaths,contractDigest} from "./contract.mjs";
-import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA, SCHEDULE_CUTOVER_DAY, THREE_REELS_CUTOVER_DAY} from "./registry.mjs";
+import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA, SCHEDULE_CUTOVER_DAY, THREE_REELS_CUTOVER_DAY, voiceRequired} from "./registry.mjs";
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
 const object=x=>x && typeof x==="object" && !Array.isArray(x);
@@ -108,7 +108,8 @@ export class GitHub {
       fail("workflow-inactive-or-mismatched");
     return workflow.id;
   }
-  async variables(route) {
+  async variables(slot,now) {
+    const route=slot.route;
     const {value,next}=await this.request(repoPath+"/actions/variables?per_page=100");
     if(next||!object(value)||!Array.isArray(value.variables)||value.total_count!==value.variables.length||
        value.variables.some(v=>!object(v)||typeof v.name!=="string"||typeof v.value!=="string")||
@@ -122,6 +123,11 @@ export class GitHub {
       if(!["","true"].includes(vars.get("IG_PUBLISH_ENABLED")??"")||
          (route.kind==="reel"&&!["","true"].includes(vars.get("IG_REEL_PUBLISH_ENABLED")??""))||
          vars.get("IG_USER_ID")!==ASSET_IDS.nursing) fail("publisher-paused-or-unconfigured");
+    }
+    if(voiceRequired(slot,now)){
+      const ready=route.account==="nursing"?vars.get("IG_VOICE_FREE_TIER_VERIFIED")==="true"&&vars.get("IG_VOICE_PROJECT_ISOLATED")==="true"&&vars.get("IG_API_VERSION")==="v27.0":
+        vars.get("EXAMS_VOICE_ENABLED")==="true"&&vars.get("EXAMS_VOICE_FREE_TIER_VERIFIED")==="true"&&vars.get("EXAMS_VOICE_PROJECT_ISOLATED")==="true"&&(vars.get("EXAMS_IG_API_VERSION")||vars.get("IG_API_VERSION"))==="v27.0";
+      if(!ready)fail("voice-config-pending");
     }
   }
   async ledger(branch,head) {

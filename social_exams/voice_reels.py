@@ -57,11 +57,25 @@ def reserve_voice_attempt(data,slot,run,now,calls):
     validate_voice_attempts({"voice_attempts":candidate})
     data["voice_attempts"]=candidate
 
-def voice_enabled(data,api,env=os.environ,*,required=False):
+def voice_required(now=None):
+    from bank import THREE_REELS_CUTOVER
+    instant=now if now is not None else dt.datetime.now(dt.timezone.utc)
+    if instant.tzinfo is None:raise RuntimeError("Voice clock must be timezone-aware.")
+    return instant.astimezone(ZoneInfo("Asia/Kolkata")).date()>=THREE_REELS_CUTOVER
+
+def require_voice_epoch(kind,narrated,now=None):
+    # A Reel may not switch media mode during an attempt. On crossing the
+    # actual IST boundary, stop before the next external/ledger side effect.
+    if kind!="carousel" and narrated!=voice_required(now):
+        raise RuntimeError("Reel voice epoch changed; reconcile without publishing.")
+
+def voice_enabled(data,api,env=os.environ,*,now=None):
     attempts=validate_voice_attempts(data)
-    if env.get("EXAMS_VOICE_ENABLED")!="true":
-        if required or attempts:raise RuntimeError("Voice cannot silently downgrade.")
+    if not voice_required(now):
+        if attempts:raise RuntimeError("Unexpected pre-cutover voice reservation; reconcile.")
         return False
+    if env.get("EXAMS_VOICE_ENABLED")!="true":
+        raise RuntimeError("Voice cannot silently downgrade.")
     if (env.get("EXAMS_VOICE_FREE_TIER_VERIFIED")!="true" or env.get("EXAMS_VOICE_PROJECT_ISOLATED")!="true"
         or getattr(api,"base",None)!="https://graph.facebook.com/v27.0/" or not env.get("EXAMS_GEMINI_API_KEY")):
         raise RuntimeError("Voice activation requires verified separate free project and disclosure API.")

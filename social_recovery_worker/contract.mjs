@@ -22,18 +22,18 @@ export const CONTRACTS=Object.freeze({
   },
   "social_exams/publish.py": {
     blocks:["slot_for","authorize","authorize_owner","fresh","known_manual_failure","validate_state","State",
-      "required_exams_user_id","configured_exams_user_id","meta","verify_account","ExamsMeta.verify","build_reel"],
+      "required_exams_user_id","configured_exams_user_id","meta","verify_account","ExamsMeta.verify","build_reel","build","live"],
     constants:['STATE_BRANCH="sarkaripe-exams-publisher-state"','ACCOUNT="sarkaripe.exams"'],
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
-      'narrated=planned_kind!="carousel" and voice_enabled(state.data,api,required=now.date()>=THREE_REELS_CUTOVER)','reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)','state.save("Reserve Exams voice quota "+slot)','hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])','state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
+      'narrated=planned_kind!="carousel" and voice_enabled(state.data,api,now=dt.datetime.now(TZ))','reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)','state.save("Reserve Exams voice quota "+slot)','hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])','state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"5d92e6421fda06bf1e997667c3729ce6986430991c8f359a4acca8e50099a9f6"
+    digest:"307f4f69dfbc260dc8a4a013134b1c3654a2429cf1106d0a39af07310a5cdcd9"
   },
   "social_carousel/nursing_voice.py": {
     blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7'],markers:[],digest:"26fd71cd4f7ba16b92d9f31be54681b151eaaee296217910281bd283b3b822c1"
   },
   "social_exams/voice_reels.py": {
-    blocks:["validate_voice_attempts","reserve_voice_attempt","voice_enabled"],constants:['DAILY_CALLS=7'],markers:[],digest:"1ed36d14651e9fdb280a5b45c477ea6615d5c6d9ea7aa8a9a183660dc016ce5a"
+    blocks:["validate_voice_attempts","reserve_voice_attempt","voice_required","require_voice_epoch","voice_enabled"],constants:['DAILY_CALLS=7'],markers:[],digest:"62f8f342c280cc9459295c4761923c54fd78c622cd4b01aca23508505254862c"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],

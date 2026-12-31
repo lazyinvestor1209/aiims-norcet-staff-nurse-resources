@@ -313,7 +313,7 @@ def topics_used_on(day,history):
         if topic:seen.add(topic)
     return seen
 
-def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=None):
+def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=None,force_quality=False):
     """Fresh-first distinct topic pair. Scheduled only: labelled cooldown revision.
     Manual quiz never revisits an anchor. No changes to the original source IDs.
     """
@@ -321,7 +321,7 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
     from priority import TOPICS
     from renewable import candidates, variant, KEY_TOPICS
     from quality import QUALITY_CUTOVER, KEYS, accepted, variant as quality_variant
-    upgraded=bool(manual_key or day>=QUALITY_CUTOVER)
+    upgraded=bool(force_quality or manual_key or day>=QUALITY_CUTOVER)
     base=quality_bank() if upgraded else reel_bank()
     rng=random.Random("exams-quiz-pair-v1:"+str(manual_key or f"{day.isoformat()}-{hour}"))
     used=set(used);prior=set(prior_stems);history=history or {}
@@ -387,16 +387,16 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
     _,a,b=rng.choice([x for x in pairs if x[0]==least])
     return [a,b]
 
-def choose(hour,day,used,prior_stems=(),history=None):
+def choose(hour,day,used,prior_stems=(),history=None,*,force_quality=False):
     kind=slots_for(day)[hour]
     fmt=format_for(hour,day)
-    if kind=="mcq_reel":return choose_quiz_pair(day,used,prior_stems,history,hour=hour)
+    if kind=="mcq_reel":return choose_quiz_pair(day,used,prior_stems,history,hour=hour,force_quality=force_quality)
     from collections import Counter
     from priority import TOPICS
     from renewable import candidates, KEY_TOPICS
     from carousel_lessons import safe_carousel_group
     from quality import QUALITY_CUTOVER, KEYS, accepted, variant as quality_variant
-    upgraded=day>=QUALITY_CUTOVER
+    upgraded=force_quality or day>=QUALITY_CUTOVER
     base={k:q for k,q in quality_bank().items() if q.difficulty=="Easy"} if upgraded else indexed_bank()
     rng=random.Random(f"exams-v4-{day.isoformat()}-{hour}")
     used=set(used); prior=set(prior_stems); history=history or {}

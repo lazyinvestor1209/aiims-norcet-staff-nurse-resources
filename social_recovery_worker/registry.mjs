@@ -37,6 +37,13 @@ const SHA = /^[a-f0-9]{40}$/;
 const OFFSET=330*60_000,DAY_MS=86_400_000;
 export const ACCOUNTS=Object.freeze(["nursing","exams"]);
 export const routeHours=(route,day)=>day<SCHEDULE_CUTOVER_DAY?route.legacyHours:day<THREE_REELS_CUTOVER_DAY?route.middleHours:route.hours;
+export function voiceRequired(slot,now){
+  if(!Number.isFinite(now))throw new Error("voice-clock-invalid");
+  const actualDay=new Date(now+OFFSET).toISOString().slice(0,10);
+  if(actualDay<THREE_REELS_CUTOVER_DAY)return false;
+  if(slot.route.account==="nursing")return slot.route.kind==="reel";
+  return (slot.day<SCHEDULE_CUTOVER_DAY?[10,18]:slot.day<THREE_REELS_CUTOVER_DAY?[6,18,20,22]:[6,16,20]).includes(slot.hour);
+}
 export const requiresPairedParent=(day,hour)=>day<SCHEDULE_CUTOVER_DAY&&hour===7;
 function slotFor(route,day,hour){
   const hh=String(hour).padStart(2,"0");

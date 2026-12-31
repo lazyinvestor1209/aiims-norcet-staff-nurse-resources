@@ -36,7 +36,8 @@ class MemoryStorage {
 }
 function fake(slot) {
   const ctx={slot,posts:[],reads:[],comments:[],runs:{},vars:{IG_USER_ID:ASSET_IDS.nursing,IG_PUBLISH_ENABLED:"true",
-    IG_REEL_PUBLISH_ENABLED:"true",EXAMS_IG_USER_ID:ASSET_IDS.exams,EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
+    IG_REEL_PUBLISH_ENABLED:"true",IG_VOICE_FREE_TIER_VERIFIED:"true",IG_VOICE_PROJECT_ISOLATED:"true",IG_API_VERSION:"v27.0",
+    EXAMS_VOICE_ENABLED:"true",EXAMS_VOICE_FREE_TIER_VERIFIED:"true",EXAMS_VOICE_PROJECT_ISOLATED:"true",EXAMS_IG_API_VERSION:"v27.0",EXAMS_IG_USER_ID:ASSET_IDS.exams,EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
     ledger:ledgerFor(slot.route.account),repo:{id:REPO_ID,full_name:REPO,owner:person,default_branch:"main",archived:false,fork:false,disabled:false},
     owner:person,mainCount:0,issueLocked:true,drift:false,pinMismatch:false,failPost:false,failReadback:false,
     jobs:{total_count:1,jobs:[{name:"publish",status:"completed",conclusion:"skipped"}]},commentStamp:null,commentTruncated:false,workflowReads:0};
@@ -83,8 +84,8 @@ function fake(slot) {
       assert.ok(route);assert.equal(u.searchParams.get("ref"),main);
       return json({type:"file",path:name,sha:ctx.pinMismatch?"e".repeat(40):name===route.gate?route.gateSha:route.workflowSha});
     }
-    if(tail==="/actions/variables")return json({total_count:Object.keys(ctx.vars).length,
-      variables:Object.entries(ctx.vars).map(([name,value])=>({name,value}))});
+    if(tail==="/actions/variables"){if(ctx.revokeVoiceAfterFirst&&ctx.reads.filter(p=>p.endsWith("/actions/variables")).length>1)ctx.vars.EXAMS_VOICE_ENABLED="false";return json({total_count:Object.keys(ctx.vars).length,
+      variables:Object.entries(ctx.vars).map(([name,value])=>({name,value}))});}
     if(tail==="/actions/runs"){
       assert.equal(u.searchParams.get("created"),null,"active runs must be independent of creation age");
       const source=ctx.runsAfterClaim&&ctx.mainCount>=3?{...ctx.runs,...ctx.runsAfterClaim}:ctx.runs;
@@ -602,3 +603,25 @@ test("durable voice reservation blocks nominal and alias recovery without blocki
   assert.equal(slotStatus(ctx.ledger,s),"already-published");
  }
 });
+
+test("missing voice configuration parks current or historical Reel without GET-budget increase; carousel unaffected",async()=>{
+ const after=Date.parse(THREE_REELS_CUTOVER_DAY+"T06:10:00+05:30");
+ for(const [route,hour,day,keys] of [
+   ["nursing-reel",6,DAY,["IG_VOICE_FREE_TIER_VERIFIED","IG_VOICE_PROJECT_ISOLATED","IG_API_VERSION"]],
+   ["exams",6,DAY,["EXAMS_VOICE_ENABLED","EXAMS_VOICE_FREE_TIER_VERIFIED","EXAMS_VOICE_PROJECT_ISOLATED","EXAMS_IG_API_VERSION"]],
+   ["nursing-reel",22,"2026-12-31",["IG_VOICE_FREE_TIER_VERIFIED"]],
+   ["exams",18,"2026-12-30",["EXAMS_VOICE_ENABLED"]]]) {
+   const slot=due(route,hour,day),time=Math.max(after,slot.nominal+10*60000);
+   for(const k of keys){
+     const ctx=fake(slot);ctx.vars[k]=k.endsWith("API_VERSION")?"v25.0":"false";
+     const result=await run(slot,ctx,{clock:()=>time});
+     assert.equal(result.status,"voice-config-pending");assert.equal(ctx.posts.length,0);
+   }
+ }
+ const carousel=due("exams",10),ctx=fake(carousel);delete ctx.vars.EXAMS_VOICE_ENABLED;
+ assert.equal((await run(carousel,ctx)).status,"recovery-comment-confirmed");
+ const nursing=due("nursing-carousel",10),nc=fake(nursing);delete nc.vars.IG_VOICE_FREE_TIER_VERIFIED;
+ assert.equal((await run(nursing,nc)).status,"recovery-comment-confirmed");
+});
+
+test("recheck rejects revoked voice permission after initial snapshot",async()=>{const slot=due("exams",6),ctx=fake(slot);ctx.revokeVoiceAfterFirst=true;assert.equal((await run(slot,ctx)).status,"voice-config-pending");assert.equal(ctx.posts.length,0)});
