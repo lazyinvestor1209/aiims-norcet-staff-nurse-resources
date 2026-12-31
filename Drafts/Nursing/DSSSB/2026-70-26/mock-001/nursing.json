@@ -1658,7 +1658,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=16",
+      "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=14",
       "locator": "NG217 1.2.1 rationale witness reports and video",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -1710,7 +1710,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173%20#page=43",
+      "url": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-andmanagement-pdf-66143713055173#page=43",
       "locator": "NG203 1.7.3 sample processing limitation of hypochromic RBC percentage",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -1772,7 +1772,7 @@
   {
     "id": "dsssb:70-26:m001:n035",
     "section": "nursing",
-    "topic": "negative-fit-persistent-cancer-concern",
+    "topic": "fit-sample-practical-barrier-support",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1780,42 +1780,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "An adult has continuing unexplained bowel symptoms and an abdominal mass. The faecal immunochemical test (FIT) is below the usual referral threshold, but the clinician remains strongly concerned about colorectal cancer. What does the NICE pathway support?",
+        "text": "An adult with a clinician-requested FIT for bowel symptoms has not returned the sample. When the nurse contacts them, they explain that a disability makes the collection and packaging steps difficult. What should the nurse arrange?",
         "options": [
-          "Close the assessment because a low FIT excludes colorectal cancer",
-          "Repeat the same test indefinitely instead of clinical review",
-          "Do not delay appropriate referral solely because FIT is low; use safety-netting and clinical judgment",
-          "Tell the patient every abdominal mass is cancer without further assessment"
+          "Record the absent sample as a negative result",
+          "Assume that non-return means the patient has refused all assessment",
+          "Discuss the barrier and arrange accessible information or practical support to return the sample, while maintaining the clinical follow-up plan",
+          "Fill in a result based on the patient's symptoms"
         ],
         "optionRationales": [
-          "A low test result cannot exclude cancer in every clinical setting.",
-          "Persistent serious concern needs timely assessment, not indefinite testing.",
-          "NICE explicitly supports appropriate referral without delay when ongoing unexplained symptoms create strong concern despite a low FIT.",
-          "The result and symptoms require assessment, not a definitive unsupported diagnosis."
+          "No sample means no measurement, not a negative test.",
+          "A practical barrier is not necessarily refusal.",
+          "NICE specifically advises considering additional help, information or support for sample return; this should not interrupt indicated clinical follow-up.",
+          "A test result cannot be inferred or invented."
         ],
-        "rationale": "A. Incorrect: A low test result cannot exclude cancer in every clinical setting.\n\nB. Incorrect: Persistent serious concern needs timely assessment, not indefinite testing.\n\nC. Correct: NICE explicitly supports appropriate referral without delay when ongoing unexplained symptoms create strong concern despite a low FIT.\n\nD. Incorrect: The result and symptoms require assessment, not a definitive unsupported diagnosis."
+        "rationale": "A. Incorrect: No sample means no measurement, not a negative test.\n\nB. Incorrect: A practical barrier is not necessarily refusal.\n\nC. Correct: NICE specifically advises considering additional help, information or support for sample return; this should not interrupt indicated clinical follow-up.\n\nD. Incorrect: A test result cannot be inferred or invented."
       },
       "hi": {
-        "text": "वयस्क को बिना स्पष्ट वजह जारी आँतों के लक्षण और पेट में गाँठ है। मल की FIT जाँच का मान सामान्य रेफरल सीमा से नीचे है लेकिन डॉक्टर को कोलोरेक्टल कैंसर की काफी आशंका है। NICE का सही रास्ता क्या है?",
+        "text": "आँत के लक्षण वाले वयस्क का डॉक्टर ने मल का FIT टेस्ट माँगा है। सैंपल अभी नहीं लौटा है। नर्स से बात में मरीज बताता है कि दिव्यांगता के कारण सैंपल लेना और पैक करना कठिन है। नर्स क्या करवाए?",
         "options": [
-          "कम FIT से कैंसर खारिज है इसलिए जाँच बंद करें",
-          "क्लिनिकल जाँच की जगह हमेशा वही टेस्ट दोहराते रहें",
-          "सिर्फ कम FIT की वजह से सही रेफरल में देर न करें; समय पर दोबारा जाँच की योजना और क्लिनिकल समझ इस्तेमाल करें",
-          "बिना जाँच मरीज से कहें हर गाँठ कैंसर है"
+          "न आए सैंपल को नेगेटिव रिपोर्ट लिखें",
+          "न लौटने से मान लें मरीज ने सारी जाँच मना की है",
+          "दिक्कत समझकर आसान जानकारी या सैंपल लौटाने में व्यावहारिक मदद करवाएँ और क्लिनिकल फॉलो-अप जारी रखें",
+          "लक्षण देखकर जाँच का नतीजा भर दें"
         ],
         "optionRationales": [
-          "कम टेस्ट मान हर स्थिति में कैंसर खारिज नहीं करता।",
-          "गंभीर चिंता बनी रहे तो समय पर जाँच चाहिए, हमेशा वही टेस्ट नहीं।",
-          "NICE लगातार बिना वजह लक्षण से गंभीर शक में कम FIT के बावजूद उचित रेफरल में देर न करने को कहता है।",
-          "लक्षणों की जाँच चाहिए, बिना सबूत पक्का निदान नहीं।"
+          "सैंपल न होने का मतलब जाँच हुई ही नहीं, नेगेटिव नहीं।",
+          "काम में दिक्कत का मतलब जाँच से इनकार जरूरी नहीं।",
+          "NICE सैंपल लौटाने के लिए जरूरत पर जानकारी या मदद पर विचार कहता है; जरूरी क्लिनिकल जाँच जारी रखें।",
+          "जाँच का नतीजा अनुमान से नहीं लिख सकते।"
         ],
-        "rationale": "A. गलत। कम टेस्ट मान हर स्थिति में कैंसर खारिज नहीं करता।\n\nB. गलत। गंभीर चिंता बनी रहे तो समय पर जाँच चाहिए, हमेशा वही टेस्ट नहीं।\n\nC. सही। NICE लगातार बिना वजह लक्षण से गंभीर शक में कम FIT के बावजूद उचित रेफरल में देर न करने को कहता है।\n\nD. गलत। लक्षणों की जाँच चाहिए, बिना सबूत पक्का निदान नहीं।"
+        "rationale": "A. गलत। सैंपल न होने का मतलब जाँच हुई ही नहीं, नेगेटिव नहीं।\n\nB. गलत। काम में दिक्कत का मतलब जाँच से इनकार जरूरी नहीं।\n\nC. सही। NICE सैंपल लौटाने के लिए जरूरत पर जानकारी या मदद पर विचार कहता है; जरूरी क्लिनिकल जाँच जारी रखें।\n\nD. गलत। जाँच का नतीजा अनुमान से नहीं लिख सकते।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
       "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
-      "locator": "NG12 1.3.3 negative FIT and continuing serious clinical concern",
+      "locator": "NG12 1.3.4 additional help returning sample",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1853,7 +1853,7 @@
           "शुरू में हर घाव पर नल का पानी",
           "दोनों पर हमेशा घर वाला एंटीसेप्टिक",
           "तय समय बाद अलग हुए घाव में भी कभी नल का पानी न लें",
-          "पहले 48 घंटे स्टेराइल सलाइन; 48 घंटे बाद अलग हुए या मवाद के लिए खोले घाव में जरूरत के अनुसार पीने योग्य नल का पानी इस्तेमाल हो सकता है"
+          "पहले 48 घंटे स्टेराइल सलाइन; 48 घंटे बाद अगर ऑपरेशन का घाव अपने आप खुल गया हो या मवाद निकालने के लिए खोला गया हो, तो जरूरत के अनुसार पीने योग्य नल का पानी इस्तेमाल हो सकता है"
         ],
         "optionRationales": [
           "शुरू के समय घाव साफ करने के लिए निर्देश स्टेराइल सलाइन बताते हैं।",
@@ -1866,7 +1866,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=13",
+      "url": "https://www.nice.org.uk/guidance/ng125/evidence/full-guideline-pdf-6727105694#page=117",
       "locator": "NG125 1.4.2–1.4.4 postoperative cleansing",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -1900,20 +1900,20 @@
         "rationale": "A. Correct: Neuropathy alone is moderate risk; the combination with peripheral arterial disease is high risk in this named framework.\n\nB. Incorrect: Intact skin does not remove established neuropathy or vascular risk.\n\nC. Incorrect: Risk classification is not proof of an active ulcer.\n\nD. Incorrect: Higher risk requires an appropriate prevention and monitoring plan."
       },
       "hi": {
-        "text": "NICE मधुमेह वाले पैर की जोखिम श्रेणी में मरीज को पहले सिर्फ नसों की कमजोरी थी और सक्रिय घाव नहीं था। फिर जाँच में पैर की रक्तवाहिका की बीमारी भी पक्की हुई, अभी भी घाव या संक्रमण नहीं। कौन-सा जोखिम बदलाव सही है?",
+        "text": "NICE मधुमेह वाले पैर की जोखिम श्रेणी में मरीज को पहले सिर्फ पैर की संवेदना वाली नसों की क्षति (न्यूरोपैथी) थी और सक्रिय घाव नहीं था। फिर जाँच में पैर की धमनी का रोग भी पक्की हुई, अभी भी घाव या संक्रमण नहीं। कौन-सा जोखिम बदलाव सही है?",
         "options": [
-          "मध्यम खतरे से ज्यादा खतरा क्योंकि नसों और पैर की रक्तवाहिका की बीमारी दोनों हैं",
+          "मध्यम खतरे से ज्यादा खतरा क्योंकि न्यूरोपैथी और पैर की धमनी का रोग दोनों हैं",
           "त्वचा सही है इसलिए कम खतरा बना रहता है",
           "अपने आप सक्रिय पैर का घाव साबित है",
           "अब पैर की जाँच की जरूरत नहीं"
         ],
         "optionRationales": [
-          "सिर्फ नसों की कमजोरी मध्यम खतरा है; पैर की रक्तवाहिका की बीमारी साथ होने पर इस तय सिस्टम में ज्यादा खतरा है।",
+          "सिर्फ न्यूरोपैथी मध्यम खतरा है; पैर की धमनी का रोग साथ होने पर इस तय सिस्टम में ज्यादा खतरा है।",
           "त्वचा सही होने से नस या रक्तवाहिका का खतरा खत्म नहीं होता।",
           "जोखिम श्रेणी से सक्रिय घाव साबित नहीं होता।",
           "ज्यादा खतरे में सही बचाव और निगरानी की योजना चाहिए।"
         ],
-        "rationale": "A. सही। सिर्फ नसों की कमजोरी मध्यम खतरा है; पैर की रक्तवाहिका की बीमारी साथ होने पर इस तय सिस्टम में ज्यादा खतरा है।\n\nB. गलत। त्वचा सही होने से नस या रक्तवाहिका का खतरा खत्म नहीं होता।\n\nC. गलत। जोखिम श्रेणी से सक्रिय घाव साबित नहीं होता।\n\nD. गलत। ज्यादा खतरे में सही बचाव और निगरानी की योजना चाहिए।"
+        "rationale": "A. सही। सिर्फ न्यूरोपैथी मध्यम खतरा है; पैर की धमनी का रोग साथ होने पर इस तय सिस्टम में ज्यादा खतरा है।\n\nB. गलत। त्वचा सही होने से नस या रक्तवाहिका का खतरा खत्म नहीं होता।\n\nC. गलत। जोखिम श्रेणी से सक्रिय घाव साबित नहीं होता।\n\nD. गलत। ज्यादा खतरे में सही बचाव और निगरानी की योजना चाहिए।"
       }
     },
     "source": {
@@ -1970,7 +1970,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/cg147/resources/peripheral-arterial-disease-diagnosis-and-managementpdf-35109575873989#page=8",
+      "url": "https://www.nice.org.uk/guidance/cg147/resources/peripheral-arterial-disease-diagnosis-and-management-35109575873989#page=8",
       "locator": "CG147 1.3.4 normal or raised ABPI alone does not exclude PAD in diabetes",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -2040,7 +2040,7 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "An adult with atrial fibrillation on long-term vitamin K antagonist therapy has an approved home INR monitoring plan. They reliably record results, but the device has never been checked against a quality-assured professional coagulometer. Which addition is appropriate under NICE HTG353?",
+        "text": "An adult with atrial fibrillation on long-term vitamin K antagonist therapy has an approved home INR monitoring plan using a CoaguChek XS. They reliably record results, but the device has never been checked against a quality-assured professional coagulometer. Which addition is appropriate under NICE HTG353?",
         "options": [
           "Assume accurate recording guarantees device accuracy",
           "Replace clinical follow-up with a home readings notebook alone",
@@ -2056,7 +2056,7 @@
         "rationale": "A. Incorrect: Good recording does not establish instrument accuracy.\n\nB. Incorrect: Home testing still requires clinical support and accurate shared records.\n\nC. Incorrect: Medication decisions must follow the authorized management plan.\n\nD. Correct: The named guidance includes dependable quality checks and comparison with a professional coagulometer under external quality assurance."
       },
       "hi": {
-        "text": "एट्रियल फिब्रिलेशन वाले वयस्क को लंबे समय विटामिन K विरोधी दवा दी जा रही है और घर पर INR जाँच की मान्य योजना है। मरीज नतीजे ठीक लिखता है लेकिन मशीन को कभी गुणवत्ता जाँची हुई क्लिनिक की मशीन से नहीं मिलाया गया। NICE HTG353 के अनुसार क्या जोड़ना चाहिए?",
+        "text": "एट्रियल फिब्रिलेशन वाले वयस्क को लंबे समय विटामिन K विरोधी दवा दी जा रही है और CoaguChek XS से घर पर INR जाँच की मान्य योजना है। मरीज नतीजे ठीक लिखता है लेकिन मशीन को कभी गुणवत्ता जाँची हुई क्लिनिक की मशीन से नहीं मिलाया गया। NICE HTG353 के अनुसार क्या जोड़ना चाहिए?",
         "options": [
           "सही रिकॉर्ड से मशीन भी सही साबित मानें",
           "क्लिनिकल फॉलो-अप की जगह सिर्फ घर की नोटबुक रखें",
@@ -2076,6 +2076,266 @@
       "kind": "independently-authored-source-based",
       "url": "https://www.nice.org.uk/guidance/htg353/resources/atrial-fibrillation-and-heart-valve-disease-selfmonitoring-coagulation-status-using-pointofcare-coagulometers-the-coaguchek-xs-system-pdf-1809592114976197#page=4",
       "locator": "HTG353 1.4 INR monitor quality control in AF/valve disease",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n041",
+    "section": "nursing",
+    "topic": "perineal-wound-breakdown-same-day-review",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Six days after birth, an otherwise stable woman reports increasing pain and that her repaired perineal wound has opened. Which follow-up timing is specifically recommended in the NICE pathway for wound breakdown?",
+        "options": [
+          "Wait until the routine six-week postnatal check",
+          "Arrange urgent specialist maternity assessment the same day",
+          "Ask her to observe it for another week before reporting",
+          "Arrange routine review only when the pain becomes severe"
+        ],
+        "optionRationales": [
+          "Routine later review is too late for wound breakdown.",
+          "NICE specifies urgent maternity referral with same-day assessment when the perineal wound breaks down.",
+          "Delay may allow wound complications to progress.",
+          "Breakdown itself warrants prompt review even if pain is not severe."
+        ],
+        "rationale": "A. Incorrect: Routine later review is too late for wound breakdown.\n\nB. Correct: NICE specifies urgent maternity referral with same-day assessment when the perineal wound breaks down.\n\nC. Incorrect: Delay may allow wound complications to progress.\n\nD. Incorrect: Breakdown itself warrants prompt review even if pain is not severe."
+      },
+      "hi": {
+        "text": "प्रसव के छह दिन बाद बाकी स्थिति ठीक महिला कहती है दर्द बढ़ रहा है और पेरिनियम का सिला घाव खुल गया है। NICE के अनुसार घाव खुलने पर आगे की जाँच कब होनी चाहिए?",
+        "options": [
+          "छह सप्ताह वाली सामान्य जाँच तक रुकें",
+          "उसी दिन तुरंत विशेषज्ञ प्रसूति जाँच करवाएँ",
+          "एक और सप्ताह स्वयं देखें फिर बताएँ",
+          "दर्द बहुत ज्यादा हो तभी सामान्य जाँच रखें"
+        ],
+        "optionRationales": [
+          "घाव खुलने पर बाद की सामान्य जाँच बहुत देर है।",
+          "NICE पेरिनियम का घाव खुलने पर तुरंत प्रसूति विशेषज्ञ रेफरल और उसी दिन जाँच कहता है।",
+          "देर से घाव की समस्या बढ़ सकती है।",
+          "घाव खुलना अपने आप में जल्दी जाँच की वजह है, चाहे दर्द बहुत ज्यादा न हो।"
+        ],
+        "rationale": "A. गलत। घाव खुलने पर बाद की सामान्य जाँच बहुत देर है।\n\nB. सही। NICE पेरिनियम का घाव खुलने पर तुरंत प्रसूति विशेषज्ञ रेफरल और उसी दिन जाँच कहता है।\n\nC. गलत। देर से घाव की समस्या बढ़ सकती है।\n\nD. गलत। घाव खुलना अपने आप में जल्दी जाँच की वजह है, चाहे दर्द बहुत ज्यादा न हो।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=18",
+      "locator": "NG194 1.2.20 same-day specialist maternity review",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n042",
+    "section": "nursing",
+    "topic": "antenatal-growth-measurement-interval",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "An uncomplicated singleton pregnancy at 30 weeks has a reassuring growth chart and is not undergoing regular ultrasound growth scans. A repeat antenatal visit is planned only seven days after the most recent symphysis-fundal-height measurement. There is no new concern. What does NICE recommend for routine measurement frequency?",
+        "options": [
+          "Measure fundal height every day",
+          "Never measure fundal height after 30 weeks",
+          "Do not routinely repeat measurement more often than every two weeks; reassess sooner if concerns warrant the clinical plan",
+          "Replace fetal growth assessment with maternal weight alone"
+        ],
+        "optionRationales": [
+          "Daily routine measurement is not the recommended approach.",
+          "Fundal-height monitoring may continue after 30 weeks.",
+          "For singleton pregnancies without regular growth scans, routine measurements after 24 weeks should be no more frequent than every two weeks; new concerns still require action.",
+          "Maternal weight alone does not replace fetal growth assessment."
+        ],
+        "rationale": "A. Incorrect: Daily routine measurement is not the recommended approach.\n\nB. Incorrect: Fundal-height monitoring may continue after 30 weeks.\n\nC. Correct: For singleton pregnancies without regular growth scans, routine measurements after 24 weeks should be no more frequent than every two weeks; new concerns still require action.\n\nD. Incorrect: Maternal weight alone does not replace fetal growth assessment."
+      },
+      "hi": {
+        "text": "30 सप्ताह की बिना जटिलता वाली एक बच्चे की गर्भावस्था में ग्रोथ चार्ट ठीक है और नियमित ग्रोथ अल्ट्रासाउंड नहीं हो रहे। पेट में गर्भाशय की ऊँचाई के माप के सिर्फ सात दिन बाद अगली मुलाकात है। कोई नई चिंता नहीं। NICE में सामान्य माप की आवृत्ति क्या है?",
+        "options": [
+          "हर दिन गर्भाशय की ऊँचाई लें",
+          "30 सप्ताह बाद कभी माप न लें",
+          "हर दो सप्ताह से ज्यादा बार नियमित माप न दोहराएँ; नई चिंता पर क्लिनिकल योजना से जल्दी जाँच करें",
+          "बच्चे की ग्रोथ जाँच की जगह सिर्फ माँ का वजन लें"
+        ],
+        "optionRationales": [
+          "रोज नियमित माप सुझाया तरीका नहीं है।",
+          "30 सप्ताह बाद भी गर्भाशय की ऊँचाई की निगरानी चल सकती है।",
+          "नियमित ग्रोथ स्कैन न होने वाली एक बच्चे की गर्भावस्था में 24 सप्ताह के बाद सामान्य माप हर दो सप्ताह से ज्यादा बार नहीं; नई चिंता पर कदम जरूरी हैं।",
+          "सिर्फ माँ का वजन बच्चे की ग्रोथ जाँच का विकल्प नहीं है।"
+        ],
+        "rationale": "A. गलत। रोज नियमित माप सुझाया तरीका नहीं है।\n\nB. गलत। 30 सप्ताह बाद भी गर्भाशय की ऊँचाई की निगरानी चल सकती है।\n\nC. सही। नियमित ग्रोथ स्कैन न होने वाली एक बच्चे की गर्भावस्था में 24 सप्ताह के बाद सामान्य माप हर दो सप्ताह से ज्यादा बार नहीं; नई चिंता पर कदम जरूरी हैं।\n\nD. गलत। सिर्फ माँ का वजन बच्चे की ग्रोथ जाँच का विकल्प नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941#page=29",
+      "locator": "NG201 1.2.30 routine symphysis-fundal-height measurements",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n043",
+    "section": "nursing",
+    "topic": "preeclampsia-proteinuria-diagnostic-uncertainty",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A woman being assessed for pre-eclampsia has a spot urine protein:creatinine ratio of 32 mg/mmol. The maternity team has completed the initial assessment but remains uncertain about the diagnosis; there is no immediate indication to delay urgent treatment. Under NICE, which investigation response is supported?",
+        "options": [
+          "Treat the single ratio as sufficient to establish every aspect of diagnosis",
+          "Discard the elevated finding because it is near the cut-off",
+          "Require a 24-hour urine collection in every such case",
+          "Repeat quantification on a new sample while interpreting findings with the full clinical assessment"
+        ],
+        "optionRationales": [
+          "Proteinuria must be interpreted with the overall clinical review; it cannot settle every diagnostic issue alone.",
+          "The result exceeds the 30 mg/mmol significant-proteinuria threshold in this named pathway.",
+          "NICE does not routinely require 24-hour collection.",
+          "For PCR at or above 30 mg/mmol with continuing diagnostic uncertainty, NICE supports repeating a new sample alongside full assessment; urgent needs must not wait."
+        ],
+        "rationale": "A. Incorrect: Proteinuria must be interpreted with the overall clinical review; it cannot settle every diagnostic issue alone.\n\nB. Incorrect: The result exceeds the 30 mg/mmol significant-proteinuria threshold in this named pathway.\n\nC. Incorrect: NICE does not routinely require 24-hour collection.\n\nD. Correct: For PCR at or above 30 mg/mmol with continuing diagnostic uncertainty, NICE supports repeating a new sample alongside full assessment; urgent needs must not wait."
+      },
+      "hi": {
+        "text": "प्री-एक्लेम्प्सिया की जाँच वाली महिला के एक पेशाब सैंपल का प्रोटीन:क्रिएटिनिन अनुपात 32 mg/mmol है। प्रसूति टीम की शुरू की जाँच के बाद निदान में अभी भी शक है; जरूरी आपात इलाज में देर नहीं करनी है। NICE के अनुसार जाँच का सही कदम क्या है?",
+        "options": [
+          "एक अनुपात से निदान की हर बात पक्की मानें",
+          "सीमा के पास है इसलिए बढ़ा नतीजा छोड़ दें",
+          "हर ऐसे मामले में 24 घंटे का पेशाब इकट्ठा करना जरूरी मानें",
+          "पूरी क्लिनिकल जाँच से नतीजा मिलाते हुए नए सैंपल पर मात्रा की फिर जाँच करें"
+        ],
+        "optionRationales": [
+          "पेशाब में प्रोटीन को पूरी क्लिनिकल जाँच से समझना चाहिए; अकेले हर निदान तय नहीं होता।",
+          "इस तय तरीके में नतीजा 30 mg/mmol की प्रोटीन की महत्वपूर्ण सीमा से अधिक है।",
+          "NICE हर बार 24 घंटे की जाँच जरूरी नहीं बताता।",
+          "PCR 30 mg/mmol या ज्यादा और निदान पर शक हो तो NICE नई जाँच का समर्थन करता है; जरूरी आपात कदम नहीं रुकने चाहिए।"
+        ],
+        "rationale": "A. गलत। पेशाब में प्रोटीन को पूरी क्लिनिकल जाँच से समझना चाहिए; अकेले हर निदान तय नहीं होता।\n\nB. गलत। इस तय तरीके में नतीजा 30 mg/mmol की प्रोटीन की महत्वपूर्ण सीमा से अधिक है।\n\nC. गलत। NICE हर बार 24 घंटे की जाँच जरूरी नहीं बताता।\n\nD. सही। PCR 30 mg/mmol या ज्यादा और निदान पर शक हो तो NICE नई जाँच का समर्थन करता है; जरूरी आपात कदम नहीं रुकने चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng133/resources/assessment-of-proteinuria-and-care-plans-pdf-8720711391#page=1",
+      "locator": "NG133 protein:creatinine ratio and diagnostic uncertainty",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n044",
+    "section": "nursing",
+    "topic": "previous-gdm-normal-postnatal-annual-testing",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A woman with previous gestational diabetes has a fasting plasma glucose of 5.5 mmol/L at her scheduled postnatal assessment. Under the NICE follow-up pathway, which further monitoring advice is appropriate?",
+        "options": [
+          "Explain the current result is reassuring, continue lifestyle advice and arrange annual glucose testing",
+          "No diabetes testing is ever necessary again",
+          "Diagnose type 2 diabetes from this result alone",
+          "Arrange testing only if she becomes pregnant again"
+        ],
+        "optionRationales": [
+          "NICE considers this fasting level a low current probability of diabetes but recommends annual screening because future risk remains.",
+          "Normal current glucose does not remove long-term risk.",
+          "This result alone is not diagnostic of diabetes.",
+          "Monitoring is recommended beyond future pregnancy planning."
+        ],
+        "rationale": "A. Correct: NICE considers this fasting level a low current probability of diabetes but recommends annual screening because future risk remains.\n\nB. Incorrect: Normal current glucose does not remove long-term risk.\n\nC. Incorrect: This result alone is not diagnostic of diabetes.\n\nD. Incorrect: Monitoring is recommended beyond future pregnancy planning."
+      },
+      "hi": {
+        "text": "पहले गर्भावस्था में मधुमेह वाली महिला की तय प्रसव बाद जाँच में खाली पेट प्लाज्मा शुगर 5.5 mmol/L है। NICE के आगे की निगरानी वाले रास्ते में क्या सलाह सही है?",
+        "options": [
+          "अभी का नतीजा ठीक है समझाएँ, स्वस्थ दिनचर्या की सलाह जारी रखें और सालाना शुगर जाँच तय करें",
+          "अब कभी मधुमेह की जाँच जरूरी नहीं",
+          "इस नतीजे से अकेले टाइप 2 मधुमेह का पक्का निदान लिखें",
+          "सिर्फ दोबारा गर्भवती होने पर जाँच करें"
+        ],
+        "optionRationales": [
+          "NICE इस मान में अभी मधुमेह की संभावना कम मानता है लेकिन आगे खतरा होने से सालाना जाँच कहता है।",
+          "अभी सामान्य शुगर से लंबे समय का खतरा खत्म नहीं होता।",
+          "इस नतीजे से अकेले मधुमेह पक्का नहीं होता।",
+          "आगे की गर्भावस्था योजना से अलग भी निगरानी सुझाई जाती है।"
+        ],
+        "rationale": "A. सही। NICE इस मान में अभी मधुमेह की संभावना कम मानता है लेकिन आगे खतरा होने से सालाना जाँच कहता है।\n\nB. गलत। अभी सामान्य शुगर से लंबे समय का खतरा खत्म नहीं होता।\n\nC. गलत। इस नतीजे से अकेले मधुमेह पक्का नहीं होता।\n\nD. गलत। आगे की गर्भावस्था योजना से अलग भी निगरानी सुझाई जाती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng3/resources/diabetes-in-pregnancy-management-of-diabetes-and-its-%20complications-from-preconception-to-the-postnatal-period-%2051038446021#page=30",
+      "locator": "NG3 1.6.12 annual testing despite normal postnatal fasting glucose",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n045",
+    "section": "nursing",
+    "topic": "antenatal-screening-separate-consent",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "At booking, a pregnant woman accepts blood screening for infections but declines screening for chromosomal conditions after receiving information. What response respects the antenatal pathway?",
+        "options": [
+          "Cancel all screening because consent must be all or none",
+          "Record and respect her choices, offer the accepted screening and continue routine care",
+          "Automatically perform declined tests using any available blood sample",
+          "Require a family member to reverse her decision"
+        ],
+        "optionRationales": [
+          "Different screening components can be chosen separately.",
+          "Informed acceptance or refusal applies to individual components; routine antenatal support should continue.",
+          "Testing without agreement violates informed choice.",
+          "A capable woman makes her own screening decision."
+        ],
+        "rationale": "A. Incorrect: Different screening components can be chosen separately.\n\nB. Correct: Informed acceptance or refusal applies to individual components; routine antenatal support should continue.\n\nC. Incorrect: Testing without agreement violates informed choice.\n\nD. Incorrect: A capable woman makes her own screening decision."
+      },
+      "hi": {
+        "text": "पहली गर्भावस्था मुलाकात में महिला संक्रमण की खून जाँच स्वीकार करती है लेकिन समझने के बाद गुणसूत्र की स्थितियों की स्क्रीनिंग नहीं चाहती। सही कदम क्या है?",
+        "options": [
+          "सारी स्क्रीनिंग रद्द करें क्योंकि सहमति सब या कुछ नहीं है",
+          "उसकी पसंद लिखें और मानें, स्वीकार की जाँच दें और सामान्य गर्भावस्था देखभाल जारी रखें",
+          "जो भी खून सैंपल है उससे मना की जाँच अपने आप करें",
+          "परिवार से उसका फैसला बदलवाना जरूरी मानें"
+        ],
+        "optionRationales": [
+          "अलग स्क्रीनिंग जाँचों को अलग चुना जा सकता है।",
+          "जानकारी के बाद हर जाँच अपने आप स्वीकार या मना कर सकती है; सामान्य गर्भावस्था मदद जारी रखें।",
+          "बिना सहमति जाँच जानकारी के आधार वाली पसंद का उल्लंघन है।",
+          "फैसला लेने में समर्थ महिला अपना स्क्रीनिंग फैसला खुद करती है।"
+        ],
+        "rationale": "A. गलत। अलग स्क्रीनिंग जाँचों को अलग चुना जा सकता है।\n\nB. सही। जानकारी के बाद हर जाँच अपने आप स्वीकार या मना कर सकती है; सामान्य गर्भावस्था मदद जारी रखें।\n\nC. गलत। बिना सहमति जाँच जानकारी के आधार वाली पसंद का उल्लंघन है।\n\nD. गलत। फैसला लेने में समर्थ महिला अपना स्क्रीनिंग फैसला खुद करती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng201/resources/antenatal-care-pdf-66143709695941#page=22",
+      "locator": "NG201 1.2.13 informed acceptance or refusal of screening components",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
