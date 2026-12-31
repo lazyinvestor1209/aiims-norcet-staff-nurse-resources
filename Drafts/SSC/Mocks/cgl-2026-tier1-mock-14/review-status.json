@@ -105,6 +105,27 @@
       "ssc:cgl-t1-m14-g08",
       "ssc:cgl-t1-m14-q13",
       "ssc:cgl-t1-m14-e21"
-    ]
+    ],
+    "generalAwarenessSourceStrengthening": {
+      "date": "2026-12-31",
+      "questionIds": [
+        "ssc:cgl-t1-m14-g18",
+        "ssc:cgl-t1-m14-g25",
+        "ssc:cgl-t1-m14-g07",
+        "ssc:cgl-t1-m14-g08",
+        "ssc:cgl-t1-m14-g15",
+        "ssc:cgl-t1-m14-g24",
+        "ssc:cgl-t1-m14-g22"
+      ],
+      "sourceTypes": "RBI / Ramsar / USGS / UNESCO / ISRO / NCERT primary references",
+      "allAnswerKeysUnchanged": true,
+      "factualSourcesIndependentlyRevisited": true
+    },
+    "exactHeadCiPrevious": {
+      "commit": "97023e1a9bcefa9b9207b3ff18cb3e64a87547fe",
+      "run": 52923252733,
+      "conclusion": "success"
+    },
+    "difficultyAuditFlag": "Item labels mechanically match a 10/10/5 split in every section. Provisional whole-mock L3; requires content-based calibration before publishing."
   }
 }
