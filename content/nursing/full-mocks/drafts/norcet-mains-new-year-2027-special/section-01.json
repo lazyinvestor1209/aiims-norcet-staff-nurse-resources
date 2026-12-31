@@ -11,31 +11,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q001",
       "chapter": "Nursing-Foundations",
-      "topic": "Medication reconciliation after transfer",
-      "difficulty": "Medium",
+      "topic": "Purpose of aggregated safety incident reports",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A woman returns from intensive care with a handwritten list of home medicines. The new ward chart omits her usual oral medicine and the transfer record does not explain whether it was stopped. What should the receiving nurse do before the next dose is due?",
+      "stem": "Two wards report separate incidents involving the same newly purchased equipment. Why should the hospital safety committee review the reports together?",
       "options": {
-        "A": "Restart the medicine using the handwritten home list",
-        "B": "Clarify the discrepancy with the responsible clinician or pharmacist and record the reconciled decision",
-        "C": "Treat the omission as an intentional discontinuation",
-        "D": "Wait until discharge to ask about the medicine"
+        "B": "To identify a recurring source of patient risk that individual reports may not reveal",
+        "A": "To prove that one ward always provides poorer care",
+        "C": "To calculate the exact hospital incidence without knowing how many events were reported",
+        "D": "To replace clinical documentation in the patients' records"
       },
       "answer": "B",
       "rationales": {
-        "A": "A home list alone does not tell you whether the medicine was intentionally stopped for a clinical reason.",
-        "B": "Comparing trustworthy medicine lists and resolving unexplained differences prevents both omitted treatment and accidental administration.",
-        "C": "An unexplained omission does not establish that treatment was deliberately stopped.",
-        "D": "Delaying reconciliation could leave the patient without necessary treatment or lead to an avoidable error."
+        "B": "Aggregated reviews can reveal repeated system hazards and support prevention.",
+        "A": "Different reporting practices and patient populations preclude that conclusion.",
+        "C": "Incident-report counts alone are not a complete population denominator.",
+        "D": "The reporting system supports learning but does not replace clinical records."
       },
       "references": [
         {
-          "sourceId": "reconcile",
-          "url": "https://www.nice.org.uk/guidance/ng5/evidence/full-guideline-6775454#page=37",
-          "title": "NICE NG5 Medicines optimisation",
-          "date": "2015",
-          "scope": "Medicines reconciliation at transitions",
+          "sourceId": "who-incident-aggregate",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf#page=56",
+          "title": "WHO Patient safety incident reporting and learning systems",
+          "date": "2020",
+          "scope": "Review aggregated reports to discover sources of harm",
           "checked": "2026-12-31"
         }
       ]
@@ -683,39 +683,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q022",
       "chapter": "Pharmacology",
-      "topic": "High-alert concentrated electrolyte storage",
+      "topic": "Preventing accidental power interruption to medicine storage",
       "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A ward audit finds concentrated electrolyte ampoules mixed with routine injectable medicines on an unrestricted trolley. Which correction addresses the high-alert storage risk?",
+      "stem": "During a vaccine-store inspection the nurse finds that the refrigerator is plugged into a wall socket controlled by an ordinary light switch. What feature should be requested to reduce accidental loss of refrigeration?",
       "options": {
-        "A": "Keep the ampoules in the same position but mark the trolley with a decorative sticker",
-        "B": "Arrange controlled storage according to the facility's medication safety policy",
-        "C": "Remove the medicine labels to distinguish them from look-alike products",
-        "D": "Allow unrestricted stock because all injections carry equal risk"
+        "B": "A protected dedicated power outlet that is not casually switched off",
+        "A": "An extension cord shared with several frequently used appliances",
+        "C": "A timer that turns off refrigeration while the clinic is closed",
+        "D": "A plug that staff disconnect whenever the room is cleaned"
       },
       "answer": "B",
       "rationales": {
-        "A": "A decorative label does not provide adequate protection against selection errors.",
-        "B": "Controlled access and appropriate segregation reduce the risk of accidental use of concentrated solutions.",
-        "C": "Removing identification would increase rather than decrease risk.",
-        "D": "Some medicines are particularly likely to cause serious harm if used incorrectly."
+        "B": "A protected outlet and clear warning reduce the risk of accidental interruptions, consistent with storage guidance.",
+        "A": "Shared extensions increase the opportunity for interruption and overload.",
+        "C": "Vaccines require appropriate storage temperatures outside clinic hours as well.",
+        "D": "Cleaning is not a reason to disconnect an operating storage unit."
       },
       "references": [
         {
-          "sourceId": "highrisk",
-          "url": "https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-10-engaf8d5a7fcba34660a4753ba2e968c2dc.pdf#page=12",
-          "title": "WHO Medication safety in high-risk situations",
-          "date": "2019",
-          "scope": "High-alert medications and system safety",
-          "checked": "2026-12-31"
-        },
-        {
-          "sourceId": "whoElectrolyte",
-          "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution5-control-concentrated-electrolyte-solutions.pdf?download=true#page=2",
-          "title": "WHO Control of Concentrated Electrolyte Solutions",
-          "date": "2007",
-          "scope": "Controlled storage and standardisation",
+          "sourceId": "cdc-vaccine-power",
+          "url": "https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html",
+          "title": "CDC Pink Book chapter 5",
+          "date": "2024",
+          "scope": "Power supply precautions for vaccine storage",
           "checked": "2026-12-31"
         }
       ]
@@ -819,31 +811,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q026",
       "chapter": "Gastrointestinal-System",
-      "topic": "Risk score stage in upper gastrointestinal bleeding",
-      "difficulty": "Medium",
+      "topic": "Recognising a gastric-emptying breath test",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An adult admitted with acute upper gastrointestinal bleeding has been stabilised, but endoscopy has not yet been performed. The team follows NICE CG141. Which formal risk assessment should the nurse expect at this stage?",
+      "stem": "A patient being investigated for delayed gastric emptying is asked to eat a special test meal and then provide repeated samples of exhaled air over several hours. What is the purpose of this procedure?",
       "options": {
-        "A": "Full Rockall score before any endoscopy and no initial score",
-        "B": "Blatchford score at first assessment, with full Rockall scoring after endoscopy",
-        "C": "Glasgow Coma Scale as the only formal gastrointestinal bleeding score",
-        "D": "No formal bleeding-risk assessment until the discharge visit"
+        "B": "Estimate how quickly the meal leaves the stomach",
+        "A": "Measure oxygen saturation during exercise",
+        "C": "Determine the acidity of gastric juice directly",
+        "D": "Measure expiratory airflow obstruction"
       },
       "answer": "B",
       "rationales": {
-        "A": "The full Rockall score requires endoscopy information and is not the complete initial score.",
-        "B": "The guideline uses Blatchford at initial evaluation and full Rockall after endoscopy. The latter includes endoscopic findings.",
-        "C": "Glasgow Coma Scale assesses consciousness, not gastrointestinal bleeding risk.",
-        "D": "Risk assessment at presentation helps guide timely care and should not wait for discharge."
+        "B": "A gastric-emptying breath test uses an absorbed meal component that later appears in breath; its measured pattern estimates stomach emptying.",
+        "A": "Oxygen saturation is assessed using a different method, such as pulse oximetry.",
+        "C": "Direct measurement of gastric pH uses another procedure.",
+        "D": "Spirometry assesses airflow rather than tracking a meal."
       },
       "references": [
         {
-          "sourceId": "replacement026",
-          "url": "https://www.nice.org.uk/guidance/cg141/resources/acute-upper-gastrointestinal-bleeding-in-over-16s-management-35109565796293#page=5",
-          "title": "NICE CG141 Acute upper gastrointestinal bleeding",
-          "date": "2012 updated 2016",
-          "scope": "1.1 risk assessment",
+          "sourceId": "niddk-gastroparesis-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastroparesis/diagnosis",
+          "title": "NIDDK Diagnosis of Gastroparesis",
+          "date": "2018-01",
+          "scope": "Tests to measure stomach emptying",
           "checked": "2026-12-31"
         }
       ]

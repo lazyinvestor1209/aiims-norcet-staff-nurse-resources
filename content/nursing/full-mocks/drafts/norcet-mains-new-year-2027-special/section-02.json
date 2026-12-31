@@ -107,31 +107,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q044",
       "chapter": "Perioperative-Nursing",
-      "topic": "Equipment malfunction at surgical signout",
-      "difficulty": "Medium",
+      "topic": "Assessing postoperative analgesia by function",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "At the final operating-room check, a nurse reports that a suction control intermittently failed during surgery. The procedure finished safely. What should the team do?",
+      "stem": "The nurse is evaluating postoperative pain relief in a patient whose prescribed analgesia has been adjusted. Which finding best indicates progress towards the functional recovery goal?",
       "options": {
-        "A": "Remove the issue from sign-out because the count was correct",
-        "B": "Return the device to the shelf because no harm occurred",
-        "C": "Only mention the fault if the next patient is affected",
-        "D": "Record and communicate the fault for appropriate maintenance before reuse"
+        "D": "The patient can cough and mobilise as clinically permitted with tolerable pain",
+        "A": "The patient stays in bed all day to avoid any movement",
+        "B": "Pain is not documented during activity",
+        "C": "The patient remains sedated enough to avoid requesting help"
       },
       "answer": "D",
       "rationales": {
-        "A": "Correct instrument counts do not resolve the maintenance concern.",
-        "B": "A near miss does not establish that equipment is safe.",
-        "C": "Waiting for a subsequent incident leaves the hazard in use.",
-        "D": "Sign-out includes equipment problems. Reporting the fault is needed to prevent recurrence and guide maintenance."
+        "D": "Effective pain management supports safe functions such as coughing and mobilising; assess both pain and safety.",
+        "A": "Immobility alone does not indicate recovery and may cause complications.",
+        "B": "Missing activity-related assessment prevents evaluation.",
+        "C": "Excessive sedation is a potential adverse effect, not a desired functional outcome."
       },
       "references": [
         {
-          "sourceId": "s2-44",
-          "url": "https://www.who.int/docs/default-source/patient-safety/9789241598590-eng-checklist.pdf#page=1",
-          "title": "WHO Surgical Safety Checklist",
-          "date": "2009",
-          "scope": "Sign-out equipment problems",
+          "sourceId": "ng180-function",
+          "url": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "title": "NICE NG180 Perioperative care in adults",
+          "date": "2020",
+          "scope": "1.6.10 pain relief supporting functional recovery",
           "checked": "2026-12-31"
         }
       ]
@@ -683,31 +683,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q062",
       "chapter": "Oncology-and-Palliative-Care",
-      "topic": "Diffuse large B-cell lymphoma remission surveillance",
-      "difficulty": "Medium",
+      "topic": "Continuity of contact after lymphoma treatment",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An adult completed first-line treatment with curative intent for diffuse large B-cell lymphoma and remains in complete remission. The person has no symptoms suggesting relapse and asks why the next follow-up does not include a routine PET-CT scan. Which explanation is appropriate under NICE NG52?",
+      "stem": "A patient who has finished treatment for non-Hodgkin lymphoma says she has several questions about symptoms at home but does not know who to contact. Which discharge information is particularly useful?",
       "options": {
-        "A": "Routine imaging is required at every follow-up regardless of symptoms",
-        "B": "Follow-up is unnecessary once treatment is complete",
-        "C": "A new symptom should be ignored until the next routine appointment",
-        "D": "Regular clinical assessment and prompt review of new symptoms remain important, but routine surveillance imaging for asymptomatic relapse detection is not advised"
+        "D": "Contact details for the responsible care team after treatment",
+        "A": "A list of staff members' personal telephone numbers",
+        "B": "Only the date when the last treatment dose was given",
+        "C": "A generic instruction that she should not contact the cancer service again"
       },
       "answer": "D",
       "rationales": {
-        "A": "The guideline specifically advises against routine surveillance imaging in asymptomatic people in this setting.",
-        "B": "Clinical follow-up and information about potential relapse or late complications are still important.",
-        "C": "New or recurrent symptoms suggestive of relapse warrant an urgent appointment.",
-        "D": "NICE recommends clinical review, symptom-triggered urgent access and no routine chest X-ray, CT or PET-CT solely to detect relapse in an asymptomatic person in complete remission."
+        "D": "NICE recommends providing a route to contact the treating team after treatment, so concerns can be directed appropriately.",
+        "A": "Personal contact details are not the approved clinical route.",
+        "B": "A treatment date alone does not identify who can help.",
+        "C": "Finishing treatment does not remove the need for access to follow-up advice."
       },
       "references": [
         {
-          "sourceId": "s2-62",
-          "url": "https://www.nice.org.uk/guidance/ng52/resources/nonhodgkins-lymphoma-diagnosis-and-management-pdf-1837509936325#page=26",
-          "title": "NICE NG52 Non-Hodgkin lymphoma: diagnosis and management",
+          "sourceId": "ng52-care-contact",
+          "url": "https://www.nice.org.uk/guidance/ng52/ifp/chapter/making-decisions-about-your-care",
+          "title": "NICE NG52 information for the public",
           "date": "2016",
-          "scope": "Recommendation 1.13.1",
+          "scope": "Provide care team contact after treatment",
           "checked": "2026-12-31"
         }
       ]
