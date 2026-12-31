@@ -3484,5 +3484,317 @@
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
+  },
+  {
+    "id": "dsssb:70-26:m001:n068",
+    "section": "nursing",
+    "topic": "differentiated-tb-nonhighrisk-local-followup",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Under India's differentiated TB care pathway, an initial clinical assessment finds a person with TB is not high risk. Long-distance travel is difficult. Which follow-up arrangement is specified while maintaining appropriate escalation if the patient's status changes?",
+        "options": [
+          "No clinical assessment until TB treatment is completed",
+          "A hospital admission for every routine check regardless of risk",
+          "Only telephone reminders with no clinical review",
+          "Follow-up assessment by the Community Health Officer at an Ayushman Arogya Mandir, referring if high-risk findings develop"
+        ],
+        "optionRationales": [
+          "Risk can change during treatment, so clinical follow-up is important.",
+          "Routine admission is not required solely for this risk category.",
+          "Reminders alone miss the needed clinical assessment.",
+          "The guidance describes local CHO assessment for people not initially high risk and referral when high-risk findings arise."
+        ],
+        "rationale": "A. Incorrect: Risk can change during treatment, so clinical follow-up is important.\n\nB. Incorrect: Routine admission is not required solely for this risk category.\n\nC. Incorrect: Reminders alone miss the needed clinical assessment.\n\nD. Correct: The guidance describes local CHO assessment for people not initially high risk and referral when high-risk findings arise."
+      },
+      "hi": {
+        "text": "भारत के जोखिम के अनुसार TB देखभाल कार्यक्रम में पहली चिकित्सकीय जाँच में मरीज उच्च जोखिम वाला नहीं पाया गया। दूर जाना उसके लिए कठिन है। हालत बदलने पर उचित रेफरल बनाए रखते हुए कौन-सी आगे की व्यवस्था बताई गई है?",
+        "options": [
+          "TB इलाज पूरा होने तक कोई चिकित्सकीय जाँच नहीं",
+          "जोखिम की परवाह किए बिना हर सामान्य जाँच में अस्पताल में भर्ती",
+          "बिना चिकित्सकीय जाँच के केवल फोन से याद दिलाना",
+          "आयुष्मान आरोग्य मंदिर के सामुदायिक स्वास्थ्य अधिकारी से आगे की जाँच और उच्च जोखिम संकेत आने पर रेफरल"
+        ],
+        "optionRationales": [
+          "इलाज के दौरान जोखिम बदल सकता है, इसलिए आगे की चिकित्सकीय जाँच जरूरी है।",
+          "इस जोखिम वाले मरीज के लिए केवल सामान्य जाँच की वजह से भर्ती जरूरी नहीं।",
+          "सिर्फ याद दिलाने से जरूरी चिकित्सकीय जाँच नहीं होती।",
+          "मार्गदर्शन शुरू में कम जोखिम वाले मरीज की स्थानीय CHO जाँच और उच्च जोखिम मिलने पर रेफरल बताता है।"
+        ],
+        "rationale": "A. गलत। इलाज के दौरान जोखिम बदल सकता है, इसलिए आगे की चिकित्सकीय जाँच जरूरी है।\n\nB. गलत। इस जोखिम वाले मरीज के लिए केवल सामान्य जाँच की वजह से भर्ती जरूरी नहीं।\n\nC. गलत। सिर्फ याद दिलाने से जरूरी चिकित्सकीय जाँच नहीं होती।\n\nD. सही। मार्गदर्शन शुरू में कम जोखिम वाले मरीज की स्थानीय CHO जाँच और उच्च जोखिम मिलने पर रेफरल बताता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://tbcindia.mohfw.gov.in/wp-content/uploads/2025/07/National-Guidance-on-Differential-TB-Care_Final_March-2025-3.pdf#page=51",
+      "locator": "National Guidance on Differentiated TB Care March 2025 §6.4.2",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n069",
+    "section": "nursing",
+    "topic": "np-ncd-negative-screen-annual-return",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A 35-year-old has a negative routine population-based NCD screen under India's NP-NCD programme and asks whether the screening visits can stop. What advice is appropriate?",
+        "options": [
+          "Continue healthy lifestyle counselling and encourage future annual screening",
+          "Advise that one negative screen means lifelong immunity to NCDs",
+          "Start disease-specific medicines without any diagnosis",
+          "Wait for severe symptoms before returning to the programme"
+        ],
+        "optionRationales": [
+          "A negative screen does not remove future risk; the programme recommends counselling and annual screening.",
+          "Noncommunicable diseases can develop later.",
+          "A negative screening result is not a diagnosis requiring disease-specific treatment.",
+          "Screening seeks earlier detection, not only advanced symptoms."
+        ],
+        "rationale": "A. Correct: A negative screen does not remove future risk; the programme recommends counselling and annual screening.\n\nB. Incorrect: Noncommunicable diseases can develop later.\n\nC. Incorrect: A negative screening result is not a diagnosis requiring disease-specific treatment.\n\nD. Incorrect: Screening seeks earlier detection, not only advanced symptoms."
+      },
+      "hi": {
+        "text": "भारत के NP-NCD कार्यक्रम में 35 साल की महिला की सामान्य जनसंख्या आधारित NCD स्क्रीनिंग नेगेटिव है। वह पूछती है कि क्या अब आगे की स्क्रीनिंग बंद कर सकती है। सही सलाह क्या होगी?",
+        "options": [
+          "स्वस्थ दिनचर्या की सलाह जारी रखें और आगे हर साल स्क्रीनिंग करवाने को कहें",
+          "एक नेगेटिव जाँच का मतलब जीवन भर NCD नहीं होगी कहें",
+          "बिना निदान के बीमारी की दवाएँ शुरू करें",
+          "गंभीर लक्षण होने तक कार्यक्रम में न लौटें"
+        ],
+        "optionRationales": [
+          "नेगेटिव जाँच आगे का खतरा खत्म नहीं करती; कार्यक्रम सलाह और सालाना स्क्रीनिंग बताता है।",
+          "गैर-संक्रामक बीमारियाँ बाद में भी हो सकती हैं।",
+          "नेगेटिव स्क्रीनिंग ऐसा निदान नहीं है जिसमें बीमारी की दवा जरूरी हो।",
+          "स्क्रीनिंग जल्दी पहचानने के लिए है, सिर्फ गंभीर लक्षणों के लिए नहीं।"
+        ],
+        "rationale": "A. सही। नेगेटिव जाँच आगे का खतरा खत्म नहीं करती; कार्यक्रम सलाह और सालाना स्क्रीनिंग बताता है।\n\nB. गलत। गैर-संक्रामक बीमारियाँ बाद में भी हो सकती हैं।\n\nC. गलत। नेगेटिव स्क्रीनिंग ऐसा निदान नहीं है जिसमें बीमारी की दवा जरूरी हो।\n\nD. गलत। स्क्रीनिंग जल्दी पहचानने के लिए है, सिर्फ गंभीर लक्षणों के लिए नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=60",
+      "locator": "NP-NCD medical officer training module p60 population screening negative result",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n070",
+    "section": "nursing",
+    "topic": "aefi-nil-report-active-ascertainment",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "At a weekly immunization meeting, an ANM plans to submit a NIL adverse-event-following-immunization report because no families have telephoned. Which step is required by the reporting practice described in India's immunization handbook before the NIL report is submitted?",
+        "options": [
+          "Assume all recently immunized children are well because no call was received",
+          "Make an effort to look for events among recently immunized children before reporting NIL",
+          "Mark every child as having a serious adverse event",
+          "Wait for a laboratory to certify that no event occurred in any child"
+        ],
+        "optionRationales": [
+          "Absence of calls can reflect underreporting rather than absence of events.",
+          "Active ascertainment supports a meaningful zero report.",
+          "An event must not be fabricated to fill a report.",
+          "A weekly zero report is based on appropriate field ascertainment, not universal laboratory testing."
+        ],
+        "rationale": "A. Incorrect: Absence of calls can reflect underreporting rather than absence of events.\n\nB. Correct: Active ascertainment supports a meaningful zero report.\n\nC. Incorrect: An event must not be fabricated to fill a report.\n\nD. Incorrect: A weekly zero report is based on appropriate field ascertainment, not universal laboratory testing."
+      },
+      "hi": {
+        "text": "साप्ताहिक टीकाकरण बैठक में ANM AEFI की NIL यानी शून्य रिपोर्ट देना चाहती है क्योंकि किसी परिवार ने फोन नहीं किया। भारत की टीकाकरण पुस्तिका में बताई रिपोर्टिंग के अनुसार शून्य रिपोर्ट देने से पहले क्या करना जरूरी है?",
+        "options": [
+          "फोन नहीं आया इसलिए सभी हाल में टीका लगे बच्चे ठीक मानें",
+          "NIL रिपोर्ट से पहले हाल में टीका लगे बच्चों में ऐसी घटनाएँ हुईं या नहीं पता करने की कोशिश करें",
+          "हर बच्चे में गंभीर घटना लिखें",
+          "हर बच्चे में घटना न होने का लैब प्रमाण आने तक रुकें"
+        ],
+        "optionRationales": [
+          "फोन न आना रिपोर्ट कम होने की वजह भी हो सकता है, घटना न होने का प्रमाण नहीं।",
+          "खुद जानकारी जुटाने से शून्य रिपोर्ट अर्थपूर्ण बनती है।",
+          "रिपोर्ट भरने के लिए घटना बनाई नहीं जानी चाहिए।",
+          "साप्ताहिक शून्य रिपोर्ट उचित मैदानी जानकारी पर है, हर बच्चे की लैब जाँच पर नहीं।"
+        ],
+        "rationale": "A. गलत। फोन न आना रिपोर्ट कम होने की वजह भी हो सकता है, घटना न होने का प्रमाण नहीं।\n\nB. सही। खुद जानकारी जुटाने से शून्य रिपोर्ट अर्थपूर्ण बनती है।\n\nC. गलत। रिपोर्ट भरने के लिए घटना बनाई नहीं जानी चाहिए।\n\nD. गलत। साप्ताहिक शून्य रिपोर्ट उचित मैदानी जानकारी पर है, हर बच्चे की लैब जाँच पर नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Medical_Officers%202017.pdf#page=183",
+      "locator": "India immunization handbook unit 6 AEFI reporting weekly NIL active search",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n071",
+    "section": "nursing",
+    "topic": "rural-water-field-kit-positive-confirm",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A village water committee's trained team obtains a positive field test kit screening result suggesting contamination of drinking water. The community nurse supports the follow-up. What is the next testing step under the JJM monitoring protocol?",
+        "options": [
+          "Declare the source safe because it looks clear",
+          "Treat the field test as the final laboratory confirmation and discard the record",
+          "Send the positively screened sample for confirmation at the nearest district or sub-divisional water quality laboratory",
+          "Wait until a confirmed outbreak before telling the appropriate water authority"
+        ],
+        "optionRationales": [
+          "Clear appearance cannot exclude contamination.",
+          "A field kit is a screening tool; the result requires the designated confirmation.",
+          "The protocol calls for confirmatory laboratory testing for positive field-kit results.",
+          "Potential contamination should be investigated without waiting for illness to spread."
+        ],
+        "rationale": "A. Incorrect: Clear appearance cannot exclude contamination.\n\nB. Incorrect: A field kit is a screening tool; the result requires the designated confirmation.\n\nC. Correct: The protocol calls for confirmatory laboratory testing for positive field-kit results.\n\nD. Incorrect: Potential contamination should be investigated without waiting for illness to spread."
+      },
+      "hi": {
+        "text": "गाँव की जल समिति की प्रशिक्षित टीम की फील्ड टेस्ट किट स्क्रीनिंग में पेयजल में गंदगी की आशंका वाला पॉजिटिव नतीजा आया है। सामुदायिक नर्स आगे की मदद करती है। JJM निगरानी प्रोटोकॉल के अनुसार अगली जाँच क्या है?",
+        "options": [
+          "पानी साफ दिखता है इसलिए स्रोत सुरक्षित घोषित करें",
+          "फील्ड किट को अंतिम लैब पुष्टि मानकर रिकॉर्ड हटा दें",
+          "पॉजिटिव स्क्रीनिंग सैंपल की पुष्टि के लिए नजदीकी जिला या उपमंडलीय जल गुणवत्ता लैब भेजें",
+          "सही जल अधिकारी को बताने से पहले पक्के प्रकोप का इंतजार करें"
+        ],
+        "optionRationales": [
+          "साफ दिखने से गंदगी का न होना साबित नहीं होता।",
+          "फील्ड किट स्क्रीनिंग के लिए है; तय लैब की पुष्टि चाहिए।",
+          "प्रोटोकॉल पॉजिटिव फील्ड किट नतीजों की लैब पुष्टि बताता है।",
+          "बीमारी फैलने तक इंतजार किए बिना संभावित गंदगी की जाँच होनी चाहिए।"
+        ],
+        "rationale": "A. गलत। साफ दिखने से गंदगी का न होना साबित नहीं होता।\n\nB. गलत। फील्ड किट स्क्रीनिंग के लिए है; तय लैब की पुष्टि चाहिए।\n\nC. सही। प्रोटोकॉल पॉजिटिव फील्ड किट नतीजों की लैब पुष्टि बताता है।\n\nD. गलत। बीमारी फैलने तक इंतजार किए बिना संभावित गंदगी की जाँच होनी चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://jaljeevanmission.gov.in/sites/default/files/guideline/UniformDrinkingWaterQualityMonitoringProtocol.pdf.#page=20",
+      "locator": "JJM Uniform Drinking Water Quality Monitoring Protocol p20 confirmation",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n072",
+    "section": "nursing",
+    "topic": "heat-health-facility-prepared-treatment-space",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Before the heat season, a PHC reviews its readiness for heat-related illness. It has an advisory poster and a staff training date, but no designated place for managing affected patients. What additional preparedness action does India's NCDC guidance identify?",
+        "options": [
+          "Keep all treatment space unavailable until an emergency occurs",
+          "Remove the advisory so fewer patients attend",
+          "Plan to identify treatment space only after the first severe patient arrives",
+          "Earmark a suitable area, room or bed for managing heat-related illness during the heat season"
+        ],
+        "optionRationales": [
+          "Keeping space unavailable can obstruct prompt assessment.",
+          "Risk communication remains useful.",
+          "Planning in advance helps avoid delays when patients arrive.",
+          "A designated treatment area or bed is a practical facility preparedness step."
+        ],
+        "rationale": "A. Incorrect: Keeping space unavailable can obstruct prompt assessment.\n\nB. Incorrect: Risk communication remains useful.\n\nC. Incorrect: Planning in advance helps avoid delays when patients arrive.\n\nD. Correct: A designated treatment area or bed is a practical facility preparedness step."
+      },
+      "hi": {
+        "text": "गर्मी के मौसम से पहले PHC गर्मी से जुड़ी बीमारी की तैयारी देखता है। सलाह का पोस्टर और स्टाफ प्रशिक्षण की तारीख है, लेकिन ऐसे मरीजों की देखभाल की तय जगह नहीं है। भारत के NCDC मार्गदर्शन में कौन-सा अतिरिक्त कदम बताया है?",
+        "options": [
+          "आपात स्थिति तक सारी इलाज की जगह बंद रखें",
+          "पोस्टर हटा दें ताकि कम मरीज आएँ",
+          "पहला गंभीर मरीज आने के बाद ही इलाज की जगह तय करने की योजना बनाएँ",
+          "गर्मी के मौसम में ऐसी बीमारियों के इलाज के लिए उचित जगह, कमरा या बेड पहले से तय करें"
+        ],
+        "optionRationales": [
+          "जगह उपलब्ध न रखने से जल्दी जाँच रुक सकती है।",
+          "खतरे की जानकारी देना अभी भी उपयोगी है।",
+          "पहले की तैयारी मरीज आने पर देर कम करने में मदद करती है।",
+          "इलाज की तय जगह या बेड स्वास्थ्य केंद्र की तैयारी का व्यावहारिक कदम है।"
+        ],
+        "rationale": "A. गलत। जगह उपलब्ध न रखने से जल्दी जाँच रुक सकती है।\n\nB. गलत। खतरे की जानकारी देना अभी भी उपयोगी है।\n\nC. गलत। पहले की तैयारी मरीज आने पर देर कम करने में मदद करती है।\n\nD. सही। इलाज की तय जगह या बेड स्वास्थ्य केंद्र की तैयारी का व्यावहारिक कदम है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/03/4_Strengthening-Health-Systems-Preparedness-for-Heat-Related-Illnesses-HRI-in-India_180423.pdf#page=5",
+      "locator": "NCDC facility heat-related illness preparedness p5 dedicated area or bed",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n073",
+    "section": "nursing",
+    "topic": "ihip-chemical-incident-presumptive-report",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "In an unusual illness event with suspected chemical exposure, a medical officer has performed clinical assessment but there is no laboratory confirmation. Under the NCDC chemical incident IHIP reporting guidance, which patient-record entry reflects the present level of evidence?",
+        "options": [
+          "A presumptive P-form case, selecting Others for provisional diagnosis and noting suspected exposure in remarks",
+          "A laboratory-confirmed L-form case without a laboratory result",
+          "A definitive chemical diagnosis solely from a rumour",
+          "No reporting until the final cause is proven"
+        ],
+        "optionRationales": [
+          "The clinical provisional assessment belongs in the presumptive reporting pathway with the exposure information recorded.",
+          "A laboratory-confirmed record requires laboratory evidence.",
+          "A rumour alone is not a definitive diagnosis.",
+          "Suspected events can be reported for investigation before final confirmation."
+        ],
+        "rationale": "A. Correct: The clinical provisional assessment belongs in the presumptive reporting pathway with the exposure information recorded.\n\nB. Incorrect: A laboratory-confirmed record requires laboratory evidence.\n\nC. Incorrect: A rumour alone is not a definitive diagnosis.\n\nD. Incorrect: Suspected events can be reported for investigation before final confirmation."
+      },
+      "hi": {
+        "text": "रसायन के संपर्क की आशंका वाली असामान्य बीमारी की घटना में मेडिकल अधिकारी ने चिकित्सकीय जाँच की है लेकिन लैब पुष्टि नहीं है। NCDC के रासायनिक घटना वाले IHIP रिपोर्टिंग मार्गदर्शन के अनुसार अभी के प्रमाण के स्तर पर कौन-सी मरीज एंट्री सही है?",
+        "options": [
+          "संभावित P-फॉर्म केस, प्रारंभिक निदान में Others चुनें और टिप्पणी में संदिग्ध रसायन संपर्क लिखें",
+          "बिना लैब नतीजे के लैब-पुष्ट L-फॉर्म केस",
+          "सिर्फ अफवाह से पक्का रासायनिक निदान",
+          "अंतिम कारण साबित होने तक रिपोर्ट न करें"
+        ],
+        "optionRationales": [
+          "चिकित्सकीय प्रारंभिक आकलन संभावित रिपोर्टिंग में आता है, साथ में संदिग्ध संपर्क लिखें।",
+          "लैब पुष्टि वाली रिपोर्ट को लैब का प्रमाण चाहिए।",
+          "केवल अफवाह पक्का निदान नहीं है।",
+          "अंतिम पुष्टि से पहले भी संदिग्ध घटना जाँच के लिए दर्ज हो सकती है।"
+        ],
+        "rationale": "A. सही। चिकित्सकीय प्रारंभिक आकलन संभावित रिपोर्टिंग में आता है, साथ में संदिग्ध संपर्क लिखें।\n\nB. गलत। लैब पुष्टि वाली रिपोर्ट को लैब का प्रमाण चाहिए।\n\nC. गलत। केवल अफवाह पक्का निदान नहीं है।\n\nD. गलत। अंतिम पुष्टि से पहले भी संदिग्ध घटना जाँच के लिए दर्ज हो सकती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ncdc.mohfw.gov.in/uploads/resource/1769334825_CE-1.pdf#page=45",
+      "locator": "NCDC IDSP chemical incident guidance p45 MO presumptive case reporting",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
   }
 ]
