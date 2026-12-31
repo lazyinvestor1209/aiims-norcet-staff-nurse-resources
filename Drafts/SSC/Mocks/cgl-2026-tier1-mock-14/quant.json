@@ -451,7 +451,7 @@
     "id": "ssc:cgl-t1-m14-q13",
     "chapterId": "quant-arithmetic",
     "topicId": "time-distance",
-    "objective": "Find a walking speed from measured outward and return journey durations",
+    "objective": "Find return cycling speed from outward and return journey times",
     "difficulty": "medium",
     "text": "A person cycles 18 km outward at 12 km/h. Returning along the same route takes 45 minutes longer. Find the return speed.",
     "options": [

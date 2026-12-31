@@ -44,7 +44,6 @@
   "remaining": [
     "Independent human/second-pass editorial QA for all 100 answers and all four option rationales, including high-demand General Awareness and reasoning.",
     "Review all 75 Hindi item translations for terminology, mathematical equivalence, and accuracy. Current files have reviewed:false.",
-    "Apply targeted changes to r02 and q13 metadata descriptions without touching IDs or answers; update source hashes if original JSON changes.",
     "Recheck true semantic uniqueness including concurrent PRs before activating.",
     "Calibrate and approve six-level L3 whole-mock assessment using actual item and timing evidence.",
     "Confirm exact-head existing GitHub CI after translations and final source-index integration. Only then safely merge and verify deployed mock counts."
@@ -90,17 +89,22 @@
       "difficult": 20
     },
     "structuralOrTranslationParityFailures": 0,
-    "sourceQuestionFileChanges": "none; sourceFiles sha256 hashes remain pinned",
+    "sourceQuestionFileChanges": "six editorial objective descriptions corrected; all 100 question stems, answer keys, options and rationales unchanged; source sha256 digests recalculated",
     "githubActionsLatestPassingPriorToTranslation": "52886854380 at c95fcc49453516fa9442ee4f4f8ee00a11d8441a",
     "exactHeadCiAfterTranslations": "not yet confirmed",
     "confirmedPrimaryFactChecks": [
       "PIB PRID 2300762: 18 August 2026, Arvind Singh rowing, previous four-year Arjuna criteria",
       "UNESCO list 927 / PIB PRID 2289399: Sarnath inscribed 2026"
     ],
-    "editorialMetadataFlags": [
-      "r02 objective overdescribes instrument category; stem/key remain accurate",
-      "q13 objective says walking speed while stem asks cycling speed"
-    ],
-    "independentEditorialReviewComplete": false
+    "editorialMetadataFlags": [],
+    "independentEditorialReviewComplete": false,
+    "metadataCorrections": [
+      "ssc:cgl-t1-m14-r21",
+      "ssc:cgl-t1-m14-r02",
+      "ssc:cgl-t1-m14-r01",
+      "ssc:cgl-t1-m14-g08",
+      "ssc:cgl-t1-m14-q13",
+      "ssc:cgl-t1-m14-e21"
+    ]
   }
 }

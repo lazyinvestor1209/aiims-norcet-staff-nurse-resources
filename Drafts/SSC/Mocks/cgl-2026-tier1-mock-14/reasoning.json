@@ -99,7 +99,7 @@
     "id": "ssc:cgl-t1-m14-r21",
     "chapterId": "reasoning-logical",
     "topicId": "problem-solving",
-    "objective": "Minimise coin exchanges to meet simultaneous exact payment constraints",
+    "objective": "Allocate exact coin payments while minimising ten-rupee coins in a designated packet",
     "difficulty": "difficult",
     "text": "You have four ₹20 coins and six ₹10 coins. Three packets cost ₹40, ₹50 and ₹50 and must each be paid exactly, with no change. What is the minimum possible number of ₹10 coins used for the ₹40 packet?",
     "options": [
@@ -579,7 +579,7 @@
     "id": "ssc:cgl-t1-m14-r02",
     "chapterId": "reasoning-logical",
     "topicId": "classification",
-    "objective": "Identify a word outside a class of transparent or reflective devices based on function",
+    "objective": "Distinguish measurement and observation instruments from a fastening tool",
     "difficulty": "easy",
     "text": "Three are instruments principally used to observe or measure. Which is not?",
     "options": [
@@ -675,7 +675,7 @@
     "id": "ssc:cgl-t1-m14-r01",
     "chapterId": "reasoning-logical",
     "topicId": "semantic-analogy",
-    "objective": "Relate an act to the person legally or customarily authorised to perform it",
+    "objective": "Match an information-management profession with the collection it manages",
     "difficulty": "easy",
     "text": "Curator is related to museum collection in the same way as archivist is related to which of the following?",
     "options": [
