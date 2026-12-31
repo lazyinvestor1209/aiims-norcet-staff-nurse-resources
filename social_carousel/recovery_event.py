@@ -10,7 +10,7 @@ from schedule_profile import carousel_hours,delivery_minutes
 REPOSITORY = "lazyinvestor1209/aiims-norcet-staff-nurse-resources"
 OWNER_ID = 360935507
 ISSUE = 800
-HOURS = (6, 7, 13, 18)
+HOURS = (6, 7, 10, 13, 18)
 FIRST_DAY = dt.date(2026,12,28)
 TZ = ZoneInfo("Asia/Kolkata")
 
@@ -42,7 +42,7 @@ def validate(payload, now, environ):
     if manual:
         mode, date_text, hour_text = "manual_once", "2026-12-29", "13"
     else:
-        match = re.fullmatch(r"(probe|recover) ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|07|13|18)", body) if isinstance(body, str) else None
+        match = re.fullmatch(r"(probe|recover) ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|07|10|13|18)", body) if isinstance(body, str) else None
         if match is None:
             raise ValueError("Recovery command rejected.")
         mode, date_text, hour_text = match.groups()

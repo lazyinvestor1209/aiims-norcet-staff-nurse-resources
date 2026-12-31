@@ -141,6 +141,6 @@ class ManualExamsTests(unittest.TestCase):
         self.assertIn("social_exams/publish.py manual",workflow)
         self.assertIn("MANUAL_READ_TOKEN:",workflow)
         self.assertIn("issues: read",workflow)
-        for cron in p.CRONS:self.assertIn("cron: '"+cron+"'",workflow)
+        # Native crons cover exactly the date-effective future schedule; the historical\n        # cron map remains available to validate delayed recovery by nominal date.\n        import re\n        actual=re.findall(r"^\s*- cron: '([^']+)'\s*$",workflow,re.M)\n        expected=[cron for cron,hour in p.CRONS.items() if hour in p.THREE_REEL_SLOTS]\n        self.assertEqual(actual,expected)
 
 if __name__=="__main__":unittest.main()

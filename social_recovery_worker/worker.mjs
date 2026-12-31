@@ -130,7 +130,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
 // is NEVER an expiry or a completed slot: only verified media removes it.
 // Known no-publication blockers are parked so later independent work can
 // proceed; actual publication uncertainty or active work is an account hold.
-const PARKABLE=Object.freeze({"slot-known-preintent-failure":1440,"paired-parent-missing":15,
+const PARKABLE=Object.freeze({"voice-attempt-pending":1440,"slot-known-preintent-failure":1440,"paired-parent-missing":15,
  "retry-backoff":30,"owner-recovery-already-requested":60,"comment-history-incomplete":1440,"owner-comment-edited":1440});
 async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=false}){
  if(!ACCOUNTS.includes(account))throw new Closed("account-invalid");
