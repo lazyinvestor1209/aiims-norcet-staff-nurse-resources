@@ -64,7 +64,7 @@
   const card=make('section',undefined,'result-share-card');card.setAttribute('aria-label','Share practice result');const toggle=make('button','Share result','result-share-toggle');toggle.type='button';toggle.setAttribute('aria-expanded','false');
   const description=make('p','Create a result image to share or download. It contains only your score and test details.','result-share-note');
   const panel=make('div',undefined,'result-share-panel');panel.hidden=true;
-  const state=make('p','','result-share-status');state.setAttribute('role','status');const preview=make('img',undefined,'result-share-preview');preview.alt=summary(d);preview.width=W;preview.height=H;preview.hidden=true;
+  const state=make('p','','result-share-status');const preview=make('img',undefined,'result-share-preview');preview.alt=summary(d);preview.width=W;preview.height=H;preview.hidden=true;
   const actions=make('div',undefined,'result-share-actions'),share=make('button','Share PNG','result-share-native'),download=make('a','Download PNG','result-share-download');share.type='button';share.hidden=true;download.hidden=true;download.download='justmockai-practice-result.png';actions.append(share,download);panel.append(preview,actions,state);card.append(toggle,description,panel);parent.append(card);
   let url=null,file=null,pending=false,observer=null;
   function cleanup(){if(url){view.URL.revokeObjectURL(url);url=null}observer?.disconnect();observer=null}
@@ -76,7 +76,7 @@
     share.hidden=!nativeSupported();state.textContent=share.hidden?'Image ready. Download it to share anywhere.':'Image ready. Choose Share PNG or Download PNG.';
    }catch{if(card.isConnected)state.textContent='Could not create the image. Close and open Share result to try again.'}finally{pending=false}
   }
-  toggle.onclick=()=>{if(!card.isConnected)return;panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden)prepare()};
+  toggle.onclick=()=>{if(!card.isConnected)return;panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden){state.setAttribute('role','status');prepare()}else state.removeAttribute('role')};
   share.onclick=async()=>{if(!nativeSupported()){share.hidden=true;state.textContent='Direct sharing is unavailable. Download the PNG instead.';return}
    share.disabled=true;try{await view.navigator.share({files:[file],title:'JustMockAI practice result'});if(card.isConnected)state.textContent='Shared.'}
    catch(e){if(card.isConnected)state.textContent=e?.name==='AbortError'?'Share cancelled. You can still download the PNG.':'Could not share. Download the PNG instead.'}
