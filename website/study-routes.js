@@ -119,6 +119,21 @@
     registerSourcePaths([path]);
     return '.'+route+tail;
   }
+  // Single resource-routing contract for Library and Progress. A public
+  // path is derived only from an exact chapter ID and published catalog entry.
+  const categoryFolders=Object.freeze({mcq:'MCQs/',mock:'Mock-Tests/',pyq:'Previous-Year-Questions/',theory:'Concepts/',external:'External-Practice-MCQs/',revision:'Revision/'});
+  function chapterCategorySource(chapter,kind,catalog){
+    if(!OVERVIEW_IDS.includes(chapter))return null;
+    const parent=PREFIX+chapter,folder=Object.hasOwn(categoryFolders,kind)?categoryFolders[kind]:null;
+    if(kind==='overview'||kind==='videos'||kind==='other'){const source=parent+'/README.md';return overviewPath(source)?source:null}
+    if(!catalog?.directories||typeof catalog.directories!=='object')return null;
+    if(folder){const source=parent+'/'+folder;return Object.hasOwn(catalog.directories,source.slice(0,-1))&&Array.isArray(catalog.directories[source.slice(0,-1)])?source:null;}
+    return null;
+  }
+  function chapterCategoryHref(chapter,kind,catalog,tail=''){
+    const source=chapterCategorySource(chapter,kind,catalog);if(!source)return null;
+    return nativeHref(source,tail||(kind==='videos'?'#chapter-videos':''));
+  }
   // Resolve only a generated, published route. Syntax alone does not prove
   // that a native document exists (held/removed paths remain legacy errors).
   function publishedLegacyDestination(input, manifest, baseUrl){
@@ -167,7 +182,7 @@
     return doc?nativeSourceFromDocument(url,doc):sourceByRoute.get(overviewRoutes.has(route)?nativePath(overviewRoutes.get(route)):route)||null;
   }
 
-  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,publishedLegacyDestination,nativePath,nativeHref,nativeRoute,nativeNamespace,overviewPath,isOverviewRoute:path=>overviewRoutes.has(nativeRoute(path)),registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
+  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,publishedLegacyDestination,nativePath,nativeHref,chapterCategorySource,chapterCategoryHref,nativeRoute,nativeNamespace,overviewPath,isOverviewRoute:path=>overviewRoutes.has(nativeRoute(path)),registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
   if (typeof module!=='undefined'&&module.exports) module.exports=api;
   else global.SarkariPeStudyRoutes=api;
 })(typeof window==='undefined'?globalThis:window);
