@@ -37,7 +37,7 @@
     "topicId": "articles",
     "objective": "Identify indefinite article before consonant sound spelled vowel",
     "difficulty": "easy",
-    "text": "She works at ___ university near the station.",
+    "text": "Choose the correct indefinite article: She works at ___ university near the station.",
     "options": [
       "a",
       "an",
@@ -579,23 +579,23 @@
     "id": "ssc:mts-2025-ny2027-e19",
     "chapterId": "english-vocabulary",
     "topicId": "idioms",
-    "objective": "Interpret phrase on the fence",
+    "objective": "Interpret idiom break the ice at beginning of social meeting",
     "difficulty": "easy",
-    "text": "'She is still on the fence about the offer.' What does it mean?",
+    "text": "The host told a light joke to break the ice at the meeting. What did the host intend?",
     "options": [
-      "She owns a fence.",
-      "She has not decided.",
-      "She rejected immediately.",
-      "She accepted immediately."
+      "End the meeting abruptly",
+      "Make people feel more comfortable",
+      "Make the room colder",
+      "Stop anyone speaking"
     ],
     "answer": 1,
     "optionRationales": [
-      "'She owns a fence.' does not satisfy the specific condition. On the fence means undecided between alternatives.",
-      "On the fence means undecided between alternatives.",
-      "'She rejected immediately.' does not satisfy the specific condition. On the fence means undecided between alternatives.",
-      "'She accepted immediately.' does not satisfy the specific condition. On the fence means undecided between alternatives."
+      "Ending the meeting would not ease the start of conversation.",
+      "To break the ice means ease initial social tension and encourage friendly interaction.",
+      "The expression is figurative, not literal cooling.",
+      "It aims to encourage conversation, rather than prevent it."
     ],
-    "rationale": "A. Incorrect. 'She owns a fence.' does not satisfy the specific condition. On the fence means undecided between alternatives.\n\nB. Correct. On the fence means undecided between alternatives.\n\nC. Incorrect. 'She rejected immediately.' does not satisfy the specific condition. On the fence means undecided between alternatives.\n\nD. Incorrect. 'She accepted immediately.' does not satisfy the specific condition. On the fence means undecided between alternatives.",
+    "rationale": "A. Incorrect. Ending the meeting would not ease the start of conversation.\n\nB. Correct. To break the ice means ease initial social tension and encourage friendly interaction.\n\nC. Incorrect. The expression is figurative, not literal cooling.\n\nD. Incorrect. It aims to encourage conversation, rather than prevent it.",
     "reviewed": false,
     "source": {
       "kind": "original",
