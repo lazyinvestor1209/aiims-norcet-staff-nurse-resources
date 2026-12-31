@@ -35,7 +35,7 @@ def main():
                 ledger["slots"]["reel-"+day.isoformat()+"-07"]={"status":"published","questions":[question.id],"stems":[question.stem_hash]}
     assert len(ledger["used_ids"])==len(PAIRS) and len(used)==len(PAIRS)+20
     # New profile preview is independent of any old 06 parent.
-    from schedule_profile import SCHEDULE_CUTOVER,FIVE_REELS_CUTOVER,carousel_hours,reel_hours
+    from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,carousel_hours,reel_hours,reel_kind
     new=fresh_state()
     for h in (7,13):
         qs,slides,caption,meta,evidence=prepare_slot(bank,new,h,SCHEDULE_CUTOVER,ROOT)
@@ -44,17 +44,16 @@ def main():
         assert (not qs and meta["content_mode"]=="concept") if h==7 else (len(qs)==3 and meta["content_mode"] in ("image","practice"))
         if qs: remember_questions(new,qs,bank)
         new["slots"][f"{SCHEDULE_CUTOVER.isoformat()}-{h:02d}"]={"status":"published",**meta}
-    assert carousel_hours(FIVE_REELS_CUTOVER)==(7,)
-    assert reel_hours(FIVE_REELS_CUTOVER)==(6,13,18,20,22)
-    assert sorted(carousel_hours(FIVE_REELS_CUTOVER)+reel_hours(FIVE_REELS_CUTOVER))==[6,7,13,18,20,22]
-    qs,slides,caption,meta,evidence=prepare_slot(bank,fresh_state(),7,FIVE_REELS_CUTOVER,ROOT)
+    assert carousel_hours(THREE_REELS_CUTOVER)==(10,)
+    assert reel_hours(THREE_REELS_CUTOVER)==(6,16,20)
+    assert [reel_kind(THREE_REELS_CUTOVER,h) for h in reel_hours(THREE_REELS_CUTOVER)]==["mcq_reel","clinical_mcq_reel","concept_reel"]
+    assert sorted(carousel_hours(THREE_REELS_CUTOVER)+reel_hours(THREE_REELS_CUTOVER))==[6,10,16,20]
+    qs,slides,caption,meta,evidence=prepare_slot(bank,fresh_state(),10,THREE_REELS_CUTOVER,ROOT)
     assert len(slides)==6 and meta["content_mode"]=="concept" and not qs
-    try:
-        prepare_slot(bank,fresh_state(),13,FIVE_REELS_CUTOVER,ROOT)
-    except ValueError:
-        pass
-    else:
-        raise AssertionError("Post-cutover 13:00 carousel should never be prepared")
+    for removed in (7,13):
+        try:prepare_slot(bank,fresh_state(),removed,THREE_REELS_CUTOVER,ROOT)
+        except ValueError:pass
+        else:raise AssertionError("Removed carousel hour accepted")
     from concept_reel_preview import REEL_LESSONS,teaching_frame
     import reel_preview as design
     seen=set(used)

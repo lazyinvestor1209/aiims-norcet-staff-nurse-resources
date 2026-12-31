@@ -178,7 +178,7 @@ class SocialContentTests(unittest.TestCase):
             cap=manual_content.manual_caption(qs,command)
             self.assertLessEqual(len(cap),2200)
 
-    @patch("bank.FIVE_REELS_CUTOVER", dt.date(2099,1,1))
+    @patch("bank.THREE_REELS_CUTOVER", dt.date(2099,1,1))
     def test_historical_schedule_exact_four_reels_and_two_distinct_carousels(self):
         found=set()
         for offset in range(32):
@@ -204,21 +204,21 @@ class SocialContentTests(unittest.TestCase):
                 found.add(fmt)
         self.assertEqual(found,{"concept_carousel","formula_carousel","mcq_carousel"})
 
-    def test_five_reels_and_one_concept_carousel(self):
-        from bank import FIVE_REELS_CUTOVER
+    def test_three_reels_one_concept_carousel_cover_all_subjects(self):
+        from bank import THREE_REELS_CUTOVER
         for offset in range(32):
-            day=FIVE_REELS_CUTOVER+dt.timedelta(days=offset)
+            day=THREE_REELS_CUTOVER+dt.timedelta(days=offset)
             formats={h:format_for(h,day) for h in slots_for(day)}
-            self.assertEqual([h for h,k in slots_for(day).items() if k!="carousel"],[6,14,18,20,22])
+            self.assertEqual(list(formats),[6,10,16,20])
+            self.assertEqual(formats[6],"mcq_reel")
             self.assertIn(formats[10],("concept_carousel","formula_carousel"))
-            self.assertEqual(formats[14],"mcq_reel")
-            self.assertEqual(set(subject_for(h,day) for h in (6,10,14,18)),set(SUBJECTS))
-            self.assertIn(subject_for(20,day),("Quantitative aptitude","Reasoning"))
-            qs=choose(14,day,set())
+            self.assertEqual(formats[16],"mcq_reel")
+            self.assertEqual(formats[20],"concept_reel")
+            self.assertEqual(set(subject_for(h,day) for h in formats),set(SUBJECTS))
+            qs=choose(16,day,set())
             self.assertEqual(len(qs),2)
-            self.assertNotIn(qs[1].explanation,publish.caption_for(qs,14,day))
-        day=SCHEDULE_CUTOVER
-        self.assertEqual(format_for(14,day),"mcq_carousel")
+            self.assertNotIn(qs[1].explanation,publish.caption_for(qs,16,day))
+        self.assertEqual(format_for(14,SCHEDULE_CUTOVER),"mcq_carousel")
     def test_short_historical_caption_inputs_do_not_reveal_second(self):
         day=dt.date(2026,12,29);qs=choose(18,day,set())
         cap=render.caption(qs,18,day)

@@ -3,9 +3,18 @@
 Target the existing immutable Exams Instagram account only. Its legacy profile is **@sarkaripe.exams**, and the approved rename is **@justmockai.exams**; the new username is accepted only for the same pinned numeric Graph ID. Offline previews intentionally retain the old handle; live posts use the exact username verified by Meta before rendering, and recheck it before reserve and intent. Do not modify Nursing automation, templates, credentials,
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
-## Owner-approved five-Reel profile (candidate, not activated)
+## Latest owner-approved common schedule (prospective candidate; not activated)
 
-From the reviewed 2027-01-01 nominal IST cutover (move forward as one full day if integration gates are not ready), Exams has one 10:00 concept/formula carousel and five Reels: 06:00, 14:00, 18:00 and 20:00 reviewed MCQ Reels; 22:00 reviewed concept Reel. Six posts only, original hours unchanged. Historical 2026-12-31 retains 14:00 MCQ carousel; old dates retain their original formats/keys. Every new-profile Reel must use the same stock Gemini Flash-Lite TTS `Kore` Indian female voice, detailed reviewed narration, Hindi only eligible subjects and English otherwise, audible countdown ticks only while timing a question, 15-second solving windows, and never reveal the second challenge answer. No merge/activation before the separate narration integration, exact preview and CI gates, updated recovery proofs, free-tier limits and coordinated owner fallback readiness. No payment or account access.
+Exactly three Reels and one carousel, four posts daily per account, at identical IST times:
+
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Narrated reviewed MCQ Reel | 00:30 |
+| 10:00 | Original six-slide concept carousel (+ promo) | 04:30 |
+| 16:00 | Narrated reviewed MCQ Reel | 10:30 |
+| 20:00 | Narrated reviewed concept Reel | 14:30 |
+
+The prospective nominal-date epoch is 2027-01-01 IST; move it forward as a whole day if exact integration/CI/release checks are not ready before 06:00. No 07/13/14/18/22 slots on new-profile dates. Historical 31-Dec and earlier dates keep their original nominal format, owner recovery route/key, state history and approved waivers. New nominal keys remain immutable. Every Reel uses the same stock Gemini Flash-Lite TTS Kore Indian female voice and useful source-reviewed explanations. Keep a clear 15-second solving timer, original quiet tick sound only while countdown runs, and never reveal the second challenge answer. Use simple English for Nursing and eligible Hindi/English SSC. Realistic AI audio must be explicitly disclosed using the supported official Meta publishing field at a verified API version plus plain caption disclosure. No voice substitution, silent downgrade or paid API fallback. Preserve same existing verified account IDs, locked owner gates, write-ahead reservation/intent, and deduplication. Free-tier project isolation and hard Pacific-day quota evidence required; no new spend or account access. A durable per-nominal voice attempt reservation prevents duplicate/retry of ambiguous TTS calls; watchdog and owner fallback must hold for reconciliation rather than comment again. The 10:00 carousel remains six static readable swipeable images; owner prefers soft original or rights-cleared music only when a supported, independently verified mechanism exists. Never inject undocumented audio fields or replace carousel with a video. This draft does not activate narration or scheduling; coordinate release, watchdog, all user-approved fallback automations and exact actual verification first.
 
 ## Historical 31-Dec schedule (IST)
 The date-bound six-slot plan is effective **31 December 2026 IST or later, only after

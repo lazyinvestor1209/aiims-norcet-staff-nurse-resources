@@ -1,5 +1,5 @@
 import {CONTRACTS,contractPaths,contractDigest} from "./contract.mjs";
-import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA, SCHEDULE_CUTOVER_DAY, FIVE_REELS_CUTOVER_DAY} from "./registry.mjs";
+import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS, HELPER_SHA, SCHEDULE_CUTOVER_DAY, THREE_REELS_CUTOVER_DAY} from "./registry.mjs";
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
 const object=x=>x && typeof x==="object" && !Array.isArray(x);
@@ -17,7 +17,7 @@ export const MIDDLE_APPROVAL_KEYS=Object.freeze({
   "nursing-reel": "de1f7830106627ce8f5cb7f921e1c014e8276135:1a13969334a91fea244fc00c2fab752be9a99bd2:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:b3fceb84fe8d5319505d67d322885bb49ea72fcf2ca16b648112958754174ff1:b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799:ca7ec18da012acce919f28e5c84068eb3d68f66fb56fa65cf3a4ea6f013b23cc",
   "exams": "c83032cce6dbd596cd8cccccd806328dde752e8e:85be67c571df685707fb515f91c7b6384d32272f:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459:e0e072a2bc6310d584b72b735df9d1cd88e64951ca5613c1e0231f99d89ea429:05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
 });
-export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||(slot.day<FIVE_REELS_CUTOVER_DAY&&key===MIDDLE_APPROVAL_KEYS[slot.route.id])||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
+export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||(slot.day<THREE_REELS_CUTOVER_DAY&&key===MIDDLE_APPROVAL_KEYS[slot.route.id])||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
 export class Closed extends Error {
   constructor(code) { super(code); this.code=code; }
 }

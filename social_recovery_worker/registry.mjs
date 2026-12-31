@@ -10,7 +10,7 @@ export const CUTOVER_DAY = "2026-12-30";
 export const CUTOVER = Date.parse(CUTOVER_DAY+"T00:00:00+05:30");
 // The old nominal schedule stays authoritative through 30 December, including catch-up.
 export const SCHEDULE_CUTOVER_DAY = "2026-12-31";
-export const FIVE_REELS_CUTOVER_DAY = "2027-01-01";
+export const THREE_REELS_CUTOVER_DAY = "2027-01-01";
 // Explicit owner request at 13:09 IST on this single cutover day, not an
 // expiry, recurring exception, publication claim, or mutable scheduler input.
 export const OWNER_WAIVERS=Object.freeze({
@@ -24,19 +24,19 @@ const make = (id, account, issue, prefix, branch, kind, legacyHours, middleHours
   Object.freeze({id, account, issue, prefix, branch, kind, legacyHours:Object.freeze(legacyHours), middleHours:Object.freeze(middleHours), hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
 export const ROUTES = Object.freeze([
   make("nursing-carousel", "nursing", 800, "recover", "sarkaripe-social-publisher-state",
-    "carousel", [6,13,18], [7,13], [7], "sarkaripe-instagram-carousels.yml", "52087c249d040f02b10a8f208561fda06a2b6f17",
-    "social_carousel/recovery_event.py", "3e415faf11ccae08b7d3657daee27b94c18a8c0f"),
+    "carousel", [6,13,18], [7,13], [10], "sarkaripe-instagram-carousels.yml", "805a02be1de2ae81efdad40277215912fa5e7e69",
+    "social_carousel/recovery_event.py", "9766cdc595d6df05359acd52243162776fd08dea"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
-    "reel", [7,20,22], [6,18,20,22], [6,13,18,20,22], "sarkaripe-instagram-daily-reels.yml", "6fc725ee28c54bfd8ff6a86936c91e18048122e2",
-    "social_carousel/daily_reel_event.py", "0ef7652436d3832ecf9254ec5e004edc7d96bb7d"),
+    "reel", [7,20,22], [6,18,20,22], [6,16,20], "sarkaripe-instagram-daily-reels.yml", "5372392e93b73e96f8ac59796ee6145351621c6b",
+    "social_carousel/daily_reel_event.py", "d4e4663c817e84deb4b3d5ab00c21fd5a203fc57"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
-    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,14,18,20,22], "sarkaripe-exams-instagram.yml", "1a42e3caab776f6c719bcfa7f465ee4ce20d0dd0",
-    "social_exams/exams_recovery_event.py", "85be67c571df685707fb515f91c7b6384d32272f"),
+    "mixed", [6,10,14,18], [6,10,14,18,20,22], [6,10,16,20], "sarkaripe-exams-instagram.yml", "f74a20eac4dab025884e9378ca9ce3df0fc4200f",
+    "social_exams/exams_recovery_event.py", "753a1d9a4b4746426cd2af939a234bbb055bc57a"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;
 const OFFSET=330*60_000,DAY_MS=86_400_000;
 export const ACCOUNTS=Object.freeze(["nursing","exams"]);
-export const routeHours=(route,day)=>day<SCHEDULE_CUTOVER_DAY?route.legacyHours:day<FIVE_REELS_CUTOVER_DAY?route.middleHours:route.hours;
+export const routeHours=(route,day)=>day<SCHEDULE_CUTOVER_DAY?route.legacyHours:day<THREE_REELS_CUTOVER_DAY?route.middleHours:route.hours;
 export const requiresPairedParent=(day,hour)=>day<SCHEDULE_CUTOVER_DAY&&hour===7;
 function slotFor(route,day,hour){
   const hh=String(hour).padStart(2,"0");

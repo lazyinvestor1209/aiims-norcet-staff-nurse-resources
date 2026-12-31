@@ -13,7 +13,7 @@ from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
 import nursing_brand as nursing
 from recovery_event import event_mode
-from schedule_profile import SCHEDULE_CUTOVER,FIVE_REELS_CUTOVER,carousel_hours,delivery_minutes,nominal_aliases
+from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,carousel_hours,delivery_minutes,nominal_aliases
 from manual_publish_event import manual_event,verify_live_manual
 from concept_lessons import choose_lesson, render_lesson, lesson_caption
 from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
@@ -23,7 +23,7 @@ ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
 LEGACY_CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
 CRONS={"30 1 * * *":7,"30 7 * * *":13}
-FIVE_REEL_CRONS={"30 1 * * *":7}
+THREE_REEL_CRONS={"30 4 * * *":10}
 SLOTS=list(CRONS.values())
 # Historical formats retained for offline editorial validation only.
 LEGACY_SLOTS=(6,11,14,18,22)
@@ -42,7 +42,7 @@ def run_git(root,*args, capture=True):
     return p.stdout.strip() if capture else ""
 
 def slot_for(now,cron):
-    crons=FIVE_REEL_CRONS if now.date()>=FIVE_REELS_CUTOVER else (LEGACY_CRONS if now.date()<SCHEDULE_CUTOVER else CRONS)
+    crons=THREE_REEL_CRONS if now.date()>=THREE_REELS_CUTOVER else (LEGACY_CRONS if now.date()<SCHEDULE_CUTOVER else CRONS)
     if cron not in crons: raise ValueError("Unexpected schedule; no publishing.")
     h=crons[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
@@ -542,7 +542,7 @@ def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False
     if not standalone and day>=SCHEDULE_CUTOVER and h==13:
         if require_gemini: raise RuntimeError("Scheduled MCQ uses the verified question bank; verify the concept slot instead.")
         return prepare_scheduled_mcq_carousel(bank,ledger,day,root)
-    if not standalone and day>=SCHEDULE_CUTOVER and h==7:
+    if not standalone and ((SCHEDULE_CUTOVER<=day<THREE_REELS_CUTOVER and h==7) or (day>=THREE_REELS_CUTOVER and h==10)):
         h=6
         standalone=True
     from education_schedule import prepare_education
@@ -687,7 +687,7 @@ def main():
     ap.add_argument("--verify-account",action="store_true")
     ap.add_argument("--verify-gemini",action="store_true",help="Read-only live Gemini concept preview; no posting")
     ap.add_argument("--publish-test",action="store_true")
-    ap.add_argument("--slot",type=int,choices=sorted(set(SLOTS)|set(LEGACY_CRONS.values())),default=None)
+    ap.add_argument("--slot",type=int,choices=sorted(set(SLOTS)|set(LEGACY_CRONS.values())|set(THREE_REEL_CRONS.values())),default=None)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
     if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini))>1: raise RuntimeError("Choose exactly one run mode.")

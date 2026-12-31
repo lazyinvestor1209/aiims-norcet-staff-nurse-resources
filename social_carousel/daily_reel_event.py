@@ -6,7 +6,7 @@ import os
 import re
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from schedule_profile import SCHEDULE_CUTOVER,FIVE_REELS_CUTOVER,reel_hours,delivery_minutes
+from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,reel_hours,delivery_minutes
 
 REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
 REPO_ID=1471139370
@@ -16,11 +16,11 @@ ISSUE=820
 WORKFLOW_REF=REPOSITORY+"/.github/workflows/sarkaripe-instagram-daily-reels.yml@refs/heads/main"
 LEGACY_CRONS={"30 1 * * *":7,"30 14 * * *":20,"30 16 * * *":22}
 CRONS={"30 0 * * *":6,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}
-FIVE_REEL_CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}
-HOURS=tuple(sorted(set(FIVE_REEL_CRONS.values())|set(CRONS.values())|set(LEGACY_CRONS.values())))
+THREE_REEL_CRONS={"30 0 * * *":6,"30 10 * * *":16,"30 14 * * *":20}
+HOURS=tuple(sorted(set(THREE_REEL_CRONS.values())|set(CRONS.values())|set(LEGACY_CRONS.values())))
 FIRST_DAY=dt.date(2026,12,28)
 TZ=ZoneInfo("Asia/Kolkata")
-WINDOW_SECONDS={6:45*60,7:45*60,13:90*60,18:90*60,20:90*60,22:90*60}
+WINDOW_SECONDS={6:45*60,7:45*60,16:90*60,18:90*60,20:90*60,22:90*60}
 
 @dataclass(frozen=True)
 class Trigger:
@@ -56,14 +56,17 @@ def validate(payload,now,environ,*,initial=True):
         if manual_candidate("nursing",payload):
             manual=validate_manual("nursing",payload,now,environ,initial=initial)
             if manual.kind!="reel": raise ValueError("Not a manual Reel command.")
-            return Trigger(manual.created_at.astimezone(TZ).date(),20 if manual.command=="quiz" else 22,
+            manual_day=manual.created_at.astimezone(TZ).date()
+            quiz_hour=6 if manual_day>=THREE_REELS_CUTOVER else 20
+            concept_hour=20 if manual_day>=THREE_REELS_CUTOVER else 22
+            return Trigger(manual_day,quiz_hour if manual.command=="quiz" else concept_hour,
                            "manual",manual.comment_id,manual.run_id,manual.key,manual.command)
     if day<FIRST_DAY: raise ValueError("Daily Reel before plan cutover.")
     if event=="schedule":
         # GitHub scheduled workflows have no webhook-specific payload contract;
         # the trusted runner repository/owner IDs above are mandatory. Check the
         # repository payload too when present and require the exact cron.
-        crons=FIVE_REEL_CRONS if day>=FIVE_REELS_CUTOVER else (LEGACY_CRONS if day<SCHEDULE_CUTOVER else CRONS)
+        crons=THREE_REEL_CRONS if day>=THREE_REELS_CUTOVER else (LEGACY_CRONS if day<SCHEDULE_CUTOVER else CRONS)
         hour=crons.get(payload.get("schedule"))
         if hour is None or ("repository" in payload and not repo_ok(payload["repository"])):
             raise ValueError("Unexpected daily Reel cron or repository.")
@@ -81,7 +84,7 @@ def validate(payload,now,environ,*,initial=True):
             or comment["id"]<=0):
         raise ValueError("Daily Reel recovery owner authorization rejected.")
     body=comment.get("body")
-    match=re.fullmatch(r"reel-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|07|13|18|20|22)",body) if isinstance(body,str) else None
+    match=re.fullmatch(r"reel-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|07|16|18|20|22)",body) if isinstance(body,str) else None
     if not match: raise ValueError("Daily Reel recovery command rejected.")
     try: day=dt.date.fromisoformat(match[1]);hour=int(match[2])
     except ValueError:raise ValueError("Daily Reel recovery date rejected.") from None

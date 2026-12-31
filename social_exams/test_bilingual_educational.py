@@ -94,7 +94,7 @@ class BilingualEducationalTests(TestCase):
         self.assertIn("https://ssc.gov.in/",source_reference(math))
         self.assertIn("ऑक्सीजन",hindi_answer(bank["gk-001"]))
 
-    @patch("bank.FIVE_REELS_CUTOVER", dt.date(2099,1,1))
+    @patch("bank.THREE_REELS_CUTOVER", dt.date(2099,1,1))
     def test_historical_formats_stay_separate_and_challenge_answer_not_revealed(self):
         dates=[SCHEDULE_CUTOVER+dt.timedelta(days=i) for i in range(8)]
         for day in dates:
