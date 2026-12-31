@@ -67,6 +67,33 @@ def exercise(browser,row,entry,width):
       localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:f.path,stem:f.stem}]));
       localStorage.setItem('canonical-reader-smoke-fixture','1');
     })();""" % json.dumps(fixture))
+    # Observe the old document directly instead of asking Playwright locators
+    # to resolve while a new navigation is deliberately blocked. Session
+    # storage here is synthetic test evidence, not a learner record.
+    ctx.add_init_script("""(()=>{
+          const url=new URL(location.href);
+          if(!url.searchParams.has('doc'))return;
+          const key='fixture-redirect-cover-nursing';
+          let seen=false,lost=false;
+          const inspect=()=>{
+            const cover=document.getElementById('workspace-startup');
+            const pending=document.documentElement?.dataset.workspaceBoot==='pending';
+            if(seen&&(!cover||!pending))lost=true;
+            if(cover&&pending){
+              const rect=cover.getBoundingClientRect(),css=getComputedStyle(cover);
+              if(rect.width>0&&rect.height>0&&css.display!=='none'&&css.visibility!=='hidden')seen=true;
+            }
+            return Boolean(cover&&pending);
+          };
+          const observer=new MutationObserver(inspect);
+          observer.observe(document,{subtree:true,childList:true,attributes:true,attributeFilter:['data-workspace-boot']});
+          const interval=setInterval(inspect,50);
+          addEventListener('pagehide',()=>{
+            const atHide=inspect(),p=new URL(location.href).searchParams;
+            clearInterval(interval);observer.disconnect();
+            sessionStorage.setItem(key,JSON.stringify({seen,lost,atHide,clean:p.has('study')&&!p.has('doc'),path:location.pathname}));
+          },{once:true});
+        })()""")
     page=ctx.new_page()
     try:
         page.goto(base+native,wait_until="domcontentloaded")
@@ -86,17 +113,17 @@ def exercise(browser,row,entry,width):
         mode["holdNative"]=True
         with page.expect_request(lambda r:urlsplit(r.url).path==native and r.is_navigation_request(),timeout=30000):
             page.goto(base+"/?doc="+quote(source,safe=""),wait_until="domcontentloaded")
-        # Keep the previous shared document covered until the real native
-        # response arrives, even after its asynchronous reader resolution.
-        expect(page.locator("#workspace-startup")).to_be_visible()
-        assert page.locator("html").get_attribute("data-workspace-boot")=="pending"
-        assert page.evaluate("new URL(location.href).searchParams.has(\'study\') && !new URL(location.href).searchParams.has(\'doc\')")
+        # Pump the browser while the real native response remains held.
+        # DOM queries during this interval would wait for the navigation itself.
+        page.wait_for_timeout(500)
         assert len(held_native)==1
         mode["holdNative"]=False
         held_native.pop().continue_()
         page.wait_for_url(base+native,timeout=30000)
         ready(page)
         expect(page.locator("#workspace-startup")).to_have_count(0)
+        cover=page.evaluate("JSON.parse(sessionStorage.getItem('fixture-redirect-cover-nursing'))")
+        assert cover=={"seen":True,"lost":False,"atHide":True,"clean":True,"path":"/"},cover
         expect(page.locator("#reader")).to_have_attribute("data-canonical-bank-source","json")
         assert "/source-cache/"+source not in requests
         # Old public bookmarks now resolve to the identical generated native
