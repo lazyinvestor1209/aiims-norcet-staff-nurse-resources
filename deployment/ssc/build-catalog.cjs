@@ -43,9 +43,15 @@ function compose({read,list,bytes,sha256,validate,catalogCounts}){
   const f=readJSON(ref.path),rows=f.value;need(sha256(f.raw)===ref.sha256&&Array.isArray(rows)&&rows.length===ref.count,'SSC locale digest/count mismatch');used.add(ref.path);
   for(let i=0;i<rows.length;i++){
    const h=rows[i],q=source.batch[i];
-   need(exactKeys(h,['id','language','text','options','answer','optionRationales','rationale','reviewed'])&&h.language==='hi'&&h.reviewed===true&&h.id===q.id&&h.answer===q.answer&&q.localization===undefined&&q.mockId===mock.id&&index.chapters.find(ch=>ch.id===q.chapterId)?.subject===match[2],'SSC locale identity/order/review/answer mismatch');
-   const ordinal={पहली:'1',दूसरी:'2',तीसरी:'3',चौथी:'4',पाँचवीं:'5',छठी:'6',सातवीं:'7',आठवीं:'8',नौवीं:'9',दसवीं:'10'},numeric=s=>[...new Set(String(s).match(/\d+(?:\.\d+)?/g)||[...(ordinal[String(s).trim()]?[ordinal[String(s).trim()]]:[])])].sort(),sameNumeric=(a,b)=>JSON.stringify(numeric(a))===JSON.stringify(numeric(b));
-   need(sameNumeric(q.text,h.text)&&Array.isArray(h.options)&&h.options.length===4&&q.options.every((v,j)=>sameNumeric(v,h.options[j])),'SSC locale numeric option/stem mismatch');
+   need(exactKeys(h,['id','language','text','options','answer','optionRationales','rationale','reviewed',...(Object.hasOwn(h??{},'numericAlignment')?['numericAlignment']:[])])&&h.language==='hi'&&h.reviewed===true&&h.id===q.id&&h.answer===q.answer&&q.localization===undefined&&q.mockId===mock.id&&index.chapters.find(ch=>ch.id===q.chapterId)?.subject===match[2],'SSC locale identity/order/review/answer mismatch');
+   // Preserve sign, order and repetition by default, including in every
+   // answer option. Only an explicit reviewed, source-bound stem alignment
+   // can explain legitimate Hindi word-order/repetition differences.
+   const ordinal={पहली:'1',दूसरी:'2',तीसरी:'3',चौथी:'4',पाँचवीं:'5',छठी:'6',सातवीं:'7',आठवीं:'8',नौवीं:'9',दसवीं:'10'};
+   const numeric=s=>{s=String(s).replace(/−/g,'-');return (s.match(/[+-]?\s*\d+(?:,\d{3})*(?:\.\d+)?/g)||[...(ordinal[s.trim()]?[ordinal[s.trim()]]:[])]).map(t=>t.replace(/[\s,]/g,''))};
+   const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b),from=numeric(q.text),to=numeric(h.text),sameValues=equal([...new Set(from)].sort(),[...new Set(to)].sort()),note=h.numericAlignment;
+   const stemOK=equal(from,to)?note===undefined:Boolean(sameValues&&exactKeys(note,['sourceStem','translatedStem','reason'])&&equal(note.sourceStem,from)&&equal(note.translatedStem,to)&&typeof note.reason==='string'&&note.reason.trim().length>=12&&note.reason.length<=500);
+   need(stemOK&&Array.isArray(h.options)&&h.options.length===4&&q.options.every((v,j)=>equal(numeric(v),numeric(h.options[j]))),'SSC locale numeric option/stem mismatch');
    need(Array.isArray(h.optionRationales)&&h.optionRationales.length===4&&h.rationale===h.optionRationales.map((r,j)=>'ABCD'[j]+'. '+(j===h.answer?'सही।':'गलत।')+' '+r).join('\n\n'),'SSC locale rationale alignment mismatch');
    q.localization={hi:{reviewed:true,sourceSignature:localeAPI.localizationSignature(q),text:h.text,options:h.options,answer:h.answer,optionRationales:h.optionRationales,rationale:h.rationale}};
    need(localeAPI.reviewedHindi(q),'Invalid SSC reviewed Hindi sidecar');

@@ -52,6 +52,14 @@ test('source sidecars fail closed on stale digest, malformed order, incorrect an
  assert.throws(()=>build(change(({files,index,r})=>{delete files[r.path];index.localizationBatches.shift()})),/Incomplete/);
  assert.throws(()=>build(change(({files,r})=>{files[r.path]+=' '})),/digest/);
  assert.throws(()=>build(change(({files,index,r,rows})=>{const base=index.questionBatches.find(x=>x.path.endsWith('/english.json')),path=base.path.replace('/english.json','/locales/hi/english.json');files[path]=json(rows);index.localizationBatches.push({path,count:rows.length,sha256:hash(files[path]),sourcePath:base.path,sourceSha256:base.sha256})})),/not authorized/);
+ const numericChange=(en,hi,note,options)=>change(({files,index,r,rows})=>{const source=index.questionBatches.find(x=>x.path===r.sourcePath),original=JSON.parse(files[source.path]);original[0].text=en;rows[0].text=hi;if(note)rows[0].numericAlignment=note;if(options){original[0].options[0]=options[0];rows[0].options[0]=options[1]}files[source.path]=json(original);source.sha256=hash(files[source.path]);r.sourceSha256=source.sha256;files[r.path]=json(rows);r.sha256=hash(files[r.path])});
+ assert.throws(()=>build(numericChange('Compare −5 and +7','प्रश्न +5 और −7',{sourceStem:['-5','+7'],translatedStem:['+5','-7'],reason:'Invalid sign swap despite review note'})),/numeric/);
+ assert.throws(()=>build(numericChange('At 10 AM, 20 visitors arrived','20 लोग 10 बजे आए')),/numeric/);
+ assert.doesNotThrow(()=>build(numericChange('At 10 AM, 20 visitors arrived','20 लोग 10 बजे आए',{sourceStem:['10','20'],translatedStem:['20','10'],reason:'Hindi word order puts visitor count before time'})));
+ assert.throws(()=>build(numericChange('Add 10 and 10','10 जोड़ें')),/numeric/);
+ assert.throws(()=>build(numericChange('Question 0','प्रश्न 0',null,['−5:+7','+5:−7'])),/numeric/);
+ assert.throws(()=>build(numericChange('Question 0','प्रश्न 0',null,['10:20','20:10'])),/numeric/);
+ assert.throws(()=>build(numericChange('Question 0','प्रश्न 0',null,['10 10','10'])),/numeric/);
  const data=build(f.files);data.questions[0].localization.hi.sourceSignature='wrong';assert.throws(()=>S.validate(data),/stale/);
 });
 test('public digest-addressed lazy loader retains locale content and rejects tampered shards',async()=>{
