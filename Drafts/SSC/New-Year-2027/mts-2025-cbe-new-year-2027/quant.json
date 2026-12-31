@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "ssc:mts-2025-ny2027-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Find remaining price after two discounts then a fixed coupon",
+    "difficulty": "medium",
+    "text": "A ₹960 jacket is discounted by 12.5%. A ₹40 coupon is then used. What is the price?",
+    "options": [
+      "800",
+      "760",
+      "840",
+      "880"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "960×7/8−40=840−40=800.",
+      "This gives 760, not the value or relation established by the data. 960×7/8−40=840−40=800.",
+      "This gives 840, not the value or relation established by the data. 960×7/8−40=840−40=800.",
+      "This gives 880, not the value or relation established by the data. 960×7/8−40=840−40=800."
+    ],
+    "rationale": "A. Correct. 960×7/8−40=840−40=800.\n\nB. Incorrect. This gives 760, not the value or relation established by the data. 960×7/8−40=840−40=800.\n\nC. Incorrect. This gives 840, not the value or relation established by the data. 960×7/8−40=840−40=800.\n\nD. Incorrect. This gives 880, not the value or relation established by the data. 960×7/8−40=840−40=800.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "₹960 की जैकेट पर 12.5% छूट मिलती है। फिर ₹40 का कूपन लगाया जाता है। कीमत क्या है?",
+        "options": [
+          "800",
+          "760",
+          "840",
+          "880"
+        ],
+        "optionRationales": [
+          "960×7/8−40=840−40=800 रुपये।",
+          "'760' दी गई शर्त पूरी नहीं करता। 960×7/8−40=840−40=800 रुपये।",
+          "'840' दी गई शर्त पूरी नहीं करता। 960×7/8−40=840−40=800 रुपये।",
+          "'880' दी गई शर्त पूरी नहीं करता। 960×7/8−40=840−40=800 रुपये।"
+        ],
+        "rationale": "A. सही। 960×7/8−40=840−40=800 रुपये।\n\nB. गलत। '760' दी गई शर्त पूरी नहीं करता। 960×7/8−40=840−40=800 रुपये।\n\nC. गलत। '840' दी गई शर्त पूरी नहीं करता। 960×7/8−40=840−40=800 रुपये।\n\nD. गलत। '880' दी गई शर्त पूरी नहीं करता। 960×7/8−40=840−40=800 रुपये।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Compute revised ratio after different fixed book allocations to two rooms",
+    "difficulty": "medium",
+    "text": "A library divides 168 books in ratio 3:4. The room with fewer books lends 12 to the other, then receives 20 new books. Ratio of their holdings now?",
+    "options": [
+      "5:7",
+      "20:27",
+      "17:27",
+      "27:20"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'5:7' does not satisfy the data. Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27.",
+      "Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27.",
+      "'17:27' does not satisfy the data. Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27.",
+      "'27:20' does not satisfy the data. Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27."
+    ],
+    "rationale": "A. Incorrect. '5:7' does not satisfy the data. Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27.\n\nB. Correct. Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27.\n\nC. Incorrect. '17:27' does not satisfy the data. Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27.\n\nD. Incorrect. '27:20' does not satisfy the data. Initial 72 and 96; first 72−12+20=80; second 96+12=108; 80:108=20:27.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "पुस्तकालय 168 किताबें 3:4 में बाँटता है। कम किताबों वाला कमरा दूसरे को 12 देता है, फिर 20 नई किताबें पाता है। नया अनुपात?",
+        "options": [
+          "5:7",
+          "20:27",
+          "17:27",
+          "27:20"
+        ],
+        "optionRationales": [
+          "'5:7' दी गई जानकारी से मेल नहीं खाता। पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।",
+          "पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।",
+          "'17:27' दी गई जानकारी से मेल नहीं खाता। पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।",
+          "'27:20' दी गई जानकारी से मेल नहीं खाता। पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।"
+        ],
+        "rationale": "A. गलत। '5:7' दी गई जानकारी से मेल नहीं खाता। पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।\n\nB. सही। पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।\n\nC. गलत। '17:27' दी गई जानकारी से मेल नहीं खाता। पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।\n\nD. गलत। '27:20' दी गई जानकारी से मेल नहीं खाता। पहले 72 और 96; पहला 72−12+20=80; दूसरा 96+12=108; अनुपात 20:27।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Recover unit purchase price from total sale after percentage loss",
+    "difficulty": "medium",
+    "text": "A shop sells 18 identical pots for ₹2,700, at a loss of 16⅔%. What was the purchase price of one pot?",
+    "options": [
+      "125",
+      "150",
+      "180",
+      "200"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This gives 125, not the value or relation established by the data. Each sold for 150, which is 5/6 of cost. 150×6/5=180.",
+      "This gives 150, not the value or relation established by the data. Each sold for 150, which is 5/6 of cost. 150×6/5=180.",
+      "Each sold for 150, which is 5/6 of cost. 150×6/5=180.",
+      "This gives 200, not the value or relation established by the data. Each sold for 150, which is 5/6 of cost. 150×6/5=180."
+    ],
+    "rationale": "A. Incorrect. This gives 125, not the value or relation established by the data. Each sold for 150, which is 5/6 of cost. 150×6/5=180.\n\nB. Incorrect. This gives 150, not the value or relation established by the data. Each sold for 150, which is 5/6 of cost. 150×6/5=180.\n\nC. Correct. Each sold for 150, which is 5/6 of cost. 150×6/5=180.\n\nD. Incorrect. This gives 200, not the value or relation established by the data. Each sold for 150, which is 5/6 of cost. 150×6/5=180.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "एक दुकान 18 समान गमले ₹2,700 में बेचकर 16⅔% हानि उठाती है। एक गमले का क्रय मूल्य क्या था?",
+        "options": [
+          "125",
+          "150",
+          "180",
+          "200"
+        ],
+        "optionRationales": [
+          "'125' दी गई शर्त पूरी नहीं करता। प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।",
+          "'150' दी गई शर्त पूरी नहीं करता। प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।",
+          "प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।",
+          "'200' दी गई शर्त पूरी नहीं करता। प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।"
+        ],
+        "rationale": "A. गलत। '125' दी गई शर्त पूरी नहीं करता। प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।\n\nB. गलत। '150' दी गई शर्त पूरी नहीं करता। प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।\n\nC. सही। प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।\n\nD. गलत। '200' दी गई शर्त पूरी नहीं करता। प्रति गमला विक्रय मूल्य 150 है, जो क्रय मूल्य का 5/6 है। 150×6/5=180।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recalculate daily mean after removing one invalid tally",
+    "difficulty": "medium",
+    "text": "A clerk records 32, 41, 35, 48 and 44 files. The 48-file count was an error and is removed. What is the mean of the valid counts?",
+    "options": [
+      "36",
+      "40",
+      "42",
+      "38"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This gives 36, not the value or relation established by the data. (32+41+35+44)/4=152/4=38.",
+      "This gives 40, not the value or relation established by the data. (32+41+35+44)/4=152/4=38.",
+      "This gives 42, not the value or relation established by the data. (32+41+35+44)/4=152/4=38.",
+      "(32+41+35+44)/4=152/4=38."
+    ],
+    "rationale": "A. Incorrect. This gives 36, not the value or relation established by the data. (32+41+35+44)/4=152/4=38.\n\nB. Incorrect. This gives 40, not the value or relation established by the data. (32+41+35+44)/4=152/4=38.\n\nC. Incorrect. This gives 42, not the value or relation established by the data. (32+41+35+44)/4=152/4=38.\n\nD. Correct. (32+41+35+44)/4=152/4=38.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "एक लिपिक 32, 41, 35, 48 और 44 फाइलें दर्ज करता है। 48 वाली गिनती गलत है, इसलिए हटा दी जाती है। सही गिनतियों का औसत क्या है?",
+        "options": [
+          "36",
+          "40",
+          "42",
+          "38"
+        ],
+        "optionRationales": [
+          "'36' दी गई शर्त पूरी नहीं करता। (32+41+35+44)/4=152/4=38।",
+          "'40' दी गई शर्त पूरी नहीं करता। (32+41+35+44)/4=152/4=38।",
+          "'42' दी गई शर्त पूरी नहीं करता। (32+41+35+44)/4=152/4=38।",
+          "(32+41+35+44)/4=152/4=38।"
+        ],
+        "rationale": "A. गलत। '36' दी गई शर्त पूरी नहीं करता। (32+41+35+44)/4=152/4=38।\n\nB. गलत। '40' दी गई शर्त पूरी नहीं करता। (32+41+35+44)/4=152/4=38।\n\nC. गलत। '42' दी गई शर्त पूरी नहीं करता। (32+41+35+44)/4=152/4=38।\n\nD. सही। (32+41+35+44)/4=152/4=38।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate work duration when first worker changes rate halfway",
+    "difficulty": "difficult",
+    "text": "R packs 48 boxes in 4 h. She packs 60 at this rate, then works at 2/3 of that rate for 32 boxes. Total hours?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9.",
+      "'7' does not satisfy the data. Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9.",
+      "'8' does not satisfy the data. Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9.",
+      "'10' does not satisfy the data. Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9."
+    ],
+    "rationale": "A. Correct. Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9.\n\nB. Incorrect. '7' does not satisfy the data. Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9.\n\nC. Incorrect. '8' does not satisfy the data. Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9.\n\nD. Incorrect. '10' does not satisfy the data. Rate=12/hour; first 60 takes 5 h; new rate=8/hour, remaining 32 takes 4 h; total9.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "R चार घंटे में 48 डिब्बे पैक करती है। पहले इसी दर से 60, फिर इसके 2/3 दर से 32 डिब्बे करती है। कुल घंटे?",
+        "options": [
+          "9",
+          "7",
+          "8",
+          "10"
+        ],
+        "optionRationales": [
+          "दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।",
+          "'7' दी गई जानकारी से मेल नहीं खाता। दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।",
+          "'8' दी गई जानकारी से मेल नहीं खाता। दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।",
+          "'10' दी गई जानकारी से मेल नहीं खाता। दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।"
+        ],
+        "rationale": "A. सही। दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।\n\nB. गलत। '7' दी गई जानकारी से मेल नहीं खाता। दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।\n\nC. गलत। '8' दी गई जानकारी से मेल नहीं खाता। दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।\n\nD. गलत। '10' दी गई जानकारी से मेल नहीं खाता। दर=12/घंटा; पहले 60 में 5 घंटे; नई दर=8/घंटा, 32 में 4; कुल 9।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q06",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate moving speed across a route including a stopped interval and second-speed leg",
+    "difficulty": "difficult",
+    "text": "A bus covers 36 km at 48 km/h, stops 15 minutes, then covers another 30 km. Total elapsed time is 1 h 40 min. Speed on second leg?",
+    "options": [
+      "36",
+      "45",
+      "40",
+      "50"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'36' does not satisfy the data. First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45.",
+      "First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45.",
+      "'40' does not satisfy the data. First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45.",
+      "'50' does not satisfy the data. First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45."
+    ],
+    "rationale": "A. Incorrect. '36' does not satisfy the data. First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45.\n\nB. Correct. First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45.\n\nC. Incorrect. '40' does not satisfy the data. First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45.\n\nD. Incorrect. '50' does not satisfy the data. First leg=45 min; stop15; remaining40 min=2/3 h. Speed=30/(2/3)=45.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "बस 36 किमी 48 किमी/घंटा से जाती है, 15 मिनट रुकती है, फिर 30 किमी चलती है। कुल समय 1 घंटा 40 मिनट। दूसरे भाग की गति?",
+        "options": [
+          "36",
+          "45",
+          "40",
+          "50"
+        ],
+        "optionRationales": [
+          "'36' दी गई जानकारी से मेल नहीं खाता। पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।",
+          "पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।",
+          "'40' दी गई जानकारी से मेल नहीं खाता। पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।",
+          "'50' दी गई जानकारी से मेल नहीं खाता। पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।"
+        ],
+        "rationale": "A. गलत। '36' दी गई जानकारी से मेल नहीं खाता। पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।\n\nB. सही। पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।\n\nC. गलत। '40' दी गई जानकारी से मेल नहीं खाता। पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।\n\nD. गलत। '50' दी गई जानकारी से मेल नहीं खाता। पहला=45 मिनट; ठहराव15; शेष40 मिनट=2/3 घंटा। गति=30/(2/3)=45।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Find annual simple interest rate from amount and principal over months",
+    "difficulty": "medium",
+    "text": "A deposit of ₹4,800 becomes ₹5,280 after 15 months at simple interest. What is the annual rate in percent?",
+    "options": [
+      "6",
+      "10",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This gives 6, not the value or relation established by the data. Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%.",
+      "This gives 10, not the value or relation established by the data. Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%.",
+      "Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%.",
+      "This gives 12, not the value or relation established by the data. Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%."
+    ],
+    "rationale": "A. Incorrect. This gives 6, not the value or relation established by the data. Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%.\n\nB. Incorrect. This gives 10, not the value or relation established by the data. Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%.\n\nC. Correct. Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%.\n\nD. Incorrect. This gives 12, not the value or relation established by the data. Interest=480, time=15/12=1.25 years. 480×100/(4800×1.25)=8%.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "साधारण ब्याज पर ₹4,800 की जमा राशि 15 महीने में ₹5,280 हो जाती है। वार्षिक दर प्रतिशत में क्या है?",
+        "options": [
+          "6",
+          "10",
+          "8",
+          "12"
+        ],
+        "optionRationales": [
+          "'6' दी गई शर्त पूरी नहीं करता। ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।",
+          "'10' दी गई शर्त पूरी नहीं करता। ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।",
+          "ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।",
+          "'12' दी गई शर्त पूरी नहीं करता। ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।"
+        ],
+        "rationale": "A. गलत। '6' दी गई शर्त पूरी नहीं करता। ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।\n\nB. गलत। '10' दी गई शर्त पूरी नहीं करता। ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।\n\nC. सही। ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।\n\nD. गलत। '12' दी गई शर्त पूरी नहीं करता। ब्याज=480, समय=15/12=1.25 वर्ष। 480×100/(4800×1.25)=8%।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find milk share after adding water to fixed-ratio mixture",
+    "difficulty": "medium",
+    "text": "A 24-litre mixture has milk and water in ratio 5:3. Six litres of water are added. What fraction of the final mixture is milk?",
+    "options": [
+      "2/3",
+      "3/5",
+      "5/8",
+      "1/2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This gives 2/3, not the value or relation established by the data. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
+      "This gives 3/5, not the value or relation established by the data. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
+      "This gives 5/8, not the value or relation established by the data. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
+      "Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2."
+    ],
+    "rationale": "A. Incorrect. This gives 2/3, not the value or relation established by the data. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.\n\nB. Incorrect. This gives 3/5, not the value or relation established by the data. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.\n\nC. Incorrect. This gives 5/8, not the value or relation established by the data. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.\n\nD. Correct. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "24 लीटर मिश्रण में दूध और पानी का अनुपात 5:3 है। 6 लीटर पानी मिलाया जाता है। अंतिम मिश्रण में दूध का अंश क्या है?",
+        "options": [
+          "2/3",
+          "3/5",
+          "5/8",
+          "1/2"
+        ],
+        "optionRationales": [
+          "'2/3' दी गई शर्त पूरी नहीं करता। दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।",
+          "'3/5' दी गई शर्त पूरी नहीं करता। दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।",
+          "'5/8' दी गई शर्त पूरी नहीं करता। दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।",
+          "दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।"
+        ],
+        "rationale": "A. गलत। '2/3' दी गई शर्त पूरी नहीं करता। दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।\n\nB. गलत। '3/5' दी गई शर्त पूरी नहीं करता। दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।\n\nC. गलत। '5/8' दी गई शर्त पूरी नहीं करता। दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।\n\nD. सही। दूध=24×5/8=15 लीटर; कुल=30 लीटर। अंश=15/30=1/2।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q09",
+    "chapterId": "quant-number-system",
+    "topicId": "remainders",
+    "objective": "Find smallest addition satisfying two successive pack-size constraints",
+    "difficulty": "difficult",
+    "text": "A warehouse has 1,174 screws. How many least extra screws make the total divisible both by 16 and by 18?",
+    "options": [
+      "122",
+      "10",
+      "104",
+      "144"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122.",
+      "'10' does not satisfy the data. LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122.",
+      "'104' does not satisfy the data. LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122.",
+      "'144' does not satisfy the data. LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122."
+    ],
+    "rationale": "A. Correct. LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122.\n\nB. Incorrect. '10' does not satisfy the data. LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122.\n\nC. Incorrect. '104' does not satisfy the data. LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122.\n\nD. Incorrect. '144' does not satisfy the data. LCM(16,18)=144. 144×8=1152<1174; next 1296, so add122.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "गोदाम में 1,174 पेंच हैं। कम से कम कितने और पेंच चाहिए ताकि कुल 16 और 18 दोनों से विभाज्य हो?",
+        "options": [
+          "122",
+          "10",
+          "104",
+          "144"
+        ],
+        "optionRationales": [
+          "लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।",
+          "'10' दी गई जानकारी से मेल नहीं खाता। लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।",
+          "'104' दी गई जानकारी से मेल नहीं खाता। लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।",
+          "'144' दी गई जानकारी से मेल नहीं खाता। लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।"
+        ],
+        "rationale": "A. सही। लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।\n\nB. गलत। '10' दी गई जानकारी से मेल नहीं खाता। लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।\n\nC. गलत। '104' दी गई जानकारी से मेल नहीं खाता। लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।\n\nD. गलत। '144' दी गई जानकारी से मेल नहीं खाता। लघुत्तम समापवर्त्य 144; 144×8=1152<1174; अगला1296; जोड़122।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q10",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Compute unused fraction after two portions measured from original quantity",
+    "difficulty": "medium",
+    "text": "A spool of wire is cut so that 2/9 of the original is used first and 5/12 of the original next. What fraction remains?",
+    "options": [
+      "11/36",
+      "13/36",
+      "17/36",
+      "23/36"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This gives 11/36, not the value or relation established by the data. 1−2/9−5/12=(36−8−15)/36=13/36.",
+      "1−2/9−5/12=(36−8−15)/36=13/36.",
+      "This gives 17/36, not the value or relation established by the data. 1−2/9−5/12=(36−8−15)/36=13/36.",
+      "This gives 23/36, not the value or relation established by the data. 1−2/9−5/12=(36−8−15)/36=13/36."
+    ],
+    "rationale": "A. Incorrect. This gives 11/36, not the value or relation established by the data. 1−2/9−5/12=(36−8−15)/36=13/36.\n\nB. Correct. 1−2/9−5/12=(36−8−15)/36=13/36.\n\nC. Incorrect. This gives 17/36, not the value or relation established by the data. 1−2/9−5/12=(36−8−15)/36=13/36.\n\nD. Incorrect. This gives 23/36, not the value or relation established by the data. 1−2/9−5/12=(36−8−15)/36=13/36.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "तार के रोल में पहले मूल लंबाई का 2/9 और फिर मूल लंबाई का 5/12 भाग उपयोग हुआ। कितना भाग बचा?",
+        "options": [
+          "11/36",
+          "13/36",
+          "17/36",
+          "23/36"
+        ],
+        "optionRationales": [
+          "'11/36' दी गई शर्त पूरी नहीं करता। 1−2/9−5/12=(36−8−15)/36=13/36।",
+          "1−2/9−5/12=(36−8−15)/36=13/36।",
+          "'17/36' दी गई शर्त पूरी नहीं करता। 1−2/9−5/12=(36−8−15)/36=13/36।",
+          "'23/36' दी गई शर्त पूरी नहीं करता। 1−2/9−5/12=(36−8−15)/36=13/36।"
+        ],
+        "rationale": "A. गलत। '11/36' दी गई शर्त पूरी नहीं करता। 1−2/9−5/12=(36−8−15)/36=13/36।\n\nB. सही। 1−2/9−5/12=(36−8−15)/36=13/36।\n\nC. गलत। '17/36' दी गई शर्त पूरी नहीं करता। 1−2/9−5/12=(36−8−15)/36=13/36।\n\nD. गलत। '23/36' दी गई शर्त पूरी नहीं करता। 1−2/9−5/12=(36−8−15)/36=13/36।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q11",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Compute maximum additional decimal-price items using change from mixed purchase",
+    "difficulty": "medium",
+    "text": "After buying seven labels at ₹2.45 each using ₹30, a worker buys clips at ₹1.35 each. What maximum number of clips can be bought with change?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "11"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'8' does not satisfy the data. Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9.",
+      "'10' does not satisfy the data. Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9.",
+      "Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9.",
+      "'11' does not satisfy the data. Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9."
+    ],
+    "rationale": "A. Incorrect. '8' does not satisfy the data. Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9.\n\nB. Incorrect. '10' does not satisfy the data. Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9.\n\nC. Correct. Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9.\n\nD. Incorrect. '11' does not satisfy the data. Labels cost17.15, change12.85; 9 clips cost12.15, 10 cost13.50, so max9.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "₹30 से ₹2.45 प्रति दर सात लेबल लेने के बाद बचे पैसे से ₹1.35 के क्लिप लेने हैं। अधिकतम क्लिप कितने?",
+        "options": [
+          "8",
+          "10",
+          "9",
+          "11"
+        ],
+        "optionRationales": [
+          "'8' दी गई जानकारी से मेल नहीं खाता। लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।",
+          "'10' दी गई जानकारी से मेल नहीं खाता। लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।",
+          "लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।",
+          "'11' दी गई जानकारी से मेल नहीं खाता। लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।"
+        ],
+        "rationale": "A. गलत। '8' दी गई जानकारी से मेल नहीं खाता। लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।\n\nB. गलत। '10' दी गई जानकारी से मेल नहीं खाता। लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।\n\nC. सही। लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।\n\nD. गलत। '11' दी गई जानकारी से मेल नहीं खाता। लेबल 17.15, शेष12.85; नौ क्लिप12.15, दस13.50; अधिकतम9।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q12",
+    "chapterId": "quant-mensuration",
+    "topicId": "rectangular-surfaces",
+    "objective": "Calculate tiled floor area after excluding a square recess",
+    "difficulty": "medium",
+    "text": "A rectangular veranda measures 9 m by 6 m. A square recess of side 1.5 m is not tiled. Find tiled area in m².",
+    "options": [
+      "49.5",
+      "52.5",
+      "54",
+      "51.75"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This gives 49.5, not the value or relation established by the data. Area=9×6−1.5²=54−2.25=51.75.",
+      "This gives 52.5, not the value or relation established by the data. Area=9×6−1.5²=54−2.25=51.75.",
+      "This gives 54, not the value or relation established by the data. Area=9×6−1.5²=54−2.25=51.75.",
+      "Area=9×6−1.5²=54−2.25=51.75."
+    ],
+    "rationale": "A. Incorrect. This gives 49.5, not the value or relation established by the data. Area=9×6−1.5²=54−2.25=51.75.\n\nB. Incorrect. This gives 52.5, not the value or relation established by the data. Area=9×6−1.5²=54−2.25=51.75.\n\nC. Incorrect. This gives 54, not the value or relation established by the data. Area=9×6−1.5²=54−2.25=51.75.\n\nD. Correct. Area=9×6−1.5²=54−2.25=51.75.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "आयताकार बरामदा 9 मी × 6 मी है। 1.5 मी भुजा वाला वर्गाकार भाग नहीं बिछाया जाता। टाइल का क्षेत्रफल मी² में क्या है?",
+        "options": [
+          "49.5",
+          "52.5",
+          "54",
+          "51.75"
+        ],
+        "optionRationales": [
+          "'49.5' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=9×6−1.5²=54−2.25=51.75।",
+          "'52.5' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=9×6−1.5²=54−2.25=51.75।",
+          "'54' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=9×6−1.5²=54−2.25=51.75।",
+          "क्षेत्रफल=9×6−1.5²=54−2.25=51.75।"
+        ],
+        "rationale": "A. गलत। '49.5' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=9×6−1.5²=54−2.25=51.75।\n\nB. गलत। '52.5' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=9×6−1.5²=54−2.25=51.75।\n\nC. गलत। '54' दी गई शर्त पूरी नहीं करता। क्षेत्रफल=9×6−1.5²=54−2.25=51.75।\n\nD. सही। क्षेत्रफल=9×6−1.5²=54−2.25=51.75।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q13",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Calculate number of identical unit cubes fitting rectangular carton",
+    "difficulty": "medium",
+    "text": "A carton has internal dimensions 30 cm, 24 cm and 18 cm. How many cubes of side 6 cm fit without gaps?",
+    "options": [
+      "60",
+      "48",
+      "72",
+      "90"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
+      "This gives 48, not the value or relation established by the data. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
+      "This gives 72, not the value or relation established by the data. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
+      "This gives 90, not the value or relation established by the data. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60."
+    ],
+    "rationale": "A. Correct. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.\n\nB. Incorrect. This gives 48, not the value or relation established by the data. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.\n\nC. Incorrect. This gives 72, not the value or relation established by the data. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.\n\nD. Incorrect. This gives 90, not the value or relation established by the data. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "डिब्बे की अंदरूनी माप 30 सेमी, 24 सेमी और 18 सेमी है। 6 सेमी भुजा के कितने घन बिना खाली जगह के आ सकते हैं?",
+        "options": [
+          "60",
+          "48",
+          "72",
+          "90"
+        ],
+        "optionRationales": [
+          "मापों के अनुसार 5,4,3 घन; 5×4×3=60।",
+          "'48' दी गई शर्त पूरी नहीं करता। मापों के अनुसार 5,4,3 घन; 5×4×3=60।",
+          "'72' दी गई शर्त पूरी नहीं करता। मापों के अनुसार 5,4,3 घन; 5×4×3=60।",
+          "'90' दी गई शर्त पूरी नहीं करता। मापों के अनुसार 5,4,3 घन; 5×4×3=60।"
+        ],
+        "rationale": "A. सही। मापों के अनुसार 5,4,3 घन; 5×4×3=60।\n\nB. गलत। '48' दी गई शर्त पूरी नहीं करता। मापों के अनुसार 5,4,3 घन; 5×4×3=60।\n\nC. गलत। '72' दी गई शर्त पूरी नहीं करता। मापों के अनुसार 5,4,3 घन; 5×4×3=60।\n\nD. गलत। '90' दी गई शर्त पूरी नहीं करता। मापों के अनुसार 5,4,3 घन; 5×4×3=60।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q14",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Derive adjacent angles when third angle satisfies specified relation",
+    "difficulty": "medium",
+    "text": "Three angles meeting at a point have measures in ratio 2:3:5. How many degrees larger is the largest than the middle angle?",
+    "options": [
+      "36",
+      "72",
+      "108",
+      "180"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'36' does not satisfy the data. Angles around point sum360; each part36. Largest180, middle108, difference72.",
+      "Angles around point sum360; each part36. Largest180, middle108, difference72.",
+      "'108' does not satisfy the data. Angles around point sum360; each part36. Largest180, middle108, difference72.",
+      "'180' does not satisfy the data. Angles around point sum360; each part36. Largest180, middle108, difference72."
+    ],
+    "rationale": "A. Incorrect. '36' does not satisfy the data. Angles around point sum360; each part36. Largest180, middle108, difference72.\n\nB. Correct. Angles around point sum360; each part36. Largest180, middle108, difference72.\n\nC. Incorrect. '108' does not satisfy the data. Angles around point sum360; each part36. Largest180, middle108, difference72.\n\nD. Incorrect. '180' does not satisfy the data. Angles around point sum360; each part36. Largest180, middle108, difference72.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "एक बिंदु पर मिलने वाले तीन कोण 2:3:5 के अनुपात में हैं। सबसे बड़ा कोण बीच वाले से कितने डिग्री अधिक है?",
+        "options": [
+          "36",
+          "72",
+          "108",
+          "180"
+        ],
+        "optionRationales": [
+          "'36' दी गई जानकारी से मेल नहीं खाता। बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।",
+          "बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।",
+          "'108' दी गई जानकारी से मेल नहीं खाता। बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।",
+          "'180' दी गई जानकारी से मेल नहीं खाता। बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।"
+        ],
+        "rationale": "A. गलत। '36' दी गई जानकारी से मेल नहीं खाता। बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।\n\nB. सही। बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।\n\nC. गलत। '108' दी गई जानकारी से मेल नहीं खाता। बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।\n\nD. गलत। '180' दी गई जानकारी से मेल नहीं खाता। बिंदु पर कोणों का योग360; प्रति भाग36। बड़ा180, बीच108; अंतर72।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Compute profit share with equal capital but unequal investment periods",
+    "difficulty": "medium",
+    "text": "Two partners invest the same capital. One keeps it for 7 months, the other for 5 months. Divide ₹3,600 profit; what is the longer partner's share?",
+    "options": [
+      "1500",
+      "1800",
+      "2100",
+      "2520"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This gives 1500, not the value or relation established by the data. Capital equal, ratio of time 7:5. 3600×7/12=2100.",
+      "This gives 1800, not the value or relation established by the data. Capital equal, ratio of time 7:5. 3600×7/12=2100.",
+      "Capital equal, ratio of time 7:5. 3600×7/12=2100.",
+      "This gives 2520, not the value or relation established by the data. Capital equal, ratio of time 7:5. 3600×7/12=2100."
+    ],
+    "rationale": "A. Incorrect. This gives 1500, not the value or relation established by the data. Capital equal, ratio of time 7:5. 3600×7/12=2100.\n\nB. Incorrect. This gives 1800, not the value or relation established by the data. Capital equal, ratio of time 7:5. 3600×7/12=2100.\n\nC. Correct. Capital equal, ratio of time 7:5. 3600×7/12=2100.\n\nD. Incorrect. This gives 2520, not the value or relation established by the data. Capital equal, ratio of time 7:5. 3600×7/12=2100.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "दो साझेदार समान पूँजी लगाते हैं। एक 7 महीने और दूसरा 5 महीने निवेश करता है। ₹3,600 लाभ में अधिक समय वाले का हिस्सा क्या है?",
+        "options": [
+          "1500",
+          "1800",
+          "2100",
+          "2520"
+        ],
+        "optionRationales": [
+          "'1500' दी गई शर्त पूरी नहीं करता। पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।",
+          "'1800' दी गई शर्त पूरी नहीं करता। पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।",
+          "पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।",
+          "'2520' दी गई शर्त पूरी नहीं करता। पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।"
+        ],
+        "rationale": "A. गलत। '1500' दी गई शर्त पूरी नहीं करता। पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।\n\nB. गलत। '1800' दी गई शर्त पूरी नहीं करता। पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।\n\nC. सही। पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।\n\nD. गलत। '2520' दी गई शर्त पूरी नहीं करता। पूँजी समान, समय का अनुपात 7:5। 3600×7/12=2100।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q16",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Determine a pair of digits using two divisibility rules",
+    "difficulty": "difficult",
+    "text": "The number 6x3y is divisible by both 5 and 9. If y is nonzero, find x.",
+    "options": [
+      "0",
+      "5",
+      "9",
+      "4"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'0' does not satisfy the data. Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4.",
+      "'5' does not satisfy the data. Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4.",
+      "'9' does not satisfy the data. Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4.",
+      "Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4."
+    ],
+    "rationale": "A. Incorrect. '0' does not satisfy the data. Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4.\n\nB. Incorrect. '5' does not satisfy the data. Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4.\n\nC. Incorrect. '9' does not satisfy the data. Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4.\n\nD. Correct. Nonzero y must be5; digit sum=14+x; divisible by9 means sum18; x=4.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "संख्या 6x3y, 5 और 9 दोनों से विभाज्य है। y शून्य नहीं, तो x?",
+        "options": [
+          "0",
+          "5",
+          "9",
+          "4"
+        ],
+        "optionRationales": [
+          "'0' दी गई जानकारी से मेल नहीं खाता। y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।",
+          "'5' दी गई जानकारी से मेल नहीं खाता। y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।",
+          "'9' दी गई जानकारी से मेल नहीं खाता। y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।",
+          "y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।"
+        ],
+        "rationale": "A. गलत। '0' दी गई जानकारी से मेल नहीं खाता। y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।\n\nB. गलत। '5' दी गई जानकारी से मेल नहीं खाता। y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।\n\nC. गलत। '9' दी गई जानकारी से मेल नहीं खाता। y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।\n\nD. सही। y शून्य नहीं तो 5; अंक योग=14+x; 9 से विभाज्यता के लिए18; x=4।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate balance after a midterm withdrawal between compounding periods",
+    "difficulty": "medium",
+    "text": "₹5,000 earns 10% per year compounded annually. After first year's interest is added, ₹1,500 is withdrawn. Balance at end of second year?",
+    "options": [
+      "4400",
+      "4000",
+      "4200",
+      "4550"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400.",
+      "This gives 4000, not the value or relation established by the data. End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400.",
+      "This gives 4200, not the value or relation established by the data. End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400.",
+      "This gives 4550, not the value or relation established by the data. End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400."
+    ],
+    "rationale": "A. Correct. End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400.\n\nB. Incorrect. This gives 4000, not the value or relation established by the data. End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400.\n\nC. Incorrect. This gives 4200, not the value or relation established by the data. End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400.\n\nD. Incorrect. This gives 4550, not the value or relation established by the data. End of year one=5500; withdrawal leaves 4000; year two adds 10%=400; final=4400.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "₹5,000 पर 10% वार्षिक चक्रवृद्धि ब्याज है। पहले वर्ष ब्याज जुड़ने के बाद ₹1,500 निकालते हैं। दूसरे वर्ष के अंत में शेष?",
+        "options": [
+          "4400",
+          "4000",
+          "4200",
+          "4550"
+        ],
+        "optionRationales": [
+          "पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।",
+          "'4000' दी गई शर्त पूरी नहीं करता। पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।",
+          "'4200' दी गई शर्त पूरी नहीं करता। पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।",
+          "'4550' दी गई शर्त पूरी नहीं करता। पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।"
+        ],
+        "rationale": "A. सही। पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।\n\nB. गलत। '4000' दी गई शर्त पूरी नहीं करता। पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।\n\nC. गलत। '4200' दी गई शर्त पूरी नहीं करता। पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।\n\nD. गलत। '4550' दी गई शर्त पूरी नहीं करता। पहले वर्ष अंत=5500; निकासी से 4000; दूसरा वर्ष 10%=400; अंतिम 4400।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Find combined fill time with simultaneous leakage",
+    "difficulty": "medium",
+    "text": "A tap fills a tank in 8 hours while a leak empties a full tank in 24 hours. How long to fill the empty tank when both operate?",
+    "options": [
+      "6",
+      "12",
+      "16",
+      "32"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This gives 6, not the value or relation established by the data. Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12.",
+      "Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12.",
+      "This gives 16, not the value or relation established by the data. Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12.",
+      "This gives 32, not the value or relation established by the data. Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12."
+    ],
+    "rationale": "A. Incorrect. This gives 6, not the value or relation established by the data. Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12.\n\nB. Correct. Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12.\n\nC. Incorrect. This gives 16, not the value or relation established by the data. Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12.\n\nD. Incorrect. This gives 32, not the value or relation established by the data. Net rate=1/8−1/24=2/24=1/12 tank/hour; time=12.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "एक नल टंकी 8 घंटे में भरता है जबकि रिसाव भरी टंकी 24 घंटे में खाली करता है। दोनों चालू हों तो खाली टंकी कितने घंटे में भरेगी?",
+        "options": [
+          "6",
+          "12",
+          "16",
+          "32"
+        ],
+        "optionRationales": [
+          "'6' दी गई शर्त पूरी नहीं करता। शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।",
+          "शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।",
+          "'16' दी गई शर्त पूरी नहीं करता। शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।",
+          "'32' दी गई शर्त पूरी नहीं करता। शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।"
+        ],
+        "rationale": "A. गलत। '6' दी गई शर्त पूरी नहीं करता। शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।\n\nB. सही। शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।\n\nC. गलत। '16' दी गई शर्त पूरी नहीं करता। शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।\n\nD. गलत। '32' दी गई शर्त पूरी नहीं करता। शुद्ध दर=1/8−1/24=1/12 टंकी/घंटा; समय=12।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Infer comparative sales from two slices and known total",
+    "difficulty": "medium",
+    "text": "A pie chart represents ₹72,000 sales. Stationery slice is 90° and books 130°. By how much does book sales exceed stationery sales?",
+    "options": [
+      "4000",
+      "6000",
+      "8000",
+      "10000"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'4000' does not satisfy the data. Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000.",
+      "'6000' does not satisfy the data. Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000.",
+      "Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000.",
+      "'10000' does not satisfy the data. Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000."
+    ],
+    "rationale": "A. Incorrect. '4000' does not satisfy the data. Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000.\n\nB. Incorrect. '6000' does not satisfy the data. Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000.\n\nC. Correct. Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000.\n\nD. Incorrect. '10000' does not satisfy the data. Angle difference40° gives fraction40/360=1/9; amount=72000/9=8000.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "वृत्त आलेख ₹72,000 बिक्री दिखाता है। स्टेशनरी 90° और पुस्तकें130°। पुस्तकों की बिक्री कितनी अधिक?",
+        "options": [
+          "4000",
+          "6000",
+          "8000",
+          "10000"
+        ],
+        "optionRationales": [
+          "'4000' दी गई जानकारी से मेल नहीं खाता। कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।",
+          "'6000' दी गई जानकारी से मेल नहीं खाता। कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।",
+          "कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।",
+          "'10000' दी गई जानकारी से मेल नहीं खाता। कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।"
+        ],
+        "rationale": "A. गलत। '4000' दी गई जानकारी से मेल नहीं खाता। कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।\n\nB. गलत। '6000' दी गई जानकारी से मेल नहीं खाता। कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।\n\nC. सही। कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।\n\nD. गलत। '10000' दी गई जानकारी से मेल नहीं खाता। कोण अंतर40°; अंश40/360=1/9; राशि72000/9=8000।"
+      }
+    }
+  },
+  {
+    "id": "ssc:mts-2025-ny2027-q20",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Find expenditure after counting packs and leftover individual units",
+    "difficulty": "medium",
+    "text": "A worker needs 83 masks. Packs of 12 cost ₹72; individual masks cost ₹8. If six packs are bought and remaining masks individually, total price?",
+    "options": [
+      "498",
+      "504",
+      "560",
+      "520"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This gives 498, not the value or relation established by the data. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
+      "This gives 504, not the value or relation established by the data. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
+      "This gives 560, not the value or relation established by the data. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
+      "Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520."
+    ],
+    "rationale": "A. Incorrect. This gives 498, not the value or relation established by the data. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.\n\nB. Incorrect. This gives 504, not the value or relation established by the data. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.\n\nC. Incorrect. This gives 560, not the value or relation established by the data. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.\n\nD. Correct. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-new-year-2027",
+    "translations": {
+      "hi": {
+        "text": "एक कर्मचारी को 83 मास्क चाहिए। 12 का पैक ₹72 और एक मास्क ₹8 है। छह पैक और बाकी खुले मास्क खरीदने की कुल कीमत?",
+        "options": [
+          "498",
+          "504",
+          "560",
+          "520"
+        ],
+        "optionRationales": [
+          "'498' दी गई शर्त पूरी नहीं करता। छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।",
+          "'504' दी गई शर्त पूरी नहीं करता। छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।",
+          "'560' दी गई शर्त पूरी नहीं करता। छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।",
+          "छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।"
+        ],
+        "rationale": "A. गलत। '498' दी गई शर्त पूरी नहीं करता। छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।\n\nB. गलत। '504' दी गई शर्त पूरी नहीं करता। छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।\n\nC. गलत। '560' दी गई शर्त पूरी नहीं करता। छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।\n\nD. सही। छह पैक में 72 मास्क ₹432 के; 11 खुले मास्क ₹88 के; कुल ₹520।"
+      }
+    }
+  }
+]
