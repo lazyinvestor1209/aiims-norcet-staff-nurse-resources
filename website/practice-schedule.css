@@ -1,0 +1,11 @@
+/* Practice release windows: neutral past, red live, green upcoming. */
+.practice-window{font-size:.82rem;line-height:1.45;font-weight:650;padding:.45rem .65rem;border-radius:.55rem;margin:.35rem 0;overflow-wrap:anywhere;color:#475569;background:#f1f5f9;border:1px solid #cbd5e1}
+.practice-window[data-practice-phase=live]{color:#991b1b;background:#fef2f2;border-color:#fecaca}
+.practice-window[data-practice-phase=upcoming]{color:#166534;background:#f0fdf4;border-color:#bbf7d0}
+[data-theme=dark] .practice-window{color:#d1d5db;background:#202836;border-color:#475569}
+[data-theme=dark] .practice-window[data-practice-phase=live]{color:#fecaca;background:#451a1a;border-color:#8b3030}
+[data-theme=dark] .practice-window[data-practice-phase=upcoming]{color:#bbf7d0;background:#153525;border-color:#346e49}
+.practice-schedule-section{min-width:0;margin:.65rem 0;display:grid;gap:.5rem}
+.practice-schedule-section>h2,.practice-schedule-section>h3{margin:0;font-size:1.05rem}
+.practice-window-lock{font-size:.82rem;font-weight:600;color:inherit}
+.practice-schedule-section[hidden]{display:none}
