@@ -2,7 +2,7 @@
   {
     "id": "dsssb:70-26:m001:e01",
     "section": "english-language",
-    "topic": "article",
+    "topic": "zero-article-language",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -10,20 +10,20 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "Choose the correct article: 'The library received ___ useful reference book.'",
+        "text": "Choose the correct article in ordinary standard English, referring to a language generally: 'The visitor speaks ___ French fluently.'",
         "options": [
-          "the",
+          "a",
           "an",
-          "no article",
-          "a"
+          "the",
+          "no article"
         ],
         "optionRationales": [
-          "No particular previously identified book is indicated.",
-          "'Useful' begins with the consonant sound /y/, despite its written initial vowel.",
-          "A singular countable noun ordinarily needs a determiner here.",
-          "Use 'a' before a consonant sound; 'useful' starts with /y/."
+          "A is not used before the ordinary name of a language here.",
+          "An is likewise inappropriate before this proper language name.",
+          "The would need a special identifying context, not French generally.",
+          "Names of languages are normally used without an article in this construction."
         ],
-        "rationale": "A. Incorrect: No particular previously identified book is indicated.\n\nB. Incorrect: 'Useful' begins with the consonant sound /y/, despite its written initial vowel.\n\nC. Incorrect: A singular countable noun ordinarily needs a determiner here.\n\nD. Correct: Use 'a' before a consonant sound; 'useful' starts with /y/."
+        "rationale": "A. Incorrect: A is not used before the ordinary name of a language here.\n\nB. Incorrect: An is likewise inappropriate before this proper language name.\n\nC. Incorrect: The would need a special identifying context, not French generally.\n\nD. Correct: Names of languages are normally used without an article in this construction."
       }
     },
     "source": {
@@ -66,7 +66,7 @@
   {
     "id": "dsssb:70-26:m001:e03",
     "section": "english-language",
-    "topic": "synonym",
+    "topic": "synonym-fragrant",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -74,20 +74,20 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "Which word is closest in meaning to 'brief' in the phrase 'a brief meeting'?",
+        "text": "What does 'fragrant' mean in 'A fragrant flower stood beside the window'?",
         "options": [
-          "Short",
-          "Noisy",
-          "Uncertain",
-          "Expensive"
+          "Sweet-smelling",
+          "Very heavy",
+          "Nearly dry",
+          "Unusually cold"
         ],
         "optionRationales": [
-          "Brief here means lasting a short time.",
-          "Noisy means producing loud sound.",
-          "Uncertain means not sure or decided.",
-          "Expensive means costing much money."
+          "Fragrant means having a pleasant smell.",
+          "Weight is not described by fragrant.",
+          "Dryness is unrelated to its smell.",
+          "Cold describes temperature, not fragrance."
         ],
-        "rationale": "A. Correct: Brief here means lasting a short time.\n\nB. Incorrect: Noisy means producing loud sound.\n\nC. Incorrect: Uncertain means not sure or decided.\n\nD. Incorrect: Expensive means costing much money."
+        "rationale": "A. Correct: Fragrant means having a pleasant smell.\n\nB. Incorrect: Weight is not described by fragrant.\n\nC. Incorrect: Dryness is unrelated to its smell.\n\nD. Incorrect: Cold describes temperature, not fragrance."
       }
     },
     "source": {
@@ -194,7 +194,7 @@
   {
     "id": "dsssb:70-26:m001:e07",
     "section": "english-language",
-    "topic": "pronoun",
+    "topic": "demonstrative-distance-plural",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -202,20 +202,20 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "Choose the correct pronoun: 'This notebook belongs to Neha. It is ___.'",
+        "text": "Pointing to several files on a shelf at the far end of the room, the clerk says, '___ are the ones we need.' Choose the appropriate demonstrative pronoun.",
         "options": [
-          "herself",
-          "hers",
-          "she",
-          "her"
+          "This",
+          "Those",
+          "That",
+          "These"
         ],
         "optionRationales": [
-          "'Herself' is a reflexive or emphatic pronoun, not a possessive pronoun.",
-          "'Hers' is a possessive pronoun and can stand alone.",
-          "'She' is a subject pronoun.",
-          "'Her' is an object pronoun or possessive determiner; it needs a following noun in this use."
+          "This is singular and ordinarily points to one nearby item.",
+          "Those is plural and points to the distant files.",
+          "That is singular, although it can indicate distance.",
+          "These is plural but ordinarily indicates nearby items, not the clearly distant shelf in this context."
         ],
-        "rationale": "A. Incorrect: 'Herself' is a reflexive or emphatic pronoun, not a possessive pronoun.\n\nB. Correct: 'Hers' is a possessive pronoun and can stand alone.\n\nC. Incorrect: 'She' is a subject pronoun.\n\nD. Incorrect: 'Her' is an object pronoun or possessive determiner; it needs a following noun in this use."
+        "rationale": "A. Incorrect: This is singular and ordinarily points to one nearby item.\n\nB. Correct: Those is plural and points to the distant files.\n\nC. Incorrect: That is singular, although it can indicate distance.\n\nD. Incorrect: These is plural but ordinarily indicates nearby items, not the clearly distant shelf in this context."
       }
     },
     "source": {
@@ -354,7 +354,7 @@
   {
     "id": "dsssb:70-26:m001:e12",
     "section": "english-language",
-    "topic": "error-detection",
+    "topic": "formal-negative-concord",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -362,20 +362,20 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "In formal written English, identify the part containing an error: 'Neither of the two visitors / have signed / the register / yet.'",
+        "text": "In formal standard written English, identify the part containing an error in a sentence intended to mean that no person was seen: 'The guard / did not see nobody / in the hallway / last night.'",
         "options": [
-          "have signed",
-          "Neither of the two visitors",
-          "the register",
-          "yet"
+          "did not see nobody",
+          "The guard",
+          "in the hallway",
+          "last night"
         ],
         "optionRationales": [
-          "Formal subject-verb agreement treats 'neither' as singular here: 'has signed'.",
-          "'Neither of the two visitors' is a valid singular subject in formal usage.",
-          "'The register' is the correct object.",
-          "'Yet' is appropriate with the present perfect in this negative-meaning construction."
+          "Formal standard English expresses this single negative with 'did not see anybody' or 'saw nobody'; the printed phrase uses both negative forms.",
+          "The singular definite noun phrase is a valid subject.",
+          "The prepositional phrase identifies the location correctly.",
+          "The time expression is appropriate for a completed past event."
         ],
-        "rationale": "A. Correct: Formal subject-verb agreement treats 'neither' as singular here: 'has signed'.\n\nB. Incorrect: 'Neither of the two visitors' is a valid singular subject in formal usage.\n\nC. Incorrect: 'The register' is the correct object.\n\nD. Incorrect: 'Yet' is appropriate with the present perfect in this negative-meaning construction."
+        "rationale": "A. Correct: Formal standard English expresses this single negative with 'did not see anybody' or 'saw nobody'; the printed phrase uses both negative forms.\n\nB. Incorrect: The singular definite noun phrase is a valid subject.\n\nC. Incorrect: The prepositional phrase identifies the location correctly.\n\nD. Incorrect: The time expression is appropriate for a completed past event."
       }
     },
     "source": {
@@ -450,7 +450,7 @@
   {
     "id": "dsssb:70-26:m001:e15",
     "section": "english-language",
-    "topic": "parallel-structure",
+    "topic": "active-perfect-participle",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -458,20 +458,20 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "Choose the grammatically parallel list.",
+        "text": "Choose the opening phrase that explicitly shows the clerk completed locking the cabinet before handing over the key: '___, the clerk handed the key to the supervisor.'",
         "options": [
-          "She enjoys drawing, read and to cycle.",
-          "She enjoys drawing, reading and cycling.",
-          "She enjoys drawing, to read and cycling.",
-          "She enjoys to draw, reading and cycle."
+          "Locking the cabinet",
+          "Having locked the cabinet",
+          "Having been locked the cabinet",
+          "To lock the cabinet"
         ],
         "optionRationales": [
-          "The three elements do not share the same grammatical form.",
-          "All three coordinated activities use the same -ing form.",
-          "This mixes gerunds with an infinitive.",
-          "This mixes incompatible verb forms."
+          "The simple -ing form does not explicitly mark completion before the main action.",
+          "Having + past participle marks the earlier completed action performed by the clerk.",
+          "This passive form is ungrammatical with the direct object cabinet in the given structure.",
+          "The infinitive suggests purpose rather than an earlier completed action."
         ],
-        "rationale": "A. Incorrect: The three elements do not share the same grammatical form.\n\nB. Correct: All three coordinated activities use the same -ing form.\n\nC. Incorrect: This mixes gerunds with an infinitive.\n\nD. Incorrect: This mixes incompatible verb forms."
+        "rationale": "A. Incorrect: The simple -ing form does not explicitly mark completion before the main action.\n\nB. Correct: Having + past participle marks the earlier completed action performed by the clerk.\n\nC. Incorrect: This passive form is ungrammatical with the direct object cabinet in the given structure.\n\nD. Incorrect: The infinitive suggests purpose rather than an earlier completed action."
       }
     },
     "source": {
