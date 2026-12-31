@@ -45,8 +45,10 @@ remain unchanged; no retroactive 20:00 or 22:00 slot.
   topic coverage may also be useful for other recruitment exams, without claiming
   an unsupported exam paper or profile.
 - GitHub UTC crons after cutover are 00:30, 04:30, 08:30, 12:30, 14:30, 16:30.
-  Native schedule delay up to 90 minutes, no rerun publication, same nominal
-  ledger key and existing legacy :30 key duplicate prevention. No 22:30 slot.
+  Historical native delay limit remains 90 minutes. From the cutover, exact due
+  current-day cron slots accept same-day delay until midnight IST, never an
+  inferred earlier date. No rerun publication, same nominal ledger key and
+  existing legacy :30 key duplicate prevention. No 22:30 slot.
 
 ## Brand and content
 - Fixed navy, ivory, amber and mint answer panel. Use the official website favicon and JustMockAI wordmark (navy #163B66 JustMock and violet #6D28D9 AI), with white contrast plaque on dark header.

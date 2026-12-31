@@ -57,6 +57,13 @@ class DailyGateTests(unittest.TestCase):
         with self.assertRaises(ValueError):validate({"schedule":"30 1 * * *"},NOW,ENV)
         with self.assertRaises(ValueError):
             validate({"schedule":"30 1 * * *"},dt.datetime.combine(DAY,dt.time(7,46),tzinfo=TZ),ENV)
+    def test_late_native_reel_targets_current_day_exactly(self):
+        day=dt.date(2026,12,31)
+        for cron,hour in CRONS.items():
+            late=dt.datetime.combine(day,dt.time(23,59),tzinfo=TZ)
+            self.assertEqual(validate({"schedule":cron},late,ENV).slot,f"reel-{day.isoformat()}-{hour:02d}")
+            with self.assertRaises(ValueError):
+                validate({"schedule":cron},dt.datetime.combine(day+dt.timedelta(days=1),dt.time(0,1),tzinfo=TZ),ENV)
     def test_delayed_historical_and_new_recovery_date_profile(self):
         after=dt.datetime(2027,1,1,10,0,tzinfo=TZ)
         for day,hour,valid in ((dt.date(2026,12,30),7,True),(dt.date(2026,12,30),6,False),

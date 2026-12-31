@@ -256,6 +256,19 @@ test("active sibling Nursing Reel prevents recovery and successful primary witho
   ec.jobs.jobs[0].conclusion="success";
   assert.equal((await run(e,ec)).status,"primary-success-without-proof");assert.equal(ec.posts.length,0);
 });
+test("same-day late native success blocks missing ledger; exact different cron title does not",async()=>{
+  const s=due("exams",6),ctx=fake(s);
+  ctx.runs[s.route.id]=[{...workflowRun(ctx,s.route,"completed","success"),created_at:new Date(at(18,0)).toISOString(),display_title:"Native cron 30 0 * * *"}];
+  ctx.jobs.jobs[0].conclusion="success";
+  assert.equal((await run(s,ctx,{clock:()=>at(18,10)})).status,"primary-success-without-proof");
+  assert.equal(ctx.posts.length,0);
+  ctx.runs[s.route.id][0].display_title="Native cron 30 12 * * *";
+  assert.equal((await run(s,ctx,{clock:()=>at(18,10),armed:false})).status,"audit-would-recover");
+  assert.equal(ctx.posts.length,0);
+  ctx.runs[s.route.id][0].display_title="Unknown native title";
+  assert.equal((await run(s,ctx,{clock:()=>at(18,10)})).status,"primary-success-without-proof");
+  assert.equal(ctx.posts.length,0);
+});
 test("skipped primary publish job or terminal failed primary with clean ledger allows recovery",async()=>{
   const s=due("exams",10);
   for(const conclusion of ["success","failure"]){

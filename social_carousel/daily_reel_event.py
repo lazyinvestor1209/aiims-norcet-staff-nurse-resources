@@ -66,7 +66,10 @@ def validate(payload,now,environ,*,initial=True):
         hour=crons.get(payload.get("schedule"))
         if hour is None or ("repository" in payload and not repo_ok(payload["repository"])):
             raise ValueError("Unexpected daily Reel cron or repository.")
-        if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=delivery_minutes(day,hour)*60:
+        # The cron only wakes the exact currently due hour; midnight cannot
+        # turn a late event into an implicit previous-day recovery.
+        elapsed=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()
+        if elapsed<0 or (day<SCHEDULE_CUTOVER and elapsed>delivery_minutes(day,hour)*60):
             raise ValueError("Daily Reel outside the current nominal delivery window.")
         return Trigger(day,hour,"schedule",None,run_id)
     repo=payload.get("repository",{});issue=payload.get("issue",{})

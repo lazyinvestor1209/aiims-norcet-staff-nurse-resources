@@ -126,6 +126,15 @@ class ExamsTests(unittest.TestCase):
             cron=next(k for k,v in CRONS.items() if v==hour)
             with self.assertRaises(RuntimeError):p.slot_for(dt.datetime(2026,12,30,hour,tzinfo=p.TZ),cron)
             self.assertEqual(p.slot_for(dt.datetime(2026,12,31,hour,tzinfo=p.TZ),cron),(f"2026-12-31-{hour:02d}00",hour))
+    def test_late_native_exams_targets_current_day_exactly(self):
+        day=dt.date(2026,12,31)
+        for cron,hour in CRONS.items():
+            late=dt.datetime.combine(day,dt.time(23,59),tzinfo=p.TZ)
+            self.assertEqual(p.slot_for(late,cron),(f"{day.isoformat()}-{hour:02d}00",hour))
+            with self.assertRaises(RuntimeError):
+                p.slot_for(dt.datetime.combine(day+dt.timedelta(days=1),dt.time(0,1),tzinfo=p.TZ),cron)
+        with self.assertRaises(RuntimeError):
+            p.slot_for(dt.datetime(2026,12,30,8,0,tzinfo=p.TZ),"30 0 * * *")
     def test_ledger_independent_and_ambiguous_intent_blocks(self):
         self.assertNotEqual(p.STATE_BRANCH,"sarkaripe-social-publisher-state")
         self.assertTrue(p.MEDIA_PREFIX.startswith("refs/heads/sarkaripe-exams-"))
