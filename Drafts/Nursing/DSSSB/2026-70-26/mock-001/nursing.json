@@ -4682,5 +4682,525 @@
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
+  },
+  {
+    "id": "dsssb:70-26:m001:n091",
+    "section": "nursing",
+    "topic": "lymphatic-cisterna-chyli-collector",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "On an anatomy model a student traces lymph from the intestinal trunk and both lumbar trunks toward the thoracic duct. Which dilated collecting structure do these trunks enter at the origin of the duct?",
+        "options": [
+          "Right lymphatic duct",
+          "Coronary sinus",
+          "Cisterna chyli",
+          "Carotid sinus"
+        ],
+        "optionRationales": [
+          "The right lymphatic duct drains the upper right body, not this abdominal collection.",
+          "The coronary sinus drains venous blood from the heart.",
+          "The cisterna chyli collects intestinal and lumbar lymph at the beginning of the thoracic duct.",
+          "The carotid sinus is an arterial pressure-sensing area."
+        ],
+        "rationale": "A. Incorrect: The right lymphatic duct drains the upper right body, not this abdominal collection.\n\nB. Incorrect: The coronary sinus drains venous blood from the heart.\n\nC. Correct: The cisterna chyli collects intestinal and lumbar lymph at the beginning of the thoracic duct.\n\nD. Incorrect: The carotid sinus is an arterial pressure-sensing area."
+      },
+      "hi": {
+        "text": "शरीर रचना के मॉडल में छात्र आंत और दोनों लंबर लसीका ट्रंक से थोरैसिक डक्ट तक लसीका का रास्ता देखता है। डक्ट की शुरुआत में ये ट्रंक किस फैली हुई संग्रह संरचना में जाते हैं?",
+        "options": [
+          "राइट लिम्फेटिक डक्ट",
+          "कोरोनरी साइनस",
+          "सिस्टर्ना काइली",
+          "कैरोटिड साइनस"
+        ],
+        "optionRationales": [
+          "राइट लिम्फेटिक डक्ट शरीर के ऊपर दाएँ भाग की लसीका लेती है, इस पेट वाले संग्रह की नहीं।",
+          "कोरोनरी साइनस हृदय से शिरा का खून निकालता है।",
+          "सिस्टर्ना काइली थोरैसिक डक्ट की शुरुआत में आंत और लंबर लसीका इकट्ठी करती है।",
+          "कैरोटिड साइनस धमनी का दबाव महसूस करने वाला क्षेत्र है।"
+        ],
+        "rationale": "A. गलत। राइट लिम्फेटिक डक्ट शरीर के ऊपर दाएँ भाग की लसीका लेती है, इस पेट वाले संग्रह की नहीं।\n\nB. गलत। कोरोनरी साइनस हृदय से शिरा का खून निकालता है।\n\nC. सही। सिस्टर्ना काइली थोरैसिक डक्ट की शुरुआत में आंत और लंबर लसीका इकट्ठी करती है।\n\nD. गलत। कैरोटिड साइनस धमनी का दबाव महसूस करने वाला क्षेत्र है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "locator": "OpenStax A&P 2e 21.1 major trunks and ducts",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n092",
+    "section": "nursing",
+    "topic": "vestibulo-ocular-reflex-purpose",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A person keeps looking at an object while turning the head slowly to the right. The eyes move in the opposite direction so the object's image stays stable. Which reflex accounts for this head-eye coordination?",
+        "options": [
+          "Stretch reflex",
+          "Pupillary light reflex",
+          "Withdrawal reflex",
+          "Vestibulo-ocular reflex"
+        ],
+        "optionRationales": [
+          "This controls muscle length in response to stretch.",
+          "This alters pupil size in response to light.",
+          "This moves a body part away from a harmful stimulus.",
+          "Vestibular signals coordinate compensatory eye movements to stabilise vision during head movement."
+        ],
+        "rationale": "A. Incorrect: This controls muscle length in response to stretch.\n\nB. Incorrect: This alters pupil size in response to light.\n\nC. Incorrect: This moves a body part away from a harmful stimulus.\n\nD. Correct: Vestibular signals coordinate compensatory eye movements to stabilise vision during head movement."
+      },
+      "hi": {
+        "text": "व्यक्ति किसी वस्तु को देखते हुए धीरे सिर दाईं ओर घुमाता है। आँखें विपरीत दिशा में चलती हैं ताकि वस्तु का चित्र स्थिर रहे। सिर और आँख के इस तालमेल का कौन-सा रिफ्लेक्स है?",
+        "options": [
+          "स्ट्रेच रिफ्लेक्स",
+          "पुतली का लाइट रिफ्लेक्स",
+          "विदड्रॉल रिफ्लेक्स",
+          "वेस्टिबुलो-ऑक्यूलर रिफ्लेक्स"
+        ],
+        "optionRationales": [
+          "यह खिंचाव के जवाब में मांसपेशी की लंबाई संभालता है।",
+          "यह रोशनी के जवाब में पुतली का आकार बदलता है।",
+          "यह हानिकारक चीज से शरीर का भाग दूर करता है।",
+          "वेस्टिबुलर संकेत सिर हिलने पर आँख की विपरीत चाल से देखने का चित्र स्थिर रखते हैं।"
+        ],
+        "rationale": "A. गलत। यह खिंचाव के जवाब में मांसपेशी की लंबाई संभालता है।\n\nB. गलत। यह रोशनी के जवाब में पुतली का आकार बदलता है।\n\nC. गलत। यह हानिकारक चीज से शरीर का भाग दूर करता है।\n\nD. सही। वेस्टिबुलर संकेत सिर हिलने पर आँख की विपरीत चाल से देखने का चित्र स्थिर रखते हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "locator": "OpenStax A&P 2e 14.2 vestibulo-ocular reflex",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n093",
+    "section": "nursing",
+    "topic": "baroreceptor-afferent-cranial-nerves",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A student compares arterial pressure signals travelling to the brainstem from carotid sinus versus aortic arch baroreceptors. Which pairing of cranial nerves carries these afferent signals respectively?",
+        "options": [
+          "Glossopharyngeal (IX), then vagus (X)",
+          "Vagus (X), then optic (II)",
+          "Facial (VII), then trigeminal (V)",
+          "Hypoglossal (XII), then accessory (XI)"
+        ],
+        "optionRationales": [
+          "Carotid sinus afferents travel with IX and aortic arch afferents with X.",
+          "The optic nerve conveys visual information, not aortic pressure signals.",
+          "These nerves do not form the specified baroreceptor pathway.",
+          "These are mainly motor nerves and not the stated arterial pressure afferents."
+        ],
+        "rationale": "A. Correct: Carotid sinus afferents travel with IX and aortic arch afferents with X.\n\nB. Incorrect: The optic nerve conveys visual information, not aortic pressure signals.\n\nC. Incorrect: These nerves do not form the specified baroreceptor pathway.\n\nD. Incorrect: These are mainly motor nerves and not the stated arterial pressure afferents."
+      },
+      "hi": {
+        "text": "छात्र कैरोटिड साइनस और एओर्टिक आर्च के बैरोरिसेप्टर से ब्रेनस्टेम जाने वाले धमनी दबाव संकेतों की तुलना करता है। इन अंदर जाने वाले संकेतों को क्रम से कौन-सी क्रेनियल नसें ले जाती हैं?",
+        "options": [
+          "ग्लोसोफैरिंजियल (IX), फिर वेगस (X)",
+          "वेगस (X), फिर ऑप्टिक (II)",
+          "फेशियल (VII), फिर ट्राइजेमिनल (V)",
+          "हाइपोग्लॉसल (XII), फिर एक्सेसरी (XI)"
+        ],
+        "optionRationales": [
+          "कैरोटिड साइनस के संकेत IX और एओर्टिक आर्च के संकेत X के साथ जाते हैं।",
+          "ऑप्टिक नस देखने की जानकारी ले जाती है, एओर्टिक दबाव की नहीं।",
+          "ये नसें बताए बैरोरिसेप्टर रास्ते का हिस्सा नहीं बनतीं।",
+          "ये मुख्यतः चलाने वाली नसें हैं, बताए धमनी दबाव के अंदर जाने वाले संकेत नहीं।"
+        ],
+        "rationale": "A. सही। कैरोटिड साइनस के संकेत IX और एओर्टिक आर्च के संकेत X के साथ जाते हैं।\n\nB. गलत। ऑप्टिक नस देखने की जानकारी ले जाती है, एओर्टिक दबाव की नहीं।\n\nC. गलत। ये नसें बताए बैरोरिसेप्टर रास्ते का हिस्सा नहीं बनतीं।\n\nD. गलत। ये मुख्यतः चलाने वाली नसें हैं, बताए धमनी दबाव के अंदर जाने वाले संकेत नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+      "locator": "OpenStax A&P 2e 15.2 carotid and aortic afferents",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n094",
+    "section": "nursing",
+    "topic": "food-bound-b12-gastric-release",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "In normal vitamin B12 absorption, the vitamin in ordinary foods is bound to proteins. Before the later intrinsic-factor binding step in the intestine, which stomach process helps free it from the food matrix?",
+        "options": [
+          "Bile pigment secretion alone",
+          "Gastric hydrochloric acid and protease activity",
+          "Insulin release from pancreatic islets",
+          "Aldosterone-mediated sodium retention"
+        ],
+        "optionRationales": [
+          "Bile pigment does not release food-bound B12 in the stomach.",
+          "Acid and digestive protease help separate B12 from the food proteins.",
+          "Insulin regulates glucose metabolism rather than this digestive step.",
+          "Aldosterone affects sodium handling rather than protein digestion."
+        ],
+        "rationale": "A. Incorrect: Bile pigment does not release food-bound B12 in the stomach.\n\nB. Correct: Acid and digestive protease help separate B12 from the food proteins.\n\nC. Incorrect: Insulin regulates glucose metabolism rather than this digestive step.\n\nD. Incorrect: Aldosterone affects sodium handling rather than protein digestion."
+      },
+      "hi": {
+        "text": "सामान्य विटामिन B12 सोखने की प्रक्रिया में खाने का विटामिन प्रोटीन से जुड़ा होता है। आंत में इंट्रिंसिक फैक्टर से बाद में जुड़ने के पहले पेट की कौन-सी प्रक्रिया उसे खाने के प्रोटीन से छुड़ाने में मदद करती है?",
+        "options": [
+          "सिर्फ पित्त का रंग देने वाला पदार्थ निकलना",
+          "पेट का हाइड्रोक्लोरिक एसिड और प्रोटीन पचाने वाले एंजाइम की क्रिया",
+          "अग्न्याशय से इंसुलिन निकलना",
+          "एल्डोस्टेरोन से सोडियम बचना"
+        ],
+        "optionRationales": [
+          "पित्त का रंग देने वाला पदार्थ पेट में खाने से जुड़े B12 को नहीं छुड़ाता।",
+          "एसिड और प्रोटीन पचाने वाली एंजाइम B12 को खाने के प्रोटीन से अलग करने में मदद करते हैं।",
+          "इंसुलिन शुगर के उपयोग को संभालता है, यह पाचन का चरण नहीं।",
+          "एल्डोस्टेरोन सोडियम संभालता है, प्रोटीन पाचन नहीं।"
+        ],
+        "rationale": "A. गलत। पित्त का रंग देने वाला पदार्थ पेट में खाने से जुड़े B12 को नहीं छुड़ाता।\n\nB. सही। एसिड और प्रोटीन पचाने वाली एंजाइम B12 को खाने के प्रोटीन से अलग करने में मदद करते हैं।\n\nC. गलत। इंसुलिन शुगर के उपयोग को संभालता है, यह पाचन का चरण नहीं।\n\nD. गलत। एल्डोस्टेरोन सोडियम संभालता है, प्रोटीन पाचन नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "locator": "NIH ODS Vitamin B12 absorption overview food matrix",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n095",
+    "section": "nursing",
+    "topic": "hepatic-kupffer-cells-phagocytosis",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "During a liver histology demonstration, the instructor identifies resident phagocytic cells lining the hepatic sinusoidal area that help remove bacteria and worn-out blood cells. Which cells are these?",
+        "options": [
+          "Pancreatic beta cells",
+          "Gastric parietal cells",
+          "Kupffer cells",
+          "Renal podocytes"
+        ],
+        "optionRationales": [
+          "Beta cells make insulin in the pancreas.",
+          "Parietal cells produce acid and intrinsic factor in the stomach.",
+          "Kupffer cells are resident macrophages of the liver sinusoidal region.",
+          "Podocytes contribute to the kidney filtration barrier."
+        ],
+        "rationale": "A. Incorrect: Beta cells make insulin in the pancreas.\n\nB. Incorrect: Parietal cells produce acid and intrinsic factor in the stomach.\n\nC. Correct: Kupffer cells are resident macrophages of the liver sinusoidal region.\n\nD. Incorrect: Podocytes contribute to the kidney filtration barrier."
+      },
+      "hi": {
+        "text": "लीवर की ऊतक रचना समझाते समय शिक्षक हेपेटिक साइनुसॉइड क्षेत्र की निगलकर नष्ट करने वाली कोशिकाएँ दिखाते हैं जो बैक्टीरिया और पुरानी रक्त कोशिकाएँ हटाने में मदद करती हैं। ये कौन-सी कोशिकाएँ हैं?",
+        "options": [
+          "अग्न्याशय की बीटा कोशिकाएँ",
+          "पेट की पैराइटल कोशिकाएँ",
+          "कुफर कोशिकाएँ",
+          "गुर्दे की पोडोसाइट कोशिकाएँ"
+        ],
+        "optionRationales": [
+          "बीटा कोशिकाएँ अग्न्याशय में इंसुलिन बनाती हैं।",
+          "पैराइटल कोशिकाएँ पेट में एसिड और इंट्रिंसिक फैक्टर बनाती हैं।",
+          "कुफर कोशिकाएँ लीवर के साइनुसॉइड क्षेत्र में मौजूद मैक्रोफेज हैं।",
+          "पोडोसाइट गुर्दे की छानने वाली बाधा का हिस्सा हैं।"
+        ],
+        "rationale": "A. गलत। बीटा कोशिकाएँ अग्न्याशय में इंसुलिन बनाती हैं।\n\nB. गलत। पैराइटल कोशिकाएँ पेट में एसिड और इंट्रिंसिक फैक्टर बनाती हैं।\n\nC. सही। कुफर कोशिकाएँ लीवर के साइनुसॉइड क्षेत्र में मौजूद मैक्रोफेज हैं।\n\nD. गलत। पोडोसाइट गुर्दे की छानने वाली बाधा का हिस्सा हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "locator": "OpenStax A&P 2e 23.6 hepatic sinusoid Kupffer phagocytes",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n096",
+    "section": "nursing",
+    "topic": "gram-negative-lps-outer-membrane",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A microbiology diagram shows a thin peptidoglycan layer surrounded by an outer membrane containing lipopolysaccharide (LPS). Which bacterial envelope is being illustrated?",
+        "options": [
+          "A typical Gram-positive bacterial wall lacking an outer membrane",
+          "A human erythrocyte membrane",
+          "A fungal chitin wall",
+          "A typical Gram-negative bacterial envelope"
+        ],
+        "optionRationales": [
+          "Typical Gram-positive bacteria have thick peptidoglycan and lack this outer membrane.",
+          "Human erythrocytes have no peptidoglycan or bacterial LPS envelope.",
+          "Fungal cell walls differ chemically from bacterial peptidoglycan envelopes.",
+          "The outer LPS-containing membrane and thin peptidoglycan are typical Gram-negative features."
+        ],
+        "rationale": "A. Incorrect: Typical Gram-positive bacteria have thick peptidoglycan and lack this outer membrane.\n\nB. Incorrect: Human erythrocytes have no peptidoglycan or bacterial LPS envelope.\n\nC. Incorrect: Fungal cell walls differ chemically from bacterial peptidoglycan envelopes.\n\nD. Correct: The outer LPS-containing membrane and thin peptidoglycan are typical Gram-negative features."
+      },
+      "hi": {
+        "text": "सूक्ष्मजीव रचना के चित्र में पतली पेप्टिडोग्लाइकैन परत के बाहर लिपोपॉलीसैकराइड (LPS) वाली झिल्ली दिख रही है। किस बैक्टीरिया का आवरण दिखाया है?",
+        "options": [
+          "बाहरी झिल्ली रहित सामान्य ग्राम-पॉजिटिव बैक्टीरिया",
+          "मानव लाल रक्त कोशिका की झिल्ली",
+          "फफूँद की काइटिन दीवार",
+          "सामान्य ग्राम-नेगेटिव बैक्टीरिया का आवरण"
+        ],
+        "optionRationales": [
+          "सामान्य ग्राम-पॉजिटिव में मोटी पेप्टिडोग्लाइकैन होती है और यह बाहरी झिल्ली नहीं होती।",
+          "मानव लाल रक्त कोशिकाओं में पेप्टिडोग्लाइकैन या बैक्टीरिया का LPS आवरण नहीं होता।",
+          "फफूँद की दीवार की रासायनिक रचना बैक्टीरिया के पेप्टिडोग्लाइकैन आवरण से अलग है।",
+          "बाहर LPS वाली झिल्ली और पतली पेप्टिडोग्लाइकैन ग्राम-नेगेटिव की सामान्य खासियत हैं।"
+        ],
+        "rationale": "A. गलत। सामान्य ग्राम-पॉजिटिव में मोटी पेप्टिडोग्लाइकैन होती है और यह बाहरी झिल्ली नहीं होती।\n\nB. गलत। मानव लाल रक्त कोशिकाओं में पेप्टिडोग्लाइकैन या बैक्टीरिया का LPS आवरण नहीं होता।\n\nC. गलत। फफूँद की दीवार की रासायनिक रचना बैक्टीरिया के पेप्टिडोग्लाइकैन आवरण से अलग है।\n\nD. सही। बाहर LPS वाली झिल्ली और पतली पेप्टिडोग्लाइकैन ग्राम-नेगेटिव की सामान्य खासियत हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea",
+      "locator": "OpenStax Biology 2e 22.2 Gram-negative cell envelope",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n097",
+    "section": "nursing",
+    "topic": "circulating-iron-transport-transferrin",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Iron recovered from red blood cells is available for use by the bone marrow. Which protein normally binds ferric iron in plasma and transports it between tissues?",
+        "options": [
+          "Transferrin",
+          "Ferritin",
+          "Fibrinogen",
+          "Myoglobin"
+        ],
+        "optionRationales": [
+          "Transferrin is the principal circulating iron transport protein.",
+          "Ferritin mainly stores iron within cells.",
+          "Fibrinogen is a clotting protein.",
+          "Myoglobin stores and carries oxygen in muscle rather than transporting plasma iron."
+        ],
+        "rationale": "A. Correct: Transferrin is the principal circulating iron transport protein.\n\nB. Incorrect: Ferritin mainly stores iron within cells.\n\nC. Incorrect: Fibrinogen is a clotting protein.\n\nD. Incorrect: Myoglobin stores and carries oxygen in muscle rather than transporting plasma iron."
+      },
+      "hi": {
+        "text": "लाल रक्त कोशिकाओं से मिला उपयोगी आयरन अस्थि मज्जा के काम आ सकता है। कौन-सा प्रोटीन सामान्यतः प्लाज्मा में फेरिक आयरन से जुड़कर ऊतकों के बीच ले जाता है?",
+        "options": [
+          "ट्रांसफेरिन",
+          "फेरिटिन",
+          "फाइब्रिनोजन",
+          "मायोग्लोबिन"
+        ],
+        "optionRationales": [
+          "ट्रांसफेरिन खून में आयरन ले जाने वाला मुख्य प्रोटीन है।",
+          "फेरिटिन मुख्यतः कोशिका के अंदर आयरन जमा करता है।",
+          "फाइब्रिनोजन खून जमने वाला प्रोटीन है।",
+          "मायोग्लोबिन मांसपेशी में ऑक्सीजन का भंडारण और ले जाना करता है, प्लाज्मा आयरन का नहीं।"
+        ],
+        "rationale": "A. सही। ट्रांसफेरिन खून में आयरन ले जाने वाला मुख्य प्रोटीन है।\n\nB. गलत। फेरिटिन मुख्यतः कोशिका के अंदर आयरन जमा करता है।\n\nC. गलत। फाइब्रिनोजन खून जमने वाला प्रोटीन है।\n\nD. गलत। मायोग्लोबिन मांसपेशी में ऑक्सीजन का भंडारण और ले जाना करता है, प्लाज्मा आयरन का नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+      "locator": "OpenStax A&P 2e 18.3 iron transport protein",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n098",
+    "section": "nursing",
+    "topic": "Quality improvement — subgroup measurement",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A hospital introduces a simpler appointment system. Overall missed appointments fall from 12% to 8%, but nurses want to know if patients who need language assistance benefited equally. Which analysis best addresses this?",
+        "options": [
+          "Compare only overall missed appointments before and after",
+          "Compare missed-appointment rates before and after within language-assistance groups",
+          "Count only appointments made using a mobile phone",
+          "Use the total number of staff trained to infer equal access"
+        ],
+        "optionRationales": [
+          "The total rate can hide differences between groups.",
+          "Separating rates by relevant groups can reveal whether the improvement reached them similarly.",
+          "Phone use alone does not show whether people missed an appointment.",
+          "Training is a process measure, not evidence of equal outcomes."
+        ],
+        "rationale": "A. Incorrect: The total rate can hide differences between groups.\n\nB. Correct: Separating rates by relevant groups can reveal whether the improvement reached them similarly.\n\nC. Incorrect: Phone use alone does not show whether people missed an appointment.\n\nD. Incorrect: Training is a process measure, not evidence of equal outcomes."
+      },
+      "hi": {
+        "text": "अस्पताल ने अपॉइंटमेंट लेने का तरीका आसान किया। कुल छूटे हुए अपॉइंटमेंट 12% से घटकर 8% हुए। नर्स जानना चाहती है कि भाषा की मदद लेने वाले मरीजों को भी बराबर लाभ मिला या नहीं। कौन-सा विश्लेषण सबसे उपयोगी होगा?",
+        "options": [
+          "केवल पहले और बाद की कुल दर की तुलना",
+          "भाषा सहायता की जरूरत वाले और अन्य समूहों में पहले और बाद की छूटे अपॉइंटमेंट की दर की तुलना",
+          "केवल मोबाइल से लिए अपॉइंटमेंट गिनना",
+          "प्रशिक्षित कर्मचारियों की संख्या से समान पहुंच मान लेना"
+        ],
+        "optionRationales": [
+          "कुल दर समूहों का अंतर छिपा सकती है।",
+          "अलग-अलग समूहों की दर से पता चलता है कि सुधार सभी तक समान रूप से पहुंचा या नहीं।",
+          "मोबाइल का उपयोग छूटे अपॉइंटमेंट नहीं बताता।",
+          "प्रशिक्षण प्रक्रिया का माप है, समान परिणाम का प्रमाण नहीं।"
+        ],
+        "rationale": "A. गलत। कुल दर समूहों का अंतर छिपा सकती है।\n\nB. सही। अलग-अलग समूहों की दर से पता चलता है कि सुधार सभी तक समान रूप से पहुंचा या नहीं।\n\nC. गलत। मोबाइल का उपयोग छूटे अपॉइंटमेंट नहीं बताता।\n\nD. गलत। प्रशिक्षण प्रक्रिया का माप है, समान परिणाम का प्रमाण नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ihi.org/library/model-for-improvement/establishing-measures",
+      "locator": "Establishing Measures — disaggregating data",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n099",
+    "section": "nursing",
+    "topic": "Patient safety — action hierarchy",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A review finds repeated accidental attachment of equipment to the wrong socket despite staff teaching and reminder labels. Which proposed design change would most directly prevent incorrect attachment?",
+        "options": [
+          "Repeat the same annual lecture",
+          "Ask staff to sign another reminder sheet",
+          "Use approved connectors that physically cannot fit the incompatible socket",
+          "Make an additional poster"
+        ],
+        "optionRationales": [
+          "Education supports knowledge but does not prevent the physical error.",
+          "A signature does not prevent incorrect connection.",
+          "A tested engineering constraint blocks the incorrect connection itself; changes require approved compatible equipment.",
+          "Posters still rely on people remembering and following instructions."
+        ],
+        "rationale": "A. Incorrect: Education supports knowledge but does not prevent the physical error.\n\nB. Incorrect: A signature does not prevent incorrect connection.\n\nC. Correct: A tested engineering constraint blocks the incorrect connection itself; changes require approved compatible equipment.\n\nD. Incorrect: Posters still rely on people remembering and following instructions."
+      },
+      "hi": {
+        "text": "बार-बार प्रशिक्षण और चेतावनी लेबल के बाद भी उपकरण गलती से गलत सॉकेट में लग रहा है। कौन-सा डिजाइन बदलाव गलत कनेक्शन को सबसे सीधे रोक सकता है?",
+        "options": [
+          "वही वार्षिक प्रशिक्षण दोहराना",
+          "कर्मचारियों से एक और याददाश्त पत्र पर हस्ताक्षर लेना",
+          "ऐसे स्वीकृत कनेक्टर इस्तेमाल करना जो गलत सॉकेट में लग ही न सकें",
+          "एक और पोस्टर लगाना"
+        ],
+        "optionRationales": [
+          "प्रशिक्षण जानकारी देता है लेकिन गलत कनेक्शन को शारीरिक रूप से नहीं रोकता।",
+          "हस्ताक्षर गलत कनेक्शन नहीं रोकता।",
+          "जाँचा हुआ डिजाइन गलत कनेक्शन को ही रोकता है; स्वीकृत और सही उपकरण आवश्यक हैं।",
+          "पोस्टर भी कर्मचारियों के ध्यान और याददाश्त पर निर्भर रहता है।"
+        ],
+        "rationale": "A. गलत। प्रशिक्षण जानकारी देता है लेकिन गलत कनेक्शन को शारीरिक रूप से नहीं रोकता।\n\nB. गलत। हस्ताक्षर गलत कनेक्शन नहीं रोकता।\n\nC. सही। जाँचा हुआ डिजाइन गलत कनेक्शन को ही रोकता है; स्वीकृत और सही उपकरण आवश्यक हैं।\n\nD. गलत। पोस्टर भी कर्मचारियों के ध्यान और याददाश्त पर निर्भर रहता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide4/aph.html",
+      "locator": "Appendix H — Recommended Hierarchy of Actions",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n100",
+    "section": "nursing",
+    "topic": "Research ethics — transfer of biological material",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A research team plans to send stored human specimens to a collaborating research centre outside India. Assuming required ethical and regulatory approvals, which specific agreement should govern the proposed specimen transfer?",
+        "options": [
+          "An appointment letter for nursing staff",
+          "A routine ward handover sheet",
+          "A patient discharge summary",
+          "A material transfer agreement"
+        ],
+        "optionRationales": [
+          "Staff appointments do not govern specimen transfer.",
+          "A ward handover document is not a research transfer agreement.",
+          "A discharge summary documents clinical care, not the conditions of research transfer.",
+          "ICMR guidance calls for a material transfer agreement where biospecimens are to be shipped to collaborators. Other consent and regulatory obligations still apply."
+        ],
+        "rationale": "A. Incorrect: Staff appointments do not govern specimen transfer.\n\nB. Incorrect: A ward handover document is not a research transfer agreement.\n\nC. Incorrect: A discharge summary documents clinical care, not the conditions of research transfer.\n\nD. Correct: ICMR guidance calls for a material transfer agreement where biospecimens are to be shipped to collaborators. Other consent and regulatory obligations still apply."
+      },
+      "hi": {
+        "text": "एक शोध दल संग्रहित मानव जैविक नमूने भारत के बाहर सहयोगी शोध केंद्र भेजना चाहता है। जरूरी नैतिक और कानूनी मंजूरियां होने पर नमूनों को भेजने की शर्तें किस समझौते में तय होनी चाहिए?",
+        "options": [
+          "नर्सिंग कर्मचारियों की नियुक्ति का पत्र",
+          "वार्ड का सामान्य कार्य हस्तांतरण पत्र",
+          "मरीज की छुट्टी का सारांश",
+          "जैविक सामग्री हस्तांतरण समझौता (MTA)"
+        ],
+        "optionRationales": [
+          "नियुक्ति पत्र नमूने भेजने की शर्तें तय नहीं करता।",
+          "वार्ड का दस्तावेज शोध सामग्री भेजने का समझौता नहीं है।",
+          "छुट्टी का सारांश इलाज की जानकारी देता है, शोध सामग्री भेजने की शर्तें नहीं।",
+          "ICMR के अनुसार सहयोगी संस्थान को नमूने भेजने के लिए MTA होना चाहिए। सहमति और नियामक नियम भी लागू रहते हैं।"
+        ],
+        "rationale": "A. गलत। नियुक्ति पत्र नमूने भेजने की शर्तें तय नहीं करता।\n\nB. गलत। वार्ड का दस्तावेज शोध सामग्री भेजने का समझौता नहीं है।\n\nC. गलत। छुट्टी का सारांश इलाज की जानकारी देता है, शोध सामग्री भेजने की शर्तें नहीं।\n\nD. सही। ICMR के अनुसार सहयोगी संस्थान को नमूने भेजने के लिए MTA होना चाहिए। सहमति और नियामक नियम भी लागू रहते हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1724914217_handbook_on_icmr_ethical_guidelines_2018.pdf#page=22",
+      "locator": "ICMR handbook section 11.9",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
   }
 ]
