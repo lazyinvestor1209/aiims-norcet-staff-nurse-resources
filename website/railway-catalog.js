@@ -11,7 +11,7 @@ const profile=Object.freeze({id:'rrb-level1-cen09-2025-cbt',notice:'https://wcr.
 const presentationLanguages=Object.freeze(['en','hi','bilingual_en_hi']);
 const profiles=Object.freeze([profile]),windows=p=>[{id:'overall',label:'Overall',subjects:p.subjects,minutes:p.minutes}],windowCount=p=>p.questions,subjectPenalty=p=>p.penalty,penaltySummary=()=> '−1/3 wrong';
 const exact=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-const locale=(q,language)=>language==='hi'?q.translations.hi:language==='bilingual_en_hi'?{text:q.text+'\n'+q.translations.hi.text,options:q.options.map((v,i)=>v+'\n'+q.translations.hi.options[i]),optionRationales:q.optionRationales.map((v,i)=>v+'\n'+q.translations.hi.optionRationales[i]),rationale:q.rationale+'\n\n'+q.translations.hi.rationale}:q;
+const locale=(q,language)=>language==='hi'?q.translations.hi:language==='bilingual_en_hi'?{text:q.text+'\n'+q.translations.hi.text,options:q.options.map((v,i)=>v===q.translations.hi.options[i]?v:v+'\n'+q.translations.hi.options[i]),optionRationales:q.optionRationales.map((v,i)=>v+'\n'+q.translations.hi.optionRationales[i]),rationale:q.rationale+'\n\n'+q.translations.hi.rationale}:q;
 function contentValid(q){
  if(!validId(q.id)||!text(q.text)||!text(q.objective)||!answer(q.answer)||!['easy','medium','difficult'].includes(q.difficulty)||q.reviewed!==true||q.source?.kind!=='original'||!text(q.source.reference)||!profile.subjects.includes(q.section)||q.examProfiles?.length!==1||q.examProfiles[0]!==profile.id||q.purpose!=='mock')return false;
  for(const lang of profile.languages){

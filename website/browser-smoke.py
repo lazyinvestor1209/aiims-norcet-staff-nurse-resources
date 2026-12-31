@@ -1780,11 +1780,20 @@ def verify_railway_native_mock(browser):
             p.evaluate("""()=>{localStorage.setItem('nursing-last','fixture nursing');localStorage.setItem('sarkaripe-exam:ssc:attempts:v1','fixture ssc')}""")
             open_test=p.get_by_role("button",name="Open Mock Test",exact=True)
             expect(open_test).to_be_disabled(timeout=30000)
+            facts=p.locator(".ssc-mock-landing-facts")
+            expect(facts.locator("span")).to_have_count(4)
+            assert facts.evaluate("e=>getComputedStyle(e).display==='flex'&&parseFloat(getComputedStyle(e).gap)>=6")
+            assert p.get_by_role("combobox",name="Question language").bounding_box()["height"]>=44
+            no_overflow(p)
             p.get_by_role("combobox",name="Question language").select_option("bilingual_en_hi")
             expect(open_test).to_be_enabled()
             open_test.click()
             acknowledge_exam_instructions(p,expected_mode="Strict exam simulation")
             expect(p.locator(".ssc-mock-number")).to_have_count(100)
+            assert p.locator(".ssc-mock-layout").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.locator(".ssc-mock-palette").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.locator(".ssc-practice-options").evaluate("e=>getComputedStyle(e).display==='grid'")
+            no_overflow(p)
             expect(p.locator("#ssc-mock-section-timer")).to_have_count(0)
             expect(p.locator(".ssc-mock-stem")).to_contain_text(q1["text"])
             expect(p.locator(".ssc-mock-stem")).to_contain_text(q1["translations"]["hi"]["text"])
@@ -1799,6 +1808,7 @@ def verify_railway_native_mock(browser):
             expect(p.locator("#ssc-mock-result")).to_have_attribute("data-right","1")
             expect(p.locator("#ssc-mock-result")).to_have_attribute("data-wrong","1")
             expect(p.locator("#ssc-mock-result")).to_have_attribute("data-blank","98")
+            assert p.locator(".ssc-mock-result-grid").evaluate("e=>getComputedStyle(e).display==='grid'")
             assert p.url==route+"result/"
             assert p.evaluate("JSON.parse(localStorage.getItem('justmockai-exam:railway:attempts:v1'))[0].result.scoreThirds")==2
             before=p.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
