@@ -552,18 +552,18 @@
     "text": "Find the area of a disk of radius 9 cm as a multiple of π.",
     "options": [
       "18π",
-      "81π",
       "27π",
+      "81π",
       "36π"
     ],
     "answer": 2,
     "optionRationales": [
-      "18π is inconsistent with the calculation or rule: Area=πr²=81π cm².",
-      "81π is inconsistent with the calculation or rule: Area=πr²=81π cm².",
-      "Area=πr²=81π cm².",
-      "36π is inconsistent with the calculation or rule: Area=πr²=81π cm²."
+      "18π cm is the circumference of a circle of radius 9 cm, not the area.",
+      "27 is not the square of 9; the formula needs 81.",
+      "The area is πr² = π×9² = 81π cm².",
+      "36π would be the area for radius 6 cm, but the given radius is 9 cm."
     ],
-    "rationale": "A. Incorrect. 18π is inconsistent with the calculation or rule: Area=πr²=81π cm².\n\nB. Incorrect. 81π is inconsistent with the calculation or rule: Area=πr²=81π cm².\n\nC. Correct. Area=πr²=81π cm².\n\nD. Incorrect. 36π is inconsistent with the calculation or rule: Area=πr²=81π cm².",
+    "rationale": "A. Incorrect. 18π cm is the circumference of a circle of radius 9 cm, not the area.\n\nB. Incorrect. 27 is not the square of 9; the formula needs 81.\n\nC. Correct. The area is πr² = π×9² = 81π cm².\n\nD. Incorrect. 36π would be the area for radius 6 cm, but the given radius is 9 cm.",
     "reviewed": false,
     "source": {
       "kind": "original",
