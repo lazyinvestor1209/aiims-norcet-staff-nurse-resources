@@ -2205,7 +2205,8 @@ def verify_ssc_v2_network_and_offline(browser):
             page.goto(base+'exams.html?exam=all&saved=1',wait_until='domcontentloaded')
             expect(page.locator('#saved-page .saved-stem')).to_have_text('Cross-exam saved fixture')
             expect(page.locator('#workspace-startup')).to_have_count(0)
-            assert page.locator('#saved-page .saved-practice-link').evaluate("""a=>{const p=new URL(a.href).searchParams;return p.get('session')==='saved'&&p.get('questionKey')==='fixture-key'}""")
+            assert page.locator('#saved-page .saved-stem').evaluate("""(a,path)=>{const u=new URL(a.href),p=u.searchParams;return !p.has('doc')&&p.has('study')&&!p.get('study').endsWith('.md')&&SarkariPeStudyRoutes.sourceFromURL(u)===path&&p.get('question')==='Cross-exam saved fixture'}""",bank['path'])
+            assert page.locator('#saved-page .saved-practice-link').evaluate("""(a,path)=>{const u=new URL(a.href),p=u.searchParams;return !p.has('doc')&&p.has('study')&&!p.get('study').endsWith('.md')&&SarkariPeStudyRoutes.sourceFromURL(u)===path&&p.get('question')==='Cross-exam saved fixture'&&p.get('session')==='saved'&&p.get('questionKey')==='fixture-key'}""",bank['path'])
             assert requested(urls)==[] and not any(u.split('?')[0].endswith('/study-metrics.json') or u.split('?')[0].endswith('/study-home-metrics.json') for u in urls),urls
             local_history_unchanged();no_overflow(page)
             urls.clear()
@@ -2215,8 +2216,20 @@ def verify_ssc_v2_network_and_offline(browser):
             expect(page.locator('#resume-page .recent-title').filter(has_text=summary['resources'][hidden]['title'])).to_have_count(0)
             expect(page.locator('#workspace-startup')).to_have_count(0)
             assert page.locator('#resume-page .recent-card').evaluate_all("""as=>as.map(a=>new URL(a.href).searchParams.get('attempt')).filter(Boolean).sort()""")==sorted([saved['active'],saved['done']])
+            nursing_link=page.locator('#resume-page .recent-card').filter(has_text=resource['title'])
+            assert nursing_link.evaluate("""(a,path)=>{const u=new URL(a.href),p=u.searchParams;return !p.has('doc')&&p.has('study')&&!p.get('study').endsWith('.md')&&SarkariPeStudyRoutes.sourceFromURL(u)===path}""",bank['path'])
+            # The alias's exact source, not a guessed native URL, is resolved against the built manifest.
+            route_manifest=json.loads((site/'native-nursing-study-routes.json').read_bytes())
+            expected_route=next(route for route,path in route_manifest['routes'].items() if path==bank['path'])
+            assert nursing_link.evaluate("""(a,manifest)=>SarkariPeStudyRoutes.publishedLegacyDestination(a.href,manifest,document.baseURI)?.pathname""",route_manifest)==expected_route
             assert requested(urls)==[] and not any(u.split('?')[0].endswith('/study-metrics.json') for u in urls),urls
             assert sum(u.split('?')[0].endswith('/study-home-metrics.json') for u in urls)==1,urls
+            local_history_unchanged();no_overflow(page)
+            # Home previews reuse the same exact clean links without learner-history writes.
+            page.goto(base+'exams.html?exam=all',wait_until='domcontentloaded')
+            home_link=page.locator('.recent-card').filter(has_text=resource['title'])
+            expect(home_link).to_have_count(1,timeout=30000)
+            assert home_link.evaluate("""(a,path)=>{const u=new URL(a.href),p=u.searchParams;return !p.has('doc')&&p.has('study')&&!p.get('study').endsWith('.md')&&SarkariPeStudyRoutes.sourceFromURL(u)===path}""",bank['path'])
             local_history_unchanged();no_overflow(page)
             print(f'SSC v2 {width}x{height}: metadata-only overview, selected shards, corrupt/missing failure, retry, snapshot-only offline resume/results passed.',flush=True)
 
