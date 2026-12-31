@@ -446,7 +446,7 @@ class SscLandingTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp)
             (site/"ssc-catalog.json").write_text(json.dumps(data), encoding="utf-8")
-            for name in ("sitemap.xml", "exams.html", "editorial.html", "contact.html",
+            for name in ("sitemap.xml", "index.html", "exams.html", "editorial.html", "contact.html",
                          "about.html", "privacy.html", "terms.html", "study-directory.html", "seo-share.png"):
                 (site/name).write_bytes((root/"website"/name).read_bytes())
             builder.build(site, guides_path)
@@ -456,6 +456,8 @@ class SscLandingTest(unittest.TestCase):
             self.assertEqual(first, {p.relative_to(site).as_posix(): p.read_bytes()
                                      for p in (site/"ssc").rglob("*.html")})
             all_html = "".join(x.decode() for x in first.values())
+            self.assertNotIn("study-directory", all_html)
+            self.assertIn('href="./?exam=nursing&amp;library=1"', first["ssc/index.html"].decode())
             self.assertEqual(all_html.count('class="study-example"'), 0)
             self.assertNotIn("source-cache", all_html)
             self.assertNotIn("github.com/", all_html)
