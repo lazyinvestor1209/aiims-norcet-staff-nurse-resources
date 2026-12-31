@@ -3,9 +3,11 @@
  'use strict';
  const anchor=Date.parse('2026-12-31T11:00:00+05:30'),windowMs=48*60*60*1000;
  // Explicit reviewed published identities; never auto-select held or future inventory.
+ // One-time archive redistribution: previous slots 010–013/09–12 are immutable;
+ // only eligible already-published earlier mocks are appended in numeric order.
  const groups=Object.freeze({
-  'norcet-mains-practice':Object.freeze(['mock-010','mock-011','mock-012','mock-013']),
-  'cgl-2026-tier1':Object.freeze(['cgl-2026-tier1-mock-09','cgl-2026-tier1-mock-10','cgl-2026-tier1-mock-11','cgl-2026-tier1-mock-12']),
+  'norcet-mains-practice':Object.freeze(['mock-010','mock-011','mock-012','mock-013','mock-005','mock-006','mock-007','mock-008','mock-009']),
+  'cgl-2026-tier1':Object.freeze(['cgl-2026-tier1-mock-09','cgl-2026-tier1-mock-10','cgl-2026-tier1-mock-11','cgl-2026-tier1-mock-12','cgl-2026-tier1-mock-05','cgl-2026-tier1-mock-06','cgl-2026-tier1-mock-07','cgl-2026-tier1-mock-08']),
   'chsl-2026-tier1':Object.freeze(['chsl-2026-tier1-mock-05','chsl-2026-tier1-mock-06','chsl-2026-tier1-mock-07']),
   'mts-2025-cbe':Object.freeze(['mts-2025-cbe-mock-03'])
  });
