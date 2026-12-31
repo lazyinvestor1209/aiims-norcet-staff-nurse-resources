@@ -235,31 +235,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q008",
       "chapter": "Community-Health-Nursing",
-      "topic": "Limits of vaccine vial monitor",
+      "topic": "NCDC mosquito-vector virus detection laboratory",
       "difficulty": "Easy",
-      "scenario": false,
+      "scenario": true,
       "origin": "original-practice",
-      "stem": "At a rural immunisation store, staff review why a vaccine vial monitor is used. Which exposure does this indicator primarily track?",
+      "stem": "During a dengue-risk investigation, an entomology team sends collected mosquito vectors for molecular testing to the NCDC Virus Antigen Detection Laboratory. Which pathogens are described as targets of that laboratory's mosquito-vector RT-PCR work?",
       "options": {
-        "A": "Bacterial growth in the syringe",
-        "B": "Cumulative heat exposure",
-        "C": "The number of doses withdrawn",
-        "D": "The concentration of disinfectant in the refrigerator"
+        "A": "Only soil-transmitted intestinal worms",
+        "B": "Dengue, chikungunya and Zika viruses",
+        "C": "Only Mycobacterium tuberculosis",
+        "D": "Hepatitis B and C viruses exclusively"
       },
       "answer": "B",
       "rationales": {
-        "A": "It does not test the sterility of equipment.",
-        "B": "The monitor changes gradually in response to heat over time. It indicates cumulative heat exposure rather than every type of vaccine damage.",
-        "C": "It has no mechanism for counting withdrawn doses.",
-        "D": "It does not measure disinfectant concentration."
+        "A": "Soil-transmitted helminths are not the mosquito-virus detection targets described.",
+        "B": "The NCDC centre describes molecular testing of mosquito vectors for dengue, chikungunya and Zika virus surveillance.",
+        "C": "Tuberculosis is not among these mosquito-vector virus targets.",
+        "D": "The named vector surveillance system investigates the listed arboviruses rather than these bloodborne hepatitis viruses."
       },
       "references": [
         {
-          "sourceId": "vvm",
-          "url": "https://www.who.int/publications/m/item/vaccine-vial-monitor",
-          "title": "WHO Vaccine Vial Monitor technical document",
-          "date": "2021-06-21",
-          "scope": "Cumulative heat exposure indicator",
+          "sourceId": "ncdc-vad-lab",
+          "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CMEVM.php",
+          "title": "NCDC Centre for Medical Entomology and Vector Management",
+          "date": "undated",
+          "scope": "Virus Antigen Detection Laboratory mosquito-vector molecular testing targets",
           "checked": "2026-12-31"
         }
       ]
@@ -907,39 +907,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q029",
       "chapter": "Emergency-and-Critical-Care-Nursing",
-      "topic": "Increasing airway threat following trauma",
+      "topic": "Swallowing symptoms during neck trauma assessment",
       "difficulty": "Medium",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Following an injury, a patient who was initially speaking clearly develops increasing neck swelling and a new hoarse voice. What is the priority of this change?",
+      "stem": "A stable trauma patient has completed initial airway and circulation assessment. During the skilled secondary neck examination, the patient reports new pain and difficulty swallowing. Which additional injury should this finding raise concern for?",
       "options": {
-        "A": "Assume the airway is safe because the patient is still making sounds",
-        "B": "Prioritise a detailed history of previous injuries before reassessment",
-        "C": "Treat it as a potentially worsening airway problem and promptly obtain skilled airway support",
-        "D": "Offer oral fluids to see whether swallowing improves"
+        "C": "Possible oesophageal injury needs assessment",
+        "A": "This proves that the cervical spine is free from injury",
+        "B": "This is diagnostic of a pelvic fracture",
+        "D": "This finding rules out an internal injury"
       },
       "answer": "C",
       "rationales": {
-        "A": "The ability to phonate does not guarantee continued airway patency.",
-        "B": "A detailed history must not delay assessment of a time-sensitive airway threat.",
-        "C": "Expanding neck swelling and voice change may signal developing airway obstruction. Timely reassessment and trained support are essential.",
-        "D": "Oral intake may be unsafe and does not resolve swelling."
+        "C": "The Victorian trauma secondary survey identifies pain or difficulty swallowing as a finding that raises suspicion for oesophageal injury. It warrants clinical assessment while maintaining trauma precautions.",
+        "A": "Swallowing symptoms cannot clear the cervical spine.",
+        "B": "Swallowing difficulty does not identify a pelvic fracture.",
+        "D": "A new swallowing symptom may be a sign of an internal injury rather than excluding it."
       },
       "references": [
         {
-          "sourceId": "trauma",
-          "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=49",
-          "title": "WHO-ICRC Basic Emergency Care participant workbook",
-          "date": "2018",
-          "scope": "Trauma primary survey and threats to airway",
-          "checked": "2026-12-31"
-        },
-        {
-          "sourceId": "becAirway",
-          "url": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=30",
-          "title": "WHO-ICRC Basic Emergency Care participant workbook",
-          "date": "2018",
-          "scope": "Airway assessment: neck swelling and voice change",
+          "sourceId": "victoria-trauma-oesophagus",
+          "url": "https://trauma.reach.vic.gov.au/specialist/early-trauma-care/secondary-survey/",
+          "title": "Victorian State Trauma System: Secondary Survey",
+          "date": "2024",
+          "scope": "Neck examination, oesophageal injury may be suspected with pain or difficulty swallowing",
           "checked": "2026-12-31"
         }
       ]

@@ -22,11 +22,13 @@
   "replacementPassPreliminary": [
     1,
     5,
+    8,
     14,
     22,
     23,
     26,
     27,
+    29,
     30,
     32,
     44,
@@ -128,10 +130,8 @@
   ],
   "reviewerAttention": [
     4,
-    8,
     15,
     21,
-    29,
     34,
     48,
     52,
@@ -184,5 +184,26 @@
       }
     ],
     "errors": []
+  },
+  "additionalTargetedChecks": [
+    {
+      "number": 8,
+      "reason": "Direct VVM objective found in canonical Infection-Control-and-Microbiology MCQ #23. Replaced by NCDC mosquito-virus molecular surveillance after two other candidates were rejected as existing objectives."
+    },
+    {
+      "number": 29,
+      "reason": "Targeted keyword search found blunt neck injury hoarseness prompt in Emergency and Critical Care MCQ 13. Replacement instead tests oesophageal injury suspicion with swallowing symptoms, distinct from laryngeal examination precaution."
+    }
+  ],
+  "authorArithmeticRechecks": {
+    "4": "750mL ×154 mmol/L +250mL ×98 mmol/L =140 mmol",
+    "64": "80/170=47.06%; 400/450=88.89%; sensitivity and specificity unchanged",
+    "65": "DE=1+(20-1)*0.05=1.95, ceil(195/20)=10 clinics",
+    "66": "SV 70/80 mL, both 5.6 L/min, EF 50%/66.67%",
+    "70": "BMI 51/1.7²=17.65; weight loss 7/58=12.07%; Y BMI 21.11 and loss 2/63=3.17%",
+    "79": "Series sensitivity 0.9*0.8=.72; specificity 1-(.1*.2)=.98",
+    "147": "A 20 and B 10 per1,000; IRR2; pooled10/800=12.5 per1,000",
+    "149": "Pooled 18/300 vs 6/300; ARI .04; NNH25",
+    "155": "(180-.75*120)/.25=360 per100,000"
   }
 }
