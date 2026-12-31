@@ -310,6 +310,8 @@
         "reel.mp4": "749373c5fea4583342540365fdf17e7f6007a4a5df064a4f15cf6e419c26a5da"
       },
       "kind": "mcq_reel",
+      "media_commit": "31c45972faf1e6b8347ecf2cd1d837380d3c1260",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-0600",
       "questions": [
         "gk-polity-7",
         "gk-030"
