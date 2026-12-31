@@ -198,33 +198,34 @@
  function drawCatalog(){
   initMockNav();
   stopCalendar?.();stopCalendar=null;if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
-  const rank=window.SarkariPeExamInstructions?.rankNotice?.();if(rank)catalog.append(rank);
+  const rank=window.SarkariPeExamInstructions?.rankNotice?.();
   const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NURSING':'EXAM PRACTICE';if(!nativeGuide)document.title=(seriesLabel()==='NORCET'?(registryAPI?.cycleConfig?.norcet?.name||'NORCET')+' mock test series':'Full mock test series')+' · JustMockAI';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
   const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160),allMains=mains.length===list.length;
   const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');
-  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','FREE MOCK TESTS · '+(registryAPI?.preparationLabel?.('nursing')||'Independent preparation').toUpperCase(),'eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Stage II is the nursing mains exam · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
+  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span',(registryAPI?.preparationLabel?.('nursing')||'Independent preparation')+' · Free mock tests','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?mains.length+' published full mocks':list.length+' published mocks','muted'));ready.append(profileTitle);
   const metrics=node('div',undefined,'overview-metrics');
   const p=mains.length?series.profiles[mains[0].profile]:null;
   if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Exam duration'],[String(p.sections)+' × '+p.sectionQuestions,'Sections'],[Math.abs(p.penalty-1/3)<1e-9?'−⅓':String(-Math.abs(p.penalty)),'Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
   ready.append(metrics);
   if(mains.length&&registryAPI?.cycleConfig){const c=registryAPI.cycleConfig.norcet,dates=node('p',undefined,'muted');const fmt=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});const countdown=node('span');countdown.id='norcet-cycle-countdown';dates.append(document.createTextNode('Tentative AIIMS calendar: Prelims '+fmt(c.prelims)+' · Mains '+fmt(c.mains)),countdown,document.createTextNode('. '));const official=node('a','Official calendar');official.href=c.calendar;official.target='_blank';official.rel='noopener noreferrer';dates.append(official);ready.append(dates);}
-  if(mains.length)ready.append(node('p','Independent practice using the reviewed NORCET-11 pattern; check the NORCET-12 official notice for any changes.','muted'));
+  const context=node('div',undefined,'practice-series-context');context.append(node('p',mains.length?'Independent practice based on NORCET-11. Check the next official notice. 48-hour windows; past mocks stay open.':'Independent 48-hour practice windows; past mocks stay open.','muted'));if(rank){rank.querySelector('.exam-rank-copy')?.remove();context.append(rank)}
   const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Regular practice allows free navigation between all sections. Strict simulation follows the official section limits. '+(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving alone does not pause the timer. In flexible practice, Pause Timer freezes time until you resume. Strict simulation never pauses. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
   if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(node('p','Stage I (Prelims) is a qualifying exam: 100 questions in 90 minutes (80 nursing + 20 general knowledge and aptitude). Stage II (Mains) tests nursing knowledge and clinical application: 160 questions in 180 minutes.','muted'),source)}
-  ready.append(rules);catalog.append(ready);refreshCycleCountdown();
+  ready.append(context,rules);catalog.append(ready);refreshCycleCountdown();
   const explore=node('nav',undefined,'master-chapter-actions');explore.setAttribute('aria-label','Chapter-wise study');
   for(const [name,href,count,unit] of [['Chapter-wise Mock Tests','./nursing-progress/mocks/',chapterStudyInventory?.chapterMockPaths?.length,'chapter mock tests'],['Practice Questions by Chapter','./nursing-progress/practice/',chapterStudyInventory?.practiceCount,'unique answerable questions']]){
    const a=node('a',undefined,'master-chapter-action studio-action');a.href=href;a.append(node('strong',name),node('small',Number.isSafeInteger(count)?count.toLocaleString('en-IN')+' '+unit:'Count temporarily unavailable','muted'));explore.append(a);
   }catalog.append(explore);
 
-  if(!calendar)catalog.append(node('p','Practice calendar unavailable. Refresh this page to start a new attempt. Existing attempts and results remain accessible.','muted'));
+  if(!calendar)catalog.append(node('p','Practice calendar unavailable. Refresh before starting a new test.','muted'));
   const scheduled=calendar?calendar.partition(list,r=>[r.profile,paperId(r)]):{live:[],upcoming:[],past:list.map(record=>({record}))},past=scheduled.past.map(x=>x.record);
   const featured=node('section',undefined,'weekly-feature practice-schedule-section');featured.setAttribute('aria-label','Current mock tests');
-  const weeklyHeading=node('div',undefined,'catalog-heading weekly-heading'),weeklyTitle=node('h2','Live mock tests');weeklyHeading.append(weeklyTitle);featured.append(weeklyHeading,node('p','Independent 48-hour practice windows. No official ranking. Past papers remain open for practice.','muted'));
+  const heading=(title,count,extra='')=>{const row=node('div',undefined,'catalog-heading practice-section-heading '+extra),chip=node('span',String(count),'practice-section-count');row.append(node('h2',title),chip);return {row,chip}};
+  const liveTitle=heading('Live mock tests',scheduled.live.length,'weekly-heading');featured.append(liveTitle.row);
   const featuredGrid=window.SarkariPeExamInstructions?.seriesGrid?.('cards weekly-card-grid')||node('div',undefined,'cards weekly-card-grid');featured.append(featuredGrid);catalog.append(featured);
   if(!scheduled.live.length)featuredGrid.append(node('p','No live practice window right now. You can practise past mocks below.','muted'));
-  const upcomingSection=node('section',undefined,'practice-schedule-section'),upcomingGrid=window.SarkariPeExamInstructions?.seriesGrid?.('cards')||node('div',undefined,'cards');upcomingSection.dataset.scheduledUpcoming='true';upcomingSection.append(node('h2','Upcoming mock tests'),upcomingGrid);catalog.append(upcomingSection);upcomingSection.hidden=!scheduled.upcoming.length;
-  const head=node('div',undefined,'catalog-heading'),pastCount=node('span',past.length+' available','count-chip');head.append(node('h2','Past mocks'),pastCount);catalog.append(head);
+  const upcomingSection=node('section',undefined,'practice-schedule-section'),upcomingGrid=window.SarkariPeExamInstructions?.seriesGrid?.('cards')||node('div',undefined,'cards');upcomingSection.dataset.scheduledUpcoming='true';const upcomingTitle=heading('Upcoming mock tests',scheduled.upcoming.length);upcomingSection.append(upcomingTitle.row,upcomingGrid);catalog.append(upcomingSection);upcomingSection.hidden=!scheduled.upcoming.length;
+  const pastTitle=heading('Past mocks',past.length),pastCount=pastTitle.chip;catalog.append(pastTitle.row);
   const grid=window.SarkariPeExamInstructions?.seriesGrid?.('cards')||node('div',undefined,'cards');catalog.append(grid);
   if(!past.length)grid.append(node('p','More practice papers will appear here when published.','muted'));
   const releasedCards=[];
@@ -237,7 +238,7 @@
    const card=frame?.card||node('article',undefined,'card');card.dataset.paper=r.path;if(archived)card.dataset.archived='true';
    if(!frame){const cardHead=node('div',undefined,'card-heading'),state=node('span',stateLabel,stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'))}
    const locked=!archived&&(!calendar||!paperId(r)||slotFor(r)?.phase==='upcoming');
-   if(!archived){card.append(node('p',(registryAPI?.preparationLabel?.('nursing')||'Independent preparation')+' · Free practice','card-meta muted'));if(calendar)card.append(calendar.badge(document,r.profile,paperId(r)));if(locked)card.append(node('p','Locked for new attempts until the start time. Existing attempts and saved results remain available.','practice-window-lock'));}
+   if(!archived&&calendar)card.append(calendar.badge(document,r.profile,paperId(r)));
     if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=frame?.actions||node('div',undefined,'buttons');let regularPrimary=null;
    if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View past attempt',()=>open(r,'resume'),'primary'));
@@ -263,7 +264,9 @@
     for(const {record,card} of releasedCards)card.hidden=!difficultyUI.mockDifficultyMatches(record,level);
     featured.hidden=level!=='all'&&!scheduled.live.some(({record})=>difficultyUI.mockDifficultyMatches(record,level));
     upcomingSection.hidden=!scheduled.upcoming.some(({record})=>difficultyUI.mockDifficultyMatches(record,level));
-    const visible=past.filter(r=>difficultyUI.mockDifficultyMatches(r,level)).length;pastCount.textContent=visible+' available';empty.hidden=level==='all'||visible>0;
+    const count=rows=>rows.filter(({record})=>difficultyUI.mockDifficultyMatches(record,level)).length;
+    liveTitle.chip.textContent=String(count(scheduled.live));upcomingTitle.chip.textContent=String(count(scheduled.upcoming));
+    const visible=past.filter(r=>difficultyUI.mockDifficultyMatches(r,level)).length;pastCount.textContent=String(visible);empty.hidden=level==='all'||visible>0;
    });catalog.insertBefore(filter,featured);
   }
   const archiveRows=(Array.isArray(series.archives)?series.archives:[]).filter(r=>r.archived===true&&safePath(r.path)&&(hasArchivedAttempt(r)||linkedPaper===r.path));

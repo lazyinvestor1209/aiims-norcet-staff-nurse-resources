@@ -138,8 +138,6 @@
     cards.append(box);
    }chapterMocks.append(cards);
   }
-  const calendar=root.SarkariPePracticeSchedule;
-  function scheduleRows(item){const row=rows.find(x=>x.f.id===item.family);if(item.family==='nursing')return (row?.data?.masterSeries?.records||[]).filter(r=>r.profile===item.id&&r.scoreable===item.questions).map(r=>({group:item.id,id:root.SarkariPeExams?.masterPublicId(r)}));return (row?.catalog?.mocks||[]).filter(r=>r.seriesId===item.id&&r.profileId===item.id).map(r=>({group:item.id,id:r.id}));}
   function card(item){
    const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
    const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity,state);
@@ -152,7 +150,6 @@
    if(finite(item.minutes)!==null)facts.append(metric(String(item.minutes)+' min','Time'));
    if(finite(item.questions)!==null&&finite(item.correctMarks)!==null)facts.append(metric(String(item.questions*item.correctMarks),'Max Marks'));
    a.append(facts);
-   if(calendar){const scheduled=scheduleRows(item),states=calendar.partition(scheduled,r=>[r.group,r.id]);for(const list of [states.live,states.upcoming])if(list.length){const first=list[0].record;a.append(calendar.badge(doc,first.group,first.id));}if(states.live.length||states.upcoming.length)a.append(n('p',states.past.length+' past mocks open for practice · '+states.upcoming.length+' upcoming','muted'));}
    if(finite(item.correctMarks)!==null&&item.groupedMarking)a.append(n('p','+'+item.correctMarks+' correct · '+item.groupedMarking,'ts-marking muted'));else if(finite(item.correctMarks)!==null&&typeof item.penalty==='number')a.append(n('p','+'+item.correctMarks+' correct · '+(item.penalty===0?'No negative marking':'−'+formatPenalty(item.penalty)+' wrong'),'ts-marking muted'));
    const actions=n('div','','ts-actions');
    let open=null;if(item.status==='available'&&item.href){open=link('Open Series ›',item.href,'ts-open');open.setAttribute('aria-describedby',title.id);actions.append(open)}
@@ -174,7 +171,7 @@
    else for(const item of shown)grid.append(card(item));
    drawUpcoming(term);drawChapterMocks(term);
   }
-  search.addEventListener('input',draw);surface.replaceChildren(section);draw();calendar?.watch(section,draw);return true;
+  search.addEventListener('input',draw);surface.replaceChildren(section);draw();return true;
  }
  const api=Object.freeze({model,render,familyIcon,chapterMockCount});
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SarkariPeTestCatalog=api;

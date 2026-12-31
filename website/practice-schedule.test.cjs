@@ -20,7 +20,9 @@ for(const [group,ids] of Object.entries(C.groups)){
 assert.equal(C.state('not-published','anything',a).scheduled,false);
 assert.equal(C.state('norcet-mains-practice','mock-001',a).phase,'past');
 assert.match(C.description(C.state('norcet-mains-practice','mock-011',a),a),/Starts in 2d.*2 Jan 2027.*IST/);
-assert.match(C.description(C.state('norcet-mains-practice','mock-010',a),a),/Ends in 2d.*2 Jan 2027.*IST/);
+assert.match(C.description(C.state('norcet-mains-practice','mock-010',a),a),/Ends in 2d 00h 00m 00s.*2 Jan 2027.*IST/);
+assert.match(C.description(C.state('norcet-mains-practice','mock-011',a+1000),a+1000),/Starts in 1d 23h 59m 59s.*2 Jan 2027.*IST/);
+assert.match(C.description(C.state('norcet-mains-practice','mock-010',a+w-1),a+w-1),/Ends in 0m 01s/);
 const root=__dirname,metrics=JSON.parse(fs.readFileSync(path.join(root,'study-metrics.json'))),ssc=JSON.parse(fs.readFileSync(path.join(root,'ssc-catalog.json')));
 const groups=new Map();
 for(const r of metrics.masterSeries.records){const id=r.profile==='norcet-mains-practice'?'mock-'+String(r.number).padStart(3,'0'):'prelims-mock-'+String(r.number).padStart(3,'0');if(!groups.has(r.profile))groups.set(r.profile,[]);groups.get(r.profile).push({id,group:r.profile});}

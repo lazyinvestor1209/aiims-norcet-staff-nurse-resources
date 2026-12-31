@@ -29,11 +29,13 @@ def rank_notice(page):
     expect(notice).to_have_count(1,timeout=30000)
     expect(notice).to_be_visible()
     expect(notice.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
-    expect(notice.locator(".exam-rank-copy")).to_have_text("National ranks and leaderboards are not available yet.")
+    compact=notice.evaluate("e=>Boolean(e.closest('.practice-series-context'))")
+    if compact: expect(notice.locator(".exam-rank-copy")).to_have_count(0)
+    else: expect(notice.locator(".exam-rank-copy")).to_have_text("National ranks and leaderboards are not available yet.")
     expect(notice.locator("a,button,input,[tabindex]")).to_have_count(0)
     box=notice.evaluate("""e=>{
-      const r=e.getBoundingClientRect(),label=e.querySelector('.exam-rank-label'),copy=e.querySelector('.exam-rank-copy'),a=label.getBoundingClientRect(),b=copy.getBoundingClientRect(),s=getComputedStyle(e);
-      return {fit:r.left>=-2&&r.right<=innerWidth+2&&a.left>=r.left&&a.right<=r.right&&b.left>=r.left&&b.right<=r.right,
+      const r=e.getBoundingClientRect(),label=e.querySelector('.exam-rank-label'),copy=e.querySelector('.exam-rank-copy'),a=label.getBoundingClientRect(),b=copy?.getBoundingClientRect(),s=getComputedStyle(e);
+      return {fit:r.left>=-2&&r.right<=innerWidth+2&&a.left>=r.left&&a.right<=r.right&&(!b||b.left>=r.left&&b.right<=r.right),
               ink:s.color,paper:s.backgroundColor,label:getComputedStyle(label).color,labelBg:getComputedStyle(label).backgroundColor};
     }""")
     assert box["fit"] and box["ink"]!=box["paper"] and box["label"]!=box["labelBg"],(page.url,box)
@@ -157,6 +159,7 @@ try:
                 expect(reviewed.locator("svg")).to_have_attribute("aria-hidden","true")
                 difficulty_filter=page.get_by_label("Mock difficulty",exact=True)
                 expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
+                assert page.locator(".ssc-mock-series>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return c.right<=s.left+1&&s.width<e.clientWidth&&s.height>=44}")
                 difficulty_filter.select_option("L3")
                 assert page.locator(".ssc-mock-series-card:visible").count()>=1
                 assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=L3])").count()==0
@@ -177,7 +180,9 @@ try:
                     expect(exact.locator(".practice-window")).to_have_attribute("data-practice-phase",scheduled[m["id"]])
                     if scheduled[m["id"]]=="upcoming":
                         expect(exact.get_by_role("link",name="Open Mock Test",exact=True)).to_have_count(0)
-                        expect(exact.locator(".practice-window-lock")).to_be_visible()
+                        expect(exact.locator(".practice-window-status")).to_have_text("Locked")
+                        expect(exact.locator(".practice-lock-icon")).to_be_visible()
+                        expect(exact.locator(".practice-window-lock")).to_have_count(0)
                     else:
                         expect(exact.get_by_role("link",name="Open Mock Test",exact=True)).to_have_count(1)
                 expect(actions).to_have_count(sum(phase!="upcoming" for phase in scheduled.values()))

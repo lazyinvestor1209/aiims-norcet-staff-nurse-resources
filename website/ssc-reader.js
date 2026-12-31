@@ -245,9 +245,9 @@ function mountMock(host,data,mockId,storage,options={}){
   // Keep the button and watched badge in the same phase even if instructions
   // reject a clock change before the next calendar tick has observed it.
   const now=Date.now(),slot=calendar?.state(m.profileId,m.id,now),allowed=Boolean(slot&&slot.phase!=='upcoming');
-  start.disabled=historyState().blockedNewSaves||!allowed;lockNote.hidden=allowed;
-  lockNote.textContent=calendar?'New attempts are locked until the scheduled start time. Saved attempts remain accessible.':'Practice calendar unavailable. Refresh before starting a new attempt.';
-  if(scheduleBadge&&slot){scheduleBadge.dataset.practicePhase=slot.phase;scheduleBadge.textContent=calendar.description(slot,now);}
+  start.disabled=historyState().blockedNewSaves||!allowed;lockNote.hidden=Boolean(calendar);
+  lockNote.textContent=calendar?'':'Practice calendar unavailable. Refresh before starting a new test.';
+  if(scheduleBadge&&slot)calendar.refreshBadge(scheduleBadge,now);
  }
  refreshLock();
  const previous=saved.filter(a=>a.mockId===mockId&&checkAttempt(a)).sort((a,b)=>(b.startedAt||0)-(a.startedAt||0)).find(a=>a.completedAt===null);
