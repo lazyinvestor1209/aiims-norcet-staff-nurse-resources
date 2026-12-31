@@ -99,7 +99,11 @@ def check(browser,width,baseline):
             return lambda:page.locator(f'.studio-nav a[title="{title}"]').click()
         for title,selector,query in [("My Progress","#progress-filter-toggle","progress=1"),("Metrics","#metrics-totals","metrics=1"),("Library","#chapters .chapter","library=1")]:
             hit,timing,ms=traffic(page,server,label+" Nursing "+title,nav(title),selector)
-            assert query in page.url and "exam=ssc" not in page.url
+            if title=="Library":
+                destination=urlsplit(page.url)
+                assert destination.path=="/nursing/" and not destination.query and not destination.fragment, page.url
+            else:
+                assert query in page.url and "exam=ssc" not in page.url
             if baseline:
                 # Unfingerprinted root scripts/styles must actually revalidate.
                 assert "/studio.js" in hit and "/styles.css" in hit,hit
@@ -114,6 +118,7 @@ def check(browser,width,baseline):
             assert any(r["path"].endswith("/studio.css") and r["size"]==0 for r in timing["hashed"]),timing
             assert not any(k.endswith("/studio.css") for k in hit),hit
         hit,timing,ms=traffic(page,server,label+" Nursing Library return",nav("Library"),"#chapters .chapter")
+        assert urlsplit(page.url).path=="/nursing/" and not urlsplit(page.url).query, page.url
         if not baseline:
             assert not any(k.startswith("/_static/") for k in hit),hit
         # Same origin, genuinely changed family: only never-before-loaded hashed
