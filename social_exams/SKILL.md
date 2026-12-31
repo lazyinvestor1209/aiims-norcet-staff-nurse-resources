@@ -3,7 +3,20 @@
 Target the existing immutable Exams Instagram account only. Its legacy profile is **@sarkaripe.exams**, and the approved rename is **@justmockai.exams**; the new username is accepted only for the same pinned numeric Graph ID. Offline previews intentionally retain the old handle; live posts use the exact username verified by Meta before rendering, and recheck it before reserve and intent. Do not modify Nursing automation, templates, credentials,
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
-## Owner-approved daily schedule (IST)
+## Latest owner-approved common schedule (date-bound schedule-only bridge)
+
+Exactly three Reels and one carousel, four posts daily per account, at identical IST times:
+
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Reviewed MCQ Reel | 00:30 |
+| 10:00 | Original six-slide concept carousel (+ promo) | 04:30 |
+| 16:00 | Reviewed MCQ Reel | 10:30 |
+| 20:00 | Reviewed concept Reel | 14:30 |
+
+The date-effective schedule-only epoch is 2027-01-01 IST; move it forward as a whole day if the exact native gates, CI and coordinated backup are not ready before the first 06:00 slot. No 07/13/14/18/22 slots on new-profile dates. Historical 31-Dec and earlier dates keep their original nominal formats, owner recovery routes/keys, state history and approved waivers. Existing verified legacy renderers produce both MCQ Reels and the 20:00 concept Reel; 10:00 stays a static six-slide teaching carousel. This bridge deliberately makes no new voice calls, provider changes, Meta disclosure changes, or publication retry. All existing account-ID, locked owner, write-ahead reservation/intent and deduplication gates remain mandatory. If the independent Worker still has old source pins, it must fail closed; ChatGPT's separately coordinated backup may use only exact new nominal slots after verified release. The separately held narrated rollout retains the owner's permanent requirements: the same stock Gemini Flash-Lite TTS Kore Indian female voice, English question/options followed by clear simple Hindi explanations, 15-second solving countdown with quiet original tick only during countdown, second challenge answer never revealed, reviewed accurate content, one natural relevant CTA. It requires actual separate free project isolation, Pacific daily quota proof, durable reservations and a supported explicit Meta AI-audio disclosure field plus caption before activation. No paid fallback, voice substitution, or silent downgrade after that activation. The static carousel may use soft original or rights-cleared music only through a verified supported mechanism; never invent API fields or replace it with video.
+
+## Historical 31-Dec schedule (IST)
 The date-bound six-slot plan is effective **31 December 2026 IST or later, only after
 coordinated verified release**. If the release misses this cutover, revise the
 effective date in the schedule, event gates and all fallback registries together
@@ -141,3 +154,5 @@ ledger state manually before enabling more posts. Reverify credential access aft
   question and all options large, strongly contrasting and within mobile-safe zones.
 - Do not change publishing schedule, credentials, owner gates, ledgers, question
   identities, recovery controls, duplicate prevention, approved JustMockAI brand colours or audio source.
+
+For timely, source-verified in-scope news only, a separately reviewed selector may replace the planned MCQ Reel at one nominal slot (never add a post): Nursing only staff nurse/NORCET/state nursing; Exams only SSC/RRB/Banking and eligible related exams. Do not claim viral/trending status without evidence. No live news override until reviewed; current schedule remains unchanged.

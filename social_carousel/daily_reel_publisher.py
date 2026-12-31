@@ -27,7 +27,7 @@ from verified_pyq import ROWS as RESERVED_PYQ
 from reel_test_publisher import (check_mp4_layout,check_checkout,verify_public_media,
                                  build_reel,verified_reel_permalink,MAX_VIDEO,MAX_COVER,FILES)
 from daily_reel_event import REPOSITORY,TZ,FIRST_DAY,event_trigger
-from schedule_profile import SCHEDULE_CUTOVER,carousel_hours,reel_hours,requires_pair
+from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,carousel_hours,reel_hours,reel_kind,requires_pair
 
 AUDIO_DESCRIPTOR="Original programmed soft tonal mallet/piano harmony, two crisp accelerating countdowns, one bright answer reveal and gentle promotional outro; no sampled music, noise or rain"
 PRIOR_TEST="reel-test-2026-12-28"
@@ -319,7 +319,8 @@ def gemini_draft(anchor,ledger,bank,required=False):
 
 def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False):
     if hour not in reel_hours(day): raise RuntimeError("Unknown Reel slot for nominal date.")
-    if hour==22:
+    kind=reel_kind(day,hour)
+    if kind=="concept_reel":
         from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS,preflight_concept
         from gemini_concept import render_or_fallback
         lesson=select_concept_reel(root,ledger,day)
@@ -336,7 +337,7 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     case_selected=False
     if requires_pair(day,hour):
         parent_key,parent,selected=paired_parent(ledger,day,bank)
-    elif day>=SCHEDULE_CUTOVER and hour==18:
+    elif kind=="clinical_mcq_reel":
         # Prefer an existing genuinely scenario-worded source-bound Easy
         # fact; no unreviewed clinical scenarios or fabricated case labels.
         cases=[q for q in candidates(root,ledger)
@@ -463,7 +464,7 @@ def main():
     ap.add_argument("--preview-all",type=Path)
     ap.add_argument("--verify-gemini",type=Path,help="Read-only live API + reviewed Reel preview; never publish")
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
-    ap.add_argument("--gemini-slot",type=int,choices=(20,22),default=20,help="Manual verification only: MCQ or concept Reel")
+    ap.add_argument("--gemini-slot",type=int,choices=(6,16,18,20,22),default=6,help="Manual verification only: MCQ or concept Reel (nominal date gate applies)")
     opts=ap.parse_args()
     if opts.verify_gemini:
         if opts.preview_all or opts.date is not None:
