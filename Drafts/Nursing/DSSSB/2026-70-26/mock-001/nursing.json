@@ -4746,7 +4746,7 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A person with eyes closed senses an elevator starting to move upward. Which inner ear structures detect this change in straight-line motion?",
+        "text": "A person with eyes closed senses an elevator starting to move upward. Which group of inner-ear sensory organs detects this linear acceleration?",
         "options": [
           "Cochlear hair cells for hearing",
           "The auditory ossicles",
@@ -4757,12 +4757,12 @@
           "The cochlea transduces sound, rather than this acceleration.",
           "The ossicles transmit sound vibration.",
           "The eardrum vibrates in response to sound pressure.",
-          "The otolith organs detect linear acceleration and head orientation relative to gravity."
+          "The otolith organs detect linear acceleration and head orientation relative to gravity; the saccule is particularly sensitive to vertical acceleration."
         ],
-        "rationale": "A. Incorrect: The cochlea transduces sound, rather than this acceleration.\n\nB. Incorrect: The ossicles transmit sound vibration.\n\nC. Incorrect: The eardrum vibrates in response to sound pressure.\n\nD. Correct: The otolith organs detect linear acceleration and head orientation relative to gravity."
+        "rationale": "A. Incorrect: The cochlea transduces sound, rather than this acceleration.\n\nB. Incorrect: The ossicles transmit sound vibration.\n\nC. Incorrect: The eardrum vibrates in response to sound pressure.\n\nD. Correct: The otolith organs detect linear acceleration and head orientation relative to gravity; the saccule is particularly sensitive to vertical acceleration."
       },
       "hi": {
-        "text": "आंखें बंद रखने पर भी व्यक्ति को लिफ्ट ऊपर चलना शुरू करने का अनुभव होता है। सीधी दिशा में गति के इस बदलाव को अंदरूनी कान का कौन-सा भाग पहचानता है?",
+        "text": "आंखें बंद रखने पर भी व्यक्ति को लिफ्ट ऊपर चलना शुरू करने का अनुभव होता है। सीधी दिशा में इस त्वरण को अंदरूनी कान के अंगों का कौन-सा समूह पहचानता है?",
         "options": [
           "सुनने के लिए कॉक्लिया की हेयर कोशिकाएं",
           "मध्य कान की छोटी हड्डियां",
@@ -4773,9 +4773,9 @@
           "कॉक्लिया ध्वनि को पहचानता है, यह त्वरण उसका काम नहीं।",
           "छोटी हड्डियां ध्वनि के कंपन आगे पहुंचाती हैं।",
           "कान का पर्दा ध्वनि के दबाव से कंपन करता है।",
-          "ओटोलिथ अंग सीधी दिशा में त्वरण तथा गुरुत्व के सापेक्ष सिर की स्थिति पहचानते हैं।"
+          "ओटोलिथ अंग सीधी दिशा में त्वरण तथा गुरुत्व के सापेक्ष सिर की स्थिति पहचानते हैं; सैक्यूल खास तौर पर ऊपर-नीचे के त्वरण को पहचानता है।"
         ],
-        "rationale": "A. गलत। कॉक्लिया ध्वनि को पहचानता है, यह त्वरण उसका काम नहीं।\n\nB. गलत। छोटी हड्डियां ध्वनि के कंपन आगे पहुंचाती हैं।\n\nC. गलत। कान का पर्दा ध्वनि के दबाव से कंपन करता है।\n\nD. सही। ओटोलिथ अंग सीधी दिशा में त्वरण तथा गुरुत्व के सापेक्ष सिर की स्थिति पहचानते हैं।"
+        "rationale": "A. गलत। कॉक्लिया ध्वनि को पहचानता है, यह त्वरण उसका काम नहीं।\n\nB. गलत। छोटी हड्डियां ध्वनि के कंपन आगे पहुंचाती हैं।\n\nC. गलत। कान का पर्दा ध्वनि के दबाव से कंपन करता है।\n\nD. सही। ओटोलिथ अंग सीधी दिशा में त्वरण तथा गुरुत्व के सापेक्ष सिर की स्थिति पहचानते हैं; सैक्यूल खास तौर पर ऊपर-नीचे के त्वरण को पहचानता है।"
       }
     },
     "source": {
@@ -5010,7 +5010,7 @@
         "options": [
           "Haptoglobin",
           "Fibrinogen",
-          "Albumin as the specific haemoglobin-scavenging protein",
+          "Albumin",
           "Immunoglobulin E"
         ],
         "optionRationales": [
@@ -5026,7 +5026,7 @@
         "options": [
           "हैप्टोग्लोबिन",
           "फाइब्रिनोजन",
-          "मुक्त हीमोग्लोबिन हटाने वाला खास प्रोटीन एल्ब्यूमिन",
+          "एल्ब्यूमिन",
           "इम्यूनोग्लोबुलिन E"
         ],
         "optionRationales": [

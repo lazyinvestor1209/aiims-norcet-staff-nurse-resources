@@ -98,7 +98,7 @@
   {
     "id": "dsssb:70-26:m001:e04",
     "section": "english-language",
-    "topic": "antonym",
+    "topic": "antonym-courteous",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -106,20 +106,20 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "Which word is the opposite of 'scarce'?",
+        "text": "Choose the opposite of 'courteous' in 'a courteous reply'.",
         "options": [
-          "Insufficient",
-          "Abundant",
-          "Rare",
-          "Limited"
+          "Polite",
+          "Rude",
+          "Patient",
+          "Helpful"
         ],
         "optionRationales": [
-          "Insufficient is also related to shortage.",
-          "Abundant means plentiful, the opposite of scarce.",
-          "Rare is close to scarce in meaning.",
-          "Limited describes something not plentiful."
+          "Polite is similar to courteous, not its opposite.",
+          "Rude means lacking polite and respectful behaviour, the opposite here.",
+          "Patient means willing to wait calmly, not the opposite of courtesy.",
+          "Helpful describes assistance; it does not oppose courtesy."
         ],
-        "rationale": "A. Incorrect: Insufficient is also related to shortage.\n\nB. Correct: Abundant means plentiful, the opposite of scarce.\n\nC. Incorrect: Rare is close to scarce in meaning.\n\nD. Incorrect: Limited describes something not plentiful."
+        "rationale": "A. Incorrect: Polite is similar to courteous, not its opposite.\n\nB. Correct: Rude means lacking polite and respectful behaviour, the opposite here.\n\nC. Incorrect: Patient means willing to wait calmly, not the opposite of courtesy.\n\nD. Incorrect: Helpful describes assistance; it does not oppose courtesy."
       }
     },
     "source": {
@@ -130,7 +130,7 @@
   {
     "id": "dsssb:70-26:m001:e05",
     "section": "english-language",
-    "topic": "spelling",
+    "topic": "spelling-unanimous",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -140,18 +140,18 @@
       "en": {
         "text": "Which spelling is correct?",
         "options": [
-          "Necassary",
-          "Necesary",
-          "Neccessary",
-          "Necessary"
+          "Unanymous",
+          "Unanimus",
+          "Unanimmous",
+          "Unanimous"
         ],
         "optionRationales": [
-          "This version uses the wrong vowel after c.",
-          "This version has only one s.",
-          "This version incorrectly doubles the c.",
-          "Necessary is spelled with one c and two s letters."
+          "The correct word has i in the middle, not y.",
+          "The correct ending is -mous, not -mus.",
+          "Only one m appears before -ous.",
+          "Unanimous is the standard spelling of the word meaning full agreement."
         ],
-        "rationale": "A. Incorrect: This version uses the wrong vowel after c.\n\nB. Incorrect: This version has only one s.\n\nC. Incorrect: This version incorrectly doubles the c.\n\nD. Correct: Necessary is spelled with one c and two s letters."
+        "rationale": "A. Incorrect: The correct word has i in the middle, not y.\n\nB. Incorrect: The correct ending is -mous, not -mus.\n\nC. Incorrect: Only one m appears before -ous.\n\nD. Correct: Unanimous is the standard spelling of the word meaning full agreement."
       }
     },
     "source": {
@@ -258,7 +258,7 @@
   {
     "id": "dsssb:70-26:m001:e09",
     "section": "english-language",
-    "topic": "voice",
+    "topic": "passive-gerund",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -266,20 +266,20 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "Change to passive voice: 'The clerk will issue the receipt tomorrow.'",
+        "text": "Choose the sentence that preserves the meaning of 'She dislikes people interrupting her', with the action expressed in a passive gerund.",
         "options": [
-          "The clerk will be issued the receipt tomorrow.",
-          "The receipt issued the clerk tomorrow.",
-          "The receipt will be issued by the clerk tomorrow.",
-          "The receipt was issued by the clerk tomorrow."
+          "She dislikes being interrupting.",
+          "She dislikes to be interrupt.",
+          "She dislikes being interrupted.",
+          "She dislikes interrupting people."
         ],
         "optionRationales": [
-          "This makes the clerk the recipient rather than the original agent.",
-          "This incorrectly makes the receipt the actor.",
-          "Future simple passive uses will be + past participle; the object becomes the subject.",
-          "'Was issued' changes the original future tense to past."
+          "A passive gerund needs being followed by a past participle, not -ing.",
+          "Interrupt must be interrupted in a passive; this does not use a gerund.",
+          "Being + interrupted expresses receiving the action, preserving her dislike.",
+          "This reverses the roles: she would be the one interrupting others."
         ],
-        "rationale": "A. Incorrect: This makes the clerk the recipient rather than the original agent.\n\nB. Incorrect: This incorrectly makes the receipt the actor.\n\nC. Correct: Future simple passive uses will be + past participle; the object becomes the subject.\n\nD. Incorrect: 'Was issued' changes the original future tense to past."
+        "rationale": "A. Incorrect: A passive gerund needs being followed by a past participle, not -ing.\n\nB. Incorrect: Interrupt must be interrupted in a passive; this does not use a gerund.\n\nC. Correct: Being + interrupted expresses receiving the action, preserving her dislike.\n\nD. Incorrect: This reverses the roles: she would be the one interrupting others."
       }
     },
     "source": {
@@ -610,7 +610,7 @@
   {
     "id": "dsssb:70-26:m001:e20",
     "section": "english-language",
-    "topic": "punctuation",
+    "topic": "punctuation-complex-list",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -618,20 +618,20 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "Choose the sentence with correctly punctuated independent clauses joined by 'however'.",
+        "text": "Which sentence clearly separates the three city-and-state pairs using semicolons?",
         "options": [
-          "The hall was ready; however the projector was missing.",
-          "The hall was ready however, the projector was missing.",
-          "The hall was ready; however, the projector was missing.",
-          "The hall was ready, however the projector was missing."
+          "The centres are Jaipur; Rajasthan, Kochi; Kerala, and Pune; Maharashtra.",
+          "The centres are Jaipur Rajasthan; Kochi Kerala; and Pune Maharashtra.",
+          "The centres are Jaipur, Rajasthan; Kochi, Kerala; and Pune, Maharashtra.",
+          "The centres are Jaipur; Rajasthan; Kochi; Kerala; and Pune; Maharashtra."
         ],
         "optionRationales": [
-          "The semicolon is correct, but however requires a following comma in this construction.",
-          "This lacks a separator before the conjunctive adverb.",
-          "A semicolon separates the independent clauses and a comma follows the conjunctive adverb however.",
-          "A comma alone cannot join the two independent clauses here; a stronger separator and a comma after however are needed."
+          "Semicolons separate each city from its own state, not the pairs.",
+          "Each pair lacks its internal comma between city and state.",
+          "Commas join city with its state while semicolons separate the three complex list items.",
+          "Each place is separated as though there were six separate items rather than three pairs."
         ],
-        "rationale": "A. Incorrect: The semicolon is correct, but however requires a following comma in this construction.\n\nB. Incorrect: This lacks a separator before the conjunctive adverb.\n\nC. Correct: A semicolon separates the independent clauses and a comma follows the conjunctive adverb however.\n\nD. Incorrect: A comma alone cannot join the two independent clauses here; a stronger separator and a comma after however are needed."
+        "rationale": "A. Incorrect: Semicolons separate each city from its own state, not the pairs.\n\nB. Incorrect: Each pair lacks its internal comma between city and state.\n\nC. Correct: Commas join city with its state while semicolons separate the three complex list items.\n\nD. Incorrect: Each place is separated as though there were six separate items rather than three pairs."
       }
     },
     "source": {

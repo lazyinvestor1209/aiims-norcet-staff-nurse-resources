@@ -114,42 +114,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "The 2026 UNESCO listing of the Ancient Buddhist Site of Sarnath refers to an early event in the life of the Buddha. Which event is associated with Sarnath?",
+        "text": "Under its 2026 UNESCO listing, the surviving Ancient Buddhist Site of Sarnath is preserved in how many archaeological zones?",
         "options": [
-          "His birth",
-          "His final passing away",
-          "His attainment of enlightenment",
-          "His first sermon"
+          "One",
+          "Three",
+          "Four",
+          "Two"
         ],
         "optionRationales": [
-          "His birthplace is associated with Lumbini, not Sarnath.",
-          "His final passing away is associated with Kushinagar.",
-          "Enlightenment is associated with Bodh Gaya.",
-          "UNESCO identifies Sarnath with the first sermon and meeting of the Buddha's earliest disciples."
+          "Only one would omit a documented zone.",
+          "UNESCO does not describe three zones.",
+          "Four is not the listed number.",
+          "UNESCO describes the preserved site as two archaeological zones."
         ],
-        "rationale": "A. Incorrect: His birthplace is associated with Lumbini, not Sarnath.\n\nB. Incorrect: His final passing away is associated with Kushinagar.\n\nC. Incorrect: Enlightenment is associated with Bodh Gaya.\n\nD. Correct: UNESCO identifies Sarnath with the first sermon and meeting of the Buddha's earliest disciples."
+        "rationale": "A. Incorrect: Only one would omit a documented zone.\n\nB. Incorrect: UNESCO does not describe three zones.\n\nC. Incorrect: Four is not the listed number.\n\nD. Correct: UNESCO describes the preserved site as two archaeological zones."
       },
       "hi": {
-        "text": "2026 में UNESCO की प्राचीन बौद्ध स्थल सारनाथ की सूची बुद्ध के जीवन की एक शुरुआती घटना से जुड़ी है। कौन-सी घटना सारनाथ से संबंधित है?",
+        "text": "2026 की UNESCO सूची में दर्ज सारनाथ का प्राचीन बौद्ध स्थल आज कितने पुरातात्त्विक क्षेत्रों में संरक्षित है?",
         "options": [
-          "उनका जन्म",
-          "उनका महापरिनिर्वाण",
-          "ज्ञान प्राप्ति",
-          "पहला उपदेश"
+          "एक",
+          "तीन",
+          "चार",
+          "दो"
         ],
         "optionRationales": [
-          "उनका जन्म लुंबिनी से जुड़ा है, सारनाथ से नहीं।",
-          "महापरिनिर्वाण कुशीनगर से जुड़ा है।",
-          "ज्ञान प्राप्ति बोधगया से जुड़ी है।",
-          "UNESCO सारनाथ को पहले उपदेश और शुरुआती शिष्यों से मिलने से जोड़ता है।"
+          "एक कहने से एक दर्ज क्षेत्र छूट जाएगा।",
+          "UNESCO तीन क्षेत्र नहीं बताता।",
+          "चार दर्ज संख्या नहीं है।",
+          "UNESCO दो संरक्षित पुरातात्त्विक क्षेत्र बताता है।"
         ],
-        "rationale": "A. गलत। उनका जन्म लुंबिनी से जुड़ा है, सारनाथ से नहीं।\n\nB. गलत। महापरिनिर्वाण कुशीनगर से जुड़ा है।\n\nC. गलत। ज्ञान प्राप्ति बोधगया से जुड़ी है।\n\nD. सही। UNESCO सारनाथ को पहले उपदेश और शुरुआती शिष्यों से मिलने से जोड़ता है।"
+        "rationale": "A. गलत। एक कहने से एक दर्ज क्षेत्र छूट जाएगा।\n\nB. गलत। UNESCO तीन क्षेत्र नहीं बताता।\n\nC. गलत। चार दर्ज संख्या नहीं है।\n\nD. सही। UNESCO दो संरक्षित पुरातात्त्विक क्षेत्र बताता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
       "url": "https://whc.unesco.org/en/list/927/",
-      "locator": "UNESCO criterion vi explicitly identifies first sermon.",
+      "locator": "UNESCO official description",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -158,7 +158,7 @@
   {
     "id": "dsssb:70-26:m001:g04",
     "section": "general-awareness",
-    "topic": "international-observance",
+    "topic": "international-year-current-affairs",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -166,42 +166,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "What is the focus of the 2026 international year designated by UN General Assembly resolution A/RES/76/253?",
+        "text": "UN resolution A/RES/78/279 declared 2026 an international year to recognise which group?",
         "options": [
-          "Deep-ocean mining",
-          "Urban electricity tariffs",
-          "Mountain railways",
-          "Rangelands and pastoralists"
+          "Merchant sailors",
+          "Professional athletes",
+          "Urban architects",
+          "Women farmers"
         ],
         "optionRationales": [
-          "It concerns land-based pastoral systems, not seabed extraction.",
-          "The resolution does not designate an electricity-pricing year.",
-          "The cited resolution is not about rail transport.",
-          "The resolution designates 2026 to raise awareness of rangelands and pastoralism."
+          "The resolution concerns agricultural livelihoods, not seafarers.",
+          "It does not recognise athletic participation.",
+          "It concerns farming, not architecture.",
+          "The resolution declares the International Year of the Woman Farmer."
         ],
-        "rationale": "A. Incorrect: It concerns land-based pastoral systems, not seabed extraction.\n\nB. Incorrect: The resolution does not designate an electricity-pricing year.\n\nC. Incorrect: The cited resolution is not about rail transport.\n\nD. Correct: The resolution designates 2026 to raise awareness of rangelands and pastoralism."
+        "rationale": "A. Incorrect: The resolution concerns agricultural livelihoods, not seafarers.\n\nB. Incorrect: It does not recognise athletic participation.\n\nC. Incorrect: It concerns farming, not architecture.\n\nD. Correct: The resolution declares the International Year of the Woman Farmer."
       },
       "hi": {
-        "text": "संयुक्त राष्ट्र महासभा के प्रस्ताव A/RES/76/253 से घोषित 2026 के अंतरराष्ट्रीय वर्ष का विषय क्या है?",
+        "text": "संयुक्त राष्ट्र प्रस्ताव A/RES/78/279 के अनुसार 2026 किस वर्ग के योगदान को पहचान देने का अंतरराष्ट्रीय वर्ष है?",
         "options": [
-          "गहरे समुद्र का खनन",
-          "शहरी बिजली दरें",
-          "पर्वतीय रेलवे",
-          "चरागाह और पशुपालक"
+          "व्यापारी जहाजों के नाविक",
+          "पेशेवर खिलाड़ी",
+          "शहरी वास्तुकार",
+          "महिला किसान"
         ],
         "optionRationales": [
-          "यह जमीन पर पशुपालन से जुड़ा है, समुद्र तल के खनन से नहीं।",
-          "यह प्रस्ताव बिजली की कीमतों का वर्ष घोषित नहीं करता।",
-          "यह प्रस्ताव रेल परिवहन से संबंधित नहीं है।",
-          "प्रस्ताव चरागाहों और पशुपालन के प्रति जागरूकता के लिए 2026 का वर्ष घोषित करता है।"
+          "प्रस्ताव खेती से जुड़े जीवन और काम पर है, नाविकों पर नहीं।",
+          "यह खेलों में भागीदारी पर नहीं है।",
+          "विषय खेती है, वास्तुकला नहीं।",
+          "प्रस्ताव 2026 को महिला किसान का अंतरराष्ट्रीय वर्ष घोषित करता है।"
         ],
-        "rationale": "A. गलत। यह जमीन पर पशुपालन से जुड़ा है, समुद्र तल के खनन से नहीं।\n\nB. गलत। यह प्रस्ताव बिजली की कीमतों का वर्ष घोषित नहीं करता।\n\nC. गलत। यह प्रस्ताव रेल परिवहन से संबंधित नहीं है।\n\nD. सही। प्रस्ताव चरागाहों और पशुपालन के प्रति जागरूकता के लिए 2026 का वर्ष घोषित करता है।"
+        "rationale": "A. गलत। प्रस्ताव खेती से जुड़े जीवन और काम पर है, नाविकों पर नहीं।\n\nB. गलत। यह खेलों में भागीदारी पर नहीं है।\n\nC. गलत। विषय खेती है, वास्तुकला नहीं।\n\nD. सही। प्रस्ताव 2026 को महिला किसान का अंतरराष्ट्रीय वर्ष घोषित करता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://mandates.un.org/mandate/A/RES/76/253",
-      "locator": "UN resolution exact title and 2026 designation.",
+      "url": "https://mandates.un.org/mandate/A/RES/78/279?subject=Farmers",
+      "locator": "UN resolution operative paragraph 1",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -210,7 +210,7 @@
   {
     "id": "dsssb:70-26:m001:g05",
     "section": "general-awareness",
-    "topic": "heritage-geography",
+    "topic": "heritage-fortification-count",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -218,42 +218,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "The Maratha Military Landscapes of India were added to the UNESCO World Heritage List in 2025. Which non-Maharashtra state contains a component of this listed property?",
+        "text": "How many major fortifications make up the Maratha Military Landscapes of India in UNESCO's 2025 inscription?",
         "options": [
-          "Gujarat",
-          "Rajasthan",
-          "Tamil Nadu",
-          "Kerala"
+          "Eight",
+          "Ten",
+          "Twelve",
+          "Fifteen"
         ],
         "optionRationales": [
-          "Gujarat is not the other state identified in the listed property.",
-          "Rajasthan is not the other state of the listed property.",
-          "UNESCO identifies Tamil Nadu as the location of one of the twelve components, Gingee Fort.",
-          "Kerala is not the other state of the listed property."
+          "The official property includes more than eight.",
+          "Ten omits two of the listed fortifications.",
+          "The UNESCO property consists of twelve major fortifications.",
+          "Fifteen exceeds the listed number."
         ],
-        "rationale": "A. Incorrect: Gujarat is not the other state identified in the listed property.\n\nB. Incorrect: Rajasthan is not the other state of the listed property.\n\nC. Correct: UNESCO identifies Tamil Nadu as the location of one of the twelve components, Gingee Fort.\n\nD. Incorrect: Kerala is not the other state of the listed property."
+        "rationale": "A. Incorrect: The official property includes more than eight.\n\nB. Incorrect: Ten omits two of the listed fortifications.\n\nC. Correct: The UNESCO property consists of twelve major fortifications.\n\nD. Incorrect: Fifteen exceeds the listed number."
       },
       "hi": {
-        "text": "मराठा मिलिट्री लैंडस्केप्स ऑफ इंडिया को 2025 में UNESCO विश्व धरोहर सूची में जोड़ा गया। महाराष्ट्र के अलावा किस राज्य में इस धरोहर का एक हिस्सा है?",
+        "text": "2025 में UNESCO सूची में शामिल भारत के मराठा सैन्य परिदृश्य में कितने प्रमुख किलेबंदी स्थल हैं?",
         "options": [
-          "गुजरात",
-          "राजस्थान",
-          "तमिलनाडु",
-          "केरल"
+          "आठ",
+          "दस",
+          "बारह",
+          "पंद्रह"
         ],
         "optionRationales": [
-          "इस सूचीबद्ध धरोहर में गुजरात दूसरा राज्य नहीं है।",
-          "इस सूचीबद्ध धरोहर में राजस्थान दूसरा राज्य नहीं है।",
-          "UNESCO बारह भागों में से एक, जिंजी किले का स्थान तमिलनाडु बताता है।",
-          "इस सूचीबद्ध धरोहर में केरल दूसरा राज्य नहीं है।"
+          "दर्ज संख्या आठ से अधिक है।",
+          "दस कहने से दो दर्ज स्थल छूट जाएँगे।",
+          "UNESCO इस विरासत में बारह प्रमुख किलेबंदी स्थल बताता है।",
+          "पंद्रह दर्ज संख्या से अधिक है।"
         ],
-        "rationale": "A. गलत। इस सूचीबद्ध धरोहर में गुजरात दूसरा राज्य नहीं है।\n\nB. गलत। इस सूचीबद्ध धरोहर में राजस्थान दूसरा राज्य नहीं है।\n\nC. सही। UNESCO बारह भागों में से एक, जिंजी किले का स्थान तमिलनाडु बताता है।\n\nD. गलत। इस सूचीबद्ध धरोहर में केरल दूसरा राज्य नहीं है।"
+        "rationale": "A. गलत। दर्ज संख्या आठ से अधिक है।\n\nB. गलत। दस कहने से दो दर्ज स्थल छूट जाएँगे।\n\nC. सही। UNESCO इस विरासत में बारह प्रमुख किलेबंदी स्थल बताता है।\n\nD. गलत। पंद्रह दर्ज संख्या से अधिक है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
       "url": "https://whc.unesco.org/en/list/1739",
-      "locator": "Official listing identifies Maharashtra and one Tamil Nadu component.",
+      "locator": "UNESCO official description",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -314,7 +314,7 @@
   {
     "id": "dsssb:70-26:m001:g07",
     "section": "general-awareness",
-    "topic": "indian-history",
+    "topic": "history-lahore-purna-swaraj",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -322,42 +322,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "During the civil disobedience campaign that began in 1930, which commodity did protesters deliberately produce in defiance of the colonial law?",
+        "text": "At the December 1929 Congress session in Lahore, which demand was formally adopted?",
         "options": [
-          "Cotton cloth imported from Britain",
-          "Salt",
-          "Jute",
-          "Tea"
+          "Separate provincial currencies",
+          "Complete independence (Purna Swaraj)",
+          "Abolition of elected assemblies",
+          "Restoration of princely rule throughout India"
         ],
         "optionRationales": [
-          "Imported cloth was not the commodity deliberately produced to break the salt law.",
-          "Making salt symbolically violated the colonial salt monopoly and law.",
-          "Jute was not the commodity targeted by the march.",
-          "The protest challenged the salt law rather than tea production."
+          "Separate currencies were not the resolution's demand.",
+          "The Lahore session made complete independence the formal objective.",
+          "Ending elected assemblies was not the demand.",
+          "The objective was national independence, not universal princely rule."
         ],
-        "rationale": "A. Incorrect: Imported cloth was not the commodity deliberately produced to break the salt law.\n\nB. Correct: Making salt symbolically violated the colonial salt monopoly and law.\n\nC. Incorrect: Jute was not the commodity targeted by the march.\n\nD. Incorrect: The protest challenged the salt law rather than tea production."
+        "rationale": "A. Incorrect: Separate currencies were not the resolution's demand.\n\nB. Correct: The Lahore session made complete independence the formal objective.\n\nC. Incorrect: Ending elected assemblies was not the demand.\n\nD. Incorrect: The objective was national independence, not universal princely rule."
       },
       "hi": {
-        "text": "1930 में शुरू हुए सविनय अवज्ञा आंदोलन के दौरान प्रदर्शनकारियों ने औपनिवेशिक कानून की अवज्ञा करके कौन-सी वस्तु बनाई?",
+        "text": "दिसंबर 1929 के लाहौर कांग्रेस अधिवेशन में कौन-सी मांग औपचारिक रूप से अपनाई गई?",
         "options": [
-          "ब्रिटेन से आयातित सूती कपड़ा",
-          "नमक",
-          "जूट",
-          "चाय"
+          "अलग प्रांतीय मुद्राएँ",
+          "पूर्ण स्वतंत्रता (पूर्ण स्वराज)",
+          "निर्वाचित सभाओं को खत्म करना",
+          "पूरे भारत में रियासती शासन फिर से लागू करना"
         ],
         "optionRationales": [
-          "नमक कानून तोड़ने के लिए आयातित कपड़ा नहीं बनाया गया।",
-          "नमक बनाकर औपनिवेशिक नमक एकाधिकार और कानून का प्रतीकात्मक उल्लंघन किया गया।",
-          "मार्च में निशाना जूट नहीं था।",
-          "विरोध नमक कानून के विरुद्ध था, चाय उत्पादन के विरुद्ध नहीं।"
+          "अलग मुद्राएँ उस प्रस्ताव की मांग नहीं थीं।",
+          "लाहौर अधिवेशन ने पूर्ण स्वतंत्रता को औपचारिक लक्ष्य बनाया।",
+          "निर्वाचित सभाएँ खत्म करना मांग नहीं थी।",
+          "लक्ष्य राष्ट्रीय स्वतंत्रता था, पूरे देश में रियासती शासन नहीं।"
         ],
-        "rationale": "A. गलत। नमक कानून तोड़ने के लिए आयातित कपड़ा नहीं बनाया गया।\n\nB. सही। नमक बनाकर औपनिवेशिक नमक एकाधिकार और कानून का प्रतीकात्मक उल्लंघन किया गया।\n\nC. गलत। मार्च में निशाना जूट नहीं था।\n\nD. गलत। विरोध नमक कानून के विरुद्ध था, चाय उत्पादन के विरुद्ध नहीं।"
+        "rationale": "A. गलत। अलग मुद्राएँ उस प्रस्ताव की मांग नहीं थीं।\n\nB. सही। लाहौर अधिवेशन ने पूर्ण स्वतंत्रता को औपचारिक लक्ष्य बनाया।\n\nC. गलत। निर्वाचित सभाएँ खत्म करना मांग नहीं थी।\n\nD. गलत। लक्ष्य राष्ट्रीय स्वतंत्रता था, पूरे देश में रियासती शासन नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=14",
-      "locator": "NCERT Indian nationalism timeline and salt-manufacturing participation.",
+      "url": "https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=11",
+      "locator": "December 1929 Congress session",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -470,7 +470,7 @@
   {
     "id": "dsssb:70-26:m001:g10",
     "section": "general-awareness",
-    "topic": "indian-geography",
+    "topic": "geography-luni-desert",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -478,42 +478,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A map shows a discontinuous hill system on the eastern edge of the Deccan Plateau, cut by rivers flowing toward the Bay of Bengal. Which feature is it?",
+        "text": "A physical map highlights a river in the southern part of India's desert region, where many smaller streams disappear into inland basins. Which named river is characteristic of that area?",
         "options": [
-          "Karakoram",
-          "Western Ghats",
-          "Aravalli Range",
-          "Eastern Ghats"
+          "Teesta",
+          "Periyar",
+          "Subarnarekha",
+          "Luni"
         ],
         "optionRationales": [
-          "Karakoram is in the far north, not the Deccan Plateau.",
-          "The Western Ghats form the more continuous western edge of the plateau.",
-          "Aravalli is not the eastern boundary of the Deccan Plateau.",
-          "NCERT describes the Eastern Ghats as discontinuous, with gaps formed by east-flowing rivers."
+          "Teesta drains the eastern Himalayan region.",
+          "Periyar flows in Kerala.",
+          "Subarnarekha is an eastern river, not the desert river.",
+          "NCERT identifies the Luni as a significant river of the southern Indian desert."
         ],
-        "rationale": "A. Incorrect: Karakoram is in the far north, not the Deccan Plateau.\n\nB. Incorrect: The Western Ghats form the more continuous western edge of the plateau.\n\nC. Incorrect: Aravalli is not the eastern boundary of the Deccan Plateau.\n\nD. Correct: NCERT describes the Eastern Ghats as discontinuous, with gaps formed by east-flowing rivers."
+        "rationale": "A. Incorrect: Teesta drains the eastern Himalayan region.\n\nB. Incorrect: Periyar flows in Kerala.\n\nC. Incorrect: Subarnarekha is an eastern river, not the desert river.\n\nD. Correct: NCERT identifies the Luni as a significant river of the southern Indian desert."
       },
       "hi": {
-        "text": "एक नक्शा दक्कन पठार के पूर्वी किनारे पर टूटी हुई पर्वत शृंखला दिखाता है, जिसे बंगाल की खाड़ी की ओर बहती नदियाँ काटती हैं। यह कौन-सा भूभाग है?",
+        "text": "भौतिक मानचित्र में भारत के रेगिस्तानी क्षेत्र के दक्षिणी भाग की एक नदी दिखाई गई है, जहाँ कई छोटी धाराएँ अंदरूनी जल निकास क्षेत्रों में समाप्त हो जाती हैं। इस क्षेत्र की प्रमुख नदी कौन-सी है?",
         "options": [
-          "काराकोरम",
-          "पश्चिमी घाट",
-          "अरावली पर्वतमाला",
-          "पूर्वी घाट"
+          "तीस्ता",
+          "पेरियार",
+          "सुवर्णरेखा",
+          "लूनी"
         ],
         "optionRationales": [
-          "काराकोरम दूर उत्तर में है, दक्कन पठार में नहीं।",
-          "पश्चिमी घाट पठार के अधिक लगातार पश्चिमी किनारे पर हैं।",
-          "अरावली दक्कन पठार का पूर्वी किनारा नहीं है।",
-          "NCERT पूर्वी घाट को असतत बताता है, जहाँ पूर्व की ओर बहती नदियों ने अंतर बनाए हैं।"
+          "तीस्ता पूर्वी हिमालय क्षेत्र की नदी है।",
+          "पेरियार केरल में बहती है।",
+          "सुवर्णरेखा पूर्वी भारत की नदी है, रेगिस्तान की नहीं।",
+          "NCERT दक्षिणी भारतीय रेगिस्तान की प्रमुख नदी के रूप में लूनी का उल्लेख करता है।"
         ],
-        "rationale": "A. गलत। काराकोरम दूर उत्तर में है, दक्कन पठार में नहीं।\n\nB. गलत। पश्चिमी घाट पठार के अधिक लगातार पश्चिमी किनारे पर हैं।\n\nC. गलत। अरावली दक्कन पठार का पूर्वी किनारा नहीं है।\n\nD. सही। NCERT पूर्वी घाट को असतत बताता है, जहाँ पूर्व की ओर बहती नदियों ने अंतर बनाए हैं।"
+        "rationale": "A. गलत। तीस्ता पूर्वी हिमालय क्षेत्र की नदी है।\n\nB. गलत। पेरियार केरल में बहती है।\n\nC. गलत। सुवर्णरेखा पूर्वी भारत की नदी है, रेगिस्तान की नहीं।\n\nD. सही। NCERT दक्षिणी भारतीय रेगिस्तान की प्रमुख नदी के रूप में लूनी का उल्लेख करता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6",
-      "locator": "Physical features text distinguishes Eastern and Western Ghats.",
+      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=8",
+      "locator": "Indian Desert",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -574,7 +574,7 @@
   {
     "id": "dsssb:70-26:m001:g12",
     "section": "general-awareness",
-    "topic": "physics",
+    "topic": "physics-oscillation-frequency",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -582,42 +582,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A vibrating bell is suspended without contact with the walls in a perfectly evacuated chamber. A transparent window still lets an outside observer see the bell. Why is direct sound through the chamber absent?",
+        "text": "A tuning fork completes 240 oscillations in 0.4 seconds. What is its frequency?",
         "options": [
-          "There is no material medium to transmit the sound wave through the vacuum.",
-          "The light is too weak.",
-          "The bell must stop vibrating in vacuum.",
-          "The window converts sound into light."
+          "600 Hz",
+          "96 Hz",
+          "240 Hz",
+          "0.4 Hz"
         ],
         "optionRationales": [
-          "Sound is a mechanical wave requiring a medium; light can travel through vacuum.",
-          "Light visibility does not supply a medium for sound.",
-          "A vibrating object can still vibrate in vacuum.",
-          "The window does not convert sound into light in this experiment."
+          "Frequency=240/0.4=600 oscillations per second.",
+          "Multiplying by time gives 96, not oscillations per second.",
+          "240 is a count over 0.4 s, not one second.",
+          "0.4 s is elapsed time, not frequency."
         ],
-        "rationale": "A. Correct: Sound is a mechanical wave requiring a medium; light can travel through vacuum.\n\nB. Incorrect: Light visibility does not supply a medium for sound.\n\nC. Incorrect: A vibrating object can still vibrate in vacuum.\n\nD. Incorrect: The window does not convert sound into light in this experiment."
+        "rationale": "A. Correct: Frequency=240/0.4=600 oscillations per second.\n\nB. Incorrect: Multiplying by time gives 96, not oscillations per second.\n\nC. Incorrect: 240 is a count over 0.4 s, not one second.\n\nD. Incorrect: 0.4 s is elapsed time, not frequency."
       },
       "hi": {
-        "text": "एक कंपन करती घंटी को पूर्ण निर्वात वाले कक्ष में दीवारों से बिना छुए लटकाया गया है। पारदर्शी खिड़की से बाहर का व्यक्ति घंटी देख सकता है। कक्ष से सीधे ध्वनि क्यों नहीं आती?",
+        "text": "एक स्वरित्र (tuning fork) 0.4 सेकंड में 240 पूरे दोलन करता है। उसकी आवृत्ति कितनी है?",
         "options": [
-          "निर्वात में ध्वनि तरंग पहुँचाने वाला पदार्थ माध्यम नहीं है।",
-          "रोशनी बहुत कम है।",
-          "निर्वात में घंटी को कंपन बंद करना होगा।",
-          "खिड़की ध्वनि को प्रकाश में बदल देती है।"
+          "600 Hz",
+          "96 Hz",
+          "240 Hz",
+          "0.4 Hz"
         ],
         "optionRationales": [
-          "ध्वनि यांत्रिक तरंग है जिसे माध्यम चाहिए; प्रकाश निर्वात से जा सकता है।",
-          "रोशनी दिखाई देने से ध्वनि के लिए माध्यम नहीं बन जाता।",
-          "निर्वात में वस्तु फिर भी कंपन कर सकती है।",
-          "इस प्रयोग में खिड़की ध्वनि को प्रकाश में नहीं बदलती।"
+          "आवृत्ति=240÷0.4=600 दोलन प्रति सेकंड।",
+          "समय से गुणा करने पर 96 मिलता है, लेकिन यह प्रति सेकंड की संख्या नहीं है।",
+          "240 दोलन 0.4 सेकंड के हैं, एक सेकंड के नहीं।",
+          "0.4 सेकंड लगा समय है, आवृत्ति नहीं।"
         ],
-        "rationale": "A. सही। ध्वनि यांत्रिक तरंग है जिसे माध्यम चाहिए; प्रकाश निर्वात से जा सकता है।\n\nB. गलत। रोशनी दिखाई देने से ध्वनि के लिए माध्यम नहीं बन जाता।\n\nC. गलत। निर्वात में वस्तु फिर भी कंपन कर सकती है।\n\nD. गलत। इस प्रयोग में खिड़की ध्वनि को प्रकाश में नहीं बदलती।"
+        "rationale": "A. सही। आवृत्ति=240÷0.4=600 दोलन प्रति सेकंड।\n\nB. गलत। समय से गुणा करने पर 96 मिलता है, लेकिन यह प्रति सेकंड की संख्या नहीं है।\n\nC. गलत। 240 दोलन 0.4 सेकंड के हैं, एक सेकंड के नहीं।\n\nD. गलत। 0.4 सेकंड लगा समय है, आवृत्ति नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=4",
-      "locator": "NCERT sound waves and evacuated bell-jar principle.",
+      "url": "https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=11",
+      "locator": "NCERT §10.6.1",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -730,7 +730,7 @@
   {
     "id": "dsssb:70-26:m001:g15",
     "section": "general-awareness",
-    "topic": "economics-banking",
+    "topic": "economics-bank-msf",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -738,42 +738,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "An analyst is comparing two bank reserve requirements. One refers to a proportion of net demand and time liabilities maintained as a cash balance with RBI. Which ratio is this?",
+        "text": "A scheduled commercial bank faces overnight liquidity pressure and borrows from RBI against eligible government securities under its standing emergency lending facility. Which facility is this?",
         "options": [
-          "Cash Reserve Ratio",
-          "Statutory Liquidity Ratio",
-          "Credit-deposit ratio",
-          "A household savings rate"
+          "Marginal Standing Facility (MSF)",
+          "Cash Reserve Ratio (CRR)",
+          "Standing Deposit Facility (SDF)",
+          "Consumer Price Index"
         ],
         "optionRationales": [
-          "RBI defines CRR as the proportion of NDTL maintained as cash balances with RBI for scheduled commercial banks.",
-          "SLR concerns specified liquid assets, which can include government securities.",
-          "The credit-deposit ratio compares bank credit and deposits, rather than required RBI cash balances.",
-          "A household savings rate is not a bank reserve requirement."
+          "MSF provides eligible banks overnight RBI funds against eligible securities.",
+          "CRR is a cash reserve requirement, not a lending facility.",
+          "SDF absorbs surplus liquidity from banks rather than lending to them.",
+          "CPI measures prices, not bank liquidity."
         ],
-        "rationale": "A. Correct: RBI defines CRR as the proportion of NDTL maintained as cash balances with RBI for scheduled commercial banks.\n\nB. Incorrect: SLR concerns specified liquid assets, which can include government securities.\n\nC. Incorrect: The credit-deposit ratio compares bank credit and deposits, rather than required RBI cash balances.\n\nD. Incorrect: A household savings rate is not a bank reserve requirement."
+        "rationale": "A. Correct: MSF provides eligible banks overnight RBI funds against eligible securities.\n\nB. Incorrect: CRR is a cash reserve requirement, not a lending facility.\n\nC. Incorrect: SDF absorbs surplus liquidity from banks rather than lending to them.\n\nD. Incorrect: CPI measures prices, not bank liquidity."
       },
       "hi": {
-        "text": "एक विश्लेषक बैंकों के दो रिज़र्व नियमों की तुलना करता है। एक में शुद्ध माँग और समय देनदारियों का एक भाग RBI के पास नकद शेष के रूप में रखना है। यह कौन-सा अनुपात है?",
+        "text": "एक अनुसूचित वाणिज्यिक बैंक को तुरंत एक रात के लिए नकदी की जरूरत है। वह पात्र सरकारी प्रतिभूतियों के बदले RBI की तय आपातकालीन उधार सुविधा से राशि लेता है। यह कौन-सी सुविधा है?",
         "options": [
+          "सीमांत स्थायी सुविधा (MSF)",
           "नकद आरक्षित अनुपात (CRR)",
-          "वैधानिक तरलता अनुपात (SLR)",
-          "ऋण-जमा अनुपात",
-          "घरेलू बचत दर"
+          "स्थायी जमा सुविधा (SDF)",
+          "उपभोक्ता मूल्य सूचकांक"
         ],
         "optionRationales": [
-          "RBI के अनुसार CRR अनुसूचित वाणिज्यिक बैंकों की NDTL का वह अनुपात है जो RBI के पास नकद शेष रखा जाता है।",
-          "SLR तय तरल संपत्तियों से जुड़ा है, जिसमें सरकारी प्रतिभूतियाँ हो सकती हैं।",
-          "ऋण-जमा अनुपात बैंक ऋण और जमा की तुलना करता है, अनिवार्य RBI नकद शेष की नहीं।",
-          "घरेलू बचत दर बैंक का रिज़र्व नियम नहीं है।"
+          "MSF में पात्र बैंक पात्र प्रतिभूतियों के बदले RBI से एक रात के लिए उधार ले सकते हैं।",
+          "CRR नकद आरक्षित रखने की शर्त है, उधार सुविधा नहीं।",
+          "SDF बैंकों से अतिरिक्त नकदी जमा लेती है, उधार नहीं देती।",
+          "CPI कीमतें मापता है, बैंक की नकदी नहीं।"
         ],
-        "rationale": "A. सही। RBI के अनुसार CRR अनुसूचित वाणिज्यिक बैंकों की NDTL का वह अनुपात है जो RBI के पास नकद शेष रखा जाता है।\n\nB. गलत। SLR तय तरल संपत्तियों से जुड़ा है, जिसमें सरकारी प्रतिभूतियाँ हो सकती हैं।\n\nC. गलत। ऋण-जमा अनुपात बैंक ऋण और जमा की तुलना करता है, अनिवार्य RBI नकद शेष की नहीं।\n\nD. गलत। घरेलू बचत दर बैंक का रिज़र्व नियम नहीं है।"
+        "rationale": "A. सही। MSF में पात्र बैंक पात्र प्रतिभूतियों के बदले RBI से एक रात के लिए उधार ले सकते हैं।\n\nB. गलत। CRR नकद आरक्षित रखने की शर्त है, उधार सुविधा नहीं।\n\nC. गलत। SDF बैंकों से अतिरिक्त नकदी जमा लेती है, उधार नहीं देती।\n\nD. गलत। CPI कीमतें मापता है, बैंक की नकदी नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.rbi.org.in/scriptS/PublicationsView.aspx?id=24094",
-      "locator": "RBI Rates and Ratios 4.1 and 4.2.",
+      "url": "https://rbi.org.in/scripts/PublicationsView.aspx?Id=24095",
+      "locator": "RBI §9.4",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -782,7 +782,7 @@
   {
     "id": "dsssb:70-26:m001:g16",
     "section": "general-awareness",
-    "topic": "economics-price-index",
+    "topic": "economics-iip-output",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -790,42 +790,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A report describes CPI as an indicator of price variation. Whose purchases form the basis of the consumer basket described by India's statistics ministry?",
+        "text": "A statistician wants an index that tracks short-term changes in the volume of India's industrial output relative to a base period, rather than prices. Which measure should be used?",
         "options": [
-          "Only exporters",
-          "Households buying goods and services for consumption",
-          "Government offices alone",
-          "Only wholesale factories"
+          "Consumer Price Index",
+          "Index of Industrial Production",
+          "Wholesale Price Index",
+          "Consumer Confidence Survey"
         ],
         "optionRationales": [
-          "The basket is not limited to export purchases.",
-          "The CPI tracks retail prices of selected items acquired by households for consumption.",
-          "Government office purchases alone do not define the consumer basket.",
-          "Factory wholesale prices are not the consumer retail basket."
+          "CPI tracks consumer prices.",
+          "IIP measures industrial production volume relative to a base period.",
+          "WPI measures wholesale prices of goods.",
+          "Confidence surveys gauge sentiment, not actual output volume."
         ],
-        "rationale": "A. Incorrect: The basket is not limited to export purchases.\n\nB. Correct: The CPI tracks retail prices of selected items acquired by households for consumption.\n\nC. Incorrect: Government office purchases alone do not define the consumer basket.\n\nD. Incorrect: Factory wholesale prices are not the consumer retail basket."
+        "rationale": "A. Incorrect: CPI tracks consumer prices.\n\nB. Correct: IIP measures industrial production volume relative to a base period.\n\nC. Incorrect: WPI measures wholesale prices of goods.\n\nD. Incorrect: Confidence surveys gauge sentiment, not actual output volume."
       },
       "hi": {
-        "text": "एक रिपोर्ट CPI को कीमतों में बदलाव का संकेतक बताती है। भारत के सांख्यिकी मंत्रालय के अनुसार उपभोक्ता गणना की वस्तुओं और सेवाओं की टोकरी किसकी खरीद पर आधारित है?",
+        "text": "एक सांख्यिकीविद् आधार अवधि की तुलना में भारत के औद्योगिक उत्पादन की मात्रा में थोड़े समय के बदलाव को मापना चाहता है, कीमतों को नहीं। कौन-सा सूचकांक इस्तेमाल करना चाहिए?",
         "options": [
-          "केवल निर्यातक",
-          "उपभोग के लिए वस्तुएँ और सेवाएँ खरीदने वाले परिवार",
-          "केवल सरकारी कार्यालय",
-          "केवल थोक कारखाने"
+          "उपभोक्ता मूल्य सूचकांक",
+          "औद्योगिक उत्पादन सूचकांक",
+          "थोक मूल्य सूचकांक",
+          "उपभोक्ता विश्वास सर्वेक्षण"
         ],
         "optionRationales": [
-          "यह टोकरी केवल निर्यात की खरीद तक सीमित नहीं है।",
-          "CPI परिवारों द्वारा उपभोग के लिए खरीदी गई चुनी वस्तुओं और सेवाओं की खुदरा कीमतों को मापता है।",
-          "केवल सरकारी कार्यालयों की खरीद उपभोक्ता टोकरी तय नहीं करती।",
-          "कारखानों के थोक मूल्य उपभोक्ता खुदरा टोकरी नहीं हैं।"
+          "CPI उपभोक्ता कीमतें मापता है।",
+          "IIP आधार अवधि के मुकाबले औद्योगिक उत्पादन की मात्रा मापता है।",
+          "WPI वस्तुओं की थोक कीमतें मापता है।",
+          "विश्वास सर्वेक्षण लोगों की राय मापते हैं, वास्तविक उत्पादन मात्रा नहीं।"
         ],
-        "rationale": "A. गलत। यह टोकरी केवल निर्यात की खरीद तक सीमित नहीं है।\n\nB. सही। CPI परिवारों द्वारा उपभोग के लिए खरीदी गई चुनी वस्तुओं और सेवाओं की खुदरा कीमतों को मापता है।\n\nC. गलत। केवल सरकारी कार्यालयों की खरीद उपभोक्ता टोकरी तय नहीं करती।\n\nD. गलत। कारखानों के थोक मूल्य उपभोक्ता खुदरा टोकरी नहीं हैं।"
+        "rationale": "A. गलत। CPI उपभोक्ता कीमतें मापता है।\n\nB. सही। IIP आधार अवधि के मुकाबले औद्योगिक उत्पादन की मात्रा मापता है।\n\nC. गलत। WPI वस्तुओं की थोक कीमतें मापता है।\n\nD. गलत। विश्वास सर्वेक्षण लोगों की राय मापते हैं, वास्तविक उत्पादन मात्रा नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
       "url": "https://mospi.gov.in/faq",
-      "locator": "Official MoSPI CPI description.",
+      "locator": "IIP definition",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -888,7 +888,7 @@
   {
     "id": "dsssb:70-26:m001:g18",
     "section": "general-awareness",
-    "topic": "economics-inflation",
+    "topic": "economics-weighted-price-index",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -896,42 +896,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "In a fictional index series using the same base year, the retail CPI is 125 for a given month last year and 130 for the same month this year. What is the year-on-year inflation rate?",
+        "text": "A fictional two-item price index uses fixed base expenditure weights of 40% for item A and 60% for B. A's price changes from ₹20 to ₹25; B's from ₹40 to ₹36. What is the weighted price index if the price base equals 100?",
         "options": [
-          "3.85%",
-          "5%",
-          "4%",
-          "30%"
+          "107.5",
+          "115",
+          "104",
+          "90"
         ],
         "optionRationales": [
-          "3.85% incorrectly divides the increase by the current month's value 130.",
-          "Five is the change in index points; the percentage must use last year's index as the base.",
-          "Annual inflation=(130−125)/125×100=4%.",
-          "30% compares 130 to the base value 100, not to the same month last year."
+          "107.5 is the unweighted mean of 125 and 90.",
+          "115 does not follow the stated weighted average.",
+          "A relative=125, B=90; 0.4×125+0.6×90=50+54=104.",
+          "90 is B's relative alone."
         ],
-        "rationale": "A. Incorrect: 3.85% incorrectly divides the increase by the current month's value 130.\n\nB. Incorrect: Five is the change in index points; the percentage must use last year's index as the base.\n\nC. Correct: Annual inflation=(130−125)/125×100=4%.\n\nD. Incorrect: 30% compares 130 to the base value 100, not to the same month last year."
+        "rationale": "A. Incorrect: 107.5 is the unweighted mean of 125 and 90.\n\nB. Incorrect: 115 does not follow the stated weighted average.\n\nC. Correct: A relative=125, B=90; 0.4×125+0.6×90=50+54=104.\n\nD. Incorrect: 90 is B's relative alone."
       },
       "hi": {
-        "text": "एक काल्पनिक सूचकांक शृंखला में आधार वर्ष समान है। पिछले वर्ष के किसी महीने में खुदरा CPI 125 और इस वर्ष उसी महीने में 130 है। वार्षिक महँगाई दर क्या है?",
+        "text": "एक काल्पनिक दो-वस्तु मूल्य सूचकांक में आधार व्यय भार A के लिए 40% और B के लिए 60% है। A की कीमत ₹20 से ₹25 और B की ₹40 से ₹36 हो जाती है। आधार मूल्य सूचकांक 100 होने पर भारित सूचकांक क्या होगा?",
         "options": [
-          "3.85%",
-          "5%",
-          "4%",
-          "30%"
+          "107.5",
+          "115",
+          "104",
+          "90"
         ],
         "optionRationales": [
-          "3.85% में वृद्धि को इस वर्ष के 130 से गलत भाग दिया गया है।",
-          "5 सूचकांक अंकों का बदलाव है; प्रतिशत के लिए पिछले वर्ष का सूचकांक आधार होना चाहिए।",
-          "वार्षिक महँगाई=(130−125)/125×100=4%।",
-          "30% में 130 की तुलना आधार 100 से की है, पिछले वर्ष इसी महीने से नहीं।"
+          "107.5, 125 और 90 का बिना भार वाला औसत है।",
+          "115 दिए गए भारित औसत से नहीं मिलता।",
+          "A का मूल्य अनुपात 125, B का 90; 0.4×125+0.6×90=50+54=104।",
+          "90 सिर्फ B का मूल्य अनुपात है।"
         ],
-        "rationale": "A. गलत। 3.85% में वृद्धि को इस वर्ष के 130 से गलत भाग दिया गया है।\n\nB. गलत। 5 सूचकांक अंकों का बदलाव है; प्रतिशत के लिए पिछले वर्ष का सूचकांक आधार होना चाहिए।\n\nC. सही। वार्षिक महँगाई=(130−125)/125×100=4%।\n\nD. गलत। 30% में 130 की तुलना आधार 100 से की है, पिछले वर्ष इसी महीने से नहीं।"
+        "rationale": "A. गलत। 107.5, 125 और 90 का बिना भार वाला औसत है।\n\nB. गलत। 115 दिए गए भारित औसत से नहीं मिलता।\n\nC. सही। A का मूल्य अनुपात 125, B का 90; 0.4×125+0.6×90=50+54=104।\n\nD. गलत। 90 सिर्फ B का मूल्य अनुपात है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1770893247472-Press%20Relase%20of%20CPI%20for%20Jan26.pdf#page=16",
-      "locator": "Official CPI FAQ year-on-year formula; values are fictional.",
+      "url": "https://mospi.gov.in/uploads/documents/documents/1770882257889-Expert_Group_Report_CPI.pdf#page=59",
+      "locator": "Fixed-weight price-relative formula",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -940,7 +940,7 @@
   {
     "id": "dsssb:70-26:m001:g19",
     "section": "general-awareness",
-    "topic": "chemistry-acidity",
+    "topic": "chemistry-redox-electron-ratio",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -948,42 +948,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "Two dilute aqueous samples X and Y have pH 4.5 and 6.5 respectively. Which comparison of hydrogen-ion activity is correct?",
+        "text": "In an imaginary redox reaction, each X²⁺ ion becomes X⁵⁺ and each Y⁶⁺ ion becomes Y⁴⁺. Assuming no other electron-transfer reactions, what is the smallest whole-number ratio of X ions to Y ions that balances electron loss and gain?",
         "options": [
-          "The activity in Y is 100 times that in X.",
-          "The activity in X is twice that in Y.",
-          "The activity in X is 100 times that in Y.",
-          "Both have equal activity."
+          "3:2",
+          "1:1",
+          "2:3",
+          "1:3"
         ],
         "optionRationales": [
-          "The more acidic (lower-pH) X has the larger hydrogen-ion activity, not Y.",
-          "The pH scale is logarithmic, so a two-unit difference is a factor of 100, not 2.",
-          "pH=-log10(aH+). At pH 4.5 the activity is 10^-4.5, and at 6.5 it is 10^-6.5. Their ratio X/Y is 10²=100.",
-          "Different pH values imply different hydrogen-ion activities."
+          "Three X lose nine electrons but two Y gain four.",
+          "One X loses three while one Y gains two.",
+          "X loses three electrons each and Y gains two; two X lose six and three Y gain six.",
+          "One X loses three and three Y gain six."
         ],
-        "rationale": "A. Incorrect: The more acidic (lower-pH) X has the larger hydrogen-ion activity, not Y.\n\nB. Incorrect: The pH scale is logarithmic, so a two-unit difference is a factor of 100, not 2.\n\nC. Correct: pH=-log10(aH+). At pH 4.5 the activity is 10^-4.5, and at 6.5 it is 10^-6.5. Their ratio X/Y is 10²=100.\n\nD. Incorrect: Different pH values imply different hydrogen-ion activities."
+        "rationale": "A. Incorrect: Three X lose nine electrons but two Y gain four.\n\nB. Incorrect: One X loses three while one Y gains two.\n\nC. Correct: X loses three electrons each and Y gains two; two X lose six and three Y gain six.\n\nD. Incorrect: One X loses three and three Y gain six."
       },
       "hi": {
-        "text": "दो तनु जलीय नमूने X और Y के pH क्रम से 4.5 और 6.5 हैं। हाइड्रोजन आयन की सक्रियता की कौन-सी तुलना सही है?",
+        "text": "एक काल्पनिक रेडॉक्स अभिक्रिया में हर X²⁺ आयन X⁵⁺ बनता है और हर Y⁶⁺ आयन Y⁴⁺ बनता है। मान लें कोई और इलेक्ट्रॉन स्थानांतरण नहीं होता। खोए और पाए गए इलेक्ट्रॉनों को बराबर करने के लिए X और Y आयनों का सबसे छोटा पूर्णांक अनुपात क्या है?",
         "options": [
-          "Y की सक्रियता X की 100 गुना है।",
-          "X की सक्रियता Y की दुगुनी है।",
-          "X की सक्रियता Y की 100 गुना है।",
-          "दोनों की सक्रियता समान है।"
+          "3:2",
+          "1:1",
+          "2:3",
+          "1:3"
         ],
         "optionRationales": [
-          "अधिक अम्लीय (कम pH) X में हाइड्रोजन आयन सक्रियता ज्यादा है, Y में नहीं।",
-          "pH लघुगणकीय पैमाना है, इसलिए दो इकाई के अंतर का गुणक 100 है, 2 नहीं।",
-          "pH=-log10(aH+)। pH 4.5 पर सक्रियता 10^-4.5 और 6.5 पर 10^-6.5 है। X/Y=10²=100।",
-          "अलग pH मानों का अर्थ अलग हाइड्रोजन आयन सक्रियता है।"
+          "तीन X नौ इलेक्ट्रॉन खोते हैं, लेकिन दो Y चार पाते हैं।",
+          "एक X तीन खोता है और एक Y दो पाता है।",
+          "हर X तीन इलेक्ट्रॉन खोता है और हर Y दो पाता है; दो X छह खोते हैं और तीन Y छह पाते हैं।",
+          "एक X तीन खोता है, तीन Y छह पाते हैं।"
         ],
-        "rationale": "A. गलत। अधिक अम्लीय (कम pH) X में हाइड्रोजन आयन सक्रियता ज्यादा है, Y में नहीं।\n\nB. गलत। pH लघुगणकीय पैमाना है, इसलिए दो इकाई के अंतर का गुणक 100 है, 2 नहीं।\n\nC. सही। pH=-log10(aH+)। pH 4.5 पर सक्रियता 10^-4.5 और 6.5 पर 10^-6.5 है। X/Y=10²=100।\n\nD. गलत। अलग pH मानों का अर्थ अलग हाइड्रोजन आयन सक्रियता है।"
+        "rationale": "A. गलत। तीन X नौ इलेक्ट्रॉन खोते हैं, लेकिन दो Y चार पाते हैं।\n\nB. गलत। एक X तीन खोता है और एक Y दो पाता है।\n\nC. सही। हर X तीन इलेक्ट्रॉन खोता है और हर Y दो पाता है; दो X छह खोते हैं और तीन Y छह पाते हैं।\n\nD. गलत। एक X तीन खोता है, तीन Y छह पाते हैं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://ncert.nic.in/textbook/pdf/kech106.pdf#page=27",
-      "locator": "NCERT equilibrium pH logarithmic definition and factor 100 for 2 units.",
+      "url": "https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXII/chemistry/lelm106.pdf#page=1",
+      "locator": "Electron-transfer definition and balancing half-equations pp1–2",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -992,7 +992,7 @@
   {
     "id": "dsssb:70-26:m001:g20",
     "section": "general-awareness",
-    "topic": "physics-heating",
+    "topic": "physics-floating-block-depth",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1000,42 +1000,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "Two identical resistors have the same constant resistance and no heat loss in a simplified calculation. The current through resistor B is twice that through resistor A, but B operates for half the time. What is the heat produced in B compared with A?",
+        "text": "A rectangular block of mass 650 g floats at rest in fresh water, density 1 g/cm³, with its 20 cm × 10 cm face horizontal. The block is 5 cm high and no extra load is applied. How much of its height is submerged?",
         "options": [
-          "Twice",
-          "Equal",
-          "Half",
-          "Four times"
+          "3.25 cm",
+          "1.75 cm",
+          "5.00 cm",
+          "0.65 cm"
         ],
         "optionRationales": [
-          "Joule's law gives H=I²Rt. The ratio is 2²×1/2=2, so B produces twice the heat.",
-          "Equal treats heat as directly proportional to current rather than current squared.",
-          "Half accounts for operating time but ignores the square of current.",
-          "Four times accounts for current squared but omits the halved time."
+          "Floating displaces water mass 650 g, so displaced volume 650 cm³; horizontal area 200 cm²; depth=650/200=3.25 cm.",
+          "1.75 cm is the height above water.",
+          "Full immersion would displace 1000 g of water, too much for equilibrium.",
+          "0.65 is the submerged fraction (650/1000), not a depth in cm."
         ],
-        "rationale": "A. Correct: Joule's law gives H=I²Rt. The ratio is 2²×1/2=2, so B produces twice the heat.\n\nB. Incorrect: Equal treats heat as directly proportional to current rather than current squared.\n\nC. Incorrect: Half accounts for operating time but ignores the square of current.\n\nD. Incorrect: Four times accounts for current squared but omits the halved time."
+        "rationale": "A. Correct: Floating displaces water mass 650 g, so displaced volume 650 cm³; horizontal area 200 cm²; depth=650/200=3.25 cm.\n\nB. Incorrect: 1.75 cm is the height above water.\n\nC. Incorrect: Full immersion would displace 1000 g of water, too much for equilibrium.\n\nD. Incorrect: 0.65 is the submerged fraction (650/1000), not a depth in cm."
       },
       "hi": {
-        "text": "दो समान प्रतिरोधकों का प्रतिरोध स्थिर है और सरल गणना में ऊष्मा की हानि नहीं है। B में धारा A की दुगुनी है, लेकिन B आधे समय तक चलता है। B में उत्पन्न ऊष्मा A की तुलना में कितनी है?",
+        "text": "650 ग्राम द्रव्यमान का आयताकार ठोस टुकड़ा 1 g/cm³ घनत्व वाले मीठे पानी में शांत अवस्था में तैर रहा है। इसका 20 cm × 10 cm वाला तल क्षैतिज है, ऊँचाई 5 cm है और कोई अतिरिक्त भार नहीं है। ऊँचाई का कितना हिस्सा पानी में डूबा है?",
         "options": [
-          "दुगुनी",
-          "बराबर",
-          "आधी",
-          "चार गुना"
+          "3.25 cm",
+          "1.75 cm",
+          "5.00 cm",
+          "0.65 cm"
         ],
         "optionRationales": [
-          "जूल का नियम H=I²Rt है। अनुपात=2²×1/2=2, इसलिए B में दुगुनी ऊष्मा बनती है।",
-          "बराबर में ऊष्मा को धारा के समानुपाती माना गया, धारा के वर्ग के नहीं।",
-          "आधी में समय का असर है लेकिन धारा के वर्ग को नहीं लिया गया।",
-          "चार गुना में धारा का वर्ग है पर आधा समय नहीं लिया।"
+          "तैरते ठोस से 650 g पानी हटता है, यानी 650 cm³। तल का क्षेत्रफल 200 cm²; डूबी ऊँचाई=650÷200=3.25 cm।",
+          "1.75 cm पानी के ऊपर की ऊँचाई है।",
+          "पूरी तरह डूबने पर 1000 g पानी हटेगा, जो संतुलन के लिए अधिक है।",
+          "0.65 डूबे आयतन का अनुपात है (650/1000), सेंटीमीटर में गहराई नहीं।"
         ],
-        "rationale": "A. सही। जूल का नियम H=I²Rt है। अनुपात=2²×1/2=2, इसलिए B में दुगुनी ऊष्मा बनती है।\n\nB. गलत। बराबर में ऊष्मा को धारा के समानुपाती माना गया, धारा के वर्ग के नहीं।\n\nC. गलत। आधी में समय का असर है लेकिन धारा के वर्ग को नहीं लिया गया।\n\nD. गलत। चार गुना में धारा का वर्ग है पर आधा समय नहीं लिया।"
+        "rationale": "A. सही। तैरते ठोस से 650 g पानी हटता है, यानी 650 cm³। तल का क्षेत्रफल 200 cm²; डूबी ऊँचाई=650÷200=3.25 cm।\n\nB. गलत। 1.75 cm पानी के ऊपर की ऊँचाई है।\n\nC. गलत। पूरी तरह डूबने पर 1000 g पानी हटेगा, जो संतुलन के लिए अधिक है।\n\nD. गलत। 0.65 डूबे आयतन का अनुपात है (650/1000), सेंटीमीटर में गहराई नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19",
-      "locator": "NCERT Joule heating relation.",
+      "url": "https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=11",
+      "locator": "Archimedes principle",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
