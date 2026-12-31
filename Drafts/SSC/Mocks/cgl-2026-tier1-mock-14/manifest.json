@@ -47,7 +47,7 @@
         "ssc:cgl-t1-m14-r09"
       ],
       "languagePolicy": "english-hindi-per-official-notice",
-      "hindiStatus": "translation-and-review-pending"
+      "hindiStatus": "translated-in-json-draft; independent language review pending"
     },
     {
       "id": "general-awareness",
@@ -82,7 +82,7 @@
         "ssc:cgl-t1-m14-g17"
       ],
       "languagePolicy": "english-hindi-per-official-notice",
-      "hindiStatus": "translation-and-review-pending"
+      "hindiStatus": "translated-in-json-draft; independent language review pending"
     },
     {
       "id": "quant",
@@ -117,7 +117,7 @@
         "ssc:cgl-t1-m14-q02"
       ],
       "languagePolicy": "english-hindi-per-official-notice",
-      "hindiStatus": "translation-and-review-pending"
+      "hindiStatus": "translated-in-json-draft; independent language review pending"
     },
     {
       "id": "english",
@@ -297,5 +297,24 @@
       "Independent item-level and six-level rubric validation, time calibration and Hindi review are pending."
     ]
   },
-  "publishGate": "No entry in content/ssc/source-index.json until independent semantic and answer review, language review, difficulty review and existing CI pass."
+  "publishGate": "Keep unpublished. Verify reviewed answer/distractor keys, fact sources, semantic uniqueness and Hindi translations; confirm six-level difficulty and exact-head CI before canonical source-index and release.",
+  "localization": {
+    "defaultLanguage": "en",
+    "hindiEligibleSectionCount": 3,
+    "hindiCandidateQuestionCount": 75,
+    "hindiReviewedQuestionCount": 0,
+    "translationStatus": "draft-complete; not reviewed or published",
+    "englishComprehension": "English only; no Hindi translation",
+    "candidateFiles": [
+      "locales/hi/reasoning.json",
+      "locales/hi/general-awareness.json",
+      "locales/hi/quant.json"
+    ],
+    "candidateBlobShas": [
+      "12f48013e54d9d1b2a75d2b3d9832672b45013ca",
+      "9a27cc237a6d66513ae86c6e05b453dc9fb6bb6e",
+      "696d40739396b09b4644e74d680123b9286a72e7"
+    ],
+    "runtimeLanguageSelectorEnabled": false
+  }
 }

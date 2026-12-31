@@ -1,13 +1,106 @@
 {
-  "mockId":"cgl-2026-tier1-mock-14",
-  "status":"complete-first-draft-not-published",
-  "questionCount":100,
-  "sections":{"reasoning":25,"general-awareness":25,"quant":25,"english":25},
-  "difficultyMix":{"easy":40,"medium":40,"difficult":20},
-  "answerPositionCounts":{"A":25,"B":25,"C":25,"D":25},
-  "provisionalWholeMockDifficulty":"L3 Moderate",
-  "comparison":{"activeSourceIndexBlob":"45367ef50dd418dc585e816c4d634af2cbe5be08","activeQuestionRecords":2510,"pendingBranches":[{"pr":969,"head":"031f7059d73f3f39f5f2ab84c158ce1631221b6f"},{"pr":979,"head":"25df71e91a7e8a0c7c177cca7337295ef3623bea"},{"pr":958,"head":"a363b7d80c53cd6dda2fb74a8cda475e55245e23"}],"comparedRecordsIncludingPriorAndRefreshedMock13":4619,"exactNormalizedStemOrObjectiveCollisions":0,"method":"Fetched indexed 104 shards plus draft and staged import records. Normalized stems and objectives; char-ngram lexical similarity screening and author replacements of close matches. Not a semantic guarantee."},
-  "remaining":["Independent solve-and-review of all 100 answers, option rationales and factual sourcing; review exact content hashes.","Independent semantic deduplication across current active and pending SSC inventory, including any concurrent changes after the pinned comparison.","Translate and independently review all 75 eligible questions in Hindi; English Comprehension remains English.","Confirm six-level evidence rubric and stage-specific difficulty against actual question complexity; potential changes to some difficult question labels.","Only then add reviewed canonical manifest and four JSON shards to content/ssc/mocks; append source-index digest records and counts, preserve all concurrent changes.","Verify existing full repo build and exact-head CI before authorized safe merge, then deployed counts and test launch. No independent reviewer, CI, or deployment success asserted here."],
-  "publishedPapersAdded":0,
-  "publishedQuestionSlotsAdded":0
+  "mockId": "cgl-2026-tier1-mock-14",
+  "status": "100-question-75-Hindi-translation-draft-held",
+  "questionCount": 100,
+  "sections": {
+    "reasoning": 25,
+    "general-awareness": 25,
+    "quant": 25,
+    "english": 25
+  },
+  "difficultyMix": {
+    "easy": 40,
+    "medium": 40,
+    "difficult": 20
+  },
+  "answerPositionCounts": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "provisionalWholeMockDifficulty": "L3 Moderate",
+  "comparison": {
+    "activeSourceIndexBlob": "45367ef50dd418dc585e816c4d634af2cbe5be08",
+    "activeQuestionRecords": 2510,
+    "pendingBranches": [
+      {
+        "pr": 969,
+        "head": "031f7059d73f3f39f5f2ab84c158ce1631221b6f"
+      },
+      {
+        "pr": 979,
+        "head": "25df71e91a7e8a0c7c177cca7337295ef3623bea"
+      },
+      {
+        "pr": 958,
+        "head": "a363b7d80c53cd6dda2fb74a8cda475e55245e23"
+      }
+    ],
+    "comparedRecordsIncludingPriorAndRefreshedMock13": 4619,
+    "exactNormalizedStemOrObjectiveCollisions": 0,
+    "method": "Fetched indexed 104 shards plus draft and staged import records. Normalized stems and objectives; char-ngram lexical similarity screening and author replacements of close matches. Not a semantic guarantee."
+  },
+  "remaining": [
+    "Independent human/second-pass editorial QA for all 100 answers and all four option rationales, including high-demand General Awareness and reasoning.",
+    "Review all 75 Hindi item translations for terminology, mathematical equivalence, and accuracy. Current files have reviewed:false.",
+    "Apply targeted changes to r02 and q13 metadata descriptions without touching IDs or answers; update source hashes if original JSON changes.",
+    "Recheck true semantic uniqueness including concurrent PRs before activating.",
+    "Calibrate and approve six-level L3 whole-mock assessment using actual item and timing evidence.",
+    "Confirm exact-head existing GitHub CI after translations and final source-index integration. Only then safely merge and verify deployed mock counts."
+  ],
+  "publishedPapersAdded": 0,
+  "publishedQuestionSlotsAdded": 0,
+  "hindiDraft": {
+    "language": "hi",
+    "eligibleCount": 75,
+    "translatedCount": 75,
+    "independentlyReviewedCount": 0,
+    "files": [
+      "locales/hi/reasoning.json",
+      "locales/hi/general-awareness.json",
+      "locales/hi/quant.json"
+    ],
+    "originalIdAndAnswerParity": "100% passing on 75 items",
+    "totalTranslatedOptions": 300,
+    "totalTranslatedOptionRationales": 300,
+    "englishSection": "English only",
+    "runtimeActive": false,
+    "reviewRequired": true
+  },
+  "validationSnapshot": {
+    "date": "2026-12-31",
+    "newOriginals": 100,
+    "sectionCounts": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "uniqueIds": 100,
+    "answerPositionCounts": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "candidateDifficultyMix": {
+      "easy": 40,
+      "medium": 40,
+      "difficult": 20
+    },
+    "structuralOrTranslationParityFailures": 0,
+    "sourceQuestionFileChanges": "none; sourceFiles sha256 hashes remain pinned",
+    "githubActionsLatestPassingPriorToTranslation": "52886854380 at c95fcc49453516fa9442ee4f4f8ee00a11d8441a",
+    "exactHeadCiAfterTranslations": "not yet confirmed",
+    "confirmedPrimaryFactChecks": [
+      "PIB PRID 2300762: 18 August 2026, Arvind Singh rowing, previous four-year Arjuna criteria",
+      "UNESCO list 927 / PIB PRID 2289399: Sarnath inscribed 2026"
+    ],
+    "editorialMetadataFlags": [
+      "r02 objective overdescribes instrument category; stem/key remain accurate",
+      "q13 objective says walking speed while stem asks cycling speed"
+    ],
+    "independentEditorialReviewComplete": false
+  }
 }

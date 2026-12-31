@@ -93,5 +93,15 @@
     "Drafts/SSC/Mocks/AGENTS.md"
   ],
   "checkpoint": "Drafts/SSC/Mocks/cgl-2026-tier1-mock-14/review-status.json",
-  "note": "Context is durable policy, not a verified live inventory or authorization to publish held questions. Recheck current main and open PRs each batch."
+  "note": "Context is durable policy, not a verified live inventory or authorization to publish held questions. Recheck current main and open PRs each batch.",
+  "localizationCheckpoint": {
+    "mockId": "cgl-2026-tier1-mock-14",
+    "originalQuestionCount": 100,
+    "hindiEligibleCount": 75,
+    "hindiTranslatedDraftCount": 75,
+    "hindiIndependentlyReviewedCount": 0,
+    "englishComprehension": "English-only",
+    "draftStatus": "not indexed/not live",
+    "report": "Drafts/SSC/Mocks/cgl-2026-tier1-mock-14/review-status.json"
+  }
 }
