@@ -6,8 +6,8 @@ from zoneinfo import ZoneInfo
 from dataclasses import asdict
 from PIL import ImageDraw
 import approved_template as t
-from reels import question_frame, answer_frame, concept_plan, promo_frame, NAVY, WHITE
-from carousel_lessons import translated_question, hindi_answer
+from reels import question_frame, answer_frame, promo_frame, NAVY, WHITE
+from voice_hindi import hindi_rationale, challenge_safe, reviewed_voice_pair
 from bank import quiz_pair_distinct
 from quality import accepted
 from render import does_not_disclose
@@ -93,57 +93,43 @@ def spoken(value,language):
     return re.sub(r"\s+"," ",text).strip()
 
 def language_for(q):
-    translation=translated_question(q)
-    if q.subject!="English" and translation and hindi_answer(q) and (translation[1] or all(re.fullmatch(r"[\d.,%₹+−/: A-Z-]+",o) for o in q.options)):
-        return "hi"
+    # The owner's permanent rule is English speech for every exam's question
+    # and answer choices, independent of the on-screen bilingual eligibility.
     return "en"
 
-def question_script(q,challenge=False):
+def question_script(q,challenge=False,concept=False):
     lang=language_for(q)
-    tr=translated_question(q) if lang=="hi" else None
-    stem,options=(tr[0],tr[1] or q.options) if tr else (q.stem,q.options)
-    intro=("अब अगला सवाल।" if challenge else "आज का सवाल।") if lang=="hi" else ("Now your challenge." if challenge else "Today's question.")
-    choices=" ".join(f"{('विकल्प '+('ए','बी','सी','डी')[i]) if lang=='hi' else 'Option '+ 'ABCD'[i]}. {spoken(o,lang)}." for i,o in enumerate(options))
-    cta=("अपना जवाब कमेंट में बताइए।" if lang=="hi" else "Comment your answer.") if challenge else ("सोचने के लिए पंद्रह सेकंड।" if lang=="hi" else "You have fifteen seconds to solve it.")
-    return f"{intro} {spoken(stem,lang)} {choices} {cta}",lang
-
-def rationale(q,lang):
-    # Keep reviewed English explanation and exact calculations even when Hindi is available;
-    # the Hindi explanation adds a source-bound plain-language summary, not new facts.
-    detail=q.explanation
-    pieces=[detail]
-    if q.calculation:
-        pieces.extend(q.calculation.splitlines() if isinstance(q.calculation,str) else q.calculation)
-    if lang=="hi" and hindi_answer(q):pieces.append(hindi_answer(q))
-    if q.tip not in pieces:pieces.append(q.tip)
-    return " ".join(spoken(x,lang).rstrip(".")+"." for x in pieces if x)
+    intro="Now your challenge." if challenge else "Today's question."
+    choices=" ".join(f"Option {'ABCD'[i]}. {spoken(o,lang).rstrip('.')}." for i,o in enumerate(q.options))
+    cta=("Comment your answer." if challenge else "Let's understand the answer." if concept
+         else "You have fifteen seconds to think.")
+    return f"{intro} {spoken(q.stem,lang)} {choices} {cta}",lang
 
 def answer_script(q):
-    lang=language_for(q)
-    tr=translated_question(q) if lang=="hi" else None
-    correct=tr[1]["ABCD".index(q.answer)] if tr and tr[1] else q.correct
-    intro=f"सही जवाब विकल्प {('ए','बी','सी','डी')['ABCD'.index(q.answer)]}, {spoken(correct,lang)}." if lang=="hi" else f"The correct answer is option {q.answer}, {spoken(correct,lang)}."
-    return intro+" "+rationale(q,lang),lang
+    # Exact correct choice is retained, even for English vocabulary or an
+    # official technical word. Explanation itself is reviewed everyday Hindi.
+    intro=f"सही जवाब विकल्प {('ए','बी','सी','डी')['ABCD'.index(q.answer)]}, {spoken(q.correct,'hi')} है।"
+    return intro+" "+spoken(hindi_rationale(q),"hi"),"hi"
 
 def labeled(image):
     im=image.copy();d=ImageDraw.Draw(im)
     t.tx(d,(944,235),"AI VOICE",16,WHITE,True,"rt")
     return im
 
-def listening(q,challenge=False):
+def listening(q,challenge=False,concept=False):
     im=question_frame(q,15,challenge);d=ImageDraw.Draw(im)
     t.rr(d,(64,1320,944,1502),22,NAVY)
     t.tx(d,(96,1354),"LISTEN TO THE QUESTION",27,WHITE,True)
-    t.tx(d,(96,1402),"The timer starts after the options.",26,WHITE)
+    t.tx(d,(96,1402),"Explanation follows." if concept else "The timer starts after the options.",26,WHITE)
     return labeled(im)
 
 def voice_plan(kind,questions):
     if not questions or not all(accepted(q) for q in questions):raise RuntimeError("Unreviewed SSC voice content.")
     if kind=="mcq_reel":
-        if len(questions)!=2 or not quiz_pair_distinct(*questions):raise RuntimeError("Invalid reviewed voice quiz pair.")
+        if len(questions)!=2 or not quiz_pair_distinct(*questions) or not reviewed_voice_pair(*questions):raise RuntimeError("Invalid reviewed voice quiz pair.")
         a,b=questions
         qa,la=question_script(a);ans,lb=answer_script(a);qb,lc=question_script(b,True)
-        if not does_not_disclose(qa,b) or not does_not_disclose(ans,b):raise RuntimeError("Challenge answer disclosed.")
+        if not does_not_disclose(qa,b) or not does_not_disclose(ans,b) or not challenge_safe(ans,b):raise RuntimeError("Challenge answer disclosed.")
         return (SpeechPhase(qa,(listening(a),),language=la),
                 CountdownPhase(tuple(labeled(question_frame(a,n)) for n in range(15,0,-1))),
                 SpeechPhase(ans,(labeled(answer_frame(a,b)),),language=lb),
@@ -151,21 +137,14 @@ def voice_plan(kind,questions):
                 CountdownPhase(tuple(labeled(question_frame(b,n,True)) for n in range(15,0,-1))),
                 HoldPhase((labeled(promo_frame(save_tip=True)),),seconds=2))
     if kind!="concept_reel" or len(questions)!=1:raise RuntimeError("Invalid voice concept.")
-    q=questions[0];lang=language_for(q)
-    # Frame cues track the matching checked lesson sections, with source text retained.
-    worked=" ".join(spoken(step,lang).rstrip(".")+"." for step in q.calculation)
-    tr=translated_question(q) if lang=="hi" else None
-    stem=tr[0] if tr else q.stem
-    correct=tr[1]["ABCD".index(q.answer)] if tr and tr[1] else q.correct
-    segments=(spoken(q.topic,lang)+".",
-              spoken(q.explanation,lang).rstrip(".")+".",
-              spoken(stem,lang)+" "+("जवाब है " if lang=="hi" else "The answer is ")+spoken(correct,lang)+". "+worked,
-              spoken(hindi_answer(q) if lang=="hi" and hindi_answer(q) else q.tip,lang).rstrip(".")+".")
-    script=" ".join(segments)
-    plan=concept_plan(questions)
-    return (SpeechPhase(script,tuple(labeled(f) for f in plan.frames[:-1]),language=lang,
-                        weights=tuple(max(1,len(x.split())) for x in segments)),
-            HoldPhase((labeled(plan.frames[-1]),),seconds=2))
+    q=questions[0]
+    english,_=question_script(q,concept=True)
+    hindi,_=answer_script(q)
+    # One mixed-language request: English question/options, then Hindi teaching.
+    # Its visual cues follow that order; a concept does not have a quiz countdown.
+    return (SpeechPhase(english+" "+hindi,(listening(q,concept=True),labeled(answer_frame(q))),
+                        language="en_hi",weights=(max(1,len(english.split())),max(1,len(hindi.split())))),
+            HoldPhase((labeled(promo_frame("Save this concept for revision.")),),seconds=2))
 
 def render_voice(phases,folder,reserve_calls,key):
     client=VoiceClient(key,free_tier_confirmed=True,reserve_calls=reserve_calls,call_limit=3)

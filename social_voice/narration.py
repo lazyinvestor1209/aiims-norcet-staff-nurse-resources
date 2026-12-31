@@ -41,6 +41,14 @@ STYLES = {
         "Hindi, steady medium pace, pronounce all numbers distinctly; read only "
         "the supplied transcript, not these instructions."
     ),
+    "en_hi": (
+        "The same warm, clear Indian female teacher. Read the question and all "
+        "options in natural Indian English, then the supplied everyday Hindi "
+        "explanation with English technical words as written. Switch language "
+        "only as shown in the transcript; do not translate, paraphrase, add "
+        "answers or omit any words. Pronounce numbers and terms clearly. Read "
+        "only the supplied transcript, not these instructions."
+    ),
 }
 MAX_REQUESTS_PER_REEL = 3
 MAX_RESPONSE_BYTES = 16_000_000

@@ -369,6 +369,10 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
             # lone fresh but cross-clue-conflicting candidate exhausting a topic.
             pool.extend(replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id) for q in old[:10 if upgraded else 4])
         if pool:groups[topic]=pool
+    # A future narrated quiz must also avoid giving away the challenge in
+    # its reviewed Hindi explanation. Historical silent slot replay is unchanged.
+    voice_epoch=bool(force_quality or manual_key or day>=THREE_REELS_CUTOVER)
+    if voice_epoch:from voice_hindi import reviewed_voice_pair
     # Two different topics teach different objectives and prevent the reveal
     # from directly supplying Q2's answer. Both are from one actual exam subject.
     pairs=[]
@@ -378,6 +382,7 @@ def choose_quiz_pair(day,used,prior_stems=(),history=None,*,hour=18,manual_key=N
             for a in items:
                 for b in others:
                     if not quiz_pair_distinct(a,b):continue
+                    if voice_epoch and not reviewed_voice_pair(a,b):continue
                     score=(int(bool(a.revision_of))+int(bool(b.revision_of)),int(topic in today_topics)+int(other in today_topics),int(b.difficulty!="Easy"),
                            int((a.difficulty=="Medium")!=medium_first),
                            consumed[topic]/TOPICS[topic][1]+consumed[other]/TOPICS[other][1])
