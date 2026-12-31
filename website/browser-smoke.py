@@ -1590,6 +1590,22 @@ def verify_exam_switcher(browser):
             expect(page.locator('[data-upcoming-family="railway"] a,[data-upcoming-family="railway"] button')).to_have_count(0)
             expect(page.locator(".ts-heading")).to_contain_text("2027")
             expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing","Railway"])
+            # A detached real catalog render exercises partial and completely unavailable inventories without modifying learner state.
+            outage=page.evaluate("""()=>{
+              const host=document.createElement('div'),api=window.SarkariPeTestCatalog;
+              const missing={f:{id:'ssc',name:'SSC',adapter:'manifest'},loaded:false},
+                    known={f:{id:'nursing',name:'Nursing',adapter:'legacy-nursing'},loaded:true,data:{masterSeries:{records:[{profile:'norcet-mains-practice',scoreable:160,path:'fixture'}]}}};
+              api.render(host,[missing,known]);
+              const partial={status:host.querySelector('.ts-result').textContent,cards:host.querySelectorAll('.ts-card').length};
+              host.querySelector('[data-family=ssc]').click();
+              const selected={status:host.querySelector('.ts-result').textContent,message:host.querySelector('.empty-state').textContent,cards:host.querySelectorAll('.ts-card').length};
+              api.render(host,[missing]);
+              return {partial,selected,single:host.querySelector('.ts-result').textContent};
+            }""")
+            assert outage["partial"]["cards"]==1 and "from loaded exams" in outage["partial"]["status"] and "temporarily unavailable" in outage["partial"]["status"],outage
+            assert outage["selected"]["cards"]==0 and outage["selected"]["status"]=="Mock test inventory temporarily unavailable" and "temporarily unavailable" in outage["selected"]["message"],outage
+            assert outage["single"]=="Mock test inventory temporarily unavailable",outage
+
             families=page.locator(".ts-card .ts-family").all_text_contents()
             assert families and families[0]=="SSC" and families[-1]=="Nursing" and families==sorted(families,key=lambda x:x!="SSC"), families
             expect(mains.locator("img.ts-family-image")).to_have_count(1)

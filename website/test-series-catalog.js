@@ -85,7 +85,7 @@
  }
  const formatPenalty=value=>Math.abs(value-1/3)<1e-9?'⅓':String(value);
  function render(surface,rows){
-  const tracks=root.SarkariPeSSC?.EXAM_TYPES||[],entries=model(rows,tracks).filter(item=>item.status==='available'&&item.href),doc=surface.ownerDocument;
+  const tracks=root.SarkariPeSSC?.EXAM_TYPES||[],modeled=model(rows,tracks),entries=modeled.filter(item=>item.status==='available'&&item.href),doc=surface.ownerDocument;
   function n(tag,text='',cls=''){const el=doc.createElement(tag);if(text)el.textContent=text;if(cls)el.className=cls;return el;}
   function link(text,href,cls=''){const a=n('a',text,cls);a.href=href;return a;}
   const section=n('section','','ts-catalog'),hero=n('header','','ts-heading');
@@ -117,7 +117,7 @@
    if(railwayTeaser)plans.push(['railway','Railway · RRB Group D (Level 1)','RRB Group D 2027 preparation. Free mocks are in preparation; no tests have been published yet.']);
    const visible=plans.filter(([id,title,description])=>(selected==='all'||selected===id)&&[title,description,'coming soon 2027 mock tests'].join(' ').toLowerCase().includes(term));upcoming.hidden=!visible.length;if(!visible.length)return;
    upcoming.append(n('h2','Upcoming mock tests'));const cards=n('div','','ts-secondary-grid');
-   for(const [id,title,description] of visible){const box=n('article','','ts-secondary-card');box.dataset.upcomingFamily=id;box.append(n('span','Coming soon','ts-state'),n('h3',title),n('p',description,'muted'));cards.append(box)}upcoming.append(cards);
+   for(const [id,title,description] of visible){const box=n('article','','ts-secondary-card');box.dataset.upcomingFamily=id;const inventoryUnavailable=rows.some(x=>x.f.id===id&&!x.loaded);box.append(n('span',inventoryUnavailable?'Inventory unavailable':'Coming soon','ts-state'),n('h3',title),n('p',description,'muted'));cards.append(box)}upcoming.append(cards);
   }
   const chapterMocks=n('section','','ts-secondary-section');chapterMocks.dataset.chapterMocks='';section.append(chapterMocks);
   function drawChapterMocks(term){
@@ -155,8 +155,12 @@
   function draw(){
    const term=search.value.trim().toLowerCase();
    const shown=entries.filter(x=>(selected==='all'||x.family===selected)&&[x.title,x.stage,x.familyName,x.description||'',root.SarkariPeExams?.preparationLabel?.(x.family,x.id)||'','free 2027 mock test practice'].join(' ').toLowerCase().includes(term));
-   result.textContent=shown.length===1?'1 available series':shown.length+' available series';grid.replaceChildren();
-   if(!shown.length){const hasPublished=entries.some(x=>selected==='all'||x.family===selected);grid.append(n('p',hasPublished?'No published series match this search.':'No full mock tests are published for this exam yet.','empty-state'));if(!hasPublished&&rows.some(x=>x.f.id==='ssc'&&x.loaded&&x.questions>0)&&(selected==='ssc'||rows.length===1))grid.append(link('Practise SSC questions','./exams?exam=ssc&library=1','ts-open'));}
+   const scopedRows=rows.filter(x=>selected==='all'||x.f.id===selected);
+   const unavailable=scopedRows.filter(x=>!x.loaded||modeled.some(item=>item.family===x.f.id&&item.status==='unavailable'));
+   const partial=unavailable.length>0&&scopedRows.length>unavailable.length;
+   const count=shown.length===1?'1 available series':shown.length+' available series';
+   result.textContent=unavailable.length?(partial?count+' from loaded exams · Some exam inventory is temporarily unavailable':'Mock test inventory temporarily unavailable'):count;grid.replaceChildren();
+   if(!shown.length){const hasPublished=entries.some(x=>selected==='all'||x.family===selected);grid.append(n('p',unavailable.length?(partial?'No matching series in loaded exams. Some exam inventory is temporarily unavailable.':'Mock test inventory is temporarily unavailable. Try again later.'):hasPublished?'No published series match this search.':'No full mock tests are published for this exam yet.','empty-state'));if(!unavailable.length&&!hasPublished&&rows.some(x=>x.f.id==='ssc'&&x.loaded&&x.questions>0)&&(selected==='ssc'||rows.length===1))grid.append(link('Practise SSC questions','./exams?exam=ssc&library=1','ts-open'));}
    else for(const item of shown)grid.append(card(item));
    drawUpcoming(term);drawChapterMocks(term);
   }
