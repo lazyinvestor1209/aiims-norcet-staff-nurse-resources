@@ -1825,6 +1825,8 @@ def verify_railway_native_mock(browser):
             expect(open_series).to_be_visible()
             assert open_series.bounding_box()["height"]>=44
             assert rail_card.evaluate("e=>parseFloat(getComputedStyle(e).borderRadius)>=14")
+            if width>=701:
+                assert abs(rail_card.bounding_box()["width"]-rail_card.locator("..").bounding_box()["width"])<=2
             assert open_series.evaluate("e=>e.href")==route
             if width<701:
                 assert open_series.bounding_box()["y"]+open_series.bounding_box()["height"] <= p.locator("#exam-navigation").bounding_box()["y"]+1
