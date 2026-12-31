@@ -339,6 +339,7 @@
         }
       ],
       "media_commit": "2aa11387dc5b39edc15acd787ffd82809ee42513",
+      "media_id": "18063003179576927",
       "media_ref": "refs/heads/sarkaripe-social-media/2026-12-31-13",
       "permalink_verified": false,
       "questions": [
@@ -346,7 +347,7 @@
         "fact:skeletal-trabeculae",
         "fact:skeletal-bonecount"
       ],
-      "status": "publishing",
+      "status": "published",
       "stems": [
         "5f0eb5250e59fb96ef1d3b0998c94cfcc2eaa18feb5db13922817ac528b56786",
         "4c4da076bc558debaf89f87d55030e1d46c85896028a78308f0055a601119a2c",
