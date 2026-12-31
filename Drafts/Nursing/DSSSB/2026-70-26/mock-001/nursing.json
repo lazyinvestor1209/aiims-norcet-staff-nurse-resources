@@ -778,5 +778,421 @@
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
+  },
+  {
+    "id": "dsssb:70-26:m001:n016",
+    "section": "nursing",
+    "topic": "adult-bls-pulse-uncertain",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A trained nurse checks an unresponsive adult who has only occasional gasping. Emergency support is activated. After 10 seconds the nurse is still not certain that a pulse is present. What is the next step in this BLS scenario?",
+        "options": [
+          "Wait for continuous ECG monitoring",
+          "Check again for another 30 seconds",
+          "Provide breaths only until a pulse is confirmed",
+          "Treat as cardiac arrest and begin CPR with chest compressions"
+        ],
+        "optionRationales": [
+          "Monitoring must not postpone urgent resuscitation.",
+          "An extended pulse check delays compressions when circulation is uncertain.",
+          "Breaths alone are the pathway when a pulse is definitely present.",
+          "Gasping is not normal breathing; no definite pulse by 10 seconds means the trained responder starts CPR."
+        ],
+        "rationale": "A. Incorrect: Monitoring must not postpone urgent resuscitation.\n\nB. Incorrect: An extended pulse check delays compressions when circulation is uncertain.\n\nC. Incorrect: Breaths alone are the pathway when a pulse is definitely present.\n\nD. Correct: Gasping is not normal breathing; no definite pulse by 10 seconds means the trained responder starts CPR."
+      },
+      "hi": {
+        "text": "प्रशिक्षित नर्स बेहोश वयस्क को जाँचती है जिसकी केवल कभी-कभी हाँफने जैसी साँस है। आपात मदद बुला ली गई है। 10 सेकंड बाद भी नाड़ी का भरोसा नहीं है। इस BLS स्थिति में अगला कदम क्या है?",
+        "options": [
+          "लगातार ECG मॉनिटरिंग तक इंतजार करें",
+          "और 30 सेकंड नाड़ी जाँचें",
+          "नाड़ी पक्की होने तक सिर्फ साँस दें",
+          "कार्डियक अरेस्ट मानकर सीने पर दबाव के साथ CPR शुरू करें"
+        ],
+        "optionRationales": [
+          "आपात पुनर्जीवन मॉनिटर के लिए नहीं रोका जाता।",
+          "लंबी नाड़ी जाँच से जरूरी दबाव देने में देर होती है।",
+          "सिर्फ साँस देने का रास्ता तब है जब नाड़ी पक्की हो।",
+          "हाँफना सामान्य साँस नहीं है; 10 सेकंड में पक्की नाड़ी न मिलने पर प्रशिक्षित कर्मचारी CPR शुरू करता है।"
+        ],
+        "rationale": "A. गलत। आपात पुनर्जीवन मॉनिटर के लिए नहीं रोका जाता।\n\nB. गलत। लंबी नाड़ी जाँच से जरूरी दबाव देने में देर होती है।\n\nC. गलत। सिर्फ साँस देने का रास्ता तब है जब नाड़ी पक्की हो।\n\nD. सही। हाँफना सामान्य साँस नहीं है; 10 सेकंड में पक्की नाड़ी न मिलने पर प्रशिक्षित कर्मचारी CPR शुरू करता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://professional.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-BLS-Adult-LngDscrp-250618-Ed.pdf#page=1",
+      "locator": "2025 AHA adult BLS healthcare professional algorithm",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n017",
+    "section": "nursing",
+    "topic": "resolved-focal-neurology",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A patient's new one-sided arm weakness and slurred speech disappear within 10 minutes. Which interpretation should guide the nurse's response?",
+        "options": [
+          "Transient symptoms may indicate TIA and require urgent clinical assessment",
+          "Resolution excludes vascular disease",
+          "Document it as a normal effect of ageing",
+          "Arrange review only if symptoms recur tomorrow"
+        ],
+        "optionRationales": [
+          "A transient focal deficit can be a warning of serious cerebrovascular disease, even after recovery.",
+          "Improvement does not exclude TIA or stroke.",
+          "Sudden unilateral deficits are not normal ageing.",
+          "Waiting for recurrence can delay time-sensitive evaluation."
+        ],
+        "rationale": "A. Correct: A transient focal deficit can be a warning of serious cerebrovascular disease, even after recovery.\n\nB. Incorrect: Improvement does not exclude TIA or stroke.\n\nC. Incorrect: Sudden unilateral deficits are not normal ageing.\n\nD. Incorrect: Waiting for recurrence can delay time-sensitive evaluation."
+      },
+      "hi": {
+        "text": "मरीज की नई एक तरफ हाथ की कमजोरी और बोलने में लड़खड़ाहट 10 मिनट में चली जाती है। नर्स के कदम के लिए सही समझ क्या है?",
+        "options": [
+          "कुछ देर के लक्षण TIA का संकेत हो सकते हैं और तुरंत जाँच चाहिए",
+          "लक्षण ठीक होने से रक्तवाहिका की बीमारी नहीं हो सकती",
+          "इसे उम्र का सामान्य असर लिखें",
+          "कल फिर लक्षण हों तभी जाँच करवाएँ"
+        ],
+        "optionRationales": [
+          "ठीक होने के बाद भी थोड़े समय के एक तरफ के लक्षण दिमाग की रक्तवाहिका की गंभीर बीमारी की चेतावनी हो सकते हैं।",
+          "सुधार से TIA या स्ट्रोक खारिज नहीं होता।",
+          "अचानक एक तरफ कमजोरी उम्र का सामान्य असर नहीं है।",
+          "दोबारा होने तक रुकने से समय पर जाँच में देर हो सकती है।"
+        ],
+        "rationale": "A. सही। ठीक होने के बाद भी थोड़े समय के एक तरफ के लक्षण दिमाग की रक्तवाहिका की गंभीर बीमारी की चेतावनी हो सकते हैं।\n\nB. गलत। सुधार से TIA या स्ट्रोक खारिज नहीं होता।\n\nC. गलत। अचानक एक तरफ कमजोरी उम्र का सामान्य असर नहीं है।\n\nD. गलत। दोबारा होने तक रुकने से समय पर जाँच में देर हो सकती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+      "locator": "Transient stroke symptoms and urgent assessment",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n018",
+    "section": "nursing",
+    "topic": "hypoglycemia-unsafe-swallow",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "An adult with diabetes has a confirmed low glucose level and is too drowsy to swallow safely. A visitor offers sweet juice. What should the nurse explain?",
+        "options": [
+          "Use a straw to give the juice",
+          "Give a solid biscuit instead",
+          "Avoid oral intake and follow the facility's emergency hypoglycemia protocol for non-oral treatment",
+          "Delay treatment until the next scheduled meal"
+        ],
+        "optionRationales": [
+          "A straw does not remove unsafe swallowing risk.",
+          "Solid food may also be aspirated.",
+          "Unsafe swallowing requires urgent non-oral treatment by trained staff according to protocol; oral carbohydrate is for an alert person.",
+          "Severe hypoglycemia requires prompt treatment."
+        ],
+        "rationale": "A. Incorrect: A straw does not remove unsafe swallowing risk.\n\nB. Incorrect: Solid food may also be aspirated.\n\nC. Correct: Unsafe swallowing requires urgent non-oral treatment by trained staff according to protocol; oral carbohydrate is for an alert person.\n\nD. Incorrect: Severe hypoglycemia requires prompt treatment."
+      },
+      "hi": {
+        "text": "मधुमेह वाले वयस्क की शुगर कम पक्की हुई है और वह इतना उनींदा है कि सुरक्षित निगल नहीं सकता। मिलने वाला मीठा जूस देना चाहता है। नर्स क्या समझाए?",
+        "options": [
+          "स्ट्रॉ से जूस दें",
+          "इसके बजाय बिस्कुट दें",
+          "मुँह से कुछ न दें और अस्पताल के आपात कम शुगर नियम के अनुसार बिना मुँह वाला इलाज करें",
+          "अगले भोजन तक इलाज रोकें"
+        ],
+        "optionRationales": [
+          "स्ट्रॉ से निगलने की समस्या सुरक्षित नहीं होती।",
+          "ठोस खाना भी साँस की नली में जा सकता है।",
+          "सुरक्षित निगल न सकने पर प्रशिक्षित कर्मचारी नियम के अनुसार तुरंत बिना मुँह से इलाज करता है; मुँह से शुगर सचेत व्यक्ति के लिए है।",
+          "गंभीर कम शुगर में समय पर इलाज चाहिए।"
+        ],
+        "rationale": "A. गलत। स्ट्रॉ से निगलने की समस्या सुरक्षित नहीं होती।\n\nB. गलत। ठोस खाना भी साँस की नली में जा सकता है।\n\nC. सही। सुरक्षित निगल न सकने पर प्रशिक्षित कर्मचारी नियम के अनुसार तुरंत बिना मुँह से इलाज करता है; मुँह से शुगर सचेत व्यक्ति के लिए है।\n\nD. गलत। गंभीर कम शुगर में समय पर इलाज चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://diabetesjournals.org/care/article-split/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic",
+      "locator": "ADA Standards 2026 hypoglycemia management",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n019",
+    "section": "nursing",
+    "topic": "copd-controlled-oxygen",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Under the NICE acute COPD exacerbation emergency oxygen standard, which prescribed saturation target is generally used while monitoring response and obtaining blood gas assessment where required?",
+        "options": [
+          "70–75%",
+          "88–92%",
+          "99–100% for every patient",
+          "Below 80% to avoid carbon dioxide retention"
+        ],
+        "optionRationales": [
+          "This is substantially below the guideline target.",
+          "Controlled oxygen in this specified context generally targets 88–92%; blood gases and individual clinical orders inform further adjustment.",
+          "Uncontrolled high oxygen may worsen carbon dioxide retention in some patients.",
+          "Oxygen must not be withheld to maintain dangerous hypoxemia."
+        ],
+        "rationale": "A. Incorrect: This is substantially below the guideline target.\n\nB. Correct: Controlled oxygen in this specified context generally targets 88–92%; blood gases and individual clinical orders inform further adjustment.\n\nC. Incorrect: Uncontrolled high oxygen may worsen carbon dioxide retention in some patients.\n\nD. Incorrect: Oxygen must not be withheld to maintain dangerous hypoxemia."
+      },
+      "hi": {
+        "text": "NICE के अचानक बिगड़े COPD में आपात ऑक्सीजन के मानक के अनुसार, मरीज की प्रतिक्रिया और जरूरत पर ब्लड गैस जाँच करते हुए आमतौर पर कौन-सा तय सैचुरेशन लक्ष्य रखा जाता है?",
+        "options": [
+          "70–75%",
+          "88–92%",
+          "हर मरीज में 99–100%",
+          "कार्बन डाइऑक्साइड रुकने से बचाने के लिए 80% से नीचे"
+        ],
+        "optionRationales": [
+          "यह लक्ष्य से काफी नीचे है।",
+          "इस खास स्थिति में नियंत्रित ऑक्सीजन का सामान्य लक्ष्य 88–92% है; आगे ब्लड गैस और मरीज के इलाज के आदेश से बदलाव होता है।",
+          "बिना नियंत्रण ज्यादा ऑक्सीजन कुछ मरीजों में कार्बन डाइऑक्साइड बढ़ा सकती है।",
+          "खतरनाक कम ऑक्सीजन बनाए रखने के लिए ऑक्सीजन नहीं रोकनी चाहिए।"
+        ],
+        "rationale": "A. गलत। यह लक्ष्य से काफी नीचे है।\n\nB. सही। इस खास स्थिति में नियंत्रित ऑक्सीजन का सामान्य लक्ष्य 88–92% है; आगे ब्लड गैस और मरीज के इलाज के आदेश से बदलाव होता है।\n\nC. गलत। बिना नियंत्रण ज्यादा ऑक्सीजन कुछ मरीजों में कार्बन डाइऑक्साइड बढ़ा सकती है।\n\nD. गलत। खतरनाक कम ऑक्सीजन बनाए रखने के लिए ऑक्सीजन नहीं रोकनी चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=24",
+      "locator": "NICE QS10 emergency oxygen during acute COPD exacerbation",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n020",
+    "section": "nursing",
+    "topic": "transfusion-acute-reaction",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Ten minutes into red-cell transfusion, a patient develops sudden chills and breathing difficulty. While arranging immediate emergency assessment, what should the nurse do with the blood component?",
+        "options": [
+          "Increase the rate to finish the unit",
+          "Keep it running and observe until the next scheduled check",
+          "Discard the bag before notifying anyone",
+          "Stop the transfusion immediately and follow the reaction protocol"
+        ],
+        "optionRationales": [
+          "Continuing faster could worsen a reaction.",
+          "Breathing difficulty demands prompt action, not routine observation.",
+          "The blood bag may be needed for investigation; follow facility procedure.",
+          "Suspected acute reaction requires stopping the transfusion, prompt assessment and protocol-directed notification."
+        ],
+        "rationale": "A. Incorrect: Continuing faster could worsen a reaction.\n\nB. Incorrect: Breathing difficulty demands prompt action, not routine observation.\n\nC. Incorrect: The blood bag may be needed for investigation; follow facility procedure.\n\nD. Correct: Suspected acute reaction requires stopping the transfusion, prompt assessment and protocol-directed notification."
+      },
+      "hi": {
+        "text": "रेड सेल चढ़ाने के दस मिनट बाद मरीज को अचानक ठंड लगने और साँस लेने में कठिनाई होती है। तुरंत आपात जाँच करवाते समय नर्स खून चढ़ाने का क्या करे?",
+        "options": [
+          "यूनिट जल्दी खत्म करने के लिए रफ्तार बढ़ाएँ",
+          "अगली तय जाँच तक चलता रहने दें",
+          "किसी को बताने से पहले बैग फेंक दें",
+          "तुरंत ट्रांसफ्यूजन रोकें और रिएक्शन के नियम मानें"
+        ],
+        "optionRationales": [
+          "तेजी से चढ़ाने पर रिएक्शन बढ़ सकता है।",
+          "साँस की तकलीफ में तुरंत कदम जरूरी है, सामान्य अगली जाँच नहीं।",
+          "जाँच के लिए बैग जरूरी हो सकता है; अस्पताल का नियम मानें।",
+          "अचानक रिएक्शन के शक में ट्रांसफ्यूजन रोकना, तुरंत जाँच और नियम के अनुसार सूचना देना जरूरी है।"
+        ],
+        "rationale": "A. गलत। तेजी से चढ़ाने पर रिएक्शन बढ़ सकता है।\n\nB. गलत। साँस की तकलीफ में तुरंत कदम जरूरी है, सामान्य अगली जाँच नहीं।\n\nC. गलत। जाँच के लिए बैग जरूरी हो सकता है; अस्पताल का नियम मानें।\n\nD. सही। अचानक रिएक्शन के शक में ट्रांसफ्यूजन रोकना, तुरंत जाँच और नियम के अनुसार सूचना देना जरूरी है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.uhnm.nhs.uk/hospitals-and-services/pathology/departments/blood-transfusion/",
+      "locator": "Acute transfusion reaction",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n021",
+    "section": "nursing",
+    "topic": "acute-kidney-injury-oliguria",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A 60-kg adult with an acute illness passes a total of 120 mL urine over five hours. Which interpretation of average output is accurate?",
+        "options": [
+          "0.4 mL/kg/h; below the 0.5 mL/kg/h oliguria alert threshold, requiring assessment",
+          "2 mL/kg/h; reassuring",
+          "0.5 mL/kg/h exactly; no further assessment",
+          "24 mL/kg/h; markedly increased"
+        ],
+        "optionRationales": [
+          "120÷5÷60=0.4 mL/kg/h; low output warrants clinical assessment in context, not diagnosis from volume alone.",
+          "2 mL/kg is the total per kilogram over five hours, not hourly rate.",
+          "The calculated rate is 0.4, not 0.5.",
+          "24 mL/h is not 24 mL/kg/h."
+        ],
+        "rationale": "A. Correct: 120÷5÷60=0.4 mL/kg/h; low output warrants clinical assessment in context, not diagnosis from volume alone.\n\nB. Incorrect: 2 mL/kg is the total per kilogram over five hours, not hourly rate.\n\nC. Incorrect: The calculated rate is 0.4, not 0.5.\n\nD. Incorrect: 24 mL/h is not 24 mL/kg/h."
+      },
+      "hi": {
+        "text": "अचानक बीमार 60 किलो के वयस्क का पाँच घंटे में कुल 120 mL पेशाब हुआ। औसत पेशाब की सही समझ क्या है?",
+        "options": [
+          "0.4 mL/kg/h; 0.5 mL/kg/h वाली कम पेशाब की चेतावनी सीमा से नीचे, जाँच जरूरी",
+          "2 mL/kg/h; चिंता नहीं",
+          "ठीक 0.5 mL/kg/h; आगे जाँच नहीं",
+          "24 mL/kg/h; बहुत अधिक"
+        ],
+        "optionRationales": [
+          "120÷5÷60=0.4 mL/kg/h; कम मात्रा पर स्थिति के हिसाब से जाँच जरूरी है, अकेली मात्रा से निदान नहीं।",
+          "2 mL/kg पाँच घंटे की कुल प्रति किलो मात्रा है, प्रति घंटे नहीं।",
+          "गणना 0.4 है, 0.5 नहीं।",
+          "24 mL/h को 24 mL/kg/h नहीं कह सकते।"
+        ],
+        "rationale": "A. सही। 120÷5÷60=0.4 mL/kg/h; कम मात्रा पर स्थिति के हिसाब से जाँच जरूरी है, अकेली मात्रा से निदान नहीं।\n\nB. गलत। 2 mL/kg पाँच घंटे की कुल प्रति किलो मात्रा है, प्रति घंटे नहीं।\n\nC. गलत। गणना 0.4 है, 0.5 नहीं।\n\nD. गलत। 24 mL/h को 24 mL/kg/h नहीं कह सकते।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=7",
+      "locator": "Oliguria and AKI risk factors",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n022",
+    "section": "nursing",
+    "topic": "stroke-swallowing-medication",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A newly admitted stroke patient has not yet had a trained swallowing screen. Scheduled tablets are due. What should the nurse do?",
+        "options": [
+          "Crush the tablets into water",
+          "Ask the patient if swallowing feels normal and give them",
+          "Withhold oral administration pending appropriate screening and promptly clarify the medication plan",
+          "Give each tablet without water"
+        ],
+        "optionRationales": [
+          "Crushing can alter medication properties and does not remove aspiration risk.",
+          "Self-report cannot replace the required assessment.",
+          "Screen swallowing before oral medicines; clarify a safe authorized route or plan with the clinical team.",
+          "Dry tablets still require safe swallowing."
+        ],
+        "rationale": "A. Incorrect: Crushing can alter medication properties and does not remove aspiration risk.\n\nB. Incorrect: Self-report cannot replace the required assessment.\n\nC. Correct: Screen swallowing before oral medicines; clarify a safe authorized route or plan with the clinical team.\n\nD. Incorrect: Dry tablets still require safe swallowing."
+      },
+      "hi": {
+        "text": "नए भर्ती स्ट्रोक मरीज की प्रशिक्षित निगलने की जाँच अभी नहीं हुई है। तय दवा देने का समय है। नर्स क्या करे?",
+        "options": [
+          "गोलियाँ पानी में कुचलकर दें",
+          "मरीज से पूछें कि निगलना ठीक है और दवा दें",
+          "सही जाँच तक मुँह से दवा रोकें और तुरंत दवा की योजना की पुष्टि करें",
+          "हर गोली बिना पानी दें"
+        ],
+        "optionRationales": [
+          "गोली कुचलने से दवा बदल सकती है और साँस की नली में जाने का खतरा नहीं हटता।",
+          "मरीज की अपनी बात जरूरी जाँच का विकल्प नहीं है।",
+          "मुँह से दवा देने से पहले निगलने की जाँच करें; क्लिनिकल टीम से सुरक्षित मान्य रास्ता या योजना पूछें।",
+          "सूखी गोली भी सुरक्षित निगलनी पड़ती है।"
+        ],
+        "rationale": "A. गलत। गोली कुचलने से दवा बदल सकती है और साँस की नली में जाने का खतरा नहीं हटता।\n\nB. गलत। मरीज की अपनी बात जरूरी जाँच का विकल्प नहीं है।\n\nC. सही। मुँह से दवा देने से पहले निगलने की जाँच करें; क्लिनिकल टीम से सुरक्षित मान्य रास्ता या योजना पूछें।\n\nD. गलत। सूखी गोली भी सुरक्षित निगलनी पड़ती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng128/resources/stroke-and-transient-ischaemic-attack-in-over-16s-diagnosis-and-initial-management-pdf-66141665603269#page=29",
+      "locator": "Acute stroke swallow screening and review oral medication route",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n023",
+    "section": "nursing",
+    "topic": "hypoactive-delirium-recognition",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A previously conversational older postoperative patient now has new fluctuating attention, slow replies and reduced movement. There is no agitation. What is the most appropriate interpretation?",
+        "options": [
+          "Delirium is excluded because the patient is quiet",
+          "Hypoactive delirium is possible and warrants assessment",
+          "The change is necessarily normal sleep",
+          "A lifelong intellectual disability is established"
+        ],
+        "optionRationales": [
+          "Delirium may present without agitation.",
+          "A new fluctuating quiet presentation can be hypoactive delirium; assess rather than dismiss it.",
+          "New impaired attention cannot be attributed to sleep without assessment.",
+          "Acute changes do not establish a lifelong condition."
+        ],
+        "rationale": "A. Incorrect: Delirium may present without agitation.\n\nB. Correct: A new fluctuating quiet presentation can be hypoactive delirium; assess rather than dismiss it.\n\nC. Incorrect: New impaired attention cannot be attributed to sleep without assessment.\n\nD. Incorrect: Acute changes do not establish a lifelong condition."
+      },
+      "hi": {
+        "text": "पहले बातचीत करने वाला बुजुर्ग ऑपरेशन के बाद अब कभी ध्यान देता है कभी नहीं, जवाब धीमे हैं और हलचल कम है। बेचैनी नहीं है। सही समझ क्या है?",
+        "options": [
+          "मरीज शांत है इसलिए डिलीरियम नहीं हो सकता",
+          "कम गतिविधि वाला डिलीरियम संभव है और जाँच चाहिए",
+          "यह पक्के तौर पर सामान्य नींद है",
+          "जीवनभर की बौद्धिक अक्षमता साबित है"
+        ],
+        "optionRationales": [
+          "डिलीरियम बिना बेचैनी के भी हो सकता है।",
+          "नया, बदलता हुआ शांत लक्षण कम गतिविधि वाला डिलीरियम हो सकता है; उसे नजरअंदाज न करें।",
+          "नए ध्यान के बदलाव को जाँच बिना नींद नहीं मान सकते।",
+          "अचानक बदलाव से जीवनभर की बीमारी साबित नहीं होती।"
+        ],
+        "rationale": "A. गलत। डिलीरियम बिना बेचैनी के भी हो सकता है।\n\nB. सही। नया, बदलता हुआ शांत लक्षण कम गतिविधि वाला डिलीरियम हो सकता है; उसे नजरअंदाज न करें।\n\nC. गलत। नए ध्यान के बदलाव को जाँच बिना नींद नहीं मान सकते।\n\nD. गलत। अचानक बदलाव से जीवनभर की बीमारी साबित नहीं होती।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-pdf-35109327290821#page=7",
+      "locator": "Indicators of hypoactive delirium",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
   }
 ]
