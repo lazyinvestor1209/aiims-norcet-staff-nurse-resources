@@ -197,7 +197,7 @@
     "topicId": "physics-measurement",
     "objective": "Derive equivalent energy dimensions from force-distance and pressure-volume products",
     "difficulty": "difficult",
-    "text": "A student checks two calculations: work = force × distance; pressure-related energy = pressure × volume. Using SI base units, which statement is correct?",
+    "text": "A student checks two products: work by a constant force along the displacement = force × distance; the second product is pressure × volume. Using SI base units, which statement is correct?",
     "options": [
       "Both products have unit kg·m²/s²",
       "Work has unit kg·m/s²; pressure × volume has kg·m²/s²",
