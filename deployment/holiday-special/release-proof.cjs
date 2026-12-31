@@ -2,7 +2,7 @@
 // Build-only binding for the five reserved New Year originals. Nothing here
 // authenticates a reviewer: exact source commits, immutable source pins and
 // recorded review anchors complement (never replace) independent PR review.
-const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{createHash}=require('node:crypto'),{execFileSync}=require('node:child_process');
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),assert=require('node:assert/strict'),{createHash}=require('node:crypto'),{execFileSync}=require('node:child_process');
 const SSC=require('../../website/ssc-catalog.js');
 const IDs=Object.freeze({
  'norcet-mains-new-year-2027-special':{group:'norcet-mains-practice',title:'NORCET 12 Mains · New Year 2027 Special Mock',reviewPR:1066},
@@ -91,10 +91,55 @@ function verifyProof({release,sscIndex,nursingIndex,reviewEvidence,retired,read,
  }
  return {active:true,reservedNumbers:[14]};
 }
+// Cloudflare may clone shallow. Only active, structurally valid, exact all-five
+// candidates may request public same-repository history. Never substitute host
+// environment metadata or skip reachability/source-byte checks.
+const HISTORY_URL='https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources.git';
+const HISTORY_DEPTH=64,HISTORY_TIMEOUT=90000;
+function hydrateSourceHistory(root,commits,{git=execFileSync}={}){
+ need(Array.isArray(commits)&&commits.length>0&&commits.length<=8&&commits.every(x=>hex(x,40)),'invalid bounded history requirements');
+ const baseEnv={...process.env,GIT_NO_LAZY_FETCH:'1'};
+ const run=(args,options={})=>git('git',args,{cwd:root,env:baseEnv,encoding:'utf8',maxBuffer:1_000_000,...options});
+ const shallow=run(['rev-parse','--is-shallow-repository']).trim();need(shallow==='true'||shallow==='false','unable to determine Git history depth');
+ const ancestor=commit=>{try{run(['merge-base','--is-ancestor',commit,'HEAD'],{stdio:'ignore'});return true}catch{return false}};
+ if(shallow==='false'||commits.every(ancestor))return false;
+ const head=run(['rev-parse','HEAD']).trim(),tree=run(['rev-parse','HEAD^{tree}']).trim();
+ need(hex(head,40)&&hex(tree,40),'invalid checked-out Git identity');
+ need(fs.realpathSync(run(['rev-parse','--show-toplevel']).trim())===fs.realpathSync(root),'history checkout root mismatch');
+ const home=fs.mkdtempSync(path.join(os.tmpdir(),'justmock-history-'));
+ // No inherited credential tokens, AskPass, netrc, global config, or remote
+ // aliases. A literal public GitHub URL and actual checked-out SHA are the
+ // only remote and ref. No tags, refs, branch switches or remote writes.
+ const env={PATH:process.env.PATH||'/usr/bin:/bin',HOME:home,LANG:'C',LC_ALL:'C',GIT_CONFIG_NOSYSTEM:'1',GIT_CONFIG_GLOBAL:'/dev/null',GIT_CONFIG_COUNT:'0',GIT_TERMINAL_PROMPT:'0',GIT_ASKPASS:'/bin/false',SSH_ASKPASS:'/bin/false',GIT_NO_LAZY_FETCH:'1'};
+ // Permit only the provider's credential-free network transport proxy, if
+ // needed for public HTTPS connectivity. TLS hostname/verification and the
+ // literal Git destination remain enforced; no proxy username/password,
+ // query, fragment, path or token-bearing config is inherited.
+ for(const key of ['HTTPS_PROXY','https_proxy','HTTP_PROXY','http_proxy','ALL_PROXY','all_proxy']){
+  const value=process.env[key];if(!value)continue;
+  let proxy;try{proxy=new URL(value)}catch{continue}
+  if(['http:','https:','socks5h:'].includes(proxy.protocol)&&proxy.hostname&&!proxy.username&&!proxy.password&&!proxy.search&&!proxy.hash&&(proxy.pathname===''||proxy.pathname==='/'))env[key]=value;
+ }
+ try{
+  const unsafe='^(url\\..*\\.(insteadof|pushinsteadof)|credential\\..*|http\\..*(extraheader|proxy|sslverify|sslcainfo|sslcert|sslkey|cookiefile|savecookies)|core\\.askpass|extensions\\.partialclone|remote\\..*\\.promisor)$';
+  let settings='';
+  try{settings=run(['config','--includes','--get-regexp',unsafe],{env}).trim()}catch(err){if(err.status!==1)throw err}
+  need(!settings,'unsafe local Git rewrite/credential/transport configuration; history fetch refused');
+  run(['-c','credential.helper=','-c','core.askPass=/bin/false','-c','http.extraHeader=','-c','http.sslVerify=true','-c','http.followRedirects=false','-c','protocol.allow=never','-c','protocol.https.allow=always','-c','fetch.recurseSubmodules=false','fetch','--no-tags','--no-recurse-submodules','--no-auto-gc','--no-write-fetch-head','--deepen='+HISTORY_DEPTH,'--',HISTORY_URL,head],{env,timeout:HISTORY_TIMEOUT,stdio:['ignore','pipe','pipe']});
+ }catch(cause){throw Error('New Year release proof: public exact history hydration failed; keep release held',{cause})}
+ finally{fs.rmSync(home,{recursive:true,force:true})}
+ need(run(['rev-parse','HEAD']).trim()===head&&run(['rev-parse','HEAD^{tree}']).trim()===tree,'history hydration changed checked-out source identity');
+ need(commits.every(ancestor),'bounded public history incomplete; release remains held');
+ return true;
+}
 function validateInventory(root){
  const read=p=>repoRead(root,p),release=releaseFromSource(read('website/practice-schedule.js')),calendar=require(path.join(root,'website/practice-schedule.js'));
  const sscIndex=parse(read('content/ssc/source-index.json')),nursingIndex=parse(read('deployment/nursing/json-master-releases.json'));
- const gitRead=(commit,p)=>execFileSync('git',['show',commit+':'+p],{cwd:root,maxBuffer:2_000_000});
+ if(release!==null&&calendar.validateSpecialRelease(release)!==null&&SSC_IDS.every(id=>sscIndex.mockManifests.some(r=>r.path==='mocks/'+id+'/manifest.json'))&&nursingIndex.releases.some(r=>r.paperId===NURSING)){
+  const commits=[...new Set([release.integrationCommit,OLD_COMMIT,...release.admissions.map(x=>x.reviewCommit)])];
+  hydrateSourceHistory(root,commits);
+ }
+ const gitRead=(commit,p)=>execFileSync('git',['show',commit+':'+p],{cwd:root,maxBuffer:2_000_000,env:{...process.env,GIT_NO_LAZY_FETCH:'1'}});
  const isAncestor=commit=>{try{execFileSync('git',['merge-base','--is-ancestor',commit,'HEAD'],{cwd:root,stdio:'ignore'});return true}catch{return false}};
  const exists=p=>fs.existsSync(path.join(root,p));
  const chapterIds=fs.readdirSync(path.join(root,'Chapters'),{withFileTypes:true}).filter(e=>e.isDirectory()&&e.name!=='General-Knowledge-and-Aptitude').map(e=>e.name);
@@ -104,4 +149,4 @@ function assertSpecialDifficulty(data,levels){
  for(const id of SSC_IDS)if(data.mocks.some(m=>m.id===id))need(levels.get(id)?.reviewed===true&&levels.get(id)?.level==='L3','special must have exact reviewed L3 difficulty evidence: '+id);
 }
 if(require.main===module){const status=validateInventory(path.resolve(__dirname,'../..'));console.log('NEW YEAR SPECIAL:',status.active?'exact all-five inventory proof validated':'held; no special inventory');}
-module.exports={IDs,SSC_IDS,NURSING,OLD_ID,OLD_COMMIT,sha,sha1,releaseFromSource,canonicalSSCManifest,pinsForSSC,verifyProof,validateInventory,assertSpecialDifficulty};
+module.exports={IDs,SSC_IDS,NURSING,OLD_ID,OLD_COMMIT,sha,sha1,releaseFromSource,canonicalSSCManifest,pinsForSSC,verifyProof,validateInventory,assertSpecialDifficulty,hydrateSourceHistory,HISTORY_URL,HISTORY_DEPTH,HISTORY_TIMEOUT};

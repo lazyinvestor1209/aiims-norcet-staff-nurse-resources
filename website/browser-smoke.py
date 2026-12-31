@@ -800,6 +800,9 @@ def verify_result_share_fixture(browser):
         verify_result_share(page,"Session II merit practice score: -1 / 150","Strict simulation",native=True)
 
 def expected_ssc_mock_title(mock):
+    special_titles={"cgl-2026-tier1-mock-14":"SSC CGL Tier I", "chsl-2026-tier1-mock-08":"SSC CHSL Tier I", "mts-2025-cbe-new-year-2027":"SSC MTS CBE", "cpo-2026-paper1-new-year-2027":"SSC CPO Paper I"}
+    if mock["id"] in special_titles:
+        return special_titles[mock["id"]]+" · New Year 2027 Special Mock"
     profile, family, year, stage, num = re.fullmatch(r"((cgl|chsl|mts|cpo)-(\d{4})-(tier1|cbe|paper1))-mock-(\d{2,3})", mock["id"]).groups()
     assert profile == mock["profileId"]
     label = {"tier1":"Tier I","cbe":"CBE","paper1":"Paper I"}[stage]

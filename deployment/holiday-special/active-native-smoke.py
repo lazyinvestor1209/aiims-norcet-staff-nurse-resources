@@ -110,6 +110,8 @@ def verify_ssc():
      cal_normal=page.evaluate("(group)=>{const c=SarkariPePracticeSchedule;return (c.groups[group]||[]).filter(id=>c.state(group,id).phase==='live').length}",m['profileId'])
      assert actual_normal==cal_normal,(ident,actual_normal,cal_normal)
      assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(ident,width,'list overflow')
+     # Begin near the end, then save and resume the same actual attempt after the five-day contest ends.
+     page.clock.set_system_time(END-datetime.timedelta(minutes=1))
      page.goto(url+paper);start.wait_for(timeout=30000);assert start.is_enabled()
      start.click();page.get_by_role('button',name='Next',exact=True).click()
      if mode=='flexible':page.locator('input[name="exam-instructions-mode"][value="flexible"]').check()
@@ -119,10 +121,21 @@ def verify_ssc():
      page.locator('#exam-instructions-language').select_option('hi');assert ready.is_enabled();ready.click()
      stem=page.locator('.ssc-mock-stem');stem.wait_for(timeout=30000)
      option=page.locator('input[name=ssc-mock-choice][value="'+str(correct)+'"]')
+     def resume_after_expiry():
+      current=page.evaluate("(id)=>JSON.parse(localStorage.getItem('sarkaripe-exam:ssc:attempts:v1')).find(a=>a.mockId===id&&a.completedAt===null)",ident)
+      assert current and current['answers'][q['id']]==correct and current['mode']==mode
+      page.get_by_role('button',name='Save and Leave').click();card.wait_for(timeout=30000)
+      page.clock.set_system_time(END+datetime.timedelta(minutes=1))
+      page.goto(url+series);card.wait_for(timeout=30000);assert phase(page,ident)=='past'
+      page.goto(url+paper);resume=page.get_by_role('link',name='Resume Saved Test');resume.wait_for(timeout=30000);resume.click()
+      stem.wait_for(timeout=30000);assert option.is_checked()
+      restored=page.evaluate("(id)=>JSON.parse(localStorage.getItem('sarkaripe-exam:ssc:attempts:v1')).find(a=>a.mockId===id&&a.completedAt===null)",ident)
+      assert restored['id']==current['id'] and restored['answers']==current['answers'] and restored['mode']==mode
      if 'localization' not in q:
       assert norm(q['text'])==norm(stem.inner_text()) and page.locator('.ssc-language-only').is_visible(),(ident,'English-only section')
       assert page.locator('[data-ssc-question-language]').count()==0
       option.check();page.reload();stem.wait_for(timeout=30000);assert option.is_checked() and norm(q['text'])==norm(stem.inner_text())
+      resume_after_expiry();assert norm(q['text'])==norm(stem.inner_text())
       # CHSL starts with the English-only section. Verify the next eligible question according to its real timing/navigation.
       if mode=='strict':page.clock.fast_forward(15*60*1000+1000)
       else:
@@ -138,6 +151,7 @@ def verify_ssc():
       option.check();sel=page.locator('[data-ssc-question-language]');sel.select_option('bilingual_en_hi')
       assert norm(q['text']) in norm(stem.inner_text()) and norm(q['localization']['hi']['text']) in norm(stem.inner_text()) and option.is_checked()
       page.reload();stem.wait_for(timeout=30000);assert option.is_checked() and norm(q['localization']['hi']['text'])==norm(stem.inner_text())
+      resume_after_expiry();assert norm(q['localization']['hi']['text'])==norm(stem.inner_text())
      assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(ident,width,'attempt overflow')
      # Expiry of the contest never invalidates an already-started attempt. Test result while still active.
      page.get_by_role('button',name='Submit Test',exact=True).click();page.locator('dialog.exam-action-dialog').get_by_role('button',name='Submit Test',exact=True).click();page.locator('dialog.exam-action-dialog').get_by_role('button',name='OK',exact=True).click()
@@ -147,7 +161,7 @@ def verify_ssc():
      assert float(result.get_attribute('data-score'))==want,(ident,mode,result.get_attribute('data-score'),want)
      assert page.url.endswith(paper+'result/'),page.url
      assert result.get_by_role('link',name='Back to Mock Series').get_attribute('href')=='.'+series
-     page.clock.set_system_time(END+datetime.timedelta(minutes=1))
+     assert page.evaluate('Date.now()')>=int(END.timestamp()*1000)
      page.goto(url+series);card.wait_for(timeout=30000);assert phase(page,ident)=='past'
      assert card.get_by_role('link',name='Open Mock Test').count()==1
      page.goto(url+paper+'result/');result.wait_for(timeout=30000)
