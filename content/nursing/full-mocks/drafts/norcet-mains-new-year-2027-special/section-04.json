@@ -11,31 +11,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q121",
       "chapter": "Infection-Control-and-Microbiology",
-      "topic": "Measles exposure monitoring calendar",
+      "topic": "Interpretation of alternative healthcare laundry cycles",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A nurse with documented presumptive measles immunity is exposed on day 0 and day 3 and remains asymptomatic. Occupational health applies CDC guidance. Which daily symptom-monitoring window is correct, numbering days from the first exposure?",
+      "stem": "A hospital laundry audit uses the CDC environmental infection-control recommendations. The recorded hot-water cycle A reaches 71°C with detergent for 25 minutes. Hot-water cycle B reaches 74°C with detergent but holds this temperature for only 19 minutes. Cycle C is a low-temperature process for compatible fabrics, with the appropriate laundry chemicals used and monitored at the specified concentration. Which audit conclusion is correct?",
       "options": {
-        "A": "Day 5 through day 24, without routine work exclusion while asymptomatic",
-        "B": "Day 5 through day 21 only, because the first exposure controls both dates",
-        "C": "Day 8 through day 24, because the last exposure controls both dates",
-        "D": "Day 0 through day 3 only, because immunity removes the later window"
+        "A": "Cycle A matches the stated hot-water criteria; B does not meet the stated hot-water time criterion; C may use a validated low-temperature process with suitable chemicals at correct concentrations",
+        "B": "A and B both meet the stated hot-water criteria because they exceed the temperature minimum; C can never be acceptable",
+        "C": "Only B meets the hot-water criteria because its temperature is higher than A",
+        "D": "All cycles should be accepted without checking detergent or chemical concentration"
       },
       "answer": "A",
       "rationales": {
-        "A": "Monitoring starts five days after the first exposure and continues 21 days after the last, which is day 24; routine restriction is not indicated for asymptomatic immune personnel.",
-        "B": "Ending at day 21 omits three days attributable to the second exposure.",
-        "C": "Starting at day 8 misses the window attributable to the first exposure.",
-        "D": "Immunity does not eliminate the recommendation for symptom monitoring."
+        "A": "Under CDC G.IV.A, a hot-water cycle uses detergent at at least 71°C for at least 25 minutes. B meets the temperature but not the documented time. Under G.IV.D a low-temperature process can be appropriate with suitable chemicals at the specified concentration; the facility must validate the whole process.",
+        "B": "Both minimum criteria apply to the stated hot-water recommendation; a suitable low-temperature chemical process is an alternative.",
+        "C": "More heat does not, by itself, satisfy a deficient time under the named recommendation.",
+        "D": "The complete process, including appropriate detergents or low-temperature chemicals, matters."
       },
       "references": [
         {
-          "sourceId": "s4-121",
-          "url": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html",
-          "title": "CDC Infection Control in Healthcare Personnel: Selected Infections",
-          "date": "2026",
-          "scope": "Measles recommendation 1",
+          "sourceId": "cdc-laundry-comparison",
+          "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html",
+          "title": "CDC Environmental Infection Control: Summary of Recommendations",
+          "date": "2024",
+          "scope": "G.IV.A–D hot-water and low-temperature laundry process",
           "checked": "2026-12-31"
         }
       ]
@@ -75,31 +75,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q123",
       "chapter": "Obstetric-and-Midwifery-Nursing",
-      "topic": "PPH tamponade facility readiness",
-      "difficulty": "Medium",
+      "topic": "Availability of PPH clinical protocols in care areas",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A district maternity service is considering introducing uterine balloon tamponade for postpartum haemorrhage not responding to first-line measures after vaginal birth. Which facility requirement should be confirmed under WHO guidance before this protocol is adopted?",
+      "stem": "An obstetric unit is reviewing its preparedness for postpartum haemorrhage. The written clinical protocol is stored only in an administrative office away from patient care areas. Which improvement is specifically supported by WHO quality-of-care standards?",
       "options": {
-        "A": "Availability of the balloon alone even when surgery and blood are unavailable",
-        "B": "An agreement never to escalate after a balloon is inserted",
-        "C": "Immediate access to surgery and blood products, trained staff and adequate monitoring",
-        "D": "No need to assess other causes of bleeding if atony is suspected"
+        "C": "Make current written PPH protocols accessible in childbirth and postnatal care areas",
+        "A": "Keep the protocol inaccessible except during an annual inspection",
+        "B": "Display only the number of deliveries in the staff room",
+        "D": "Replace the protocol with an undocumented verbal instruction"
       },
       "answer": "C",
       "rationales": {
-        "A": "The device alone is not enough; safe escalation and transfusion capability matter.",
-        "B": "Tamponade must not delay escalation if bleeding continues.",
-        "C": "WHO makes the recommendation conditional on essential backup care, trained personnel, timely monitoring and assessment of other possible causes.",
-        "D": "Retained tissue or trauma must be considered, not automatically dismissed."
+        "C": "The WHO quality standard identifies accessible up-to-date protocols in childbirth and postnatal areas as an input supporting timely care.",
+        "A": "An administrative-only document may not be available when urgent care is needed.",
+        "B": "Delivery statistics do not supply emergency management guidance.",
+        "D": "A verbal instruction alone is not the accessible written protocol described."
       },
       "references": [
         {
-          "sourceId": "s4-123",
-          "url": "https://iris.who.int/bitstream/handle/10665/340796/9789240013841-eng.pdf#page=21",
-          "title": "WHO recommendation on uterine balloon tamponade for treatment of postpartum haemorrhage",
-          "date": "2021",
-          "scope": "Conditions for use in refractory atonic PPH",
+          "sourceId": "who-pph-protocol-availability",
+          "url": "https://www.who.int/docs/default-source/mca-documents/qoc/quality-of-care/standards-for-improving-quality-of-maternal-and-newborn-care-in-health-facilities.pdf#page=38",
+          "title": "WHO Standards for improving quality of maternal and newborn care",
+          "date": "2016",
+          "scope": "Quality statement 1.3 input: accessible current PPH management protocols",
           "checked": "2026-12-31"
         }
       ]
@@ -107,31 +107,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q124",
       "chapter": "Obstetric-and-Midwifery-Nursing",
-      "topic": "Warm wet perineal compress during birth",
-      "difficulty": "Medium",
+      "topic": "Timing perineal trauma assessment with bonding",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "During the second stage of a non-water vaginal birth the presenting part distends the perineum. The woman asks about reducing severe perineal trauma. Which option may the midwife offer under NICE NG235?",
+      "stem": "After a vaginal birth, a clinically stable mother is bonding with her newborn. There is no bleeding requiring urgent attention. Under NICE intrapartum guidance, what should the nurse consider when coordinating the systematic examination for genital trauma?",
       "options": {
-        "A": "Routine episiotomy for all vaginal births",
-        "B": "A warm wet perineal compress at a comfortable temperature until birth",
-        "C": "A hot dry pack regardless of sensation",
-        "D": "Mandatory massage despite refusal"
+        "B": "Arrange the assessment without unnecessarily interrupting mother–baby bonding",
+        "A": "Separate mother and baby automatically before discussing assessment",
+        "C": "Wait until after hospital discharge to arrange any assessment",
+        "D": "Omit assessment permanently because bleeding is not urgent"
       },
       "answer": "B",
       "rationales": {
-        "A": "Episiotomy is not routinely performed in every vaginal birth.",
-        "B": "The guideline supports offering this measure when the presenting part distends the perineum.",
-        "C": "Excessive heat can cause burns; use appropriate comfort and technique.",
-        "D": "The woman's preference and consent remain essential."
+        "B": "The guidance supports coordinating the assessment around bonding unless bleeding needs urgent attention; assessment still requires appropriate explanation and consent.",
+        "A": "Separation is not automatically required.",
+        "C": "Deferral until discharge would not ensure timely assessment.",
+        "D": "Lack of urgent bleeding does not justify omitting assessment."
       },
       "references": [
         {
-          "sourceId": "s4-124",
-          "url": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-%2066143897812933#page=62",
+          "sourceId": "ng235-bonding",
+          "url": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-66143897812933#page=90",
           "title": "NICE NG235 Intrapartum care",
-          "date": "2023, updated 2025",
-          "scope": "1.9.13–1.9.16",
+          "date": "2026",
+          "scope": "Recommendation 1.12.8 timing of systematic assessment",
           "checked": "2026-12-31"
         }
       ]
@@ -139,31 +139,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q125",
       "chapter": "Obstetric-and-Midwifery-Nursing",
-      "topic": "Calcium recommendation before conception",
-      "difficulty": "Medium",
+      "topic": "Opportunity to discuss the birth experience at postnatal contact",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A woman with a history of pre-eclampsia is planning another pregnancy. She asks whether WHO recommends starting extra calcium before conception specifically to prevent recurrence, outside a research programme. Which answer reflects the WHO recommendation?",
+      "stem": "At her first postnatal contact, a woman is medically stable but says she would like to talk through the events of her birth. What should the midwife offer as part of supportive postnatal care?",
       "options": {
-        "A": "A high calcium dose must be prescribed to every woman before conception",
-        "B": "All dietary calcium should be avoided before pregnancy",
-        "C": "Pre-pregnancy calcium supplementation for this preventive purpose is recommended only in rigorous research; individual nutrition needs still require care",
-        "D": "Pre-pregnancy calcium automatically replaces antenatal prevention strategies"
+        "C": "Give her an opportunity to describe her birth experience and discuss concerns",
+        "A": "Decline because postnatal care addresses physical signs only",
+        "B": "Require the discussion to take place in front of relatives",
+        "D": "Tell her she must wait for a later pregnancy to ask questions"
       },
       "answer": "C",
       "rationales": {
-        "A": "There is no blanket preventive prescription for everyone before conception.",
-        "B": "Adequate dietary calcium remains important.",
-        "C": "WHO considers the evidence before conception insufficient for a general preventive recommendation and limits this specific intervention to rigorous research.",
-        "D": "Pre-conception supplementation does not replace pregnancy-specific assessment and prevention."
+        "C": "NICE's postnatal care evidence review supports discussing the birth experience and addressing concerns in the first contact.",
+        "A": "Maternal wellbeing includes emotional as well as physical health.",
+        "B": "The woman should have supportive privacy and involvement of others according to her preferences.",
+        "D": "Questions and concerns should be addressed at appropriate contacts, not postponed until a future pregnancy."
       },
       "references": [
         {
-          "sourceId": "s4-125",
-          "url": "https://www.who.int/tools/elena/interventions/calcium-prepregnancy",
-          "title": "WHO Calcium supplementation before pregnancy for prevention of pre-eclampsia",
-          "date": "2023",
-          "scope": "Recommendation restricted to research",
+          "sourceId": "ng194-birth-experience",
+          "url": "https://www.nice.org.uk/guidance/ng194/evidence/f-content-of-postnatal-care-contacts-pdf-9076791283#page=12",
+          "title": "NICE NG194 Evidence review F: content of postnatal contacts",
+          "date": "2021",
+          "scope": "Final committee statements: opportunity to talk about birth experience",
           "checked": "2026-12-31"
         }
       ]
@@ -171,31 +171,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q126",
       "chapter": "Pharmacology",
-      "topic": "Absent TPMT activity before azathioprine",
+      "topic": "Distinguishing clonidine transdermal system from adhesive cover",
       "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An adult with Crohn disease is being considered for azathioprine. Pre-treatment testing shows absent thiopurine methyltransferase activity. Which action should the nurse support under NICE NG129?",
+      "stem": "A patient receives a specific clonidine transdermal product supplied with a medicated rectangular patch and a separate round adhesive cover. The patient thinks the second item can be used as a replacement medicine. What should the nurse clarify from this product's patient instructions?",
       "options": {
-        "A": "Withhold initiation and request an alternative specialist plan",
-        "B": "Start the standard dose",
-        "C": "Double the usual dose",
-        "D": "Omit blood monitoring"
+        "A": "The adhesive cover by itself contains no medication",
+        "B": "The adhesive cover delivers a second full dose of clonidine",
+        "C": "Either item contains exactly the same amount of medicine",
+        "D": "Both items must be taken orally if the original patch falls off"
       },
       "answer": "A",
       "rationales": {
-        "A": "Deficient TPMT activity increases severe toxicity risk and the guideline advises against offering thiopurines when activity is absent.",
-        "B": "Absent activity creates a major toxicity concern.",
-        "C": "Higher doses would increase, not reduce, the risk.",
-        "D": "The result does not justify omitting safety review."
+        "A": "The named product's cover helps keep the medicated patch attached and is not itself a medicine patch; follow product and prescriber instructions if adhesion is a problem.",
+        "B": "The cover does not supply a clonidine dose.",
+        "C": "The two items have distinct purposes.",
+        "D": "The transdermal system and its adhesive cover are not for oral administration."
       },
       "references": [
         {
-          "sourceId": "s4-126",
-          "url": "https://www.nice.org.uk/guidance/ng129/resources/crohns-disease-management-pdf-66141667282885#page=9",
-          "title": "NICE NG129 Crohn's disease management",
-          "date": "2019",
-          "scope": "1.2.8",
+          "sourceId": "dailymed-clonidine-cover",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a179570b-eef1-176a-820c-5f603d222a60&type=display",
+          "title": "DailyMed Clonidine Transdermal System USP patient instructions",
+          "date": "2024",
+          "scope": "Adhesive cover has no active medicine and must not be used alone",
           "checked": "2026-12-31"
         }
       ]
@@ -267,31 +267,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q129",
       "chapter": "Mental-Health-Nursing",
-      "topic": "Self-harm risk formulation versus score",
-      "difficulty": "Medium",
+      "topic": "Planning for future OCD symptoms after psychological treatment",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A patient who has received treatment after self-harm is awaiting a psychosocial assessment. An automated tool assigns a 'low' risk score. What should the nurse explain during the discharge review?",
+      "stem": "An adult receiving psychological treatment for obsessive-compulsive disorder has improved and is approaching the end of the planned course. What should the nurse reinforce as part of the treatment team's forward plan under NICE CG31?",
       "options": {
-        "A": "A score alone must not decide discharge; assessment must address needs and safety",
-        "B": "A low numerical score establishes that discharge is safe",
-        "C": "A high score is necessary before offering psychosocial care",
-        "D": "A second scale with the same low result replaces the clinical assessment"
+        "A": "Discuss how the skills already learned could be applied if the same or different symptoms arise in future",
+        "B": "Guarantee that future obsessive symptoms can never occur",
+        "C": "Encourage the patient to discard the coping techniques after completing sessions",
+        "D": "Instruct the patient that any new symptom automatically means the treatment failed"
       },
       "answer": "A",
       "rationales": {
-        "A": "Risk scales and global labels should not determine treatment or discharge; an individual psychosocial assessment and safety formulation are needed.",
-        "B": "A numerical score cannot predict individual outcomes sufficiently for that decision.",
-        "C": "Psychosocial assessment should not depend on crossing a score threshold.",
-        "D": "Agreement between two scales does not replace assessment of the person's needs."
+        "A": "The guideline supports preparing patients to reuse the principles on recurrence or other OCD symptoms; further support may be needed according to clinical circumstances.",
+        "B": "A guarantee of lifelong absence of symptoms is not justified.",
+        "C": "Discarding useful skills does not support future coping.",
+        "D": "New symptoms need assessment and do not automatically invalidate earlier improvement."
       },
       "references": [
         {
-          "sourceId": "s4-129",
-          "url": "https://www.nice.org.uk/guidance/ng225/resources/selfharm-assessment-management-and-preventing-recurrence-pdf-66143837346757#page=16",
-          "title": "NICE NG225 Self-harm assessment and management",
-          "date": "2022",
-          "scope": "Recommendations 1.6.1–1.6.6",
+          "sourceId": "cg31-future-skills",
+          "url": "https://www.nice.org.uk/guidance/cg31/resources/obsessivecompulsive-disorder-and-body-dysmorphic-disorder-treatment-pdf-975381519301#page=16",
+          "title": "NICE CG31 OCD and body dysmorphic disorder treatment",
+          "date": "2026",
+          "scope": "1.5.2.11 future application of learned principles",
           "checked": "2026-12-31"
         }
       ]
@@ -587,31 +587,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q139",
       "chapter": "Anatomy-and-Physiology",
-      "topic": "Splenic pulp function distinction",
+      "topic": "Routes of superficial and deep lymphatic vessels",
       "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "In a teaching slide of the spleen, region X contains blood-filled spaces and macrophages involved in removing aged red cells. Which region is X?",
+      "stem": "During an anatomy demonstration, a student follows superficial lymphatic vessels beneath the skin and then deep lymphatic channels within an organ. Which broad anatomical relationship is described in the textbook?",
       "options": {
-        "A": "White pulp",
-        "B": "Red pulp",
-        "C": "Renal cortex",
-        "D": "Thymic medulla"
+        "B": "Superficial lymphatics generally follow veins, while deep lymphatics of the viscera generally follow arteries",
+        "A": "Superficial lymphatics follow arteries, while visceral lymphatics follow nerves only",
+        "C": "All lymphatic vessels are located inside arteries",
+        "D": "Deep and superficial lymphatics are unrelated to any vascular routes"
       },
       "answer": "B",
       "rationales": {
-        "A": "White pulp mainly supports adaptive lymphocyte responses.",
-        "B": "Red pulp filters blood and clears damaged or ageing erythrocytes.",
-        "C": "The renal cortex belongs to the kidney.",
-        "D": "Thymic medulla belongs to the thymus."
+        "B": "The general anatomical pattern is superficial channels following veins and deep visceral channels following arteries.",
+        "A": "This reverses the superficial relationship and incorrectly restricts deep channels to nerves.",
+        "C": "Lymphatic channels are separate vessels, not inside arteries.",
+        "D": "The general courses are related to neighbouring vascular routes."
       },
       "references": [
         {
-          "sourceId": "s4-139",
-          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-          "title": "OpenStax Anatomy and Physiology 2e: Lymphatic and Immune Systems",
+          "sourceId": "openstax-lymph-routes",
+          "url": "https://openstax.org/books/anatomy-and-physiology/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+          "title": "OpenStax Anatomy and Physiology: Lymphatic and Immune Systems",
           "date": "2022",
-          "scope": "Spleen red pulp and white pulp",
+          "scope": "Superficial and deep lymphatic routes",
           "checked": "2026-12-31"
         }
       ]

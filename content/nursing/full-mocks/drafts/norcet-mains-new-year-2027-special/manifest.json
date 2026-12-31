@@ -50,7 +50,7 @@
       "Medium": 16,
       "Difficult": 8
     },
-    "status": "Actual questions must meet 40/40/20 standard; several genuine replacement questions pending."
+    "status": "Author-screened distribution 64/64/32 and 16/16/8 per section; independent difficulty calibration pending."
   },
   "wholeMockDifficulty": {
     "state": "pending",
@@ -65,29 +65,29 @@
       "number": 1,
       "file": "section-01.json",
       "questions": 40,
-      "state": "held: content present but unresolved duplicate/difficulty/review flags"
+      "state": "candidate complete, awaiting independent review"
     },
     {
       "number": 2,
       "file": "section-02.json",
       "questions": 40,
-      "state": "held: content present but unresolved duplicate/difficulty/review flags"
+      "state": "candidate complete, awaiting independent review"
     },
     {
       "number": 3,
       "file": "section-03.json",
       "questions": 40,
-      "state": "held: content present but unresolved duplicate/difficulty/review flags"
+      "state": "candidate complete, awaiting independent review"
     },
     {
       "number": 4,
       "file": "section-04.json",
       "questions": 40,
-      "state": "held: content present but unresolved duplicate/difficulty/review flags"
+      "state": "candidate complete, awaiting independent review"
     }
   ],
   "gates": {
-    "allSectionsComplete": false,
+    "allSectionsComplete": true,
     "clinicalReview": false,
     "semanticReview": false,
     "coachingItemEvidence": false,
@@ -95,7 +95,7 @@
     "exactCi": false,
     "publicRelease": false,
     "reallocationExclusive": false,
-    "replacementsComplete": false
+    "replacementsComplete": true
   },
   "exclusiveAllocation": {
     "state": "pending",

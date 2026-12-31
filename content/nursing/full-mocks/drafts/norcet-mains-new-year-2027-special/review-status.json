@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paperId": "norcet-mains-new-year-2027-special",
-  "status": "replacement-and-review-required",
+  "status": "candidate-complete-preliminary-screen-only",
   "sourceCandidate": {
     "pr": 1036,
     "head": "96f1c14ae56bfeb040df9c83c8b6b8c5823bf850"
@@ -14,78 +14,7 @@
     "headingOnly": 904,
     "json": 40,
     "heldFiles": 0,
-    "missing": [
-      [
-        "PR#165",
-        "Chapters/Geriatric-Nursing/Mock-Tests/Geriatric-Nursing-Mock-01-120-Questions.md",
-        "bdea2aeab1e8678dc92d636dce0b6daff67a2f1d"
-      ],
-      [
-        "PR#165",
-        "Chapters/Geriatric-Nursing/Mock-Tests/Geriatric-Nursing-Mock-Test-Plan.md",
-        "bdea2aeab1e8678dc92d636dce0b6daff67a2f1d"
-      ],
-      [
-        "PR#165",
-        "Chapters/Geriatric-Nursing/README.md",
-        "bdea2aeab1e8678dc92d636dce0b6daff67a2f1d"
-      ],
-      [
-        "PR#198",
-        "Chapters/Nursing-Foundations/MCQs/11A-Pressure-Redistribution-Equipment-and-Bedside-Prevention-20-MCQs.md",
-        "5aea36283e3f7a117f0dda68cdc00ed089e18df6"
-      ],
-      [
-        "PR#198",
-        "Chapters/Nursing-Foundations/Previous-Year-Questions/11A-Pressure-Redistribution-Equipment-and-Bedside-Prevention-Research.md",
-        "5aea36283e3f7a117f0dda68cdc00ed089e18df6"
-      ],
-      [
-        "PR#276",
-        "Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Complete-120-Conditional-Candidate.md",
-        "a103b2c3494a80e7688aece975641eddc8fa696e"
-      ],
-      [
-        "PR#845",
-        "Chapters/Respiratory-System/MCQs/Day-01-Final-Mock-15-v2.md",
-        "06f9087bd9b9c39d6882b4d7d2644afa1354ef3d"
-      ],
-      [
-        "PR#845",
-        "Chapters/Respiratory-System/MCQs/Day-03-Final-Mock-30-v2.md",
-        "06f9087bd9b9c39d6882b4d7d2644afa1354ef3d"
-      ],
-      [
-        "PR#992",
-        "content/nursing/README.md",
-        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
-      ],
-      [
-        "PR#992",
-        "content/nursing/RUNTIME-RELEASE.md",
-        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
-      ],
-      [
-        "PR#992",
-        "content/nursing/banks/61024c2085ed44649212dd03eca3be8176f34297ef3ad4bd6b4d36a4daf0b20e.json",
-        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
-      ],
-      [
-        "PR#992",
-        "content/nursing/manifest-v2.json",
-        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
-      ],
-      [
-        "PR#992",
-        "content/nursing/release-v2.json",
-        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
-      ],
-      [
-        "PR#1043",
-        "Drafts/Nursing/DSSSB/2026-70-26/mock-001/nursing.json",
-        "258b57f3d82ebd365b1f2a432a43f65010ba4566"
-      ]
-    ],
+    "missing": [],
     "exact": []
   },
   "heldSourceQuestions": 425,
@@ -105,25 +34,23 @@
     61,
     62,
     75,
+    82,
     98,
     101,
     104,
+    111,
     112,
     117,
-    120
-  ],
-  "remainingReplacementOrReconcilation": [
-    82,
-    111,
+    120,
     121,
     123,
     124,
     125,
     126,
     129,
-    139,
-    152
+    139
   ],
+  "remainingReplacementOrReconcilation": [],
   "otherReviewCandidates": [
     4,
     8,
@@ -139,8 +66,8 @@
     145
   ],
   "difficultyActual": {
-    "Easy": 59,
-    "Medium": 69,
+    "Easy": 64,
+    "Medium": 64,
     "Difficult": 32
   },
   "difficultyTarget": {
@@ -157,7 +84,7 @@
   "reviewRequirements": [
     "Recheck current main and all other relevant exact held content before admission; exclude old #1036 only after its exclusive nonrelease decision.",
     "Independent clinical and semantic review of all 160 exact questions, every key, rationale, numerical value and source.",
-    "Complete genuine replacement items; confirm distribution sectionwise; no relabelling for quota.",
+    "Independent review: confirm actual replacement and retained item difficulty, each section 16/16/8; no relabelling for quota.",
     "Complete native JSON adapter support, exact SHA-pinned admission and independent CI/actual public route verification before release."
   ],
   "sectionDifficultyActual": [
@@ -172,14 +99,90 @@
       "Difficult": 8
     },
     {
-      "Easy": 15,
-      "Medium": 17,
+      "Easy": 16,
+      "Medium": 16,
       "Difficult": 8
     },
     {
-      "Easy": 12,
-      "Medium": 20,
+      "Easy": 16,
+      "Medium": 16,
       "Difficult": 8
     }
-  ]
+  ],
+  "retainedAfterSourceAndNearestReview": [
+    {
+      "number": 152,
+      "reason": "Original improving-course counselling is corroborated by NICE NG141 patient guidance. Nearest canonical matches were different conditions and different teaching objectives; retained at Medium, independent review still required.",
+      "url": "https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribing-pdf-8953287101125#page=2"
+    }
+  ],
+  "heldExactStemMatches": 0,
+  "heldNearestPairsScoreAtLeast020": 0,
+  "withinPaperPairsScoreAtLeast025": [
+    {
+      "a": "norcet-mains-014-q064",
+      "b": "norcet-mains-014-q079",
+      "score": 0.25,
+      "decision": "Distinct mathematics: prevalence effect on PPV versus independent serial test accuracy; independent semantic review required"
+    }
+  ],
+  "reviewerAttention": [
+    4,
+    8,
+    15,
+    21,
+    29,
+    34,
+    48,
+    52,
+    58,
+    64,
+    65,
+    66,
+    70,
+    72,
+    79,
+    83,
+    90,
+    99,
+    115,
+    127,
+    145,
+    147,
+    149,
+    155,
+    158
+  ],
+  "structuralCheck": {
+    "total": 160,
+    "uniqueStems": 160,
+    "uniqueIds": 160,
+    "keyBalance": [
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    ],
+    "errors": []
+  }
 }

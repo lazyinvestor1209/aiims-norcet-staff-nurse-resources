@@ -43,31 +43,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q082",
       "chapter": "Child-Health-Nursing",
-      "topic": "Antipyretics for distress rather than temperature alone",
-      "difficulty": "Medium",
+      "topic": "Child-friendly fixed-dose tuberculosis formulations",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A 3-year-old with fever is alert, drinking and not distressed, with no red flags on assessment. The caregiver wants medicine solely to make the thermometer reading normal. Under NICE NG143, which principle is appropriate?",
+      "stem": "A child with drug-susceptible TB receives a clinician-selected fixed-dose combination in a dispersible tablet instead of several separate tablets. Which advantage of this formulation is described by WHO?",
       "options": {
-        "A": "Give medicine solely to normalize temperature",
-        "B": "Assess discomfort and consider indicated medicine for distress rather than the number alone",
-        "C": "Give both antipyretics together routinely",
-        "D": "Use routine tepid sponging"
+        "B": "It simplifies administration and reduces selective omission of individual medicines",
+        "A": "It guarantees that the child will never develop an adverse reaction",
+        "C": "It means no treatment follow-up is required",
+        "D": "It permits any household member to choose a different medicine combination"
       },
       "answer": "B",
       "rationales": {
-        "A": "A high reading alone is not the indication for an antipyretic.",
-        "B": "Antipyretics may help a distressed febrile child; ongoing safety assessment matters.",
-        "C": "Simultaneous administration is not advised as routine treatment.",
-        "D": "Tepid sponging is not recommended for treating fever."
+        "B": "WHO explains that child-friendly fixed-dose combinations simplify treatment and reduce the risk of selective non-adherence to individual medicines.",
+        "A": "A formulation does not eliminate adverse effects.",
+        "C": "Follow-up and adherence support remain important.",
+        "D": "A regimen is selected by the clinical team and cannot be improvised by caregivers."
       },
       "references": [
         {
-          "sourceId": "s3-82",
-          "url": "https://www.nice.org.uk/guidance/ng143/resources/fever-in-under-5s-assessment-and-initial-management-pdf-66141778137541#page=28",
-          "title": "NICE NG143 Fever in under 5s",
-          "date": "2019, updated 2021",
-          "scope": "1.6.2–1.6.6",
+          "sourceId": "who-tb-child-formulation",
+          "url": "https://tbksp.who.int/en/node/2145",
+          "title": "WHO TB Knowledge Sharing: drug-susceptible TB formulations for children and adolescents",
+          "date": "undated",
+          "scope": "Advantages of child-friendly fixed-dose combination formulations",
           "checked": "2026-12-31"
         }
       ]
@@ -971,31 +971,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q111",
       "chapter": "Gastrointestinal-System",
-      "topic": "Interpretation of coeliac serology",
+      "topic": "Interpreting paired symptoms and hydrogen breath changes after a lactose challenge",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Two adults eating gluten are being investigated for coeliac disease. Patient P has normal total IgA and a weakly positive IgA tissue transglutaminase result. Patient Q has confirmed IgA deficiency. Which laboratory follow-up fits NICE guidance?",
+      "stem": "Three adult diagnostic records are reviewed after standardized lactose breath testing. Patient P has rising breath hydrogen and worsening abdominal symptoms. Patient Q has rising breath hydrogen without symptoms. Patient R reports discomfort but has no rise in measured hydrogen. Which interpretation best distinguishes the records using the NIDDK explanation of the test?",
       "options": {
-        "A": "P: IgG tests only; Q: IgA endomysial antibody alone",
-        "B": "P: IgA endomysial antibody; Q: consider IgG-based coeliac tests",
-        "C": "P and Q: exclude coeliac disease immediately",
-        "D": "P and Q: repeat total IgA alone"
+        "B": "P has findings supporting lactose intolerance; Q has evidence of malabsorption without symptom confirmation; R's symptoms alone do not establish this test-based diagnosis and need clinical review",
+        "A": "P and Q both have proven symptomatic lactose intolerance irrespective of their symptoms; R necessarily has a milk allergy",
+        "C": "Q alone has a confirmed intolerance because asymptomatic findings are the diagnostic requirement",
+        "D": "All three have identical test results because each drank the challenge liquid"
       },
       "answer": "B",
       "rationales": {
-        "A": "The two pathways have been reversed; IgA deficiency reduces reliability of IgA tests.",
-        "B": "Weak IgA tTG positivity needs IgA EMA confirmation; IgA deficiency can make IgA-based tests misleading, so consider IgG assays.",
-        "C": "Neither finding rules out coeliac disease.",
-        "D": "Total IgA alone cannot establish the disease-specific antibody response."
+        "B": "The test evaluates lactose digestion using breath hydrogen and simultaneously assesses symptoms; a rise together with worsening symptoms supports a clinical diagnosis. Discordant results require interpretation by the clinician.",
+        "A": "A hydrogen rise without symptoms does not prove symptomatic intolerance, and R's discomfort does not prove allergy.",
+        "C": "A lack of symptoms does not make Q the only confirmed case.",
+        "D": "The challenge is common but the measured gas and symptoms differ."
       },
       "references": [
         {
-          "sourceId": "s3-111",
-          "url": "https://www.nice.org.uk/guidance/qs134/chapter/Quality-statement-1-Serological-testing-for-coeliac-disease",
-          "title": "NICE QS134 Serological testing for coeliac disease",
-          "date": "2016",
-          "scope": "Serological follow-up after initial tTG/total IgA",
+          "sourceId": "niddk-lactose-breath",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/diagnosis",
+          "title": "NIDDK Diagnosis of Lactose Intolerance",
+          "date": "2018-02",
+          "scope": "Interpretation of hydrogen breath testing and symptoms",
           "checked": "2026-12-31"
         }
       ]
