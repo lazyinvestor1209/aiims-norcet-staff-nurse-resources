@@ -12,7 +12,8 @@ cache=site/"nursing-canonical-cache"
 index=json.loads((cache/"index.json").read_text(encoding="utf-8"))
 metrics=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
 assert index["sourceCommit"]==metrics["sourceCommit"]
-assert len(index["enabledBankIds"])==2 and len(index["entries"])==2
+assert len(index["enabledBankIds"])==3 and len(index["entries"])==3
+assert index["enabledBankIds"]==index["registry"]["candidateBankIds"]
 
 def native_path(source):
     def slug(value):
@@ -117,6 +118,6 @@ try:
             for width in (390,1440):
                 exercise(browser,row,entry,width)
         browser.close()
-    print("CANONICAL NURSING RUNTIME: 2 exact banks / 40 original rows, mobile+desktop native/legacy aliases, zero successful Markdown requests, identical full presentation, preserved synthetic attempt/mark identity, digest-bound fallback, fail-closed tamper verified.")
+    print("CANONICAL NURSING RUNTIME: 3 exact banks / 60 original rows, mobile+desktop native/legacy aliases, zero successful Markdown requests, identical full presentation, preserved synthetic attempt/mark identity, digest-bound fallback, fail-closed tamper verified.")
 finally:
     server.shutdown();server.server_close()

@@ -17,10 +17,16 @@ async function emitPreview(out){
  assert(!real.startsWith(root+path.sep),'refuse repository output');
  const metrics=json(path.join(site,'study-metrics.json')),sourceCommit=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
  assert.equal(metrics.sourceCommit,sourceCommit);
- const registry=adapter.validateRegistry(json(path.join(dir,'manifest.json'))),entries=[];
+ const {registry,third}=require('./cohort-registry.cjs').loadCohort(),entries=[];
  const records=metrics.chapters.flatMap(c=>c.records);
  for(const entry of registry.banks){
   const bytes=fs.readFileSync(path.join(dir,entry.path)),decoded=await adapter.decodeCanonicalBank(registry,entry.bankId,bytes,identity,webcrypto.subtle),v=decoded.candidate;
+  if(entry.bankId===third.bankId){
+   assert.equal(v.source.commit,third.commit);assert.equal(v.source.blob,third.blob);assert.equal(v.source.sourceSha256,third.sourceSha256);
+   // Full-history CI independently verifies the pinned Git object. The
+   // production compiler also supports shallow checkout; it verifies exact
+   // current raw/projected bytes and every parsed field below.
+  }
   const record=records.find(r=>r.path===entry.legacyPath);assert(record&&record.category==='mcq');
   assert.equal(record.slots,entry.slots);assert.equal(record.scoreable,entry.scoreable);assert.equal(record.signature,entry.signature);assert.deepEqual(record.questionKeys,v.legacy.practiceKeys);
   const src=fs.readFileSync(path.join(root,entry.legacyPath)),projected=fs.readFileSync(path.join(site,'source-cache',entry.legacyPath));

@@ -33,9 +33,9 @@ async function main(){
    wrongType=true;assert.equal((await preview.load(p,record,index.sourceCommit)).status,'fallback');wrongType=false;
   }
   const enabled=structuredClone(index);enabled.enabledBankIds=[index.registry.banks[0].bankId];
-  const selected=loader.createReader(enabled,options);assert(selected.isSelected(index.registry.banks[0].legacyPath));assert(!selected.isSelected(index.registry.banks[1].legacyPath));
+  const selected=loader.createReader(enabled,options);assert(selected.isSelected(index.registry.banks[0].legacyPath));for(const other of index.registry.banks.slice(1))assert(!selected.isSelected(other.legacyPath));
   const invalid=structuredClone(index);invalid.entries[0].bankFile='../unexpected.json';assert.throws(()=>loader.createReader(invalid,options),/entry identity/);
-  console.log('CANONICAL JSON-FIRST READER PREVIEW: actual 2 banks, 40 exact rows, full source presentation parity, opaque same-origin JSON reads only, inactive default, tamper/read/type/stale-catalog failure, exact digest-bound legacy fallback verified. No runtime enablement.');
+  console.log('CANONICAL JSON-FIRST READER PREVIEW: actual 3 banks, 60 exact rows, full source presentation parity, opaque same-origin JSON reads only, inactive default, tamper/read/type/stale-catalog failure, exact digest-bound legacy fallback verified. No runtime enablement.');
  }finally{fs.rmSync(out,{recursive:true,force:true});}
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

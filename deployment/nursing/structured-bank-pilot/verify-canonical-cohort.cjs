@@ -7,19 +7,30 @@ const identity={bankSignature:quiz.bankSignature,practiceKey:routine.practiceKey
 const json=p=>JSON.parse(fs.readFileSync(p,'utf8')),sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const git=args=>execFileSync('git',args,{cwd:root,maxBuffer:1024*1024});
 async function main(){
- const registry=validateRegistry(json(path.join(dir,'manifest.json'))),pilot=json(path.join(__dirname,'pilot-v1.json'));
- assert.equal(registry.banks.length,2);assert.equal(registry.activeBankIds.length,0);
+ const {registry,third}=require('./cohort-registry.cjs').loadCohort(),pilot=json(path.join(__dirname,'pilot-v1.json'));
+ assert.equal(registry.banks.length,3);assert.equal(registry.activeBankIds.length,0);
+ // Static source fallback trust pins must select exactly the same cohort.
+ const app=fs.readFileSync(path.join(site,'app.js'),'utf8'),pins=JSON.parse(app.match(/const canonicalPracticePins=Object\.freeze\(([^\n]+)\);/)[1]);
+ assert.deepEqual(Object.keys(pins),registry.banks.map(e=>e.legacyPath));
  const metrics=process.argv.includes('--verify-built')?json(path.join(site,'study-metrics.json')):null;
  if(metrics)assert.equal(metrics.sourceCommit,git(['rev-parse','HEAD']).toString().trim());
  let total=0;
  for(const e of registry.banks){
   const bytes=fs.readFileSync(path.join(dir,e.path));
   const decoded=await decodeCanonicalBank(registry,e.bankId,bytes,identity,webcrypto.subtle),v=decoded.candidate;
-  const previous=pilot.banks.find(b=>b.bankId===e.bankId);assert(previous);
-  // All retained fields and source rows must be exactly the independently
-  // reviewed shadow pilot, not merely the same answer key or aggregate counts.
-  assert.deepEqual(v.questions,previous.questions);assert.deepEqual(v.legacy,previous.legacy);
-  const {sourceSha256,review,...originalSource}=v.source;assert.deepEqual(originalSource,previous.source);
+  const previous=pilot.banks.find(b=>b.bankId===e.bankId);
+  // All retained fields for the first two banks remain exactly the reviewed
+  // v1 proof. The appended bank is independently pinned to its exact source.
+  const {sourceSha256,review,...originalSource}=v.source;
+  if(previous){
+   assert.deepEqual(v.questions,previous.questions);assert.deepEqual(v.legacy,previous.legacy);
+   assert.deepEqual(originalSource,previous.source);
+  }else{
+   assert.equal(e.bankId,third.bankId);assert.equal(v.source.commit,third.commit);
+   assert.equal(v.source.path,third.path);assert.equal(v.source.blob,third.blob);assert.equal(sourceSha256,third.sourceSha256);
+   assert.equal(v.questions.filter(q=>q.optionRationales!==null).length,0);
+  }
+  assert.deepEqual(pins[e.legacyPath],{sourceSha256,signature:e.signature,slots:e.slots});
   assert.equal(git(['rev-parse',v.source.commit+':'+v.source.path]).toString().trim(),v.source.blob);
   const source=git(['show',v.source.commit+':'+v.source.path]);assert.equal(sha(source),sourceSha256);
   assert.deepEqual(fs.readFileSync(path.join(root,e.legacyPath)),source,'Legacy fallback must remain exact');
@@ -51,7 +62,7 @@ async function main(){
   total+=decoded.bank.items.length;
  }
  const activated=structuredClone(registry);activated.activeBankIds.push(registry.banks[0].bankId);assert.throws(()=>validateRegistry(activated),/inactive registry required/);
- assert.equal(total,40);
- console.log('CANONICAL COHORT: 2 inactive candidate banks / 40 exact source rows, SHA-256 bytes, immutable IDs, source labels/keys/rationales and historical attempt parity verified'+(metrics?', exact built metrics/cache parity':'')+'. No active source changes.');
+ assert.equal(total,60);
+ console.log('CANONICAL COHORT: 3 inactive candidate banks / 60 exact source rows, SHA-256 bytes, immutable IDs, source labels/keys/rationales and historical attempt parity verified'+(metrics?', exact built metrics/cache parity':'')+'. No active source changes.');
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1;});
