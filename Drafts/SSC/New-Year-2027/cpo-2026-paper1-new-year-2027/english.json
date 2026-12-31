@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e01",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Match verb to nearest subject in either-or construction",
+    "difficulty": "difficult",
+    "text": "Either the supervisor or the assistants ___ responsible for the checklist.",
+    "options": [
+      "are",
+      "is",
+      "has",
+      "was"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "With either/or, the verb agrees with the nearer subject assistants, which is plural.",
+      "'is' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.",
+      "'has' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.",
+      "'was' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural."
+    ],
+    "rationale": "A. Correct. With either/or, the verb agrees with the nearer subject assistants, which is plural.\n\nB. Incorrect. 'is' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.\n\nC. Incorrect. 'has' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.\n\nD. Incorrect. 'was' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e02",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Choose correct third conditional result",
+    "difficulty": "medium",
+    "text": "If we had checked the map, we ___ the wrong turning.",
+    "options": [
+      "will not take",
+      "would not have taken",
+      "would not take",
+      "had not taken"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'will not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
+      "Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
+      "'would not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
+      "'had not taken' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result."
+    ],
+    "rationale": "A. Incorrect. 'will not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nB. Correct. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nC. Incorrect. 'would not take' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.\n\nD. Incorrect. 'had not taken' does not satisfy the specific condition. Third conditional uses if + past perfect and would have + past participle for an unreal past result.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e03",
+    "chapterId": "english-grammar",
+    "topicId": "subjunctive",
+    "objective": "Use mandative subjunctive after insistence",
+    "difficulty": "medium",
+    "text": "The panel insisted that every form ___ signed before submission.",
+    "options": [
+      "is",
+      "was",
+      "be",
+      "being"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'is' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
+      "'was' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
+      "The formal mandative subjunctive uses the base form be after insisted that.",
+      "'being' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that."
+    ],
+    "rationale": "A. Incorrect. 'is' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.\n\nB. Incorrect. 'was' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.\n\nC. Correct. The formal mandative subjunctive uses the base form be after insisted that.\n\nD. Incorrect. 'being' does not satisfy the specific condition. The formal mandative subjunctive uses the base form be after insisted that.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e04",
+    "chapterId": "english-grammar",
+    "topicId": "relative-clauses",
+    "objective": "Identify nonrestrictive clause punctuation with unique named person",
+    "difficulty": "medium",
+    "text": "Which sentence correctly punctuates the extra information about Rina?",
+    "options": [
+      "Rina who won the prize thanked, her coach.",
+      "Rina who, won the prize, thanked her coach.",
+      "Rina, who won the prize thanked her coach.",
+      "Rina, who won the prize, thanked her coach."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'Rina who won the prize thanked, her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
+      "'Rina who, won the prize, thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
+      "'Rina, who won the prize thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
+      "A nonrestrictive clause supplying extra information about Rina is set off by paired commas."
+    ],
+    "rationale": "A. Incorrect. 'Rina who won the prize thanked, her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nB. Incorrect. 'Rina who, won the prize, thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nC. Incorrect. 'Rina, who won the prize thanked her coach.' does not satisfy the specific condition. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.\n\nD. Correct. A nonrestrictive clause supplying extra information about Rina is set off by paired commas.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e05",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Express past deduction from evidence",
+    "difficulty": "medium",
+    "text": "The lights are off and his car is gone. He ___ left already.",
+    "options": [
+      "must have",
+      "must to",
+      "should has",
+      "will having"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Must have + past participle expresses a strong deduction about a completed past action.",
+      "'must to' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
+      "'should has' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
+      "'will having' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action."
+    ],
+    "rationale": "A. Correct. Must have + past participle expresses a strong deduction about a completed past action.\n\nB. Incorrect. 'must to' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.\n\nC. Incorrect. 'should has' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.\n\nD. Incorrect. 'will having' does not satisfy the specific condition. Must have + past participle expresses a strong deduction about a completed past action.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e06",
+    "chapterId": "english-grammar",
+    "topicId": "possessives-and-contractions",
+    "objective": "Differentiate possessive its from contraction it's",
+    "difficulty": "medium",
+    "text": "The committee announced ___ final decision.",
+    "options": [
+      "it's",
+      "its",
+      "its'",
+      "their's"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'it's' does not satisfy the specific condition. 'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular.",
+      "'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular.",
+      "'its'' does not satisfy the specific condition. 'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular.",
+      "'their's' does not satisfy the specific condition. 'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular."
+    ],
+    "rationale": "A. Incorrect. 'it's' does not satisfy the specific condition. 'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular.\n\nB. Correct. 'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular.\n\nC. Incorrect. 'its'' does not satisfy the specific condition. 'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular.\n\nD. Incorrect. 'their's' does not satisfy the specific condition. 'Its' marks possession; 'it's' means it is or it has. The committee is treated as singular.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e07",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Choose perfect participle for prior completed action",
+    "difficulty": "difficult",
+    "text": "___ the documents, the clerk locked the cabinet.",
+    "options": [
+      "Have checked",
+      "Being check",
+      "Having checked",
+      "Having check"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'Have checked' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.",
+      "'Being check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.",
+      "Having + past participle indicates the documents were checked before locking.",
+      "'Having check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking."
+    ],
+    "rationale": "A. Incorrect. 'Have checked' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.\n\nB. Incorrect. 'Being check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.\n\nC. Correct. Having + past participle indicates the documents were checked before locking.\n\nD. Incorrect. 'Having check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e08",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Identify fixed preposition after comply",
+    "difficulty": "medium",
+    "text": "All contractors must comply ___ the safety rules.",
+    "options": [
+      "to",
+      "at",
+      "for",
+      "with"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'to' does not satisfy the specific condition. The standard verb-preposition construction is comply with.",
+      "'at' does not satisfy the specific condition. The standard verb-preposition construction is comply with.",
+      "'for' does not satisfy the specific condition. The standard verb-preposition construction is comply with.",
+      "The standard verb-preposition construction is comply with."
+    ],
+    "rationale": "A. Incorrect. 'to' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nB. Incorrect. 'at' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nC. Incorrect. 'for' does not satisfy the specific condition. The standard verb-preposition construction is comply with.\n\nD. Correct. The standard verb-preposition construction is comply with.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e09",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Match present perfect continuous with ongoing interval",
+    "difficulty": "medium",
+    "text": "She ___ for this examination since April and is still studying.",
+    "options": [
+      "has been preparing",
+      "prepared",
+      "will have prepared",
+      "had prepared"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Has been preparing describes an activity begun in the past and continuing now.",
+      "'prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
+      "'will have prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
+      "'had prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now."
+    ],
+    "rationale": "A. Correct. Has been preparing describes an activity begun in the past and continuing now.\n\nB. Incorrect. 'prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.\n\nC. Incorrect. 'will have prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.\n\nD. Incorrect. 'had prepared' does not satisfy the specific condition. Has been preparing describes an activity begun in the past and continuing now.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e10",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert present perfect active to passive",
+    "difficulty": "medium",
+    "text": "Someone has misplaced the keys. Choose the passive sentence.",
+    "options": [
+      "The keys had been misplaced.",
+      "The keys have been misplaced.",
+      "The keys are misplacing.",
+      "Someone is misplaced by the keys."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'The keys had been misplaced.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
+      "Present perfect passive uses have/has been + past participle; plural keys uses have.",
+      "'The keys are misplacing.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
+      "'Someone is misplaced by the keys.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have."
+    ],
+    "rationale": "A. Incorrect. 'The keys had been misplaced.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nB. Correct. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nC. Incorrect. 'The keys are misplacing.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.\n\nD. Incorrect. 'Someone is misplaced by the keys.' does not satisfy the specific condition. Present perfect passive uses have/has been + past participle; plural keys uses have.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e11",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report imperative negative instruction",
+    "difficulty": "medium",
+    "text": "The guard said to us, 'Do not enter the room.' Choose indirect speech.",
+    "options": [
+      "The guard said us do not enter the room.",
+      "The guard told us to not entered the room.",
+      "The guard told us not to enter the room.",
+      "The guard asked that we does not enter."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'The guard said us do not enter the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
+      "'The guard told us to not entered the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
+      "A negative command is reported with told + object + not to + base verb.",
+      "'The guard asked that we does not enter.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb."
+    ],
+    "rationale": "A. Incorrect. 'The guard said us do not enter the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.\n\nB. Incorrect. 'The guard told us to not entered the room.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.\n\nC. Correct. A negative command is reported with told + object + not to + base verb.\n\nD. Incorrect. 'The guard asked that we does not enter.' does not satisfy the specific condition. A negative command is reported with told + object + not to + base verb.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e12",
+    "chapterId": "english-grammar",
+    "topicId": "adjective-order",
+    "objective": "Arrange opinion size material adjectives conventionally",
+    "difficulty": "medium",
+    "text": "Choose the natural adjective order.",
+    "options": [
+      "a wooden beautiful small box",
+      "a small wooden beautiful box",
+      "a wooden small beautiful box",
+      "a beautiful small wooden box"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'a wooden beautiful small box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.",
+      "'a small wooden beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.",
+      "'a wooden small beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.",
+      "Conventional order is opinion, size, then material before the noun."
+    ],
+    "rationale": "A. Incorrect. 'a wooden beautiful small box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nB. Incorrect. 'a small wooden beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nC. Incorrect. 'a wooden small beautiful box' does not satisfy the specific condition. Conventional order is opinion, size, then material before the noun.\n\nD. Correct. Conventional order is opinion, size, then material before the noun.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e13",
+    "chapterId": "english-grammar",
+    "topicId": "determiners",
+    "objective": "Use fewer with plural countable items",
+    "difficulty": "difficult",
+    "text": "We made ___ errors after revising the checklist.",
+    "options": [
+      "fewer",
+      "lesser",
+      "less",
+      "little"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Errors are countable plural nouns, so fewer is the conventional comparative.",
+      "'lesser' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.",
+      "'less' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.",
+      "'little' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative."
+    ],
+    "rationale": "A. Correct. Errors are countable plural nouns, so fewer is the conventional comparative.\n\nB. Incorrect. 'lesser' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.\n\nC. Incorrect. 'less' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.\n\nD. Incorrect. 'little' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e14",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Correct parallel grammatical structure for three coordinated verbs",
+    "difficulty": "medium",
+    "text": "Choose the improved sentence: 'He likes reading, writing and to sketch.'",
+    "options": [
+      "He likes to reading, writing and sketch.",
+      "He likes reading, writing and sketching.",
+      "He likes reading, to write and sketching.",
+      "He likes read, writing and sketch."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'He likes to reading, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
+      "The list should use parallel gerunds: reading, writing, sketching.",
+      "'He likes reading, to write and sketching.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
+      "'He likes read, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching."
+    ],
+    "rationale": "A. Incorrect. 'He likes to reading, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.\n\nB. Correct. The list should use parallel gerunds: reading, writing, sketching.\n\nC. Incorrect. 'He likes reading, to write and sketching.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.\n\nD. Incorrect. 'He likes read, writing and sketch.' does not satisfy the specific condition. The list should use parallel gerunds: reading, writing, sketching.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e15",
+    "chapterId": "english-grammar",
+    "topicId": "negation",
+    "objective": "Correct negative polarity with hardly",
+    "difficulty": "medium",
+    "text": "Which sentence correctly expresses that almost no water remains?",
+    "options": [
+      "There is hardly no water left.",
+      "There is hardly none water left.",
+      "There is hardly any water left.",
+      "There hardly are any water left."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'There is hardly no water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
+      "'There is hardly none water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
+      "Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
+      "'There hardly are any water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular."
+    ],
+    "rationale": "A. Incorrect. 'There is hardly no water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nB. Incorrect. 'There is hardly none water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nC. Correct. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.\n\nD. Incorrect. 'There hardly are any water left.' does not satisfy the specific condition. Hardly already expresses a negative idea and takes any, not no; water is uncountable singular.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify contextual synonym for meticulous",
+    "difficulty": "medium",
+    "text": "A meticulous inspection leaves little room for mistakes. 'Meticulous' means:",
+    "options": [
+      "hasty",
+      "careless",
+      "temporary",
+      "very careful"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'hasty' does not satisfy the specific condition. Meticulous means showing great attention to detail.",
+      "'careless' does not satisfy the specific condition. Meticulous means showing great attention to detail.",
+      "'temporary' does not satisfy the specific condition. Meticulous means showing great attention to detail.",
+      "Meticulous means showing great attention to detail."
+    ],
+    "rationale": "A. Incorrect. 'hasty' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nB. Incorrect. 'careless' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nC. Incorrect. 'temporary' does not satisfy the specific condition. Meticulous means showing great attention to detail.\n\nD. Correct. Meticulous means showing great attention to detail.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Find antonym of transient",
+    "difficulty": "medium",
+    "text": "Choose the opposite of 'transient'.",
+    "options": [
+      "lasting",
+      "fleeting",
+      "temporary",
+      "brief"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Transient means short-lived; lasting is the opposite.",
+      "'fleeting' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.",
+      "'temporary' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.",
+      "'brief' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite."
+    ],
+    "rationale": "A. Correct. Transient means short-lived; lasting is the opposite.\n\nB. Incorrect. 'fleeting' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.\n\nC. Incorrect. 'temporary' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.\n\nD. Incorrect. 'brief' does not satisfy the specific condition. Transient means short-lived; lasting is the opposite.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret burning bridges metaphor",
+    "difficulty": "medium",
+    "text": "'He avoided burning bridges when he resigned.' This means he avoided:",
+    "options": [
+      "building new bridges",
+      "damaging future relationships",
+      "returning to work",
+      "travelling abroad"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'building new bridges' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
+      "Burning bridges means destroying relationships or opportunities for future cooperation.",
+      "'returning to work' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
+      "'travelling abroad' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation."
+    ],
+    "rationale": "A. Incorrect. 'building new bridges' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nB. Correct. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nC. Incorrect. 'returning to work' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.\n\nD. Incorrect. 'travelling abroad' does not satisfy the specific condition. Burning bridges means destroying relationships or opportunities for future cooperation.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret rule out in decision context",
+    "difficulty": "difficult",
+    "text": "The investigator ruled out a power failure. 'Ruled out' means:",
+    "options": [
+      "announced publicly",
+      "repaired immediately",
+      "excluded as a possibility",
+      "approved the cause"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'announced publicly' does not satisfy the specific condition. Rule out means eliminate a possibility.",
+      "'repaired immediately' does not satisfy the specific condition. Rule out means eliminate a possibility.",
+      "Rule out means eliminate a possibility.",
+      "'approved the cause' does not satisfy the specific condition. Rule out means eliminate a possibility."
+    ],
+    "rationale": "A. Incorrect. 'announced publicly' does not satisfy the specific condition. Rule out means eliminate a possibility.\n\nB. Incorrect. 'repaired immediately' does not satisfy the specific condition. Rule out means eliminate a possibility.\n\nC. Correct. Rule out means eliminate a possibility.\n\nD. Incorrect. 'approved the cause' does not satisfy the specific condition. Rule out means eliminate a possibility.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e20",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Select standard spelling of conscientious in a worker diligence context",
+    "difficulty": "medium",
+    "text": "Complete with the correctly spelled adjective: 'A ___ worker checks the entries twice.'",
+    "options": [
+      "consciencious",
+      "concientious",
+      "conscientous",
+      "conscientious"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'consciencious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
+      "'concientious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
+      "'conscientous' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
+      "Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s."
+    ],
+    "rationale": "A. Incorrect. 'consciencious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nB. Incorrect. 'concientious' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nC. Incorrect. 'conscientous' does not satisfy the specific condition. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.\n\nD. Correct. Conscientious is spelled c-o-n-s-c-i-e-n-t-i-o-u-s.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify term for decision made by everyone",
+    "difficulty": "medium",
+    "text": "A decision agreed upon by every member is:",
+    "options": [
+      "unanimous",
+      "anonymous",
+      "ambiguous",
+      "autonomous"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
+      "'anonymous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
+      "'ambiguous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
+      "'autonomous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing."
+    ],
+    "rationale": "A. Correct. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nB. Incorrect. 'anonymous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nC. Incorrect. 'ambiguous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.\n\nD. Incorrect. 'autonomous' does not satisfy the specific condition. Unanimous means all members agree; the alternatives mean unnamed, unclear, or self-governing.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e22",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Choose complement not compliment in matching context",
+    "difficulty": "medium",
+    "text": "The short diagrams ___ the written explanation.",
+    "options": [
+      "compliment",
+      "complement",
+      "compliant",
+      "complementary"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "'compliment' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
+      "Complement as a verb means complete or enhance; compliment means praise.",
+      "'compliant' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
+      "'complementary' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise."
+    ],
+    "rationale": "A. Incorrect. 'compliment' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.\n\nB. Correct. Complement as a verb means complete or enhance; compliment means praise.\n\nC. Incorrect. 'compliant' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.\n\nD. Incorrect. 'complementary' does not satisfy the specific condition. Complement as a verb means complete or enhance; compliment means praise.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e23",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Order causal sequence of investigation events",
+    "difficulty": "medium",
+    "text": "Arrange the sentences logically. P: She entered the data. Q: She noticed a missing record. R: She checked the original register. S: She corrected the entry.",
+    "options": [
+      "QSPR",
+      "RPSQ",
+      "PQRS",
+      "SPQR"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "'QSPR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
+      "'RPSQ' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
+      "Data entry precedes discovery, checking the original register, then correction.",
+      "'SPQR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction."
+    ],
+    "rationale": "A. Incorrect. 'QSPR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.\n\nB. Incorrect. 'RPSQ' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.\n\nC. Correct. Data entry precedes discovery, checking the original register, then correction.\n\nD. Incorrect. 'SPQR' does not satisfy the specific condition. Data entry precedes discovery, checking the original register, then correction.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer process improvement from short original passage",
+    "difficulty": "medium",
+    "text": "'The team labelled each file before storing it. Later, staff found records faster without adding any shelves.' What explains the improvement?",
+    "options": [
+      "Larger storage space",
+      "Fewer records received",
+      "New shelves",
+      "Better organisation"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "'Larger storage space' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
+      "'Fewer records received' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
+      "'New shelves' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.",
+      "The labels improve retrieval and the passage explicitly says no shelves were added."
+    ],
+    "rationale": "A. Incorrect. 'Larger storage space' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nB. Incorrect. 'Fewer records received' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nC. Incorrect. 'New shelves' does not satisfy the specific condition. The labels improve retrieval and the passage explicitly says no shelves were added.\n\nD. Correct. The labels improve retrieval and the passage explicitly says no shelves were added.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-ny2027-e25",
+    "chapterId": "english-grammar",
+    "topicId": "relative-adverbs",
+    "objective": "Choose relative adverb linking time antecedent",
+    "difficulty": "difficult",
+    "text": "I remember the afternoon ___ the alarm first sounded.",
+    "options": [
+      "when",
+      "where",
+      "which place",
+      "who"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "When is a relative adverb referring to the time antecedent afternoon.",
+      "'where' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.",
+      "'which place' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.",
+      "'who' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon."
+    ],
+    "rationale": "A. Correct. When is a relative adverb referring to the time antecedent afternoon.\n\nB. Incorrect. 'where' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.\n\nC. Incorrect. 'which place' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.\n\nD. Incorrect. 'who' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Original author-created scenario/solution; independent review pending. Independent source, language and answer review REQUIRED before admission."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-new-year-2027"
+  }
+]
