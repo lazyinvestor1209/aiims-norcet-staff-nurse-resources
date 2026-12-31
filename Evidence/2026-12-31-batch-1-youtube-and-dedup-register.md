@@ -33,7 +33,8 @@ Used solely to verify 2026 Tier I pattern breadth and topic emphasis across Reas
 
 ## Deduplication verification summary
 
-### SSC CGL Tier I Mock 15 (`content/ssc/mocks/cgl-2026-tier1-mock-15/`)
+### SSC CGL Tier I Mock 15 (`Drafts/SSC/Mocks/cgl-2026-tier1-mock-15/`)
+- Staged in `Drafts/SSC/Mocks/cgl-2026-tier1-mock-15/` (not yet added to `content/ssc/source-index.json` or `website/practice-schedule.js`) pending independent peer review and serial release after `mock-13` and `mock-14`.
 - Screened all 100 staged items of GovPrep `cgl-2026-full-01` against all `2,510` active SSC questions (`website/ssc-catalog.json`).
 - **Removed 10 GovPrep overlaps/duplicates** before building: `CGL26-MB-REASON-08` (cube painting), `CGL26-MB-REASON-09` (cube net), `cgl-2026-01-m2-ga-04` (ozone layer), `cgl-2026-01-m1-quant-05` (exact `x + 1/x = 5` duplicate), `CGL26-MA-QUANT-02` (intersecting lines), `CGL26-MA-QUANT-04` (fraction between), `CGL26-MB-QUANT-07` (trig identity), `CGL26-FULL-01` (internal duplicate of +10%/-10%), `CGL26-FULL-02` (HCF same remainder), `CGL26-FULL-04` (ladder angle).
 - Also caught and replaced 5 overlapping newly drafted items during automated Jaccard screening (`r22` faulty clock, `q08` ₹2,500 SI, `q10` `sin θ = 3/5`, `q21` 3-yr CI-SI, `q22` tangent-secant).
