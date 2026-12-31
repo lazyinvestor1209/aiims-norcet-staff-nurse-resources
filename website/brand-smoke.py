@@ -122,6 +122,8 @@ try:
                         page.evaluate("t=>SarkariPeThemes.set(t)",preset)
                         check_brand(page,"header .brand")
                         check_brand(page,"footer .footer-wordmark")
+                        if url=="master-series.html":
+                            assert page.locator(".master-topbar .brand").evaluate("e=>getComputedStyle(e).fontWeight")=="750"
                         assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')") == preset
                 page.goto(base+"about.html",wait_until="load")
                 about=page.locator(".policy-article").inner_text()
@@ -134,6 +136,19 @@ try:
                     check_brand(page,selector)
                 for mode in ("light","dark"):
                     page.evaluate("t=>localStorage.setItem('nursing-theme',t)",mode)
+                    for policy in ("about.html","contact.html","study-directory.html"):
+                        page.goto(base+policy,wait_until="load")
+                        assert page.evaluate("document.documentElement.dataset.theme")==mode
+                        check_brand(page,".policy-brand")
+                        nav=page.locator(".policy-header .policy-navlink")
+                        assert page.locator(".policy-header > div").evaluate("e=>getComputedStyle(e).flexWrap")=="wrap"
+                        assert nav.evaluate("e=>{const b=e.getBoundingClientRect();return b.height>=44&&b.left>=0&&b.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+1}"), (page.url,width,mode)
+                        page.locator(".policy-header .policy-brand").press("Tab")
+                        expect(nav).to_be_focused()
+                        assert nav.evaluate("e=>e.matches(':focus-visible')&&getComputedStyle(e).outlineStyle==='solid'&&parseFloat(getComputedStyle(e).outlineWidth)>=2"), (page.url,width,mode)
+                        footer_link=page.locator(".policy-footer a").first
+                        footer_link.focus()
+                        assert footer_link.evaluate("e=>e.matches(':focus-visible')&&getComputedStyle(e).outlineStyle==='solid'&&parseFloat(getComputedStyle(e).outlineWidth)>=2"), (page.url,width,mode)
                     page.goto(base+"study-backup.html",wait_until="load")
                     check_brand(page,".utility-brand")
                     page.emulate_media(color_scheme=mode)
