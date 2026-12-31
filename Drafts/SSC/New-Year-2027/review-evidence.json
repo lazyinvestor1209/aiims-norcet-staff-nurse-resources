@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "status": "held-not-indexed-not-live",
+  "purpose": "New Year 2027 special practice only; owner-directed reservation of unpublished, currently unscheduled originals. These native identities must not be duplicated as future regular allocations.",
+  "verifiedMain": "b025b24418c6ef5cc964632afe489e6b78548abe",
+  "papers": [
+    {
+      "id": "cgl-2026-tier1-mock-14",
+      "profileId": "cgl-2026-tier1",
+      "sourceCommit": "ce1ab601fae673d90cb6c350793b0ceecbee19ee",
+      "sourceBlobs": {
+        "reasoning.json": "df1546d4460de2165523e9c8ad817f822aed63a3",
+        "general-awareness.json": "caa74f8355c4e57bb8e2525b71b7b0506731afd5",
+        "quant.json": "541cbedb63cfa15cd3659f5a2377e3b26751ece5",
+        "english.json": "f2a7dd2390493c088711b652e01454ff362961c5",
+        "manifest.json": "11d348c054bb8aec1cf8ee2a6ea30a1623b2127e"
+      },
+      "questionCount": 100,
+      "sections": 4,
+      "questionsPerSection": 25,
+      "minutes": 60,
+      "sectionMinutes": 15,
+      "correctMarks": 2,
+      "wrongMarks": -0.5,
+      "unansweredMarks": 0,
+      "languagePolicy": {
+        "en": 100,
+        "hiEligible": 75,
+        "englishOnly": 25
+      },
+      "difficulty": {
+        "intendedLevel": "L3 Moderate",
+        "itemLabels": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "status": "pending final independent whole-paper release gate"
+      }
+    },
+    {
+      "id": "chsl-2026-tier1-mock-08",
+      "profileId": "chsl-2026-tier1",
+      "sourceCommit": "031f7059d73f3f39f5f2ab84c158ce1631221b6f",
+      "sourceBlobs": {
+        "reasoning.json": "4aec6dddefbb3e5961a4534efcaa8eea5f3a458f",
+        "general-awareness.json": "74e04ecf9ed86f163526b88979016b79f2050783",
+        "quant.json": "b8b78daf7be45ee8e5b482e010f50201f3163ec3",
+        "english.json": "2c6e636633dc85cba24f4377075e69fedc065d01",
+        "manifest.json": "bdbba315da422d78d76a20d51a570aef668eedea"
+      },
+      "questionCount": 100,
+      "sections": 4,
+      "questionsPerSection": 25,
+      "minutes": 60,
+      "sectionMinutes": 15,
+      "correctMarks": 2,
+      "wrongMarks": -0.5,
+      "unansweredMarks": 0,
+      "languagePolicy": {
+        "en": 100,
+        "hiEligible": 75,
+        "englishOnly": 25
+      },
+      "difficulty": {
+        "intendedLevel": "L3 Moderate",
+        "itemLabels": {
+          "easy": 40,
+          "medium": 40,
+          "difficult": 20
+        },
+        "status": "pending final independent whole-paper release gate"
+      }
+    }
+  ],
+  "hindiSourceCommit": {
+    "cgl": "ce1ab601fae673d90cb6c350793b0ceecbee19ee",
+    "chsl": "db71b3729a04e0aa56792633748b22ce37bc23d1"
+  },
+  "editorialReview": {
+    "reviewer": "independent automated editorial second pass (not human/domain certification)",
+    "englishKeys": 200,
+    "hindiRows": 150,
+    "fourOptionRationales": true,
+    "localeStructure": "150/150 id/answer/index/option shape and numeric stem parity passed; no Hindi for English section",
+    "hindiCorrections": [
+      "ssc:cgl-t1-m14-r11",
+      "ssc:cgl-t1-m14-r15",
+      "ssc:cgl-t1-m14-r09",
+      "ssc:chsl-t1-m08-g22",
+      "ssc:chsl-t1-m08-r12",
+      "ssc:chsl-t1-m08-r25"
+    ],
+    "sourceRecheck": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300762&lang=1&reg=48",
+      "https://whc.unesco.org/en/list/927/",
+      "https://whc.unesco.org/en/decisions/9171",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300675&lang=1&reg=3",
+      "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+      "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf"
+    ],
+    "remaining": "Complete independent exact review of all source claims and rationales, final Hindi approval after corrections, and six-level difficulty review. This is not an approval to index."
+  },
+  "uniqueness": {
+    "liveRecords": 2510,
+    "liveShards": 104,
+    "heldCGL13Records": 100,
+    "candidateRecords": 200,
+    "normalizedIdStemObjectiveCollisions": 0,
+    "lexicalFlag": "Only internal CHSL common cloze passage e21–e25 with distinct blank/answer/objective. Further semantic originality checks and concurrent main/PR recheck before promotion."
+  },
+  "release": {
+    "regularScheduleUnaffected": true,
+    "proposedFiveDayWindow": "Start only on actual verified future explicit IST activation; five days from that time; never backdate",
+    "blockedBy": [
+      "Canonical source-index and active reader do not support these Hindi locale sidecars; integrate and test separate runtime",
+      "Exact content/locale/source/difficulty final release approval",
+      "Current main/source index and all concurrent candidate checks",
+      "Exact CI plus browser entrypoint and live deployment verification"
+    ],
+    "productionWrites": false
+  }
+}
