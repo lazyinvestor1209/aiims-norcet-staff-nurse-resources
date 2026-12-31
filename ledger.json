@@ -395,6 +395,33 @@
       ],
       "trigger": "owner_recovery",
       "verified_at": "2026-12-31T08:42:39.555216+00:00"
+    },
+    "2026-12-31-2000": {
+      "asset_sha256": {
+        "cover.jpg": "1b4c5628da242637eed09210f6fcb6d8d3147551f8c94ee1f41eb59c1dace9a2",
+        "reel.mp4": "dfdf7137f7f5c13ac82e41c703a3bc78e36bd2c9e889b29513f915bbe4448cec"
+      },
+      "kind": "mcq_reel",
+      "questions": [
+        "reason-blood-1",
+        "reason-code-64"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Blood relations": [
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ],
+        "Coding and decoding": [
+          "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2813-09-2024%29-shift-1.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Blood relations",
+        "Coding and decoding"
+      ],
+      "trigger": "owner_recovery"
     }
   },
   "used_ids": [
@@ -429,7 +456,9 @@
     "en-oneword-1",
     "reason-series-40",
     "reason-series-42",
-    "reason-series-104"
+    "reason-series-104",
+    "reason-blood-1",
+    "reason-code-64"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -463,7 +492,9 @@
     "45a3b9e896104e25ada78860f4dd01d9f0ba3dd7e101c10827e8d078d8a85061",
     "184e672aff9c1005ae3cbbe369c8cf16e3e1df879f5cbbdc8e9425fbe97b97fc",
     "3ff2e759116aefe72df51f836eae09146abb721f993f4e60fc643ec2816d0446",
-    "b6a41f2e06beb0d8793d7a0e2ecfdfe71550fbd63b9631b5d478daab7b28392b"
+    "b6a41f2e06beb0d8793d7a0e2ecfdfe71550fbd63b9631b5d478daab7b28392b",
+    "7fc8eca061051089183604e991b3f0baf6b62b293af82d2f511057bf91285e43",
+    "84faf32870ee6cc6da57497d19af89bbb77cf8236844209ab011b61ff80995d1"
   ],
   "version": 1
 }
