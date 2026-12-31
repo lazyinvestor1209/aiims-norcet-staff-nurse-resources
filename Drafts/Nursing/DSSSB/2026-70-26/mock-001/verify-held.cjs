@@ -2,12 +2,12 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const read=n=>JSON.parse(fs.readFileSync(path.join(__dirname,n),'utf8'));
 const m=read('manifest.json'),ids=new Set(),stems=new Set(),mix={easy:0,medium:0,difficult:0};
-assert.equal(m.releaseState,'held');assert.equal(m.complete,false);assert.equal(m.questionsRequired,200);assert.equal(m.questionsAuthored,185);
+assert.equal(m.releaseState,'held');assert.equal(m.complete,false);assert.equal(m.questionsRequired,200);assert.equal(m.questionsAuthored,190);
 assert.equal(m.sections.reduce((a,s)=>a+s.required,0),200);
-assert.equal(m.sections.reduce((a,s)=>a+s.authored,0),185);
+assert.equal(m.sections.reduce((a,s)=>a+s.authored,0),190);
 for(const s of m.sections){
  if(!s.file){assert.equal(s.authored,0);continue}
- const questions=read(s.file);assert.equal(questions.length,s.authored);if(s.id==='nursing'){assert.equal(s.required,100);assert.equal(s.authored,85)}else assert.equal(s.authored,s.required);
+ const questions=read(s.file);assert.equal(questions.length,s.authored);if(s.id==='nursing'){assert.equal(s.required,100);assert.equal(s.authored,90)}else assert.equal(s.authored,s.required);
  const keys=[0,0,0,0];for(const q of questions){
   assert.equal(q.section,s.id);assert.equal(q.origin,'original');assert.equal(q.languagePolicy,s.languagePolicy);assert.equal(q.reviewStatus,'held-independent-review-pending');assert.match(q.id,/^dsssb:70-26:m001:(?:[grqhe]\d{2}|n\d{3})$/);
   assert.ok(!ids.has(q.id));ids.add(q.id);assert.ok(Object.hasOwn(mix,q.difficulty));mix[q.difficulty]++;
@@ -19,5 +19,5 @@ for(const s of m.sections){
    assert.equal(v.optionRationales.length,4);assert.ok(v.optionRationales.every(x=>x.trim()));if(l==='hi')assert.ok(v.optionRationales.every(x=>/[\u0900-\u097f]/u.test(x)));
    assert.equal(v.rationale,v.optionRationales.map((x,j)=>'ABCD'[j]+'. '+(l==='en'?(j===q.answer?'Correct':'Incorrect'):(j===q.answer?'सही':'गलत'))+(l==='en'?': ':'। ')+x).join('\n\n'));
   }
- }assert.deepEqual(keys,s.id==='nursing'?[22,21,21,21]:[5,5,5,5]);
-}assert.deepEqual([...ids],m.questionIds);assert.deepEqual(mix,{easy:50,medium:100,difficult:35});console.log('Held 185/200 items, 330 locale rows, 1320 option explanations, exact IDs/key parity. Independent review and repository-wide dedup pending. No publication.');
+ }assert.deepEqual(keys,s.id==='nursing'?[23,23,22,22]:[5,5,5,5]);
+}assert.deepEqual([...ids],m.questionIds);assert.deepEqual(mix,{easy:51,medium:103,difficult:36});console.log('Held 190/200 items, 340 locale rows, 1360 option explanations, exact IDs/key parity. Independent review and repository-wide dedup pending. No publication.');

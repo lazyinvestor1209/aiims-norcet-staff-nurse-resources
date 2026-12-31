@@ -3374,7 +3374,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng18/resources/diabetes-type-1-and-type-2-in-children-and-young-people-diagnosis-and-management-1837278149317#page=73",
+      "url": "https://www.nice.org.uk/guidance/ng18/resources/diabetes-type-1-and-type-2-in-children-and-young-people-diagnosis-and-management-pdf-1837278149317#page=73",
       "locator": "NG18 1.4.3–1.4.6 suspected DKA despite normal glucose",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -3478,7 +3478,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/cg98/resources/jaundice-in-newborn-babies-under-28-days-975756073669#page=13",
+      "url": "https://www.nice.org.uk/guidance/cg98/resources/jaundice-in-newborn-babies-under-28-days-pdf-975756073669#page=12",
       "locator": "CG98 1.3.4–1.3.6 total bilirubin for thresholds",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -3564,7 +3564,7 @@
         "rationale": "A. Correct: A negative screen does not remove future risk; the programme recommends counselling and annual screening.\n\nB. Incorrect: Noncommunicable diseases can develop later.\n\nC. Incorrect: A negative screening result is not a diagnosis requiring disease-specific treatment.\n\nD. Incorrect: Screening seeks earlier detection, not only advanced symptoms."
       },
       "hi": {
-        "text": "भारत के NP-NCD कार्यक्रम में 35 साल की महिला की सामान्य जनसंख्या आधारित NCD स्क्रीनिंग नेगेटिव है। वह पूछती है कि क्या अब आगे की स्क्रीनिंग बंद कर सकती है। सही सलाह क्या होगी?",
+        "text": "भारत के NP-NCD कार्यक्रम में 35 साल के व्यक्ति की सामान्य जनसंख्या आधारित NCD स्क्रीनिंग नेगेटिव है। वह पूछता है कि क्या अब आगे की स्क्रीनिंग बंद कर सकता है। सही सलाह क्या होगी?",
         "options": [
           "स्वस्थ दिनचर्या की सलाह जारी रखें और आगे हर साल स्क्रीनिंग करवाने को कहें",
           "एक नेगेटिव जाँच का मतलब जीवन भर NCD नहीं होगी कहें",
@@ -3686,7 +3686,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://jaljeevanmission.gov.in/sites/default/files/guideline/UniformDrinkingWaterQualityMonitoringProtocol.pdf.#page=20",
+      "url": "https://jaljeevanmission.gov.in/sites/default/files/guideline/UniformDrinkingWaterQualityMonitoringProtocol.pdf#page=20",
       "locator": "JJM Uniform Drinking Water Quality Monitoring Protocol p20 confirmation",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -3844,7 +3844,9 @@
       "kind": "independently-authored-source-based",
       "url": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=72",
       "locator": "RBSK 2.0 digital monitoring and open loops",
-      "additionalSources": [],
+      "additionalSources": [
+        "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=73"
+      ],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
@@ -4060,7 +4062,7 @@
   {
     "id": "dsssb:70-26:m001:n079",
     "section": "nursing",
-    "topic": "np-ncd-oral-biopsy-laboratory-linkage",
+    "topic": "nvhcp-treatment-experienced-model-centre",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -4068,42 +4070,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "An adult has a positive oral visual screen and has been referred for specialist assessment under India's NP-NCD pathway. A biopsy specimen is collected by the receiving clinician for confirmation. Which laboratory linkage is described in the medical officer training module?",
+        "text": "A patient presents at an Indian National Viral Hepatitis Control Programme treatment centre and reports having previously completed hepatitis C antiviral treatment. Current evaluation detects HCV RNA. Which service pathway should the nurse help arrange under the programme's operational guidance?",
         "options": [
-          "Send the specimen to a pharmacy to substitute for histopathology",
-          "Discard it because a positive oral visual examination is already definitive",
-          "Send it to the nearest medical college or NABL-certified laboratory under the NHM Free Diagnostics initiative",
-          "Store the specimen indefinitely until another case occurs"
+          "Discharge from all care because treatment was once completed",
+          "Automatically restart the routine treatment-naïve regimen without reviewing the previous course",
+          "Refer the treatment-experienced patient to the Model Treatment Centre for individualized evaluation",
+          "Record cure without any assessment because the previous course was completed"
         ],
         "optionRationales": [
-          "A pharmacy cannot provide the required diagnostic pathology service.",
-          "A screen raises suspicion and does not alone confirm the diagnosis.",
-          "The published pathway specifies this laboratory linkage for biopsy confirmation.",
-          "Delayed handling without a clinical reason risks loss of diagnostic opportunity."
+          "Prior treatment does not exclude current active infection.",
+          "Treatment history can affect subsequent care and must be reviewed.",
+          "The operational pathway specifically refers treatment-experienced cases to a Model Treatment Centre.",
+          "The current detected RNA needs evaluation, not assumption of cure."
         ],
-        "rationale": "A. Incorrect: A pharmacy cannot provide the required diagnostic pathology service.\n\nB. Incorrect: A screen raises suspicion and does not alone confirm the diagnosis.\n\nC. Correct: The published pathway specifies this laboratory linkage for biopsy confirmation.\n\nD. Incorrect: Delayed handling without a clinical reason risks loss of diagnostic opportunity."
+        "rationale": "A. Incorrect: Prior treatment does not exclude current active infection.\n\nB. Incorrect: Treatment history can affect subsequent care and must be reviewed.\n\nC. Correct: The operational pathway specifically refers treatment-experienced cases to a Model Treatment Centre.\n\nD. Incorrect: The current detected RNA needs evaluation, not assumption of cure."
       },
       "hi": {
-        "text": "एक वयस्क के मुँह की विजुअल स्क्रीनिंग पॉजिटिव है और भारत के NP-NCD तरीके से विशेषज्ञ के पास भेजा गया है। पुष्टि के लिए डॉक्टर बायोप्सी सैंपल लेते हैं। मेडिकल अधिकारी प्रशिक्षण मॉड्यूल में कौन-सा लैब संपर्क बताया है?",
+        "text": "भारतीय राष्ट्रीय वायरल हेपेटाइटिस नियंत्रण कार्यक्रम के इलाज केंद्र में आया मरीज बताता है कि वह पहले हेपेटाइटिस C की एंटीवायरल दवा का कोर्स पूरा कर चुका है। अभी की जाँच में HCV RNA पाया गया। कार्यक्रम के संचालन मार्गदर्शन के अनुसार नर्स कौन-सी सेवा का इंतजाम करने में मदद करे?",
         "options": [
-          "हिस्टोपैथोलॉजी की जगह सैंपल दवा दुकान भेजें",
-          "मुँह की स्क्रीनिंग पॉजिटिव ही पक्का निदान है इसलिए सैंपल फेंक दें",
-          "NHM मुफ्त जाँच पहल में नजदीकी मेडिकल कॉलेज या NABL प्रमाणित लैब भेजें",
-          "दूसरा केस आने तक सैंपल अनिश्चित समय रखें"
+          "पहले कोर्स पूरा हुआ इसलिए सारी देखभाल से छुट्टी दें",
+          "पुराने कोर्स की समीक्षा बिना पहली बार इलाज वाला सामान्य कोर्स अपने आप फिर शुरू करें",
+          "पहले इलाज पा चुके मरीज को व्यक्तिगत जाँच के लिए मॉडल ट्रीटमेंट सेंटर भेजें",
+          "पुराना कोर्स पूरा था इसलिए बिना जाँच ठीक हो गया लिखें"
         ],
         "optionRationales": [
-          "दवा दुकान जरूरी पैथोलॉजी जाँच नहीं करती।",
-          "स्क्रीनिंग आशंका बताती है, अपने आप निदान पक्का नहीं करती।",
-          "बताए तरीके में बायोप्सी की पुष्टि के लिए यही लैब संपर्क है।",
-          "बिना चिकित्सकीय कारण सैंपल में देरी से निदान का मौका खो सकता है।"
+          "पहले इलाज से अभी सक्रिय संक्रमण की संभावना खत्म नहीं होती।",
+          "पहले का इलाज आगे की देखभाल बदल सकता है, इसकी समीक्षा चाहिए।",
+          "कार्यक्रम पहले इलाज पा चुके केस को मॉडल ट्रीटमेंट सेंटर भेजने को कहता है।",
+          "अभी पाया गया RNA जाँच मांगता है, ठीक होने का अनुमान नहीं।"
         ],
-        "rationale": "A. गलत। दवा दुकान जरूरी पैथोलॉजी जाँच नहीं करती।\n\nB. गलत। स्क्रीनिंग आशंका बताती है, अपने आप निदान पक्का नहीं करती।\n\nC. सही। बताए तरीके में बायोप्सी की पुष्टि के लिए यही लैब संपर्क है।\n\nD. गलत। बिना चिकित्सकीय कारण सैंपल में देरी से निदान का मौका खो सकता है।"
+        "rationale": "A. गलत। पहले इलाज से अभी सक्रिय संक्रमण की संभावना खत्म नहीं होती।\n\nB. गलत। पहले का इलाज आगे की देखभाल बदल सकता है, इसकी समीक्षा चाहिए।\n\nC. सही। कार्यक्रम पहले इलाज पा चुके केस को मॉडल ट्रीटमेंट सेंटर भेजने को कहता है।\n\nD. गलत। अभी पाया गया RNA जाँच मांगता है, ठीक होने का अनुमान नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=82",
-      "locator": "NP-NCD training module §5.3.1 oral cancer biopsy specimen referral",
+      "url": "https://nvhcp.mohfw.gov.in/common_libs/Operational_Guidelines.pdf#page=46",
+      "locator": "NVHCP operational guidelines p46 treatment-experienced pathway",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -4416,6 +4418,266 @@
       "kind": "independently-authored-source-based",
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fea3ae21-3395-437e-b773-b180e1c98801",
       "locator": "Potassium chloride oral solution instructions dilute with at least 4 oz cold water",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n086",
+    "section": "nursing",
+    "topic": "mhca-medical-records-review-board-right",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A mental health professional in India withholds specific information from a patient's medical record on the lawful grounds listed in Section 25 of the Mental Healthcare Act, 2017. What further action is required under that section?",
+        "options": [
+          "Tell the patient there is no way to challenge the withholding",
+          "Inform the patient of the right to apply to the concerned Board for an order releasing the information",
+          "Remove the patient's entire medical record from the hospital",
+          "Give all withheld details to unrelated visitors instead"
+        ],
+        "optionRationales": [
+          "The Act provides a route to seek release of withheld information.",
+          "Section 25 requires the professional to inform the person of the application right.",
+          "Withholding specified information is not authority to destroy records.",
+          "Third-party disclosure does not resolve the patient's right and may violate confidentiality."
+        ],
+        "rationale": "A. Incorrect: The Act provides a route to seek release of withheld information.\n\nB. Correct: Section 25 requires the professional to inform the person of the application right.\n\nC. Incorrect: Withholding specified information is not authority to destroy records.\n\nD. Incorrect: Third-party disclosure does not resolve the patient's right and may violate confidentiality."
+      },
+      "hi": {
+        "text": "भारत में मानसिक स्वास्थ्य पेशेवर मानसिक स्वास्थ्य देखभाल अधिनियम 2017 की धारा 25 में दिए कानूनी कारणों पर मरीज के रिकॉर्ड की खास जानकारी रोकता है। इस धारा के अनुसार आगे कौन-सा काम जरूरी है?",
+        "options": [
+          "मरीज से कहें कि जानकारी रोकने को चुनौती देने का कोई तरीका नहीं",
+          "मरीज को जानकारी जारी करवाने के आदेश के लिए संबंधित बोर्ड में आवेदन के अधिकार के बारे में बताएँ",
+          "मरीज का सारा मेडिकल रिकॉर्ड अस्पताल से हटा दें",
+          "रोकी जानकारी असंबंधित मिलने वालों को दे दें"
+        ],
+        "optionRationales": [
+          "अधिनियम रोकी गई जानकारी पाने के लिए आवेदन का तरीका देता है।",
+          "धारा 25 में पेशेवर को व्यक्ति को आवेदन के अधिकार की जानकारी देनी है।",
+          "खास जानकारी रोकने का अधिकार रिकॉर्ड नष्ट करने का अधिकार नहीं है।",
+          "दूसरे लोगों को बताने से मरीज का अधिकार पूरा नहीं होता और गोपनीयता टूट सकती है।"
+        ],
+        "rationale": "A. गलत। अधिनियम रोकी गई जानकारी पाने के लिए आवेदन का तरीका देता है।\n\nB. सही। धारा 25 में पेशेवर को व्यक्ति को आवेदन के अधिकार की जानकारी देनी है।\n\nC. गलत। खास जानकारी रोकने का अधिकार रिकॉर्ड नष्ट करने का अधिकार नहीं है।\n\nD. गलत। दूसरे लोगों को बताने से मरीज का अधिकार पूरा नहीं होता और गोपनीयता टूट सकती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/15313/1/mental_healthcare_act%2C_2017.pdf#page=13",
+      "locator": "Mental Healthcare Act 2017 §25(1)–(3) access and Board review",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n087",
+    "section": "nursing",
+    "topic": "antipsychotic-monitoring-responsibility-longer-period",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "An adult has been receiving specialist treatment for schizophrenia for 12 months, but the condition has not yet stabilised. A proposal would immediately transfer responsibility for physical health and antipsychotic monitoring to primary care solely because one year has passed. What does NICE CG178 support?",
+        "options": [
+          "Stop physical health monitoring at one year",
+          "Transfer responsibility regardless of stability or shared care arrangements",
+          "Retain secondary care responsibility until the condition stabilises, then consider transfer under shared care",
+          "Monitor only the patient's psychiatric symptoms from now on"
+        ],
+        "optionRationales": [
+          "Physical health and medicine effects remain important.",
+          "The minimum period does not override the stability requirement.",
+          "The guideline specifies at least 12 months or until stable, whichever is longer.",
+          "Antipsychotic monitoring includes physical health and medicine effects."
+        ],
+        "rationale": "A. Incorrect: Physical health and medicine effects remain important.\n\nB. Incorrect: The minimum period does not override the stability requirement.\n\nC. Correct: The guideline specifies at least 12 months or until stable, whichever is longer.\n\nD. Incorrect: Antipsychotic monitoring includes physical health and medicine effects."
+      },
+      "hi": {
+        "text": "एक वयस्क का सिजोफ्रेनिया के लिए विशेषज्ञ इलाज 12 महीने से चल रहा है लेकिन हालत अभी स्थिर नहीं है। केवल एक साल पूरा होने से शारीरिक स्वास्थ्य और एंटीसाइकोटिक दवा की निगरानी तुरंत प्राथमिक देखभाल को देने का प्रस्ताव है। NICE CG178 क्या बताता है?",
+        "options": [
+          "एक साल में शारीरिक स्वास्थ्य की निगरानी बंद करें",
+          "स्थिरता या साझा देखभाल की व्यवस्था की परवाह किए बिना जिम्मेदारी दें",
+          "हालत स्थिर होने तक विशेषज्ञ यानी सेकेंडरी केयर की जिम्मेदारी रखें, फिर साझा देखभाल में देने पर विचार करें",
+          "अब सिर्फ मानसिक बीमारी के लक्षण देखें"
+        ],
+        "optionRationales": [
+          "शारीरिक स्वास्थ्य और दवा के असर की निगरानी अभी भी जरूरी है।",
+          "न्यूनतम समय स्थिरता की शर्त को खत्म नहीं करता।",
+          "मार्गदर्शन कम से कम 12 महीने या हालत स्थिर होने तक, जो बाद में हो, बताता है।",
+          "एंटीसाइकोटिक निगरानी में शारीरिक स्वास्थ्य और दवा के असर भी शामिल हैं।"
+        ],
+        "rationale": "A. गलत। शारीरिक स्वास्थ्य और दवा के असर की निगरानी अभी भी जरूरी है।\n\nB. गलत। न्यूनतम समय स्थिरता की शर्त को खत्म नहीं करता।\n\nC. सही। मार्गदर्शन कम से कम 12 महीने या हालत स्थिर होने तक, जो बाद में हो, बताता है।\n\nD. गलत। एंटीसाइकोटिक निगरानी में शारीरिक स्वास्थ्य और दवा के असर भी शामिल हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg178/resources/psychosis-and-schizophrenia-inadults-prevention-and-management-35109758952133#page=16",
+      "locator": "CG178 1.3.6.5 secondary care physical health monitoring",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n088",
+    "section": "nursing",
+    "topic": "psychosis-carer-own-needs-plan",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "The main carer of an adult with schizophrenia says that the caring role is affecting their own sleep, work and wellbeing. The patient already has a current care plan. What additional support should the mental health service offer under NICE CG178?",
+        "options": [
+          "Assess only the patient's medication because the carer is not receiving treatment",
+          "Tell the carer to manage alone until the patient is discharged",
+          "Replace the patient's plan with the carer's plan",
+          "Assess the carer's own needs, develop an appropriate support plan and arrange annual review"
+        ],
+        "optionRationales": [
+          "The carer may have separate needs requiring assessment.",
+          "Support can be relevant during ongoing care rather than only after discharge.",
+          "The plans serve distinct people and purposes.",
+          "The guideline specifically recommends the carer's own needs assessment and an annually reviewed care plan."
+        ],
+        "rationale": "A. Incorrect: The carer may have separate needs requiring assessment.\n\nB. Incorrect: Support can be relevant during ongoing care rather than only after discharge.\n\nC. Incorrect: The plans serve distinct people and purposes.\n\nD. Correct: The guideline specifically recommends the carer's own needs assessment and an annually reviewed care plan."
+      },
+      "hi": {
+        "text": "सिजोफ्रेनिया वाले वयस्क की मुख्य देखभाल करने वाला व्यक्ति कहता है कि इस जिम्मेदारी से उसकी अपनी नींद, काम और सेहत प्रभावित हो रही है। मरीज की देखभाल योजना पहले से है। NICE CG178 के अनुसार मानसिक स्वास्थ्य सेवा को कौन-सी अतिरिक्त मदद देनी चाहिए?",
+        "options": [
+          "सिर्फ मरीज की दवा देखें क्योंकि देखभाल करने वाले का इलाज नहीं चल रहा",
+          "मरीज को छुट्टी मिलने तक देखभाल करने वाले को खुद संभालने को कहें",
+          "मरीज की योजना हटाकर देखभाल करने वाले की योजना लगाएँ",
+          "देखभाल करने वाले की अपनी जरूरतें जाँचें, उचित मदद की योजना बनाएं और सालाना समीक्षा तय करें"
+        ],
+        "optionRationales": [
+          "देखभाल करने वाले की अलग जरूरतें हो सकती हैं जिनकी जाँच चाहिए।",
+          "मदद चलते इलाज में भी जरूरी हो सकती है, केवल छुट्टी के बाद नहीं।",
+          "दोनों योजनाएँ अलग लोगों और उद्देश्यों के लिए हैं।",
+          "मार्गदर्शन देखभाल करने वाले की अपनी जरूरतों की जाँच और सालाना समीक्षा वाली योजना बताता है।"
+        ],
+        "rationale": "A. गलत। देखभाल करने वाले की अलग जरूरतें हो सकती हैं जिनकी जाँच चाहिए।\n\nB. गलत। मदद चलते इलाज में भी जरूरी हो सकती है, केवल छुट्टी के बाद नहीं।\n\nC. गलत। दोनों योजनाएँ अलग लोगों और उद्देश्यों के लिए हैं।\n\nD. सही। मार्गदर्शन देखभाल करने वाले की अपनी जरूरतों की जाँच और सालाना समीक्षा वाली योजना बताता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg178/evidence/full-guideline-pdf-490503565#page=102",
+      "locator": "CG178 full guideline 4.6.1.1 carer's needs assessment and plan",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n089",
+    "section": "nursing",
+    "topic": "ptsd-subthreshold-active-monitoring",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A patient seen two weeks after a traumatic event has subthreshold PTSD symptoms. The clinical team has assessed immediate safety and chosen active monitoring under NICE NG116. What follow-up arrangement is appropriate?",
+        "options": [
+          "Arrange follow-up contact within one month",
+          "Tell the patient not to seek help for six months",
+          "Consider monitoring finished once the first visit ends",
+          "Give no plan for returning if symptoms worsen"
+        ],
+        "optionRationales": [
+          "Active monitoring includes a further contact within the stated interval.",
+          "Unnecessary delay may leave worsening symptoms unaddressed.",
+          "Active monitoring is not a single visit without follow-up.",
+          "Safety advice and access to reassessment remain important."
+        ],
+        "rationale": "A. Correct: Active monitoring includes a further contact within the stated interval.\n\nB. Incorrect: Unnecessary delay may leave worsening symptoms unaddressed.\n\nC. Incorrect: Active monitoring is not a single visit without follow-up.\n\nD. Incorrect: Safety advice and access to reassessment remain important."
+      },
+      "hi": {
+        "text": "दर्दनाक घटना के दो हफ्ते बाद मरीज में PTSD की निदान सीमा से कम लक्षण हैं। टीम ने तत्काल सुरक्षा जाँच ली है और NICE NG116 के अनुसार सक्रिय निगरानी चुनी है। आगे की कौन-सी व्यवस्था सही है?",
+        "options": [
+          "एक महीने के भीतर आगे की मुलाकात या संपर्क तय करें",
+          "छह महीने तक मदद लेने से मना करें",
+          "पहली मुलाकात खत्म होते ही निगरानी पूरी मानें",
+          "लक्षण बढ़ने पर वापस आने की कोई योजना न दें"
+        ],
+        "optionRationales": [
+          "सक्रिय निगरानी में बताए समय के भीतर फिर संपर्क भी शामिल है।",
+          "बिना जरूरत देरी से बढ़ते लक्षण छूट सकते हैं।",
+          "सक्रिय निगरानी बिना आगे संपर्क वाली एक मुलाकात नहीं है।",
+          "सुरक्षा सलाह और दोबारा जाँच की सुविधा अभी भी महत्वपूर्ण हैं।"
+        ],
+        "rationale": "A. सही। सक्रिय निगरानी में बताए समय के भीतर फिर संपर्क भी शामिल है।\n\nB. गलत। बिना जरूरत देरी से बढ़ते लक्षण छूट सकते हैं।\n\nC. गलत। सक्रिय निगरानी बिना आगे संपर्क वाली एक मुलाकात नहीं है।\n\nD. गलत। सुरक्षा सलाह और दोबारा जाँच की सुविधा अभी भी महत्वपूर्ण हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng116/resources/posttraumatic-stressdisorder-pdf-66141601777861#page=15",
+      "locator": "NG116 1.6.4 subthreshold early symptoms active follow-up",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n090",
+    "section": "nursing",
+    "topic": "eating-disorder-unexplained-electrolyte-differential",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A person under specialist care for an eating disorder has continued electrolyte imbalance after the initial clinical assessment, without a satisfactory explanation. Necessary medical treatment is ongoing. Under NICE NG69, what additional assessment is appropriate?",
+        "options": [
+          "Assume every unexplained laboratory abnormality is caused by the eating disorder",
+          "Assess whether another condition could be responsible for the persistent imbalance",
+          "Ignore the abnormal results because specialist mental healthcare is in place",
+          "Stop all prescribed treatment without review"
+        ],
+        "optionRationales": [
+          "A concurrent condition can explain abnormalities and should not be overlooked.",
+          "The guideline explicitly recommends evaluating another possible cause of continued unexplained electrolyte imbalance.",
+          "Physical health assessment remains important alongside mental healthcare.",
+          "Abruptly stopping treatment without assessment may create further risks."
+        ],
+        "rationale": "A. Incorrect: A concurrent condition can explain abnormalities and should not be overlooked.\n\nB. Correct: The guideline explicitly recommends evaluating another possible cause of continued unexplained electrolyte imbalance.\n\nC. Incorrect: Physical health assessment remains important alongside mental healthcare.\n\nD. Incorrect: Abruptly stopping treatment without assessment may create further risks."
+      },
+      "hi": {
+        "text": "खाने के विकार का विशेषज्ञ इलाज ले रहे व्यक्ति में शुरू की चिकित्सकीय जाँच के बाद भी इलेक्ट्रोलाइट का असंतुलन बना है और उसका संतोषजनक कारण नहीं मिला। जरूरी इलाज जारी है। NICE NG69 के अनुसार कौन-सी अतिरिक्त जाँच सही है?",
+        "options": [
+          "हर बिना कारण की लैब गड़बड़ी खाने के विकार से ही हुई मानें",
+          "देखें कि लगातार असंतुलन का कारण कोई दूसरी बीमारी तो नहीं",
+          "मानसिक स्वास्थ्य विशेषज्ञ देख रहा है इसलिए खराब नतीजे छोड़ दें",
+          "बिना समीक्षा सारी तय दवाएँ बंद करें"
+        ],
+        "optionRationales": [
+          "साथ की दूसरी बीमारी से भी गड़बड़ी हो सकती है जिसे देखना जरूरी है।",
+          "मार्गदर्शन लगातार बिना स्पष्ट कारण के असंतुलन में दूसरा संभावित कारण जाँचने को कहता है।",
+          "मानसिक स्वास्थ्य देखभाल के साथ शारीरिक स्वास्थ्य की जाँच जरूरी है।",
+          "बिना जाँच अचानक इलाज बंद करना और खतरे दे सकता है।"
+        ],
+        "rationale": "A. गलत। साथ की दूसरी बीमारी से भी गड़बड़ी हो सकती है जिसे देखना जरूरी है।\n\nB. सही। मार्गदर्शन लगातार बिना स्पष्ट कारण के असंतुलन में दूसरा संभावित कारण जाँचने को कहता है।\n\nC. गलत। मानसिक स्वास्थ्य देखभाल के साथ शारीरिक स्वास्थ्य की जाँच जरूरी है।\n\nD. गलत। बिना जाँच अचानक इलाज बंद करना और खतरे दे सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-re-cognition-and-treatment-pdf-1837582159813#page=30",
+      "locator": "NG69 1.10.5 continued unexplained electrolyte imbalance",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
