@@ -288,8 +288,8 @@
     const count=rows=>rows.filter(({record})=>difficultyUI.mockDifficultyMatches(record,level)).length;
     liveTitle.chip.textContent=String(count(scheduled.live));upcomingTitle.chip.textContent=String(count(scheduled.upcoming));
     const visible=past.filter(r=>difficultyUI.mockDifficultyMatches(r,level)).length;pastCount.textContent=String(visible);empty.hidden=level==='all'||visible>0;jump?.update();
-   });const toolbar=node('div',undefined,'series-filter-toolbar');toolbar.append(filter);catalog.insertBefore(toolbar,featured);
-  }if(jump)featured.after(jump.nav);
+   });const toolbar=node('div',undefined,'series-filter-toolbar');if(jump)toolbar.append(jump.nav);toolbar.append(filter);featured.after(toolbar);
+  }else if(jump)featured.after(jump.nav);
   const archiveRows=(Array.isArray(series.archives)?series.archives:[]).filter(r=>r.archived===true&&safePath(r.path)&&(hasArchivedAttempt(r)||linkedPaper===r.path));
   if(archiveRows.length){const archived=node('details',undefined,'history archived-master-history'),archiveGrid=window.SarkariPeExamInstructions?.seriesGrid?.('cards')||node('div',undefined,'cards');archived.append(node('summary','Previous mock versions · '+archiveRows.length),archiveGrid);archived.open=archiveRows.some(r=>linkedPaper===r.path||['strict','flexible'].some(mode=>{const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt}));catalog.append(archived);for(const r of archiveRows)appendPaper(r,archiveGrid,true)}
   // The approved NORCET-Mains-Series-Plan.md target is 100 distinct full tests.

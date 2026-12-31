@@ -277,7 +277,7 @@ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premi
 
 .mock-series-premium[hidden],.mock-series-premium .practice-schedule-section[hidden],.mock-series-premium .exam-series-card[hidden]{display:none!important}
 
-/* Shared heading gutters match the remaining SSC workspace; live card always precedes jump controls. */
+/* Shared heading gutters match the remaining SSC workspace; live card always precedes secondary controls. */
 body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .ssc-mock-series-heading.series-premium-hero{padding-inline:12px}
 .master-series-page #catalog.mock-series-premium .overview-heading .eyebrow{flex:0 0 auto;width:auto}
 .master-series-page #catalog.mock-series-premium .overview-heading h2{flex:1 0 100%;order:1}
