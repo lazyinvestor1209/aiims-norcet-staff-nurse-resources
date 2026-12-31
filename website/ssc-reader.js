@@ -241,7 +241,14 @@ function mountMock(host,data,mockId,storage,options={}){
  const facts=el('div','','ssc-mock-landing-facts');facts.append(el('span','+'+profile.mark+' correct'),el('span',profile.timedWindows?S.penaltySummary(profile):'−'+profile.penalty+' incorrect'),el('span','0 unanswered'),el('span',profile.timedWindows?profile.timedWindows.length+' timed sessions':profile.counts.length+' sections'));
  const choices=el('div','','ssc-practice-actions'),historyStatus=historyState(),start=action('Open Mock Test',openInstructions);choices.append(start);
  const scheduleBadge=calendar?.badge(host.ownerDocument,m.profileId,m.id),lockNote=el('p','','practice-window-lock');
- function refreshLock(){start.disabled=historyState().blockedNewSaves||!allowNew();lockNote.hidden=allowNew();lockNote.textContent=calendar?'New attempts are locked until the scheduled start time. Saved attempts remain accessible.':'Practice calendar unavailable. Refresh before starting a new attempt.';}
+ function refreshLock(){
+  // Keep the button and watched badge in the same phase even if instructions
+  // reject a clock change before the next calendar tick has observed it.
+  const now=Date.now(),slot=calendar?.state(m.profileId,m.id,now),allowed=Boolean(slot&&slot.phase!=='upcoming');
+  start.disabled=historyState().blockedNewSaves||!allowed;lockNote.hidden=allowed;
+  lockNote.textContent=calendar?'New attempts are locked until the scheduled start time. Saved attempts remain accessible.':'Practice calendar unavailable. Refresh before starting a new attempt.';
+  if(scheduleBadge&&slot){scheduleBadge.dataset.practicePhase=slot.phase;scheduleBadge.textContent=calendar.description(slot,now);}
+ }
  refreshLock();
  const previous=saved.filter(a=>a.mockId===mockId&&checkAttempt(a)).sort((a,b)=>(b.startedAt||0)-(a.startedAt||0)).find(a=>a.completedAt===null);
  if(previous){const resume=el('a','Resume Saved Test','panel-text-link ssc-mock-back');resume.href=attemptLink(previous);choices.append(resume)}

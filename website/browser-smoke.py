@@ -3049,9 +3049,11 @@ def verify_held_ssc_mocks(browser):
         page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
         dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
         expect(start).to_be_disabled()
+        expect(page.locator('.practice-window[data-practice-phase=upcoming]')).to_be_visible()
         assert page.evaluate('k=>localStorage.getItem(k)',attempt_key) is None
         page.clock.set_fixed_time(datetime(2027,1,2,5,30,tzinfo=timezone.utc))
         expect(start).to_be_enabled(timeout=10000)
+        expect(page.locator('.practice-window[data-practice-phase=live]')).to_be_visible()
         start.click()
         dialog=page.locator('dialog.exam-instructions[open]')
         dialog.get_by_role('button',name='Next',exact=True).click()
