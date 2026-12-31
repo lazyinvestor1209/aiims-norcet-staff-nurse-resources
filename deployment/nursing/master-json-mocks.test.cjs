@@ -83,7 +83,11 @@ test('named special holds its exact nonnumeric identity and authentic section pr
  assert.equal(J.identity(J.SPECIAL,2),null);assert.equal(J.identity('norcet-mains-new-year-2028-special',1),null);
  const items=await J.load(record,{subtle:webcrypto.subtle,fetcher:async()=>new Response(bytes)});
  assert.deepEqual(J.tally(items),{easy:64,medium:64,difficult:32});assert.equal(items[159].id,J.SPECIAL+'-q160');
- assert.equal(J.recordIdentity({...record,number:14}),null);assert.equal(J.recordIdentity({...record,paperId:'norcet-mains-014'}),null);
+ require('../../website/exam-registry.js');const registry=globalThis.SarkariPeExams;
+ assert.equal(registry.masterPublicId(record),J.SPECIAL);assert.equal(registry.masterPublicHref(record,true),'./norcet/mock-tests/'+J.SPECIAL+'/result/');
+ assert.equal(registry.masterAliasSource(registry.masterPathAlias(record.path)),record.path);
+ assert.equal(registry.resolve(new URL('https://www.justmockai.com/norcet/mock-tests/'+J.SPECIAL+'/result/'),'nursing').native.paperId,J.SPECIAL);
+ assert.equal(registry.masterPublicId({...record,number:14}),null);assert.equal(J.recordIdentity({...record,number:14}),null);assert.equal(J.recordIdentity({...record,paperId:'norcet-mains-014'}),null);
  assert.throws(()=>require('./verify-json-master-reviews.cjs').buildReviewedJsonMasters('/synthetic',f.index,f.ctx),/intentionally held/);
  f.ctx.verifyReview=()=>false;assert.throws(()=>buildJsonMasterCatalog(f.index,f.ctx),/unreviewed/);
 });
