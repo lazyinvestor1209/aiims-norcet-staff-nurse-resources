@@ -436,6 +436,8 @@
         "reel.mp4": "2d3c70c963c8958c41be059f641dfd3dede189a6fe93fbf14b772d627ce878dd"
       },
       "kind": "concept_reel",
+      "media_commit": "2484f5c9780cf76f7f4b43d634e2a4fcbcfe9ae5",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-2200",
       "questions": [
         "gk-history-8"
       ],
