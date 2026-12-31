@@ -16,7 +16,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q02",
@@ -30,7 +40,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q03",
@@ -44,7 +64,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q04",
@@ -58,7 +88,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q05",
@@ -72,7 +112,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q06",
@@ -86,7 +136,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q07",
@@ -100,7 +160,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q08",
@@ -114,7 +184,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q09",
@@ -128,7 +208,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q10",
@@ -142,7 +232,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q11",
@@ -156,7 +256,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q12",
@@ -170,7 +280,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q13",
@@ -184,7 +304,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q14",
@@ -198,7 +328,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q15",
@@ -212,7 +352,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q16",
@@ -226,7 +376,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q17",
@@ -240,7 +400,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L3",
+        "labelCandidate": "Moderate",
+        "basis": "Multiple distinct operations or a less immediate method",
+        "estimatedSteps": 3,
+        "timeDemand": "longer",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q18",
@@ -254,7 +424,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q19",
@@ -268,7 +448,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q20",
@@ -282,7 +472,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q21",
@@ -296,7 +496,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_unverified",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L3",
+        "labelCandidate": "Moderate",
+        "basis": "Multiple distinct operations or a less immediate method",
+        "estimatedSteps": 3,
+        "timeDemand": "longer",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q22",
@@ -310,7 +520,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_unverified",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q23",
@@ -324,7 +544,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_unverified",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L3",
+        "labelCandidate": "Moderate",
+        "basis": "Multiple distinct operations or a less immediate method",
+        "estimatedSteps": 3,
+        "timeDemand": "longer",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q24",
@@ -338,7 +568,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_unverified",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-q25",
@@ -352,7 +592,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_unverified",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L3",
+        "labelCandidate": "Moderate",
+        "basis": "Multiple distinct operations or a less immediate method",
+        "estimatedSteps": 3,
+        "timeDemand": "longer",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r01",
@@ -366,7 +616,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r02",
@@ -380,7 +640,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r03",
@@ -394,7 +664,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r04",
@@ -408,7 +688,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r05",
@@ -422,7 +712,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r06",
@@ -436,7 +736,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r07",
@@ -450,7 +760,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r08",
@@ -464,7 +784,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r09",
@@ -478,7 +808,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r10",
@@ -492,7 +832,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r11",
@@ -506,7 +856,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r12",
@@ -520,7 +880,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r13",
@@ -534,7 +904,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r14",
@@ -548,7 +928,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r15",
@@ -562,7 +952,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r16",
@@ -576,7 +976,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r17",
@@ -590,7 +1000,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r18",
@@ -604,7 +1024,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r19",
@@ -618,7 +1048,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r20",
@@ -632,7 +1072,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r21",
@@ -646,7 +1096,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r22",
@@ -660,7 +1120,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r23",
@@ -674,7 +1144,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r24",
@@ -688,7 +1168,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_unverified",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-r25",
@@ -702,7 +1192,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e01",
@@ -716,7 +1216,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e02",
@@ -730,7 +1240,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e03",
@@ -744,7 +1264,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e04",
@@ -758,7 +1288,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e05",
@@ -772,7 +1312,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e06",
@@ -786,7 +1336,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e07",
@@ -800,7 +1360,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e08",
@@ -814,7 +1384,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e09",
@@ -828,7 +1408,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e10",
@@ -842,7 +1432,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e11",
@@ -856,7 +1456,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e12",
@@ -870,7 +1480,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e13",
@@ -884,7 +1504,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e14",
@@ -898,7 +1528,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e15",
@@ -912,7 +1552,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e16",
@@ -926,7 +1576,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e17",
@@ -940,7 +1600,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e18",
@@ -954,7 +1624,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e19",
@@ -968,7 +1648,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e20",
@@ -982,7 +1672,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e21",
@@ -996,7 +1696,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e22",
@@ -1010,7 +1720,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e23",
@@ -1024,7 +1744,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e24",
@@ -1038,7 +1768,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-e25",
@@ -1052,7 +1792,17 @@
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L2",
+        "labelCandidate": "Easy",
+        "basis": "Two linked operations/inferences or moderately discriminating options",
+        "estimatedSteps": 2,
+        "timeDemand": "moderate",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g01",
@@ -1066,7 +1816,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g02",
@@ -1080,7 +1840,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g03",
@@ -1094,7 +1864,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g04",
@@ -1108,7 +1888,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g05",
@@ -1117,12 +1907,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g06",
@@ -1131,12 +1931,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g07",
@@ -1145,12 +1955,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g08",
@@ -1159,12 +1979,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g09",
@@ -1178,7 +2008,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g10",
@@ -1192,7 +2032,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g11",
@@ -1206,7 +2056,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g12",
@@ -1220,7 +2080,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g13",
@@ -1234,7 +2104,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g14",
@@ -1243,12 +2123,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "specific_primary_source_spot_checked_not_signed_off",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g15",
@@ -1257,12 +2147,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "specific_primary_source_spot_checked_not_signed_off",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g16",
@@ -1271,12 +2171,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g17",
@@ -1290,7 +2200,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g18",
@@ -1304,7 +2224,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g19",
@@ -1318,7 +2248,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g20",
@@ -1327,12 +2267,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g21",
@@ -1346,7 +2296,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g22",
@@ -1360,7 +2320,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g23",
@@ -1374,7 +2344,17 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g24",
@@ -1383,12 +2363,22 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     },
     {
       "questionId": "ssc:cgl-t1-m13-g25",
@@ -1402,7 +2392,37 @@
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
-      "publication": "blocked"
+      "publication": "blocked",
+      "calibration": {
+        "levelCandidate": "L1",
+        "labelCandidate": "Very Easy",
+        "basis": "Single recalled fact, straightforward grammar or one-step reasoning",
+        "estimatedSteps": 1,
+        "timeDemand": "short",
+        "distractorComplexity": "not independently calibrated",
+        "confidence": "low",
+        "status": "provisional_item_evidence_not_whole_mock_label"
+      }
     }
-  ]
+  ],
+  "reviewMethod": "Manual rubric estimate for triage only; not an independent second reviewer. Whole-mock L1-L6 status unreviewed. No forced distribution.",
+  "wholeMockDifficulty": {
+    "status": "unreviewed",
+    "candidate": "L2–L3 boundary",
+    "rubric": {
+      "conceptualComplexity": 30,
+      "questionDifficulty": 25,
+      "timeDemand": 20,
+      "multiStepReasoning": 15,
+      "distractorComplexity": 10
+    },
+    "rationale": "Most stems are short recall/one- or two-step problems; no measured solving-time cohort; several previous 'difficult' questions are simple recall.",
+    "confidence": "low",
+    "certifiedLevel": null
+  },
+  "previewItemLevelCounts": {
+    "L1": 61,
+    "L2": 35,
+    "L3": 4
+  }
 }
