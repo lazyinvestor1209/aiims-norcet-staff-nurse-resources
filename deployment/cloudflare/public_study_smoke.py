@@ -51,6 +51,14 @@ def check_page(page, width, route, canonical):
     assert page.locator("meta[name=robots][content*=noindex]").count() == 0, route
     assert page.locator('footer a[href="/disclaimer"]').count() == 1, route
     assert "Verify exam details on official government websites." in page.locator("footer").inner_text(), route
+    if canonical == ORIGIN + "/contact":
+        form = page.get_by_role("form", name="Study resource request")
+        assert form.count() == 1 and form.get_attribute("action") == "mailto:visionorbitmedia@gmail.com", route
+        assert form.get_by_label("Which exam are you preparing for?").is_visible()
+        assert form.get_by_label("What resource would help you most?").is_visible()
+        assert form.get_by_role("button", name="Open email draft").bounding_box()["height"] >= 44
+        assert form.locator("textarea").get_attribute("maxlength") == "1000"
+        # No actual mailto navigation or email send during public browser checks.
     dims = page.evaluate("""() => ({
       actual: document.documentElement.clientWidth,
       width: document.documentElement.scrollWidth,

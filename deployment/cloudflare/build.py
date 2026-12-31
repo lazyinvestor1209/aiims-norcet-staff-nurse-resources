@@ -105,6 +105,10 @@ def main():
         count, size = package(SITE, stage, commit)
         apply_library_alias(stage)
         apply_trust_footers(stage)
+        if not (stage / "favicon.png").read_bytes().startswith(bytes.fromhex("89504e470d0a1a0a")):
+            raise RuntimeError("Invalid packaged PNG favicon")
+        if not (stage / "favicon.ico").read_bytes().startswith(bytes.fromhex("00000100")):
+            raise RuntimeError("Invalid packaged ICO favicon")
         add_seo_metadata(stage)
         validate_public_index_policy(stage)
         size = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())
