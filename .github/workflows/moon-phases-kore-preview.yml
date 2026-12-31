@@ -1,0 +1,55 @@
+name: One-off science Moon Phases Kore preview (one request)
+on:
+  push:
+    branches: [preview/moon-phases-kore-20270101]
+    paths: [.github/workflows/moon-phases-kore-preview.yml]
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/preview/moon-phases-kore-20270101' && github.actor == 'lazyinvestor1209' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: One bounded Kore theory narration request; no publishing
+        env:
+          PREVIEW_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error, pathlib, wave, io
+          key=os.environ.get("PREVIEW_GEMINI_KEY")
+          if not key:
+              raise SystemExit("Existing Exams Gemini key unavailable")
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          out=pathlib.Path("moon-phases-voice")
+          out.mkdir()
+          script="कभी चाँद गोल, कभी आधा, कभी पतली सी लकीर दिखता है। ऐसा क्यों? सूरज चाँद के लगभग आधे हिस्से को रोशन करता है। चाँद पृथ्वी का चक्कर लगाता है, तो हमें उसका रोशन हिस्सा अलग-अलग मात्रा में दिखता है। New Moon में चाँद का रोशन हिस्सा हमारी तरफ नहीं दिखता। फिर पतला Waxing Crescent दिखता है। First Quarter में आधा चाँद रोशन दिखता है। फिर Waxing Gibbous और पूरा Full Moon आता है। इसके बाद Waning Gibbous, Last Quarter और Waning Crescent आते हैं। करीब साढ़े उनतीस दिन में ये क्रम फिर दोहराता है। सामान्य Moon Phases पृथ्वी की छाया से नहीं बनते। पृथ्वी की छाया चाँद पर पड़े तो उसे Lunar Eclipse कहते हैं। याद रखें, चाँद का आकार नहीं बदलता, हमें दिखने वाली रोशनी बदलती है। अगली बार चाँद देखकर उसका phase पहचानना! ऐसी और वीडियो के लिए फॉलो करो!"
+          model="gemini-3.8-flash-lite-tts"
+          payload={"model":model,"input":[{"type":"user_input","content":[{"type":"text","text":script,"annotations":[{"type":"speech_metadata","style":"Natural Indian female science explainer, curious energetic opening and warm clear delivery, conversational daily-use Hindi and familiar English exam terms, brisk steady pace, short gentle pauses at phase names, no sing-song, no music, read only the exact transcript without adding words."}]}]}],"response_format":{"type":"audio"},"generation_config":{"speech_config":[{"voice":"Kore"}]}}
+          req=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","x-goog-api-key":key},method="POST")
+          try:
+              with opener.open(req,timeout=100) as resp:
+                  raw=resp.read(16_000_001)
+              if len(raw)>16_000_000: raise ValueError("oversize")
+              result=json.loads(raw)
+              blocks=[c for s in result.get("steps",[]) if s.get("type")=="model_output" for c in s.get("content",[]) if c.get("type")=="audio"]
+              data=base64.b64decode(blocks[-1]["data"],validate=True)
+              with wave.open(io.BytesIO(data),"rb") as wav:
+                  duration=wav.getnframes()/wav.getframerate()
+                  if not 20<duration<70 or wav.getnchannels() not in (1,2): raise ValueError("invalid output")
+              (out/"narration.wav").write_bytes(data)
+              (out/"receipt.json").write_text(json.dumps({"model":model,"voice":"Kore","seconds":round(duration,2),"bytes":len(data),"transcript":script,"requests":1},ensure_ascii=False))
+              print("Narration generated",round(duration,2),"seconds")
+          except urllib.error.HTTPError as e:
+              raise SystemExit("Gemini TTS HTTP "+str(e.code)) from None
+          except (ValueError,KeyError,IndexError,wave.Error,TimeoutError,OSError):
+              raise SystemExit("Gemini TTS output or connection failed safely") from None
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: moon-phases-kore
+          path: moon-phases-voice/
+          retention-days: 1
+          if-no-files-found: error
