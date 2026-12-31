@@ -62,7 +62,8 @@
                 177
               ]
             ]
-          ]
+          ],
+          "cue": "SA = natural pacemaker"
         },
         {
           "heading": "Signal spreads across atria",
@@ -110,7 +111,8 @@
                 235
               ]
             ]
-          ]
+          ],
+          "cue": "Atria contract first"
         },
         {
           "heading": "AV node briefly delays signal",
@@ -128,7 +130,8 @@
                 315
               ]
             ]
-          ]
+          ],
+          "cue": "AV delay supports filling"
         },
         {
           "heading": "His bundle and branches",
@@ -192,7 +195,8 @@
                 485
               ]
             ]
-          ]
+          ],
+          "cue": "His → branches → Purkinje"
         },
         {
           "heading": "Ventricles contract, then relax",
@@ -216,13 +220,14 @@
                 476
               ]
             ]
-          ]
+          ],
+          "cue": "SA → AV → His → branches → Purkinje"
         }
       ],
       "scene_sha256": {
         "heart": "fa890305250f2116d41e1083405d7c4d5ec4b7f1a52f72224125c0f594dd5fd0"
       },
-      "record_sha256": "e322444df3ae5be35073b494bb73ee57784d30751264eed169d8e5d7a504b0d0"
+      "record_sha256": "79d20764761f310d7c4796a4a46131a26e903ded25521b516793474dd5b5d706"
     },
     {
       "id": "nursing-motion-nephron-filtration-v1",
@@ -276,7 +281,8 @@
                 190
               ]
             ]
-          ]
+          ],
+          "cue": "Nephron = working unit"
         },
         {
           "heading": "Filtration in the glomerulus",
@@ -306,7 +312,8 @@
                 255
               ]
             ]
-          ]
+          ],
+          "cue": "Glomerulus = filter"
         },
         {
           "heading": "Reabsorption returns what is needed",
@@ -332,7 +339,8 @@
                 348
               ]
             ]
-          ]
+          ],
+          "cue": "Reabsorption = return to blood"
         },
         {
           "heading": "Additional waste is removed",
@@ -358,7 +366,8 @@
                 406
               ]
             ]
-          ]
+          ],
+          "cue": "Tubule also removes waste"
         },
         {
           "heading": "The remaining fluid becomes urine",
@@ -396,13 +405,14 @@
                 535
               ]
             ]
-          ]
+          ],
+          "cue": "Glomerulus = filter • Tubule = return + remove"
         }
       ],
       "scene_sha256": {
         "nephron": "a0adb7229ee64ec09d9b9daacc0865d7b59239c9b6eeca88496139a39aa42ca8"
       },
-      "record_sha256": "a05560f700468d65a8eafefc86b871c18a7c53b1de62b9b3a7c5b066d2efe52e"
+      "record_sha256": "5801e16321fc1d3788bd36d09e549dcafe7a9da4d9b0d0192d4ed20c9a2f4c87"
     },
     {
       "id": "nursing-motion-pressure-prevention-v1",
@@ -462,7 +472,8 @@
                 230
               ]
             ]
-          ]
+          ],
+          "cue": "Prolonged pressure can harm tissue"
         },
         {
           "heading": "Recognize higher-risk sites",
@@ -492,13 +503,14 @@
                 565
               ]
             ]
-          ]
+          ],
+          "cue": "Sacrum and heels: pressure sites"
         },
         {
           "heading": "Redistribute pressure",
           "caption": [
             "Use an individualized care plan.",
-            "Support surfaces cannot replace repositioning."
+            "A mattress cannot replace repositioning."
           ],
           "hi": "Care team patient की हालत के अनुसार repositioning plan बनाती है। खास mattress मदद करता है, लेकिन position बदलने की जरूरत खत्म नहीं करता।",
           "scene": "pressure3",
@@ -528,7 +540,8 @@
                 352
               ]
             ]
-          ]
+          ],
+          "cue": "Individualize repositioning"
         },
         {
           "heading": "Offload vulnerable heels",
@@ -546,7 +559,8 @@
                 351
               ]
             ]
-          ]
+          ],
+          "cue": "Heel offloading = pressure relief"
         },
         {
           "heading": "Check skin and reassess",
@@ -576,7 +590,8 @@
                 320
               ]
             ]
-          ]
+          ],
+          "cue": "Check skin • Redistribute pressure • Reassess plan"
         }
       ],
       "scene_sha256": {
@@ -586,7 +601,7 @@
         "pressure4": "eb338e8a61a39fc750af217fb11f63ae8447f61a8c230993e10b3c6ea263e3be",
         "pressure5": "03c7d15da9ac69ac5c7a21df3d52b19e59c1c2e923d757768d0bb5bba3b0cfa8"
       },
-      "record_sha256": "8372c6671d6635cf1a487b69abe3d21e2484a35f2222218f0be3dc9bf4e705ff"
+      "record_sha256": "12644d55c0ebd32a72523e15eb2b5d41a54730247ec23daf5c52739eb3974557"
     }
   ]
 }
