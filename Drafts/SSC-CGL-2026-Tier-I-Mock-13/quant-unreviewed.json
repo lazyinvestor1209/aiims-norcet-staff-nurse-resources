@@ -296,22 +296,22 @@
       "id": "ssc:cgl-t1-m13-q10",
       "chapterId": "quant-geometry",
       "topicId": "triangle-properties",
-      "objective": "apply triangle angle sum in an original SSC CGL Tier-I scenario",
+      "objective": "Find the altitude to the base of an isosceles triangle using a right triangle of half the base",
       "difficulty": "easy",
-      "text": "Two angles of a triangle measure 46° and 71°. What is its third angle?",
+      "text": "An isosceles triangle has equal sides of 10 cm each and a base of 12 cm. What is its perpendicular height to the base?",
       "options": [
-        "63°",
-        "61°",
-        "65°",
-        "71°"
+        "8 cm",
+        "6 cm",
+        "10 cm",
+        "12 cm"
       ],
       "answer": 0,
-      "rationale": "Method: Third angle =180°−(46°+71°)=63°.\n\nA. Correct: 63° makes the sum 180°.\n\nB. 61° makes the angle sum 178°.\n\nC. 65° gives a total of 182°.\n\nD. 71° gives a total of 188°.",
+      "rationale": "A. Correct: the altitude bisects the 12-cm base into 6-cm halves; h=√(10²−6²)=8 cm.\n\nB. Incorrect: 6 cm is half the base, not the altitude.\n\nC. Incorrect: 10 cm is a sloping equal side, not the perpendicular height.\n\nD. Incorrect: 12 cm is the base length, not the height.",
       "optionRationales": [
-        "Correct: 63° makes the sum 180°.",
-        "61° makes the angle sum 178°.",
-        "65° gives a total of 182°.",
-        "71° gives a total of 188°."
+        "Correct: the altitude bisects the 12-cm base into 6-cm halves; h=√(10²−6²)=8 cm.",
+        "Incorrect: 6 cm is half the base, not the altitude.",
+        "Incorrect: 10 cm is a sloping equal side, not the perpendicular height.",
+        "Incorrect: 12 cm is the base length, not the height."
       ],
       "reviewed": false,
       "source": {
@@ -328,22 +328,22 @@
       "id": "ssc:cgl-t1-m13-q11",
       "chapterId": "quant-arithmetic",
       "topicId": "time-work",
-      "objective": "combine two constant work rates in an original SSC CGL Tier-I scenario",
+      "objective": "Deduce an individual worker's full-task rate from partial work and joint completion",
       "difficulty": "medium",
-      "text": "A completes a task in 12 days and B in 18 days. Working together at constant rates, how many days are required?",
+      "text": "Worker A can finish a job alone in 12 days. After A works alone for 3 days, A and B together finish the rest in 3 more days. How many days would B alone require?",
       "options": [
+        "4 days",
         "6 days",
-        "36/5 days",
         "8 days",
         "9 days"
       ],
       "answer": 1,
-      "rationale": "Method: Combined rate =1/12+1/18=(3+2)/36=5/36 task/day, hence time=36/5=7.2 days.\n\nA. 6 days assumes the rate is 1/6, which is too high.\n\nB. Correct: reciprocate the combined daily fraction 5/36.\n\nC. 8 days is longer than the calculated 7.2 days.\n\nD. 9 days is slower than the actual combined output.",
+      "rationale": "A. Incorrect: 4 days would give B a rate of 1/4 per day, making the combined finish faster than stated.\n\nB. Correct: A completes 3/12=1/4 first; remaining 3/4 over 3 days requires combined rate 1/4/day. Subtract A's 1/12, yielding B's 1/6/day, or 6 days.\n\nC. Incorrect: 8 days gives B rate 1/8, so combined rate 5/24, insufficient for 3/4 in 3 days.\n\nD. Incorrect: 9 days gives B rate 1/9, too slow to finish the remaining 3/4 in 3 days.",
       "optionRationales": [
-        "6 days assumes the rate is 1/6, which is too high.",
-        "Correct: reciprocate the combined daily fraction 5/36.",
-        "8 days is longer than the calculated 7.2 days.",
-        "9 days is slower than the actual combined output."
+        "Incorrect: 4 days would give B a rate of 1/4 per day, making the combined finish faster than stated.",
+        "Correct: A completes 3/12=1/4 first; remaining 3/4 over 3 days requires combined rate 1/4/day. Subtract A's 1/12, yielding B's 1/6/day, or 6 days.",
+        "Incorrect: 8 days gives B rate 1/8, so combined rate 5/24, insufficient for 3/4 in 3 days.",
+        "Incorrect: 9 days gives B rate 1/9, too slow to finish the remaining 3/4 in 3 days."
       ],
       "reviewed": false,
       "source": {

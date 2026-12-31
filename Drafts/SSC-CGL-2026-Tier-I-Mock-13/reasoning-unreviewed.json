@@ -8,23 +8,23 @@
       "id": "ssc:cgl-t1-m13-r01",
       "chapterId": "reasoning-logical",
       "topicId": "semantic-analogy",
-      "objective": "match instrument to measured physical quantity in an original CGL 2026 mock-13 reasoning problem",
+      "objective": "Use tool-product analogy for textile loom and pottery kiln without instrument-measurement template",
       "difficulty": "easy",
-      "text": "Barometer : Atmospheric pressure :: Hygrometer : ?",
+      "text": "Loom : Woven cloth :: Kiln : ?",
       "options": [
-        "Wind speed",
-        "Rainfall",
-        "Altitude",
-        "Relative humidity"
+        "Weighed grain",
+        "Star map",
+        "Printed invoice",
+        "Fired pottery"
       ],
       "answer": 3,
       "optionRationales": [
-        "Wind speed is measured by an anemometer, not a hygrometer.",
-        "Rainfall is measured by a rain gauge.",
-        "Altitude can be measured using an altimeter.",
-        "Correct: a hygrometer measures the moisture content of air, commonly relative humidity."
+        "Incorrect: grain is measured with scales, not made in a kiln.",
+        "Incorrect: star maps are created through astronomical observation.",
+        "Incorrect: printed invoices come from printing equipment, not a kiln.",
+        "Correct: a loom produces woven cloth, while a kiln fires pottery."
       ],
-      "rationale": "Rule: A hygrometer measures humidity; a barometer measures air pressure.\n\nA. Wind speed is measured by an anemometer, not a hygrometer.\n\nB. Rainfall is measured by a rain gauge.\n\nC. Altitude can be measured using an altimeter.\n\nD. Correct: a hygrometer measures the moisture content of air, commonly relative humidity.",
+      "rationale": "A. Incorrect: grain is measured with scales, not made in a kiln.\n\nB. Incorrect: star maps are created through astronomical observation.\n\nC. Incorrect: printed invoices come from printing equipment, not a kiln.\n\nD. Correct: a loom produces woven cloth, while a kiln fires pottery.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -136,23 +136,23 @@
       "id": "ssc:cgl-t1-m13-r05",
       "chapterId": "reasoning-logical",
       "topicId": "spatial-orientation",
-      "objective": "calculate final displacement after perpendicular moves in an original CGL 2026 mock-13 reasoning problem",
+      "objective": "Infer compass bearing after a 135-degree counterclockwise turn from east",
       "difficulty": "easy",
-      "text": "A person walks 9 m north, 12 m east, then 9 m south. How far and in which direction are they from the starting point?",
+      "text": "An arrow points east. It is rotated 135° anticlockwise. Which compass direction does it point now?",
       "options": [
-        "12 m west",
-        "9 m north",
-        "21 m east",
-        "12 m east"
+        "North",
+        "Southwest",
+        "Southeast",
+        "Northwest"
       ],
       "answer": 3,
       "optionRationales": [
-        "The person never walks west.",
-        "The net north displacement is zero.",
-        "Distances walked do not equal straight-line displacement.",
-        "Correct: net east displacement is 12 m."
+        "Incorrect: north is only 90° anticlockwise from east.",
+        "Incorrect: southwest is 225° anticlockwise from east.",
+        "Incorrect: southeast is 45° clockwise from east.",
+        "Correct: east rotated 90° anticlockwise points north; another 45° points northwest."
       ],
-      "rationale": "Rule: North and south displacements cancel; 12 m east remains.\n\nA. The person never walks west.\n\nB. The net north displacement is zero.\n\nC. Distances walked do not equal straight-line displacement.\n\nD. Correct: net east displacement is 12 m.",
+      "rationale": "A. Incorrect: north is only 90° anticlockwise from east.\n\nB. Incorrect: southwest is 225° anticlockwise from east.\n\nC. Incorrect: southeast is 45° clockwise from east.\n\nD. Correct: east rotated 90° anticlockwise points north; another 45° points northwest.",
       "reviewed": false,
       "source": {
         "kind": "original",

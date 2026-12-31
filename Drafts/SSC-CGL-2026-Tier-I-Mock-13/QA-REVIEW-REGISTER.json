@@ -225,10 +225,10 @@
       "section": "q",
       "answerKey": "A",
       "reviewed": false,
-      "answerAccuracy": "pending_independent_recalculation",
-      "distractorRationales": "pending_independent_verification",
+      "answerAccuracy": "corrected_question_requires_new_independent_recalculation",
+      "distractorRationales": "fresh_distractor_review_required_after_replacement",
       "sourceVerification": "original_question_requires_syllabus_review",
-      "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
+      "semanticUniqueness": "replaced_after_pending_GovPrep_fixed_mock_overlap; fresh semantic recheck required",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
@@ -241,7 +241,7 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "new_stem_requires_recalibration"
       }
     },
     {
@@ -249,10 +249,10 @@
       "section": "q",
       "answerKey": "B",
       "reviewed": false,
-      "answerAccuracy": "pending_independent_recalculation",
-      "distractorRationales": "pending_independent_verification",
+      "answerAccuracy": "corrected_question_requires_new_independent_recalculation",
+      "distractorRationales": "fresh_distractor_review_required_after_replacement",
       "sourceVerification": "original_question_requires_syllabus_review",
-      "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
+      "semanticUniqueness": "replaced_after_pending_GovPrep_fixed_mock_overlap; fresh semantic recheck required",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
@@ -265,7 +265,7 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "new_stem_requires_recalibration"
       }
     },
     {
@@ -609,10 +609,10 @@
       "section": "r",
       "answerKey": "D",
       "reviewed": false,
-      "answerAccuracy": "pending_independent_recalculation",
-      "distractorRationales": "pending_independent_verification",
+      "answerAccuracy": "corrected_question_requires_new_independent_recalculation",
+      "distractorRationales": "fresh_distractor_review_required_after_replacement",
       "sourceVerification": "original_question_requires_syllabus_review",
-      "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
+      "semanticUniqueness": "replaced_after_pending_GovPrep_fixed_mock_overlap; fresh semantic recheck required",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
@@ -625,7 +625,7 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "new_stem_requires_recalibration"
       }
     },
     {
@@ -705,10 +705,10 @@
       "section": "r",
       "answerKey": "D",
       "reviewed": false,
-      "answerAccuracy": "pending_independent_recalculation",
-      "distractorRationales": "pending_independent_verification",
+      "answerAccuracy": "corrected_question_requires_new_independent_recalculation",
+      "distractorRationales": "fresh_distractor_review_required_after_replacement",
       "sourceVerification": "original_question_requires_syllabus_review",
-      "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
+      "semanticUniqueness": "replaced_after_pending_GovPrep_fixed_mock_overlap; fresh semantic recheck required",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
@@ -721,7 +721,7 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "new_stem_requires_recalibration"
       }
     },
     {
@@ -2241,10 +2241,10 @@
       "section": "g",
       "answerKey": "B",
       "reviewed": false,
-      "answerAccuracy": "pending_independent_recalculation",
-      "distractorRationales": "pending_independent_verification",
+      "answerAccuracy": "corrected_question_requires_new_independent_recalculation",
+      "distractorRationales": "fresh_distractor_review_required_after_replacement",
       "sourceVerification": "needs_item_specific_primary_source",
-      "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
+      "semanticUniqueness": "replaced_after_pending_GovPrep_fixed_mock_overlap; fresh semantic recheck required",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
       "difficultyConcern": null,
@@ -2257,7 +2257,7 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "new_stem_requires_recalibration"
       }
     },
     {
@@ -2424,5 +2424,19 @@
     "L1": 61,
     "L2": 35,
     "L3": 4
+  },
+  "pendingImportReview": {
+    "fixedMockItemsScreened": 940,
+    "exactness": "token similarity and direct editorial spot check, not exhaustive conceptual uniqueness proof",
+    "replacements": [
+      "ssc:cgl-t1-m13-q10",
+      "ssc:cgl-t1-m13-q11",
+      "ssc:cgl-t1-m13-r01",
+      "ssc:cgl-t1-m13-r05",
+      "ssc:cgl-t1-m13-g19"
+    ],
+    "practiceItemsNotFullyScreened": 848,
+    "additionalHeldItemsNotFullyScreened": 21,
+    "sourcePR": 958
   }
 }
