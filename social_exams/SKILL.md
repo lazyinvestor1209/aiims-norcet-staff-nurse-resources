@@ -52,8 +52,33 @@ remain unchanged; no retroactive 20:00 or 22:00 slot.
 - Fixed navy, ivory, amber and mint answer panel. Use the official website favicon and JustMockAI wordmark (navy #163B66 JustMock and violet #6D28D9 AI), with white contrast plaque on dark header.
   SSC CGL · CHSL · MTS labels; CGL PAST-EXAM TOPIC and ORIGINAL PRACTICE describe
   evidence truthfully (not authenticated PYQs). 1080×1350 carousel, 1080×1920 Reel.
-- All answers use natural, detailed plain English, simple calculations, reasons and
-  why distractors do not fit where supported, without unsupported new facts.
+- Concept-first detail is mandatory in 10:00 concept/formula carousels: a useful
+  definition, an explicit method, at least two checked examples (three for the
+  existing formula variant), a common mistake, then the free-practice CTA.
+  14:00 MCQ carousels retain two source-specific explained answers and one
+  unanswered engagement question. Teach reasoning, not one-line answer
+  restatements; no padding or invented distractor facts. Keep six slides.
+- SSC CGL 2026 notice section 13.8.1 (official source page 25) permits English
+  and Hindi except English Comprehension; use the same subject gate for SSC
+  practice carousels and Reels. English language stems/options remain English.
+  For Quant, Reasoning and General Awareness, use simple daily-use conversational
+  Hindi in separate readable topic/explanation panels, plus bilingual questions
+  only for exact reviewed translation templates or checked bilingual facts.
+  If a translation is not verified, keep the source question English; never
+  claim every post or every exam is fully bilingual. Keep exact values, units,
+  answer order and original IDs unchanged. Hindi helps the learner understand
+  the actual rule; avoid difficult formal terms and machine-sounding copy.
+- Hindi glyphs use the vendored Noto Sans Devanagari font from Google Fonts
+  (d50d12f162efc7bde4ce60f64b03949c56c9f317, exact blob
+  163f04bddc5a96fc523e4080466cac5c588f6594), SIL OFL 1.1. Validate font
+  identity, require local RAQM shaping, and fit actual ink bounds. No
+  font download during render, no tiny text or clipping. Keep original
+  readable typography, 1080x1350 and 1080x1920, existing colors and branding.
+  Readable short bilingual question panels can share a slide; separate
+  longer concept material rather than crowding. No answer clue or tip for
+  the unanswered challenge in either language. Preserve existing timing,
+  publish permissions, schedule and state. Official source:
+  https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25
 - Use Gemini-first via dedicated `EXAMS_GEMINI_API_KEY`; generate source-bound wording
   and explanations, independent review of the exact options/key/topic/difficulty, and
   source numeric and duplicate validation. Gemini also drafts the concept worked example;
@@ -97,7 +122,7 @@ ledger state manually before enabling more posts. Reverify credential access aft
   and final result with units when applicable. These immutable steps are drawn into
   the actual answer card, quiz Reel and concept worked example; Gemini may rewrite
   prose but cannot alter the calculation. No invented shortcuts or hidden calculation.
-- Randomize among important syllabus/past-pattern topics while retaining one subject
+- Prioritize important repeatedly tested syllabus/past-pattern topics using the existing reviewed evidence and editorial weights, not invented search volumes or copied PYQs. Randomize among those topics while retaining one subject
   per slot and all four per day. Gemini drafts and independently reviews the selected
   evidence-bound content; never ask it to select unverified facts.
 - Occasionally the 10:00 concept carousel uses a quantitative formula-only lesson: definition, valid use case, exact worked examples from the selected reviewed
