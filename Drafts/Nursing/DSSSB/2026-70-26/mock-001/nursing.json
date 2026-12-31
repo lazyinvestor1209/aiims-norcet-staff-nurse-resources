@@ -1612,5 +1612,109 @@
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
+  },
+  {
+    "id": "dsssb:70-26:m001:n032",
+    "section": "nursing",
+    "topic": "first-seizure-witness-video-adjunct",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A patient's first suspected seizure was witnessed by a relative, who has a short video recorded without delaying first aid. With the patient's agreement, how should this video be used?",
+        "options": [
+          "Offer it securely to the assessing specialist as supporting history, not a standalone diagnosis",
+          "Diagnose epilepsy from the video without further assessment",
+          "Ignore all witness information because it is not EEG",
+          "Ask the relative to provoke and record another event"
+        ],
+        "optionRationales": [
+          "Witness accounts and footage can enrich the clinical history while specialist assessment determines the diagnosis.",
+          "Video alone does not establish the diagnosis.",
+          "Witness observations may contain important features of the event.",
+          "Provoking another seizure outside clinical assessment may be dangerous."
+        ],
+        "rationale": "A. Correct: Witness accounts and footage can enrich the clinical history while specialist assessment determines the diagnosis.\n\nB. Incorrect: Video alone does not establish the diagnosis.\n\nC. Incorrect: Witness observations may contain important features of the event.\n\nD. Incorrect: Provoking another seizure outside clinical assessment may be dangerous."
+      },
+      "hi": {
+        "text": "मरीज के पहली बार शक वाले दौरे को रिश्तेदार ने देखा और प्राथमिक मदद में देर किए बिना छोटा वीडियो बनाया। मरीज की सहमति से इसका क्या इस्तेमाल हो?",
+        "options": [
+          "विशेषज्ञ को सुरक्षित तरीके से इतिहास की मदद के लिए दें, अकेला निदान न मानें",
+          "बिना आगे जाँच वीडियो देखकर मिर्गी साबित कर दें",
+          "वीडियो EEG नहीं है इसलिए गवाह की सारी जानकारी छोड़ दें",
+          "रिश्तेदार से जानबूझकर दूसरा दौरा लाकर रिकॉर्ड करने को कहें"
+        ],
+        "optionRationales": [
+          "गवाह और वीडियो से मरीज का इतिहास समझने में मदद मिल सकती है; विशेषज्ञ जाँच से निदान करता है।",
+          "अकेले वीडियो से निदान साबित नहीं है।",
+          "गवाह की जानकारी में दौरे के जरूरी संकेत हो सकते हैं।",
+          "क्लिनिकल जाँच के बाहर जानबूझकर दौरा लाना खतरनाक हो सकता है।"
+        ],
+        "rationale": "A. सही। गवाह और वीडियो से मरीज का इतिहास समझने में मदद मिल सकती है; विशेषज्ञ जाँच से निदान करता है।\n\nB. गलत। अकेले वीडियो से निदान साबित नहीं है।\n\nC. गलत। गवाह की जानकारी में दौरे के जरूरी संकेत हो सकते हैं।\n\nD. गलत। क्लिनिकल जाँच के बाहर जानबूझकर दौरा लाना खतरनाक हो सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=16",
+      "locator": "NG217 1.2.1 rationale witness reports and video",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n033",
+    "section": "nursing",
+    "topic": "ckd-iron-test-specimen-delay",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A dialysis service usually requests percentage of hypochromic red blood cells to assess iron status. The laboratory tells the nurse that for today's sample this test cannot be processed within six hours, but a validated reticulocyte hemoglobin test is available. Under the NICE NG203 pathway, what should the team consider?",
+        "options": [
+          "Treat the delayed percentage result as unquestionably valid",
+          "Use only serum creatinine to decide if iron is deficient",
+          "Omit iron assessment in every dialysis patient",
+          "Arrange an appropriate alternative such as reticulocyte hemoglobin content through the clinical team and laboratory"
+        ],
+        "optionRationales": [
+          "The guideline limits use of the percentage test to samples that can be processed within six hours.",
+          "Creatinine measures renal function, not iron status.",
+          "Iron assessment remains relevant; an alternative may be available.",
+          "NICE identifies reticulocyte Hb content or an equivalent test when the hypochromic-cell percentage is not feasible."
+        ],
+        "rationale": "A. Incorrect: The guideline limits use of the percentage test to samples that can be processed within six hours.\n\nB. Incorrect: Creatinine measures renal function, not iron status.\n\nC. Incorrect: Iron assessment remains relevant; an alternative may be available.\n\nD. Correct: NICE identifies reticulocyte Hb content or an equivalent test when the hypochromic-cell percentage is not feasible."
+      },
+      "hi": {
+        "text": "डायलिसिस सेवा आयरन की स्थिति जाँचने को आमतौर पर कम हीमोग्लोबिन वाली लाल रक्त कोशिकाओं का प्रतिशत माँगती है। लैब बताती है आज के सैंपल की यह जाँच छह घंटे में नहीं हो सकती, लेकिन रेटिकुलोसाइट हीमोग्लोबिन की मान्य जाँच मौजूद है। NICE NG203 के अनुसार टीम क्या सोचे?",
+        "options": [
+          "देर वाले प्रतिशत नतीजे को पक्का सही मानें",
+          "आयरन की कमी सिर्फ सीरम क्रिएटिनिन से तय करें",
+          "हर डायलिसिस मरीज में आयरन की जाँच छोड़ दें",
+          "टीम और लैब से सही विकल्प, जैसे रेटिकुलोसाइट हीमोग्लोबिन की मात्रा की जाँच, तय करें"
+        ],
+        "optionRationales": [
+          "निर्देश प्रतिशत वाली जाँच छह घंटे में सैंपल जाँचे जाने पर ही इस्तेमाल बताते हैं।",
+          "क्रिएटिनिन किडनी का काम बताता है, आयरन की स्थिति नहीं।",
+          "आयरन की जाँच अभी भी जरूरी है; दूसरी जाँच मिल सकती है।",
+          "प्रतिशत वाली जाँच संभव न होने पर NICE रेटिकुलोसाइट Hb या समकक्ष जाँच बताता है।"
+        ],
+        "rationale": "A. गलत। निर्देश प्रतिशत वाली जाँच छह घंटे में सैंपल जाँचे जाने पर ही इस्तेमाल बताते हैं।\n\nB. गलत। क्रिएटिनिन किडनी का काम बताता है, आयरन की स्थिति नहीं।\n\nC. गलत। आयरन की जाँच अभी भी जरूरी है; दूसरी जाँच मिल सकती है।\n\nD. सही। प्रतिशत वाली जाँच संभव न होने पर NICE रेटिकुलोसाइट Hb या समकक्ष जाँच बताता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173%20#page=43",
+      "locator": "NG203 1.7.3 sample processing limitation of hypochromic RBC percentage",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
   }
 ]

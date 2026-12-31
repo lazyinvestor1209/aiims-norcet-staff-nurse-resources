@@ -6,7 +6,7 @@
   "title": "DSSSB Nursing Officer 2027 Preparation — Full Mock 001 (incomplete draft)",
   "releaseState": "held",
   "complete": false,
-  "questionsAuthored": 131,
+  "questionsAuthored": 133,
   "questionsRequired": 200,
   "minutes": 120,
   "correctMarks": 1,
@@ -60,13 +60,13 @@
     {
       "id": "nursing",
       "required": 100,
-      "authored": 31,
+      "authored": 33,
       "languagePolicy": "en_hi",
       "file": "nursing.json"
     }
   ],
-  "review": "131 authored held items (91 bilingual, 20 Hindi-only, 20 English-only). Bounded corrected review passed first 40 reasoning/quant, 15 foundation nursing and nine of the first 12 medical-surgical nursing items. Three repeat learning objectives replaced after peer hold; four further med-surg originals authored with source evidence and exact sampled corpus pre-screen; independent review pending. No clinical release; remaining 69 items, repository-wide duplicate review and final form evaluation required. No PYQ claim.",
-  "difficulty": "131 authored items: 41 easy, 64 medium, 26 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
+  "review": "133 authored held items (93 bilingual, 20 Hindi-only, 20 English-only). Bounded corrected review passed first 40 reasoning/quant, 15 foundation nursing and nine of the first 12 medical-surgical nursing items; three repeats replaced and six further clinical items authored, all with individual sources and sampled pre-screen. Independent review pending. Remaining 67 items, repository-wide duplicate review and final form evaluation required. No release or PYQ claim.",
+  "difficulty": "133 authored items: 41 easy, 65 medium, 27 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
   "questionIds": [
     "dsssb:70-26:m001:g01",
     "dsssb:70-26:m001:g02",
@@ -198,7 +198,9 @@
     "dsssb:70-26:m001:n028",
     "dsssb:70-26:m001:n029",
     "dsssb:70-26:m001:n030",
-    "dsssb:70-26:m001:n031"
+    "dsssb:70-26:m001:n031",
+    "dsssb:70-26:m001:n032",
+    "dsssb:70-26:m001:n033"
   ],
   "qualifyingNote": "Official notice page 25 requires minimum qualifying criteria for domain Section B and cumulative Sections A+B; no standalone Section A cutoff. This independent mock does not certify official eligibility, rank, cutoff or normalization."
 }
