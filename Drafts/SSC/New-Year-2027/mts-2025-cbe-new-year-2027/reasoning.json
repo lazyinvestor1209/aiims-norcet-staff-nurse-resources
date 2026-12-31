@@ -578,7 +578,7 @@
   {
     "id": "ssc:mts-2025-ny2027-r19",
     "chapterId": "reasoning-logical",
-    "topicId": "address-matching",
+    "topicId": "coding",
     "objective": "Reverse two-stage modulo digit cipher",
     "difficulty": "difficult",
     "text": "A machine encodes each digit by adding 3 modulo 10, then reverses the entire four-digit code. What input produced code 7042?",
