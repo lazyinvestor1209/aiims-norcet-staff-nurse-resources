@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "facts": {
+    "fact:body-homeostasis": {
+      "source_sha256": "f6111d759a10781d84525e59fb6cd6b8b2fa8bfbf96ce7c7a7fd767d97e13d60",
+      "body_hi": "जब बाहर की हालत बदलती है, तब भी शरीर अपने अंदर की हालत को सही सीमा में बनाए रखने की कोशिश करता है। इसी अंदरूनी संतुलन को Homeostasis कहते हैं।"
+    },
+    "fact:body-metabolism": {
+      "source_sha256": "64c709759f9a5c5b96fb04f953c48de2a9812c6fe89f54d35c22c243424f0506",
+      "body_hi": "Metabolism में शरीर की वे सभी chemical reactions आती हैं जिनसे नए पदार्थ बनते हैं और energy निकलती है। याद रखें, इसमें बनना और टूटना दोनों शामिल हैं।"
+    },
+    "fact:tissue-epithelial": {
+      "source_sha256": "7e2060e7e3810b1dd71d824152552d5639c5779e9bd405b0d82bf7c28211bc7e",
+      "body_hi": "Epithelial cells शरीर की सतह को ढकती हैं और अंदर की cavities तथा organs की lining बनाती हैं। इससे एक protective layer बनती है। याद रखें, epithelium ढकता है और lining बनाता है।"
+    },
+    "fact:tissue-connective": {
+      "source_sha256": "3caed32726520d3768cdca378efb2e1bacea2cca0db5c99a57b254b76b99eb1c",
+      "body_hi": "Connective tissue शरीर के organs और दूसरे हिस्सों को सहारा देता है और उन्हें साथ जोड़कर रखता है। यही इसकी मुख्य भूमिका है।"
+    },
+    "fact:muscular-link": {
+      "source_sha256": "ece4e9732966d5c2f53302393c133bbef46281a84b187e04a0248d3e3b67f605",
+      "body_hi": "जब muscle खिंचती है, तो tendon उसका खिंचाव bone तक पहुंचाता है। इससे skeleton हिल पाता है। याद रखें, Tendon muscle को bone से जोड़ता है।"
+    },
+    "fact:muscular-types": {
+      "source_sha256": "5fe7748a02a247a9f83bab0d2ac01b35433bd53f0090e0d61be9cb1c55bf119c",
+      "body_hi": "Muscle tissue के तीन मुख्य प्रकार हैं, smooth muscle, skeletal muscle और cardiac muscle। ये तीनों नाम याद रखें।"
+    },
+    "fact:neuro-cns": {
+      "source_sha256": "cba30a7d04dd005a8174ac73aa755d754b8fba98fbb1f4b91b07409a3a9189c0",
+      "body_hi": "Central nervous system, यानी CNS, brain और spinal cord से मिलकर बना है। याद रखें, CNS में brain और spinal cord दोनों आते हैं।"
+    },
+    "fact:neuro-neuron": {
+      "source_sha256": "7188d072cce6d2a3174896fa88c22018eafe7221345248919062d2ca3b601940",
+      "body_hi": "Neuron ऐसी nerve cell है जो signals भेजती और लेती है। इन signals से शरीर के कामों को control करने में मदद मिलती है। याद रखें, neuron संदेश ले जाने वाली cell है।"
+    },
+    "fact:neuro-glia": {
+      "source_sha256": "9d48784da75ee5904392f3a7410c053196f2bc6c4028dbddb2e66e7eab6c4b25",
+      "body_hi": "Glial cells neurons के काम करने के लिए सही आसपास की हालत बनाए रखने में मदद करती हैं। याद रखें, glia nerve cells को सहारा देती हैं।"
+    },
+    "fact:neuro-dendrite": {
+      "source_sha256": "6eb74c61eb7a1aa859beabe4f05eec4d45a82a0fe99257504de7f9d5b7a9066a",
+      "body_hi": "Dendrites neuron की वे शाखाएं हैं जो मुख्य रूप से signals लेती हैं। याद रखें, dendrites signals receive करती हैं।"
+    },
+    "fact:neuro-dura": {
+      "source_sha256": "1cd7c18b977aa1089c65421bf3cb0f663dc75342f227c614e31dc4c245d15735",
+      "body_hi": "Dura mater brain और spinal cord की मजबूत बाहरी covering है। यह उन्हें बचाने में मदद करती है। याद रखें, Dura सबसे बाहरी meningeal layer है।"
+    },
+    "fact:neuro-cerebrum": {
+      "source_sha256": "a9fb7eb9e036853e85e978b9f8da3a8e15fa8b976ff8288f3784470a55e223eb",
+      "body_hi": "Cerebrum brain का बड़ा ऊपरी हिस्सा है। इसके दो hemispheres होते हैं। याद रखें, यह brain का सबसे बड़ा हिस्सा है।"
+    },
+    "fact:endo-ductless": {
+      "source_sha256": "1a3955113ea103ee7a8d861ff9d6dceb84f3846e15607a1c5d5b3e89f8847305",
+      "body_hi": "Endocrine glands अपने chemical messages, यानी hormones, सीधे blood circulation में छोड़ती हैं। इनके लिए अलग duct नहीं होता। याद रखें, endocrine glands ductless होती हैं।"
+    },
+    "fact:endo-receptor": {
+      "source_sha256": "e42962954ad662c3c9b83faccb629eeab3a7c4e3e8a9842b7e8960b372ca39d4",
+      "body_hi": "Hormone केवल उस cell पर असर करता है जिसके पास उसका सही receptor हो। यानी cell को hormone का message लेने के लिए matching receptor चाहिए।"
+    },
+    "fact:endo-iodine": {
+      "source_sha256": "d9ec63e164c2dffb0ce657323326f1981129bffa125e22267338c09b368d1e57",
+      "body_hi": "Thyroid gland को अपने मुख्य hormones T3 और T4 बनाने के लिए iodine चाहिए। इसलिए thyroid hormone बनाने में iodine जरूरी है।"
+    },
+    "fact:endo-cortisol": {
+      "source_sha256": "fa1383003795305bf6122a6df2a59143c4a662bae47d0726c1ebfdddd174db5f",
+      "body_hi": "Cortisol adrenal cortex से बनने वाला steroid hormone है जो metabolism पर असर डालता है। याद रखें, Cortisol एक glucocorticoid है।"
+    },
+    "fact:endo-alpha": {
+      "source_sha256": "e50cf933196dc6766fc79c10f0812c72893160a882f5eabeaca0229c75edeb15",
+      "body_hi": "Pancreas की Alpha cells glucagon बनाती हैं, खास तौर पर जब blood glucose कम हो। याद रखें, Alpha का संबंध glucagon से है।"
+    },
+    "fact:endo-beta": {
+      "source_sha256": "5794967b7f15d98506bb6f1c1b6b0b7620f68615c2b6fb1e53137fe36860bda9",
+      "body_hi": "जब blood glucose बढ़ता है, तो Pancreas की Beta cells insulin छोड़ती हैं। याद रखें, Beta का संबंध insulin से है।"
+    },
+    "fact:endo-gh": {
+      "source_sha256": "5da5c84c1dfac6dfa24a17917d41796e33796e89f93436e106641b88d3b0d042",
+      "body_hi": "Growth hormone शरीर के tissues की growth में मदद करता है। इसका एक तरीका protein synthesis को बढ़ावा देना है। याद रखें, GH growth में मदद करता है।"
+    },
+    "fact:endo-tsh": {
+      "source_sha256": "d1908238292327e750e6d5700c090a3aab74b42485b59eb06058c97a4cd39995",
+      "body_hi": "Thyroid-stimulating hormone, यानी TSH, thyroid gland को अपने hormones बनाने और छोड़ने का signal देता है। याद रखें, TSH thyroid पर काम करता है।"
+    },
+    "fact:repro-prolactin": {
+      "source_sha256": "9d1cc565682f0c9e8502d285620ed11934bbbaf79257bfcfec6fe40bb4f5ade6",
+      "body_hi": "Prolactin breast tissue को दूध बनाने का signal देता है। याद रखें, Prolactin दूध बनवाता है।"
+    },
+    "fact:repro-oxytocin": {
+      "source_sha256": "3e86cc44587a5f8fc6574aee74ce427dd81f9c08944e949133c2a19c9c2b88c2",
+      "body_hi": "Oxytocin दूध को breast से बाहर निकलने में मदद करता है, जबकि Prolactin दूध बनाने में मदद करता है। याद रखें, Oxytocin दूध निकलने से जुड़ा है।"
+    },
+    "fact:resp-spirometer": {
+      "source_sha256": "3bc5958a8b3fa08ae473253bf6d60828d7512c4a3291bbc068f5cec1bbb69c9e",
+      "body_hi": "Spirometer breathing test के दौरान अंदर और बाहर जाने वाली हवा को record करता है। इसलिए इससे breathing volumes को मापने में मदद मिलती है।"
+    },
+    "fact:resp-alveoli": {
+      "source_sha256": "1f9cd7ef1bec9cd932fc6bcbe038149b16180df6278b79262ab28ec5c90c281a",
+      "body_hi": "Alveoli फेफड़ों में airways की छोटी शाखाओं के आखिर में मौजूद बहुत छोटी air sacs हैं। याद रखें, Alveoli फेफड़ों की air sacs हैं।"
+    },
+    "fact:resp-rightlobes": {
+      "source_sha256": "10dd19c3776618dda966427c675d9a964cf52fb277384ef9469720feee3dd6ac",
+      "body_hi": "सामान्य right lung तीन lobes में बंटा होता है। याद रखें, right lung में तीन lobes होते हैं।"
+    },
+    "fact:resp-leftlobes": {
+      "source_sha256": "8ecac13fd2bb082ca6747cb64197f493a33c533590bd76d6eb89e87d6338b6bc",
+      "body_hi": "सामान्य left lung में दो lobes होते हैं। याद रखें, left lung में दो lobes होते हैं।"
+    },
+    "fact:digest-small": {
+      "source_sha256": "d97b0bb8d678b79db7a7216bc86b038f2ac62db9f8a489c72f3f159944641df2",
+      "body_hi": "Small intestine में digestion पूरा होता है और nutrients शरीर में absorb होते हैं। याद रखें, small intestine nutrients को absorb करती है।"
+    },
+    "fact:digest-duodenum": {
+      "source_sha256": "4abe3676af8859a21038ae145e95c6328332602139f7141b054d975419fc7ffe",
+      "body_hi": "Stomach से निकला खाना सबसे पहले duodenum में जाता है। याद रखें, duodenum small intestine का पहला हिस्सा है।"
+    },
+    "fact:digest-jejunum": {
+      "source_sha256": "31dddc717f7ffbd813404260fd6963c331ca8de845d0061b82913f216cac1b42",
+      "body_hi": "Jejunum small intestine के तीन हिस्सों में बीच वाला है। उनका क्रम याद रखें, Duodenum, Jejunum, Ileum।"
+    },
+    "fact:digest-large": {
+      "source_sha256": "2ebcc4b4f8ba2246cfd22c06547c7d8fecfb7f5599e24f87963772dc142cdd55",
+      "body_hi": "Large intestine stool बनाने के दौरान पानी और salts को वापस absorb करती है। याद रखें, यह पानी और salts को वापस लेती है।"
+    },
+    "fact:renal-nephron": {
+      "source_sha256": "f9310f7d3641a87f054534e92a10d096f795169427c7b41bb2ba85f99577209c",
+      "body_hi": "Nephrons blood से filter हुए fluid को process करते हैं और urine बनाने में मदद करते हैं। इसलिए Nephron kidney की working unit है।"
+    },
+    "fact:renal-ureter": {
+      "source_sha256": "ed661d7a4f69684756d980035062f00082b10e905643487b143a811d6a5e371b",
+      "body_hi": "हर ureter एक kidney से urine को bladder तक ले जाता है। याद रखें, ureter bladder तक जाता है।"
+    },
+    "fact:renal-urethra": {
+      "source_sha256": "5ec156ee90125425be357b09bb7a4ace0a987c91039e4e258a6785dcb2676d27",
+      "body_hi": "Urine bladder से urethra के रास्ते शरीर के बाहर जाता है। याद रखें, urethra बाहर जाने का रास्ता है।"
+    },
+    "fact:lymph-return": {
+      "source_sha256": "a4cb31796611db99619d364179d43ec79b6cac50b82fed3cd7c83e8f5402d6f2",
+      "body_hi": "Lymphatic vessels tissues से अतिरिक्त fluid इकट्ठा करती हैं और उसे वापस blood circulation में पहुंचाती हैं। याद रखें, lymphatics tissue fluid वापस ले जाती हैं।"
+    },
+    "fact:lymph-spleen": {
+      "source_sha256": "6bec4168d322d5a8616e09409ecf7be3336cb13e41eac407297b92d2ef97694c",
+      "body_hi": "Spleen blood को filter करती है, सिर्फ lymph को नहीं। याद रखें, Spleen blood filter करती है।"
+    },
+    "fact:ipc-all": {
+      "source_sha256": "357ff79506ec9b23df2da49c9da6e4e2a946d5a752ff782c685e8e541387bbe4",
+      "body_hi": "Standard Precautions हर patient के लिए लागू हैं, चाहे उसके infection का पता हो या नहीं। याद रखें, ये precautions सभी patients के लिए हैं।"
+    },
+    "fact:ipc-ppe": {
+      "source_sha256": "2f3205384857afdd7cdc928bafaea06a40dc93df73f626245d160355aed3b275",
+      "body_hi": "PPE में ऐसे protective items होते हैं जिन्हें infectious material के संपर्क को कम करने के लिए चुना जाता है। याद रखें, PPE exposure से बचाने में मदद करता है।"
+    },
+    "fact:ipc-gloved": {
+      "source_sha256": "fa5241f068d1655fb1814bfcd30758c3df7c68ba225e627f39fdd8bd3911b0a2",
+      "body_hi": "Gloves उतारने से हाथ साफ करने की जरूरत खत्म नहीं होती। याद रखें, gloves उतारने के बाद hand hygiene करें।"
+    },
+    "fact:ipc-syringe": {
+      "source_sha256": "53edf9316786d02e7f639e9554d5e64c84bf6e7d48651d8523db88689c81232b",
+      "body_hi": "CDC की guidance के अनुसार syringe और needle अलग-अलग patients के बीच share नहीं करनी चाहिए, needle बदलने पर भी नहीं। याद रखें, एक syringe सिर्फ एक patient के लिए है।"
+    },
+    "fact:ipc-equipment": {
+      "source_sha256": "782207ef9715c61dbb51be378e760a189f88b679ffbe986b5421785991c8d2b9",
+      "body_hi": "Reusable medical equipment को दूसरे patient के इस्तेमाल से पहले साफ करना और जरूरत के मुताबिक disinfection या sterilization करना जरूरी है। याद रखें, हर patient के बीच equipment को सही तरह reprocess करें।"
+    },
+    "fact:ipc-secondtier": {
+      "source_sha256": "02fb13b76b78e41230d69c89967bbe2003f1cecbbe2091fe38d2dc472aa98967",
+      "body_hi": "जब Standard Precautions अकेले infection फैलना ठीक से नहीं रोक पातीं, तो infection फैलने के खास तरीके के हिसाब से अतिरिक्त precautions लगाए जाते हैं। याद रखें, Transmission-Based Precautions अतिरिक्त होती हैं।"
+    },
+    "fact:skeletal-synovial-lubrication": {
+      "source_sha256": "3a25b45b5fed7df9a209fc991497405ac7666f6579b43bda50ecf1fd9640ee90",
+      "body_hi": "Synovial membrane यह fluid joint cavity में छोड़ती है। इससे joint की हिलने वाली सतहों के बीच friction कम होता है और joint आसानी से हिल पाता है। याद रखें, Synovial fluid joints को lubricate करता है।"
+    },
+    "fact:ipc-before-contact": {
+      "source_sha256": "b2f239b19fec3f07929b8b69ca4f1ed7f83e9b89d9602d81518ba5bf0d120e44",
+      "body_hi": "Patient को छूने से पहले हाथ साफ करने से germs फैलने का खतरा कम होता है। Gloves hand hygiene की जगह नहीं लेते। याद रखें, patient contact से पहले hand hygiene करें।"
+    }
+  },
+  "concepts": {
+    "reel-concept-cns-protection-v1": {
+      "source_sha256": "47730f521ceccf29b029d8ef2245fe99de0fdba0233cb231c5f13a9f4d6fe02a",
+      "cards_hi": [
+        "Skull brain को चारों तरफ से घेरे रहती है। Vertebrae spinal cord के चारों तरफ हड्डी की सुरक्षा देती हैं। हड्डी बाहर की ढाल है।",
+        "Dura एक मजबूत बाहरी membrane है जो brain और spinal cord को घेरती है। Dura meninges की सबसे बाहरी layer है।",
+        "Arachnoid, dura के अंदर होती है। इसमें जाल जैसी पतली strands होती हैं। यह बीच की layer है।",
+        "Cerebrospinal fluid, यानी CSF, arachnoid के नीचे और pia के ऊपर वाली जगह में रहता है। इस जगह को subarachnoid space कहते हैं।",
+        "पतली pia, brain और spinal cord की सतह से बहुत पास जुड़ी होती है। Pia सबसे अंदर वाली layer है।"
+      ]
+    },
+    "reel-concept-adrenal-hormones-v1": {
+      "source_sha256": "2e9ad214d44cd901556f84c35f74cedc71586d5ee647488cd0a6b52fd8d89ddb",
+      "cards_hi": [
+        "हर kidney के ऊपरी हिस्से के पास एक adrenal gland होती है। Adrenal का मतलब kidney के पास है।",
+        "बाहर की cortex और अंदर की medulla अलग-अलग तरह के hormones बनाती हैं। याद रखें, cortex बाहर और medulla अंदर।",
+        "Cortex से निकलने वाला Aldosterone शरीर में sodium और पानी को बनाए रखने में मदद करता है। इससे salt balance को सहारा मिलता है।",
+        "Cortisol, cortex में बनने वाला एक मुख्य glucocorticoid है जो blood glucose पर असर डालता है। याद रखें, Cortisol cortex से बनता है।",
+        "Sympathetic nerves से signal मिलने पर medulla epinephrine और norepinephrine छोड़ती है। Medulla stress response में मदद करती है।"
+      ]
+    },
+    "concept-teachback-v1": {
+      "source_sha256": "83b7c80306507dbf9c4d5d6c505a97436405b4c9a955c2706275fb3ea32bccb4",
+      "cards_hi": [
+        "Teach-back से पता चलता है कि health information अच्छे से समझाई गई है या नहीं। यह patient का test नहीं है। समझ को जांचें, याद करने की क्षमता को नहीं।",
+        "एक बार में थोड़ी information दें। आसान शब्द बोलें, और patient को जवाब देने का मौका दें। छोटे हिस्सों में समझाएं।",
+        "Patient से कहें कि जरूरी instructions अपने शब्दों में बताए। केवल हां या ना से नहीं पता चलता कि उसे समझ आया। उसके अपने शब्दों से उसकी समझ पता चलती है।",
+        "कोई practical skill सीखते समय patient से उसे करके दिखाने को कहें। जरूरत पड़े तो approved educational materials इस्तेमाल करें। करके दिखाने से skill की जांच होती है।",
+        "अगर जवाब से लगे कि patient को बात समझ नहीं आई, तो किसी दूसरे तरीके से समझाएं और फिर जांचें। बात करने का तरीका मददगार रखें, दोष न दें।"
+      ]
+    },
+    "concept-checkback-v1": {
+      "source_sha256": "b5f7eebe8688cb04bb09313715482b38213866afe6a46ac0b0c876ec6d994a2c",
+      "cards_hi": [
+        "Sender जरूरी information साफ तरीके से बताता है। Receiver को पता चलना चाहिए कि क्या करना है। साफ message से यह loop शुरू होता है।",
+        "Receiver जरूरी message को दोहराता है ताकि यह पता चल सके कि उसने बात सही सुनी। जरूरी details दोहराएं।",
+        "Sender जवाब सुनकर जांचता है। अगर कुछ गलत हो या छूट गया हो, तो काम करने से पहले साफ करें। इस तरह Sender loop पूरा करता है।",
+        "Check-back से team को गलत समझ जल्दी पकड़ने में मदद मिलती है, खास तौर पर जब information पर तुरंत काम करना हो। जांच करने से teamwork सुरक्षित रहता है।",
+        "Message छोटा और साफ रखें। Facility के protocols और care की urgency के मुताबिक Check-back इस्तेमाल करें। याद रखें, भेजें, दोहराएं, confirm करें।"
+      ]
+    },
+    "reel-concept-brain-regions-v1": {
+      "source_sha256": "ff7a0a542905b66a54ab2891295f7dfda0f10a8b20df78bc89db17643bf23f08",
+      "cards_hi": [
+        "Cerebrum brain का सबसे बड़ा हिस्सा है, जो दो hemispheres में बंटा है। यह brain का बड़ा ऊपरी हिस्सा है।",
+        "Corpus callosum नाम का बड़ा fibre bundle दोनों cerebral hemispheres को जोड़ता है। यानी Corpus callosum दोनों हिस्सों को जोड़ता है।",
+        "Smell को छोड़कर ज्यादातर sensory messages, cerebral cortex तक जाने से पहले thalamus से गुजरते हैं। याद रखें, Thalamus ज्यादातर senses के signals आगे पहुंचाता है।",
+        "Hypothalamus शरीर के अंदर की हालत और अपने आप होने वाले कामों को control करने में मदद करता है। यह homeostasis को बनाए रखने में मदद करता है।",
+        "Midbrain, Pons और Medulla brainstem के ऐसे हिस्से हैं जो brain के ऊपरी हिस्सों को spinal cord से जोड़ते हैं। इन तीनों नामों को याद रखें।"
+      ]
+    },
+    "reel-concept-peripheral-nerves-v1": {
+      "source_sha256": "5c6d6a62a833a88e0dfac29245c29445995323a093dda614c6b4631c33b34616",
+      "cards_hi": [
+        "Peripheral nerves central nervous system को शरीर से जोड़ती हैं। PNS, brain और spinal cord को tissues से जोड़ता है।",
+        "Somatic pathways सोच-समझकर किए जाने वाले कामों से जुड़ी हैं और skin तथा muscles से जुड़ती हैं। Somatic system conscious activity में मदद करता है।",
+        "Autonomic pathways organs के उन कामों को control करने में मदद करती हैं जो बिना सोचे होते हैं। Autonomic system automatic activity में मदद करता है।",
+        "Brain से बारह जोड़ी cranial nerves निकलती हैं। याद रखें, cranial nerves की बारह जोड़ियां होती हैं।",
+        "Spinal nerves की इकतीस जोड़ियां होती हैं। इनमें sensory और motor दोनों components होते हैं। याद रखें, spinal nerves की इकतीस जोड़ियां।"
+      ]
+    },
+    "reel-concept-gut-wall-v1": {
+      "source_sha256": "5c37da5fe955090ed1558fc587a3dd955edc83ad4d3c8591591dca2050f06a2c",
+      "cards_hi": [
+        "Mucosa आंत की अंदरूनी चीजों के सीधे संपर्क में होती है और इसमें खास lining cells होती हैं। यह सबसे अंदर वाली layer है।",
+        "Submucosa, mucosa के नीचे होती है। इस supporting layer में blood vessels, lymph vessels और nerves मिल सकती हैं।",
+        "Circular और longitudinal smooth muscle layers आंत के बहुत से हिस्सों में अंदर की चीजों को आगे बढ़ाने में मदद करती हैं। Muscles आंत की movement में मदद करती हैं।",
+        "Myenteric plexus मुख्य muscle layers के बीच की nerves का जाल है। यह आंत की movement में मदद करता है।",
+        "सबसे बाहरी layer जगह के हिसाब से serosa या adventitia हो सकती है। याद रखें, बाहरी covering हर जगह एक जैसी नहीं होती।"
+      ]
+    },
+    "reel-concept-vessel-walls-v1": {
+      "source_sha256": "ec7229d7085efefaf931b28805e871aa1da2fda08483478d0fb6200dbd20f7d7",
+      "cards_hi": [
+        "Blood vessel की अंदर वाली layer में endothelium नाम की पतली lining होती है। Tunica intima अंदर वाली layer है।",
+        "बीच वाली layer में मौजूद smooth muscle arteries का diameter बदल सकती है। Tunica media diameter को control करने में मदद करती है।",
+        "बाहर वाली layer का connective tissue vessel को पास के tissue से जोड़ता है। Tunica externa बाहर वाली layer है।",
+        "छोटी capillaries से blood और शरीर की cells के बीच पदार्थ आ-जा सकते हैं। Capillaries इस exchange में मदद करती हैं।",
+        "Veins की walls arteries से पतली होती हैं। कई veins में valves blood को उल्टा बहने से रोकने में मदद करते हैं। याद रखें, vein valves blood के लौटने में मदद करते हैं।"
+      ]
+    },
+    "reel-concept-spirometry-basics-v1": {
+      "source_sha256": "28cb15f01cf7f63d0bc3572d8403d0a24f0cf2f8c90b2c2bc4acc90b4360aafd",
+      "cards_hi": [
+        "एक पूरी सांस में हवा अंदर आती है और फिर बाहर जाती है। एक respiratory cycle में ये दोनों phases होते हैं।",
+        "Spirometer फेफड़ों में अंदर और बाहर जाने वाली हवा की मात्रा मापता है। याद रखें, Spirometer चलती हुई हवा को मापता है।",
+        "Spirometry इस instrument की मदद से airflow और air volumes मापने की प्रक्रिया है। याद रखें, test का नाम Spirometry है।",
+        "Lung capacity दो या उससे ज्यादा lung volumes को जोड़कर बनती है। यानी capacity कई volumes का जोड़ है।",
+        "Age, sex, शरीर की बनावट और physical fitness से lung measurements प्रभावित हो सकते हैं। इसलिए measurements को इन बातों को ध्यान में रखकर समझें।"
+      ]
+    },
+    "reel-concept-male-ducts-v1": {
+      "source_sha256": "894913910941e98c86c11597516440ddcea21bc8ba7c71c5f13f4c888d0b545e",
+      "cards_hi": [
+        "छोटी ducts, testis से immature sperm को epididymis तक ले जाती हैं। Epididymis sperm को लेती है।",
+        "Sperm, epididymis से गुजरते समय mature होते हैं और इसके नीचे वाले हिस्से की ओर store होते हैं। याद रखें, maturation epididymis में होता है।",
+        "Vas deferens, epididymis से आगे की duct है जो sperm को आगे ले जाती है। याद रखें, Vas deferens sperm को आगे ले जाता है।",
+        "Seminal vesicle से आने वाली duct, vas deferens से जुड़कर ejaculatory duct बनाती है। यह duct दोनों के मिलने की जगह पर बनती है।",
+        "Ejaculatory duct, urethra में खुलती है। Urethra reproductive fluid को बाहर निकलने का रास्ता देती है। यही आखिरी duct है।"
+      ]
+    },
+    "reel-concept-heart-conduction-v1": {
+      "source_sha256": "3b874efe44a4125e4df4906f3f610d5f6f362ec654e0394055da4b36414e96e3",
+      "cards_hi": [
+        "Sinoatrial node electrical impulses शुरू करता है जो heartbeat की basic rhythm तय करते हैं। SA node heart का natural pacemaker है।",
+        "Atrioventricular node electrical pathway का एक और हिस्सा है जो heart के chambers के काम को साथ मिलाकर चलाने में मदद करता है। AV node इस pathway को जोड़ता है।",
+        "Bundle और उसकी branches electrical signals को ventricular conduction fibres तक ले जाती हैं। ये fibres ventricles का काम साथ मिलाकर चलाने में मदद करते हैं।",
+        "Systole वह phase है जब heart muscle सिकुड़ती है। याद रखें, Systole का मतलब contraction है।",
+        "Diastole heartbeat cycle का relaxation phase है। याद रखें, Diastole का मतलब relaxation है।"
+      ]
+    }
+  }
+}
