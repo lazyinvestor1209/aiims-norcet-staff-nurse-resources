@@ -59,13 +59,6 @@ jobs:
         run: |
           preview_day=$(/usr/bin/python3 -c 'import datetime as d; from zoneinfo import ZoneInfo; print(max(d.date(2026,12,31),d.datetime.now(ZoneInfo("Asia/Kolkata")).date()).isoformat())')
           /usr/bin/python3 social_carousel/publisher.py --dry-run --date "$preview_day" --slot "$PREVIEW_SLOT"
-      - name: Render fixed recruitment carousel preview (no publishing)
-        run: /usr/bin/python3 social_carousel/dsssb_notice.py --output dsssb-preview
-      - uses: actions/upload-artifact@v4
-        with:
-          name: dsssb-notice-2026-12-30-preview
-          path: dsssb-preview/
-          retention-days: 2
       - uses: actions/upload-artifact@v4
         with:
           name: sarkaripe-carousel-preview
@@ -129,7 +122,7 @@ jobs:
         id: event
         env:
           RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && startsWith(github.event.comment.body, 'recover ') && github.token || '' }}
-          MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual' || github.event.comment.body == 'dsssb-notice-2026-12-30') && github.token || '' }}
+          MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual') && github.token || '' }}
         run: /usr/bin/python3 social_carousel/recovery_event.py
 
   publish:
@@ -153,7 +146,7 @@ jobs:
       - name: Publish one scheduled carousel via official Instagram API
         env:
           RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && startsWith(github.event.comment.body, 'recover ') && github.token || '' }}
-          MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual' || github.event.comment.body == 'dsssb-notice-2026-12-30') && github.token || '' }}
+          MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual') && github.token || '' }}
           IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}

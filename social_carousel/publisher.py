@@ -14,7 +14,7 @@ import approved_template as theme
 import nursing_brand as nursing
 from recovery_event import event_mode
 from schedule_profile import SCHEDULE_CUTOVER,carousel_hours,delivery_minutes,nominal_aliases
-from manual_publish_event import manual_event,verify_live_manual,DSSSB_NOTICE_COMMAND,DSSSB_NOTICE_DAY
+from manual_publish_event import manual_event,verify_live_manual
 from concept_lessons import choose_lesson, render_lesson, lesson_caption
 from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
 from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence, eligible_verified, full_posts
@@ -578,10 +578,6 @@ def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False
 
 def prepare_manual_carousel(bank,ledger,command,day,root=ROOT,*,gemini=False):
     """Fresh standalone content using reviewed sources and existing six-card brand."""
-    if command==DSSSB_NOTICE_COMMAND:
-        if day!=DSSSB_NOTICE_DAY: raise ValueError("One-off DSSSB notice date rejected.")
-        from dsssb_notice import prepare_notice
-        return prepare_notice()
     if command in ("concept","visual"):
         return prepare_slot(bank,ledger,6 if command=="concept" else 13,day,
                             root=root,gemini=gemini,standalone=True)
@@ -736,7 +732,6 @@ def main():
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
         user=verify_nursing_account(meta)
-        if h==DSSSB_NOTICE_COMMAND and nursing.current_username()!=nursing.NEW_USERNAME: raise RuntimeError("DSSSB notice requires exact current Nursing handle.")
         print("Verified exact Instagram account "+nursing.handle()+" before publication.")
         manual=manual_event("nursing",now) if isinstance(h,str) else None
         if manual is not None:
@@ -744,7 +739,6 @@ def main():
         else:
             chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,dt.date.fromisoformat(slot[:10]) if re.fullmatch(r"\d{4}-\d{2}-\d{2}-\d{2}",slot) else now.date(),root=opts.root,gemini=True)
         verify_nursing_account(meta,user)
-        if h==DSSSB_NOTICE_COMMAND and nursing.current_username()!=nursing.NEW_USERNAME: raise RuntimeError("DSSSB notice requires exact current Nursing handle.")
         if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
@@ -774,7 +768,6 @@ def main():
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
         verify_nursing_account(meta,user)
-        if h==DSSSB_NOTICE_COMMAND and nursing.current_username()!=nursing.NEW_USERNAME: raise RuntimeError("DSSSB notice requires exact current Nursing handle.")
         if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h): raise RuntimeError("Carousel authorization changed before publish intent.")
         check_carousel_checkout(opts.root)
         # Durable write-ahead intent is mandatory before the only media_publish call.

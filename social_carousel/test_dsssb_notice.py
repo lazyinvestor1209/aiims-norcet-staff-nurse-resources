@@ -4,14 +4,13 @@ import datetime as dt
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch, Mock
+from unittest.mock import patch,Mock
 from zoneinfo import ZoneInfo
-
 import publisher as p
 import nursing_brand as nursing
-from dsssb_notice import prepare_notice, CAPTION, NOTICE, PDF, APPLY
-from manual_publish_event import (DSSSB_NOTICE_COMMAND as COMMAND, DSSSB_NOTICE_KEY as KEY,
-    manual_candidate, validate_manual, verify_live_manual, _API_ROOT)
+import dsssb_notice_publish as one
+from dsssb_notice import prepare_notice,CAPTION,NOTICE,PDF,APPLY
+from manual_publish_event import _API_ROOT,manual_candidate
 from test_manual_publish_event import fixture
 
 TZ=ZoneInfo("Asia/Kolkata")
@@ -20,36 +19,40 @@ NOW=dt.datetime(2026,12,31,8,35,tzinfo=TZ)
 def oneoff(comment_id=777):
     payload,env=fixture("nursing","mcq",comment_id)
     stamp=(NOW-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat().replace("+00:00","Z")
-    payload["comment"].update(body=COMMAND,created_at=stamp,updated_at=stamp)
+    payload["comment"].update(body=one.COMMAND,created_at=stamp,updated_at=stamp)
+    env["GITHUB_WORKFLOW_REF"]=f"{one.REPOSITORY}/.github/workflows/{one.WORKFLOW}@refs/heads/main"
     return payload,env
 
 class DSSSBNoticeTest(unittest.TestCase):
-    def test_fixed_oneoff_key_and_date_immutable(self):
+    def test_exact_workflow_owner_date_no_general_command(self):
         payload,env=oneoff()
-        event=validate_manual("nursing",payload,NOW,env)
-        self.assertEqual((event.key,event.command,event.kind),(KEY,COMMAND,"carousel"))
+        event=one.validate_event(payload,NOW,env)
+        self.assertEqual(event.comment_id,777)
         second,env2=oneoff(778)
-        self.assertEqual(validate_manual("nursing",second,NOW,env2).key,KEY)
+        self.assertEqual(one.validate_event(second,NOW,env2).comment_id,778)
+        self.assertFalse(manual_candidate("nursing",payload))
         self.assertFalse(manual_candidate("exams",payload))
-        invalid=copy.deepcopy(payload);invalid["issue"]["number"]=886
-        self.assertFalse(manual_candidate("exams",invalid))
-        for changed in (dict(env,GITHUB_RUN_ATTEMPT="2"),dict(env,GITHUB_REF="refs/heads/other"),dict(env,GITHUB_ACTOR_ID="1")):
-            with self.assertRaises(ValueError): validate_manual("nursing",payload,NOW,changed)
-        wrong=copy.deepcopy(payload);wrong["comment"]["body"]=COMMAND+" "
-        self.assertFalse(manual_candidate("nursing",wrong))
-        with self.assertRaises(ValueError): validate_manual("nursing",payload,NOW+dt.timedelta(minutes=31),env)
+        for changed in (dict(env,GITHUB_RUN_ATTEMPT="2"),dict(env,GITHUB_REF="refs/heads/other"),
+                        dict(env,GITHUB_ACTOR_ID="1"),dict(env,GITHUB_WORKFLOW_REF=fixture("nursing","mcq")[1]["GITHUB_WORKFLOW_REF"])):
+            with self.assertRaises(ValueError):one.validate_event(payload,NOW,changed)
+        for key,value in (("body",one.COMMAND+" "),("updated_at","2026-12-31T00:00:00Z")):
+            wrong=copy.deepcopy(payload);wrong["comment"][key]=value
+            with self.assertRaises(ValueError):one.validate_event(wrong,NOW,env)
+        wrong=copy.deepcopy(payload);wrong["issue"]["number"]=886
+        with self.assertRaises(ValueError):one.validate_event(wrong,NOW,env)
+        with self.assertRaises(ValueError):one.validate_event(payload,NOW+dt.timedelta(minutes=31),env)
         nextday=copy.deepcopy(payload)
         stamp=(NOW+dt.timedelta(days=1)).astimezone(dt.timezone.utc).isoformat().replace("+00:00","Z")
         nextday["comment"].update(created_at=stamp,updated_at=stamp)
-        with self.assertRaisesRegex(ValueError,"expired"):validate_manual("nursing",nextday,NOW+dt.timedelta(days=1),env)
+        with self.assertRaisesRegex(ValueError,"expired"):one.validate_event(nextday,NOW+dt.timedelta(days=1),env)
 
     def test_current_live_comment_readback(self):
-        payload,env=oneoff();event=validate_manual("nursing",payload,NOW,env)
+        payload,env=oneoff();event=one.validate_event(payload,NOW,env)
         comment=dict(payload["comment"],issue_url=_API_ROOT+"/issues/800")
-        with patch("manual_publish_event._read_manual_json",side_effect=[comment,payload["issue"]]):
-            verify_live_manual(event,{"MANUAL_READ_TOKEN":"offline-fixture"})
-        with patch("manual_publish_event._read_manual_json",side_effect=[dict(comment,body="mcq"),payload["issue"]]):
-            with self.assertRaises(ValueError): verify_live_manual(event,{"MANUAL_READ_TOKEN":"offline-fixture"})
+        with patch.object(one,"_read_manual_json",side_effect=[comment,payload["issue"]]):
+            one.verify_live(event,{"DSSSB_READ_TOKEN":"offline-fixture"})
+        with patch.object(one,"_read_manual_json",side_effect=[dict(comment,body="mcq"),payload["issue"]]):
+            with self.assertRaises(ValueError):one.verify_live(event,{"DSSSB_READ_TOKEN":"offline-fixture"})
 
     def test_exact_render_preview_source_and_no_nominal_slot(self):
         chosen,images,caption,meta,evidence=prepare_notice()
@@ -63,34 +66,40 @@ class DSSSBNoticeTest(unittest.TestCase):
             self.assertIn(fact,caption)
         with tempfile.TemporaryDirectory() as tmp:
             paths=p.write_media(images,Path(tmp));self.assertEqual(len(paths),6)
-        ledger=p.fresh_state();ledger["slots"][KEY]={"status":"reserved",**meta}
-        self.assertEqual(p.existing_slot(ledger,KEY),KEY)
+        ledger=p.fresh_state();ledger["slots"][one.KEY]={"status":"reserved",**meta}
+        self.assertEqual(p.existing_slot(ledger,one.KEY),one.KEY)
         self.assertIsNone(p.existing_slot(ledger,"2026-12-31-07"))
         self.assertIsNone(p.existing_slot(ledger,"reel-2026-12-31-06"))
         self.assertFalse(p.unresolved_publication(ledger))
-        ledger["slots"][KEY]["status"]="publishing"
+        ledger["slots"][one.KEY]["status"]="publishing"
         self.assertTrue(p.unresolved_publication(ledger))
-        with self.assertRaises(ValueError):p.prepare_manual_carousel([],ledger,COMMAND,dt.date(2027,1,1))
 
     def test_repeat_comment_cannot_render_or_make_meta_call(self):
-        payload,env=oneoff();event=validate_manual("nursing",payload,NOW,env)
+        payload,env=oneoff();event=one.validate_event(payload,NOW,env)
         state=Mock();state.data=p.fresh_state()
-        state.data["slots"][KEY]={"status":"published","media_id":"123","permalink_verified":True,
+        state.data["slots"][one.KEY]={"status":"published","media_id":"123","permalink_verified":True,
                                  "permalink":"https://www.instagram.com/p/example/"}
-        with patch.dict("os.environ",env,clear=True),patch("sys.argv",["publisher.py"]),patch.object(p,"load_bank",return_value=[]),patch.object(p,"authorized_carousel",return_value=(KEY,COMMAND)),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(p,"prepare_manual_carousel") as render:
-            p.main()
-            render.assert_not_called();meta.return_value.publish.assert_not_called()
-        # Existing reserved or ambiguous key stays fail-closed, never retries.
+        with patch.object(one,"authorize",return_value=event),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(one,"prepare_notice") as render:
+            one.publish();render.assert_not_called();meta.return_value.publish.assert_not_called()
         for status in ("reserved","publishing"):
-            state.data["slots"][KEY]["status"]=status
-            with patch.dict("os.environ",env,clear=True),patch("sys.argv",["publisher.py"]),patch.object(p,"load_bank",return_value=[]),patch.object(p,"authorized_carousel",return_value=(KEY,COMMAND)),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(p,"prepare_manual_carousel") as render:
-                with self.assertRaises(RuntimeError):p.main()
+            state.data["slots"][one.KEY]["status"]=status
+            with patch.object(one,"authorize",return_value=event),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(one,"prepare_notice") as render:
+                with self.assertRaises(RuntimeError):one.publish()
                 render.assert_not_called();meta.return_value.publish.assert_not_called()
 
     def test_old_handle_never_renders_or_reserves(self):
-        payload,env=oneoff();state=Mock();state.data=p.fresh_state()
-        with patch.dict("os.environ",env,clear=True),patch("sys.argv",["publisher.py"]),patch.object(p,"load_bank",return_value=[]),patch.object(p,"authorized_carousel",return_value=(KEY,COMMAND)),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(p,"verify_nursing_account",return_value="123"),patch.object(nursing,"current_username",return_value=nursing.LEGACY_USERNAME),patch.object(p,"prepare_manual_carousel") as render:
-            with self.assertRaisesRegex(RuntimeError,"exact current Nursing handle"):p.main()
+        payload,env=oneoff();event=one.validate_event(payload,NOW,env);state=Mock();state.data=p.fresh_state()
+        with patch.object(one,"authorize",return_value=event),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(p,"verify_nursing_account",return_value="123"),patch.object(nursing,"current_username",return_value=nursing.LEGACY_USERNAME),patch.object(one,"prepare_notice") as render:
+            with self.assertRaisesRegex(RuntimeError,"exact current Nursing handle"):one.publish()
             render.assert_not_called();state.save.assert_not_called();meta.return_value.publish.assert_not_called()
+
+    def test_durable_intent_before_only_publish_and_edited_after_intent_blocks(self):
+        payload,env=oneoff();event=one.validate_event(payload,NOW,env);state=Mock();state.data=p.fresh_state()
+        with patch.object(one,"authorize",side_effect=[event,event,event,ValueError("changed")]),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(one,"verify_account",return_value="123"),patch.object(one,"prepare_notice",return_value=([],[],"caption",{},{})),patch.object(p,"TemporaryMedia") as hosted,patch.object(p,"validate_public_images"):
+            hosted.return_value.ref="ref";hosted.return_value.commit="abc"
+            meta.return_value.build.return_value="container"
+            with self.assertRaisesRegex(ValueError,"changed"):one.publish()
+            self.assertEqual(state.data["slots"][one.KEY]["status"],"publishing")
+            meta.return_value.publish.assert_not_called()
 
 if __name__=="__main__":unittest.main()
