@@ -77,10 +77,10 @@
     "Recheck concurrent content and latest main, complete source-index pins, load bilingual sidecars, test strict/flexible native mock flow, exact timing/scoring and accessibility."
   ],
   "publication": "No dates, no mock source-index changes, no production deployment.",
-  "reviewedQuestionContentHead": "312bc14df0d05737e09782238306c4f32738a2b1",
+  "reviewedQuestionContentHead": "8fd2ca7a429e063d79adf525debece53ff69e1c1",
   "independentReview": {
     "parentPeer": "Independently recalculated 45 quantitative, 45 reasoning and 50 English questions; conditional pass after precise ambiguity/distractor and language corrections. Author applied and read back corrections. Parent should confirm final exact review.",
-    "gaPeer": "Independent GA source/translation peer verified revised current facts including all nine dated or designated official updates, Constitution 17 prior article locators, precise NCERT pages, NIST and NASA evidence, UNESCO and two added unique history/geography source anchors. Author applied requested Hindi clarity and exact references. Final exact-head GA signoff awaited.",
+    "gaPeer": "Independent GA reviewer verified all 50 EN/HI answer keys, distractor meaning, explanations and underlying source facts at exact 312bc14. Final one-line correction to NIST SP330 Table 2 locator (#page=22, not p26) is included in 8fd2ca7. The peer reported conditional pass of GA scope once that locator corrected. Source-only correction leaves keys/stems/options unchanged. Remaining admission and global approval not implied.",
     "globalFlags": "All source and translation rows remain reviewed:false until authorized exact independent review and native admission."
   }
 }
