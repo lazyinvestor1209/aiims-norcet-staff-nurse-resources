@@ -802,8 +802,11 @@ def verify_master_series(page, inventory):
         entry=exam.locator("#master-series-entry")
         expect(entry).to_be_visible(timeout=30000)
         entry.click()
-        card=exam.locator("[data-paper]").filter(has_text=rec["title"])
-        expect(card).to_be_visible(timeout=30000)
+        expected_title=f"NORCET 12 · 2027 Mains Full Mock {rec['number']:02d}"
+        card=exam.locator("#catalog .card[data-paper="+json.dumps(rec["path"])+"]")
+        expect(card).to_have_count(1,timeout=30000)
+        expect(card).to_be_visible()
+        expect(card.locator(".exam-series-card-title")).to_have_text(expected_title)
         nav=exam.locator(".master-topbar .studio-nav")
         expect(nav).to_be_visible()
         if exam.viewport_size["width"]>=701:
@@ -897,6 +900,7 @@ def verify_master_series(page, inventory):
         expect(completion.get_by_role("heading",name="Test Completed",exact=True)).to_be_visible(timeout=10000)
         completion.get_by_role("button",name="OK",exact=True).click()
         expect(exam.locator("#results")).to_be_visible(timeout=10000)
+        expect(exam.locator("#results .result-title")).to_have_text(expected_title)
         expect(nav).to_be_visible()
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
