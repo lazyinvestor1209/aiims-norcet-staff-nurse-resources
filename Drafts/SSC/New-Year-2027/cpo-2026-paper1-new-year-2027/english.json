@@ -3,23 +3,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-e01",
     "chapterId": "english-grammar",
     "topicId": "subject-verb-agreement",
-    "objective": "Match verb to nearest subject in either-or construction",
+    "objective": "Apply proximity agreement and independent clause subject agreement simultaneously",
     "difficulty": "difficult",
-    "text": "Either the supervisor or the assistants ___ responsible for the checklist.",
+    "text": "Choose the grammatically correct sentence, observing agreement with the nearer subject and with the main subject of the second clause.",
     "options": [
-      "are",
-      "is",
-      "has",
-      "was"
+      "Either the supervisor or the assistants are responsible, and the list of assigned duties is on the wall.",
+      "Either the supervisor or the assistants is responsible, and the list of assigned duties is on the wall.",
+      "Either the supervisor or the assistants are responsible, and the list of assigned duties are on the wall.",
+      "Either the supervisor or the assistants is responsible, and the list of assigned duties are on the wall."
     ],
     "answer": 0,
     "optionRationales": [
-      "With either/or, the verb agrees with the nearer subject assistants, which is plural.",
-      "'is' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.",
-      "'has' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.",
-      "'was' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural."
+      "The nearer plural assistants takes are; singular list takes is.",
+      "The first verb must agree with nearer assistants, not singular supervisor.",
+      "The second subject is singular list, not plural duties.",
+      "Neither verb agrees with its intended subject."
     ],
-    "rationale": "A. Correct. With either/or, the verb agrees with the nearer subject assistants, which is plural.\n\nB. Incorrect. 'is' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.\n\nC. Incorrect. 'has' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.\n\nD. Incorrect. 'was' does not satisfy the specific condition. With either/or, the verb agrees with the nearer subject assistants, which is plural.",
+    "rationale": "A. Correct. The nearer plural assistants takes are; singular list takes is.\n\nB. Incorrect. The first verb must agree with nearer assistants, not singular supervisor.\n\nC. Incorrect. The second subject is singular list, not plural duties.\n\nD. Incorrect. Neither verb agrees with its intended subject.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -164,7 +164,7 @@
     "chapterId": "english-grammar",
     "topicId": "possessives-and-contractions",
     "objective": "Differentiate possessive its from contraction it's",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "The committee announced ___ final decision.",
     "options": [
       "it's",
@@ -195,23 +195,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-e07",
     "chapterId": "english-grammar",
     "topicId": "verb-forms",
-    "objective": "Choose perfect participle for prior completed action",
+    "objective": "Repair dangling perfect participle while preserving completed-action sequence",
     "difficulty": "difficult",
-    "text": "___ the documents, the clerk locked the cabinet.",
+    "text": "Choose the revision that removes the dangling introductory participle while retaining the sequence of actions: 'Having checked the documents, the cabinet was locked by the clerk.'",
     "options": [
-      "Have checked",
-      "Being check",
-      "Having checked",
-      "Having check"
+      "Having checked the documents, the cabinet was then locked.",
+      "The cabinet, having checked the documents, was locked by the clerk.",
+      "Having checked the documents, the clerk then locked the cabinet.",
+      "The cabinet was locked, having been checked by the documents."
     ],
     "answer": 2,
     "optionRationales": [
-      "'Have checked' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.",
-      "'Being check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.",
-      "Having + past participle indicates the documents were checked before locking.",
-      "'Having check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking."
+      "The cabinet cannot perform the checking, so the modifier still dangles.",
+      "The cabinet is made the actor of checking; that is illogical.",
+      "The clerk is explicitly the actor of both actions; the perfect participle places checking before locking.",
+      "The documents did not check the cabinet; this alters the intended action."
     ],
-    "rationale": "A. Incorrect. 'Have checked' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.\n\nB. Incorrect. 'Being check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.\n\nC. Correct. Having + past participle indicates the documents were checked before locking.\n\nD. Incorrect. 'Having check' does not satisfy the specific condition. Having + past participle indicates the documents were checked before locking.",
+    "rationale": "A. Incorrect. The cabinet cannot perform the checking, so the modifier still dangles.\n\nB. Incorrect. The cabinet is made the actor of checking; that is illogical.\n\nC. Correct. The clerk is explicitly the actor of both actions; the perfect participle places checking before locking.\n\nD. Incorrect. The documents did not check the cabinet; this alters the intended action.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -228,7 +228,7 @@
     "chapterId": "english-grammar",
     "topicId": "prepositions",
     "objective": "Identify fixed preposition after comply",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "All contractors must comply ___ the safety rules.",
     "options": [
       "to",
@@ -387,23 +387,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-e13",
     "chapterId": "english-grammar",
     "topicId": "determiners",
-    "objective": "Use fewer with plural countable items",
+    "objective": "Select comparative quantifiers for countable and mass nouns in one sentence",
     "difficulty": "difficult",
-    "text": "We made ___ errors after revising the checklist.",
+    "text": "Which version correctly uses a count noun and a mass noun after comparative quantifiers?",
     "options": [
-      "fewer",
-      "lesser",
-      "less",
-      "little"
+      "We found fewer discrepancies and used less equipment than before.",
+      "We found less discrepancies and used fewer equipment than before.",
+      "We found fewer discrepancies and used fewer equipment than before.",
+      "We found less discrepancies and used less equipment than before."
     ],
     "answer": 0,
     "optionRationales": [
-      "Errors are countable plural nouns, so fewer is the conventional comparative.",
-      "'lesser' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.",
-      "'less' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.",
-      "'little' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative."
+      "Discrepancies are countable so fewer; equipment is a mass noun so less.",
+      "Both quantifiers are reversed.",
+      "Equipment is a mass noun and ordinarily takes less.",
+      "Discrepancies are countable and take fewer in formal standard usage."
     ],
-    "rationale": "A. Correct. Errors are countable plural nouns, so fewer is the conventional comparative.\n\nB. Incorrect. 'lesser' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.\n\nC. Incorrect. 'less' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.\n\nD. Incorrect. 'little' does not satisfy the specific condition. Errors are countable plural nouns, so fewer is the conventional comparative.",
+    "rationale": "A. Correct. Discrepancies are countable so fewer; equipment is a mass noun so less.\n\nB. Incorrect. Both quantifiers are reversed.\n\nC. Incorrect. Equipment is a mass noun and ordinarily takes less.\n\nD. Incorrect. Discrepancies are countable and take fewer in formal standard usage.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -452,7 +452,7 @@
     "chapterId": "english-grammar",
     "topicId": "negation",
     "objective": "Correct negative polarity with hardly",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "Which sentence correctly expresses that almost no water remains?",
     "options": [
       "There is hardly no water left.",
@@ -484,7 +484,7 @@
     "chapterId": "english-vocabulary",
     "topicId": "synonyms",
     "objective": "Identify contextual synonym for meticulous",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "A meticulous inspection leaves little room for mistakes. 'Meticulous' means:",
     "options": [
       "hasty",
@@ -516,7 +516,7 @@
     "chapterId": "english-vocabulary",
     "topicId": "antonyms",
     "objective": "Find antonym of transient",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "Choose the opposite of 'transient'.",
     "options": [
       "lasting",
@@ -548,7 +548,7 @@
     "chapterId": "english-vocabulary",
     "topicId": "idioms",
     "objective": "Interpret burning bridges metaphor",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "'He avoided burning bridges when he resigned.' This means he avoided:",
     "options": [
       "building new bridges",
@@ -579,23 +579,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-e19",
     "chapterId": "english-vocabulary",
     "topicId": "phrasal-verbs",
-    "objective": "Interpret rule out in decision context",
+    "objective": "Interpret negation of phrasal verb and distinguish confirmed finding from pending hypothesis",
     "difficulty": "difficult",
-    "text": "The investigator ruled out a power failure. 'Ruled out' means:",
+    "text": "Read: 'The investigator ruled out a power failure after testing the supply. She did not rule out a faulty sensor, but ordered a second test before reporting.' Which statement accurately reflects the finding?",
     "options": [
-      "announced publicly",
-      "repaired immediately",
-      "excluded as a possibility",
-      "approved the cause"
+      "She established that the sensor definitely caused the fault.",
+      "She continued to investigate both the power supply and the sensor as equally possible causes.",
+      "She excluded a power failure but had not yet excluded a sensor fault.",
+      "She decided not to test the sensor because it worked during the power failure."
     ],
     "answer": 2,
     "optionRationales": [
-      "'announced publicly' does not satisfy the specific condition. Rule out means eliminate a possibility.",
-      "'repaired immediately' does not satisfy the specific condition. Rule out means eliminate a possibility.",
-      "Rule out means eliminate a possibility.",
-      "'approved the cause' does not satisfy the specific condition. Rule out means eliminate a possibility."
+      "The sensor remained a possibility; no conclusion was established.",
+      "Power failure had already been excluded.",
+      "A tested power failure was excluded, but the sensor fault remained possible and required another test.",
+      "A further sensor test was ordered, not abandoned."
     ],
-    "rationale": "A. Incorrect. 'announced publicly' does not satisfy the specific condition. Rule out means eliminate a possibility.\n\nB. Incorrect. 'repaired immediately' does not satisfy the specific condition. Rule out means eliminate a possibility.\n\nC. Correct. Rule out means eliminate a possibility.\n\nD. Incorrect. 'approved the cause' does not satisfy the specific condition. Rule out means eliminate a possibility.",
+    "rationale": "A. Incorrect. The sensor remained a possibility; no conclusion was established.\n\nB. Incorrect. Power failure had already been excluded.\n\nC. Correct. A tested power failure was excluded, but the sensor fault remained possible and required another test.\n\nD. Incorrect. A further sensor test was ordered, not abandoned.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -612,7 +612,7 @@
     "chapterId": "english-vocabulary",
     "topicId": "spelling",
     "objective": "Select standard spelling of conscientious in a worker diligence context",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "Complete with the correctly spelled adjective: 'A ___ worker checks the entries twice.'",
     "options": [
       "consciencious",
@@ -644,7 +644,7 @@
     "chapterId": "english-vocabulary",
     "topicId": "one-word-substitution",
     "objective": "Identify term for decision made by everyone",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "A decision agreed upon by every member is:",
     "options": [
       "unanimous",
@@ -676,7 +676,7 @@
     "chapterId": "english-vocabulary",
     "topicId": "confusable-words",
     "objective": "Choose complement not compliment in matching context",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "The short diagrams ___ the written explanation.",
     "options": [
       "compliment",
@@ -740,7 +740,7 @@
     "chapterId": "english-comprehension",
     "topicId": "interpretation",
     "objective": "Infer process improvement from short original passage",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "'The team labelled each file before storing it. Later, staff found records faster without adding any shelves.' What explains the improvement?",
     "options": [
       "Larger storage space",
@@ -771,23 +771,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-e25",
     "chapterId": "english-grammar",
     "topicId": "relative-adverbs",
-    "objective": "Choose relative adverb linking time antecedent",
+    "objective": "Select relative adverb for time and relative pronoun for human subject jointly",
     "difficulty": "difficult",
-    "text": "I remember the afternoon ___ the alarm first sounded.",
+    "text": "Choose the sentence in which both relative clauses modify the intended nouns: the afternoon of the incident and the officer who responded.",
     "options": [
-      "when",
-      "where",
-      "which place",
-      "who"
+      "I remember the afternoon when the alarm first sounded and the officer who responded.",
+      "I remember the afternoon which the alarm first sounded and the officer where responded.",
+      "I remember the afternoon who the alarm first sounded and the officer when responded.",
+      "I remember the afternoon whom the alarm first sounded and the officer which responded."
     ],
     "answer": 0,
     "optionRationales": [
-      "When is a relative adverb referring to the time antecedent afternoon.",
-      "'where' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.",
-      "'which place' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.",
-      "'who' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon."
+      "When modifies the time noun afternoon; who refers to the person performing responded.",
+      "Which alone does not introduce the intended adverbial time clause here, and where does not refer to the person.",
+      "Who does not refer to afternoon, and when does not serve as the subject of responded.",
+      "Whom does not modify a time noun, and which is not the ordinary human-subject relative pronoun."
     ],
-    "rationale": "A. Correct. When is a relative adverb referring to the time antecedent afternoon.\n\nB. Incorrect. 'where' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.\n\nC. Incorrect. 'which place' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.\n\nD. Incorrect. 'who' does not satisfy the specific condition. When is a relative adverb referring to the time antecedent afternoon.",
+    "rationale": "A. Correct. When modifies the time noun afternoon; who refers to the person performing responded.\n\nB. Incorrect. Which alone does not introduce the intended adverbial time clause here, and where does not refer to the person.\n\nC. Incorrect. Who does not refer to afternoon, and when does not serve as the subject of responded.\n\nD. Incorrect. Whom does not modify a time noun, and which is not the ordinary human-subject relative pronoun.",
     "reviewed": false,
     "source": {
       "kind": "original",
