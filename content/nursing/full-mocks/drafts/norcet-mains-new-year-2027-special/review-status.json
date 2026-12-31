@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "paperId": "norcet-mains-new-year-2027-special",
+  "status": "replacement-and-review-required",
+  "sourceCandidate": {
+    "pr": 1036,
+    "head": "96f1c14ae56bfeb040df9c83c8b6b8c5823bf850"
+  },
+  "corpusExactBase": "b025b24418c6ef5cc964632afe489e6b78548abe",
+  "scope": "Canonical runtime parser over main plus held PR data accessible through authorized connector. This is a screening receipt, not independent review or semantic certification.",
+  "counts": {
+    "files": 2480,
+    "scoreable": 50579,
+    "headingOnly": 904,
+    "json": 40,
+    "heldFiles": 0,
+    "missing": [
+      [
+        "PR#165",
+        "Chapters/Geriatric-Nursing/Mock-Tests/Geriatric-Nursing-Mock-01-120-Questions.md",
+        "bdea2aeab1e8678dc92d636dce0b6daff67a2f1d"
+      ],
+      [
+        "PR#165",
+        "Chapters/Geriatric-Nursing/Mock-Tests/Geriatric-Nursing-Mock-Test-Plan.md",
+        "bdea2aeab1e8678dc92d636dce0b6daff67a2f1d"
+      ],
+      [
+        "PR#165",
+        "Chapters/Geriatric-Nursing/README.md",
+        "bdea2aeab1e8678dc92d636dce0b6daff67a2f1d"
+      ],
+      [
+        "PR#198",
+        "Chapters/Nursing-Foundations/MCQs/11A-Pressure-Redistribution-Equipment-and-Bedside-Prevention-20-MCQs.md",
+        "5aea36283e3f7a117f0dda68cdc00ed089e18df6"
+      ],
+      [
+        "PR#198",
+        "Chapters/Nursing-Foundations/Previous-Year-Questions/11A-Pressure-Redistribution-Equipment-and-Bedside-Prevention-Research.md",
+        "5aea36283e3f7a117f0dda68cdc00ed089e18df6"
+      ],
+      [
+        "PR#276",
+        "Drafts/Fluids-Electrolytes-and-Acid-Base/Mock-01-Complete-120-Conditional-Candidate.md",
+        "a103b2c3494a80e7688aece975641eddc8fa696e"
+      ],
+      [
+        "PR#845",
+        "Chapters/Respiratory-System/MCQs/Day-01-Final-Mock-15-v2.md",
+        "06f9087bd9b9c39d6882b4d7d2644afa1354ef3d"
+      ],
+      [
+        "PR#845",
+        "Chapters/Respiratory-System/MCQs/Day-03-Final-Mock-30-v2.md",
+        "06f9087bd9b9c39d6882b4d7d2644afa1354ef3d"
+      ],
+      [
+        "PR#992",
+        "content/nursing/README.md",
+        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
+      ],
+      [
+        "PR#992",
+        "content/nursing/RUNTIME-RELEASE.md",
+        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
+      ],
+      [
+        "PR#992",
+        "content/nursing/banks/61024c2085ed44649212dd03eca3be8176f34297ef3ad4bd6b4d36a4daf0b20e.json",
+        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
+      ],
+      [
+        "PR#992",
+        "content/nursing/manifest-v2.json",
+        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
+      ],
+      [
+        "PR#992",
+        "content/nursing/release-v2.json",
+        "6ca4e9d17cdd40f381c4fa317b317bcd96ff4d66"
+      ],
+      [
+        "PR#1043",
+        "Drafts/Nursing/DSSSB/2026-70-26/mock-001/nursing.json",
+        "258b57f3d82ebd365b1f2a432a43f65010ba4566"
+      ]
+    ],
+    "exact": []
+  },
+  "heldSourceQuestions": 425,
+  "screenedOriginal": 160,
+  "replacementPassPreliminary": [
+    5,
+    14,
+    30
+  ],
+  "remainingReplacementOrReconcilation": [
+    1,
+    22,
+    23,
+    26,
+    27,
+    32,
+    44,
+    59,
+    61,
+    62,
+    75,
+    82,
+    98,
+    101,
+    104,
+    111,
+    112,
+    117,
+    120,
+    121,
+    123,
+    124,
+    125,
+    126,
+    129,
+    139,
+    152
+  ],
+  "otherReviewCandidates": [
+    4,
+    8,
+    15,
+    21,
+    29,
+    34,
+    48,
+    52,
+    70,
+    99,
+    127,
+    145
+  ],
+  "difficultyActual": {
+    "Easy": 50,
+    "Medium": 78,
+    "Difficult": 32
+  },
+  "difficultyTarget": {
+    "Easy": 64,
+    "Medium": 64,
+    "Difficult": 32,
+    "section": {
+      "Easy": 16,
+      "Medium": 16,
+      "Difficult": 8
+    },
+    "status": "Actual questions must meet 40/40/20 standard; several genuine replacement questions pending."
+  },
+  "reviewRequirements": [
+    "Recheck current main and all other relevant exact held content before admission; exclude old #1036 only after its exclusive nonrelease decision.",
+    "Independent clinical and semantic review of all 160 exact questions, every key, rationale, numerical value and source.",
+    "Complete genuine replacement items; confirm distribution sectionwise; no relabelling for quota.",
+    "Complete native JSON adapter support, exact SHA-pinned admission and independent CI/actual public route verification before release."
+  ]
+}
