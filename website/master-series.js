@@ -2,9 +2,19 @@
 (()=>{
  const byId=id=>document.getElementById(id);
  const catalog=byId('catalog'),exam=byId('exam'),results=byId('results'),status=byId('status'),nativeGuide=byId('norcet-native-guide');
- const paperParams=new URLSearchParams(location.search),nativePaperId=window.SarkariPeExams?.resolve(new URL(location.href),'nursing')?.native?.paperId||null;
+ const paperURL=new URL(location.href),paperParams=paperURL.searchParams,registryAPI=window.SarkariPeExams,nativePaperId=registryAPI?.resolve(paperURL,'nursing')?.native?.paperId||null;
  const prefix='nursing-master-series-v1:',labels='ABCD';
- let opening=false,completionPending=false,series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,shownQuestion=-1,activeMode='strict',paperImages=new Map(),visit=null,lastTimingSave=0,linkedPaper=!nativePaperId&&paperParams.getAll('paper').length===1?paperParams.get('paper'):null;
+ const legacyPaper=paperParams.getAll('paper').length===1?paperParams.get('paper'):null,legacyAlias=registryAPI?.masterPathAlias(legacyPaper);
+ const requestedAlias=paperParams.getAll('paper-id').length===1?paperParams.get('paper-id'):null;
+ const alias=!nativePaperId&&(paperParams.has('paper')?(legacyAlias||'unavailable'):paperParams.has('paper-id')?(registryAPI?.masterAliasSource(requestedAlias)?requestedAlias:'unavailable'):null);
+ // A native detail always identifies its own active mock. A legacy paper
+ // parameter is replaced immediately by an exact version alias (or unavailable).
+ if(paperParams.has('paper')||paperParams.has('paper-id')&&(nativePaperId||requestedAlias!==alias)){
+  paperParams.delete('paper');paperParams.delete('paper-id');
+  if(alias)paperParams.set('paper-id',alias);
+  try{history.replaceState(history.state,'',paperURL.href)}catch{}
+ }
+ let opening=false,completionPending=false,series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,shownQuestion=-1,activeMode='strict',paperImages=new Map(),visit=null,lastTimingSave=0,linkedPaper=alias?registryAPI?.masterAliasSource(alias)||null:null;
  function node(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
  function btn(txt,cb,cls){const b=node('button',txt,cls);b.type='button';b.addEventListener('click',cb);return b}
  function say(msg,bad=false){status.textContent=msg;status.className=bad?'status-error':''}
@@ -356,7 +366,7 @@
   completionPending=false;window.SarkariPeExamInstructions?.dismissAction?.(exam);
   if(timer)clearInterval(timer);timer=null;visit=null;activeMode=modeOf(row);results.replaceChildren();results.classList.add('exam-result-surface');view(results);say('');
   const score=row.outcome,attempted=score.correct+score.wrong,accuracy=attempted?Math.round(score.correct*100/attempted)+'%':'No answers';results.append(node('p','Test Completed','exam-result-kicker'),node('h2',record.title,'result-title'),node('p',new Date(row.finishedAt).toLocaleString(),'muted result-date'));
-  const difficultyBadge=window.SarkariPeExamInstructions?.mockDifficultyBadge?.(record.mockDifficulty??null);if(difficultyBadge)results.append(difficultyBadge);
+  const ratingUI=window.SarkariPeExamInstructions,difficultyBadge=ratingUI?.mockDifficultyBadge?.(ratingUI.mockDifficultyForMasterResult?.(record,row,old)??null);if(difficultyBadge)results.append(difficultyBadge);
   if(activeMode==='flexible')results.append(node('p','Flexible practice · same marking, free section navigation, not official simulation or weekly ranking.','muted flex-result-note'));
   const top=node('section',undefined,'result-card result-summary'),scoreHead=node('div',undefined,'result-score-heading');scoreHead.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),btn('Back to Mock Series',drawCatalog,'primary exam-action-accent exam-result-back'));top.append(scoreHead);
   const stats=node('div',undefined,'result-stats');for(const [count,label,kind] of [[score.correct,'Correct','correct'],[score.wrong,'Incorrect','incorrect'],[score.skipped,'Unanswered','unanswered']]){const stat=node('div',undefined,'result-stat '+kind);stat.append(node('strong',String(count)),node('span',label));stats.append(stat)}top.append(stats);
@@ -373,7 +383,31 @@
  addEventListener('storage',e=>{if(record&&e.key===liveKey(record,modeOf(attempt))&&!exam.hidden)tick()});
  document.addEventListener('visibilitychange',()=>{if(!attempt||attempt.finishedAt||exam.hidden)return;if(document.visibilityState==='hidden'){if(sync()){endVisit(elapsed(attempt),true);updateAttempt()}}else{tick();const s=sectionAt(attempt,profile);if(!exam.hidden&&!visit&&s)startVisit(s)}});
  addEventListener('pagehide',()=>{if(attempt&&!attempt.finishedAt&&!exam.hidden){const saved=get(liveKey(record,modeOf(attempt)),null);if(!saved||saved.id===attempt.id&&!saved.finishedAt&&clockRevision(saved)===clockRevision(attempt)&&saved.lastSeen<=attempt.lastSeen){endVisit(elapsed(attempt),true);updateAttempt()}}});
- async function init(){try{const r=await fetch('./study-metrics.json',{cache:'no-cache'});if(!r.ok)throw Error('Mock catalog unavailable.');const data=await r.json();series=data.masterSeries||{profiles:{},records:[]};if(nativePaperId){const matches=series.records.filter(r=>window.SarkariPeExams?.masterPublicId(r)===nativePaperId);if(matches.length===1)linkedPaper=matches[0].path;else{drawCatalog();say('This full mock is not available. Browse the released papers below.',true);return}}drawCatalog()}catch(e){say(e.message,true)}}
+ let masterNavigationReplacing=false;
+ async function init(){
+  try{
+   const response=await fetch('./study-metrics.json',{cache:'no-cache'});if(!response.ok)throw Error('Mock catalog unavailable.');
+   const data=await response.json();series=data.masterSeries||{profiles:{},records:[]};
+   if(nativePaperId){
+    const matches=series.records.filter(r=>registryAPI?.masterPublicId(r)===nativePaperId);
+    if(matches.length===1)linkedPaper=matches[0].path;
+    else{drawCatalog();say('This full mock is not available. Browse the released papers below.',true);return}
+   }else if(alias){
+    const active=series.records.filter(r=>r.path===linkedPaper&&safePath(r.path)),archives=(series.archives||[]).filter(r=>r.archived===true&&r.path===linkedPaper&&safePath(r.path));
+    if(active.length===1&&!archives.length&&registryAPI?.masterPublicId(active[0])){
+     const target=new URL(registryAPI.masterPublicHref(active[0]),document.baseURI);
+     const current=new URL(location.href);
+     for(const [key,value] of current.searchParams)if(key!=='paper'&&key!=='paper-id')target.searchParams.append(key,value);
+     target.hash=current.hash;
+     if(target.origin===current.origin&&target.href!==current.href){location.replace(target.href);masterNavigationReplacing=true;return}
+    }
+    if(active.length+archives.length!==1){linkedPaper=null;drawCatalog();say('This full mock version is not available. Browse the released papers below.',true);return}
+   }
+   drawCatalog()
+  }catch(e){say(e.message,true)}
+ }
  const releaseStartup=window.SarkariPeExams?.beginStartupWork?.();
- init().finally(()=>releaseStartup?.())
+ // Keep the old shell covered during a verified replacement. A fallback or
+ // thrown navigation error still follows the ordinary startup release path.
+ init().finally(()=>{if(!masterNavigationReplacing)releaseStartup?.()})
 })();

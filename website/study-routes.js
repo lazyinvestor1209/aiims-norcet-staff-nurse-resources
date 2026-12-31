@@ -115,6 +115,22 @@
     registerSourcePaths([path]);
     return '.'+route+tail;
   }
+  // Resolve only a generated, published route. Syntax alone does not prove
+  // that a native document exists (held/removed paths remain legacy errors).
+  function publishedLegacyDestination(input, manifest, baseUrl){
+    const url=new URL(input);
+    if(nativeNamespace(url.pathname)||!isReaderRoute(url.searchParams))return null;
+    if(url.searchParams.has(DOC)&&url.searchParams.getAll(DOC).length!==1)return null;
+    const source=sourceFromParams(url.searchParams), route=nativePath(source);
+    if(!route||manifest?.schema!==1||!manifest.routes||typeof manifest.routes!=='object'||
+       !Object.hasOwn(manifest.routes,route)||manifest.routes[route]!==source)return null;
+    const target=new URL('.'+route,baseUrl);
+    if(target.origin!==url.origin||nativeRoute(target.pathname)!==route)return null;
+    for(const [key,value] of url.searchParams)if(key!==DOC&&key!==STUDY)target.searchParams.append(key,value);
+    target.hash=url.hash;
+    return target;
+  }
+
   function registerSourcePaths(paths){
     const next=new Map();
     for(const path of paths){
@@ -147,7 +163,7 @@
     return doc?nativeSourceFromDocument(url,doc):sourceByRoute.get(route)||null;
   }
 
-  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,nativePath,nativeHref,nativeRoute,nativeNamespace,registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
+  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,publishedLegacyDestination,nativePath,nativeHref,nativeRoute,nativeNamespace,registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
   if (typeof module!=='undefined'&&module.exports) module.exports=api;
   else global.SarkariPeStudyRoutes=api;
 })(typeof window==='undefined'?globalThis:window);

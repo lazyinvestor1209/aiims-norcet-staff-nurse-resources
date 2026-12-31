@@ -24,7 +24,7 @@
  // from the existing question-level labels, paper number or learner score.
  const MOCK_LEVELS=Object.freeze({L1:'Very Easy',L2:'Easy',L3:'Moderate',L4:'Hard',L5:'Very Hard',L6:'Expert'});
  function mockDifficultyLevel(meta){
-  return meta&&typeof meta==='object'&&!Array.isArray(meta)&&meta.reviewed===true&&Object.hasOwn(MOCK_LEVELS,meta.level)&&['medium','high'].includes(meta.confidence)?meta.level:'pending';
+  return meta&&typeof meta==='object'&&!Array.isArray(meta)&&Object.keys(meta).sort().join('|')==='confidence|level|reviewed'&&meta.reviewed===true&&Object.hasOwn(MOCK_LEVELS,meta.level)&&['medium','high'].includes(meta.confidence)?meta.level:'pending';
  }
  function mockDifficultyLabel(level){return Object.hasOwn(MOCK_LEVELS,level)?level+' '+MOCK_LEVELS[level]:'Difficulty review pending'}
  function mockDifficultyBadge(meta){
@@ -39,6 +39,17 @@
    bar.setAttribute('x',String(.6+i*2.5));bar.setAttribute('y',String(15-height));bar.setAttribute('width','1.8');bar.setAttribute('height',String(height));bar.setAttribute('rx','.45');bar.setAttribute('class',i<filled?'mock-difficulty-bar mock-difficulty-filled':'mock-difficulty-bar');svg.append(bar);
   }
   badge.append(svg,node('span',mockDifficultyLabel(level)));return badge;
+ }
+ // A source version or simulation profile mismatch must never inherit a
+ // current editorial level when reviewing a previously saved result.
+ function mockDifficultyForMasterResult(record,row,old=false){
+  return !old&&record&&row&&typeof record.signature==='string'&&/^[a-f0-9]+-\d+$/.test(record.signature)&&record.signature===row.signature&&mockDifficultyLevel(record.mockDifficulty)!=='pending'?record.mockDifficulty:null;
+ }
+ function mockDifficultyForSSCResult(data,m,profile,attempt){
+  if(!m||!data||!Array.isArray(data.questions)||!profile||!attempt||attempt.mockId!==m.id||attempt.mockVersion!==m.version||attempt.profileId!==m.profileId||profile.id!==m.profileId||!attempt.profileSnapshot||JSON.stringify(attempt.profileSnapshot)!==JSON.stringify(profile)||!Array.isArray(m.questionIds)||!Array.isArray(attempt.questionOrder)||m.questionIds.length!==attempt.questionOrder.length||mockDifficultyLevel(m.mockDifficulty)==='pending')return null;
+  const current=new Map(data.questions.map(q=>[q.id,q]));
+  const exact=attempt.questionOrder.every((old,i)=>{const q=current.get(m.questionIds[i]);return q&&q.id===old.id&&q.text===old.text&&q.answer===old.answer&&q.rationale===old.rationale&&q.difficulty===old.difficulty&&q.chapterId===old.chapterId&&q.topicId===old.topicId&&JSON.stringify(q.options)===JSON.stringify(old.options)&&JSON.stringify(q.source)===JSON.stringify(old.source)});
+  return exact?m.mockDifficulty:null;
  }
  function mockDifficultyMatches(record,level){return level==='all'||mockDifficultyLevel(record?.mockDifficulty)===level}
  function mockDifficultyFilter(records,onChange){
@@ -274,5 +285,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
 })();

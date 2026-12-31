@@ -25,7 +25,7 @@ function composePublic(raw,{validate,profiles,catalogCounts,bytes,sha256,mockDif
   if(pending.length)refs.push(shard(pending));return refs;
  }
  const chapters=data.chapters.map(ch=>{const rows=groups.get(ch.id);return {...ch,practiceCount:rows.length,topics:ch.topics.map(t=>({...t,practiceCount:rows.filter(q=>q.topicId===t.id).length})),practiceIds:rows.map(q=>q.id),practiceShards:pack(rows)}});
- const mocks=data.mocks.map(m=>{const profile=profiles.find(p=>p.id===m.profileId);let offset=0;const sections=profile.subjects.map((subject,i)=>{const rows=m.questionIds.slice(offset,offset+profile.counts[i]).map(id=>byId.get(id));offset+=rows.length;return {subject,...shard(rows)}});return {...m,sections,...(mockDifficulty.has(m.id)?{mockDifficulty:mockDifficulty.get(m.id)}:{})}});
+ const mocks=data.mocks.map(m=>{need(!Object.hasOwn(m,'mockDifficulty'),'Canonical SSC source cannot supply an unverified whole-mock difficulty');const profile=profiles.find(p=>p.id===m.profileId);let offset=0;const sections=profile.subjects.map((subject,i)=>{const rows=m.questionIds.slice(offset,offset+profile.counts[i]).map(id=>byId.get(id));offset+=rows.length;return {subject,...shard(rows)}});return {...m,sections,...(mockDifficulty.has(m.id)?{mockDifficulty:mockDifficulty.get(m.id)}:{})}});
  const manifest={schema:2,exam:'ssc',catalogSha256:sha256(raw),questionCount:counts.total,practiceQuestionCount:counts.practice,mockQuestionCount:counts.mock,chapters,mocks};
  return {manifest:json(manifest),files};
 }

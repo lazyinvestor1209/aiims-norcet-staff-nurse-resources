@@ -280,7 +280,7 @@ const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewed
 // Exact reviewed whole-mock difficulty is additive metadata only. Existing
 // item difficulty histograms, grading identities and question counts stay intact.
 const difficultyRecords=[...chapters.flatMap(c=>c.records),...historicalRecords,...masterSeries.records,...masterSeries.archives];
-const reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest});
+const reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest,profiles:masterSeries.profiles});
 console.log('NURSING WHOLE-MOCK DIFFICULTY:',reviewedMockCount,'reviewed;',difficultyRecords.filter(r=>r.category==='mock').length-reviewedMockCount,'pending');
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){

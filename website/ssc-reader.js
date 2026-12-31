@@ -99,17 +99,9 @@ function mountMock(host,data,mockId,storage,options={}){
   }
   renderResult(score)
  }
- // Results use a rating only if the actual stored attempt still matches
- // this exact reviewed mock version, not an unrelated current paper.
- function attemptMockDifficulty(){
-  if(!m||!data||attempt.mockId!==m.id||attempt.mockVersion!==m.version||m.questionIds.length!==attempt.questionOrder.length)return null;
-  const current=new Map(data.questions.map(q=>[q.id,q]));
-  const exact=attempt.questionOrder.every((old,i)=>{const q=current.get(m.questionIds[i]);return q&&q.id===old.id&&q.text===old.text&&q.answer===old.answer&&q.rationale===old.rationale&&q.difficulty===old.difficulty&&q.chapterId===old.chapterId&&q.topicId===old.topicId&&JSON.stringify(q.options)===JSON.stringify(old.options)&&JSON.stringify(q.source)===JSON.stringify(old.source)});
-  return exact?m.mockDifficulty??null:null;
- }
  function renderResult(score){
   const box=el('section','','ssc-mock-result exam-result-surface');box.id='ssc-mock-result';const p=profileFor(attempt),grouped=Boolean(p.timedWindows),combined=grouped&&attempt.mode==='flexible',maximum=p.counts.reduce((n,c,i)=>n+(!combined&&p.qualifying.includes(p.subjects[i])?0:c*p.mark),0);
-  const header=el('header','','ssc-mock-result-heading'),copy=el('div'),resultTitle=el('h2',attempt.mockTitle||attempt.title||m?.title||attempt.mockId);resultTitle.tabIndex=-1;copy.append(el('p','Test Completed','exam-result-kicker'),resultTitle,el('p',modeName(attempt)+' · '+formatDate(attempt.completedAt),'muted'));const difficulty=g.SarkariPeExamInstructions?.mockDifficultyBadge?.(attemptMockDifficulty());if(difficulty)copy.append(difficulty);header.append(copy,backLink());box.append(header);
+  const header=el('header','','ssc-mock-result-heading'),copy=el('div'),resultTitle=el('h2',attempt.mockTitle||attempt.title||m?.title||attempt.mockId);resultTitle.tabIndex=-1;copy.append(el('p','Test Completed','exam-result-kicker'),resultTitle,el('p',modeName(attempt)+' · '+formatDate(attempt.completedAt),'muted'));const ratingUI=g.SarkariPeExamInstructions,difficulty=ratingUI?.mockDifficultyBadge?.(ratingUI.mockDifficultyForSSCResult?.(data,m,profile,attempt)??null);if(difficulty)copy.append(difficulty);header.append(copy,backLink());box.append(header);
   const totals=el('div','','ssc-mock-result-grid');
   const metric=(label,value,kind='')=>{const item=el('div','','ssc-mock-metric '+kind);item.append(el('span',label),el('strong',String(value)));return item};
   const right=score.right??score.sections.reduce((n,x)=>n+x.right,0),wrong=score.wrong??score.sections.reduce((n,x)=>n+x.wrong,0),blank=score.blank??score.sections.reduce((n,x)=>n+x.blank,0),elapsed=score.elapsedMs??attempt.elapsedMs??Math.max(0,attempt.completedAt-attempt.startedAt);

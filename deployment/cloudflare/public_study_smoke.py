@@ -174,18 +174,71 @@ def check_fresh_home_inventory(browser, base):
         page=context.new_page()
         page.goto(base+"/index.html?exam=nursing",wait_until="domcontentloaded")
         page.locator("#daily-study .daily-progress-label").wait_for(state="visible",timeout=30000)
+        # The Home shell can render its lightweight progress indicator before
+        # the fallback inventory completes; require the actual precise result
+        # within a bounded interval, rather than assuming same-task hydration.
+        page.wait_for_function("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length",timeout=30000)
+        page.locator("#daily-study [data-action-kind=quick]").wait_for(state="visible",timeout=30000)
         assert page.evaluate("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length")
+        expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
+        assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
+        assert not page.locator("#workspace-startup").count()
     # Real inventory keys must still drive returning learner revision.
     record=next(r for c in full["chapters"] for r in c["records"] if r["scoreable"]>5 and r["category"]=="mcq")
     saved={"goal":50,"days":{},"outcomes":{},"banks":{record["path"]:{"questions":{record["questionKeys"][0]:{"right":False,"due":"2020-01-01"}},"total":record["scoreable"],"last":"2020-01-01"}}}
     with browser.new_context(viewport={"width":360,"height":800}) as context:
         context.route("**/*", lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
-        context.add_init_script("localStorage.setItem('nursing-routine-v1',"+json.dumps(json.dumps(saved))+");")
+        # Returning learners now use the same fast public-count projection.
+        # Deliberately hold the full inventory to verify startup and ensure
+        # no personalized recommendation is guessed from missing question keys.
+        routine_bytes=json.dumps(saved)
+        context.add_init_script("localStorage.setItem('nursing-routine-v1',"+json.dumps(routine_bytes)+");")
+        context.add_init_script("""(()=>{
+          const original=window.fetch.bind(window);let release;const hold=new Promise(r=>release=r);
+          window.__inventoryRequests=[];window.__releaseFullInventory=release;
+          window.fetch=(input,init)=>{
+            const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
+            if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$/.test(path))
+              window.__inventoryRequests.push({path,boot:document.documentElement.dataset.workspaceBoot||null,ready:document.readyState});
+            if(path.endsWith('/study-metrics.json'))return hold.then(()=>original(input,init));
+            return original(input,init);
+          };
+        })()""")
         page=context.new_page()
         page.goto(base+"/index.html?exam=nursing",wait_until="domcontentloaded")
-        page.locator("#daily-study [data-action-kind=mistakes]").wait_for(state="visible",timeout=30000)
+        page.locator("#daily-study .daily-progress-label").wait_for(state="visible",timeout=30000)
+        page.get_by_text("Loading your personal practice recommendations…",exact=True).wait_for(state="visible",timeout=30000)
+        page.wait_for_function("window.__inventoryRequests.some(row=>row.path.endsWith('/study-metrics.json'))",timeout=30000)
+        assert not page.locator("#workspace-startup").count()
+        assert page.evaluate("studyInventory?.homeSummary===true")
+        requested=page.evaluate("window.__inventoryRequests")
+        summary_requests=[row for row in requested if row["path"].endswith("/study-home-metrics.json")]
+        full_requests=[row for row in requested if row["path"].endswith("/study-metrics.json")]
+        # A saved routine explicitly disables parser-time preloading. The
+        # summary is requested on demand while the workspace is still held.
+        assert page.evaluate("SarkariPeExams.earlyHomeInventory()===null")
+        assert len(summary_requests)==1 and summary_requests[0]["boot"] and summary_requests[0]["ready"] in ("interactive","complete"),requested
+        assert len(full_requests)==1 and not full_requests[0]["boot"],requested
+        assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
+        expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
+        assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
+        assert page.locator("#daily-study [data-action-kind]").count()==0
+        # Read-only Home hydration must preserve the exact saved learner record.
+        # Also reject any new attempt, score history, mark, or completion key.
+        learner_snapshot="""()=>Object.fromEntries(Object.keys(localStorage)
+          .filter(k=>/^(nursing-routine-v1$|nursing-attempt-v1:|nursing-test-history-v1:|nursing-marks-v1$|nursing-completion-v1$)/.test(k))
+          .map(k=>[k,localStorage.getItem(k)]))"""
+        assert page.evaluate(learner_snapshot)=={"nursing-routine-v1":routine_bytes}
+        page.evaluate("window.__releaseFullInventory()")
+        mistakes=page.locator("#daily-study [data-action-kind=mistakes]")
+        mistakes.wait_for(state="visible",timeout=30000)
         assert page.evaluate("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length")
-        assert page.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.endsWith('/study-home-metrics.json'))")
+        assert mistakes.count()==1 and "1 questions to try again" in mistakes.text_content()
+        assert mistakes.evaluate("""(el,path)=>{const url=new URL(el.href);return url.pathname===SarkariPeStudyRoutes.nativePath(path)&&url.searchParams.get('session')==='mistakes'}""",record["path"])
+        revision=page.locator("#daily-study [data-action-kind=revision]")
+        assert revision.count()==1 and "1 questions ready to revise across 1 topics" in revision.text_content()
+        assert revision.evaluate("""(el,path)=>{const url=new URL(el.href);return url.pathname===SarkariPeStudyRoutes.nativePath(path)&&url.searchParams.get('session')==='review'}""",record["path"])
+        assert page.evaluate(learner_snapshot)=={"nursing-routine-v1":routine_bytes}
     print("Fresh Home inventory: exact counts, no blocking full/catalog request, full challenge, summary failure and returning-learner revision passed.",flush=True)
 
 

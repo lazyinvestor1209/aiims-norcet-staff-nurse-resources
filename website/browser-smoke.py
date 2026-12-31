@@ -4890,6 +4890,64 @@ try:
             expect(native_page.locator("#catalog .public-study-card")).to_have_count(0)
             expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")
             no_overflow(native_page)
+            # Old mock bookmarks follow the exact current version to its
+            # native route; archived versions retain a clean, exact alias.
+            masters=native_inventory["masterSeries"]
+            active=next(r for r in masters["records"] if r["profile"]=="norcet-mains-practice" and r["number"]==4)
+            # Observe the previous document through the pending response
+            # without locator/evaluate calls that themselves await navigation.
+            native_page.add_init_script("""(()=>{
+          const url=new URL(location.href);
+          if(!url.searchParams.has('paper'))return;
+          const key='fixture-redirect-cover-master';
+          let seen=false,lost=false;
+          const inspect=()=>{
+            const cover=document.getElementById('workspace-startup');
+            const pending=document.documentElement?.dataset.workspaceBoot==='pending';
+            if(seen&&(!cover||!pending))lost=true;
+            if(cover&&pending){
+              const rect=cover.getBoundingClientRect(),css=getComputedStyle(cover);
+              if(rect.width>0&&rect.height>0&&css.display!=='none'&&css.visibility!=='hidden')seen=true;
+            }
+            return Boolean(cover&&pending);
+          };
+          const observer=new MutationObserver(inspect);
+          observer.observe(document,{subtree:true,childList:true,attributes:true,attributeFilter:['data-workspace-boot']});
+          const interval=setInterval(inspect,50);
+          addEventListener('pagehide',()=>{
+            const atHide=inspect(),p=new URL(location.href).searchParams;
+            clearInterval(interval);observer.disconnect();
+            sessionStorage.setItem(key,JSON.stringify({seen,lost,atHide,clean:!p.has('paper')&&p.get('paper-id')==='mains-004-v2',path:location.pathname}));
+          },{once:true});
+        })()""")
+            held_mock=[]
+            def hold_mock(route):
+                if route.request.is_navigation_request():held_mock.append(route)
+                else:route.continue_()
+            mock_destination="**/norcet/mock-tests/mock-004/**"
+            native_page.route(mock_destination,hold_mock)
+            with native_page.expect_request(lambda r:urlsplit(r.url).path=="/norcet/mock-tests/mock-004/" and r.is_navigation_request(),timeout=30000):
+                native_page.goto(base+"master-series.html?"+urlencode([("paper",active["path"]),("extra","first"),("extra","second")])+"#main",wait_until="domcontentloaded")
+            native_page.wait_for_timeout(500)
+            assert len(held_mock)==1
+            held_mock.pop().continue_()
+            native_page.unroute(mock_destination,hold_mock)
+            native_page.wait_for_url("**/norcet/mock-tests/mock-004/**",timeout=30000)
+            expect(native_page.locator('#catalog [data-paper="'+active["path"]+'"]')).to_be_visible()
+            expect(native_page.locator("#workspace-startup")).to_have_count(0)
+            cover=native_page.evaluate("JSON.parse(sessionStorage.getItem('fixture-redirect-cover-master'))")
+            assert cover=={"seen":True,"lost":False,"atHide":True,"clean":True,"path":"/master-series.html"},cover
+            assert ".md" not in native_page.url and "paper=" not in native_page.url
+            assert urlsplit(native_page.url).fragment=="main" and "extra=first&extra=second" in native_page.url
+            archived=next(r for r in masters["archives"] if r["archived"] and r["number"]==4)
+            native_page.goto(base+"master-series.html?"+urlencode({"paper":archived["path"]}),wait_until="domcontentloaded")
+            archived_card=native_page.locator('#catalog [data-paper="'+archived["path"]+'"][data-archived]')
+            expect(archived_card).to_be_visible(timeout=30000)
+            assert ".md" not in native_page.url and "paper-id=" in native_page.url
+            assert native_page.evaluate("p=>SarkariPeExams.masterAliasSource(new URL(location.href).searchParams.get('paper-id'))===p",archived["path"])
+            native_page.reload(wait_until="domcontentloaded")
+            expect(archived_card).to_be_visible(timeout=30000)
+            assert native_page.evaluate("Object.keys(localStorage).every(k=>!k.startsWith('nursing-master-series-v1:'))")
             native_page.goto(base+"master-series.html",wait_until="domcontentloaded")
             expect(native_page.locator(".rank-preview")).to_have_count(0)
             native_ctx.close()

@@ -120,7 +120,7 @@ test('six independent mock difficulty levels use six accessible ascending bars; 
   assert.deepEqual(svg.children.map(r=>Number(r.attrs.height)),[3,5,7,9,11,13]);
   const frame=api.seriesCard({title:'Mock',mockDifficulty:meta});assert.equal(frame.card.dataset.mockDifficulty,level);
  }
- for(const invalid of [undefined,null,{level:'L3'}, {reviewed:true,level:'L7',confidence:'medium'},{reviewed:true,level:'L3',confidence:'low'},{reviewed:false,level:'L6',confidence:'high'},{difficulty:'medium'}]){
+ for(const invalid of [undefined,null,{level:'L3'}, {reviewed:true,level:'L7',confidence:'medium'},{reviewed:true,level:'L3',confidence:'low'},{reviewed:false,level:'L6',confidence:'high'},{reviewed:true,level:'L1',confidence:'medium',unexpected:true},{difficulty:'medium'}]){
   const badge=api.mockDifficultyBadge(invalid);assert.equal(badge.dataset.mockDifficulty,'pending');assert.equal(badge.children[1].textContent,'Difficulty review pending');
   assert.equal(badge.children[0].children.filter(r=>r.attrs.class.includes('mock-difficulty-filled')).length,0);
  }
@@ -130,4 +130,20 @@ test('six independent mock difficulty levels use six accessible ascending bars; 
  assert.equal(select.children.length,8);assert.equal(status.textContent,'3 of 3 mock tests');
  select.value='L3';select.listeners.change();assert.equal(selected,'L3');assert.equal(status.textContent,'2 of 3 mock tests');
  select.value='pending';select.listeners.change();assert.equal(status.textContent,'1 of 3 mock tests');assert.equal(rows.filter(r=>api.mockDifficultyMatches(r,'pending')).length,1);
+});
+
+test('saved results never inherit current mock difficulty from a different source or exam profile',()=>{
+ const {api}=fixture(),rating={reviewed:true,level:'L3',confidence:'medium'},record={signature:'6071eb07-160',mockDifficulty:rating};
+ assert.equal(api.mockDifficultyForMasterResult(record,{signature:record.signature}),rating);
+ assert.equal(api.mockDifficultyForMasterResult(record,{signature:record.signature},true),null);
+ assert.equal(api.mockDifficultyForMasterResult(record,{signature:'00000000-160'}),null);
+ assert.equal(api.mockDifficultyForMasterResult(record,{}),null);
+ const profile={id:'cgl-fixture',questions:1,minutes:60,mins:[60],mark:2,penalty:.5},mock={id:'fixture',version:1,profileId:profile.id,questionIds:['q1'],mockDifficulty:rating};
+ const q={id:'q1',text:'Fixture',answer:0,rationale:'Fixture explanation',difficulty:'easy',chapterId:'fixture',topicId:'fixture',options:['a','b','c','d'],source:{kind:'fixture'}},data={questions:[q]};
+ const attempt={mockId:mock.id,mockVersion:1,profileId:profile.id,profileSnapshot:JSON.parse(JSON.stringify(profile)),questionOrder:[JSON.parse(JSON.stringify(q))]};
+ const prior=JSON.stringify(attempt);assert.equal(api.mockDifficultyForSSCResult(data,mock,profile,attempt),rating);assert.equal(JSON.stringify(attempt),prior);
+ for(const mutate of [a=>delete a.profileSnapshot,a=>a.profileSnapshot.minutes=59,a=>a.profileSnapshot.mins=[59],a=>a.profileSnapshot.penalty=.25,a=>a.profileId='another',a=>a.mockVersion=2,a=>a.questionOrder[0].options.reverse(),a=>a.questionOrder[0].rationale='altered']){
+  const stale=JSON.parse(prior);mutate(stale);const before=JSON.stringify(stale);
+  assert.equal(api.mockDifficultyForSSCResult(data,mock,profile,stale),null);assert.equal(JSON.stringify(stale),before);
+ }
 });

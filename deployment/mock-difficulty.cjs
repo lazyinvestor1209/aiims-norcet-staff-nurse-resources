@@ -59,20 +59,42 @@ function checkMix(review,rows,difficulty){
  assert.deepEqual(mix,review.evidence.itemMix,'Whole-mock review item mix mismatch');
 }
 const publicLevel=r=>Object.freeze({reviewed:true,level:r.level,confidence:r.confidence});
-function applyNursingReviews(root,records,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests={},archiveManifest={}}={}){
+// Existing master review cohorts (v1+) explicitly cover NORCET Mains at
+// this exact official-profile simulation. Changed timing or marking voids
+// the editorial level, even when the raw question source is unchanged.
+// A future different reviewed stage requires its own explicit profile pin.
+const REVIEWED_NURSING_MASTER=Object.freeze({id:'norcet-mains-practice',questions:160,nursing:160,general:0,minutes:180,sections:4,sectionQuestions:40,sectionMinutes:45,correctMarks:1,penalty:1/3});
+function verifyNursingMasterProfile(record,profiles){
+ assert.equal(record.profile,REVIEWED_NURSING_MASTER.id,'Reviewed Nursing profile ID changed');
+ const profile=profiles[record.profile];assert(profile,'Reviewed Nursing profile missing');
+ const {id,questions,nursing,general,minutes,sections,sectionQuestions,sectionMinutes,penalty}=profile;
+ assert.deepEqual({id,questions,nursing,general,minutes,sections,sectionQuestions,sectionMinutes,correctMarks:profile.correctMarks??1,penalty},REVIEWED_NURSING_MASTER,'Reviewed Nursing master profile changed');
+}
+function applyNursingReviews(root,records,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests={},archiveManifest={},profiles={}}={}){
+ // Fresh build records must not inherit a rating from an earlier invocation.
+ for(const record of records)if(record&&Object.hasOwn(record,'mockDifficulty'))delete record.mockDifficulty;
  const byPath=new Map(records.filter(x=>x?.category==='mock').map(x=>[x.path,x]));
  for(const r of loadReviews(root).filter(x=>x.family==='nursing')){try{
   const record=byPath.get(r.sourceId);
   assert(record&&r.sourceId===r.sourcePath&&/^(?:Mock-Tests\/[^/]+|Chapters\/[^/]+\/(?:Mock-Tests|MCQs)\/[^/]+)\.md$/.test(r.sourcePath)&&r.sourceFiles.length===1,'Review does not bind an exact released Nursing mock');
-  if(r.sourcePath.startsWith('Mock-Tests/'))assert.equal(r.sourceDigest,record.archived===true?archiveManifest[record.path]?.digest:activeDigests[record.path],'Reviewed Nursing release/archive digest mismatch');
+  if(r.sourcePath.startsWith('Mock-Tests/')){assert.equal(r.sourceDigest,record.archived===true?archiveManifest[record.path]?.digest:activeDigests[record.path],'Reviewed Nursing release/archive digest mismatch');verifyNursingMasterProfile(record,profiles)}
   const raw=verifiedSource(root,r.sourceFiles[0]).toString('utf8'),bank=parseBank(raw);
   assert.equal(record.scoreable,r.evidence.items);assert.equal(record.slots,record.scoreable);
   assert.equal(bank.total,record.scoreable);assert.equal(bank.rejected.length,0);
   assert.equal(countSlots(raw),record.slots);assert.equal(bankSignature(bank.items),record.signature);
   checkMix(r,bank.items,questionDifficulty);record.mockDifficulty=publicLevel(r);
- }catch(error){console.warn('Mock difficulty review pending (Nursing): '+r.sourceId+' · '+error.message);}}
+ }catch(error){console.warn('Mock difficulty review pending (Nursing): '+r.sourceId+' · '+String(error.message).split('\n')[0].slice(0,160));}}
  return records.filter(r=>r.mockDifficulty?.reviewed===true).length;
 }
+// Exact reviewed SSC time/marking profiles; the manifest pins overall
+// timing, but sectional timing may otherwise change in the runtime registry.
+// A new profile/stage requires explicit review before publishing its level.
+const REVIEWED_SSC_PROFILES=Object.freeze({
+  "cgl-2026-tier1": "9aea69d15ba60b15501b7885f1ece4ec9a4360e54ba656adb8df2f376060e620",
+  "chsl-2026-tier1": "b7a6a634cd9b7dc080aa922043db089b3ba6290e199860c5b86de7c3637210b8",
+  "mts-2025-cbe": "1834d70cef41f0049d57a9ebdc26bdd6be89da49ce2f701f369f0f30f8e58bad",
+  "cpo-2026-paper1": "0afefd4e002f58e4e36128168aa66704517144f1aa786e1784f83f78633bfc13"
+});
 function sscReviewLevels(root,data,profiles){
  const output=new Map,mocks=new Map(data.mocks.map(m=>[m.id,m])),questions=new Map(data.questions.map(q=>[q.id,q]));
  const reviews=loadReviews(root).filter(x=>x.family==='ssc');if(!reviews.length)return output;
@@ -82,19 +104,32 @@ function sscReviewLevels(root,data,profiles){
  for(const r of reviews){try{
   const mock=mocks.get(r.sourceId),profile=mock&&profiles.find(p=>p.id===mock.profileId);
   assert(mock&&profile&&/^[a-z0-9][a-z0-9-]{0,95}$/.test(r.sourceId),'Review does not bind an exact released SSC mock');
+  assert.equal(digest(Buffer.from(JSON.stringify(profile),'utf8')),REVIEWED_SSC_PROFILES[mock.profileId],'Reviewed SSC timed profile changed or not yet pinned');
   const prefix='content/ssc/mocks/'+r.sourceId+'/',expected=[prefix+'manifest.json',...profile.subjects.map(s=>prefix+s+'.json')];
   assert.deepEqual(r.sourceFiles.map(f=>f.path),expected,'Reviewed SSC manifest/ordered section pins mismatch');
-  const rows=[];
+  const rows=[],sectionMembership=[];
   for(const [i,ref] of r.sourceFiles.entries()){
    const rel=ref.path.slice('content/ssc/'.length),matches=(i===0?index.mockManifests:index.questionBatches).filter(x=>x.path===rel);
    assert.equal(matches.length,1);assert.equal(matches[0].sha256,ref.sha256,'SSC source index pin mismatch');
    const value=JSON.parse(verifiedSource(root,ref).toString('utf8'));
    if(i===0){assert.equal(matches[0].count,1);assert.deepEqual(value,mock,'Reviewed SSC manifest changed');}
-   else{assert(Array.isArray(value)&&value.length===profile.counts[i-1]&&matches[0].count===value.length,'Reviewed SSC section count mismatch');for(const q of value){assert(q.mockId===mock.id&&q.purpose==='mock');assert.deepEqual(q,questions.get(q.id),'Reviewed SSC question changed');rows.push(q)}}
+   else{assert(Array.isArray(value)&&value.length===profile.counts[i-1]&&matches[0].count===value.length,'Reviewed SSC section count mismatch');const ids=new Set(value.map(q=>q.id));assert.equal(ids.size,value.length,'Reviewed SSC duplicate section IDs');sectionMembership.push(ids);for(const q of value){assert(q.mockId===mock.id&&q.purpose==='mock');assert.deepEqual(q,questions.get(q.id),'Reviewed SSC question changed');rows.push(q)}}
   }
-  assert.deepEqual(rows.map(q=>q.id),mock.questionIds,'Reviewed SSC ordered membership mismatch');
-  checkMix(r,rows,q=>q.difficulty);output.set(mock.id,publicLevel(r));
- }catch(error){console.warn('Mock difficulty review pending (SSC): '+r.sourceId+' · '+error.message);}}
+  const byId=new Map(rows.map(q=>[q.id,q]));
+  assert.equal(byId.size,rows.length,'Reviewed SSC duplicate source IDs');
+  assert.equal(mock.questionIds.length,rows.length,'Reviewed SSC manifest count mismatch');
+  assert.equal(new Set(mock.questionIds).size,rows.length,'Reviewed SSC duplicate manifest IDs');
+  // The exact pinned manifest is the authoritative presentation order. Some
+  // authored batches are stored in ID order instead of within-section order.
+  let offset=0;
+  for(const [i,ids] of sectionMembership.entries()){
+   const ordered=mock.questionIds.slice(offset,offset+profile.counts[i]);
+   assert.equal(ordered.length,ids.size);assert(ordered.every(id=>ids.has(id)),'Reviewed SSC ordered section membership mismatch');
+   offset+=ordered.length;
+  }
+  assert.equal(offset,rows.length);
+  checkMix(r,mock.questionIds.map(id=>byId.get(id)),q=>q.difficulty);output.set(mock.id,publicLevel(r));
+ }catch(error){console.warn('Mock difficulty review pending (SSC): '+r.sourceId+' · '+String(error.message).split('\n')[0].slice(0,160));}}
  return output;
 }
 module.exports={validateReviews,loadReviews,applyNursingReviews,sscReviewLevels};
