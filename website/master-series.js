@@ -88,7 +88,7 @@
  }
  function returnToList({save=true,fromHistory=false,canonical=true,redraw=true}={}){
   if(save&&!saveForCatalog()){if(fromHistory)reserveMockNav();return}
-  cancelOpening();mockNavClosing=true;
+  cancelOpening();window.SarkariPeExamInstructions?.dismissAction?.(exam);window.SarkariPeExamInstructions?.dismissAction?.(results);mockNavClosing=true;
   if(mockPreview?.open)mockPreview.close();
   mockPreview=null;mockNavClosing=false;
   const needsDraw=redraw||!exam.hidden||!results.hidden||catalog.hidden;

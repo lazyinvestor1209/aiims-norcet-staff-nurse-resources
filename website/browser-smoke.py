@@ -5010,6 +5010,14 @@ try:
             nav_card.get_by_role("button",name="Resume timed attempt",exact=True).click()
             expect(nav_page.locator("input[name=answer][value=A]")).to_be_checked(timeout=30000)
             expect(nav_page.get_by_role("button",name="Remove Review Mark")).to_be_visible()
+            # Back while the submit confirmation is open must close it without submitting.
+            nav_page.get_by_role("button",name="Submit Test",exact=True).click()
+            expect(nav_page.locator("dialog.exam-action-dialog[open]")).to_be_visible()
+            nav_page.go_back(wait_until="domcontentloaded")
+            expect(nav_card).to_be_visible()
+            expect(nav_page.locator("dialog.exam-action-dialog[open]")).to_have_count(0)
+            nav_card.get_by_role("button",name="Resume timed attempt",exact=True).click()
+            expect(nav_page.locator("input[name=answer][value=A]")).to_be_checked(timeout=30000)
             submit_full_mock(nav_page)
             expect(nav_page.locator("#results")).to_be_visible()
             saved_storage=nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")
@@ -5031,6 +5039,21 @@ try:
             nav_page.wait_for_url("**/norcet/mock-tests/")
             expect(nav_card).to_be_visible(timeout=30000)
             assert nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")==saved_storage
+            nav_card.get_by_role("button",name="Open Mock Test",exact=True).click()
+            acknowledge_exam_instructions(nav_page,expected_mode="Flexible practice")
+            expect(nav_page.locator("#exam .question")).to_be_visible(timeout=30000)
+            nav_page.get_by_role("button",name="Pause Timer",exact=True).click()
+            expect(nav_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+            pause_key="nursing-master-series-v1:flex:active:"+nav_rec["path"]
+            paused=nav_page.evaluate("k=>localStorage.getItem(k)",pause_key)
+            nav_page.go_back(wait_until="domcontentloaded")
+            expect(nav_card.get_by_role("button",name="Resume paused practice",exact=True)).to_be_visible()
+            assert nav_page.evaluate("k=>localStorage.getItem(k)",pause_key)==paused
+            nav_card.get_by_role("button",name="Resume paused practice",exact=True).click()
+            expect(nav_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+            nav_page.get_by_role("button",name="Save and Leave",exact=True).click()
+            expect(nav_card.get_by_role("button",name="Resume paused practice",exact=True)).to_be_visible()
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/"
         finally:
             nav_ctx.close()
         print("Native NORCET mock list history, cancelled loading, saved attempt and result return verified.",flush=True)
