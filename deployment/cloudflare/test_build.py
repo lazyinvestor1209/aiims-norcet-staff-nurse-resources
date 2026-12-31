@@ -212,7 +212,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.9-native-norcet-and-ssc",
+                for ref in ("exam-registry.js?v=2-clean-legacy-routes",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -356,6 +356,8 @@ boot(serving,'/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origi
 boot(serving,'/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
+boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FMCQs%2FBank.md','nursing',origin+'/nursing/nursing-foundations/',true,false);
+boot(serving,'/?doc=Chapters%2FUnknown%2FMCQs%2FBank.md','nursing',origin+'/study-directory',true,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01&attempt=private-attempt','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 }
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev']) {
@@ -397,6 +399,12 @@ assert.equal(E.masterPublicId(active),'mock-004');
 assert.equal(E.masterPublicHref(active),'./norcet/mock-tests/mock-004/');
 assert.equal(E.masterPublicId({...active,path:'Mock-Tests/NORCET-Mains-Test-Series-004-160.md'}),'mock-004');
 assert.equal(E.masterPublicId({...active,archived:true}),null);
+assert.equal(E.masterPathAlias(active.path),'mains-004-v2');
+assert.equal(E.masterAliasSource('mains-004-v2'),active.path);
+assert.equal(E.masterAliasSource('mains-004-v1'),'Mock-Tests/NORCET-Mains-Test-Series-004-160.md');
+assert.notEqual(E.masterPathAlias(active.path),E.masterPathAlias('Mock-Tests/NORCET-Mains-Test-Series-004-160.md'));
+assert.equal(E.masterAliasSource('prelims-001-v1'),'Mock-Tests/NORCET-12-Staff-Nurse-Test-Series-001-100.md');
+for(const bad of ['../private.md','mains-004-v01','mains-004-v1.md','mains-004-v100','unavailable'])assert.equal(E.masterAliasSource(bad),null);
 assert.equal(E.masterPublicId({...active,number:5}),null);
 assert.equal(E.masterPublicId({...active,path:'../private.md'}),null);
 assert.equal(E.resolve(new URL('/norcet/mock-tests/mock-000/',origin),'ssc').native,undefined);
