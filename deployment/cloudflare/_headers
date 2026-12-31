@@ -15,6 +15,10 @@
   Cache-Control: no-cache
 /site-catalog.json
   Cache-Control: no-cache
+/railway-manifest.json
+  Cache-Control: no-cache
+/railway-catalog.json
+  Cache-Control: no-cache
 
 # These three exact verified public hosts serve the same site. Their public
 # pages point to www.justmockai.com with canonical annotations. Preview hosts

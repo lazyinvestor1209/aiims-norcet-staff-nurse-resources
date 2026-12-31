@@ -1761,6 +1761,74 @@ def expand_folders(page, kind="metric", only=None):
                 group.locator(":scope > summary").click()
     return card
 
+def verify_railway_native_mock(browser):
+    data=json.loads((site/"railway-catalog.json").read_bytes())
+    mock=data["mocks"][0]
+    questions={q["id"]:q for q in data["questions"]}
+    q1,q2=(questions[i] for i in mock["questionIds"][:2])
+    route=base+"railway/mock-tests/"+mock["id"]+"/"
+    for width,height in [(1440,900),(390,844),(320,720)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
+            p=context.new_page()
+            p.goto(route+"result/",wait_until="domcontentloaded")
+            expect(p.get_by_text("No matching completed result is saved on this device.",exact=False)).to_be_visible(timeout=30000)
+            assert p.evaluate("localStorage.getItem('justmockai-exam:railway:attempts:v1')") is None
+            p.goto(base+"exams.html?exam=railway&mocks=1",wait_until="domcontentloaded")
+            expect(p.get_by_role("heading",name="Railway test series",exact=True)).to_be_visible(timeout=30000)
+            assert p.url==base+"railway/mock-tests/"
+            p.goto(route,wait_until="domcontentloaded")
+            p.evaluate("""()=>{localStorage.setItem('nursing-last','fixture nursing');localStorage.setItem('sarkaripe-exam:ssc:attempts:v1','fixture ssc')}""")
+            open_test=p.get_by_role("button",name="Open Mock Test",exact=True)
+            expect(open_test).to_be_disabled(timeout=30000)
+            facts=p.locator(".ssc-mock-landing-facts")
+            expect(facts.locator("span")).to_have_count(4)
+            assert facts.evaluate("e=>getComputedStyle(e).display==='flex'&&parseFloat(getComputedStyle(e).gap)>=6")
+            assert p.get_by_role("combobox",name="Question language").bounding_box()["height"]>=44
+            no_overflow(p)
+            p.get_by_role("combobox",name="Question language").select_option("bilingual_en_hi")
+            expect(open_test).to_be_enabled()
+            open_test.click()
+            acknowledge_exam_instructions(p,expected_mode="Strict exam simulation")
+            expect(p.locator(".ssc-mock-number")).to_have_count(100)
+            assert p.locator(".ssc-mock-layout").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.locator(".ssc-mock-palette").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.locator(".ssc-practice-options").evaluate("e=>getComputedStyle(e).display==='grid'")
+            no_overflow(p)
+            expect(p.locator("#ssc-mock-section-timer")).to_have_count(0)
+            expect(p.locator(".ssc-mock-stem")).to_contain_text(q1["text"])
+            expect(p.locator(".ssc-mock-stem")).to_contain_text(q1["translations"]["hi"]["text"])
+            p.locator("input[name=ssc-mock-choice]").nth(q1["answer"]).check()
+            p.get_by_role("combobox",name="Question language").select_option("hi")
+            expect(p.locator(".ssc-mock-stem")).to_have_text(q1["translations"]["hi"]["text"])
+            expect(p.locator("input[name=ssc-mock-choice]").nth(q1["answer"])).to_be_checked()
+            p.get_by_role("button",name="Next Question",exact=True).click()
+            p.locator("input[name=ssc-mock-choice]").nth((q2["answer"]+1)%4).check()
+            submit_full_mock(p)
+            expect(p.locator("#ssc-mock-result")).to_be_visible(timeout=30000)
+            expect(p.locator("#ssc-mock-result")).to_have_attribute("data-right","1")
+            expect(p.locator("#ssc-mock-result")).to_have_attribute("data-wrong","1")
+            expect(p.locator("#ssc-mock-result")).to_have_attribute("data-blank","98")
+            assert p.locator(".ssc-mock-result-grid").evaluate("e=>getComputedStyle(e).display==='grid'")
+            assert p.url==route+"result/"
+            assert p.evaluate("JSON.parse(localStorage.getItem('justmockai-exam:railway:attempts:v1'))[0].result.scoreThirds")==2
+            before=p.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            p.reload(wait_until="domcontentloaded")
+            expect(p.locator("#ssc-mock-result")).to_be_visible(timeout=30000)
+            assert p.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==before
+            p.get_by_role("combobox",name="Question language").select_option("en")
+            assert p.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==before
+            assert before["nursing-last"]=="fixture nursing" and before["sarkaripe-exam:ssc:attempts:v1"]=="fixture ssc"
+            no_overflow(p)
+            # Known published papers from Resume use their exact native result paths; private IDs never appear in URLs.
+            p.get_by_role("link",name="Back to Mock Series",exact=True).click()
+            p.goto(base+"exams.html?exam=railway&resume=1",wait_until="domcontentloaded")
+            entry=p.locator(".recent-card").filter(has_text="Completed mock result")
+            expect(entry).to_be_visible(timeout=30000)
+            expect(entry).to_have_attribute("href","./railway/mock-tests/"+mock["id"]+"/result/")
+            entry.click()
+            expect(p.locator("#ssc-mock-result")).to_be_visible(timeout=30000)
+            assert p.url==route+"result/"
+
 def verify_exam_switcher(browser):
     manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
     practice_chapters=[c for c in manifest['chapters'] if c['practiceCount']>0]
@@ -1788,29 +1856,37 @@ def verify_exam_switcher(browser):
             assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" questions"
             selector=page.get_by_role("combobox",name="Switch exam")
             assert selector.bounding_box()["width"] >= (90 if width<600 else 135),"Exam selector is too narrow"
-            expect(selector.locator("option")).to_have_text(["All exams","SSC","Nursing"])
-            expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2)
-            assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
-            for name in ("Open Nursing","Open SSC"):
+            expect(selector.locator("option")).to_have_text(["All exams","SSC","Railway","Nursing"])
+            expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(3)
+            assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","railway","nursing"]
+            for name in ("Open Nursing","Open SSC","Open Railway"):
                 action=page.get_by_role("link",name=__import__("re").compile("^"+name))
                 expect(action).to_be_visible()
                 assert action.bounding_box()["height"] >= 40
                 assert action.evaluate("a=>getComputedStyle(a,'::before').backgroundColor===getComputedStyle(a).getPropertyValue('--ds-action').trim()||getComputedStyle(a,'::before').backgroundColor!=='rgba(0, 0, 0, 0)'"),"Chooser CTA missing primary accent"
             expect(page.locator(".exam-chooser-grid .chapter[href]")).to_have_count(0)
             expect(page.locator(".exam-overview-stats")).to_have_count(0)
-            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(2)
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
             expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions")
-            # The Railway teaser selects the existing all-exam mock catalog, never a new indexable page.
-            railway_home=page.get_by_role("link",name="Railway · Group D coming soon ›")
-            expect(railway_home).to_be_visible()
-            railway_home.click()
-            expect(page.locator('.ts-filter[data-family="railway"]')).to_have_attribute("aria-pressed","true")
-            expect(page.locator('[data-upcoming-family="railway"]')).to_be_visible()
-            expect(page.locator(".ts-card")).to_have_count(0)
-            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
+            # Railway is a separate validated family; discovery must not create an attempt.
+            expect(page.get_by_role("link",name="Open Railway ›",exact=True)).to_be_visible()
+            expect(page.locator(".exam-family-count[data-family=railway]")).to_have_text("100 questions")
+            saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            selector.select_option("railway")
+            expect(page.locator("html")).to_have_attribute("data-exam","railway")
+            expect(page.get_by_role("heading",name="Railway preparation",exact=True)).to_be_visible()
+            expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
+            expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/")
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Mock series",exact=True).click()
+            expect(page.get_by_role("heading",name="Railway test series",exact=True)).to_be_visible()
+            expect(page.locator(".ts-card")).to_have_count(1)
+            expect(page.locator(".ts-card")).to_contain_text("90 min")
+            assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==dict(saved_before,**{"sarkaripe-exam-v1":"railway"})
+            page.get_by_role("combobox",name="Switch exam").select_option("all")
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1829,7 +1905,7 @@ def verify_exam_switcher(browser):
             expect(page.locator('[data-upcoming-family="railway"]')).to_contain_text("Coming soon")
             expect(page.locator('[data-upcoming-family="railway"] a,[data-upcoming-family="railway"] button')).to_have_count(0)
             expect(page.locator(".ts-heading")).to_contain_text("2027")
-            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing","Railway"])
+            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Railway","Nursing"])
             # A detached real catalog render exercises partial and completely unavailable inventories without modifying learner state.
             outage=page.evaluate("""()=>{
               const host=document.createElement('div'),api=window.SarkariPeTestCatalog;
@@ -1847,7 +1923,7 @@ def verify_exam_switcher(browser):
             assert outage["single"]=="Mock test inventory temporarily unavailable",outage
 
             families=page.locator(".ts-card .ts-family").all_text_contents()
-            assert families and families[0]=="SSC" and families[-1]=="Nursing" and families==sorted(families,key=lambda x:x!="SSC"), families
+            assert families and set(families)=={"SSC","Railway","Nursing"} and families==sorted(families,key=lambda x:{"SSC":0,"Railway":1,"Nursing":2}[x]), families
             expect(mains.locator("img.ts-family-image")).to_have_count(1)
             page.wait_for_function("""()=>[...document.querySelectorAll('.ts-card img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(mains.locator(".ts-fact strong").first).to_have_text(str(expected_mains))
@@ -1855,12 +1931,12 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-card[data-status=upcoming] .ts-open")).to_have_count(0)
             expect(page.locator(".ts-card[data-status=upcoming]")).to_have_count(0)
             expected_series=page.evaluate("""async()=>{const data=await (await fetch(\'./study-metrics.json\')).json();return new Set(data.masterSeries.records.map(r=>r.profile)).size}""")
-            expect(page.locator(".ts-result")).to_have_text(str(expected_series+expected_ssc_series)+" available series")
+            expect(page.locator(".ts-result")).to_have_text(str(expected_series+expected_ssc_series+1)+" available series")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Test-series catalog overflow"
             if width<600: assert mains.locator(".ts-open").bounding_box()["height"]>=44,"Catalog CTA target too small"
             page.get_by_role("button",name="Railway",exact=True).click()
-            expect(page.locator(".ts-card")).to_have_count(0)
-            expect(page.locator(".ts-result")).to_have_text("0 available series")
+            expect(page.locator(".ts-card")).to_have_count(1)
+            expect(page.locator(".ts-result")).to_have_text("1 available series")
             expect(page.locator('[data-upcoming-family="railway"]')).to_be_visible()
             expect(page.locator('[data-chapter-mocks]')).to_be_hidden()
             expect(page.locator("[data-upcoming-family]")).to_have_count(1)
@@ -3987,6 +4063,7 @@ try:
         verify_centered_route_data_gate(browser)
         verify_canonical_chapter_pyq(browser)
         verify_progress_filter_loading(browser)
+        verify_railway_native_mock(browser)
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
         verify_ssc_v2_network_and_offline(browser)

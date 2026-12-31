@@ -19,7 +19,7 @@ function validateReviews(data){
  const ids=new Set;
  for(const r of data.reviews){
   assert(exact(r,['family','sourceId','sourcePath','sourceDigest','sourceFiles','level','confidence','dimensions','weightedScore','evidence']),'Invalid whole-mock review fields');
-  assert(['nursing','ssc'].includes(r.family)&&text(r.sourceId,400)&&safePath(r.sourcePath)&&hex(r.sourceDigest)&&LEVELS.includes(r.level)&&['medium','high'].includes(r.confidence),'Invalid whole-mock review identity');
+  assert(['nursing','ssc','railway'].includes(r.family)&&text(r.sourceId,400)&&safePath(r.sourcePath)&&hex(r.sourceDigest)&&LEVELS.includes(r.level)&&['medium','high'].includes(r.confidence),'Invalid whole-mock review identity');
   assert(!ids.has(r.family+'|'+r.sourceId),'Duplicate whole-mock review');ids.add(r.family+'|'+r.sourceId);
   assert(Array.isArray(r.sourceFiles)&&r.sourceFiles.length>0&&r.sourceFiles.length<=16&&r.sourceFiles.every(f=>exact(f,['path','sha256'])&&safePath(f.path)&&hex(f.sha256))&&new Set(r.sourceFiles.map(f=>f.path)).size===r.sourceFiles.length,'Invalid reviewed file pins');
   assert.equal(r.sourceFiles[0].path,r.sourcePath);assert.equal(r.sourceFiles[0].sha256,r.sourceDigest);

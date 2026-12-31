@@ -3,7 +3,7 @@
  'use strict';
  const preferenceKey='sarkaripe-exam-v1';
  // Preparation labels only; no changes to exam profiles, IDs, question data or history.
- const cycleConfig=Object.freeze({"year":2027,"norcet":{"name":"NORCET 12","prelims":"2027-04-10","mains":"2027-04-30","calendar":"https://www.aiimsexams.ac.in/landingpage/key-dates","pattern":"NORCET-11 Stage II (2026)"},"ssc":{"names":{"cgl":"SSC CGL","chsl":"SSC CHSL","gd":"SSC GD","mts":"SSC MTS","cpo":"SSC CPO"},"calendar":"https://ssc.gov.in/for-candidates/examination-calendar"},"railway":{"name":"RRB Group D","availability":"coming-soon"},"reviewed":"2026-12-31"});
+ const cycleConfig=Object.freeze({"year":2027,"norcet":{"name":"NORCET 12","prelims":"2027-04-10","mains":"2027-04-30","calendar":"https://www.aiimsexams.ac.in/landingpage/key-dates","pattern":"NORCET-11 Stage II (2026)"},"ssc":{"names":{"cgl":"SSC CGL","chsl":"SSC CHSL","gd":"SSC GD","mts":"SSC MTS","cpo":"SSC CPO"},"calendar":"https://ssc.gov.in/for-candidates/examination-calendar"},"railway":{"name":"RRB Group D","availability":"published-previous-pattern"},"reviewed":"2026-12-31"});
  function preparationLabel(family,series=''){
   if(family==='nursing')return cycleConfig.norcet.name+' '+cycleConfig.year+' preparation';
   if(family==='railway')return cycleConfig.railway.name+' '+cycleConfig.year+' preparation';
@@ -18,10 +18,12 @@
  }
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
-  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'})
+  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'}),
+  Object.freeze({id:'railway',name:'Railway',subtitle:'RRB · Group D (Level 1)',adapter:'manifest',available:true,manifest:'./railway-manifest.json',storagePrefix:'justmockai-exam:railway:'})
  ]);
  // Presentation order is independent of learner history and default selection.
- const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>Number(idOf(b)==='ssc')-Number(idOf(a)==='ssc'));
+ const familyPriority=Object.freeze({ssc:0,railway:1,nursing:2});
+ const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>(familyPriority[idOf(a)]??99)-(familyPriority[idOf(b)]??99));
  const family=id=>families.find(f=>f.id===id)||null;
  const valid=id=>id==='all'||Boolean(family(id));
  const getPreference=()=>{try{const id=global.localStorage.getItem(preferenceKey);return valid(id)?id:'all'}catch{return 'all'}};
@@ -185,6 +187,7 @@
   const study=global.SarkariPeStudyRoutes;if(study?.nativeNamespace(url.pathname))return {id:'nursing',view:'reader',explicit:null,legacy:false,native:{view:'reader',path:study.nativeRoute(url.pathname),chapterOverview:study.isOverviewRoute?.(url.pathname)===true}};
   const nursingMock=nativeNorcetMock(url.pathname);
   if(nursingMock)return {id:'nursing',view:'mocks',explicit:null,legacy:false,native:nursingMock};
+  const railway=global.JustMockAIRailwayRoutes?.native(url.pathname);if(railway)return {id:'railway',view:railway.view,explicit:null,legacy:false,native:railway};
   const native=nativeSSC(url.pathname);if(native)return {id:'ssc',view:native.view,explicit:null,legacy:false,native};
   const p=url.searchParams,path=url.pathname,doc=global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc'),explicit=valid(p.get('exam'))?p.get('exam'):null;
   const master=/\/master-series(?:\.html)?\/?$/.test(path);
@@ -200,6 +203,8 @@
   if(!valid(id))id='all';
   if(!pages.includes(view))view='home';
   if(id==='nursing'&&view==='library'&&Object.keys(extra).every(k=>k==='q')){const q=typeof extra.q==='string'?extra.q.slice(0,150):'';return './nursing/'+(q?'?q='+encodeURIComponent(q):'')}
+  if(id==='railway'&&Object.keys(extra).length===0&&['home','mocks'].includes(view))return view==='home'?'./railway/':'./railway/mock-tests/';
+  if(id==='railway'&&view==='mocks'&&Object.keys(extra).every(k=>['series','mock','result'].includes(k))&&extra.series&&extra.mock){const path=global.JustMockAIRailwayRoutes?.paper(extra.series,extra.mock,extra.result===true);if(path)return path;}
   if(id==='ssc'&&view==='home'&&Object.keys(extra).length===0)return './ssc/';
   if(id==='ssc'&&view==='mocks'&&Object.keys(extra).length===0)return './ssc/mock-tests/';
   if(id==='ssc'&&view==='mocks'&&Object.keys(extra).every(k=>['series','mock','result'].includes(k))&&extra.series){const route=sscMockHref(extra.series,extra.mock??null,extra.result===true);if(route)return route;}
@@ -226,7 +231,7 @@
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
-  const pending=selection.id==='ssc'&&!family('ssc')?.available;
+  const pending=Boolean(family(selection.id)&&!family(selection.id).available);
   const privateView=privateViews.includes(selection.view);
   let canonical=new URL(selection.id==='nursing'?'/':'/exams',origin);
   const chapterLanding=selection.view==='reader'?overviewCanonical(global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc')):null;
@@ -235,21 +240,26 @@
   else if(selection.view==='reader'){canonical=new URL(readerLandingCanonical(global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc')),origin);}
   else{
    if(selection.id==='nursing'&&selection.view==='library')canonical=new URL('/nursing/',origin);
+   else if(selection.id==='railway'&&selection.view==='home')canonical=new URL('/railway/',origin);
+   else if(selection.id==='railway'&&selection.view==='mocks')canonical=new URL('/railway/mock-tests/',origin);
    else if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
    else if(selection.id==='ssc'&&selection.view==='mocks'&&!['series','mock','attempt'].some(key=>p.has(key)))canonical=new URL('/ssc/mock-tests/',origin);
    else {canonical.searchParams.set('exam',selection.id);if(selection.view!=='home'&&pages.includes(selection.view)&&!privateView)canonical.searchParams.set(selection.view,'1');}
   }
+  // An unpublished family is a filter/workspace, not a distinct search landing.
+  if(pending)canonical=new URL('/exams?exam=all',origin);
   let link=head.querySelector('link[rel="canonical"]');if(!link){link=d.createElement('link');link.rel='canonical';head.append(link);}link.href=canonical.href;
   let robots=head.querySelector('meta[name="robots"]');
-  if(selection.id==='ssc'||pending||privateView||privateReader||selection.view==='library'||selection.view==='mocks'){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+  if(selection.id==='railway'||selection.id==='ssc'||pending||privateView||privateReader||selection.view==='library'||selection.view==='mocks'){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
   const socialUrl=head.querySelector('meta[property="og:url"]');if(socialUrl)socialUrl.content=canonical.href;
   // The static public hub JSON-LD describes only that hub, not personal,
   // reader, test-session or provisional SSC routes sharing the HTML shell.
-  if(selection.view!=='home'||selection.id==='ssc'){
+  if(selection.view!=='home'||selection.id==='ssc'||pending){
    for(const tag of head.querySelectorAll('script[type="application/ld+json"]'))tag.remove();
   }
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
+  else if(desc&&selection.id==='railway')desc.content='Free Railway RRB Group D 2027 preparation using the prior CEN 09/2025 CBT pattern; check each paper for availability.';
   else if(desc&&selection.id==='all')desc.content='Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
  // Hold the real workspace until its initial asynchronous render is settled.
@@ -337,6 +347,7 @@
   if(selection.explicit)setPreference(selection.explicit);
   if(entry==='master'){if(selection.native&&selection.id==='nursing')applyRouteMetadata(selection,url);return selection;}
   applyRouteMetadata(selection,url);
+  if(entry==='shared'&&selection.id==='railway'&&!selection.native&&selection.explicit==='railway'&&p.getAll('exam').length===1&&p.getAll('mocks').length<2&&[...p.keys()].every(k=>['exam','mocks'].includes(k))&&(!p.has('mocks')||p.get('mocks')==='1')&&['home','mocks'].includes(selection.view)){const target=new URL(href('railway',selection.view),global.document.baseURI);target.hash=url.hash;global.location.replace(target.href);return selection;}
   if(entry==='nursing'&&selection.id==='nursing'&&selection.view==='mocks'&&!selection.legacy){global.location.replace(new URL('./norcet/mock-tests/',url).href);return selection;}
   const nursing=selection.id==='nursing';
   if((entry==='nursing'&&!nursing)||(entry==='shared'&&nursing)){
