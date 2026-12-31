@@ -110,6 +110,16 @@ def schema_for(key, title, url, description, heading):
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
         graph.append(breadcrumb)
+    if key == "/norcet/mock-tests/":
+        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+                      "itemListElement": [
+                          {"@type": "ListItem", "position": 1,
+                           "name": "Nursing preparation", "item": ORIGIN + "/?exam=nursing"},
+                          {"@type": "ListItem", "position": 2,
+                           "name": "Free NORCET mock tests", "item": url},
+                      ]}
+        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
+        graph.append(breadcrumb)
     if key.startswith("/ssc/chapters/") or key == "/ssc/mock-tests/":
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
