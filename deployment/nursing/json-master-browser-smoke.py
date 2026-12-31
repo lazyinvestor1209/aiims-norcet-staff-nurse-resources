@@ -140,6 +140,29 @@ try:
                 assert page.evaluate("k=>JSON.parse(localStorage.getItem(k))[0].id",history)==saved["id"]
                 assert not any("/source-cache/Mock-Tests/" in url for url in requests)
                 no_overflow(page)
+        # A named special record accidentally present in metrics cannot appear or
+        # start in this held adapter, including a directly requested native URL.
+        # The full active synthetic special start/resume/expiry test is a later
+        # composition requirement with the independently reviewed event scheduler.
+        special="norcet-mains-new-year-2027-special"
+        special_path="Mock-Tests/"+special+"-v1.json"
+        special_record={**record,"paperId":special,"number":None,"path":special_path,"title":"New Year Special"}
+        held_metrics={**raw,"masterSeries":{**raw["masterSeries"],"records":[*released,special_record]}}
+        with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True) as ctx:
+            page=ctx.new_page()
+            requests=[]
+            page.on("request",lambda request:requests.append(request.url))
+            ctx.route(base+"norcet/mock-tests/"+special+"/",lambda route:route.fulfill(content_type="text/html",body=shell("").replace("mock-100",special)))
+            ctx.route("**/study-metrics.json",lambda route:route.fulfill(json=held_metrics))
+            page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
+            expect(page.locator("#catalog")).to_be_visible(timeout=30000)
+            expect(page.locator('[data-paper="'+special_path+'"]')).to_have_count(0)
+            page.goto(base+"norcet/mock-tests/"+special+"/",wait_until="domcontentloaded")
+            expect(page.locator("#catalog")).to_be_visible(timeout=30000)
+            expect(page.locator('[data-paper="'+special_path+'"]')).to_have_count(0)
+            expect(page.locator("#status")).to_contain_text("not available")
+            assert not any("/master-json-data/" in url for url in requests)
+            assert not page.evaluate("()=>Object.keys(localStorage).some(k=>k.startsWith('nursing-master-series-v1:'))")
         browser.close()
 finally:
     server.shutdown()
