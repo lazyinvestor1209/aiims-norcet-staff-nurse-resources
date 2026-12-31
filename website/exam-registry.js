@@ -254,7 +254,7 @@
   const socialUrl=head.querySelector('meta[property="og:url"]');if(socialUrl)socialUrl.content=canonical.href;
   // The static public hub JSON-LD describes only that hub, not personal,
   // reader, test-session or provisional SSC routes sharing the HTML shell.
-  if(selection.view!=='home'||selection.id==='ssc'||pending){
+  if(selection.view!=='home'||selection.id==='ssc'||selection.id==='railway'||pending){
    for(const tag of head.querySelectorAll('script[type="application/ld+json"]'))tag.remove();
   }
   const desc=head.querySelector('meta[name="description"]');

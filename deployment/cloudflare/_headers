@@ -69,6 +69,13 @@ https://www.justmockai.com/ssc/
 https://www.justmockai.com/ssc/mock-tests/
   ! X-Robots-Tag
 
+# Railway only on the canonical www host; aliases, previews and nested routes retain noindex.
+https://www.justmockai.com/railway/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/railway/mock-tests/
+  ! X-Robots-Tag
+
 https://www.justmockai.com/nursing/:chapter/
   ! X-Robots-Tag
 
