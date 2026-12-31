@@ -5,7 +5,7 @@
  if(id==='nursing')return;
  const list=id==='all'?E.families:[selected];
  const main=document.getElementById('exam-main'),nav=document.getElementById('exam-navigation'),routeTitle=document.getElementById('exam-route-title');
- const nativeGuide=selection.native?document.getElementById('ssc-native-guide'):null;
+ const nativeGuide=selection.native?document.getElementById(id==='railway'?'railway-native-guide':'ssc-native-guide'):null;
  const nativeGuideTitle=nativeGuide?.querySelector('h1')?.textContent||'';
  function attachNativeGuide(surface){
   if(!nativeGuide){main.replaceChildren(surface);return;}
@@ -15,7 +15,7 @@
   main.replaceChildren(surface,nativeGuide);
  }
  function compactNativeGuide(surface){
-  if(id!=='ssc'||!nativeGuide||!surface.isConnected||nativeGuide.parentElement!==main)return;
+  if(!['ssc','railway'].includes(id)||!nativeGuide||!surface.isConnected||nativeGuide.parentElement!==main)return;
   nativeGuide.querySelector('.ssc-native-guide-title')?.remove();
   // Equivalent topic/mock navigation has now mounted. Leave the same useful
   // editorial text and official links available, without a second visible page.
@@ -349,7 +349,7 @@
     return;
    }
    if(native&&!route?.series){surface.append(empty('This test or saved attempt is unavailable.'),link('Back to Railway mock series',E.href('railway','mocks')));return;}
-   if(window.SarkariPeTestCatalog?.render(surface,rows))return;
+   if(window.SarkariPeTestCatalog?.render(surface,rows)){if(rows[0]?.loaded&&route?.series)compactNativeGuide(surface);return;}
   }
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
    let backing=null;try{backing=window.localStorage}catch{}
@@ -370,6 +370,7 @@
    }
    else{const grid=n('div','','chapter-grid exam-family-grid');for(const key of (id==='railway'?['mocks','progress','metrics']:['library','mocks','progress','metrics']))grid.append(card(labels[key],rows[0].upcoming?'Coming soon':'Study workspace',E.href(id,key),key));surface.append(panel('Your workspace',grid))}
    surface.append(panel('Daily study',studyActivity(rows)),panel('My performance',studyPerformance(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));
+   if(id==='railway'&&rows[0]?.loaded)compactNativeGuide(surface);
   }else if(view==='progress')surface.append(panel('Cross-exam activity',studyPerformance(rows)),panel('Progress by exam',progress(rows)));
   else if(view==='metrics'){metricsActivity(surface,rows);surface.append(panel('Exam resources',familyCards(rows)))}
   else if(view==='saved'||view==='resume')surface.append(panel(view==='saved'?'Saved questions':'Recent study',historyWorkspace(rows,view)));
