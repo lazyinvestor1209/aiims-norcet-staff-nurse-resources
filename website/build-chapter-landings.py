@@ -198,7 +198,7 @@ def build(site):
     mains=[row for row in active if row["profile"]=="norcet-mains-practice"]
     assert mains, "NORCET full-mock page requires released Mains practice papers"
     mains_slots=sum(row["scoreable"] for row in mains)
-    mains_summary=f'{len(mains)} full NORCET Mains mock tests are available, with {mains_slots:,} scored practice question slots.'
+    mains_summary=f'{len(mains)} full NORCET Mains mock tests are published, with {mains_slots:,} scored practice question slots.'
     other_count=len(active)-len(mains)
     if other_count:
         mains_summary += f' The catalog also includes {other_count} other full NORCET practice tests.'
@@ -230,8 +230,8 @@ def build(site):
     title="Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
     description="Free NORCET 12 Mains mock tests for 2027 preparation based on the reviewed NORCET-11 pattern. Timed 160-question practice, explanations and saved results."
     fallback=(f'<p>{e(mains_summary)}</p><p><a class="policy-navlink" href="{e(first_mains_href)}">Open Full Mock Test</a></p>'
-              '<noscript><p>Enable JavaScript to use the timed mock workspace. The reviewed papers and exam-pattern guide are listed below.</p></noscript>'
-              f'<h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')
+              '<noscript><p>Enable JavaScript to see current, upcoming and past practice windows before starting. Upcoming papers unlock at the published IST start time; past papers remain available.</p></noscript>'
+              f'<h2>Published full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')
     guide=(f'<article id="norcet-native-guide" class="policy-article"><h2>NORCET 12 Mains exam pattern and 2027 preparation</h2>'
            f'<p>{e(mains_summary)} Use these free independent practice papers for 2027 preparation. No account or subscription is required. '
            'The current practice profile is based on the published NORCET-11 Stage II scheme (AIIMS Notice No. 103/2026, 24 July 2026, pages 10–11), not a claim about a future official notice.</p>'
@@ -290,8 +290,8 @@ def build(site):
             paper_page=replace_shell(mock_page,'<base href="../../">','<base href="../../../">')
             paper_page=replace_shell(paper_page,'href="./norcet/mock-tests/#main"','href="'+paper_route+'#main"')
             paper_page=replace_shell(paper_page,f'<title>{e(title)}</title>',f'<title>{e(row["title"])} | JustMockAI</title><meta name="robots" content="noindex, follow">')
-            selected_fallback=(f'<p>{e(row["title"])} · {row["slots"]} questions. Enable JavaScript to open the selected practice paper.</p>'
-                               '<p><a href="./norcet/mock-tests/">Browse all available full mock tests</a></p>')
+            selected_fallback=(f'<p>{e(row["title"])} · {row["slots"]} questions. Enable JavaScript to see the release status and open eligible practice or saved attempts.</p>'
+                               '<p><a href="./norcet/mock-tests/">Browse all published full mock tests</a></p>')
             paper_page=replace_shell(paper_page,f'<section id="catalog" aria-label="Mock series">{fallback}</section>',f'<section id="catalog" aria-label="Mock series">{selected_fallback}</section>')
             pp=OverviewParser();pp.feed(paper_page)
             assert pp.headings==1 and pp.canonicals==[canonical] and pp.scripts==template.scripts

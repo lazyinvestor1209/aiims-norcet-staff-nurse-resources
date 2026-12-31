@@ -70,8 +70,10 @@ def check_page(page, width, route, canonical):
         assert page.locator("h1").inner_text() == "Free NORCET 12 Mains Mock Tests"
         assert page.title() == "Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
         main = page.locator("main")
-        summary = f'{len(mains)} full NORCET Mains mock tests are available, with {sum(r["scoreable"] for r in mains):,} scored practice question slots.'
+        summary = f'{len(mains)} full NORCET Mains mock tests are published, with {sum(r["scoreable"] for r in mains):,} scored practice question slots.'
         assert summary in main.inner_text()
+        assert main.get_by_role('heading',name='Published full tests',exact=True).count()==1
+        assert 'Upcoming papers unlock at the published IST start time' in main.inner_text()
         for phrase in ("160 nursing questions", "180 minutes", "four sections of 40 questions",
                        "45 minutes per section", "minus one-third mark", "2027 preparation", "not a claim about a future official notice"):
             assert phrase in main.inner_text(), phrase
