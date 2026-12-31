@@ -27,7 +27,7 @@ export const CONTRACTS=Object.freeze({
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
       'state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459"
+    digest:"64857e6df9aefa8390f19ce09f3a6b6e07913ad3ab77e6a1f87820579cd4f8cd"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],
