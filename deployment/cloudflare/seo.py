@@ -99,7 +99,7 @@ def schema_for(key, title, url, description, heading):
             "description": description, "inLanguage": "en",
             "isPartOf": {"@id": website["@id"]}, "publisher": {"@id": org["@id"]}}
     graph = [org, website, page]
-    if key.startswith("/nursing/"):
+    if key.startswith("/nursing/") and key != "/nursing/":
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
                           {"@type": "ListItem", "position": 1, "name": "Nursing", "item": ORIGIN + "/?exam=nursing"},
@@ -136,6 +136,7 @@ def add_seo_metadata(site):
         head.feed(original)
         title = HUBS[key][1] if key in HUBS else head.title
         description = (HUBS[key][2] if key in HUBS else
+                       head.meta.get("description") if key == "/nursing/" else
                        chapter_description(head.h1) if key.startswith("/nursing/") else
                        head.meta.get("description") if key.startswith("/ssc/") or key=="/norcet/mock-tests/" else DESCRIPTIONS[key])
         if not title or not isinstance(description, str) or not 130 <= len(description) <= 160 or title in seen_titles or description in seen_descriptions:

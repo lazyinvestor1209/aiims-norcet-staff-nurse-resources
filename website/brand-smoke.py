@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright, expect
 
 SITE = Path(__file__).resolve().parent
 PUBLIC_FILES = [
-    "index.html", "exams.html", "master-series.html", "study-directory.html",
+    "index.html", "exams.html", "master-series.html", "study-directory.html", "nursing/index.html",
     "study-backup.html", "weekly-competition.html", "about.html",
     "editorial.html", "privacy.html", "terms.html", "contact.html", "disclaimer.html", "norcet/mock-tests/index.html",
 ]
@@ -131,7 +131,7 @@ try:
                 page.goto(base+"exams.html?exam=all",wait_until="domcontentloaded")
                 expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2,timeout=30000)
                 assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
-                for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
+                for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("nursing/index.html",".brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
                     page.goto(base+url,wait_until="load")
                     check_brand(page,selector)
                 for mode in ("light","dark"):

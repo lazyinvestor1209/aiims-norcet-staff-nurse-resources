@@ -214,7 +214,13 @@ def native_nursing_chapter_entries(root):
     ids=[chapter["id"] for chapter in chapters]
     if len(ids)!=36 or len(set(ids))!=len(ids) or not all(re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*",ident) for ident in ids):
         raise ValueError("Invalid canonical Nursing chapter inventory")
-    entries=[]
+    library=root/"nursing/index.html"
+    if not library.is_file() or library.is_symlink() or any(p.is_symlink() for p in library.parents if p!=root.parent):
+        raise ValueError("Unsafe or missing native Nursing library")
+    library_text=library.read_text(encoding="utf-8")
+    if AssetTags(library_text).bases!=["../"] or '<link rel="canonical" href="https://www.justmockai.com/nursing/">' not in library_text:
+        raise ValueError("Invalid native Nursing library binding")
+    entries=["nursing/index.html"]
     for ident in ids:
         entry="nursing/"+ident.lower()+"/index.html"; path=root/entry
         if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p != root.parent):
