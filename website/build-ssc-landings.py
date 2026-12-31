@@ -258,6 +258,13 @@ def build(site, guides_path=None):
     by_id = {q["id"]: q for q in questions}
     practice = [q for q in questions if q.get("purpose", "practice") == "practice"]
     mocks = data["mocks"]
+    # Held New Year special overlay: no partial or accidental public shell.
+    # A separate reviewed all-five admission PR must replace this hold with
+    # an exact release proof (including Nursing, language, scoring and native routes).
+    held_new_year = {"cgl-2026-tier1-mock-14", "chsl-2026-tier1-mock-08",
+                     "mts-2025-cbe-new-year-2027", "cpo-2026-paper1-new-year-2027"}
+    need(not any(m.get("id") in held_new_year for m in mocks),
+         "New Year special remains held until all five native papers and review gates pass")
     gd_published = any(m["seriesId"].startswith("gd-") for m in mocks)
     mock_desc = mock_description(gd_published)
     need(len(by_id) == len(questions) == data["questionCount"]
