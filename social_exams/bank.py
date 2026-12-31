@@ -272,7 +272,9 @@ def reel_bank():
 def quality_bank():
     from quality import accepted
     from quality_rows import reviewed_rows
-    rows=[q for q in reel_bank().values() if accepted(q)]
+    from priority import SYLLABUS,CONSTITUTION,HISTORY,GEOGRAPHY
+    source={"Indian polity":CONSTITUTION,"Indian history":HISTORY,"Indian geography":GEOGRAPHY}
+    rows=[replace(q,evidence=source.get(q.topic,SYLLABUS)) for q in reel_bank().values() if accepted(q)]
     rows.extend(reviewed_rows())
     if len({q.id for q in rows})!=len(rows) or len({q.fingerprint for q in rows})!=len(rows):
         raise ValueError("Duplicate reviewed quality anchor.")

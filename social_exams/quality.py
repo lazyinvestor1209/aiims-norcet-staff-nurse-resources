@@ -143,8 +143,18 @@ def variant(topic,rng):
     tail=rng.choice(("yesterday","last week","last Monday","two days ago","last month"))
     # The singular head is separated from the plural noun. Distractors expose
     # attraction to the nearby plural noun, or choosing the wrong tense.
+    if rng.randrange(2)==0:
+        actors=("the clerk","the assistant","the teacher","the officer","the manager","the secretary","the librarian")
+        actor=rng.choice(actors)
+        later=rng.choice(("the office closed","the meeting began","the supervisor arrived","the deadline passed","the inspection began"))
+        obj=f"the {noun} of {p}"
+        ans="had "+part
+        return q((actor,noun,p,verb,later),f"Which form of {verb} completes 'Before {later}, {actor} ___ {obj}'?",ans,
+                 ["has "+part,"will have "+part,"is "+part],
+                 f"The clause 'before {later}' places both events in the past. The action of the {actor[4:]} happened first and was completed before the later event. The past perfect uses had plus the past participle, so '{ans}' fits.",
+                 "Use the past perfect for the earlier completed action.","","")
     ans="was "+part
-    return q((noun,p,verb,tail),f"Which option completes 'The {noun} of {p} ___ {tail}'?",ans,
+    return q((noun,p,verb,tail),f"Which form of {verb} completes 'The {noun} of {p} ___ {tail}'?",ans,
              ["were "+part,"is "+part,"have been "+part],
              f"The main subject is '{noun}', not the noun after 'of'. It is singular, and '{tail}' indicates a completed past event. The correct construction is the singular past passive, '{ans}'.",
              "Find the main subject; ignore the intervening 'of' phrase.","","")

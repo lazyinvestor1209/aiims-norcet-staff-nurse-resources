@@ -81,7 +81,11 @@ def teaching_card(number,q,heading,title,copy,tip=None,worked=False):
         fit(d,89,670,copy,902,300,(42,38,35,32,30),NAVY,False,1.24)
     if number==1 and (q.hindi_explanation or lesson.hindi_short):
         t.rr(d,(60,1020,1020,1193),20,MINT)
-        hindi_fit(d,89,1060,q.hindi_explanation or lesson.hindi_short,902,112,(40,37,34),GREEN,True)
+        # Keep full source explanation in caption if it cannot fit at a legible size.
+        try:hindi_fit(d,89,1060,q.hindi_explanation or lesson.hindi_short,902,112,(40,37,34,31,28),GREEN,True)
+        except ValueError:
+            if not q.hindi_explanation:raise
+            hindi_fit(d,89,1060,lesson.hindi_title,902,112,(40,37,34),GREEN,True)
     elif tip:
         t.rr(d,(60,1020,1020,1193),20,MINT)
         hindi=hindi_answer(q) if worked else ""
@@ -108,7 +112,7 @@ def teaching(questions,visual=False):
     a,b=questions
     if a.topic!=b.topic or a.id==b.id:raise ValueError("Distinct same-topic examples required.")
     lesson=LESSONS[a.topic]
-    upgraded=accepted(a)
+    upgraded=accepted(a) and bool(a.evidence)
     return [teaching_card(1,a,"TODAY'S CONCEPT",a.topic,a.tip if upgraded else lesson.intro),
             diagram(a,2) if visual else teaching_card(2,a,"STEP-BY-STEP METHOD","Remember this method",a.explanation if upgraded else lesson.method),
             teaching_card(3,a,"WORKED EXAMPLE 01",a.stem,a.explanation,"Answer: "+a.correct,worked=True),

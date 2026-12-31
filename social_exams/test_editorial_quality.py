@@ -38,6 +38,23 @@ class EditorialQualityTests(unittest.TestCase):
             self.assertEqual(qs,prepare(qs,"synthetic",True,lambda q:[],client_factory=lambda _:client)[0])
             if format_for(hour,day)=="mcq_reel":self.assertTrue(quiz_pair_distinct(*qs))
             if format_for(hour,day)=="mcq_carousel":self.assertTrue(carousel_bonus_safe(qs))
+    def test_source_specific_concept_and_readable_reviewed_translations(self):
+        import reels,render
+        from unittest.mock import patch
+        q=quality_bank()["quality-history-02"]
+        with patch("reels.concept_frame",wraps=reels.concept_frame) as drawn:
+            self.assertEqual(56,reels.concept_plan([q]).seconds)
+            rendered=[c.args[3] for c in drawn.call_args_list]
+            self.assertIn(q.tip,rendered)
+            self.assertIn(q.explanation,rendered)
+            self.assertNotIn("Connect an event with its date, place or important person.",rendered)
+        for q in quality_bank().values():
+            if not q.hindi_stem:continue
+            with self.subTest(item=q.id):
+                self.assertEqual((1080,1920),reels.question_frame(q,15).size)
+                self.assertEqual((1080,1920),reels.answer_frame(q).size)
+                self.assertEqual((1080,1350),render.question(q,1,1).size)
+                self.assertEqual((1080,1350),render.answer(q,1,2).size)
     def test_manual_quality(self):
         for command in ("mcq","concept","visual","quiz","reel"):
             self.assertTrue(all(accepted(q) for q in select(command,"editorial-test-"+command,set(),set())))

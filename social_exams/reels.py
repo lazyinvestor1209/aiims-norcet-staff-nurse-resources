@@ -183,7 +183,7 @@ def timed_plan(qs):
 def concept_plan(qs):
     if len(qs)!=1:raise ValueError("Expected one reviewed concept example.")
     q=qs[0];intro,rule=RULES[q.topic];lesson=LESSONS[q.topic]
-    upgraded=accepted(q)
+    upgraded=accepted(q) and bool(q.evidence)
     if upgraded:
         # Teach the actual tested relationship, not generic study advice.
         intro=q.tip

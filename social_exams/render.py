@@ -257,7 +257,7 @@ def formula_card(q,number,heading,title,copy=None,worked=False):
 def lesson_summary(q,number):
     """A separate Hindi concept panel, never a guessed translation of an answer."""
     lesson=LESSONS[q.topic];im,d=page(number,q)
-    upgraded=accepted(q)
+    upgraded=accepted(q) and bool(q.evidence)
     t.tx(d,(60,331),"QUICK REVISION" if upgraded else "COMMON MISTAKE",26,AMBER_DARK,True)
     fit(d,60,385,q.tip if upgraded else lesson.mistake,960,178,(42,39,36,33),NAVY,True,1.2)
     t.rr(d,(60,593,1020,1168),22,MINT)

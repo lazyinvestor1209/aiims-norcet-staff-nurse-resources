@@ -81,7 +81,7 @@ ROWS=[
   ],
   "Under the Permanent Settlement of 1793, Bengal zamindars collected rent from peasants and paid a fixed amount of revenue to the Company. A zamindar could lose the estate for non-payment.",
   "Company revenue was fixed, not the rent peasants paid.",
-  "बंगाल के जमींदारों से कंपनी को मिलने वाला लगान किस व्यवस्था में हमेशा के लिए तय था?",
+  "बंगाल में किस व्यवस्था ने जमींदारों का कंपनी को लगान हमेशा तय किया?",
   "1793 के स्थायी बंदोबस्त में जमींदारों को कंपनी को तय लगान देना था।",
   [
    "स्थायी बंदोबस्त",
@@ -852,8 +852,8 @@ ROWS=[
   ],
   "Ryot means cultivator. In the Ryotwari arrangement the Company assessed cultivated fields and settled revenue directly with cultivators. Mahalwari was based on the village or estate.",
   "Ryot = individual cultivator; mahal = village or estate.",
-  "किस अंग्रेजी भू-राजस्व व्यवस्था में सीधे किसानों से लगान तय होता था?",
-  "रैयतवाड़ी में किसान की जमीन का आकलन करके उसका लगान सीधे तय होता था।",
+  "किस अंग्रेजी राजस्व व्यवस्था में लगान सीधे किसानों से तय था?",
+  "रैयतवाड़ी में कंपनी सीधे किसान की जमीन का लगान तय करती थी।",
   [
    "रैयतवाड़ी व्यवस्था",
    "स्थायी बंदोबस्त",
@@ -874,7 +874,7 @@ ROWS=[
   ],
   "Black or regur soil develops in the Deccan basalt region. Its fine clayey material holds moisture well, helping cotton cultivation. This is why black soil is often called black cotton soil.",
   "Deccan basalt + moisture retention + cotton = black soil.",
-  "दक्कन ट्रैप में कौन-सी मिट्टी नमी रोकती है और कपास के लिए अच्छी है?",
+  "दक्कन में कपास के लिए अच्छी, नमी रोकने वाली मिट्टी कौन-सी है?",
   "काली मिट्टी की बारीक चिकनी मिट्टी नमी रोकती है और कपास के लिए उपयोगी है।",
   [
    "काली मिट्टी",
@@ -1105,6 +1105,176 @@ ROWS=[
   ],
   "A biography recounts another person's life. An autobiography is written by the person whose life is described, and a bibliography is a list of sources.",
   "Match the complete definition, not just a related word.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-21",
+  "Vocabulary",
+  "In 'The committee sought to reconcile their differences.', which word is closest to 'reconcile'?",
+  "Resolve",
+  [
+   "Ignore",
+   "Worsen",
+   "Record"
+  ],
+  "To reconcile differences is to make opposing views compatible or bring people to agreement. Resolve is the closest meaning in this sentence; worsen means to make the conflict greater.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-22",
+  "Vocabulary",
+  "In 'The organisation faced severe constraints.', which word is closest to 'constraints'?",
+  "Restrictions",
+  [
+   "Advantages",
+   "Promises",
+   "Suggestions"
+  ],
+  "Constraints limit what a person or organisation can do. Restrictions have the same sense. An advantage helps rather than restricts an action.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-23",
+  "Vocabulary",
+  "In 'He expressed his profound gratitude.', which word is closest to 'profound'?",
+  "Deep",
+  [
+   "Temporary",
+   "False",
+   "Casual"
+  ],
+  "Profound describes a feeling or thought that is intense and deep. The gratitude was deeply felt; casual gratitude would be less serious.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-24",
+  "Vocabulary",
+  "In 'The officer examined the discrepancy in the figures.', which word is closest to 'discrepancy'?",
+  "Inconsistency",
+  [
+   "Agreement",
+   "Increase",
+   "Explanation"
+  ],
+  "A discrepancy is a difference or lack of agreement between things that should match. Inconsistency fits when two sets of figures do not agree.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-25",
+  "Vocabulary",
+  "In 'The decision was taken reluctantly after a long debate.', which word is closest to 'reluctantly'?",
+  "Unwillingly",
+  [
+   "Eagerly",
+   "Carelessly",
+   "Briefly"
+  ],
+  "Reluctantly means doing something without being willing or enthusiastic. The decision was taken despite hesitation. Eagerly describes the opposite attitude.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-26",
+  "Vocabulary",
+  "In 'The report contains a plausible explanation.', which word is closest to 'plausible'?",
+  "Believable",
+  [
+   "Impossible",
+   "Definite",
+   "Irrelevant"
+  ],
+  "Plausible means seeming reasonable or believable. It does not mean the explanation has already been proven. Definite describes certainty rather than likelihood.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-27",
+  "Vocabulary",
+  "In 'The instructions were explicit.', which word is closest to 'explicit'?",
+  "Clearly stated",
+  [
+   "Implied",
+   "Complicated",
+   "Optional"
+  ],
+  "Explicit means expressed clearly and directly, leaving little to inference. Implied means suggested without being directly stated. The two contrast with each other.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-28",
+  "Vocabulary",
+  "In 'The restrictions were imposed to curb inflation.', which word is closest to 'curb'?",
+  "Control",
+  [
+   "Increase",
+   "Measure",
+   "Predict"
+  ],
+  "To curb something is to restrain or limit it. The restrictions are meant to control inflation rather than merely measure or predict it.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-29",
+  "Vocabulary",
+  "In 'The manager gave a coherent account of the problem.', which word is closest to 'coherent'?",
+  "Logical",
+  [
+   "Contradictory",
+   "Incomplete",
+   "Unrelated"
+  ],
+  "A coherent account is connected and makes sense as a whole. Its parts fit logically. A contradictory account has statements that cannot all be true.",
+  "Check the intended sense of the word in the sentence.",
+  "",
+  "",
+  [],
+  ""
+ ],
+ [
+  "vocab-30",
+  "Vocabulary",
+  "In 'The old records were preserved.', which word is closest to 'preserved'?",
+  "Protected",
+  [
+   "Destroyed",
+   "Altered",
+   "Removed"
+  ],
+  "Preserved means kept safe from damage, loss or destruction. Protected fits the treatment of records, whereas destroying or removing them has a different effect.",
+  "Check the intended sense of the word in the sentence.",
   "",
   "",
   [],
