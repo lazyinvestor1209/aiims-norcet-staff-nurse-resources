@@ -280,12 +280,29 @@ const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewed
 // Exact reviewed whole-mock difficulty is additive metadata only. Existing
 // item difficulty histograms, grading identities and question counts stay intact.
 const difficultyRecords=[...chapters.flatMap(c=>c.records),...historicalRecords,...masterSeries.records,...masterSeries.archives];
-const reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest,profiles:masterSeries.profiles});
+let reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest,profiles:masterSeries.profiles});
+const jsonAdmission=require('../deployment/nursing/verify-json-master-reviews.cjs');
+const jsonIndex=JSON.parse(fs.readFileSync(path.join(root,'deployment/nursing/json-master-releases.json'),'utf8'));
+const typed=jsonAdmission.buildReviewedJsonMasters(root,jsonIndex,jsonAdmission.reviewedCorpus(root,jsonIndex,chapters.map(c=>c.id)));
+const jsonPayloadDir=path.join(__dirname,'master-json-data');
+if(fs.existsSync(jsonPayloadDir)&&fs.lstatSync(jsonPayloadDir).isSymbolicLink())throw Error('Unsafe JSON master generated path');
+fs.rmSync(jsonPayloadDir,{recursive:true,force:true});
+if(typed.payloads.length)fs.mkdirSync(jsonPayloadDir,{recursive:true});
+for(const payload of typed.payloads)fs.writeFileSync(path.join(__dirname,payload.path),payload.bytes,{flag:'wx'});
+masterSeries.records.push(...typed.records);masterSeries.slots+=typed.slots;masterSeries.banks+=typed.banks;
+difficultyRecords.push(...typed.records);reviewedMockCount+=typed.banks;
 console.log('NURSING WHOLE-MOCK DIFFICULTY:',reviewedMockCount,'reviewed;',difficultyRecords.filter(r=>r.category==='mock').length-reviewedMockCount,'pending');
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
- const file=masterFiles.find(f=>f.path===record.path);
- for(const item of parseBank(file.markdown).items)missionStems.add(normalizeMissionStem(item.stem));
+ if(record.format==='nursing-json-v1'){
+  const exact=typed.payloads.find(x=>x.record===record);
+  if(!exact)throw Error('Missing admitted JSON master payload');
+  const items=require('./master-json-paper.js').validatePayload(JSON.parse(exact.bytes.toString('utf8')));
+  for(const item of items)missionStems.add(normalizeMissionStem(item.stem));
+ }else{
+  const file=masterFiles.find(f=>f.path===record.path);
+  for(const item of parseBank(file.markdown).items)missionStems.add(normalizeMissionStem(item.stem));
+ }
 }
 const reusedActive=masterSeries.records.reduce((n,r)=>n+(r.composition?.activeReusedQuestions??0),0);
 assert.equal(missionStems.size-beforeMaster,masterSeries.slots-reusedActive,'Master series adds every fresh stem and only previously inactive reused stems');

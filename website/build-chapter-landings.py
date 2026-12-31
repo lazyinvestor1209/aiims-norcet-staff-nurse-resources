@@ -204,7 +204,10 @@ def build(site):
         mains_summary += f' The catalog also includes {other_count} other full NORCET practice tests.'
     def stable_paper_id(row):
         profile=row["profile"]
-        pattern=(r"Mock-Tests/NORCET-Mains-Test-Series-(\d{3})-160(?:-v(?:[2-9]|[1-9]\d))?\.md"
+        if (profile=="norcet-mains-practice" and row.get("format")=="nursing-json-v1" and row.get("number") is None and row.get("paperId")=="norcet-mains-new-year-2027-special" and row.get("path")=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"):
+            return row["paperId"]
+        pattern=(r"Mock-Tests/norcet-mains-(\d{3})-v1\.json" if profile=="norcet-mains-practice" and row.get("format")=="nursing-json-v1" else
+                 r"Mock-Tests/NORCET-Mains-Test-Series-(\d{3})-160(?:-v(?:[2-9]|[1-9]\d))?\.md"
                  if profile=="norcet-mains-practice" else
                  r"Mock-Tests/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md"
                  if profile=="norcet-prelims-practice" else None)
@@ -219,7 +222,16 @@ def build(site):
     for row in active:
         profile=series["profiles"][row["profile"]]
         assert row["slots"]==row["scoreable"]==profile["questions"]
-        assert (site/"source-cache"/row["path"]).is_file()
+        if row.get("format")=="nursing-json-v1":
+            import hashlib
+            digest=row.get("payloadDigest")
+            assert isinstance(digest,str) and re.fullmatch(r"[a-f0-9]{64}",digest)
+            payload=site/"master-json-data"/(digest+".json")
+            assert payload.is_file() and not payload.is_symlink()
+            raw=payload.read_bytes()
+            assert len(raw)==row.get("payloadBytes") and hashlib.sha256(raw).hexdigest()==digest
+        else:
+            assert (site/"source-cache"/row["path"]).is_file()
         href="./norcet/mock-tests/"+stable_paper_id(row)+"/"
         records.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(row["title"])}</strong><span>{row["slots"]} questions · {profile["minutes"]} minutes</span></a></li>')
     canonical=ORIGIN+"/norcet/mock-tests/"

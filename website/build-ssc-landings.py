@@ -258,6 +258,17 @@ def build(site, guides_path=None):
     by_id = {q["id"]: q for q in questions}
     practice = [q for q in questions if q.get("purpose", "practice") == "practice"]
     mocks = data["mocks"]
+    # Held New Year special overlay: no partial or accidental public shell.
+    # A separate reviewed all-five admission PR must replace this hold with
+    # an exact release proof (including Nursing, language, scoring and native routes).
+    held_new_year = {"cgl-2026-tier1-mock-14", "chsl-2026-tier1-mock-08",
+                     "mts-2025-cbe-new-year-2027", "cpo-2026-paper1-new-year-2027"}
+    if any(m.get("id") in held_new_year for m in mocks):
+        import subprocess
+        proof=Path(__file__).resolve().parents[1]/"deployment/holiday-special/release-proof.cjs"
+        need(proof.is_file(), "New Year special release proof missing")
+        subprocess.run(["node",str(proof)],check=True)
+        need({m.get("id") for m in mocks if m.get("id") in held_new_year}==held_new_year,"Partial New Year SSC inventory")
     gd_published = any(m["seriesId"].startswith("gd-") for m in mocks)
     mock_desc = mock_description(gd_published)
     need(len(by_id) == len(questions) == data["questionCount"]
@@ -362,7 +373,7 @@ def build(site, guides_path=None):
         need(safe_id(mock["id"]) and safe_id(mock["seriesId"]) and safe_id(mock["profileId"]),
              "Invalid published SSC mock route")
         profile_id=mock["seriesId"]
-        need(mock["profileId"]==profile_id and re.fullmatch(re.escape(profile_id)+r"-mock-[0-9]{2,3}",mock["id"]), "Stable mock identifier mismatch")
+        need(mock["profileId"]==profile_id and (re.fullmatch(re.escape(profile_id)+r"-mock-[0-9]{2,3}",mock["id"]) or {"mts-2025-cbe-new-year-2027":"mts-2025-cbe","cpo-2026-paper1-new-year-2027":"cpo-2026-paper1"}.get(mock["id"])==profile_id), "Stable mock identifier mismatch")
         href = mock["id"]+"/"
         series_rows.setdefault(profile_id,[]).append(mock)
         paper_route="/ssc/mock-tests/"+mock["id"]+"/"

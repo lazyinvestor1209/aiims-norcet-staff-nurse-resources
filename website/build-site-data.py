@@ -8,6 +8,7 @@ root=Path(__file__).resolve().parent.parent
 site=root/"website"
 # Generate the exact public SSC compatibility catalog from reviewed source banks.
 import subprocess
+subprocess.run(["node",str(root/"deployment/holiday-special/release-proof.cjs")],check=True)
 subprocess.run(["node", str(root/"deployment/ssc/build-catalog.cjs")], check=True)
 subprocess.run(["node", str(root/"deployment/railway/build-catalog.cjs")], check=True)
 from stage_mermaid import stage_mermaid
