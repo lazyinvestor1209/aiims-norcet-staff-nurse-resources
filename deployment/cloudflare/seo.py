@@ -137,7 +137,7 @@ def add_seo_metadata(site):
         title = HUBS[key][1] if key in HUBS else head.title
         description = (HUBS[key][2] if key in HUBS else
                        chapter_description(head.h1) if key.startswith("/nursing/") else
-                       head.meta.get("description") if key.startswith("/ssc/") else DESCRIPTIONS[key])
+                       head.meta.get("description") if key.startswith("/ssc/") or key=="/norcet/mock-tests/" else DESCRIPTIONS[key])
         if not title or not isinstance(description, str) or not 130 <= len(description) <= 160 or title in seen_titles or description in seen_descriptions:
             raise ValueError("Missing or duplicate public metadata: " + url)
         seen_titles.add(title)

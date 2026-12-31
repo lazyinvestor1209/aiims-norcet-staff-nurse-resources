@@ -41,7 +41,7 @@ SOURCE_LABELS = {
     "ccrtindia.gov.in": "Centre for Cultural Resources and Training",
 }
 HOME_DESCRIPTION = "Prepare for SSC exams in 2027 with free chapter-wise MCQs, step-by-step answers and full CGL, CHSL, MTS and CPO practice tests on independent JustMockAI."
-MOCK_DESCRIPTION = "Practise free SSC CGL Tier I, CHSL Tier I, MTS and CPO Paper I mock tests for 2027 preparation, with timed sections, scoring and detailed explanations."
+MOCK_DESCRIPTION = "Free SSC CGL, CHSL, MTS and CPO mock tests for 2027 preparation, using reviewed exam patterns. GD mock tests are coming soon; check official notices."
 
 
 def e(value):
@@ -372,7 +372,7 @@ def build(site, guides_path=None):
     mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
                  f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
                  'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'
-                 '<p>Use these published 2025/2026 exam-pattern practice papers for your 2027 preparation. Check the newest official notice for any pattern changes before your exam.</p>'
+                 '<p>Use these published 2025/2026 exam-pattern practice papers for your SSC CGL, CHSL, MTS and CPO 2027 preparation. SSC GD 2027 mocks are coming soon. Check the newest official notice for any pattern changes before your exam.</p>'
                  + published_mock_overview(mocks)
                  + f'<div data-ssc-fallback><h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
                  '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '

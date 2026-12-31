@@ -227,14 +227,15 @@ def build(site):
     # The canonical landing is the real master-series shell, not a parallel UI.
     # A relative base preserves the GitHub Pages project-prefix deployment too.
     shell=(site/"master-series.html").read_text(encoding="utf-8")
-    title="Free NORCET Mock Tests for 2027 Preparation | JustMockAI"
-    description="Free full mock tests for 2027 NORCET Mains preparation using the published practice profile: 160 questions in 180 minutes, answer explanations and saved results. No sign-up."
+    title="Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
+    description="Free NORCET 12 Mains mock tests for 2027 preparation based on the reviewed NORCET-11 pattern. Timed 160-question practice, explanations and saved results."
     fallback=(f'<p>{e(mains_summary)}</p><p><a class="policy-navlink" href="{e(first_mains_href)}">Open Full Mock Test</a></p>'
               '<noscript><p>Enable JavaScript to use the timed mock workspace. The reviewed papers and exam-pattern guide are listed below.</p></noscript>'
               f'<h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')
-    guide=(f'<article id="norcet-native-guide" class="policy-article"><h2>NORCET Mains exam pattern and 2027 preparation</h2>'
+    guide=(f'<article id="norcet-native-guide" class="policy-article"><h2>NORCET 12 Mains exam pattern and 2027 preparation</h2>'
            f'<p>{e(mains_summary)} Use these free independent practice papers for 2027 preparation. No account or subscription is required. '
            'The current practice profile is based on the published NORCET-11 Stage II scheme (AIIMS Notice No. 103/2026, 24 July 2026, pages 10–11), not a claim about a future official notice.</p>'
+           '<p>Tentative AIIMS calendar: NORCET 12 Stage I on 10 April 2027 and Stage II on 30 April 2027. <a href="https://www.aiimsexams.ac.in/landingpage/key-dates">See the official examination calendar</a> for changes.</p>'
            '<ul><li>160 nursing questions for 160 marks, with four choices per question.</li>'
            '<li>180 minutes in total: four sections of 40 questions, with 45 minutes per section.</li>'
            '<li>Scoring: +1 for a correct answer, minus one-third mark for a wrong answer, and zero for an unattempted question.</li>'
@@ -256,7 +257,7 @@ def build(site):
     mock_page=replace_shell(mock_page,'href="#main"','href="./norcet/mock-tests/#main"')
     if mock_page.count('id="master-series-nav" href="./norcet/mock-tests/"')!=1:
         raise ValueError("Shared master-series navigation must use the native catalog")
-    mock_page=replace_shell(mock_page,'<h1>NORCET mock test series</h1>','<h1>Free NORCET Full Mock Tests</h1>')
+    mock_page=replace_shell(mock_page,'<h1>NORCET mock test series</h1>','<h1>Free NORCET 12 Mains Mock Tests</h1>')
     mock_page=replace_shell(mock_page,'<section id="catalog" aria-label="Mock series"></section>',f'<section id="catalog" aria-label="Mock series">{fallback}</section>')
     mock_page=replace_shell(mock_page,'</main>',guide+'</main>')
     template=OverviewParser();template.feed(shell)
