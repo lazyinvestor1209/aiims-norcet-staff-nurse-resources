@@ -2,8 +2,7 @@
 
 The user approved the actual Gemini Flash-Lite Nursing and SSC previews. Use **the
 same Kore stock voice**, requested as a natural Indian female teacher, for every
-Reel. Nursing uses plain English. SSC uses English or simple Hindi only where
-the reviewed exam subject allows that language. Never imply a cloned or famous
+Reel. Instagram narration only (both accounts): read the question and all answer options in clear Indian English, then explain the answer, concept, or news in simple everyday spoken Hindi with the same Kore Indian female voice. Keep medically precise Nursing terms accurate; pronounce English medical terms naturally instead of inventing literal Hindi translations. English-subject SSC questions and options stay in English on screen. This is the newest permanent owner rule for the pending social release; exact English/Hindi script generation and source review must pass before activation. It is not a change to website exam-language, bilingual eligibility, question-bank, or existing article policies. Never imply a cloned or famous
 person's voice. Natural output and accent can vary between requests; the fixed
 stock voice identifier is the consistency guarantee.
 
@@ -87,11 +86,11 @@ client = VoiceClient(
 # Exact reviewed text constructed by the account's question validator.
 # All images come from the existing branded renderer.
 plan = (
-    SpeechPhase(q1_transcript, (q1_listen_card,), language=language),
+    SpeechPhase(q1_transcript, (q1_listen_card,), language="en"),
     CountdownPhase(tuple(q1_countdown_cards_15_through_1)),
-    SpeechPhase(answer_transcript, tuple(explanation_cards), language=language,
+    SpeechPhase(answer_transcript, tuple(explanation_cards), language="hi",
                 weights=tuple(explanation_relative_script_lengths)),
-    SpeechPhase(q2_transcript_no_answer, (q2_listen_card,), language=language),
+    SpeechPhase(q2_transcript_no_answer, (q2_listen_card,), language="en"),
     CountdownPhase(tuple(q2_countdown_cards_15_through_1)),
     HoldPhase((q2_comment_card,), seconds=2),
 )
@@ -99,13 +98,13 @@ receipt = assemble_reel(plan, fresh_folder / "reel.mp4", client,
                         cover_path=fresh_folder / "cover.jpg")
 ```
 
-For a concept the plan is a single SpeechPhase across reviewed concept cards,
+For a concept the plan is a single Hindi-language SpeechPhase across reviewed concept cards,
 with optional final HoldPhase. A single question + answer preview must pass
 `allow_single_question_preview=True`; never set that for daily publishing.
 The caller should use verified output duration and SHA-256 receipts rather than
 a legacy fixed 53/56 second assertion. On VoiceError, do not hand off any old or
 partially generated file to Instagram. Integration should retain exact source,
-slot/date, question IDs, paper language and the generated voice/file digests.
+slot/date, question IDs, paper language, narration phase language (English question/options; everyday Hindi explanation), and the generated voice/file digests.
 
 Offline tests: `python3 -m unittest social_voice.test_narration -v` using
 installed Pillow, ffmpeg/ffprobe. Test synthesis fixtures are only synthetic
