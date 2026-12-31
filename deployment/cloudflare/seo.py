@@ -13,11 +13,12 @@ from xml.etree import ElementTree as ET
 
 ORIGIN = "https://www.justmockai.com"
 SHARE = ORIGIN + "/seo-share.png?v=3-justmockai-violet"
+FAVICON = ORIGIN + "/favicon.png"
 HUBS = {
-    "/exams?exam=all": ("exams.html", "JustMockAI Exams | Free Government Exam Practice",
+    "/exams?exam=all": ("exams.html", "Free SSC & NORCET Mock Tests | JustMockAI",
         "Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
-    "/?exam=nursing": ("index.html", "JustMockAI Nursing | NORCET & Staff Nurse Practice",
-        "Prepare for NORCET and Staff Nurse exams with free chapter-wise nursing revision, MCQs, mock tests, previous-year practice and answer explanations."),
+    "/?exam=nursing": ("index.html", "Free NORCET & Staff Nurse Mock Tests | JustMockAI",
+        "Free AIIMS NORCET and Staff Nurse mock tests, nursing MCQs, chapter-wise revision, previous-year practice and answer explanations on JustMockAI."),
 }
 DESCRIPTIONS = {
     "/disclaimer": "Read JustMockAI's independent exam preparation disclaimer, limitations of practice material, official exam verification guidance and correction process.",
@@ -89,9 +90,9 @@ def route_file(site, url):
 
 def schema_for(key, title, url, description, heading):
     org = {"@type": "Organization", "@id": ORIGIN + "/#organization",
-           "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all"}
+           "name": "JustMockAI", "url": ORIGIN + "/", "logo": FAVICON}
     website = {"@type": "WebSite", "@id": ORIGIN + "/#website",
-               "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all",
+               "name": "JustMockAI", "alternateName": "Just Mock AI", "url": ORIGIN + "/",
                "publisher": {"@id": org["@id"]}}
     page = {"@type": "CollectionPage" if key in HUBS or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
             "@id": url + "#webpage", "url": url, "name": title,
@@ -104,6 +105,14 @@ def schema_for(key, title, url, description, heading):
                           {"@type": "ListItem", "position": 1, "name": "Nursing", "item": ORIGIN + "/?exam=nursing"},
                           {"@type": "ListItem", "position": 2, "name": "Chapter library", "item": ORIGIN + "/nursing/"},
                           {"@type": "ListItem", "position": 3, "name": heading, "item": url},
+                      ]}
+        page["breadcrumb"] = {"@id": breadcrumb["@id"]}
+        graph.append(breadcrumb)
+    if key == "/norcet/mock-tests/":
+        breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+                      "itemListElement": [
+                          {"@type": "ListItem", "position": 1, "name": "Nursing preparation", "item": ORIGIN + "/?exam=nursing"},
+                          {"@type": "ListItem", "position": 2, "name": "Free NORCET mock tests", "item": url},
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
         graph.append(breadcrumb)
@@ -153,7 +162,10 @@ def add_seo_metadata(site):
             raise ValueError("Shared shell needs a route-specific canonical")
         if key not in HUBS and head.canonicals != [url]:
             raise ValueError("Native landing needs a static canonical")
-        tags = []
+        # Keep the existing SVG source for UI branding. All public HTML uses
+        # the same raster favicon even when its relative path differs.
+        original = re.sub(r'<link\b(?=[^>]*\brel=["\'](?:shortcut )?icon["\'])[^>]*>', "", original, flags=re.I)
+        tags = [f'<link rel="icon" type="image/png" sizes="64x64" href="{FAVICON}">']
         if key in HUBS:
             original = re.sub(r"<title>.*?</title>", lambda _: "<title>" + escape(title) + "</title>", original, count=1, flags=re.S)
         original, count = re.subn(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', original, count=1)

@@ -1,0 +1,1678 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "hard",
+      "text": "Passage: “A community centre introduced online registration while keeping a staffed desk for visitors without internet access. Queues shortened on weekdays, although Saturday arrivals still peaked at opening time.” Which conclusion best evaluates the limitation of the reform?",
+      "options": [
+        "The centre had no reason to keep staff.",
+        "All crowding disappeared permanently.",
+        "Registration speed improved in part, but crowding at some times persisted.",
+        "Only visitors with internet access could register."
+      ],
+      "answer": 2,
+      "explanation": "The weekday gain does not solve the remaining Saturday arrival peak.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "text": "Complete: “The witness was asked to describe only what she had actually seen, rather than what she had ___ from other people.”",
+      "options": [
+        "measured",
+        "weighed",
+        "painted",
+        "heard"
+      ],
+      "answer": 3,
+      "explanation": "The contrast is direct observation versus information heard from others.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange: P. He checked the weather forecast. Q. The forecast predicted showers. R. Aman packed a raincoat. S. He left for the hills.",
+      "options": [
+        "S-R-P-Q",
+        "P-Q-R-S",
+        "R-S-Q-P",
+        "Q-P-S-R"
+      ],
+      "answer": 1,
+      "explanation": "Checking precedes the result, then preparation, then departure.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "hard",
+      "text": "Passage: “A village installed streetlights powered by solar panels. Engineers later found that shaded panels charged slowly. They moved only those panels to roofs with more sunlight.” Which solution best describes the decision?",
+      "options": [
+        "Targeted relocation of underperforming panels",
+        "Use of shade to increase charging",
+        "Removal of streetlights",
+        "Replacement of all panels regardless of condition"
+      ],
+      "answer": 0,
+      "explanation": "Only the shaded, underperforming panels were moved.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Passage: “A village installed streetlights powered by solar panels. Engineers later found that shaded panels charged slowly. They moved only those panels to roofs with more sunlight.” What caused the slow charging?",
+      "options": [
+        "Strong sunlight",
+        "Excess batteries",
+        "Shade",
+        "New rooftops"
+      ],
+      "answer": 2,
+      "explanation": "The text explicitly identifies shade.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Passage: “A village installed streetlights powered by solar panels. Engineers later found that shaded panels charged slowly. They moved only those panels to roofs with more sunlight.” What cannot be established?",
+      "options": [
+        "Whether every streetlight later worked all night",
+        "That certain panels were moved",
+        "That the panels were solar powered",
+        "That shaded panels charged slowly"
+      ],
+      "answer": 0,
+      "explanation": "No post-relocation performance result is reported.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "hard",
+      "text": "Complete: “The data were collected at regular intervals, and the instruments were calibrated before each reading. These precautions helped ___ random measurement differences from avoidable instrument errors.”",
+      "options": [
+        "deny",
+        "combine indistinguishably",
+        "distinguish",
+        "invent"
+      ],
+      "answer": 2,
+      "explanation": "Calibration supports identifying different sources of variation.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "easy",
+      "text": "Arrange: P. The librarian checked the returned book. Q. She noticed a loose page. R. She sent the book for repair.",
+      "options": [
+        "P-Q-R",
+        "R-P-Q",
+        "Q-R-P",
+        "P-R-Q"
+      ],
+      "answer": 0,
+      "explanation": "Inspection reveals a defect before repair.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "medium",
+      "text": "Passage: “A college started a book exchange. Students could leave a book and take another without paying. A volunteer checked that books were usable, not that their original prices matched.” Which principle governed exchange?",
+      "options": [
+        "Matching retail prices",
+        "Cash payment per book",
+        "Usability rather than price equality",
+        "Exchange only with volunteers"
+      ],
+      "answer": 2,
+      "explanation": "The volunteer checked usability, not original cost.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "hard",
+      "text": "Passage: “A college started a book exchange. Students could leave a book and take another without paying. A volunteer checked that books were usable, not that their original prices matched.” Which consequence is compatible with the rules?",
+      "options": [
+        "A damaged unusable book is automatically accepted.",
+        "A usable low-priced book could be exchanged for a usable higher-priced one.",
+        "Every book must have the same original price.",
+        "A student must pay the full retail price."
+      ],
+      "answer": 1,
+      "explanation": "The rules impose usability, not price equivalence.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "easy",
+      "text": "Complete: “A map in the foyer shows visitors where each department is located. Its purpose is to help them ___ the building.”",
+      "options": [
+        "renovate",
+        "navigate",
+        "purchase",
+        "abandon"
+      ],
+      "answer": 1,
+      "explanation": "A map helps people find their way.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "medium",
+      "text": "Arrange: P. The team compared three suppliers. Q. It identified the supplier with the lowest total cost. R. The purchase committee checked the recommendation. S. A contract was signed after approval.",
+      "options": [
+        "Q-R-S-P",
+        "P-Q-R-S",
+        "S-Q-P-R",
+        "R-P-S-Q"
+      ],
+      "answer": 1,
+      "explanation": "Comparison produces a recommendation, then review and signing.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "hard",
+      "text": "Passage: “A bakery introduced reusable delivery crates. It recorded fewer broken boxes and lower packaging purchases over the next month. It did not record fuel consumption.” Which claim is unsupported?",
+      "options": [
+        "The crates lowered fuel use.",
+        "The bakery recorded fewer broken boxes.",
+        "Packaging purchases decreased.",
+        "Reusable crates were introduced."
+      ],
+      "answer": 0,
+      "explanation": "Fuel consumption was not recorded.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Passage: “A bakery introduced reusable delivery crates. It recorded fewer broken boxes and lower packaging purchases over the next month. It did not record fuel consumption.” Which two changes were recorded?",
+      "options": [
+        "More broken boxes and higher packaging purchases",
+        "Lower fuel use and more staff",
+        "Fewer broken boxes and lower packaging purchases",
+        "Higher prices and lower sales"
+      ],
+      "answer": 2,
+      "explanation": "Both packaging outcomes are explicitly reported.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The proposal received several useful suggestions. Rather than discard it, the committee decided to ___ the plan and review the updated version.”",
+      "options": [
+        "duplicate unchanged",
+        "revise",
+        "cancel permanently",
+        "ignore"
+      ],
+      "answer": 1,
+      "explanation": "Useful suggestions prompt revision and another review.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange: P. The committee compared the revised budget with the target. Q. The original estimate exceeded the target. R. The planner removed nonessential items. S. The revised estimate met the target, so approval followed.",
+      "options": [
+        "S-P-R-Q",
+        "Q-R-P-S",
+        "P-S-Q-R",
+        "R-Q-S-P"
+      ],
+      "answer": 1,
+      "explanation": "Identify the original problem, revise, compare, then approve.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Passage: “The library added large-print editions to its catalogue after readers requested them. The regular editions remained available.” Which addition was made?",
+      "options": [
+        "Larger shelves",
+        "Audiobooks only",
+        "Large-print editions",
+        "A paid membership"
+      ],
+      "answer": 2,
+      "explanation": "Large-print editions were added as requested.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-challenge-a-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The report separated observations from opinions so readers could ___ which claims were directly supported by evidence.”",
+      "options": [
+        "conceal",
+        "guess blindly",
+        "ignore",
+        "identify"
+      ],
+      "answer": 3,
+      "explanation": "Separating evidence helps identify supported claims.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "Which ocean lies immediately south of peninsular India?",
+      "options": [
+        "Arctic Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Pacific Ocean"
+      ],
+      "answer": 1,
+      "explanation": "The Indian peninsula extends into the northern Indian Ocean.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Under Article 63 of India’s Constitution, which office must exist?",
+      "options": [
+        "Attorney-General for India",
+        "Chief Minister of Delhi",
+        "Vice-President of India",
+        "Chief Election Commissioner"
+      ],
+      "answer": 2,
+      "explanation": "Article 63 provides for the Vice-President of India.",
+      "chapter": "Social studies",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "hard",
+      "text": "Which Mughal emperor commissioned the translation of the Mahabharata into Persian known as the Razmnama?",
+      "options": [
+        "Bahadur Shah II",
+        "Aurangzeb",
+        "Babur",
+        "Akbar"
+      ],
+      "answer": 3,
+      "explanation": "Akbar's translation bureau sponsored the Persian Razmnama.",
+      "chapter": "Social studies",
+      "source": "https://www.metmuseum.org/art/collection/search/825591",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "easy",
+      "text": "In economics, what is a substitute good?",
+      "options": [
+        "A good with no alternative use",
+        "A good supplied free by law",
+        "A good that can serve a similar need in place of another",
+        "A good always consumed with another"
+      ],
+      "answer": 2,
+      "explanation": "Substitutes satisfy similar wants; consumers can switch between them.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "medium",
+      "text": "Which neighbour of India has an officially recognised national flag featuring the Thunder Dragon?",
+      "options": [
+        "Pakistan",
+        "Bangladesh",
+        "Myanmar",
+        "Bhutan"
+      ],
+      "answer": 3,
+      "explanation": "Bhutan’s flag bears the dragon Druk.",
+      "chapter": "Social studies",
+      "source": "https://www.rcsc.gov.bt/wp-content/uploads/2021/02/Constitution-of-Bhutan-Eng-2008.pdf",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "hard",
+      "text": "Why does rainfall often decrease on the leeward side of a mountain barrier?",
+      "options": [
+        "Air becomes saturated while descending in every case.",
+        "The sea evaporates only on the leeward side.",
+        "Mountain rocks absorb all cloud water directly.",
+        "Descending air warms and its relative humidity falls."
+      ],
+      "answer": 3,
+      "explanation": "After rising and raining windward, descending air warms and tends to be drier.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "easy",
+      "text": "Which ancient civilisation developed major planned cities at Harappa and Mohenjo-daro?",
+      "options": [
+        "Roman civilisation",
+        "Mauryan Empire",
+        "Indus Valley civilisation",
+        "Greek civilisation"
+      ],
+      "answer": 2,
+      "explanation": "Those urban sites belong to the Indus or Harappan civilisation.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Which Fundamental Duty urges citizens to safeguard public property and abjure violence?",
+      "options": [
+        "Article 51A(i)",
+        "Article 14",
+        "Article 19(1)(a)",
+        "Article 300A"
+      ],
+      "answer": 0,
+      "explanation": "Clause (i) of Article 51A states this duty.",
+      "chapter": "Social studies",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "hard",
+      "text": "Suppose nominal GDP is ₹550 crore and real GDP at base-year prices is ₹500 crore. What is the GDP deflator with base 100?",
+      "options": [
+        "110",
+        "90.9",
+        "105",
+        "50"
+      ],
+      "answer": 0,
+      "explanation": "Deflator=nominal/real×100=110.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "Which latitude is exactly halfway between the Equator and the North Pole?",
+      "options": [
+        "66.5° N",
+        "45° N",
+        "23.5° N",
+        "90° N"
+      ],
+      "answer": 1,
+      "explanation": "The Equator is 0° and North Pole 90° N; halfway is 45° N.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Which movement was launched in 1920 under Gandhi’s leadership, calling for withdrawal of cooperation from British institutions?",
+      "options": [
+        "Non-Cooperation Movement",
+        "Civil Disobedience Movement of 1930",
+        "Swadeshi movement of 1905",
+        "Quit India Movement"
+      ],
+      "answer": 0,
+      "explanation": "Non-Cooperation in 1920 promoted withdrawal from colonial institutions.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "hard",
+      "text": "Which country contains the city of Lumbini, traditionally identified as the birthplace of Gautama Buddha?",
+      "options": [
+        "Sri Lanka",
+        "Nepal",
+        "Bhutan",
+        "Bangladesh"
+      ],
+      "answer": 1,
+      "explanation": "Lumbini is in Nepal's southern plains and is a recognised World Heritage site.",
+      "chapter": "Social studies",
+      "source": "https://whc.unesco.org/en/list/666",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "easy",
+      "text": "What do total fixed costs do when a firm produces zero units in the short run?",
+      "options": [
+        "They become marginal revenue.",
+        "They must become zero.",
+        "They remain payable if contracted.",
+        "They always double."
+      ],
+      "answer": 2,
+      "explanation": "Fixed costs do not vary with current output in the short run.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "medium",
+      "text": "Who appoints the Attorney-General for India under Article 76?",
+      "options": [
+        "Governor of the largest state",
+        "President of India",
+        "Chief Justice of India",
+        "Speaker of Lok Sabha"
+      ],
+      "answer": 1,
+      "explanation": "Article 76 assigns appointment to the President.",
+      "chapter": "Social studies",
+      "source": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "hard",
+      "text": "Which battle in 1764 helped establish East India Company dominance after it defeated the combined forces of Mir Qasim, Shuja-ud-Daula and Shah Alam II?",
+      "options": [
+        "Plassey",
+        "Haldighati",
+        "Buxar",
+        "Panipat (third)"
+      ],
+      "answer": 2,
+      "explanation": "The Battle of Buxar defeated that coalition in 1764.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-16",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "text": "Which line on a weather map joins places of equal atmospheric pressure?",
+      "options": [
+        "Contour of elevation",
+        "Isohyet",
+        "Isotherm",
+        "Isobar"
+      ],
+      "answer": 3,
+      "explanation": "An isobar connects equal atmospheric pressure values.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-17",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Neighbouring countries",
+      "difficulty": "medium",
+      "text": "Which Indian neighbour administers the port of Gwadar on the Arabian Sea?",
+      "options": [
+        "Bhutan",
+        "Myanmar",
+        "Pakistan",
+        "Nepal"
+      ],
+      "answer": 2,
+      "explanation": "Gwadar is in Pakistan’s Balochistan province.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-18",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Economics",
+      "difficulty": "hard",
+      "text": "A firm sells 100 units at ₹40 each and 120 units at ₹38 each. How much did its total revenue change?",
+      "options": [
+        "Increased by ₹560",
+        "Increased by ₹800",
+        "Decreased by ₹200",
+        "Stayed unchanged"
+      ],
+      "answer": 0,
+      "explanation": "Revenue rises from 4000 to 4560.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-19",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Polity",
+      "difficulty": "easy",
+      "text": "Which court is the highest judicial body in India?",
+      "options": [
+        "Consumer district commission",
+        "Supreme Court",
+        "Gram Nyayalaya",
+        "District Court"
+      ],
+      "answer": 1,
+      "explanation": "The Supreme Court is at the apex of India's judicial hierarchy.",
+      "chapter": "Social studies"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-social-studies-challenge-a-20",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "History",
+      "difficulty": "medium",
+      "text": "Which nineteenth-century educational reformer established the Muhammadan Anglo-Oriental College at Aligarh?",
+      "options": [
+        "Ishwar Chandra Vidyasagar",
+        "Dayanand Saraswati",
+        "Swami Vivekananda",
+        "Sir Syed Ahmad Khan"
+      ],
+      "answer": 3,
+      "explanation": "Sir Syed founded the college, a predecessor of Aligarh Muslim University.",
+      "chapter": "Social studies",
+      "source": "https://www.amu.ac.in/about-us/facts",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-social-studies-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "easy",
+      "text": "Which gas is released during oxygenic photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Sulphur dioxide",
+        "Methane only",
+        "Nitrogen dioxide"
+      ],
+      "answer": 0,
+      "explanation": "Water splitting in oxygenic photosynthesis releases oxygen.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "medium",
+      "text": "Which United Nations agency has a specialised mandate for education, science and culture?",
+      "options": [
+        "WMO",
+        "ICAO",
+        "UPU",
+        "UNESCO"
+      ],
+      "answer": 3,
+      "explanation": "UNESCO works in education, science, culture and communication.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "hard",
+      "text": "The UNESCO-listed Champaner-Pavagadh archaeological park is in which Indian state?",
+      "options": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Karnataka",
+        "Gujarat"
+      ],
+      "answer": 3,
+      "explanation": "The property lies near Vadodara in Gujarat.",
+      "chapter": "Current and static GK",
+      "source": "https://whc.unesco.org/en/list/1101",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "easy",
+      "text": "Which renewable source directly uses moving air to rotate turbines?",
+      "options": [
+        "Wind energy",
+        "Tidal energy",
+        "Coal energy",
+        "Geothermal energy"
+      ],
+      "answer": 0,
+      "explanation": "Wind turbines convert air motion into electricity.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Current affairs",
+      "difficulty": "medium",
+      "text": "On 28 October 2026, the Union Cabinet approved a Khelo India scheme specifically focused on which manufacturing segment?",
+      "options": [
+        "Textile dyes",
+        "Sports goods",
+        "Pharmaceuticals",
+        "Civil aviation engines"
+      ],
+      "answer": 1,
+      "explanation": "The approved Khelo India Sports Goods Manufacturing Scheme supports sports equipment production.",
+      "chapter": "Current and static GK",
+      "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&lang=2&reg=48",
+      "sourceReviewed": "2026-12-26",
+      "factDate": "2026-10-28"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "hard",
+      "text": "Which art form from Kerala traditionally features female performers in graceful, flowing movements, commonly dressed in white or cream with gold borders?",
+      "options": [
+        "Manipuri",
+        "Odissi",
+        "Mohiniyattam",
+        "Kathak"
+      ],
+      "answer": 2,
+      "explanation": "Mohiniyattam is a classical dance tradition of Kerala.",
+      "chapter": "Current and static GK",
+      "source": "https://www.indiaculture.gov.in/sites/default/files/events/KaisikiVrittibySNA_22.03.2018.pdf",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "easy",
+      "text": "Which sporting event uses a baton passed between teammates?",
+      "options": [
+        "Archery",
+        "Shot put",
+        "Marathon individual race",
+        "Relay race"
+      ],
+      "answer": 3,
+      "explanation": "Relay runners pass a baton between team legs.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Why are mangroves adapted to many intertidal environments?",
+      "options": [
+        "They tolerate salt and waterlogged soils.",
+        "They grow only in fresh mountain lakes.",
+        "They cannot tolerate flooding.",
+        "They need permanent snow cover."
+      ],
+      "answer": 0,
+      "explanation": "Mangroves have adaptations to saline, periodically inundated habitats.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Static GK",
+      "difficulty": "hard",
+      "text": "Which global agreement adopted in 1971 concerns wetlands of international importance?",
+      "options": [
+        "Montreal Protocol",
+        "Treaty of Versailles",
+        "Marrakesh Agreement",
+        "Ramsar Convention"
+      ],
+      "answer": 3,
+      "explanation": "The Ramsar Convention was adopted in Iran in 1971 and concerns wetland conservation.",
+      "chapter": "Current and static GK",
+      "source": "https://www.ramsar.org/about-convention-wetlands",
+      "sourceReviewed": "2026-12-26"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Art and culture",
+      "difficulty": "easy",
+      "text": "Which instrument commonly uses a pair of metal cymbals struck together in devotional music?",
+      "options": [
+        "Manjira",
+        "Bansuri",
+        "Sitar",
+        "Sarod"
+      ],
+      "answer": 0,
+      "explanation": "Manjira consists of small cymbals played in pairs.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "medium",
+      "text": "Why can composting suitable organic kitchen waste reduce methane emissions compared with an anaerobic landfill?",
+      "options": [
+        "All organic matter is destroyed instantly.",
+        "Aerobic decomposition limits methane formation.",
+        "The process requires no microorganisms.",
+        "Composting converts all waste into metal."
+      ],
+      "answer": 1,
+      "explanation": "Aerobic composting generally avoids the strongly methane-producing conditions of anaerobic decay.",
+      "chapter": "Current and static GK"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-current-and-static-gk-challenge-a-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Current affairs",
+      "difficulty": "hard",
+      "text": "The POEM-04 orbital module re-entered Earth's atmosphere safely on 4 April 2025 after in-orbit experiments. It had originally been associated with which mission?",
+      "options": [
+        "Mars Orbiter Mission",
+        "GSLV-F16/NISAR",
+        "Chandrayaan-3",
+        "PSLV-C60/SPADEX"
+      ],
+      "answer": 3,
+      "explanation": "ISRO's FY 2025–26 achievements report identifies POEM-04 as an orbital experimental module from the SPADEX launch.",
+      "chapter": "Current and static GK",
+      "source": "https://www.isro.gov.in/media_isro/pdf/Annexure_Achievements_during_FY_2025_2026.pdf",
+      "sourceReviewed": "2026-12-26",
+      "factDate": "2025-04-04"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-current-and-static-gk-challenge-a"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

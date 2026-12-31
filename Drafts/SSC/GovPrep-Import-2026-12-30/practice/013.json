@@ -1,0 +1,1816 @@
+[
+  {
+    "question": {
+      "id": "CGL26-B12-P-098",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Environment",
+      "difficulty": "hard",
+      "text": "Why can fragmentation of a forest reduce the survival of a species needing large continuous territories?",
+      "options": [
+        "It removes all edge effects.",
+        "It increases every population equally.",
+        "It creates unlimited breeding space.",
+        "It isolates suitable habitat into smaller patches."
+      ],
+      "answer": 3,
+      "explanation": "Habitat fragmentation reduces continuity and can restrict movement and breeding.",
+      "chapter": "Current and static GK"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-001",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "easy",
+      "text": "A printer reduces a 200-page booklet by deleting 24 pages. What percent of the original pages remain?",
+      "options": [
+        "76%",
+        "92%",
+        "88%",
+        "12%"
+      ],
+      "answer": 2,
+      "explanation": "Remaining=176 pages; 176/200×100=88%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b2621971",
+      "localization_status": "verified",
+      "text": "एक मुद्रक 200 पृष्ठों की पुस्तिका में 24 पृष्ठ हटा देता है। मूल पृष्ठों के कितने प्रतिशत शेष हैं?",
+      "options": [
+        "76%",
+        "92%",
+        "88%",
+        "12%"
+      ],
+      "explanation": "शेष 176 पृष्ठ हैं; 176/200 × 100 = 88%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-002",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "medium",
+      "text": "An examination fee of ₹1,200 includes a service charge of ₹96. If the charge is reduced to ₹60 while the base fee stays the same, by what percentage does the total fee decrease?",
+      "options": [
+        "8%",
+        "30%",
+        "5%",
+        "3%"
+      ],
+      "answer": 3,
+      "explanation": "Total fee decreases ₹36; 36/1200×100=3%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a299d6d0",
+      "localization_status": "verified",
+      "text": "₹1,200 के परीक्षा शुल्क में ₹96 सेवा शुल्क शामिल है। यदि मूल शुल्क समान रहते हुए सेवा शुल्क ₹60 कर दिया जाए, तो कुल शुल्क कितने प्रतिशत घटेगा?",
+      "options": [
+        "8%",
+        "30%",
+        "5%",
+        "3%"
+      ],
+      "explanation": "कुल शुल्क ₹36 घटता है; 36/1200 × 100 = 3%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-003",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Percentages",
+      "difficulty": "hard",
+      "text": "A department initially has 60% permanent staff. If 20% of permanent staff and 10% of temporary staff leave, what percentage of remaining employees are permanent?",
+      "options": [
+        "48%",
+        "60%",
+        "360/7%",
+        "400/7%"
+      ],
+      "answer": 3,
+      "explanation": "Take initial total 100. Remaining permanent=48 and temporary=36; 48/84×100=400/7%.",
+      "chapter": "Arithmetic"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "69f6ced6",
+      "localization_status": "verified",
+      "text": "एक विभाग में शुरू में 60% स्थायी कर्मचारी हैं। यदि 20% स्थायी और 10% अस्थायी कर्मचारी चले जाएँ, तो शेष कर्मचारियों में स्थायी कितने प्रतिशत हैं?",
+      "options": [
+        "48%",
+        "60%",
+        "360/7%",
+        "400/7%"
+      ],
+      "explanation": "प्रारंभिक कुल 100 मानें। शेष स्थायी 48 और अस्थायी 36 हैं; 48/84 × 100 = 400/7%।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-004",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "easy",
+      "text": "Complete the series C, F, I, L, O, __.",
+      "options": [
+        "P",
+        "S",
+        "R",
+        "Q"
+      ],
+      "answer": 2,
+      "explanation": "Each position increases by three alphabet letters.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cfe67c42",
+      "localization_status": "verified",
+      "text": "श्रृंखला पूरी कीजिए: C, F, I, L, O, __।",
+      "options": [
+        "P",
+        "S",
+        "R",
+        "Q"
+      ],
+      "explanation": "हर बार वर्णमाला में तीन अक्षर आगे बढ़ते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-005",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "medium",
+      "text": "Complete the sequence 96, 48, 52, 26, 30, __.",
+      "options": [
+        "15",
+        "17",
+        "34",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "Alternate halving and adding four.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ae5429e4",
+      "localization_status": "verified",
+      "text": "श्रृंखला पूरी कीजिए: 96, 48, 52, 26, 30, __।",
+      "options": [
+        "15",
+        "17",
+        "34",
+        "14"
+      ],
+      "explanation": "बारी-बारी आधा करें और चार जोड़ें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-006",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Series",
+      "difficulty": "hard",
+      "text": "Find the missing term: 4, 11, 30, 67, 128, __.",
+      "options": [
+        "191",
+        "219",
+        "225",
+        "216"
+      ],
+      "answer": 1,
+      "explanation": "Terms equal n³+3 for n=1,2,3,4,5,6. The sixth is 216+3=219.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1aaedcf5",
+      "localization_status": "verified",
+      "text": "लुप्त पद ज्ञात कीजिए: 4, 11, 30, 67, 128, __।",
+      "options": [
+        "191",
+        "219",
+        "225",
+        "216"
+      ],
+      "explanation": "पद n=1,2,3,4,5,6 के लिए n³+3 हैं। छठा पद 216+3=219 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-007",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "easy",
+      "text": "A recipe is to cooking as a blueprint is to what activity?",
+      "options": [
+        "Translation",
+        "Accounting",
+        "Construction",
+        "Singing"
+      ],
+      "answer": 2,
+      "explanation": "Each provides a plan for the named activity.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5d2a5c1b",
+      "localization_status": "verified",
+      "text": "व्यंजन विधि का संबंध खाना बनाने से है, उसी प्रकार ब्लूप्रिंट का संबंध किस गतिविधि से है?",
+      "options": [
+        "अनुवाद",
+        "लेखांकन",
+        "निर्माण",
+        "गायन"
+      ],
+      "explanation": "दोनों संबंधित गतिविधि के लिए एक योजना प्रदान करते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-008",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "medium",
+      "text": "A peninsula is to land as a gulf is to what?",
+      "options": [
+        "Forest",
+        "Water",
+        "Sky",
+        "Mountain"
+      ],
+      "answer": 1,
+      "explanation": "A peninsula is land projecting into water; a gulf is water extending into land.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "5f291c83",
+      "localization_status": "verified",
+      "text": "प्रायद्वीप का संबंध भूमि से है, उसी तरह खाड़ी का संबंध किससे है?",
+      "options": [
+        "वन",
+        "जल",
+        "आकाश",
+        "पर्वत"
+      ],
+      "explanation": "प्रायद्वीप जल में निकला हुआ भूभाग है, जबकि खाड़ी भूमि के भीतर फैला जलभाग है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-009",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Analogy",
+      "difficulty": "hard",
+      "text": "Choose the corresponding pair to “minute : hour”, where the first is one-sixtieth of the second.",
+      "options": [
+        "Centimetre : metre",
+        "Day : week",
+        "Second : minute",
+        "Month : year"
+      ],
+      "answer": 2,
+      "explanation": "A second is one-sixtieth of a minute.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "48210b95",
+      "localization_status": "verified",
+      "text": "“मिनट : घंटा” के संगत युग्म को चुनिए, जहाँ पहली इकाई दूसरी का साठवाँ भाग है।",
+      "options": [
+        "सेंटीमीटर : मीटर",
+        "दिन : सप्ताह",
+        "सेकंड : मिनट",
+        "महीना : वर्ष"
+      ],
+      "explanation": "एक सेकंड एक मिनट का साठवाँ भाग है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-010",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "easy",
+      "text": "Which of the following is not normally a percussion instrument?",
+      "options": [
+        "Dhol",
+        "Violin",
+        "Mridangam",
+        "Tabla"
+      ],
+      "answer": 1,
+      "explanation": "Violin is a bowed string instrument; the others are drums.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-011",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "medium",
+      "text": "Which number does not belong: 17, 29, 49, 53?",
+      "options": [
+        "17",
+        "49",
+        "53",
+        "29"
+      ],
+      "answer": 1,
+      "explanation": "49=7² is composite; all the others are prime.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-012",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Classification",
+      "difficulty": "hard",
+      "text": "Four pairs are (4,9), (9,16), (16,25) and (25,49). Which pair breaks the common relationship?",
+      "options": [
+        "4,9",
+        "25,49",
+        "16,25",
+        "9,16"
+      ],
+      "answer": 1,
+      "explanation": "The first three consist of squares of consecutive integers; 25 and 49 skip 36.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-013",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "easy",
+      "text": "A person faces northwest. A clockwise turn of 90° changes the facing direction to what?",
+      "options": [
+        "Southwest",
+        "Northeast",
+        "Northwest",
+        "Southeast"
+      ],
+      "answer": 1,
+      "explanation": "Rotate two compass steps clockwise from northwest: north then northeast.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "1e08378e",
+      "localization_status": "verified",
+      "text": "एक व्यक्ति उत्तर-पश्चिम की ओर मुँह करके खड़ा है। 90° दक्षिणावर्त मुड़ने के बाद उसका मुँह किस दिशा में होगा?",
+      "options": [
+        "दक्षिण-पश्चिम",
+        "उत्तर-पूर्व",
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व"
+      ],
+      "explanation": "उत्तर-पश्चिम से दक्षिणावर्त दो दिशात्मक चरण बढ़ें: उत्तर और फिर उत्तर-पूर्व।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-014",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "medium",
+      "text": "From a station, a rider travels 9 km north, 12 km east and 4 km south. How far is the rider in a straight line from the station?",
+      "options": [
+        "17 km",
+        "19 km",
+        "13 km",
+        "15 km"
+      ],
+      "answer": 2,
+      "explanation": "Net north=5, east=12; distance=√(25+144)=13.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "dfc97561",
+      "localization_status": "verified",
+      "text": "एक स्टेशन से सवार 9 km उत्तर, 12 km पूर्व और 4 km दक्षिण जाता है। स्टेशन से उसकी सीधी दूरी कितनी है?",
+      "options": [
+        "17 km",
+        "19 km",
+        "13 km",
+        "15 km"
+      ],
+      "explanation": "कुल उत्तरी विस्थापन 5 km और पूर्वी 12 km है। दूरी √(25+144) = 13 km है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-015",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Direction",
+      "difficulty": "hard",
+      "text": "A museum entrance faces west. From it, T walks 4 m straight out, turns right for 6 m, then turns right for 11 m. In which direction is T from the entrance?",
+      "options": [
+        "Northeast",
+        "Northwest",
+        "Southeast",
+        "Southwest"
+      ],
+      "answer": 0,
+      "explanation": "West 4 and east 11 give east 7; the middle segment is north 6.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a244de7",
+      "localization_status": "verified",
+      "text": "एक संग्रहालय का प्रवेश द्वार पश्चिम की ओर है। वहाँ से T सीधे बाहर 4 m चलता है, दाएँ मुड़कर 6 m, फिर दाएँ मुड़कर 11 m चलता है। प्रवेश द्वार से T किस दिशा में है?",
+      "options": [
+        "उत्तर-पूर्व",
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "4 m पश्चिम और 11 m पूर्व से कुल 7 m पूर्व है। बीच का खंड 6 m उत्तर है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-016",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "easy",
+      "text": "A code writes the first letter of each word: “Read Every Day”. What is the code?",
+      "options": [
+        "DER",
+        "REDA",
+        "RDE",
+        "RED"
+      ],
+      "answer": 3,
+      "explanation": "The initials in order are R, E, D.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "555af651",
+      "localization_status": "verified",
+      "text": "एक कूट प्रत्येक अंग्रेजी शब्द का पहला अक्षर लिखता है: “Read Every Day”। इसका कूट क्या है?",
+      "options": [
+        "DER",
+        "REDA",
+        "RDE",
+        "RED"
+      ],
+      "explanation": "पहले अक्षर क्रम से R, E, D हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-017",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "medium",
+      "text": "A word code swaps the first and last letters, leaving the middle unchanged. How is ROBIN coded?",
+      "options": [
+        "NIBOR",
+        "NROBI",
+        "NOBIR",
+        "ROBIN"
+      ],
+      "answer": 2,
+      "explanation": "Replace R at the start by N and N at the end by R.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "9890f8c4",
+      "localization_status": "verified",
+      "text": "एक शब्द कूट पहले और अंतिम अक्षर को आपस में बदलता है, बीच के अक्षर अपरिवर्तित रहते हैं। ROBIN का कूट क्या है?",
+      "options": [
+        "NIBOR",
+        "NROBI",
+        "NOBIR",
+        "ROBIN"
+      ],
+      "explanation": "शुरुआत के R के स्थान पर N और अंत के N के स्थान पर R रखें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-018",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Coding-decoding",
+      "difficulty": "hard",
+      "text": "A code advances letters in odd positions by 2, and moves even-position letters back by 1 (cyclically). What is the code for FROST?",
+      "options": [
+        "HQPRV",
+        "GQQRU",
+        "HQQRV",
+        "HPQSV"
+      ],
+      "answer": 2,
+      "explanation": "F→H,R→Q,O→Q,S→R,T→V.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "78d16408",
+      "localization_status": "verified",
+      "text": "एक कूट विषम स्थानों के अंग्रेजी अक्षरों को 2 स्थान आगे और सम स्थानों के अक्षरों को 1 स्थान पीछे करता है (चक्रीय क्रम में)। FROST का कूट क्या है?",
+      "options": [
+        "HQPRV",
+        "GQQRU",
+        "HQQRV",
+        "HPQSV"
+      ],
+      "explanation": "F→H, R→Q, O→Q, S→R, T→V।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-019",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "easy",
+      "text": "Anil and Beena are married, and their daughter is Chitra. Beena's father is Mohan. How is Mohan related to Chitra?",
+      "options": [
+        "Maternal grandfather",
+        "Paternal grandfather",
+        "Brother",
+        "Uncle"
+      ],
+      "answer": 0,
+      "explanation": "Mohan is Chitra's mother's father.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-020",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "medium",
+      "text": "Vikram is married to Tara, who has a brother named Jay. Jay and his wife are parents of Neha. How is Tara related to Neha?",
+      "options": [
+        "Paternal aunt",
+        "Maternal aunt",
+        "Sister-in-law",
+        "Grandmother"
+      ],
+      "answer": 0,
+      "explanation": "Tara is the sister of Neha’s father Jay.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-021",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Blood relations",
+      "difficulty": "hard",
+      "text": "K is L’s mother, M is L’s husband and N is M’s sister. Which relation describes K to M?",
+      "options": [
+        "Grandmother",
+        "Daughter-in-law",
+        "Mother-in-law",
+        "Sister"
+      ],
+      "answer": 2,
+      "explanation": "M is married to K’s daughter L.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-022",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "easy",
+      "text": "All spoons in a container are metal objects. No metal object in it is paper. Which conclusion follows?",
+      "options": [
+        "All paper objects are spoons.",
+        "No spoon in the container is paper.",
+        "No spoons are metal.",
+        "Some spoons are paper."
+      ],
+      "answer": 1,
+      "explanation": "The spoon subset lies entirely outside the paper set.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-023",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "medium",
+      "text": "Some books are illustrated. Every illustrated book has pictures. Which conclusion must follow?",
+      "options": [
+        "Some books have pictures.",
+        "Every book has pictures.",
+        "All pictures are books.",
+        "Some books have no pictures."
+      ],
+      "answer": 0,
+      "explanation": "The nonempty illustrated set is contained in books with pictures.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-024",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Syllogism",
+      "difficulty": "hard",
+      "text": "Every certified technician can operate the device. Some apprentices are certified technicians. No apprentice is a supervisor. Which follows necessarily?",
+      "options": [
+        "All apprentices can operate the device.",
+        "All device operators are apprentices.",
+        "No certified technician is a supervisor.",
+        "Some people who can operate the device are not supervisors."
+      ],
+      "answer": 3,
+      "explanation": "The certified apprentices operate it and belong to the non-supervisor group.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-025",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "easy",
+      "text": "In a club, 18 people play chess, 12 play carrom and 5 play both. How many play at least one of these games?",
+      "options": [
+        "35",
+        "25",
+        "20",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "Inclusion-exclusion: 18+12−5=25.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-026",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "medium",
+      "text": "In a group of 50, 30 speak language X, 24 speak language Y, and 8 speak neither. How many speak both?",
+      "options": [
+        "8",
+        "14",
+        "4",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "The union is 42; intersection=30+24−42=12.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-027",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Venn diagrams",
+      "difficulty": "hard",
+      "text": "In a survey of 90 people, 56 use a bus, 44 use a train and 30 use both. Of those using neither, 12 use bicycles. If nobody uses any other transport, how many people use none of the three?",
+      "options": [
+        "8",
+        "12",
+        "28",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Bus or train=56+44−30=70. Twenty lie outside; 20−12=8.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-028",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "easy",
+      "text": "In a sequence of 18 people, Deepa is seventh from the left. How many people are to her right?",
+      "options": [
+        "7",
+        "12",
+        "11",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "18−7=11.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-029",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "medium",
+      "text": "In a race with no ties, V precedes W and X; Y finishes ahead of V; Z finishes last. Which position is V guaranteed to occupy among these five?",
+      "options": [
+        "Fourth",
+        "First",
+        "Second",
+        "Third"
+      ],
+      "answer": 2,
+      "explanation": "Y is before V; W,X,Z are all after V.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-030",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Order and ranking",
+      "difficulty": "hard",
+      "text": "A line has 24 students. R is sixth from the front, and S is ninth from the rear. How many students stand strictly between R and S?",
+      "options": [
+        "10",
+        "8",
+        "11",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "S is 24−9+1=16th from front; 16−6−1=9.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-031",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "easy",
+      "text": "If the symbol # means subtraction and @ means multiplication, evaluate 9 # 2 @ 3 using standard precedence.",
+      "options": [
+        "3",
+        "21",
+        "5",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "9−2×3=3.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-032",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "medium",
+      "text": "Define a ★ b = 2a+b. What is (4 ★ 3) ★ 2?",
+      "options": [
+        "24",
+        "22",
+        "18",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "4★3=11; then 2×11+2=24.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-033",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Numerical operations",
+      "difficulty": "hard",
+      "text": "Interchange + with × and − with ÷ in the expression 18 − 3 + 5 × 2. Using normal precedence after replacement, find the value.",
+      "options": [
+        "40",
+        "16",
+        "22",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "The transformed expression is 18÷3×5+2=32.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-034",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "easy",
+      "text": "Which word can be formed using only the letters in “FROZEN”, each at most once?",
+      "options": [
+        "ZONE",
+        "OZONE",
+        "FROZEEN",
+        "FORCE"
+      ],
+      "answer": 0,
+      "explanation": "Z,O,N,E each occur once; other options use C or repeat a letter.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-035",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "medium",
+      "text": "Arrange the letters of “SILENT” alphabetically. Which letter is third from the right?",
+      "options": [
+        "N",
+        "S",
+        "I",
+        "L"
+      ],
+      "answer": 0,
+      "explanation": "The ordered letters are E,I,L,N,S,T; N is third from right.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-036",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Word building",
+      "difficulty": "hard",
+      "text": "How many distinct four-letter arrangements can be made using all letters of “NOON”?",
+      "options": [
+        "12",
+        "6",
+        "24",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "There are 4!/(2!×2!)=6 arrangements because both N and O repeat twice.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-037",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "easy",
+      "text": "A file index lists labels BK-014, BK-041, BK-104 and BK-140. Which matches a request for BK-104 exactly?",
+      "options": [
+        "BK-014",
+        "BK-041",
+        "BK-140",
+        "BK-104"
+      ],
+      "answer": 3,
+      "explanation": "Check the characters in order: B,K,hyphen,1,0,4.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "66a53b40",
+      "localization_status": "verified",
+      "text": "एक फाइल सूचकांक में BK-014, BK-041, BK-104 और BK-140 लेबल हैं। BK-104 के अनुरोध से कौन बिल्कुल मेल खाता है?",
+      "options": [
+        "BK-014",
+        "BK-041",
+        "BK-140",
+        "BK-104"
+      ],
+      "explanation": "अक्षरों और अंकों का क्रम जाँचें: B, K, हाइफ़न, 1, 0, 4।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-038",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "medium",
+      "text": "A register sorts these codes alphabetically: CA-09, CB-03, AA-11, AB-18. Which is third?",
+      "options": [
+        "CB-03",
+        "AB-18",
+        "AA-11",
+        "CA-09"
+      ],
+      "answer": 3,
+      "explanation": "Order is AA-11, AB-18, CA-09, CB-03.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b788dc9",
+      "localization_status": "verified",
+      "text": "एक रजिस्टर CA-09, CB-03, AA-11, AB-18 को अंग्रेजी वर्णमाला क्रम में लगाता है। तीसरा कौन-सा है?",
+      "options": [
+        "CB-03",
+        "AB-18",
+        "AA-11",
+        "CA-09"
+      ],
+      "explanation": "क्रम AA-11, AB-18, CA-09, CB-03 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-039",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Indexing",
+      "difficulty": "hard",
+      "text": "A database sorts by two-letter prefix alphabetically, then by numeric suffix ascending. For DC-9, DB-12, DC-2, DB-4 and DD-1, which is fourth?",
+      "options": [
+        "DC-2",
+        "DD-1",
+        "DB-12",
+        "DC-9"
+      ],
+      "answer": 3,
+      "explanation": "Sorted: DB-4, DB-12, DC-2, DC-9, DD-1.",
+      "chapter": "Verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a43aee79",
+      "localization_status": "verified",
+      "text": "एक डेटाबेस पहले दो-अक्षरी उपसर्ग के वर्णमाला क्रम और फिर संख्यात्मक प्रत्यय के बढ़ते क्रम से व्यवस्थित करता है। DC-9, DB-12, DC-2, DB-4 और DD-1 में चौथा कौन-सा है?",
+      "options": [
+        "DC-2",
+        "DD-1",
+        "DB-12",
+        "DC-9"
+      ],
+      "explanation": "क्रम DB-4, DB-12, DC-2, DC-9, DD-1 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-040",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "A visual pattern is ▲, ▲▲, ■, ■■, ●, ●●. The three-shape cycle repeats with one copy then two copies of each shape. Which block follows?",
+      "options": [
+        "▲",
+        "▲▲",
+        "■",
+        "●●●"
+      ],
+      "answer": 0,
+      "explanation": "After two circles the cycle begins again with a single triangle.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6838ebb8",
+      "localization_status": "verified",
+      "text": "दृश्य पैटर्न ▲, ▲▲, ■, ■■, ●, ●● है। तीन आकृतियों का चक्र हर आकृति की पहले एक और फिर दो प्रतियों के साथ दोहरता है। अगला समूह कौन-सा है?",
+      "options": [
+        "▲",
+        "▲▲",
+        "■",
+        "●●●"
+      ],
+      "explanation": "दो वृत्तों के बाद चक्र फिर एक त्रिभुज से शुरू होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-041",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "medium",
+      "text": "A pair of symbols evolves as (△,○), (○,□), (□,◇), (◇,△). The second symbol becomes the first, and the next symbol advances through the cycle. What follows?",
+      "options": [
+        "◇,□",
+        "□,△",
+        "○,△",
+        "△,○"
+      ],
+      "answer": 3,
+      "explanation": "The four-symbol cycle restarts with triangle followed by circle.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "43f768a9",
+      "localization_status": "verified",
+      "text": "प्रतीक जोड़े (△,○), (○,□), (□,◇), (◇,△) हैं। दूसरा प्रतीक पहला बनता है और नया प्रतीक चक्र में आगे बढ़ता है। अगला क्या है?",
+      "options": [
+        "◇,□",
+        "□,△",
+        "○,△",
+        "△,○"
+      ],
+      "explanation": "चार प्रतीकों का चक्र त्रिभुज और फिर वृत्त से पुनः शुरू होता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-042",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "hard",
+      "text": "Each frame has a square subdivided into unit squares. Frame 1 shows 1×1, frame 2 shows 2×2, frame 3 shows 3×3. What is the increase in unit square count from frame 5 to frame 6?",
+      "options": [
+        "11",
+        "10",
+        "13",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Frame counts are n²; 6²−5²=36−25=11.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bfb9c61f",
+      "localization_status": "verified",
+      "text": "हर फ्रेम में इकाई वर्गों में बँटा एक वर्ग है। फ्रेम 1 में 1×1, 2 में 2×2, 3 में 3×3 है। पाँचवें से छठे फ्रेम तक इकाई वर्गों की संख्या कितनी बढ़ती है?",
+      "options": [
+        "11",
+        "10",
+        "13",
+        "12"
+      ],
+      "explanation": "फ्रेम की संख्या n² है; 6²−5² = 36−25 = 11।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-043",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "easy",
+      "text": "Which of these standard block capital letters is unchanged under a horizontal reflection through its centre?",
+      "options": [
+        "P",
+        "E",
+        "L",
+        "R"
+      ],
+      "answer": 1,
+      "explanation": "A symmetric block E has equal top and bottom bars; the other letters are not horizontally symmetric.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b8d6db74",
+      "localization_status": "verified",
+      "text": "मानक ब्लॉक मुद्रण के किस बड़े अंग्रेजी अक्षर का केंद्र से क्षैतिज परावर्तन करने पर उसका रूप नहीं बदलता?",
+      "options": [
+        "P",
+        "E",
+        "L",
+        "R"
+      ],
+      "explanation": "सममित ब्लॉक E की ऊपर और नीचे की रेखाएँ समान हैं; बाकी अक्षर क्षैतिज सममित नहीं हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-044",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "From left to right, three arrows point up, right and down: ↑ → ↓. In a vertical mirror, what is their reflected left-to-right sequence?",
+      "options": [
+        "↑ ← ↓",
+        "↓ → ↑",
+        "↓ ← ↑",
+        "↑ → ↓"
+      ],
+      "answer": 2,
+      "explanation": "The order reverses and the horizontal arrow reverses direction; vertical arrows retain orientation.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "fab0ec00",
+      "localization_status": "verified",
+      "text": "बाएँ से दाएँ तीन तीर ऊपर, दाएँ व नीचे की ओर हैं: ↑ → ↓। ऊर्ध्वाधर दर्पण में बाएँ से दाएँ उनका प्रतिबिंबित क्रम क्या होगा?",
+      "options": [
+        "↑ ← ↓",
+        "↓ → ↑",
+        "↓ ← ↑",
+        "↑ → ↓"
+      ],
+      "explanation": "क्रम उलटता है और क्षैतिज तीर की दिशा उलटती है; ऊर्ध्वाधर तीर अपनी दिशा बनाए रखते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-045",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "hard",
+      "text": "A vertical mirror is parallel to the y-axis at x=4. A triangular marker has vertices (1,1), (1,3), (2,1). Which reflected vertex corresponds to (2,1)?",
+      "options": [
+        "(8,1)",
+        "(2,-1)",
+        "(6,1)",
+        "(4,1)"
+      ],
+      "answer": 2,
+      "explanation": "Reflection gives x′=2×4−2=6, with y unchanged.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "c7e0371a",
+      "localization_status": "verified",
+      "text": "एक ऊर्ध्वाधर दर्पण x = 4 पर y-अक्ष के समानांतर है। त्रिभुजाकार चिह्न के शीर्ष (1,1), (1,3), (2,1) हैं। (2,1) का प्रतिबिंबित शीर्ष कौन-सा है?",
+      "options": [
+        "(8,1)",
+        "(2,-1)",
+        "(6,1)",
+        "(4,1)"
+      ],
+      "explanation": "परावर्तन से x′ = 2×4−2 = 6, जबकि y अपरिवर्तित है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-046",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "easy",
+      "text": "A paper strip extends from position 0 cm to 18 cm. It is folded at 6 cm so that the short flap lies on the longer part. Which interval of the longer part becomes covered by the flap?",
+      "options": [
+        "6 to 12 cm",
+        "12 to 18 cm",
+        "6 to 18 cm",
+        "0 to 6 cm"
+      ],
+      "answer": 0,
+      "explanation": "Reflection about position 6 maps the 0–6 interval to 6–12.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-047",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "medium",
+      "text": "A square sheet is folded along one diagonal. Two distinct holes are punched away from the crease and away from edges. How many holes appear on unfolding?",
+      "options": [
+        "8",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Each hole has a distinct reflected counterpart across the diagonal.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-048",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "hard",
+      "text": "A square sheet is folded along its vertical centreline, then horizontal centreline. A hole is punched on the horizontal crease but strictly away from the vertical crease. How many distinct hole locations appear when unfolded?",
+      "options": [
+        "8",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "The horizontal reflection leaves the hole in place; vertical reflection creates one more.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "CGL26-B13-P-049",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "easy",
+      "text": "A rectangular card has a horizontal arrow pointing right above its centre and no other marks. If turned 90° anticlockwise in its plane, where is the arrow relative to the centre and which way does it point?",
+      "options": [
+        "Left; up",
+        "Below; up",
+        "Right; down",
+        "Above; left"
+      ],
+      "answer": 0,
+      "explanation": "The position above rotates to the left, and rightward direction rotates upward.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "practice",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

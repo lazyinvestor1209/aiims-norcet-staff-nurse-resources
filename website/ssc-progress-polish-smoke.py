@@ -181,8 +181,8 @@ try:
                 actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open Mock Test",exact=True)
                 scheduled=page.evaluate("ids=>Object.fromEntries(ids.map(id=>[id,SarkariPePracticeSchedule.state('cgl-2026-tier1',id).phase]))",[m["id"] for m in mocks])
                 assert set(scheduled)=={m["id"] for m in mocks}
-                assert {i for i,v in scheduled.items() if v=="live"}=={"cgl-2026-tier1-mock-09"}
-                assert {i for i,v in scheduled.items() if v=="upcoming"}=={'cgl-2026-tier1-mock-%02d'%n for n in (10,11,12,5,6,7,8)}
+                assert {i for i,v in scheduled.items() if v=="live"}=={"cgl-2026-tier1-mock-05"}
+                assert {i for i,v in scheduled.items() if v=="upcoming"}=={'cgl-2026-tier1-mock-%02d'%n for n in (6,7,8,9,10,11,12)}
                 assert {i for i,v in scheduled.items() if v=="past"}=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
                 expect(cards).to_have_count(len(mocks))
                 for m in mocks:

@@ -1,0 +1,1652 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Mensuration",
+      "difficulty": "easy",
+      "text": "A square sheet has perimeter 92 cm. Find its area.",
+      "options": [
+        "529 cm²",
+        "2,116 cm²",
+        "368 cm²",
+        "484 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Its side is 92/4=23 cm, and area is 23²=529 cm².",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Trigonometry",
+      "difficulty": "medium",
+      "text": "For an acute angle α, sec α=29/21. Find sin α.",
+      "options": [
+        "20/21",
+        "29/20",
+        "21/29",
+        "20/29"
+      ],
+      "answer": 3,
+      "explanation": "Cos α=21/29. The perpendicular side of the corresponding right triangle is √(29²−21²)=20, so sin α=20/29.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-advanced-mathematics-7-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Quantitative Aptitude",
+      "topic": "Data interpretation",
+      "difficulty": "hard",
+      "text": "A firm's two branches processed 320 and 480 applications respectively. Of these, 75% and 85% were approved respectively. What percentage of all 800 applications was approved?",
+      "options": [
+        "82%",
+        "80%",
+        "81%",
+        "79%"
+      ],
+      "answer": 2,
+      "explanation": "Approved counts are 240 and 408; combined rate=648/800×100=81%.",
+      "chapter": "Advanced mathematics"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-advanced-mathematics-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "A row of cells displays ★ ○ ○, then ○ ★ ○, then ○ ○ ★. The star moves one cell to the right each step and wraps at the edge. What is the next row?",
+      "options": [
+        "★ ○ ○",
+        "★ ★ ○",
+        "○ ○ ★",
+        "○ ★ ○"
+      ],
+      "answer": 0,
+      "explanation": "After reaching cell three, the star returns to cell one.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "An arrow points down-left in a diagram. A vertical mirror is placed to the left of the page. Which way does its reflected arrow point?",
+      "options": [
+        "Up-right",
+        "Down-right",
+        "Down-left",
+        "Up-left"
+      ],
+      "answer": 1,
+      "explanation": "A vertical reflection reverses left and right but preserves vertical direction.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "hard",
+      "text": "A strip of eight equal cells labelled 1–8 is folded once by placing the left half onto the right half, then a hole is punched through cells 6 and 8 of the folded strip. Which original cells are pierced?",
+      "options": [
+        "2, 4, 6, 8",
+        "1, 3, 6, 8",
+        "3, 4, 6, 8",
+        "1, 2, 6, 8"
+      ],
+      "answer": 1,
+      "explanation": "The fold pairs 1 with 8, 2 with 7, 3 with 6 and 4 with 5. The punches yield 3,6 and 1,8.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "easy",
+      "text": "An object has a front face labelled X and a rear face labelled Y. It is turned 180° about a vertical axis. Which label now faces the observer who stays in front?",
+      "options": [
+        "X",
+        "Y",
+        "Both X and Y",
+        "Neither X nor Y"
+      ],
+      "answer": 1,
+      "explanation": "A half turn about the vertical axis swaps front and back.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "medium",
+      "text": "A straight row of five equal square cells is drawn with all edges. How many distinct squares of any size can be traced using only those edges?",
+      "options": [
+        "15",
+        "6",
+        "10",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "The strip is only one cell high, so the only squares are its five unit cells.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figural classification",
+      "difficulty": "hard",
+      "text": "Which figure does not have both at least one line of reflection symmetry and rotational symmetry of order greater than one?",
+      "options": [
+        "Square",
+        "Non-square rectangle",
+        "Isosceles triangle with unequal base and equal sides",
+        "Regular hexagon"
+      ],
+      "answer": 2,
+      "explanation": "The non-equilateral isosceles triangle has one reflection axis but no nontrivial rotational symmetry. All three other figures have both properties.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "A figure sequence alternates between a filled circle and an empty square, beginning with a filled circle. Which figure occupies position 8?",
+      "options": [
+        "Filled circle",
+        "Empty square",
+        "Empty circle",
+        "Filled square"
+      ],
+      "answer": 1,
+      "explanation": "Even-numbered positions contain empty squares.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "A three-by-three grid has a mark in the top-middle cell and another in the bottom-left. Under horizontal reflection across the middle row, where are the marks?",
+      "options": [
+        "Top-middle and bottom-left",
+        "Top-middle and bottom-right",
+        "Bottom-middle and top-left",
+        "Bottom-middle and top-right"
+      ],
+      "answer": 2,
+      "explanation": "A horizontal reflection swaps top and bottom rows while retaining column positions.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Paper folding",
+      "difficulty": "hard",
+      "text": "On a square sheet, a hole is made after folding the left half onto the right and the top half onto the bottom. The hole is 2 cm right of the vertical crease and 4 cm below the horizontal crease. What is the distance between the two diagonally opposite hole centres after unfolding?",
+      "options": [
+        "8 cm",
+        "6 cm",
+        "4√5 cm",
+        "2√5 cm"
+      ],
+      "answer": 2,
+      "explanation": "The opposite centres differ by 4 cm horizontally and 8 cm vertically, so distance=√(16+64)=4√5.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "easy",
+      "text": "A T-shaped figure stands upright with its crossbar at the top. After a 90° anticlockwise rotation, where is the crossbar relative to the stem?",
+      "options": [
+        "At the bottom end",
+        "At the right end",
+        "At the top end",
+        "At the left end"
+      ],
+      "answer": 3,
+      "explanation": "Rotating the top of an upright figure anticlockwise moves it to the left.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Embedded figures",
+      "difficulty": "medium",
+      "text": "A square contains one straight diagonal only, from its top-left corner to its bottom-right corner. How many triangles are bounded entirely by drawn line segments?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "The diagonal divides the square into two triangles and no additional triangles are outlined.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figural classification",
+      "difficulty": "hard",
+      "text": "Which figure has exactly four lines of reflection symmetry?",
+      "options": [
+        "Square",
+        "Regular hexagon",
+        "Equilateral triangle",
+        "Non-square rectangle"
+      ],
+      "answer": 0,
+      "explanation": "A square has two midlines and two diagonal symmetry axes. The others have two, three and six respectively.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Figure series",
+      "difficulty": "easy",
+      "text": "The following frames show one line, then two parallel lines, then three parallel lines. If each frame adds one line, what is in frame 6?",
+      "options": [
+        "Five parallel lines",
+        "Six intersecting lines",
+        "Seven parallel lines",
+        "Six parallel lines"
+      ],
+      "answer": 3,
+      "explanation": "The count in each frame matches the frame number and the lines stay parallel.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Mirror images",
+      "difficulty": "medium",
+      "text": "A panel has three cells in a row labelled L, M and R. A mark lies only in cell R. After reflection across the vertical centre of the panel, which labelled position of the original panel receives the mark?",
+      "options": [
+        "R",
+        "M",
+        "L",
+        "No cell"
+      ],
+      "answer": 2,
+      "explanation": "The right-hand cell reflects to the left-hand cell; the middle cell stays fixed.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-7-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "Reasoning",
+      "topic": "Spatial orientation",
+      "difficulty": "hard",
+      "text": "A cube has opposite faces A–F, B–D and C–E. A is at the top and B faces the viewer. The cube is rolled forward so the old top faces the viewer, and then rolled forward once more. Which face now faces the viewer?",
+      "options": [
+        "D",
+        "E",
+        "F",
+        "C"
+      ],
+      "answer": 0,
+      "explanation": "After the first roll the old top A faces front; the old back D is on top. After the second roll D becomes front.",
+      "chapter": "Non-verbal reasoning"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Subject–verb agreement",
+      "difficulty": "easy",
+      "text": "Complete: “Both of the bicycles ___ parked outside.”",
+      "options": [
+        "has",
+        "is",
+        "are",
+        "was"
+      ],
+      "answer": 2,
+      "explanation": "Both indicates two and takes a plural verb.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Choose the preposition: “The panel will deliberate ___ the evidence before reaching a decision.”",
+      "options": [
+        "on",
+        "with",
+        "at",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "Deliberate on means consider a matter carefully.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "hard",
+      "text": "Choose the conventional indirect speech: Ravi said to the receptionist, “Please show me the waiting room.”",
+      "options": [
+        "Ravi asked whether the receptionist showed the waiting room.",
+        "The receptionist requested Ravi to show the waiting room.",
+        "Ravi requested the receptionist to show him the waiting room.",
+        "Ravi said the receptionist please showed me the waiting room."
+      ],
+      "answer": 2,
+      "explanation": "A polite request can be reported using requested + object + to-infinitive; me refers to Ravi.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "text": "Choose the correct article for the official geographical name: “The expedition crossed ___ Pacific Ocean.”",
+      "options": [
+        "an",
+        "the",
+        "no article",
+        "a"
+      ],
+      "answer": 1,
+      "explanation": "Names of oceans conventionally take the definite article.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "text": "Choose the conjunction: “Take a torch ___ the power fails during the trip.”",
+      "options": [
+        "therefore",
+        "although",
+        "in case",
+        "because of"
+      ],
+      "answer": 2,
+      "explanation": "In case introduces a possible event for which a precaution is taken.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "hard",
+      "text": "Complete: “I wish I ___ more carefully before signing the agreement yesterday.”",
+      "options": [
+        "read it tomorrow",
+        "had read it",
+        "will read it",
+        "am reading it"
+      ],
+      "answer": 1,
+      "explanation": "A wish about an unreal past situation uses the past perfect.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Error detection",
+      "difficulty": "easy",
+      "text": "Identify the erroneous segment: “The children / were delighted / to receiving / their prizes.”",
+      "options": [
+        "their prizes",
+        "to receiving",
+        "were delighted",
+        "The children"
+      ],
+      "answer": 1,
+      "explanation": "Delighted to takes the base verb receive.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Voice",
+      "difficulty": "medium",
+      "text": "Choose the passive equivalent: “The board is considering the application.”",
+      "options": [
+        "The application is being considered by the board.",
+        "The application has been considered by the board.",
+        "The application was considered by the board.",
+        "The board is being considered by the application."
+      ],
+      "answer": 0,
+      "explanation": "The present continuous passive is is being + past participle.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence improvement",
+      "difficulty": "hard",
+      "text": "Replace the bracketed phrase: “The report, [as well as the appendices, were] sent to every member.”",
+      "options": [
+        "as well as the appendices, were",
+        "as well as the appendices, are",
+        "as well as the appendices, was",
+        "as well as the appendices, have been"
+      ],
+      "answer": 2,
+      "explanation": "The grammatical subject is the singular report; the as well as phrase does not change agreement.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence completion",
+      "difficulty": "easy",
+      "text": "Complete: “The box was so heavy ___ I could not lift it alone.”",
+      "options": [
+        "as",
+        "than",
+        "which",
+        "that"
+      ],
+      "answer": 3,
+      "explanation": "So + adjective + that introduces a result.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "text": "Complete: “The technician is proficient ___ spreadsheet software.”",
+      "options": [
+        "in",
+        "of",
+        "on",
+        "at the"
+      ],
+      "answer": 0,
+      "explanation": "Proficient in a subject or software denotes skill in it.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Narration",
+      "difficulty": "hard",
+      "text": "Choose the conventional indirect speech: The teacher said, “Water boils at 100°C at standard atmospheric pressure.”",
+      "options": [
+        "The teacher told water to boil at 100°C.",
+        "The teacher asked whether water had boiled at 100°C.",
+        "The teacher said that water boils at 100°C at standard atmospheric pressure.",
+        "The teacher said that water will boil yesterday."
+      ],
+      "answer": 2,
+      "explanation": "A general scientific truth may retain the present tense in reported speech.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "text": "Complete: “The children watched ___ owl perched on a branch.”",
+      "options": [
+        "an",
+        "some",
+        "no article",
+        "a"
+      ],
+      "answer": 0,
+      "explanation": "Owl is a singular count noun beginning with a vowel sound.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Conjunctions",
+      "difficulty": "medium",
+      "text": "Complete: “The shop accepts cash ___ it does not accept cheques.”",
+      "options": [
+        "but",
+        "because",
+        "so that",
+        "unless"
+      ],
+      "answer": 0,
+      "explanation": "But expresses contrast between the accepted and unaccepted forms of payment.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-7-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Tenses",
+      "difficulty": "hard",
+      "text": "Complete: “When you arrive tomorrow, I ___ at the reception desk for two hours.”",
+      "options": [
+        "am waiting",
+        "have waited",
+        "had waited",
+        "will have been waiting"
+      ],
+      "answer": 3,
+      "explanation": "Future perfect continuous expresses a duration continuing up to a future reference time.",
+      "chapter": "Grammar"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Read: “The art class moved outdoors because the hall was being painted. The students brought sketchbooks rather than canvases.” Why did the class move?",
+      "options": [
+        "The students disliked canvases.",
+        "The weather prevented indoor activity.",
+        "The hall was being painted.",
+        "The teacher cancelled the lesson."
+      ],
+      "answer": 2,
+      "explanation": "The opening sentence explicitly states the reason.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The town council planted trees along the road. Their shade was expected to ___ pedestrians from direct sunlight.”",
+      "options": [
+        "prevent",
+        "shield",
+        "withhold",
+        "expose"
+      ],
+      "answer": 1,
+      "explanation": "Shield someone from something means protect them from it.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-3",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange the sentences: P. As a result, delivery times became more predictable. Q. The courier company first mapped routes with frequent delays. R. It then adjusted departure times to avoid peak traffic. S. The map revealed that delays often occurred near two junctions.",
+      "options": [
+        "S Q P R",
+        "Q R P S",
+        "R P Q S",
+        "Q S R P"
+      ],
+      "answer": 3,
+      "explanation": "Mapping precedes the finding, which informs the adjustment; the result follows.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-4",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Read: “The fruit stall accepted cash and cards, but its weighing machine could not be used during a short power cut. Prepacked baskets were still available.” What could customers buy without weighing?",
+      "options": [
+        "Loose fruit only",
+        "Prepacked baskets",
+        "Weighing machines",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "The passage says prepacked baskets remained available despite the power cut.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-5",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The committee found the original estimate unreliable; it asked an independent expert to ___ the figures before making a decision.”",
+      "options": [
+        "misplace",
+        "conceal",
+        "verify",
+        "reject automatically"
+      ],
+      "answer": 2,
+      "explanation": "Verify means check the accuracy of the figures.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-6",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange: P. Once it had cooled, the cook poured the syrup into a bottle. Q. She first dissolved sugar in water over low heat. R. She then labelled the bottle with its preparation date. S. After bringing the solution to a gentle boil, she removed it from the heat.",
+      "options": [
+        "P Q R S",
+        "Q S P R",
+        "S Q P R",
+        "Q P S R"
+      ],
+      "answer": 1,
+      "explanation": "Dissolve sugar, boil and remove from heat, cool and bottle, then label.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-7",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Read: “The cinema offered subtitles for its evening screening. The afternoon screening had the same film but no subtitles.” Which screening should a visitor who needs subtitles select?",
+      "options": [
+        "Evening",
+        "Afternoon",
+        "Either screening",
+        "Neither screening"
+      ],
+      "answer": 0,
+      "explanation": "Only the evening screening includes subtitles.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-8",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “Because the bridge was closed for maintenance, traffic was temporarily ___ through a neighbouring street.”",
+      "options": [
+        "diverted",
+        "absorbed",
+        "preserved",
+        "detected"
+      ],
+      "answer": 0,
+      "explanation": "Diverted means redirected to a different route.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-9",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange: P. Later, a trial audit showed that fewer labels were mismatched. Q. The shop adopted printed barcodes to eliminate ambiguity. R. The stocktaking team noticed that several items carried incorrect price labels. S. Examination of those labels revealed that the handwritten figures were easily confused.",
+      "options": [
+        "R Q S P",
+        "R S Q P",
+        "S R Q P",
+        "Q R S P"
+      ],
+      "answer": 1,
+      "explanation": "First notice errors, identify the cause, implement the remedy and finally assess results.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-10",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Read: “The public exhibition was free on weekdays. Visitors attending on Saturday paid a small entrance fee to fund weekend staffing.” On which type of day was free admission specified?",
+      "options": [
+        "Saturday",
+        "Only on public holidays",
+        "Weekdays",
+        "Every day"
+      ],
+      "answer": 2,
+      "explanation": "Free admission applies specifically to weekdays.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-11",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The team had only a preliminary sketch, so it could not yet provide a ___ estimate of construction costs.”",
+      "options": [
+        "fictional",
+        "decorative",
+        "reliable",
+        "careless"
+      ],
+      "answer": 2,
+      "explanation": "Reliable means dependable; a preliminary sketch is not enough for a dependable estimate.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-12",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange: P. The manufacturer requested a photograph of the damaged item. Q. After receiving it, the manufacturer approved a replacement. R. On opening the parcel, Anu discovered a crack in the glass jar. S. She reported the defect and requested a new jar.",
+      "options": [
+        "S R P Q",
+        "R P S Q",
+        "R S P Q",
+        "P R S Q"
+      ],
+      "answer": 2,
+      "explanation": "Discovery leads to a complaint, a request for evidence and then approval.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-13",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Reading comprehension",
+      "difficulty": "easy",
+      "text": "Read: “The sports centre installed refill stations so visitors could use their own bottles. It continued selling bottled water for people without one.” What new option did the centre introduce?",
+      "options": [
+        "Free bottled water for everyone",
+        "A ban on all bottles",
+        "Refilling personal bottles",
+        "A ticket refund"
+      ],
+      "answer": 2,
+      "explanation": "The new service is a water refill station.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-14",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Cloze test",
+      "difficulty": "medium",
+      "text": "Complete: “The researcher included the raw measurements in an appendix so that others could ___ the analysis.”",
+      "options": [
+        "ignore",
+        "forbid",
+        "replicate",
+        "erase"
+      ],
+      "answer": 2,
+      "explanation": "Replicate means repeat a procedure and check whether it yields comparable results.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-comprehension-7-15",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "English",
+      "topic": "Sentence order",
+      "difficulty": "hard",
+      "text": "Arrange: P. The revised instruction reduced the number of incomplete forms. Q. A staff member noticed that applicants frequently skipped the same field. R. The team tested a clearer explanation with a small group. S. Feedback from that group led to a final revision.",
+      "options": [
+        "R P Q S",
+        "Q R S P",
+        "P Q R S",
+        "Q S P R"
+      ],
+      "answer": 1,
+      "explanation": "The observed problem prompts a trial, trial feedback guides revision, and the effect follows.",
+      "chapter": "Comprehension"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-comprehension-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-1",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Physics",
+      "difficulty": "easy",
+      "text": "Which SI unit measures electric charge?",
+      "options": [
+        "Watt",
+        "Coulomb",
+        "Ampere",
+        "Ohm"
+      ],
+      "answer": 1,
+      "explanation": "The coulomb is the SI unit of charge; the ampere is current.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-general-science-7-2",
+      "examId": "cgl",
+      "kind": "original",
+      "subject": "General Awareness",
+      "topic": "Chemistry",
+      "difficulty": "medium",
+      "text": "Which of these will turn moist red litmus paper blue?",
+      "options": [
+        "Hydrogen chloride gas",
+        "Sulfur dioxide gas",
+        "Ammonia gas",
+        "Carbon dioxide gas"
+      ],
+      "answer": 2,
+      "explanation": "Ammonia dissolves in moisture to form an alkaline solution, changing red litmus to blue.",
+      "chapter": "General science"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-general-science-7"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]

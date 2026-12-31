@@ -1,0 +1,1993 @@
+[
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-1-3",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Order and ranking",
+      "text": "N is 14th from the front. M is 17th from the back. They exchange places and N is now 22nd from the front. How many people stand between M’s original place and the middle person if one more person joins at the back?",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "M was 22nd of 38. With 39 people the middle place is 20th. Only position 21 lies between.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e4ad6de1",
+      "localization_status": "verified",
+      "text": "कतार में N आगे से 14वें और M पीछे से 17वें स्थान पर है। स्थान बदलने पर N आगे से 22वें स्थान पर आ जाता है। यदि पीछे एक और व्यक्ति जुड़ जाए, तो M के मूल स्थान और बीच वाले व्यक्ति के बीच कितने लोग होंगे?",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "explanation": "M का मूल स्थान 38 लोगों में आगे से 22वाँ था। 39 लोग होने पर मध्य स्थान 20वाँ है। उनके बीच केवल 21वाँ स्थान है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-2-1",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Analogy",
+      "text": "Compass is to direction as barometer is to what?",
+      "options": [
+        "Wind speed",
+        "Rainfall",
+        "Atmospheric pressure",
+        "Temperature"
+      ],
+      "answer": 2,
+      "explanation": "Both pairs match an instrument to what it indicates.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "b35a817c",
+      "localization_status": "verified",
+      "text": "दिशासूचक यंत्र का संबंध दिशा से है, उसी तरह बैरोमीटर का संबंध किससे है?",
+      "options": [
+        "पवन की चाल",
+        "वर्षा",
+        "वायुमंडलीय दाब",
+        "तापमान"
+      ],
+      "explanation": "दोनों संबंध यंत्र और उसके द्वारा मापी जाने वाली राशि के हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-2-2",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Coding-decoding",
+      "text": "A code shifts odd positions forward one letter and even positions back one. What is the code for LEMON?",
+      "options": [
+        "MFNPO",
+        "KFLPM",
+        "MDNNO",
+        "MDMNO"
+      ],
+      "answer": 2,
+      "explanation": "L→M, E→D, M→N, O→N and N→O.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "98c4e2ea",
+      "localization_status": "verified",
+      "text": "एक कूट में विषम स्थानों के अक्षर वर्णमाला में एक स्थान आगे और सम स्थानों के अक्षर एक स्थान पीछे किए जाते हैं। LEMON का कूट क्या है?",
+      "options": [
+        "MFNPO",
+        "KFLPM",
+        "MDNNO",
+        "MDMNO"
+      ],
+      "explanation": "L→M, E→D, M→N, O→N और N→O।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-2-3",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Syllogism",
+      "text": "Some scouts are cooks. All cooks are swimmers. No swimmer is a pilot. Which must follow?",
+      "options": [
+        "Some scouts are not pilots",
+        "Every swimmer is a scout",
+        "No scout is a pilot",
+        "Some pilots are cooks"
+      ],
+      "answer": 0,
+      "explanation": "The scouts who cook must swim and therefore cannot be pilots. Other scouts are unrestricted.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d3fc8f7a",
+      "localization_status": "verified",
+      "text": "कुछ स्काउट रसोइए हैं। सभी रसोइए तैराक हैं। कोई तैराक पायलट नहीं है। कौन-सा निष्कर्ष अनिवार्य है?",
+      "options": [
+        "कुछ स्काउट पायलट नहीं हैं",
+        "हर तैराक स्काउट है",
+        "कोई स्काउट पायलट नहीं है",
+        "कुछ पायलट रसोइए हैं"
+      ],
+      "explanation": "जो स्काउट रसोइए हैं वे तैराक हैं, इसलिए पायलट नहीं हो सकते। शेष स्काउट पर कोई प्रतिबंध नहीं है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-3-1",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Classification",
+      "text": "Which is different by number type: 27, 64, 100, 125?",
+      "options": [
+        "100",
+        "125",
+        "27",
+        "64"
+      ],
+      "answer": 0,
+      "explanation": "The other three are cubes of 3, 4 and 5.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "99c8d67",
+      "localization_status": "verified",
+      "text": "संख्या के प्रकार के आधार पर कौन-सी भिन्न है: 27, 64, 100, 125?",
+      "options": [
+        "100",
+        "125",
+        "27",
+        "64"
+      ],
+      "explanation": "शेष तीन संख्याएँ 3, 4 और 5 के घन हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-3-2",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Blood relations",
+      "text": "Rita is the only daughter of Jaya. Jaya is the mother of Aman, her son. How is Aman’s son related to Rita?",
+      "options": [
+        "Uncle",
+        "Nephew",
+        "Cousin",
+        "Brother"
+      ],
+      "answer": 1,
+      "explanation": "Aman is Rita’s brother, and his son is her nephew.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "33bd2f87",
+      "localization_status": "verified",
+      "text": "रीता जया की इकलौती बेटी है। जया अपने पुत्र अमन की माँ है। अमन का पुत्र रीता का क्या लगता है?",
+      "options": [
+        "चाचा या मामा",
+        "भतीजा",
+        "चचेरा या ममेरा भाई",
+        "भाई"
+      ],
+      "explanation": "अमन रीता का भाई है, इसलिए उसका पुत्र रीता का भतीजा है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-3-3",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Venn diagrams",
+      "text": "Of 90 applicants, 56 know Hindi, 45 English and 33 Tamil. Pairwise overlaps including all three are 25, 21 and 16. Eight know all three. How many know exactly one?",
+      "options": [
+        "36",
+        "46",
+        "34",
+        "42"
+      ],
+      "answer": 2,
+      "explanation": "Subtract twice the pair overlaps from 134, then add three times the triple overlap. 134 − 124 + 24 = 34.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "204ff94a",
+      "localization_status": "verified",
+      "text": "90 आवेदकों में 56 हिंदी, 45 अंग्रेजी और 33 तमिल जानते हैं। सभी तीन भाषाएँ जानने वालों को शामिल करते हुए जोड़ीवार प्रतिच्छेदों की संख्याएँ 25, 21 और 16 हैं। आठ तीनों भाषाएँ जानते हैं। ठीक एक भाषा कितने जानते हैं?",
+      "options": [
+        "36",
+        "46",
+        "34",
+        "42"
+      ],
+      "explanation": "134 में से जोड़ीवार प्रतिच्छेदों का दोगुना घटाएँ और तीनों के प्रतिच्छेद का तीन गुना जोड़ें: 134 − 124 + 24 = 34।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-4-1",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Series",
+      "text": "Complete the alternating pattern: 4, 11, 7, 14, 10, 17, ?",
+      "options": [
+        "11",
+        "14",
+        "20",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "Odd positions increase by 3, as do even positions.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "3d6f2d8b",
+      "localization_status": "verified",
+      "text": "वैकल्पिक क्रम पूरा कीजिए: 4, 11, 7, 14, 10, 17, ?",
+      "options": [
+        "11",
+        "14",
+        "20",
+        "13"
+      ],
+      "explanation": "विषम और सम स्थानों के पद दोनों 3 से बढ़ते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-4-2",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Numerical operations",
+      "text": "Interchange + and ÷, then apply normal precedence: 42 + 7 × 3 ÷ 4.",
+      "options": [
+        "26",
+        "22",
+        "6",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "The changed expression is 42 ÷ 7 × 3 + 4.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "cb5dc5f3",
+      "localization_status": "verified",
+      "text": "+ और ÷ की अदला-बदली कर संक्रियाओं का सामान्य क्रम लागू करें: 42 + 7 × 3 ÷ 4।",
+      "options": [
+        "26",
+        "22",
+        "6",
+        "18"
+      ],
+      "explanation": "बदला हुआ व्यंजक 42 ÷ 7 × 3 + 4 है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-verbal-reasoning-4-3",
+      "subject": "Reasoning",
+      "chapter": "Verbal reasoning",
+      "topic": "Indexing",
+      "text": "Grid rows are MAP, INK, TOE, numbered 0 to 2. Read each two-digit code as row then column, also starting at 0. Reverse the decoded sequence 02, 01, 11, 10. What results?",
+      "options": [
+        "PANI",
+        "INAM",
+        "IKAM",
+        "INAP"
+      ],
+      "answer": 3,
+      "explanation": "The coordinates give P, A, N, I. Reversal gives INAP.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "bca73367",
+      "localization_status": "verified",
+      "text": "ग्रिड की पंक्तियाँ MAP, INK, TOE हैं, जिनकी गिनती 0 से 2 तक है। प्रत्येक दो-अंकीय कूट पहले पंक्ति फिर स्तंभ है; स्तंभ भी 0 से शुरू होते हैं। 02, 01, 11, 10 का कूट खोलकर अक्षर क्रम उलटें। परिणाम क्या है?",
+      "options": [
+        "PANI",
+        "INAM",
+        "IKAM",
+        "INAP"
+      ],
+      "explanation": "निर्देशांक P, A, N, I देते हैं। उलटने पर INAP मिलता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-verbal-reasoning-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-1-1",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Mirror images",
+      "text": "Which capital letter looks unchanged in a vertical mirror in standard symmetric block print?",
+      "options": [
+        "R",
+        "P",
+        "M",
+        "F"
+      ],
+      "answer": 2,
+      "explanation": "The two halves of M reflect into one another.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e672ab89",
+      "localization_status": "verified",
+      "text": "मानक सममित ब्लॉक मुद्रण में कौन-सा बड़ा अंग्रेजी अक्षर ऊर्ध्वाधर दर्पण में अपरिवर्तित दिखता है?",
+      "options": [
+        "R",
+        "P",
+        "M",
+        "F"
+      ],
+      "explanation": "M के दोनों आधे भाग एक-दूसरे के प्रतिबिंब हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-1-2",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Spatial orientation",
+      "text": "A cube has red on top, blue in front and green on the right. Roll it right once. Where is the blue face?",
+      "options": [
+        "Top",
+        "Left",
+        "Front",
+        "Bottom"
+      ],
+      "answer": 2,
+      "explanation": "A sideways roll turns around the front–back axis.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "242e80a5",
+      "localization_status": "verified",
+      "text": "एक घन का ऊपरी फलक लाल, सामने वाला नीला और दायाँ हरा है। उसे एक बार दाईं ओर लुढ़काएँ। नीला फलक कहाँ होगा?",
+      "options": [
+        "ऊपर",
+        "बाईं ओर",
+        "सामने",
+        "नीचे"
+      ],
+      "explanation": "बगल की ओर लुढ़काने पर घन आगे-पीछे वाली धुरी के चारों ओर घूमता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-1-3",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Paper folding",
+      "text": "Fold a 4 × 4 square grid left onto right, then top onto bottom. Punch through the centre of cell (3,4), counting from top left starting at 1. Which other cell is pierced after unfolding?",
+      "options": [
+        "4,1",
+        "1,2",
+        "3,2",
+        "2,1"
+      ],
+      "answer": 3,
+      "explanation": "Reflections pair rows 2 and 3 and columns 1 and 4.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "56a97230",
+      "localization_status": "verified",
+      "text": "4 × 4 वर्गाकार ग्रिड में बायाँ आधा दाएँ आधे पर और फिर ऊपरी आधा निचले आधे पर मोड़ें। ऊपर बाएँ से 1 से गिनते हुए सेल (3,4) के केंद्र में छेद करें। खोलने पर दूसरे किस सेल में भी छेद होगा?",
+      "options": [
+        "4,1",
+        "1,2",
+        "3,2",
+        "2,1"
+      ],
+      "explanation": "परावर्तन में पंक्तियाँ 2 और 3 तथा स्तंभ 1 और 4 एक-दूसरे से मेल खाते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-2-1",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figural classification",
+      "text": "Which figure has no line of symmetry?",
+      "options": [
+        "Circle",
+        "Rectangle",
+        "Square",
+        "Scalene triangle"
+      ],
+      "answer": 3,
+      "explanation": "A scalene triangle has three unequal sides and no reflection axis.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d8ee1345",
+      "localization_status": "verified",
+      "text": "किस आकृति में कोई सममिति रेखा नहीं है?",
+      "options": [
+        "वृत्त",
+        "आयत",
+        "वर्ग",
+        "विषमबाहु त्रिभुज"
+      ],
+      "explanation": "विषमबाहु त्रिभुज की तीनों भुजाएँ असमान हैं; इसमें परावर्तन अक्ष नहीं है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-2-2",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figure series",
+      "text": "An arrow starts ↑ and turns clockwise by 45°, then 90°, then 135°. Which direction does it face now?",
+      "options": [
+        "↗",
+        "↓",
+        "↙",
+        "←"
+      ],
+      "answer": 3,
+      "explanation": "The turns total 270° clockwise from up.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "37c0c35f",
+      "localization_status": "verified",
+      "text": "एक तीर शुरू में ↑ है और क्रमशः 45°, 90° और 135° दक्षिणावर्त घूमता है। अब उसकी दिशा क्या है?",
+      "options": [
+        "↗",
+        "↓",
+        "↙",
+        "←"
+      ],
+      "explanation": "ऊपर से कुल दक्षिणावर्त घुमाव 270° है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-2-3",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Embedded figures",
+      "text": "A square is drawn with both diagonals and no other lines. Counting all sizes, how many triangles are visible?",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Four have the centre as a vertex and four span half the square.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "90b16c88",
+      "localization_status": "verified",
+      "text": "एक वर्ग में दोनों विकर्ण हैं, कोई अन्य रेखा नहीं। सभी आकार गिनने पर कितने त्रिभुज दिखाई देते हैं?",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "explanation": "चार त्रिभुजों का एक शीर्ष केंद्र पर है और चार वर्ग के आधे क्षेत्र में फैले हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-3-1",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Spatial orientation",
+      "text": "A tile shows an arrow pointing south-east. How does it point after a half turn?",
+      "options": [
+        "North-east",
+        "South-west",
+        "East",
+        "North-west"
+      ],
+      "answer": 3,
+      "explanation": "A half turn gives the opposite direction.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "92278e52",
+      "localization_status": "verified",
+      "text": "टाइल पर तीर दक्षिण-पूर्व की ओर है। आधा चक्कर घुमाने के बाद किस दिशा में होगा?",
+      "options": [
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम",
+        "पूर्व",
+        "उत्तर-पश्चिम"
+      ],
+      "explanation": "आधा चक्कर घुमाने पर विपरीत दिशा मिलती है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-3-2",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Paper folding",
+      "text": "A sheet is folded in half twice in the same direction, each time stacking all layers exactly. Two holes pierce all layers away from folds at distinct points. How many holes appear when opened?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Two folds create four layers, each receiving two holes.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e1e0fd50",
+      "localization_status": "verified",
+      "text": "एक कागज को एक ही दिशा में दो बार आधा मोड़ा जाता है, हर बार सभी परतें ठीक एक-दूसरे पर आती हैं। मोड़ से दूर दो अलग बिंदुओं पर सभी परतों में छेद किए जाते हैं। खोलने पर कितने छेद दिखेंगे?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "explanation": "दो मोड़ों से चार परतें बनती हैं, प्रत्येक में दो छेद होते हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-3-3",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Mirror images",
+      "text": "A clock without numerals is seen in a vertical mirror showing 4:35. What will the actual clock show 50 minutes later?",
+      "options": [
+        "8:15",
+        "9:15",
+        "5:25",
+        "7:25"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 4:35 from 12:00 to get 7:25, then add 50 minutes.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "a0ad8852",
+      "localization_status": "verified",
+      "text": "अंकों के बिना घड़ी का ऊर्ध्वाधर दर्पण में प्रतिबिंब 4:35 दिखाता है। 50 मिनट बाद वास्तविक घड़ी क्या समय दिखाएगी?",
+      "options": [
+        "8:15",
+        "9:15",
+        "5:25",
+        "7:25"
+      ],
+      "explanation": "12:00 में से 4:35 घटाने पर 7:25 मिलता है, फिर 50 मिनट जोड़ें।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-3"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-4-1",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figure series",
+      "text": "Fill the next group: ●○○, ○●○, ○○●, ●○○, ?",
+      "options": [
+        "●○○",
+        "●●○",
+        "○○●",
+        "○●○"
+      ],
+      "answer": 3,
+      "explanation": "The solid dot cycles through three positions.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "6e28fae3",
+      "localization_status": "verified",
+      "text": "अगला समूह चुनिए: ●○○, ○●○, ○○●, ●○○, ?",
+      "options": [
+        "●○○",
+        "●●○",
+        "○○●",
+        "○●○"
+      ],
+      "explanation": "भरा बिंदु तीन स्थानों पर चक्रीय क्रम से आता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-4-2",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Embedded figures",
+      "text": "Three equal squares stand side by side in one row, sharing edges. How many rectangles wider than one square are formed?",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "There are two adjacent pairs and one group of three.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f19198d5",
+      "localization_status": "verified",
+      "text": "तीन बराबर वर्ग एक पंक्ति में भुजाएँ साझा करते हुए बने हैं। एक वर्ग से अधिक चौड़े कितने आयत बनते हैं?",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "3"
+      ],
+      "explanation": "दो आसन्न जोड़े और तीन वर्गों का एक समूह है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-4-3",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figural classification",
+      "text": "Which figure differs in the parity of its number of diagonals?",
+      "options": [
+        "Regular octagon",
+        "Regular hexagon",
+        "Square",
+        "Regular heptagon"
+      ],
+      "answer": 1,
+      "explanation": "Using n(n−3)/2 gives 9, 2, 14 and 20. Only 9 is odd.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d22ed380",
+      "localization_status": "verified",
+      "text": "किस आकृति में विकर्णों की संख्या की सम-विषम प्रकृति बाकी से अलग है?",
+      "options": [
+        "सम अष्टभुज",
+        "सम षट्भुज",
+        "वर्ग",
+        "सम सप्तभुज"
+      ],
+      "explanation": "n(n−3)/2 से षट्भुज के 9, वर्ग के 2, सप्तभुज के 14, अष्टभुज के 20 विकर्ण हैं। केवल 9 विषम है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-4"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-1",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figure series",
+      "text": "A sequence alternates hollow and filled figures while cycling the shapes circle, square, triangle. It begins hollow circle, filled square, hollow triangle, filled circle, hollow square. What follows?",
+      "options": [
+        "Hollow triangle",
+        "Filled triangle",
+        "Filled square",
+        "Hollow circle"
+      ],
+      "answer": 1,
+      "explanation": "The sixth shape is a triangle because the three shapes repeat, and even-numbered figures are filled.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "83511be6",
+      "localization_status": "verified",
+      "text": "एक श्रृंखला में खोखली और भरी आकृतियाँ बारी-बारी आती हैं तथा वृत्त, वर्ग और त्रिभुज का क्रम दोहराया जाता है। शुरुआत खोखला वृत्त, भरा वर्ग, खोखला त्रिभुज, भरा वृत्त, खोखला वर्ग से होती है। अगली आकृति कौन-सी है?",
+      "options": [
+        "खोखला त्रिभुज",
+        "भरा त्रिभुज",
+        "भरा वर्ग",
+        "खोखला वृत्त"
+      ],
+      "explanation": "छठी आकृति त्रिभुज होगी क्योंकि तीन आकृतियाँ दोहराई जाती हैं, और सम क्रमांक वाली आकृतियाँ भरी होती हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-2",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Paper folding",
+      "text": "A square sheet is divided into a 4 × 4 grid, with rows counted down and columns right from 1. It is folded along the diagonal from the upper-left to the lower-right corner. A hole is punched through the centre of cell (row 2, column 4) and the underlying layer. Which other cell centre is pierced?",
+      "options": [
+        "(3, 4)",
+        "(2, 1)",
+        "(4, 3)",
+        "(4, 2)"
+      ],
+      "answer": 3,
+      "explanation": "Reflection in this diagonal swaps the row and column. The paired cell is (4, 2).",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "344a8ab6",
+      "localization_status": "verified",
+      "text": "एक वर्गाकार कागज को 4 × 4 ग्रिड में बाँटा गया है। पंक्तियाँ ऊपर से नीचे और स्तंभ बाएँ से दाएँ 1 से गिने जाते हैं। कागज को ऊपरी बाएँ कोने से निचले दाएँ कोने तक के विकर्ण पर मोड़ा जाता है। कोष्ठक (पंक्ति 2, स्तंभ 4) के केंद्र और उसके नीचे की परत में छेद किया जाता है। किस अन्य कोष्ठक के केंद्र में छेद होगा?",
+      "options": [
+        "(3, 4)",
+        "(2, 1)",
+        "(4, 3)",
+        "(4, 2)"
+      ],
+      "explanation": "इस विकर्ण में प्रतिबिंब से पंक्ति और स्तंभ आपस में बदल जाते हैं। युग्मित कोष्ठक (4, 2) है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-3",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Spatial orientation",
+      "text": "A cube has top T, bottom B, left L, right R, front F and back K. Without turning it in place, roll it once to the right, once toward you, then once to the left, each through 90°. Which original face is now on top?",
+      "options": [
+        "K",
+        "L",
+        "T",
+        "B"
+      ],
+      "answer": 2,
+      "explanation": "After the right roll L is on top and T is on the right. Rolling toward you puts K on top without changing the right face. Rolling left brings the right face T to the top.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d1f0619b",
+      "localization_status": "verified",
+      "text": "एक घन के ऊपर T, नीचे B, बाएँ L, दाएँ R, सामने F और पीछे K फलक हैं। उसे उसी स्थान पर घुमाए बिना एक बार दाईं ओर, एक बार अपनी ओर, फिर एक बार बाईं ओर 90°-90° लुढ़काइए। अब कौन-सा मूल फलक ऊपर होगा?",
+      "options": [
+        "K",
+        "L",
+        "T",
+        "B"
+      ],
+      "explanation": "दाईं ओर लुढ़काने पर L ऊपर और T दाईं ओर आता है। अपनी ओर लुढ़काने से K ऊपर आता है और दायाँ फलक नहीं बदलता। बाईं ओर लुढ़काने पर दायाँ फलक T ऊपर आता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-4",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figural classification",
+      "text": "Which quadrilateral has exactly one pair of parallel opposite sides?",
+      "options": [
+        "A non-rectangular parallelogram",
+        "A square",
+        "A rhombus",
+        "A trapezium with only one parallel pair"
+      ],
+      "answer": 3,
+      "explanation": "A square, a rhombus and any parallelogram have two pairs of parallel opposite sides. The stated trapezium has one.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "e13fb8b7",
+      "localization_status": "verified",
+      "text": "किस चतुर्भुज में सम्मुख समानांतर भुजाओं का ठीक एक युग्म है?",
+      "options": [
+        "आयत न होने वाला समांतर चतुर्भुज",
+        "वर्ग",
+        "समचतुर्भुज",
+        "केवल एक समानांतर युग्म वाला समलंब चतुर्भुज"
+      ],
+      "explanation": "वर्ग, समचतुर्भुज और प्रत्येक समांतर चतुर्भुज में सम्मुख समानांतर भुजाओं के दो युग्म होते हैं। दिए गए समलंब चतुर्भुज में एक ही युग्म है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-5",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Mirror images",
+      "text": "A point at grid coordinates (4, −2) is reflected first across the horizontal axis and then across the vertical axis. Where does it end?",
+      "options": [
+        "(−4, 2)",
+        "(4, 2)",
+        "(−4, −2)",
+        "(2, −4)"
+      ],
+      "answer": 0,
+      "explanation": "Reflection across the horizontal axis reverses the y-coordinate to 2. Reflection across the vertical axis then reverses the x-coordinate to −4.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "d3938168",
+      "localization_status": "verified",
+      "text": "ग्रिड पर (4, −2) बिंदु को पहले क्षैतिज अक्ष और फिर ऊर्ध्वाधर अक्ष के सापेक्ष प्रतिबिंबित किया जाता है। अंतिम निर्देशांक क्या हैं?",
+      "options": [
+        "(−4, 2)",
+        "(4, 2)",
+        "(−4, −2)",
+        "(2, −4)"
+      ],
+      "explanation": "क्षैतिज अक्ष के सापेक्ष प्रतिबिंब से y निर्देशांक 2 हो जाता है। ऊर्ध्वाधर अक्ष के सापेक्ष प्रतिबिंब से x निर्देशांक −4 हो जाता है।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-6",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Embedded figures",
+      "text": "Triangle ABC has side midpoints D on BC and E on CA. Draw only the three outer sides and the two segments AD and BE, which meet at O. How many distinct triangles of any size are formed by the drawn lines?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "The triangles are ABC, ABD, ACD, ABE, BCE, ABO, AEO and BDO. Their sides all lie on drawn segments; no DE or CO segment is drawn.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "def11cc8",
+      "localization_status": "verified",
+      "text": "त्रिभुज ABC में BC का मध्यबिंदु D और CA का मध्यबिंदु E है। केवल तीन बाहरी भुजाएँ तथा AD और BE रेखाखंड खींचे गए हैं, जो O पर मिलते हैं। खींची गई रेखाओं से किसी भी आकार के कितने अलग-अलग त्रिभुज बनते हैं?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "explanation": "त्रिभुज ABC, ABD, ACD, ABE, BCE, ABO, AEO और BDO हैं। इनकी सभी भुजाएँ खींची गई रेखाओं पर हैं; DE और CO नहीं खींचे गए हैं।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-7",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Spatial orientation",
+      "text": "A picture of an arrow pointing diagonally up and left is reflected in a horizontal mirror directly below the picture. Which way does the reflected arrow point?",
+      "options": [
+        "Up and right",
+        "Down and left",
+        "Down and right",
+        "Up and left"
+      ],
+      "answer": 1,
+      "explanation": "A horizontal reflection reverses the vertical direction but preserves left and right.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "f962c327",
+      "localization_status": "verified",
+      "text": "तिरछा ऊपर-बाईं ओर संकेत करने वाले तीर के चित्र के ठीक नीचे क्षैतिज दर्पण रखा गया है। प्रतिबिंबित तीर किस दिशा में संकेत करेगा?",
+      "options": [
+        "ऊपर-दाईं ओर",
+        "नीचे-बाईं ओर",
+        "नीचे-दाईं ओर",
+        "ऊपर-बाईं ओर"
+      ],
+      "explanation": "क्षैतिज दर्पण में ऊर्ध्वाधर दिशा उलटती है, लेकिन बायाँ और दायाँ नहीं बदलते।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-8",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figure series",
+      "text": "A dot position cycles top, right, bottom, left around a card, one position per frame. Successive frames have 2, 4, 7, 11 and 16 dots with the same increasing-difference rule. The first frame is at top. What is frame six?",
+      "options": [
+        "21 dots, bottom",
+        "22 dots, right",
+        "22 dots, bottom",
+        "23 dots, right"
+      ],
+      "answer": 1,
+      "explanation": "The successive increases are 2, 3, 4, 5, so the next increase is 6, giving 22. The position sequence starts again at top in frame five and moves to right in frame six.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "ebfdad5e",
+      "localization_status": "verified",
+      "text": "कार्ड पर बिंदुओं की स्थिति हर फ्रेम में एक स्थान आगे बढ़ते हुए ऊपर, दाएँ, नीचे, बाएँ के क्रम में दोहराती है। लगातार फ्रेमों में बढ़ते अंतर के समान नियम से 2, 4, 7, 11 और 16 बिंदु हैं। पहले फ्रेम में स्थिति ऊपर है। छठा फ्रेम क्या होगा?",
+      "options": [
+        "21 बिंदु, नीचे",
+        "22 बिंदु, दाएँ",
+        "22 बिंदु, नीचे",
+        "23 बिंदु, दाएँ"
+      ],
+      "explanation": "क्रमिक वृद्धि 2, 3, 4, 5 है, इसलिए अगली वृद्धि 6 से 22 बिंदु होंगे। पाँचवें फ्रेम में स्थिति फिर ऊपर और छठे में दाएँ होगी।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-5-9",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Paper folding",
+      "text": "A straight strip of eight equal squares numbered 1 to 8 is folded in half so 1 lies over 8, then the four-square stack is folded so the end containing the original square 8 lies over the end containing square 5. A hole is punched through the stack at the end containing square 5. Which original squares are pierced?",
+      "options": [
+        "1, 2, 7, 8",
+        "2, 3, 6, 7",
+        "1, 4, 5, 8",
+        "3, 4, 5, 6"
+      ],
+      "answer": 2,
+      "explanation": "The first fold pairs 1 with 8 and 4 with 5. The second fold overlays these two end pairs. The four pierced squares are 1, 4, 5 and 8.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": {
+      "sourceSignature": "2e5866fa",
+      "localization_status": "verified",
+      "text": "आठ समान वर्गों की सीधी पट्टी पर 1 से 8 तक अंक हैं। उसे आधा मोड़ा जाता है ताकि 1, 8 के ऊपर आए। फिर चार वर्गों वाली मुड़ी पट्टी को इस तरह मोड़ा जाता है कि मूल वर्ग 8 वाला सिरा वर्ग 5 वाले सिरे के ऊपर आए। वर्ग 5 वाले सिरे पर सभी परतों में छेद किया जाता है। किन मूल वर्गों में छेद होगा?",
+      "options": [
+        "1, 2, 7, 8",
+        "2, 3, 6, 7",
+        "1, 4, 5, 8",
+        "3, 4, 5, 6"
+      ],
+      "explanation": "पहली तह में 1 के साथ 8 और 4 के साथ 5 जुड़ते हैं। दूसरी तह इन दोनों सिरों को एक-दूसरे के ऊपर रखती है। छेद 1, 4, 5 और 8 में होगा।"
+    },
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-5"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-1",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figure series",
+      "text": "Choose the next symbol group: △□□, △△□□, △△△□□, ?",
+      "options": [
+        "△△△□□□",
+        "△△□□□",
+        "△△△△□□",
+        "□□△△△"
+      ],
+      "answer": 2,
+      "explanation": "The triangle count increases by one each step while the two squares remain unchanged.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-2",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figure series",
+      "text": "A frame contains an arrow and a dot. The arrow alternates ↑, ↓, ↑, ↓; the dot cycles left, centre, right, left. What is frame five if frame one is ↑ with dot left?",
+      "options": [
+        "↓ with dot left",
+        "↑ with dot right",
+        "↑ with dot centre",
+        "↓ with dot centre"
+      ],
+      "answer": 2,
+      "explanation": "Frame five is odd, so the arrow is up. The dot follows L,C,R,L,C.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-3",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figure series",
+      "text": "The symbols ▲ and ○ transform simultaneously at each step: every ▲ becomes ▲○ and every ○ becomes ▲. Starting with ▲, what is the fourth group (count the starting group as first)?",
+      "options": [
+        "▲▲○▲○",
+        "▲▲▲○○",
+        "▲○▲○▲",
+        "▲○▲▲○"
+      ],
+      "answer": 3,
+      "explanation": "The first four groups are ▲, ▲○, ▲○▲, and ▲○▲▲○.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-4",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Mirror images",
+      "text": "A row of symbols is ○ △ □ ★. A vertical mirror stands to its right. Ignoring changes in the individual symmetric symbols, what is the left-to-right order in the mirror?",
+      "options": [
+        "★ □ △ ○",
+        "△ ○ ★ □",
+        "□ ★ ○ △",
+        "○ △ □ ★"
+      ],
+      "answer": 0,
+      "explanation": "A vertical mirror reverses the left-to-right order.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-5",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Mirror images",
+      "text": "A vertical mirror reflects a coordinate plane across the line x=3. What is the image of point (0,4)?",
+      "options": [
+        "(3,−4)",
+        "(6,4)",
+        "(0,−4)",
+        "(−6,4)"
+      ],
+      "answer": 1,
+      "explanation": "The image is equally far on the other side of x=3. Its x-coordinate is 6 and y is unchanged.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-6",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Mirror images",
+      "text": "A vertical mirror reflects an ordinary analogue clock. The reflected hands appear to show 8:20. What is the actual time on the clock?",
+      "options": [
+        "4:40",
+        "3:40",
+        "9:40",
+        "3:20"
+      ],
+      "answer": 1,
+      "explanation": "For a standard 12-hour clock, the mirrored reading is the complement to 12:00, so 12:00−8:20=3:40.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-7",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Paper folding",
+      "text": "A sheet with marks A, B, C in a row folds along a vertical crease through B. A and C are equal distances from B on opposite sides. Which marks overlap?",
+      "options": [
+        "A and B",
+        "B and C",
+        "All three",
+        "A and C"
+      ],
+      "answer": 3,
+      "explanation": "Reflection in the crease maps A to C while B remains on the crease.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-8",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Paper folding",
+      "text": "A rectangular strip is folded along two parallel creases, each dividing it at one-third intervals, so the three equal panels stack exactly. A hole is punched at the centre of the stack through all layers. How many holes are visible after unfolding?",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Each of the three stacked panels receives one hole at its centre. No hole falls on a crease.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-9",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Paper folding",
+      "text": "A 6×6 grid is folded left onto right along its vertical centre line. A punch is made through both layers at the centre of cell (2,5), and another at (5,4), with rows and columns counted from the top left starting at 1. Which two additional cells are pierced on unfolding?",
+      "options": [
+        "(2,2) and (5,3)",
+        "(5,5) and (2,4)",
+        "(2,6) and (5,1)",
+        "(2,3) and (5,2)"
+      ],
+      "answer": 0,
+      "explanation": "Reflection maps column c to 7−c and preserves its row. Columns 5 and 4 map to 2 and 3.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-10",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Spatial orientation",
+      "text": "A square card contains a dot at its upper right corner. It is turned 90° clockwise in its own plane. Where is the dot now?",
+      "options": [
+        "Lower left",
+        "Upper left",
+        "Upper right",
+        "Lower right"
+      ],
+      "answer": 3,
+      "explanation": "A clockwise quarter turn takes upper right into lower right.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-11",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Spatial orientation",
+      "text": "A cube net has face C at the centre, U above C, D below C, L to its left and R to its right. Face X is immediately to the right of R. When the net folds into a cube, which face is opposite C?",
+      "options": [
+        "R",
+        "U",
+        "L",
+        "X"
+      ],
+      "answer": 3,
+      "explanation": "The four neighbours of C fold at right angles to C. X folds from R to close the cube opposite C.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-12",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Spatial orientation",
+      "text": "A 4×4×4 wooden cube is painted on all six external faces before being cut into 64 unit cubes. How many unit cubes have exactly one painted face?",
+      "options": [
+        "24",
+        "32",
+        "8",
+        "48"
+      ],
+      "answer": 0,
+      "explanation": "Each face has (4−2)²=4 interior face cubes that are not on an edge. Six faces give 24.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-13",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Embedded figures",
+      "text": "In a 2×2 arrangement of four equal unit squares with all grid edges drawn, how many squares of any size are visible?",
+      "options": [
+        "9",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "There are four unit squares and one square covering the whole grid.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-14",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Figural classification",
+      "text": "Which regular polygon has an odd number of lines of symmetry?",
+      "options": [
+        "Regular heptagon",
+        "Square",
+        "Regular octagon",
+        "Regular hexagon"
+      ],
+      "answer": 0,
+      "explanation": "A regular polygon has as many lines of symmetry as sides. Seven is odd, while 4, 6 and 8 are even.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-non-verbal-reasoning-6-15",
+      "subject": "Reasoning",
+      "chapter": "Non-verbal reasoning",
+      "topic": "Embedded figures",
+      "text": "A rectangle is partitioned into a 2-row by 4-column grid of equal squares with every grid line drawn. How many non-square rectangles of any size can be formed using grid lines?",
+      "options": [
+        "21",
+        "30",
+        "19",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "There are C(3,2)×C(5,2)=30 rectangles in total. Subtract 8 unit squares and 3 squares of side 2, leaving 19.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "bilingual_allowed",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-non-verbal-reasoning-6"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-1-1",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Articles",
+      "text": "We waited for ___ heir to the throne to speak.",
+      "options": [
+        "an",
+        "a",
+        "no article",
+        "the one"
+      ],
+      "answer": 0,
+      "explanation": "Heir begins with a vowel sound because h is silent.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-1-2",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Subject–verb agreement",
+      "text": "Neither the players nor their captain ___ available for comment yesterday.",
+      "options": [
+        "have been",
+        "are",
+        "was",
+        "were"
+      ],
+      "answer": 2,
+      "explanation": "With neither…nor the nearer subject captain is singular. Yesterday requires past tense.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "medium"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-1-3",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Narration",
+      "text": "On Tuesday, Ravi said to me, “I will return your file tomorrow.” Reporting this on Friday with the usual backshift, choose the correct version.",
+      "options": [
+        "Ravi told me he will return his file tomorrow.",
+        "Ravi told me he would return my file the following day.",
+        "Ravi told me I would return his file on Friday.",
+        "Ravi said me he would return my file tomorrow."
+      ],
+      "answer": 1,
+      "explanation": "Will becomes would. Your refers to the reporter, and tomorrow meant Wednesday.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "hard"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-1"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  },
+  {
+    "question": {
+      "id": "cgl-ch-grammar-2-1",
+      "subject": "English",
+      "chapter": "Grammar",
+      "topic": "Prepositions",
+      "text": "The parcel was divided equally ___ the two winners.",
+      "options": [
+        "over",
+        "between",
+        "into",
+        "across"
+      ],
+      "answer": 1,
+      "explanation": "Between links the two recipients of the shares.",
+      "examId": "cgl",
+      "kind": "original",
+      "difficulty": "easy"
+    },
+    "category": "fixed-mock",
+    "sourceCommit": "3cd991b04df6021261e8daeee5cd488f1e514ce2",
+    "languagePolicy": "english_only",
+    "hindi": null,
+    "destinationReview": "pending",
+    "memberships": [
+      "cgl-ch-grammar-2"
+    ],
+    "exactDestinationMatches": [],
+    "sameStemOtherOptions": [],
+    "sameSourceFingerprint": null,
+    "optionIdentityReview": "distinct",
+    "releaseStatus": "hold-destination-editorial-review"
+  }
+]
