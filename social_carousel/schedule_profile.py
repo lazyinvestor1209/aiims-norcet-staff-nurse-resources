@@ -1,0 +1,34 @@
+"""Date-effective Nursing nominal format routing; manual commands remain independent."""
+import datetime as dt
+import re
+
+# Owner-approved next daily profile; deploy before the first nominal slot.
+# A later release must move this date through a reviewed migration.
+SCHEDULE_CUTOVER=dt.date(2026,12,31)
+LEGACY_CAROUSEL_HOURS=(6,13,18)
+CAROUSEL_HOURS=(7,13)
+LEGACY_REEL_HOURS=(7,20,22)
+REEL_HOURS=(6,18,20,22)
+
+def carousel_hours(day):
+    return LEGACY_CAROUSEL_HOURS if day<SCHEDULE_CUTOVER else CAROUSEL_HOURS
+
+def reel_hours(day):
+    return LEGACY_REEL_HOURS if day<SCHEDULE_CUTOVER else REEL_HOURS
+
+def requires_pair(day,hour):
+    return day<SCHEDULE_CUTOVER and hour==7
+
+def delivery_minutes(day,hour):
+    if hour not in carousel_hours(day)+reel_hours(day): raise ValueError("Unknown nominal nursing hour.")
+    return 45 if hour in (6,7) else 90
+
+def nominal_aliases(slot):
+    """Other media-kind spelling of same date/hour only, never a manual key."""
+    match=re.fullmatch(r"(reel-)?(\d{4}-\d{2}-\d{2})-(\d{2})",slot)
+    if not match: return (slot,)
+    prefix,stamp,hour=match.groups()
+    try: day=dt.date.fromisoformat(stamp)
+    except ValueError: return (slot,)
+    if int(hour) not in carousel_hours(day)+reel_hours(day): return (slot,)
+    return (slot,stamp+"-"+hour if prefix else "reel-"+stamp+"-"+hour)

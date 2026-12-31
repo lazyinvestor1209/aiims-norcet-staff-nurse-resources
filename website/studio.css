@@ -353,14 +353,11 @@ body{background-image:none}
 @media(prefers-reduced-motion:no-preference){
  .studio-react :is(.studio-action,.reader-progress-link,.completion-chapter-actions>a,.completion-chapter-actions>button,.metric-tile>a,.chapter-links a,.quiz-option,.video-done-toggle){transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .14s ease}
  .studio-react :is(.studio-action,.reader-progress-link,.chapter-links a,.quiz-option,.video-done-toggle):active{transform:scale(.985)}
- .studio-react :is(#library,#progress-page,#metrics,#reader):not([hidden]){animation:studio-soft-in .22s ease-out}
+ /* Route changes should not fade or move the entire study pane. */
+ .studio-react :is(#library,#progress-page,#metrics,#reader):not([hidden]){animation:none}
  .studio-react :is(.chapter-card-details,.completion-category,.progress-video-folder,.progress-video-topic)[open]>:not(summary){animation:studio-soft-in .19s ease-out}
  .studio-react #reader .quiz-panel[data-view=practice] .practice-body>.question-meta{animation:studio-soft-in .18s ease-out}
  @keyframes studio-soft-in{from{opacity:.65;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
- @supports(animation-timeline:view()){
-  .studio-react :is(#library .study-area-panel,#progress-page .completion-chapter,#metrics .study-panel){animation:studio-scroll-in linear both;animation-timeline:view();animation-range:entry 0% entry 13%}
-  @keyframes studio-scroll-in{from{opacity:.8;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
- }
 }
 @media(prefers-reduced-motion:reduce){.studio-react *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .studio-react #reader :is(.index-link-list,.index-resource-group,.study-ui) :is(a.file-card,a.recent-card,a.reader-progress-link),.studio-react #reader .index-link-list>a{text-decoration:none!important}
@@ -595,9 +592,9 @@ html:not(.studio-react) #home .hero-library{min-width:0;padding:6px;gap:5px}
 html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wrap:wrap}
 #home .hero-mock-series:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
-/* Scalable SarkariPe identity: parent wordmark and a separate exam context. */
-:root{--sarkaripe-brand-blue:var(--ds-action,var(--theme-action,#635bff))}
-:root[data-theme="dark"]{--sarkaripe-brand-blue:var(--ds-action,var(--theme-action,#a7ceff))}
+/* Scalable JustMockAI identity: parent wordmark and a separate exam context. */
+:root{--sarkaripe-brand-blue:var(--justmock-brand-accent,#1b609e)}
+:root[data-theme="dark"]{--sarkaripe-brand-blue:var(--justmock-brand-accent,#91d4ff)}
 .topbar .brand .brand-mark,.studio-react .brand-mark{background:none;box-shadow:none;display:grid;place-items:center;flex:none;padding:0;overflow:hidden}
 .topbar .brand-mark img{width:100%;height:100%;display:block;object-fit:contain}
 .topbar .brand .brand-accent,.studio-react .brand-accent,.footer-wordmark .brand-accent,.policy-brand .brand-accent{color:var(--sarkaripe-brand-blue)}
@@ -645,7 +642,7 @@ html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wr
 }
 @media(max-width:360px){.topbar .theme-picker-slot select{width:98px;font-size:11px}}
 
-/* Optical wordmark spacing; retain the exact SarkariPe text and shared blue accent. */
+/* Optical wordmark spacing; retain the exact JustMockAI text and shared blue accent. */
 .topbar .brand .brand-accent,.footer-wordmark .brand-accent,.policy-brand .brand-accent{display:inline-block;margin-inline-start:.06em}
 /* Compact quick-find; native modal, shortcuts and focus handling stay in the existing shell. */
 .studio-react .studio-find{min-width:152px;gap:8px;padding-inline:10px}
@@ -721,3 +718,19 @@ html.studio-react #home .hero-mock-series::before{width:23px;height:23px;justify
  html.studio-react body:not(.master-series-page) .studio-nav .nav-more>summary{min-width:0;min-height:55px;padding-inline:1px}
 }
 @media(min-width:701px){.studio-react #home .hero h1{font-size:clamp(28px,3.1vw,40px)}}
+
+/* Single centered icon while the selected interactive workspace initializes. */
+html[data-workspace-boot="pending"] body > :is(.topbar,main,footer,.skip,.master-skip,#back-top){visibility:hidden!important;pointer-events:none}
+.workspace-startup{position:fixed;z-index:1000;inset:0;display:grid;place-items:center;padding:20px;color:var(--ink);background:var(--bg);font-family:var(--ui-font);overflow:auto}
+.workspace-startup-panel{display:grid;place-items:center;gap:12px;max-width:28rem}
+.workspace-startup-message{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.workspace-startup-indicator{display:block;width:34px;height:34px;box-sizing:border-box;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%}
+.workspace-startup-panel[data-error]{padding:1rem 1.25rem;border:1px solid var(--line);border-radius:var(--panel-radius);background:var(--paper);text-align:center}
+.workspace-startup-panel[data-error] p{margin:0;color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){.workspace-startup-indicator{animation:workspace-loading-spin .85s linear infinite}@keyframes workspace-loading-spin{to{transform:rotate(360deg)}}}
+/* Browser-native same-origin paint handoff; not a client-side router. Avoid
+   a full-page opacity crossfade, and leave reduced-motion browsers untouched. */
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+}

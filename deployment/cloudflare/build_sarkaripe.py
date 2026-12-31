@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the SarkariPe public-launch artifact, not the legacy preview.
+"""Build the JustMockAI public-launch artifact, not the legacy preview.
 
 Cloudflare Pages build command: python3 deployment/cloudflare/build_sarkaripe.py
 Output: deployment/cloudflare/public
@@ -10,12 +10,16 @@ import os
 from pathlib import Path
 
 import build
+from asset_fingerprints import fingerprint_assets
+from legacy_site_notice import apply_legacy_notice
 
-PUBLIC_HOST = "https://sarkaripe.pages.dev"
-# Public HTML ownership proof issued by Google Search Console for this URL prefix.
+PUBLIC_HOST = "https://www.justmockai.com"
+# Existing public HTML ownership proof issued for the earlier pages.dev URL prefix.
+# Preserve this proof for the legacy property; it does not establish verification
+# for www.justmockai.com. No new verification token is assumed.
 SEARCH_CONSOLE_TAG = '<meta name="google-site-verification" content="MGR2S4-n0xnEVecUZwgQdTa2IpsklqxaPng351V5Qoc" />'
 OLD_MARK = '<span>Nursing<span class="brand-accent">Study</span><small>H U B</small></span>'
-NEW_MARK = '<span>Sarkari<span class="brand-accent">Pe</span><small>NURSING</small></span>'
+NEW_MARK = '<span>JustMock<span class="brand-accent">AI</span><small>NURSING</small></span>'
 HTML_FILES = (
     "index.html", "about.html", "editorial.html", "privacy.html",
     "terms.html", "contact.html", "study-backup.html", "master-series.html", "404.html",
@@ -44,21 +48,21 @@ def brand(site):
                     value = value.replace(OLD_MARK, NEW_MARK)
                 value = value.replace(
                     "<title>Nursing Study Hub | Study workspace</title>",
-                    "<title>SarkariPe Nursing | NORCET &amp; Staff Nurse Practice</title>",
+                    "<title>JustMockAI Nursing | NORCET &amp; Staff Nurse Practice</title>",
                 )
             if name == "study-backup.html":
                 value = value.replace(OLD_PREVIEW, PUBLIC_HOST + "/study-backup.html")
-            value = value.replace("Nursing Study Hub", "SarkariPe Nursing")
-            return value.replace("GovtPrep", "SarkariPe").replace("GovPrep", "SarkariPe")
+            value = value.replace("Nursing Study Hub", "JustMockAI Nursing")
+            return value.replace("GovtPrep", "JustMockAI").replace("GovPrep", "JustMockAI")
 
         rewrite(path, transform)
 
     # Exact display-name substitutions only; preserve app/storage identifiers.
     for name in ("app.js", "progress.js", "study-ui.js", "learning-insights.js", "favicon.svg"):
-        rewrite(site / name, lambda value: value.replace("Nursing Study Hub", "SarkariPe Nursing"))
+        rewrite(site / name, lambda value: value.replace("Nursing Study Hub", "JustMockAI Nursing"))
     # Backup schema and persisted keys remain compatible with older exports.
     rewrite(site / "study-backup.js", lambda value: value.replace(
-        "Choose a valid GovPrep JSON backup.", "Choose a valid SarkariPe JSON backup."
+        "Choose a valid GovPrep JSON backup.", "Choose a valid JustMockAI JSON backup."
     ))
     # Preserve the legacy flag's main-build guard, but never globally strip
     # noindex: the packaged header file now limits indexing to the exact
@@ -88,11 +92,22 @@ def add_search_console_verification(site):
         rewrite(Path(site) / name, transform)
 
 
+def finalize(site):
+    brand(site)
+    add_search_console_verification(site)
+    apply_legacy_notice(site)
+    # Fingerprint the final served bytes, after every brand/trust/SEO rewrite.
+    assets = fingerprint_assets(site)
+    count = sum(1 for path in Path(site).rglob("*") if path.is_file())
+    if count > build.MAX_FILES:
+        raise RuntimeError("Fingerprint output exceeds Cloudflare free-plan asset limit")
+    print(f"Browser-cache ready: {len(assets)} verified static files ({sum(assets.values()):,} bytes); HTML/data stay revalidated.")
+    print("JustMockAI presentation applied; question inventory and IDs unchanged.")
+
+
 def main():
     build.main()
-    brand(build.OUTPUT)
-    add_search_console_verification(build.OUTPUT)
-    print("SarkariPe presentation applied; question inventory and IDs unchanged.")
+    finalize(build.OUTPUT)
 
 
 if __name__ == "__main__":

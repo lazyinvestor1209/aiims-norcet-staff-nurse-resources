@@ -200,6 +200,31 @@ def verify_live_manual(event, environ=None):
         raise ValueError("Manual command was edited, deleted or no longer authorized.")
 
 
+
+def verify_live_recovery(payload, issue_number, environ=None):
+    """Read back an immutable owner recovery comment; no time-age cutoff."""
+    env = os.environ if environ is None else environ
+    token = env.get("RECOVERY_READ_TOKEN")
+    if not isinstance(token, str) or not token or any(c.isspace() for c in token):
+        raise ValueError("Recovery live verification requires a read token.")
+    if issue_number not in (800, 820, 886):
+        raise ValueError("Recovery issue rejected.")
+    expected = _object(payload.get("comment"))
+    ident = expected.get("id")
+    if type(ident) is not int or ident <= 0 or expected.get("created_at") != expected.get("updated_at"):
+        raise ValueError("Recovery live verification rejected.")
+    comment = _read_manual_json(f"/issues/comments/{ident}", token)
+    issue = _read_manual_json(f"/issues/{issue_number}", token)
+    user = _object(comment.get("user"))
+    if (comment.get("id") != ident or comment.get("issue_url") != f"{_API_ROOT}/issues/{issue_number}"
+            or comment.get("body") != expected.get("body") or comment.get("created_at") != expected.get("created_at")
+            or comment.get("updated_at") != expected.get("created_at")
+            or user.get("id") != OWNER_ID or user.get("login") != OWNER_LOGIN
+            or comment.get("author_association") != "OWNER"
+            or issue.get("number") != issue_number or issue.get("locked") is not True
+            or issue.get("state") != "open" or "pull_request" in issue):
+        raise ValueError("Recovery comment was edited, deleted or no longer authorized.")
+
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] not in ROUTES:
         raise SystemExit("Expected a configured manual publishing account.")

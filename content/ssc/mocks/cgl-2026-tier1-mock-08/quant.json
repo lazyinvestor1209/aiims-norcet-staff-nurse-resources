@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m08-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Find a rational fraction strictly between two fractions with the same denominator",
+    "difficulty": "easy",
+    "text": "Which fraction lies strictly between 2/7 and 3/7?",
+    "options": [
+      "5/14",
+      "1/7",
+      "4/7",
+      "7/14"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Convert both endpoints to denominator 14: 2/7=4/14 and 3/7=6/14. The fraction 5/14 is strictly between them.\n\nB. Incorrect. 1/7 is smaller than 2/7, so it cannot be between the endpoints.\n\nC. Incorrect. 4/7 is larger than 3/7.\n\nD. Incorrect. 7/14 is greater than 6/14, the upper endpoint.",
+    "optionRationales": [
+      "Convert both endpoints to denominator 14: 2/7=4/14 and 3/7=6/14. The fraction 5/14 is strictly between them.",
+      "1/7 is smaller than 2/7, so it cannot be between the endpoints.",
+      "4/7 is larger than 3/7.",
+      "7/14 is greater than 6/14, the upper endpoint."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Convert a fractional percentage below one percent to a decimal",
+    "difficulty": "easy",
+    "text": "What is 0.8% expressed as a decimal?",
+    "options": [
+      "0.08",
+      "0.8",
+      "8",
+      "0.008"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 0.08×100=8%; it is ten times too large.\n\nB. Incorrect. 0.8×100=80%; the percentage sign was ignored.\n\nC. Incorrect. 8×100=800%, not 0.8%.\n\nD. Correct. Percentage means per hundred. Divide 0.8 by 100: 0.8÷100=0.008. Move the decimal point two places left.",
+    "optionRationales": [
+      "0.08×100=8%; it is ten times too large.",
+      "0.8×100=80%; the percentage sign was ignored.",
+      "8×100=800%, not 0.8%.",
+      "Percentage means per hundred. Divide 0.8 by 100: 0.8÷100=0.008. Move the decimal point two places left."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Find the positive integer cube root of a perfect cube by checking integer cubes",
+    "difficulty": "easy",
+    "text": "What is the positive cube root of 1,728?",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 8³=512, not 1,728.\n\nB. Incorrect. 10³=1,000, which is too small.\n\nC. Incorrect. 11³=1,331, also too small.\n\nD. Correct. The cube root is the number that multiplies by itself three times. 12×12×12=144×12=1,728, so the answer is 12.",
+    "optionRationales": [
+      "8³=512, not 1,728.",
+      "10³=1,000, which is too small.",
+      "11³=1,331, also too small.",
+      "The cube root is the number that multiplies by itself three times. 12×12×12=144×12=1,728, so the answer is 12."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "polynomial-terms",
+    "objective": "Identify a signed numerical coefficient of a particular power in a polynomial",
+    "difficulty": "easy",
+    "text": "In 6x³ − 7x² + 2x − 9, what is the coefficient of x²?",
+    "options": [
+      "6",
+      "2",
+      "−7",
+      "−9"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 6 multiplies x³, not x².\n\nB. Incorrect. 2 multiplies x, whose exponent is one.\n\nC. Correct. The term containing x² is −7x². Its numerical multiplier, including its negative sign, is −7.\n\nD. Incorrect. −9 is the constant term, with no x.",
+    "optionRationales": [
+      "6 multiplies x³, not x².",
+      "2 multiplies x, whose exponent is one.",
+      "The term containing x² is −7x². Its numerical multiplier, including its negative sign, is −7.",
+      "−9 is the constant term, with no x."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q05",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-position",
+    "objective": "Distinguish radius from diameter as the longest chord of a circle",
+    "difficulty": "easy",
+    "text": "A circle has radius 9 cm. What is the length of its longest chord?",
+    "options": [
+      "9 cm",
+      "18 cm",
+      "4.5 cm",
+      "27 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 9 cm is the radius, from centre to circumference.\n\nB. Correct. The longest chord passes through the centre and is called the diameter. Diameter=2×radius=2×9=18 cm.\n\nC. Incorrect. 4.5 cm is half the radius, not a chord of maximum length.\n\nD. Incorrect. 27 cm is three radii and exceeds the circle's diameter.",
+    "optionRationales": [
+      "9 cm is the radius, from centre to circumference.",
+      "The longest chord passes through the centre and is called the diameter. Diameter=2×radius=2×9=18 cm.",
+      "4.5 cm is half the radius, not a chord of maximum length.",
+      "27 cm is three radii and exceeds the circle's diameter."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q06",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Calculate rectangle perimeter from its two unequal side lengths",
+    "difficulty": "easy",
+    "text": "A rectangular notebook is 24 cm long and 17 cm wide. What is its perimeter?",
+    "options": [
+      "82 cm",
+      "41 cm",
+      "408 cm",
+      "58 cm"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A rectangle has two lengths and two widths. P=2(l+w)=2(24+17)=2×41=82 cm.\n\nB. Incorrect. 41=24+17 includes only two sides.\n\nC. Incorrect. 408=24×17 is the area in cm², not the perimeter.\n\nD. Incorrect. 58 is not 2×(24+17); it omits part of the boundary.",
+    "optionRationales": [
+      "A rectangle has two lengths and two widths. P=2(l+w)=2(24+17)=2×41=82 cm.",
+      "41=24+17 includes only two sides.",
+      "408=24×17 is the area in cm², not the perimeter.",
+      "58 is not 2×(24+17); it omits part of the boundary."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q07",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Calculate sine directly from opposite leg and hypotenuse for a specified acute angle",
+    "difficulty": "easy",
+    "text": "In a right triangle, a side of 9 cm is opposite angle θ and the hypotenuse is 15 cm. What is sin θ?",
+    "options": [
+      "4/5",
+      "5/3",
+      "3/5",
+      "3/4"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The adjacent leg is √(15²−9²)=√144=12; 12/15=4/5 is cosine.\n\nB. Incorrect. 5/3=15/9 is cosecant, the reciprocal of sine.\n\nC. Correct. Sine=opposite/hypotenuse=9/15=3/5 after dividing numerator and denominator by 3.\n\nD. Incorrect. 9/12=3/4 is tangent, not sine.",
+    "optionRationales": [
+      "The adjacent leg is √(15²−9²)=√144=12; 12/15=4/5 is cosine.",
+      "5/3=15/9 is cosecant, the reciprocal of sine.",
+      "Sine=opposite/hypotenuse=9/15=3/5 after dividing numerator and denominator by 3.",
+      "9/12=3/4 is tangent, not sine."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "frequency-polygons",
+    "objective": "Recover total frequency from frequencies of all disjoint classes",
+    "difficulty": "easy",
+    "text": "A frequency polygon has four plotted class midpoints with frequencies 8, 13, 11 and 16. There are no other populated classes. How many records are represented?",
+    "options": [
+      "48",
+      "40",
+      "44",
+      "52"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Total frequency is the sum of every class count: 8+13=21, 21+11=32, 32+16=48.\n\nB. Incorrect. 40 omits the class with frequency 8.\n\nC. Incorrect. 44 is not the sum of all four given counts.\n\nD. Incorrect. 52 overcounts the total by four records.",
+    "optionRationales": [
+      "Total frequency is the sum of every class count: 8+13=21, 21+11=32, 32+16=48.",
+      "40 omits the class with frequency 8.",
+      "44 is not the sum of all four given counts.",
+      "52 overcounts the total by four records."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Include transport in the cost price before finding a no-loss selling price",
+    "difficulty": "easy",
+    "text": "A seller buys a lamp for ₹540 and pays ₹35 to transport it. At what price must it be sold to make neither a profit nor a loss?",
+    "options": [
+      "₹505",
+      "₹540",
+      "₹575",
+      "₹610"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹505 is purchase price minus transport, but transport is an extra cost.\n\nB. Incorrect. ₹540 recovers only the purchase price, leaving a ₹35 loss.\n\nC. Correct. Total cost=540+35=₹575. At no profit and no loss, selling price equals total cost, ₹575.\n\nD. Incorrect. ₹610 would give profit 610−575=₹35.",
+    "optionRationales": [
+      "₹505 is purchase price minus transport, but transport is an extra cost.",
+      "₹540 recovers only the purchase price, leaving a ₹35 loss.",
+      "Total cost=540+35=₹575. At no profit and no loss, selling price equals total cost, ₹575.",
+      "₹610 would give profit 610−575=₹35."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Convert a fractional hour duration into exact minutes",
+    "difficulty": "easy",
+    "text": "How many minutes are in 1.35 hours?",
+    "options": [
+      "75",
+      "85",
+      "135",
+      "81"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 75 minutes is 1.25 hours, not 1.35.\n\nB. Incorrect. 85 minutes is 1 hour 25 minutes, not 1.35 hours.\n\nC. Incorrect. 135 minutes treats an hour as 100 minutes; an hour has 60.\n\nD. Correct. One hour=60 minutes. Multiply 1.35×60=81 minutes (60+0.35×60=60+21=81).",
+    "optionRationales": [
+      "75 minutes is 1.25 hours, not 1.35.",
+      "85 minutes is 1 hour 25 minutes, not 1.35 hours.",
+      "135 minutes treats an hour as 100 minutes; an hour has 60.",
+      "One hour=60 minutes. Multiply 1.35×60=81 minutes (60+0.35×60=60+21=81)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Recover an examination's maximum marks from two percentage scores and their distances below and above a common pass mark",
+    "difficulty": "medium",
+    "text": "In an examination, a student scoring 35% of the maximum marks fails by 14 marks. Another student scoring 48% passes by 25 marks. What are the maximum marks?",
+    "options": [
+      "200",
+      "300",
+      "325",
+      "390"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. At a maximum of 200, the score difference=(48−35)%×200=26 marks. The required difference is 14+25=39 marks, so 200 is too small.\n\nB. Correct. Let maximum marks be M. Passing mark lies 14 above the first student's score: P=0.35M+14. It lies 25 below the second score: P=0.48M−25. Equate: 0.35M+14=0.48M−25. Rearrange: 0.13M=39, hence M=39÷0.13=300. Check: first score=105, second=144, pass mark=119, differences 14 and 25.\n\nC. Incorrect. At 325 maximum, 13% of 325=42.25 marks, not the required 39.\n\nD. Incorrect. At 390 maximum, 13% of 390=50.7 marks, not 39.",
+    "optionRationales": [
+      "At a maximum of 200, the score difference=(48−35)%×200=26 marks. The required difference is 14+25=39 marks, so 200 is too small.",
+      "Let maximum marks be M. Passing mark lies 14 above the first student's score: P=0.35M+14. It lies 25 below the second score: P=0.48M−25. Equate: 0.35M+14=0.48M−25. Rearrange: 0.13M=39, hence M=39÷0.13=300. Check: first score=105, second=144, pass mark=119, differences 14 and 25.",
+      "At 325 maximum, 13% of 325=42.25 marks, not the required 39.",
+      "At 390 maximum, 13% of 390=50.7 marks, not 39."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Determine counts of two coin denominations from total value and total number",
+    "difficulty": "medium",
+    "text": "A purse contains 26 coins, each worth either ₹2 or ₹5. Their total value is ₹88. How many ₹5 coins are there?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 8 five-rupee and 18 two-rupee coins give 40+36=₹76.\n\nB. Incorrect. 10 five-rupee and 16 two-rupee coins give 50+32=₹82.\n\nC. Correct. If all 26 were ₹2 coins, value=26×2=₹52. Actual extra value=88−52=₹36. Each ₹5 coin adds ₹3, so 36÷3=12 such coins. Check: 12×5+14×2=₹88.\n\nD. Incorrect. 14 five-rupee and 12 two-rupee coins give 70+24=₹94.",
+    "optionRationales": [
+      "8 five-rupee and 18 two-rupee coins give 40+36=₹76.",
+      "10 five-rupee and 16 two-rupee coins give 50+32=₹82.",
+      "If all 26 were ₹2 coins, value=26×2=₹52. Actual extra value=88−52=₹36. Each ₹5 coin adds ₹3, so 36÷3=12 such coins. Check: 12×5+14×2=₹88.",
+      "14 five-rupee and 12 two-rupee coins give 70+24=₹94."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q13",
+    "chapterId": "quant-algebra",
+    "topicId": "factorisation",
+    "objective": "Determine a factor of a symbolic difference of perfect squares",
+    "difficulty": "medium",
+    "text": "Which is a factor of 9x² − 64?",
+    "options": [
+      "3x+64",
+      "9x−8",
+      "3x−8",
+      "3x−4"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3x+64 would match a square difference involving 64², not 64.\n\nB. Incorrect. 9x is not the square root of 9x²; its square is 81x².\n\nC. Correct. Write 9x²=(3x)² and 64=8². Use a²−b²=(a−b)(a+b). Thus 9x²−64=(3x−8)(3x+8).\n\nD. Incorrect. 4²=16, not 64, so 3x−4 is not a factor.",
+    "optionRationales": [
+      "3x+64 would match a square difference involving 64², not 64.",
+      "9x is not the square root of 9x²; its square is 81x².",
+      "Write 9x²=(3x)² and 64=8². Use a²−b²=(a−b)(a+b). Thus 9x²−64=(3x−8)(3x+8).",
+      "4²=16, not 64, so 3x−4 is not a factor."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q14",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Use opposite arcs to find an inscribed angle standing on a major arc",
+    "difficulty": "medium",
+    "text": "A chord AB subtends a minor central angle of 118°. Point P lies on the minor arc AB, but is not A or B. What is ∠APB?",
+    "options": [
+      "59°",
+      "121°",
+      "118°",
+      "62°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 59° is half the minor arc's angle. It would apply to a point on the major arc, not P.\n\nB. Correct. The inscribed angle is half the central measure of its intercepted arc. P is on the minor arc, so its intercepted arc AB is the major arc: 360°−118°=242°. Hence ∠APB=242°÷2=121°.\n\nC. Incorrect. 118° is the minor central angle; it is not the inscribed angle at P.\n\nD. Incorrect. 62°=180°−118°; the correct step is to subtract the minor arc from the full 360° and then halve.",
+    "optionRationales": [
+      "59° is half the minor arc's angle. It would apply to a point on the major arc, not P.",
+      "The inscribed angle is half the central measure of its intercepted arc. P is on the minor arc, so its intercepted arc AB is the major arc: 360°−118°=242°. Hence ∠APB=242°÷2=121°.",
+      "118° is the minor central angle; it is not the inscribed angle at P.",
+      "62°=180°−118°; the correct step is to subtract the minor arc from the full 360° and then halve."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q15",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Recover cuboid volume from its dimension ratio and total surface area",
+    "difficulty": "medium",
+    "text": "A solid cuboid's length, width and height are in the ratio 5:3:2. Its total surface area is 248 cm². What is its volume?",
+    "options": [
+      "120 cm³",
+      "124 cm³",
+      "248 cm³",
+      "240 cm³"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 120 cm³ is half the actual volume, with no reason to halve the volume of a full cuboid.\n\nB. Incorrect. 124 is half the total surface area and has units cm², not cm³.\n\nC. Incorrect. 248 cm² is the given surface area, not the volume.\n\nD. Correct. Let length=5k, width=3k, height=2k, with k>0. Total surface area=2(lw+lh+wh)=2(15k²+10k²+6k²)=62k². Set 62k²=248, so k²=4 and k=2. Dimensions are 10 cm, 6 cm and 4 cm. Volume=l×w×h=10×6×4=240 cm³.",
+    "optionRationales": [
+      "120 cm³ is half the actual volume, with no reason to halve the volume of a full cuboid.",
+      "124 is half the total surface area and has units cm², not cm³.",
+      "248 cm² is the given surface area, not the volume.",
+      "Let length=5k, width=3k, height=2k, with k>0. Total surface area=2(lw+lh+wh)=2(15k²+10k²+6k²)=62k². Set 62k²=248, so k²=4 and k=2. Dimensions are 10 cm, 6 cm and 4 cm. Volume=l×w×h=10×6×4=240 cm³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q16",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-distances",
+    "objective": "Determine an acute ladder inclination from its horizontal run and ladder length",
+    "difficulty": "medium",
+    "text": "A 10 m ladder rests against a vertical wall on level ground. Its foot is 5 m from the wall. What acute angle does the ladder make with the ground?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "75°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. cos 30°=√3/2, not 1/2. It would give a horizontal run larger than 5 m.\n\nB. Incorrect. cos 45°=1/√2, not 1/2.\n\nC. Correct. The ladder is the hypotenuse and the ground run is adjacent. cos θ=5/10=1/2. The acute angle whose cosine is 1/2 is 60°.\n\nD. Incorrect. cos 75° is less than 1/2, so the horizontal run would be shorter than 5 m.",
+    "optionRationales": [
+      "cos 30°=√3/2, not 1/2. It would give a horizontal run larger than 5 m.",
+      "cos 45°=1/√2, not 1/2.",
+      "The ladder is the hypotenuse and the ground run is adjacent. cos θ=5/10=1/2. The acute angle whose cosine is 1/2 is 60°.",
+      "cos 75° is less than 1/2, so the horizontal run would be shorter than 5 m."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate output from identical machines over two successive stages when two additional machines join",
+    "difficulty": "medium",
+    "text": "Four identical machines make 96 parts in 6 hours. On another day, these four run for 3 hours, then two identical machines join them for 4 more hours. How many parts are made that day?",
+    "options": [
+      "144",
+      "112",
+      "136",
+      "168"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rate per machine=96÷(4×6)=4 parts/hour. First stage=4×3×4=48 parts. Second stage=6×4×4=96 parts. Total=144.\n\nB. Incorrect. 112 counts fewer parts than the two stages produce; it is not 48+96.\n\nC. Incorrect. 136 is eight less than actual output.\n\nD. Incorrect. 168 adds 24 parts too many, equivalent to six extra machine-hours.",
+    "optionRationales": [
+      "Rate per machine=96÷(4×6)=4 parts/hour. First stage=4×3×4=48 parts. Second stage=6×4×4=96 parts. Total=144.",
+      "112 counts fewer parts than the two stages produce; it is not 48+96.",
+      "136 is eight less than actual output.",
+      "168 adds 24 parts too many, equivalent to six extra machine-hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q18",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Find the percentage excess of one combined pair of chart categories over another combined pair",
+    "difficulty": "medium",
+    "text": "A bar chart shows applications from two centres: Course P has 90 applications at Centre 1 and 60 at Centre 2; Course Q has 120 applications at Centre 1 and 90 at Centre 2. By what percentage does the combined total for Q exceed that for P?",
+    "options": [
+      "28 4/7%",
+      "60%",
+      "140%",
+      "40%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. P=90+60=150 and Q=120+90=210. 60÷210×100=28 4/7% uses Q as the denominator, not P.\n\nB. Incorrect. Q−P=210−150=60 applications; this absolute difference is not 60%.\n\nC. Incorrect. 210/150×100=140% expresses the full Q count relative to P, before subtracting the baseline.\n\nD. Correct. First add each course's two bars: P=90+60=150; Q=120+90=210. Excess=210−150=60. With P as the reference, percentage excess=60÷150×100=40%.",
+    "optionRationales": [
+      "P=90+60=150 and Q=120+90=210. 60÷210×100=28 4/7% uses Q as the denominator, not P.",
+      "Q−P=210−150=60 applications; this absolute difference is not 60%.",
+      "210/150×100=140% expresses the full Q count relative to P, before subtracting the baseline.",
+      "First add each course's two bars: P=90+60=150; Q=120+90=210. Excess=210−150=60. With P as the reference, percentage excess=60÷150×100=40%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q19",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Calculate the greatest rational divisor of two positive fractions",
+    "difficulty": "medium",
+    "text": "What is the greatest positive fraction that divides both 12/35 and 18/49 an exact whole number of times?",
+    "options": [
+      "6/7",
+      "6/245",
+      "36/245",
+      "6/35"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 6/7 is larger than both fractions, so neither quotient can be a positive whole number.\n\nB. Correct. Use common denominator 245: 12/35=84/245 and 18/49=90/245. HCF(84,90)=6 (90−84=6, and 84 is divisible by 6). Therefore the greatest common fraction is 6/245; the quotients are 14 and 15.\n\nC. Incorrect. (84/245)÷(36/245)=84/36=7/3, not a whole number.\n\nD. Incorrect. (18/49)÷(6/35)=15/7, not a whole number.",
+    "optionRationales": [
+      "6/7 is larger than both fractions, so neither quotient can be a positive whole number.",
+      "Use common denominator 245: 12/35=84/245 and 18/49=90/245. HCF(84,90)=6 (90−84=6, and 84 is divisible by 6). Therefore the greatest common fraction is 6/245; the quotients are 14 and 15.",
+      "(84/245)÷(36/245)=84/36=7/3, not a whole number.",
+      "(18/49)÷(6/35)=15/7, not a whole number."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate the percentage extra paid under an instalment purchase plan compared with the advertised cash price",
+    "difficulty": "medium",
+    "text": "A bicycle has a cash price of ₹12,500. A buyer instead pays ₹3,500 upfront and ten instalments of ₹1,050 each. By what percentage does the buyer's total payment exceed the cash price? Assume no other charges.",
+    "options": [
+      "8.4%",
+      "10.5%",
+      "14%",
+      "12%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1,050÷12,500×100=8.4% measures one instalment only, not the extra cost of the plan.\n\nB. Incorrect. 10.5% is not the ratio of the ₹1,500 extra to the ₹12,500 cash price.\n\nC. Incorrect. 14,000 is the total in rupees. It is 112% of the cash price, which is a 12% increase, not 14%.\n\nD. Correct. Total paid=3,500+10×1,050=3,500+10,500=₹14,000. Extra=14,000−12,500=₹1,500. The cash price is the reference: extra percentage=(1,500/12,500)×100=12%.",
+    "optionRationales": [
+      "1,050÷12,500×100=8.4% measures one instalment only, not the extra cost of the plan.",
+      "10.5% is not the ratio of the ₹1,500 extra to the ₹12,500 cash price.",
+      "14,000 is the total in rupees. It is 112% of the cash price, which is a 12% increase, not 14%.",
+      "Total paid=3,500+10×1,050=3,500+10,500=₹14,000. Extra=14,000−12,500=₹1,500. The cash price is the reference: extra percentage=(1,500/12,500)×100=12%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Derive a slower speed from a known route distance, speed difference and arrival-time difference",
+    "difficulty": "difficult",
+    "text": "Two buses start together, each travelling 84 km at its own constant speed. The faster bus travels 12 km/h faster than the slower bus and reaches 35 minutes earlier. What is the slower bus's speed?",
+    "options": [
+      "24 km/h",
+      "36 km/h",
+      "30 km/h",
+      "48 km/h"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. At 24 and 36 km/h, the times are 84/24=3.5 hours and 84/36=7/3 hours. Difference=7/6 hours=70 minutes, not 35.\n\nB. Correct. Let slower speed be v>0; faster speed=v+12. Time=distance/speed. Difference=35/60=7/12 hours, so 84/v−84/(v+12)=7/12. Combine fractions: 1008/[v(v+12)]=7/12. Cross-multiply: v(v+12)=1008×12/7=1728. Hence v²+12v−1728=0=(v−36)(v+48). Positive solution v=36 km/h. Check: 84/36−84/48=7/3−7/4=7/12 hour=35 min.\n\nC. Incorrect. At 30 and 42 km/h, times are 84/30=2.8 hours and 84/42=2 hours. Difference=48 minutes.\n\nD. Incorrect. 48 km/h is the faster speed in the correct solution, not slower. If slower were 48, faster would be 60, giving 84/48−84/60=0.35 hour=21 minutes.",
+    "optionRationales": [
+      "At 24 and 36 km/h, the times are 84/24=3.5 hours and 84/36=7/3 hours. Difference=7/6 hours=70 minutes, not 35.",
+      "Let slower speed be v>0; faster speed=v+12. Time=distance/speed. Difference=35/60=7/12 hours, so 84/v−84/(v+12)=7/12. Combine fractions: 1008/[v(v+12)]=7/12. Cross-multiply: v(v+12)=1008×12/7=1728. Hence v²+12v−1728=0=(v−36)(v+48). Positive solution v=36 km/h. Check: 84/36−84/48=7/3−7/4=7/12 hour=35 min.",
+      "At 30 and 42 km/h, times are 84/30=2.8 hours and 84/42=2 hours. Difference=48 minutes.",
+      "48 km/h is the faster speed in the correct solution, not slower. If slower were 48, faster would be 60, giving 84/48−84/60=0.35 hour=21 minutes."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Recover subgroup composition from opposite percentage changes and a known total change",
+    "difficulty": "difficult",
+    "text": "A club starts with 500 members in two groups. Group X grows by 20% and Group Y shrinks by 10%. The club then has 525 members. How many members were originally in X?",
+    "options": [
+      "250",
+      "150",
+      "200",
+      "230"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Let X=x and Y=500−x. New total=1.2x+0.9(500−x)=525. Expand: 1.2x+450−0.9x=525; 0.3x=75; x=250. Check: 300+225=525.\n\nB. Incorrect. If X=150, Y=350; new total=180+315=495, not 525.\n\nC. Incorrect. If X=200, Y=300; new total=240+270=510.\n\nD. Incorrect. If X=230, Y=270; new total=276+243=519.",
+    "optionRationales": [
+      "Let X=x and Y=500−x. New total=1.2x+0.9(500−x)=525. Expand: 1.2x+450−0.9x=525; 0.3x=75; x=250. Check: 300+225=525.",
+      "If X=150, Y=350; new total=180+315=495, not 525.",
+      "If X=200, Y=300; new total=240+270=510.",
+      "If X=230, Y=270; new total=276+243=519."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q23",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Apply intersecting chords theorem with one unknown segment and known difference",
+    "difficulty": "difficult",
+    "text": "Inside a circle, chords AB and CD intersect at P. AP=8 cm, PB=18 cm, and CP is 7 cm longer than PD. What is PD?",
+    "options": [
+      "8 cm",
+      "11 cm",
+      "9 cm",
+      "16 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 8×(8+7)=120≠144.\n\nB. Incorrect. 11×(11+7)=198≠144.\n\nC. Correct. Intersecting chords theorem: AP×PB=CP×PD. Let PD=x, CP=x+7. Then x(x+7)=8×18=144; x²+7x−144=0; (x−9)(x+16)=0. Positive length is x=9 cm, and CP=16 cm.\n\nD. Incorrect. 16 cm is CP, the longer segment, not PD.",
+    "optionRationales": [
+      "8×(8+7)=120≠144.",
+      "11×(11+7)=198≠144.",
+      "Intersecting chords theorem: AP×PB=CP×PD. Let PD=x, CP=x+7. Then x(x+7)=8×18=144; x²+7x−144=0; (x−9)(x+16)=0. Positive length is x=9 cm, and CP=16 cm.",
+      "16 cm is CP, the longer segment, not PD."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "spheres",
+    "objective": "Use displaced sphere volume to determine water-level rise inside a cylinder",
+    "difficulty": "difficult",
+    "text": "A solid metal sphere of radius 6 cm is completely submerged in a vertical cylindrical vessel of inside radius 9 cm. No water spills. What rise in water level is caused? Assume the water and solid do not compress.",
+    "options": [
+      "8/3 cm",
+      "32/9 cm",
+      "16/3 cm",
+      "8 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 8/3 cm gives displaced volume π×81×8/3=216π cm³, less than the sphere's volume.\n\nB. Correct. Sphere volume=(4/3)πr³=(4/3)π×216=288π cm³. The rise h satisfies cylinder cross-section×h=π×9²×h=288π. Thus h=288/81=32/9 cm. The π factors cancel.\n\nC. Incorrect. 16/3 cm gives displaced volume 432π cm³, too large.\n\nD. Incorrect. 8 cm gives 648π cm³, more than twice the sphere volume.",
+    "optionRationales": [
+      "8/3 cm gives displaced volume π×81×8/3=216π cm³, less than the sphere's volume.",
+      "Sphere volume=(4/3)πr³=(4/3)π×216=288π cm³. The rise h satisfies cylinder cross-section×h=π×9²×h=288π. Thus h=288/81=32/9 cm. The π factors cancel.",
+      "16/3 cm gives displaced volume 432π cm³, too large.",
+      "8 cm gives 648π cm³, more than twice the sphere volume."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-q25",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Count ending zeros of an integer product after excluding a starting factorial",
+    "difficulty": "difficult",
+    "text": "How many trailing zeros are in the decimal representation of the integer 35!/14!, where n!=1×2×...×n?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each trailing zero requires a pair 2×5. Since 35!/14!=15×16×...×35, multiples of 5 are 15,20,25,30,35. The factor 25 supplies two fives; the other four supply one each. Total 6 fives. There are at least 10 even numbers, more than enough factors of 2. Thus exactly 6 trailing zeros.\n\nB. Incorrect. There are more than three factors of 5 in the product 15×16×...×35.\n\nC. Incorrect. Counting only 15,20,30,35 misses both factors of 5 contributed by 25.\n\nD. Incorrect. Five is the count of multiples of 5, but 25 has two factors of 5. The number of trailing zeros is six.",
+    "optionRationales": [
+      "Each trailing zero requires a pair 2×5. Since 35!/14!=15×16×...×35, multiples of 5 are 15,20,25,30,35. The factor 25 supplies two fives; the other four supply one each. Total 6 fives. There are at least 10 even numbers, more than enough factors of 2. Thus exactly 6 trailing zeros.",
+      "There are more than three factors of 5 in the product 15×16×...×35.",
+      "Counting only 15,20,30,35 misses both factors of 5 contributed by 25.",
+      "Five is the count of multiples of 5, but 25 has two factors of 5. The number of trailing zeros is six."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m06-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a measuring instrument to the physical property it measures",
+    "difficulty": "easy",
+    "text": "Thermometer : temperature :: Barometer : ?",
+    "options": [
+      "Atmospheric pressure",
+      "Humidity",
+      "Wind speed",
+      "Rainfall"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A thermometer measures temperature; a barometer measures atmospheric pressure. The relationship is instrument to measured property.",
+      "Humidity is measured by a hygrometer.",
+      "Wind speed is measured by an anemometer.",
+      "Rainfall is measured with a rain gauge."
+    ],
+    "rationale": "A. Correct. A thermometer measures temperature; a barometer measures atmospheric pressure. The relationship is instrument to measured property.\n\nB. Incorrect. Humidity is measured by a hygrometer.\n\nC. Incorrect. Wind speed is measured by an anemometer.\n\nD. Incorrect. Rainfall is measured with a rain gauge.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Determine final facing direction after successive quarter turns",
+    "difficulty": "easy",
+    "text": "A person faces south, turns 90° left, then 180° right. Which direction is the person facing?",
+    "options": [
+      "North",
+      "East",
+      "South",
+      "West"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "North would be a reversal of the original direction without the first turn.",
+      "East is the direction after the first turn only.",
+      "South is the starting direction.",
+      "Facing south, the person's left is east. A 180° turn reverses that direction, changing east to west."
+    ],
+    "rationale": "A. Incorrect. North would be a reversal of the original direction without the first turn.\n\nB. Incorrect. East is the direction after the first turn only.\n\nC. Incorrect. South is the starting direction.\n\nD. Correct. Facing south, the person's left is east. A 180° turn reverses that direction, changing east to west.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Distinguish consecutive perfect cubes from a number that is not a perfect cube",
+    "difficulty": "easy",
+    "text": "Which number does NOT belong with the other three?",
+    "options": [
+      "27",
+      "100",
+      "64",
+      "125"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "27 is the cube of 3.",
+      "27=3³, 64=4³ and 125=5³. The number 100 lies between 4³=64 and 5³=125, so it is not a perfect cube.",
+      "64 is the cube of 4.",
+      "125 is the cube of 5."
+    ],
+    "rationale": "A. Incorrect. 27 is the cube of 3.\n\nB. Correct. 27=3³, 64=4³ and 125=5³. The number 100 lies between 4³=64 and 5³=125, so it is not a perfect cube.\n\nC. Incorrect. 64 is the cube of 4.\n\nD. Incorrect. 125 is the cube of 5.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply a two-input square-difference transformation to a new number pair",
+    "difficulty": "easy",
+    "text": "A rule transforms (8,3) into 55 and (7,4) into 33. The rule is the first number squared minus the second number squared. Transform (9,5).",
+    "options": [
+      "16",
+      "14",
+      "56",
+      "106"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "16 is (9−5)², not the difference of squares.",
+      "14 is the sum of the two numbers.",
+      "Apply the stated rule: 9²−5²=81−25=56. It also matches examples: 64−9=55 and 49−16=33.",
+      "106 is the sum of their squares."
+    ],
+    "rationale": "A. Incorrect. 16 is (9−5)², not the difference of squares.\n\nB. Incorrect. 14 is the sum of the two numbers.\n\nC. Correct. Apply the stated rule: 9²−5²=81−25=56. It also matches examples: 64−9=55 and 49−16=33.\n\nD. Incorrect. 106 is the sum of their squares.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Convert rank counted from the front of a line into rank counted from the back",
+    "difficulty": "easy",
+    "text": "A learner stands 13th from the front in a line of 38 learners. What is the learner's rank from the back?",
+    "options": [
+      "26th",
+      "25th",
+      "24th",
+      "27th"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "There are 38−13=25 learners behind. Including the learner, rank from back=25+1=26. Formula: front rank+back rank=total+1.",
+      "25 is the number behind, excluding the learner.",
+      "24 is two positions too small.",
+      "27 would give front rank 12, not 13."
+    ],
+    "rationale": "A. Correct. There are 38−13=25 learners behind. Including the learner, rank from back=25+1=26. Formula: front rank+back rank=total+1.\n\nB. Incorrect. 25 is the number behind, excluding the learner.\n\nC. Incorrect. 24 is two positions too small.\n\nD. Incorrect. 27 would give front rank 12, not 13.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Apply the Gregorian leap-year rule to a century year",
+    "difficulty": "easy",
+    "text": "Which of these Gregorian calendar years is a leap year?",
+    "options": [
+      "2100",
+      "2200",
+      "2300",
+      "2400"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "2100 is divisible by 100 but not 400.",
+      "2200 is divisible by 100 but not 400.",
+      "2300 is divisible by 100 but not 400.",
+      "A year divisible by 4 is normally a leap year. Century years (divisible by 100) are leap years only if divisible by 400. 2400÷400=6 exactly, so it is a leap year."
+    ],
+    "rationale": "A. Incorrect. 2100 is divisible by 100 but not 400.\n\nB. Incorrect. 2200 is divisible by 100 but not 400.\n\nC. Incorrect. 2300 is divisible by 100 but not 400.\n\nD. Correct. A year divisible by 4 is normally a leap year. Century years (divisible by 100) are leap years only if divisible by 400. 2400÷400=6 exactly, so it is a leap year.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a fixed Caesar shift using alphabet wraparound",
+    "difficulty": "easy",
+    "text": "A code replaces each letter with the letter three positions later, wrapping from Z back to A. What is the code for YAZ?",
+    "options": [
+      "CDE",
+      "VXW",
+      "BDC",
+      "YDC"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "C does not follow Y by three steps.",
+      "VXW shifts every letter three alphabet positions backwards rather than forwards.",
+      "Y→Z→A→B, A→B→C→D, and Z→A→B→C. Combining the three results gives BDC.",
+      "The first Y was not shifted."
+    ],
+    "rationale": "A. Incorrect. C does not follow Y by three steps.\n\nB. Incorrect. VXW shifts every letter three alphabet positions backwards rather than forwards.\n\nC. Correct. Y→Z→A→B, A→B→C→D, and Z→A→B→C. Combining the three results gives BDC.\n\nD. Incorrect. The first Y was not shifted.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Reflect a labelled row pattern horizontally while preserving vertical positions",
+    "difficulty": "easy",
+    "text": "A two-row sign reads top row L M N and bottom row P Q R. A vertical mirror is placed beside its right edge. Considering only the order of letter positions, not the mirrored shapes of the glyphs, what is the reflected top row from left to right?",
+    "options": [
+      "L M N",
+      "N M L",
+      "R Q P",
+      "M N L"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This keeps the original order rather than reflecting it.",
+      "Reflection across a vertical line reverses the horizontal order: the original rightmost symbol N becomes leftmost, M remains in the middle and L becomes rightmost. The top row remains the top row.",
+      "This reverses the bottom row, not the top.",
+      "This is a cyclic shift, not a mirror reflection."
+    ],
+    "rationale": "A. Incorrect. This keeps the original order rather than reflecting it.\n\nB. Correct. Reflection across a vertical line reverses the horizontal order: the original rightmost symbol N becomes leftmost, M remains in the middle and L becomes rightmost. The top row remains the top row.\n\nC. Incorrect. This reverses the bottom row, not the top.\n\nD. Incorrect. This is a cyclic shift, not a mirror reflection.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Infer a sibling relationship from two people's shared biological father and mother",
+    "difficulty": "easy",
+    "text": "Ravi and Nita have the same biological father and mother. Ravi is male and Nita is female. How is Ravi related to Nita?",
+    "options": [
+      "Brother",
+      "Father",
+      "Uncle",
+      "Cousin"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "They share both parents, so they are siblings. Because Ravi is male, he is Nita's brother.",
+      "Ravi and Nita belong to the same generation.",
+      "An uncle is a sibling of a parent, not the child of the same parents.",
+      "Cousins normally share grandparents, not both parents."
+    ],
+    "rationale": "A. Correct. They share both parents, so they are siblings. Because Ravi is male, he is Nita's brother.\n\nB. Incorrect. Ravi and Nita belong to the same generation.\n\nC. Incorrect. An uncle is a sibling of a parent, not the child of the same parents.\n\nD. Incorrect. Cousins normally share grandparents, not both parents.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Use transitivity of strict inequalities to identify a guaranteed comparison",
+    "difficulty": "easy",
+    "text": "Given P>Q, Q>R and R>S, which statement must be true?",
+    "options": [
+      "S>P",
+      "Q=S",
+      "P>S",
+      "R>P"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This reverses the guaranteed order.",
+      "Q is strictly greater than R and S, so cannot equal S.",
+      "Strict inequalities are transitive. P>Q>R>S means P is greater than each quantity below it, including S.",
+      "R is strictly smaller than Q and P."
+    ],
+    "rationale": "A. Incorrect. This reverses the guaranteed order.\n\nB. Incorrect. Q is strictly greater than R and S, so cannot equal S.\n\nC. Correct. Strict inequalities are transitive. P>Q>R>S means P is greater than each quantity below it, including S.\n\nD. Incorrect. R is strictly smaller than Q and P.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Combine a universal inclusion and an existential membership to draw a valid particular conclusion",
+    "difficulty": "medium",
+    "text": "All copper objects conduct electricity. Some items in a box are copper objects. Which conclusion necessarily follows?",
+    "options": [
+      "All items in the box conduct electricity.",
+      "Some items in the box conduct electricity.",
+      "No non-copper item conducts electricity.",
+      "All conducting objects are copper."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Only some box items are known to be copper; other items are unclassified.",
+      "Every copper object conducts, and at least one copper object is in the box. That item therefore conducts, establishing the existential conclusion.",
+      "The premise says nothing about conduction by other materials.",
+      "This reverses the implication."
+    ],
+    "rationale": "A. Incorrect. Only some box items are known to be copper; other items are unclassified.\n\nB. Correct. Every copper object conducts, and at least one copper object is in the box. That item therefore conducts, establishing the existential conclusion.\n\nC. Incorrect. The premise says nothing about conduction by other materials.\n\nD. Incorrect. This reverses the implication.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Find the highest resident from two adjacent-floor pairs and their relative ordering",
+    "difficulty": "medium",
+    "text": "Four people A, B, C and D live on different floors numbered 1 (lowest) to 4 (highest). A lives immediately above C; B lives immediately above D; C lives above D. Who lives on the highest floor?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The adjacent pairs, from lower to higher, are C–A and D–B. Since all four distinct floors are occupied, the two pairs must occupy floors 1–2 and 3–4. C lives above D, so D=1, B=2, C=3, A=4. A lives on the highest floor.",
+      "B occupies floor 2.",
+      "C occupies floor 3.",
+      "D occupies floor 1."
+    ],
+    "rationale": "A. Correct. The adjacent pairs, from lower to higher, are C–A and D–B. Since all four distinct floors are occupied, the two pairs must occupy floors 1–2 and 3–4. C lives above D, so D=1, B=2, C=3, A=4. A lives on the highest floor.\n\nB. Incorrect. B occupies floor 2.\n\nC. Incorrect. C occupies floor 3.\n\nD. Incorrect. D occupies floor 1.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count unit cubes painted on exactly two faces after cutting a painted cube",
+    "difficulty": "medium",
+    "text": "A 4×4×4 cube formed of unit cubes is painted on all six outside faces, then separated. How many unit cubes have paint on exactly two faces?",
+    "options": [
+      "8",
+      "16",
+      "32",
+      "24"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "8 counts corners, each painted on three faces.",
+      "16 does not account for all 12 edges.",
+      "32 adds eight corner cubes to the correct count.",
+      "Exactly two painted faces occur on edges except corners. There are 12 edges; along each, 4 unit cubes include 2 corner cubes, leaving 4−2=2 non-corner cubes. Total=12×2=24."
+    ],
+    "rationale": "A. Incorrect. 8 counts corners, each painted on three faces.\n\nB. Incorrect. 16 does not account for all 12 edges.\n\nC. Incorrect. 32 adds eight corner cubes to the correct count.\n\nD. Correct. Exactly two painted faces occur on edges except corners. There are 12 edges; along each, 4 unit cubes include 2 corner cubes, leaving 4−2=2 non-corner cubes. Total=12×2=24.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Compute a subset intersection using total membership and two exclusive category counts",
+    "difficulty": "medium",
+    "text": "In a group of 54 people, 20 belong only to club P, 14 belong only to club Q, and 8 belong to neither. How many belong to both clubs?",
+    "options": [
+      "20",
+      "22",
+      "12",
+      "34"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "20 is the P-only category.",
+      "22 would leave total 64, not 54.",
+      "The group splits into four disjoint categories. P-only+Q-only+neither=20+14+8=42. Remaining=54−42=12, and the remaining category is both.",
+      "34 is the sum of the two exclusive membership groups."
+    ],
+    "rationale": "A. Incorrect. 20 is the P-only category.\n\nB. Incorrect. 22 would leave total 64, not 54.\n\nC. Correct. The group splits into four disjoint categories. P-only+Q-only+neither=20+14+8=42. Remaining=54−42=12, and the remaining category is both.\n\nD. Incorrect. 34 is the sum of the two exclusive membership groups.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Read actual analogue clock time from a vertical mirror image",
+    "difficulty": "medium",
+    "text": "Ignore reflected numeral shapes on a normal 12-hour analogue clock viewed in a vertical mirror. The positions of the two reflected hands correspond to 3:40 on an ordinary upright dial. What is the actual time?",
+    "options": [
+      "9:20",
+      "8:20",
+      "8:40",
+      "3:20"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "9:20 would reflect as 2:40.",
+      "For a vertical mirror on a normal 12-hour dial, reflected and actual times sum to 12:00. Subtract 3:40 from 12:00: borrow one hour, 11:60−3:40=8:20.",
+      "8:40 would reflect as 3:20.",
+      "3:20 would reflect as 8:40."
+    ],
+    "rationale": "A. Incorrect. 9:20 would reflect as 2:40.\n\nB. Correct. For a vertical mirror on a normal 12-hour dial, reflected and actual times sum to 12:00. Subtract 3:40 from 12:00: borrow one hour, 11:60−3:40=8:20.\n\nC. Incorrect. 8:40 would reflect as 3:20.\n\nD. Incorrect. 3:20 would reflect as 8:40.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence formed by cumulative triangular increments",
+    "difficulty": "medium",
+    "text": "Find the next term: 2, 3, 6, 12, 22, ?",
+    "options": [
+      "32",
+      "36",
+      "42",
+      "37"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "32 repeats the last difference of 10.",
+      "36 adds 14, not the next triangular difference.",
+      "42 adds 20, which skips the next difference.",
+      "Successive differences are 1, 3, 6, 10. These are triangular numbers: 1, 1+2, 1+2+3, 1+2+3+4. The next difference is 10+5=15, so next term=22+15=37."
+    ],
+    "rationale": "A. Incorrect. 32 repeats the last difference of 10.\n\nB. Incorrect. 36 adds 14, not the next triangular difference.\n\nC. Incorrect. 42 adds 20, which skips the next difference.\n\nD. Correct. Successive differences are 1, 3, 6, 10. These are triangular numbers: 1, 1+2, 1+2+3, 1+2+3+4. The next difference is 10+5=15, so next term=22+15=37.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Determine an opposite seat by completing a six-person circular arrangement",
+    "difficulty": "medium",
+    "text": "Six people A, B, C, D, E and F sit in a circle. C sits opposite A. B sits immediately clockwise from A. D sits immediately clockwise from C. E sits immediately clockwise from B. Who sits opposite B?",
+    "options": [
+      "D",
+      "A",
+      "C",
+      "F"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Choose A as position 1. Then B is at 2; E is at 3; C, opposite A, is at 4; D is at 5; F fills position 6. In a six-position circle an opposite seat is three steps away. B is at 2 and D is at 5 (2+3), so D sits opposite B.",
+      "A is immediately anticlockwise from B, not opposite.",
+      "C at position 4 is two steps clockwise from B.",
+      "F at position 6 is two steps anticlockwise from B."
+    ],
+    "rationale": "A. Correct. Choose A as position 1. Then B is at 2; E is at 3; C, opposite A, is at 4; D is at 5; F fills position 6. In a six-position circle an opposite seat is three steps away. B is at 2 and D is at 5 (2+3), so D sits opposite B.\n\nB. Incorrect. A is immediately anticlockwise from B, not opposite.\n\nC. Incorrect. C at position 4 is two steps clockwise from B.\n\nD. Incorrect. F at position 6 is two steps anticlockwise from B.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Choose an alternative by minimising its largest possible outcome under an explicit worst-case criterion",
+    "difficulty": "medium",
+    "text": "Four routes have the following travel times in minutes under dry, wet and congested conditions, respectively: A (18,42,30), B (26,36,29), C (31,32,33), D (28,40,25). The dispatcher chooses the route with the smallest worst-case travel time. Which route should be chosen?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Route A's worst-case time is 42 minutes.",
+      "Route B's worst-case time is 36 minutes.",
+      "For each route take its largest time: A=42, B=36, C=33, D=40. Compare these worst cases: 33<36<40<42. Route C has the smallest worst-case time and is selected.",
+      "Route D's worst-case time is 40 minutes."
+    ],
+    "rationale": "A. Incorrect. Route A's worst-case time is 42 minutes.\n\nB. Incorrect. Route B's worst-case time is 36 minutes.\n\nC. Correct. For each route take its largest time: A=42, B=36, C=33, D=40. Compare these worst cases: 33<36<40<42. Route C has the smallest worst-case time and is selected.\n\nD. Incorrect. Route D's worst-case time is 40 minutes.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Infer a word's code from shared words across two unordered coded statements",
+    "difficulty": "medium",
+    "text": "In a code, 'fresh green leaf' is 'da po mi' and 'green tea cup' is 'su mi la'. Each word has one unique code token, and token order is not specified. Which token means green?",
+    "options": [
+      "da",
+      "mi",
+      "po",
+      "la"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "da appears only in the first message.",
+      "The only word common to both messages is green. The only token common to both coded messages is mi. Therefore green must be mi.",
+      "po appears only in the first message.",
+      "la appears only in the second message."
+    ],
+    "rationale": "A. Incorrect. da appears only in the first message.\n\nB. Correct. The only word common to both messages is green. The only token common to both coded messages is mi. Therefore green must be mi.\n\nC. Incorrect. po appears only in the first message.\n\nD. Incorrect. la appears only in the second message.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Calculate minimum number of trips when two cargo types cannot share capacity",
+    "difficulty": "medium",
+    "text": "A lift carries at most three boxes per trip. There are 7 glass boxes and 8 metal boxes. A trip cannot mix glass and metal boxes. What is the minimum number of upward trips?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Five trips would require mixing the leftover one glass and two metal boxes.",
+      "Six trips are sufficient, so seven is not minimal.",
+      "Eight is not minimal and ignores full three-box loads.",
+      "For glass, 7÷3=2 remainder 1, requiring 3 trips. For metal, 8÷3=2 remainder 2, requiring 3 trips. The types cannot mix, so 3+3=6 trips."
+    ],
+    "rationale": "A. Incorrect. Five trips would require mixing the leftover one glass and two metal boxes.\n\nB. Incorrect. Six trips are sufficient, so seven is not minimal.\n\nC. Incorrect. Eight is not minimal and ignores full three-box loads.\n\nD. Correct. For glass, 7÷3=2 remainder 1, requiring 3 trips. For metal, 8÷3=2 remainder 2, requiring 3 trips. The types cannot mix, so 3+3=6 trips.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count three-digit even numbers formed without repetition from four specified digits including zero",
+    "difficulty": "difficult",
+    "text": "How many three-digit even integers can be made using 0, 2, 5 and 7 without repeating any digit?",
+    "options": [
+      "12",
+      "18",
+      "10",
+      "8"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "12 counts arrangements starting with 0 in the second case.",
+      "18 counts some odd endings and leading-zero cases.",
+      "The last digit must be 0 or 2. Last 0: first position can be 2,5,7 (3 choices); middle then has 2 choices, giving 6. Last 2: first cannot be 0, so 5 or 7 (2 choices); middle has 2 choices, giving 4. Total=6+4=10.",
+      "8 omits two permissible arrangements with last digit 0."
+    ],
+    "rationale": "A. Incorrect. 12 counts arrangements starting with 0 in the second case.\n\nB. Incorrect. 18 counts some odd endings and leading-zero cases.\n\nC. Correct. The last digit must be 0 or 2. Last 0: first position can be 2,5,7 (3 choices); middle then has 2 choices, giving 6. Last 2: first cannot be 0, so 5 or 7 (2 choices); middle has 2 choices, giving 4. Total=6+4=10.\n\nD. Incorrect. 8 omits two permissible arrangements with last digit 0.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Maximise total reward from three non-adjacent positions using a branching upper-bound argument",
+    "difficulty": "difficult",
+    "text": "Seven booths in a row offer rewards of 9, 16, 18, 12, 10, 14 and 11 points, in that order. Exactly three non-adjacent booths may be chosen. What is the maximum total reward?",
+    "options": [
+      "42",
+      "41",
+      "43",
+      "48"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "If booth 3 (18 points) is selected, booths 2 and 4 are excluded. Among booths 1, 5, 6, 7 the permissible pair totals are 1+5: 9+10=19, 1+6: 9+14=23, 1+7: 9+11=20 and 5+7: 10+11=21; pairs 5+6 and 6+7 are adjacent. The best pair is booths 1 and 6 (23). So with booth 3, total is at most 18+23=41. If booth 3 is not selected, the three largest available rewards are 16,14,12, at booths 2,6,4. They are mutually non-adjacent, giving 16+12+14=42. Thus 42 is the maximum.",
+      "41 is the best possible total containing booth 3; a better total exists without it.",
+      "No eligible triple can score 43 based on the two-case bounds.",
+      "48 sums the three largest rewards 18+16+14 but booths 2 and 3 are adjacent."
+    ],
+    "rationale": "A. Correct. If booth 3 (18 points) is selected, booths 2 and 4 are excluded. Among booths 1, 5, 6, 7 the permissible pair totals are 1+5: 9+10=19, 1+6: 9+14=23, 1+7: 9+11=20 and 5+7: 10+11=21; pairs 5+6 and 6+7 are adjacent. The best pair is booths 1 and 6 (23). So with booth 3, total is at most 18+23=41. If booth 3 is not selected, the three largest available rewards are 16,14,12, at booths 2,6,4. They are mutually non-adjacent, giving 16+12+14=42. Thus 42 is the maximum.\n\nB. Incorrect. 41 is the best possible total containing booth 3; a better total exists without it.\n\nC. Incorrect. No eligible triple can score 43 based on the two-case bounds.\n\nD. Incorrect. 48 sums the three largest rewards 18+16+14 but booths 2 and 3 are adjacent.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Recognise two independently sufficient constraints on a rectangular integer factor pair",
+    "difficulty": "difficult",
+    "text": "A rectangular grid has r rows and c columns, with integers 1<r<c and rc=48. Statement I: 2(r+c)=28. Statement II: c−r=2. Which statement or statements are sufficient to determine r and c uniquely?",
+    "options": [
+      "Statement I alone, but not II",
+      "Statement II alone, but not I",
+      "Both together needed; neither alone sufficient",
+      "Either statement alone is sufficient."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "II also singles out (6,8).",
+      "I also singles out (6,8).",
+      "Each condition independently leaves just one pair.",
+      "List the integer factor pairs with 1<r<c: (2,24),(3,16),(4,12),(6,8). I gives r+c=14, and only 6+8=14. II gives c−r=2, and only 8−6=2. Thus each statement alone identifies (r,c)=(6,8)."
+    ],
+    "rationale": "A. Incorrect. II also singles out (6,8).\n\nB. Incorrect. I also singles out (6,8).\n\nC. Incorrect. Each condition independently leaves just one pair.\n\nD. Correct. List the integer factor pairs with 1<r<c: (2,24),(3,16),(4,12),(6,8). I gives r+c=14, and only 6+8=14. II gives c−r=2, and only 8−6=2. Thus each statement alone identifies (r,c)=(6,8).",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count permutations where two specified distinct items must appear in opposite halves of four ordered positions",
+    "difficulty": "difficult",
+    "text": "Four distinct files A, B, C and D are placed in four slots. A and B must be in opposite halves: one in positions 1–2, the other in positions 3–4. How many arrangements satisfy the rule?",
+    "options": [
+      "8",
+      "16",
+      "12",
+      "24"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "8 omits a two-way choice.",
+      "Choose which half A occupies (2 choices), its position within that half (2 choices), B's position in the other half (2 choices), then arrange C and D in the two remaining slots (2 choices). Multiply 2×2×2×2=16.",
+      "12 is not the product of the four independent two-way choices.",
+      "24 counts all unrestricted permutations, including A and B in the same half."
+    ],
+    "rationale": "A. Incorrect. 8 omits a two-way choice.\n\nB. Correct. Choose which half A occupies (2 choices), its position within that half (2 choices), B's position in the other half (2 choices), then arrange C and D in the two remaining slots (2 choices). Multiply 2×2×2×2=16.\n\nC. Incorrect. 12 is not the product of the four independent two-way choices.\n\nD. Incorrect. 24 counts all unrestricted permutations, including A and B in the same half.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find the exact minimum number of weighings to identify one strictly heavier item among nine using equal-pan balance comparisons",
+    "difficulty": "difficult",
+    "text": "Nine visually identical coins contain exactly one heavier coin. A balance scale compares two groups of equal size. What is the minimum number of weighings that guarantees finding the heavier coin?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Divide into three groups of three. Weigh group 1 against group 2. If one is heavier, the coin is in that group; if equal, it is in group 3. Then weigh two individual coins from the identified group of three. If unequal, the heavier is the answer; if equal, the third coin is heavier. One weighing has only three possible outcomes and cannot distinguish all nine, so two is minimal.",
+      "One weighing gives only three outcomes for nine possibilities.",
+      "Two weighings already suffice, so three is not minimum.",
+      "Four weighings are unnecessary."
+    ],
+    "rationale": "A. Correct. Divide into three groups of three. Weigh group 1 against group 2. If one is heavier, the coin is in that group; if equal, it is in group 3. Then weigh two individual coins from the identified group of three. If unequal, the heavier is the answer; if equal, the third coin is heavier. One weighing has only three possible outcomes and cannot distinguish all nine, so two is minimal.\n\nB. Incorrect. One weighing gives only three outcomes for nine possibilities.\n\nC. Incorrect. Two weighings already suffice, so three is not minimum.\n\nD. Incorrect. Four weighings are unnecessary.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independently reviewed answer and explanation."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  }
+]

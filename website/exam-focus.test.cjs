@@ -3,8 +3,8 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),vm=requir
 const source=fs.readFileSync(path.join(__dirname,'exam-instructions.js'),'utf8');
 function fixture(getUserMedia){
  const nodes=[],dl={},wl={};
- const element=(tag)=>{const el={tag,children:[],dataset:{},attrs:{},listeners:{},isConnected:true,hidden:false,textContent:'',append(...v){this.children.push(...v)},setAttribute(k,v){this.attrs[k]=v},getAttribute(k){return this.attrs[k]??null},focus(){this.focused=true},classList:{add(c){el.className=((el.className||'')+' '+c).trim()}},addEventListener(k,fn){this.listeners[k]=fn}};nodes.push(el);return el};
- const document={body:element('body'),documentElement:element('html'),createElement:element,createElementNS:(_,tag)=>element(tag),addEventListener:(k,v)=>dl[k]=v,fullscreenEnabled:true,fullscreenElement:null,hidden:false};
+ const element=(tag)=>{const el={tag,children:[],dataset:{},attrs:{},listeners:{},isConnected:true,hidden:false,textContent:'',append(...v){this.children.push(...v)},setAttribute(k,v){this.attrs[k]=v},getAttribute(k){return this.attrs[k]??null},focus(){this.focused=true;document.activeElement=this},showModal(){this.open=true},close(value){this.returnValue=value;this.open=false;this.listeners.close?.()},remove(){this.isConnected=false},classList:{add(c){el.className=((el.className||'')+' '+c).trim()}},addEventListener(k,fn){this.listeners[k]=fn}};nodes.push(el);return el};
+ const document={body:element('body'),documentElement:element('html'),createElement:element,createElementNS:(_,tag)=>element(tag),addEventListener:(k,v)=>dl[k]=v,fullscreenEnabled:true,fullscreenElement:null,hidden:false,querySelector(selector){return selector==='dialog[open]'?nodes.find(n=>n.tag==='dialog'&&n.open):null},activeElement:null};
  document.documentElement.requestFullscreen=async()=>{document.fullscreenElement=document.documentElement;dl.fullscreenchange?.()};
  document.exitFullscreen=async()=>{document.fullscreenElement=null;dl.fullscreenchange?.()};
  const window={isSecureContext:true,addEventListener:(k,v)=>wl[k]=v};
@@ -15,9 +15,9 @@ function find(el,cls){if(el.className===cls)return el;for(const child of el.chil
 test('focus starts on each active mock only, and exit focus restores layout',async()=>{
  const {api,document}=fixture(()=>{throw Error('no camera request expected')});assert.equal(document.body.dataset.mockFocus,undefined);
  api.beginSession();const controls=api.focusControls();assert.equal(document.body.dataset.mockFocus,'true');
- const focus=find(controls,'exam-focus-toggle');assert.equal(focus.textContent,'Exit focus');focus.listeners.click();assert.equal(document.body.dataset.mockFocus,'false');
+ const focus=find(controls,'exam-focus-toggle');assert.equal(focus.textContent,'Exit Focus');focus.listeners.click();assert.equal(document.body.dataset.mockFocus,'false');
  // Re-rendering an existing session must preserve the learner's choice.
- api.beginSession();assert.equal(find(api.focusControls(),'exam-focus-toggle').textContent,'Enter focus');
+ api.beginSession();assert.equal(find(api.focusControls(),'exam-focus-toggle').textContent,'Enter Focus');
  api.endSession();assert.equal(document.body.dataset.mockFocus,undefined);api.beginSession();assert.equal(document.body.dataset.mockFocus,'true');api.endSession();
 });
 test('fullscreen is optional, starts only on click and exits at end',async()=>{
@@ -77,4 +77,73 @@ test('camera denial retains the default avatar and practice-only privacy notice'
  const guest=api.guest(true),avatar=find(guest,'exam-guest-avatar'),button=find(guest,'exam-camera-toggle');
  await button.listeners.click();assert.equal(avatar.children[0].tag,'svg');assert.match(find(guest,'exam-camera-note').textContent,/Practice only/);
  assert.match(find(guest,'exam-camera-note').textContent,/Nothing is recorded or uploaded/);api.endSession();
+});
+
+test('shared confirmation uses owned centered dialog, Cancel focus and no native browser confirm',async()=>{
+ const {api,document,nodes}=fixture();
+ const owner=document.createElement('section'),trigger=document.createElement('button');trigger.focus();
+ const pending=api.confirmAction({owner,title:'Submit Test?',message:'This ends the test.',confirmLabel:'Submit Test'});
+ const dialog=nodes.find(n=>n.tag==='dialog'&&n.open);
+ assert.ok(dialog);assert.equal(dialog.attrs['aria-labelledby'],'exam-action-title');assert.equal(find(dialog,'exam-action-secondary').textContent,'Cancel');assert.equal(document.activeElement,find(dialog,'exam-action-secondary'));
+ api.dismissAction(document.createElement('section'));assert.equal(dialog.open,true);
+ find(dialog,'exam-action-secondary').listeners.click();assert.equal(await pending,false);assert.equal(document.activeElement,trigger);
+ const confirmed=api.confirmAction({owner,title:'Submit Test?',message:'This ends the test.',confirmLabel:'Submit Test'});
+ const yes=nodes.find(n=>n.tag==='dialog'&&n.open);find(yes,'exam-action-primary').listeners.click();assert.equal(await confirmed,true);
+ const stale=api.confirmAction({owner,title:'Submit Test?',message:'This ends the test.'});api.dismissAction(owner);assert.equal(await stale,false);
+});
+test('score-neutral completion acknowledgment resolves and is not repeatable on cancel',async()=>{
+ const {api,document,nodes}=fixture(),owner=document.createElement('section');
+ const pending=api.completedAction({owner});
+ const d=nodes.find(n=>n.tag==='dialog'&&n.open);
+ assert.equal(find(d,'exam-action-title').textContent,'Test Completed');assert.equal(find(d,'exam-action-secondary'),null);assert.equal(find(d,'exam-action-primary').textContent,'OK');
+ find(d,'exam-action-primary').listeners.click();assert.equal(await pending,true);
+});
+
+test('pagehide dismisses owned body-level completion or confirmation before BFCache restore',async()=>{
+ const {api,document,nodes,wl}=fixture(),owner=document.createElement('section');
+ for(const persisted of [true,false]){
+  const pending=api.completedAction({owner});const d=nodes.find(n=>n.tag==='dialog'&&n.open);
+  wl.pagehide({persisted});assert.equal(d.open,false);assert.equal(await pending,false);
+  const confirm=api.confirmAction({owner,title:'Submit Test?',message:'Finish the test?'});
+  wl.pagehide({persisted});assert.equal(await confirm,false);
+  assert.equal(nodes.filter(n=>n.tag==='dialog'&&n.open).length,0);
+ }
+});
+
+test('six independent mock difficulty levels use six accessible ascending bars; unknown remains pending',()=>{
+ const {api}=fixture(),labels=['Very Easy','Easy','Moderate','Hard','Very Hard','Expert'];
+ for(const [i,label] of labels.entries()){
+  const level='L'+(i+1),meta={reviewed:true,level,confidence:'medium'},badge=api.mockDifficultyBadge(meta),svg=badge.children[0];
+  assert.equal(api.mockDifficultyLevel(meta),level);assert.equal(badge.dataset.mockDifficulty,level);
+  assert.equal(badge.children[1].textContent,level+' '+label);assert.equal(svg.attrs['aria-hidden'],'true');assert.equal(svg.attrs.focusable,'false');
+  assert.equal(svg.children.length,6);assert.equal(svg.children.filter(r=>r.attrs.class.includes('mock-difficulty-filled')).length,i+1);
+  assert.deepEqual(svg.children.map(r=>Number(r.attrs.height)),[3,5,7,9,11,13]);
+  const frame=api.seriesCard({title:'Mock',mockDifficulty:meta});assert.equal(frame.card.dataset.mockDifficulty,level);
+ }
+ for(const invalid of [undefined,null,{level:'L3'}, {reviewed:true,level:'L7',confidence:'medium'},{reviewed:true,level:'L3',confidence:'low'},{reviewed:false,level:'L6',confidence:'high'},{reviewed:true,level:'L1',confidence:'medium',unexpected:true},{difficulty:'medium'}]){
+  const badge=api.mockDifficultyBadge(invalid);assert.equal(badge.dataset.mockDifficulty,'pending');assert.equal(badge.children[1].textContent,'Difficulty review pending');
+  assert.equal(badge.children[0].children.filter(r=>r.attrs.class.includes('mock-difficulty-filled')).length,0);
+ }
+ assert.equal(api.seriesCard({title:'Non-mock series'}).card.dataset.mockDifficulty,undefined);
+ const rows=[{mockDifficulty:{reviewed:true,level:'L3',confidence:'high'}},{mockDifficulty:{reviewed:true,level:'L3',confidence:'medium'}},{}];
+ let selected;const control=api.mockDifficultyFilter(rows,value=>selected=value),select=control.children[0].children[0],status=control.children[1];
+ assert.equal(select.attrs['aria-label'],'Mock difficulty');assert.equal(select.children.length,8);assert.equal(status.textContent,'3 of 3 mock tests');
+ select.value='L3';select.listeners.change();assert.equal(selected,'L3');assert.equal(status.textContent,'2 of 3 mock tests');
+ select.value='pending';select.listeners.change();assert.equal(status.textContent,'1 of 3 mock tests');assert.equal(rows.filter(r=>api.mockDifficultyMatches(r,'pending')).length,1);
+});
+
+test('saved results never inherit current mock difficulty from a different source or exam profile',()=>{
+ const {api}=fixture(),rating={reviewed:true,level:'L3',confidence:'medium'},record={signature:'6071eb07-160',mockDifficulty:rating};
+ assert.equal(api.mockDifficultyForMasterResult(record,{signature:record.signature}),rating);
+ assert.equal(api.mockDifficultyForMasterResult(record,{signature:record.signature},true),null);
+ assert.equal(api.mockDifficultyForMasterResult(record,{signature:'00000000-160'}),null);
+ assert.equal(api.mockDifficultyForMasterResult(record,{}),null);
+ const profile={id:'cgl-fixture',questions:1,minutes:60,mins:[60],mark:2,penalty:.5},mock={id:'fixture',version:1,profileId:profile.id,questionIds:['q1'],mockDifficulty:rating};
+ const q={id:'q1',text:'Fixture',answer:0,rationale:'Fixture explanation',difficulty:'easy',chapterId:'fixture',topicId:'fixture',options:['a','b','c','d'],source:{kind:'fixture'}},data={questions:[q]};
+ const attempt={mockId:mock.id,mockVersion:1,profileId:profile.id,profileSnapshot:JSON.parse(JSON.stringify(profile)),questionOrder:[JSON.parse(JSON.stringify(q))]};
+ const prior=JSON.stringify(attempt);assert.equal(api.mockDifficultyForSSCResult(data,mock,profile,attempt),rating);assert.equal(JSON.stringify(attempt),prior);
+ for(const mutate of [a=>delete a.profileSnapshot,a=>a.profileSnapshot.minutes=59,a=>a.profileSnapshot.mins=[59],a=>a.profileSnapshot.penalty=.25,a=>a.profileId='another',a=>a.mockVersion=2,a=>a.questionOrder[0].options.reverse(),a=>a.questionOrder[0].rationale='altered']){
+  const stale=JSON.parse(prior);mutate(stale);const before=JSON.stringify(stale);
+  assert.equal(api.mockDifficultyForSSCResult(data,mock,profile,stale),null);assert.equal(JSON.stringify(stale),before);
+ }
 });

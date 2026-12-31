@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-m02-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify tedious as boring because of repetition or excessive length",
+    "difficulty": "easy",
+    "text": "Sorting hundreds of identical forms was a tedious task. Which word is closest in meaning to tedious?",
+    "options": [
+      "Exciting",
+      "Boring",
+      "Dangerous",
+      "Quick"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Exciting means stimulating or interesting, the opposite of the feeling described.\n\nB. Correct. Tedious means boring or tiresome, often because an activity is long or repetitive. Sorting identical forms fits this meaning.\n\nC. Incorrect. Dangerous means likely to cause harm. The sentence does not mention danger.\n\nD. Incorrect. Quick describes speed, not whether the activity is boring.",
+    "optionRationales": [
+      "Exciting means stimulating or interesting, the opposite of the feeling described.",
+      "Tedious means boring or tiresome, often because an activity is long or repetitive. Sorting identical forms fits this meaning.",
+      "Dangerous means likely to cause harm. The sentence does not mention danger.",
+      "Quick describes speed, not whether the activity is boring."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise contract as the opposite of expand in a physical-size context",
+    "difficulty": "easy",
+    "text": "Choose the opposite of expand when describing the size of a material.",
+    "options": [
+      "Stretch",
+      "Enlarge",
+      "Contract",
+      "Spread"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Stretch generally extends or lengthens something, similar to expansion.\n\nB. Incorrect. Enlarge means make bigger, the same general direction as expand.\n\nC. Correct. Contract means become smaller or draw together, rather than expand.\n\nD. Incorrect. Spread often means extend over a wider area, not shrink.",
+    "optionRationales": [
+      "Stretch generally extends or lengthens something, similar to expansion.",
+      "Enlarge means make bigger, the same general direction as expand.",
+      "Contract means become smaller or draw together, rather than expand.",
+      "Spread often means extend over a wider area, not shrink."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of separate",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelled word.",
+    "options": [
+      "Separate",
+      "Seperate",
+      "Seperete",
+      "Seprate"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Separate is spelled s-e-p-a-r-a-t-e. Remember the a after p.\n\nB. Incorrect. Seperate incorrectly places e after p.\n\nC. Incorrect. Seperete has incorrect vowels in the middle syllables.\n\nD. Incorrect. Seprate omits the first a after p.",
+    "optionRationales": [
+      "Separate is spelled s-e-p-a-r-a-t-e. Remember the a after p.",
+      "Seperate incorrectly places e after p.",
+      "Seperete has incorrect vowels in the middle syllables.",
+      "Seprate omits the first a after p."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret a fish out of water as feeling uncomfortable in unfamiliar surroundings",
+    "difficulty": "easy",
+    "text": "At her first formal gathering, Nita felt like a fish out of water. What does the expression mean?",
+    "options": [
+      "She was very thirsty.",
+      "She enjoyed swimming.",
+      "She was angry with the host.",
+      "She felt uncomfortable and out of place."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The expression is figurative; it does not describe a need for water.\n\nB. Incorrect. A literal reference to swimming does not explain the social situation.\n\nC. Incorrect. Feeling out of place does not necessarily mean being angry at another person.\n\nD. Correct. A fish out of water describes someone who feels awkward or uncomfortable in unfamiliar surroundings, as Nita did at the gathering.",
+    "optionRationales": [
+      "The expression is figurative; it does not describe a need for water.",
+      "A literal reference to swimming does not explain the social situation.",
+      "Feeling out of place does not necessarily mean being angry at another person.",
+      "A fish out of water describes someone who feels awkward or uncomfortable in unfamiliar surroundings, as Nita did at the gathering."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify botanist as a scientist who studies plants",
+    "difficulty": "easy",
+    "text": "What is a scientist who specialises in the study of plants called?",
+    "options": [
+      "Zoologist",
+      "Botanist",
+      "Geologist",
+      "Physicist"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A zoologist studies animals.\n\nB. Correct. Botany is the scientific study of plants, so a scientist working in this field is a botanist.\n\nC. Incorrect. A geologist studies Earth materials and geological processes.\n\nD. Incorrect. A physicist studies matter, energy and related physical laws, rather than specialising in plant science.",
+    "optionRationales": [
+      "A zoologist studies animals.",
+      "Botany is the scientific study of plants, so a scientist working in this field is a botanist.",
+      "A geologist studies Earth materials and geological processes.",
+      "A physicist studies matter, energy and related physical laws, rather than specialising in plant science."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret give up as stop trying to do something",
+    "difficulty": "easy",
+    "text": "Although the puzzle was difficult, Karim refused to give up. What does give up mean here?",
+    "options": [
+      "Hand an object to someone",
+      "Make the puzzle larger",
+      "Begin a new conversation",
+      "Stop trying"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Give can mean hand something over, but give up has a different phrasal meaning here.\n\nB. Incorrect. Making a puzzle larger is unrelated to the expression.\n\nC. Incorrect. The phrase does not refer to starting a conversation.\n\nD. Correct. Give up means stop trying or abandon an effort. Karim refused to stop trying.",
+    "optionRationales": [
+      "Give can mean hand something over, but give up has a different phrasal meaning here.",
+      "Making a puzzle larger is unrelated to the expression.",
+      "The phrase does not refer to starting a conversation.",
+      "Give up means stop trying or abandon an effort. Karim refused to stop trying."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise standard plural loaves of loaf",
+    "difficulty": "easy",
+    "text": "The baker placed three ______ of bread on the shelf.",
+    "options": [
+      "Loaves",
+      "Loafes",
+      "Loaf",
+      "Loafs"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Loaves is the standard plural of loaf; the final f changes to v before -es.\n\nB. Incorrect. Loafes is not the standard plural spelling.\n\nC. Incorrect. Loaf is singular, while three requires a plural.\n\nD. Incorrect. Loafs is not the standard plural of the bread noun loaf.",
+    "optionRationales": [
+      "Loaves is the standard plural of loaf; the final f changes to v before -es.",
+      "Loafes is not the standard plural spelling.",
+      "Loaf is singular, while three requires a plural.",
+      "Loafs is not the standard plural of the bread noun loaf."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e08",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Use them as object pronoun after a transitive verb",
+    "difficulty": "easy",
+    "text": "The coach saw the players near the gate and called ______ inside.",
+    "options": [
+      "They",
+      "Their",
+      "Them",
+      "Theirs"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. They is the subject pronoun and cannot normally serve as the object of called in this sentence.\n\nB. Incorrect. Their is a possessive determiner used before a noun, such as their shoes.\n\nC. Correct. Them is the object pronoun referring to the players, so called them is correct.\n\nD. Incorrect. Theirs expresses ownership and stands independently; it is not the required object pronoun.",
+    "optionRationales": [
+      "They is the subject pronoun and cannot normally serve as the object of called in this sentence.",
+      "Their is a possessive determiner used before a noun, such as their shoes.",
+      "Them is the object pronoun referring to the players, so called them is correct.",
+      "Theirs expresses ownership and stands independently; it is not the required object pronoun."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e09",
+    "chapterId": "english-grammar",
+    "topicId": "determiners",
+    "objective": "Use some for unspecified positive quantity of countable plural items",
+    "difficulty": "easy",
+    "text": "Complete the ordinary affirmative statement: There are ______ apples left in the basket.",
+    "options": [
+      "Much",
+      "Some",
+      "An",
+      "Any"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Much modifies uncountable quantity, while apples are countable plural.\n\nB. Correct. Some is natural in an affirmative statement when the exact number is not specified.\n\nC. Incorrect. An requires a singular countable noun, not plural apples.\n\nD. Incorrect. Any is most natural in ordinary negatives or questions, or with the distinct free-choice meaning. Neither is intended here.",
+    "optionRationales": [
+      "Much modifies uncountable quantity, while apples are countable plural.",
+      "Some is natural in an affirmative statement when the exact number is not specified.",
+      "An requires a singular countable noun, not plural apples.",
+      "Any is most natural in ordinary negatives or questions, or with the distinct free-choice meaning. Neither is intended here."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e10",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Choose because to connect a reason to its result",
+    "difficulty": "easy",
+    "text": "The match was cancelled ______ heavy rain had flooded the ground.",
+    "options": [
+      "Because",
+      "Although",
+      "Until",
+      "Unless"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Because introduces the reason for the cancellation: heavy rain flooded the ground.\n\nB. Incorrect. Although introduces a contrast, but flooding logically explains rather than contrasts with cancellation.\n\nC. Incorrect. Until expresses a time limit, not the stated cause.\n\nD. Incorrect. Unless introduces an exception or condition, not the reason already given.",
+    "optionRationales": [
+      "Because introduces the reason for the cancellation: heavy rain flooded the ground.",
+      "Although introduces a contrast, but flooding logically explains rather than contrasts with cancellation.",
+      "Until expresses a time limit, not the stated cause.",
+      "Unless introduces an exception or condition, not the reason already given."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert a modal active clause into modal passive using be plus past participle",
+    "difficulty": "medium",
+    "text": "Choose the correct passive form: The staff must lock the gate before sunset.",
+    "options": [
+      "The gate must locked before sunset.",
+      "The gate must be locking before sunset.",
+      "The staff must be locked by the gate before sunset.",
+      "The gate must be locked by the staff before sunset."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. After must, passive form requires be followed by the past participle locked.\n\nB. Incorrect. Be locking is a continuous active construction, not the required passive form.\n\nC. Incorrect. This reverses the people and object incorrectly, implying that the gate locks the staff.\n\nD. Correct. The active object gate becomes the passive subject. Must stays unchanged, and be + locked creates the modal passive.",
+    "optionRationales": [
+      "After must, passive form requires be followed by the past participle locked.",
+      "Be locking is a continuous active construction, not the required passive form.",
+      "This reverses the people and object incorrectly, implying that the gate locks the staff.",
+      "The active object gate becomes the passive subject. Must stays unchanged, and be + locked creates the modal passive."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e12",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Use present perfect for completed actions counted within an explicitly unfinished period",
+    "difficulty": "medium",
+    "text": "It is Wednesday and the working week is not over. The clerk ______ five requests so far this week.",
+    "options": [
+      "Processed yesterday",
+      "Processes",
+      "Has processed",
+      "Will process"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Processed yesterday limits the activity to yesterday, conflicting with the given time-span so far this week.\n\nB. Incorrect. Processes describes a regular habit rather than the completed number up to now.\n\nC. Correct. Has processed is present perfect. So far in an unfinished week connects those completed activities to the present moment.\n\nD. Incorrect. Will process predicts future work, while the sentence counts work already done.",
+    "optionRationales": [
+      "Processed yesterday limits the activity to yesterday, conflicting with the given time-span so far this week.",
+      "Processes describes a regular habit rather than the completed number up to now.",
+      "Has processed is present perfect. So far in an unfinished week connects those completed activities to the present moment.",
+      "Will process predicts future work, while the sentence counts work already done."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e13",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Shift tomorrow to the following day when reporting a past statement later",
+    "difficulty": "medium",
+    "text": "On Monday, Rina said, 'I will visit the office tomorrow.' Reporting her words on Wednesday, which is the best indirect sentence preserving the original day?",
+    "options": [
+      "Rina said that I will visit the office tomorrow.",
+      "Rina said that she would visit the office the following day.",
+      "Rina says that she will visit the office on Thursday.",
+      "Rina said that she would visit the office on Sunday."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The pronoun I should refer to Rina through she, and tomorrow on Wednesday would wrongly suggest Thursday.\n\nB. Correct. The reporting verb is past. Will conventionally becomes would; the following day is Tuesday relative to Monday, preserving the intended date.\n\nC. Incorrect. This changes said to says and points to Thursday rather than the original Tuesday.\n\nD. Incorrect. Sunday is not the day after Monday. The original words refer to Tuesday, so this report changes the intended day.",
+    "optionRationales": [
+      "The pronoun I should refer to Rina through she, and tomorrow on Wednesday would wrongly suggest Thursday.",
+      "The reporting verb is past. Will conventionally becomes would; the following day is Tuesday relative to Monday, preserving the intended date.",
+      "This changes said to says and points to Thursday rather than the original Tuesday.",
+      "Sunday is not the day after Monday. The original words refer to Tuesday, so this report changes the intended day."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e14",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use bare infinitive after let plus object in active permission construction",
+    "difficulty": "medium",
+    "text": "The teacher let the children ______ early after the exercise.",
+    "options": [
+      "Leave",
+      "To leave",
+      "Leaving",
+      "Left"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Let + object + bare infinitive is used to permit someone to do something. Leave is the base form.\n\nB. Incorrect. Unlike allow, let does not normally take to before the following verb in this construction.\n\nC. Incorrect. Leaving is an -ing form, not the bare infinitive after let.\n\nD. Incorrect. Left is the past form, but let already carries the tense; the following verb must be the base form.",
+    "optionRationales": [
+      "Let + object + bare infinitive is used to permit someone to do something. Leave is the base form.",
+      "Unlike allow, let does not normally take to before the following verb in this construction.",
+      "Leaving is an -ing form, not the bare infinitive after let.",
+      "Left is the past form, but let already carries the tense; the following verb must be the base form."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e15",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Complete so plus adjective plus that-clause showing a result",
+    "difficulty": "medium",
+    "text": "The box was so heavy ______ two people were needed to lift it.",
+    "options": [
+      "Than",
+      "As",
+      "That",
+      "To"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Than introduces comparison, but heavy is not comparative in this sentence.\n\nB. Incorrect. As completes some other comparison structures, not so heavy followed by a full result clause.\n\nC. Correct. So + adjective + that-clause expresses a degree and its consequence: it was so heavy that two people were needed.\n\nD. Incorrect. To would normally introduce an infinitive rather than the complete clause two people were needed.",
+    "optionRationales": [
+      "Than introduces comparison, but heavy is not comparative in this sentence.",
+      "As completes some other comparison structures, not so heavy followed by a full result clause.",
+      "So + adjective + that-clause expresses a degree and its consequence: it was so heavy that two people were needed.",
+      "To would normally introduce an infinitive rather than the complete clause two people were needed."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e16",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular verb when a pair of is the grammatical head",
+    "difficulty": "medium",
+    "text": "Choose the correct verb: A pair of scissors ______ on the counter now.",
+    "options": [
+      "Are",
+      "Is",
+      "Were",
+      "Have"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Are is plural, but the grammatical head a pair is singular.\n\nB. Correct. Is agrees with the singular head a pair, even though scissors is plural in form.\n\nC. Incorrect. Were is a past plural form, whereas now indicates the present and the head is singular.\n\nD. Incorrect. Have is neither an appropriate linking verb here nor the singular agreement form.",
+    "optionRationales": [
+      "Are is plural, but the grammatical head a pair is singular.",
+      "Is agrees with the singular head a pair, even though scissors is plural in form.",
+      "Were is a past plural form, whereas now indicates the present and the head is singular.",
+      "Have is neither an appropriate linking verb here nor the singular agreement form."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e17",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Choose gerund after instead of introducing an alternative action",
+    "difficulty": "medium",
+    "text": "Instead of ______ a taxi, we walked to the market.",
+    "options": [
+      "Take",
+      "To take",
+      "Took",
+      "Taking"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Take is the base form, which does not normally follow instead of directly in this pattern.\n\nB. Incorrect. To take is a to-infinitive; instead of normally takes a noun or -ing form here.\n\nC. Incorrect. Took is a finite past-tense verb; it does not fit after instead of.\n\nD. Correct. Instead of + gerund expresses the action not chosen, contrasting taking a taxi with walking.",
+    "optionRationales": [
+      "Take is the base form, which does not normally follow instead of directly in this pattern.",
+      "To take is a to-infinitive; instead of normally takes a noun or -ing form here.",
+      "Took is a finite past-tense verb; it does not fit after instead of.",
+      "Instead of + gerund expresses the action not chosen, contrasting taking a taxi with walking."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e18",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Use as plus positive adjective plus as to express equality",
+    "difficulty": "medium",
+    "text": "This route is ______ wide ______ the old route. Both roads have the same width.",
+    "options": [
+      "More ... than",
+      "As ... than",
+      "As ... as",
+      "So ... than"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. More ... than would claim that this route is wider, but both have equal width.\n\nB. Incorrect. The equality construction requires the second as, not than.\n\nC. Correct. As + positive adjective + as expresses equal degree. As wide as matches the context.\n\nD. Incorrect. So ... than is not the standard comparison pattern.",
+    "optionRationales": [
+      "More ... than would claim that this route is wider, but both have equal width.",
+      "The equality construction requires the second as, not than.",
+      "As + positive adjective + as expresses equal degree. As wide as matches the context.",
+      "So ... than is not the standard comparison pattern."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "homophones",
+    "objective": "Distinguish peace meaning absence of conflict from piece meaning a portion",
+    "difficulty": "medium",
+    "text": "The two teams agreed to settle their dispute and live in ______.",
+    "options": [
+      "Peace",
+      "Piece",
+      "Peas",
+      "Pace"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Peace means harmony or absence of conflict, fitting an agreement ending a dispute.\n\nB. Incorrect. Piece means a portion or part of something; it is a homophone with a different meaning.\n\nC. Incorrect. Peas are edible seeds of a plant.\n\nD. Incorrect. Pace refers to speed or a step; it does not mean peaceful relations.",
+    "optionRationales": [
+      "Peace means harmony or absence of conflict, fitting an agreement ending a dispute.",
+      "Piece means a portion or part of something; it is a homophone with a different meaning.",
+      "Peas are edible seeds of a plant.",
+      "Pace refers to speed or a step; it does not mean peaceful relations."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Explain reason for retaining both old and corrected information in a record trail",
+    "difficulty": "medium",
+    "text": "Read: 'An archive discovered that a year on an old catalogue card was wrong. Rather than throw the card away, the staff added a new correction slip beside it. Future researchers would be able to trace what the original card said and when the correction was made.' Why did staff keep the old card?",
+    "options": [
+      "They still believed the old year was right.",
+      "They had no paper for a correction.",
+      "They wanted researchers to ignore the corrected year.",
+      "They wanted to preserve the history of the correction."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The passage explicitly calls the old year wrong, so the staff no longer regarded it as accurate.\n\nB. Incorrect. They added a correction slip, so lack of paper is not the reason given.\n\nC. Incorrect. They added the correction to make accurate information and its history visible, not to hide it.\n\nD. Correct. The last sentence explains the purpose: preserving original and corrected records allows future researchers to follow how and when information changed.",
+    "optionRationales": [
+      "The passage explicitly calls the old year wrong, so the staff no longer regarded it as accurate.",
+      "They added a correction slip, so lack of paper is not the reason given.",
+      "They added the correction to make accurate information and its history visible, not to hide it.",
+      "The last sentence explains the purpose: preserving original and corrected records allows future researchers to follow how and when information changed."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e21",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Use irrealis were in the conventional advice expression if I were you",
+    "difficulty": "difficult",
+    "text": "Choose the standard formal advice expression: If I ______ you, I would check the address first.",
+    "options": [
+      "Am",
+      "Were",
+      "Will be",
+      "Have been"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Am expresses an actual present state, but the speaker cannot literally be the listener.\n\nB. Correct. Were is the conventional irrealis form in if I were you, expressing a hypothetical situation and introducing advice with would.\n\nC. Incorrect. Will be refers to a future state and does not fit the given hypothetical advice structure.\n\nD. Incorrect. Have been is present perfect and cannot express this hypothetical identification in the intended form.",
+    "optionRationales": [
+      "Am expresses an actual present state, but the speaker cannot literally be the listener.",
+      "Were is the conventional irrealis form in if I were you, expressing a hypothetical situation and introducing advice with would.",
+      "Will be refers to a future state and does not fit the given hypothetical advice structure.",
+      "Have been is present perfect and cannot express this hypothetical identification in the intended form."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e22",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Use past perfect continuous to express an ongoing duration before a stated past event",
+    "difficulty": "difficult",
+    "text": "By the time the bus arrived, the passengers ______ at the stop for forty minutes. They continued waiting until it arrived.",
+    "options": [
+      "Have waited",
+      "Were going to wait",
+      "Had been waiting",
+      "Will wait"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Have waited relates a past action to the present, but the reference point is a completed past arrival.\n\nB. Incorrect. Were going to wait describes an intention, not the completed duration of actual waiting.\n\nC. Correct. Had been waiting is past perfect continuous. It describes an activity continuing for a stated duration before another past event.\n\nD. Incorrect. Will wait places the action in the future, contrary to the past arrival.",
+    "optionRationales": [
+      "Have waited relates a past action to the present, but the reference point is a completed past arrival.",
+      "Were going to wait describes an intention, not the completed duration of actual waiting.",
+      "Had been waiting is past perfect continuous. It describes an activity continuing for a stated duration before another past event.",
+      "Will wait places the action in the future, contrary to the past arrival."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e23",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify meticulous as showing great attention to every detail",
+    "difficulty": "difficult",
+    "text": "The tailor was meticulous, checking each stitch before handing over the shirt. What does meticulous mean here?",
+    "options": [
+      "Easily distracted",
+      "Unusually hurried",
+      "Unwilling to work",
+      "Very careful about details"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A distracted person does not pay steady attention; the repeated checks suggest the opposite.\n\nB. Incorrect. Hurried work is rushed, rather than carefully checked stitch by stitch.\n\nC. Incorrect. Refusing to work would conflict with the attentive inspection described.\n\nD. Correct. Meticulous means extremely careful and attentive to details. Checking every stitch is an example of meticulous work.",
+    "optionRationales": [
+      "A distracted person does not pay steady attention; the repeated checks suggest the opposite.",
+      "Hurried work is rushed, rather than carefully checked stitch by stitch.",
+      "Refusing to work would conflict with the attentive inspection described.",
+      "Meticulous means extremely careful and attentive to details. Checking every stitch is an example of meticulous work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Identify how independent counterexample evidence refutes a claim of uniqueness",
+    "difficulty": "difficult",
+    "text": "Read: 'A caretaker photographed a wooden box with 27 printed on it, assuming 27 was a unique identifier for that box. Later, a second photograph taken on the same day showed a completely different box with 27 printed on it. Both photographs were clear.' What does the second photograph establish about the caretaker's assumption?",
+    "options": [
+      "The number alone cannot uniquely identify the first box.",
+      "Every box must be numbered 27.",
+      "The first photograph was definitely blurred.",
+      "The first box did not exist."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A unique identifier must distinguish one object from all others. A different box with the same number shows that number 27 by itself does not satisfy the caretaker's assumption.\n\nB. Incorrect. Finding two boxes with the same number does not prove that every other box shares it.\n\nC. Incorrect. Both photographs were described as clear, so there is no evidence of a blurred photograph.\n\nD. Incorrect. The second box's existence does not disprove the existence of the first. It disproves uniqueness of the label alone.",
+    "optionRationales": [
+      "A unique identifier must distinguish one object from all others. A different box with the same number shows that number 27 by itself does not satisfy the caretaker's assumption.",
+      "Finding two boxes with the same number does not prove that every other box shares it.",
+      "Both photographs were described as clear, so there is no evidence of a blurred photograph.",
+      "The second box's existence does not disprove the existence of the first. It disproves uniqueness of the label alone."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Interpret figurative comparison distinguishing permission to access from ownership",
+    "difficulty": "difficult",
+    "text": "Read: 'The community workshop lets members borrow tools after a safety briefing. When a new visitor asked whether the borrowed tools were now hers to keep, the organiser said, “Your membership card is a key, not a title deed.”' What did the organiser mean?",
+    "options": [
+      "A physical key is attached to every tool.",
+      "Membership permits use of the tools, but does not transfer ownership.",
+      "Membership only applies to people who own land.",
+      "Borrowed tools become the visitor's property after the briefing."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Key is figurative here; the organiser is explaining borrowing rights, not describing physical keys.\n\nB. Correct. A key symbolises access; a title deed represents ownership. The comparison means the card permits borrowing under the workshop's rules, but the tools still belong to the workshop.\n\nC. Incorrect. The title-deed reference illustrates ownership; it does not set a land-ownership membership rule.\n\nD. Incorrect. The organiser explicitly contrasts access with ownership, so the briefing does not make borrowed tools the visitor's property.",
+    "optionRationales": [
+      "Key is figurative here; the organiser is explaining borrowing rights, not describing physical keys.",
+      "A key symbolises access; a title deed represents ownership. The comparison means the card permits borrowing under the workshop's rules, but the tools still belong to the workshop.",
+      "The title-deed reference illustrates ownership; it does not set a land-ownership membership rule.",
+      "The organiser explicitly contrasts access with ownership, so the briefing does not make borrowed tools the visitor's property."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-m01-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate a corrective device to the particular sense it assists",
+    "difficulty": "easy",
+    "text": "Spectacles are used to assist vision. A hearing aid is used to assist which sense?",
+    "options": [
+      "Hearing",
+      "Taste",
+      "Touch",
+      "Smell"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Both devices help a specific sense. Spectacles help sight, and a hearing aid helps hearing.",
+      "Taste is detecting flavours with the tongue; a hearing aid does not help it.",
+      "Touch detects contact and pressure, unrelated to the usual function of a hearing aid.",
+      "Smell detects odours, not sound."
+    ],
+    "rationale": "A. Correct. Both devices help a specific sense. Spectacles help sight, and a hearing aid helps hearing.\n\nB. Incorrect. Taste is detecting flavours with the tongue; a hearing aid does not help it.\n\nC. Incorrect. Touch detects contact and pressure, unrelated to the usual function of a hearing aid.\n\nD. Incorrect. Smell detects odours, not sound.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a numerical sequence whose successive positive increments double",
+    "difficulty": "easy",
+    "text": "Find the next number: 5, 8, 14, 26, 50, ?",
+    "options": [
+      "98",
+      "74",
+      "100",
+      "86"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The differences are 8−5=3, 14−8=6, 26−14=12, 50−26=24. They double each time. Next difference=48, so next term=50+48=98.",
+      "This adds 24 again rather than doubling the previous difference.",
+      "This doubles the previous term, not the difference between terms.",
+      "This adds 36; the next difference is twice 24, which is 48."
+    ],
+    "rationale": "A. Correct. The differences are 8−5=3, 14−8=6, 26−14=12, 50−26=24. They double each time. Next difference=48, so next term=50+48=98.\n\nB. Incorrect. This adds 24 again rather than doubling the previous difference.\n\nC. Incorrect. This doubles the previous term, not the difference between terms.\n\nD. Incorrect. This adds 36; the next difference is twice 24, which is 48.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a fixed-length word by exchanging its two outer letters while preserving all interior letters",
+    "difficulty": "easy",
+    "text": "In a code, the first and last letters of a five-letter word exchange positions, but the three middle letters stay where they are. CLOUD becomes DLOUC. How is BRICK coded?",
+    "options": [
+      "KRIBC",
+      "KRICB",
+      "KCIRB",
+      "BRICK"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This alters the interior and leaves the last letter as C, rather than B.",
+      "BRICK has B first and K last. Exchange only those letters, keeping R,I,C unchanged: K-R-I-C-B.",
+      "This reverses the entire word; the middle R,I,C must stay in their original order.",
+      "This leaves the first and last letters unchanged."
+    ],
+    "rationale": "A. Incorrect. This alters the interior and leaves the last letter as C, rather than B.\n\nB. Correct. BRICK has B first and K last. Exchange only those letters, keeping R,I,C unchanged: K-R-I-C-B.\n\nC. Incorrect. This reverses the entire word; the middle R,I,C must stay in their original order.\n\nD. Incorrect. This leaves the first and last letters unchanged.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a four-digit number with strictly decreasing digits from left to right",
+    "difficulty": "easy",
+    "text": "Which number has digits in strictly decreasing order from left to right, with no equal neighbours?",
+    "options": [
+      "9641",
+      "9735",
+      "8662",
+      "1359"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "9>6>4>1; each digit is smaller than the digit immediately before it.",
+      "9>7>3, but the last digit 5 is greater than 3, breaking the order.",
+      "The middle digits are equal (6=6), so the decrease is not strict.",
+      "The digits increase from left to right instead of decreasing."
+    ],
+    "rationale": "A. Correct. 9>6>4>1; each digit is smaller than the digit immediately before it.\n\nB. Incorrect. 9>7>3, but the last digit 5 is greater than 3, breaking the order.\n\nC. Incorrect. The middle digits are equal (6=6), so the decrease is not strict.\n\nD. Incorrect. The digits increase from left to right instead of decreasing.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Continue a sequence of directional arrows rotating by a fixed eighth-turn",
+    "difficulty": "easy",
+    "text": "A sequence of arrows turns 45° clockwise at every step: ↑, ↗, →, ↘, ?. Which arrow comes next?",
+    "options": [
+      "↖",
+      "←",
+      "↙",
+      "↓"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This points northwest, not the next clockwise direction from southeast.",
+      "West is two steps after south from the stated route, not the next step.",
+      "Southwest comes one further step after south.",
+      "Starting at north (up), each turn is one eighth of a full circle clockwise. After southeast (down-right), another 45° reaches south (down)."
+    ],
+    "rationale": "A. Incorrect. This points northwest, not the next clockwise direction from southeast.\n\nB. Incorrect. West is two steps after south from the stated route, not the next step.\n\nC. Incorrect. Southwest comes one further step after south.\n\nD. Correct. Starting at north (up), each turn is one eighth of a full circle clockwise. After southeast (down-right), another 45° reaches south (down).",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify a first cousin through a father's biological brother and his biological child",
+    "difficulty": "easy",
+    "text": "Imran's father has a full biological brother named Karim. Karim has a biological daughter named Sara. How is Sara related to Imran?",
+    "options": [
+      "Paternal aunt",
+      "Sister",
+      "Niece",
+      "First cousin"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A paternal aunt would be Imran's father's sister, not his father's brother's daughter.",
+      "Sara has a different father from Imran; she is the child of his father's brother.",
+      "A niece is ordinarily a sibling's daughter. Sara is Imran's uncle's daughter, not his sibling's daughter.",
+      "Imran's father and Sara's father are brothers. Their children are first cousins, sharing grandparents on that side."
+    ],
+    "rationale": "A. Incorrect. A paternal aunt would be Imran's father's sister, not his father's brother's daughter.\n\nB. Incorrect. Sara has a different father from Imran; she is the child of his father's brother.\n\nC. Incorrect. A niece is ordinarily a sibling's daughter. Sara is Imran's uncle's daughter, not his sibling's daughter.\n\nD. Correct. Imran's father and Sara's father are brothers. Their children are first cousins, sharing grandparents on that side.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Decode a grid address expressed as row letter followed by column numeral",
+    "difficulty": "easy",
+    "text": "A storage grid has rows A, B, C from top to bottom and columns 1, 2, 3, 4 from left to right. Code C2 means row C, column 2. Which code identifies the cell in the middle row, rightmost column?",
+    "options": [
+      "C4",
+      "B1",
+      "B4",
+      "A4"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "C is the bottom row, not the middle.",
+      "B is correct row but 1 is the leftmost column.",
+      "The middle of rows A,B,C is B. The rightmost column is 4, so the address is B4.",
+      "A is the top row, not the middle."
+    ],
+    "rationale": "A. Incorrect. C is the bottom row, not the middle.\n\nB. Incorrect. B is correct row but 1 is the leftmost column.\n\nC. Correct. The middle of rows A,B,C is B. The rightmost column is 4, so the address is B4.\n\nD. Incorrect. A is the top row, not the middle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Find a letter present in one specified word but absent from the other by set difference",
+    "difficulty": "easy",
+    "text": "Which letter occurs in MONEY but does not occur in LEMON?",
+    "options": [
+      "L",
+      "N",
+      "Y",
+      "E"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "L occurs in LEMON, not MONEY; the requested direction is the opposite.",
+      "N occurs in both words.",
+      "MONEY contains M,O,N,E,Y. LEMON contains L,E,M,O,N. M,O,N,E occur in both, but Y occurs only in MONEY.",
+      "E occurs in both words."
+    ],
+    "rationale": "A. Incorrect. L occurs in LEMON, not MONEY; the requested direction is the opposite.\n\nB. Incorrect. N occurs in both words.\n\nC. Correct. MONEY contains M,O,N,E,Y. LEMON contains L,E,M,O,N. M,O,N,E occur in both, but Y occurs only in MONEY.\n\nD. Incorrect. E occurs in both words.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "objective": "Choose a constructive response to a teammate's expressed distress that listens before making assumptions",
+    "difficulty": "easy",
+    "text": "A teammate says privately that they feel overwhelmed by a task. No emergency is present. Which first response is most constructive?",
+    "options": [
+      "Ask what is difficult and listen before discussing a possible way to help.",
+      "Tell the whole group the teammate cannot manage the task.",
+      "Insist that everyone finds the task easy.",
+      "Promise to finish all the teammate's future tasks yourself."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "This acknowledges the concern, gathers relevant information and allows the teammate to describe what support would be useful.",
+      "This makes a public judgement without first understanding the problem.",
+      "This dismisses the concern instead of understanding the teammate's situation.",
+      "A broad promise is premature and may be impractical; first clarify the actual problem."
+    ],
+    "rationale": "A. Correct. This acknowledges the concern, gathers relevant information and allows the teammate to describe what support would be useful.\n\nB. Incorrect. This makes a public judgement without first understanding the problem.\n\nC. Incorrect. This dismisses the concern instead of understanding the teammate's situation.\n\nD. Incorrect. A broad promise is premature and may be impractical; first clarify the actual problem.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply a fixed complement-to-one-hundred rule to a two-digit input",
+    "difficulty": "easy",
+    "text": "In a rule, 27 maps to 73 and 46 maps to 54, because each output completes the input to 100. What is the output for 82?",
+    "options": [
+      "28",
+      "12",
+      "182",
+      "18"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This reverses the input's digits, not the stated complement rule.",
+      "82+12=94, not 100.",
+      "Adding 100 gives 182, rather than completing the input to 100.",
+      "The output is 100−input. For 82, 100−82=18, and 82+18=100."
+    ],
+    "rationale": "A. Incorrect. This reverses the input's digits, not the stated complement rule.\n\nB. Incorrect. 82+12=94, not 100.\n\nC. Incorrect. Adding 100 gives 182, rather than completing the input to 100.\n\nD. Correct. The output is 100−input. For 82, 100−82=18, and 82+18=100.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "date-city-matching",
+    "objective": "Filter timetable records by one city and an inclusive date range before selecting the latest qualifying event",
+    "difficulty": "medium",
+    "text": "A record lists: Jaipur on 4 March, Pune on 6 March, Jaipur on 8 March, Jaipur on 12 March. A clerk needs the latest Jaipur event that falls between 5 March and 10 March, inclusive. Which event qualifies?",
+    "options": [
+      "Jaipur, 4 March",
+      "Jaipur, 8 March",
+      "Pune, 6 March",
+      "Jaipur, 12 March"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Correct city, but 4 March is before the lower bound.",
+      "Only the 8 March Jaipur event falls inside 5–10 March. 4 is before the range and 12 after it; Pune is the wrong city.",
+      "The date is inside the range, but the city is Pune.",
+      "Correct city, but 12 March is beyond the upper bound."
+    ],
+    "rationale": "A. Incorrect. Correct city, but 4 March is before the lower bound.\n\nB. Correct. Only the 8 March Jaipur event falls inside 5–10 March. 4 is before the range and 12 after it; Pune is the wrong city.\n\nC. Incorrect. The date is inside the range, but the city is Pune.\n\nD. Incorrect. Correct city, but 12 March is beyond the upper bound.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Calculate the displayed separation of two initially correct clocks whose error rates have opposite signs",
+    "difficulty": "medium",
+    "text": "Two clocks both show the correct time at noon. Clock A gains 3 minutes per real hour and clock B loses 2 minutes per real hour. What is the difference between their displayed times after 4 real hours?",
+    "options": [
+      "4 minutes",
+      "20 minutes",
+      "12 minutes",
+      "8 minutes"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "(3−2)×4=4 subtracts the rates; one clock gains while the other loses, so their separation uses addition.",
+      "In 4 hours A gains 3×4=12 min, so shows 4:12 pm. B loses 2×4=8 min, so shows 3:52 pm. Difference=12+8=20 min.",
+      "This is A's gain alone, not the separation from B.",
+      "This is B's loss alone."
+    ],
+    "rationale": "A. Incorrect. (3−2)×4=4 subtracts the rates; one clock gains while the other loses, so their separation uses addition.\n\nB. Correct. In 4 hours A gains 3×4=12 min, so shows 4:12 pm. B loses 2×4=8 min, so shows 3:52 pm. Difference=12+8=20 min.\n\nC. Incorrect. This is A's gain alone, not the separation from B.\n\nD. Incorrect. This is B's loss alone.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Reflect a marked cell across the secondary diagonal of a square coordinate grid",
+    "difficulty": "medium",
+    "text": "A 3×3 grid has rows 1–3 top to bottom and columns 1–3 left to right. A mirror lies along the diagonal connecting the top-right cell (1,3) to the bottom-left cell (3,1). A mark is at (1,2). Where is its reflected position?",
+    "options": [
+      "(2,3)",
+      "(2,1)",
+      "(3,2)",
+      "(1,2)"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "For this diagonal in a 3×3 grid, reflection maps (r,c) to (4−c,4−r). Apply (1,2)→(2,3). Both cells are one matching step from the diagonal on opposite sides.",
+      "This swaps row and column, which reflects across the other, top-left to bottom-right diagonal.",
+      "This changes only the row, a reflection across a horizontal line.",
+      "The mark is not on the stated diagonal (1+2=3, not 4), so it moves."
+    ],
+    "rationale": "A. Correct. For this diagonal in a 3×3 grid, reflection maps (r,c) to (4−c,4−r). Apply (1,2)→(2,3). Both cells are one matching step from the diagonal on opposite sides.\n\nB. Incorrect. This swaps row and column, which reflects across the other, top-left to bottom-right diagonal.\n\nC. Incorrect. This changes only the row, a reflection across a horizontal line.\n\nD. Incorrect. The mark is not on the stated diagonal (1+2=3, not 4), so it moves.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Recover an unknown first input by reversing a defined unequal-coefficient binary operation",
+    "difficulty": "medium",
+    "text": "For numbers a and b, define a ★ b = 3a−b. If x ★ 7 = 20, what is x?",
+    "options": [
+      "13",
+      "7",
+      "27",
+      "9"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Adding 7 to x rather than solving 3x−7 gives wrong result; 3×13−7=32.",
+      "3×7−7=14, not 20.",
+      "27 is the value of 3x before dividing by 3.",
+      "Replace the operator by its definition: 3x−7=20. Add 7 to both sides: 3x=27. Divide by 3: x=9. Check 3×9−7=20."
+    ],
+    "rationale": "A. Incorrect. Adding 7 to x rather than solving 3x−7 gives wrong result; 3×13−7=32.\n\nB. Incorrect. 3×7−7=14, not 20.\n\nC. Incorrect. 27 is the value of 3x before dividing by 3.\n\nD. Correct. Replace the operator by its definition: 3x−7=20. Add 7 to both sides: 3x=27. Divide by 3: x=9. Check 3×9−7=20.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Find the number outside the union of two inclusive groups using overlap correction",
+    "difficulty": "medium",
+    "text": "Of 80 people, 36 can swim, 29 can cycle, and 14 can do both. How many can do neither?",
+    "options": [
+      "15",
+      "51",
+      "14",
+      "29"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "80−(36+29)=15 ignores the 14 counted in both groups.",
+      "51 is the number doing at least one, not neither.",
+      "14 is the number doing both, not neither.",
+      "People who can do at least one=36+29−14=51 (subtract the overlap counted twice). Neither=80−51=29."
+    ],
+    "rationale": "A. Incorrect. 80−(36+29)=15 ignores the 14 counted in both groups.\n\nB. Incorrect. 51 is the number doing at least one, not neither.\n\nC. Incorrect. 14 is the number doing both, not neither.\n\nD. Correct. People who can do at least one=36+29−14=51 (subtract the overlap counted twice). Neither=80−51=29.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count two-by-two squares that remain after one unit cell is removed from a complete rectangular grid",
+    "difficulty": "medium",
+    "text": "A full grid has 3 rows and 4 columns of unit cells. The cell in row 2, column 2 is removed. How many complete 2×2 squares of unit cells remain?",
+    "options": [
+      "6",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is the complete-grid count before removing the cell.",
+      "Four are destroyed, not retained.",
+      "A full grid allows (3−1)(4−1)=2×3=6 two-by-two squares, with top-left positions rows 1–2, columns 1–3. The missing cell belongs to starts (1,1),(1,2),(2,1),(2,2), destroying four. The two starts in column 3 remain.",
+      "The column-3 top-left start works in both row 1 and row 2, so two remain."
+    ],
+    "rationale": "A. Incorrect. This is the complete-grid count before removing the cell.\n\nB. Incorrect. Four are destroyed, not retained.\n\nC. Correct. A full grid allows (3−1)(4−1)=2×3=6 two-by-two squares, with top-left positions rows 1–2, columns 1–3. The missing cell belongs to starts (1,1),(1,2),(2,1),(2,2), destroying four. The two starts in column 3 remain.\n\nD. Incorrect. The column-3 top-left start works in both row 1 and row 2, so two remain.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Identify a selection-bias problem when a voluntary sample excludes the people most likely to have contrary opinions",
+    "difficulty": "medium",
+    "text": "A library asks only people who attend a weekly reading club whether its opening hours are convenient, then concludes the hours are convenient for all residents. What is the main flaw?",
+    "options": [
+      "A library cannot ask users for feedback.",
+      "All club members must have given false answers.",
+      "The club members may not represent residents who cannot attend at those hours.",
+      "Opening hours never affect attendance."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Feedback is possible; the issue is how the sample was selected.",
+      "The problem does not establish dishonesty. Responses could be accurate for those members.",
+      "The sample is restricted to people able and willing to attend the club. Residents excluded by the hours may be absent from that sample, so the broad claim is unsupported.",
+      "This assumption is not justified and is exactly the sort of relationship the survey should investigate."
+    ],
+    "rationale": "A. Incorrect. Feedback is possible; the issue is how the sample was selected.\n\nB. Incorrect. The problem does not establish dishonesty. Responses could be accurate for those members.\n\nC. Correct. The sample is restricted to people able and willing to attend the club. Residents excluded by the hours may be absent from that sample, so the broad claim is unsupported.\n\nD. Incorrect. This assumption is not justified and is exactly the sort of relationship the survey should investigate.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Select an available method satisfying two simultaneous protective and deadline constraints",
+    "difficulty": "medium",
+    "text": "A store must move fragile glass items by noon. Only a padded cart or hand-carrying in a padded box is permitted. The padded cart will be available at 1 pm; padded boxes are available now, and hand-carrying in them can finish before noon. Which choice meets both requirements?",
+    "options": [
+      "Use the padded boxes now.",
+      "Wait until 1 pm for the padded cart.",
+      "Move the glass unpadded now.",
+      "Assume another padded cart will appear before noon."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Boxes meet the stated protective requirement and are available before noon. They satisfy both constraints.",
+      "This uses an approved method but misses the noon deadline.",
+      "This meets the time requirement but violates the protective-method rule.",
+      "There is no information establishing another available cart; this does not guarantee a feasible plan."
+    ],
+    "rationale": "A. Correct. Boxes meet the stated protective requirement and are available before noon. They satisfy both constraints.\n\nB. Incorrect. This uses an approved method but misses the noon deadline.\n\nC. Incorrect. This meets the time requirement but violates the protective-method rule.\n\nD. Incorrect. There is no information establishing another available cart; this does not guarantee a feasible plan.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify an inserted middle letter that preserves a palindrome and increases the number of distinct letters to three",
+    "difficulty": "medium",
+    "text": "Insert one letter between the second and third letters of the string ABBA so that the five-letter result reads the same in either direction and contains exactly three distinct letters. Which insertion is possible?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "No insertion can work"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "ABABA is a palindrome but has only two distinct letters, A and B.",
+      "Inserting C yields ABCBA, which reverses to ABCBA. It contains three distinct letters: A,B,C.",
+      "ABBBA is also a palindrome with only two distinct letters.",
+      "ABCBA is a counterexample: it is a palindrome with three distinct letters."
+    ],
+    "rationale": "A. Incorrect. ABABA is a palindrome but has only two distinct letters, A and B.\n\nB. Correct. Inserting C yields ABCBA, which reverses to ABCBA. It contains three distinct letters: A,B,C.\n\nC. Incorrect. ABBBA is also a palindrome with only two distinct letters.\n\nD. Incorrect. ABCBA is a counterexample: it is a palindrome with three distinct letters.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Recover a unique seat in two facing rows from aligned-column and same-row constraints",
+    "difficulty": "medium",
+    "text": "Six seats form two rows, each numbered columns 1,2,3 from left to right on the page. A and B occupy top row columns 1 and 3 respectively. C is in bottom row column 2. D is in the bottom row directly opposite B. E is in the top row. F occupies the remaining seat. Which seat does F occupy?",
+    "options": [
+      "Top row, column 2",
+      "Bottom row, column 2",
+      "Bottom row, column 3",
+      "Bottom row, column 1"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "E must take that seat because E is in the top row and A/B fill the two ends.",
+      "C occupies bottom 2.",
+      "D occupies bottom 3 directly opposite B.",
+      "Top 1=A, top 3=B; E must occupy remaining top 2. Bottom 2=C, bottom 3=D (aligned opposite B). The only empty seat is bottom 1, so F sits there."
+    ],
+    "rationale": "A. Incorrect. E must take that seat because E is in the top row and A/B fill the two ends.\n\nB. Incorrect. C occupies bottom 2.\n\nC. Incorrect. D occupies bottom 3 directly opposite B.\n\nD. Correct. Top 1=A, top 3=B; E must occupy remaining top 2. Bottom 2=C, bottom 3=D (aligned opposite B). The only empty seat is bottom 1, so F sits there.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Track independently reflected holes after opposite ends of a strip fold into nonoverlapping adjacent regions",
+    "difficulty": "difficult",
+    "text": "A paper strip has eight equal numbered cells in a row. Fold cells 1–2 rightward over cells 4–3 respectively, and cells 7–8 leftward over cells 6–5 respectively; the two folded flaps do not overlap. A hole is punched through all layers at cell 4 and one through all layers at cell 6. After unfolding, which original cells have holes?",
+    "options": [
+      "2, 4, 6, 8",
+      "1, 3, 5, 7",
+      "1, 4, 6, 7",
+      "4, 6"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Original cell 2 covers cell 3, not 4; original cell 8 covers cell 5, not 6.",
+      "The punched base cells are explicitly 4 and 6, not 3 and 5.",
+      "Cell 4 carries original cell 1 above it and cell 4 below; cell 6 carries original cell 7 above it and cell 6 below. Unfolding restores their original positions: 1,4,6,7.",
+      "This counts only the two base layers, forgetting that each punch also penetrates its folded flap."
+    ],
+    "rationale": "A. Incorrect. Original cell 2 covers cell 3, not 4; original cell 8 covers cell 5, not 6.\n\nB. Incorrect. The punched base cells are explicitly 4 and 6, not 3 and 5.\n\nC. Correct. Cell 4 carries original cell 1 above it and cell 4 below; cell 6 carries original cell 7 above it and cell 6 below. Unfolding restores their original positions: 1,4,6,7.\n\nD. Incorrect. This counts only the two base layers, forgetting that each punch also penetrates its folded flap.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Identify the feasible locations under exactly two true labels when the evidence does not determine a unique location",
+    "difficulty": "difficult",
+    "text": "Three boxes P,Q,R contain one red card in exactly one box. Labels: P says 'The card is in Q'; Q says 'The card is not in P'; R says 'The card is in R'. Exactly two labels are true. Where is the card?",
+    "options": [
+      "P",
+      "Q only",
+      "Q or R cannot be distinguished",
+      "R only"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "If in P, all three labels are false, not exactly two true.",
+      "Q fits but R also fits, so Q alone cannot be inferred.",
+      "If card is in Q, labels P and Q are true, R false. If card is in R, labels Q and R are true, P false. Both satisfy two true labels; location is Q or R, but not P.",
+      "R fits but Q also fits; not uniquely R."
+    ],
+    "rationale": "A. Incorrect. If in P, all three labels are false, not exactly two true.\n\nB. Incorrect. Q fits but R also fits, so Q alone cannot be inferred.\n\nC. Correct. If card is in Q, labels P and Q are true, R false. If card is in R, labels Q and R are true, P false. Both satisfy two true labels; location is Q or R, but not P.\n\nD. Incorrect. R fits but Q also fits; not uniquely R.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find minimum number of restricted single transfers needed to make three unequal stacks equal",
+    "difficulty": "difficult",
+    "text": "Stacks A,B,C contain 16,4,10 books respectively. In one move, exactly 2 books may be transferred from one stack to another. How many moves are necessary at minimum to make the stacks equal?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Two moves can move at most 4 books out of A; it must lose 6.",
+      "Total books=16+4+10=30, equal target=10 each. A must lose 6 and B gain 6; C already has 10. Each move transfers 2. At least 6/2=3 moves are needed because A must lose six, and three A→B moves achieve it.",
+      "Four moves suffice in some routes, but three direct A→B moves already work, so four is not minimal.",
+      "This counts individual books transferred, not moves of two books each."
+    ],
+    "rationale": "A. Incorrect. Two moves can move at most 4 books out of A; it must lose 6.\n\nB. Correct. Total books=16+4+10=30, equal target=10 each. A must lose 6 and B gain 6; C already has 10. Each move transfers 2. At least 6/2=3 moves are needed because A must lose six, and three A→B moves achieve it.\n\nC. Incorrect. Four moves suffice in some routes, but three direct A→B moves already work, so four is not minimal.\n\nD. Incorrect. This counts individual books transferred, not moves of two books each.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Determine the top face after sequential cube rolls using known opposite faces and specified directional mapping",
+    "difficulty": "difficult",
+    "text": "A cube has top U, bottom D, north N, south S, east E and west W. It first rolls east by one quarter-turn (old west becomes top). It then rolls north by one quarter-turn (old south becomes top), then rolls west by one quarter-turn (old east becomes top). Which original face is now on top?",
+    "options": [
+      "U",
+      "D",
+      "N",
+      "S"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "After east roll: top=W, bottom=E, east=U, west=D, north=N, south=S. North roll: top=S, bottom=N, south=E, north=W, east=U, west=D. West roll makes the immediately preceding east face U the new top. So the original face U ends on top.",
+      "D is the west face after the first two rolls; a west roll makes that face the bottom, not the top.",
+      "N becomes bottom at second roll and is not top after third.",
+      "S is top after second roll but not after west roll."
+    ],
+    "rationale": "A. Correct. After east roll: top=W, bottom=E, east=U, west=D, north=N, south=S. North roll: top=S, bottom=N, south=E, north=W, east=U, west=D. West roll makes the immediately preceding east face U the new top. So the original face U ends on top.\n\nB. Incorrect. D is the west face after the first two rolls; a west roll makes that face the bottom, not the top.\n\nC. Incorrect. N becomes bottom at second roll and is not top after third.\n\nD. Incorrect. S is top after second roll but not after west roll.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count directed paths with an even total cost from a small graph containing alternate routes and a mandatory final destination",
+    "difficulty": "difficult",
+    "text": "A directed route network has edges A→B cost 2, A→C cost 3, B→D cost 5, B→C cost 1, C→D cost 4, C→E cost 2, E→D cost 1. No other edges are allowed. How many distinct directed paths from A to D have an even total cost?",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "1"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Three paths have odd cost, not even.",
+      "List every path: A-B-D costs 2+5=7 (odd); A-B-C-D=2+1+4=7 (odd); A-B-C-E-D=2+1+2+1=6 (even); A-C-D=3+4=7 (odd); A-C-E-D=3+2+1=6 (even). Exactly two paths have even total cost.",
+      "Five is the total number of directed paths, without applying the even-cost condition.",
+      "Both paths through E cost 6, so one undercounts the even-cost routes."
+    ],
+    "rationale": "A. Incorrect. Three paths have odd cost, not even.\n\nB. Correct. List every path: A-B-D costs 2+5=7 (odd); A-B-C-D=2+1+4=7 (odd); A-B-C-E-D=2+1+2+1=6 (even); A-C-D=3+4=7 (odd); A-C-E-D=3+2+1=6 (even). Exactly two paths have even total cost.\n\nC. Incorrect. Five is the total number of directed paths, without applying the even-cost condition.\n\nD. Incorrect. Both paths through E cost 6, so one undercounts the even-cost routes.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO Paper I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CPO 2026 notice §12.9.1.1 p17 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "chapters": {
+    "quant-arithmetic": {
+      "intro": "Arithmetic problems usually become clear once you identify the quantities and their units. For ratios, write both quantities as multiples of one common number. A percentage is a part of a chosen whole: always identify that base before calculating. In time and work questions, convert each worker's completion time into the fraction of one task completed per day.",
+      "revision": "Start by writing the given numbers and the unknown. For a percentage change, compare the difference with the original value. For work-rate questions, add rates for people working together and divide the amount of work by the combined rate. Check whether the answer has the right units.",
+      "mistake": "Do not average completion times directly. Add work rates, which are measured in tasks per unit time.",
+      "sampleIds": [
+        "ssc:arith-p01-001",
+        "ssc:arith-p01-005",
+        "ssc:arith-p02-009"
+      ],
+      "description": "Revise SSC arithmetic with ratio, percentage and work-rate examples. Learn complete calculation methods and open the free chapter-wise question bank."
+    },
+    "reasoning-logical": {
+      "intro": "Reasoning questions test the relation between pieces of information rather than memorisation alone. In analogy and classification problems, identify the precise function or property that connects items. For direction questions, mark the reference directions first. In an inference problem, distinguish what the information guarantees from what merely seems possible.",
+      "revision": "Draw a small diagram or table for arrangements and directions. For letter and number patterns, test a rule against every given example, not just the first pair. Re-read the words 'must', 'could' and 'cannot' before choosing an answer.",
+      "mistake": "A pattern that explains one example is not enough; make sure it accounts for all the information.",
+      "sampleIds": [
+        "ssc:reasoning-practice-001-001",
+        "ssc:reasoning-practice-001-002",
+        "ssc:reasoning-practice-001-021"
+      ],
+      "description": "Practise SSC reasoning with analogy, classification and direction examples. Learn how to identify patterns, test rules and explain your answer clearly."
+    },
+    "ga-history": {
+      "intro": "Build a timeline before memorising facts. Keep ancient civilisation, the colonial period and movements for independence in separate groups. Link each site, policy or movement to its historical setting and the reason it matters. These examples focus on recognition and cause-and-effect rather than recalling isolated dates.",
+      "revision": "Make three-column revision notes: event or site, period or person, and its significance. When comparing answer options, check which belongs to the right time and context. Use the source links alongside the examples to verify factual details.",
+      "mistake": "Do not combine historical events simply because two names occur in the same chapter.",
+      "sampleIds": [
+        "ssc:ga-p01-001",
+        "ssc:ga-p01-002",
+        "ssc:ga-p01-009"
+      ],
+      "description": "Revise Indian history for SSC exams with original questions on ancient civilisation, colonial policy and the national movement, with source references."
+    },
+    "ga-polity": {
+      "intro": "Constitution-based questions become easier when you separate constitutional institutions, their powers, and the procedures they follow. Read each article in context, especially any exception or time condition. For example, parliamentary procedures, government funds and emergencies depend on distinct constitutional rules.",
+      "revision": "Revise a short list of institution, power and limitation. In a scenario-based question, identify the body involved, the constitutional provision, and any explicit conditions. Cross-check the current consolidated Constitution linked in the sample evidence.",
+      "mistake": "Do not apply one constitutional procedure to a different type of bill or emergency.",
+      "sampleIds": [
+        "ssc:ga-p01-006",
+        "ssc:ga-p01-013",
+        "ssc:ga-p01-017"
+      ],
+      "description": "Practise Indian polity for SSC exams using constitutional questions, explanations and official article references. Open the free chapter practice bank."
+    },
+    "ga-economy": {
+      "intro": "Economic concepts help explain how everyday transactions and national accounts work. Separate the purpose of money, the way taxes are designed, and the definitions used in national income. When a numerical economy question involves money flowing into and out of a country, write a separate line for each flow before calculating.",
+      "revision": "Define the economic term in your own words, then identify the practical example in the question. For national income calculations, preserve the unit and check which direction each income flow takes. Verify definitions in the original educational or government source.",
+      "mistake": "Do not treat GDP, GNP, government tax revenue and private income as interchangeable quantities.",
+      "sampleIds": [
+        "ssc:ga-p01-007",
+        "ssc:ga-p01-012",
+        "ssc:ga-p01-018"
+      ],
+      "description": "Revise economy topics for SSC with money, tax and national income examples, complete explanations and source references. Practise the free chapter bank."
+    },
+    "ga-science": {
+      "intro": "Science questions frequently ask why an everyday event occurs. Connect the observation with a principle such as heat transfer, changes in pressure, electric circuits or energy conversion. The aim is to understand the cause and the resulting effect rather than remember one sentence by itself.",
+      "revision": "For each example, name the relevant physical quantity and explain what changes when the condition changes. Draw a simple diagram if it helps show a circuit or a flow of energy. Describe the principle first, then apply it to the given case.",
+      "mistake": "Avoid confusing a device's protective function with electricity generation or energy storage.",
+      "sampleIds": [
+        "ssc:ga-p01-004",
+        "ssc:ga-p01-008",
+        "ssc:ga-p01-011"
+      ],
+      "description": "Revise general science for SSC with everyday questions about electricity, heat and energy. Learn the principles and check clear answer explanations."
+    },
+    "ga-neighbours": {
+      "intro": "Study neighbouring countries in a country-by-country table rather than mixing all facts together. Record national symbols, language-related facts, geography and major shared relationships in separate columns. Keep constitutional designations distinct from widely spoken languages, and physical boundaries distinct from cultural ties.",
+      "revision": "Locate each country on a map before reviewing the facts. For a national symbol or official designation, check the country's own constitutional or government source. When reviewing island or boundary information, distinguish country names from individual geographical features.",
+      "mistake": "Do not assume a language commonly used in a country is necessarily its constitutional national language.",
+      "sampleIds": [
+        "ssc:ga-neighbours-p01-001",
+        "ssc:ga-neighbours-p01-002",
+        "ssc:ga-neighbours-p01-003"
+      ],
+      "description": "Practise SSC questions on India and neighbouring countries, including geography, national languages and symbols. Review authoritative source references."
+    },
+    "ga-static": {
+      "intro": "Static general awareness includes facts that are not primarily tied to a daily news cycle: national institutions, symbols, observances and sports awards. Group them by category so similar terms or dates become easier to compare. Where official award names or designations change, rely on current authoritative notices.",
+      "revision": "Create short recall cards containing the term on one side and its meaning or official designation on the other. For awards, include the category of recipient being recognised. For observances, associate the date with its purpose, not just a number.",
+      "mistake": "A national award for coaches is different from an award for athletes; identify the recipient category.",
+      "sampleIds": [
+        "ssc:ga-static-p01-001",
+        "ssc:ga-static-p01-002",
+        "ssc:ga-static-p01-003"
+      ],
+      "description": "Revise static general awareness for SSC with original questions on national symbols, observances and sports awards. Read explanations and source links."
+    },
+    "ga-geography": {
+      "intro": "Learn physical geography by connecting landforms, water and soil to their processes. Imagine how water drains from higher ground into different river systems. For soil or wetland questions, identify the climate or distinctive physical feature before matching a name.",
+      "revision": "Use maps and simple labelled sketches. Describe the process first and name the feature afterward. Compare options based on one diagnostic property, and cross-check locations and terms in the linked geographical references.",
+      "mistake": "Do not confuse a river basin, which collects runoff, with the boundary separating neighbouring drainage areas.",
+      "sampleIds": [
+        "ssc:ga-p01-005",
+        "ssc:ga-p01-010",
+        "ssc:ga-p01-016"
+      ],
+      "description": "Revise geography for SSC with questions on drainage, Indian soils and wetlands. Learn the defining features and check original geographical references."
+    },
+    "ga-culture": {
+      "intro": "Group cultural questions by region and category, such as festivals, architectural styles, art forms and literature. For a monument, learn which physical detail helps distinguish it. For a festival, note the community or region and the activity being celebrated rather than assuming all celebrations have the same purpose.",
+      "revision": "Make a table with name, region or tradition, and defining characteristic. For architectural terms, sketch the position of a feature within the whole monument. Use the authoritative heritage and government links below to check factual names and context.",
+      "mistake": "A famous site and an architectural term are not the same category; identify what the question is asking for.",
+      "sampleIds": [
+        "ssc:ga-p01-003",
+        "ssc:ga-p01-015",
+        "ssc:ga-culture-p01-001"
+      ],
+      "description": "Explore Indian art and culture for SSC with festival, monument and traditional architecture practice questions, explanations and official source references."
+    },
+    "quant-number-system": {
+      "intro": "Number-system questions test place value, factors, fractions, divisibility and number relationships. A digit's value depends on its position, and equivalent fractions describe the same quantity even when their numerators and denominators differ. Compare square roots with nearby perfect squares before attempting a decimal approximation.",
+      "revision": "Write place values explicitly. Reduce fractions by a common factor or use cross multiplication to compare two fractions. For a square root, bracket the number between two consecutive perfect squares and then compare their roots.",
+      "mistake": "Do not compare fractions just by their numerators or confuse the first and second digits after a decimal point.",
+      "sampleIds": [
+        "ssc:quant-foundation-p01-001",
+        "ssc:quant-foundation-p01-002",
+        "ssc:quant-foundation-p01-003"
+      ],
+      "description": "Practise the SSC number system with place-value, fraction and square-root questions. Learn the underlying rules and open the full interactive chapter."
+    },
+    "quant-algebra": {
+      "intro": "Algebra uses variables to describe relationships. In a monomial, the total degree is the sum of the exponents of the variables. A point lies on a line when its coordinates satisfy the line's equation. To factor an expression, identify the largest common factor of its terms before dividing it out.",
+      "revision": "Substitute the given numbers carefully and use brackets when a value is negative. After factorising an expression, expand the factors to check that the original expression returns. Write the equality at each step rather than mentally moving symbols without recording the operation.",
+      "mistake": "The coefficient of a term and its degree are different; only variable exponents determine the monomial degree.",
+      "sampleIds": [
+        "ssc:quant-foundation-p01-004",
+        "ssc:quant-foundation-p01-005",
+        "ssc:quant-foundation-p01-011"
+      ],
+      "description": "Revise SSC algebra with original questions on monomial degree, linear equations and factorisation. Learn step-by-step methods in the free practice bank."
+    },
+    "quant-geometry": {
+      "intro": "Geometry questions are easier with a diagram labelled only from the facts given. In a triangle, compare sides with their opposite angles. Midpoints, parallel lines, angle relationships and circles provide rules that can connect a known length or angle to an unknown value. The drawing is a guide and need not be to scale.",
+      "revision": "Sketch the figure, label the known measurements, and write the property you intend to use. When lines intersect, check whether angles are opposite or adjacent. Confirm that the final length and angle suit the type of figure.",
+      "mistake": "Do not estimate an answer from a diagram that has not been drawn mathematically to scale.",
+      "sampleIds": [
+        "ssc:quant-foundation-p01-006",
+        "ssc:quant-foundation-p01-012",
+        "ssc:quant-geo-trig-p01-001"
+      ],
+      "description": "Practise SSC geometry with original triangle, midpoint and intersecting-line questions. Read worked explanations and revise in the interactive chapter."
+    },
+    "quant-mensuration": {
+      "intro": "Mensuration asks for measurements of shapes, including perimeter, area, surface area or volume. First decide which measurement is required. For composite shapes, divide the object into familiar parts and count only the surfaces specified in the question. For equal areas, set the two area formulas equal before simplifying.",
+      "revision": "Write the formula and measurements, then convert all lengths to the same unit. Multiply the required dimensions and label square units for area or cubic units for volume. In an open container question, omit the face that is not present.",
+      "mistake": "Do not use a volume formula when the question asks for surface area, or include the missing face of an open box.",
+      "sampleIds": [
+        "ssc:quant-foundation-p01-007",
+        "ssc:quant-foundation-p01-013",
+        "ssc:quant-foundation-p01-015"
+      ],
+      "description": "Revise mensuration for SSC with original area and surface-area problems. Learn to choose the correct measurements and check the units in worked answers."
+    },
+    "quant-trigonometry": {
+      "intro": "Start with a right-angled triangle and the angle named in the question. Identify the opposite and adjacent legs relative to that angle and the hypotenuse across the right angle. Trigonometric ratios relate these side lengths. In height and distance problems, mark the horizontal reference line and the angle of elevation or depression.",
+      "revision": "Draw and label the triangle before using a ratio. Choose the ratio containing both the given and the required side, and keep angles in the units specified. Check whether the answer should be a distance, an angle, or a dimensionless ratio.",
+      "mistake": "The adjacent leg depends on the reference angle; do not automatically choose the horizontal side.",
+      "sampleIds": [
+        "ssc:quant-foundation-p01-014",
+        "ssc:quant-geo-trig-p01-011",
+        "ssc:quant-geo-trig-p01-013"
+      ],
+      "description": "Practise SSC trigonometry with questions on standard ratios, right triangles and angles of depression. Review the rules and detailed answer explanations."
+    },
+    "quant-data-interpretation": {
+      "intro": "Read the chart labels, units and time interval before performing calculations. A displayed value may be rounded, and a percentage comparison may use a common target rather than an earlier month. When data describe entries and exits from a group, calculate the net change for each period and apply it to the starting total.",
+      "revision": "Copy the numerical data into a small table. Identify whether each value is an absolute number, a difference or a percentage. For changing totals, calculate each net change before adding them to the starting amount. For chart rounding, review the rounding rule given in the question.",
+      "mistake": "A difference in percentage points is not automatically a percentage change in the original value.",
+      "sampleIds": [
+        "ssc:quant-foundation-p01-008",
+        "ssc:quant-foundation-p01-016",
+        "ssc:quant-foundation-p01-020"
+      ],
+      "description": "Revise data interpretation for SSC with bar-chart questions on rounding, changing totals and percentages. Practise calculating and interpreting data."
+    },
+    "english-grammar": {
+      "intro": "Grammar questions ask how words work together within a sentence. Look at the role of a blank, such as an article, noun, verb or preposition. Some expressions use fixed forms, and some noun plurals are irregular. Use the complete sentence, not merely the word immediately before the blank, to identify the required structure.",
+      "revision": "Read the completed sentence aloud or silently and compare each option in context. Revise article usage, subject-verb agreement, common verb patterns and prepositions through short examples. Note the rule behind a mistake rather than memorising only the corrected sentence.",
+      "mistake": "A rule about regular plurals does not work for every noun; learn the exceptions with example sentences.",
+      "sampleIds": [
+        "ssc:english-p01-001",
+        "ssc:english-p01-002",
+        "ssc:english-p01-007"
+      ],
+      "description": "Practise English grammar for SSC with article, plural and preposition questions. Review the rules, answer explanations and available interactive practice."
+    },
+    "english-vocabulary": {
+      "intro": "Learn words together with their meanings and usage. A synonym has a similar meaning, an antonym contrasts with it, and a phrasal verb may mean something different from the individual words. Words that look or sound alike can serve different grammatical roles in a sentence.",
+      "revision": "Read the sentence around a word and use its clue to infer meaning. Keep a vocabulary notebook with a word, a short definition, an example and one contrasting word. Revise confused word pairs by writing two separate sentences using the correct forms.",
+      "mistake": "Do not choose a synonym or antonym without checking the meaning that fits the particular sentence.",
+      "sampleIds": [
+        "ssc:english-p01-003",
+        "ssc:english-p01-004",
+        "ssc:english-p01-005"
+      ],
+      "description": "Revise SSC English vocabulary with confusable words, antonyms and phrasal verbs. Learn meanings in context through original questions and explanations."
+    },
+    "english-comprehension": {
+      "intro": "Read a passage for its main point before focusing on details. Words such as 'former', 'latter', 'yet' and 'however' can connect ideas or show a change in the writer's viewpoint. Distinguish the author's exact statement from a conclusion that goes beyond what the passage supports.",
+      "revision": "Identify the sentence containing the evidence for an answer. For questions about tone or paraphrase, compare the strength of the options: a cautious statement is not the same as full confidence or complete rejection. Re-read the passage to confirm the option after making your choice.",
+      "mistake": "An answer may be true in the real world but still be wrong if it is not supported by the passage.",
+      "sampleIds": [
+        "ssc:english-p01-008",
+        "ssc:english-p01-019",
+        "ssc:english-p01-020"
+      ],
+      "description": "Practise English comprehension for SSC with original short passages. Review word reference, tone, paraphrases and clear explanations for each option."
+    }
+  }
+}

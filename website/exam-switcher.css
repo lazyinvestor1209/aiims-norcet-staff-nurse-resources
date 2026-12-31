@@ -138,10 +138,10 @@
 
 /* Shared exam-family library shell: reuse the existing Nursing card/panel skin.
    Opt in via exam-library-view/heading/deck/grid; no exam-specific selector. */
-html.studio-react .exam-workspace-page #library.exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading{margin:0 0 8px;padding:8px var(--panel-gutter,12px);border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:var(--paper);min-width:0}
-html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading h1{font-size:clamp(25px,2.9vw,34px);line-height:1.12;margin:0;letter-spacing:-.045em}
-html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading p{margin:4px 0 0;font-size:12px;line-height:1.35}
-html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading .kicker{margin:0 0 4px}
+html.studio-react .exam-workspace-page #library.exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading,html.studio-react .exam-workspace-page :is(#progress-page,#metrics,#saved-page,#resume-page).exam-standard-view>.exam-page-heading{margin:0 0 8px;padding:8px var(--panel-gutter,12px);border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:var(--paper);min-width:0}
+html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading h1,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading h1{font-size:clamp(25px,2.9vw,34px);line-height:1.12;margin:0;letter-spacing:-.045em}
+html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading p,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading p{margin:4px 0 0;font-size:12px;line-height:1.35}
+html.studio-react .exam-workspace-page .exam-library-view .exam-library-heading .kicker,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading .kicker{margin:0 0 4px}
 html.studio-react .exam-workspace-page #library #library-overview>.study-panel-body{padding:0}
 html.studio-react .exam-workspace-page #library #library-overview .stats{grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));border-bottom:0}
 html.studio-react .exam-workspace-page #library #library-overview .stats>.stat{grid-column:auto;min-width:0;overflow-wrap:anywhere}
@@ -154,8 +154,26 @@ html.studio-react .exam-workspace-page #library .exam-library-grid .chapter smal
 html.studio-react .exam-workspace-page #library .exam-library-grid .chapter-icon svg{width:17px;height:17px}
 html.studio-react .exam-workspace-page #library .exam-library-grid .chapter-arrow{display:inline-block;flex:none}
 @media(max-width:700px){
- html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading{padding:8px var(--panel-gutter,10px)}
+ html.studio-react .exam-workspace-page .exam-library-view>.exam-library-heading,html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading,html.studio-react .exam-workspace-page :is(#progress-page,#metrics,#saved-page,#resume-page).exam-standard-view>.exam-page-heading{padding:8px var(--panel-gutter,10px)}
  html.studio-react .exam-workspace-page #library #library-overview .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
  html.studio-react .exam-workspace-page #library .exam-library-grid{grid-template-columns:minmax(0,1fr)}
  html.studio-react .exam-workspace-page #library .exam-library-grid .chapter{min-height:48px;padding:.55rem .65rem}
+}
+
+/* Standard study/discovery pages share the library heading and the existing
+   stats/panel primitives. At narrow widths keep labels and 44px actions readable;
+   never rely on inherited legacy stat grid spans (which consumed whole rows). */
+html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:4px var(--layout-gap,10px)}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading>div:first-child{flex:1 1 180px;min-width:0;overflow-wrap:anywhere}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-page-heading>.exam-overview-stats{flex:1 0 100%;margin-block:4px 0}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-overview-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:6px;margin:0;min-width:0;align-items:stretch}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-overview-stats>.stat{grid-column:auto;min-width:0;min-height:50px;padding:7px 9px;display:flex;flex-direction:column;justify-content:center;gap:2px;border-radius:var(--ds-radius,9px);overflow-wrap:anywhere}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-overview-stats>.stat span{font-size:10px;line-height:1.25;letter-spacing:.03em;text-transform:none}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-overview-stats>.stat strong{font-size:clamp(16px,2vw,21px);line-height:1.12;font-variant-numeric:tabular-nums}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-shared-panel{padding:0;margin:0 0 var(--layout-gap,12px)}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-shared-panel>summary{min-height:44px;padding:10px var(--panel-gutter,14px)}
+html.studio-react .exam-workspace-page .exam-standard-view .exam-shared-panel>.study-panel-body{padding:var(--panel-gutter,12px);min-width:0}
+@media(max-width:700px){
+ html.studio-react .exam-workspace-page .exam-standard-view .exam-overview-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html.studio-react .exam-workspace-page .exam-standard-view .exam-overview-stats>.stat{padding:6px 7px}
 }

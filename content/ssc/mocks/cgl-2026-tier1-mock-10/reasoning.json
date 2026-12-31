@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m10-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a scientific subdivision to its encompassing field by analogy",
+    "difficulty": "easy",
+    "text": "Botany : Biology :: Geometry : ?",
+    "options": [
+      "Geography",
+      "Mathematics",
+      "Physics",
+      "Chemistry"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Geography concerns places and landscapes. Geometry is not a branch of geography.\n\nB. Correct. Botany studies plants within biology; geometry studies shapes and spatial relationships within mathematics. Both pairs connect a branch to its encompassing discipline.\n\nC. Incorrect. Physics uses geometric tools, but geometry is classified as a branch of mathematics, not a subdivision of physics.\n\nD. Incorrect. Chemistry studies substances; geometry is a branch of mathematics.",
+    "optionRationales": [
+      "Geography concerns places and landscapes. Geometry is not a branch of geography.",
+      "Botany studies plants within biology; geometry studies shapes and spatial relationships within mathematics. Both pairs connect a branch to its encompassing discipline.",
+      "Physics uses geometric tools, but geometry is classified as a branch of mathematics, not a subdivision of physics.",
+      "Chemistry studies substances; geometry is a branch of mathematics."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a mixed-case letter label using a count of lowercase letters followed by a count of uppercase letters",
+    "difficulty": "easy",
+    "text": "A code for a mixed-case label consists of two digits: first count its lowercase letters, then count its uppercase letters. What is the code for aBcDEfg?",
+    "options": [
+      "43",
+      "52",
+      "70",
+      "34"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Lowercase letters are a,c,f,g (four), and uppercase letters are B,D,E (three). The code counts lowercase first, then uppercase, so it is 43.\n\nB. Incorrect. This would incorrectly count five lowercase and two uppercase letters.\n\nC. Incorrect. There are seven letters in total, but only four are lowercase and three are uppercase.\n\nD. Incorrect. This reverses the required order: three uppercase then four lowercase.",
+    "optionRationales": [
+      "Lowercase letters are a,c,f,g (four), and uppercase letters are B,D,E (three). The code counts lowercase first, then uppercase, so it is 43.",
+      "This would incorrectly count five lowercase and two uppercase letters.",
+      "There are seven letters in total, but only four are lowercase and three are uppercase.",
+      "This reverses the required order: three uppercase then four lowercase."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify exactly one symbol position matching a specified template",
+    "difficulty": "easy",
+    "text": "Compare every position with the five-symbol template K-P-K-R-P. Which row has exactly one corresponding position that matches?",
+    "options": [
+      "K-Q-K-S-P",
+      "K-P-L-S-Q",
+      "M-Q-L-S-Q",
+      "M-P-L-S-Q"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Positions 1, 3 and 5 match, giving three matches.\n\nB. Incorrect. Positions 1 and 2 both match, giving two matches.\n\nC. Incorrect. No position matches the template.\n\nD. Correct. Only position 2 matches: P. All other positions differ. Therefore exactly one position matches.",
+    "optionRationales": [
+      "Positions 1, 3 and 5 match, giving three matches.",
+      "Positions 1 and 2 both match, giving two matches.",
+      "No position matches the template.",
+      "Only position 2 matches: P. All other positions differ. Therefore exactly one position matches."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Identify the month with exactly thirty days from common calendar alternatives",
+    "difficulty": "easy",
+    "text": "Which month always has exactly 30 calendar days?",
+    "options": [
+      "January",
+      "March",
+      "September",
+      "February"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. January has 31 days.\n\nB. Incorrect. March has 31 days.\n\nC. Correct. September has 30 days in both ordinary and leap years.\n\nD. Incorrect. February has 28 days in ordinary years and 29 days in leap years, never 30.",
+    "optionRationales": [
+      "January has 31 days.",
+      "March has 31 days.",
+      "September has 30 days in both ordinary and leap years.",
+      "February has 28 days in ordinary years and 29 days in leap years, never 30."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify maternal half-siblings from shared biological mother and explicitly different fathers",
+    "difficulty": "easy",
+    "text": "Riya and Dev have the same biological mother but different biological fathers. What is their relationship?",
+    "options": [
+      "Maternal half-siblings",
+      "First cousins",
+      "Step-siblings with no shared biological parent",
+      "Paternal half-siblings"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. They share one biological parent, their mother. This makes them maternal half-siblings.\n\nB. Incorrect. First cousins are children of siblings; here the two children share one parent.\n\nC. Incorrect. Step-siblings with no shared biological parent are related through a parental marriage, but Riya and Dev have the same biological mother.\n\nD. Incorrect. Paternal half-siblings would share a biological father, but these two have different fathers.",
+    "optionRationales": [
+      "They share one biological parent, their mother. This makes them maternal half-siblings.",
+      "First cousins are children of siblings; here the two children share one parent.",
+      "Step-siblings with no shared biological parent are related through a parental marriage, but Riya and Dev have the same biological mother.",
+      "Paternal half-siblings would share a biological father, but these two have different fathers."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Identify the direction perpendicular to a vertical movement in a fixed map frame",
+    "difficulty": "easy",
+    "text": "On a map, north is the top. A marked route runs vertically from south to north. Which direction is exactly to the map's left?",
+    "options": [
+      "West",
+      "North",
+      "South",
+      "East"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. With north at the top, east is on the right and west on the left. The marked route is vertical; the opposite horizontal directions are east and west.\n\nB. Incorrect. North points upward, not left.\n\nC. Incorrect. South points downward, not left.\n\nD. Incorrect. East is on the right of a north-up map.",
+    "optionRationales": [
+      "With north at the top, east is on the right and west on the left. The marked route is vertical; the opposite horizontal directions are east and west.",
+      "North points upward, not left.",
+      "South points downward, not left.",
+      "East is on the right of a north-up map."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Distinguish a square-based pyramid by its base and four triangular lateral faces",
+    "difficulty": "easy",
+    "text": "Which solid has a square base and four triangular sides meeting at one apex?",
+    "options": [
+      "Cube",
+      "Triangular prism",
+      "Cylinder",
+      "Square pyramid"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A cube has six square faces and no single apex where four triangular faces meet.\n\nB. Incorrect. This prism has two triangular ends and rectangular sides, not a square base and four triangular sides.\n\nC. Incorrect. A cylinder has two circular flat faces and a curved lateral surface.\n\nD. Correct. A square pyramid has one square base and four triangular faces that all meet at its apex.",
+    "optionRationales": [
+      "A cube has six square faces and no single apex where four triangular faces meet.",
+      "This prism has two triangular ends and rectangular sides, not a square base and four triangular sides.",
+      "A cylinder has two circular flat faces and a curved lateral surface.",
+      "A square pyramid has one square base and four triangular faces that all meet at its apex."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify the sole word whose first and third letters are identical and final letter differs",
+    "difficulty": "easy",
+    "text": "Which word matches the condition that its first and third letters are identical, while its final letter is different from those letters?",
+    "options": [
+      "LEVEL",
+      "PAPER",
+      "MOTOR",
+      "PUP"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. LEVEL has L at position 1 and V at position 3, which differ.\n\nB. Correct. PAPER has P in positions 1 and 3, and ends in R, different from P.\n\nC. Incorrect. MOTOR starts with M and has T at position 3, which differ.\n\nD. Incorrect. PUP has P in positions 1 and 3, but its final letter is also P.",
+    "optionRationales": [
+      "LEVEL has L at position 1 and V at position 3, which differ.",
+      "PAPER has P in positions 1 and 3, and ends in R, different from P.",
+      "MOTOR starts with M and has T at position 3, which differ.",
+      "PUP has P in positions 1 and 3, but its final letter is also P."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Recognise that a necessary prerequisite need not be sufficient for approval",
+    "difficulty": "easy",
+    "text": "A library membership card is required to borrow books, but borrowing also requires that there are no overdue books. Mira has a card. What is certain?",
+    "options": [
+      "Mira definitely cannot borrow a book.",
+      "Mira can definitely borrow a book.",
+      "Mira satisfies the card requirement only; borrowing still depends on overdue books.",
+      "Mira definitely has an overdue book."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. If she has no overdue books, she can satisfy both stated requirements.\n\nB. Incorrect. This ignores the separate overdue-book condition.\n\nC. Correct. The card is required, and Mira has it. The other requirement remains unknown. Her card alone does not settle whether she can borrow.\n\nD. Incorrect. Having the card provides no evidence about overdue books.",
+    "optionRationales": [
+      "If she has no overdue books, she can satisfy both stated requirements.",
+      "This ignores the separate overdue-book condition.",
+      "The card is required, and Mira has it. The other requirement remains unknown. Her card alone does not settle whether she can borrow.",
+      "Having the card provides no evidence about overdue books."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "objective": "Choose a response that makes a team discussion accessible when a participant cannot follow speech",
+    "difficulty": "easy",
+    "text": "During a group meeting, a member says she cannot easily follow the rapid spoken instructions. What is the most constructive immediate response?",
+    "options": [
+      "Speak even faster to finish sooner.",
+      "Assume she understands without checking.",
+      "Remove her from the discussion.",
+      "Ask what format works for her and offer a short written summary."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Faster speech may make the original difficulty worse.\n\nB. Incorrect. This ignores her direct statement that the current format is difficult.\n\nC. Incorrect. Exclusion is unnecessary when the communication can be adjusted.\n\nD. Correct. Asking her preference avoids assumptions, and written instructions can improve access without excluding her from the group.",
+    "optionRationales": [
+      "Faster speech may make the original difficulty worse.",
+      "This ignores her direct statement that the current format is difficult.",
+      "Exclusion is unnecessary when the communication can be adjusted.",
+      "Asking her preference avoids assumptions, and written instructions can improve access without excluding her from the group."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Identify an interleaved sequence whose two strands independently increase by different fixed increments",
+    "difficulty": "medium",
+    "text": "Find the next term: 5, 20, 8, 25, 11, 30, 14, ?",
+    "options": [
+      "34",
+      "35",
+      "40",
+      "17"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 34 adds 4 to 30, rather than the even strand's difference of 5.\n\nB. Correct. Odd-position terms are 5, 8, 11, 14, increasing by 3. Even positions are 20,25,30, increasing by 5. The next term occupies an even position, so it is 35.\n\nC. Incorrect. 40 skips two steps of the even-position sequence.\n\nD. Incorrect. 17 continues the odd-position strand, not the next even position.",
+    "optionRationales": [
+      "34 adds 4 to 30, rather than the even strand's difference of 5.",
+      "Odd-position terms are 5, 8, 11, 14, increasing by 3. Even positions are 20,25,30, increasing by 5. The next term occupies an even position, so it is 35.",
+      "40 skips two steps of the even-position sequence.",
+      "17 continues the odd-position strand, not the next even position."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a fixed substitution mapping when reversed code order precedes decoding",
+    "difficulty": "medium",
+    "text": "A=2, B=7, C=4, D=9. To encode a three-letter label, replace letters by digits, then reverse the digit order. What original label produced code 472?",
+    "options": [
+      "ABC",
+      "ACB",
+      "CBA",
+      "BAC"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Undo the last operation first. Reverse 472 to 274. The digits 2,7,4 map to A,B,C, hence ABC.\n\nB. Incorrect. ACB would substitute 247 and then reverse to 742.\n\nC. Incorrect. CBA would substitute 472 and then reverse to 274.\n\nD. Incorrect. BAC would substitute 724 and then reverse to 427.",
+    "optionRationales": [
+      "Undo the last operation first. Reverse 472 to 274. The digits 2,7,4 map to A,B,C, hence ABC.",
+      "ACB would substitute 247 and then reverse to 742.",
+      "CBA would substitute 472 and then reverse to 274.",
+      "BAC would substitute 724 and then reverse to 427."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Determine feasible category membership when an exclusive-or rule and an independently observed membership interact",
+    "difficulty": "medium",
+    "text": "Every folder in a cabinet has exactly one of two tags, Blue or Red. Folder X is known to carry Blue. Every folder with Blue is checked only on Monday; every folder with Red is checked only on Friday. Which is impossible?",
+    "options": [
+      "Folder X is checked on Monday.",
+      "A different folder is checked on Friday.",
+      "Folder X is checked on Friday.",
+      "A different folder carries Blue."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This is precisely the permitted checking day for X.\n\nB. Incorrect. Other folders may carry Red and be checked Friday.\n\nC. Correct. The tags are exclusive: X has Blue and cannot have Red. Blue folders are checked only on Monday. Checking X on Friday violates the explicit rule.\n\nD. Incorrect. The exact-one restriction applies to each folder separately; another folder may also be Blue.",
+    "optionRationales": [
+      "This is precisely the permitted checking day for X.",
+      "Other folders may carry Red and be checked Friday.",
+      "The tags are exclusive: X has Blue and cannot have Red. Blue folders are checked only on Monday. Checking X on Friday violates the explicit rule.",
+      "The exact-one restriction applies to each folder separately; another folder may also be Blue."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Calculate a rank after reversing the complete order of only one fixed subgroup",
+    "difficulty": "medium",
+    "text": "A list is A, B, C, D, E, F, G from left to right. Reverse only the order of the four middle entries B, C, D, E. Which item is fourth from the left afterward?",
+    "options": [
+      "E",
+      "B",
+      "D",
+      "C"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. E is the second item.\n\nB. Incorrect. B moves to fifth place.\n\nC. Incorrect. D is the third item after reversal.\n\nD. Correct. Reverse B,C,D,E to E,D,C,B. Keep A,F,G unchanged. The new list is A,E,D,C,B,F,G and the fourth item is C.",
+    "optionRationales": [
+      "E is the second item.",
+      "B moves to fifth place.",
+      "D is the third item after reversal.",
+      "Reverse B,C,D,E to E,D,C,B. Keep A,F,G unchanged. The new list is A,E,D,C,B,F,G and the fourth item is C."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Determine one original grid coordinate reflected when the bottom half of a sheet folds upward",
+    "difficulty": "medium",
+    "text": "A 6-row grid has rows 1 to 6 from top to bottom. Fold the bottom three rows upwards along the boundary between rows 3 and 4. A hole is punched through both layers at row 1, column 2 of the folded sheet. Which other original cell receives a hole?",
+    "options": [
+      "Row 6, column 2",
+      "Row 4, column 2",
+      "Row 5, column 2",
+      "Row 1, column 5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The row mappings are 4↔3, 5↔2, 6↔1 under this fold. The column stays unchanged. Thus the other punched cell is row 6, column 2.\n\nB. Incorrect. Row 4 reflects onto row 3, not row 1.\n\nC. Incorrect. Row 5 reflects onto row 2, not row 1.\n\nD. Incorrect. The fold reverses row positions, not column positions.",
+    "optionRationales": [
+      "The row mappings are 4↔3, 5↔2, 6↔1 under this fold. The column stays unchanged. Thus the other punched cell is row 6, column 2.",
+      "Row 4 reflects onto row 3, not row 1.",
+      "Row 5 reflects onto row 2, not row 1.",
+      "The fold reverses row positions, not column positions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Derive minute-hand angular travel from a uniformly slow clock's displayed elapsed minutes",
+    "difficulty": "medium",
+    "text": "A clock loses one minute uniformly for every 30 minutes of real elapsed time. During a real 90-minute interval, through how many degrees does its minute hand move clockwise (count all turns)?",
+    "options": [
+      "540°",
+      "522°",
+      "18°",
+      "432°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 540° would be a perfectly accurate clock's 90×6° sweep; this clock is slow.\n\nB. Correct. The clock loses 90÷30=3 minutes, so displays 90−3=87 minutes of elapsed time. The minute hand travels 360° per displayed hour, or 6° per displayed minute. Total sweep=87×6=522°.\n\nC. Incorrect. 18° is only the angular difference between the correct and actual sweep, 3×6°.\n\nD. Incorrect. 432° corresponds to 72 displayed minutes, not the 87 shown.",
+    "optionRationales": [
+      "540° would be a perfectly accurate clock's 90×6° sweep; this clock is slow.",
+      "The clock loses 90÷30=3 minutes, so displays 90−3=87 minutes of elapsed time. The minute hand travels 360° per displayed hour, or 6° per displayed minute. Total sweep=87×6=522°.",
+      "18° is only the angular difference between the correct and actual sweep, 3×6°.",
+      "432° corresponds to 72 displayed minutes, not the 87 shown."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine whether a queue contains more than twenty people from independent upper and lower bound statements",
+    "difficulty": "medium",
+    "text": "Is the number of people in a queue greater than 20? Statement I: The count is at least 21. Statement II: The count is at most 25. Which statements suffice to answer the yes/no question?",
+    "options": [
+      "Both are necessary and only together sufficient.",
+      "Neither statement is sufficient, even together.",
+      "I alone is sufficient; II alone is not.",
+      "II alone is sufficient; I alone is not."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. I alone already resolves the yes/no question, so II is not necessary.\n\nB. Incorrect. Combining both gives 21 to 25, and even I alone establishes the answer.\n\nC. Correct. Statement I guarantees at least 21, so the answer to greater than 20 is yes. Statement II allows counts below, equal to or above 20, so it cannot decide. An exact count is not required.\n\nD. Incorrect. An upper bound of 25 does not rule out 20 or less, while I does.",
+    "optionRationales": [
+      "I alone already resolves the yes/no question, so II is not necessary.",
+      "Combining both gives 21 to 25, and even I alone establishes the answer.",
+      "Statement I guarantees at least 21, so the answer to greater than 20 is yes. Statement II allows counts below, equal to or above 20, so it cannot decide. An exact count is not required.",
+      "An upper bound of 25 does not rule out 20 or less, while I does."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Select a qualifying option by the smallest unused capacity after enforcing a minimum load requirement",
+    "difficulty": "medium",
+    "text": "A van must carry exactly 38 boxes on one trip. Available capacities are: Van K 45, Van L 36, Van M 40, Van N 50. Choose a van that can carry all boxes and leaves the fewest unused spaces.",
+    "options": [
+      "Van M",
+      "Van N",
+      "Van K",
+      "Van L"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. First exclude Van L since 36<38. For Van K, M and N the unused spaces are 7,2 and12. M leaves 2, the minimum among feasible vans.\n\nB. Incorrect. N qualifies but leaves 12 spaces, more than M.\n\nC. Incorrect. K qualifies but leaves 7 unused slots, more than M's 2.\n\nD. Incorrect. L cannot hold all 38 boxes, so it is not eligible.",
+    "optionRationales": [
+      "First exclude Van L since 36<38. For Van K, M and N the unused spaces are 7,2 and12. M leaves 2, the minimum among feasible vans.",
+      "N qualifies but leaves 12 spaces, more than M.",
+      "K qualifies but leaves 7 unused slots, more than M's 2.",
+      "L cannot hold all 38 boxes, so it is not eligible."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Reconstruct two starting stock counts after inter-container transfers from final measured totals",
+    "difficulty": "medium",
+    "text": "Two boxes A and B contain 50 tokens altogether. First transfer 6 tokens from A to B; then remove 4 tokens from B. The two boxes then contain equal numbers. How many tokens were initially in A?",
+    "options": [
+      "23",
+      "25",
+      "21",
+      "29"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This is the final number in each box, after both operations.\n\nB. Incorrect. 25 would be an equal split of the original total, but the original split need not be equal.\n\nC. Incorrect. 21 is B's initial count, not A's.\n\nD. Correct. After removing four tokens, the combined total is 46. Equal final counts are 23 in each box. A lost six to B and no other tokens, so its initial count was 23+6=29. Check: B began with 21; after receiving six and losing four, B has 23.",
+    "optionRationales": [
+      "This is the final number in each box, after both operations.",
+      "25 would be an equal split of the original total, but the original split need not be equal.",
+      "21 is B's initial count, not A's.",
+      "After removing four tokens, the combined total is 46. Equal final counts are 23 in each box. A lost six to B and no other tokens, so its initial count was 23+6=29. Check: B began with 21; after receiving six and losing four, B has 23."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Distinguish the effect of a changed classification rule from a real change in measured outcomes",
+    "difficulty": "medium",
+    "text": "The same 100 recorded scores are processed twice. First, scores of at least 60 qualify; second, scores of at least 70 qualify. Fewer scores qualify the second time. Which conclusion is justified?",
+    "options": [
+      "All scores were between 60 and 69.",
+      "The definition of qualifying changed; the scores themselves need not have decreased.",
+      "The number of records decreased.",
+      "The candidates necessarily performed worse."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Fewer qualifying scores shows that at least one previously qualifying score lies in 60–69, not that all do.\n\nB. Correct. The same unchanged set of scores was evaluated under a stricter threshold. Fewer may qualify even without any change in scores. This is a rule change, not evidence of worse performance.\n\nC. Incorrect. The premise explicitly says the same 100 scores were processed twice.\n\nD. Incorrect. No new performance measurements were made. The same scores were reclassified.",
+    "optionRationales": [
+      "Fewer qualifying scores shows that at least one previously qualifying score lies in 60–69, not that all do.",
+      "The same unchanged set of scores was evaluated under a stricter threshold. Fewer may qualify even without any change in scores. This is a rule change, not evidence of worse performance.",
+      "The premise explicitly says the same 100 scores were processed twice.",
+      "No new performance measurements were made. The same scores were reclassified."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count five-position codes with equal endpoints and interior letters all different from endpoint and each other",
+    "difficulty": "difficult",
+    "text": "A five-position code uses only the letters A, B, C, D. The first and last letters must be the same. The three interior letters must be distinct and none may equal the first letter. How many different codes are possible?",
+    "options": [
+      "6",
+      "96",
+      "24",
+      "64"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 6 counts middle arrangements for one fixed endpoint, but there are four choices of endpoint.\n\nB. Incorrect. This treats the endpoint letters as if chosen independently or gives too many middle arrangements, contrary to their equality and distinctness.\n\nC. Correct. There are 4 choices for the shared endpoint. The middle three positions must use the other three distinct letters in some order, giving 3×2×1=6 arrangements. Total=4×6=24.\n\nD. Incorrect. This would give 4³ choices without enforcing the required use of the remaining three distinct letters.",
+    "optionRationales": [
+      "6 counts middle arrangements for one fixed endpoint, but there are four choices of endpoint.",
+      "This treats the endpoint letters as if chosen independently or gives too many middle arrangements, contrary to their equality and distinctness.",
+      "There are 4 choices for the shared endpoint. The middle three positions must use the other three distinct letters in some order, giving 3×2×1=6 arrangements. Total=4×6=24.",
+      "This would give 4³ choices without enforcing the required use of the remaining three distinct letters."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count unit cubes with exactly one painted face when only two adjacent faces of an unsliced rectangular block are painted",
+    "difficulty": "difficult",
+    "text": "A block 5 cubes wide, 4 cubes deep and 3 cubes tall is assembled from unit cubes. Before separating them, only its entire top face and its entire front face are painted. How many unit cubes have exactly one painted face?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Top face contains 5×4=20 cubes; front face contains 5×3=15 cubes. Their common edge has 5 cubes, each with two painted faces. Exactly one painted face = (20−5)+(15−5)=15+10=25.\n\nB. Incorrect. 30 counts the union of the two faces including cubes with two painted faces:20+15−5.\n\nC. Incorrect. 35 adds both face counts, counting the shared edge twice.\n\nD. Incorrect. 5 is the number on the common edge, each with two painted faces rather than exactly one.",
+    "optionRationales": [
+      "Top face contains 5×4=20 cubes; front face contains 5×3=15 cubes. Their common edge has 5 cubes, each with two painted faces. Exactly one painted face = (20−5)+(15−5)=15+10=25.",
+      "30 counts the union of the two faces including cubes with two painted faces:20+15−5.",
+      "35 adds both face counts, counting the shared edge twice.",
+      "5 is the number on the common edge, each with two painted faces rather than exactly one."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count feasible three-task selections in a precedence graph with a required task and forbidden adjacent pair",
+    "difficulty": "difficult",
+    "text": "A team must select exactly three of the five tasks A, B, C, D and E. Task A must be selected. Task D may be selected only if B is selected. Tasks C and E cannot both be selected. How many different three-task selections are valid?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 4 misses one of the three distinct exclusions.\n\nB. Correct. A is fixed, so choose two from B,C,D,E. The six unordered pairs are BC, BD, BE, CD, CE, DE. D requires B, excluding CD and DE; CE is forbidden. The three valid pairs are BC, BD, BE.\n\nC. Incorrect. 5 excludes only one pair, but CD, DE and CE all violate a stated condition.\n\nD. Incorrect. 6 counts every pair without applying either rule.",
+    "optionRationales": [
+      "4 misses one of the three distinct exclusions.",
+      "A is fixed, so choose two from B,C,D,E. The six unordered pairs are BC, BD, BE, CD, CE, DE. D requires B, excluding CD and DE; CE is forbidden. The three valid pairs are BC, BD, BE.",
+      "5 excludes only one pair, but CD, DE and CE all violate a stated condition.",
+      "6 counts every pair without applying either rule."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Determine the earliest repeat of a January first weekday and leap-year status by tracking annual weekday offsets",
+    "difficulty": "difficult",
+    "text": "January 1, 2027 is Friday. In the Gregorian calendar, which is the earliest later year with January 1 also Friday and the same ordinary-year (non-leap) status?",
+    "options": [
+      "2034",
+      "2032",
+      "2033",
+      "2038"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 2034 starts Sunday, not Friday.\n\nB. Incorrect. 2032 starts Thursday and is leap, so neither condition holds.\n\nC. Incorrect. 2033 starts Saturday, not Friday.\n\nD. Correct. The next January 1 moves by one weekday after an ordinary year and two after a leap year. From 2027 Friday: 2028 Saturday (leap), 2029 Monday, 2030 Tuesday, 2031 Wednesday, 2032 Thursday (leap), 2033 Saturday, 2034 Sunday, 2035 Monday, 2036 Tuesday (leap), 2037 Thursday, 2038 Friday. 2038 is not divisible by 4, so it has the required status.",
+    "optionRationales": [
+      "2034 starts Sunday, not Friday.",
+      "2032 starts Thursday and is leap, so neither condition holds.",
+      "2033 starts Saturday, not Friday.",
+      "The next January 1 moves by one weekday after an ordinary year and two after a leap year. From 2027 Friday: 2028 Saturday (leap), 2029 Monday, 2030 Tuesday, 2031 Wednesday, 2032 Thursday (leap), 2033 Saturday, 2034 Sunday, 2035 Monday, 2036 Tuesday (leap), 2037 Thursday, 2038 Friday. 2038 is not divisible by 4, so it has the required status."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find minimum connection removals to eliminate every triangle among four completely interconnected locations",
+    "difficulty": "difficult",
+    "text": "Four stations A, B, C and D initially have a direct two-way route between every pair. A triangle means three stations with all three mutual routes still present. What is the minimum number of routes to remove so that no triangle remains?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. With any one removed edge, the other two stations plus either endpoint still form a triangle; one cannot suffice.\n\nB. Incorrect. Three could eliminate all triangles, but removing two disjoint routes already suffices, so three is not minimal.\n\nC. Correct. Remove opposite routes AB and CD. Every set of three stations contains either AB or CD, so no triangle survives. Removing only one route, say AB, leaves triangles ACD and BCD. The minimum is therefore two.\n\nD. Incorrect. Four removals are unnecessary because two disjoint removals break every triangle.",
+    "optionRationales": [
+      "With any one removed edge, the other two stations plus either endpoint still form a triangle; one cannot suffice.",
+      "Three could eliminate all triangles, but removing two disjoint routes already suffices, so three is not minimal.",
+      "Remove opposite routes AB and CD. Every set of three stations contains either AB or CD, so no triangle survives. Removing only one route, say AB, leaves triangles ACD and BCD. The minimum is therefore two.",
+      "Four removals are unnecessary because two disjoint removals break every triangle."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.1, p30, General Intelligence and Reasoning syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario and reasoning solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  }
+]

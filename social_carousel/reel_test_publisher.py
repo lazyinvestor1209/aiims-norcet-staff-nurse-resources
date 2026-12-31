@@ -4,6 +4,7 @@ Source and renderer are pinned/reviewed. Only the owner issue event can reach
 the live code. Shared ledger reserves identity and intent before one publish
 call. Uncertain outcomes retain evidence; never automatically retry.
 """
+import nursing_brand as nursing
 import argparse
 import datetime as dt
 from fractions import Fraction
@@ -21,7 +22,7 @@ from urllib import request,parse,error
 
 from PIL import Image
 from publisher import (ROOT,ACCOUNT,State,run_git,connected_meta,test_confirmed,
-                       historical_stems,near_duplicate,remember_questions,NoRedirect)
+                       historical_stems,near_duplicate,remember_questions,NoRedirect,verify_nursing_account)
 from question_bank import Question,fingerprint,normalized_stem,load_bank
 from reel_test_event import REPOSITORY,SLOT,TZ,event_id
 
@@ -130,7 +131,7 @@ def verify_preview(root,folder):
             or e.get("explanation")!="Antibiotics can disturb the body's normal bacterial balance, allowing Candida yeast to grow excessively. Do not stop prescribed antibiotics without clinical advice."):
         raise RuntimeError("Rendered Reel evidence does not match reviewed source item.")
     cap=(folder/"caption.txt").read_text(encoding="utf-8").strip()
-    if (not cap or len(cap)>2200 or "@sarkaripe.nursing" not in cap or "sarkaripe.pages.dev" not in cap
+    if (not cap or len(cap)>2200 or nursing.handle() not in cap or nursing.URL not in cap
             or "Original exam-pattern practice, not an official PYQ." not in cap or "Source: CDC candidiasis risk factors." not in cap):
         raise RuntimeError("Reel caption failed verification.")
     hashes=verify_assets(folder)
@@ -217,9 +218,9 @@ def verified_reel_permalink(meta,user,media_id):
     url=parse.urlsplit(link)
     owner=result.get("owner",{}).get("id")
     username=result.get("username")
-    owner_ok=(str(owner)==user or isinstance(username,str) and username.lower()==ACCOUNT)
+    owner_ok=(str(owner)==user or isinstance(username,str) and username.lower()==nursing.current_username())
     if owner is not None and str(owner)!=user: owner_ok=False
-    if username is not None and (not isinstance(username,str) or username.lower()!=ACCOUNT): owner_ok=False
+    if username is not None and (not isinstance(username,str) or username.lower()!=nursing.current_username()): owner_ok=False
     if (str(result.get("id",""))!=media_id or result.get("media_type")!="VIDEO"
             or result.get("media_product_type","REELS")!="REELS" or not owner_ok
             or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com")
@@ -256,7 +257,9 @@ def publish_once(root):
             raise RuntimeError("Prior ambiguous Instagram publication must be reconciled.")
         q=checked_question(root)
         bank=load_bank(root); guard_unused(q,state.data,bank)
-        # Import render code only after the owner and ledger gates.
+        # Bind the currently verified username before producing any artwork.
+        meta=connected_meta(); user=verify_nursing_account(meta)
+        # Import render code only after the owner, ledger and identity gates.
         from reel_preview import render_reel
         with tempfile.TemporaryDirectory() as td:
             folder=Path(td)
@@ -264,7 +267,7 @@ def publish_once(root):
             q,cap,hashes=verify_preview(root,folder)
             guard_unused(q,state.data,bank)
             if require_event()!=comment_id: raise RuntimeError("Reel command changed.")
-            meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
+            verify_nursing_account(meta,user)
             entry={"status":"reserved","content_mode":"reel_test","nominal_slot":False,
                    "owner_comment_id":comment_id,"questions":[q.id],"stems":[q.stem_hash],
                    "evidence":[{"path":SOURCE,"source_blob":SOURCE_BLOB,"source_locator":"Q011",
@@ -281,6 +284,7 @@ def publish_once(root):
             verify_public_media(urls,hashes,folder)
             container=build_reel(meta,user,urls,cap)
             if require_event()!=comment_id: raise RuntimeError("Reel command expired before publish.")
+            verify_nursing_account(meta,user)
             # This exact durable write precedes the ONLY media_publish call.
             entry.update(status="publishing",creation_id=container,media_ref=hosted.ref,media_commit=hosted.commit)
             intent_started=True  # Never mark failed-before-publish after attempting this durable write.

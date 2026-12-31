@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m07-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Express two clock durations as a simplest whole-number ratio after converting both to minutes",
+    "difficulty": "easy",
+    "text": "A meeting lasts 1 hour 15 minutes and another lasts 45 minutes. What is the ratio of the first duration to the second?",
+    "options": [
+      "4:3",
+      "75:1",
+      "5:3",
+      "3:5"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 4:3 would be 60:45, ignoring the additional 15 minutes.\n\nB. Incorrect. The second duration is 45 minutes, not one minute.\n\nC. Correct. Convert 1 hour to 60 minutes. The first duration is 60+15=75 minutes. The ratio 75:45 simplifies by dividing both numbers by 15, giving 5:3.\n\nD. Incorrect. This reverses the two meetings, giving 45:75.",
+    "optionRationales": [
+      "4:3 would be 60:45, ignoring the additional 15 minutes.",
+      "The second duration is 45 minutes, not one minute.",
+      "Convert 1 hour to 60 minutes. The first duration is 60+15=75 minutes. The ratio 75:45 simplifies by dividing both numbers by 15, giving 5:3.",
+      "This reverses the two meetings, giving 45:75."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Find the percentage of a total represented by a given count after aggregating two separate matching groups",
+    "difficulty": "easy",
+    "text": "At a book fair 18 Hindi books and 12 English books were sold as gifts out of 120 total books sold. What percentage were sold as gifts?",
+    "options": [
+      "10%",
+      "15%",
+      "30%",
+      "25%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 12/120×100=10% includes English gifts only.\n\nB. Incorrect. 18/120×100=15% includes Hindi gifts only.\n\nC. Incorrect. 30 is the gift count, not its percentage of 120.\n\nD. Correct. Total gift books = 18+12=30. Percentage = (30/120)×100=25%.",
+    "optionRationales": [
+      "12/120×100=10% includes English gifts only.",
+      "18/120×100=15% includes Hindi gifts only.",
+      "30 is the gift count, not its percentage of 120.",
+      "Total gift books = 18+12=30. Percentage = (30/120)×100=25%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate gross revenue when known quantities are sold at two distinct unit prices without introducing cost",
+    "difficulty": "easy",
+    "text": "A shop sells 16 pens at ₹12 each and 9 pens at ₹20 each. What is the total sales revenue?",
+    "options": [
+      "₹180",
+      "₹192",
+      "₹372",
+      "₹320"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹180 omits the sixteen lower-priced pens.\n\nB. Incorrect. ₹192 omits the nine higher-priced pens.\n\nC. Correct. First revenue=16×12=192. Second revenue=9×20=180. Total=192+180=₹372.\n\nD. Incorrect. ₹320 uses ₹20 for just sixteen pens; actual groups have separate prices.",
+    "optionRationales": [
+      "₹180 omits the sixteen lower-priced pens.",
+      "₹192 omits the nine higher-priced pens.",
+      "First revenue=16×12=192. Second revenue=9×20=180. Total=192+180=₹372.",
+      "₹320 uses ₹20 for just sixteen pens; actual groups have separate prices."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q04",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Recognise divisibility by twenty-five from the last two decimal digits",
+    "difficulty": "easy",
+    "text": "Which number is divisible by 25?",
+    "options": [
+      "8,455",
+      "8,475",
+      "8,470",
+      "8,485"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The ending 55 is not a multiple of 25.\n\nB. Correct. A number is divisible by 25 if its final two digits are 00, 25, 50 or 75. 8475 ends in 75, and 8475÷25=339.\n\nC. Incorrect. The ending 70 is not a multiple of 25.\n\nD. Incorrect. The ending 85 is not a multiple of 25.",
+    "optionRationales": [
+      "The ending 55 is not a multiple of 25.",
+      "A number is divisible by 25 if its final two digits are 00, 25, 50 or 75. 8475 ends in 75, and 8475÷25=339.",
+      "The ending 70 is not a multiple of 25.",
+      "The ending 85 is not a multiple of 25."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q05",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Compare two proper fractions with the same numerator by comparing their denominators",
+    "difficulty": "easy",
+    "text": "Which is the greatest fraction?",
+    "options": [
+      "7/9",
+      "7/15",
+      "7/11",
+      "7/12"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. All numerators equal 7. Dividing seven by fewer equal parts of the denominator gives a larger value, so the smallest denominator, 9, gives the greatest fraction.\n\nB. Incorrect. 15 is the largest denominator, so this is the smallest of the four.\n\nC. Incorrect. 11 exceeds 9; 7/11 is smaller than 7/9.\n\nD. Incorrect. 12 exceeds 9; 7/12 is smaller than 7/9.",
+    "optionRationales": [
+      "All numerators equal 7. Dividing seven by fewer equal parts of the denominator gives a larger value, so the smallest denominator, 9, gives the greatest fraction.",
+      "15 is the largest denominator, so this is the smallest of the four.",
+      "11 exceeds 9; 7/11 is smaller than 7/9.",
+      "12 exceeds 9; 7/12 is smaller than 7/9."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q06",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Find an intercept on the horizontal axis by setting the vertical coordinate equal to zero",
+    "difficulty": "easy",
+    "text": "Where does the line y=4x−12 cross the x-axis?",
+    "options": [
+      "(0,−12)",
+      "(3,0)",
+      "(4,0)",
+      "(−3,0)"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This is the y-intercept, where x=0.\n\nB. Correct. On the x-axis, y=0. Put 0=4x−12, so 4x=12 and x=3. The point is (3,0).\n\nC. Incorrect. At x=4, y=16−12=4, not zero.\n\nD. Incorrect. At x=−3, y=−12−12=−24, not zero.",
+    "optionRationales": [
+      "This is the y-intercept, where x=0.",
+      "On the x-axis, y=0. Put 0=4x−12, so 4x=12 and x=3. The point is (3,0).",
+      "At x=4, y=16−12=4, not zero.",
+      "At x=−3, y=−12−12=−24, not zero."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q07",
+    "chapterId": "quant-geometry",
+    "topicId": "parallel-lines",
+    "objective": "Recognise the converse of corresponding-angle equality for two lines crossed by one transversal",
+    "difficulty": "easy",
+    "text": "A transversal cuts two distinct lines. A pair of corresponding angles both measure 67°. What can be concluded?",
+    "options": [
+      "The two lines are perpendicular",
+      "The two lines are parallel",
+      "The two lines must intersect",
+      "The transversal is perpendicular to both lines"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Perpendicular lines meet at 90°; equal corresponding angles do not imply this.\n\nB. Correct. For two lines cut by one transversal, equal corresponding angles imply that the lines are parallel. This is the converse of the corresponding-angle property.\n\nC. Incorrect. Distinct parallel lines do not meet.\n\nD. Incorrect. A perpendicular transversal would make each relevant angle 90°, not 67°.",
+    "optionRationales": [
+      "Perpendicular lines meet at 90°; equal corresponding angles do not imply this.",
+      "For two lines cut by one transversal, equal corresponding angles imply that the lines are parallel. This is the converse of the corresponding-angle property.",
+      "Distinct parallel lines do not meet.",
+      "A perpendicular transversal would make each relevant angle 90°, not 67°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q08",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-lengths",
+    "objective": "Find the total perimeter of a semicircular region including its straight diameter",
+    "difficulty": "easy",
+    "text": "A semicircular garden has radius 7 m. Using π=22/7, find its full boundary length, including the straight side.",
+    "options": [
+      "36 m",
+      "44 m",
+      "14 m",
+      "22 m"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Semicircle arc = πr=(22/7)×7=22 m. The straight diameter is 2r=14 m. Full boundary=22+14=36 m.\n\nB. Incorrect. 44 m is the circumference of a full circle of radius 7 m.\n\nC. Incorrect. 14 m counts only the straight diameter.\n\nD. Incorrect. 22 m counts only the curved arc.",
+    "optionRationales": [
+      "Semicircle arc = πr=(22/7)×7=22 m. The straight diameter is 2r=14 m. Full boundary=22+14=36 m.",
+      "44 m is the circumference of a full circle of radius 7 m.",
+      "14 m counts only the straight diameter.",
+      "22 m counts only the curved arc."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q09",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Recover cosine of an acute angle using the definition of secant as its reciprocal",
+    "difficulty": "easy",
+    "text": "If sec θ=13/12 for an acute angle θ, what is cos θ?",
+    "options": [
+      "5/12",
+      "13/12",
+      "5/13",
+      "12/13"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 5/12 would be tangent for that triangle, not cosine.\n\nB. Incorrect. 13/12 is the provided secant value and exceeds one.\n\nC. Incorrect. 5/13 would be the sine for the corresponding right triangle, not cosine.\n\nD. Correct. By definition sec θ=1/cos θ. Taking the reciprocal gives cos θ=12/13.",
+    "optionRationales": [
+      "5/12 would be tangent for that triangle, not cosine.",
+      "13/12 is the provided secant value and exceeds one.",
+      "5/13 would be the sine for the corresponding right triangle, not cosine.",
+      "By definition sec θ=1/cos θ. Taking the reciprocal gives cos θ=12/13."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Find the average daily attendance across equal-duration days when one day has zero attendance",
+    "difficulty": "easy",
+    "text": "A study room records 24, 18, 33, 0 and 25 visitors over five days. What is the mean number per day?",
+    "options": [
+      "24",
+      "18",
+      "25",
+      "20"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 24 is one day's attendance, not the mean.\n\nB. Incorrect. 18 is one day's attendance, not the mean.\n\nC. Incorrect. 100÷4=25 wrongly excludes the zero day.\n\nD. Correct. All five days count, including the zero-visitor day. Sum=24+18+33+0+25=100. Mean=100÷5=20.",
+    "optionRationales": [
+      "24 is one day's attendance, not the mean.",
+      "18 is one day's attendance, not the mean.",
+      "100÷4=25 wrongly excludes the zero day.",
+      "All five days count, including the zero-visitor day. Sum=24+18+33+0+25=100. Mean=100÷5=20."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Determine the concentration after evaporating only solvent from a solution of known mass",
+    "difficulty": "medium",
+    "text": "A 500 g salt solution contains 12% salt by mass. If 100 g water evaporates and no salt is lost, what is the new salt percentage?",
+    "options": [
+      "10%",
+      "24%",
+      "15%",
+      "12%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10% would be less concentrated, although only water was removed.\n\nB. Incorrect. 24% doubles the percentage even though mass did not halve.\n\nC. Correct. Salt mass=500×12/100=60 g. After water evaporation total mass=500−100=400 g; salt stays 60 g. New percentage=60/400×100=15%.\n\nD. Incorrect. 12% is the initial concentration; removing water changes it.",
+    "optionRationales": [
+      "10% would be less concentrated, although only water was removed.",
+      "24% doubles the percentage even though mass did not halve.",
+      "Salt mass=500×12/100=60 g. After water evaporation total mass=500−100=400 g; salt stays 60 g. New percentage=60/400×100=15%.",
+      "12% is the initial concentration; removing water changes it."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Calculate principal part and interest part in a known settlement when interest is specified as a fraction of principal",
+    "difficulty": "medium",
+    "text": "A loan is settled for ₹11,400. The simple interest charged over its full term equals one fifth of the principal. Find the interest amount.",
+    "options": [
+      "₹2,000",
+      "₹9,500",
+      "₹2,280",
+      "₹1,900"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹2000 would imply principal ₹10,000 and a total of ₹12,000.\n\nB. Incorrect. ₹9500 is the principal, not interest.\n\nC. Incorrect. ₹2280 is one fifth of the settlement amount, not one fifth of the principal.\n\nD. Correct. Let principal=P. Interest=P/5, so total=P+P/5=6P/5. Hence P=11400×5/6=9500. Interest=9500/5=₹1900.",
+    "optionRationales": [
+      "₹2000 would imply principal ₹10,000 and a total of ₹12,000.",
+      "₹9500 is the principal, not interest.",
+      "₹2280 is one fifth of the settlement amount, not one fifth of the principal.",
+      "Let principal=P. Interest=P/5, so total=P+P/5=6P/5. Hence P=11400×5/6=9500. Interest=9500/5=₹1900."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Recover constant running speed from elapsed journey time after deducting an explicitly stated halt",
+    "difficulty": "medium",
+    "text": "A bus covers 96 km in two hours, including a 24-minute halt. The bus moves at one constant speed while running. Find that running speed.",
+    "options": [
+      "64 km/h",
+      "60 km/h",
+      "80 km/h",
+      "48 km/h"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 64 km/h would correspond to 1.5 hours of moving time; actual moving time is 1.6 hours.\n\nB. Correct. 2 hours=120 minutes. Moving time=120−24=96 minutes=96/60=1.6 hours. Running speed=96/1.6=60 km/h.\n\nC. Incorrect. 80 km/h would imply only 1.2 hours of running time.\n\nD. Incorrect. 48 km/h divides by the total journey time including the halt.",
+    "optionRationales": [
+      "64 km/h would correspond to 1.5 hours of moving time; actual moving time is 1.6 hours.",
+      "2 hours=120 minutes. Moving time=120−24=96 minutes=96/60=1.6 hours. Running speed=96/1.6=60 km/h.",
+      "80 km/h would imply only 1.2 hours of running time.",
+      "48 km/h divides by the total journey time including the halt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q14",
+    "chapterId": "quant-algebra",
+    "topicId": "elementary-surds",
+    "objective": "Simplify a signed sum of square roots by extracting perfect-square factors and collecting the common radical",
+    "difficulty": "medium",
+    "text": "Simplify √75 + √48 − √27.",
+    "options": [
+      "6√3",
+      "12√3",
+      "6√2",
+      "√96"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. √75=√(25×3)=5√3; √48=√(16×3)=4√3; √27=√(9×3)=3√3. Combine the coefficients of √3: (5+4−3)√3=6√3.\n\nB. Incorrect. 12√3 adds the final 3√3 instead of subtracting it.\n\nC. Incorrect. The common radical is √3, not √2, because all three radicands have a factor of 3 after extracting their perfect-square factors.\n\nD. Incorrect. Although 75+48−27=96, roots do not distribute over addition or subtraction. First simplify each root separately, then combine like radicals.",
+    "optionRationales": [
+      "√75=√(25×3)=5√3; √48=√(16×3)=4√3; √27=√(9×3)=3√3. Combine the coefficients of √3: (5+4−3)√3=6√3.",
+      "12√3 adds the final 3√3 instead of subtracting it.",
+      "The common radical is √3, not √2, because all three radicands have a factor of 3 after extracting their perfect-square factors.",
+      "Although 75+48−27=96, roots do not distribute over addition or subtraction. First simplify each root separately, then combine like radicals."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q15",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Find the apex exterior angle of an isosceles triangle using one base exterior angle",
+    "difficulty": "medium",
+    "text": "One exterior angle at a base vertex of an isosceles triangle is 127°. Find the exterior angle at the apex.",
+    "options": [
+      "127°",
+      "74°",
+      "106°",
+      "53°"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 127° is the given base exterior angle.\n\nB. Incorrect. 74°=180−106 is the apex interior angle.\n\nC. Correct. Each base interior angle=180−127=53°. The apex exterior angle equals both nonadjacent interior angles summed, so 53+53=106°.\n\nD. Incorrect. 53° is one base interior angle.",
+    "optionRationales": [
+      "127° is the given base exterior angle.",
+      "74°=180−106 is the apex interior angle.",
+      "Each base interior angle=180−127=53°. The apex exterior angle equals both nonadjacent interior angles summed, so 53+53=106°.",
+      "53° is one base interior angle."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q16",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Recover the distance between the parallel sides of a trapezium from area and both parallel lengths",
+    "difficulty": "medium",
+    "text": "A field in the shape of a trapezium has area 150 m² and parallel sides 12 m and 18 m. Find the perpendicular distance between the sides.",
+    "options": [
+      "10 m",
+      "15 m",
+      "25 m",
+      "5 m"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Area=(12+18)×h/2=15h. Therefore 150=15h and h=10 m.\n\nB. Incorrect. 15 m equals half the sum of the parallel sides, not the required height.\n\nC. Incorrect. 25 m equals the area divided by 6, the difference of the sides; the formula uses their sum.\n\nD. Incorrect. 5 m comes from omitting division by two in the area formula, using 30h instead of 15h.",
+    "optionRationales": [
+      "Area=(12+18)×h/2=15h. Therefore 150=15h and h=10 m.",
+      "15 m equals half the sum of the parallel sides, not the required height.",
+      "25 m equals the area divided by 6, the difference of the sides; the formula uses their sum.",
+      "5 m comes from omitting division by two in the area formula, using 30h instead of 15h."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q17",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Find the cosine-sine quotient from two known standard trigonometric values and a coefficient",
+    "difficulty": "medium",
+    "text": "Evaluate (2 cos 60° + sin 30°)/(cos 60° − 2 sin 30°).",
+    "options": [
+      "3",
+      "1",
+      "−3",
+      "−1"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3 drops the negative denominator.\n\nB. Incorrect. 1 ignores both the factor two and the negative denominator.\n\nC. Correct. cos60°=sin30°=1/2. Numerator=2×1/2+1/2=3/2. Denominator=1/2−2×1/2=−1/2. Quotient=(3/2)/(−1/2)=−3.\n\nD. Incorrect. −1 would require equal magnitude numerator and denominator; they are 3/2 and 1/2.",
+    "optionRationales": [
+      "3 drops the negative denominator.",
+      "1 ignores both the factor two and the negative denominator.",
+      "cos60°=sin30°=1/2. Numerator=2×1/2+1/2=3/2. Denominator=1/2−2×1/2=−1/2. Quotient=(3/2)/(−1/2)=−3.",
+      "−1 would require equal magnitude numerator and denominator; they are 3/2 and 1/2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q18",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Compare two survey sectors by their signed difference in percentages from exact sector angles",
+    "difficulty": "medium",
+    "text": "A pie chart represents a survey. The transport sectors Bus and Bicycle have angles 108° and 54°. By how many percentage points is Bus's share greater?",
+    "options": [
+      "15",
+      "30",
+      "50",
+      "54"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Bus share=108/360×100=30%. Bicycle share=54/360×100=15%. Difference=30−15=15 percentage points.\n\nB. Incorrect. 30 is Bus's individual percentage.\n\nC. Incorrect. 50% describes Bicycle as half of Bus, not the percentage-point gap.\n\nD. Incorrect. 54 is the difference in degrees, not percentage points.",
+    "optionRationales": [
+      "Bus share=108/360×100=30%. Bicycle share=54/360×100=15%. Difference=30−15=15 percentage points.",
+      "30 is Bus's individual percentage.",
+      "50% describes Bicycle as half of Bus, not the percentage-point gap.",
+      "54 is the difference in degrees, not percentage points."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Recover investment ratio from a known profit share when investment durations differ",
+    "difficulty": "medium",
+    "text": "Partner A invests for 8 months and B for 12 months. Their profits are in ratio 4:9. What is the ratio of their invested capital A:B?",
+    "options": [
+      "1:3",
+      "2:3",
+      "4:9",
+      "3:2"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. With capital ratio 1:3 the profit ratio would be 8:36=2:9, not 4:9.\n\nB. Correct. Profit ratio=(capital A×8):(capital B×12)=4:9. Therefore capital ratio=(4/8):(9/12)=1/2:3/4=2:3 after multiplying both by 4.\n\nC. Incorrect. 4:9 is the profit ratio including time, not the capital ratio.\n\nD. Incorrect. 3:2 reverses the correct capital ratio.",
+    "optionRationales": [
+      "With capital ratio 1:3 the profit ratio would be 8:36=2:9, not 4:9.",
+      "Profit ratio=(capital A×8):(capital B×12)=4:9. Therefore capital ratio=(4/8):(9/12)=1/2:3/4=2:3 after multiplying both by 4.",
+      "4:9 is the profit ratio including time, not the capital ratio.",
+      "3:2 reverses the correct capital ratio."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q20",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Find the area of sheet material needed for open-top rectangular trays from an overall production count",
+    "difficulty": "medium",
+    "text": "Five identical open trays have rectangular base 12 cm by 8 cm and vertical side height 3 cm. Ignoring seams, find total sheet area.",
+    "options": [
+      "540 cm²",
+      "1,560 cm²",
+      "480 cm²",
+      "1,080 cm²"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 540 is half the required 1080 and omits part of the material.\n\nB. Incorrect. 1560 adds five unnecessary top panels of 96 cm² to 1080.\n\nC. Incorrect. 480 counts only five bases.\n\nD. Correct. One base=12×8=96. Two long walls=2×12×3=72. Two short walls=2×8×3=48. One tray area=96+72+48=216. Five trays=216×5=1080 cm².",
+    "optionRationales": [
+      "540 is half the required 1080 and omits part of the material.",
+      "1560 adds five unnecessary top panels of 96 cm² to 1080.",
+      "480 counts only five bases.",
+      "One base=12×8=96. Two long walls=2×12×3=72. Two short walls=2×8×3=48. One tray area=96+72+48=216. Five trays=216×5=1080 cm²."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Infer a replacement machine's full-batch duration from separate solo and shared work intervals",
+    "difficulty": "difficult",
+    "text": "Machine A completes a full batch in 9 hours. It runs alone for 3 hours, then A and B run together for 2 hours, then B runs alone for 1 hour and completes the batch. How long would B alone require for a full batch, in hours?",
+    "options": [
+      "6",
+      "27/2",
+      "27/4",
+      "9"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 6 hours would give B a rate 1/6 and contribution 3/6=1/2, which together with 5/9 exceeds one batch.\n\nB. Incorrect. 27/2 hours gives B 2/27 per hour, half the required 4/27.\n\nC. Correct. A ran for 3+2=5 hours, so A contributes 5/9 of the batch. B contributed 1−5/9=4/9 in 2+1=3 hours. B's hourly rate=(4/9)/3=4/27; its full-batch time=27/4 hours (6 h 45 min).\n\nD. Incorrect. 9 hours is A's time; B's rate differs.",
+    "optionRationales": [
+      "6 hours would give B a rate 1/6 and contribution 3/6=1/2, which together with 5/9 exceeds one batch.",
+      "27/2 hours gives B 2/27 per hour, half the required 4/27.",
+      "A ran for 3+2=5 hours, so A contributes 5/9 of the batch. B contributed 1−5/9=4/9 in 2+1=3 hours. B's hourly rate=(4/9)/3=4/27; its full-batch time=27/4 hours (6 h 45 min).",
+      "9 hours is A's time; B's rate differs."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Recover group size using successive departures from different membership groups and a changed percentage",
+    "difficulty": "difficult",
+    "text": "In a class, 60% attended a workshop. Later 12 absent students and 3 attendees left. The attendees then formed 75% of the remaining students. How many students were in the original class?",
+    "options": [
+      "75",
+      "60",
+      "55",
+      "45"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 75 would leave 42 attendees among 60, 70%.\n\nB. Incorrect. 60 would leave 33 attendees among 45, about 73.33%, not 75%.\n\nC. Correct. Let original count=N. Initially attendees=0.60N. Remaining attendees=0.60N−3 and remaining class=N−15. Thus 0.60N−3=0.75(N−15)=0.75N−11.25. Rearranging, 8.25=0.15N, so N=55. Check: 33−3=30 attendees, 55−15=40 left, 30/40=75%.\n\nD. Incorrect. 45 would leave 24 attendees among 30, 80%.",
+    "optionRationales": [
+      "75 would leave 42 attendees among 60, 70%.",
+      "60 would leave 33 attendees among 45, about 73.33%, not 75%.",
+      "Let original count=N. Initially attendees=0.60N. Remaining attendees=0.60N−3 and remaining class=N−15. Thus 0.60N−3=0.75(N−15)=0.75N−11.25. Rearranging, 8.25=0.15N, so N=55. Check: 33−3=30 attendees, 55−15=40 left, 30/40=75%.",
+      "45 would leave 24 attendees among 30, 80%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q23",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Solve a system of three pairwise sums to determine a product of two unknowns",
+    "difficulty": "difficult",
+    "text": "Three positive numbers a, b and c satisfy a+b=17, b+c=23 and a+c=20. Find ab.",
+    "options": [
+      "130",
+      "100",
+      "120",
+      "70"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 130 is bc, 10×13.\n\nB. Incorrect. 100 is b², not ab.\n\nC. Incorrect. 120 is not the product of the recovered a and b; 7×10=70.\n\nD. Correct. Adding all equations gives 2(a+b+c)=17+23+20=60, so total=30. a=30−23=7, b=30−20=10, c=30−17=13. ab=7×10=70.",
+    "optionRationales": [
+      "130 is bc, 10×13.",
+      "100 is b², not ab.",
+      "120 is not the product of the recovered a and b; 7×10=70.",
+      "Adding all equations gives 2(a+b+c)=17+23+20=60, so total=30. a=30−23=7, b=30−20=10, c=30−17=13. ab=7×10=70."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q24",
+    "chapterId": "quant-geometry",
+    "topicId": "similar-triangles",
+    "objective": "Compare two similar triangle areas after recovering missing corresponding base and altitude from perimeter ratio",
+    "difficulty": "difficult",
+    "text": "Two similar triangles have perimeters 48 cm and 72 cm. The shorter corresponding base is 12 cm, and the longer triangle's perpendicular height to its corresponding base is 15 cm. Find the larger triangle's area minus the smaller triangle's area.",
+    "options": [
+      "75 cm²",
+      "195 cm²",
+      "60 cm²",
+      "135 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Similarity ratio small:large=48:72=2:3. Larger base=12×3/2=18 cm. Smaller height=15×2/3=10 cm. Larger area=18×15÷2=135; smaller area=12×10÷2=60. Difference=135−60=75 cm².\n\nB. Incorrect. 195 adds the two areas.\n\nC. Incorrect. 60 is the smaller area.\n\nD. Incorrect. 135 is the larger area before subtracting the smaller.",
+    "optionRationales": [
+      "Similarity ratio small:large=48:72=2:3. Larger base=12×3/2=18 cm. Smaller height=15×2/3=10 cm. Larger area=18×15÷2=135; smaller area=12×10÷2=60. Difference=135−60=75 cm².",
+      "195 adds the two areas.",
+      "60 is the smaller area.",
+      "135 is the larger area before subtracting the smaller."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:chsl-t1-m07-q25",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Calculate exposed surface of three stacked cubes when two upper cubes also share a side-to-side contact",
+    "difficulty": "difficult",
+    "text": "Two cubes of side 4 cm sit side by side on top of one cube of side 8 cm. Both small cubes have their entire bottom faces touching the large cube; the two small cubes also touch along one entire vertical face. Find total exposed surface area.",
+    "options": [
+      "512 cm²",
+      "480 cm²",
+      "576 cm²",
+      "544 cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 512 subtracts only the two bottom contacts and misses the side contact.\n\nB. Correct. Separate surface areas: larger 6×8²=384 and two small 2×6×4²=192; total=576. There are three contacts, each area 4²=16: two bottom contacts and one side contact. Each hides two surfaces, so subtract 3×2×16=96. Exposed area=576−96=480 cm².\n\nC. Incorrect. 576 counts all hidden contact faces.\n\nD. Incorrect. 544 subtracts just one contact pair, not all three.",
+    "optionRationales": [
+      "512 subtracts only the two bottom contacts and misses the side contact.",
+      "Separate surface areas: larger 6×8²=384 and two small 2×6×4²=192; total=576. There are three contacts, each area 4²=16: two bottom contacts and one side contact. Each hides two surfaces, so subtract 3×2×16=96. Exposed area=576−96=480 cm².",
+      "576 counts all hidden contact faces.",
+      "544 subtracts just one contact pair, not all three."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3 p22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and solution; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-07"
+  }
+]

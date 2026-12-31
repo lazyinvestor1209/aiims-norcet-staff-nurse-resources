@@ -1,12 +1,13 @@
-"""SarkariPe Nursing: v2 sky-blue 1080×1350 carousel template.
+"""JustMockAI Nursing: approved sky-blue 1080×1350 carousel template.
 Use verified exam provenance, new questions, plain-English answers, approved logo.
 Keep question, answer and final promotional backgrounds, layout and footer consistent.
-Brand logo source: https://sarkaripe.pages.dev/favicon.svg?v=2-sarkaripe
+Nursing logo: the existing website/favicon.svg; legacy generic helpers retained for Exams.
 """
 from PIL import Image,ImageDraw,ImageFont
 from pathlib import Path
 import os,subprocess,tempfile,math
 from functools import lru_cache
+import nursing_brand as nursing
 OUT=Path(__file__).parent
 W,H=1080,1350
 SLIDE_COUNT=6
@@ -96,11 +97,29 @@ def paste_logo(im,x,y,size):
 def wordmark(d,x,y,size=44):
     tx(d,(x,y),'Sarkari',size,NAVY,True)
     tx(d,(x+tw(d,'Sarkari',size,True),y),'Pe',size,BRAND,True)
+@lru_cache(maxsize=1)
+def nursing_logo():
+    """Use the exact repo-native current website icon, without network access."""
+    svg=Path(__file__).resolve().parents[1]/"website"/"favicon.svg"
+    with tempfile.TemporaryDirectory() as td:
+        png=Path(td)/"logo.png"
+        subprocess.run(["inkscape",str(svg),"--export-filename="+str(png),"--export-width=512","--export-height=512"],
+                       stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
+        return Image.open(png).convert("RGBA").copy()
+def nursing_paste_logo(im,x,y,size):
+    a=nursing_logo().resize((size,size),Image.Resampling.LANCZOS);im.paste(a,(x,y),a)
+def nursing_wordmark(d,x,y,size=44,max_x=None):
+    name="JustMock"; suffix="AI"
+    total=tw(d,name,size,True)+tw(d,suffix,size,True)
+    if max_x is not None and x+total>max_x:
+        raise RuntimeError("Nursing brand header exceeds its safe region.")
+    tx(d,(x,y),name,size,nursing.NAVY,True)
+    tx(d,(x+tw(d,name,size,True),y),suffix,size,nursing.VIOLET,True)
 def header(im,d,subject='CHILD HEALTH NURSING'):
     # Exact live-site colours, logo and font.
     d.rectangle((0,0,W,9),fill=BRAND)
-    paste_logo(im,64,47,65)
-    wordmark(d,147,45,44)
+    nursing_paste_logo(im,64,47,65)
+    nursing_wordmark(d,147,45,44,max_x=650)
     tx(d,(149,101),'N U R S I N G',17,MUTED,True)
     tx(d,(1016,54),'NORCET • Staff Nurse',24,BRAND,True,'rt')
     tx(d,(1016,89),subject.upper(),19,MUTED,False,'rt')
@@ -109,7 +128,7 @@ def footer(d,page,dark=False):
     color=WHITE if dark else BRAND; line=DARK_LINE if dark else BORDER
     d.line((64,1218,1016,1218),fill=line,width=2)
     icon(d,64,1252,'instagram',33,color,3)
-    tx(d,(110,1252),IG,29,color,True)
+    tx(d,(110,1252),nursing.handle(),29,color,True)
     for i in range(SLIDE_COUNT): rr(d,(802+i*25,1265,820+i*25,1271),3,('#93D0FC' if dark else BRAND) if i==page-1 else line)
     tx(d,(1016,1259),f'{page}/{SLIDE_COUNT}',22,color,False,'rt')
 def exam_label(d,exam,y=188,dark=False):
@@ -153,7 +172,7 @@ def question(page,num,exam,stem,opts,subject,challenge=False,difficulty=None):
     if challenge:
         tx(d,(64,1098),'Your turn! Comment Q3: A, B, C or D.',28,BRAND,True)
         tx(d,(64,1135),'Share & save this post for future revision.',23,MUTED,True)
-        tx(d,(64,1167),DOMAIN+' · Link in bio',22,BRAND,True)
+        tx(d,(64,1167),nursing.DOMAIN+' · Link in bio',22,BRAND,True)
         tx(d,(64,1193),'Telegram: '+TG,18,MUTED)
         rr(d,(760,1148,1016,1208),20,BRAND)
         icon(d,781,1161,'instagram',32,WHITE,3)
@@ -174,18 +193,18 @@ def answer(page,num,exam,letter,title,explain,tip,subject,difficulty=None):
     rr(d,(64,278,1016,490),26,AQUA)
     d.ellipse((96,328,176,408),fill=CHECK)
     icon(d,116,348,'check',41,WHITE,7)
-    tx(d,(205,310),f'CORRECT ANSWER  {letter}',25,CHECK,True)
+    tx(d,(205,310),f'1  CORRECT ANSWER  {letter}',25,CHECK,True)
     title_size=next((z for z in (50,45,40,36,32) if len(wrap(d,title,z,770,True))*z*1.12<=120),None)
     assert title_size, ('answer too long',title)
     end=para(d,205,357,title,title_size,770,NAVY,True,1.12)
     assert end<=478
-    tx(d,(64,550),'IN SIMPLE WORDS',25,'#BFE6FF',True)
+    tx(d,(64,550),'2  WHY THIS IS RIGHT',25,'#BFE6FF',True)
     exp_size=next((z for z in (44,40,37,34,32) if len(wrap(d,explain,z,940))*z*1.31<=285),None)
     assert exp_size, ('explanation too long',explain)
     ey=para(d,64,607,explain,exp_size,940,WHITE,False,1.31)
     assert ey<=892,(ey,explain)
     rr(d,(64,914,1016,1127),23,'#245C89','#5489B2',2)
-    tx(d,(91,942),'REMEMBER THIS',24,'#B9F4DF',True)
+    tx(d,(91,942),'3  REMEMBER THIS',24,'#B9F4DF',True)
     tip_size=next((z for z in (37,34,30,28) if len(wrap(d,tip,z,893,True))*z*1.26<=125),None)
     assert tip_size, ('tip too long',tip)
     para(d,91,989,tip,tip_size,893,WHITE,True,1.26)
@@ -207,15 +226,21 @@ def promo(page=6,stats=None):
     im=bg();d=ImageDraw.Draw(im);header(im,d,'YOUR STUDY PARTNER')
     # Same sky-blue identity, with a dedicated final promotional card.
     rr(d,(64,189,1016,485),28,DEEP)
-    paste_logo(im,101,226,92)
+    nursing_paste_logo(im,101,226,92)
     tx(d,(220,226),'Make every day count.',43,WHITE,True)
     tx(d,(220,283),'Free nursing exam preparation',30,'#D1EDFF')
     if stats and stats.get('question_metric')=='unique_scoreable':
-        tx(d,(101,358),stats['questions'],72,WHITE,True)
-        tx(d,(103,440),'unique practice and mock questions',27,'#D1EDFF',True)
+        if stats.get('mock_metric')=='active_mock_sets' and isinstance(stats.get('mock_sets'),int):
+            tx(d,(101,354),stats['questions'],62,WHITE,True)
+            tx(d,(103,432),'unique questions',25,'#D1EDFF',True)
+            tx(d,(623,354),'100+' if stats['mock_sets']>=100 else str(stats['mock_sets']),62,WHITE,True)
+            tx(d,(625,432),'FREE MOCK TESTS',25,'#D1EDFF',True)
+        else:
+            tx(d,(101,358),stats['questions'],72,WHITE,True)
+            tx(d,(103,440),'unique practice and mock questions',27,'#D1EDFF',True)
     else:
         tx(d,(101,371),'Practice MCQs + mock tests',48,WHITE,True)
-    cards=[('book','Free chapter and NORCET mocks'),('calendar','Daily study streaks'),('chart','Track your learning progress')]
+    cards=[('book','Free full and chapter/topic mocks'),('calendar','Daily study streaks'),('chart','Accuracy and daily/weekly history')]
     for i,(ico,label) in enumerate(cards):
         y=516+i*91
         rr(d,(64,y,1016,y+76),20,WHITE,BORDER,2)
@@ -223,10 +248,10 @@ def promo(page=6,stats=None):
         tx(d,(145,y+21),label,31,INK,True)
     rr(d,(64,807,1016,909),22,BRAND)
     tx(d,(91,827),'Start practising for FREE',36,WHITE,True)
-    tx(d,(91,875),'Link in bio',23,'#E1F0FF')
+    tx(d,(91,875),'Save for your next revision • Link in bio',23,'#E1F0FF')
     icon(d,953,838,'arrow',38,WHITE,4)
-    icon(d,69,1001,'globe',34,BRAND,3);tx(d,(119,1002),DOMAIN,29,BRAND,True)
-    icon(d,69,1056,'instagram',34,BRAND,3);tx(d,(119,1057),IG,28,BRAND,True)
+    icon(d,69,1001,'globe',34,BRAND,3);tx(d,(119,1002),nursing.DOMAIN,29,BRAND,True)
+    icon(d,69,1056,'instagram',34,BRAND,3);tx(d,(119,1057),nursing.handle(),28,BRAND,True)
     icon(d,69,1111,'telegram',34,BRAND,3);tx(d,(119,1112),TG,28,BRAND,True)
     tx(d,(1016,1165),'FOLLOW US',23,BRAND,True,'rt')
     footer(d,page)

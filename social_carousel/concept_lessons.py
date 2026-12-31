@@ -5,6 +5,7 @@ approved brand primitives. Each lesson has a stable ID and an authoritative
 source. The final generic promotion is appended by the caller.
 """
 import approved_template as theme
+import nursing_brand as nursing
 from PIL import ImageDraw
 
 # Each tuple contains title, two or three linked visual nodes, explanation,
@@ -175,7 +176,7 @@ def render_lesson(lesson):
     slides=[]
     for page,(title,nodes,explain,tip) in enumerate(lesson["cards"],1):
         im=theme.bg(); d=ImageDraw.Draw(im); theme.header(im,d,lesson["subject"])
-        theme.exam_label(d,"CONCEPT LESSON")
+        theme.exam_label(d,lesson["topic"])
         theme.tx(d,(1016,207),f"STEP {page:02}",22,theme.MUTED,True,'rt')
         _fitted(d,64,274,title,(53,49,45,41),952,142,theme.INK,True)
         # Original flow graphic: fixed nodes with arrow connectors. No copied images.
@@ -207,10 +208,13 @@ def render_lesson(lesson):
     return slides
 
 def lesson_caption(lesson):
-    return (f"🩺 Nursing concept revision | {lesson['topic']}\n\n"
-            "Five simple visual steps to understand this topic. No quiz today in this lesson. "
-            f"Comment one key point about {lesson['topic']} you learned. Save it for revision and share with a study friend.\n\n"
-            f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-            "Free practice and mock tests: https://sarkaripe.pages.dev/ (link in bio)\n"
-            "Telegram: https://t.me/sarkaripenursing\n\n"
-            "#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing")
+    from nursing_copy import with_teaching_points
+    lead=(f"🩺 Nursing concept revision | {lesson['topic']}\n\n"
+          "Five simple visual steps to understand this topic. No quiz today in this lesson. "
+          f"Comment one key point about {lesson['topic']} you learned.")
+    tail=(f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
+          f"Save this for your next revision; follow {nursing.handle()} for free daily nursing practice.\n"
+          f"Free practice and mock tests: {nursing.URL} (link in bio).\n"
+          "Telegram: https://t.me/sarkaripenursing\n\n"
+          "#NORCET #StaffNurse #NursingConcepts " + nursing.HASHTAG)
+    return with_teaching_points(lead,lesson,tail)

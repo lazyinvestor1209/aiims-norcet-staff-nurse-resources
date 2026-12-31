@@ -1,4 +1,4 @@
-# SarkariPe shared mock simulator and test-series design rules
+# JustMockAI shared mock simulator and test-series design rules
 
 Apply these rules when adding Nursing, SSC or a future exam. The current exam-specific engines remain responsible for timers, questions, attempts, mark schemes, eligibility and storage; never duplicate or rewrite those to achieve visual parity.
 
@@ -16,6 +16,14 @@ Apply these rules when adding Nursing, SSC or a future exam. The current exam-sp
 - Start or resume an active mock in CSS focus mode; hide unrelated header and footer only during active focus. Exit/Enter focus and Escape restore site chrome, never submit, pause or alter the timer. Native browser fullscreen is optional and only requested on an explicit button click; denial is harmless, never trap the learner. Save and leave remains available. Return to normal shell on results, errors or navigation. Preserve bfcache return and exact timer/resume logic.
 - Strict simulation keeps the actual official exam profile and section restrictions; flexible practice offers free navigation and explicit pause where existing exam logic permits. Do not relax strict rules, silently alter time, merge attempts or fabricate an official rank. Keep result review and scoring history compatible.
 - Default Guest identity is a neutral local SVG person avatar, not a real photo or inferred identity. Optional camera only after click and the browser's consent prompt: video only, no audio, no upload, recording, recognition, monitoring, proctoring, screenshots or persistence. Clearly state practice-only, no recording/upload. Denial or unsupported camera must keep the avatar and all exam functions. Stop every track on pause, visibility loss, leaving focus, pagehide, result/error and disposal; discard late permissions. Camera is never required to start or finish.
+
+## Shared exam action and result flow
+
+- Use one shared centered in-page native `dialog` surface (`confirmAction` / `completedAction`) rather than browser confirmation popups. The timer runs while a Submit/Replace/Switch confirmation is open; cancel and Escape must not alter the attempt. Associate each dialog with its owning workspace, close stale confirmations when the attempt expires or navigation changes, and revalidate the active attempt ID/mode/state before committing after the asynchronous confirmation.
+- The official exam-pattern reference is clearly separate from JustMockAI simulator controls. Derive question counts, marks, sections and duration from the verified official profile/notice. Never invent score normalization, rank, accommodations or eligibility. A concise preview precedes the Ready declaration; no test begins while browsing.
+- Label actions consistently in Title Case. Use the shared violet action color for Next Question, Submit Test, Exit/Enter Focus, Full Screen, Enable/Disable Camera Preview and Back to Mock Series. Preserve the existing blue study/navigation theme elsewhere.
+- Finish/persist only through the exam engine's existing logic; stop the timer and local preview immediately. Newly completed attempts show a score-neutral completion acknowledgment (OK) before revealing the result. Do not claim passing, a rank or qualification. Historical results open directly without a repeated celebration. Keep correct/incorrect/unanswered and detailed per-option explanations, and reduce scrolling via bounded pages and accessible controls.
+- The chapter practice, progress-reset and optional weekly competition native prompts need a separate state-safe migration; no new browser prompts should be added.
 
 ## Release checks
 

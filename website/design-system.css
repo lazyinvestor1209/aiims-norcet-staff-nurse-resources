@@ -1092,7 +1092,7 @@ html.studio-react{
    Same 44px hit target and nominal 32px visible face, in all saved theme presets. */
 :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle){
  position:relative;isolation:isolate;box-sizing:border-box;
  display:inline-flex;align-items:center;justify-content:center;
@@ -1105,39 +1105,39 @@ html.studio-react{
 }
 :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle)::before{
  content:"";position:absolute;inset:var(--ds-button-face-inset) 0;z-index:-1;pointer-events:none;
  border:1px solid var(--ds-action-border,var(--ds-action));border-radius:8px;background:var(--ds-action);
 }
 :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle):is(:active,:hover){background:transparent;color:var(--ds-on-action);border-color:transparent;box-shadow:none;text-decoration:none;transform:none}
 @media(hover:hover) and (pointer:fine){
  :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle):hover::before{background:var(--ds-action-hover);border-color:var(--ds-action-hover)}
 }
 :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle):focus-visible{outline:2px solid var(--ds-focus);outline-offset:2px}
 @media(prefers-reduced-motion:no-preference){
  :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle)::before{transition:background-color var(--ds-transition),border-color var(--ds-transition)}
 }
 @media(forced-colors:active){
  :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle){color:ButtonText;border-color:ButtonBorder;background:ButtonFace}
  :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
-.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
+.studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page,.exam-standard-view) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle)::before{display:none}
 }
 

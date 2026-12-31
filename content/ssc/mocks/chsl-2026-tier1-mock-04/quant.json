@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m04-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Find the reciprocal of a negative rational fraction without moving the negative sign",
+    "difficulty": "easy",
+    "text": "What is the reciprocal of −7/11?",
+    "options": [
+      "7/11",
+      "−11/7",
+      "11/7",
+      "−7/11"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 7/11 changes the sign but does not interchange numerator and denominator.\n\nB. Correct. The reciprocal of a nonzero fraction a/b is b/a. Keep the negative sign: −7/11 becomes −11/7. Their product is (+77/77)=1.\n\nC. Incorrect. 11/7 interchanges numerator and denominator but loses the negative sign.\n\nD. Incorrect. −7/11 is the original fraction; multiplying it by itself gives 49/121, not 1.",
+    "optionRationales": [
+      "7/11 changes the sign but does not interchange numerator and denominator.",
+      "The reciprocal of a nonzero fraction a/b is b/a. Keep the negative sign: −7/11 becomes −11/7. Their product is (+77/77)=1.",
+      "11/7 interchanges numerator and denominator but loses the negative sign.",
+      "−7/11 is the original fraction; multiplying it by itself gives 49/121, not 1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Test divisibility by six by combining evenness and digit-sum divisibility by three",
+    "difficulty": "easy",
+    "text": "Which number is divisible by 6?",
+    "options": [
+      "4,326",
+      "4,327",
+      "4,328",
+      "4,329"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A number divisible by 6 must be divisible by both 2 and 3. The last digit 6 is even, and digit sum=4+3+2+6=15, divisible by 3; both tests pass.\n\nB. Incorrect. 4,327 is odd and its digit sum is 16, so neither test passes.\n\nC. Incorrect. 4,328 is even but its digit sum=17 is not divisible by 3.\n\nD. Incorrect. 4,329 has digit sum 18, divisible by 3, but it is odd, so it is not divisible by 6.",
+    "optionRationales": [
+      "A number divisible by 6 must be divisible by both 2 and 3. The last digit 6 is even, and digit sum=4+3+2+6=15, divisible by 3; both tests pass.",
+      "4,327 is odd and its digit sum is 16, so neither test passes.",
+      "4,328 is even but its digit sum=17 is not divisible by 3.",
+      "4,329 has digit sum 18, divisible by 3, but it is odd, so it is not divisible by 6."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "terminating-decimals",
+    "objective": "Convert a positive terminating decimal to a fraction in lowest terms using place value",
+    "difficulty": "easy",
+    "text": "Express 0.84 as a fraction in lowest terms.",
+    "options": [
+      "42/100",
+      "84/10",
+      "21/25",
+      "7/25"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 42/100=0.42, obtained by halving only the numerator.\n\nB. Incorrect. 84/10=8.4; the denominator should initially be 100, not 10.\n\nC. Correct. 0.84 has two decimal places, so 0.84=84/100. Divide numerator and denominator by their HCF 4: 84÷4=21, 100÷4=25. Thus 21/25.\n\nD. Incorrect. 7/25=0.28, not 0.84. Dividing numerator alone changes the value.",
+    "optionRationales": [
+      "42/100=0.42, obtained by halving only the numerator.",
+      "84/10=8.4; the denominator should initially be 100, not 10.",
+      "0.84 has two decimal places, so 0.84=84/100. Divide numerator and denominator by their HCF 4: 84÷4=21, 100÷4=25. Thus 21/25.",
+      "7/25=0.28, not 0.84. Dividing numerator alone changes the value."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Solve a linear equation with the variable inside brackets on one side and outside on the other",
+    "difficulty": "easy",
+    "text": "Solve 3(x−2)=x+10.",
+    "options": [
+      "2",
+      "4",
+      "16",
+      "8"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. x=2 makes the left side 0 and right side 12.\n\nB. Incorrect. x=4 makes left side 6 and right side 14.\n\nC. Incorrect. x=16 is twice the solution; left side 42, right side 26.\n\nD. Correct. Expand: 3x−6=x+10. Subtract x from both sides: 2x−6=10. Add 6: 2x=16. Divide both sides by 2 to get x=8. Check: 3×6=18 and 8+10=18.",
+    "optionRationales": [
+      "x=2 makes the left side 0 and right side 12.",
+      "x=4 makes left side 6 and right side 14.",
+      "x=16 is twice the solution; left side 42, right side 26.",
+      "Expand: 3x−6=x+10. Subtract x from both sides: 2x−6=10. Add 6: 2x=16. Divide both sides by 2 to get x=8. Check: 3×6=18 and 8+10=18."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q05",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Recover a missing exterior turning angle of an irregular convex polygon from one full turn",
+    "difficulty": "easy",
+    "text": "Five exterior turning angles of a convex hexagon are 45°, 55°, 60°, 70° and 80°. One exterior turning angle is taken at each vertex. What is the sixth?",
+    "options": [
+      "40°",
+      "60°",
+      "70°",
+      "50°"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 310+40=350°, short of a full turn.\n\nB. Incorrect. 310+60=370°; 60° would be each turning angle of a regular hexagon, but this one is not regular.\n\nC. Incorrect. 310+70=380°, exceeding a full turn.\n\nD. Correct. Exterior turning angles around a convex polygon add to 360°. Known sum=45+55+60+70+80=310°. Missing angle=360−310=50°.",
+    "optionRationales": [
+      "310+40=350°, short of a full turn.",
+      "310+60=370°; 60° would be each turning angle of a regular hexagon, but this one is not regular.",
+      "310+70=380°, exceeding a full turn.",
+      "Exterior turning angles around a convex polygon add to 360°. Known sum=45+55+60+70+80=310°. Missing angle=360−310=50°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q06",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Calculate triangular area bounded by a line and the positive coordinate axes from its intercepts",
+    "difficulty": "easy",
+    "text": "A straight line meets the positive x-axis at (10,0) and positive y-axis at (0,6). What is the area enclosed by the line and the two coordinate axes?",
+    "options": [
+      "30 square units",
+      "16 square units",
+      "60 square units",
+      "36 square units"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The axes are perpendicular, so the enclosed triangle has legs 10 and 6. Area=½×base×height=½×10×6=30 square units.\n\nB. Incorrect. 16 is the sum of the two intercept lengths, not an area.\n\nC. Incorrect. 60=10×6 gives the rectangle area, twice the triangle area.\n\nD. Incorrect. 36=6² ignores the x-intercept of 10.",
+    "optionRationales": [
+      "The axes are perpendicular, so the enclosed triangle has legs 10 and 6. Area=½×base×height=½×10×6=30 square units.",
+      "16 is the sum of the two intercept lengths, not an area.",
+      "60=10×6 gives the rectangle area, twice the triangle area.",
+      "36=6² ignores the x-intercept of 10."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q07",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Recall cotangent of forty-five degrees from equal legs of an isosceles right triangle",
+    "difficulty": "easy",
+    "text": "What is the exact value of cot 45°?",
+    "options": [
+      "0",
+      "1",
+      "√3",
+      "1/√3"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Zero would mean an adjacent side of zero length relative to the opposite side; cot 45° is not zero.\n\nB. Correct. Cotangent=adjacent/opposite. In a 45°–45°–90° triangle the two perpendicular legs are equal, so cot 45°=1.\n\nC. Incorrect. √3 is cot 30°, not cot 45°.\n\nD. Incorrect. 1/√3 is cot 60°, not cot 45°.",
+    "optionRationales": [
+      "Zero would mean an adjacent side of zero length relative to the opposite side; cot 45° is not zero.",
+      "Cotangent=adjacent/opposite. In a 45°–45°–90° triangle the two perpendicular legs are equal, so cot 45°=1.",
+      "√3 is cot 30°, not cot 45°.",
+      "1/√3 is cot 60°, not cot 45°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "frequency-polygons",
+    "objective": "Read a particular class frequency from the vertical coordinate of a known frequency-polygon midpoint",
+    "difficulty": "easy",
+    "text": "A frequency polygon has plotted points (5,12), (15,18), (25,9) and (35,21), written as (class midpoint, frequency). What is the frequency of the class with midpoint 25?",
+    "options": [
+      "5",
+      "18",
+      "25",
+      "9"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 5 is the first class midpoint; it is not the frequency at midpoint 25.\n\nB. Incorrect. 18 is the frequency at midpoint 15, not midpoint 25.\n\nC. Incorrect. 25 is the requested horizontal coordinate (class midpoint), not the class frequency.\n\nD. Correct. On a frequency polygon the horizontal coordinate is the class midpoint and the vertical coordinate gives its frequency. The point (25,9) has vertical coordinate 9; that is the class frequency.",
+    "optionRationales": [
+      "5 is the first class midpoint; it is not the frequency at midpoint 25.",
+      "18 is the frequency at midpoint 15, not midpoint 25.",
+      "25 is the requested horizontal coordinate (class midpoint), not the class frequency.",
+      "On a frequency polygon the horizontal coordinate is the class midpoint and the vertical coordinate gives its frequency. The point (25,9) has vertical coordinate 9; that is the class frequency."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate final sale price by applying a single discount to a known marked price",
+    "difficulty": "easy",
+    "text": "A bag has a marked price of ₹1,250. The shop offers a 16% discount. What is its selling price before any tax?",
+    "options": [
+      "₹1,090",
+      "₹1,234",
+      "₹1,450",
+      "₹1,050"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹1,090 subtracts ₹160, but 16% of ₹1,250 is ₹200.\n\nB. Incorrect. ₹1,234 subtracts ₹16 rather than 16 percent.\n\nC. Incorrect. ₹1,450 adds the ₹200, but a discount reduces price.\n\nD. Correct. Discount=1,250×16/100=₹200. Selling price=marked price−discount=1,250−200=₹1,050.",
+    "optionRationales": [
+      "₹1,090 subtracts ₹160, but 16% of ₹1,250 is ₹200.",
+      "₹1,234 subtracts ₹16 rather than 16 percent.",
+      "₹1,450 adds the ₹200, but a discount reduces price.",
+      "Discount=1,250×16/100=₹200. Selling price=marked price−discount=1,250−200=₹1,050."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Find the percentage of an entire group satisfying both a subgroup membership and a within-subgroup percentage",
+    "difficulty": "easy",
+    "text": "Forty percent of participants choose a morning session. Of those morning-session participants, 30% arrive by bus. What percentage of all participants both choose the morning session and arrive by bus?",
+    "options": [
+      "30%",
+      "12%",
+      "70%",
+      "40%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 30% applies only within the morning-session subgroup, not to all participants.\n\nB. Correct. Take 100 participants as a convenient reference. Morning-session participants=40. Of those, 30%=40×30/100=12 participants. These are 12 of the original 100, so the required percentage is 12%.\n\nC. Incorrect. Adding 40% and 30% gives 70%, but the second percentage is calculated within the first subgroup. Multiply the proportions rather than add.\n\nD. Incorrect. 40% is the whole morning-session group, including people who do not arrive by bus.",
+    "optionRationales": [
+      "30% applies only within the morning-session subgroup, not to all participants.",
+      "Take 100 participants as a convenient reference. Morning-session participants=40. Of those, 30%=40×30/100=12 participants. These are 12 of the original 100, so the required percentage is 12%.",
+      "Adding 40% and 30% gives 70%, but the second percentage is calculated within the first subgroup. Multiply the proportions rather than add.",
+      "40% is the whole morning-session group, including people who do not arrive by bus."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Find time for principal to triple under fixed annual simple interest using given doubling time",
+    "difficulty": "medium",
+    "text": "At a fixed rate of simple interest, a principal becomes twice itself in 8 years. How long from the original investment date does it take to become three times itself?",
+    "options": [
+      "12 years",
+      "20 years",
+      "24 years",
+      "16 years"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. After 12 years, interest=12P/8=1.5P; amount=2.5P.\n\nB. Incorrect. After 20 years, interest=2.5P; amount=3.5P.\n\nC. Incorrect. After 24 years, interest=3P; amount=4P.\n\nD. Correct. Simple interest accumulates at a constant amount per year. To double, interest equals P in 8 years, so yearly interest=P/8. To triple, total interest must be 2P. Time=2P÷(P/8)=16 years.",
+    "optionRationales": [
+      "After 12 years, interest=12P/8=1.5P; amount=2.5P.",
+      "After 20 years, interest=2.5P; amount=3.5P.",
+      "After 24 years, interest=3P; amount=4P.",
+      "Simple interest accumulates at a constant amount per year. To double, interest equals P in 8 years, so yearly interest=P/8. To triple, total interest must be 2P. Time=2P÷(P/8)=16 years."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q12",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Find greatest divisor of three integers leaving the same remainder using HCF of pairwise differences",
+    "difficulty": "medium",
+    "text": "What is the greatest positive integer that divides 107, 167 and 257 leaving the same remainder in each case?",
+    "options": [
+      "30",
+      "15",
+      "60",
+      "90"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Equal remainders mean each difference is divisible by the sought divisor. Differences=167−107=60, 257−167=90. HCF(60,90)=30. Check: 107=3×30+17, 167=5×30+17, 257=8×30+17. Thus 30 is greatest.\n\nB. Incorrect. 15 leaves the same remainder, but is smaller than 30; the question asks for the greatest.\n\nC. Incorrect. 60 cannot divide the difference 90, so it cannot leave all remainders equal.\n\nD. Incorrect. 90 cannot divide the difference 60, so it cannot work.",
+    "optionRationales": [
+      "Equal remainders mean each difference is divisible by the sought divisor. Differences=167−107=60, 257−167=90. HCF(60,90)=30. Check: 107=3×30+17, 167=5×30+17, 257=8×30+17. Thus 30 is greatest.",
+      "15 leaves the same remainder, but is smaller than 30; the question asks for the greatest.",
+      "60 cannot divide the difference 90, so it cannot leave all remainders equal.",
+      "90 cannot divide the difference 60, so it cannot work."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q13",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Solve an equation whose fraction has the unknown in numerator and denominator while excluding a zero denominator",
+    "difficulty": "medium",
+    "text": "Solve (x−2)/(x+4)=3/5.",
+    "options": [
+      "−4",
+      "11",
+      "7",
+      "5"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. x=−4 makes the denominator zero, so the expression is undefined.\n\nB. Correct. First require x≠−4, so denominator is not zero. Cross-multiply: 5(x−2)=3(x+4), hence 5x−10=3x+12. Move terms: 2x=22; x=11. Check: (11−2)/(11+4)=9/15=3/5.\n\nC. Incorrect. At x=7, fraction=5/11, not 3/5.\n\nD. Incorrect. At x=5, fraction=3/9=1/3, not 3/5.",
+    "optionRationales": [
+      "x=−4 makes the denominator zero, so the expression is undefined.",
+      "First require x≠−4, so denominator is not zero. Cross-multiply: 5(x−2)=3(x+4), hence 5x−10=3x+12. Move terms: 2x=22; x=11. Check: (11−2)/(11+4)=9/15=3/5.",
+      "At x=7, fraction=5/11, not 3/5.",
+      "At x=5, fraction=3/9=1/3, not 3/5."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q14",
+    "chapterId": "quant-geometry",
+    "topicId": "parallelogram-diagonals",
+    "objective": "Find parallelogram perimeter from a diagonal length and the perimeter of a diagonal-defined triangle",
+    "difficulty": "medium",
+    "text": "In parallelogram ABCD, diagonal AC measures 15 cm. Triangle ABC has perimeter 42 cm. What is the perimeter of ABCD?",
+    "options": [
+      "42 cm",
+      "57 cm",
+      "54 cm",
+      "84 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 42 cm is the perimeter of triangle ABC, including diagonal AC; it is not the boundary of the parallelogram.\n\nB. Incorrect. 57 cm adds the diagonal to the triangle perimeter rather than removing it.\n\nC. Correct. Triangle ABC perimeter=AB+BC+AC=42, so AB+BC=42−15=27 cm. Opposite sides of a parallelogram are equal, so perimeter=2(AB+BC)=2×27=54 cm.\n\nD. Incorrect. 84 cm doubles 42, counting the internal diagonal twice.",
+    "optionRationales": [
+      "42 cm is the perimeter of triangle ABC, including diagonal AC; it is not the boundary of the parallelogram.",
+      "57 cm adds the diagonal to the triangle perimeter rather than removing it.",
+      "Triangle ABC perimeter=AB+BC+AC=42, so AB+BC=42−15=27 cm. Opposite sides of a parallelogram are equal, so perimeter=2(AB+BC)=2×27=54 cm.",
+      "84 cm doubles 42, counting the internal diagonal twice."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q15",
+    "chapterId": "quant-mensuration",
+    "topicId": "volume-units",
+    "objective": "Compute metal volume of a uniform hollow cylindrical tube by subtracting inner-cylinder volume",
+    "difficulty": "medium",
+    "text": "A metal pipe is 20 cm long. Its outer radius is 7 cm and inner radius is 5 cm. Find the volume of metal in the open-ended pipe. Use π=22/7.",
+    "options": [
+      "2,200/7 cm³",
+      "30,800/7 cm³",
+      "21,120/7 cm³",
+      "10,560/7 cm³"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 2,200/7=π×20×5, using radius rather than cross-sectional area; it cannot represent the metal volume.\n\nB. Incorrect. 30,800/7=π×20×70, which incorrectly adds quantities and is larger than outer-cylinder volume.\n\nC. Incorrect. 21,120/7 is twice the correct volume; the annular cross-section is used once over the full length.\n\nD. Correct. Metal volume=πh(R²−r²). Substitute: (22/7)×20×(49−25)=(22/7)×20×24=10,560/7 cm³.",
+    "optionRationales": [
+      "2,200/7=π×20×5, using radius rather than cross-sectional area; it cannot represent the metal volume.",
+      "30,800/7=π×20×70, which incorrectly adds quantities and is larger than outer-cylinder volume.",
+      "21,120/7 is twice the correct volume; the annular cross-section is used once over the full length.",
+      "Metal volume=πh(R²−r²). Substitute: (22/7)×20×(49−25)=(22/7)×20×24=10,560/7 cm³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q16",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Use the cotangent-cosecant Pythagorean identity to determine cotangent squared",
+    "difficulty": "medium",
+    "text": "For an acute angle θ, cosec θ=5/3. What is cot² θ?",
+    "options": [
+      "25/9",
+      "9/16",
+      "16/9",
+      "4/3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 25/9 is cosec² θ, before subtracting 1.\n\nB. Incorrect. 9/16 is the reciprocal of cot² θ, namely tan² θ.\n\nC. Correct. The identity is cosec² θ=1+cot² θ. Thus cot² θ=(5/3)²−1=25/9−9/9=16/9.\n\nD. Incorrect. 4/3 is cot θ (the positive square root of 16/9), not cot² θ.",
+    "optionRationales": [
+      "25/9 is cosec² θ, before subtracting 1.",
+      "9/16 is the reciprocal of cot² θ, namely tan² θ.",
+      "The identity is cosec² θ=1+cot² θ. Thus cot² θ=(5/3)²−1=25/9−9/9=16/9.",
+      "4/3 is cot θ (the positive square root of 16/9), not cot² θ."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Calculate pure-water volume needed to dilute a fixed amount of dissolved material to a target lower concentration",
+    "difficulty": "medium",
+    "text": "A vessel contains 18 litres of an ideal solution with 30% solute by volume. How many litres of pure water must be added to make the concentration 20%, assuming volumes add and no solute is lost?",
+    "options": [
+      "6 litres",
+      "9 litres",
+      "12 litres",
+      "27 litres"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Adding 6 litres gives final volume 24; concentration=5.4/24×100=22.5%, not 20%.\n\nB. Correct. Solute volume=18×0.30=5.4 litres. Water adds no solute. Final volume required=5.4/0.20=27 litres. Water to add=27−18=9 litres.\n\nC. Incorrect. Adding 12 litres gives final volume 30; concentration=18%, below target.\n\nD. Incorrect. 27 litres is the required final volume, not the added water.",
+    "optionRationales": [
+      "Adding 6 litres gives final volume 24; concentration=5.4/24×100=22.5%, not 20%.",
+      "Solute volume=18×0.30=5.4 litres. Water adds no solute. Final volume required=5.4/0.20=27 litres. Water to add=27−18=9 litres.",
+      "Adding 12 litres gives final volume 30; concentration=18%, below target.",
+      "27 litres is the required final volume, not the added water."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find machine idle time from observed output below rated constant production during a timed shift",
+    "difficulty": "medium",
+    "text": "A machine produces 36 items in 45 minutes while running. During a 3-hour shift, it produces 120 items, running at the stated rate whenever it is on. How many minutes was it idle?",
+    "options": [
+      "15 minutes",
+      "60 minutes",
+      "30 minutes",
+      "150 minutes"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 15 minutes would mean running 165 minutes and output 132 items.\n\nB. Incorrect. 60 minutes idle leaves 120 running minutes, output 96 items.\n\nC. Correct. Machine rate=36/45=0.8 items per minute. Running time=120÷0.8=150 minutes. Total shift=3×60=180 minutes. Idle time=180−150=30 minutes.\n\nD. Incorrect. 150 minutes is productive running time, not idle time.",
+    "optionRationales": [
+      "15 minutes would mean running 165 minutes and output 132 items.",
+      "60 minutes idle leaves 120 running minutes, output 96 items.",
+      "Machine rate=36/45=0.8 items per minute. Running time=120÷0.8=150 minutes. Total shift=3×60=180 minutes. Idle time=180−150=30 minutes.",
+      "150 minutes is productive running time, not idle time."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Compare percentage growth in two categories with identical absolute increase but different starting levels",
+    "difficulty": "medium",
+    "text": "A chart shows Monday and Friday sales. Shop P rises from 80 to 100 units, while shop Q rises from 120 to 140 units. Which has the greater percentage increase, and by how many percentage points?",
+    "options": [
+      "P by 8 1/3 percentage points",
+      "Q by 8 1/3 percentage points",
+      "Neither; both increase by 20%",
+      "P by 20 percentage points"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. P grows by 20/80×100=25%. Q grows by 20/120×100=16 2/3%. Difference=25−16 2/3=8 1/3 percentage points. P has the larger relative increase.\n\nB. Incorrect. Q's starting level is higher, so its same 20-unit increase is a smaller percentage of its starting level.\n\nC. Incorrect. Both gain 20 units, not 20%. Their percentage increases have different denominators.\n\nD. Incorrect. 20 is their equal absolute increase in units, not the difference in growth rates.",
+    "optionRationales": [
+      "P grows by 20/80×100=25%. Q grows by 20/120×100=16 2/3%. Difference=25−16 2/3=8 1/3 percentage points. P has the larger relative increase.",
+      "Q's starting level is higher, so its same 20-unit increase is a smaller percentage of its starting level.",
+      "Both gain 20 units, not 20%. Their percentage increases have different denominators.",
+      "20 is their equal absolute increase in units, not the difference in growth rates."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate catch-up time after a faster traveller starts later along the same route",
+    "difficulty": "medium",
+    "text": "A cyclist leaves a starting point at 18 km/h. Twelve minutes later, a second cyclist leaves the same point along the same straight route at 24 km/h. Both keep their respective speeds. How many minutes after the second cyclist starts does the second catch the first?",
+    "options": [
+      "36 minutes",
+      "12 minutes",
+      "24 minutes",
+      "48 minutes"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The first cyclist's head start is 18×(12/60)=3.6 km. The second gains at relative speed 24−18=6 km/h. Catch-up time=3.6/6=0.6 hour=36 minutes. Check: first rides 48 min, 18×0.8=14.4 km; second rides 36 min, 24×0.6=14.4 km.\n\nB. Incorrect. 12 minutes is just the departure delay; the second only gains 6×(12/60)=1.2 km in that time.\n\nC. Incorrect. 24 minutes allows a gain of 6×0.4=2.4 km, less than the 3.6 km head start.\n\nD. Incorrect. 48 minutes is elapsed time since the first cyclist started: 12+36. The question measures from the second start.",
+    "optionRationales": [
+      "The first cyclist's head start is 18×(12/60)=3.6 km. The second gains at relative speed 24−18=6 km/h. Catch-up time=3.6/6=0.6 hour=36 minutes. Check: first rides 48 min, 18×0.8=14.4 km; second rides 36 min, 24×0.6=14.4 km.",
+      "12 minutes is just the departure delay; the second only gains 6×(12/60)=1.2 km in that time.",
+      "24 minutes allows a gain of 6×0.4=2.4 km, less than the 3.6 km head start.",
+      "48 minutes is elapsed time since the first cyclist started: 12+36. The question measures from the second start."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Recover compound-interest principal from interest earned in two nonconsecutive years by using the growth ratio",
+    "difficulty": "difficult",
+    "text": "A fixed principal earns compound interest at one constant positive annual rate, compounded yearly, with no deposits or withdrawals. Interest earned during year two is ₹1,100 and interest earned during year four is ₹1,331. What is the original principal?",
+    "options": [
+      "₹11,000",
+      "₹12,100",
+      "₹10,000",
+      "₹13,310"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹11,000 is the balance immediately after year one in the correct solution, not the original principal.\n\nB. Incorrect. ₹12,100 is the balance after year two; initial principal is lower.\n\nC. Correct. Let annual growth factor be g=1+r, where r is the rate in decimal form. Annual interest also grows by factor g each year. From year two to year four there are two growth steps: g²=1,331/1,100=1.21. Thus g=1.1 and r=0.1=10%. Interest in year one=1,100/1.1=₹1,000. Since first-year interest=P×0.1, original P=1,000/0.1=₹10,000. Check year two interest=1,100 and year four=1,100×1.21=1,331.\n\nD. Incorrect. ₹13,310 is the balance after year three (10,000×1.1³), not the original principal.",
+    "optionRationales": [
+      "₹11,000 is the balance immediately after year one in the correct solution, not the original principal.",
+      "₹12,100 is the balance after year two; initial principal is lower.",
+      "Let annual growth factor be g=1+r, where r is the rate in decimal form. Annual interest also grows by factor g each year. From year two to year four there are two growth steps: g²=1,331/1,100=1.21. Thus g=1.1 and r=0.1=10%. Interest in year one=1,100/1.1=₹1,000. Since first-year interest=P×0.1, original P=1,000/0.1=₹10,000. Check year two interest=1,100 and year four=1,100×1.21=1,331.",
+      "₹13,310 is the balance after year three (10,000×1.1³), not the original principal."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q22",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Find angle between two external tangents from an inscribed angle standing on the minor arc between contact points",
+    "difficulty": "difficult",
+    "text": "Tangents PA and PB touch a circle with centre O at A and B. Point C lies on the major arc AB, and ∠ACB=37°. What is the smaller angle APB between the two tangents?",
+    "options": [
+      "74°",
+      "106°",
+      "37°",
+      "143°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 74° is ∠AOB, not ∠APB. The two are supplementary.\n\nB. Correct. Angle at the centre subtended by minor arc AB=2×37°=74°. Radii OA and OB are perpendicular to tangents at A and B, giving angles of 90° each in quadrilateral AOBP. Its angles sum to 360°, so ∠APB=360−90−90−74=106°; this is the smaller angle.\n\nC. Incorrect. 37° is the inscribed angle at C, not the angle between tangents.\n\nD. Incorrect. 143°=180−37°, but supplementary relation uses the central angle of 74°, not the inscribed angle.",
+    "optionRationales": [
+      "74° is ∠AOB, not ∠APB. The two are supplementary.",
+      "Angle at the centre subtended by minor arc AB=2×37°=74°. Radii OA and OB are perpendicular to tangents at A and B, giving angles of 90° each in quadrilateral AOBP. Its angles sum to 360°, so ∠APB=360−90−90−74=106°; this is the smaller angle.",
+      "37° is the inscribed angle at C, not the angle between tangents.",
+      "143°=180−37°, but supplementary relation uses the central angle of 74°, not the inscribed angle."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q23",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Infer the height of the cylinder in an attached cylinder-and-cone solid from common radius, total height and volume",
+    "difficulty": "difficult",
+    "text": "A solid consists of a cylinder with a right circular cone attached to one circular end. Both have radius 7 cm, and their combined axial height is 24 cm. Their total volume is 3,080 cm³. Use π=22/7. What is the cylinder's height?",
+    "options": [
+      "18 cm",
+      "6 cm",
+      "20 cm",
+      "12 cm"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Each base area=πr²=(22/7)×49=154 cm². Let cylinder height=x, cone height=24−x. Total volume=154x+(154/3)(24−x)=3,080. Divide by 154: x+(24−x)/3=20. Multiply by 3: 3x+24−x=60; 2x=36; x=18 cm. Cone height=6 cm. Check volume=154×18+154×6/3=2,772+308=3,080.\n\nB. Incorrect. 6 cm is cone height, not cylinder height; swapping the heights would give total volume 1,848 cm³.\n\nC. Incorrect. 20 cm is the volume divided by base area, equivalent cylinder height if the whole shape were a cylinder.\n\nD. Incorrect. 12 cm gives total volume=154×12+154×12/3=2,464 cm³.",
+    "optionRationales": [
+      "Each base area=πr²=(22/7)×49=154 cm². Let cylinder height=x, cone height=24−x. Total volume=154x+(154/3)(24−x)=3,080. Divide by 154: x+(24−x)/3=20. Multiply by 3: 3x+24−x=60; 2x=36; x=18 cm. Cone height=6 cm. Check volume=154×18+154×6/3=2,772+308=3,080.",
+      "6 cm is cone height, not cylinder height; swapping the heights would give total volume 1,848 cm³.",
+      "20 cm is the volume divided by base area, equivalent cylinder height if the whole shape were a cylinder.",
+      "12 cm gives total volume=154×12+154×12/3=2,464 cm³."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q24",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "histograms",
+    "objective": "Estimate grouped median from unequal-width histogram frequency densities and uniform within-class interpolation",
+    "difficulty": "difficult",
+    "text": "A histogram has class intervals [0,10), [10,30), [30,40), with frequency densities 1, 4 and 3 records per unit, respectively. Assume records are uniformly distributed within each class. What value divides the estimated total frequency into two equal halves?",
+    "options": [
+      "20",
+      "25",
+      "22.5",
+      "30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. At 20 cumulative frequency=10+10×4=50, below the target 60.\n\nB. Incorrect. At 25 cumulative frequency=10+15×4=70, above half.\n\nC. Correct. Frequency=width×density. The three frequencies are 10×1=10, 20×4=80 and 10×3=30; total=120. Half=60. First class contributes 10 records, so 50 more are needed in the second class with density 4 per unit. Distance into that class=50÷4=12.5 units, so median estimate=10+12.5=22.5.\n\nD. Incorrect. At 30 cumulative frequency=10+20×4=90, above half.",
+    "optionRationales": [
+      "At 20 cumulative frequency=10+10×4=50, below the target 60.",
+      "At 25 cumulative frequency=10+15×4=70, above half.",
+      "Frequency=width×density. The three frequencies are 10×1=10, 20×4=80 and 10×3=30; total=120. Half=60. First class contributes 10 records, so 50 more are needed in the second class with density 4 per unit. Distance into that class=50÷4=12.5 units, so median estimate=10+12.5=22.5.",
+      "At 30 cumulative frequency=10+20×4=90, above half."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-q25",
+    "chapterId": "quant-number-system",
+    "topicId": "constrained-divisors",
+    "objective": "Find sum of positive divisors satisfying both a required multiple and an excluded multiple through prime-factor constraints",
+    "difficulty": "difficult",
+    "text": "Find the sum of all positive divisors of 360 that are divisible by 6 but not by 18.",
+    "options": [
+      "126",
+      "504",
+      "252",
+      "756"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The sum 126 is only half the correct total. The permitted divisors include 6,12,24,30,60 and 120; all six must be included.\n\nB. Incorrect. 504 doubles the correct sum. Each distinct permitted divisor appears only once in the list 6,12,24,30,60,120.\n\nC. Correct. 360=2³×3²×5. A divisor divisible by 6 needs exponent of 2 at least 1 and exponent of 3 at least 1. Not divisible by 18 means exponent of 3 cannot be 2 (since exponent of 2 is already at least 1). So divisors are 6,12,24,30,60,120. Sum=6+12+24+30+60+120=252. Shortcut: 3(2+4+8)(1+5)=3×14×6=252.\n\nD. Incorrect. 756 equals 252×3, which effectively adds a further factor 3 to the listed divisors. This would make them divisible by 18, excluded by the question.",
+    "optionRationales": [
+      "The sum 126 is only half the correct total. The permitted divisors include 6,12,24,30,60 and 120; all six must be included.",
+      "504 doubles the correct sum. Each distinct permitted divisor appears only once in the list 6,12,24,30,60,120.",
+      "360=2³×3²×5. A divisor divisible by 6 needs exponent of 2 at least 1 and exponent of 3 at least 1. Not divisible by 18 means exponent of 3 cannot be 2 (since exponent of 2 is already at least 1). So divisors are 6,12,24,30,60,120. Sum=6+12+24+30+60+120=252. Shortcut: 3(2+4+8)(1+5)=3×14×6=252.",
+      "756 equals 252×3, which effectively adds a further factor 3 to the listed divisors. This would make them divisible by 18, excluded by the question."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level calculation; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  }
+]

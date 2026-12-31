@@ -1,4 +1,4 @@
-"""Isolated, opt-in publishing for @sarkaripe.exams. No credential logging."""
+"""Isolated, opt-in publishing for the verified JustMockAI Exams account. No credential logging."""
 import sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -15,12 +15,13 @@ import hashlib
 from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
-from bank import CRONS, SLOTS, choose, history_dates
+from bank import CRONS, SLOTS, NEW_SLOTS, SCHEDULE_CUTOVER, slots_for, format_for, choose, history_dates
 from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
-from render import render,caption,HANDLE
+from render import render,caption,formula_carousel,mcq_carousel
+from branding import EXACT_EXAMS_ID, permitted_username, verified_profile
 from manual_publish_event import manual_event,verify_live_manual
 import manual_content
 
@@ -32,8 +33,8 @@ MEDIA_PREFIX="refs/heads/sarkaripe-exams-social-media/"
 TZ=ZoneInfo("Asia/Kolkata")
 
 def required_exams_user_id(value):
-    if not isinstance(value,str) or not re.fullmatch(r"[1-9][0-9]*",value):
-        raise RuntimeError("Set EXAMS_IG_USER_ID to the numeric Instagram Graph account ID for @sarkaripe.exams. Account discovery is disabled.")
+    if not isinstance(value,str) or value!=EXACT_EXAMS_ID:
+        raise RuntimeError("Set EXAMS_IG_USER_ID to the existing authorized Exams Graph account ID. Account discovery is disabled.")
     return value
 
 class ExamsIdentityError(RuntimeError):
@@ -53,8 +54,9 @@ class ExamsMeta(Meta):
             denial=re.match(r"^Instagram API HTTP (?:401|403)(?:;|$)|^Instagram API HTTP 400; Meta code (?:10|190|200)(?:/\d+)?;",str(exc))
             raise ExamsIdentityError("EXAMS_DIRECT_ACCOUNT_PERMISSION_DENIED" if denial else "EXAMS_DIRECT_ACCOUNT_UNAVAILABLE") from None
         name=result.get("username")
-        if str(result.get("id",""))!=user or not isinstance(name,str) or name.lower()!=ACCOUNT:
+        if str(result.get("id",""))!=user or not permitted_username(user,name):
             raise ExamsIdentityError("EXAMS_ACCOUNT_IDENTITY_MISMATCH")
+        self.verified_username=name.lower()
         return user
 
 def configured_exams_user_id():
@@ -62,7 +64,7 @@ def configured_exams_user_id():
         return required_exams_user_id(os.environ.get("EXAMS_IG_USER_ID",""))
     except RuntimeError:
         # Do not reveal the configured value, including malformed input.
-        print("EXAMS_CONFIG_ID_MISSING_OR_INVALID: set numeric EXAMS_IG_USER_ID for @sarkaripe.exams; discovery disabled.")
+        print("EXAMS_CONFIG_ID_MISSING_OR_INVALID: set the exact authorized EXAMS_IG_USER_ID; discovery disabled.")
         raise
 
 def meta():
@@ -77,10 +79,10 @@ def meta():
         print("EXAMS_CONFIG_TOKEN_OR_API_VERSION_INVALID: inspect the selected token and API version securely.")
         raise RuntimeError("Exams configuration invalid.") from None
 
-def verify_account(api,expected=None):
+def verify_account(api,expected=None,expected_username=None):
     try:
         user=api.verify()
-        if expected is not None and user!=expected:
+        if (expected is not None and user!=expected) or (expected_username is not None and api.verified_username!=expected_username):
             raise ExamsIdentityError("EXAMS_ACCOUNT_IDENTITY_MISMATCH")
     except ExamsIdentityError as exc:
         print(exc.category+": direct Exams identity check failed; inspect the configured asset and authorization.")
@@ -98,6 +100,7 @@ def slot_for(now,cron):
     if cron not in CRONS: raise RuntimeError("Unknown Exams cron.")
     hour=CRONS[cron]
     target=now.replace(hour=hour,minute=0,second=0,microsecond=0)
+    if hour not in slots_for(target.date()):raise RuntimeError("Exams slot not approved on this date.")
     if not 0<=(now-target).total_seconds()<=90*60:
         raise RuntimeError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{hour:02d}00",hour
@@ -123,7 +126,7 @@ def authorize_owner(now):
     main_context("issue_comment")
     if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true" or os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
         raise RuntimeError("Exams publishing disabled or dedicated token not selected.")
-    _,slot,hour=event_mode(now,initial=False)
+    _,slot,hour=event_mode(now,initial=False,check_live=True)
     return slot,hour
 
 def authorize_manual(now,initial=False):
@@ -287,15 +290,24 @@ def verified_reel_permalink(api,user,media_id):
     url=parse.urlsplit(result.get("permalink",""))
     owner=result.get("owner",{}).get("id") if isinstance(result.get("owner",{}),dict) else None
     username=result.get("username")
-    owned=(str(owner)==user or isinstance(username,str) and username.lower()==ACCOUNT)
+    owned=(user==EXACT_EXAMS_ID and (str(owner)==user or permitted_username(user,username)))
     if owner is not None and str(owner)!=user:owned=False
-    if username is not None and (not isinstance(username,str) or username.lower()!=ACCOUNT):owned=False
+    if username is not None and not permitted_username(user,username):owned=False
     if (str(result.get("id",""))!=media_id or result.get("media_type")!="VIDEO" or result.get("media_product_type","REELS")!="REELS" or not owned or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com") or not re.fullmatch(r"/reel/[A-Za-z0-9_-]+/?",url.path) or url.query or url.fragment):
         raise RuntimeError("Exams Reel permalink/account could not be verified.")
     return parse.urlunsplit(url)
 
-def renderer_for(hour):
-    return {"carousel":render,"concept_reel":concept_plan,"mcq_reel":timed_plan}[SLOTS[hour]]
+def renderer_for(hour,day):
+    return {"carousel":render,"concept_carousel":manual_content.teaching,"formula_carousel":formula_carousel,
+            "mcq_carousel":mcq_carousel,"concept_reel":concept_plan,"mcq_reel":timed_plan}[format_for(hour,day)]
+
+def caption_for(questions,hour,day):
+    fmt=format_for(hour,day)
+    if fmt=="concept_carousel":return manual_content.manual_caption(questions,"concept")
+    if fmt=="formula_carousel":return caption(questions,hour,day,forced_mode="formula")
+    if fmt=="mcq_carousel":return caption(questions,hour,day,forced_mode="mcq")
+    if fmt=="carousel":return caption(questions,hour,day)
+    return reel_caption(questions,fmt)
 
 def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None):
     try: originals=choose(hour,date,used,prior_stems,history)
@@ -304,7 +316,7 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
         raise
     key=os.environ.get("EXAMS_GEMINI_API_KEY","")
     enabled=(not preview and os.environ.get("EXAMS_GEMINI_ENABLED","true")=="true")
-    renderer=renderer_for(hour)
+    renderer=renderer_for(hour,date)
     questions,images,mode,model,reviewer=prepare(originals,key,enabled,renderer,require)
     if any(not q.revision_of and q.fingerprint in set(prior_stems) for q in questions):
         if require: raise RuntimeError("Gemini duplicated a prior question.")
@@ -315,7 +327,7 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
         if any(q.revision_of for q in questions): mode="reviewed_revision"
         elif any(q.id.startswith("renew-") for q in questions): mode="validated_generator"
     print("Content source: "+mode,flush=True)
-    return questions,images,(caption(questions,hour,date) if SLOTS[hour]=="carousel" else reel_caption(questions,SLOTS[hour])),mode
+    return questions,images,caption_for(questions,hour,date),mode
 
 def build_manual(event,used,prior_stems=()):
     command=event.command
@@ -353,17 +365,20 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         if gate is not None and not gate(state.data,now):
             print("One-time Exams launch gate not yet eligible; no publication.");return
         api=meta(); user=verify_account(api)
+        username=api.verified_username
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
-        if event:
-            questions,images,cap,mode=build_manual(event,state.data["used_ids"],state.data["used_stems"])
-            kind=manual_content.KINDS[event.command]
-        else:
-            questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
-            kind=SLOTS[hour]
+        with verified_profile(user,username):
+            if event:
+                questions,images,cap,mode=build_manual(event,state.data["used_ids"],state.data["used_stems"])
+                kind=manual_content.KINDS[event.command]
+            else:
+                nominal_day=dt.date.fromisoformat(slot[:10])
+                questions,images,cap,mode=build(hour,nominal_day,state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
+                kind=slots_for(nominal_day)[hour]
         if kind!="carousel":
             folder=Path(reel_tmp.name)
             hashes=encode(images,folder)
-        verify_account(api,user)
+        verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
@@ -383,14 +398,14 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
             validate_public_images(urls);container=api.build(user,urls,cap)
         else:
             validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap)
-        verify_account(api,user)
+        verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
         entry.update(status="publishing",creation_id=container)
         intent_started=True
         state.save("Record Exams publish intent "+slot)
-        if manual and not same_authorization():raise RuntimeError("Manual authorization changed after intent.")
+        if (manual or trigger=="owner_recovery") and not same_authorization():raise RuntimeError("Owner authorization changed after intent.")
         mid=api.publish(user,container)
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)
@@ -412,13 +427,13 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("mode",choices=["preview","verify-account","verify-gemini","publish","manual"])
-    ap.add_argument("--slot",type=int,choices=list(SLOTS),default=6)
+    ap.add_argument("--slot",type=int,choices=list(NEW_SLOTS),default=6)
     ap.add_argument("--output",type=Path,default=Path("exams-preview"))
     args=ap.parse_args()
     if args.mode=="verify-account":
         main_context("workflow_dispatch")
         api=meta(); user=verify_account(api)
-        print("EXAMS_ACCOUNT_VERIFIED: exact @sarkaripe.exams; no media created.")
+        print("EXAMS_ACCOUNT_VERIFIED: exact authorized Exams profile; no media created.")
     elif args.mode in ("preview","verify-gemini"):
         require=args.mode=="verify-gemini"
         if require:
@@ -430,8 +445,9 @@ def main():
                 if "[exams-gemini-check]" not in payload.get("head_commit",{}).get("message",""):
                     raise RuntimeError("Gemini verification push marker missing.")
                 current_main(ROOT)
-        q,images,cap,mode=build(args.slot,dt.datetime.now(TZ).date(),[],require=require,preview=not require)
-        if SLOTS[args.slot]=="carousel":write_media(images,args.output)
+        preview_day=max(dt.datetime.now(TZ).date(),SCHEDULE_CUTOVER)
+        q,images,cap,mode=build(args.slot,preview_day,[],require=require,preview=not require)
+        if slots_for(preview_day)[args.slot]=="carousel":write_media(images,args.output)
         else:encode(images,args.output)
         (args.output/"caption.txt").write_text(cap)
         print("Exams preview only; no Instagram access or state changes.")

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m05-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "terminating-decimals",
+    "objective": "Convert a proper fraction with a power-of-two denominator into its exact terminating decimal",
+    "difficulty": "easy",
+    "text": "Which decimal equals 7/16 exactly?",
+    "options": [
+      "0.4167",
+      "0.4375",
+      "0.475",
+      "0.716"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Multiplying 0.4167 by 16 gives 6.6672, not 7.",
+      "Dividing 7 by 16 gives 0.4375. Check: 0.4375×16=7.",
+      "Multiplying 0.475 by 16 gives 7.6, not 7.",
+      "Writing the numerator and denominator together after the decimal point does not perform division."
+    ],
+    "rationale": "A. Incorrect. Multiplying 0.4167 by 16 gives 6.6672, not 7.\n\nB. Correct. Dividing 7 by 16 gives 0.4375. Check: 0.4375×16=7.\n\nC. Incorrect. Multiplying 0.475 by 16 gives 7.6, not 7.\n\nD. Incorrect. Writing the numerator and denominator together after the decimal point does not perform division.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Find the least integer strictly greater than a negative nonintegral number",
+    "difficulty": "easy",
+    "text": "What is the least integer strictly greater than −11/4?",
+    "options": [
+      "−4",
+      "−3",
+      "−1",
+      "−2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "−4 is less than −2.75, so it does not satisfy the condition.",
+      "−3 is also less than −2.75.",
+      "−1 is greater than −2.75, but −2 is a smaller integer that also satisfies the condition.",
+      "−11/4=−2.75. The integers greater than this begin at −2 and continue with −1, 0 and so on. The least is −2."
+    ],
+    "rationale": "A. Incorrect. −4 is less than −2.75, so it does not satisfy the condition.\n\nB. Incorrect. −3 is also less than −2.75.\n\nC. Incorrect. −1 is greater than −2.75, but −2 is a smaller integer that also satisfies the condition.\n\nD. Correct. −11/4=−2.75. The integers greater than this begin at −2 and continue with −1, 0 and so on. The least is −2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Distinguish total distance travelled from net displacement after reversing direction",
+    "difficulty": "easy",
+    "text": "A vehicle travels 8 km north along a straight road and then turns back and goes 5 km south. What is the total distance it has travelled?",
+    "options": [
+      "13 km",
+      "3 km",
+      "8 km",
+      "5 km"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Distance records the full length of each leg, regardless of direction, so 8+5=13 km.",
+      "3 km is its net distance north of the starting point, not total travel distance.",
+      "8 km counts only the outward journey.",
+      "5 km counts only the return journey."
+    ],
+    "rationale": "A. Correct. Distance records the full length of each leg, regardless of direction, so 8+5=13 km.\n\nB. Incorrect. 3 km is its net distance north of the starting point, not total travel distance.\n\nC. Incorrect. 8 km counts only the outward journey.\n\nD. Incorrect. 5 km counts only the return journey.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "polynomial-terms",
+    "objective": "Evaluate a quadratic expression at a negative value with the correct signs and order",
+    "difficulty": "easy",
+    "text": "If x=−2, what is the value of x²+3x−1?",
+    "options": [
+      "9",
+      "−11",
+      "−3",
+      "1"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "9 treats 3x as positive 6. Since x is −2, that term is −6.",
+      "−11 treats x² as −4. The square of −2 is positive 4.",
+      "Substitute x=−2: (−2)²+3(−2)−1=4−6−1=−3.",
+      "1 does not follow from the substituted terms; the correct calculation is 4−6−1."
+    ],
+    "rationale": "A. Incorrect. 9 treats 3x as positive 6. Since x is −2, that term is −6.\n\nB. Incorrect. −11 treats x² as −4. The square of −2 is positive 4.\n\nC. Correct. Substitute x=−2: (−2)²+3(−2)−1=4−6−1=−3.\n\nD. Incorrect. 1 does not follow from the substituted terms; the correct calculation is 4−6−1.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q05",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Calculate the slope from two plotted points on a straight line",
+    "difficulty": "easy",
+    "text": "A straight line passes through (2,1) and (6,9). What is its slope?",
+    "options": [
+      "2",
+      "1/2",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The slope is the vertical change divided by horizontal change: (9−1)/(6−2)=8/4=2.",
+      "1/2 reverses the numerator and denominator, giving horizontal change divided by vertical change.",
+      "4 is the horizontal change alone, not the slope.",
+      "8 is the vertical change alone, not the slope."
+    ],
+    "rationale": "A. Correct. The slope is the vertical change divided by horizontal change: (9−1)/(6−2)=8/4=2.\n\nB. Incorrect. 1/2 reverses the numerator and denominator, giving horizontal change divided by vertical change.\n\nC. Incorrect. 4 is the horizontal change alone, not the slope.\n\nD. Incorrect. 8 is the vertical change alone, not the slope.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q06",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Classify a triangle using the converse of the Pythagorean comparison for its longest side",
+    "difficulty": "easy",
+    "text": "A triangle has sides 5 cm, 6 cm and 8 cm. Which description is correct?",
+    "options": [
+      "Acute-angled",
+      "Obtuse-angled",
+      "Right-angled",
+      "The sides cannot form a triangle"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "For an acute triangle the square of the longest side is less than the sum of the other two squared sides; here 64 is greater than 61.",
+      "The sides satisfy the triangle inequality because 5+6>8. The longest side has square 64, greater than 5²+6²=61; its opposite angle is obtuse.",
+      "A right triangle would have 8²=5²+6², but 64 does not equal 61.",
+      "The two shorter sides sum to 11 cm, greater than 8 cm, so a valid triangle exists."
+    ],
+    "rationale": "A. Incorrect. For an acute triangle the square of the longest side is less than the sum of the other two squared sides; here 64 is greater than 61.\n\nB. Correct. The sides satisfy the triangle inequality because 5+6>8. The longest side has square 64, greater than 5²+6²=61; its opposite angle is obtuse.\n\nC. Incorrect. A right triangle would have 8²=5²+6², but 64 does not equal 61.\n\nD. Incorrect. The two shorter sides sum to 11 cm, greater than 8 cm, so a valid triangle exists.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q07",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Determine common-tangent existence for nested concentric circles of unequal radii",
+    "difficulty": "easy",
+    "text": "Two circles have the same centre, with radii 4 cm and 7 cm. How many straight lines are tangent to both circles?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "0"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A tangent's perpendicular distance from the centre equals its circle's radius. One line cannot have distances both 4 cm and 7 cm from the same centre.",
+      "Two common tangents may exist for certain circles with different centres, but these unequal concentric circles admit none.",
+      "Four common tangents are possible for sufficiently separated circles, not for nested concentric circles.",
+      "Any tangent to the smaller circle is 4 cm from their shared centre, and any tangent to the larger is 7 cm away. A line cannot be both, so there are no common tangents."
+    ],
+    "rationale": "A. Incorrect. A tangent's perpendicular distance from the centre equals its circle's radius. One line cannot have distances both 4 cm and 7 cm from the same centre.\n\nB. Incorrect. Two common tangents may exist for certain circles with different centres, but these unequal concentric circles admit none.\n\nC. Incorrect. Four common tangents are possible for sufficiently separated circles, not for nested concentric circles.\n\nD. Correct. Any tangent to the smaller circle is 4 cm from their shared centre, and any tangent to the larger is 7 cm away. A line cannot be both, so there are no common tangents.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q08",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Recognise why tangent is undefined at a right angle",
+    "difficulty": "easy",
+    "text": "Which statement correctly describes tan 90°?",
+    "options": [
+      "It equals 0.",
+      "It equals 1.",
+      "It is undefined.",
+      "It equals √3."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Zero would require sin 90° to be zero. It is 1.",
+      "tan 45° equals 1, not tan 90°.",
+      "tan θ=sin θ/cos θ. At 90°, sine is 1 and cosine is 0, so the quotient is undefined because division by zero is not allowed.",
+      "tan 60° equals √3, but tangent has no defined value at 90°."
+    ],
+    "rationale": "A. Incorrect. Zero would require sin 90° to be zero. It is 1.\n\nB. Incorrect. tan 45° equals 1, not tan 90°.\n\nC. Correct. tan θ=sin θ/cos θ. At 90°, sine is 1 and cosine is 0, so the quotient is undefined because division by zero is not allowed.\n\nD. Incorrect. tan 60° equals √3, but tangent has no defined value at 90°.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q09",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Count categories meeting an inclusive numerical threshold in a bar chart",
+    "difficulty": "easy",
+    "text": "A bar chart shows the attendance at six sessions: 29, 32, 35, 36, 31 and 42. How many sessions had attendance of at least 32?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Three counts are strictly greater than 32, but the question also includes attendance equal to 32.",
+      "The counts 32, 35, 36 and 42 are all at least 32, giving four sessions.",
+      "Five would include a count below the threshold, such as 31.",
+      "Only counting the two largest values misses the other sessions meeting the threshold."
+    ],
+    "rationale": "A. Incorrect. Three counts are strictly greater than 32, but the question also includes attendance equal to 32.\n\nB. Correct. The counts 32, 35, 36 and 42 are all at least 32, giving four sessions.\n\nC. Incorrect. Five would include a count below the threshold, such as 31.\n\nD. Incorrect. Only counting the two largest values misses the other sessions meeting the threshold.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q10",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Use perpendicular height rather than slant side to find parallelogram area",
+    "difficulty": "easy",
+    "text": "A parallelogram has a base of 14 cm, a perpendicular height of 9 cm and an adjacent slant side of 11 cm. Find its area.",
+    "options": [
+      "126 cm²",
+      "154 cm²",
+      "63 cm²",
+      "50 cm²"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A parallelogram has area base×perpendicular height=14×9=126 cm².",
+      "154 cm² uses 14×11, incorrectly treating the slant side as the perpendicular height.",
+      "63 cm² uses one half of 14×9, the triangle formula rather than the parallelogram formula.",
+      "50 cm is the perimeter 2(14+11), not an area of 50 square centimetres."
+    ],
+    "rationale": "A. Correct. A parallelogram has area base×perpendicular height=14×9=126 cm².\n\nB. Incorrect. 154 cm² uses 14×11, incorrectly treating the slant side as the perpendicular height.\n\nC. Incorrect. 63 cm² uses one half of 14×9, the triangle formula rather than the parallelogram formula.\n\nD. Incorrect. 50 cm is the perimeter 2(14+11), not an area of 50 square centimetres.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Calculate total simple interest on an outstanding principal reduced partway through a year",
+    "difficulty": "medium",
+    "text": "A loan of ₹12,000 carries simple interest at 12% per year, calculated on the principal outstanding. After four months the borrower repays ₹3,000 of principal only. No further principal changes occur. How much total interest accrues over the full twelve months?",
+    "options": [
+      "₹1,440",
+      "₹1,080",
+      "₹1,200",
+      "₹1,320"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "₹1,440 charges interest on ₹12,000 for the whole year and ignores the principal repayment.",
+      "₹1,080 charges interest on ₹9,000 for the whole year, including the first four months before repayment.",
+      "First four months: 12000×0.12×4/12=480. Next eight months on ₹9,000: 9000×0.12×8/12=720. Total ₹1,200.",
+      "₹1,320 would result from keeping ₹12,000 outstanding for eight months and ₹9,000 for four months. The actual durations are the reverse."
+    ],
+    "rationale": "A. Incorrect. ₹1,440 charges interest on ₹12,000 for the whole year and ignores the principal repayment.\n\nB. Incorrect. ₹1,080 charges interest on ₹9,000 for the whole year, including the first four months before repayment.\n\nC. Correct. First four months: 12000×0.12×4/12=480. Next eight months on ₹9,000: 9000×0.12×8/12=720. Total ₹1,200.\n\nD. Incorrect. ₹1,320 would result from keeping ₹12,000 outstanding for eight months and ₹9,000 for four months. The actual durations are the reverse.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Eliminate unknown train length by comparing complete crossing times for two structures",
+    "difficulty": "medium",
+    "text": "A train travels at the same constant speed past two bridges. It takes 24 seconds to completely cross a 150 m bridge and 34 seconds to completely cross a 270 m bridge. Find its speed.",
+    "options": [
+      "5 m/s",
+      "6 m/s",
+      "24 m/s",
+      "12 m/s"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "5 m/s divides the difference in bridge lengths by the first crossing time, rather than by the difference between crossing times.",
+      "6 m/s incorrectly halves the speed; the additional 120 m is covered in 10 additional seconds.",
+      "24 is the duration in seconds of the first crossing, not a speed.",
+      "In either crossing, travel distance equals train length plus bridge length. Subtracting the two distances eliminates train length, leaving 270−150=120 m in 34−24=10 s. Speed=12 m/s."
+    ],
+    "rationale": "A. Incorrect. 5 m/s divides the difference in bridge lengths by the first crossing time, rather than by the difference between crossing times.\n\nB. Incorrect. 6 m/s incorrectly halves the speed; the additional 120 m is covered in 10 additional seconds.\n\nC. Incorrect. 24 is the duration in seconds of the first crossing, not a speed.\n\nD. Correct. In either crossing, travel distance equals train length plus bridge length. Subtracting the two distances eliminates train length, leaving 270−150=120 m in 34−24=10 s. Speed=12 m/s.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q13",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-segments",
+    "objective": "Find minor circular segment area by subtracting the central triangle from a quarter-circle sector",
+    "difficulty": "medium",
+    "text": "A chord joins two points on a circle of radius 10 cm so that the smaller angle between their radii is 90°. What is the area between that chord and its smaller arc?",
+    "options": [
+      "25π cm²",
+      "(25π−50) cm²",
+      "(50π−50) cm²",
+      "(25π−100) cm²"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "25π cm² is the area of the whole quarter-circle sector, including the triangle formed by the radii and chord.",
+      "The sector is one quarter of π×10², or 25π cm². The triangle has perpendicular sides 10 cm and 10 cm, so its area is 50 cm². Subtracting gives (25π−50) cm².",
+      "50π treats the 90° sector as a semicircle rather than a quarter-circle.",
+      "100 cm² is 10×10, but the triangle takes only half that area, so the subtracted area should be 50 cm²."
+    ],
+    "rationale": "A. Incorrect. 25π cm² is the area of the whole quarter-circle sector, including the triangle formed by the radii and chord.\n\nB. Correct. The sector is one quarter of π×10², or 25π cm². The triangle has perpendicular sides 10 cm and 10 cm, so its area is 50 cm². Subtracting gives (25π−50) cm².\n\nC. Incorrect. 50π treats the 90° sector as a semicircle rather than a quarter-circle.\n\nD. Incorrect. 100 cm² is 10×10, but the triangle takes only half that area, so the subtracted area should be 50 cm².",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q14",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Identify nonintersecting linear graphs by eliminating variables to reveal inconsistent constants",
+    "difficulty": "medium",
+    "text": "How many points satisfy both 2(x−1)+3y=4 and 4x+6y=13?",
+    "options": [
+      "None",
+      "Exactly one",
+      "Exactly two",
+      "Infinitely many"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The first equation simplifies to 2x+3y=6. Doubling gives 4x+6y=12, but the second requires 4x+6y=13. No point can satisfy both.",
+      "A unique intersection would require different slopes. These equations have proportional x and y coefficients but different effective constants.",
+      "Two distinct points cannot lie on both different straight lines; two shared points would make them the same line.",
+      "Infinitely many solutions occur when both equations describe the same line. Here their doubled constants differ, so the lines are distinct and parallel."
+    ],
+    "rationale": "A. Correct. The first equation simplifies to 2x+3y=6. Doubling gives 4x+6y=12, but the second requires 4x+6y=13. No point can satisfy both.\n\nB. Incorrect. A unique intersection would require different slopes. These equations have proportional x and y coefficients but different effective constants.\n\nC. Incorrect. Two distinct points cannot lie on both different straight lines; two shared points would make them the same line.\n\nD. Incorrect. Infinitely many solutions occur when both equations describe the same line. Here their doubled constants differ, so the lines are distinct and parallel.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q15",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "histograms",
+    "objective": "Infer a second frequency density from equal bar areas despite unequal class widths",
+    "difficulty": "medium",
+    "text": "In a histogram, the 0 to under 10 class has frequency density 6. The 10 to under 30 class contains exactly the same number of observations. What is the frequency density of the second class?",
+    "options": [
+      "12",
+      "6",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "12 incorrectly increases density when the same frequency is spread over a class twice as wide.",
+      "Using density 6 in a width-20 class would represent 120 observations, twice the first class's 60.",
+      "The first class represents 10×6=60 observations. The second class has width 20 and also represents 60 observations, so density=60/20=3.",
+      "Density 2 over width 20 would represent 40 observations, not 60."
+    ],
+    "rationale": "A. Incorrect. 12 incorrectly increases density when the same frequency is spread over a class twice as wide.\n\nB. Incorrect. Using density 6 in a width-20 class would represent 120 observations, twice the first class's 60.\n\nC. Correct. The first class represents 10×6=60 observations. The second class has width 20 and also represents 60 observations, so density=60/20=3.\n\nD. Incorrect. Density 2 over width 20 would represent 40 observations, not 60.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q16",
+    "chapterId": "quant-trigonometry",
+    "topicId": "angle-measurement",
+    "objective": "Combine rotations in opposite directions after converting radians and degrees to common units",
+    "difficulty": "medium",
+    "text": "A pointer turns clockwise through π/3 radians, then turns anticlockwise through 45°. What is its net rotation from its starting position?",
+    "options": [
+      "15° anticlockwise",
+      "105° clockwise",
+      "60° clockwise",
+      "15° clockwise"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The clockwise turn is larger than the anticlockwise turn, so the net direction is clockwise, not anticlockwise.",
+      "105° adds the magnitudes, but rotations in opposite directions must be subtracted.",
+      "60° is the initial clockwise turn, without the later reverse turn.",
+      "Since π radians equals 180°, π/3 radians equals 60°. The net rotation is 60°−45°=15° clockwise."
+    ],
+    "rationale": "A. Incorrect. The clockwise turn is larger than the anticlockwise turn, so the net direction is clockwise, not anticlockwise.\n\nB. Incorrect. 105° adds the magnitudes, but rotations in opposite directions must be subtracted.\n\nC. Incorrect. 60° is the initial clockwise turn, without the later reverse turn.\n\nD. Correct. Since π radians equals 180°, π/3 radians equals 60°. The net rotation is 60°−45°=15° clockwise.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q17",
+    "chapterId": "quant-number-system",
+    "topicId": "square-roots",
+    "objective": "Count integers with whole-number square roots inside a specified inclusive interval",
+    "difficulty": "medium",
+    "text": "How many integers from 30 through 120 inclusive have whole-number square roots?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Four omits one of the five perfect squares between the limits.",
+      "The qualifying squares are 6²=36, 7²=49, 8²=64, 9²=81, and 10²=100. The neighbouring squares 25 and 121 are outside the interval. There are five.",
+      "Six would include either 25 or 121, both of which lie outside the specified interval.",
+      "There are only five consecutive square numbers between the limits, not seven."
+    ],
+    "rationale": "A. Incorrect. Four omits one of the five perfect squares between the limits.\n\nB. Correct. The qualifying squares are 6²=36, 7²=49, 8²=64, 9²=81, and 10²=100. The neighbouring squares 25 and 121 are outside the interval. There are five.\n\nC. Incorrect. Six would include either 25 or 121, both of which lie outside the specified interval.\n\nD. Incorrect. There are only five consecutive square numbers between the limits, not seven.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Recalculate profit percentage after a cost reduction while selling price remains fixed",
+    "difficulty": "medium",
+    "text": "A trader sells a product at 5% profit on its original cost. Later the supplier reduces the cost by 12.5%, but the trader keeps the same selling price. What is the new profit percentage on the reduced cost?",
+    "options": [
+      "20%",
+      "17.5%",
+      "5%",
+      "22.5%"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Take the original cost as 100. Selling price is 105, new cost is 87.5, and new profit is 17.5. Profit percentage on new cost=17.5/87.5×100=20%.",
+      "17.5 is the profit amount when original cost is 100. It is not the percentage of the reduced cost 87.5.",
+      "5% was the old profit percentage. Reducing cost while keeping selling price fixed increases that percentage.",
+      "22.5% does not use the new cost as the denominator; the correct ratio is 17.5/87.5."
+    ],
+    "rationale": "A. Correct. Take the original cost as 100. Selling price is 105, new cost is 87.5, and new profit is 17.5. Profit percentage on new cost=17.5/87.5×100=20%.\n\nB. Incorrect. 17.5 is the profit amount when original cost is 100. It is not the percentage of the reduced cost 87.5.\n\nC. Incorrect. 5% was the old profit percentage. Reducing cost while keeping selling price fixed increases that percentage.\n\nD. Incorrect. 22.5% does not use the new cost as the denominator; the correct ratio is 17.5/87.5.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q19",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Recover tangent length to one of two concentric circles using a known tangent to the other",
+    "difficulty": "medium",
+    "text": "Two concentric circles have radii 9 cm and 12 cm. A point P lies outside both circles. A tangent from P to the smaller circle is 12 cm long. Find the length of a tangent from P to the larger circle.",
+    "options": [
+      "3 cm",
+      "12 cm",
+      "15 cm",
+      "9 cm"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "3 cm is the difference of the radii; tangent lengths do not differ by the radii' difference.",
+      "12 cm is the tangent length to the smaller circle, not the larger one.",
+      "15 cm is the distance from P to the common centre, not the new tangent length.",
+      "The smaller radius is perpendicular to its tangent, so centre-to-P squared equals 9²+12²=225. The larger tangent has squared length 225−12²=81, hence length 9 cm."
+    ],
+    "rationale": "A. Incorrect. 3 cm is the difference of the radii; tangent lengths do not differ by the radii' difference.\n\nB. Incorrect. 12 cm is the tangent length to the smaller circle, not the larger one.\n\nC. Incorrect. 15 cm is the distance from P to the common centre, not the new tangent length.\n\nD. Correct. The smaller radius is perpendicular to its tangent, so centre-to-P squared equals 9²+12²=225. The larger tangent has squared length 225−12²=81, hence length 9 cm.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q20",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Recalculate a category's pie-sector angle after erroneous duplicate records are removed from both category and total",
+    "difficulty": "medium",
+    "text": "A pie chart represents 150 catalogue entries. The science category occupies a 144° sector. Later, 30 entries in that category are found to be duplicates and are removed completely. All other categories stay unchanged. What should the corrected science-sector angle be?",
+    "options": [
+      "108°",
+      "72°",
+      "90°",
+      "144°"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "108° does not use the corrected category fraction of 30 out of 120.",
+      "72° divides the corrected science count of 30 by the original total 150. The total also decreases.",
+      "Original science count=150×144/360=60. Removing 30 gives science count 30 and total count 120. The new sector is 30/120×360°=90°.",
+      "144° is the old angle; the science category and the chart total have changed by different proportions."
+    ],
+    "rationale": "A. Incorrect. 108° does not use the corrected category fraction of 30 out of 120.\n\nB. Incorrect. 72° divides the corrected science count of 30 by the original total 150. The total also decreases.\n\nC. Correct. Original science count=150×144/360=60. Removing 30 gives science count 30 and total count 120. The new sector is 30/120×360°=90°.\n\nD. Incorrect. 144° is the old angle; the science category and the chart total have changed by different proportions.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q21",
+    "chapterId": "quant-number-system",
+    "topicId": "constrained-divisors",
+    "objective": "Count perfect-square divisors satisfying an additional divisibility constraint",
+    "difficulty": "difficult",
+    "text": "Let N = 2⁷ × 3⁶ × 5³. How many positive divisors of N are both perfect squares and multiples of 12?",
+    "options": [
+      "18",
+      "24",
+      "9",
+      "36"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A square needs even prime exponents, while being a multiple of 12=2²×3 requires at least two factors of 2 and at least one of 3. Thus the exponent of 2 can be 2,4,6 (3 choices), the exponent of 3 can be 2,4,6 (3 choices), and the exponent of 5 can be 0,2 (2 choices). The count is 3×3×2=18.",
+      "24 arises from permitting exponent 0 of 2; those divisors would not be multiples of 12.",
+      "9 counts valid combinations of 2 and 3 but forgets the independent two choices for exponent of 5.",
+      "36 arises from allowing all exponents 1 through 6 for 3; odd exponents would not yield perfect squares."
+    ],
+    "rationale": "A. Correct. A square needs even prime exponents, while being a multiple of 12=2²×3 requires at least two factors of 2 and at least one of 3. Thus the exponent of 2 can be 2,4,6 (3 choices), the exponent of 3 can be 2,4,6 (3 choices), and the exponent of 5 can be 0,2 (2 choices). The count is 3×3×2=18.\n\nB. Incorrect. 24 arises from permitting exponent 0 of 2; those divisors would not be multiples of 12.\n\nC. Incorrect. 9 counts valid combinations of 2 and 3 but forgets the independent two choices for exponent of 5.\n\nD. Incorrect. 36 arises from allowing all exponents 1 through 6 for 3; odd exponents would not yield perfect squares.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q22",
+    "chapterId": "quant-algebra",
+    "topicId": "elementary-surds",
+    "objective": "Solve a radical equation by isolating and squaring radicals while respecting nonnegative domains",
+    "difficulty": "difficult",
+    "text": "A nonnegative real number x satisfies √(x+9)−√x=1. Find x.",
+    "options": [
+      "4",
+      "16",
+      "25",
+      "64"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "For x=4, the left side is √13−2, which is not 1.",
+      "Rearrange to √(x+9)=√x+1. Squaring gives x+9=x+2√x+1, so √x=4 and x=16. Check: √25−√16=5−4=1.",
+      "For x=25, the left side is √34−5, which is not 1.",
+      "For x=64, the left side is √73−8, which is not 1."
+    ],
+    "rationale": "A. Incorrect. For x=4, the left side is √13−2, which is not 1.\n\nB. Correct. Rearrange to √(x+9)=√x+1. Squaring gives x+9=x+2√x+1, so √x=4 and x=16. Check: √25−√16=5−4=1.\n\nC. Incorrect. For x=25, the left side is √34−5, which is not 1.\n\nD. Incorrect. For x=64, the left side is √73−8, which is not 1.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q23",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Determine water height in a stepped vessel by allocating added volume to lower and upper cross-sections",
+    "difficulty": "difficult",
+    "text": "An upright watertight tank has a horizontal internal cross-section of 40 cm by 30 cm from its bottom to a height of 10 cm. Above that height the cross-section immediately widens to 60 cm by 40 cm and remains constant. Water initially stands 8 cm above the bottom. If 7,200 cm³ of water is added without overflow, what is the final water height from the bottom?",
+    "options": [
+      "14 cm",
+      "16 cm",
+      "12 cm",
+      "11 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "14 cm treats the entire added volume as filling the narrow lower portion at the same cross-sectional area, even after the water passes 10 cm.",
+      "16 cm overstates the height increase; once above the step, every centimetre requires 2,400 cm³ rather than 1,200 cm³.",
+      "The first 2 cm rise needs 40×30×2=2,400 cm³, reaching 10 cm. Volume remaining is 4,800 cm³. In the wider upper part the rise is 4,800/(60×40)=2 cm, so final height=12 cm.",
+      "11 cm gives only a 1 cm rise in the upper section, using 2,400 of the 4,800 cm³ remaining after filling the lower part."
+    ],
+    "rationale": "A. Incorrect. 14 cm treats the entire added volume as filling the narrow lower portion at the same cross-sectional area, even after the water passes 10 cm.\n\nB. Incorrect. 16 cm overstates the height increase; once above the step, every centimetre requires 2,400 cm³ rather than 1,200 cm³.\n\nC. Correct. The first 2 cm rise needs 40×30×2=2,400 cm³, reaching 10 cm. Volume remaining is 4,800 cm³. In the wider upper part the rise is 4,800/(60×40)=2 cm, so final height=12 cm.\n\nD. Incorrect. 11 cm gives only a 1 cm rise in the upper section, using 2,400 of the 4,800 cm³ remaining after filling the lower part.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q24",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-centres",
+    "objective": "Combine centroid distance from a base with the area of the triangle formed by the three side midpoints",
+    "difficulty": "difficult",
+    "text": "In triangle ABC, the medians meet at centroid G. Points D, E and F are the midpoints of BC, CA and AB respectively. The area of triangle AGC is 40 cm². What is the area of triangle DEF?",
+    "options": [
+      "20 cm²",
+      "40 cm²",
+      "60 cm²",
+      "30 cm²"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "20 cm² treats the required midpoint triangle as half of AGC, without relating either to the area of ABC.",
+      "40 cm² is the given area AGC, but DEF occupies a different fraction of the full triangle.",
+      "60 cm² is half of ABC's area. The triangle joining all three side midpoints has one quarter of the full area, not one half.",
+      "On the median from B to AC, G is one third of the way from the midpoint E toward B. Therefore its perpendicular height above AC is one third of B's, so AGC has one third of ABC's area, making ABC=120 cm². The three midpoints form a similar triangle of half the original side lengths, so DEF has 120/4=30 cm²."
+    ],
+    "rationale": "A. Incorrect. 20 cm² treats the required midpoint triangle as half of AGC, without relating either to the area of ABC.\n\nB. Incorrect. 40 cm² is the given area AGC, but DEF occupies a different fraction of the full triangle.\n\nC. Incorrect. 60 cm² is half of ABC's area. The triangle joining all three side midpoints has one quarter of the full area, not one half.\n\nD. Correct. On the median from B to AC, G is one third of the way from the midpoint E toward B. Therefore its perpendicular height above AC is one third of B's, so AGC has one third of ABC's area, making ABC=120 cm². The three midpoints form a similar triangle of half the original side lengths, so DEF has 120/4=30 cm².",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-q25",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Infer a missing subgroup return rate by weighting known rates using pie-chart sector shares and an overall rate",
+    "difficulty": "difficult",
+    "text": "A pie chart of all library loans has sectors for fiction 144°, science 108° and history 108°. On-time return rates for fiction and science are 80% and 60% respectively. Across all loans, 71% are returned on time. What is the on-time return rate for history loans?",
+    "options": [
+      "70%",
+      "50%",
+      "60%",
+      "90%"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The sector shares are 40%, 30% and 30%. Fiction and science contribute 0.4×0.8+0.3×0.6=0.50 of all loans as on-time returns. History must contribute 0.71−0.50=0.21 of all loans; dividing by its 0.30 share gives 0.70 or 70%.",
+      "At 50% history return rate, the total would be 50%+0.3×50%=65%, below 71%.",
+      "At 60%, the overall rate would be 50%+0.3×60%=68%, below 71%.",
+      "At 90%, the overall rate would be 50%+0.3×90%=77%, above 71%."
+    ],
+    "rationale": "A. Correct. The sector shares are 40%, 30% and 30%. Fiction and science contribute 0.4×0.8+0.3×0.6=0.50 of all loans as on-time returns. History must contribute 0.71−0.50=0.21 of all loans; dividing by its 0.30 share gives 0.70 or 70%.\n\nB. Incorrect. At 50% history return rate, the total would be 50%+0.3×50%=65%, below 71%.\n\nC. Incorrect. At 60%, the overall rate would be 50%+0.3×60%=68%, below 71%.\n\nD. Incorrect. At 90%, the overall rate would be 50%+0.3×90%=77%, above 71%.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original numerical scenario and independently reviewed solution."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  }
+]

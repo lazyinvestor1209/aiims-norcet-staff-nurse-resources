@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m06-g01",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Associate Civil Disobedience launch with breach of salt monopoly",
+    "difficulty": "easy",
+    "text": "What colonial restriction did Gandhi publicly challenge by making salt at Dandi in 1930?",
+    "options": [
+      "A ban on newspapers in Indian languages",
+      "A prohibition on Indian cotton farming",
+      "A law imposing an education tax",
+      "British control and taxation of salt"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The vernacular press restriction was a separate 19th-century measure, not the Dandi action.\n\nB. Incorrect. Gandhi supported Indian cotton production, but the march did not target a ban on cotton farming.\n\nC. Incorrect. The event challenged rules on a basic food item, not a school tax.\n\nD. Correct. Making salt at Dandi deliberately broke the colonial salt law; the protest launched the Civil Disobedience Movement.",
+    "optionRationales": [
+      "The vernacular press restriction was a separate 19th-century measure, not the Dandi action.",
+      "Gandhi supported Indian cotton production, but the march did not target a ban on cotton farming.",
+      "The event challenged rules on a basic food item, not a school tax.",
+      "Making salt at Dandi deliberately broke the colonial salt law; the protest launched the Civil Disobedience Movement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Nationalism in India p39 https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=11. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g02",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Identify Vijayanagara imperial capital in Hampi ruins",
+    "difficulty": "easy",
+    "text": "The ruins at Hampi principally represent the capital of which empire?",
+    "options": [
+      "Vijayanagara",
+      "Maurya",
+      "Kushan",
+      "Pala"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Hampi preserves the capital city of the Vijayanagara Empire, including palace, temple, market and water-system remains.\n\nB. Incorrect. The Mauryan capital was Pataliputra, not Hampi.\n\nC. Incorrect. The Kushans ruled large northern areas; Hampi is associated with a later southern empire.\n\nD. Incorrect. The Palas were a dynasty of eastern India, not the empire whose capital was at Hampi.",
+    "optionRationales": [
+      "Hampi preserves the capital city of the Vijayanagara Empire, including palace, temple, market and water-system remains.",
+      "The Mauryan capital was Pataliputra, not Hampi.",
+      "The Kushans ruled large northern areas; Hampi is associated with a later southern empire.",
+      "The Palas were a dynasty of eastern India, not the empire whose capital was at Hampi."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Group of Monuments at Hampi https://whc.unesco.org/en/list/241. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g03",
+    "chapterId": "ga-polity",
+    "topicId": "rights",
+    "objective": "Recognise direct constitutional remedy for fundamental rights",
+    "difficulty": "easy",
+    "text": "Which Article of the Indian Constitution guarantees the right to approach the Supreme Court for enforcing fundamental rights?",
+    "options": [
+      "Article 40",
+      "Article 51A",
+      "Article 32",
+      "Article 280"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Article 40 concerns village panchayats as a directive principle.\n\nB. Incorrect. Article 51A lists fundamental duties of citizens.\n\nC. Correct. Article 32 guarantees access to the Supreme Court to enforce the rights in Part III.\n\nD. Incorrect. Article 280 concerns the Finance Commission.",
+    "optionRationales": [
+      "Article 40 concerns village panchayats as a directive principle.",
+      "Article 51A lists fundamental duties of citizens.",
+      "Article 32 guarantees access to the Supreme Court to enforce the rights in Part III.",
+      "Article 280 concerns the Finance Commission."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution of India, Article 32 https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g04",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Identify phloem as transporter of photosynthetic sugars",
+    "difficulty": "easy",
+    "text": "Which plant tissue carries dissolved sugars made in leaves to growing or storage organs?",
+    "options": [
+      "Xylem",
+      "Phloem",
+      "Epidermis",
+      "Cork"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Xylem chiefly transports water and dissolved minerals from roots.\n\nB. Correct. Phloem distributes sugars and other organic substances made in leaves to parts needing or storing them.\n\nC. Incorrect. The epidermis protects plant surfaces and is not the main sugar-conducting tissue.\n\nD. Incorrect. Cork is a protective outer covering, rather than a route for transporting food.",
+    "optionRationales": [
+      "Xylem chiefly transports water and dissolved minerals from roots.",
+      "Phloem distributes sugars and other organic substances made in leaves to parts needing or storing them.",
+      "The epidermis protects plant surfaces and is not the main sugar-conducting tissue.",
+      "Cork is a protective outer covering, rather than a route for transporting food."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Life Processes p95 https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=17. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g05",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify nephron as functional filtering unit of kidney",
+    "difficulty": "easy",
+    "text": "What is the name of the tiny blood-filtering unit repeated many times in a human kidney?",
+    "options": [
+      "Alveolus",
+      "Neuron",
+      "Villus",
+      "Nephron"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Alveoli are air sacs in the lungs for gas exchange.\n\nB. Incorrect. A neuron transmits nerve signals.\n\nC. Incorrect. Villi are projections of the intestinal lining that help absorb nutrients.\n\nD. Correct. A nephron includes a blood-filtering region and a tubule that modifies the filtrate.",
+    "optionRationales": [
+      "Alveoli are air sacs in the lungs for gas exchange.",
+      "A neuron transmits nerve signals.",
+      "Villi are projections of the intestinal lining that help absorb nutrients.",
+      "A nephron includes a blood-filtering region and a tubule that modifies the filtrate."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Life Processes p97 https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=19. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g06",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Identify Rani ki Vav as underground water architecture",
+    "difficulty": "easy",
+    "text": "Rani-ki-Vav at Patan in Gujarat is principally which type of historic construction?",
+    "options": [
+      "A sea fort",
+      "A stepwell",
+      "An astronomical observatory",
+      "A rock-cut monastery"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A sea fort is defensive architecture; Rani-ki-Vav is inland water architecture.\n\nB. Correct. The structure has descending levels and stairs that historically provided access to water, as well as richly carved surfaces.\n\nC. Incorrect. An observatory is designed for astronomical observations, not water access.\n\nD. Incorrect. It is not a monastery cut into a cliff; it is a monumental stepwell.",
+    "optionRationales": [
+      "A sea fort is defensive architecture; Rani-ki-Vav is inland water architecture.",
+      "The structure has descending levels and stairs that historically provided access to water, as well as richly carved surfaces.",
+      "An observatory is designed for astronomical observations, not water access.",
+      "It is not a monastery cut into a cliff; it is a monumental stepwell."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Rani-ki-Vav https://whc.unesco.org/en/list/922. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g07",
+    "chapterId": "ga-geography",
+    "topicId": "river-systems",
+    "objective": "Identify Bhagirathi headwater at Gaumukh",
+    "difficulty": "easy",
+    "text": "The Bhagirathi headwater of the Ganga originates near which feature?",
+    "options": [
+      "Gaumukh at Gangotri Glacier",
+      "Chilika Lake",
+      "Rann of Kutch",
+      "Loktak Lake"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Gaumukh is the glacier terminus area from which the Bhagirathi emerges in Uttarakhand.\n\nB. Incorrect. Chilika is a coastal lagoon in Odisha, not this Himalayan river source.\n\nC. Incorrect. The Rann of Kutch is a western salt-marsh region, unrelated to the source.\n\nD. Incorrect. Loktak is a lake in Manipur, not the source of the Bhagirathi.",
+    "optionRationales": [
+      "Gaumukh is the glacier terminus area from which the Bhagirathi emerges in Uttarakhand.",
+      "Chilika is a coastal lagoon in Odisha, not this Himalayan river source.",
+      "The Rann of Kutch is a western salt-marsh region, unrelated to the source.",
+      "Loktak is a lake in Manipur, not the source of the Bhagirathi."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Exploring Society India and Beyond grade 7 part 1 p4 https://ncert.nic.in/textbook/pdf/gees101.pdf#page=4. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g08",
+    "chapterId": "ga-economy",
+    "topicId": "market-structure",
+    "objective": "Recognise monopoly from sole seller with entry barriers",
+    "difficulty": "easy",
+    "text": "A market has only one seller of a product and strong barriers prevent others from entering. What is this market structure called?",
+    "options": [
+      "Perfect competition",
+      "Oligopoly",
+      "Monopoly",
+      "Monopolistic competition"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Perfect competition includes numerous buyers and sellers who take the market price as given.\n\nB. Incorrect. An oligopoly has a small group of sellers, rather than exactly one protected seller.\n\nC. Correct. A monopoly is a market with one seller and significant barriers preventing entry by rivals.\n\nD. Incorrect. Monopolistic competition has many sellers offering differentiated products.",
+    "optionRationales": [
+      "Perfect competition includes numerous buyers and sellers who take the market price as given.",
+      "An oligopoly has a small group of sellers, rather than exactly one protected seller.",
+      "A monopoly is a market with one seller and significant barriers preventing entry by rivals.",
+      "Monopolistic competition has many sellers offering differentiated products."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Microeconomics glossary p89 https://ncert.nic.in/textbook/pdf/leec2gl.pdf#page=2. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g09",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Identify Attorney General role under Article 76",
+    "difficulty": "easy",
+    "text": "Under Article 76, which constitutional officer advises the Government of India on legal matters?",
+    "options": [
+      "Attorney General for India",
+      "Chief Election Commissioner",
+      "Comptroller and Auditor General",
+      "Chairperson of the Finance Commission"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Attorney General gives legal advice to the Union government and performs assigned legal duties.\n\nB. Incorrect. The Election Commission supervises elections; its chief is not the government's constitutional legal adviser.\n\nC. Incorrect. The CAG audits public accounts.\n\nD. Incorrect. The Finance Commission recommends financial arrangements under Article 280.",
+    "optionRationales": [
+      "The Attorney General gives legal advice to the Union government and performs assigned legal duties.",
+      "The Election Commission supervises elections; its chief is not the government's constitutional legal adviser.",
+      "The CAG audits public accounts.",
+      "The Finance Commission recommends financial arrangements under Article 280."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution of India Article 76 https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g10",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Recognise Konark Sun Temple's chariot symbolism",
+    "difficulty": "easy",
+    "text": "Which monument in Odisha was designed to represent the chariot of the Sun god?",
+    "options": [
+      "Sanchi Stupa",
+      "Qutb Minar",
+      "Hampi's royal enclosure",
+      "Konark Sun Temple"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Sanchi's stupas are Buddhist monuments in Madhya Pradesh.\n\nB. Incorrect. Qutb Minar is a tower in Delhi and not a sun-chariot temple.\n\nC. Incorrect. The royal enclosure at Hampi belongs to Vijayanagara in Karnataka.\n\nD. Correct. Konark's sculptural design represents Surya's chariot, with enormous stone wheels.",
+    "optionRationales": [
+      "Sanchi's stupas are Buddhist monuments in Madhya Pradesh.",
+      "Qutb Minar is a tower in Delhi and not a sun-chariot temple.",
+      "The royal enclosure at Hampi belongs to Vijayanagara in Karnataka.",
+      "Konark's sculptural design represents Surya's chariot, with enormous stone wheels."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Sun Temple Konarak https://whc.unesco.org/en/list/246. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g11",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Recognise positive phototropism of shoot",
+    "difficulty": "medium",
+    "text": "A seedling grows in a box where light enters only through a side opening. Its shoot gradually curves toward that opening. Which response explains this?",
+    "options": [
+      "Positive geotropism",
+      "Positive phototropism",
+      "Negative phototropism",
+      "Chemotropism"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Positive geotropism is growth toward gravity, not toward a side light source.\n\nB. Correct. The shoot bends toward light; growth toward light is positive phototropism.\n\nC. Incorrect. Negative phototropism would describe growth away from the light source.\n\nD. Incorrect. Chemotropism describes growth in response to chemicals, not illumination.",
+    "optionRationales": [
+      "Positive geotropism is growth toward gravity, not toward a side light source.",
+      "The shoot bends toward light; growth toward light is positive phototropism.",
+      "Negative phototropism would describe growth away from the light source.",
+      "Chemotropism describes growth in response to chemicals, not illumination."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Control and Coordination p107 https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=8. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g12",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Distinguish Mughal jagir revenue rights from ownership",
+    "difficulty": "medium",
+    "text": "Under the Mughal system, a mansabdar was granted the right to collect assigned land revenue as salary while serving elsewhere. What was this assignment called?",
+    "options": [
+      "Waqf",
+      "Mahalwari",
+      "Jagir",
+      "Iqta of the Delhi Sultanate"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A waqf is an endowment for religious or charitable purposes, not this salary assignment.\n\nB. Incorrect. Mahalwari was a later British-era land revenue arrangement.\n\nC. Correct. A jagir gave a Mughal officer revenue rights over assigned territory, not necessarily a requirement to reside there or permanent ownership.\n\nD. Incorrect. The iqta was a comparable earlier revenue assignment, but the Mughal system described used jagirs.",
+    "optionRationales": [
+      "A waqf is an endowment for religious or charitable purposes, not this salary assignment.",
+      "Mahalwari was a later British-era land revenue arrangement.",
+      "A jagir gave a Mughal officer revenue rights over assigned territory, not necessarily a requirement to reside there or permanent ownership.",
+      "The iqta was a comparable earlier revenue assignment, but the Mughal system described used jagirs."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Our Pasts II p42 https://ncert.nic.in/textbook/pdf/gess104.pdf#page=4. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g13",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Recognise Ellora's three religious traditions",
+    "difficulty": "medium",
+    "text": "An art historian wants to study one Maharashtra rock-cut complex containing Buddhist, Hindu and Jain sanctuaries. Which complex meets all three requirements?",
+    "options": [
+      "Ajanta",
+      "Sanchi",
+      "Mahabalipuram",
+      "Ellora"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Ajanta is particularly associated with Buddhist monastic and worship caves, not the three-tradition group described.\n\nB. Incorrect. Sanchi is in Madhya Pradesh and its monuments are predominantly Buddhist.\n\nC. Incorrect. Mahabalipuram lies in Tamil Nadu and preserves Pallava-era Hindu architecture.\n\nD. Correct. Ellora includes distinct groups of Buddhist, Hindu and Jain rock-cut religious monuments.",
+    "optionRationales": [
+      "Ajanta is particularly associated with Buddhist monastic and worship caves, not the three-tradition group described.",
+      "Sanchi is in Madhya Pradesh and its monuments are predominantly Buddhist.",
+      "Mahabalipuram lies in Tamil Nadu and preserves Pallava-era Hindu architecture.",
+      "Ellora includes distinct groups of Buddhist, Hindu and Jain rock-cut religious monuments."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Ellora https://whc.unesco.org/en/list/243/ and Ajanta https://whc.unesco.org/en/list/242. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g14",
+    "chapterId": "ga-economy",
+    "topicId": "banking",
+    "objective": "Distinguish temporary liquidity injection under repo from outright operation",
+    "difficulty": "medium",
+    "text": "A central bank temporarily provides funds to banks by buying securities with an agreed later resale. Which operation is this?",
+    "options": [
+      "Repo",
+      "Outright sale",
+      "Reverse repo",
+      "Direct tax collection"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A repo is a purchase paired with an agreement to resell; it temporarily lends funds against securities.\n\nB. Incorrect. Outright sale is not a temporary purchase-and-resale arrangement and initially absorbs funds.\n\nC. Incorrect. Reverse repo is the opposite temporary operation from the central bank's perspective and initially withdraws funds.\n\nD. Incorrect. Tax collection raises government revenues; it is not the securities repurchase transaction.",
+    "optionRationales": [
+      "A repo is a purchase paired with an agreement to resell; it temporarily lends funds against securities.",
+      "Outright sale is not a temporary purchase-and-resale arrangement and initially absorbs funds.",
+      "Reverse repo is the opposite temporary operation from the central bank's perspective and initially withdraws funds.",
+      "Tax collection raises government revenues; it is not the securities repurchase transaction."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Money and Banking p43 https://www.ncert.nic.in/textbook/pdf/leec103.pdf#page=8. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g15",
+    "chapterId": "ga-geography",
+    "topicId": "physiography",
+    "objective": "Recognise doab as land between two rivers",
+    "difficulty": "medium",
+    "text": "A geographical description refers to a tract of fertile land lying between two rivers in the northern plains. Which term fits this description?",
+    "options": [
+      "Delta",
+      "Lagoon",
+      "Doab",
+      "Glacier"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A delta forms where a river deposits sediment near its mouth; the described location between rivers need not be a delta.\n\nB. Incorrect. A lagoon is a shallow water body separated from the sea, not this tract of land.\n\nC. Correct. Doab refers to land between two rivers, characteristic of the Punjab plains.\n\nD. Incorrect. A glacier is a mass of slowly moving ice, not fertile inter-river land.",
+    "optionRationales": [
+      "A delta forms where a river deposits sediment near its mouth; the described location between rivers need not be a delta.",
+      "A lagoon is a shallow water body separated from the sea, not this tract of land.",
+      "Doab refers to land between two rivers, characteristic of the Punjab plains.",
+      "A glacier is a mass of slowly moving ice, not fertile inter-river land."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Physical Features of India p11 https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=5. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g16",
+    "chapterId": "ga-polity",
+    "topicId": "legislature",
+    "objective": "Recognise President return ordinary Bill under Article 111",
+    "difficulty": "medium",
+    "text": "After an ordinary Bill is passed by both Houses, the President returns it with a message asking Parliament to reconsider it. If both Houses pass it again, what does Article 111 require?",
+    "options": [
+      "The President must not withhold assent",
+      "A national referendum is compulsory",
+      "The Bill automatically becomes a constitutional amendment",
+      "The President may repeatedly return the Bill"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 111 requires the President not to withhold assent when a returned ordinary Bill is passed again.\n\nB. Incorrect. Article 111 does not impose a referendum.\n\nC. Incorrect. Passage after reconsideration does not convert an ordinary Bill into a constitutional amendment.\n\nD. Incorrect. The provision does not create an unlimited power to return a Bill repeatedly after it is passed again.",
+    "optionRationales": [
+      "Article 111 requires the President not to withhold assent when a returned ordinary Bill is passed again.",
+      "Article 111 does not impose a referendum.",
+      "Passage after reconsideration does not convert an ordinary Bill into a constitutional amendment.",
+      "The provision does not create an unlimited power to return a Bill repeatedly after it is passed again."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution Article 111 https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g17",
+    "chapterId": "ga-science",
+    "topicId": "genetics",
+    "objective": "Infer heterozygous pea testcross ratio",
+    "difficulty": "medium",
+    "text": "In pea plants, tallness T is completely dominant to shortness t. A Tt plant is crossed with a tt plant. What fraction of offspring is expected to be short?",
+    "options": [
+      "None",
+      "One quarter",
+      "Three quarters",
+      "One half"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A Tt parent can pass t; offspring can therefore be short.\n\nB. Incorrect. One quarter short is expected for Tt × Tt, not Tt × tt.\n\nC. Incorrect. Three quarters does not follow from the possible combinations of this cross.\n\nD. Correct. The first parent gives T or t equally, the second only t. Offspring are half Tt and half tt, so 1/2 are short.",
+    "optionRationales": [
+      "A Tt parent can pass t; offspring can therefore be short.",
+      "One quarter short is expected for Tt × Tt, not Tt × tt.",
+      "Three quarters does not follow from the possible combinations of this cross.",
+      "The first parent gives T or t equally, the second only t. Offspring are half Tt and half tt, so 1/2 are short."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Heredity p130 https://ncert.nic.in/textbook/pdf/jesc108.pdf#page=3. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g18",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Identify Mahabalipuram monumental patron dynasty",
+    "difficulty": "medium",
+    "text": "A set of rock-cut chariot-like shrines, cave halls and large outdoor reliefs lies at an old port on India's southeast coast. Which dynasty is associated with Mahabalipuram's monuments?",
+    "options": [
+      "Delhi Sultanate",
+      "Pallava",
+      "Pala",
+      "Satavahana"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Delhi Sultanate was a later northern polity, not the dynasty responsible for this early southern complex.\n\nB. Correct. The Pallavas established Mahabalipuram as a port and commissioned its rock-cut and structural monuments.\n\nC. Incorrect. The Palas ruled eastern parts of India; they are not the dynasty of this complex.\n\nD. Incorrect. The Satavahanas are associated with other ancient Deccan sites, for example early Ajanta, not Pallava Mahabalipuram.",
+    "optionRationales": [
+      "The Delhi Sultanate was a later northern polity, not the dynasty responsible for this early southern complex.",
+      "The Pallavas established Mahabalipuram as a port and commissioned its rock-cut and structural monuments.",
+      "The Palas ruled eastern parts of India; they are not the dynasty of this complex.",
+      "The Satavahanas are associated with other ancient Deccan sites, for example early Ajanta, not Pallava Mahabalipuram."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Mahabalipuram https://whc.unesco.org/pg.cfm?cid=31&id_site=249; UNESCO ICOMOS assessment https://whc.unesco.org/document/153038#page=1. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g19",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Apply Joule heating law using the square of current and a stated duration in seconds",
+    "difficulty": "medium",
+    "text": "A 5-ohm resistor carries a steady current of 2 A for 30 seconds. How much heat is produced in the resistor?",
+    "options": [
+      "150 J",
+      "300 J",
+      "600 J",
+      "20 J"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 150 J uses R × t without including the square of current.\n\nB. Incorrect. 300 J uses I × R × t instead of I² × R × t.\n\nC. Correct. Joule heating H=I²Rt=(2×2)×5×30=20×30=600 J. Use time in seconds and current squared.\n\nD. Incorrect. 20 is the heating power in watts, I²R, not the total energy over 30 seconds.",
+    "optionRationales": [
+      "150 J uses R × t without including the square of current.",
+      "300 J uses I × R × t instead of I² × R × t.",
+      "Joule heating H=I²Rt=(2×2)×5×30=20×30=600 J. Use time in seconds and current squared.",
+      "20 is the heating power in watts, I²R, not the total energy over 30 seconds."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Electricity p189 eq11.21 https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g20",
+    "chapterId": "ga-economy",
+    "topicId": "demand",
+    "objective": "Apply initial-base percentage demand elasticity",
+    "difficulty": "medium",
+    "text": "At a price of Rs 80, a seller's quantity demanded is 100 units. After the price rises to Rs 100 it becomes 75. Using initial values as the percentage bases, what is the absolute price elasticity of demand?",
+    "options": [
+      "0.25",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 0.25 is the fraction (25/100) of the original quantity lost, not the ratio of percentage changes.\n\nB. Incorrect. 4 is not the ratio 25%/25%.\n\nC. Incorrect. 2 would imply quantity changes twice as much as price in percentage terms, which did not happen.\n\nD. Correct. Quantity falls (100−75)/100×100=25%; price rises (100−80)/80×100=25%. Absolute elasticity=25/25=1.",
+    "optionRationales": [
+      "0.25 is the fraction (25/100) of the original quantity lost, not the ratio of percentage changes.",
+      "4 is not the ratio 25%/25%.",
+      "2 would imply quantity changes twice as much as price in percentage terms, which did not happen.",
+      "Quantity falls (100−75)/100×100=25%; price rises (100−80)/80×100=25%. Absolute elasticity=25/25=1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Microeconomics p28 https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=21. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g21",
+    "chapterId": "ga-polity",
+    "topicId": "legislature",
+    "objective": "Apply Article 109 recommendation period and deemed passage",
+    "difficulty": "difficult",
+    "text": "Lok Sabha passes a Money Bill and transmits it to Rajya Sabha. Rajya Sabha takes no action for 14 days from receipt. What is the constitutional consequence under Article 109?",
+    "options": [
+      "It lapses and must be introduced afresh",
+      "It is deemed passed by both Houses in the form passed by Lok Sabha",
+      "A joint sitting is mandatory",
+      "It is deemed passed only with amendments proposed by Rajya Sabha"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Article 109 does not provide for lapse due to this delay.\n\nB. Correct. When the Bill is not returned within 14 days, Article 109(5) treats it as passed by both Houses in the form already passed by Lok Sabha.\n\nC. Incorrect. Article 108 excludes Money Bills from the joint-sitting mechanism; no joint sitting is required.\n\nD. Incorrect. Rajya Sabha has not returned recommendations in the stated case; the original Lok Sabha form is deemed passed.",
+    "optionRationales": [
+      "Article 109 does not provide for lapse due to this delay.",
+      "When the Bill is not returned within 14 days, Article 109(5) treats it as passed by both Houses in the form already passed by Lok Sabha.",
+      "Article 108 excludes Money Bills from the joint-sitting mechanism; no joint sitting is required.",
+      "Rajya Sabha has not returned recommendations in the stated case; the original Lok Sabha form is deemed passed."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department Constitution Article 109(5) and 108(1) https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g22",
+    "chapterId": "ga-economy",
+    "topicId": "macroeconomics",
+    "objective": "Derive equilibrium output after autonomous expenditure increase",
+    "difficulty": "difficult",
+    "text": "In a simple fixed-price closed economy with no government, consumption C=40+0.75Y and planned investment I=60 (all values in crore rupees). If planned investment rises by 20 crore, what is the new equilibrium income?",
+    "options": [
+      "480 crore",
+      "420 crore",
+      "80 crore",
+      "400 crore"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Equilibrium Y=C+I. New I=60+20=80. Hence Y=40+0.75Y+80; Y−0.75Y=120; 0.25Y=120; Y=480 crore. Shortcut: investment multiplier=1/(1−0.75)=4, so original 400 rises by 4×20=80.\n\nB. Incorrect. 420 adds the investment increase once to original income but ignores induced consumption.\n\nC. Incorrect. 80 is the change in equilibrium income, not its final level.\n\nD. Incorrect. 400 is original Y=(40+60)/0.25, before the investment rises.",
+    "optionRationales": [
+      "Equilibrium Y=C+I. New I=60+20=80. Hence Y=40+0.75Y+80; Y−0.75Y=120; 0.25Y=120; Y=480 crore. Shortcut: investment multiplier=1/(1−0.75)=4, so original 400 rises by 4×20=80.",
+      "420 adds the investment increase once to original income but ignores induced consumption.",
+      "80 is the change in equilibrium income, not its final level.",
+      "400 is original Y=(40+60)/0.25, before the investment rises."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Determination of Income and Employment p62 eq4.5 https://www.ncert.nic.in/textbook/pdf/leec104.pdf#page=10. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g23",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Compute total current in mixed series-parallel resistor network",
+    "difficulty": "difficult",
+    "text": "Two ideal resistors of 6 ohm and 3 ohm are in parallel; their combination is in series with a 4-ohm resistor, connected to an ideal 12 V supply. What is the total current drawn?",
+    "options": [
+      "12/13 A",
+      "4 A",
+      "6 A",
+      "2 A"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 12/13 A would result from treating all three resistances as series: 6+3+4=13 ohm.\n\nB. Incorrect. 4 A would require equivalent resistance 12/4=3 ohm, not the actual 6 ohm.\n\nC. Incorrect. 6 A ignores the series 4-ohm resistor and uses only the 2-ohm parallel combination.\n\nD. Correct. Parallel Rp=1/(1/6+1/3)=1/(3/6)=2 ohm. Total R=2+4=6 ohm. Ohm's law I=V/R=12/6=2 A. Trick: simplify the parallel pair first.",
+    "optionRationales": [
+      "12/13 A would result from treating all three resistances as series: 6+3+4=13 ohm.",
+      "4 A would require equivalent resistance 12/4=3 ohm, not the actual 6 ohm.",
+      "6 A ignores the series 4-ohm resistor and uses only the 2-ohm parallel combination.",
+      "Parallel Rp=1/(1/6+1/3)=1/(3/6)=2 ohm. Total R=2+4=6 ohm. Ohm's law I=V/R=12/6=2 A. Trick: simplify the parallel pair first."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Electricity pp186–187 eq11.18 https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=16. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g24",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Distinguish Poona Pact reserved seats within shared electorate from separate electorates",
+    "difficulty": "difficult",
+    "text": "Which statement accurately describes the political compromise reached in the Poona Pact of September 1932?",
+    "options": [
+      "It ended all reserved representation in legislatures.",
+      "It created separate electorates for the depressed classes to vote only for their own candidates.",
+      "It provided reserved legislative seats for the depressed classes, with representatives elected through the general electorate.",
+      "It established an independent legislative assembly for each caste."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The pact retained reserved representation; it did not remove it.\n\nB. Incorrect. Separate electorates had been proposed, but the compromise replaced them with reserved seats elected within the general electorate.\n\nC. Correct. The agreement preserved reserved seats for the depressed classes in legislative bodies while using a shared electorate. This is different from a separate electorate.\n\nD. Incorrect. It did not establish caste-specific legislative assemblies.",
+    "optionRationales": [
+      "The pact retained reserved representation; it did not remove it.",
+      "Separate electorates had been proposed, but the compromise replaced them with reserved seats elected within the general electorate.",
+      "The agreement preserved reserved seats for the depressed classes in legislative bodies while using a shared electorate. This is different from a separate electorate.",
+      "It did not establish caste-specific legislative assemblies."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Nationalism in India p44 https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=16. Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-g25",
+    "chapterId": "ga-science",
+    "topicId": "ecology",
+    "objective": "Compare energy received through short and long food chains under 10 percent transfer assumption",
+    "difficulty": "difficult",
+    "text": "Assume exactly 10% of energy passes to the next level in each of two ideal food chains. Plant producers in each chain have 50,000 J. Chain X is plants → herbivore → carnivore. Chain Y is plants → herbivore → small carnivore → large carnivore. What is the difference in energy received by the last consumer of X and the last consumer of Y?",
+    "options": [
+      "4500 J",
+      "450 J",
+      "50 J",
+      "500 J"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 4500 J is the difference between the primary consumer and the secondary consumer, not the last consumer in each chain.\n\nB. Correct. In X: 50,000×0.1=5,000 J at herbivore, then 5,000×0.1=500 J at carnivore. In Y the first two transfers are identical, then 500×0.1=50 J at large carnivore. Difference=500−50=450 J. Trick: each additional transfer cuts the available energy to one tenth of the previous level.\n\nC. Incorrect. 50 J is the final energy in Chain Y alone, not the difference.\n\nD. Incorrect. 500 J is the final energy in Chain X alone, not the difference.",
+    "optionRationales": [
+      "4500 J is the difference between the primary consumer and the secondary consumer, not the last consumer in each chain.",
+      "In X: 50,000×0.1=5,000 J at herbivore, then 5,000×0.1=500 J at carnivore. In Y the first two transfers are identical, then 500×0.1=50 J at large carnivore. Difference=500−50=450 J. Trick: each additional transfer cuts the available energy to one tenth of the previous level.",
+      "50 J is the final energy in Chain Y alone, not the difference.",
+      "500 J is the final energy in Chain X alone, not the difference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT School Science March 2018 p38 https://ncert.nic.in/pdf/publication/journalsandperiodicals/schoolscience/SchoolScienceMarch2018.pdf#page=40 (10% transfer approximation; exactly 10% assumed in this question). Independent content and primary-source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  }
+]

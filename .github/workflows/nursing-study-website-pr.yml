@@ -15,6 +15,25 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 0 # Required only in source-admission build, never a provider-side fetch.
+      - name: Check exact deployed Nursing homepage brand contract
+        run: |
+          bash deployment/verify-published-homepage.sh website/index.html
+          fixture_dir=$(mktemp -d)
+          trap 'rm -rf "$fixture_dir"' EXIT
+          sed 's/<title>JustMockAI Nursing |/<title>SarkariPe Nursing |/' website/index.html > "$fixture_dir/stale-title.html"
+          sed 's/JustMock<span class="brand-accent">AI<\/span><small>NURSING/Sarkari<span class="brand-accent">Pe<\/span><small>NURSING/' website/index.html > "$fixture_dir/stale-wordmark.html"
+          for fixture in "$fixture_dir/stale-title.html" "$fixture_dir/stale-wordmark.html" "$fixture_dir/missing.html"; do
+            if bash deployment/verify-published-homepage.sh "$fixture"; then
+              echo "::error::Homepage verifier accepted an invalid fixture: $fixture"
+              exit 1
+            fi
+          done
+      - name: Verify reviewed Nursing composite source provenance
+        run: |
+          node deployment/nursing/verify-reuse-source-history.test.cjs
+          node deployment/nursing/verify-reuse-source-history.cjs
+          node website/master-mocks.test.cjs
       - name: Generate and validate reviewed SSC catalog
         run: |
           node deployment/ssc/build-catalog.cjs
@@ -24,10 +43,11 @@ jobs:
           for script in media titles study-ui build-metrics app progress routine quiz study-routes ssc-catalog ssc-reader ssc-source-v2; do
             node --check "website/$script.js" 2>/dev/null || { test "$script" = build-metrics && node --check website/build-metrics.cjs; }
           done
-          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus; do
+          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus study-backup study-streak; do
             node "website/$test.test.cjs"
           done
           python -m py_compile website/browser-smoke.py
+          python website/test-native-study-routes.py
       - name: Verify locked Studio build matches committed bundle
         id: studio-build
         run: |
@@ -49,5 +69,26 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Build candidate catalog and metrics
         run: python website/build-site-data.py
+      - name: Verify published mock practice schedule identities and 48-hour boundaries
+        run: node website/practice-schedule.test.cjs
+      - name: Verify structured Nursing bank pilot and private full shadow (pilot changes only)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git rev-parse --verify "$BASE_SHA^{commit}" >/dev/null
+          if ! git diff --quiet "$BASE_SHA" HEAD -- deployment/nursing/structured-bank-pilot/ content/nursing/; then
+            node deployment/nursing/structured-bank-pilot/verify.cjs --verify-built
+            node deployment/nursing/structured-bank-pilot/shadow.cjs
+            node deployment/nursing/structured-bank-pilot/verify-canonical-cohort.cjs --verify-built
+            node deployment/nursing/structured-bank-pilot/verify-canonical-reader-preview.cjs
+          fi
+      - name: JustMockAI branding across generated public pages and responsive themes
+        run: python website/brand-smoke.py
+      - name: SSC shared progress, series and button layout at desktop and phone widths
+        run: python website/ssc-progress-polish-smoke.py
+      - name: Study backup transfer across isolated browser origins
+        run: python website/study-backup-smoke.py
+      - name: Bounded Nursing JSON-first native and legacy reader parity
+        run: python website/nursing-canonical-reader-smoke.py
       - name: Browser integration at desktop and mobile widths
         run: python website/browser-smoke.py

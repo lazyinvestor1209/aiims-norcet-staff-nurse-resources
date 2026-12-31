@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m01-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Identify the least signed integer by its position on a number line",
+    "difficulty": "easy",
+    "text": "Which number is the smallest?",
+    "options": [
+      "−12",
+      "−5",
+      "0",
+      "7"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "On a number line, numbers farther left are smaller. In increasing order: −12,−5,0,7. Therefore −12 is smallest.",
+      "−5 lies to the right of −12, so it is greater.",
+      "Zero is greater than both negative numbers.",
+      "Seven is the largest of these four."
+    ],
+    "rationale": "A. Correct. On a number line, numbers farther left are smaller. In increasing order: −12,−5,0,7. Therefore −12 is smallest.\n\nB. Incorrect. −5 lies to the right of −12, so it is greater.\n\nC. Incorrect. Zero is greater than both negative numbers.\n\nD. Incorrect. Seven is the largest of these four.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Find the least common multiple of two positive integers by listing multiples",
+    "difficulty": "easy",
+    "text": "What is the least common multiple of 8 and 12?",
+    "options": [
+      "4",
+      "48",
+      "96",
+      "24"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "4 is a common factor, not a common multiple.",
+      "48 is a common multiple, but 24 is smaller.",
+      "96 is the product of 8 and 12, but a smaller common multiple exists.",
+      "Multiples of 8 begin 8,16,24. Multiples of 12 begin 12,24. Their first positive common multiple is 24."
+    ],
+    "rationale": "A. Incorrect. 4 is a common factor, not a common multiple.\n\nB. Incorrect. 48 is a common multiple, but 24 is smaller.\n\nC. Incorrect. 96 is the product of 8 and 12, but a smaller common multiple exists.\n\nD. Correct. Multiples of 8 begin 8,16,24. Multiples of 12 begin 12,24. Their first positive common multiple is 24.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Subtract decimals with unequal place lengths using borrowing",
+    "difficulty": "easy",
+    "text": "Calculate 9.2−3.47.",
+    "options": [
+      "6.27",
+      "5.83",
+      "6.73",
+      "5.73"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This subtracts the tenths/hundredths incorrectly without the required borrowing.",
+      "This fails to reduce the tenths place after borrowing from it.",
+      "This fails to reduce the units place after borrowing from it.",
+      "Write 9.2 as 9.20. Align decimal points and subtract: borrow to get 10−7=3 hundredths, then 11−4=7 tenths, and 8−3=5 units. Result is 5.73. Check: 5.73+3.47=9.20."
+    ],
+    "rationale": "A. Incorrect. This subtracts the tenths/hundredths incorrectly without the required borrowing.\n\nB. Incorrect. This fails to reduce the tenths place after borrowing from it.\n\nC. Incorrect. This fails to reduce the units place after borrowing from it.\n\nD. Correct. Write 9.2 as 9.20. Align decimal points and subtract: borrow to get 10−7=3 hundredths, then 11−4=7 tenths, and 8−3=5 units. Result is 5.73. Check: 5.73+3.47=9.20.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q04",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Express one subset of a total as a simplified fraction of the whole",
+    "difficulty": "easy",
+    "text": "A box holds 24 pencils, of which 18 are black. What fraction of all the pencils are black?",
+    "options": [
+      "1/4",
+      "4/3",
+      "3/4",
+      "3/2"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is the fraction of pencils that are not black: 6/24.",
+      "This reverses the required fraction, placing total above black count.",
+      "Fraction=number of black pencils÷total pencils=18/24. Divide both numerator and denominator by 6: 18/24=3/4.",
+      "This is greater than one and cannot represent the given subset of the whole."
+    ],
+    "rationale": "A. Incorrect. This is the fraction of pencils that are not black: 6/24.\n\nB. Incorrect. This reverses the required fraction, placing total above black count.\n\nC. Correct. Fraction=number of black pencils÷total pencils=18/24. Divide both numerator and denominator by 6: 18/24=3/4.\n\nD. Incorrect. This is greater than one and cannot represent the given subset of the whole.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Convert marks obtained out of a maximum into a percentage score",
+    "difficulty": "easy",
+    "text": "A learner scores 36 marks out of a maximum of 48. What percentage of the marks did the learner score?",
+    "options": [
+      "25%",
+      "75%",
+      "36%",
+      "80%"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is the percentage of marks not obtained.",
+      "Percentage=(marks obtained÷maximum marks)×100. Substitute 36/48×100=(3/4)×100=75%.",
+      "This treats marks as a percentage without dividing by the maximum.",
+      "80% of 48 is 38.4, not 36."
+    ],
+    "rationale": "A. Incorrect. This is the percentage of marks not obtained.\n\nB. Correct. Percentage=(marks obtained÷maximum marks)×100. Substitute 36/48×100=(3/4)×100=75%.\n\nC. Incorrect. This treats marks as a percentage without dividing by the maximum.\n\nD. Incorrect. 80% of 48 is 38.4, not 36.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q06",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Find the area of a rectangle directly from its perpendicular sides",
+    "difficulty": "easy",
+    "text": "A rectangular classroom is 9 m long and 6 m wide. Find its floor area.",
+    "options": [
+      "30 m²",
+      "54 m²",
+      "15 m²",
+      "81 m²"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "30 is the numerical value of the perimeter 2×(9+6), which is measured in metres.",
+      "Rectangle area=length×width. Substitute 9×6=54 square metres.",
+      "This adds the two side lengths instead of multiplying.",
+      "This squares the length as if the room were a 9 m square."
+    ],
+    "rationale": "A. Incorrect. 30 is the numerical value of the perimeter 2×(9+6), which is measured in metres.\n\nB. Correct. Rectangle area=length×width. Substitute 9×6=54 square metres.\n\nC. Incorrect. This adds the two side lengths instead of multiplying.\n\nD. Incorrect. This squares the length as if the room were a 9 m square.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate travel duration from distance and constant speed in matching units",
+    "difficulty": "easy",
+    "text": "A cyclist travels 18 km at a constant speed of 12 km/h. How long does the journey take?",
+    "options": [
+      "1 hour 50 minutes",
+      "2 hours",
+      "30 minutes",
+      "1 hour 30 minutes"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The decimal part 0.5 is half an hour, not 50 minutes.",
+      "At 12 km/h, two hours would cover 24 km.",
+      "At 12 km/h, half an hour covers only 6 km.",
+      "Time=distance÷speed=18/12=3/2 hours=1.5 hours. Half an hour equals 0.5×60=30 minutes, so total time is 1 hour 30 minutes."
+    ],
+    "rationale": "A. Incorrect. The decimal part 0.5 is half an hour, not 50 minutes.\n\nB. Incorrect. At 12 km/h, two hours would cover 24 km.\n\nC. Incorrect. At 12 km/h, half an hour covers only 6 km.\n\nD. Correct. Time=distance÷speed=18/12=3/2 hours=1.5 hours. Half an hour equals 0.5×60=30 minutes, so total time is 1 hour 30 minutes.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q08",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Find an adjacent angle forming a straight line",
+    "difficulty": "easy",
+    "text": "Two adjacent angles lie on a straight line. One angle is 68°. What is the other angle?",
+    "options": [
+      "112°",
+      "22°",
+      "68°",
+      "292°"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Adjacent angles on a straight line sum to 180°. Therefore other angle=180−68=112°.",
+      "This subtracts from 90°, which applies to complementary angles.",
+      "This repeats the given angle; adjacent straight-line angles need not be equal.",
+      "This subtracts from a full 360° turn rather than from 180°."
+    ],
+    "rationale": "A. Correct. Adjacent angles on a straight line sum to 180°. Therefore other angle=180−68=112°.\n\nB. Incorrect. This subtracts from 90°, which applies to complementary angles.\n\nC. Incorrect. This repeats the given angle; adjacent straight-line angles need not be equal.\n\nD. Incorrect. This subtracts from a full 360° turn rather than from 180°.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q09",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Recover an unknown positive integer from the HCF and LCM product relationship",
+    "difficulty": "medium",
+    "text": "Two positive integers have HCF 6 and LCM 72. One integer is 18. Find the other.",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "72"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "HCF(18,12)=6 but LCM is 36, not 72.",
+      "For two positive integers, product=HCF×LCM. Thus 18×unknown=6×72=432. Divide by 18: unknown=432/18=24. Check HCF(18,24)=6 and LCM=72.",
+      "HCF(18,36)=18 and LCM=36, not the stated values.",
+      "HCF(18,72)=18, not 6."
+    ],
+    "rationale": "A. Incorrect. HCF(18,12)=6 but LCM is 36, not 72.\n\nB. Correct. For two positive integers, product=HCF×LCM. Thus 18×unknown=6×72=432. Divide by 18: unknown=432/18=24. Check HCF(18,24)=6 and LCM=72.\n\nC. Incorrect. HCF(18,36)=18 and LCM=36, not the stated values.\n\nD. Incorrect. HCF(18,72)=18, not 6.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q10",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Apply left-to-right evaluation among arithmetic operations of equal precedence",
+    "difficulty": "medium",
+    "text": "Evaluate 30÷5×2+7−4 according to the usual order of operations.",
+    "options": [
+      "6",
+      "19",
+      "12",
+      "15"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This divides 30 by 5×2, rather than evaluating the division and multiplication left to right: 30÷10+7−4=6.",
+      "This is the value before the final subtraction of 4.",
+      "This stops after the division and multiplication and omits +7−4.",
+      "Division and multiplication share precedence, so work left to right: 30÷5=6, then 6×2=12. Addition and subtraction follow, left to right: 12+7=19, then 19−4=15."
+    ],
+    "rationale": "A. Incorrect. This divides 30 by 5×2, rather than evaluating the division and multiplication left to right: 30÷10+7−4=6.\n\nB. Incorrect. This is the value before the final subtraction of 4.\n\nC. Incorrect. This stops after the division and multiplication and omits +7−4.\n\nD. Correct. Division and multiplication share precedence, so work left to right: 30÷5=6, then 6×2=12. Addition and subtraction follow, left to right: 12+7=19, then 19−4=15.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Scale a real-world distance directly from a proportional map scale",
+    "difficulty": "medium",
+    "text": "On a map, 3 cm represents 12 km. Two towns are 7.5 cm apart on this map. What actual distance does this represent?",
+    "options": [
+      "30 km",
+      "16.5 km",
+      "90 km",
+      "2.5 km"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Actual distance per centimetre=12÷3=4 km. For 7.5 cm, multiply 7.5×4=30 km.",
+      "This adds the 4.5 extra map centimetres to the original 12 kilometres without applying the map scale.",
+      "This multiplies 12 by 7.5 without dividing by the original 3 cm.",
+      "7.5÷3 is the scale factor, not the actual distance; it must multiply 12 km."
+    ],
+    "rationale": "A. Correct. Actual distance per centimetre=12÷3=4 km. For 7.5 cm, multiply 7.5×4=30 km.\n\nB. Incorrect. This adds the 4.5 extra map centimetres to the original 12 kilometres without applying the map scale.\n\nC. Incorrect. This multiplies 12 by 7.5 without dividing by the original 3 cm.\n\nD. Incorrect. 7.5÷3 is the scale factor, not the actual distance; it must multiply 12 km.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate percentage discount from marked and actual selling prices",
+    "difficulty": "medium",
+    "text": "The marked price of a shirt is ₹850 and the sale price is ₹680. Find the discount percentage on the marked price.",
+    "options": [
+      "25%",
+      "20%",
+      "80%",
+      "17%"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This divides discount by sale price, 170/680=25%, rather than marked price.",
+      "Discount amount=850−680=₹170. Discount percentage=(discount÷marked price)×100=170/850×100=1/5×100=20%.",
+      "This is the sale price as a percentage of marked price, not the discount.",
+      "This is 170/1000×100=17%, but the marked price is ₹850, not ₹1000."
+    ],
+    "rationale": "A. Incorrect. This divides discount by sale price, 170/680=25%, rather than marked price.\n\nB. Correct. Discount amount=850−680=₹170. Discount percentage=(discount÷marked price)×100=170/850×100=1/5×100=20%.\n\nC. Incorrect. This is the sale price as a percentage of marked price, not the discount.\n\nD. Incorrect. This is 170/1000×100=17%, but the marked price is ₹850, not ₹1000.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Find the larger of two amounts from their ratio and known difference",
+    "difficulty": "medium",
+    "text": "A and B have money in the ratio 7:4. A has ₹450 more than B. How much money does A have?",
+    "options": [
+      "₹600",
+      "₹750",
+      "₹1,650",
+      "₹1,050"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is B's amount, 4×150.",
+      "This is five parts, not the seven parts belonging to A.",
+      "This is the combined total: (7+4)×150.",
+      "The ratio difference is 7−4=3 parts, which equals ₹450. One part=450÷3=₹150. A has 7 parts: 7×150=₹1050."
+    ],
+    "rationale": "A. Incorrect. This is B's amount, 4×150.\n\nB. Incorrect. This is five parts, not the seven parts belonging to A.\n\nC. Incorrect. This is the combined total: (7+4)×150.\n\nD. Correct. The ratio difference is 7−4=3 parts, which equals ₹450. One part=450÷3=₹150. A has 7 parts: 7×150=₹1050.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Recover principal from the final simple-interest amount and known duration and rate",
+    "difficulty": "medium",
+    "text": "An investment grows to ₹6,900 after two years at 7.5% per annum simple interest. What was the original principal?",
+    "options": [
+      "₹6,900",
+      "₹5,865",
+      "₹6,000",
+      "₹900"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This treats the final amount as the original principal and ignores interest.",
+      "This subtracts 15% of the final amount instead of reversing interest calculated on the principal.",
+      "Simple interest over two years is 7.5×2=15% of principal P. Amount=P+0.15P=1.15P. Thus 6900=115P/100. P=6900×100/115=₹6000. Check: interest=6000×7.5×2/100=900, amount=6900.",
+      "This is the earned interest, not the original principal."
+    ],
+    "rationale": "A. Incorrect. This treats the final amount as the original principal and ignores interest.\n\nB. Incorrect. This subtracts 15% of the final amount instead of reversing interest calculated on the principal.\n\nC. Correct. Simple interest over two years is 7.5×2=15% of principal P. Amount=P+0.15P=1.15P. Thus 6900=115P/100. P=6900×100/115=₹6000. Check: interest=6000×7.5×2/100=900, amount=6900.\n\nD. Incorrect. This is the earned interest, not the original principal.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find one worker's individual completion time from efficiency ratio and combined completion time",
+    "difficulty": "medium",
+    "text": "The work rates of A and B are in the ratio 3:2. Together they finish a job in 15 days. How many days would A take alone at the same rate?",
+    "options": [
+      "25 days",
+      "15 days",
+      "37.5 days",
+      "9 days"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Together rate is 5 parts per day, so total work=15×5=75 parts. A alone does 3 parts per day. Time=work÷rate=75÷3=25 days.",
+      "This is the joint time, not A's individual time.",
+      "This is B's individual time: 75÷2.",
+      "This takes 3/5 of 15, but A alone is slower than the pair together."
+    ],
+    "rationale": "A. Correct. Together rate is 5 parts per day, so total work=15×5=75 parts. A alone does 3 parts per day. Time=work÷rate=75÷3=25 days.\n\nB. Incorrect. This is the joint time, not A's individual time.\n\nC. Incorrect. This is B's individual time: 75÷2.\n\nD. Incorrect. This takes 3/5 of 15, but A alone is slower than the pair together.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q16",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recalculate a group average after completely removing a specified observation",
+    "difficulty": "medium",
+    "text": "The mean of six readings is 24. A reading of 30 is removed from the set. What is the new mean of the remaining five readings?",
+    "options": [
+      "19",
+      "22.8",
+      "24",
+      "18"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This divides the remaining sum 114 by the old count 6.",
+      "Original sum=mean×count=24×6=144. Remove 30: new sum=144−30=114. There are now five readings. New mean=114÷5=22.8.",
+      "The removed reading was above the old mean, so the remaining mean must decrease.",
+      "This subtracts the removed reading's deviation from the old mean, 30−24=6, directly from the mean and ignores the remaining count."
+    ],
+    "rationale": "A. Incorrect. This divides the remaining sum 114 by the old count 6.\n\nB. Correct. Original sum=mean×count=24×6=144. Remove 30: new sum=144−30=114. There are now five readings. New mean=114÷5=22.8.\n\nC. Incorrect. The removed reading was above the old mean, so the remaining mean must decrease.\n\nD. Incorrect. This subtracts the removed reading's deviation from the old mean, 30−24=6, directly from the mean and ignores the remaining count.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Calculate fencing cost from square area after excluding a stated gate length",
+    "difficulty": "difficult",
+    "text": "A square park has area 225 m². A 3 m entrance on its boundary will not need fencing. Fencing costs ₹120 per metre. What is the total cost?",
+    "options": [
+      "₹7,200",
+      "₹1,800",
+      "₹6,840",
+      "₹7,560"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This fences all 60 metres and ignores the entrance.",
+      "This pays for just one side of 15 metres.",
+      "Square area=side², so side=√225=15 m. Perimeter=4×15=60 m. Exclude the entrance: length fenced=60−3=57 m. Cost=57×120=57×(100+20)=5700+1140=₹6840.",
+      "This adds the entrance length rather than removing it: 63×120."
+    ],
+    "rationale": "A. Incorrect. This fences all 60 metres and ignores the entrance.\n\nB. Incorrect. This pays for just one side of 15 metres.\n\nC. Correct. Square area=side², so side=√225=15 m. Perimeter=4×15=60 m. Exclude the entrance: length fenced=60−3=57 m. Cost=57×120=57×(100+20)=5700+1140=₹6840.\n\nD. Incorrect. This adds the entrance length rather than removing it: 63×120.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Determine percentage decrease required to restore a value after a known percentage increase",
+    "difficulty": "difficult",
+    "text": "A price is increased by 20%. By what percentage must the increased price be reduced to return exactly to the original price?",
+    "options": [
+      "20%",
+      "25%",
+      "16⅔%",
+      "10%"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A 20% decrease of ₹120 is ₹24, leaving ₹96, not ₹100.",
+      "A 25% decrease of ₹120 is ₹30, leaving ₹90.",
+      "Use an original price of ₹100 for easy calculation. Increased price=100+20=₹120. Returning to ₹100 means a reduction of ₹20. The reduction percentage uses the new price as base: 20/120×100=(1/6)×100=16⅔%.",
+      "A 10% decrease of ₹120 is ₹12, leaving ₹108."
+    ],
+    "rationale": "A. Incorrect. A 20% decrease of ₹120 is ₹24, leaving ₹96, not ₹100.\n\nB. Incorrect. A 25% decrease of ₹120 is ₹30, leaving ₹90.\n\nC. Correct. Use an original price of ₹100 for easy calculation. Increased price=100+20=₹120. Returning to ₹100 means a reduction of ₹20. The reduction percentage uses the new price as base: 20/120×100=(1/6)×100=16⅔%.\n\nD. Incorrect. A 10% decrease of ₹120 is ₹12, leaving ₹108.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Recover an equal principal from two simple-interest contracts whose combined interest is known",
+    "difficulty": "difficult",
+    "text": "Two equal principal amounts are invested separately at simple interest. The first earns 5% per annum for four years; the second earns 8% per annum for two years. Their combined interest is ₹3,600. Find each principal.",
+    "options": [
+      "₹10,000",
+      "₹20,000",
+      "₹18,000",
+      "₹22,500"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Let each principal be P. First interest=P×5×4/100=20P/100. Second interest=P×8×2/100=16P/100. Combined=36P/100=3600. So P=3600×100/36=₹10000. Check: first interest ₹2000 and second ₹1600 total ₹3600.",
+      "This is the sum of both equal principals, not each principal.",
+      "This uses the first contract's 20% alone to earn the entire ₹3600 and ignores the other contract.",
+      "This uses the second contract's 16% alone to earn the entire ₹3600 and ignores the other contract."
+    ],
+    "rationale": "A. Correct. Let each principal be P. First interest=P×5×4/100=20P/100. Second interest=P×8×2/100=16P/100. Combined=36P/100=3600. So P=3600×100/36=₹10000. Check: first interest ₹2000 and second ₹1600 total ₹3600.\n\nB. Incorrect. This is the sum of both equal principals, not each principal.\n\nC. Incorrect. This uses the first contract's 20% alone to earn the entire ₹3600 and ignores the other contract.\n\nD. Incorrect. This uses the second contract's 16% alone to earn the entire ₹3600 and ignores the other contract.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-q20",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Find fraction of overall charted visits contributed by days strictly above the computed mean",
+    "difficulty": "difficult",
+    "text": "A bar chart shows daily visits over five days: 14,22,26,30 and 18. What fraction of all visits occurred on days whose visit count was strictly above the mean?",
+    "options": [
+      "39/55",
+      "2/5",
+      "28/55",
+      "14/55"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This includes the day with exactly 22 visits, giving (26+30+22)/110=78/110.",
+      "This is the fraction of days above the mean, not the fraction of visits.",
+      "Total visits=14+22+26+30+18=110. Mean=110÷5=22. Counts strictly above 22 are 26 and 30 only, giving 56 visits. Fraction=56/110; divide both by 2 to obtain 28/55.",
+      "This is half the actual fraction of total visits from the two high-count days."
+    ],
+    "rationale": "A. Incorrect. This includes the day with exactly 22 visits, giving (26+30+22)/110=78/110.\n\nB. Incorrect. This is the fraction of days above the mean, not the fraction of visits.\n\nC. Correct. Total visits=14+22+26+30+18=110. Mean=110÷5=22. Counts strictly above 22 are 26 and 30 only, giving 56 visits. Fraction=56/110; divide both by 2 to obtain 28/55.\n\nD. Incorrect. This is half the actual fraction of total visits from the two high-count days.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.1 pp20–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  }
+]

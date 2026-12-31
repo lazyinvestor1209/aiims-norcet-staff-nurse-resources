@@ -10,13 +10,33 @@ const list=(xs,m)=>{need(Array.isArray(xs),m);return xs};
 const profile=(id,notice,subjects,counts,mins,mark,penalty,qualifying=[])=>Object.freeze({id,notice,subjects:Object.freeze(subjects),counts:Object.freeze(counts),mins:Object.freeze(mins),mark,penalty,qualifying:Object.freeze(qualifying),questions:counts.reduce((a,b)=>a+b,0),minutes:mins.reduce((a,b)=>a+b,0)});
 const CGL='https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf';
 const CHSL='https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf';
+const MTS='https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf';
+const groupedProfile=(id,notice,subjects,counts,mark,subjectPenalties,qualifying,timedWindows)=>Object.freeze({id,notice,subjects:Object.freeze(subjects),counts:Object.freeze(counts),mins:Object.freeze([]),mark,penalty:null,qualifying:Object.freeze(qualifying),questions:counts.reduce((a,b)=>a+b,0),minutes:timedWindows.reduce((a,b)=>a+b.minutes,0),subjectPenalties:Object.freeze(subjectPenalties),timedWindows:Object.freeze(timedWindows.map(w=>Object.freeze({...w,subjects:Object.freeze(w.subjects)})))});
 const profiles=Object.freeze([
 profile('cgl-2026-tier1',CGL+'#page=25',['reasoning','general-awareness','quant','english'],[25,25,25,25],[15,15,15,15],2,.5),
 profile('chsl-2026-tier1',CHSL+'#page=16',['english','reasoning','quant','general-awareness'],[25,25,25,25],[15,15,15,15],2,.5),
 profile('cgl-2026-tier2-paper1-session1',CGL+'#page=26',['quant','reasoning','english','general-awareness','computer'],[30,30,45,25,20],[30,30,40,20,15],3,1,['computer']),
-profile('chsl-2026-tier2-session1',CHSL+'#page=17',['quant','reasoning','english','general-awareness','computer'],[30,30,40,20,15],[30,30,40,20,15],3,1,['computer'])
+profile('chsl-2026-tier2-session1',CHSL+'#page=17',['quant','reasoning','english','general-awareness','computer'],[30,30,40,20,15],[30,30,40,20,15],3,1,['computer']),
+groupedProfile('mts-2025-cbe',MTS+'#page=19',['quant','reasoning','general-awareness','english'],[20,20,25,25],3,[0,0,1,1],['quant','reasoning'],[{id:'session-i',label:'Session I',subjects:['quant','reasoning'],minutes:45},{id:'session-ii',label:'Session II',subjects:['general-awareness','english'],minutes:45}]),
+profile('cpo-2026-paper1','https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16',['reasoning','general-awareness','quant','english'],[25,25,25,25],[15,15,15,15],1,.25)
 ]);
 const byId=(items,id)=>items.find(x=>x.id===id);
+const windows=p=>p.timedWindows||p.subjects.map((id,i)=>({id,label:id,subjects:[id],minutes:p.mins[i]}));
+const subjectPenalty=(p,i)=>p.subjectPenalties?p.subjectPenalties[i]:p.penalty;
+const windowCount=(p,w)=>w.subjects.reduce((n,id)=>n+p.counts[p.subjects.indexOf(id)],0);
+const windowPenalty=(p,w)=>{const values=w.subjects.map(id=>subjectPenalty(p,p.subjects.indexOf(id)));return values.every(v=>v===values[0])?values[0]:null};
+const penaltySummary=(p,zero='no penalty',suffix=' wrong')=>windows(p).map(w=>{const value=windowPenalty(p,w);return w.label+': '+(value===null?w.subjects.map(id=>id+' '+subjectPenalty(p,p.subjects.indexOf(id))).join(', '):value===0?zero:'−'+value+suffix)}).join(' · ');
+const exactObject=(a,b)=>a&&b&&Object.keys(a).length===Object.keys(b).length&&Object.keys(b).every(k=>JSON.stringify(a[k])===JSON.stringify(b[k]));
+function validGrouped(p){
+ const official=byId(profiles,p.id);
+ // Grouped snapshots are supported only for an exactly registered immutable profile.
+ return Boolean(official?.timedWindows&&exactObject(p,official));
+}
+function manifestPattern(m,p){
+ if(!p||m.questions!==p.questions||m.minutes!==p.minutes||m.correctMarks!==p.mark||m.penalty!==p.penalty)return false;
+ if(p.timedWindows)return JSON.stringify(m.timedWindows)===JSON.stringify(p.timedWindows)&&JSON.stringify(m.subjectPenalties)===JSON.stringify(p.subjectPenalties);
+ return m.timedWindows===undefined&&m.subjectPenalties===undefined;
+}
 const purpose=q=>q.purpose===undefined?'practice':q.purpose;
 function practiceQuestions(data){return (data?.questions||[]).filter(q=>purpose(q)==='practice')}
 function practiceIds(data){return data?.schema===2?(data.chapters||[]).flatMap(c=>c.practiceIds||[]):practiceQuestions(data).map(q=>q.id)}
@@ -46,7 +66,7 @@ function validate(data){
  }
  questionIds.add(q.id);stems.add(norm(q.text))}
  for(const m of mocks){need(safeId(m.id)&&!mockIds.has(m.id)&&nonempty(m.title)&&Number.isSafeInteger(m.version)&&m.version>=1,'Invalid mock identity');const p=byId(profiles,m.profileId);need(p,'Unknown profile');
- need(m.seriesId===p.id&&nonempty(m.seriesTitle)&&nonempty(m.stage)&&m.questions===p.questions&&m.minutes===p.minutes&&m.correctMarks===p.mark&&m.penalty===p.penalty&&m.seriesHref==='./exams.html?exam=ssc&mocks=1&series='+p.id,'Invalid local mock manifest route or pattern');
+ need(m.seriesId===p.id&&nonempty(m.seriesTitle)&&nonempty(m.stage)&&manifestPattern(m,p)&&m.seriesHref==='./exams.html?exam=ssc&mocks=1&series='+p.id,'Invalid local mock manifest route or pattern');
  need(Array.isArray(m.questionIds)&&m.questionIds.length===p.questions&&new Set(m.questionIds).size===p.questions,'Incorrect mock size');
  let offset=0;for(let i=0;i<p.subjects.length;i++){
   const histogram={easy:0,medium:0,difficult:0};
@@ -64,11 +84,14 @@ function validate(data){
  if(mocks.length||data.practiceQuestionCount!==undefined||data.mockQuestionCount!==undefined)need(data.practiceQuestionCount===counts.practice&&data.mockQuestionCount===counts.mock,'Practice/mock count mismatch');
  return data;
 }
-function sectionAt(p,elapsed){let cumulative=0;for(let i=0;i<p.mins.length;i++){cumulative+=p.mins[i]*60000;if(elapsed<cumulative)return i}return p.mins.length}
+function sectionAt(p,elapsed){let cumulative=0;const ws=windows(p);for(let i=0;i<ws.length;i++){cumulative+=ws[i].minutes*60000;if(elapsed<cumulative)return i}return ws.length}
 const copy=x=>JSON.parse(JSON.stringify(x));
 function attemptProfile(a){
  const p=a.profileSnapshot||byId(profiles,a.profileId);
- need(p&&p.id===a.profileId&&Array.isArray(p.subjects)&&Array.isArray(p.counts)&&Array.isArray(p.mins)&&Array.isArray(p.qualifying)&&p.subjects.length===p.counts.length&&p.counts.length===p.mins.length&&p.counts.every(x=>Number.isSafeInteger(x)&&x>0)&&p.mins.every(x=>Number.isFinite(x)&&x>0)&&p.counts.reduce((n,x)=>n+x,0)===a.questionOrder.length&&p.questions===a.questionOrder.length&&p.mins.reduce((n,x)=>n+x,0)===p.minutes&&Number.isFinite(p.mark)&&Number.isFinite(p.penalty),'Invalid attempt profile snapshot');return p;
+ need(p&&p.id===a.profileId&&Array.isArray(p.subjects)&&Array.isArray(p.counts)&&Array.isArray(p.mins)&&Array.isArray(p.qualifying)&&p.subjects.length===p.counts.length&&p.counts.every(x=>Number.isSafeInteger(x)&&x>0)&&p.counts.reduce((n,x)=>n+x,0)===a.questionOrder.length&&p.questions===a.questionOrder.length&&Number.isFinite(p.mark),'Invalid attempt profile snapshot');
+ if(p.timedWindows!==undefined||p.subjectPenalties!==undefined||byId(profiles,p.id)?.timedWindows)need(a.profileSnapshot&&validGrouped(p),'Invalid grouped attempt profile snapshot');
+ else need(p.counts.length===p.mins.length&&p.mins.every(x=>Number.isFinite(x)&&x>0)&&p.mins.reduce((n,x)=>n+x,0)===p.minutes&&Number.isFinite(p.penalty),'Invalid attempt profile snapshot');
+ return p;
 }
 function makeAttempt(data,mockId,now=Date.now(),mode='strict'){validate(data);const m=byId(data.mocks,mockId);need(m,'Unknown mock');const p=byId(profiles,m.profileId);
  need(Number.isFinite(now)&&['strict','flexible'].includes(mode),'Invalid attempt mode or time');
@@ -87,8 +110,8 @@ function attemptWindow(a,now=Date.now()){
  else if(!paused){const active=Number.isFinite(a.activeSince)?a.activeSince:a.startedAt,base=Number.isFinite(a.activeBaseMs)?a.activeBaseMs:0;elapsed=Math.max(prior,base+Math.max(0,now-active))}
  a.elapsedMs=Math.min(limit,Math.max(0,elapsed));
  const remainingMs=Math.max(0,limit-a.elapsedMs),expired=remainingMs===0,section=mode==='strict'?sectionAt(p,a.elapsedMs):-1;
- const first=mode==='strict'?p.counts.slice(0,section).reduce((n,x)=>n+x,0):0,last=mode==='strict'?first+(p.counts[section]||0):a.questionOrder.length;
- const sectionRemainingMs=mode==='strict'?Math.max(0,p.mins.slice(0,section+1).reduce((n,x)=>n+x,0)*60000-a.elapsedMs):remainingMs;
+ const ws=windows(p),first=mode==='strict'?ws.slice(0,section).reduce((n,w)=>n+windowCount(p,w),0):0,last=mode==='strict'?first+(ws[section]?windowCount(p,ws[section]):0):a.questionOrder.length;
+ const sectionRemainingMs=mode==='strict'?Math.max(0,ws.slice(0,section+1).reduce((n,w)=>n+w.minutes,0)*60000-a.elapsedMs):remainingMs;
  return {section,first,last,remainingMs,expired,paused,elapsedMs:a.elapsedMs,sectionRemainingMs};
 }
 function canUse(a,index,now=Date.now()){if(a.completedAt!==null||!Number.isInteger(index)||index<0||index>=a.questionOrder.length)return false;
@@ -102,8 +125,8 @@ function pause(a,now=Date.now()){need(a.mode==='flexible'&&a.completedAt===null,
 function resume(a,now=Date.now()){need(a.mode==='flexible'&&a.completedAt===null&&a.pausedAt!=null,'Cannot resume this attempt');const w=attemptWindow(a,now);need(!w.expired,'Attempt expired');a.activeBaseMs=w.elapsedMs;a.activeSince=now;a.pausedAt=null;return a;}
 function buildResult(a,p,elapsedMs){
  const sections=[];let offset=0;
- for(let i=0;i<p.counts.length;i++){let right=0,wrong=0,blank=0;for(const q of a.questionOrder.slice(offset,offset+p.counts[i])){const v=a.answers[q.id];if(v===undefined)blank++;else if(v===q.answer)right++;else wrong++}offset+=p.counts[i];sections.push({subject:p.subjects[i],qualifying:p.qualifying.includes(p.subjects[i]),right,wrong,blank,score:right*p.mark-wrong*p.penalty})}
- return {sections,score:sections.filter(x=>!x.qualifying).reduce((n,x)=>n+x.score,0),qualifying:sections.filter(x=>x.qualifying),right:sections.reduce((n,x)=>n+x.right,0),wrong:sections.reduce((n,x)=>n+x.wrong,0),blank:sections.reduce((n,x)=>n+x.blank,0),elapsedMs};
+ for(let i=0;i<p.counts.length;i++){let right=0,wrong=0,blank=0;for(const q of a.questionOrder.slice(offset,offset+p.counts[i])){const v=a.answers[q.id];if(v===undefined)blank++;else if(v===q.answer)right++;else wrong++}offset+=p.counts[i];sections.push({subject:p.subjects[i],qualifying:p.qualifying.includes(p.subjects[i]),right,wrong,blank,score:right*p.mark-wrong*subjectPenalty(p,i)})}
+ return {sections,score:sections.filter(x=>p.timedWindows&&a.mode==='flexible'||!x.qualifying).reduce((n,x)=>n+x.score,0),qualifying:sections.filter(x=>x.qualifying),right:sections.reduce((n,x)=>n+x.right,0),wrong:sections.reduce((n,x)=>n+x.wrong,0),blank:sections.reduce((n,x)=>n+x.blank,0),elapsedMs};
 }
 function finish(a,now=Date.now()){
  if(a.completedAt!=null&&a.result)return copy(a.result);
@@ -127,7 +150,7 @@ function validAttempt(a){
   if(a.mode!==undefined&&!['strict','flexible'].includes(a.mode))return false;
   if(a.completedAt!==null&&(!Number.isFinite(a.completedAt)||a.completedAt<a.startedAt))return false;
   const p=attemptProfile(a),limit=p.minutes*60000,ids=new Set;
-  if(!p.subjects.every(safeId)||new Set(p.subjects).size!==p.subjects.length||!p.qualifying.every(x=>p.subjects.includes(x))||p.mark<=0||p.penalty<0||typeof p.notice!=='string'||!/^https:\/\/(?:ssc\.gov\.in|sscmpr\.gov\.in)\//.test(p.notice))return false;
+  if(!p.subjects.every(safeId)||new Set(p.subjects).size!==p.subjects.length||!p.qualifying.every(x=>p.subjects.includes(x))||p.mark<=0||(!p.timedWindows&&p.penalty<0)||typeof p.notice!=='string'||!/^https:\/\/(?:ssc\.gov\.in|sscmpr\.gov\.in)\//.test(p.notice))return false;
   for(const q of a.questionOrder){
    if(!q||!qid(q.id)||ids.has(q.id)||!nonempty(q.text)||!Array.isArray(q.options)||q.options.length!==4||!q.options.every(nonempty)||new Set(q.options.map(norm)).size!==4||!answerValue(q.answer)||!nonempty(q.rationale))return false;
    if(q.chapterId!==undefined&&!safeId(q.chapterId)||q.topicId!==undefined&&!safeId(q.topicId))return false;
@@ -218,6 +241,6 @@ function activitySummary(storage,data,date=new Date()){
  }
  const rows=[...byDay.values()],days={};for(const r of rows)(days[r.day]??=[]).push(r.id);return {...summary(rows,date),days};
 }
-const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,practiceIds,catalogCounts,activitySummary,recordMockActivity,profiles,validate,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,historyStatus,save,storageKey});
+const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,practiceIds,catalogCounts,activitySummary,recordMockActivity,profiles,validate,manifestPattern,windows,windowCount,subjectPenalty,windowPenalty,penaltySummary,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,historyStatus,save,storageKey});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.SarkariPeSSCData=api;
 })(typeof window==='undefined'?globalThis:window);

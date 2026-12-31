@@ -1,3 +1,3 @@
 'use strict';
 // Existing Nursing shell remains authoritative. Add the exam selector after its mount.
-window.SarkariPeExams?.bindNursingHome();
+try{window.SarkariPeExams?.bindNursingHome()}finally{window.SarkariPeExams?.finishStartup()}

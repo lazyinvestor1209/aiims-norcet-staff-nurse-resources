@@ -89,7 +89,7 @@ const LearningInsights=(()=>{
  function saveChallenge(store,challenge){if(!challenge)return;try{store.setItem(challengeKey,JSON.stringify({day:challenge.day,path:challenge.path}))}catch{}}
  function timingLabel(ms){if(!Number.isFinite(ms))return 'Not recorded';const seconds=Math.round(ms/1000);return seconds>=60?Math.floor(seconds/60)+'m '+seconds%60+'s':seconds+'s'}
  function weakTopics(row){return row.topics.slice(0,3)}
- function shareText(streak,challenge){return 'SarkariPe Nursing • Daily challenge: '+challenge.checked+'/'+challenge.target+' questions checked. Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+'.'}
+ function shareText(streak,challenge){return 'JustMockAI Nursing • Daily challenge: '+challenge.checked+'/'+challenge.target+' questions checked. Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+'.'}
  return {studyStreak,activeBanks,chapterRows,conceptForTopic,masterSubjects,masterHistory,chooseChallenge,savedChallenge,saveChallenge,timingLabel,weakTopics,shareText};
 })();
 function mountLearningInsights(){
@@ -100,7 +100,7 @@ function mountLearningInsights(){
  panel.append(node('summary','Chapter insights & daily challenge'),body);historyPanel.append(node('summary','Full-syllabus mock history'),historyBody);source.after(panel,historyPanel);
  let metrics=null,refreshPending=false;
  const label=p=>typeof knownTitle==='function'?knownTitle(p):p.split('/').at(-1).replace(/\.md$/i,'').replace(/-/g,' ');
- const link=(p,text,mode='')=>{const a=node('a',text,'panel-text-link');a.href='?doc='+encodeURIComponent(p)+mode;return a};
+ const link=(p,text,mode='')=>{const a=node('a',text,'panel-text-link');a.href=route(p,mode);return a};
  const pill=(text)=>node('span',text,'insight-metric');
  const card=(kind,title)=>{const item=node('article',undefined,'learning-card');if(kind)item.append(node('span',kind,'learning-label'));if(title)item.append(node('h3',title));return item};
  function render(){
@@ -156,7 +156,11 @@ function mountLearningInsights(){
  for(const ev of ['study-progress-change','study-history-change','study-question-timing-change'])document.addEventListener(ev,refresh);
  window.addEventListener('focus',refresh);window.addEventListener('storage',refresh);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
- render();Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{body.replaceChildren(node('p','Chapter data could not load. Your saved records are safe.','muted'));historyBody.replaceChildren(node('p','Mock history could not load. Your saved records are safe.','muted'))});
+ render();
+ // These closed disclosures require exact question keys. Start the full
+ // fetch only after the real Home workspace is ready, not during boot.
+ const hydrate=()=>Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{body.replaceChildren(node('p','Chapter data could not load. Your saved records are safe.','muted'));historyBody.replaceChildren(node('p','Mock history could not load. Your saved records are safe.','muted'))});
+ if(window.SarkariPeExams?.afterStartup)window.SarkariPeExams.afterStartup(hydrate);else hydrate();
 }
 if(typeof module!=='undefined')module.exports=LearningInsights;
 else document.addEventListener('DOMContentLoaded',mountLearningInsights,{once:true});

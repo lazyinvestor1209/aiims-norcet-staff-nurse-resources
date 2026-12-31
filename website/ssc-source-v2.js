@@ -29,7 +29,7 @@ function validateManifest(m,profiles){
  }
  for(const mck of mocks){
   need(mck&&safeId(mck.id)&&!mockIds.has(mck.id)&&nonempty(mck.title)&&Number.isSafeInteger(mck.version)&&mck.version>=1,'Invalid SSC mock manifest identity');mockIds.add(mck.id);
-  const p=byId(profiles,mck.profileId);need(p&&mck.seriesId===p.id&&nonempty(mck.seriesTitle)&&nonempty(mck.stage)&&mck.questions===p.questions&&mck.minutes===p.minutes&&mck.correctMarks===p.mark&&mck.penalty===p.penalty&&mck.seriesHref==='./exams.html?exam=ssc&mocks=1&series='+p.id,'Invalid SSC mock profile');
+  const p=byId(profiles,mck.profileId);need(p&&mck.seriesId===p.id&&nonempty(mck.seriesTitle)&&nonempty(mck.stage)&&mck.questions===p.questions&&mck.minutes===p.minutes&&mck.correctMarks===p.mark&&mck.penalty===p.penalty&&(p.timedWindows?JSON.stringify(mck.timedWindows)===JSON.stringify(p.timedWindows)&&JSON.stringify(mck.subjectPenalties)===JSON.stringify(p.subjectPenalties):mck.timedWindows===undefined&&mck.subjectPenalties===undefined)&&mck.seriesHref==='./exams.html?exam=ssc&mocks=1&series='+p.id,'Invalid SSC mock profile');
   const ids=arr(mck.questionIds,'Missing SSC mock IDs'),sections=arr(mck.sections,'Missing SSC mock sections');
   need(ids.length===p.questions&&sections.length===p.subjects.length,'Invalid SSC mock size');claimIds(ids);
   sections.forEach((ref,i)=>{need(ref.subject===p.subjects[i]&&shard(ref)===p.counts[i],'Invalid SSC fixed section descriptor')});
@@ -81,7 +81,7 @@ function createLoader({dataAPI,baseURL,fetchImpl,sha256,decode,timeoutMs=15000})
  }
  return Object.freeze({manifest,practice,mock});
 }
-function browserLoader(){const api=g.SarkariPeSSCData;return createLoader({dataAPI:api,baseURL:g.location.href,fetchImpl:g.fetch.bind(g),sha256:async bytes=>Array.from(new Uint8Array(await g.crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join(''),decode:bytes=>new TextDecoder('utf-8',{fatal:true}).decode(bytes)})}
+function browserLoader(){const api=g.SarkariPeSSCData;return createLoader({dataAPI:api,baseURL:g.document?.baseURI||g.location.href,fetchImpl:g.fetch.bind(g),sha256:async bytes=>Array.from(new Uint8Array(await g.crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join(''),decode:bytes=>new TextDecoder('utf-8',{fatal:true}).decode(bytes)})}
 const api=Object.freeze({validateManifest,createLoader,browserLoader,MAX_SHARD_BYTES,MAX_MANIFEST_BYTES,MAX_SHARD_ROWS});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.SarkariPeSSCSourceV2=api;
 })(typeof window==='undefined'?globalThis:window);

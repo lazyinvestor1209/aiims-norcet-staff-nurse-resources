@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m09-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "parity",
+    "objective": "Infer parity of the sum of three odd integers using odd-plus-odd and even-plus-odd rules",
+    "difficulty": "easy",
+    "text": "If a, b and c are all odd integers, which statement about a+b+c must be true?",
+    "options": [
+      "It is even",
+      "It is divisible by 4",
+      "It is always positive",
+      "It is odd"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Two odd integers alone give an even sum, but the third odd term changes it to odd.\n\nB. Incorrect. Every integer divisible by 4 is even, but this sum is odd.\n\nC. Incorrect. The integers need not be positive. For example, −1−3−5=−9.\n\nD. Correct. The sum of two odd integers is even. Adding the third odd integer gives an odd result. For example, 3+5+7=15. This parity rule also holds for negative odd integers.",
+    "optionRationales": [
+      "Two odd integers alone give an even sum, but the third odd term changes it to odd.",
+      "Every integer divisible by 4 is even, but this sum is odd.",
+      "The integers need not be positive. For example, −1−3−5=−9.",
+      "The sum of two odd integers is even. Adding the third odd integer gives an odd result. For example, 3+5+7=15. This parity rule also holds for negative odd integers."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Recognise relatively prime integers that are both composite by checking shared prime factors",
+    "difficulty": "easy",
+    "text": "Which pair consists of two composite numbers with HCF equal to 1?",
+    "options": [
+      "6 and 15",
+      "8 and 14",
+      "8 and 15",
+      "9 and 21"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 6=2×3 and 15=3×5 share factor 3, so HCF=3.\n\nB. Incorrect. 8=2³ and 14=2×7 share factor 2, so HCF=2.\n\nC. Correct. Both 8 and 15 are composite. Factorise: 8=2³ and 15=3×5. They have no shared prime factor, so their HCF is 1.\n\nD. Incorrect. 9=3² and 21=3×7 share factor 3, so HCF=3.",
+    "optionRationales": [
+      "6=2×3 and 15=3×5 share factor 3, so HCF=3.",
+      "8=2³ and 14=2×7 share factor 2, so HCF=2.",
+      "Both 8 and 15 are composite. Factorise: 8=2³ and 15=3×5. They have no shared prime factor, so their HCF is 1.",
+      "9=3² and 21=3×7 share factor 3, so HCF=3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Divide a terminating decimal by a positive power of ten by shifting its place values",
+    "difficulty": "easy",
+    "text": "What is 47.5 ÷ 1,000?",
+    "options": [
+      "0.475",
+      "4.75",
+      "0.0475",
+      "47,500"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 0.475 is 47.5÷100, not ÷1,000.\n\nB. Incorrect. 4.75 is 47.5÷10, not ÷1,000.\n\nC. Correct. Dividing by 1,000=10³ moves the decimal point three places left: 47.5→4.75→0.475→0.0475.\n\nD. Incorrect. 47,500 equals 47.5×1,000, not division.",
+    "optionRationales": [
+      "0.475 is 47.5÷100, not ÷1,000.",
+      "4.75 is 47.5÷10, not ÷1,000.",
+      "Dividing by 1,000=10³ moves the decimal point three places left: 47.5→4.75→0.475→0.0475.",
+      "47,500 equals 47.5×1,000, not division."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "polynomial-terms",
+    "objective": "Subtract one linear binomial from another by reversing every sign in the subtracted expression",
+    "difficulty": "easy",
+    "text": "Simplify (7x−4)−(3x−9).",
+    "options": [
+      "4x+5",
+      "4x−13",
+      "10x−13",
+      "10x+5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Distribute the minus sign to both terms inside the second bracket: 7x−4−3x+9. Combine like terms: (7−3)x+(−4+9)=4x+5.\n\nB. Incorrect. 4x−13 results from subtracting both constants instead of adding 9 when subtracting −9.\n\nC. Incorrect. 10x−13 is the sum (7x−4)+(3x−9), not the difference.\n\nD. Incorrect. 10x+5 changes the constant correctly but adds 3x instead of subtracting it.",
+    "optionRationales": [
+      "Distribute the minus sign to both terms inside the second bracket: 7x−4−3x+9. Combine like terms: (7−3)x+(−4+9)=4x+5.",
+      "4x−13 results from subtracting both constants instead of adding 9 when subtracting −9.",
+      "10x−13 is the sum (7x−4)+(3x−9), not the difference.",
+      "10x+5 changes the constant correctly but adds 3x instead of subtracting it."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q05",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Find a specified interior angle when the three angles of a triangle are given as proportional parts",
+    "difficulty": "easy",
+    "text": "The angles of a triangle are in the ratio 2:3:4. What is the middle-sized angle?",
+    "options": [
+      "40°",
+      "60°",
+      "80°",
+      "90°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 40° is the smallest angle (2×20).\n\nB. Correct. Interior angles of a triangle sum to 180°. The ratio has 2+3+4=9 parts, each worth 180÷9=20°. Middle angle=3×20=60°.\n\nC. Incorrect. 80° is the largest angle (4×20).\n\nD. Incorrect. 90° is a right angle but none of the angle values 40°, 60°, 80° is 90°.",
+    "optionRationales": [
+      "40° is the smallest angle (2×20).",
+      "Interior angles of a triangle sum to 180°. The ratio has 2+3+4=9 parts, each worth 180÷9=20°. Middle angle=3×20=60°.",
+      "80° is the largest angle (4×20).",
+      "90° is a right angle but none of the angle values 40°, 60°, 80° is 90°."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q06",
+    "chapterId": "quant-mensuration",
+    "topicId": "arc-lengths",
+    "objective": "Calculate minor circular arc length directly from radius and central angle using a fraction of circumference",
+    "difficulty": "easy",
+    "text": "A circle has radius 14 cm. Find the length of the minor arc subtending 90° at the centre. Use π=22/7.",
+    "options": [
+      "44 cm",
+      "88 cm",
+      "22 cm",
+      "154 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 44 cm is half the circumference and corresponds to 180°.\n\nB. Incorrect. 88 cm is the full circumference, not the quarter-circle arc.\n\nC. Correct. The full circumference=2πr=2×(22/7)×14=88 cm. A 90° arc is 90/360=1/4 of the full circle. Its length=88/4=22 cm.\n\nD. Incorrect. 154 is the sector area ¼πr² in cm², not the arc length in cm.",
+    "optionRationales": [
+      "44 cm is half the circumference and corresponds to 180°.",
+      "88 cm is the full circumference, not the quarter-circle arc.",
+      "The full circumference=2πr=2×(22/7)×14=88 cm. A 90° arc is 90/360=1/4 of the full circle. Its length=88/4=22 cm.",
+      "154 is the sector area ¼πr² in cm², not the arc length in cm."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q07",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Calculate tangent directly from the opposite and adjacent perpendicular legs of a right triangle",
+    "difficulty": "easy",
+    "text": "In a right triangle, the side opposite acute angle θ is 8 cm and its adjacent leg is 15 cm. What is tan θ?",
+    "options": [
+      "8/15",
+      "15/8",
+      "8/17",
+      "15/17"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Tangent of an acute angle=opposite leg/adjacent leg. Substituting gives tan θ=8/15.\n\nB. Incorrect. 15/8 reverses this ratio, giving cotangent.\n\nC. Incorrect. The hypotenuse is √(8²+15²)=17. The value 8/17 is sine.\n\nD. Incorrect. 15/17 uses adjacent/hypotenuse, which is cosine.",
+    "optionRationales": [
+      "Tangent of an acute angle=opposite leg/adjacent leg. Substituting gives tan θ=8/15.",
+      "15/8 reverses this ratio, giving cotangent.",
+      "The hypotenuse is √(8²+15²)=17. The value 8/17 is sine.",
+      "15/17 uses adjacent/hypotenuse, which is cosine."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Express one charted category as a ratio to the combined remaining categories",
+    "difficulty": "easy",
+    "text": "A bar chart shows 30 registrations in Group P, 45 in Q and 25 in R. What is the ratio of registrations in P to the total in Q and R combined?",
+    "options": [
+      "3:10",
+      "2:3",
+      "6:5",
+      "3:7"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 3:10 is P to all groups combined, since 30:(30+45+25)=30:100.\n\nB. Incorrect. 2:3 is P:Q alone (30:45).\n\nC. Incorrect. 6:5 is P:R alone (30:25), not the combined remainder.\n\nD. Correct. Q+R=45+25=70 registrations. The ratio P:(Q+R)=30:70. Divide both terms by 10 to get 3:7.",
+    "optionRationales": [
+      "3:10 is P to all groups combined, since 30:(30+45+25)=30:100.",
+      "2:3 is P:Q alone (30:45).",
+      "6:5 is P:R alone (30:25), not the combined remainder.",
+      "Q+R=45+25=70 registrations. The ratio P:(Q+R)=30:70. Divide both terms by 10 to get 3:7."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Compute total price in rupees from a per-item price specified in paise",
+    "difficulty": "easy",
+    "text": "A customer buys 12 identical labels priced at 75 paise each. What is the total price in rupees?",
+    "options": [
+      "₹0.90",
+      "₹9",
+      "₹90",
+      "₹900"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹0.90 is 90 paise, one tenth of the actual 900 paise.\n\nB. Correct. Total cost in paise=12×75=900 paise. Since 100 paise=₹1, convert by dividing by 100: 900/100=₹9.\n\nC. Incorrect. ₹90 is 9,000 paise, ten times the actual cost.\n\nD. Incorrect. 900 is the cost measured in paise, not rupees. Divide by 100 to express the amount in rupees.",
+    "optionRationales": [
+      "₹0.90 is 90 paise, one tenth of the actual 900 paise.",
+      "Total cost in paise=12×75=900 paise. Since 100 paise=₹1, convert by dividing by 100: 900/100=₹9.",
+      "₹90 is 9,000 paise, ten times the actual cost.",
+      "900 is the cost measured in paise, not rupees. Divide by 100 to express the amount in rupees."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Convert a nominal annual simple-interest rate to the equivalent rate for one month without compounding",
+    "difficulty": "easy",
+    "text": "An account earns simple interest at 9% per annum. What is the equivalent simple-interest percentage for one month?",
+    "options": [
+      "9%",
+      "0.75%",
+      "0.9%",
+      "1.08%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 9% is the rate for all twelve months, not one month.\n\nB. Correct. Simple interest is proportional to time at a fixed rate. One month is 1/12 year. Monthly percentage=9%÷12=0.75%.\n\nC. Incorrect. 0.9% is 9% divided by 10, but a year has 12 months.\n\nD. Incorrect. 1.08% is not 9%/12; 12 months at 1.08% would give 12.96% simple interest.",
+    "optionRationales": [
+      "9% is the rate for all twelve months, not one month.",
+      "Simple interest is proportional to time at a fixed rate. One month is 1/12 year. Monthly percentage=9%÷12=0.75%.",
+      "0.9% is 9% divided by 10, but a year has 12 months.",
+      "1.08% is not 9%/12; 12 months at 1.08% would give 12.96% simple interest."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q11",
+    "chapterId": "quant-number-system",
+    "topicId": "constrained-divisors",
+    "objective": "Find least divisor that leaves a positive perfect cube quotient by removing unmatched prime-factor exponents",
+    "difficulty": "medium",
+    "text": "What is the least positive integer d for which 540/d is a whole number and a perfect cube?",
+    "options": [
+      "20",
+      "5",
+      "4",
+      "540"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Factorise 540=2²×3³×5. In a perfect cube, every prime exponent is divisible by 3. Keep the complete factor 3³ and remove 2²×5=20. Then 540/20=27=3³. No smaller divisor works because both unmatched factors must be removed.\n\nB. Incorrect. 540/5=108=2²×3³; exponent 2 of prime 2 prevents a perfect cube.\n\nC. Incorrect. 540/4=135=3³×5; exponent 1 of prime 5 prevents a perfect cube.\n\nD. Incorrect. 540 gives quotient 1=1³ and works, but 20 is smaller.",
+    "optionRationales": [
+      "Factorise 540=2²×3³×5. In a perfect cube, every prime exponent is divisible by 3. Keep the complete factor 3³ and remove 2²×5=20. Then 540/20=27=3³. No smaller divisor works because both unmatched factors must be removed.",
+      "540/5=108=2²×3³; exponent 2 of prime 2 prevents a perfect cube.",
+      "540/4=135=3³×5; exponent 1 of prime 5 prevents a perfect cube.",
+      "540 gives quotient 1=1³ and works, but 20 is smaller."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q12",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Find exact intersection coordinates of two non-parallel straight lines by solving their equations together",
+    "difficulty": "medium",
+    "text": "At which point do the lines x+y=9 and 2x−y=3 intersect?",
+    "options": [
+      "(5,4)",
+      "(3,6)",
+      "(4,5)",
+      "(6,3)"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. (5,4) satisfies x+y=9, but 2×5−4=6, not 3.\n\nB. Incorrect. (3,6) satisfies the first line but 2×3−6=0, not 3.\n\nC. Correct. At an intersection both equations hold. Add them: (x+y)+(2x−y)=9+3, giving 3x=12, so x=4. Substitute into x+y=9: y=5. Check 2×4−5=3. Intersection=(4,5).\n\nD. Incorrect. (6,3) satisfies the first but 2×6−3=9, not 3.",
+    "optionRationales": [
+      "(5,4) satisfies x+y=9, but 2×5−4=6, not 3.",
+      "(3,6) satisfies the first line but 2×3−6=0, not 3.",
+      "At an intersection both equations hold. Add them: (x+y)+(2x−y)=9+3, giving 3x=12, so x=4. Substitute into x+y=9: y=5. Check 2×4−5=3. Intersection=(4,5).",
+      "(6,3) satisfies the first but 2×6−3=9, not 3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q13",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Use two radii as equal triangle sides to recover central angle from algebraic base angles",
+    "difficulty": "medium",
+    "text": "A and B lie on a circle with centre O. In triangle OAB, angles OAB and OBA measure (x+10)° and (2x−5)° respectively. Find ∠AOB.",
+    "options": [
+      "130°",
+      "25°",
+      "110°",
+      "155°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. OA=OB because both are radii, so the triangle is isosceles and the base angles are equal. Set x+10=2x−5, hence x=15. Each base angle=25°. Triangle angle sum 180° gives ∠AOB=180−25−25=130°.\n\nB. Incorrect. 25° is each base angle at A or B, not the central angle at O.\n\nC. Incorrect. 110° would leave 70° for the base angles, contradicting 25° each.\n\nD. Incorrect. 155° subtracts only one base angle from 180°. Both 25° angles must be subtracted.",
+    "optionRationales": [
+      "OA=OB because both are radii, so the triangle is isosceles and the base angles are equal. Set x+10=2x−5, hence x=15. Each base angle=25°. Triangle angle sum 180° gives ∠AOB=180−25−25=130°.",
+      "25° is each base angle at A or B, not the central angle at O.",
+      "110° would leave 70° for the base angles, contradicting 25° each.",
+      "155° subtracts only one base angle from 180°. Both 25° angles must be subtracted."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q14",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Form a cone from a circular sector by equating the sector arc length with the cone base circumference",
+    "difficulty": "medium",
+    "text": "A thin circular sector with radius 15 cm and central angle 144° is rolled into a right circular cone without overlap; its radial edges meet. What is the cone base radius?",
+    "options": [
+      "15 cm",
+      "6 cm",
+      "12 cm",
+      "9 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 15 cm is the sector radius, which becomes the slant height, not the base radius.\n\nB. Correct. Sector arc length=(144/360)×2π×15=(2/5)×30π=12π cm. When rolled, this arc forms the circumference of the cone's base: 2πr=12π. Divide by 2π: r=6 cm. The sector radius is the cone slant height.\n\nC. Incorrect. 12 cm is the base diameter 2×6, not its radius.\n\nD. Incorrect. 9 cm is 15−6, but subtracting the base radius from slant height does not give the requested radius.",
+    "optionRationales": [
+      "15 cm is the sector radius, which becomes the slant height, not the base radius.",
+      "Sector arc length=(144/360)×2π×15=(2/5)×30π=12π cm. When rolled, this arc forms the circumference of the cone's base: 2πr=12π. Divide by 2π: r=6 cm. The sector radius is the cone slant height.",
+      "12 cm is the base diameter 2×6, not its radius.",
+      "9 cm is 15−6, but subtracting the base radius from slant height does not give the requested radius."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q15",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Evaluate the difference of squared sine and cosine from a given tangent via a right-triangle ratio",
+    "difficulty": "medium",
+    "text": "For acute θ with tan θ=3/4, find sin² θ−cos² θ.",
+    "options": [
+      "7/25",
+      "−1/5",
+      "−7/25",
+      "1"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 7/25 is cos² θ−sin² θ; the order was reversed.\n\nB. Incorrect. −1/5 is sin θ−cos θ=3/5−4/5, not the difference of their squares.\n\nC. Correct. Use a right triangle with opposite=3, adjacent=4; hypotenuse=√(3²+4²)=5. Then sin θ=3/5 and cos θ=4/5. Their squared difference=(9/25)−(16/25)=−7/25.\n\nD. Incorrect. 1 is sin² θ+cos² θ, the sum identity, not the difference.",
+    "optionRationales": [
+      "7/25 is cos² θ−sin² θ; the order was reversed.",
+      "−1/5 is sin θ−cos θ=3/5−4/5, not the difference of their squares.",
+      "Use a right triangle with opposite=3, adjacent=4; hypotenuse=√(3²+4²)=5. Then sin θ=3/5 and cos θ=4/5. Their squared difference=(9/25)−(16/25)=−7/25.",
+      "1 is sin² θ+cos² θ, the sum identity, not the difference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q16",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Recover total records in a pie chart from the count difference and central-angle difference between two sectors",
+    "difficulty": "medium",
+    "text": "A pie chart of library visitors has a 140° sector for weekday morning visits and an 80° sector for weekday evening visits. Morning visits exceed evening visits by 45. How many visits are represented by the entire chart?",
+    "options": [
+      "180",
+      "270",
+      "360",
+      "225"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 180 is 45×4, which would assume the difference is one quarter (90°) of the chart, not 60°.\n\nB. Correct. The sector angle difference=140−80=60° represents 45 visits. Therefore 1° represents 45/60=0.75 visits. All 360° represent 360×0.75=270 visits.\n\nC. Incorrect. 360 is the full angle measure, not the visitor count. Each degree represents 0.75 visits.\n\nD. Incorrect. 225=45×5 assumes the angular difference represents one fifth of the chart; 60/360=1/6.",
+    "optionRationales": [
+      "180 is 45×4, which would assume the difference is one quarter (90°) of the chart, not 60°.",
+      "The sector angle difference=140−80=60° represents 45 visits. Therefore 1° represents 45/60=0.75 visits. All 360° represent 360×0.75=270 visits.",
+      "360 is the full angle measure, not the visitor count. Each degree represents 0.75 visits.",
+      "225=45×5 assumes the angular difference represents one fifth of the chart; 60/360=1/6."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Recover principal and annual simple-interest rate from two maturity amounts at different times",
+    "difficulty": "medium",
+    "text": "A sum at an unchanged simple-interest rate amounts to ₹13,600 after 3 years and ₹18,400 after 7 years. What was the original principal and annual rate?",
+    "options": [
+      "₹12,000 and 10%",
+      "₹13,600 and 12%",
+      "₹10,000 and 12%",
+      "₹10,000 and 4.8%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹12,000 at 10% earns ₹1,200 yearly, but its three-year amount would be ₹15,600, not ₹13,600.\n\nB. Incorrect. ₹13,600 is the three-year amount, not principal. The original amount must be lower because interest is positive.\n\nC. Correct. Simple interest adds an equal amount every year. Difference between balances=18,400−13,600=₹4,800 over 7−3=4 years. Annual interest=4,800/4=₹1,200. Principal=13,600−3×1,200=₹10,000. Rate=1,200/10,000×100=12% per year. Check year seven=10,000+7×1,200=18,400.\n\nD. Incorrect. 4.8% on ₹10,000 earns ₹480 yearly, not ₹1,200. The ₹4,800 difference covers four years, not one.",
+    "optionRationales": [
+      "₹12,000 at 10% earns ₹1,200 yearly, but its three-year amount would be ₹15,600, not ₹13,600.",
+      "₹13,600 is the three-year amount, not principal. The original amount must be lower because interest is positive.",
+      "Simple interest adds an equal amount every year. Difference between balances=18,400−13,600=₹4,800 over 7−3=4 years. Annual interest=4,800/4=₹1,200. Principal=13,600−3×1,200=₹10,000. Rate=1,200/10,000×100=12% per year. Check year seven=10,000+7×1,200=18,400.",
+      "4.8% on ₹10,000 earns ₹480 yearly, not ₹1,200. The ₹4,800 difference covers four years, not one."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q18",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate commission from two separate revenue bands at distinct rates",
+    "difficulty": "medium",
+    "text": "An agent receives 3% commission on the first ₹50,000 of sales and 5% on the part exceeding ₹50,000. If total sales are ₹80,000, what is the total commission?",
+    "options": [
+      "₹4,000",
+      "₹2,400",
+      "₹3,000",
+      "₹1,500"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹4,000 applies 5% to all ₹80,000, ignoring the lower first-band rate.\n\nB. Incorrect. ₹2,400 applies 3% to all ₹80,000, ignoring the higher second band.\n\nC. Correct. First band commission=50,000×3/100=₹1,500. Excess sales=80,000−50,000=₹30,000; second commission=30,000×5/100=₹1,500. Total=₹3,000.\n\nD. Incorrect. ₹1,500 is commission in either individual band, not their total.",
+    "optionRationales": [
+      "₹4,000 applies 5% to all ₹80,000, ignoring the lower first-band rate.",
+      "₹2,400 applies 3% to all ₹80,000, ignoring the higher second band.",
+      "First band commission=50,000×3/100=₹1,500. Excess sales=80,000−50,000=₹30,000; second commission=30,000×5/100=₹1,500. Total=₹3,000.",
+      "₹1,500 is commission in either individual band, not their total."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Allocate a total payment using both the headcount of each group and a per-person ratio",
+    "difficulty": "medium",
+    "text": "A ₹7,200 bonus is divided among 12 apprentices and 8 senior workers. Each apprentice receives the same amount as other apprentices, each senior receives the same amount as other seniors, and the per-person ratio apprentice:senior is 2:3. How much does each senior receive?",
+    "options": [
+      "₹300",
+      "₹540",
+      "₹900",
+      "₹450"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹300 is each apprentice's share, not a senior's.\n\nB. Incorrect. ₹540 would make apprentices receive ₹360 each at the 2:3 ratio; total 8×540+12×360=₹8,640, exceeding the bonus.\n\nC. Incorrect. ₹900 divides the whole bonus among only the eight seniors, leaving nothing for apprentices.\n\nD. Correct. Let apprentice payment=2u and senior=3u. All apprentices receive 12×2u=24u; all seniors receive 8×3u=24u. Total 48u=7,200, so u=150. Senior gets 3u=₹450. Check apprentice ₹300; 12×300+8×450=₹7,200.",
+    "optionRationales": [
+      "₹300 is each apprentice's share, not a senior's.",
+      "₹540 would make apprentices receive ₹360 each at the 2:3 ratio; total 8×540+12×360=₹8,640, exceeding the bonus.",
+      "₹900 divides the whole bonus among only the eight seniors, leaving nothing for apprentices.",
+      "Let apprentice payment=2u and senior=3u. All apprentices receive 12×2u=24u; all seniors receive 8×3u=24u. Total 48u=7,200, so u=150. Senior gets 3u=₹450. Check apprentice ₹300; 12×300+8×450=₹7,200."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Derive both own walking speed and moving-walkway speed from equal-distance travel times with and against its motion",
+    "difficulty": "medium",
+    "text": "A person walks 96 m on a moving walkway. Moving with the walkway takes 24 seconds; moving against it takes 32 seconds, with unchanged walking speed relative to the walkway. What are the person's walking speed relative to the walkway and the walkway speed?",
+    "options": [
+      "4 m/s and 3 m/s",
+      "3 m/s and 1 m/s",
+      "7 m/s and 1 m/s",
+      "3.5 m/s and 0.5 m/s"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 4 and 3 m/s are the two measured ground speeds, not relative walking and walkway speeds.\n\nB. Incorrect. 3+1=4 works with the walkway but 3−1=2 m/s against it, not 3 m/s.\n\nC. Incorrect. 7 and 1 are the sum and difference of measured speeds; both must be divided by 2.\n\nD. Correct. With walkway: ground speed=96/24=4 m/s; against: ground speed=96/32=3 m/s. Let own speed v and walkway speed w. Then v+w=4, v−w=3. Add: 2v=7, so v=3.5. Subtract: 2w=1, so w=0.5 m/s.",
+    "optionRationales": [
+      "4 and 3 m/s are the two measured ground speeds, not relative walking and walkway speeds.",
+      "3+1=4 works with the walkway but 3−1=2 m/s against it, not 3 m/s.",
+      "7 and 1 are the sum and difference of measured speeds; both must be divided by 2.",
+      "With walkway: ground speed=96/24=4 m/s; against: ground speed=96/32=3 m/s. Let own speed v and walkway speed w. Then v+w=4, v−w=3. Add: 2v=7, so v=3.5. Subtract: 2w=1, so w=0.5 m/s."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Find percentage change in savings when income and expenditure increase by different rates from a known original saving fraction",
+    "difficulty": "difficult",
+    "text": "A person originally saves 20% of monthly income. Monthly income then increases by 25% while monthly expenditure increases by 10%. By what percentage do monthly savings increase?",
+    "options": [
+      "85%",
+      "37%",
+      "15%",
+      "70%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Take original income as 100 units. Original savings=20 and expenditure=80. New income=100×1.25=125. New expenditure=80×1.10=88. New savings=125−88=37. Increase=37−20=17. Percentage increase relative to old savings=17/20×100%=85%.\n\nB. Incorrect. 37 is the new savings in units of original income, not the percentage increase relative to the old savings of 20.\n\nC. Incorrect. 15%=25%−10% subtracts rates applied to different original amounts; savings must be recalculated.\n\nD. Incorrect. 70% would mean new savings=20×1.70=34 units. Actual new savings are 37.",
+    "optionRationales": [
+      "Take original income as 100 units. Original savings=20 and expenditure=80. New income=100×1.25=125. New expenditure=80×1.10=88. New savings=125−88=37. Increase=37−20=17. Percentage increase relative to old savings=17/20×100%=85%.",
+      "37 is the new savings in units of original income, not the percentage increase relative to the old savings of 20.",
+      "15%=25%−10% subtracts rates applied to different original amounts; savings must be recalculated.",
+      "70% would mean new savings=20×1.70=34 units. Actual new savings are 37."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q22",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Derive the smaller radius from centre separation and the length of a common external tangent using the radius difference",
+    "difficulty": "difficult",
+    "text": "Two non-overlapping circles have centres 25 cm apart. A common external tangent touches the two circles at points 24 cm apart. The larger radius is 12 cm. What is the smaller radius?",
+    "options": [
+      "7 cm",
+      "12 cm",
+      "19 cm",
+      "5 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 7 cm is the difference between radii, not the smaller radius.\n\nB. Incorrect. Equal radii of 12 would yield tangent length equal to centre distance 25, not 24.\n\nC. Incorrect. 19 is obtained by adding 7 to 12; it would exceed the stated larger radius.\n\nD. Correct. The radii to a common external tangent are parallel and perpendicular to the tangent. The centres and contact points form a right-triangle relation: d²=t²+(R−r)². Thus (12−r)²=25²−24²=625−576=49. Since r<12, 12−r=7, giving r=5 cm. Check centre distance 25 exceeds sum of radii 17.",
+    "optionRationales": [
+      "7 cm is the difference between radii, not the smaller radius.",
+      "Equal radii of 12 would yield tangent length equal to centre distance 25, not 24.",
+      "19 is obtained by adding 7 to 12; it would exceed the stated larger radius.",
+      "The radii to a common external tangent are parallel and perpendicular to the tangent. The centres and contact points form a right-triangle relation: d²=t²+(R−r)². Thus (12−r)²=25²−24²=625−576=49. Since r<12, 12−r=7, giving r=5 cm. Check centre distance 25 exceeds sum of radii 17."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q23",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Calculate external surface area of a cube topped by a same-base square pyramid using its slant height",
+    "difficulty": "difficult",
+    "text": "A solid cube of side 12 cm is topped with a right square pyramid whose entire base matches the cube's top face. The pyramid's vertical height is 8 cm. Find the total exposed surface area of the combined solid.",
+    "options": [
+      "960 cm²",
+      "1,104 cm²",
+      "912 cm²",
+      "864 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Five cube faces remain exposed: 5×12²=720 cm². Pyramid slant height (from apex to midpoint of base edge)=√(8²+6²)=√100=10 cm. Four triangular side faces have area 4×(½×12×10)=240 cm². Total exposed=720+240=960 cm². Shared square face is internal.\n\nB. Incorrect. 1,104=864+240 includes all six cube faces. Its top is hidden beneath the pyramid.\n\nC. Incorrect. 912=720+4×(½×12×8) incorrectly uses vertical height 8 as each triangle's slant height.\n\nD. Incorrect. 864 is the area of six cube faces alone and excludes the pyramid side faces.",
+    "optionRationales": [
+      "Five cube faces remain exposed: 5×12²=720 cm². Pyramid slant height (from apex to midpoint of base edge)=√(8²+6²)=√100=10 cm. Four triangular side faces have area 4×(½×12×10)=240 cm². Total exposed=720+240=960 cm². Shared square face is internal.",
+      "1,104=864+240 includes all six cube faces. Its top is hidden beneath the pyramid.",
+      "912=720+4×(½×12×8) incorrectly uses vertical height 8 as each triangle's slant height.",
+      "864 is the area of six cube faces alone and excludes the pyramid side faces."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q24",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Solve both sign cases of an absolute value equation and calculate the product of its valid roots",
+    "difficulty": "difficult",
+    "text": "The equation |3x−5|=2x+1 has two real solutions. What is their product?",
+    "options": [
+      "34/5",
+      "24/5",
+      "6",
+      "4/5"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 34/5=6+4/5 is the sum, not the product.\n\nB. Correct. The right side must be non-negative. For 3x−5≥0: 3x−5=2x+1, giving x=6, valid. For 3x−5<0: −3x+5=2x+1, so 5x=4, x=4/5, valid. At x=4/5, both sides equal 13/5; at x=6, both equal 13. Product=6×4/5=24/5.\n\nC. Incorrect. 6 is only the first root. Both valid roots must be multiplied.\n\nD. Incorrect. 4/5 is only the second root, not their product.",
+    "optionRationales": [
+      "34/5=6+4/5 is the sum, not the product.",
+      "The right side must be non-negative. For 3x−5≥0: 3x−5=2x+1, giving x=6, valid. For 3x−5<0: −3x+5=2x+1, so 5x=4, x=4/5, valid. At x=4/5, both sides equal 13/5; at x=6, both equal 13. Product=6×4/5=24/5.",
+      "6 is only the first root. Both valid roots must be multiplied.",
+      "4/5 is only the second root, not their product."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-q25",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Compare subgroup sampling rates from different population and sample pie-chart proportions and totals",
+    "difficulty": "difficult",
+    "text": "A town population of 3,600 is shown in a pie chart: Area X covers 90°, and Area Y covers 150°. A survey sample of 360 has its own chart: X covers 120°, and Y covers 100°. What is the ratio of the fraction of X residents surveyed to the fraction of Y residents surveyed?",
+    "options": [
+      "6:5",
+      "3:5",
+      "5:6",
+      "2:1"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 6:5 is the ratio of sample counts 120:100, not each area's share of its own population.\n\nB. Incorrect. 3:5 is the ratio of area populations 900:1,500, not sampling fractions.\n\nC. Incorrect. 5:6 reverses the sample-count ratio and still ignores area population sizes.\n\nD. Correct. Population X=3,600×90/360=900; Y=3,600×150/360=1,500. Sample X=360×120/360=120; Y=360×100/360=100. Sampling fractions X=120/900=2/15; Y=100/1,500=1/15. Ratio=(2/15):(1/15)=2:1.",
+    "optionRationales": [
+      "6:5 is the ratio of sample counts 120:100, not each area's share of its own population.",
+      "3:5 is the ratio of area populations 900:1,500, not sampling fractions.",
+      "5:6 reverses the sample-count ratio and still ignores area population sizes.",
+      "Population X=3,600×90/360=900; Y=3,600×150/360=1,500. Sample X=360×120/360=120; Y=360×100/360=100. Sampling fractions X=120/900=2/15; Y=100/1,500=1/15. Ratio=(2/15):(1/15)=2:1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CGL 2026 Notice §13.10.3, p31, quantitative aptitude syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario and school-level mathematical solution; independent peer review completed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  }
+]

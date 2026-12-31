@@ -1,6 +1,6 @@
-# SarkariPe Nursing — permanent Instagram publishing rules
+# JustMockAI Nursing — permanent Instagram publishing rules
 
-Publish only to verified @sarkaripe.nursing via official Meta Graph API. No paid model, scheduler or service.
+Publish only to immutable Nursing account ID 17841425951616122 via official Meta Graph API, with verified current @justmockai.nursing or legacy @sarkaripe.nursing username. No paid model, scheduler or service.
 
 | IST | Format | UTC |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Asia/Kolkata daily. The six-slot schedule supersedes the historical 06/11/14/18/
 ## Content and artwork
 - Three carousels: 06 clear concept, 13 original clinical diagram-led concept, 18 detailed revision with application and takeaway. Five teaching cards + sixth promotional card. Approved 1080x1350 sky-blue theme, original logo, Inter, footer and handle. Use exact visible top label `NORCET • Staff Nurse` on every teaching/promo slide and Reel including cover; generic exam-preparation label, never a historical PYQ claim. No posting time, copied illustrations, invented provenance or generic substitution. Include exact official/primary sources, easy plain English; use authenticated independently adapted past-question material when relevant and only with official question paper and final key. Related practice is never called a verified PYQ.
 - Three Reels: 07 linked to the same-day successfully published 06 concept; distinct reviewed question reserved before carousel publish; never substitute unrelated question. 20 original Easy theory or image-based question; 15 seconds to answer, reveal with rationale, 27 seconds total. 22 distinct animated source-reviewed concept, five 9s teaching steps + 5s promotion, 50s total. 1080x1920 H264/AAC, original soft tonal accompaniment, clear ticks on quiz only, no sampled/borrowed music. Custom branded cover. Never disclose answer before reveal.
-- Promo: free mocks, daily streak, save/share/follow, link in bio, sarkaripe.pages.dev and t.me/sarkaripenursing. Counts only from fresh verified metrics. No copyrighted competitor assets.
+- Promo: free mocks, daily streak, save/share/follow, link in bio, www.justmockai.com and t.me/sarkaripenursing. Counts only from fresh verified metrics. No copyrighted competitor assets.
 - Preserve all previous question and lesson IDs. Exact and near-duplicate stem guard across all published/reserved question content, including paired reservations. Lesson IDs unique across educational formats. Never rewrite evidence or recycle exhausted material. Monitor reserve warnings below three eligible slots; replenish with independent source checks before exhaustion. Prior 20 concepts, 20 original diagrams and 37 verified PYQ adaptations retained for reviewed future uses, not silently published in old slots.
 - No production secrets in previews. Validate exact code, real artifacts, all CI; no PR/push preview publication. Temporary media refs separate from main, [CF-Pages-Skip], no forced Git updates. Exact checkout of current main and recovery freshness are rechecked before intent. All new confirmed media require verified permalink before cleanup or subsequent publication; the three previously verified historical carousel media/permalink pairs are pinned exactly rather than broadly grandfathered. A confirmed pre-intent failure is still occupied and is never automatically retried. Ambiguous intent or unverified permalink requires inspection, never another publish.
 
@@ -200,10 +200,14 @@ The additive reserve adds seven morning lessons with 18 previously reviewed cano
 - Every carousel and Reel ends with an explicit, readable viewer response: MCQ
   carousels ask for Q3 A/B/C/D; quizzes ask for A/B/C/D; concepts, visual lessons and
   revisions ask viewers to comment one specific takeaway about the named topic.
-  The final promotional card/frame also keeps the free SarkariPe study CTA and brand.
+  The final promotional card/frame also keeps the free JustMockAI study CTA and brand.
 - Teach in simple English using source-reviewed clinical concepts and practical
   examples. Retain five actual teaching cards in a 50-second concept Reel (9 seconds
   each plus 5-second finale), and a full 15-second MCQ answer-guess countdown in the
   approved daily quiz. Do not add filler or change the publishing timetable.
 - Keep questions and all options visibly readable on mobile, large opaque contrasting
   panels, no overlay collisions, and never reveal an unanswered challenge early.
+
+## Nursing visual identity migration
+
+Keep all existing sky-blue layouts, typography, timing, promotional cards, official source and education safeguards. Render **JustMock** in navy `#163B66` and **AI** in violet `#6D28D9` on the light header, using the website's exact open-book/check icon. Use `www.justmockai.com` and the `#JustMockAINursing` caption hashtag. Use the verified current handle only after a direct Graph `id,username` read confirms the same immutable original Nursing ID; reject unknown usernames or account IDs and fail closed if the username changes mid-run. Offline previews have no Meta access and use the legacy fallback; the renamed handle is verified by simulated local identity in tests. Existing account ID/secret names, issue #800, schedules, state branch, ledgers, post history, and Telegram link are unchanged. No automatic account rename or live test. Exams' legacy shared helper branding remains independent.

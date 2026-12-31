@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-m01-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify frivolous as not deserving serious attention in a context of wasting work time",
+    "difficulty": "easy",
+    "text": "The panel dismissed several frivolous suggestions that had nothing to do with the urgent problem. What does frivolous mean here?",
+    "options": [
+      "Urgent",
+      "Practical",
+      "Official",
+      "Trivial or not serious"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Urgent means requiring immediate attention. The problem was urgent, but the irrelevant suggestions were not.",
+      "Practical suggestions help solve a real problem. These were described as unrelated to the urgent problem.",
+      "Official means formally authorised. The sentence concerns the suggestions' importance, not their status.",
+      "Frivolous describes something lacking serious purpose or importance. The panel dismissed the suggestions because they did not help address the urgent problem."
+    ],
+    "rationale": "A. Incorrect. Urgent means requiring immediate attention. The problem was urgent, but the irrelevant suggestions were not.\n\nB. Incorrect. Practical suggestions help solve a real problem. These were described as unrelated to the urgent problem.\n\nC. Incorrect. Official means formally authorised. The sentence concerns the suggestions' importance, not their status.\n\nD. Correct. Frivolous describes something lacking serious purpose or importance. The panel dismissed the suggestions because they did not help address the urgent problem.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise up-to-date as the contextual opposite of obsolete",
+    "difficulty": "easy",
+    "text": "Choose the opposite of obsolete in the phrase 'obsolete computer software'.",
+    "options": [
+      "Up-to-date",
+      "Outdated",
+      "Abandoned",
+      "Old-fashioned"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Obsolete software is no longer used or appropriate because it has been replaced or surpassed. Up-to-date software is current, which is the opposite.",
+      "Outdated is a close synonym of obsolete, not its opposite.",
+      "Abandoned software has been stopped or left behind. That can be similar to obsolete, not its opposite.",
+      "Old-fashioned describes something from an earlier style or time. It is closer to obsolete than to its opposite."
+    ],
+    "rationale": "A. Correct. Obsolete software is no longer used or appropriate because it has been replaced or surpassed. Up-to-date software is current, which is the opposite.\n\nB. Incorrect. Outdated is a close synonym of obsolete, not its opposite.\n\nC. Incorrect. Abandoned software has been stopped or left behind. That can be similar to obsolete, not its opposite.\n\nD. Incorrect. Old-fashioned describes something from an earlier style or time. It is closer to obsolete than to its opposite.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of embarrass with double r and double s",
+    "difficulty": "easy",
+    "text": "The guest tried not to ___ the host in front of everyone. Choose the correctly spelled verb.",
+    "options": [
+      "embarrass",
+      "embarass",
+      "embarras",
+      "embaras"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Embarrass is spelled e-m-b-a-r-r-a-s-s, with two r letters and two s letters. It means make someone feel awkward or ashamed.",
+      "This has only one r. The correct word has two r letters.",
+      "This has only one final s. The standard spelling ends with double s.",
+      "This omits one r and one s, both of which are required in embarrass."
+    ],
+    "rationale": "A. Correct. Embarrass is spelled e-m-b-a-r-r-a-s-s, with two r letters and two s letters. It means make someone feel awkward or ashamed.\n\nB. Incorrect. This has only one r. The correct word has two r letters.\n\nC. Incorrect. This has only one final s. The standard spelling ends with double s.\n\nD. Incorrect. This omits one r and one s, both of which are required in embarrass.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret a storm in a teacup as excessive fuss over a minor matter",
+    "difficulty": "easy",
+    "text": "The two colleagues argued for an hour about who had moved a stapler. Their manager called it a storm in a teacup. What did the manager mean?",
+    "options": [
+      "A genuine danger requiring immediate action",
+      "A sudden improvement in the weather",
+      "A problem with no possible solution",
+      "A large amount of fuss over a small matter"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The idiom refers to an exaggerated reaction to a minor matter, not to a serious emergency.",
+      "The words storm and teacup are figurative in this context. The manager is commenting on the argument.",
+      "The idiom does not mean a problem cannot be solved; it means the reaction is disproportionate.",
+      "A storm in a teacup means someone is making a minor problem seem much more important than it is. Arguing for an hour about a stapler fits that meaning."
+    ],
+    "rationale": "A. Incorrect. The idiom refers to an exaggerated reaction to a minor matter, not to a serious emergency.\n\nB. Incorrect. The words storm and teacup are figurative in this context. The manager is commenting on the argument.\n\nC. Incorrect. The idiom does not mean a problem cannot be solved; it means the reaction is disproportionate.\n\nD. Correct. A storm in a teacup means someone is making a minor problem seem much more important than it is. Arguing for an hour about a stapler fits that meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a spectator as a person who watches an event rather than taking part",
+    "difficulty": "easy",
+    "text": "A person who watches a sports event without taking part in it is called a:",
+    "options": [
+      "Competitor",
+      "Spectator",
+      "Referee",
+      "Coach"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A competitor takes part in a contest or game in order to compete. The person described only watches.",
+      "A spectator watches an event, such as a match, without being one of the people taking part in it.",
+      "A referee supervises play and applies the rules of a game. Watching alone does not make someone a referee.",
+      "A coach trains and guides participants. The description does not involve training or managing the players."
+    ],
+    "rationale": "A. Incorrect. A competitor takes part in a contest or game in order to compete. The person described only watches.\n\nB. Correct. A spectator watches an event, such as a match, without being one of the people taking part in it.\n\nC. Incorrect. A referee supervises play and applies the rules of a game. Watching alone does not make someone a referee.\n\nD. Incorrect. A coach trains and guides participants. The description does not involve training or managing the players.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret bring about as cause a change to happen",
+    "difficulty": "easy",
+    "text": "The new safety rules brought about a steady improvement in working conditions. What does brought about mean?",
+    "options": [
+      "Delayed",
+      "Caused",
+      "Prevented",
+      "Described"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Delaying something means making it happen later. The sentence says the rules led to the improvement.",
+      "Bring about means cause something to happen. The rules caused an improvement in working conditions.",
+      "Preventing an improvement would stop it from happening. Bring about expresses the opposite effect.",
+      "Describing an improvement reports its features. The phrase brought about describes causing it."
+    ],
+    "rationale": "A. Incorrect. Delaying something means making it happen later. The sentence says the rules led to the improvement.\n\nB. Correct. Bring about means cause something to happen. The rules caused an improvement in working conditions.\n\nC. Incorrect. Preventing an improvement would stop it from happening. Bring about expresses the opposite effect.\n\nD. Incorrect. Describing an improvement reports its features. The phrase brought about describes causing it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise criteria as the irregular plural of criterion",
+    "difficulty": "easy",
+    "text": "The committee uses three separate ___ to judge every application. Choose the correct plural of criterion.",
+    "options": [
+      "criterion",
+      "criteries",
+      "criterias",
+      "criteria"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Criterion is singular; three separate standards require the plural.",
+      "Words such as city form plurals ending in ies, but criterion does not end in y. Its standard plural is criteria.",
+      "Criteria is already plural. Adding s produces a nonstandard plural form.",
+      "Criterion means a standard used to judge something. Its standard plural is criteria. Because the sentence refers to three standards, criteria is appropriate."
+    ],
+    "rationale": "A. Incorrect. Criterion is singular; three separate standards require the plural.\n\nB. Incorrect. Words such as city form plurals ending in ies, but criterion does not end in y. Its standard plural is criteria.\n\nC. Incorrect. Criteria is already plural. Adding s produces a nonstandard plural form.\n\nD. Correct. Criterion means a standard used to judge something. Its standard plural is criteria. Because the sentence refers to three standards, criteria is appropriate.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e08",
+    "chapterId": "english-grammar",
+    "topicId": "possessives",
+    "objective": "Use apostrophe followed by s to show possession by a single named person",
+    "difficulty": "easy",
+    "text": "Which phrase means the notebook that belongs to Aman?",
+    "options": [
+      "Aman's notebook",
+      "Amans notebook",
+      "Amans' notebook",
+      "Aman notebook"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "To show possession by one person named Aman, add an apostrophe and s to the name: Aman's notebook.",
+      "Without an apostrophe, Amans does not show the standard possessive relationship.",
+      "An apostrophe after a final s is used with some plural nouns or names ending in s. The person is named Aman, not Amans.",
+      "This does not contain the possessive marker. It might act as a label, but it does not clearly express that Aman owns the notebook."
+    ],
+    "rationale": "A. Correct. To show possession by one person named Aman, add an apostrophe and s to the name: Aman's notebook.\n\nB. Incorrect. Without an apostrophe, Amans does not show the standard possessive relationship.\n\nC. Incorrect. An apostrophe after a final s is used with some plural nouns or names ending in s. The person is named Aman, not Amans.\n\nD. Incorrect. This does not contain the possessive marker. It might act as a label, but it does not clearly express that Aman owns the notebook.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e09",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use of after consist to identify components of a whole",
+    "difficulty": "easy",
+    "text": "The training kit consists ___ four tools and a short instruction book.",
+    "options": [
+      "with",
+      "from",
+      "of",
+      "on"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Consist with is not the usual construction for listing the parts of something. Use consists of.",
+      "From often indicates origin. The sentence lists the kit's components, so of is required.",
+      "Consist of introduces the parts that make up a whole. The four tools and book are the contents of the training kit.",
+      "On may indicate position or a basis, but consists on is not the standard phrase here."
+    ],
+    "rationale": "A. Incorrect. Consist with is not the usual construction for listing the parts of something. Use consists of.\n\nB. Incorrect. From often indicates origin. The sentence lists the kit's components, so of is required.\n\nC. Correct. Consist of introduces the parts that make up a whole. The four tools and book are the contents of the training kit.\n\nD. Incorrect. On may indicate position or a basis, but consists on is not the standard phrase here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e10",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify an attributive adjective describing the quality of a noun",
+    "difficulty": "easy",
+    "text": "In the sentence 'A narrow path leads to the lake', which word is an adjective?",
+    "options": [
+      "path",
+      "leads",
+      "narrow",
+      "lake"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Path names a route or track; it is the noun being described.",
+      "Leads expresses what the path does in the sentence. It is a verb.",
+      "Narrow describes the width of the noun path. A word that describes a noun in this way is an adjective.",
+      "Lake names a body of water. It is a noun, not an adjective describing the path."
+    ],
+    "rationale": "A. Incorrect. Path names a route or track; it is the noun being described.\n\nB. Incorrect. Leads expresses what the path does in the sentence. It is a verb.\n\nC. Correct. Narrow describes the width of the noun path. A word that describes a noun in this way is an adjective.\n\nD. Incorrect. Lake names a body of water. It is a noun, not an adjective describing the path.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert simple present active to simple present passive with plural subject",
+    "difficulty": "medium",
+    "text": "Choose the passive equivalent of 'The staff inspect the machines every morning.'",
+    "options": [
+      "The machines are inspected by the staff every morning.",
+      "The machines were inspected by the staff every morning.",
+      "The machines are inspecting the staff every morning.",
+      "The machines have been inspected by the staff every morning."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The active object the machines becomes the subject. Keep the habitual simple present tense. Because machines is plural, use are followed by the past participle inspected; the staff may follow by.",
+      "Were inspected forms the simple past passive. The original sentence describes a present habit, not a past habit.",
+      "Are inspecting is present continuous active. It wrongly makes the machines perform the inspection.",
+      "Have been inspected is present perfect passive. It changes the original simple present tense and introduces an implied period up to now."
+    ],
+    "rationale": "A. Correct. The active object the machines becomes the subject. Keep the habitual simple present tense. Because machines is plural, use are followed by the past participle inspected; the staff may follow by.\n\nB. Incorrect. Were inspected forms the simple past passive. The original sentence describes a present habit, not a past habit.\n\nC. Incorrect. Are inspecting is present continuous active. It wrongly makes the machines perform the inspection.\n\nD. Incorrect. Have been inspected is present perfect passive. It changes the original simple present tense and introduces an implied period up to now.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct let's suggestion using suggested plus gerund",
+    "difficulty": "medium",
+    "text": "Karan said to his team, 'Let us check the figures again.' Choose the indirect report that preserves the suggestion.",
+    "options": [
+      "Karan ordered the team to check the figures again.",
+      "Karan suggested checking the figures again.",
+      "Karan suggested to check the figures again.",
+      "Karan asked whether the figures had been checked again."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Ordered turns the suggestion into a command. The direct words propose a joint action rather than state an order.",
+      "Let us introduces a proposal for a shared action. Suggested followed by the -ing form checking reports the proposal naturally, without converting it into an order.",
+      "In standard English, suggest does not normally take a direct to-infinitive in this structure. Suggested checking or suggested that they check are suitable.",
+      "This changes the proposal for a future action into a question about an earlier completed action."
+    ],
+    "rationale": "A. Incorrect. Ordered turns the suggestion into a command. The direct words propose a joint action rather than state an order.\n\nB. Correct. Let us introduces a proposal for a shared action. Suggested followed by the -ing form checking reports the proposal naturally, without converting it into an order.\n\nC. Incorrect. In standard English, suggest does not normally take a direct to-infinitive in this structure. Suggested checking or suggested that they check are suitable.\n\nD. Incorrect. This changes the proposal for a future action into a question about an earlier completed action.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e13",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use a gerund after the prepositional to in look forward to",
+    "difficulty": "medium",
+    "text": "Choose the correct completion: We look forward to ___ the new trainees next week.",
+    "options": [
+      "meet",
+      "meeting",
+      "met",
+      "have met"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The bare verb meet would be used in a to-infinitive, but the to in look forward to is a preposition. Use meeting.",
+      "In look forward to, to is a preposition, not the marker of an infinitive. A verb after it takes the -ing form. Meeting describes the future event the speakers anticipate.",
+      "Met is the past tense or past participle of meet. It cannot directly follow this preposition to express the intended future event.",
+      "Have met needs an auxiliary or a suitable infinitive structure. Here the form required directly after the preposition is meeting."
+    ],
+    "rationale": "A. Incorrect. The bare verb meet would be used in a to-infinitive, but the to in look forward to is a preposition. Use meeting.\n\nB. Correct. In look forward to, to is a preposition, not the marker of an infinitive. A verb after it takes the -ing form. Meeting describes the future event the speakers anticipate.\n\nC. Incorrect. Met is the past tense or past participle of meet. It cannot directly follow this preposition to express the intended future event.\n\nD. Incorrect. Have met needs an auxiliary or a suitable infinitive structure. Here the form required directly after the preposition is meeting.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e14",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret must have plus past participle as a strong deduction about an earlier event based on evidence",
+    "difficulty": "medium",
+    "text": "The ground is wet, puddles have formed, and nobody used the hose. Meera says, 'It must have rained during the night.' What does she express?",
+    "options": [
+      "A rule requiring rain during the night",
+      "A request for rain in the future",
+      "A strong conclusion about the past based on the evidence",
+      "A claim that she personally saw the rain"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Must can express obligation in some contexts, but must have rained expresses a deduction about a natural event in the past.",
+      "The sentence refers to the past night and uses must have rained, not a request or future prediction.",
+      "Must have followed by a past participle can express a confident deduction about a past event. Meera is interpreting the wet ground and puddles; she is not stating an obligation.",
+      "The evidence supports her conclusion, but she does not say she actually witnessed the rain. The construction expresses an inference."
+    ],
+    "rationale": "A. Incorrect. Must can express obligation in some contexts, but must have rained expresses a deduction about a natural event in the past.\n\nB. Incorrect. The sentence refers to the past night and uses must have rained, not a request or future prediction.\n\nC. Correct. Must have followed by a past participle can express a confident deduction about a past event. Meera is interpreting the wet ground and puddles; she is not stating an obligation.\n\nD. Incorrect. The evidence supports her conclusion, but she does not say she actually witnessed the rain. The construction expresses an inference.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e15",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use whereas to contrast two facts rather than to express cause or condition",
+    "difficulty": "medium",
+    "text": "Complete: The old register was arranged by date, ___ the new register is arranged by name.",
+    "options": [
+      "because",
+      "unless",
+      "therefore",
+      "whereas"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Because introduces a reason. The first arrangement is not stated as the cause of the second.",
+      "Unless introduces a negative condition, meaning if not. The sentence compares two facts rather than stating a condition.",
+      "Therefore indicates a result or conclusion and is normally separated with suitable punctuation between independent clauses. The new arrangement is a contrast, not a stated consequence.",
+      "Whereas introduces a contrast between two facts. One register uses dates and the other uses names, so whereas connects the two methods clearly."
+    ],
+    "rationale": "A. Incorrect. Because introduces a reason. The first arrangement is not stated as the cause of the second.\n\nB. Incorrect. Unless introduces a negative condition, meaning if not. The sentence compares two facts rather than stating a condition.\n\nC. Incorrect. Therefore indicates a result or conclusion and is normally separated with suitable punctuation between independent clauses. The new arrangement is a contrast, not a stated consequence.\n\nD. Correct. Whereas introduces a contrast between two facts. One register uses dates and the other uses names, so whereas connects the two methods clearly.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e16",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify an adjective functioning as an object complement after find and distinguish it from an adverb describing the action",
+    "difficulty": "medium",
+    "text": "In the sentence 'The inspector found the instructions incomplete', what is the function of the word incomplete?",
+    "options": [
+      "An adjective that describes the inspector",
+      "An adjective that describes the object instructions",
+      "An adverb that describes how the inspector found the instructions",
+      "A verb that expresses the inspector's action"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The inspector is the subject of the sentence. Incomplete does not describe the inspector; it describes the instructions.",
+      "The object of found is the instructions. Incomplete is an adjective that describes the state of that object. This is called an object complement: it adds information about the object after the verb.",
+      "An adverb would describe how the act was performed, such as carefully. Incomplete describes the instructions themselves, not the manner of finding them.",
+      "Found is the main verb and expresses the inspector's action. Incomplete is an adjective describing the object, not a verb."
+    ],
+    "rationale": "A. Incorrect. The inspector is the subject of the sentence. Incomplete does not describe the inspector; it describes the instructions.\n\nB. Correct. The object of found is the instructions. Incomplete is an adjective that describes the state of that object. This is called an object complement: it adds information about the object after the verb.\n\nC. Incorrect. An adverb would describe how the act was performed, such as carefully. Incomplete describes the instructions themselves, not the manner of finding them.\n\nD. Incorrect. Found is the main verb and expresses the inspector's action. Incomplete is an adjective describing the object, not a verb.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish adapt as modify to suit a new condition from adopt as take up or accept",
+    "difficulty": "medium",
+    "text": "Choose the word that means modify in this sentence: The instructors had to ___ the lesson plan to suit a group of younger learners.",
+    "options": [
+      "adopt",
+      "adapt",
+      "adept",
+      "adore"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Adopt means take up or accept something, such as a new policy. The sentence describes changing an existing plan, rather than choosing it.",
+      "Adapt means change or adjust something to suit a new purpose or situation. The instructors modify their existing plan to suit the learners.",
+      "Adept is an adjective meaning skilful. It is not the verb needed after had to.",
+      "Adore means love or like greatly. It does not mean modify a lesson plan."
+    ],
+    "rationale": "A. Incorrect. Adopt means take up or accept something, such as a new policy. The sentence describes changing an existing plan, rather than choosing it.\n\nB. Correct. Adapt means change or adjust something to suit a new purpose or situation. The instructors modify their existing plan to suit the learners.\n\nC. Incorrect. Adept is an adjective meaning skilful. It is not the verb needed after had to.\n\nD. Incorrect. Adore means love or like greatly. It does not mean modify a lesson plan.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e18",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular agreement with the uncountable noun news despite its final s",
+    "difficulty": "medium",
+    "text": "Choose the correct completion: The news about the road closure ___ available on the official noticeboard.",
+    "options": [
+      "are",
+      "am",
+      "have been",
+      "is"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Are agrees with plural subjects. News is grammatically singular, so are is incorrect here.",
+      "Am is used with the first-person singular subject I, not news.",
+      "Have been requires a plural subject or I/you in this construction. With news, the corresponding present perfect form would be has been, which is not offered.",
+      "News is an uncountable noun treated as singular in standard English, even though it ends in s. The singular present verb is agrees with it."
+    ],
+    "rationale": "A. Incorrect. Are agrees with plural subjects. News is grammatically singular, so are is incorrect here.\n\nB. Incorrect. Am is used with the first-person singular subject I, not news.\n\nC. Incorrect. Have been requires a plural subject or I/you in this construction. With news, the corresponding present perfect form would be has been, which is not offered.\n\nD. Correct. News is an uncountable noun treated as singular in standard English, even though it ends in s. The singular present verb is agrees with it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer why a digitised archive retains physical items with material features not captured by scans",
+    "difficulty": "medium",
+    "text": "Read the passage: 'A town archive has scanned its old maps and made the images searchable. Visitors can study the digital copies without handling the fragile papers. The archivist nevertheless keeps the originals, because the thickness of the paper, raised seals and pressure from earlier handwriting can tell researchers things that a flat scan does not record.' Why are the physical maps retained?",
+    "options": [
+      "They preserve physical features that the digital images do not capture.",
+      "The archive has decided to stop visitors using digital copies.",
+      "The scans have erased all writing from the maps.",
+      "The archivist wants visitors to handle the fragile originals more often."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The scans make the visual content easier to access, but the passage names paper thickness, raised seals and handwriting pressure as features not recorded by the scans. The originals retain that additional evidence.",
+      "The passage says digital copies are searchable and useful because visitors need not handle fragile papers. It does not say that digital access will stop.",
+      "The maps have been scanned and can be studied digitally. The stated limitation concerns particular physical features, not loss of all writing.",
+      "The passage specifically says digital copies avoid handling fragile papers. The originals are retained for physical evidence, not to encourage unnecessary handling."
+    ],
+    "rationale": "A. Correct. The scans make the visual content easier to access, but the passage names paper thickness, raised seals and handwriting pressure as features not recorded by the scans. The originals retain that additional evidence.\n\nB. Incorrect. The passage says digital copies are searchable and useful because visitors need not handle fragile papers. It does not say that digital access will stop.\n\nC. Incorrect. The maps have been scanned and can be studied digitally. The stated limitation concerns particular physical features, not loss of all writing.\n\nD. Incorrect. The passage specifically says digital copies avoid handling fragile papers. The originals are retained for physical evidence, not to encourage unnecessary handling.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Identify a sentence irrelevant to the central topic of a short coherent paragraph",
+    "difficulty": "medium",
+    "text": "Which sentence does not belong in a paragraph about reducing water waste in a workshop? P. A leaking valve can waste water even when no one is using the equipment. Q. Regular checks help staff detect such leaks early. R. Many traditional paintings are displayed in the town museum. S. Recording repairs allows the supervisor to identify valves that repeatedly fail.",
+    "options": [
+      "R",
+      "P",
+      "Q",
+      "S"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The paragraph concerns identifying and reducing water waste from workshop leaks. R introduces paintings at a museum, which has no stated connection to leaks, checks or repairs.",
+      "P introduces the water-loss problem caused by a leaking valve. It provides the reason for regular checks.",
+      "Q explains an action that helps prevent waste by detecting leaks early, directly supporting the purpose of the paragraph.",
+      "S explains how keeping repair records helps identify repeated faults. It continues the subject of preventing leaks and wasting less water."
+    ],
+    "rationale": "A. Correct. The paragraph concerns identifying and reducing water waste from workshop leaks. R introduces paintings at a museum, which has no stated connection to leaks, checks or repairs.\n\nB. Incorrect. P introduces the water-loss problem caused by a leaking valve. It provides the reason for regular checks.\n\nC. Incorrect. Q explains an action that helps prevent waste by detecting leaks early, directly supporting the purpose of the paragraph.\n\nD. Incorrect. S explains how keeping repair records helps identify repeated faults. It continues the subject of preventing leaks and wasting less water.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify inchoate as not yet fully formed or developed",
+    "difficulty": "difficult",
+    "text": "The proposal was still inchoate: the broad aim was clear, but the details and method had not been worked out. What does inchoate mean here?",
+    "options": [
+      "Fully authorised",
+      "Firmly established",
+      "Not yet fully formed",
+      "Completely abandoned"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Authorisation concerns whether permission has been granted. The sentence describes incomplete development, not formal permission.",
+      "A firmly established proposal would already be well developed or settled. Inchoate describes the opposite condition.",
+      "Inchoate describes something that has begun to take shape but has not yet been fully developed. The missing details and method show that the proposal is in this early form.",
+      "The proposal still exists and has a broad aim. It is not described as having been given up completely."
+    ],
+    "rationale": "A. Incorrect. Authorisation concerns whether permission has been granted. The sentence describes incomplete development, not formal permission.\n\nB. Incorrect. A firmly established proposal would already be well developed or settled. Inchoate describes the opposite condition.\n\nC. Correct. Inchoate describes something that has begun to take shape but has not yet been fully developed. The missing details and method show that the proposal is in this early form.\n\nD. Incorrect. The proposal still exists and has a broad aim. It is not described as having been given up completely.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e22",
+    "chapterId": "english-grammar",
+    "topicId": "relative-pronouns",
+    "objective": "Use of which after a noun phrase to express possession or relation within a non-defining clause about things",
+    "difficulty": "difficult",
+    "text": "Complete in formal English: 'The committee published two reports, the conclusions of ___ were later disputed.'",
+    "options": [
+      "whom",
+      "whose",
+      "which",
+      "that"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Whom is used for people as the object of a verb or preposition. Reports are things, so of which is appropriate.",
+      "Whose can express possession before a noun, as in 'two reports, whose conclusions were disputed'. But here the noun conclusions already precedes of; 'the conclusions of whose' is incomplete and does not fit.",
+      "The antecedent is two reports, which are things, not people. The phrase the conclusions of which means the conclusions of the two reports. After the preposition of in this relative clause, which is the appropriate relative pronoun.",
+      "That can introduce certain defining relative clauses, but it is not used directly after a preposition in this formal non-defining relative clause. Use of which."
+    ],
+    "rationale": "A. Incorrect. Whom is used for people as the object of a verb or preposition. Reports are things, so of which is appropriate.\n\nB. Incorrect. Whose can express possession before a noun, as in 'two reports, whose conclusions were disputed'. But here the noun conclusions already precedes of; 'the conclusions of whose' is incomplete and does not fit.\n\nC. Correct. The antecedent is two reports, which are things, not people. The phrase the conclusions of which means the conclusions of the two reports. After the preposition of in this relative clause, which is the appropriate relative pronoun.\n\nD. Incorrect. That can introduce certain defining relative clauses, but it is not used directly after a preposition in this formal non-defining relative clause. Use of which.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e23",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Use future perfect continuous to express a duration continuing up to a stated future reference point",
+    "difficulty": "difficult",
+    "text": "The team began testing the equipment at 6 a.m. this morning and will keep testing without interruption. Choose the form that specifically expresses the ongoing duration up to noon tomorrow: 'By noon tomorrow, the team ___ the equipment for thirty hours.'",
+    "options": [
+      "will test",
+      "had been testing",
+      "is testing",
+      "will have been testing"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Simple future predicts the action but does not specifically describe a duration accumulated up to a future point.",
+      "Past perfect continuous refers to a duration before a past reference point. Noon tomorrow is in the future.",
+      "Present continuous describes an activity happening now. It does not express the thirty-hour duration accumulated by the future deadline.",
+      "The future perfect continuous uses will have been plus the -ing form. It links an activity beginning earlier to its continuing duration up to a future reference point. Here the team keeps testing until noon tomorrow."
+    ],
+    "rationale": "A. Incorrect. Simple future predicts the action but does not specifically describe a duration accumulated up to a future point.\n\nB. Incorrect. Past perfect continuous refers to a duration before a past reference point. Noon tomorrow is in the future.\n\nC. Incorrect. Present continuous describes an activity happening now. It does not express the thirty-hour duration accumulated by the future deadline.\n\nD. Correct. The future perfect continuous uses will have been plus the -ing form. It links an activity beginning earlier to its continuing duration up to a future reference point. Here the team keeps testing until noon tomorrow.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer why an author reports disaggregated outcomes when a stable aggregate can conceal contrasting subgroup trends",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'A community centre reported that the total number of visitors had remained almost unchanged for two months. The manager then published separate counts for the morning and evening sessions. Morning attendance had risen, while evening attendance had fallen by roughly the same amount. The centre did not describe the unchanged total as evidence that both sessions were performing equally well.' Why did the manager publish the separate counts?",
+    "options": [
+      "To demonstrate that morning and evening attendance had both remained unchanged.",
+      "To show that the evening session had gained more visitors than the morning session.",
+      "The unchanged overall total concealed opposite changes in the two sessions.",
+      "To prove that the centre had no visitors at all during the two months."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The separate counts show an increase in one session and a decrease in the other. Neither session is described as unchanged.",
+      "The passage says evening attendance fell. It does not support the suggested direction of change.",
+      "The total combines morning and evening attendance. The rise in one and the fall in the other approximately cancel, making the total look stable. The separate counts reveal the contrasting trends that the total hides.",
+      "The reported increase and decrease imply that attendance was recorded during the two months. Almost unchanged means stable overall, not that visitor numbers were zero."
+    ],
+    "rationale": "A. Incorrect. The separate counts show an increase in one session and a decrease in the other. Neither session is described as unchanged.\n\nB. Incorrect. The passage says evening attendance fell. It does not support the suggested direction of change.\n\nC. Correct. The total combines morning and evening attendance. The rise in one and the fall in the other approximately cancel, making the total look stable. The separate counts reveal the contrasting trends that the total hides.\n\nD. Incorrect. The reported increase and decrease imply that attendance was recorded during the two months. Almost unchanged means stable overall, not that visitor numbers were zero.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use supersede to describe a newer instruction replacing an older one prospectively",
+    "difficulty": "difficult",
+    "text": "Choose the word that best completes the sentence: The revised instructions will ___ the earlier version from Monday; staff should follow the new instructions on and after that date.",
+    "options": [
+      "retain",
+      "supersede",
+      "misinterpret",
+      "enumerate"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Retain means keep something. The sentence says the new instructions replace the earlier version, rather than keep it in effect.",
+      "Supersede means replace something previously in use or effect. The revised instructions take the place of the earlier version from Monday, so staff follow the new version from then onward.",
+      "Misinterpret means understand something incorrectly. The sentence is about which instructions will apply, not interpreting them wrongly.",
+      "Enumerate means list items individually. The revised instructions are replacing an earlier version; the sentence does not describe listing it."
+    ],
+    "rationale": "A. Incorrect. Retain means keep something. The sentence says the new instructions replace the earlier version, rather than keep it in effect.\n\nB. Correct. Supersede means replace something previously in use or effect. The revised instructions take the place of the earlier version from Monday, so staff follow the new version from then onward.\n\nC. Incorrect. Misinterpret means understand something incorrectly. The sentence is about which instructions will apply, not interpreting them wrongly.\n\nD. Incorrect. Enumerate means list items individually. The revised instructions are replacing an earlier version; the sentence does not describe listing it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper I syllabus-aligned English mock practice, not a previous-year question. Official SSC CPO 2026 notice §12.9.1.4 p18 https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  }
+]

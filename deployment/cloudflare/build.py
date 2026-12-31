@@ -6,6 +6,9 @@ import subprocess
 import tempfile
 from pathlib import Path
 from seo import add_seo_metadata
+from public_index_policy import validate_public_index_policy
+from trust import apply_trust_footers
+from library_alias import apply_library_alias
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -19,7 +22,7 @@ PUBLIC_EXTENSIONS = {
     ".ttf", ".otf", ".webmanifest", ".txt", ".xml", ".md",
 }
 REQUIRED = ("index.html", "site-catalog.json", "ssc-catalog.json", "study-metrics.json",
-            "source-audit.json", "title-audit.json",
+            "study-home-metrics.json", "source-audit.json", "title-audit.json",
             "source-cache/Chapters/NORCET-Full-Chapter-Index.md")
 
 
@@ -48,6 +51,10 @@ def package(site, destination, source_commit):
     metrics = json.loads((site / "study-metrics.json").read_text(encoding="utf-8"))
     if metrics.get("sourceCommit") != source_commit:
         raise RuntimeError("Generated inventory does not match checkout commit")
+    home_metrics = json.loads((site / "study-home-metrics.json").read_text(encoding="utf-8"))
+    if (home_metrics.get("sourceCommit") != source_commit or home_metrics.get("homeSummary") is not True
+            or any(home_metrics.get(key) != metrics.get(key) for key in ("schema", "totals", "banks", "missionGoal"))):
+        raise RuntimeError("Home inventory does not match the generated full inventory")
     # Validate parseability, not clinical accuracy or independent question counts.
     for name in ("site-catalog.json", "ssc-catalog.json", "source-audit.json", "title-audit.json"):
         json.loads((site / name).read_text(encoding="utf-8"))
@@ -96,7 +103,10 @@ def main():
         stage = Path(temp) / "public"
         stage.mkdir()
         count, size = package(SITE, stage, commit)
+        apply_library_alias(stage)
+        apply_trust_footers(stage)
         add_seo_metadata(stage)
+        validate_public_index_policy(stage)
         size = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())
         if OUTPUT.is_symlink() or (OUTPUT.exists() and not OUTPUT.is_dir()):
             raise RuntimeError("Unsafe Cloudflare output path")

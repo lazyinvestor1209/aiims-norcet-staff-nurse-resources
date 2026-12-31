@@ -84,9 +84,9 @@ html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action:focus-visible,html
 /* SSC full-test route. Keep the approved theme and 44px accessible controls. */
 html[data-exam=ssc] .ssc-workspace .ssc-mock-reader{display:grid;min-width:0;gap:10px}
 html[data-exam=ssc] .ssc-workspace .ssc-practice-reader.ssc-mock-reader{padding:0;border:0;background:transparent}
-html[data-exam=ssc] .ssc-mock-landing-heading,html[data-exam=ssc] .ssc-mock-series-heading{display:grid;gap:5px}
-html[data-exam=ssc] .ssc-mock-landing-heading h2,html[data-exam=ssc] .ssc-mock-series-heading h1,html[data-exam=ssc] .ssc-mock-header h2,html[data-exam=ssc] .ssc-mock-result-heading h2{font-size:clamp(17px,2.3vw,22px);line-height:1.35;margin:0;overflow-wrap:anywhere}
-html[data-exam=ssc] .ssc-mock-landing-heading p,html[data-exam=ssc] .ssc-mock-series-heading p{margin:0;font-size:13px}
+html[data-exam=ssc] .ssc-mock-landing-heading{display:grid;gap:5px}
+html[data-exam=ssc] .ssc-mock-landing-heading h2,html[data-exam=ssc] .ssc-mock-header h2,html[data-exam=ssc] .ssc-mock-result-heading h2{font-size:clamp(17px,2.3vw,22px);line-height:1.35;margin:0;overflow-wrap:anywhere}
+html[data-exam=ssc] .ssc-mock-landing-heading p{margin:0;font-size:13px}
 html[data-exam=ssc] .ssc-mock-back{display:inline-flex;align-items:center;min-height:44px;font-size:12px;margin:0;justify-self:start}
 html[data-exam=ssc] .ssc-mock-landing-facts{display:flex;flex-wrap:wrap;gap:6px}
 html[data-exam=ssc] .ssc-mock-landing-facts span{border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:12px;padding:5px 9px;border-radius:var(--ds-radius,9px)}

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m01-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify lucid as clear and easy to understand",
+    "difficulty": "easy",
+    "text": "The teacher gave a lucid explanation of the diagram, so even the new learners understood it. What does lucid mean?",
+    "options": [
+      "Very lengthy",
+      "Clear and easy to understand",
+      "Unrelated to the topic",
+      "Difficult to hear"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A lengthy explanation may or may not be clear. Lucid does not describe length.",
+      "Lucid means expressed clearly and in a way that is easy to understand. The success of the new learners is a clue.",
+      "The diagram was the topic of the explanation, so it was not unrelated.",
+      "The word describes clarity of thought or expression, not the volume of sound."
+    ],
+    "rationale": "A. Incorrect. A lengthy explanation may or may not be clear. Lucid does not describe length.\n\nB. Correct. Lucid means expressed clearly and in a way that is easy to understand. The success of the new learners is a clue.\n\nC. Incorrect. The diagram was the topic of the explanation, so it was not unrelated.\n\nD. Incorrect. The word describes clarity of thought or expression, not the volume of sound.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise flexible as contextual opposite of rigid in a schedule",
+    "difficulty": "easy",
+    "text": "Choose the opposite of rigid in 'a rigid work schedule'.",
+    "options": [
+      "Regular",
+      "Flexible",
+      "Busy",
+      "Fixed"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A regular schedule follows a pattern and may still be rigid.",
+      "Rigid means difficult to change. Flexible means able to be adjusted when needed.",
+      "Busy describes how much activity there is, not whether timings can change.",
+      "Fixed is close to rigid in this context, so it is not the opposite."
+    ],
+    "rationale": "A. Incorrect. A regular schedule follows a pattern and may still be rigid.\n\nB. Correct. Rigid means difficult to change. Flexible means able to be adjusted when needed.\n\nC. Incorrect. Busy describes how much activity there is, not whether timings can change.\n\nD. Incorrect. Fixed is close to rigid in this context, so it is not the opposite.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of privilege",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt word meaning a special right or advantage.",
+    "options": [
+      "Privlige",
+      "Privelege",
+      "Priviledge",
+      "Privilege"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Privlige omits the e after l.",
+      "Privelege incorrectly uses e in the middle instead of i.",
+      "Priviledge inserts an unnecessary d before g.",
+      "Privilege is the standard spelling: p-r-i-v-i-l-e-g-e."
+    ],
+    "rationale": "A. Incorrect. Privlige omits the e after l.\n\nB. Incorrect. Privelege incorrectly uses e in the middle instead of i.\n\nC. Incorrect. Priviledge inserts an unnecessary d before g.\n\nD. Correct. Privilege is the standard spelling: p-r-i-v-i-l-e-g-e.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Recognise a piece of cake as something very easy",
+    "difficulty": "easy",
+    "text": "After practising the route several times, the driver found the final journey a piece of cake. What does the expression mean?",
+    "options": [
+      "Something very easy to do",
+      "A reward of food",
+      "An unpleasant surprise",
+      "A very expensive task"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A piece of cake means a task that is easy to complete, as the practised journey was.",
+      "The expression is figurative and does not refer to a real cake.",
+      "No surprising bad event is described; experience made the journey easier.",
+      "Cost is not mentioned and is not part of this idiom's meaning."
+    ],
+    "rationale": "A. Correct. A piece of cake means a task that is easy to complete, as the practised journey was.\n\nB. Incorrect. The expression is figurative and does not refer to a real cake.\n\nC. Incorrect. No surprising bad event is described; experience made the journey easier.\n\nD. Incorrect. Cost is not mentioned and is not part of this idiom's meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify bibliophile as someone who loves books",
+    "difficulty": "easy",
+    "text": "Which single word means a person who loves books?",
+    "options": [
+      "Cartographer",
+      "Biographer",
+      "Bibliophile",
+      "Photographer"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A cartographer makes maps.",
+      "A biographer writes about someone's life; the term describes an occupation rather than a general love of books.",
+      "A bibliophile is someone who loves books and often enjoys collecting or reading them.",
+      "A photographer takes photographs, not necessarily collects or loves books."
+    ],
+    "rationale": "A. Incorrect. A cartographer makes maps.\n\nB. Incorrect. A biographer writes about someone's life; the term describes an occupation rather than a general love of books.\n\nC. Correct. A bibliophile is someone who loves books and often enjoys collecting or reading them.\n\nD. Incorrect. A photographer takes photographs, not necessarily collects or loves books.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret call off as cancel a planned event",
+    "difficulty": "easy",
+    "text": "The organisers decided to call off the outdoor match because of heavy rain. What does call off mean here?",
+    "options": [
+      "Invite more players",
+      "Announce the score",
+      "Begin earlier",
+      "Cancel"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Inviting more participants does not cancel a match.",
+      "Announcing a score is a different action from cancelling a planned match. Call off means cancel.",
+      "Starting earlier would still hold the match; call off means it will not take place as planned.",
+      "Call off means cancel something that was planned. Heavy rain made holding the match unsuitable."
+    ],
+    "rationale": "A. Incorrect. Inviting more participants does not cancel a match.\n\nB. Incorrect. Announcing a score is a different action from cancelling a planned match. Call off means cancel.\n\nC. Incorrect. Starting earlier would still hold the match; call off means it will not take place as planned.\n\nD. Correct. Call off means cancel something that was planned. Heavy rain made holding the match unsuitable.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e07",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular verb with each of plus plural noun phrase",
+    "difficulty": "easy",
+    "text": "Complete in standard English: 'Each of the lockers ___ a separate key.'",
+    "options": [
+      "has",
+      "are having",
+      "have",
+      "were having"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Each refers to one locker at a time, so the singular present form has is correct.",
+      "Are having has a plural auxiliary and uses an unsuitable continuous form for possession here.",
+      "Have agrees with a plural subject. Each is singular even though lockers is plural.",
+      "Were having also uses a plural auxiliary and shifts the present meaning to the past."
+    ],
+    "rationale": "A. Correct. Each refers to one locker at a time, so the singular present form has is correct.\n\nB. Incorrect. Are having has a plural auxiliary and uses an unsuitable continuous form for possession here.\n\nC. Incorrect. Have agrees with a plural subject. Each is singular even though lockers is plural.\n\nD. Incorrect. Were having also uses a plural auxiliary and shifts the present meaning to the past.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e08",
+    "chapterId": "english-vocabulary",
+    "topicId": "homophones",
+    "objective": "Distinguish brake as device for slowing movement from break as pause",
+    "difficulty": "easy",
+    "text": "Choose the correct pair: 'The cyclist checked the front ___ before starting and took a short ___ after twenty minutes.'",
+    "options": [
+      "break, brake",
+      "brake, brake",
+      "brake, break",
+      "break, break"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The two words are reversed. A brake slows the bicycle; a break is a pause.",
+      "The first word is correct, but brake does not mean a pause in the journey.",
+      "A brake is a device for slowing or stopping movement. A break is a pause in an activity. The two different contexts require brake and break.",
+      "The second word is correct, but break is not the name of the mechanism that slows the bicycle."
+    ],
+    "rationale": "A. Incorrect. The two words are reversed. A brake slows the bicycle; a break is a pause.\n\nB. Incorrect. The first word is correct, but brake does not mean a pause in the journey.\n\nC. Correct. A brake is a device for slowing or stopping movement. A break is a pause in an activity. The two different contexts require brake and break.\n\nD. Incorrect. The second word is correct, but break is not the name of the mechanism that slows the bicycle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e09",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use at in the conventional expression at risk of",
+    "difficulty": "easy",
+    "text": "Choose the missing preposition: 'Without a cover, the files are ___ risk of water damage.'",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "by"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "At risk of means exposed to the possibility of harm. The files could be damaged by water.",
+      "In risk is not the usual expression for being exposed to possible harm.",
+      "On risk is not the conventional expression in this context.",
+      "By risk does not express the files' condition or vulnerability."
+    ],
+    "rationale": "A. Correct. At risk of means exposed to the possibility of harm. The files could be damaged by water.\n\nB. Incorrect. In risk is not the usual expression for being exposed to possible harm.\n\nC. Incorrect. On risk is not the conventional expression in this context.\n\nD. Incorrect. By risk does not express the files' condition or vulnerability.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e10",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Omit article when talking about an ordinary meal rather than a specific one",
+    "difficulty": "easy",
+    "text": "Complete in ordinary standard English, referring to the meal in general: 'We usually eat ___ breakfast before leaving for work.'",
+    "options": [
+      "no article",
+      "a",
+      "an",
+      "the"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Names of meals usually take no article when used in their ordinary general sense, as in eat breakfast.",
+      "A breakfast can refer to a particular type or individual meal, but this sentence describes the usual meal generally.",
+      "An is also wrong before the consonant sound at the start of breakfast.",
+      "The breakfast would identify a particular breakfast already known, which the stem excludes."
+    ],
+    "rationale": "A. Correct. Names of meals usually take no article when used in their ordinary general sense, as in eat breakfast.\n\nB. Incorrect. A breakfast can refer to a particular type or individual meal, but this sentence describes the usual meal generally.\n\nC. Incorrect. An is also wrong before the consonant sound at the start of breakfast.\n\nD. Incorrect. The breakfast would identify a particular breakfast already known, which the stem excludes.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert active future perfect into passive future perfect preserving deadline",
+    "difficulty": "medium",
+    "text": "Change to passive without altering the tense: 'The repair team will have replaced the damaged tiles by Friday.'",
+    "options": [
+      "The damaged tiles have replaced the repair team by Friday.",
+      "The damaged tiles will have been replaced by the repair team by Friday.",
+      "The damaged tiles were replaced by the repair team on Friday.",
+      "The damaged tiles will be replacing the repair team by Friday."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Have replaced is active present perfect and makes the tiles the doer, reversing the meaning.",
+      "The object becomes the subject. Future perfect passive uses will have been plus the past participle replaced. By Friday is the deadline.",
+      "Were replaced is past simple passive and on Friday replaces the deadline by Friday.",
+      "Will be replacing is active future continuous; tiles cannot replace the repair team."
+    ],
+    "rationale": "A. Incorrect. Have replaced is active present perfect and makes the tiles the doer, reversing the meaning.\n\nB. Correct. The object becomes the subject. Future perfect passive uses will have been plus the past participle replaced. By Friday is the deadline.\n\nC. Incorrect. Were replaced is past simple passive and on Friday replaces the deadline by Friday.\n\nD. Incorrect. Will be replacing is active future continuous; tiles cannot replace the repair team.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct request using asked plus object plus positive to-infinitive",
+    "difficulty": "medium",
+    "text": "Farah said to the attendant, 'Please close the window.' Choose the indirect report that preserves the request.",
+    "options": [
+      "Farah told that the window was closed.",
+      "Farah asked the attendant whether the window was closed.",
+      "Farah asked the attendant to close the window.",
+      "Farah asked the attendant not to close the window."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This reports that the window was already closed, not a request for an action. Told also normally requires an object in this construction.",
+      "Whether introduces a yes-no question about the state of the window, not a request to close it.",
+      "A polite request can be reported with asked plus the person plus to-infinitive. The requested action is to close the window.",
+      "Not to close reverses the request."
+    ],
+    "rationale": "A. Incorrect. This reports that the window was already closed, not a request for an action. Told also normally requires an object in this construction.\n\nB. Incorrect. Whether introduces a yes-no question about the state of the window, not a request to close it.\n\nC. Correct. A polite request can be reported with asked plus the person plus to-infinitive. The requested action is to close the window.\n\nD. Incorrect. Not to close reverses the request.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e13",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use despite before a noun phrase to express contrast",
+    "difficulty": "medium",
+    "text": "Complete: '___ the delay, the team finished before the deadline.'",
+    "options": [
+      "Because",
+      "Although",
+      "Despite",
+      "So"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Because cannot directly introduce this noun phrase on its own; because of would also suggest a cause rather than a surprising contrast.",
+      "Although normally introduces a clause with a subject and verb, such as although there was a delay, not just the noun phrase the delay.",
+      "Despite introduces a noun phrase or -ing form and means in spite of. Finishing on time was surprising given the delay.",
+      "So introduces a resulting clause and cannot directly link the noun phrase the delay."
+    ],
+    "rationale": "A. Incorrect. Because cannot directly introduce this noun phrase on its own; because of would also suggest a cause rather than a surprising contrast.\n\nB. Incorrect. Although normally introduces a clause with a subject and verb, such as although there was a delay, not just the noun phrase the delay.\n\nC. Correct. Despite introduces a noun phrase or -ing form and means in spite of. Finishing on time was surprising given the delay.\n\nD. Incorrect. So introduces a resulting clause and cannot directly link the noun phrase the delay.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e14",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Interpret too plus adjective plus infinitive as excessive degree preventing action",
+    "difficulty": "medium",
+    "text": "Choose the sentence equivalent to 'The box is too wide to pass through the narrow doorway.'",
+    "options": [
+      "The box is very wide, but it can pass through the doorway.",
+      "The box is wide enough to pass through the doorway.",
+      "The box is narrower than the doorway.",
+      "The box is so wide that it cannot pass through the doorway."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This says passage is possible; too wide to pass says it is not possible.",
+      "Wide enough suggests suitable width, the opposite of excessive width in this context.",
+      "The sentence indicates that the box exceeds the doorway's available width, not that it is narrower.",
+      "Too + adjective + to-infinitive here means that the degree of width prevents the action. So wide that it cannot pass preserves the meaning."
+    ],
+    "rationale": "A. Incorrect. This says passage is possible; too wide to pass says it is not possible.\n\nB. Incorrect. Wide enough suggests suitable width, the opposite of excessive width in this context.\n\nC. Incorrect. The sentence indicates that the box exceeds the doorway's available width, not that it is narrower.\n\nD. Correct. Too + adjective + to-infinitive here means that the degree of width prevents the action. So wide that it cannot pass preserves the meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e15",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret be supposed to as a stated expectation or requirement rather than observed event",
+    "difficulty": "medium",
+    "text": "A sign says, 'Visitors are supposed to return the headsets before leaving.' What does this mean?",
+    "options": [
+      "Visitors definitely returned every headset.",
+      "Visitors are expected to return the headsets.",
+      "Visitors may keep the headsets if they want.",
+      "Visitors cannot return the headsets."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A stated expectation does not prove that people obeyed it.",
+      "Be supposed to describes what people are expected or required to do. Returning the devices is the rule.",
+      "Keeping them would conflict with the expectation.",
+      "The sign calls for the action; it does not say the action is impossible."
+    ],
+    "rationale": "A. Incorrect. A stated expectation does not prove that people obeyed it.\n\nB. Correct. Be supposed to describes what people are expected or required to do. Returning the devices is the rule.\n\nC. Incorrect. Keeping them would conflict with the expectation.\n\nD. Incorrect. The sign calls for the action; it does not say the action is impossible.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e16",
+    "chapterId": "english-grammar",
+    "topicId": "relative-clauses",
+    "objective": "Choose where as relative adverb for place where an event occurs",
+    "difficulty": "medium",
+    "text": "Choose the completion that keeps the meaning 'the room in which the interviews took place': 'This is the room ___ the interviews took place.'",
+    "options": [
+      "whose",
+      "which",
+      "whom",
+      "where"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Whose marks possession, which is not required here.",
+      "Which would need the preposition in, as in the room in which the interviews took place.",
+      "Whom refers to a person as an object, not a room as a location.",
+      "Where introduces a place clause and can mean in which. The interviews took place in the room."
+    ],
+    "rationale": "A. Incorrect. Whose marks possession, which is not required here.\n\nB. Incorrect. Which would need the preposition in, as in the room in which the interviews took place.\n\nC. Incorrect. Whom refers to a person as an object, not a room as a location.\n\nD. Correct. Where introduces a place clause and can mean in which. The interviews took place in the room.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish affect as influence verb from effect as result noun",
+    "difficulty": "medium",
+    "text": "Choose the correct pair: 'The shortage may ___ prices. One likely ___ is a rise in transport costs.'",
+    "options": [
+      "effect, effect",
+      "affect, effect",
+      "effect, affect",
+      "affect, affect"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Effect as a verb usually means bring about. The first blank means influence prices, not bring prices into existence. The second word is correct.",
+      "Affect means influence; effect means result. These fit the roles of the verb after may and the noun after one likely.",
+      "The first verb should be affect for influence. The second blank requires the noun effect meaning result.",
+      "Affect is correct as the influence verb, but the second blank refers to a result and needs effect."
+    ],
+    "rationale": "A. Incorrect. Effect as a verb usually means bring about. The first blank means influence prices, not bring prices into existence. The second word is correct.\n\nB. Correct. Affect means influence; effect means result. These fit the roles of the verb after may and the noun after one likely.\n\nC. Incorrect. The first verb should be affect for influence. The second blank requires the noun effect meaning result.\n\nD. Incorrect. Affect is correct as the influence verb, but the second blank refers to a result and needs effect.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e18",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Arrange sentence parts into an initial time clause followed by a complete main clause",
+    "difficulty": "medium",
+    "text": "Arrange the fragments into one grammatical sentence. P: a confirmation message is sent / Q: After the booking request / R: to the email address on the form. / S: has been approved,",
+    "options": [
+      "P-Q-S-R",
+      "Q-S-P-R",
+      "Q-S-R-P",
+      "S-Q-P-R"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Putting P before Q separates sent from its destination and leaves the final time clause and destination disconnected.",
+      "Q-S gives the complete time clause: After the booking request has been approved. P-R gives the main clause: a confirmation message is sent to the email address on the form.",
+      "Q-S forms the time clause, but R is a prepositional phrase without a preceding main verb at that point, so the order does not form a complete sentence.",
+      "S cannot begin the sentence because has been approved lacks a subject. Q must introduce the booking request first."
+    ],
+    "rationale": "A. Incorrect. Putting P before Q separates sent from its destination and leaves the final time clause and destination disconnected.\n\nB. Correct. Q-S gives the complete time clause: After the booking request has been approved. P-R gives the main clause: a confirmation message is sent to the email address on the form.\n\nC. Incorrect. Q-S forms the time clause, but R is a prepositional phrase without a preceding main verb at that point, so the order does not form a complete sentence.\n\nD. Incorrect. S cannot begin the sentence because has been approved lacks a subject. Q must introduce the booking request first.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Identify a specific exception to a general policy described in a notice",
+    "difficulty": "medium",
+    "text": "Read: 'For the next month, visitors to the exhibition must leave large bags at the cloakroom. Medical equipment that a visitor needs during the visit may be carried inside after staff check it. Small handbags are allowed as usual.' Which action is permitted under the stated exception?",
+    "options": [
+      "Carry necessary medical equipment after staff have checked it.",
+      "Leave medical equipment outside even when it is needed.",
+      "Carry only small handbags after obtaining medical clearance.",
+      "Carry all large bags inside without asking."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The notice creates a specific exception for equipment needed by a visitor, provided staff check it.",
+      "The exception exists to let needed medical equipment be carried inside after a check.",
+      "Small handbags are allowed as usual and do not require medical clearance under this notice.",
+      "The general rule requires large bags to be left at the cloakroom. It does not exempt all large bags."
+    ],
+    "rationale": "A. Correct. The notice creates a specific exception for equipment needed by a visitor, provided staff check it.\n\nB. Incorrect. The exception exists to let needed medical equipment be carried inside after a check.\n\nC. Incorrect. Small handbags are allowed as usual and do not require medical clearance under this notice.\n\nD. Incorrect. The general rule requires large bags to be left at the cloakroom. It does not exempt all large bags.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose reconcile as make apparently conflicting records consistent",
+    "difficulty": "medium",
+    "text": "Complete: 'The two stock registers gave different totals. The clerk compared each delivery entry with its receipt to ___ the records before submitting the final count.'",
+    "options": [
+      "conceal",
+      "discard",
+      "duplicate",
+      "reconcile"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Conceal means hide. Comparing each entry is intended to clarify the difference, not hide it.",
+      "Discard means throw away. The clerk is checking the registers rather than removing them.",
+      "Duplicate means make another copy. Copying different totals would not resolve their disagreement.",
+      "Reconcile means bring apparently conflicting figures or records into agreement by checking and resolving differences."
+    ],
+    "rationale": "A. Incorrect. Conceal means hide. Comparing each entry is intended to clarify the difference, not hide it.\n\nB. Incorrect. Discard means throw away. The clerk is checking the registers rather than removing them.\n\nC. Incorrect. Duplicate means make another copy. Copying different totals would not resolve their disagreement.\n\nD. Correct. Reconcile means bring apparently conflicting figures or records into agreement by checking and resolving differences.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify assiduous as showing sustained and careful effort",
+    "difficulty": "difficult",
+    "text": "The trainee was assiduous in checking every sample and continued the same careful routine even when the work became repetitive. What does assiduous mean?",
+    "options": [
+      "Highly amused",
+      "Unpredictable in behaviour",
+      "Persistent and careful in effort",
+      "Unwilling to examine details"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "No amusement is described; the adjective concerns effort.",
+      "The trainee repeatedly maintained the same routine, rather than behaving unpredictably.",
+      "Assiduous means showing sustained, diligent and careful effort. The repeated sample checks illustrate the meaning.",
+      "Checking every sample shows willingness to examine details, not avoidance."
+    ],
+    "rationale": "A. Incorrect. No amusement is described; the adjective concerns effort.\n\nB. Incorrect. The trainee repeatedly maintained the same routine, rather than behaving unpredictably.\n\nC. Correct. Assiduous means showing sustained, diligent and careful effort. The repeated sample checks illustrate the meaning.\n\nD. Incorrect. Checking every sample shows willingness to examine details, not avoidance.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e22",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Recognise inversion after not until when fronted for emphasis",
+    "difficulty": "difficult",
+    "text": "Choose the standard formal sentence meaning the staff realised the mistake only after reading the notice.",
+    "options": [
+      "Not until the staff read the notice did they realise the mistake.",
+      "Not until the staff read the notice they realised the mistake.",
+      "Not until the staff read the notice did realise they the mistake.",
+      "Not until did the staff read the notice, they realise the mistake."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The time clause retains ordinary order. In the main clause, did comes before they, followed by the base verb realise. This is the required inversion.",
+      "A fronted not until clause requires subject-auxiliary inversion in the main clause: did they realise.",
+      "Did must be followed by the subject they and then the base verb realise; this choice reverses those positions.",
+      "Inversion should be in the main clause, not inside the time clause the staff read the notice."
+    ],
+    "rationale": "A. Correct. The time clause retains ordinary order. In the main clause, did comes before they, followed by the base verb realise. This is the required inversion.\n\nB. Incorrect. A fronted not until clause requires subject-auxiliary inversion in the main clause: did they realise.\n\nC. Incorrect. Did must be followed by the subject they and then the base verb realise; this choice reverses those positions.\n\nD. Incorrect. Inversion should be in the main clause, not inside the time clause the staff read the notice.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e23",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Distinguish stop to do from stop doing using an interruption of one activity for a different purpose",
+    "difficulty": "difficult",
+    "text": "During the journey, Naman paused his walk in order to drink water, then continued walking. Choose the sentence with the same meaning.",
+    "options": [
+      "Naman stopped drinking water during the journey.",
+      "Naman stopped to drink water during the journey.",
+      "Naman stopped from drinking water during the journey.",
+      "Naman stopped drink water during the journey."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Stopped drinking means he ended the activity of drinking, not that he paused a different activity to drink.",
+      "Stop to do means pause one activity in order to perform another. Naman paused walking to drink.",
+      "Stopped from drinking is not the appropriate active construction for voluntarily pausing a walk to drink; being stopped from drinking would mean prevention.",
+      "Stop does not take a bare infinitive drink in this purpose construction."
+    ],
+    "rationale": "A. Incorrect. Stopped drinking means he ended the activity of drinking, not that he paused a different activity to drink.\n\nB. Correct. Stop to do means pause one activity in order to perform another. Naman paused walking to drink.\n\nC. Incorrect. Stopped from drinking is not the appropriate active construction for voluntarily pausing a walk to drink; being stopped from drinking would mean prevention.\n\nD. Incorrect. Stop does not take a bare infinitive drink in this purpose construction.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer the principle of measuring current learning independently of later competitive outcomes",
+    "difficulty": "difficult",
+    "text": "Read: 'The coach has designed four weeks of training to teach an unfamiliar footwork drill. A parent asks whether the team will enter a tournament at the end. The coach replies, A medal would be welcome one day. But if a player can perform this movement independently by the end of the month, I will count that as progress even if another team later plays better.' Which principle best explains the coach's judgement?",
+    "options": [
+      "A player's progress should be judged only through competition results.",
+      "The choice of each drill should guarantee a future award.",
+      "Assess the skill being taught directly rather than equate present learning with future competition results.",
+      "Individual improvement counts only when all team members improve by the same amount."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The coach counts independent performance of the movement as progress even if another team later plays better. Competition results are therefore not the only measure.",
+      "The coach welcomes a possible medal but makes no claim that any drill can guarantee an award.",
+      "The footwork drill is the current skill being taught. Performing it independently demonstrates learning; another team's later performance does not undo that progress. The coach separates immediate skill assessment from future competitive outcomes.",
+      "The coach speaks of a player performing the movement independently. Nothing requires every team member to improve equally before one player's progress counts."
+    ],
+    "rationale": "A. Incorrect. The coach counts independent performance of the movement as progress even if another team later plays better. Competition results are therefore not the only measure.\n\nB. Incorrect. The coach welcomes a possible medal but makes no claim that any drill can guarantee an award.\n\nC. Correct. The footwork drill is the current skill being taught. Performing it independently demonstrates learning; another team's later performance does not undo that progress. The coach separates immediate skill assessment from future competitive outcomes.\n\nD. Incorrect. The coach speaks of a player performing the movement independently. Nothing requires every team member to improve equally before one player's progress counts.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-e25",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify tenuous as weak and insufficiently supported in relation to a connection",
+    "difficulty": "difficult",
+    "text": "The detective called the connection between the two incidents tenuous: beyond their similar dates, there was little evidence that they were related. What does tenuous mean?",
+    "options": [
+      "Completely certain",
+      "Very recent",
+      "Deliberately humorous",
+      "Weak and poorly supported"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A completely certain connection would have convincing evidence, unlike the one in the passage.",
+      "Recent means occurring not long ago. The passage concerns the quality of a connection, not how old the incidents are.",
+      "No humorous intention appears, and the adjective concerns the strength of evidence.",
+      "Tenuous can describe a weak link or argument with little supporting evidence. The similar dates alone do not establish a strong connection."
+    ],
+    "rationale": "A. Incorrect. A completely certain connection would have convincing evidence, unlike the one in the passage.\n\nB. Incorrect. Recent means occurring not long ago. The passage concerns the quality of a connection, not how old the incidents are.\n\nC. Incorrect. No humorous intention appears, and the adjective concerns the strength of evidence.\n\nD. Correct. Tenuous can describe a weak link or argument with little supporting evidence. The similar dates alone do not establish a strong connection.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1), §13.10.1, printed page 21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original stems, passages, distractors and explanations; independently reviewed answer and rationale."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  }
+]

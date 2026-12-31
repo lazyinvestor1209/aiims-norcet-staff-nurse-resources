@@ -1,6 +1,6 @@
 'use strict';
 const metricLabels={mcq:'Topic MCQs',mock:'Mock questions',pyq:'PYQ / reported practice',imported:'Imported practice',embedded:'Embedded questions'};
-let metricsPromise,resourceCatalog={};
+let metricsPromise,homeMetricsPromise,homeDisplayPromise,resourceCatalog={};
 function getResourceMeta(p,heading='',slots=null){return heading?resourceMeta(p,heading,slots??resourceCatalog[p]?.slots??null):(resourceCatalog[p]||resourceMeta(p,'',slots))}
 function knownTitle(p){return getResourceMeta(p).title}
 // Editorial checklists are not learning topics. Only suppress verified, zero-slot maps; never hide a question-bearing source.
@@ -24,7 +24,62 @@ function isArchivalEvidenceDoc(p,meta=getResourceMeta(p)){
 function isLearnerHiddenDoc(p,meta=getResourceMeta(p)){return isEditorialCoverageMap(p,meta)||isArchivalEvidenceDoc(p,meta)}
 function coverageMapDestination(p){const parts=p.split('/'),chapter='Chapters/'+parts[1]+'/';return parts.length>3&&['Concepts','MCQs','Mock-Tests','Previous-Year-Questions','External-Practice-MCQs','Revision'].includes(parts[2])?chapter+parts[2]+'/':chapter+'README.md'}
 function linkTitle(target,href,original){try{const hash=new URL(href).hash;if(hash){const label=cleanTitle(original),section=resourceCatalog[target]?.anchors?.[decodeURIComponent(hash.slice(1))];return /^(?:open|read|view|click|go to)(?:\s|$)|^(?:theory|MCQs?|notes|revision|details|source|here)$/i.test(label)?cleanTitle(section)||knownTitle(target):label||knownTitle(target)}}catch{}return knownTitle(target)}
-function getMetrics(){if(!metricsPromise)metricsPromise=fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inventory is unavailable');return r.json()}).then(data=>{resourceCatalog=data.resources||{};studyInventory=data;if(typeof refreshPendingVideoLinks==='function')refreshPendingVideoLinks();return data}).catch(()=>null);return metricsPromise}
+function installMetrics(data){resourceCatalog=data.resources||{};studyInventory=data;if(typeof refreshPendingVideoLinks==='function')refreshPendingVideoLinks();return data}
+// Bound network and response-body reads as well as the visible startup gate.
+// AbortController cannot interrupt synchronous JSON parsing; the smaller Home
+// projection is therefore the only inventory required before returning Home.
+function inventoryDeadline(work,ms,abort){
+ if(typeof setTimeout!=='function')return work;
+ let timer;const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>{abort?.();reject(Error('Inventory request timed out'))},ms)});
+ return Promise.race([work,timeout]).finally(()=>clearTimeout(timer));
+}
+function inventoryJSON(path,ms){
+ const controller=typeof AbortController==='function'?new AbortController():null;
+ const work=fetch(path,{cache:'no-cache',...(controller?{signal:controller.signal}:{})}).then(r=>{if(!r.ok)throw Error('Inventory is unavailable');return r.json()});
+ return inventoryDeadline(work,ms,()=>controller?.abort());
+}
+function getMetrics(){
+ if(!metricsPromise){const pending=inventoryJSON('./study-metrics.json',30000).then(data=>{if(!validStudyInventory(data,false))throw Error('Invalid full inventory');return installMetrics(data)}).catch(()=>{if(metricsPromise===pending)metricsPromise=null;return null});metricsPromise=pending}
+ return metricsPromise
+}
+function inventoryObject(value){return value!==null&&typeof value==='object'&&!Array.isArray(value)}
+function validStudyInventory(data,summary){
+ if(!inventoryObject(data)||data.schema!==1||(data.homeSummary===true)!==summary||typeof data.sourceCommit!=='string'||!data.sourceCommit||
+    !inventoryObject(data.totals)||!inventoryObject(data.resources)||!Object.values(data.resources).every(inventoryObject)||
+    !Array.isArray(data.chapters)||!inventoryObject(data.masterSeries)||!Array.isArray(data.masterSeries.records))return false;
+ const record=r=>inventoryObject(r)&&typeof r.path==='string'&&r.path.length>0&&Number.isSafeInteger(r.slots)&&r.slots>=0&&Number.isSafeInteger(r.scoreable)&&r.scoreable>=0&&
+    (summary?!Object.hasOwn(r,'questionKeys'):Array.isArray(r.questionKeys)&&r.questionKeys.every(k=>typeof k==='string'));
+ return data.chapters.every(c=>inventoryObject(c)&&typeof c.id==='string'&&Array.isArray(c.records)&&c.records.every(record))&&
+  data.masterSeries.records.every(record)&&
+  ['historicalRecords'].every(key=>data[key]===undefined||Array.isArray(data[key])&&data[key].every(record));
+}
+function validHomeInventory(data){return validStudyInventory(data,true)}
+// Only public counts/metadata, never personalized question completion. Return
+// immediately even if the detailed inventory is separately being fetched.
+function getHomeDisplayMetrics(){
+ if(studyInventory?.schema===1&&studyInventory.homeSummary!==true)return Promise.resolve(studyInventory);
+ if(!homeDisplayPromise){
+  const early=globalThis.SarkariPeExams?.earlyHomeInventory?.();
+  homeDisplayPromise=(early?inventoryDeadline(Promise.resolve(early).catch(()=>null).then(data=>validHomeInventory(data)?data:inventoryJSON('./study-home-metrics.json',10000)),10000):inventoryJSON('./study-home-metrics.json',10000)).then(data=>{
+   if(!validHomeInventory(data))throw Error('Invalid Home inventory');
+   return studyInventory?.schema===1&&studyInventory.homeSummary!==true?studyInventory:installMetrics(data)
+  }).catch(()=>{homeDisplayPromise=null;return null});
+ }
+ return homeDisplayPromise
+}
+// Never calculate returning-learner question completion from a projection
+// without question keys. Detailed routes always call getMetrics directly.
+function hasHomeStudyActivity(){
+ try{const routine=loadRoutine();return [routine.banks,routine.days,routine.outcomes,loadCompletion()].some(value=>Object.keys(value||{}).length>0)}catch{return true}
+}
+function getHomeMetrics(){
+ if(metricsPromise||hasHomeStudyActivity())return getMetrics();
+ if(!homeMetricsPromise)homeMetricsPromise=(globalThis.SarkariPeExams?.earlyHomeInventory?.()||
+  fetch('./study-home-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Home inventory unavailable');return r.json()}))
+  .then(data=>{if(data?.schema!==1||data.homeSummary!==true||typeof data.sourceCommit!=='string'||!data.totals||!data.resources||!Array.isArray(data.chapters)||!Array.isArray(data.masterSeries?.records))throw Error('Invalid Home inventory');return metricsPromise||hasHomeStudyActivity()?getMetrics():installMetrics(data)})
+  .catch(()=>getMetrics());
+ return homeMetricsPromise
+}
 function displayTitle(s){return String(s||'').replace(/[*_\x60]/g,'').trim()}
 function studyLink(label,p){const a=node('a',label);a.href=route(p);return a}
 function metricCard(label,value){const c=node('div',undefined,'metric-tile');c.append(node('span',label),node('strong',Number(value||0).toLocaleString('en-IN')));return c}
@@ -103,7 +158,7 @@ function mountMetricsStreak(){
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 }
 async function showMetrics(){
- $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | SarkariPe Nursing';mountMetricsStreak();mountStudyHistory();
+ $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | JustMockAI Nursing';mountMetricsStreak();mountStudyHistory();
  const data=await getMetrics();if(!data){$('metrics-status').textContent='Question counts could not load. Your study progress is safe.';const retry=node('button','Try again');retry.type='button';retry.onclick=()=>location.reload();$('metrics-status').after(retry);return}
  progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),grid=$('metrics-totals');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;select.append(o)}if(data.chapters.some(c=>c.id===requested))select.value=requested;
@@ -131,7 +186,7 @@ function compactIndex(content,p,catalog){
  const title=content.querySelector('h1');if(!title||title.parentElement!==content)return;
  const scope=indexScopeKind(p),overview=/^Chapters\/[^/]+\/README\.md$/.test(p),groups=new Map(),seen=new Set();
  for(const a of content.querySelectorAll('a[href]')){
-  let target;try{const u=new URL(a.href);if(u.origin!==location.origin||!u.searchParams.has('doc'))continue;target=u.searchParams.get('doc')}catch{continue}
+  let target;try{const u=new URL(a.href);if(u.origin!==location.origin)continue;target=window.SarkariPeStudyRoutes.sourceFromURL(u)}catch{continue}
   if(!safe(target)||target===p||seen.has(a.href)||!a.textContent.trim()||isLearnerHiddenDoc(target))continue;
   const label=indexLinkKind(target,getResourceMeta(target));
   if(scope&&label!==scope)continue;
@@ -217,7 +272,7 @@ async function enrichDirectory(p,content){
  const groups=[[],[],[]],list=links[0].closest('.tracked-resource-card')?.parentElement||links[0].parentElement;
  for(const link of links){
   link.querySelector('.file-count')?.remove();link.querySelector('.resource-question-count')?.remove();
-  const target=new URL(link.href).searchParams.get('doc'),f=byPath.get(target),card=link.closest('.tracked-resource-card')||link;
+  const target=window.SarkariPeStudyRoutes.sourceFromURL(new URL(link.href)),f=byPath.get(target),card=link.closest('.tracked-resource-card')||link;
   if(f){link.append(node('span',f.slots+' questions','file-count'));groups[0].push(card)}
   else if(pyq&&target?.endsWith('.md')){link.append(node('span',evidence.has(target)?'Exam notes and sources':'Question count unavailable','file-count evidence-file'));groups[evidence.has(target)?1:2].push(card)}
   else {addInventoryCount(link,target);groups[2].push(card)}
@@ -513,7 +568,7 @@ async function unifiedPyqDirectory(p,content,files){
   if(cards.has(row.key))return cards.get(row.key);
   const path=row.record.path,card=node('article',undefined,'unified-pyq-card');card.dataset.sourcePath=path;card.dataset.mode=row.mode;
   const head=node('div',undefined,'unified-pyq-card-head'),meta=node('div',undefined,'unified-pyq-meta');
-  const sourceLink=node('a','Original source','unified-pyq-source-link');sourceLink.href=route(path)+(row.q?'&question='+encodeURIComponent(row.q.stem):'');
+  const sourceLink=node('a','Original source','unified-pyq-source-link');sourceLink.href=route(path,row.q?'&question='+encodeURIComponent(row.q.stem):'');
   meta.append(node('span','Question '+row.ordinal,'unified-pyq-number'));
   if(row.display.evidence!=='Verification pending'){const parts=[row.display.exam!=='Other / mixed'?row.display.exam:'',row.display.year!=='Not specified'?row.display.year:'',row.display.evidence].filter(Boolean);if(parts.length)meta.append(node('span',parts.join(' · '),'question-tag question-exam-tag pyq-exam-badge'))}
   head.append(meta,sourceLink);card.append(head);
@@ -559,7 +614,7 @@ async function unifiedMcqDirectory(p,content,files){
  function stats(){const from=page*12,to=Math.min(from+12,matching.length);summary.textContent=matching.length?(from+1)+'–'+to+' of '+matching.length+' questions · '+rows.length+' scoreable in chapter':'No matching questions';prev.disabled=page===0;next.disabled=to>=matching.length}
  async function source(row){const r=row.record;if(!banks.has(r.path))banks.set(r.path,(async()=>{const bank=await fetchStructuredBank(r.path,undefined,r)||parseBank(await read(r.path));if(!pyqRecordVerified(r,bank))throw Error('Original question bank does not match deployment');return bank.items})().catch(error=>{banks.delete(r.path);throw error}));return banks.get(r.path)}
  async function draw(reset=false){if(reset)page=0;const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean),routine=loadRoutine();matching=orderedRows.filter(row=>{const q=row.indexed,state=routine.banks[row.record.path]?.questions?.[q.fingerprint];return(topic.value==='all'||topic.value===q.topic)&&(difficulty.value==='all'||difficulty.value===q.difficulty)&&(status.value==='all'||status.value==='unanswered'&&!state||status.value==='incorrect'&&state?.right===false)&&terms.every(t=>(q.stem+' '+q.topic+' '+row.record.title).toLowerCase().includes(t))});page=Math.min(page,Math.max(0,Math.ceil(matching.length/12)-1));const token=++generation;list.replaceChildren();stats();const pageRows=matching.slice(page*12,page*12+12);
- for(const indexedRow of pageRows){const row=indexedRow,path=row.record.path;let card=cards.get(row.ordinal);if(card){list.append(card);continue}const shell=node('article',undefined,'unified-pyq-card');shell.dataset.sourcePath=path;shell.dataset.mode='pending';const head=node('div',undefined,'unified-pyq-card-head'),meta=node('div',undefined,'unified-pyq-meta'),link=node('a','Original bank','unified-pyq-source-link');link.href=route(path)+'&question='+encodeURIComponent(row.indexed.stem);meta.append(node('span','Question '+displayOrdinals.get(row.ordinal),'unified-pyq-number'));head.append(meta);const loading=node('p','Loading question…','muted');shell.append(head,loading);list.append(shell);
+ for(const indexedRow of pageRows){const row=indexedRow,path=row.record.path;let card=cards.get(row.ordinal);if(card){list.append(card);continue}const shell=node('article',undefined,'unified-pyq-card');shell.dataset.sourcePath=path;shell.dataset.mode='pending';const head=node('div',undefined,'unified-pyq-card-head'),meta=node('div',undefined,'unified-pyq-meta'),link=node('a','Original bank','unified-pyq-source-link');link.href=route(path,'&question='+encodeURIComponent(row.indexed.stem));meta.append(node('span','Question '+displayOrdinals.get(row.ordinal),'unified-pyq-number'));head.append(meta);const loading=node('p','Loading question…','muted');shell.append(head,loading);list.append(shell);
  source(row).then(bank=>{if(token!==generation||!shell.isConnected)return;const q=bank[row.indexed.position-1];if(q.id!==row.indexed.id||practiceKey(q)!==row.indexed.fingerprint||q.stem!==row.indexed.stem)throw Error('Question identity changed');loading.remove();shell.dataset.mode='interactive';const actual={...row,q,bank,display:{topic:row.indexed.topic}};renderCollectionQuestion(actual,shell,meta,timing,stats);cards.set(row.ordinal,shell);timing.refresh()}).catch(()=>{if(token!==generation||!shell.isConnected)return;loading.textContent='This source could not be verified. Open the original question bank.';head.append(link);shell.dataset.mode='failure'})}
  timing.refresh()
  }

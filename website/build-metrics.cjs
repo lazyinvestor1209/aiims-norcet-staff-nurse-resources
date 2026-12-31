@@ -97,7 +97,7 @@ function writeQuestionBankCache(rel,md,bank){
  return payload.cacheFingerprint;
 }
 // Count scoreable active stems only; option order, draft records and superseded banks do not earn mission credit.
-const missionStems=new Set();
+const missionStems=new Set(),chapterMockStems=new Set();
 const publicationHolds=JSON.parse(fs.readFileSync(path.join(root,'deployment/publication-holds.json'),'utf8'));
 assert.equal(publicationHolds.schema,1);
 const heldPaths=new Map(publicationHolds.entries.map(row=>[row.path,row]));
@@ -157,7 +157,7 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   const record={path:rel,title:meta.title,category:kind,slots,scoreable,questionKeys,signature,cacheFingerprint};
   if(successorBankPath(rel)){historicalRecords.push({...record,successor:successorBankPath(rel)});continue}
   if(meta.draft||meta.type==='Draft question set'){draftRecords.push(record);continue}
-  for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem){missionStems.add(stem);if(exclusiveVersionedStemCounts.has(stem))exclusiveVersionedStemCounts.set(stem,exclusiveVersionedStemCounts.get(stem)+1)}}
+  for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem){missionStems.add(stem);if(kind==='mock')chapterMockStems.add(stem);if(exclusiveVersionedStemCounts.has(stem))exclusiveVersionedStemCounts.set(stem,exclusiveVersionedStemCounts.get(stem)+1)}}
   records.push(record);totals[kind]+=slots;banks[kind]++;
  }
  records.sort((a,b)=>a.path.localeCompare(b.path,undefined,{numeric:true}));
@@ -259,13 +259,36 @@ const masterDir=path.join(root,'Mock-Tests');
 const masterFiles=walk(masterDir).map(f=>({path:path.relative(root,f).split(path.sep).join('/'),markdown:fs.readFileSync(f,'utf8')})).filter(f=>masterPaperProfile(f.path));
 const reviewedDigests=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-releases.json'),'utf8'));
 const masterArchiveManifest=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-archives.json'),'utf8'));
-const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex')},[...missionStems],masterArchiveManifest);
+const masterComposites=JSON.parse(fs.readFileSync(path.join(root,'deployment/master-mock-composites.json'),'utf8'));
+assert.equal(masterComposites.schema,1,'Composite provenance schema');
+assert(masterComposites.papers&&typeof masterComposites.papers==='object'&&!Array.isArray(masterComposites.papers),'Composite provenance manifest map');
+const sourceRecords=new Map(chapters.flatMap(c=>c.records).map(r=>[r.path,r]));
+const sourceLookup=row=>{
+ const record=sourceRecords.get(row.sourcePath);
+ // First rollout is active original practice only. No arbitrary historical
+ // snapshots and no retired/held/draft/PYQ/chapter-mock sources.
+ if(heldPaths.has(row.sourcePath)||!record||record.category!=='mcq')return null;
+ const raw=fs.readFileSync(path.join(root,row.sourcePath)),blob=createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex'),md=raw.toString('utf8');
+ if(blob!==row.sourceBlob||!/\boriginal\b/i.test(md.slice(0,1600)))return null;
+ const found=parseBank(md).items.filter(q=>q.id===row.sourceId);
+ if(found.length!==1)return null;
+ const q=found[0],active=missionStems.has(normalizeMissionStem(q.stem));
+ if(!active||!record.questionKeys.includes(practiceKey(q)))return null;
+ return {q,category:'mcq',reviewable:true,blob,digest:createHash('sha256').update(raw).digest('hex'),active:true};
+};
+const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex'),sourceLookup,chapterMockStems},[...missionStems],masterArchiveManifest,masterComposites.papers);
+// Exact reviewed whole-mock difficulty is additive metadata only. Existing
+// item difficulty histograms, grading identities and question counts stay intact.
+const difficultyRecords=[...chapters.flatMap(c=>c.records),...historicalRecords,...masterSeries.records,...masterSeries.archives];
+const reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest,profiles:masterSeries.profiles});
+console.log('NURSING WHOLE-MOCK DIFFICULTY:',reviewedMockCount,'reviewed;',difficultyRecords.filter(r=>r.category==='mock').length-reviewedMockCount,'pending');
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
  const file=masterFiles.find(f=>f.path===record.path);
  for(const item of parseBank(file.markdown).items)missionStems.add(normalizeMissionStem(item.stem));
 }
-assert.equal(missionStems.size-beforeMaster,masterSeries.slots,'Master series must add one distinct active stem per scored question');
+const reusedActive=masterSeries.records.reduce((n,r)=>n+(r.composition?.activeReusedQuestions??0),0);
+assert.equal(missionStems.size-beforeMaster,masterSeries.slots-reusedActive,'Master series adds every fresh stem and only previously inactive reused stems');
 const activeRecords=[...chapters.flatMap(c=>c.records),...masterSeries.records];
 const activeSlots=cats.reduce((sum,k)=>sum+totals[k],0)+masterSeries.slots;
 const scoreableOccurrences=activeRecords.reduce((sum,r)=>sum+r.scoreable,0);
@@ -283,8 +306,37 @@ assert(chapters.some(c=>c.records.some(r=>r.path==='Chapters/Eye-and-ENT-Nursing
 assert(heldSummary.uniqueStemsExcluded<=heldSummary.scoreable);
 console.log('PUBLICATION HOLD:',JSON.stringify(heldSummary));
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
-const output={schema:1,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
+const homeLibraryIndex=fs.readFileSync(path.join(root,'Chapters','NORCET-Full-Chapter-Index.md'),'utf8').split(/\r?\n/).map(line=>line.match(/^## Workstream\s+\d+\s+[—–-]\s+(.+)$/)?.[0]||line.match(/^\| \[([^\]]+)\]\(([A-Za-z0-9-]+)\/README\.md\)/)?.[0]||'').filter(Boolean).join('\n');
+assert(homeLibraryIndex.includes('## Workstream')&&homeLibraryIndex.includes('/README.md)'),'Home library index projection is empty');
+const output={schema:1,homeLibraryIndex,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
+// Fresh Home views only need count, title and video-ID metadata. Keep the exact
+// full inventory for readers, practice, personal progress and detailed insights.
+const homeRecord=({questionKeys,cacheFingerprint,...record})=>record;
+const homeMetrics={...output,homeSummary:true,
+ chapters:output.chapters.map(c=>({...c,records:c.records.map(homeRecord)})),
+ historicalRecords:output.historicalRecords.map(homeRecord),
+ draftRecords:output.draftRecords.map(homeRecord),
+ masterSeries:{...output.masterSeries,records:output.masterSeries.records.map(homeRecord),archives:output.masterSeries.archives.map(homeRecord)},
+ // The Home surface uses the exact display title, classification, flags and
+ // counts; detailed reader subtitle, chapter, source title and anchors belong
+ // to the full inventory and are not needed for Home navigation.
+ resources:Object.fromEntries(Object.entries(output.resources).map(([p,{anchors,chapter,sourceTitle,subtitle,...resource}])=>[p,resource])),
+ videoCatalog:Object.fromEntries(Object.entries(output.videoCatalog).map(([chapter,videos])=>[chapter,videos.map(({id,kind})=>({id,kind}))]))};
+assert.deepEqual(homeMetrics.totals,output.totals);
+assert.deepEqual(homeMetrics.banks,output.banks);
+assert.deepEqual(homeMetrics.missionGoal,output.missionGoal);
+assert.deepEqual(homeMetrics.chapters.map(c=>[c.id,c.totals,c.banks]),output.chapters.map(c=>[c.id,c.totals,c.banks]));
+assert(homeMetrics.chapters.every(c=>c.records.every(r=>!Object.hasOwn(r,'questionKeys'))));
+assert.deepEqual(Object.keys(homeMetrics.resources),Object.keys(output.resources));
+for(const [p,resource] of Object.entries(homeMetrics.resources)){
+ const {anchors,chapter,sourceTitle,subtitle,...expected}=output.resources[p];
+ assert.deepEqual(resource,expected);
+}
+const homeBytes=JSON.stringify(homeMetrics);
+assert(Buffer.byteLength(homeBytes)<Buffer.byteLength(JSON.stringify(output)),'Home projection must be smaller than full inventory');
+fs.writeFileSync(path.join(__dirname,'study-home-metrics.json'),homeBytes);
+console.log('FRESH HOME INVENTORY:',JSON.stringify({bytes:Buffer.byteLength(homeBytes),fullBytes:Buffer.byteLength(JSON.stringify(output))}));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');
 const mixedConcepts=conceptPracticeAudit.filter(x=>x.slots>0),reviewConcepts=conceptPracticeAudit.filter(x=>!x.slots&&(x.questionHeadings||x.optionMarkers>=4||x.practiceHeadings));
