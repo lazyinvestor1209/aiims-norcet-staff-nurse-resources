@@ -1,0 +1,2345 @@
+{
+  "schema": 1,
+  "paperPath": "Mock-Tests/NORCET-Mains-Test-Series-015-160.md",
+  "status": "draft-candidate-not-released-pending-independent-clinical-review",
+  "sourceCommit": "4d699b4d777973632810a1b606f16a2c5fbdc48c",
+  "paperDigest": "6f1054dac75367f80d35cc701d09e5bac07e758191cc86aeb42ab0d13fa34a25",
+  "signature": "9efbbd11-160",
+  "counts": {
+    "total": 160,
+    "reused": 128,
+    "fresh": 32,
+    "chaptersCovered": 35
+  },
+  "difficulty": {
+    "easy": 64,
+    "medium": 64,
+    "difficult": 32
+  },
+  "keys": {
+    "A": 40,
+    "B": 40,
+    "C": 40,
+    "D": 40
+  },
+  "chapterCoverage": {
+    "Emergency-and-Critical-Care-Nursing": 6,
+    "Infection-Control-and-Microbiology": 6,
+    "Mental-Health-Nursing": 6,
+    "Biochemistry-and-Pathology": 1,
+    "Respiratory-System": 5,
+    "Neurological-System": 5,
+    "Gastrointestinal-System": 5,
+    "Nutrition-and-Dietetics": 5,
+    "Cardiovascular-System": 3,
+    "Anatomy-and-Physiology": 5,
+    "Communicable-and-Tropical-Diseases": 1,
+    "Child-Health-Nursing": 5,
+    "Perioperative-Nursing": 5,
+    "Psychology-and-Sociology": 7,
+    "Nervous-System": 1,
+    "Nursing-Research-and-Statistics": 15,
+    "Pharmacology": 24,
+    "Nursing-Management-and-Education": 1,
+    "Immunology-Allergy-and-Rheumatology": 1,
+    "Obstetric-and-Midwifery-Nursing": 3,
+    "Neonatal-Nursing": 2,
+    "Renal-and-Urinary-System": 2,
+    "Nursing-Foundations": 5,
+    "Community-Health-Nursing": 3,
+    "Endocrine-System": 2,
+    "Eye-and-ENT-Nursing": 1,
+    "Gynecological-and-Reproductive-Nursing": 23,
+    "Oncology-and-Palliative-Care": 2,
+    "Professional-Ethics-Law-and-Informatics": 1,
+    "Fluids-Electrolytes-and-Acid-Base": 2,
+    "Geriatric-Nursing": 1,
+    "Hematology-and-Blood-Disorders": 1,
+    "Musculoskeletal-System": 2,
+    "Hepatobiliary-and-Pancreatic-System": 1,
+    "Integumentary-System-and-Burns": 2
+  },
+  "reused": [
+    {
+      "position": 1,
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "sourceFileDigest": "d25f072ff820357c3034adde73276b3c0e386a9f06b116c243072171bdb766e1",
+      "sourceQuestionDigest": "ee6968ecff7c1005bbaab27c96a1e76dcc99d6cbc0743e08fd1003305984a074",
+      "sourcePracticeKey": "ba126006-352",
+      "mockRationaleDigest": "0d44d903244781b9d341d679e908ab04a40def71a33fe7e51f64b51ecd3541bf",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/10806032241227460#page=7"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 2,
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceFileDigest": "e9c478138d3c8281997c39a42e3df3a710c173f2fd388f332d4caf0b9d0b8661",
+      "sourceQuestionDigest": "01c9be25bf670e51616f2223abd21793fd01118506cea817432c412a761ea37b",
+      "sourcePracticeKey": "3e3b3280-389",
+      "mockRationaleDigest": "7b3c4ae6f7c4bf9a2116f141fa6eaf5f62a762f3364673c676854af2e3de9246",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 3,
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03B-Social-Anxiety-Disorder-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "9c81f846556612a2f760ab22a034af1a133e4d71",
+      "sourceFileDigest": "1f5893bef1115c9df943e71a820c2fa230f1be644de012e00e4958e888eb9b9f",
+      "sourceQuestionDigest": "603deff7773563c7605a4a37957f9f4e267b0e41cbd997ce55ee0c90b3152cbd",
+      "sourcePracticeKey": "a806d30a-351",
+      "mockRationaleDigest": "cda9e49549c5d1b9e3ddbae73f63ed81efa94b3c31b525ea3afd4f6bd2293c17",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nice.org.uk/guidance/cg159"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 4,
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "sourceFileDigest": "ee2e43ea9212797e7fec2ecad5a7855f8d9a7e102375b58f36b639f33603a15a",
+      "sourceQuestionDigest": "a986c87977e57316d223d7412344ad4cbdf37dac864cde09e791cdc9f41b1b01",
+      "sourcePracticeKey": "2e7146ce-420",
+      "mockRationaleDigest": "f02e4efa2195311139697ee11d72c0e29ed5dcc1101c14e1555df4233fc56fc6",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=46"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 6,
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceId": "005-4",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "7b39323ab87d6e8c171d85e910f3b94d97fd724d81190e622af9033ccf085609",
+      "sourcePracticeKey": "1bcfe1df-377",
+      "mockRationaleDigest": "ecca6f5e207d3f488a327c42f22920003f8e90cdb466bef4de3eb45f82c58784",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhs.uk/conditions/sleep-apnoea/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 7,
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceId": "007-6",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "726b5f05f9b27fa5c7191cd0f712725a7b3615989153bd9a6bfe160316d4e80a",
+      "sourcePracticeKey": "c9005d3-483",
+      "mockRationaleDigest": "c71556065a3bd5327ee9cd79302692ecd623da7a9854708db907f5f98591d15d",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy",
+        "https://www.entnet.org/resource/aao-hnsf-clinical-practice-guideline-bells-palsy-press-release-fact-sheet/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 8,
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceId": "005-4",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "5238784c5a28d9c6eebc85956e72b31e4083d6dd2222bd7e1c194d274a658d57",
+      "sourcePracticeKey": "586f654c-398",
+      "mockRationaleDigest": "07003573ee8f63746ee68916050001dbc699cad61ae27184ed849269d084f100",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 9,
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceId": "02-1",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "03e8ba9c15791681294f430c46bcd0d84a9ecc675aa7dd3ae85cd6fe3d609a25",
+      "sourcePracticeKey": "8458e4a-352",
+      "mockRationaleDigest": "d52424324c791a2d415edc24bf8652a09c3d5241611c35883e86128e70320291",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://mg.salisbury.nhs.uk/media/3781/food-record-chart-new.pdf"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 11,
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "afc34a7d7320669bd61ffe654b1d53a54bbf6df441d71ae12e69b9dd06eadd2b",
+      "sourcePracticeKey": "cd702ed3-299",
+      "mockRationaleDigest": "22c3980b208395f1c336d7fe723d3bb4d70df6e959ccac3ab8b1a09e54e96a35",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 12,
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "62ff87f6b1781269d34d3f0577f1b359355b8dd042f9c74e5092710f448d49db",
+      "sourcePracticeKey": "d941cfc6-303",
+      "mockRationaleDigest": "db6c0eb0b40a4661c8dd7bc100723757edeb90ea343f2c509cd0f549b7dff8b2",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 13,
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceFileDigest": "b2ba6dd36064f5bce1dd2e383aac2249f5ef320a5e54448da27fc59cbf006b41",
+      "sourceQuestionDigest": "5e8c9926834164ab1848bb4e1e2f1683b4f1ab7ef967481d120a0dfb28183fb6",
+      "sourcePracticeKey": "6082beeb-317",
+      "mockRationaleDigest": "456ceb0efb3122879d6b9b90d8679f34f9eb7cc899e776a7f0417cbc7c92e2c5",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 14,
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceId": "003-2",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "fd60f141f8f5deff5e882479f15614c97e28db9b6c508d276e4667fb764d5c81",
+      "sourcePracticeKey": "557bcba1-154",
+      "mockRationaleDigest": "5297cf86f24191b29c12b88b8970b37eff8a02ee874398d3d0411986406cb45d",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 16,
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceFileDigest": "94822ff6a1bdb7dc61e05a229f5330e383a07e4441d9e4e3de5222e61784aeb9",
+      "sourceQuestionDigest": "07438e97f88fd3d7e0ae2c5e9e616e3bbf5932b556fd01f5669857451c2e9e12",
+      "sourcePracticeKey": "9409b1b5-218",
+      "mockRationaleDigest": "699cf87d8eaabfd707b52173147dabaaff119b2ea9e6337fa2e0b44ca5d2205f",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cdc.gov/cerebral-palsy/about/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 17,
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md",
+      "sourceId": "005-4",
+      "sourceBlob": "f3f3638f2acfbbca1d5aa4d5352374fc4a2d0586",
+      "sourceFileDigest": "85842830b3553e23eb3cc61523d85b9ce6f4877578aa6c943e4b5654174c85e7",
+      "sourceQuestionDigest": "d0f50c812ad99641aef72fd8491180fa4acf90129ed867881e8822bfb55cf241",
+      "sourcePracticeKey": "5885a54a-157",
+      "mockRationaleDigest": "0be4003c70ea1e23efcc9d489f5b3260591da2857c27f88014f78f06fedf9578",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 18,
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/05E-Nutrient-Preservation-and-Food-Standards-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "1ea5fb77c3ab3a4fa45726f3a8a9312ef0d40bd0",
+      "sourceFileDigest": "c01211621651791cebfc76ffedd1ecc48f2091bafdc2fa27fbee762f7b1dfabc",
+      "sourceQuestionDigest": "1cddf4048294c16b45351a99698e21274cc599fc69e15c68cca40e5db4640b08",
+      "sourcePracticeKey": "bd5606c0-344",
+      "mockRationaleDigest": "bcc2f55f5efa118b9bc6a4e0372b1041fe87c814ac51f36e93e7e82994c1dc95",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/nutrition"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 19,
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceId": "12-11",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "7a1e67d8df1ac718f84e949f269199a8cfe63eea06167621e853f8404c535fa6",
+      "sourcePracticeKey": "33ede9ed-234",
+      "mockRationaleDigest": "eaca2436069758aa53110ffca19e828b714713732b78228ab273b0cd527fb4e9",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 21,
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceId": "7-6",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "faa56ace29e64a27965c67a8f925453db7b0ef08b7e4c0180a6cb862f73f593c",
+      "sourcePracticeKey": "e1663c56-273",
+      "mockRationaleDigest": "f0e38e455926288e975b842b56a8ed3379dae207d8a410ef134b12d1eaed01ae",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 22,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "bf1661b3b1d68553cfd825309b7176a9f1b8c32861a38b2235b89b0c4417816f",
+      "sourcePracticeKey": "2443f044-417",
+      "mockRationaleDigest": "ebe2828ab54b72e4d91fe708815914120b5d253538210ad370c4338d195ca16c",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 23,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "18-17",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "7b111166c8db5a919963e55f849b91e9f755127ba71cb17f89ddb6a03fde302d",
+      "sourcePracticeKey": "97432ece-362",
+      "mockRationaleDigest": "371f7e4c0e54db6617661769139aca3d4d46e978cd62818c2ecb98620963bc54",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 24,
+      "sourcePath": "Chapters/Pharmacology/MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "6a8fbb6f6d4c28012fa7cbf79e8dc2625322eec1",
+      "sourceFileDigest": "dc18bcb280addb2b614f2f6ff31bffd1a7b20df5632bffaf921df7f41bc95c62",
+      "sourceQuestionDigest": "119fca510a03c1d53a0bb8016da47a3df40c6e2ab230bb929ead0381143a36c1",
+      "sourcePracticeKey": "cb4fe3ed-292",
+      "mockRationaleDigest": "4baa1cb3a6bf57bea8086c2856ea7964419535c3e91c2e7f62d0ef5792f25caf",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 26,
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/13-Special-Senses-Eye-Ear-Taste-and-Smell-20-MCQs-v2.md",
+      "sourceId": "8-7",
+      "sourceBlob": "f757161b6911beedddaa31e95be57d8221d87896",
+      "sourceFileDigest": "e987739d9e77f283a458fa1f28c4570e7274324d55c8d792caaa973dcdaa6b41",
+      "sourceQuestionDigest": "e14e5790ef0057650eb5937c61b9768c6d9d49c0a89091d5a115f2096fda1045",
+      "sourcePracticeKey": "24d47a5-202",
+      "mockRationaleDigest": "e4f037c7eeb51006c5bebcff2a680246f1c417a3dac08fa9b364a4aa44379eaf",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK531487/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 27,
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md",
+      "sourceId": "008-7",
+      "sourceBlob": "f3f3638f2acfbbca1d5aa4d5352374fc4a2d0586",
+      "sourceFileDigest": "85842830b3553e23eb3cc61523d85b9ce6f4877578aa6c943e4b5654174c85e7",
+      "sourceQuestionDigest": "2f26b6a23d575d8d5da58f3ff29d8aaaec2ed11a5290e39c8edefe34b0daf2d1",
+      "sourcePracticeKey": "ca6bf755-190",
+      "mockRationaleDigest": "ae67991a8f33e34a25fb3cd6c73784cfa89af0319c4c944253d986ee1bd65544",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 28,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceId": "14-13",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "834e71ffc469eca82814b65e84b87120ee7dbfbedfde0061c36869cf75ca7586",
+      "sourcePracticeKey": "4f425868-227",
+      "mockRationaleDigest": "10429daf793ea996f86d596e936cb35cc2e71d35faf57c9ff46a6b93057f29c0",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 29,
+      "sourcePath": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/13-Innate-Immune-Defensins-Recovered-Practice.md",
+      "sourceId": "1-0",
+      "sourceBlob": "ebcd3376d28ec296f872e737a99825cccb4d8b85",
+      "sourceFileDigest": "a55977573656dc84f2b1a922a9ec8cc0aff6d7980b9217f8478a048cfdd02fca",
+      "sourceQuestionDigest": "e9056f44098380f98f65deb0aedbbe4b66b1d4393fd604c222f9d9681aa70f44",
+      "sourcePracticeKey": "db9d846-230",
+      "mockRationaleDigest": "ec522d9d85bf1d33f53496cf7c8633f13c45675ed5944c3cd68cd452fcb9a796",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/microbiology/pages/17-2-chemical-defenses"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 31,
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md",
+      "sourceId": "007-6",
+      "sourceBlob": "f3f3638f2acfbbca1d5aa4d5352374fc4a2d0586",
+      "sourceFileDigest": "85842830b3553e23eb3cc61523d85b9ce6f4877578aa6c943e4b5654174c85e7",
+      "sourceQuestionDigest": "38a0c1872ea56c7d621dacb15adf0130067414d052bf9e186d46630319456608",
+      "sourcePracticeKey": "65b9621d-149",
+      "mockRationaleDigest": "a92986e5ef5d5da080771b7f79ff46a8e007e6ef5b216b1c94c87929482c7925",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 32,
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "08dc808475653505a0b6f0f0a1f1ce343868ddc809df10d19e1a4b4bc9b1e506",
+      "sourcePracticeKey": "52a126fb-339",
+      "mockRationaleDigest": "776246c0171e0accaef1e1e3ccb0daec55f975b83f700fd76578380c38ff074f",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 33,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "13-12",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "f85387a69c38ea373118d676f60d57755f720a90b582b51b6ddd541a4d901c45",
+      "sourcePracticeKey": "e6a96489-458",
+      "mockRationaleDigest": "449a7b615ddfbf55ed5d16eb05379a4fd081d3c7d2839401cbd84a0b84df3f76",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 34,
+      "sourcePath": "Chapters/Neonatal-Nursing/MCQs/08-Perinatal-Dengue-Recovered-Original-Practice.md",
+      "sourceId": "1-0",
+      "sourceBlob": "85c372e6321029b03d7d6610910930d4d08d3d76",
+      "sourceFileDigest": "0ff5e41fd42c782de0772b521a5111e9dac839fae86b0835398d7109f871ae68",
+      "sourceQuestionDigest": "2d6118d874bb65b85be21112f1963edea480aa549de863b9b1f424e3dc9616ef",
+      "sourcePracticeKey": "5a43d3d2-475",
+      "mockRationaleDigest": "b150aae762f9ef4a44a79652672d59a2c92a550e3f678f5b01ae64c32eb7b279",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.cdc.gov/dengue/hcp/clinical-signs/pregnancy.html",
+        "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 36,
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceId": "15-14",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "cc9f440d3f81d4597c1208f2a66f5a75771b8be6cd02427a119da93c0aa47141",
+      "sourcePracticeKey": "8664d47-334",
+      "mockRationaleDigest": "d71a60d2ff9c882e371d44c96d43353bb6e376accefcd9c76101c3f3dab7e0d3",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 37,
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceId": "14-13",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "4d55c6b1fc331d5c1e13fe83308db68d32b6304c6949d830ed627f5f9f6b4fe0",
+      "sourcePracticeKey": "c3d551fa-390",
+      "mockRationaleDigest": "de9fdd0312216ea2797a656b3da11c8f227057f5a1d88c7b2843f97a62a7dc03",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 38,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "12-11",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "ece36a215729478e159c0a942ac5231c5d51a2535725b1e0f59a61ffa2442d2a",
+      "sourcePracticeKey": "72e5dac9-438",
+      "mockRationaleDigest": "11d5938c88283fd0dccf33e6e316a12e603fef08b80754aee49182c003e20a5f",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 39,
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceId": "16-15",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "ec88e6746c50632ee997799dabfd72d38e5dc32da11a7a45b5002a4db9ddb4b6",
+      "sourcePracticeKey": "2afe2878-296",
+      "mockRationaleDigest": "ccf967ead950bf1ac33767cb89998bf73d548af9adc24b09e1e357f4f96d4983",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 41,
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/13A-Essential-Personal-Hygiene-and-Comfort-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "9f1b276c52473212a427972e990a4dce5935e91e",
+      "sourceFileDigest": "b15b20863f044848b61bc57845107f40e331c57b3875fc5f8772c24b9baf5fae",
+      "sourceQuestionDigest": "5dd8d7899b577d1b9870df5649eab0edf0e1f530286d47ed9826141f5aaa3e63",
+      "sourcePracticeKey": "96cfc1f3-303",
+      "mockRationaleDigest": "d1254497e3acebb697afbc9b34ba9bb0cf9cbdc9046c3419bbec2c6df834986d",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 42,
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "d5335f85db71872e08c82f5dbdf5e767d276f5ae11a4709bff3d229b70539097",
+      "sourcePracticeKey": "c9130b89-366",
+      "mockRationaleDigest": "45e8506c648c8b62bbbe2b2517493445915d2f409a1953368dfaf0af9c735f9a",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhs.uk/conditions/sleep-apnoea/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 43,
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceId": "003-2",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "f5822b7f7f5942856a4836867c7c2a6583fdd6b9c5b14c809c92e220a14a2294",
+      "sourcePracticeKey": "7db5d4c1-297",
+      "mockRationaleDigest": "5c54c597a1c8deb4c71b6e30aa26a3e3f064cf53a418c059b37bcefed065933d",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/definition-facts"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 44,
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "sourceFileDigest": "8b03e437d334f759a38df6ee45426dcaeeeaaabc3dbcfeadd48152d3ed575326",
+      "sourceQuestionDigest": "324263c0b2e58efd2a792434a152b466a9d0f5998ca4c5361633d8f92641422b",
+      "sourcePracticeKey": "c66fa1b5-360",
+      "mockRationaleDigest": "649e4963aa9f0caa3340703f3193522de67d91c271661d0dccf09268b97a8cc7",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/pddh_cpg_final.pdf"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 46,
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceId": "011-10",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "d31c0c30eba20960898cdf7fe39448a65126def56905495429b3a97b73e53d34",
+      "sourcePracticeKey": "d044ecea-352",
+      "mockRationaleDigest": "9dafe4d59f52b156baaa4ed1aba8b4caef40161a892b9b48672c6e464fdd6938",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 47,
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "b67a3551e64c728e2eadeb87ef378da02c3f10a849f644f16138d73f5a33d5f7",
+      "sourcePracticeKey": "679df676-365",
+      "mockRationaleDigest": "87af69a44093c3a978d291a852d78c3f11ea5880665597f518346a1d776b261f",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://nhm.tn.gov.in/wp-content/uploads/2026/Guidelines/Infrastructure/Guidelines_for_Modern_Kitchen_and_Dietary_Services%20-%20REVISED%20Sep%2015.pdf#page=19"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 48,
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03B-Social-Anxiety-Disorder-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "9c81f846556612a2f760ab22a034af1a133e4d71",
+      "sourceFileDigest": "1f5893bef1115c9df943e71a820c2fa230f1be644de012e00e4958e888eb9b9f",
+      "sourceQuestionDigest": "03829489f614f4744bd8fca7662d878d70a238f88085b69e828835687a792f54",
+      "sourcePracticeKey": "7fad5257-435",
+      "mockRationaleDigest": "2b79cb40ce1bdea58b596036e2a0d4ffe194bc51c9d166052dc03d6c00b4a9c7",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nice.org.uk/guidance/cg159"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 49,
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceFileDigest": "0509361879b215fd83a4479b2ccc848a1b62f27cb22a5b8ffba14f06a576ce37",
+      "sourceQuestionDigest": "b6d5c102827beceafa1ea91931070100be531578c680b56f52f6f02e1fb83d61",
+      "sourcePracticeKey": "5a6a0d01-350",
+      "mockRationaleDigest": "6b6806d79ee63a9aae3711caafc0ce9f956abb3f2aa88ae62e0334a12a83da48",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cdc.gov/winter-weather/prevention/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 51,
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceFileDigest": "e9c478138d3c8281997c39a42e3df3a710c173f2fd388f332d4caf0b9d0b8661",
+      "sourceQuestionDigest": "1185a6eefca63adc852d4a205d2a6995c5c1ea744411864085e74fd75959d0b5",
+      "sourcePracticeKey": "d7b74f21-382",
+      "mockRationaleDigest": "68bf4bf98f2a90cab5913abbeea05f922bf496d66d2f5412788c08314a7e52b4",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 52,
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "c8c4c7337faad70f341ec6d751c8d1fa7b48e238b84504009f98ffe38f8d101d",
+      "sourcePracticeKey": "d204f3c6-252",
+      "mockRationaleDigest": "cbb8f559595e9edc80c68a21d233f1a8f0efb5bf9d70f08659a47707df31c202",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 53,
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceFileDigest": "0509361879b215fd83a4479b2ccc848a1b62f27cb22a5b8ffba14f06a576ce37",
+      "sourceQuestionDigest": "376cb5b753bab06abc36399063cdc60d34234d7e5501705c0d0ced9f0a69cd20",
+      "sourcePracticeKey": "890240ea-336",
+      "mockRationaleDigest": "9ea09053fdbcd832ced2bda68d5a4724cb8ea5a2f25c14224804648d2c7d2c09",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cdc.gov/winter-weather/prevention/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 54,
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "sourceFileDigest": "ee2e43ea9212797e7fec2ecad5a7855f8d9a7e102375b58f36b639f33603a15a",
+      "sourceQuestionDigest": "e7840f117d668e09454aef64dc7cd8af94c00fa159175a31d439a25341f87d07",
+      "sourcePracticeKey": "515364a2-431",
+      "mockRationaleDigest": "5d2b565722c4e27a316194138864a142c85320c308b4d3806e527d2f35e3e523",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=12"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 56,
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "90acdb225121fed2a889c3bd6a77bc3d6e8cf6ce541b11385cfa10397a3b5639",
+      "sourcePracticeKey": "c51bf5ef-441",
+      "mockRationaleDigest": "840024bd45dd2975d72c0963b8d0cb219ca261776d8c8f279f4e73e4689cb919",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhlbi.nih.gov/health/sleep-apnea/treatment"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 57,
+      "sourcePath": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "sourceFileDigest": "6ee87790214151f0c116b86c5df149beb694f43358d8be8c6fa25cf895ec6348",
+      "sourceQuestionDigest": "ac7d1264ba3d5bcba8302138ba836fef2f828a0e80d4c2df943e5d4ac54aba2b",
+      "sourcePracticeKey": "4d29cfeb-371",
+      "mockRationaleDigest": "426ba16cc873f075925669fa877362d22106d34155dd1b0186f616a09a9f1af6",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 58,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "17-16",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "dbcf002d27b4299954e4be35c6d81e17455ee3f12945b454d4a4403cb7d85201",
+      "sourcePracticeKey": "1d905032-227",
+      "mockRationaleDigest": "2a5fc1103bd4dfb78b1a219fd44212f0d99ffb4ac2dfc5171786249d9aa66d47",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 59,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceId": "2-1",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "2c6ad2c431f1c2347e7f3983b9381dbea5b5fe79a5adaf45687ead4302c6804e",
+      "sourcePracticeKey": "e8e4a5e7-284",
+      "mockRationaleDigest": "3826e8e36deaa67378e70503bdb1282004a8ba17020e2a2365a27f6834a72167",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/refining-the-research-topic/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 61,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "14-13",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "58107e0fb1dd6f1948fc8c531bf3940090fdeaa25dbc6cbb152fbd35940c586a",
+      "sourcePracticeKey": "6e45741-216",
+      "mockRationaleDigest": "299650f3d06fc96544fd87b081a5b129c5d6e076fb9bc5dd4fa3d6f4d1a06137",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 62,
+      "sourcePath": "Chapters/Pharmacology/MCQs/05-Drug-Excretion-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "0dffbc32204874a946a992aeb63c7d403f89cafa",
+      "sourceFileDigest": "1bc9034f090470c5cd3c0d08b7c03092daeff3a08e3d9c23d297923a96f4963c",
+      "sourceQuestionDigest": "a743e6209cc9e808e3a167243204a2d263130ac9413d6b205fede6443a2aa8cd",
+      "sourcePracticeKey": "d21c3636-268",
+      "mockRationaleDigest": "e84d1f88c444a36b581d28786473d7b0cd45bb50cf48c3a2d51ec96b7441b248",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 63,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "14-13",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "1b9d32b8bfd3e0a2ec3b3867cb7ad5876175339774dd5909778abaef15787fed",
+      "sourcePracticeKey": "96a4fe67-234",
+      "mockRationaleDigest": "2774c256b8afe648f197c8433ab0656245f8ae03ace97dd56cd14cfca671f69b",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 64,
+      "sourcePath": "Chapters/Pharmacology/MCQs/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "881c96b402f10621d3b9da129035c0c9dcf35df5",
+      "sourceFileDigest": "4ff3cd96c1338aad4419fc85c784d805d74a6a674c7b3e2566a5b196f480e437",
+      "sourceQuestionDigest": "fe267c03b0821480064d3fd988b7e3ddd46687587573e7631ee7876577feba00",
+      "sourcePracticeKey": "7c73562c-190",
+      "mockRationaleDigest": "4fe43f8b428ae3514c8af8b543450c320a65b9d6cdf6a9fed73c457a38848215",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 66,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "17-16",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "7bc7910c5bbc2de5aef6bd1e2c31c80f80a2f7bc7ad495b21383b508f33b3d6a",
+      "sourcePracticeKey": "dbb0e317-363",
+      "mockRationaleDigest": "de6185f670946630c33522118f63a63ccc7d060de3723e7f672a108feaa31dfc",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://pubmed.ncbi.nlm.nih.gov/37061720/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 67,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "7-6",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "170e1709974dbf4d6c1921627b7e29dbe77696e3cfb3f3543ee4bc25f6a78eb3",
+      "sourcePracticeKey": "26015713-263",
+      "mockRationaleDigest": "ba7b4cebf0a18b7b811b01bd64744bb25e0d90db9e1d1d2dc5f29e33b377bfc5",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/qua-research-methodologies/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 68,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceId": "7-6",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "d2080ccdb8e0e6a4096a96de07548d980cea06a2a7b053a3d31aec5ff5daf88b",
+      "sourcePracticeKey": "78a0632d-406",
+      "mockRationaleDigest": "e5a59df6b20f2dd109ad08ac85325c4c3ab84a3055cf44f52f37629ad2d89906",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 69,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "16-15",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "9d1d7dd09c621d268e69928847298cbc5dc1f6fcd1998cedc152d9322f467732",
+      "sourcePracticeKey": "c6fa7f99-491",
+      "mockRationaleDigest": "5f940a0c4eeb242109eb16088df4f1007c75019274898a5736ead156b7fff424",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 71,
+      "sourcePath": "Chapters/Pharmacology/MCQs/05-Drug-Excretion-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "0dffbc32204874a946a992aeb63c7d403f89cafa",
+      "sourceFileDigest": "1bc9034f090470c5cd3c0d08b7c03092daeff3a08e3d9c23d297923a96f4963c",
+      "sourceQuestionDigest": "7a8d4820764073218bb85cd2b18122e1123abc249c39c3c331f958965e2d27fa",
+      "sourcePracticeKey": "437b9b3f-253",
+      "mockRationaleDigest": "26c6778194e346b92ca332afde2f14625fad06444f32d83f12e31bdec2e4fe3f",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 72,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "12-11",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "207ea6daa5f31d202247224c740a1b6b169adced7a61161a893764f5def286c7",
+      "sourcePracticeKey": "3b3e39ee-220",
+      "mockRationaleDigest": "baf9346f3a3320ed4f848480227735bb79d029f2a5b357572e186ccb68361dd8",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 73,
+      "sourcePath": "Chapters/Psychology-and-Sociology/MCQs/02-Applied-Psychology-Memory-Forgetting-and-Effective-Study-16-MCQs.md",
+      "sourceId": "13-12",
+      "sourceBlob": "42388c2ece66c94888a761ea26384d4a15608bb4",
+      "sourceFileDigest": "31192f31cb0a13534c015f5ab8537af96f981592edd3c68490a2f8ec68acab2a",
+      "sourceQuestionDigest": "890f8bcd32579634e68a654cbe9fbeb77f84df21f530b142e78f4f79cd9198f5",
+      "sourcePracticeKey": "cfe0e3cd-472",
+      "mockRationaleDigest": "0f9e9bbb8e5eee47253427a3f769be25f7cb46efa156cf4daa5828ebe75dd7aa",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 74,
+      "sourcePath": "Chapters/Pharmacology/MCQs/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "881c96b402f10621d3b9da129035c0c9dcf35df5",
+      "sourceFileDigest": "4ff3cd96c1338aad4419fc85c784d805d74a6a674c7b3e2566a5b196f480e437",
+      "sourceQuestionDigest": "b702528ef86d6f54c2d0fa2afe41f8680ca89a45a5553ca0d55ec993d3b65f9f",
+      "sourcePracticeKey": "61767463-435",
+      "mockRationaleDigest": "fdbbb68c7f0a6265140eadeb7d5bb58c30f4eec65a26c4535fe2675b13289938",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 76,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/14-Vulvar-and-Bartholin-Gland-Disorders-20-MCQs.md",
+      "sourceId": "13-12",
+      "sourceBlob": "7968566494524a40597dc4470ce083a1382236b0",
+      "sourceFileDigest": "271417f36b80ca8e7ab77ac6cb966232341c2932348aed3d34f4f4977a65f62f",
+      "sourceQuestionDigest": "0663161de3beda7ab4db54f7c42338f9c5b18114dc73bbef1b21ed01654d4d16",
+      "sourcePracticeKey": "b2a54160-421",
+      "mockRationaleDigest": "380ff0488e00c52e6cbb1cc01598f0a27ab510466ec4edb057a2f1ae1e004aaa",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.acog.org/womens-health/faqs/disorders-of-the-vulva-common-causes-of-vulvar-pain-burning-and-itching"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 77,
+      "sourcePath": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "sourceFileDigest": "6ee87790214151f0c116b86c5df149beb694f43358d8be8c6fa25cf895ec6348",
+      "sourceQuestionDigest": "3014c7aab7f6aa0af4817a77c816e2cfb83b00b6198378053c1cac298d150a8a",
+      "sourcePracticeKey": "5cf70057-403",
+      "mockRationaleDigest": "fe94aa2045d9cb1049de2af640bd50cc6a9d37376e2872a80324d1edd7b92aa7",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 78,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "16-15",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "bd594872203db42deb045eb9df2fc793f3450ab94b1f6fb3134cff84433b3038",
+      "sourcePracticeKey": "92c5e9da-197",
+      "mockRationaleDigest": "5a9e77f881b1984ee0a1896ca5f8983a7bf31cc10f55d5dc93efff81b3259c55",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 79,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "15d7de068a118f153bec1fcd5465b71df09aeb02b76649164561f85798a54c04",
+      "sourcePracticeKey": "1b3f92db-440",
+      "mockRationaleDigest": "ad5e33de80d687f2fbe49eeec41c3cfcb18da5fce5419aae15b43e8d78472de2",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 81,
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceId": "010-9",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "f3ab26bc75ff928a4bfe857220751381d22b8cfd676fad99470b626527f73811",
+      "sourcePracticeKey": "745c5a9e-404",
+      "mockRationaleDigest": "d98abdbd3ca108a78d28e91f8bab9478f2a5b54c48fac5d6bd30f778cbb4899d",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhs.uk/conditions/bells-palsy/",
+        "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 82,
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/18S-Essential-Fungal-Infection-Basics-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "415c91b9b60df53c9651361271da2b22e584b469",
+      "sourceFileDigest": "653582c5cc52cb60ef385deeacd214d3178f22362233f201cd05d31203009a77",
+      "sourceQuestionDigest": "ab097952341ec37c94e576448af7fae71a26430a3016c67dfad11ad38a54961a",
+      "sourcePracticeKey": "b9987dd0-155",
+      "mockRationaleDigest": "c89aa868b47e9de292a5afbd98f00973e5e65979c260e2a12b28a1e0b8a39b35",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cdc.gov/ringworm/about/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 83,
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/22-Accidental-Hypothermia-Recognition-and-Care-Easy-20-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "sourceFileDigest": "0509361879b215fd83a4479b2ccc848a1b62f27cb22a5b8ffba14f06a576ce37",
+      "sourceQuestionDigest": "ec30d73548f7a6c54d2c24a1ab07384aa1cd95ba9d37b4002219ef5737feb449",
+      "sourcePracticeKey": "65cea807-409",
+      "mockRationaleDigest": "8a06a27ec9fe4f6ab906248cad892a8b0485f8a7ee2e2d6ca47391e467336ab8",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://journals.sagepub.com/doi/full/10.1016/j.wem.2019.10.002"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 84,
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "sourceFileDigest": "8b03e437d334f759a38df6ee45426dcaeeeaaabc3dbcfeadd48152d3ed575326",
+      "sourceQuestionDigest": "7dff056533dfd99431487c465a6aa5839e019e9e13988755d20ab8217d1fc08e",
+      "sourcePracticeKey": "2c8e2039-387",
+      "mockRationaleDigest": "2f19adaef22b93f54d498252318c91099b380ff49057b604373e30c9f5f2b346",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.rch.org.au/kidsinfo/fact_sheets/Developmental_dysplasia_of_the_hip_DDH_treatment_and_hospital_stay/",
+        "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/pddh_cpg_final.pdf#page=29"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 86,
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/04S-Safe-Biomedical-Waste-Essential-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "11fbd5f0383524b1500166f8116d1e32f5b93133",
+      "sourceFileDigest": "b2ba6dd36064f5bce1dd2e383aac2249f5ef320a5e54448da27fc59cbf006b41",
+      "sourceQuestionDigest": "16456433f8d1681e658be135cc2eb92bae3c8446e1be352f66952fb58f940319",
+      "sourcePracticeKey": "3b7ca8c0-361",
+      "mockRationaleDigest": "35c75465e873cf41b605d814ffeb3368d7bbaeb7ca20e054796f74a29a05d121",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 87,
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/13A-Essential-Personal-Hygiene-and-Comfort-Easy-20-MCQs.md",
+      "sourceId": "001-0",
+      "sourceBlob": "9f1b276c52473212a427972e990a4dce5935e91e",
+      "sourceFileDigest": "b15b20863f044848b61bc57845107f40e331c57b3875fc5f8772c24b9baf5fae",
+      "sourceQuestionDigest": "cb355f4585d0d4ece90a3df880c848a077a929060c949d46b2957abed4e04d62",
+      "sourcePracticeKey": "f3a835ac-309",
+      "mockRationaleDigest": "e17eb2b54a0897e6c3855e3c136cc7552040f0cc88de8291c41073473d2ccf6f",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://medlineplus.gov/ency/patientinstructions/000427.htm",
+        "https://nhm.hp.gov.in/storage/app/media/uploaded-files/Elderly%20Care%20Training%20Manual%20for%20Staff%20Nurse-English.pdf#page=28"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 88,
+      "sourcePath": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "sourceFileDigest": "d25f072ff820357c3034adde73276b3c0e386a9f06b116c243072171bdb766e1",
+      "sourceQuestionDigest": "cb6cf5bbedee57a0217bc7831b544382b09df6c0437ea5747878c415684a83c3",
+      "sourcePracticeKey": "f26529b3-447",
+      "mockRationaleDigest": "9b4069286323745cf95c77476d284150db8480b72b732755fb187fb8d95ace98",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/10806032241227460#page=7"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 89,
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "sourceId": "003-2",
+      "sourceBlob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "sourceFileDigest": "8b03e437d334f759a38df6ee45426dcaeeeaaabc3dbcfeadd48152d3ed575326",
+      "sourceQuestionDigest": "3d857c851d6fdb1305a79dc904f2cd728be2fb21b9a69bde5e9cf59cd646facd",
+      "sourcePracticeKey": "3de98f0a-225",
+      "mockRationaleDigest": "7bf44dec445d121a6096ed3764d085fea4c76f6c9242d7cd453a26ca46aafee0",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.rch.org.au/kidsinfo/fact_sheets/Developmental_dysplasia_of_the_hip_DDH_treatment_and_hospital_stay/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 91,
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "sourceId": "003-2",
+      "sourceBlob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "sourceFileDigest": "ee2e43ea9212797e7fec2ecad5a7855f8d9a7e102375b58f36b639f33603a15a",
+      "sourceQuestionDigest": "139f389d08c045617b2bd477ce314d2196d458b2cd4223d6e7e522733fcaf7c0",
+      "sourcePracticeKey": "335afe65-365",
+      "mockRationaleDigest": "60a3349c54a428ebdbdcefab76066792358c9bea9e4a1d6c01f03eb245408682",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=60"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 92,
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/17S-Essential-Pain-Rest-and-Sleep-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "284cc24ed64ff890e713f9cde4feb1f3e62ad445",
+      "sourceFileDigest": "1152e17068cacdd07dd75b02b65e192b1632bb8c6592f15addeed4f1888a7fdc",
+      "sourceQuestionDigest": "744957be0d393b77c87c1659ec6c938af7dcc3c0896f6dec48e63946a29b7b4b",
+      "sourcePracticeKey": "9636a6ad-319",
+      "mockRationaleDigest": "e868e2d9b0c624e8111a16193c40a7cdc8d16e025a184f73f16ab9360bbf4f34",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 93,
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/17S-Essential-Pain-Rest-and-Sleep-Easy-20-MCQs.md",
+      "sourceId": "005-4",
+      "sourceBlob": "284cc24ed64ff890e713f9cde4feb1f3e62ad445",
+      "sourceFileDigest": "1152e17068cacdd07dd75b02b65e192b1632bb8c6592f15addeed4f1888a7fdc",
+      "sourceQuestionDigest": "feab18dd152db80ff240ec09dbc194b9dbc189026f2b4c5e6117c79edc70cc7b",
+      "sourcePracticeKey": "e91bacc2-246",
+      "mockRationaleDigest": "54bd7e56009137fab2c9f97e131d6b5c308af20f1d05c86f1cda7e9d97c750b0",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 94,
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceId": "008-7",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "1709d09c2ad6019de8e18ba61c3c9ac13e9430e3dbe833a7a1d03bafd04d9811",
+      "sourcePracticeKey": "b3d2efae-347",
+      "mockRationaleDigest": "52e3c1ae0abc1288d4f3bbfd2d251369e184afd1d0e0fa4c58ae42984933f5b0",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.ninds.nih.gov/health-information/disorders/bells-palsy",
+        "https://www.entnet.org/resource/aao-hnsf-clinical-practice-guideline-bells-palsy-press-release-fact-sheet/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 96,
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceId": "08-7",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "095c59ecde18d9615b7d4c8f7d6a3223d0686e99b171aac3c1b8efe776bae88f",
+      "sourcePracticeKey": "c79acaa5-412",
+      "mockRationaleDigest": "ffb2907e9632c92bbcd6be9045eee3119b78ebc27eacbb22e8dbf8ab94b5bcbb",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://nhm.tn.gov.in/wp-content/uploads/2026/Guidelines/Infrastructure/Guidelines_for_Modern_Kitchen_and_Dietary_Services%20-%20REVISED%20Sep%2015.pdf#page=15"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 97,
+      "sourcePath": "Chapters/Pharmacology/MCQs/02-Absorption-and-Bioavailability-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "4d8262aa3007864d14a4c2eba41097575daaa9cc",
+      "sourceFileDigest": "6f28d0ce062f1eb0c928cf3c597de44fec200dae01e939deaea7d7f974f60ed6",
+      "sourceQuestionDigest": "9c6f04de91da2b9b47501740388648f83d0e4a15987053f727d7cd3099d25faa",
+      "sourcePracticeKey": "c5abc859-345",
+      "mockRationaleDigest": "2e964f246ac2985552d90099a3bb9f65268f63b22b1f3841aecbd23e4ff1fd80",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 98,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "17-16",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "ae0adda6c52026b3d126c0722272350fb5686b8a3a268ade3362a4b8acf7a541",
+      "sourcePracticeKey": "ea827ded-175",
+      "mockRationaleDigest": "6b1c317ce8a2500e8614bac941bebd51fa9d18ede6daa5efb0da40b55d9a431c",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 99,
+      "sourcePath": "Chapters/Pharmacology/MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md",
+      "sourceId": "11-10",
+      "sourceBlob": "6a8fbb6f6d4c28012fa7cbf79e8dc2625322eec1",
+      "sourceFileDigest": "dc18bcb280addb2b614f2f6ff31bffd1a7b20df5632bffaf921df7f41bc95c62",
+      "sourceQuestionDigest": "8653219f6f3a896e9763aed9d7c12e84986a657eeb6f022ce35620b95c262f1e",
+      "sourcePracticeKey": "69afdf32-420",
+      "mockRationaleDigest": "68d6d745863a70d9fe7ae50f790446ab2d35661d4e69592ac1280f163af06595",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 101,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "18-17",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "9683d637eb92df70709fc6ba1442835abe81770f80e503381489c34be6a7bbb7",
+      "sourcePracticeKey": "c489a535-250",
+      "mockRationaleDigest": "82f6a2de0ccddfa50229791e3da771d25466880fe199b6573326b4d5af98fe23",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 102,
+      "sourcePath": "Chapters/Pharmacology/MCQs/07-Pharmacodynamics-and-Receptors-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "ad817009b3249d9fe1a89fe3f0d7094bbac36ccf",
+      "sourceFileDigest": "26133b395c04ea5e40892738d5ea16ddd7b3edfcf8838c9838836c90b4a40c0f",
+      "sourceQuestionDigest": "c1181934635f07fd751b979361f6a1d21a7ff5d513fd7294bc808a56c10b7689",
+      "sourcePracticeKey": "d9f60393-263",
+      "mockRationaleDigest": "7e49781174bca7948304bb88b2f4c50a4b654ccd5f1d9349dbf3cb05ce4afcc8",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 103,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "18-17",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "f4a8dbc6271696b0bc4c0983bdf8d3fc21caaffa1265b50417de30a70e6e95c4",
+      "sourcePracticeKey": "5b884f8e-328",
+      "mockRationaleDigest": "6b5ed6cc79be72d677cc1155e1a454d037deb943549f71d16dec1c7b33f870f1",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 104,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "11-10",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "fad12d956f5e33f74f06a6abfce4459653e0e29be0a2b3c00290f4b5d581997c",
+      "sourcePracticeKey": "b6142a16-299",
+      "mockRationaleDigest": "3826e90a41eceb4ad61cc8ed2bc97662e9b1abd3fb4858b5973ed9d5defdc11a",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 106,
+      "sourcePath": "Chapters/Pharmacology/MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "6a8fbb6f6d4c28012fa7cbf79e8dc2625322eec1",
+      "sourceFileDigest": "dc18bcb280addb2b614f2f6ff31bffd1a7b20df5632bffaf921df7f41bc95c62",
+      "sourceQuestionDigest": "bb96b2512cbff10695facf72e53353e5cc27ecc91e3e1b005d583c85e51d62bc",
+      "sourcePracticeKey": "6ee6e0fa-387",
+      "mockRationaleDigest": "775949d21eea814edcdf99fe285f701963180ac68db459acfb6fad02d540a451",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 107,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "11-10",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "ccdd614618d325e773575fda22846ff29ad6ac8c4a498710c0042f730e1babf0",
+      "sourcePracticeKey": "d5ed3a13-188",
+      "mockRationaleDigest": "fbeb416ee8df7d03f2be4c8af2ff0e515eba77bf75f842153600719fd89181e3",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 108,
+      "sourcePath": "Chapters/Pharmacology/MCQs/04-Drug-Metabolism-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "1a3a6a0cd1a3e33c6c978dc8d57e136b3376100b",
+      "sourceFileDigest": "f22267596da347b25f7d2c357ae21b1def52b722639d3e7ae34998e742a5d5de",
+      "sourceQuestionDigest": "8cd9f4b5729dd32f450f18497242a4a77f59649423d5dfa36a1e957f3fdc08b7",
+      "sourcePracticeKey": "f9107649-388",
+      "mockRationaleDigest": "2de389e949a024729b8ed34f1214a1d7f2e57db926b4cbb8d5bde97d2a1fa05b",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 109,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "12-11",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "17867a6b1443e4d7b9539e93c5b493ba24d036102187846527dab33d39f34cba",
+      "sourcePracticeKey": "bfa29c11-274",
+      "mockRationaleDigest": "f5d8715b228ccef6b8d1a0b45a653aad163d25924a2cb7f21ab53c91e7275f73",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 111,
+      "sourcePath": "Chapters/Pharmacology/MCQs/02-Absorption-and-Bioavailability-20-MCQs.md",
+      "sourceId": "12-11",
+      "sourceBlob": "4d8262aa3007864d14a4c2eba41097575daaa9cc",
+      "sourceFileDigest": "6f28d0ce062f1eb0c928cf3c597de44fec200dae01e939deaea7d7f974f60ed6",
+      "sourceQuestionDigest": "40fe57cf3a2a2c6240433c9f4556c1d6ecc90db96378b0275e853e92ddb198b4",
+      "sourcePracticeKey": "7952624b-410",
+      "mockRationaleDigest": "718f5a0c9a5d9e185344a61cff3600f5e168f43b8ee30ce7c7c26d7f1fc8b5f2",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 112,
+      "sourcePath": "Chapters/Pharmacology/MCQs/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring-20-MCQs.md",
+      "sourceId": "14-13",
+      "sourceBlob": "881c96b402f10621d3b9da129035c0c9dcf35df5",
+      "sourceFileDigest": "4ff3cd96c1338aad4419fc85c784d805d74a6a674c7b3e2566a5b196f480e437",
+      "sourceQuestionDigest": "d7575a25d536f0557191964a6acda87b39fa48bd76459823c28fcb4692e4959f",
+      "sourcePracticeKey": "d3e4a554-325",
+      "mockRationaleDigest": "6e1475823942837ba41f7281adde2fc85a03473c3a84a1e77258cdc597845a17",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 113,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "032308335fd66c84316256bcdd965e358f564b612c366e0b5e93985cb6589439",
+      "sourcePracticeKey": "a17b6e93-217",
+      "mockRationaleDigest": "cdb3d3bd79b49843d85f44a98f03c2984a338868d53d3a76e9c99aef08170144",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 114,
+      "sourcePath": "Chapters/Pharmacology/MCQs/03-Drug-Distribution-and-Protein-Binding-20-MCQs.md",
+      "sourceId": "15-14",
+      "sourceBlob": "6a8fbb6f6d4c28012fa7cbf79e8dc2625322eec1",
+      "sourceFileDigest": "dc18bcb280addb2b614f2f6ff31bffd1a7b20df5632bffaf921df7f41bc95c62",
+      "sourceQuestionDigest": "62f71ba24de9e21f3bf3745c8e6984db1cba83ac7bd31548a867a93df19ebb1b",
+      "sourcePracticeKey": "a4c77293-428",
+      "mockRationaleDigest": "1517824c67f7e8285ccdb07f9371904b67be3b94c8cfad73281b64f18936e2e0",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 116,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/14-Vulvar-and-Bartholin-Gland-Disorders-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "7968566494524a40597dc4470ce083a1382236b0",
+      "sourceFileDigest": "271417f36b80ca8e7ab77ac6cb966232341c2932348aed3d34f4f4977a65f62f",
+      "sourceQuestionDigest": "b4266c0ada225b40c35daefcba81ee416ecf9538131561b9cabc426b6dcd3385",
+      "sourcePracticeKey": "181588f7-438",
+      "mockRationaleDigest": "c561474014bf1f67559520c52ec617a214afcd8850e715fd054252d573a22bc5",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.acog.org/womens-health/faqs/disorders-of-the-vulva-common-causes-of-vulvar-pain-burning-and-itching"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 117,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/01-Research-Process-and-Study-Designs-20-MCQs.md",
+      "sourceId": "14-13",
+      "sourceBlob": "68afd2bf8180c411e9720cd5b0696e1f451b75b4",
+      "sourceFileDigest": "06e54101b9729e3ad8f5ca4260bde636d7128e06d861fc1528fd669dd4081541",
+      "sourceQuestionDigest": "4ea6e9166b5a3e6bbea2ccbe76595bcbfedbe85465cf1243901a1568c29b677f",
+      "sourcePracticeKey": "a2c4bc0d-449",
+      "mockRationaleDigest": "0318e4b3d96ce2260d0df1ad81da51aad083df511fedb1aeb258c7d16967ac8b",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 118,
+      "sourcePath": "Chapters/Pharmacology/MCQs/07-Pharmacodynamics-and-Receptors-20-MCQs.md",
+      "sourceId": "11-10",
+      "sourceBlob": "ad817009b3249d9fe1a89fe3f0d7094bbac36ccf",
+      "sourceFileDigest": "26133b395c04ea5e40892738d5ea16ddd7b3edfcf8838c9838836c90b4a40c0f",
+      "sourceQuestionDigest": "c68676603b00cb8a0f5557f5bfa2bd915016c7f3ffbca1058ace7d1783d1632f",
+      "sourcePracticeKey": "d83ba887-365",
+      "mockRationaleDigest": "cdc18d37ff32eb1fb4b4783cf54ba451305ebaeb9d566cf190b94cd771e942a7",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 119,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "16-15",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "a1e2052618331767f7b452c03458cd5e186bcd44431b688c7fd5f37055622fe3",
+      "sourcePracticeKey": "fb6a31e1-311",
+      "mockRationaleDigest": "41bc0669e7a76a23863041d151eed911dd18629e909ddb7c45483ced45bfad10",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 121,
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "8f894b48fccc31c1cde7c0ebe9ac96dc9bd826fc1f6f108fe88f570a98b9c0fd",
+      "sourcePracticeKey": "b3de6974-205",
+      "mockRationaleDigest": "8e808c44b623a81db3bcf092e148d691becef227905b9abfcdf8cd5403c2c131",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 122,
+      "sourcePath": "Chapters/Nursing-Foundations/MCQs/17S-Essential-Pain-Rest-and-Sleep-Easy-20-MCQs.md",
+      "sourceId": "003-2",
+      "sourceBlob": "284cc24ed64ff890e713f9cde4feb1f3e62ad445",
+      "sourceFileDigest": "1152e17068cacdd07dd75b02b65e192b1632bb8c6592f15addeed4f1888a7fdc",
+      "sourceQuestionDigest": "ee3afdad2356ad364d5647289fa7e5bf5c667aa666bf4d32010ec6462ee2c0fd",
+      "sourcePracticeKey": "624ab093-253",
+      "mockRationaleDigest": "2e7ca125979866d4c375fce603a50013d2cafb61f0a8752a5760c9cc390c801d",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 123,
+      "sourcePath": "Chapters/Child-Health-Nursing/MCQs/22-Cerebral-Palsy-Recognition-and-Supportive-Care-Easy-20-MCQs.md",
+      "sourceId": "005-4",
+      "sourceBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "sourceFileDigest": "94822ff6a1bdb7dc61e05a229f5330e383a07e4441d9e4e3de5222e61784aeb9",
+      "sourceQuestionDigest": "d91cdee08e7c458b906c594e67aa512edfa1588d7c2c460c2bfc1edaac9af17c",
+      "sourcePracticeKey": "5af7a34e-440",
+      "mockRationaleDigest": "a406b8802c2838dbde013e7820755b2a3f4d3eb407f6d919b9d10b97ba687cb0",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nice.org.uk/guidance/ng62/resources/cerebral-palsy-in-under-25s-assessment-and-management-pdf-1837570402501"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 124,
+      "sourcePath": "Chapters/Anatomy-and-Physiology/MCQs/31-Basic-Body-Structures-20-Easy-MCQs.md",
+      "sourceId": "007-6",
+      "sourceBlob": "75c231d8c16f75f7cb7fc1920b4f89417e91e860",
+      "sourceFileDigest": "a10ca3406ff7b12da3d922fbbc72eec36f92984baa21e9289ea733b76f8d4beb",
+      "sourceQuestionDigest": "6eed607d744e777a7010640c76ffee2efb3ceb10ea6e8fe5e548c6564c0948f3",
+      "sourcePracticeKey": "ae82d85e-176",
+      "mockRationaleDigest": "26dc76b6f886418c79ca642d39d7d76d09f341b1ebdfb1ae9d4173fd0b51cb13",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 126,
+      "sourcePath": "Chapters/Neurological-System/MCQs/06-Bell-Palsy-and-Trigeminal-Neuralgia-Easy-20-MCQs.md",
+      "sourceId": "009-8",
+      "sourceBlob": "5dfc1589d6deda1064793a071c78f2967aad819a",
+      "sourceFileDigest": "9f5b20d28f487b29ed38b694b82f3c4c843a0f41326d9d7b4a405641e96ba8ba",
+      "sourceQuestionDigest": "cd72edf29d35d618b6d7a354344f7b80f355768a2da3b5d0727891ab620f9c70",
+      "sourcePracticeKey": "8066d23b-464",
+      "mockRationaleDigest": "073c12aa6b22f8a82febca9759bd324d12eb52e22ab18cee96af5e45567b20b3",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.entnet.org/resource/aao-hnsf-clinical-practice-guideline-bells-palsy-press-release-fact-sheet/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 127,
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceId": "013-12",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "604f3277c1a04e7cd3c11a3c4a48f49fbc8d7f7de516c4d1134d85daabec4def",
+      "sourcePracticeKey": "ae55bf61-441",
+      "mockRationaleDigest": "b99b0c1323ff4a976b7d0c735056b6e802d6886f178b44b87d25a9a890e5aa18",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhlbi.nih.gov/health/sleep-apnea/treatment"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 128,
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "f3f3638f2acfbbca1d5aa4d5352374fc4a2d0586",
+      "sourceFileDigest": "85842830b3553e23eb3cc61523d85b9ce6f4877578aa6c943e4b5654174c85e7",
+      "sourceQuestionDigest": "8feae58068ce310d1f8424e3ebdb840986acd29c4200b539b2fa81db21a7bece",
+      "sourcePracticeKey": "b6ee8c42-170",
+      "mockRationaleDigest": "9e2de600c5b76b9810c7e4bfcd6bbb5d8fd84a9bdeae8e169d6cbb7d56d1b075",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://surgical-instruments.bbraun.com/en-01/p/AN381R/magill-catheter-introducing-forceps-knee-bent-without-ratchet-for-adults-straight-230-mm-9-jaw-serrated-fenestrated"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 129,
+      "sourcePath": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "sourceId": "006-5",
+      "sourceBlob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "sourceFileDigest": "f835c50a71bbfce4219c628355113e939a77573c1f27c50e24684e78a0f68c4a",
+      "sourceQuestionDigest": "1520552f151e1ab370d35dbb92f903c42a5839e5d0651ef2b8be4d0019d13831",
+      "sourcePracticeKey": "ee8fca02-421",
+      "mockRationaleDigest": "f8f2ac7b11313f05b1d742fbcbe640ff6742bfb5abbefc3f8b88170535a781d8",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nhs.uk/conditions/sleep-apnoea/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 131,
+      "sourcePath": "Chapters/Gastrointestinal-System/MCQs/11-Irritable-Bowel-Syndrome-Easy-20-MCQs.md",
+      "sourceId": "010-9",
+      "sourceBlob": "b5d5c9eef11b3fecfe43d9d6fabbdf0aba5c9e5e",
+      "sourceFileDigest": "8ebe32982cdbeee557b33ee3017784c4b3f6fdfb7c736de5a32a073a963c58f7",
+      "sourceQuestionDigest": "128397c7c3a8e7857e57e2b873236f6152303a191a9ed55d85bf5a2afe3c8523",
+      "sourcePracticeKey": "9355ec0-314",
+      "mockRationaleDigest": "367347d3db225c57ff13c6adfede4695dd4b8618169b17920dd1c645bedf76ed",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nice.org.uk/guidance/cg61/resources/irritable-bowelsyndrome-in-adults-diagnosis-and-management-975562917829"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 132,
+      "sourcePath": "Chapters/Nutrition-and-Dietetics/MCQs/06BS-Essential-Hospital-Meal-Support-Easy-20-MCQs.md",
+      "sourceId": "07-6",
+      "sourceBlob": "54921387d886cc1f44eb3c00a27d62f74c72d04e",
+      "sourceFileDigest": "8767c34e288a77f5a8962f4df172dd9724a2c12152a3f1c2822a3437c9f8ae3a",
+      "sourceQuestionDigest": "bec7fff3eda6841fd8eb5128e350be397efd231ee4c79296da143d8cf24e6ff2",
+      "sourcePracticeKey": "437aa1ee-402",
+      "mockRationaleDigest": "1236d01d71ab2d900f8ebdd0f31fec4df19f046f94ce881c77dfc95243ea3ebb",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cuh.nhs.uk/patient-information/protected-mealtimes-information-for-patients-visitors-and-relatives/"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 133,
+      "sourcePath": "Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md",
+      "sourceId": "002-1",
+      "sourceBlob": "f3f3638f2acfbbca1d5aa4d5352374fc4a2d0586",
+      "sourceFileDigest": "85842830b3553e23eb3cc61523d85b9ce6f4877578aa6c943e4b5654174c85e7",
+      "sourceQuestionDigest": "ee2a6a109e1acc0255e6604352d28dbd45a5a5235ee31c0e467dc037e92f3815",
+      "sourcePracticeKey": "8ad8e39-177",
+      "mockRationaleDigest": "28346858cdc068bd2ce2027271d2f4fb242d1b7e55ef91afb6bc2ef1cc59cbc3",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 134,
+      "sourcePath": "Chapters/Infection-Control-and-Microbiology/MCQs/02S-CSSD-Essential-Sterilization-Easy-20-MCQs.md",
+      "sourceId": "003-2",
+      "sourceBlob": "2774fce91155e6bfd371b9b9bc3062e394c2e666",
+      "sourceFileDigest": "e9c478138d3c8281997c39a42e3df3a710c173f2fd388f332d4caf0b9d0b8661",
+      "sourceQuestionDigest": "088b9e2091e8c6b17a373b16a474ce78802f60023524643899c031b6a07487b4",
+      "sourcePracticeKey": "712da2dd-348",
+      "mockRationaleDigest": "342cf3832df4749d175eb8b945bb3a024a0350011a6e61c1f949d256be4144e3",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 136,
+      "sourcePath": "Chapters/Mental-Health-Nursing/MCQs/03B-Social-Anxiety-Disorder-Easy-20-MCQs.md",
+      "sourceId": "004-3",
+      "sourceBlob": "9c81f846556612a2f760ab22a034af1a133e4d71",
+      "sourceFileDigest": "1f5893bef1115c9df943e71a820c2fa230f1be644de012e00e4958e888eb9b9f",
+      "sourceQuestionDigest": "cbf978e4bf856ebe429e3eb9f7698907192f92241971e8c597016a81e8b408d4",
+      "sourcePracticeKey": "bc670ef8-370",
+      "mockRationaleDigest": "719dd2c13da3886d00e94dfab3303ae452534b88d4b081b47d146625cf99a2d7",
+      "difficulty": "easy",
+      "primaryReferences": [
+        "https://www.nice.org.uk/guidance/cg159"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 137,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "5-4",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "13637f5cbea20379460d31a1715b93a4804f4884e9e7f802384251f8f81fc8cf",
+      "sourcePracticeKey": "a2332612-223",
+      "mockRationaleDigest": "ac7a48e1fd633b83e9e7b031c98c34dc2b79cce005cb3f190b0ed1369e511008",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 138,
+      "sourcePath": "Chapters/Pharmacology/MCQs/06-Half-Life-Steady-State-and-Therapeutic-Drug-Monitoring-20-MCQs.md",
+      "sourceId": "12-11",
+      "sourceBlob": "881c96b402f10621d3b9da129035c0c9dcf35df5",
+      "sourceFileDigest": "4ff3cd96c1338aad4419fc85c784d805d74a6a674c7b3e2566a5b196f480e437",
+      "sourceQuestionDigest": "7059c88b363ea262ce438eb79865bbb75c657017d44536c9067579506f7f9eff",
+      "sourcePracticeKey": "368743af-446",
+      "mockRationaleDigest": "ea85758ecfaa1b93f087cc0d10085f5624618df32f80313d0ea2654e025da05c",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 139,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "5-4",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "513f9dbc76cda89e862e7ece4f774a36c621d241e43cc4a73be2569b58399fcd",
+      "sourcePracticeKey": "835f4b4a-281",
+      "mockRationaleDigest": "1d8b94939d2e81c111657931d2a6d22533d32ed0f8292dd0dee38dfe1ef592ea",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 141,
+      "sourcePath": "Chapters/Pharmacology/MCQs/02-Absorption-and-Bioavailability-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "4d8262aa3007864d14a4c2eba41097575daaa9cc",
+      "sourceFileDigest": "6f28d0ce062f1eb0c928cf3c597de44fec200dae01e939deaea7d7f974f60ed6",
+      "sourceQuestionDigest": "97302d552f10a797ee04e8898016877478f6f4674dffa808f784ae6cdbfe0906",
+      "sourcePracticeKey": "763347f5-422",
+      "mockRationaleDigest": "8c1ab4ae6a9f24f2d6e7b58739e6f593e9c2237cb59cb0753ac4b1051538b289",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 142,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "2-1",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "f49db464c18691bfcfe29d4201386fe6a8424cc05febe85e041d87e0b3c90aeb",
+      "sourcePracticeKey": "e215db91-221",
+      "mockRationaleDigest": "8a2f8e979f5ab640761b51c52f8e280862855850ced946cfa28d2051aac7e173",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 143,
+      "sourcePath": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "sourceId": "11-10",
+      "sourceBlob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "sourceFileDigest": "6ee87790214151f0c116b86c5df149beb694f43358d8be8c6fa25cf895ec6348",
+      "sourceQuestionDigest": "2ad1723923cdfe6f86524b922effb72a9dd770b3067976c4291d177b66991536",
+      "sourcePracticeKey": "74ded040-423",
+      "mockRationaleDigest": "76b04028c5c178944e014aa549339751be078a9c6790bd405c6a6596c3a9ddba",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 144,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "15-14",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "a9110ef8ba95ef46856f62bd7001c39ff9f849386510be0eb1619f143e75d134",
+      "sourcePracticeKey": "d1f4e9b0-332",
+      "mockRationaleDigest": "8aaa827e8d27a511cb4659b35546fa96f7e1601b342e09bf93264a5396521ed4",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 146,
+      "sourcePath": "Chapters/Pharmacology/MCQs/07-Pharmacodynamics-and-Receptors-20-MCQs.md",
+      "sourceId": "10-9",
+      "sourceBlob": "ad817009b3249d9fe1a89fe3f0d7094bbac36ccf",
+      "sourceFileDigest": "26133b395c04ea5e40892738d5ea16ddd7b3edfcf8838c9838836c90b4a40c0f",
+      "sourceQuestionDigest": "87f3b8f7d680266648b57b2572babb3ad5ce8b67b161c598c926d12d904cef03",
+      "sourcePracticeKey": "cf700e1f-412",
+      "mockRationaleDigest": "8b216b5faf938369d147a481ba32bda0b589dde66e9852048da5b8269878222d",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 147,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "15-14",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "40aa32256ad7a4293e5d75dcdc613e5da2384b4ab727839bd3d42a593a668625",
+      "sourcePracticeKey": "c4b110c8-327",
+      "mockRationaleDigest": "ca8887870fc46be60096814998d899374e7dd3c03e900c491079cbe9d0ba6e99",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 148,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/04-Reproductive-Tract-Infections-STIs-and-PID-20-MCQs.md",
+      "sourceId": "20-19",
+      "sourceBlob": "fe105e1863c2070b55a613b560c1b8727b9b3744",
+      "sourceFileDigest": "f9e5045d966584323b53a23884ff86c3173a76617e3df75bc7c490918656d4ad",
+      "sourceQuestionDigest": "74ece39815ce0e6990b5b6e1ca4ada7535cb1494dcc5f43d1b194389f9beaa99",
+      "sourcePracticeKey": "add50f73-312",
+      "mockRationaleDigest": "c921394aa76dccbde2c7aac70a472aef431cdd30ddd0b38158c7969c42f3303e",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 149,
+      "sourcePath": "Chapters/Pharmacology/MCQs/07-Pharmacodynamics-and-Receptors-20-MCQs.md",
+      "sourceId": "14-13",
+      "sourceBlob": "ad817009b3249d9fe1a89fe3f0d7094bbac36ccf",
+      "sourceFileDigest": "26133b395c04ea5e40892738d5ea16ddd7b3edfcf8838c9838836c90b4a40c0f",
+      "sourceQuestionDigest": "88f89820bd414d3c5a40b3f949e7ead0b0fee642171ff4158b053bffc4e7cfa3",
+      "sourcePracticeKey": "86adefbb-312",
+      "mockRationaleDigest": "89aeaec7529f42e25269975ab095da702a79a4593348e7eec27d42250dd25b4a",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 151,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "20-19",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "b39b2beee4a7f24d6f8dccb8a6d6a83b6e3aaf1670a5e44524892ddf8ef6358d",
+      "sourcePracticeKey": "f0b2e82a-294",
+      "mockRationaleDigest": "97f27b85109dcabc93cce5abfcc381cbb8ad53f36e0371a6157778033e9766a6",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 152,
+      "sourcePath": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "sourceId": "16-15",
+      "sourceBlob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "sourceFileDigest": "6ee87790214151f0c116b86c5df149beb694f43358d8be8c6fa25cf895ec6348",
+      "sourceQuestionDigest": "fdbd5eb91df89382349731a0353fb4d713c449d013d2e891d5c2d4dbc01569fb",
+      "sourcePracticeKey": "27d6808f-389",
+      "mockRationaleDigest": "124d812a8188fc56be5bdb8677615c40272c8351f5f8c04b37bf0a1b8bf10f80",
+      "difficulty": "medium",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 153,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceId": "15-14",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "e2305ea9dfdd2e47ef6e4b6028239ecab1bdc8383777bbabbb85a179f18c3ca7",
+      "sourcePracticeKey": "13e36143-359",
+      "mockRationaleDigest": "5a385129b5c3fc302cecb2bfefd9444af8e8cb034c5e05745abc1b1c54800c8d",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 154,
+      "sourcePath": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/06-Gynecological-Cancers-and-Cervical-Screening-20-MCQs.md",
+      "sourceId": "1-0",
+      "sourceBlob": "549ffbae722b672671b76b9d96021dff31a2f10d",
+      "sourceFileDigest": "635d12d1a9bd25746a762cb132144c1b35e7ee09e628c4e5843028f05ad6f138",
+      "sourceQuestionDigest": "a593f4d6e4e9ad8530f44a90f6249d644e821069749ba6ed08b3f3bf7c86fd1c",
+      "sourcePracticeKey": "7f57434a-202",
+      "mockRationaleDigest": "9907b9b7f4a0aedf8e4a29ed7b5ebd4f00cac68d360c533ccf4c3abc9df970c0",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/reproductive-health"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 156,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceId": "16-15",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "ea6b4419bdc87ba45dce1dcdeb9943ad9adc3aa1406c81daaecf55b0c812c8b3",
+      "sourcePracticeKey": "ed14a34c-462",
+      "mockRationaleDigest": "e30b9ca5ca3eacc7646d12abac873c96a610b3cb2e4f27dc3bec9b7eaf33734b",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 157,
+      "sourcePath": "Chapters/Pharmacology/MCQs/04-Drug-Metabolism-20-MCQs.md",
+      "sourceId": "11-10",
+      "sourceBlob": "1a3a6a0cd1a3e33c6c978dc8d57e136b3376100b",
+      "sourceFileDigest": "f22267596da347b25f7d2c357ae21b1def52b722639d3e7ae34998e742a5d5de",
+      "sourceQuestionDigest": "ff6ece22a9dba4f87a4bf09a2e632650c3a3ca9662d2bfdb7acfd2d5740e72a0",
+      "sourcePracticeKey": "108a5a55-392",
+      "mockRationaleDigest": "b952faf4b167b0c588c89810eb33f28dd85d2536b4473f8948b2cfbdade72f6d",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 158,
+      "sourcePath": "Chapters/Pharmacology/MCQs/05-Drug-Excretion-20-MCQs.md",
+      "sourceId": "16-15",
+      "sourceBlob": "0dffbc32204874a946a992aeb63c7d403f89cafa",
+      "sourceFileDigest": "1bc9034f090470c5cd3c0d08b7c03092daeff3a08e3d9c23d297923a96f4963c",
+      "sourceQuestionDigest": "4a625af2c0b6a5c814b56b9573e0819e1578bce3ce72311e7790e73a4b10ffe9",
+      "sourcePracticeKey": "ef1a4ef1-382",
+      "mockRationaleDigest": "04c26b4b9330c9bd5f1744103d971caf79b27f7d6b27c6e9ff3c00be2d34cfd8",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://openstax.org/books/pharmacology/pages/1-introduction"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 159,
+      "sourcePath": "Chapters/Nursing-Research-and-Statistics/MCQs/02-Variables-Measurement-Levels-and-Hypotheses-20-MCQs.md",
+      "sourceId": "18-17",
+      "sourceBlob": "91c57a71f00dc9ca49dde72ebbc97da90e9f1fa8",
+      "sourceFileDigest": "b3b91a49f7f02a383bd2da93bce153a1801475477f24d45e5883fd1775786bcb",
+      "sourceQuestionDigest": "85c9c045cdfa78557fbd0f720541a86048951184ff04299c3f8c5e00064cdbfa",
+      "sourcePracticeKey": "f6109701-464",
+      "mockRationaleDigest": "08d06e87ef61c9020abef56b8a2735b2753b3c0e82bf413c9d1a6a07a6904aae",
+      "difficulty": "difficult",
+      "primaryReferences": [
+        "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08"
+      ],
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    }
+  ],
+  "fresh": [
+    {
+      "position": 5,
+      "chapter": "Biochemistry-and-Pathology",
+      "difficulty": "easy",
+      "key": "B",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK557678/"
+      ],
+      "questionDigest": "0f2e518dd392c1e3681a985427c2b47f7f81ec0462054d77eddcaf99ff747e99",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 10,
+      "chapter": "Cardiovascular-System",
+      "difficulty": "easy",
+      "key": "D",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK459348/"
+      ],
+      "questionDigest": "728330c4fed1bd0329c09ba527a3741f9f01cbf08afd19cee790d71d095a2a02",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 15,
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "difficulty": "easy",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+      ],
+      "questionDigest": "fea8b49ce31b60ff990f29cebc60ccb048c85c4c99d098e5d38bf7508ddcbcf8",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 20,
+      "chapter": "Nervous-System",
+      "difficulty": "medium",
+      "key": "C",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK499997/"
+      ],
+      "questionDigest": "f0427ad280b7f740902e6d386828fa0e5ae04ae6dbd689479e00965b8144331e",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 25,
+      "chapter": "Nursing-Management-and-Education",
+      "difficulty": "medium",
+      "key": "B",
+      "primaryReferences": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/1-1-professional-nursing-practice"
+      ],
+      "questionDigest": "f4af68e9c4f5c71943a574d63d1f6d6489869ad53ed1bbd4ae1b2aee6d42547e",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 30,
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "medium",
+      "key": "D",
+      "primaryReferences": [
+        "https://www.who.int/publications/i/item/9789241548335"
+      ],
+      "questionDigest": "73cefbd392ddf7545df18dbf1546166bb4edc6fa7ad836f5c9480ceaeec050cd",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 35,
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "difficulty": "difficult",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK559090/"
+      ],
+      "questionDigest": "ec4441c33d6a7070e333a1df279dccad29306beeee7e15051b7cb5d2d931bb78",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 40,
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "difficult",
+      "key": "C",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK560884/"
+      ],
+      "questionDigest": "7e99eea99f1a1c2f5ca72b947c034174eec4c24fb740ec91604d76b4abe54b38",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 45,
+      "chapter": "Community-Health-Nursing",
+      "difficulty": "easy",
+      "key": "C",
+      "primaryReferences": [
+        "https://nhm.gov.in/index1.php?lang=1&level=2&sublinkid=824&lid=220"
+      ],
+      "questionDigest": "923a26e11399a40148ed94c06d54c03d3cd0f75828f222d11471063678843fae",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 50,
+      "chapter": "Endocrine-System",
+      "difficulty": "easy",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK534841/"
+      ],
+      "questionDigest": "f96c1c400614a2c70c55695048fbe0945e6552338e1045e1746070a89047132c",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 55,
+      "chapter": "Eye-and-ENT-Nursing",
+      "difficulty": "easy",
+      "key": "D",
+      "primaryReferences": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/1-1-professional-nursing-practice"
+      ],
+      "questionDigest": "d09e53cf44e029417b74df5a4b1ec813ddcb63d8287a3ebaec516b0d1be7bd5e",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 60,
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "medium",
+      "key": "B",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK541102/"
+      ],
+      "questionDigest": "6256166cd64a04e073a2e4f10d30ea55bd362442f6f3a0d94ef41c5438d81e3d",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 65,
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "difficulty": "medium",
+      "key": "C",
+      "primaryReferences": [
+        "https://openstax.org/books/clinical-nursing-skills/pages/1-1-professional-nursing-practice"
+      ],
+      "questionDigest": "e5be3ca014104b27fb96b1de57c5d6684142553b95e664c7ac63cb716742e51a",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 70,
+      "chapter": "Renal-and-Urinary-System",
+      "difficulty": "medium",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470284/"
+      ],
+      "questionDigest": "36f50f4c4911744d8ce080544182fdda4337d84870fb3bf3acc9e785480b7a95",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 75,
+      "chapter": "Cardiovascular-System",
+      "difficulty": "difficult",
+      "key": "D",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK482434/"
+      ],
+      "questionDigest": "253f90c23165fae864f932ca29ed73594e6de1b1660c0549f34e4cef8036e41f",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 80,
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "difficult",
+      "key": "B",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK542241/"
+      ],
+      "questionDigest": "779b6c87e7492ceeb8b080d2db740c54ef4b70d1a5df1423985140b9f32002f6",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 85,
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "difficulty": "easy",
+      "key": "D",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK536919/"
+      ],
+      "questionDigest": "31caf2d37d95f90569a9ab10b7327bc3ed8766fd74b8b1ec22ea6e4e9a220e57",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 90,
+      "chapter": "Geriatric-Nursing",
+      "difficulty": "easy",
+      "key": "B",
+      "primaryReferences": [
+        "https://www.who.int/news-room/fact-sheets/detail/falls"
+      ],
+      "questionDigest": "788c3e02ab20bc8dbbf1762714ccd2a26607f676f82ef32faa0cc29709dd4664",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 95,
+      "chapter": "Hematology-and-Blood-Disorders",
+      "difficulty": "easy",
+      "key": "C",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/blood-safety"
+      ],
+      "questionDigest": "85ff320caef4db4e49fda552db162e05f7b4e2f1be6c0da7ec4c6b66506c46f4",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 100,
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "difficulty": "medium",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.who.int/publications/i/item/9789241548502"
+      ],
+      "questionDigest": "afa86d150c9b414d006536d4ca44b55fba7ba1ba708ab8755b7f307c5b8c0d95",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 105,
+      "chapter": "Cardiovascular-System",
+      "difficulty": "medium",
+      "key": "D",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK557678/"
+      ],
+      "questionDigest": "f60b995c0f652316ea46399a2b1f5ff8694d8690777c290d789724a197a2d429",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 110,
+      "chapter": "Community-Health-Nursing",
+      "difficulty": "medium",
+      "key": "B",
+      "primaryReferences": [
+        "https://cpcb.nic.in/bio-medical-waste-rules/"
+      ],
+      "questionDigest": "2aa059ded7f6af4d9befcd5753cebcacfb3e2c450a143f7da6e3e4986af99c0c",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 115,
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "difficulty": "difficult",
+      "key": "C",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470386/"
+      ],
+      "questionDigest": "efbc464729d11283faa97b0a31bda2174e4a9b75ada12975b35edf16d259f682",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 120,
+      "chapter": "Musculoskeletal-System",
+      "difficulty": "difficult",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK499885/"
+      ],
+      "questionDigest": "d5c19a2a10e260343ce49fbe271bdda9fa4a366b97fc7563d72ae6ee468dc52f",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 125,
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "difficulty": "easy",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK430869/"
+      ],
+      "questionDigest": "40ee7a21dbd7d9f2e211051a0e3784ddde91bb2206a7e25108e93fa9a57b57be",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 130,
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "easy",
+      "key": "C",
+      "primaryReferences": [
+        "https://www.who.int/news-room/fact-sheets/detail/burns"
+      ],
+      "questionDigest": "d8ad490c1e2786bf84d1a4eb1ba60201df3a8367b536bcb8ed4c23b65cdfc691",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 135,
+      "chapter": "Musculoskeletal-System",
+      "difficulty": "easy",
+      "key": "B",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK448124/"
+      ],
+      "questionDigest": "4224e9e7465c473b9014d8c4fa72c6bf41389799c2a54301a7b9c9c8c289e693",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 140,
+      "chapter": "Neonatal-Nursing",
+      "difficulty": "medium",
+      "key": "D",
+      "primaryReferences": [
+        "https://www.who.int/health-topics/newborn-health"
+      ],
+      "questionDigest": "7c9d1cdd75b1ab975f83fb89863741d0e0b9d75d62a06900888df5e692335a80",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 145,
+      "chapter": "Endocrine-System",
+      "difficulty": "medium",
+      "key": "A",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK560723/"
+      ],
+      "questionDigest": "f7d1fbe292d94d9bc3bc3c3e94d3a2f2b4f09580ab930250430f5b369448537d",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 150,
+      "chapter": "Integumentary-System-and-Burns",
+      "difficulty": "medium",
+      "key": "C",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK534822/"
+      ],
+      "questionDigest": "8f110866a066f4ed50adb16f97fab42df8f8b41743ff1b43d52db416d29eb833",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 155,
+      "chapter": "Oncology-and-Palliative-Care",
+      "difficulty": "difficult",
+      "key": "B",
+      "primaryReferences": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK518985/"
+      ],
+      "questionDigest": "925f15cf4479078ba7be32941b787cf2fa87eba7a6c6ea7e636626aad946ef95",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    },
+    {
+      "position": 160,
+      "chapter": "Community-Health-Nursing",
+      "difficulty": "difficult",
+      "key": "D",
+      "primaryReferences": [
+        "https://www.cdc.gov/field-epi-manual/php/chapters/design-conduct-analyze-field-studies.html"
+      ],
+      "questionDigest": "7af9ffb6bcab304a10e055fd042902a1f1b275b20830f2af7726eb5940fc39ab",
+      "reviewStatus": "draft-candidate-pending-independent-clinical-review"
+    }
+  ],
+  "youtubeResearchLoggedSeparately": "Evidence/2026-12-31-batch-1-youtube-and-dedup-register.md"
+}
