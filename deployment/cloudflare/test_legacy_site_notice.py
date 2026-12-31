@@ -99,7 +99,7 @@ class LegacyNoticeTest(unittest.TestCase):
         from playwright.sync_api import sync_playwright
         def serve(route):
             url=urlsplit(route.request.url)
-            if url.scheme!="https" or url.netloc!="sarkaripe.pages.dev":
+            if url.scheme!="https" or url.netloc not in {"sarkaripe.pages.dev","www.justmockai.com"}:
                 return route.abort()
             relative=unquote(url.path).lstrip("/")
             target=(root/relative).resolve()
@@ -144,6 +144,23 @@ class LegacyNoticeTest(unittest.TestCase):
                 self.assertEqual(page.url,"https://sarkaripe.pages.dev/nursing/")
                 self.assertTrue(page.locator("#library").is_visible())
                 self.assertEqual(page.locator("#legacy-site-move").get_by_role("link",name="Back up study progress").get_attribute("href"),"https://sarkaripe.pages.dev/study-backup.html")
+                before="https://sarkaripe.pages.dev/study-directory.html"
+                page.goto(before,wait_until="domcontentloaded")
+                page.locator("#count",has_text="36 of 36 chapters").wait_for(state="visible",timeout=30000)
+                self.assertEqual(page.url,before)
+                self.assertTrue(page.locator("#legacy-site-move").is_visible())
+                self.assertEqual(page.locator("#legacy-site-move").get_by_role("link",name="Back up study progress").get_attribute("href"),"https://sarkaripe.pages.dev/study-backup.html")
+                self.assertEqual(page.locator("link[rel=canonical]").get_attribute("href"),"https://www.justmockai.com/nursing/")
+                self.assertEqual(page.locator("meta[name=robots]").get_attribute("content"),"noindex, follow")
+                page.goto("https://www.justmockai.com/study-directory.html?q=Respiratory&attempt=synthetic#private",wait_until="domcontentloaded")
+                page.wait_for_url("https://www.justmockai.com/nursing/?q=Respiratory",timeout=30000)
+                page.locator("#count",has_text="1 of 36 chapters").wait_for(state="visible",timeout=30000)
+                self.assertEqual(page.locator("#legacy-site-move").count(),0)
+                self.assertEqual(page.locator("link[rel=canonical]").get_attribute("href"),"https://www.justmockai.com/nursing/")
+                page.goto("https://www.justmockai.com/study-directory",wait_until="domcontentloaded")
+                page.wait_for_url("https://www.justmockai.com/nursing/",timeout=30000)
+                page.locator("#count",has_text="36 of 36 chapters").wait_for(state="visible",timeout=30000)
+                self.assertEqual(page.locator("#legacy-site-move").count(),0)
                 context.close()
             browser.close()
 

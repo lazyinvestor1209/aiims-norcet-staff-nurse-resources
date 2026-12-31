@@ -35,7 +35,7 @@
  }
  function readerLandingCanonical(path){
   const chapter=/^Chapters\/([^/]+)\//.exec(path||'')?.[1];
-  return publicChapters.has(chapter)?'/nursing/'+chapter.toLowerCase()+'/':'/study-directory';
+  return publicChapters.has(chapter)?'/nursing/'+chapter.toLowerCase()+'/':'/nursing/';
  }
  function viewOf(params,hash=''){
   if(params.get('doc')||params.has('study'))return 'reader';
@@ -66,7 +66,7 @@
  function nativeNursingLibrary(path){
   const project='/aiims-norcet-staff-nurse-resources/';
   const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
-  return /^\/nursing(?:\/index\.html|\/)?$/.test(relative)?{view:'library',path:'/nursing/'}:null;
+  return (/^\/nursing(?:\/index\.html|\/)?$/.test(relative)||/^\/study-directory(?:\.html)?\/?$/.test(relative))?{view:'library',path:'/nursing/'}:null;
  }
  function libraryParams(url){
   if(!nativeNursingLibrary(url.pathname))return null;
@@ -124,6 +124,7 @@
  function href(id,view='home',extra={}){
   if(!valid(id))id='all';
   if(!pages.includes(view))view='home';
+  if(id==='nursing'&&view==='library'&&Object.keys(extra).every(k=>k==='q')){const q=typeof extra.q==='string'?extra.q.slice(0,150):'';return './nursing/'+(q?'?q='+encodeURIComponent(q):'')}
   if(id==='ssc'&&view==='home'&&Object.keys(extra).length===0)return './ssc/';
   if(id==='ssc'&&view==='mocks'&&Object.keys(extra).length===0)return './ssc/mock-tests/';
   if(id==='ssc'&&view==='library'&&Object.keys(extra).every(key=>key==='chapter'||key==='topic')&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.chapter||'')&&(!extra.topic||/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.topic))){
@@ -156,7 +157,8 @@
   if(chapterLanding)canonical=new URL(chapterLanding,origin);
   else if(selection.view==='reader'){canonical=new URL(readerLandingCanonical(global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc')),origin);}
   else{
-   if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
+   if(selection.id==='nursing'&&selection.view==='library')canonical=new URL('/nursing/',origin);
+   else if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
    else if(selection.id==='ssc'&&selection.view==='mocks'&&!['series','mock','attempt'].some(key=>p.has(key)))canonical=new URL('/ssc/mock-tests/',origin);
    else {canonical.searchParams.set('exam',selection.id);if(selection.view!=='home'&&pages.includes(selection.view)&&!privateView)canonical.searchParams.set(selection.view,'1');}
   }

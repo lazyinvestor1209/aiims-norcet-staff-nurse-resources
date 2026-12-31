@@ -299,7 +299,7 @@ def build(site, guides_path=None):
             + '<h2>How to use the study guides</h2><p>Start by recalling the topic rule without looking at the answer. '
             'Try a question, read its explanation after checking your answer, and work through another in the practice library. '
             'Use full mock tests when ready to practise multiple sections together. Review the official exam notice for current eligibility, syllabus and exam rules.</p>'
-            f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../?exam=nursing&library=1", "Nursing study library")}</p>')
+            f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../nursing/", "Nursing study library")}</p>')
     pages["index.html"] = render_page("../", "/ssc/", "SSC 2027 Preparation: Free MCQs & Mock Tests | JustMockAI",
                                       HOME_DESCRIPTION, "SSC exam preparation for 2027", home, shell)
 
@@ -403,9 +403,9 @@ def build(site, guides_path=None):
             if target.path.startswith("/ssc/"):
                 need(target.path in paths and (not target.query or (target.path.startswith("/ssc/chapters/") and re.fullmatch(r"topic=[a-z0-9]+(?:-[a-z0-9]+)*", target.query))), "Broken SSC canonical link: " + href)
             else:
-                need(target.path in {"/", "/exams.html", "/editorial.html", "/contact.html",
+                need(target.path in {"/", "/nursing/", "/exams.html", "/editorial.html", "/contact.html",
                                      "/about.html", "/privacy.html", "/terms.html", "/disclaimer"}
-                     and ((target.path == "/" and target.query == "exam=nursing&library=1" and (site/"index.html").is_file()) or (site/target.path.lstrip("/")).is_file() or (site/(target.path.lstrip("/")+".html")).is_file()), "Broken shared-site link: " + href)
+                     and ((target.path == "/nursing/" and not target.query and (site/"nursing/index.html").is_file()) or (site/target.path.lstrip("/")).is_file() or (site/(target.path.lstrip("/")+".html")).is_file()), "Broken shared-site link: " + href)
     destination = site/"ssc"
     need(not destination.is_symlink() and (not destination.exists() or
          ((destination/MARKER).is_file() and not (destination/MARKER).is_symlink())),

@@ -220,7 +220,13 @@ def native_nursing_chapter_entries(root):
     library_text=library.read_text(encoding="utf-8")
     if AssetTags(library_text).bases!=["../"] or '<link rel="canonical" href="https://www.justmockai.com/nursing/">' not in library_text:
         raise ValueError("Invalid native Nursing library binding")
-    entries=["nursing/index.html"]
+    alias=root/"study-directory.html"
+    if not alias.is_file() or alias.is_symlink() or any(p.is_symlink() for p in alias.parents if p!=root.parent):
+        raise ValueError("Unsafe or missing native Nursing library alias")
+    alias_text=alias.read_text(encoding="utf-8")
+    if AssetTags(alias_text).bases!=["./"] or 'id="legacy-library-route"' not in alias_text or '<link rel="canonical" href="https://www.justmockai.com/nursing/">' not in alias_text:
+        raise ValueError("Invalid native Nursing library alias binding")
+    entries=["nursing/index.html","study-directory.html"]
     for ident in ids:
         entry="nursing/"+ident.lower()+"/index.html"; path=root/entry
         if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p != root.parent):

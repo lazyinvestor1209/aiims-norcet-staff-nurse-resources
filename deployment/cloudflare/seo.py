@@ -26,7 +26,6 @@ DESCRIPTIONS = {
     "/privacy": "Understand how JustMockAI stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
     "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
     "/contact": "Contact JustMockAI for study resource feedback, question corrections or technical problems. Find the project's official support and community links.",
-    "/study-directory": "Browse JustMockAI's nursing chapter directory for NORCET and Staff Nurse preparation, including chapter study guides, revision topics and question banks.",
     "/norcet/mock-tests/": "Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up.",
 }
 
@@ -94,7 +93,7 @@ def schema_for(key, title, url, description, heading):
     website = {"@type": "WebSite", "@id": ORIGIN + "/#website",
                "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all",
                "publisher": {"@id": org["@id"]}}
-    page = {"@type": "CollectionPage" if key in HUBS or key == "/study-directory" or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
+    page = {"@type": "CollectionPage" if key in HUBS or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
             "@id": url + "#webpage", "url": url, "name": title,
             "description": description, "inLanguage": "en",
             "isPartOf": {"@id": website["@id"]}, "publisher": {"@id": org["@id"]}}
@@ -103,7 +102,7 @@ def schema_for(key, title, url, description, heading):
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
                           {"@type": "ListItem", "position": 1, "name": "Nursing", "item": ORIGIN + "/?exam=nursing"},
-                          {"@type": "ListItem", "position": 2, "name": "Chapter directory", "item": ORIGIN + "/study-directory"},
+                          {"@type": "ListItem", "position": 2, "name": "Chapter library", "item": ORIGIN + "/nursing/"},
                           {"@type": "ListItem", "position": 3, "name": heading, "item": url},
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}

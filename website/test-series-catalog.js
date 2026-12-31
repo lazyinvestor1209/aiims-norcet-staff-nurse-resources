@@ -124,7 +124,7 @@
    chapterMocks.replaceChildren();const shown=rows.filter(row=>row?.f&&(selected==='all'||row.f.id===selected)&&[row.f.name,'chapter-wise mock tests free 2027 practice'].join(' ').toLowerCase().includes(term));chapterMocks.hidden=!shown.length;if(!shown.length)return;
    chapterMocks.append(n('h2','Chapter-wise mock tests'));const cards=n('div','','ts-secondary-grid');
    for(const row of shown){const box=n('article','','ts-secondary-card'),count=chapterMockCount(row);box.dataset.chapterMockFamily=row.f.id;box.append(n('h3',row.f.name));
-    if(count!==null&&count>0){box.append(n('p',count+' published chapter-wise mock '+(count===1?'test':'tests')+'. Focus on one chapter rather than a full exam.','muted'),link('Explore Nursing chapters ›','./?library=1','ts-open'));}
+    if(count!==null&&count>0){box.append(n('p',count+' published chapter-wise mock '+(count===1?'test':'tests')+'. Focus on one chapter rather than a full exam.','muted'),link('Explore Nursing chapters ›','./nursing/','ts-open'));}
     else if(row.f.id==='ssc'&&row.loaded){box.append(n('p','Separate chapter-wise mock tests are not published yet. The chapter library has practice MCQs, not timed chapter mocks.','muted'));if(row.questions>0)box.append(link('Practise SSC chapters ›','./exams?exam=ssc&library=1','ts-open'));}
     else if(count===0||row.upcoming)box.append(n('p','No separate chapter-wise mock tests are published yet.','muted'));
     else box.append(n('p','Verified chapter-wise mock inventory is not available.','muted'));
