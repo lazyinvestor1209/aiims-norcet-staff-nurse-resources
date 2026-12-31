@@ -12,19 +12,19 @@
       "difficulty": "easy",
       "text": "Barometer : Atmospheric pressure :: Hygrometer : ?",
       "options": [
-        "Relative humidity",
         "Wind speed",
         "Rainfall",
-        "Altitude"
+        "Altitude",
+        "Relative humidity"
       ],
-      "answer": 0,
+      "answer": 3,
       "optionRationales": [
-        "Correct: a hygrometer measures the moisture content of air, commonly relative humidity.",
         "Wind speed is measured by an anemometer, not a hygrometer.",
         "Rainfall is measured by a rain gauge.",
-        "Altitude can be measured using an altimeter."
+        "Altitude can be measured using an altimeter.",
+        "Correct: a hygrometer measures the moisture content of air, commonly relative humidity."
       ],
-      "rationale": "Rule: A hygrometer measures humidity; a barometer measures air pressure.\n\nA. Correct: a hygrometer measures the moisture content of air, commonly relative humidity.\n\nB. Wind speed is measured by an anemometer, not a hygrometer.\n\nC. Rainfall is measured by a rain gauge.\n\nD. Altitude can be measured using an altimeter.",
+      "rationale": "Rule: A hygrometer measures humidity; a barometer measures air pressure.\n\nA. Wind speed is measured by an anemometer, not a hygrometer.\n\nB. Rainfall is measured by a rain gauge.\n\nC. Altitude can be measured using an altimeter.\n\nD. Correct: a hygrometer measures the moisture content of air, commonly relative humidity.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -44,19 +44,19 @@
       "difficulty": "easy",
       "text": "Find the next term: 4, 9, 17, 28, 42, ?",
       "options": [
-        "57",
         "59",
+        "57",
         "60",
         "61"
       ],
-      "answer": 1,
+      "answer": 0,
       "optionRationales": [
-        "57 would require a difference of 15.",
         "Correct: 42+17=59 and differences increase by 3.",
+        "57 would require a difference of 15.",
         "60 would require a difference of 18.",
         "61 would require a difference of 19."
       ],
-      "rationale": "Rule: Differences are 5,8,11,14; each difference increases by 3, so the next increment is 17 and the next term is 42+17=59.\n\nA. 57 would require a difference of 15.\n\nB. Correct: 42+17=59 and differences increase by 3.\n\nC. 60 would require a difference of 18.\n\nD. 61 would require a difference of 19.",
+      "rationale": "Rule: Differences are 5,8,11,14; each difference increases by 3, so the next increment is 17 and the next term is 42+17=59.\n\nA. Correct: 42+17=59 and differences increase by 3.\n\nB. 57 would require a difference of 15.\n\nC. 60 would require a difference of 18.\n\nD. 61 would require a difference of 19.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -76,19 +76,19 @@
       "difficulty": "easy",
       "text": "Find the next letter: B, E, I, N, T, ?",
       "options": [
-        "A",
         "B",
+        "A",
         "C",
         "D"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: alphabet position 27 corresponds to A after Z.",
         "B would be position 28, eight steps after T.",
+        "Correct: alphabet position 27 corresponds to A after Z.",
         "C is position 29, nine steps after T.",
         "D is position 30, ten steps after T."
       ],
-      "rationale": "Rule: Alphabet positions 2,5,9,14,20 differ by 3,4,5,6; add 7 gives 27, wrapping to A.\n\nA. Correct: alphabet position 27 corresponds to A after Z.\n\nB. B would be position 28, eight steps after T.\n\nC. C is position 29, nine steps after T.\n\nD. D is position 30, ten steps after T.",
+      "rationale": "Rule: Alphabet positions 2,5,9,14,20 differ by 3,4,5,6; add 7 gives 27, wrapping to A.\n\nA. B would be position 28, eight steps after T.\n\nB. Correct: alphabet position 27 corresponds to A after Z.\n\nC. C is position 29, nine steps after T.\n\nD. D is position 30, ten steps after T.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -108,19 +108,19 @@
       "difficulty": "easy",
       "text": "If GLASS is encoded as HMBTT by shifting every letter forward one place, what is coded form of BRICK?",
       "options": [
-        "CSJDL",
         "CRJDL",
         "CSJCK",
+        "CSJDL",
         "DSJDL"
       ],
-      "answer": 0,
+      "answer": 2,
       "optionRationales": [
-        "Correct: each input letter advances once.",
         "R becomes S, not R.",
         "C becomes D and K becomes L, not C and K.",
+        "Correct: each input letter advances once.",
         "B becomes C, not D."
       ],
-      "rationale": "Rule: B→C, R→S, I→J, C→D, K→L gives CSJDL.\n\nA. Correct: each input letter advances once.\n\nB. R becomes S, not R.\n\nC. C becomes D and K becomes L, not C and K.\n\nD. B becomes C, not D.",
+      "rationale": "Rule: B→C, R→S, I→J, C→D, K→L gives CSJDL.\n\nA. R becomes S, not R.\n\nB. C becomes D and K becomes L, not C and K.\n\nC. Correct: each input letter advances once.\n\nD. B becomes C, not D.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -140,19 +140,19 @@
       "difficulty": "easy",
       "text": "A person walks 9 m north, 12 m east, then 9 m south. How far and in which direction are they from the starting point?",
       "options": [
-        "12 m east",
         "12 m west",
         "9 m north",
-        "21 m east"
+        "21 m east",
+        "12 m east"
       ],
-      "answer": 0,
+      "answer": 3,
       "optionRationales": [
-        "Correct: net east displacement is 12 m.",
         "The person never walks west.",
         "The net north displacement is zero.",
-        "Distances walked do not equal straight-line displacement."
+        "Distances walked do not equal straight-line displacement.",
+        "Correct: net east displacement is 12 m."
       ],
-      "rationale": "Rule: North and south displacements cancel; 12 m east remains.\n\nA. Correct: net east displacement is 12 m.\n\nB. The person never walks west.\n\nC. The net north displacement is zero.\n\nD. Distances walked do not equal straight-line displacement.",
+      "rationale": "Rule: North and south displacements cancel; 12 m east remains.\n\nA. The person never walks west.\n\nB. The net north displacement is zero.\n\nC. Distances walked do not equal straight-line displacement.\n\nD. Correct: net east displacement is 12 m.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -205,18 +205,18 @@
       "text": "Which number does not belong with the others: 121, 169, 196, 225?",
       "options": [
         "121",
-        "169",
         "196",
+        "169",
         "225"
       ],
-      "answer": 2,
+      "answer": 1,
       "optionRationales": [
         "121 is an odd integer's square.",
-        "169 is an odd integer's square.",
         "Correct: 196 is the only even integer's square.",
+        "169 is an odd integer's square.",
         "225 is 15², an odd integer's square."
       ],
-      "rationale": "Rule: 121=11²,169=13²,225=15² are squares of odd integers, while 196=14².\n\nA. 121 is an odd integer's square.\n\nB. 169 is an odd integer's square.\n\nC. Correct: 196 is the only even integer's square.\n\nD. 225 is 15², an odd integer's square.",
+      "rationale": "Rule: 121=11²,169=13²,225=15² are squares of odd integers, while 196=14².\n\nA. 121 is an odd integer's square.\n\nB. Correct: 196 is the only even integer's square.\n\nC. 169 is an odd integer's square.\n\nD. 225 is 15², an odd integer's square.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -237,18 +237,18 @@
       "text": "Statements: All violins are instruments. All instruments are objects. Which conclusion necessarily follows?",
       "options": [
         "All objects are violins",
-        "All violins are objects",
         "Some objects are not instruments",
+        "All violins are objects",
         "No instrument is a violin"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "The statements do not make all objects violins.",
-        "Correct: any violin is necessarily an object.",
         "Nothing proves objects outside instruments exist.",
+        "Correct: any violin is necessarily an object.",
         "All violins being instruments contradicts no-instrument-is-violin under the usual nonempty classes."
       ],
-      "rationale": "Rule: Set inclusion is transitive: violins ⊆ instruments ⊆ objects.\n\nA. The statements do not make all objects violins.\n\nB. Correct: any violin is necessarily an object.\n\nC. Nothing proves objects outside instruments exist.\n\nD. All violins being instruments contradicts no-instrument-is-violin under the usual nonempty classes.",
+      "rationale": "Rule: Set inclusion is transitive: violins ⊆ instruments ⊆ objects.\n\nA. The statements do not make all objects violins.\n\nB. Nothing proves objects outside instruments exist.\n\nC. Correct: any violin is necessarily an object.\n\nD. All violins being instruments contradicts no-instrument-is-violin under the usual nonempty classes.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -269,18 +269,18 @@
       "text": "A student is 13th from the top and 19th from the bottom. How many students are in the class?",
       "options": [
         "30",
-        "31",
         "32",
-        "33"
+        "33",
+        "31"
       ],
-      "answer": 1,
+      "answer": 3,
       "optionRationales": [
         "30 subtracts two rather than one for the repeated student.",
-        "Correct: 13+19−1=31.",
         "32 fails to remove the double count.",
-        "33 overcounts the listed positions."
+        "33 overcounts the listed positions.",
+        "Correct: 13+19−1=31."
       ],
-      "rationale": "Rule: Total students = 13+19−1=31; the student is counted twice.\n\nA. 30 subtracts two rather than one for the repeated student.\n\nB. Correct: 13+19−1=31.\n\nC. 32 fails to remove the double count.\n\nD. 33 overcounts the listed positions.",
+      "rationale": "Rule: Total students = 13+19−1=31; the student is counted twice.\n\nA. 30 subtracts two rather than one for the repeated student.\n\nB. 32 fails to remove the double count.\n\nC. 33 overcounts the listed positions.\n\nD. Correct: 13+19−1=31.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -300,19 +300,19 @@
       "difficulty": "easy",
       "text": "What is the smaller angle between the hands of a clock at 3:30?",
       "options": [
-        "60°",
         "75°",
+        "60°",
         "90°",
         "105°"
       ],
-      "answer": 1,
+      "answer": 0,
       "optionRationales": [
-        "60° ignores movement of the hour hand.",
         "Correct: 180°−105°=75°.",
+        "60° ignores movement of the hour hand.",
         "90° is the angle at 3:00, not 3:30.",
         "105° is the hour hand's direction from 12, not the separation."
       ],
-      "rationale": "Rule: Minute hand=180°. Hour hand=3×30+30×0.5=105°. Difference=75°.\n\nA. 60° ignores movement of the hour hand.\n\nB. Correct: 180°−105°=75°.\n\nC. 90° is the angle at 3:00, not 3:30.\n\nD. 105° is the hour hand's direction from 12, not the separation.",
+      "rationale": "Rule: Minute hand=180°. Hour hand=3×30+30×0.5=105°. Difference=75°.\n\nA. Correct: 180°−105°=75°.\n\nB. 60° ignores movement of the hour hand.\n\nC. 90° is the angle at 3:00, not 3:30.\n\nD. 105° is the hour hand's direction from 12, not the separation.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -332,19 +332,19 @@
       "difficulty": "medium",
       "text": "Four people L, M, N and P sit in a row facing north. M is immediately right of L; N is immediately right of M; P is immediately left of L. Who sits second from the left?",
       "options": [
-        "L",
         "M",
+        "L",
         "N",
         "P"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: L occupies the second position.",
         "M occupies the third position.",
+        "Correct: L occupies the second position.",
         "N occupies the far right.",
         "P occupies the far left."
       ],
-      "rationale": "Rule: Unique order left to right is P, L, M, N.\n\nA. Correct: L occupies the second position.\n\nB. M occupies the third position.\n\nC. N occupies the far right.\n\nD. P occupies the far left.",
+      "rationale": "Rule: Unique order left to right is P, L, M, N.\n\nA. M occupies the third position.\n\nB. Correct: L occupies the second position.\n\nC. N occupies the far right.\n\nD. P occupies the far left.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -365,18 +365,18 @@
       "text": "If 1 March in a non-leap year is Monday, which day is 15 March?",
       "options": [
         "Sunday",
-        "Monday",
         "Tuesday",
+        "Monday",
         "Wednesday"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Sunday is one day before the correct weekday.",
-        "Correct: after two complete weeks it is Monday.",
         "Tuesday is one day after the correct weekday.",
+        "Correct: after two complete weeks it is Monday.",
         "Wednesday is two days after the correct weekday."
       ],
-      "rationale": "Rule: 15 March is 14 days after 1 March; 14 is exactly two weeks.\n\nA. Sunday is one day before the correct weekday.\n\nB. Correct: after two complete weeks it is Monday.\n\nC. Tuesday is one day after the correct weekday.\n\nD. Wednesday is two days after the correct weekday.",
+      "rationale": "Rule: 15 March is 14 days after 1 March; 14 is exactly two weeks.\n\nA. Sunday is one day before the correct weekday.\n\nB. Tuesday is one day after the correct weekday.\n\nC. Correct: after two complete weeks it is Monday.\n\nD. Wednesday is two days after the correct weekday.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -428,19 +428,19 @@
       "difficulty": "medium",
       "text": "Find the missing result: 5 → 27; 7 → 51; 9 → ?",
       "options": [
-        "81",
         "83",
+        "81",
         "85",
         "99"
       ],
-      "answer": 1,
+      "answer": 0,
       "optionRationales": [
-        "81 omits the added 2.",
         "Correct: 9²+2=83.",
+        "81 omits the added 2.",
         "85 adds 4 rather than 2.",
         "99 does not fit n²+2."
       ],
-      "rationale": "Rule: Rule n²+2: 25+2=27; 49+2=51; 81+2=83.\n\nA. 81 omits the added 2.\n\nB. Correct: 9²+2=83.\n\nC. 85 adds 4 rather than 2.\n\nD. 99 does not fit n²+2.",
+      "rationale": "Rule: Rule n²+2: 25+2=27; 49+2=51; 81+2=83.\n\nA. Correct: 9²+2=83.\n\nB. 81 omits the added 2.\n\nC. 85 adds 4 rather than 2.\n\nD. 99 does not fit n²+2.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -460,19 +460,19 @@
       "difficulty": "medium",
       "text": "In each row the third value equals first×second minus 2. Complete: (3,5,13), (4,6,22), (5,7,?).",
       "options": [
-        "33",
         "35",
+        "33",
         "37",
         "39"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: 35−2=33.",
         "35 omits the subtraction.",
+        "Correct: 35−2=33.",
         "37 adds 2 rather than subtracting it.",
         "39 does not fit the stated rule."
       ],
-      "rationale": "Rule: 5×7−2=33, matching earlier rows 3×5−2=13 and 4×6−2=22.\n\nA. Correct: 35−2=33.\n\nB. 35 omits the subtraction.\n\nC. 37 adds 2 rather than subtracting it.\n\nD. 39 does not fit the stated rule.",
+      "rationale": "Rule: 5×7−2=33, matching earlier rows 3×5−2=13 and 4×6−2=22.\n\nA. 35 omits the subtraction.\n\nB. Correct: 35−2=33.\n\nC. 37 adds 2 rather than subtracting it.\n\nD. 39 does not fit the stated rule.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -493,18 +493,18 @@
       "text": "Statement: Every registered candidate submitted an ID proof. Riya submitted an ID proof. What can certainly be concluded?",
       "options": [
         "Riya is registered",
-        "Riya may or may not be registered",
         "Riya is not registered",
+        "Riya may or may not be registered",
         "No registered candidate is Riya"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Submitting proof does not prove registration.",
-        "Correct: Riya's registration cannot be determined.",
         "No information excludes Riya from registration.",
+        "Correct: Riya's registration cannot be determined.",
         "The statement does not determine whether Riya is a registered candidate."
       ],
-      "rationale": "Rule: The rule is registered⇒submitted proof; the converse is not implied.\n\nA. Submitting proof does not prove registration.\n\nB. Correct: Riya's registration cannot be determined.\n\nC. No information excludes Riya from registration.\n\nD. The statement does not determine whether Riya is a registered candidate.",
+      "rationale": "Rule: The rule is registered⇒submitted proof; the converse is not implied.\n\nA. Submitting proof does not prove registration.\n\nB. No information excludes Riya from registration.\n\nC. Correct: Riya's registration cannot be determined.\n\nD. The statement does not determine whether Riya is a registered candidate.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -524,19 +524,19 @@
       "difficulty": "medium",
       "text": "Under a code that reverses the order of letters, how is PLANET written?",
       "options": [
-        "TENALP",
         "TENAPL",
         "TEANLP",
-        "PLANET"
+        "PLANET",
+        "TENALP"
       ],
-      "answer": 0,
+      "answer": 3,
       "optionRationales": [
-        "Correct: TENALP lists the original letters in reverse order.",
         "TENAPL swaps the last two reversed letters.",
         "TEANLP changes internal positions.",
-        "PLANET leaves the word unchanged."
+        "PLANET leaves the word unchanged.",
+        "Correct: TENALP lists the original letters in reverse order."
       ],
-      "rationale": "Rule: Reversing P-L-A-N-E-T gives T-E-N-A-L-P.\n\nA. Correct: TENALP lists the original letters in reverse order.\n\nB. TENAPL swaps the last two reversed letters.\n\nC. TEANLP changes internal positions.\n\nD. PLANET leaves the word unchanged.",
+      "rationale": "Rule: Reversing P-L-A-N-E-T gives T-E-N-A-L-P.\n\nA. TENAPL swaps the last two reversed letters.\n\nB. TEANLP changes internal positions.\n\nC. PLANET leaves the word unchanged.\n\nD. Correct: TENALP lists the original letters in reverse order.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -556,19 +556,19 @@
       "difficulty": "medium",
       "text": "A walker goes 6 km west and then 8 km north. What is the shortest distance from the starting point?",
       "options": [
+        "10 km",
         "14 km",
         "12 km",
-        "10 km",
         "7 km"
       ],
-      "answer": 2,
+      "answer": 0,
       "optionRationales": [
+        "Correct: 6-8-10 right triangle.",
         "14 km is path distance, not shortest displacement.",
         "12 km is not √100.",
-        "Correct: 6-8-10 right triangle.",
         "7 km is shorter than either combined displacement can yield."
       ],
-      "rationale": "Rule: Displacements form perpendicular legs 6 and 8; distance=√(6²+8²)=10 km.\n\nA. 14 km is path distance, not shortest displacement.\n\nB. 12 km is not √100.\n\nC. Correct: 6-8-10 right triangle.\n\nD. 7 km is shorter than either combined displacement can yield.",
+      "rationale": "Rule: Displacements form perpendicular legs 6 and 8; distance=√(6²+8²)=10 km.\n\nA. Correct: 6-8-10 right triangle.\n\nB. 14 km is path distance, not shortest displacement.\n\nC. 12 km is not √100.\n\nD. 7 km is shorter than either combined displacement can yield.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -589,18 +589,18 @@
       "text": "Find the next term: 2, 6, 15, 31, 56, ?",
       "options": [
         "86",
-        "90",
         "92",
+        "90",
         "94"
       ],
-      "answer": 2,
+      "answer": 1,
       "optionRationales": [
         "86 adds 30, not 36.",
-        "90 adds 34.",
         "Correct: add 6²=36.",
+        "90 adds 34.",
         "94 adds 38."
       ],
-      "rationale": "Rule: Differences are 4,9,16,25 (2² to 5²); next difference 36, giving 56+36=92.\n\nA. 86 adds 30, not 36.\n\nB. 90 adds 34.\n\nC. Correct: add 6²=36.\n\nD. 94 adds 38.",
+      "rationale": "Rule: Differences are 4,9,16,25 (2² to 5²); next difference 36, giving 56+36=92.\n\nA. 86 adds 30, not 36.\n\nB. Correct: add 6²=36.\n\nC. 90 adds 34.\n\nD. 94 adds 38.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -621,18 +621,18 @@
       "text": "Poet : Poem :: Composer : ?",
       "options": [
         "Canvas",
-        "Symphony",
         "Camera",
+        "Symphony",
         "Sculpture"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "A canvas is commonly used by visual artists.",
-        "Correct: a symphony is a musical composition.",
         "A camera is a photographic instrument.",
+        "Correct: a symphony is a musical composition.",
         "A sculpture is usually created by a sculptor."
       ],
-      "rationale": "Rule: A poet creates a poem; a composer creates a symphony.\n\nA. A canvas is commonly used by visual artists.\n\nB. Correct: a symphony is a musical composition.\n\nC. A camera is a photographic instrument.\n\nD. A sculpture is usually created by a sculptor.",
+      "rationale": "Rule: A poet creates a poem; a composer creates a symphony.\n\nA. A canvas is commonly used by visual artists.\n\nB. A camera is a photographic instrument.\n\nC. Correct: a symphony is a musical composition.\n\nD. A sculpture is usually created by a sculptor.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -728,7 +728,7 @@
         "S>P contradicts the inequalities.",
         "P<R contradicts P>Q=R."
       ],
-      "rationale": "Rule: P>Q=R≥S implies P>S by transitivity.\n\nA. Equality is impossible because P is strictly greater than R.\n\nB. Correct: P>S follows from P>R and R≥S.\n\nC. S>P contradicts the inequalities.\n\nD. P<R contradicts P>Q=R.",
+      "rationale": "Rule: P>Q=R≥S implies P>S by transitivity.\n\nA. This cannot hold because P is strictly greater than R, which is at least S.\n\nB. Correct: P>S follows from P>R and R≥S.\n\nC. S>P contradicts the inequalities.\n\nD. P<R contradicts P>Q=R.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -782,17 +782,17 @@
       "options": [
         "The device is charging",
         "The indicator is faulty",
-        "The device is not charging",
-        "The device has no battery"
+        "The device has no battery",
+        "The device is not charging"
       ],
-      "answer": 2,
+      "answer": 3,
       "optionRationales": [
         "Charging would entail a lit indicator.",
         "No fault has been established by the premises.",
-        "Correct: the contrapositive yields not charging.",
-        "Battery presence is not addressed."
+        "Battery presence is not addressed.",
+        "Correct: the contrapositive yields not charging."
       ],
-      "rationale": "Rule: By modus tollens, charging⇒lit and not lit imply not charging.\n\nA. Charging would entail a lit indicator.\n\nB. No fault has been established by the premises.\n\nC. Correct: the contrapositive yields not charging.\n\nD. Battery presence is not addressed.",
+      "rationale": "Rule: By modus tollens, charging⇒lit and not lit imply not charging.\n\nA. Charging would entail a lit indicator.\n\nB. No fault has been established by the premises.\n\nC. Battery presence is not addressed.\n\nD. Correct: the contrapositive yields not charging.",
       "reviewed": false,
       "source": {
         "kind": "original",

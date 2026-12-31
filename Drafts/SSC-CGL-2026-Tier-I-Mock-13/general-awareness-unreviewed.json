@@ -11,19 +11,19 @@
       "difficulty": "easy",
       "text": "Which part of India's Constitution contains the Directive Principles of State Policy?",
       "options": [
+        "Part IV",
         "Part III",
         "Part IVA",
-        "Part IV",
         "Part V"
       ],
-      "answer": 2,
+      "answer": 0,
       "optionRationales": [
+        "Correct: Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.",
         "Incorrect: 'Part III' is not the answer. Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.",
         "Incorrect: 'Part IVA' is not the answer. Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.",
-        "Correct: Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.",
         "Incorrect: 'Part V' is not the answer. Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights."
       ],
-      "rationale": "Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nA. Incorrect: Part III does not match the concept or fact; Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nB. Incorrect: Part IVA does not match the concept or fact; Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nC. Correct: Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nD. Incorrect: Part V does not match the concept or fact; Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.",
+      "rationale": "Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nA. Correct: Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nB. Incorrect: 'Part III' is not the answer. Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nC. Incorrect: 'Part IVA' is not the answer. Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.\n\nD. Incorrect: 'Part V' is not the answer. Part IV (Articles 36–51) sets out the Directive Principles; Part III concerns Fundamental Rights.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -43,19 +43,19 @@
       "difficulty": "easy",
       "text": "The Fundamental Duties were originally added to India's Constitution by which amendment?",
       "options": [
+        "42nd Amendment",
         "44th Amendment",
         "73rd Amendment",
-        "86th Amendment",
-        "42nd Amendment"
+        "86th Amendment"
       ],
-      "answer": 3,
+      "answer": 0,
       "optionRationales": [
+        "Correct: The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.",
         "Incorrect: '44th Amendment' is not the answer. The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.",
         "Incorrect: '73rd Amendment' is not the answer. The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.",
-        "Incorrect: '86th Amendment' is not the answer. The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.",
-        "Correct: The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties."
+        "Incorrect: '86th Amendment' is not the answer. The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties."
       ],
-      "rationale": "The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nA. Incorrect: 44th Amendment does not match the concept or fact; The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nB. Incorrect: 73rd Amendment does not match the concept or fact; The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nC. Incorrect: 86th Amendment does not match the concept or fact; The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nD. Correct: The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.",
+      "rationale": "The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nA. Correct: The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nB. Incorrect: '44th Amendment' is not the answer. The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nC. Incorrect: '73rd Amendment' is not the answer. The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.\n\nD. Incorrect: '86th Amendment' is not the answer. The 42nd Constitutional Amendment Act, 1976 inserted Article 51A and the Fundamental Duties.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -75,19 +75,19 @@
       "difficulty": "easy",
       "text": "Under which Article of the Constitution is the Finance Commission constituted?",
       "options": [
-        "Article 280",
         "Article 110",
+        "Article 280",
         "Article 148",
         "Article 324"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.",
         "Incorrect: 'Article 110' is not the answer. Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.",
+        "Correct: Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.",
         "Incorrect: 'Article 148' is not the answer. Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.",
         "Incorrect: 'Article 324' is not the answer. Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission."
       ],
-      "rationale": "Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nA. Correct: Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nB. Incorrect: Article 110 does not match the concept or fact; Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nC. Incorrect: Article 148 does not match the concept or fact; Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nD. Incorrect: Article 324 does not match the concept or fact; Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.",
+      "rationale": "Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nA. Incorrect: 'Article 110' is not the answer. Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nB. Correct: Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nC. Incorrect: 'Article 148' is not the answer. Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.\n\nD. Incorrect: 'Article 324' is not the answer. Article 280 provides for the Finance Commission; the other articles concern money bills, CAG and Election Commission.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -108,18 +108,18 @@
       "text": "The Bhagirathi and Alaknanda rivers meet at which place to form the Ganga?",
       "options": [
         "Rudraprayag",
-        "Devprayag",
         "Karnaprayag",
+        "Devprayag",
         "Vishnuprayag"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Incorrect: 'Rudraprayag' is not the answer. The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.",
-        "Correct: The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.",
         "Incorrect: 'Karnaprayag' is not the answer. The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.",
+        "Correct: The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.",
         "Incorrect: 'Vishnuprayag' is not the answer. The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga."
       ],
-      "rationale": "The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nA. Incorrect: Rudraprayag does not match the concept or fact; The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nB. Correct: The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nC. Incorrect: Karnaprayag does not match the concept or fact; The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nD. Incorrect: Vishnuprayag does not match the concept or fact; The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.",
+      "rationale": "The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nA. Incorrect: 'Rudraprayag' is not the answer. The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nB. Incorrect: 'Karnaprayag' is not the answer. The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nC. Correct: The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.\n\nD. Incorrect: 'Vishnuprayag' is not the answer. The Bhagirathi joins the Alaknanda at Devprayag, where the river takes the name Ganga.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -141,17 +141,17 @@
       "options": [
         "Laterite soil",
         "Desert sandy soil",
-        "Black soil",
-        "Mountain skeletal soil"
+        "Mountain skeletal soil",
+        "Black soil"
       ],
-      "answer": 2,
+      "answer": 3,
       "optionRationales": [
         "Incorrect: 'Laterite soil' is not the answer. Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.",
         "Incorrect: 'Desert sandy soil' is not the answer. Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.",
-        "Correct: Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.",
-        "Incorrect: 'Mountain skeletal soil' is not the answer. Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation."
+        "Incorrect: 'Mountain skeletal soil' is not the answer. Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.",
+        "Correct: Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation."
       ],
-      "rationale": "Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nA. Incorrect: Laterite soil does not match the concept or fact; Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nB. Incorrect: Desert sandy soil does not match the concept or fact; Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nC. Correct: Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nD. Incorrect: Mountain skeletal soil does not match the concept or fact; Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.",
+      "rationale": "Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nA. Incorrect: 'Laterite soil' is not the answer. Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nB. Incorrect: 'Desert sandy soil' is not the answer. Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nC. Incorrect: 'Mountain skeletal soil' is not the answer. Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.\n\nD. Correct: Black (regur) soil has substantial clay content and generally retains moisture, aiding cotton cultivation.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -171,19 +171,19 @@
       "difficulty": "easy",
       "text": "The Tropic of Cancer lies at approximately which latitude?",
       "options": [
+        "23.5° N",
         "23.5° S",
         "66.5° N",
-        "0°",
-        "23.5° N"
+        "0°"
       ],
-      "answer": 3,
+      "answer": 0,
       "optionRationales": [
+        "Correct: The Tropic of Cancer is located near 23.5° north of the Equator.",
         "Incorrect: '23.5° S' is not the answer. The Tropic of Cancer is located near 23.5° north of the Equator.",
         "Incorrect: '66.5° N' is not the answer. The Tropic of Cancer is located near 23.5° north of the Equator.",
-        "Incorrect: '0°' is not the answer. The Tropic of Cancer is located near 23.5° north of the Equator.",
-        "Correct: The Tropic of Cancer is located near 23.5° north of the Equator."
+        "Incorrect: '0°' is not the answer. The Tropic of Cancer is located near 23.5° north of the Equator."
       ],
-      "rationale": "The Tropic of Cancer is located near 23.5° north of the Equator.\n\nA. Incorrect: 23.5° S does not match the concept or fact; The Tropic of Cancer is located near 23.5° north of the Equator.\n\nB. Incorrect: 66.5° N does not match the concept or fact; The Tropic of Cancer is located near 23.5° north of the Equator.\n\nC. Incorrect: 0° does not match the concept or fact; The Tropic of Cancer is located near 23.5° north of the Equator.\n\nD. Correct: The Tropic of Cancer is located near 23.5° north of the Equator.",
+      "rationale": "The Tropic of Cancer is located near 23.5° north of the Equator.\n\nA. Correct: The Tropic of Cancer is located near 23.5° north of the Equator.\n\nB. Incorrect: '23.5° S' is not the answer. The Tropic of Cancer is located near 23.5° north of the Equator.\n\nC. Incorrect: '66.5° N' is not the answer. The Tropic of Cancer is located near 23.5° north of the Equator.\n\nD. Incorrect: '0°' is not the answer. The Tropic of Cancer is located near 23.5° north of the Equator.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -203,19 +203,19 @@
       "difficulty": "easy",
       "text": "The uprising of 1857 began among sepoys at which military station in May 1857?",
       "options": [
-        "Meerut",
         "Pune",
+        "Meerut",
         "Surat",
         "Madras"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.",
         "Incorrect: 'Pune' is not the answer. The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.",
+        "Correct: The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.",
         "Incorrect: 'Surat' is not the answer. The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.",
         "Incorrect: 'Madras' is not the answer. The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi."
       ],
-      "rationale": "The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nA. Correct: The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nB. Incorrect: Pune does not match the concept or fact; The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nC. Incorrect: Surat does not match the concept or fact; The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nD. Incorrect: Madras does not match the concept or fact; The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.",
+      "rationale": "The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nA. Incorrect: 'Pune' is not the answer. The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nB. Correct: The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nC. Incorrect: 'Surat' is not the answer. The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.\n\nD. Incorrect: 'Madras' is not the answer. The major sepoy outbreak began at Meerut on 10 May 1857 before spreading toward Delhi.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -236,18 +236,18 @@
       "text": "Who founded the Brahmo Sabha in 1828, later associated with the Brahmo Samaj?",
       "options": [
         "Ishwar Chandra Vidyasagar",
-        "Raja Rammohan Roy",
         "Swami Vivekananda",
+        "Raja Rammohan Roy",
         "Dayananda Saraswati"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Incorrect: 'Ishwar Chandra Vidyasagar' is not the answer. Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.",
-        "Correct: Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.",
         "Incorrect: 'Swami Vivekananda' is not the answer. Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.",
+        "Correct: Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.",
         "Incorrect: 'Dayananda Saraswati' is not the answer. Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828."
       ],
-      "rationale": "Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nA. Incorrect: Ishwar Chandra Vidyasagar does not match the concept or fact; Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nB. Correct: Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nC. Incorrect: Swami Vivekananda does not match the concept or fact; Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nD. Incorrect: Dayananda Saraswati does not match the concept or fact; Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.",
+      "rationale": "Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nA. Incorrect: 'Ishwar Chandra Vidyasagar' is not the answer. Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nB. Incorrect: 'Swami Vivekananda' is not the answer. Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nC. Correct: Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.\n\nD. Incorrect: 'Dayananda Saraswati' is not the answer. Raja Rammohan Roy established the Brahmo Sabha in Calcutta in 1828.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -269,17 +269,17 @@
       "options": [
         "Chandragupta II",
         "Harshavardhana",
-        "Ashoka",
-        "Kanishka"
+        "Kanishka",
+        "Ashoka"
       ],
-      "answer": 2,
+      "answer": 3,
       "optionRationales": [
         "Incorrect: 'Chandragupta II' is not the answer. Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.",
         "Incorrect: 'Harshavardhana' is not the answer. Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.",
-        "Correct: Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.",
-        "Incorrect: 'Kanishka' is not the answer. Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy."
+        "Incorrect: 'Kanishka' is not the answer. Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.",
+        "Correct: Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy."
       ],
-      "rationale": "Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nA. Incorrect: Chandragupta II does not match the concept or fact; Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nB. Incorrect: Harshavardhana does not match the concept or fact; Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nC. Correct: Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nD. Incorrect: Kanishka does not match the concept or fact; Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.",
+      "rationale": "Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nA. Incorrect: 'Chandragupta II' is not the answer. Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nB. Incorrect: 'Harshavardhana' is not the answer. Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nC. Incorrect: 'Kanishka' is not the answer. Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.\n\nD. Correct: Mauryan emperor Ashoka issued inscriptions on rocks and pillars describing his dhamma policy.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -299,19 +299,19 @@
       "difficulty": "easy",
       "text": "Which organelle is the principal site of aerobic ATP production in most eukaryotic cells?",
       "options": [
+        "Mitochondrion",
         "Golgi apparatus",
         "Lysosome",
-        "Ribosome",
-        "Mitochondrion"
+        "Ribosome"
       ],
-      "answer": 3,
+      "answer": 0,
       "optionRationales": [
+        "Correct: Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.",
         "Incorrect: 'Golgi apparatus' is not the answer. Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.",
         "Incorrect: 'Lysosome' is not the answer. Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.",
-        "Incorrect: 'Ribosome' is not the answer. Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.",
-        "Correct: Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins."
+        "Incorrect: 'Ribosome' is not the answer. Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins."
       ],
-      "rationale": "Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nA. Incorrect: Golgi apparatus does not match the concept or fact; Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nB. Incorrect: Lysosome does not match the concept or fact; Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nC. Incorrect: Ribosome does not match the concept or fact; Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nD. Correct: Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.",
+      "rationale": "Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nA. Correct: Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nB. Incorrect: 'Golgi apparatus' is not the answer. Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nC. Incorrect: 'Lysosome' is not the answer. Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.\n\nD. Incorrect: 'Ribosome' is not the answer. Mitochondria host oxidative phosphorylation in aerobic eukaryotic respiration; ribosomes synthesize proteins.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -331,19 +331,19 @@
       "difficulty": "medium",
       "text": "For a fixed mass of gas at constant temperature, pressure is inversely proportional to volume according to which law?",
       "options": [
-        "Boyle's law",
         "Charles's law",
+        "Boyle's law",
         "Ohm's law",
         "Newton's second law"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: Boyle's law states P×V is constant at fixed temperature and amount of gas.",
         "Incorrect: 'Charles's law' is not the answer. Boyle's law states P×V is constant at fixed temperature and amount of gas.",
+        "Correct: Boyle's law states P×V is constant at fixed temperature and amount of gas.",
         "Incorrect: 'Ohm's law' is not the answer. Boyle's law states P×V is constant at fixed temperature and amount of gas.",
         "Incorrect: 'Newton's second law' is not the answer. Boyle's law states P×V is constant at fixed temperature and amount of gas."
       ],
-      "rationale": "Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nA. Correct: Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nB. Incorrect: Charles's law does not match the concept or fact; Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nC. Incorrect: Ohm's law does not match the concept or fact; Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nD. Incorrect: Newton's second law does not match the concept or fact; Boyle's law states P×V is constant at fixed temperature and amount of gas.",
+      "rationale": "Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nA. Incorrect: 'Charles's law' is not the answer. Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nB. Correct: Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nC. Incorrect: 'Ohm's law' is not the answer. Boyle's law states P×V is constant at fixed temperature and amount of gas.\n\nD. Incorrect: 'Newton's second law' is not the answer. Boyle's law states P×V is constant at fixed temperature and amount of gas.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -364,18 +364,18 @@
       "text": "A neutral aqueous solution at 25°C has a pH closest to which value?",
       "options": [
         "2",
-        "7",
         "10",
+        "7",
         "14"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Incorrect: '2' is not the answer. At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.",
-        "Correct: At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.",
         "Incorrect: '10' is not the answer. At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.",
+        "Correct: At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.",
         "Incorrect: '14' is not the answer. At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7."
       ],
-      "rationale": "At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nA. Incorrect: 2 does not match the concept or fact; At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nB. Correct: At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nC. Incorrect: 10 does not match the concept or fact; At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nD. Incorrect: 14 does not match the concept or fact; At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.",
+      "rationale": "At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nA. Incorrect: '2' is not the answer. At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nB. Incorrect: '10' is not the answer. At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nC. Correct: At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.\n\nD. Incorrect: '14' is not the answer. At 25°C pure water has equal hydrogen and hydroxide ion concentrations, giving neutral pH 7.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -397,17 +397,17 @@
       "options": [
         "Red blood cells",
         "Plasma albumin",
-        "Platelets",
-        "Neutrophils"
+        "Neutrophils",
+        "Platelets"
       ],
-      "answer": 2,
+      "answer": 3,
       "optionRationales": [
         "Incorrect: 'Red blood cells' is not the answer. Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.",
         "Incorrect: 'Plasma albumin' is not the answer. Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.",
-        "Correct: Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.",
-        "Incorrect: 'Neutrophils' is not the answer. Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases."
+        "Incorrect: 'Neutrophils' is not the answer. Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.",
+        "Correct: Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases."
       ],
-      "rationale": "Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nA. Incorrect: Red blood cells does not match the concept or fact; Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nB. Incorrect: Plasma albumin does not match the concept or fact; Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nC. Correct: Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nD. Incorrect: Neutrophils does not match the concept or fact; Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.",
+      "rationale": "Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nA. Incorrect: 'Red blood cells' is not the answer. Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nB. Incorrect: 'Plasma albumin' is not the answer. Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nC. Incorrect: 'Neutrophils' is not the answer. Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.\n\nD. Correct: Platelets initiate primary haemostasis and assist clot formation; red cells chiefly transport gases.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -427,19 +427,19 @@
       "difficulty": "medium",
       "text": "Which Indian institution is responsible for issuing most currency banknotes, apart from the one-rupee note?",
       "options": [
+        "Reserve Bank of India",
         "Securities and Exchange Board of India",
         "NITI Aayog",
-        "Finance Commission",
-        "Reserve Bank of India"
+        "Finance Commission"
       ],
-      "answer": 3,
+      "answer": 0,
       "optionRationales": [
+        "Correct: RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.",
         "Incorrect: 'Securities and Exchange Board of India' is not the answer. RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.",
         "Incorrect: 'NITI Aayog' is not the answer. RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.",
-        "Incorrect: 'Finance Commission' is not the answer. RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.",
-        "Correct: RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India."
+        "Incorrect: 'Finance Commission' is not the answer. RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India."
       ],
-      "rationale": "RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nA. Incorrect: Securities and Exchange Board of India does not match the concept or fact; RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nB. Incorrect: NITI Aayog does not match the concept or fact; RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nC. Incorrect: Finance Commission does not match the concept or fact; RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nD. Correct: RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.",
+      "rationale": "RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nA. Correct: RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nB. Incorrect: 'Securities and Exchange Board of India' is not the answer. RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nC. Incorrect: 'NITI Aayog' is not the answer. RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.\n\nD. Incorrect: 'Finance Commission' is not the answer. RBI issues Indian banknotes under the RBI Act, while one-rupee notes are issued by the Government of India.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -459,19 +459,19 @@
       "difficulty": "medium",
       "text": "Fiscal deficit of the central government is broadly total expenditure minus which quantity?",
       "options": [
-        "Total receipts excluding borrowings",
         "Total borrowings",
+        "Total receipts excluding borrowings",
         "Direct-tax receipts only",
         "Revenue expenditure only"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.",
         "Incorrect: 'Total borrowings' is not the answer. Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.",
+        "Correct: Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.",
         "Incorrect: 'Direct-tax receipts only' is not the answer. Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.",
         "Incorrect: 'Revenue expenditure only' is not the answer. Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap."
       ],
-      "rationale": "Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nA. Correct: Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nB. Incorrect: Total borrowings does not match the concept or fact; Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nC. Incorrect: Direct-tax receipts only does not match the concept or fact; Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nD. Incorrect: Revenue expenditure only does not match the concept or fact; Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.",
+      "rationale": "Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nA. Incorrect: 'Total borrowings' is not the answer. Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nB. Correct: Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nC. Incorrect: 'Direct-tax receipts only' is not the answer. Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.\n\nD. Incorrect: 'Revenue expenditure only' is not the answer. Fiscal deficit equals expenditure minus non-debt receipts; borrowings finance the gap.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -492,18 +492,18 @@
       "text": "Which index is commonly used by the RBI as the headline target measure for retail inflation in India?",
       "options": [
         "Index of Industrial Production",
-        "Consumer Price Index (Combined)",
         "Wholesale Price Index alone",
+        "Consumer Price Index (Combined)",
         "Sensex"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Incorrect: 'Index of Industrial Production' is not the answer. India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.",
-        "Correct: India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.",
         "Incorrect: 'Wholesale Price Index alone' is not the answer. India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.",
+        "Correct: India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.",
         "Incorrect: 'Sensex' is not the answer. India's inflation-targeting framework uses the all-India CPI combined retail inflation measure."
       ],
-      "rationale": "India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nA. Incorrect: Index of Industrial Production does not match the concept or fact; India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nB. Correct: India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nC. Incorrect: Wholesale Price Index alone does not match the concept or fact; India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nD. Incorrect: Sensex does not match the concept or fact; India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.",
+      "rationale": "India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nA. Incorrect: 'Index of Industrial Production' is not the answer. India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nB. Incorrect: 'Wholesale Price Index alone' is not the answer. India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nC. Correct: India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.\n\nD. Incorrect: 'Sensex' is not the answer. India's inflation-targeting framework uses the all-India CPI combined retail inflation measure.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -525,17 +525,17 @@
       "options": [
         "Radio waves",
         "Visible green light only",
-        "Ultraviolet radiation",
-        "Microwaves"
+        "Microwaves",
+        "Ultraviolet radiation"
       ],
-      "answer": 2,
+      "answer": 3,
       "optionRationales": [
         "Incorrect: 'Radio waves' is not the answer. Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.",
         "Incorrect: 'Visible green light only' is not the answer. Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.",
-        "Correct: Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.",
-        "Incorrect: 'Microwaves' is not the answer. Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C."
+        "Incorrect: 'Microwaves' is not the answer. Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.",
+        "Correct: Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C."
       ],
-      "rationale": "Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nA. Incorrect: Radio waves does not match the concept or fact; Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nB. Incorrect: Visible green light only does not match the concept or fact; Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nC. Correct: Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nD. Incorrect: Microwaves does not match the concept or fact; Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.",
+      "rationale": "Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nA. Incorrect: 'Radio waves' is not the answer. Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nB. Incorrect: 'Visible green light only' is not the answer. Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nC. Incorrect: 'Microwaves' is not the answer. Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.\n\nD. Correct: Ozone absorbs much harmful ultraviolet radiation, notably UV-B and UV-C.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -555,19 +555,19 @@
       "difficulty": "medium",
       "text": "In an ecosystem food chain, which group generally converts solar energy into chemical energy through photosynthesis?",
       "options": [
+        "Producers",
         "Secondary consumers",
         "Decomposers only",
-        "Top predators",
-        "Producers"
+        "Top predators"
       ],
-      "answer": 3,
+      "answer": 0,
       "optionRationales": [
+        "Correct: Green plants and other photosynthetic producers capture sunlight and create organic food.",
         "Incorrect: 'Secondary consumers' is not the answer. Green plants and other photosynthetic producers capture sunlight and create organic food.",
         "Incorrect: 'Decomposers only' is not the answer. Green plants and other photosynthetic producers capture sunlight and create organic food.",
-        "Incorrect: 'Top predators' is not the answer. Green plants and other photosynthetic producers capture sunlight and create organic food.",
-        "Correct: Green plants and other photosynthetic producers capture sunlight and create organic food."
+        "Incorrect: 'Top predators' is not the answer. Green plants and other photosynthetic producers capture sunlight and create organic food."
       ],
-      "rationale": "Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nA. Incorrect: Secondary consumers does not match the concept or fact; Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nB. Incorrect: Decomposers only does not match the concept or fact; Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nC. Incorrect: Top predators does not match the concept or fact; Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nD. Correct: Green plants and other photosynthetic producers capture sunlight and create organic food.",
+      "rationale": "Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nA. Correct: Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nB. Incorrect: 'Secondary consumers' is not the answer. Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nC. Incorrect: 'Decomposers only' is not the answer. Green plants and other photosynthetic producers capture sunlight and create organic food.\n\nD. Incorrect: 'Top predators' is not the answer. Green plants and other photosynthetic producers capture sunlight and create organic food.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -587,19 +587,19 @@
       "difficulty": "medium",
       "text": "What is the SI unit of electric resistance?",
       "options": [
-        "Ohm",
         "Volt",
+        "Ohm",
         "Ampere",
         "Watt"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.",
         "Incorrect: 'Volt' is not the answer. Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.",
+        "Correct: Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.",
         "Incorrect: 'Ampere' is not the answer. Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.",
         "Incorrect: 'Watt' is not the answer. Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power."
       ],
-      "rationale": "Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nA. Correct: Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nB. Incorrect: Volt does not match the concept or fact; Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nC. Incorrect: Ampere does not match the concept or fact; Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nD. Incorrect: Watt does not match the concept or fact; Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.",
+      "rationale": "Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nA. Incorrect: 'Volt' is not the answer. Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nB. Correct: Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nC. Incorrect: 'Ampere' is not the answer. Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.\n\nD. Incorrect: 'Watt' is not the answer. Resistance is measured in ohms (Ω); volt is potential difference, ampere is current, watt is power.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -620,18 +620,18 @@
       "text": "Which wind system brings most of India's June–September rainfall?",
       "options": [
         "Northeast trade winds in winter",
-        "Southwest monsoon",
         "Polar easterlies",
+        "Southwest monsoon",
         "Local land breezes"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Incorrect: 'Northeast trade winds in winter' is not the answer. Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.",
-        "Correct: Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.",
         "Incorrect: 'Polar easterlies' is not the answer. Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.",
+        "Correct: Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.",
         "Incorrect: 'Local land breezes' is not the answer. Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India."
       ],
-      "rationale": "Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nA. Incorrect: Northeast trade winds in winter does not match the concept or fact; Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nB. Correct: Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nC. Incorrect: Polar easterlies does not match the concept or fact; Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nD. Incorrect: Local land breezes does not match the concept or fact; Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.",
+      "rationale": "Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nA. Incorrect: 'Northeast trade winds in winter' is not the answer. Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nB. Incorrect: 'Polar easterlies' is not the answer. Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nC. Correct: Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.\n\nD. Incorrect: 'Local land breezes' is not the answer. Moisture-bearing southwest monsoon winds cause the primary summer rainy season across most of India.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -653,17 +653,17 @@
       "options": [
         "Rajendra Prasad",
         "Jawaharlal Nehru",
-        "B. R. Ambedkar",
-        "Sardar Vallabhbhai Patel"
+        "Sardar Vallabhbhai Patel",
+        "B. R. Ambedkar"
       ],
-      "answer": 2,
+      "answer": 3,
       "optionRationales": [
         "Incorrect: 'Rajendra Prasad' is not the answer. Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.",
         "Incorrect: 'Jawaharlal Nehru' is not the answer. Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.",
-        "Correct: Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.",
-        "Incorrect: 'Sardar Vallabhbhai Patel' is not the answer. Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947."
+        "Incorrect: 'Sardar Vallabhbhai Patel' is not the answer. Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.",
+        "Correct: Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947."
       ],
-      "rationale": "Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nA. Incorrect: Rajendra Prasad does not match the concept or fact; Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nB. Incorrect: Jawaharlal Nehru does not match the concept or fact; Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nC. Correct: Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nD. Incorrect: Sardar Vallabhbhai Patel does not match the concept or fact; Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.",
+      "rationale": "Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nA. Incorrect: 'Rajendra Prasad' is not the answer. Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nB. Incorrect: 'Jawaharlal Nehru' is not the answer. Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nC. Incorrect: 'Sardar Vallabhbhai Patel' is not the answer. Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.\n\nD. Correct: Dr B. R. Ambedkar was appointed chairman of the Drafting Committee in August 1947.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -683,19 +683,19 @@
       "difficulty": "difficult",
       "text": "A Money Bill can be introduced only in which house of the Indian Parliament?",
       "options": [
+        "Lok Sabha",
         "Rajya Sabha",
         "Either House simultaneously",
-        "Joint sitting only",
-        "Lok Sabha"
+        "Joint sitting only"
       ],
-      "answer": 3,
+      "answer": 0,
       "optionRationales": [
+        "Correct: Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.",
         "Incorrect: 'Rajya Sabha' is not the answer. Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.",
         "Incorrect: 'Either House simultaneously' is not the answer. Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.",
-        "Incorrect: 'Joint sitting only' is not the answer. Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.",
-        "Correct: Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha."
+        "Incorrect: 'Joint sitting only' is not the answer. Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha."
       ],
-      "rationale": "Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nA. Incorrect: Rajya Sabha does not match the concept or fact; Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nB. Incorrect: Either House simultaneously does not match the concept or fact; Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nC. Incorrect: Joint sitting only does not match the concept or fact; Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nD. Correct: Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.",
+      "rationale": "Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nA. Correct: Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nB. Incorrect: 'Rajya Sabha' is not the answer. Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nC. Incorrect: 'Either House simultaneously' is not the answer. Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.\n\nD. Incorrect: 'Joint sitting only' is not the answer. Under Article 109, a Money Bill cannot be introduced in the Council of States; introduction is in Lok Sabha.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -715,19 +715,19 @@
       "difficulty": "difficult",
       "text": "Which type of mirror is typically fitted as a rear-view mirror on a vehicle to provide a wider field of view?",
       "options": [
-        "Convex mirror",
         "Concave mirror",
+        "Convex mirror",
         "Plane mirror with same size",
         "Parabolic concave mirror"
       ],
-      "answer": 0,
+      "answer": 1,
       "optionRationales": [
-        "Correct: A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.",
         "Incorrect: 'Concave mirror' is not the answer. A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.",
+        "Correct: A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.",
         "Incorrect: 'Plane mirror with same size' is not the answer. A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.",
         "Incorrect: 'Parabolic concave mirror' is not the answer. A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind."
       ],
-      "rationale": "A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nA. Correct: A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nB. Incorrect: Concave mirror does not match the concept or fact; A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nC. Incorrect: Plane mirror with same size does not match the concept or fact; A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nD. Incorrect: Parabolic concave mirror does not match the concept or fact; A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.",
+      "rationale": "A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nA. Incorrect: 'Concave mirror' is not the answer. A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nB. Correct: A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nC. Incorrect: 'Plane mirror with same size' is not the answer. A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.\n\nD. Incorrect: 'Parabolic concave mirror' is not the answer. A convex mirror forms diminished upright virtual images and gives a wide view of traffic behind.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -748,18 +748,18 @@
       "text": "Which term describes the fraction of deposits commercial banks must keep as cash balances with RBI?",
       "options": [
         "Statutory Liquidity Ratio",
-        "Cash Reserve Ratio",
         "Repo rate",
+        "Cash Reserve Ratio",
         "Bank rate"
       ],
-      "answer": 1,
+      "answer": 2,
       "optionRationales": [
         "Incorrect: 'Statutory Liquidity Ratio' is not the answer. CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.",
-        "Correct: CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.",
         "Incorrect: 'Repo rate' is not the answer. CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.",
+        "Correct: CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.",
         "Incorrect: 'Bank rate' is not the answer. CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets."
       ],
-      "rationale": "CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nA. Incorrect: Statutory Liquidity Ratio does not match the concept or fact; CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nB. Correct: CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nC. Incorrect: Repo rate does not match the concept or fact; CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nD. Incorrect: Bank rate does not match the concept or fact; CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.",
+      "rationale": "CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nA. Incorrect: 'Statutory Liquidity Ratio' is not the answer. CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nB. Incorrect: 'Repo rate' is not the answer. CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nC. Correct: CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.\n\nD. Incorrect: 'Bank rate' is not the answer. CRR is the proportion of specified liabilities maintained as cash with the RBI; SLR refers to liquid assets.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -781,17 +781,17 @@
       "options": [
         "June solstice at Tropic of Cancer",
         "December solstice at Tropic of Capricorn",
-        "Equinox",
-        "Perihelion alone"
+        "Perihelion alone",
+        "Equinox"
       ],
-      "answer": 2,
+      "answer": 3,
       "optionRationales": [
         "Incorrect: 'June solstice at Tropic of Cancer' is not the answer. At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.",
         "Incorrect: 'December solstice at Tropic of Capricorn' is not the answer. At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.",
-        "Correct: At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.",
-        "Incorrect: 'Perihelion alone' is not the answer. At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator."
+        "Incorrect: 'Perihelion alone' is not the answer. At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.",
+        "Correct: At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator."
       ],
-      "rationale": "At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nA. Incorrect: June solstice at Tropic of Cancer does not match the concept or fact; At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nB. Incorrect: December solstice at Tropic of Capricorn does not match the concept or fact; At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nC. Correct: At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nD. Incorrect: Perihelion alone does not match the concept or fact; At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.",
+      "rationale": "At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nA. Incorrect: 'June solstice at Tropic of Cancer' is not the answer. At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nB. Incorrect: 'December solstice at Tropic of Capricorn' is not the answer. At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nC. Incorrect: 'Perihelion alone' is not the answer. At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.\n\nD. Correct: At equinoxes the Sun's declination is approximately 0°, aligning its noon overhead position with the Equator.",
       "reviewed": false,
       "source": {
         "kind": "original",
