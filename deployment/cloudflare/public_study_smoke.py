@@ -214,7 +214,10 @@ def check_fresh_home_inventory(browser, base):
         requested=page.evaluate("window.__inventoryRequests")
         summary_requests=[row for row in requested if row["path"].endswith("/study-home-metrics.json")]
         full_requests=[row for row in requested if row["path"].endswith("/study-metrics.json")]
-        assert len(summary_requests)==1 and summary_requests[0]["ready"]=="loading",requested
+        # A saved routine explicitly disables parser-time preloading. The
+        # summary is requested on demand while the workspace is still held.
+        assert page.evaluate("SarkariPeExams.earlyHomeInventory()===null")
+        assert len(summary_requests)==1 and summary_requests[0]["boot"] and summary_requests[0]["ready"] in ("interactive","complete"),requested
         assert len(full_requests)==1 and not full_requests[0]["boot"],requested
         assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
         expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
