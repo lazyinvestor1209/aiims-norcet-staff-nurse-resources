@@ -48,9 +48,14 @@ There is no request property that guarantees a free billing tier. Do not enable
 billing, increase spend/quota, or automatically retry a failed call.
 
 A quiz requires three requests, one per spoken phase; a concept uses one request.
-Four quiz Reels plus one concept means 13 requests per account per day
-(maximum 15 if all five become quizzes), plus any separately authorized previews
-and existing model usage. If accounts share a Google project, reserve combined
+The latest owner-approved plan is **three Reels per account per day**, two
+quiz Reels and one concept Reel, plus one non-narrated carousel: 7 TTS requests
+per account per day (3 + 3 + 1). Each separately authorized preview or retry
+must count against the same project's allowance. The owner reported one project
+on Free with 10 daily TTS requests; the other project's current free quota and
+whether accounts share a project must still be verified. Keep at least the
+owner-confirmed provider cap; do not combine spoken phases or split speech at
+estimated timestamps just to reduce calls. If accounts share a Google project, reserve combined
 usage, not independent limits. Keep a conservative owner-approved local daily
 limit no greater than actual project capacity; reserve with a durable,
 atomic ledger/lock shared across scheduled, manual and recovery attempts.
