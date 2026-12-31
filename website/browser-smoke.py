@@ -771,12 +771,12 @@ def verify_result_share_fixture(browser):
         expect(page.locator("#catalog .series-overview")).to_be_visible(timeout=30000)
         page.evaluate("""()=>{
           const host=document.createElement('section');host.id='result-share-synthetic';document.querySelector('main').prepend(host);
-          const test={completed:false,title:'NORCET mock practice',mode:'flexible',score:0,maximum:160,correct:0,wrong:0,unanswered:160,durationMs:0};
+          const test={completed:false,title:'NORCET mock practice',mode:'flexible',score:0,maximum:160,expectedQuestions:160,correct:0,wrong:0,unanswered:160,durationMs:0};
           if(JustMockAIResultShare.mount(host,test)!==null)throw Error('Incomplete export unexpectedly mounted');
           JustMockAIResultShare.mount(host,{...test,completed:true});
         }""")
         verify_result_share(page,"Score: 0 / 160","Flexible practice",native=False)
-        page.evaluate("""()=>{const host=document.getElementById('result-share-synthetic');host.replaceChildren();JustMockAIResultShare.mount(host,{completed:true,title:'SSC MTS practice mock',mode:'strict',score:-1,maximum:150,correct:0,wrong:1,unanswered:89,scoreLabel:'Session II merit practice score'})}""")
+        page.evaluate("""()=>{const host=document.getElementById('result-share-synthetic');host.replaceChildren();JustMockAIResultShare.mount(host,{completed:true,title:'SSC MTS practice mock',mode:'strict',score:-1,maximum:150,expectedQuestions:90,correct:0,wrong:1,unanswered:89,scoreLabel:'Session II merit practice score'})}""")
         verify_result_share(page,"Session II merit practice score: -1 / 150","Strict simulation",native=True)
 
 def verify_master_series(page, inventory):
@@ -2888,6 +2888,7 @@ def verify_mts_grouped_mock(browser):
             expect(result).to_have_attribute('data-right','2')
             expect(result).to_contain_text('Session I · 3 / 120')
             expect(result).to_contain_text('Session II · 2 / 150')
+            verify_result_share(page,'Session II merit practice score: 2 / 150','Strict simulation',native=False)
             strict=attempts()[0];assert strict['profileSnapshot']['mins']==[] and len(strict['profileSnapshot']['timedWindows'])==2
             page.reload(wait_until='domcontentloaded')
             expect(result).to_have_attribute('data-score','2',timeout=30000)
@@ -4604,6 +4605,8 @@ try:
         expect(page.locator(".result-heading")).to_be_visible()
         expect(page.locator(".result-score")).to_contain_text("1.00 / 44")
         expect(page.locator(".result-score")).to_contain_text("2.3%")
+        verify_result_share(page,"Score: 1 / 44","Timed practice",native=False)
+        expect(page.locator(".result-share-preview")).to_have_attribute("alt",re.compile("Accuracy 100.0%"))
         assert page.locator(".result-score strong").first.evaluate("e=>getComputedStyle(e).fontVariantNumeric.includes('tabular-nums')")
         expect(page.locator(".review-card").first.locator(".original-explanation")).to_be_visible()
         expect(page.locator(".review-card").first.locator(".answer-comparison")).to_contain_text("Your answer: B")

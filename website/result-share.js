@@ -8,15 +8,16 @@
  function normalize(input){
   if(!input||input.completed!==true||typeof input.title!=='string'||!Object.hasOwn(modes,input.mode))return null;
   const title=input.title.replace(/\s+/g,' ').trim();if(!title||title.length>180||/[<>]|https?:\/\//i.test(title))return null;
-  const {score,maximum,correct,wrong,unanswered}=input;
-  if(!finite(score)||!finite(maximum)||maximum<=0||maximum>100000||score>maximum+1e-6||Math.abs(score)>100000||![correct,wrong,unanswered].every(count)||correct+wrong+unanswered<1)return null;
+  const {score,maximum,correct,wrong,unanswered,expectedQuestions}=input;
+  if(!finite(score)||!finite(maximum)||maximum<=0||maximum>100000||score>maximum+1e-6||Math.abs(score)>100000||![correct,wrong,unanswered,expectedQuestions].every(count)||expectedQuestions<1||correct+wrong+unanswered!==expectedQuestions)return null;
   const attempted=correct+wrong,duration=finite(input.durationMs)&&input.durationMs>=0&&input.durationMs<=86400000?input.durationMs:null;
-  return Object.freeze({title,mode:modes[input.mode],score,maximum,correct,wrong,unanswered,accuracy:attempted?Math.round(correct*100/attempted):null,duration,scoreLabel:labels.has(input.scoreLabel)?input.scoreLabel:'Score'});
+  return Object.freeze({title,mode:modes[input.mode],score,maximum,correct,wrong,unanswered,accuracy:attempted?(input.mode==='timed'?Math.round(correct*1000/attempted)/10:Math.round(correct*100/attempted)):null,duration,scoreLabel:labels.has(input.scoreLabel)?input.scoreLabel:'Score'});
  }
  const number=n=>new Intl.NumberFormat('en-IN',{maximumFractionDigits:2,useGrouping:false}).format(Object.is(n,-0)?0:n);
  function durationText(ms){if(ms===null)return 'Not recorded';const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return (h?h+'h ':'')+m+'m '+s%60+'s'}
- function summary(d){return d.title+' · '+d.mode+'. '+d.scoreLabel+': '+number(d.score)+' / '+number(d.maximum)+'. '+d.correct+' correct, '+d.wrong+' incorrect, '+d.unanswered+' unanswered. Accuracy '+(d.accuracy===null?'not available (no answers)':d.accuracy+'%')+'. Time '+durationText(d.duration)+'. Independent practice result. '+brand;}
- function font(ctx,size,weight=600){ctx.font=weight+' '+size+'px Arial, sans-serif'}
+ const accuracyText=d=>d.accuracy===null?'No answers':(d.mode==='Timed practice'?d.accuracy.toFixed(1):String(d.accuracy))+'%';
+ function summary(d){return d.title+' · '+d.mode+'. '+d.scoreLabel+': '+number(d.score)+' / '+number(d.maximum)+'. '+d.correct+' correct, '+d.wrong+' incorrect, '+d.unanswered+' unanswered. Accuracy '+(d.accuracy===null?'not available (no answers)':accuracyText(d))+'. Time '+durationText(d.duration)+'. Independent practice result. '+brand;}
+ function font(ctx,size,weight=600){ctx.font=(weight>=650?'bold':'normal')+' '+size+'px "DejaVu Sans", Arial, sans-serif'}
  function text(ctx,value,x,y,size,color,weight=600,max=900,min=22){
   font(ctx,size,weight);while(ctx.measureText(value).width>max&&size>min)font(ctx,--size,weight);
   let shown=value;if(ctx.measureText(shown).width>max){while(shown.length>1&&ctx.measureText(shown+'…').width>max)shown=shown.slice(0,-1);shown+='…'}
@@ -39,7 +40,7 @@
   text(c,'PRACTICE RESULT',116,233,25,'#6b42a5',750,840);
   let size=49,titleLines=lines(c,d.title,size,848);while(titleLines.length>3&&size>32)titleLines=lines(c,d.title,--size,848);
   if(titleLines.length>3)titleLines=[...titleLines.slice(0,2),titleLines[2]+'…'];
-  titleLines.forEach((line,i)=>text(c,line,116,279+i*(size+8),size,'#211535',750,848,30));
+  titleLines.forEach((line,i)=>text(c,line,116,279+Math.max(0,(3-titleLines.length)*22)+i*(size+8),size,'#211535',750,848,30));
   const modeY=450;rounded(c,116,modeY,848,62,20,'#efe7fa');text(c,d.mode,136,modeY+16,29,'#5b368f',700,808);
   let scoreY=modeY+84;const scoreH=202;rounded(c,116,scoreY,848,scoreH,26,'#2d1d47');
   text(c,d.scoreLabel.toUpperCase(),146,scoreY+22,25,'#d8c6f4',700,790);
@@ -49,7 +50,7 @@
    const x=116+i*(cell+gap);rounded(c,x,cardsY,cell,112,18,bg);text(c,String(value),x+17,cardsY+15,46,ink,750,cell-34);text(c,label,x+17,cardsY+70,24,ink,600,cell-34,19)
   }
   const factsY=cardsY+128,factCell=(848-gap)/2;
-  for(const [i,label,value] of [[0,'Accuracy',d.accuracy===null?'No answers':d.accuracy+'%'],[1,'Time used',durationText(d.duration)]]){
+  for(const [i,label,value] of [[0,'Accuracy',accuracyText(d)],[1,'Time used',durationText(d.duration)]]){
    const x=116+i*(factCell+gap);rounded(c,x,factsY,factCell,111,18,'#f0ebf7');text(c,label,x+17,factsY+13,24,'#594575',650,factCell-34);text(c,value,x+17,factsY+49,37,'#2e1f46',750,factCell-34,23)
   }
   const footY=factsY+133;text(c,'Independent practice · Not an official exam result',116,footY,24,'#594575',600,848,20);
