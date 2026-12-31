@@ -214,7 +214,7 @@
   ready.append(context,rules);catalog.append(ready);refreshCycleCountdown();
   const explore=node('nav',undefined,'master-chapter-actions');explore.setAttribute('aria-label','Chapter-wise study');
   for(const [name,href,count,unit] of [['Chapter-wise Mock Tests','./nursing-progress/mocks/',chapterStudyInventory?.chapterMockPaths?.length,'chapter mock tests'],['Practice Questions by Chapter','./nursing-progress/practice/',chapterStudyInventory?.practiceCount,'unique answerable questions']]){
-   const a=node('a',undefined,'master-chapter-action studio-action');a.href=href;a.append(node('strong',name),node('small',Number.isSafeInteger(count)?count.toLocaleString('en-IN')+' '+unit:'Count temporarily unavailable','muted'));explore.append(a);
+   const a=node('a',undefined,'master-chapter-action chapter-action-link');a.href=href;a.append(node('strong',name),node('small',Number.isSafeInteger(count)?count.toLocaleString('en-IN')+' '+unit:'Count temporarily unavailable','muted'));explore.append(a);
   }catalog.append(explore);
 
   if(!calendar)catalog.append(node('p','Practice calendar unavailable. Refresh before starting a new test.','muted'));

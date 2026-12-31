@@ -29,6 +29,7 @@ def chapter_cta_geometry(page):
     expect(nav).to_have_count(1)
     cards=nav.locator(':scope > .master-chapter-action')
     expect(cards).to_have_count(2)
+    expect(nav.locator('.studio-action,.progress-focus-card')).to_have_count(0)
     geometry=nav.evaluate("""e=>{const cards=[...e.querySelectorAll(':scope > .master-chapter-action')],r=cards.map(x=>x.getBoundingClientRect()),titles=cards.map(x=>x.querySelector('strong').getBoundingClientRect()),counts=cards.map(x=>x.querySelector('small').getBoundingClientRect());return {aligned:Math.abs(r[0].top-r[1].top)<=1&&Math.abs(r[0].height-r[1].height)<=1&&Math.abs(r[0].width-r[1].width)<=1&&Math.abs(titles[0].top-titles[1].top)<=1&&Math.abs(counts[0].bottom-counts[1].bottom)<=1,fit:r.every(x=>x.height>=44&&x.left>=-1&&x.right<=innerWidth+1),sideBySide:r[0].right<=r[1].left+1,rects:r.map(x=>[x.x,x.y,x.width,x.height]),titleTops:titles.map(x=>x.top),countBottoms:counts.map(x=>x.bottom),styles:cards.map(x=>{const s=getComputedStyle(x);return [s.width,s.height,s.padding,s.alignItems,s.justifyContent,s.gridTemplateRows]})}}""")
     assert geometry["aligned"] and geometry["fit"] and geometry["sideBySide"],(page.url,geometry)
     no_overflow(page)

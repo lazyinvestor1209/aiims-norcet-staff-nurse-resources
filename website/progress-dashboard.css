@@ -20,13 +20,13 @@
 #progress-page[data-progress-focus="mock"] .completion-resource{min-width:0;margin:0}
 @media(max-width:600px){#progress-page[data-progress-focus="mock"] .completion-resources{grid-template-columns:1fr}}
 .master-chapter-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch;gap:8px;margin:5px 0;min-width:0}
-/* Match the shared high-specificity studio-action face without inheriting its
-   max-content width, centering, or inset pseudo-button on these two tiles. */
+/* Chapter navigation tiles have their own classes; generic shared action buttons
+   and dashboard cards no longer participate in this two-column layout. */
 html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>.master-chapter-action{min-width:0;min-height:44px;width:100%;max-width:none;box-sizing:border-box;display:grid!important;grid-template-rows:minmax(2.5em,1fr) auto;align-self:stretch;justify-self:stretch;align-content:stretch;justify-content:stretch;align-items:start;justify-items:start;gap:4px;margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);text-align:left;text-decoration:none;white-space:normal!important;font-size:.86rem;line-height:1.25}
-html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>a.master-chapter-action.studio-action::before{display:none}
-html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>a.master-chapter-action.studio-action{border-color:var(--ds-action-border,var(--accent));color:var(--ink)}
-html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>a.master-chapter-action.studio-action:is(:hover,:active){background:var(--ds-action-subtle,var(--accent-bg));border-color:var(--accent);color:var(--ink);transform:none}
-html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>a.master-chapter-action.studio-action:focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:2px}
+html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>a.master-chapter-action.chapter-action-link{border-color:var(--ds-action-border,var(--accent));color:var(--ink)}
+html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>a.master-chapter-action.chapter-action-link:is(:hover,:active){background:var(--ds-action-subtle,var(--accent-bg));border-color:var(--accent);color:var(--ink);transform:none}
+html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>a.master-chapter-action.chapter-action-link:focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:2px}
+.chapter-action-unavailable{cursor:default}
 .master-chapter-action strong,.master-chapter-action small{overflow-wrap:anywhere;color:inherit;min-width:0}
 .master-chapter-action strong{display:flex;align-items:flex-start;gap:5px;font-size:.83rem;line-height:1.25}
 .master-chapter-action strong::before{content:"";display:inline-block;flex:none;box-sizing:border-box;width:.85rem;height:.95rem;border:1.5px solid currentColor;border-radius:3px;background:linear-gradient(currentColor,currentColor) center 35%/5px 1px no-repeat,linear-gradient(currentColor,currentColor) center 65%/5px 1px no-repeat;margin-top:1px}

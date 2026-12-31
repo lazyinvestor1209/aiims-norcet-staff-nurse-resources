@@ -252,8 +252,8 @@
   function publishedCompletedMocks(){if(!ready)return null;const status=historyState();if(status.parseError||status.unreadable>0)return null;const current=new Map((row.catalog?.mocks||[]).map(m=>[m.id,m.profileId]));return new Set(attempts().filter(a=>a.completedAt!==null&&current.get(a.mockId)===a.profileId).map(a=>a.mockId)).size}
   function chapterStudyActions(){
    const nav=n('nav','','master-chapter-actions');nav.setAttribute('aria-label','Chapter-wise study');
-   const practiceLink=link('',focusHref('mcq'),'master-chapter-action studio-action');practiceLink.append(n('strong','Practice Questions by Chapter'),n('small',ready?amount(counts.practice)+' reviewed practice questions':'Count temporarily unavailable'));nav.append(practiceLink);
-   const unavailable=n('div','','master-chapter-action progress-focus-card');unavailable.append(n('strong','Chapter-wise Mock Tests'),n('small',ready?'Coming soon · no separately published chapter mocks':'Availability temporarily unavailable','muted'));nav.append(unavailable);return nav
+   const practiceLink=link('',focusHref('mcq'),'master-chapter-action chapter-action-link');practiceLink.append(n('strong','Practice Questions by Chapter'),n('small',ready?amount(counts.practice)+' reviewed practice questions':'Count temporarily unavailable'));nav.append(practiceLink);
+   const unavailable=n('div','','master-chapter-action chapter-action-unavailable');unavailable.append(n('strong','Chapter-wise Mock Tests'),n('small',ready?'Coming soon · no separately published chapter mocks':'Availability temporarily unavailable','muted'));nav.append(unavailable);return nav
   }
   function sscProgressDashboard(){
    const grid=n('section','','progress-dashboard-cards');grid.setAttribute('aria-label','Study progress by category');

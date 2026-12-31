@@ -93,9 +93,9 @@
   section.append(hero);
   if(rows.length===1&&rows[0].f.id==='ssc'){
    const row=rows[0],nav=n('nav','','master-chapter-actions');nav.setAttribute('aria-label','Chapter-wise study');
-   const practiceCount=row.loaded?root.SarkariPeSSCData?.catalogCounts?.(row.catalog)?.practice:null,a=link('',root.SarkariPeExams.progressHref('ssc','mcq'),'master-chapter-action studio-action');
+   const practiceCount=row.loaded?root.SarkariPeSSCData?.catalogCounts?.(row.catalog)?.practice:null,a=link('',root.SarkariPeExams.progressHref('ssc','mcq'),'master-chapter-action chapter-action-link');
    a.append(n('strong','Practice Questions by Chapter'),n('small',Number.isSafeInteger(practiceCount)?practiceCount.toLocaleString('en-IN')+' reviewed practice questions':'Count temporarily unavailable'));nav.append(a);
-   const pending=n('div','','master-chapter-action progress-focus-card');pending.append(n('strong','Chapter-wise Mock Tests'),n('small',row.loaded?'Coming soon · no separately published chapter mocks':'Availability temporarily unavailable','muted'));nav.append(pending);section.append(nav);
+   const pending=n('div','','master-chapter-action chapter-action-unavailable');pending.append(n('strong','Chapter-wise Mock Tests'),n('small',row.loaded?'Coming soon · no separately published chapter mocks':'Availability temporarily unavailable','muted'));nav.append(pending);section.append(nav);
   }
   const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)section.append(rank);
   const controls=n('div','','ts-controls'),searchLabel=n('label','Search test series','ts-search-label'),search=n('input','','ts-search');
