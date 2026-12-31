@@ -404,13 +404,15 @@
       "creation_id": "17891696859533697",
       "kind": "mcq_reel",
       "media_commit": "c055a29958486abe51e47cb45647d7383b722dbe",
+      "media_id": "18136928473839772",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-1800",
+      "permalink_verified": false,
       "questions": [
         "math-average-30",
         "math-percent-51"
       ],
       "source": "reviewed_bank",
-      "status": "publishing",
+      "status": "published",
       "topic_evidence": {
         "Averages": [
           "https://www.nextgenpsc.com/ssc/cgl/previous-year-papers/cgl-2024-09-25-s1"
