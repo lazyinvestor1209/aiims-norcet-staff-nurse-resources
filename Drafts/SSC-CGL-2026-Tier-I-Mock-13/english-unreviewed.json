@@ -18,12 +18,12 @@
       ],
       "answer": 1,
       "optionRationales": [
-        "Incorrect: 'The timetable of the buses are posted.' does not satisfy the stated grammar or meaning. The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.",
+        "Incorrect: The subject is singular 'timetable'; plural 'are' incorrectly agrees with buses.",
         "Correct: The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.",
-        "Incorrect: 'The timetable of the buses have posted.' does not satisfy the stated grammar or meaning. The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.",
-        "Incorrect: 'The timetable of the buses were posted.' does not satisfy the stated grammar or meaning. The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'."
+        "Incorrect: 'Have posted' turns the subject into the doer of posting and lacks the required construction.",
+        "Incorrect: 'Were' is plural, but the head subject timetable is singular."
       ],
-      "rationale": "The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nA. Incorrect: 'The timetable of the buses are posted.' does not satisfy the stated grammar or meaning. The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nB. Correct: The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nC. Incorrect: 'The timetable of the buses have posted.' does not satisfy the stated grammar or meaning. The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nD. Incorrect: 'The timetable of the buses were posted.' does not satisfy the stated grammar or meaning. The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.",
+      "rationale": "The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nA. Incorrect: The subject is singular 'timetable'; plural 'are' incorrectly agrees with buses.\n\nB. Correct: The singular subject 'timetable' requires 'is', irrespective of the intervening plural noun 'buses'.\n\nC. Incorrect: 'Have posted' turns the subject into the doer of posting and lacks the required construction.\n\nD. Incorrect: 'Were' is plural, but the head subject timetable is singular.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -51,11 +51,11 @@
       "answer": 0,
       "optionRationales": [
         "Correct: The standard collocation for a field of competence is 'proficient in'.",
-        "Incorrect: 'on' does not satisfy the stated grammar or meaning. The standard collocation for a field of competence is 'proficient in'.",
-        "Incorrect: 'for' does not satisfy the stated grammar or meaning. The standard collocation for a field of competence is 'proficient in'.",
-        "Incorrect: 'at' does not satisfy the stated grammar or meaning. The standard collocation for a field of competence is 'proficient in'."
+        "Incorrect: 'On auditing' does not form the standard proficiency collocation used here.",
+        "Incorrect: 'For auditing' expresses purpose rather than expertise in a subject.",
+        "Incorrect: 'Proficient at' is less idiomatic for the discipline than 'proficient in'."
       ],
-      "rationale": "The standard collocation for a field of competence is 'proficient in'.\n\nA. Correct: The standard collocation for a field of competence is 'proficient in'.\n\nB. Incorrect: 'on' does not satisfy the stated grammar or meaning. The standard collocation for a field of competence is 'proficient in'.\n\nC. Incorrect: 'for' does not satisfy the stated grammar or meaning. The standard collocation for a field of competence is 'proficient in'.\n\nD. Incorrect: 'at' does not satisfy the stated grammar or meaning. The standard collocation for a field of competence is 'proficient in'.",
+      "rationale": "The standard collocation for a field of competence is 'proficient in'.\n\nA. Correct: The standard collocation for a field of competence is 'proficient in'.\n\nB. Incorrect: 'On auditing' does not form the standard proficiency collocation used here.\n\nC. Incorrect: 'For auditing' expresses purpose rather than expertise in a subject.\n\nD. Incorrect: 'Proficient at' is less idiomatic for the discipline than 'proficient in'.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -82,12 +82,12 @@
       ],
       "answer": 1,
       "optionRationales": [
-        "Incorrect: 'Hasty' does not satisfy the stated grammar or meaning. Meticulous means showing great attention to detail; thorough best conveys this.",
+        "Incorrect: Hasty means done too quickly and does not imply care.",
         "Correct: Meticulous means showing great attention to detail; thorough best conveys this.",
-        "Incorrect: 'Careless' does not satisfy the stated grammar or meaning. Meticulous means showing great attention to detail; thorough best conveys this.",
-        "Incorrect: 'Vague' does not satisfy the stated grammar or meaning. Meticulous means showing great attention to detail; thorough best conveys this."
+        "Incorrect: Careless is the opposite of meticulous.",
+        "Incorrect: Vague means imprecise or unclear rather than detailed."
       ],
-      "rationale": "Meticulous means showing great attention to detail; thorough best conveys this.\n\nA. Incorrect: 'Hasty' does not satisfy the stated grammar or meaning. Meticulous means showing great attention to detail; thorough best conveys this.\n\nB. Correct: Meticulous means showing great attention to detail; thorough best conveys this.\n\nC. Incorrect: 'Careless' does not satisfy the stated grammar or meaning. Meticulous means showing great attention to detail; thorough best conveys this.\n\nD. Incorrect: 'Vague' does not satisfy the stated grammar or meaning. Meticulous means showing great attention to detail; thorough best conveys this.",
+      "rationale": "Meticulous means showing great attention to detail; thorough best conveys this.\n\nA. Incorrect: Hasty means done too quickly and does not imply care.\n\nB. Correct: Meticulous means showing great attention to detail; thorough best conveys this.\n\nC. Incorrect: Careless is the opposite of meticulous.\n\nD. Incorrect: Vague means imprecise or unclear rather than detailed.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -114,12 +114,12 @@
       ],
       "answer": 2,
       "optionRationales": [
-        "Incorrect: 'Rare' does not satisfy the stated grammar or meaning. Scarce means in short supply; abundant means plentiful.",
-        "Incorrect: 'Limited' does not satisfy the stated grammar or meaning. Scarce means in short supply; abundant means plentiful.",
+        "Incorrect: Rare means uncommon, which is close to scarce.",
+        "Incorrect: Limited means restricted in amount, not plentiful.",
         "Correct: Scarce means in short supply; abundant means plentiful.",
-        "Incorrect: 'Insufficient' does not satisfy the stated grammar or meaning. Scarce means in short supply; abundant means plentiful."
+        "Incorrect: Insufficient means not enough, not the opposite of scarce."
       ],
-      "rationale": "Scarce means in short supply; abundant means plentiful.\n\nA. Incorrect: 'Rare' does not satisfy the stated grammar or meaning. Scarce means in short supply; abundant means plentiful.\n\nB. Incorrect: 'Limited' does not satisfy the stated grammar or meaning. Scarce means in short supply; abundant means plentiful.\n\nC. Correct: Scarce means in short supply; abundant means plentiful.\n\nD. Incorrect: 'Insufficient' does not satisfy the stated grammar or meaning. Scarce means in short supply; abundant means plentiful.",
+      "rationale": "Scarce means in short supply; abundant means plentiful.\n\nA. Incorrect: Rare means uncommon, which is close to scarce.\n\nB. Incorrect: Limited means restricted in amount, not plentiful.\n\nC. Correct: Scarce means in short supply; abundant means plentiful.\n\nD. Incorrect: Insufficient means not enough, not the opposite of scarce.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -146,12 +146,12 @@
       ],
       "answer": 3,
       "optionRationales": [
-        "Incorrect: 'Accomodation' does not satisfy the stated grammar or meaning. Accommodation has double c and double m.",
-        "Incorrect: 'Acommodation' does not satisfy the stated grammar or meaning. Accommodation has double c and double m.",
-        "Incorrect: 'Accommadation' does not satisfy the stated grammar or meaning. Accommodation has double c and double m.",
+        "Incorrect: Accomodation omits one m.",
+        "Incorrect: Acommodation omits one c.",
+        "Incorrect: Accommadation uses 'a' where the correctly spelled word has 'o'.",
         "Correct: Accommodation has double c and double m."
       ],
-      "rationale": "Accommodation has double c and double m.\n\nA. Incorrect: 'Accomodation' does not satisfy the stated grammar or meaning. Accommodation has double c and double m.\n\nB. Incorrect: 'Acommodation' does not satisfy the stated grammar or meaning. Accommodation has double c and double m.\n\nC. Incorrect: 'Accommadation' does not satisfy the stated grammar or meaning. Accommodation has double c and double m.\n\nD. Correct: Accommodation has double c and double m.",
+      "rationale": "Accommodation has double c and double m.\n\nA. Incorrect: Accomodation omits one m.\n\nB. Incorrect: Acommodation omits one c.\n\nC. Incorrect: Accommadation uses 'a' where the correctly spelled word has 'o'.\n\nD. Correct: Accommodation has double c and double m.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -179,11 +179,11 @@
       "answer": 0,
       "optionRationales": [
         "Correct: MBA begins with vowel sound /em/, so use 'an'.",
-        "Incorrect: 'a' does not satisfy the stated grammar or meaning. MBA begins with vowel sound /em/, so use 'an'.",
-        "Incorrect: 'the' does not satisfy the stated grammar or meaning. MBA begins with vowel sound /em/, so use 'an'.",
-        "Incorrect: 'no article' does not satisfy the stated grammar or meaning. MBA begins with vowel sound /em/, so use 'an'."
+        "Incorrect: 'A MBA' violates pronunciation-based article selection because M sounds like 'em'.",
+        "Incorrect: 'The MBA' would specify an already-known course, not the indefinite introduction.",
+        "Incorrect: Omitting the article leaves an ungrammatical indefinite singular count noun in this sentence."
       ],
-      "rationale": "MBA begins with vowel sound /em/, so use 'an'.\n\nA. Correct: MBA begins with vowel sound /em/, so use 'an'.\n\nB. Incorrect: 'a' does not satisfy the stated grammar or meaning. MBA begins with vowel sound /em/, so use 'an'.\n\nC. Incorrect: 'the' does not satisfy the stated grammar or meaning. MBA begins with vowel sound /em/, so use 'an'.\n\nD. Incorrect: 'no article' does not satisfy the stated grammar or meaning. MBA begins with vowel sound /em/, so use 'an'.",
+      "rationale": "MBA begins with vowel sound /em/, so use 'an'.\n\nA. Correct: MBA begins with vowel sound /em/, so use 'an'.\n\nB. Incorrect: 'A MBA' violates pronunciation-based article selection because M sounds like 'em'.\n\nC. Incorrect: 'The MBA' would specify an already-known course, not the indefinite introduction.\n\nD. Incorrect: Omitting the article leaves an ungrammatical indefinite singular count noun in this sentence.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -210,12 +210,12 @@
       ],
       "answer": 1,
       "optionRationales": [
-        "Incorrect: 'The report signed the officer.' does not satisfy the stated grammar or meaning. Simple past passive changes to simple past active with officer as subject.",
+        "Incorrect: The records did not sign the officer; this reverses the agent.",
         "Correct: Simple past passive changes to simple past active with officer as subject.",
-        "Incorrect: 'The officer signs the report.' does not satisfy the stated grammar or meaning. Simple past passive changes to simple past active with officer as subject.",
-        "Incorrect: 'The officer had signed the report.' does not satisfy the stated grammar or meaning. Simple past passive changes to simple past active with officer as subject."
+        "Incorrect: 'Signs' is present tense, while the original is simple past.",
+        "Incorrect: 'Had signed' changes the source simple past to past perfect."
       ],
-      "rationale": "Simple past passive changes to simple past active with officer as subject.\n\nA. Incorrect: 'The report signed the officer.' does not satisfy the stated grammar or meaning. Simple past passive changes to simple past active with officer as subject.\n\nB. Correct: Simple past passive changes to simple past active with officer as subject.\n\nC. Incorrect: 'The officer signs the report.' does not satisfy the stated grammar or meaning. Simple past passive changes to simple past active with officer as subject.\n\nD. Incorrect: 'The officer had signed the report.' does not satisfy the stated grammar or meaning. Simple past passive changes to simple past active with officer as subject.",
+      "rationale": "Simple past passive changes to simple past active with officer as subject.\n\nA. Incorrect: The records did not sign the officer; this reverses the agent.\n\nB. Correct: Simple past passive changes to simple past active with officer as subject.\n\nC. Incorrect: 'Signs' is present tense, while the original is simple past.\n\nD. Incorrect: 'Had signed' changes the source simple past to past perfect.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -242,12 +242,12 @@
       ],
       "answer": 2,
       "optionRationales": [
-        "Incorrect: 'have paid' does not satisfy the stated grammar or meaning. Past perfect indicates payment completed before the past arrival.",
-        "Incorrect: 'will pay' does not satisfy the stated grammar or meaning. Past perfect indicates payment completed before the past arrival.",
+        "Incorrect: 'Have paid' is present perfect and conflicts with this completed past reference.",
+        "Incorrect: 'Will pay' places payment in the future instead of before arrival.",
         "Correct: Past perfect indicates payment completed before the past arrival.",
-        "Incorrect: 'pay' does not satisfy the stated grammar or meaning. Past perfect indicates payment completed before the past arrival."
+        "Incorrect: Simple present 'pay' does not show the earlier completed past action."
       ],
-      "rationale": "Past perfect indicates payment completed before the past arrival.\n\nA. Incorrect: 'have paid' does not satisfy the stated grammar or meaning. Past perfect indicates payment completed before the past arrival.\n\nB. Incorrect: 'will pay' does not satisfy the stated grammar or meaning. Past perfect indicates payment completed before the past arrival.\n\nC. Correct: Past perfect indicates payment completed before the past arrival.\n\nD. Incorrect: 'pay' does not satisfy the stated grammar or meaning. Past perfect indicates payment completed before the past arrival.",
+      "rationale": "Past perfect indicates payment completed before the past arrival.\n\nA. Incorrect: 'Have paid' is present perfect and conflicts with this completed past reference.\n\nB. Incorrect: 'Will pay' places payment in the future instead of before arrival.\n\nC. Correct: Past perfect indicates payment completed before the past arrival.\n\nD. Incorrect: Simple present 'pay' does not show the earlier completed past action.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -274,12 +274,12 @@
       ],
       "answer": 3,
       "optionRationales": [
-        "Incorrect: 'End the meeting' does not satisfy the stated grammar or meaning. The idiom means helping people feel more comfortable initially.",
-        "Incorrect: 'Cause a dispute' does not satisfy the stated grammar or meaning. The idiom means helping people feel more comfortable initially.",
-        "Incorrect: 'Ignore all participants' does not satisfy the stated grammar or meaning. The idiom means helping people feel more comfortable initially.",
+        "Incorrect: Ending a meeting is not an idiom for easing social tension.",
+        "Incorrect: Causing a dispute is the opposite of social ease.",
+        "Incorrect: Ignoring participants does not mean breaking the ice.",
         "Correct: The idiom means helping people feel more comfortable initially."
       ],
-      "rationale": "The idiom means helping people feel more comfortable initially.\n\nA. Incorrect: 'End the meeting' does not satisfy the stated grammar or meaning. The idiom means helping people feel more comfortable initially.\n\nB. Incorrect: 'Cause a dispute' does not satisfy the stated grammar or meaning. The idiom means helping people feel more comfortable initially.\n\nC. Incorrect: 'Ignore all participants' does not satisfy the stated grammar or meaning. The idiom means helping people feel more comfortable initially.\n\nD. Correct: The idiom means helping people feel more comfortable initially.",
+      "rationale": "The idiom means helping people feel more comfortable initially.\n\nA. Incorrect: Ending a meeting is not an idiom for easing social tension.\n\nB. Incorrect: Causing a dispute is the opposite of social ease.\n\nC. Incorrect: Ignoring participants does not mean breaking the ice.\n\nD. Correct: The idiom means helping people feel more comfortable initially.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -307,11 +307,11 @@
       "answer": 0,
       "optionRationales": [
         "Correct: 'Any other' properly excludes the compared member of the same group.",
-        "Incorrect: 'This machine is faster than any machine in the lab.' does not satisfy the stated grammar or meaning. 'Any other' properly excludes the compared member of the same group.",
-        "Incorrect: 'This machine is most faster than other machines.' does not satisfy the stated grammar or meaning. 'Any other' properly excludes the compared member of the same group.",
-        "Incorrect: 'This machine is fastly than any other machine.' does not satisfy the stated grammar or meaning. 'Any other' properly excludes the compared member of the same group."
+        "Incorrect: 'Any machine' can include the same machine being compared, yielding a self-comparison.",
+        "Incorrect: 'Most faster' incorrectly combines superlative and comparative forms.",
+        "Incorrect: 'Fastly' is not the correct comparative adjective/adverb form."
       ],
-      "rationale": "'Any other' properly excludes the compared member of the same group.\n\nA. Correct: 'Any other' properly excludes the compared member of the same group.\n\nB. Incorrect: 'This machine is faster than any machine in the lab.' does not satisfy the stated grammar or meaning. 'Any other' properly excludes the compared member of the same group.\n\nC. Incorrect: 'This machine is most faster than other machines.' does not satisfy the stated grammar or meaning. 'Any other' properly excludes the compared member of the same group.\n\nD. Incorrect: 'This machine is fastly than any other machine.' does not satisfy the stated grammar or meaning. 'Any other' properly excludes the compared member of the same group.",
+      "rationale": "'Any other' properly excludes the compared member of the same group.\n\nA. Correct: 'Any other' properly excludes the compared member of the same group.\n\nB. Incorrect: 'Any machine' can include the same machine being compared, yielding a self-comparison.\n\nC. Incorrect: 'Most faster' incorrectly combines superlative and comparative forms.\n\nD. Incorrect: 'Fastly' is not the correct comparative adjective/adverb form.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -338,12 +338,12 @@
       ],
       "answer": 1,
       "optionRationales": [
-        "Incorrect: 'will avoid' does not satisfy the stated grammar or meaning. The third conditional expresses an unreal past outcome using would have + participle.",
+        "Incorrect: 'Will avoid' describes future action, not an unreal completed past possibility.",
         "Correct: The third conditional expresses an unreal past outcome using would have + participle.",
-        "Incorrect: 'avoids' does not satisfy the stated grammar or meaning. The third conditional expresses an unreal past outcome using would have + participle.",
-        "Incorrect: 'would avoid' does not satisfy the stated grammar or meaning. The third conditional expresses an unreal past outcome using would have + participle."
+        "Incorrect: 'Avoids' is simple present, not the third conditional result.",
+        "Incorrect: 'Would avoid' is used with hypothetical present contexts, not the completed past condition."
       ],
-      "rationale": "The third conditional expresses an unreal past outcome using would have + participle.\n\nA. Incorrect: 'will avoid' does not satisfy the stated grammar or meaning. The third conditional expresses an unreal past outcome using would have + participle.\n\nB. Correct: The third conditional expresses an unreal past outcome using would have + participle.\n\nC. Incorrect: 'avoids' does not satisfy the stated grammar or meaning. The third conditional expresses an unreal past outcome using would have + participle.\n\nD. Incorrect: 'would avoid' does not satisfy the stated grammar or meaning. The third conditional expresses an unreal past outcome using would have + participle.",
+      "rationale": "The third conditional expresses an unreal past outcome using would have + participle.\n\nA. Incorrect: 'Will avoid' describes future action, not an unreal completed past possibility.\n\nB. Correct: The third conditional expresses an unreal past outcome using would have + participle.\n\nC. Incorrect: 'Avoids' is simple present, not the third conditional result.\n\nD. Incorrect: 'Would avoid' is used with hypothetical present contexts, not the completed past condition.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -370,12 +370,12 @@
       ],
       "answer": 2,
       "optionRationales": [
-        "Incorrect: 'ornithologist' does not satisfy the stated grammar or meaning. An epigraphist studies written inscriptions; other professions study birds, maps or Earth.",
-        "Incorrect: 'cartographer' does not satisfy the stated grammar or meaning. An epigraphist studies written inscriptions; other professions study birds, maps or Earth.",
+        "Incorrect: Ornithologists study birds, not ancient inscriptions.",
+        "Incorrect: Cartographers create maps.",
         "Correct: An epigraphist studies written inscriptions; other professions study birds, maps or Earth.",
-        "Incorrect: 'geologist' does not satisfy the stated grammar or meaning. An epigraphist studies written inscriptions; other professions study birds, maps or Earth."
+        "Incorrect: Geologists study Earth materials and processes."
       ],
-      "rationale": "An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nA. Incorrect: 'ornithologist' does not satisfy the stated grammar or meaning. An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nB. Incorrect: 'cartographer' does not satisfy the stated grammar or meaning. An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nC. Correct: An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nD. Incorrect: 'geologist' does not satisfy the stated grammar or meaning. An epigraphist studies written inscriptions; other professions study birds, maps or Earth.",
+      "rationale": "An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nA. Incorrect: Ornithologists study birds, not ancient inscriptions.\n\nB. Incorrect: Cartographers create maps.\n\nC. Correct: An epigraphist studies written inscriptions; other professions study birds, maps or Earth.\n\nD. Incorrect: Geologists study Earth materials and processes.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -402,12 +402,12 @@
       ],
       "answer": 3,
       "optionRationales": [
-        "Incorrect: 'P-R-S-Q' does not satisfy the stated grammar or meaning. The item must be prepared, boxed, sealed and then addressed.",
-        "Incorrect: 'S-P-R-Q' does not satisfy the stated grammar or meaning. The item must be prepared, boxed, sealed and then addressed.",
-        "Incorrect: 'Q-P-R-S' does not satisfy the stated grammar or meaning. The item must be prepared, boxed, sealed and then addressed.",
+        "Incorrect: P-R-S-Q seals the parcel before placing and preparing the item.",
+        "Incorrect: S-P-R-Q seals the parcel before putting the item inside.",
+        "Incorrect: Q-P-R-S seals the parcel before inserting the item.",
         "Correct: The item must be prepared, boxed, sealed and then addressed."
       ],
-      "rationale": "The item must be prepared, boxed, sealed and then addressed.\n\nA. Incorrect: 'P-R-S-Q' does not satisfy the stated grammar or meaning. The item must be prepared, boxed, sealed and then addressed.\n\nB. Incorrect: 'S-P-R-Q' does not satisfy the stated grammar or meaning. The item must be prepared, boxed, sealed and then addressed.\n\nC. Incorrect: 'Q-P-R-S' does not satisfy the stated grammar or meaning. The item must be prepared, boxed, sealed and then addressed.\n\nD. Correct: The item must be prepared, boxed, sealed and then addressed.",
+      "rationale": "The item must be prepared, boxed, sealed and then addressed.\n\nA. Incorrect: P-R-S-Q seals the parcel before placing and preparing the item.\n\nB. Incorrect: S-P-R-Q seals the parcel before putting the item inside.\n\nC. Incorrect: Q-P-R-S seals the parcel before inserting the item.\n\nD. Correct: The item must be prepared, boxed, sealed and then addressed.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -435,11 +435,11 @@
       "answer": 0,
       "optionRationales": [
         "Correct: 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.",
-        "Incorrect: 'Neither the manager or the clerks were present.' does not satisfy the stated grammar or meaning. 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.",
-        "Incorrect: 'Neither the manager nor the clerks was present.' does not satisfy the stated grammar or meaning. 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.",
-        "Incorrect: 'Neither the manager and the clerks were present.' does not satisfy the stated grammar or meaning. 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'."
+        "Incorrect: 'Neither ... or' is not the standard correlative pair.",
+        "Incorrect: 'Was' does not agree with the nearer plural noun clerks.",
+        "Incorrect: 'Neither ... and' is not the correct correlative construction."
       ],
-      "rationale": "'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nA. Correct: 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nB. Incorrect: 'Neither the manager or the clerks were present.' does not satisfy the stated grammar or meaning. 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nC. Incorrect: 'Neither the manager nor the clerks was present.' does not satisfy the stated grammar or meaning. 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nD. Incorrect: 'Neither the manager and the clerks were present.' does not satisfy the stated grammar or meaning. 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.",
+      "rationale": "'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nA. Correct: 'Neither...nor' is paired correctly, and plural nearby subject 'clerks' takes 'were'.\n\nB. Incorrect: 'Neither ... or' is not the standard correlative pair.\n\nC. Incorrect: 'Was' does not agree with the nearer plural noun clerks.\n\nD. Incorrect: 'Neither ... and' is not the correct correlative construction.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -466,12 +466,12 @@
       ],
       "answer": 1,
       "optionRationales": [
-        "Incorrect: 'concealed' does not satisfy the stated grammar or meaning. Stored receipts allow checking or verifying the recorded expenses.",
+        "Incorrect: Concealed would mean hidden rather than checked against evidence.",
         "Correct: Stored receipts allow checking or verifying the recorded expenses.",
-        "Incorrect: 'ignored' does not satisfy the stated grammar or meaning. Stored receipts allow checking or verifying the recorded expenses.",
-        "Incorrect: 'invented' does not satisfy the stated grammar or meaning. Stored receipts allow checking or verifying the recorded expenses."
+        "Incorrect: Ignored contradicts the purpose of preserving audit receipts.",
+        "Incorrect: Invented would mean fabricated expenses, unrelated to verification."
       ],
-      "rationale": "Stored receipts allow checking or verifying the recorded expenses.\n\nA. Incorrect: 'concealed' does not satisfy the stated grammar or meaning. Stored receipts allow checking or verifying the recorded expenses.\n\nB. Correct: Stored receipts allow checking or verifying the recorded expenses.\n\nC. Incorrect: 'ignored' does not satisfy the stated grammar or meaning. Stored receipts allow checking or verifying the recorded expenses.\n\nD. Incorrect: 'invented' does not satisfy the stated grammar or meaning. Stored receipts allow checking or verifying the recorded expenses.",
+      "rationale": "Stored receipts allow checking or verifying the recorded expenses.\n\nA. Incorrect: Concealed would mean hidden rather than checked against evidence.\n\nB. Correct: Stored receipts allow checking or verifying the recorded expenses.\n\nC. Incorrect: Ignored contradicts the purpose of preserving audit receipts.\n\nD. Incorrect: Invented would mean fabricated expenses, unrelated to verification.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -498,12 +498,12 @@
       ],
       "answer": 2,
       "optionRationales": [
-        "Incorrect: 'The guide said us stay together.' does not satisfy the stated grammar or meaning. A polite imperative is reported with requested + object + to-infinitive.",
-        "Incorrect: 'The guide requested us stay together.' does not satisfy the stated grammar or meaning. A polite imperative is reported with requested + object + to-infinitive.",
+        "Incorrect: 'Said us stay' is incorrect reporting syntax.",
+        "Incorrect: 'Requested us stay' omits the needed 'to' before the infinitive.",
         "Correct: A polite imperative is reported with requested + object + to-infinitive.",
-        "Incorrect: 'The guide said us to staying together.' does not satisfy the stated grammar or meaning. A polite imperative is reported with requested + object + to-infinitive."
+        "Incorrect: 'Said us to staying' combines an invalid verb construction and participle."
       ],
-      "rationale": "A polite imperative is reported with requested + object + to-infinitive.\n\nA. Incorrect: 'The guide said us stay together.' does not satisfy the stated grammar or meaning. A polite imperative is reported with requested + object + to-infinitive.\n\nB. Incorrect: 'The guide requested us stay together.' does not satisfy the stated grammar or meaning. A polite imperative is reported with requested + object + to-infinitive.\n\nC. Correct: A polite imperative is reported with requested + object + to-infinitive.\n\nD. Incorrect: 'The guide said us to staying together.' does not satisfy the stated grammar or meaning. A polite imperative is reported with requested + object + to-infinitive.",
+      "rationale": "A polite imperative is reported with requested + object + to-infinitive.\n\nA. Incorrect: 'Said us stay' is incorrect reporting syntax.\n\nB. Incorrect: 'Requested us stay' omits the needed 'to' before the infinitive.\n\nC. Correct: A polite imperative is reported with requested + object + to-infinitive.\n\nD. Incorrect: 'Said us to staying' combines an invalid verb construction and participle.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -530,12 +530,12 @@
       ],
       "answer": 3,
       "optionRationales": [
-        "Incorrect: 'The class teaches planning, to draft and editing.' does not satisfy the stated grammar or meaning. A list of three activities should use parallel gerunds.",
-        "Incorrect: 'The class teaches to plan, drafting and edit.' does not satisfy the stated grammar or meaning. A list of three activities should use parallel gerunds.",
-        "Incorrect: 'The class teaches planning, drafting and to edit.' does not satisfy the stated grammar or meaning. A list of three activities should use parallel gerunds.",
+        "Incorrect: 'To draft' is an infinitive amid gerunds.",
+        "Incorrect: 'To plan' and 'edit' do not parallel the gerund drafting.",
+        "Incorrect: 'To edit' breaks the list of parallel -ing forms.",
         "Correct: A list of three activities should use parallel gerunds."
       ],
-      "rationale": "A list of three activities should use parallel gerunds.\n\nA. Incorrect: 'The class teaches planning, to draft and editing.' does not satisfy the stated grammar or meaning. A list of three activities should use parallel gerunds.\n\nB. Incorrect: 'The class teaches to plan, drafting and edit.' does not satisfy the stated grammar or meaning. A list of three activities should use parallel gerunds.\n\nC. Incorrect: 'The class teaches planning, drafting and to edit.' does not satisfy the stated grammar or meaning. A list of three activities should use parallel gerunds.\n\nD. Correct: A list of three activities should use parallel gerunds.",
+      "rationale": "A list of three activities should use parallel gerunds.\n\nA. Incorrect: 'To draft' is an infinitive amid gerunds.\n\nB. Incorrect: 'To plan' and 'edit' do not parallel the gerund drafting.\n\nC. Incorrect: 'To edit' breaks the list of parallel -ing forms.\n\nD. Correct: A list of three activities should use parallel gerunds.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -563,11 +563,11 @@
       "answer": 0,
       "optionRationales": [
         "Correct: Concise writing conveys meaning in relatively few words.",
-        "Incorrect: 'Inaccurate' does not satisfy the stated grammar or meaning. Concise writing conveys meaning in relatively few words.",
-        "Incorrect: 'Unnecessarily long' does not satisfy the stated grammar or meaning. Concise writing conveys meaning in relatively few words.",
-        "Incorrect: 'Ambiguous' does not satisfy the stated grammar or meaning. Concise writing conveys meaning in relatively few words."
+        "Incorrect: Inaccurate means factually wrong, not concise.",
+        "Incorrect: Unnecessarily long is the opposite of concise.",
+        "Incorrect: Ambiguous means unclear or open to interpretation."
       ],
-      "rationale": "Concise writing conveys meaning in relatively few words.\n\nA. Correct: Concise writing conveys meaning in relatively few words.\n\nB. Incorrect: 'Inaccurate' does not satisfy the stated grammar or meaning. Concise writing conveys meaning in relatively few words.\n\nC. Incorrect: 'Unnecessarily long' does not satisfy the stated grammar or meaning. Concise writing conveys meaning in relatively few words.\n\nD. Incorrect: 'Ambiguous' does not satisfy the stated grammar or meaning. Concise writing conveys meaning in relatively few words.",
+      "rationale": "Concise writing conveys meaning in relatively few words.\n\nA. Correct: Concise writing conveys meaning in relatively few words.\n\nB. Incorrect: Inaccurate means factually wrong, not concise.\n\nC. Incorrect: Unnecessarily long is the opposite of concise.\n\nD. Incorrect: Ambiguous means unclear or open to interpretation.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -594,12 +594,12 @@
       ],
       "answer": 1,
       "optionRationales": [
-        "Incorrect: 'Each of the students have arrived.' does not satisfy the stated grammar or meaning. Each is singular and takes 'has' in present perfect.",
+        "Incorrect: 'Have' incorrectly agrees with students rather than singular each.",
         "Correct: Each is singular and takes 'has' in present perfect.",
-        "Incorrect: 'Each of the students are arrived.' does not satisfy the stated grammar or meaning. Each is singular and takes 'has' in present perfect.",
-        "Incorrect: 'Each of the students were arrived.' does not satisfy the stated grammar or meaning. Each is singular and takes 'has' in present perfect."
+        "Incorrect: 'Are arrived' is not the standard present-perfect form.",
+        "Incorrect: 'Were arrived' does not express the required singular subject plus present perfect."
       ],
-      "rationale": "Each is singular and takes 'has' in present perfect.\n\nA. Incorrect: 'Each of the students have arrived.' does not satisfy the stated grammar or meaning. Each is singular and takes 'has' in present perfect.\n\nB. Correct: Each is singular and takes 'has' in present perfect.\n\nC. Incorrect: 'Each of the students are arrived.' does not satisfy the stated grammar or meaning. Each is singular and takes 'has' in present perfect.\n\nD. Incorrect: 'Each of the students were arrived.' does not satisfy the stated grammar or meaning. Each is singular and takes 'has' in present perfect.",
+      "rationale": "Each is singular and takes 'has' in present perfect.\n\nA. Incorrect: 'Have' incorrectly agrees with students rather than singular each.\n\nB. Correct: Each is singular and takes 'has' in present perfect.\n\nC. Incorrect: 'Are arrived' is not the standard present-perfect form.\n\nD. Incorrect: 'Were arrived' does not express the required singular subject plus present perfect.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -626,12 +626,12 @@
       ],
       "answer": 2,
       "optionRationales": [
-        "Incorrect: 'because' does not satisfy the stated grammar or meaning. 'Nevertheless' introduces the contrast between difficulty and success.",
-        "Incorrect: 'similarly' does not satisfy the stated grammar or meaning. 'Nevertheless' introduces the contrast between difficulty and success.",
+        "Incorrect: 'Because' introduces cause and lacks the intended contrast after the semicolon.",
+        "Incorrect: 'Similarly' signals likeness, not contrast between difficulty and outcome.",
         "Correct: 'Nevertheless' introduces the contrast between difficulty and success.",
-        "Incorrect: 'for instance' does not satisfy the stated grammar or meaning. 'Nevertheless' introduces the contrast between difficulty and success."
+        "Incorrect: 'For instance' introduces an example rather than contrast."
       ],
-      "rationale": "'Nevertheless' introduces the contrast between difficulty and success.\n\nA. Incorrect: 'because' does not satisfy the stated grammar or meaning. 'Nevertheless' introduces the contrast between difficulty and success.\n\nB. Incorrect: 'similarly' does not satisfy the stated grammar or meaning. 'Nevertheless' introduces the contrast between difficulty and success.\n\nC. Correct: 'Nevertheless' introduces the contrast between difficulty and success.\n\nD. Incorrect: 'for instance' does not satisfy the stated grammar or meaning. 'Nevertheless' introduces the contrast between difficulty and success.",
+      "rationale": "'Nevertheless' introduces the contrast between difficulty and success.\n\nA. Incorrect: 'Because' introduces cause and lacks the intended contrast after the semicolon.\n\nB. Incorrect: 'Similarly' signals likeness, not contrast between difficulty and outcome.\n\nC. Correct: 'Nevertheless' introduces the contrast between difficulty and success.\n\nD. Incorrect: 'For instance' introduces an example rather than contrast.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -658,12 +658,12 @@
       ],
       "answer": 3,
       "optionRationales": [
-        "Incorrect: 'Tuesday' does not satisfy the stated grammar or meaning. The notice explicitly identifies Monday as its closure day.",
-        "Incorrect: 'Wednesday' does not satisfy the stated grammar or meaning. The notice explicitly identifies Monday as its closure day.",
-        "Incorrect: 'Thursday' does not satisfy the stated grammar or meaning. The notice explicitly identifies Monday as its closure day.",
+        "Incorrect: Tuesday is specifically included among the other weekdays on which the garden opens.",
+        "Incorrect: Wednesday is not the named closure day.",
+        "Incorrect: Thursday is another weekday on which the garden opens.",
         "Correct: The notice explicitly identifies Monday as its closure day."
       ],
-      "rationale": "The notice explicitly identifies Monday as its closure day.\n\nA. Incorrect: 'Tuesday' does not satisfy the stated grammar or meaning. The notice explicitly identifies Monday as its closure day.\n\nB. Incorrect: 'Wednesday' does not satisfy the stated grammar or meaning. The notice explicitly identifies Monday as its closure day.\n\nC. Incorrect: 'Thursday' does not satisfy the stated grammar or meaning. The notice explicitly identifies Monday as its closure day.\n\nD. Correct: The notice explicitly identifies Monday as its closure day.",
+      "rationale": "The notice explicitly identifies Monday as its closure day.\n\nA. Incorrect: Tuesday is specifically included among the other weekdays on which the garden opens.\n\nB. Incorrect: Wednesday is not the named closure day.\n\nC. Incorrect: Thursday is another weekday on which the garden opens.\n\nD. Correct: The notice explicitly identifies Monday as its closure day.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -691,11 +691,11 @@
       "answer": 0,
       "optionRationales": [
         "Correct: Fewer is the comparative quantifier for countable passengers.",
-        "Incorrect: 'Less passengers boarded today than yesterday.' does not satisfy the stated grammar or meaning. Fewer is the comparative quantifier for countable passengers.",
-        "Incorrect: 'Little passengers boarded today than yesterday.' does not satisfy the stated grammar or meaning. Fewer is the comparative quantifier for countable passengers.",
-        "Incorrect: 'Fewest passengers boarded today than yesterday.' does not satisfy the stated grammar or meaning. Fewer is the comparative quantifier for countable passengers."
+        "Incorrect: Less is ordinarily used for uncountable amounts rather than countable passengers.",
+        "Incorrect: Little is not the comparative determiner for a countable plural noun.",
+        "Incorrect: Fewest is a superlative and does not fit the two-day comparison marked by 'than'."
       ],
-      "rationale": "Fewer is the comparative quantifier for countable passengers.\n\nA. Correct: Fewer is the comparative quantifier for countable passengers.\n\nB. Incorrect: 'Less passengers boarded today than yesterday.' does not satisfy the stated grammar or meaning. Fewer is the comparative quantifier for countable passengers.\n\nC. Incorrect: 'Little passengers boarded today than yesterday.' does not satisfy the stated grammar or meaning. Fewer is the comparative quantifier for countable passengers.\n\nD. Incorrect: 'Fewest passengers boarded today than yesterday.' does not satisfy the stated grammar or meaning. Fewer is the comparative quantifier for countable passengers.",
+      "rationale": "Fewer is the comparative quantifier for countable passengers.\n\nA. Correct: Fewer is the comparative quantifier for countable passengers.\n\nB. Incorrect: Less is ordinarily used for uncountable amounts rather than countable passengers.\n\nC. Incorrect: Little is not the comparative determiner for a countable plural noun.\n\nD. Incorrect: Fewest is a superlative and does not fit the two-day comparison marked by 'than'.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -722,12 +722,12 @@
       ],
       "answer": 1,
       "optionRationales": [
-        "Incorrect: 'Everybody except Ira had the key.' does not satisfy the stated grammar or meaning. Only Ira means Ira possessed the key and nobody else did.",
+        "Incorrect: Everyone except Ira having the key contradicts 'only Ira'.",
         "Correct: Only Ira means Ira possessed the key and nobody else did.",
-        "Incorrect: 'At least two people had the key.' does not satisfy the stated grammar or meaning. Only Ira means Ira possessed the key and nobody else did.",
-        "Incorrect: 'Ira did not have the key.' does not satisfy the stated grammar or meaning. Only Ira means Ira possessed the key and nobody else did."
+        "Incorrect: Two key-holders contradict 'only Ira'.",
+        "Incorrect: This explicitly denies Ira's possession, opposite to the original."
       ],
-      "rationale": "Only Ira means Ira possessed the key and nobody else did.\n\nA. Incorrect: 'Everybody except Ira had the key.' does not satisfy the stated grammar or meaning. Only Ira means Ira possessed the key and nobody else did.\n\nB. Correct: Only Ira means Ira possessed the key and nobody else did.\n\nC. Incorrect: 'At least two people had the key.' does not satisfy the stated grammar or meaning. Only Ira means Ira possessed the key and nobody else did.\n\nD. Incorrect: 'Ira did not have the key.' does not satisfy the stated grammar or meaning. Only Ira means Ira possessed the key and nobody else did.",
+      "rationale": "Only Ira means Ira possessed the key and nobody else did.\n\nA. Incorrect: Everyone except Ira having the key contradicts 'only Ira'.\n\nB. Correct: Only Ira means Ira possessed the key and nobody else did.\n\nC. Incorrect: Two key-holders contradict 'only Ira'.\n\nD. Incorrect: This explicitly denies Ira's possession, opposite to the original.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -754,12 +754,12 @@
       ],
       "answer": 2,
       "optionRationales": [
-        "Incorrect: 'must receive' does not satisfy the stated grammar or meaning. Must have + past participle expresses an inference about a completed past act.",
-        "Incorrect: 'will have receiving' does not satisfy the stated grammar or meaning. Must have + past participle expresses an inference about a completed past act.",
+        "Incorrect: 'Must receive' conveys an obligation, not a deduction about a past act.",
+        "Incorrect: 'Will have receiving' is not a grammatical modal-perfect construction.",
         "Correct: Must have + past participle expresses an inference about a completed past act.",
-        "Incorrect: 'can receives' does not satisfy the stated grammar or meaning. Must have + past participle expresses an inference about a completed past act."
+        "Incorrect: 'Can receives' incorrectly adds -s after the modal can."
       ],
-      "rationale": "Must have + past participle expresses an inference about a completed past act.\n\nA. Incorrect: 'must receive' does not satisfy the stated grammar or meaning. Must have + past participle expresses an inference about a completed past act.\n\nB. Incorrect: 'will have receiving' does not satisfy the stated grammar or meaning. Must have + past participle expresses an inference about a completed past act.\n\nC. Correct: Must have + past participle expresses an inference about a completed past act.\n\nD. Incorrect: 'can receives' does not satisfy the stated grammar or meaning. Must have + past participle expresses an inference about a completed past act.",
+      "rationale": "Must have + past participle expresses an inference about a completed past act.\n\nA. Incorrect: 'Must receive' conveys an obligation, not a deduction about a past act.\n\nB. Incorrect: 'Will have receiving' is not a grammatical modal-perfect construction.\n\nC. Correct: Must have + past participle expresses an inference about a completed past act.\n\nD. Incorrect: 'Can receives' incorrectly adds -s after the modal can.",
       "reviewed": false,
       "source": {
         "kind": "original",
@@ -786,12 +786,12 @@
       ],
       "answer": 3,
       "optionRationales": [
-        "Incorrect: 'Rarely they have witnessed such progress.' does not satisfy the stated grammar or meaning. Fronted 'rarely' requires auxiliary–subject inversion; they takes have.",
-        "Incorrect: 'Rarely has they witnessed such progress.' does not satisfy the stated grammar or meaning. Fronted 'rarely' requires auxiliary–subject inversion; they takes have.",
-        "Incorrect: 'Rarely they witnessed have such progress.' does not satisfy the stated grammar or meaning. Fronted 'rarely' requires auxiliary–subject inversion; they takes have.",
+        "Incorrect: Without inversion, fronted 'rarely they have' is ungrammatical in this structure.",
+        "Incorrect: 'Has' disagrees with subject they.",
+        "Incorrect: 'They witnessed have' places the auxiliary in the wrong position.",
         "Correct: Fronted 'rarely' requires auxiliary–subject inversion; they takes have."
       ],
-      "rationale": "Fronted 'rarely' requires auxiliary–subject inversion; they takes have.\n\nA. Incorrect: 'Rarely they have witnessed such progress.' does not satisfy the stated grammar or meaning. Fronted 'rarely' requires auxiliary–subject inversion; they takes have.\n\nB. Incorrect: 'Rarely has they witnessed such progress.' does not satisfy the stated grammar or meaning. Fronted 'rarely' requires auxiliary–subject inversion; they takes have.\n\nC. Incorrect: 'Rarely they witnessed have such progress.' does not satisfy the stated grammar or meaning. Fronted 'rarely' requires auxiliary–subject inversion; they takes have.\n\nD. Correct: Fronted 'rarely' requires auxiliary–subject inversion; they takes have.",
+      "rationale": "Fronted 'rarely' requires auxiliary–subject inversion; they takes have.\n\nA. Incorrect: Without inversion, fronted 'rarely they have' is ungrammatical in this structure.\n\nB. Incorrect: 'Has' disagrees with subject they.\n\nC. Incorrect: 'They witnessed have' places the auxiliary in the wrong position.\n\nD. Correct: Fronted 'rarely' requires auxiliary–subject inversion; they takes have.",
       "reviewed": false,
       "source": {
         "kind": "original",
