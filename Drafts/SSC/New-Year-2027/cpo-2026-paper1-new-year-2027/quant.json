@@ -35,23 +35,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q02",
     "chapterId": "quant-arithmetic",
     "topicId": "percentages",
-    "objective": "Calculate percentage net change in rectangular area after independent side changes",
-    "difficulty": "medium",
-    "text": "A plot's length increases by 15% while breadth decreases by 20%. By what percent does its area decrease?",
+    "objective": "Compute square plot perimeter",
+    "difficulty": "easy",
+    "text": "A square plot has side 14 m. What is its perimeter in metres?",
     "options": [
-      "5",
-      "10",
-      "8",
-      "12"
+      "28",
+      "196",
+      "56",
+      "42"
     ],
     "answer": 2,
     "optionRationales": [
-      "5 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.",
-      "10 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.",
-      "Area factor=1.15×.8=.92; decrease=8%.",
-      "12 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%."
+      "28 is inconsistent with the calculation or rule: A square has four equal sides: 4×14=56 m.",
+      "196 is inconsistent with the calculation or rule: A square has four equal sides: 4×14=56 m.",
+      "A square has four equal sides: 4×14=56 m.",
+      "42 is inconsistent with the calculation or rule: A square has four equal sides: 4×14=56 m."
     ],
-    "rationale": "A. Incorrect. 5 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.\n\nB. Incorrect. 10 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.\n\nC. Correct. Area factor=1.15×.8=.92; decrease=8%.\n\nD. Incorrect. 12 does not match the derived 8. Area factor=1.15×.8=.92; decrease=8%.",
+    "rationale": "A. Incorrect. 28 is inconsistent with the calculation or rule: A square has four equal sides: 4×14=56 m.\n\nB. Incorrect. 196 is inconsistent with the calculation or rule: A square has four equal sides: 4×14=56 m.\n\nC. Correct. A square has four equal sides: 4×14=56 m.\n\nD. Incorrect. 42 is inconsistent with the calculation or rule: A square has four equal sides: 4×14=56 m.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -67,23 +67,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q03",
     "chapterId": "quant-arithmetic",
     "topicId": "profit-loss",
-    "objective": "Recover marked price from required profit after discount",
-    "difficulty": "medium",
-    "text": "A merchant buys a thermometer for ₹440 and wants 20% profit after allowing 12% discount. Marked price?",
+    "objective": "Calculate single percentage profit from cost",
+    "difficulty": "easy",
+    "text": "A shopkeeper sells an object costing ₹450 at a 12% profit. What is the profit in rupees?",
     "options": [
-      "528",
-      "560",
-      "625",
-      "600"
+      "450",
+      "504",
+      "48",
+      "54"
     ],
     "answer": 3,
     "optionRationales": [
-      "528 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.",
-      "560 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.",
-      "625 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.",
-      "Required sale=440×1.2=528; marked=528/.88=600."
+      "450 is inconsistent with the calculation or rule: Profit = 450×12/100 = ₹54.",
+      "504 is inconsistent with the calculation or rule: Profit = 450×12/100 = ₹54.",
+      "48 is inconsistent with the calculation or rule: Profit = 450×12/100 = ₹54.",
+      "Profit = 450×12/100 = ₹54."
     ],
-    "rationale": "A. Incorrect. 528 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.\n\nB. Incorrect. 560 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.\n\nC. Incorrect. 625 does not match the derived 600. Required sale=440×1.2=528; marked=528/.88=600.\n\nD. Correct. Required sale=440×1.2=528; marked=528/.88=600.",
+    "rationale": "A. Incorrect. 450 is inconsistent with the calculation or rule: Profit = 450×12/100 = ₹54.\n\nB. Incorrect. 504 is inconsistent with the calculation or rule: Profit = 450×12/100 = ₹54.\n\nC. Incorrect. 48 is inconsistent with the calculation or rule: Profit = 450×12/100 = ₹54.\n\nD. Correct. Profit = 450×12/100 = ₹54.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -131,23 +131,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q05",
     "chapterId": "quant-arithmetic",
     "topicId": "time-distance",
-    "objective": "Compute round-trip average speed over two unequal distance legs",
-    "difficulty": "medium",
-    "text": "A rider goes 54 km at 36 km/h, then 30 km at 20 km/h. Average speed for both legs?",
+    "objective": "Find speed directly from distance and elapsed time",
+    "difficulty": "easy",
+    "text": "A cyclist travels 42 km in 3 hours at constant speed. Speed in km/h?",
     "options": [
-      "26",
-      "28",
-      "30",
-      "32"
+      "13",
+      "14",
+      "126",
+      "12"
     ],
     "answer": 1,
     "optionRationales": [
-      "26 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
-      "Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
-      "30 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
-      "32 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28."
+      "13 is inconsistent with the calculation or rule: Speed = distance/time = 42/3 = 14 km/h.",
+      "Speed = distance/time = 42/3 = 14 km/h.",
+      "126 is inconsistent with the calculation or rule: Speed = distance/time = 42/3 = 14 km/h.",
+      "12 is inconsistent with the calculation or rule: Speed = distance/time = 42/3 = 14 km/h."
     ],
-    "rationale": "A. Incorrect. 26 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nB. Correct. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nC. Incorrect. 30 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.\n\nD. Incorrect. 32 does not match the derived 28. Each leg takes 1.5 h; total distance 84 km over 3 h=28.",
+    "rationale": "A. Incorrect. 13 is inconsistent with the calculation or rule: Speed = distance/time = 42/3 = 14 km/h.\n\nB. Correct. Speed = distance/time = 42/3 = 14 km/h.\n\nC. Incorrect. 126 is inconsistent with the calculation or rule: Speed = distance/time = 42/3 = 14 km/h.\n\nD. Incorrect. 12 is inconsistent with the calculation or rule: Speed = distance/time = 42/3 = 14 km/h.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -163,23 +163,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q06",
     "chapterId": "quant-arithmetic",
     "topicId": "simple-interest",
-    "objective": "Solve unknown interest rate using difference between two accounts",
-    "difficulty": "medium",
-    "text": "Two equal deposits of ₹7,500 earn simple interest at annual rates differing by 2.4 percentage points. Difference in interest after 30 months?",
+    "objective": "Calculate one-year simple interest",
+    "difficulty": "easy",
+    "text": "A deposit of ₹2,500 earns simple interest at 6% for one year. Interest in rupees?",
     "options": [
-      "300",
-      "360",
-      "450",
-      "540"
+      "125",
+      "250",
+      "150",
+      "160"
     ],
     "answer": 2,
     "optionRationales": [
-      "300 does not match the derived 450. Difference=7500×.024×2.5=450.",
-      "360 does not match the derived 450. Difference=7500×.024×2.5=450.",
-      "Difference=7500×.024×2.5=450.",
-      "540 does not match the derived 450. Difference=7500×.024×2.5=450."
+      "125 is inconsistent with the calculation or rule: Interest = 2500×6/100 = ₹150.",
+      "250 is inconsistent with the calculation or rule: Interest = 2500×6/100 = ₹150.",
+      "Interest = 2500×6/100 = ₹150.",
+      "160 is inconsistent with the calculation or rule: Interest = 2500×6/100 = ₹150."
     ],
-    "rationale": "A. Incorrect. 300 does not match the derived 450. Difference=7500×.024×2.5=450.\n\nB. Incorrect. 360 does not match the derived 450. Difference=7500×.024×2.5=450.\n\nC. Correct. Difference=7500×.024×2.5=450.\n\nD. Incorrect. 540 does not match the derived 450. Difference=7500×.024×2.5=450.",
+    "rationale": "A. Incorrect. 125 is inconsistent with the calculation or rule: Interest = 2500×6/100 = ₹150.\n\nB. Incorrect. 250 is inconsistent with the calculation or rule: Interest = 2500×6/100 = ₹150.\n\nC. Correct. Interest = 2500×6/100 = ₹150.\n\nD. Incorrect. 160 is inconsistent with the calculation or rule: Interest = 2500×6/100 = ₹150.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -259,23 +259,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q09",
     "chapterId": "quant-arithmetic",
     "topicId": "compound-interest",
-    "objective": "Calculate compound amount on a principal with changing annual rates",
-    "difficulty": "medium",
-    "text": "₹8,000 earns 5% in year one and 10% in year two, compounded annually. Final amount?",
+    "objective": "Compute total after single increase",
+    "difficulty": "easy",
+    "text": "A sum of ₹7,200 increases by 15%. What is the increased amount?",
     "options": [
-      "9200",
-      "9240",
-      "9280",
-      "9600"
+      "1080",
+      "8280",
+      "8120",
+      "7200"
     ],
     "answer": 1,
     "optionRationales": [
-      "9200 does not match the derived 9240. 8000×1.05×1.10=9240.",
-      "8000×1.05×1.10=9240.",
-      "9280 does not match the derived 9240. 8000×1.05×1.10=9240.",
-      "9600 does not match the derived 9240. 8000×1.05×1.10=9240."
+      "1080 is inconsistent with the calculation or rule: Increase =7200×0.15=1080, hence total 8280.",
+      "Increase =7200×0.15=1080, hence total 8280.",
+      "8120 is inconsistent with the calculation or rule: Increase =7200×0.15=1080, hence total 8280.",
+      "7200 is inconsistent with the calculation or rule: Increase =7200×0.15=1080, hence total 8280."
     ],
-    "rationale": "A. Incorrect. 9200 does not match the derived 9240. 8000×1.05×1.10=9240.\n\nB. Correct. 8000×1.05×1.10=9240.\n\nC. Incorrect. 9280 does not match the derived 9240. 8000×1.05×1.10=9240.\n\nD. Incorrect. 9600 does not match the derived 9240. 8000×1.05×1.10=9240.",
+    "rationale": "A. Incorrect. 1080 is inconsistent with the calculation or rule: Increase =7200×0.15=1080, hence total 8280.\n\nB. Correct. Increase =7200×0.15=1080, hence total 8280.\n\nC. Incorrect. 8120 is inconsistent with the calculation or rule: Increase =7200×0.15=1080, hence total 8280.\n\nD. Incorrect. 7200 is inconsistent with the calculation or rule: Increase =7200×0.15=1080, hence total 8280.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -355,23 +355,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q12",
     "chapterId": "quant-algebra",
     "topicId": "integer-exponents",
-    "objective": "Simplify a ratio of differently based powers",
-    "difficulty": "medium",
-    "text": "Evaluate (27²×9³)/(3⁹).",
+    "objective": "Apply quotient rule of same-base exponents",
+    "difficulty": "easy",
+    "text": "Evaluate 5⁴ / 5².",
     "options": [
-      "27",
-      "9",
-      "81",
-      "243"
+      "25",
+      "5",
+      "125",
+      "625"
     ],
     "answer": 0,
     "optionRationales": [
-      "27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
-      "9 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
-      "81 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
-      "243 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27."
+      "Same-base powers are divided by subtracting exponents: 5^(4−2)=25.",
+      "5 is inconsistent with the calculation or rule: Same-base powers are divided by subtracting exponents: 5^(4−2)=25.",
+      "125 is inconsistent with the calculation or rule: Same-base powers are divided by subtracting exponents: 5^(4−2)=25.",
+      "625 is inconsistent with the calculation or rule: Same-base powers are divided by subtracting exponents: 5^(4−2)=25."
     ],
-    "rationale": "A. Correct. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nB. Incorrect. 9 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nC. Incorrect. 81 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.\n\nD. Incorrect. 243 does not match the derived 27. 27²=3⁶, 9³=3⁶; 3¹²/3⁹=3³=27.",
+    "rationale": "A. Correct. Same-base powers are divided by subtracting exponents: 5^(4−2)=25.\n\nB. Incorrect. 5 is inconsistent with the calculation or rule: Same-base powers are divided by subtracting exponents: 5^(4−2)=25.\n\nC. Incorrect. 125 is inconsistent with the calculation or rule: Same-base powers are divided by subtracting exponents: 5^(4−2)=25.\n\nD. Incorrect. 625 is inconsistent with the calculation or rule: Same-base powers are divided by subtracting exponents: 5^(4−2)=25.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -388,7 +388,7 @@
     "chapterId": "quant-number-system",
     "topicId": "division-algorithm",
     "objective": "Find divisor from two related quotient and remainder observations",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "text": "A number gives quotient 17 and remainder 9 when divided by d. Adding 34 raises quotient to 19 with the same remainder. Find d.",
     "options": [
       "9",
@@ -420,7 +420,7 @@
     "chapterId": "quant-number-system",
     "topicId": "digit-relations",
     "objective": "Determine two-digit number via digit sum and reversal increase",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "text": "Digits of a two-digit number sum to 12. Reversing digits makes it 18 larger. Original number?",
     "options": [
       "39",
@@ -451,23 +451,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q15",
     "chapterId": "quant-geometry",
     "topicId": "similar-triangles",
-    "objective": "Use shadow lengths to compare heights under common sunlight",
-    "difficulty": "medium",
-    "text": "At the same moment, a 2.4 m pole casts a 1.6 m shadow and a tower casts 18 m. Tower height?",
+    "objective": "Find perimeter of equilateral triangle",
+    "difficulty": "easy",
+    "text": "The side of an equilateral triangle is 18 cm. Its perimeter is:",
     "options": [
-      "12",
-      "24",
-      "30",
-      "27"
+      "36",
+      "48",
+      "72",
+      "54"
     ],
     "answer": 3,
     "optionRationales": [
-      "12 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
-      "24 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
-      "30 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
-      "Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m."
+      "36 is inconsistent with the calculation or rule: An equilateral triangle has three equal sides: 3×18=54 cm.",
+      "48 is inconsistent with the calculation or rule: An equilateral triangle has three equal sides: 3×18=54 cm.",
+      "72 is inconsistent with the calculation or rule: An equilateral triangle has three equal sides: 3×18=54 cm.",
+      "An equilateral triangle has three equal sides: 3×18=54 cm."
     ],
-    "rationale": "A. Incorrect. 12 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nB. Incorrect. 24 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nC. Incorrect. 30 does not match the derived 27. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.\n\nD. Correct. Similar triangles give height/shadow=2.4/1.6=1.5. Tower=18×1.5=27 m.",
+    "rationale": "A. Incorrect. 36 is inconsistent with the calculation or rule: An equilateral triangle has three equal sides: 3×18=54 cm.\n\nB. Incorrect. 48 is inconsistent with the calculation or rule: An equilateral triangle has three equal sides: 3×18=54 cm.\n\nC. Incorrect. 72 is inconsistent with the calculation or rule: An equilateral triangle has three equal sides: 3×18=54 cm.\n\nD. Correct. An equilateral triangle has three equal sides: 3×18=54 cm.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -547,23 +547,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q18",
     "chapterId": "quant-mensuration",
     "topicId": "circle-areas",
-    "objective": "Find area of circular path with inner and outer given radii",
-    "difficulty": "medium",
-    "text": "A circular path has outer radius 11 m and inner radius 7 m. Find its area as a multiple of π.",
+    "objective": "Compute disk area from radius",
+    "difficulty": "easy",
+    "text": "Find the area of a disk of radius 9 cm as a multiple of π.",
     "options": [
-      "36π",
-      "49π",
-      "72π",
-      "121π"
+      "18π",
+      "81π",
+      "27π",
+      "36π"
     ],
     "answer": 2,
     "optionRationales": [
-      "36π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.",
-      "49π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.",
-      "Area=π(11²−7²)=π(121−49)=72π.",
-      "121π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π."
+      "18π is inconsistent with the calculation or rule: Area=πr²=81π cm².",
+      "81π is inconsistent with the calculation or rule: Area=πr²=81π cm².",
+      "Area=πr²=81π cm².",
+      "36π is inconsistent with the calculation or rule: Area=πr²=81π cm²."
     ],
-    "rationale": "A. Incorrect. 36π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.\n\nB. Incorrect. 49π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.\n\nC. Correct. Area=π(11²−7²)=π(121−49)=72π.\n\nD. Incorrect. 121π does not match the derived 72π. Area=π(11²−7²)=π(121−49)=72π.",
+    "rationale": "A. Incorrect. 18π is inconsistent with the calculation or rule: Area=πr²=81π cm².\n\nB. Incorrect. 81π is inconsistent with the calculation or rule: Area=πr²=81π cm².\n\nC. Correct. Area=πr²=81π cm².\n\nD. Incorrect. 36π is inconsistent with the calculation or rule: Area=πr²=81π cm².",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -612,7 +612,7 @@
     "chapterId": "quant-mensuration",
     "topicId": "cones",
     "objective": "Find cone slant height from height and radius",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "A right circular cone has radius 8 cm and height 15 cm. What is its slant height?",
     "options": [
       "17",
@@ -707,23 +707,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-q23",
     "chapterId": "quant-data-interpretation",
     "topicId": "bar-diagrams",
-    "objective": "Find combined revenue percentage after selecting categories from sales table",
-    "difficulty": "medium",
-    "text": "Units sold on Mon/Tue/Wed/Thu/Fri: 32,48,40,56,24. What percentage were sold on Tue and Thu together?",
+    "objective": "Compute percentage of red marbles directly",
+    "difficulty": "easy",
+    "text": "A bag contains 120 marbles. What percent of the total are 18 red marbles?",
     "options": [
-      "48",
-      "50",
-      "54",
-      "52"
+      "10",
+      "12",
+      "20",
+      "15"
     ],
     "answer": 3,
     "optionRationales": [
-      "48 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.",
-      "50 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.",
-      "54 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.",
-      "Total=200; Tue+Thu=104; 104/200×100=52%."
+      "10 is inconsistent with the calculation or rule: 18÷120×100=15%.",
+      "12 is inconsistent with the calculation or rule: 18÷120×100=15%.",
+      "20 is inconsistent with the calculation or rule: 18÷120×100=15%.",
+      "18÷120×100=15%."
     ],
-    "rationale": "A. Incorrect. 48 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nB. Incorrect. 50 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nC. Incorrect. 54 does not match the derived 52. Total=200; Tue+Thu=104; 104/200×100=52%.\n\nD. Correct. Total=200; Tue+Thu=104; 104/200×100=52%.",
+    "rationale": "A. Incorrect. 10 is inconsistent with the calculation or rule: 18÷120×100=15%.\n\nB. Incorrect. 12 is inconsistent with the calculation or rule: 18÷120×100=15%.\n\nC. Incorrect. 20 is inconsistent with the calculation or rule: 18÷120×100=15%.\n\nD. Correct. 18÷120×100=15%.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -740,7 +740,7 @@
     "chapterId": "quant-arithmetic",
     "topicId": "pipes-cisterns",
     "objective": "Calculate filling interval after one tap stopped partway",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "text": "A tap fills a tank in 6 h and B in 12 h. Both run 2 h, then B is closed. How long must A run further?",
     "options": [
       "3",
