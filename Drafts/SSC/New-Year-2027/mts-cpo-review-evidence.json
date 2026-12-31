@@ -160,14 +160,14 @@
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/quant.json",
-        "sha256": "4e07756074f65ee907dfd3edc10ebd01a317a25bc4b1a79fe8d4fadb4852e3fe",
+        "sha256": "c0d4e1e162c0633aaf0e1217cb6d5d8b3055eac3556eba55aefc4e9a79e7a479",
         "count": 25
       },
       {
         "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/quant.json",
-        "sha256": "e9de4a4c1364b5b62725ad3c3ad10a9b673e847abd62addcf426cf9403cf2b54",
+        "sha256": "4e30ed4338ed44ee1fe1f7ac5b9a2050fad66882d72881897b862091822e5e47",
         "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/quant.json",
-        "sourceSha256": "4e07756074f65ee907dfd3edc10ebd01a317a25bc4b1a79fe8d4fadb4852e3fe",
+        "sourceSha256": "c0d4e1e162c0633aaf0e1217cb6d5d8b3055eac3556eba55aefc4e9a79e7a479",
         "count": 25
       },
       {
@@ -207,9 +207,9 @@
     "Recheck concurrent content and latest main, complete source-index pins, load bilingual sidecars, test strict/flexible native mock flow, exact timing/scoring and accessibility."
   ],
   "publication": "No dates, no mock source-index changes, no production deployment.",
-  "reviewedQuestionContentHead": "a9b5d6420bca6f59468bfd0c221261085ba9126e",
+  "reviewedQuestionContentHead": "be0e6b3ad899045540a96e0e0754606f53be0045",
   "independentReview": {
-    "parentPeer": "Parent independently approved all final EN items and non-GA delta. CPO r07 Hindi option C exact explanatory wording clarified to 'इसलिए कोई तैराक साइकिल चालक नहीं हो सकता।' Final independent Hindi delta check and native admission pending.",
+    "parentPeer": "Parent independently reviewed final EN delta. Independent Hindi peer detected q18 area choice mismatch, corrected by swapping options B/C in both locales, preserving C as key with 81π and explicit distractor explanations. CPO r07 Hindi option C categorical explanation corrected. Exact final re-verification and native admission pending.",
     "gaPeer": "Final independent GA PASS exact 868aff77c74de2b966f9f54874637dcfe4980515 for all 50 factual answers, source links, Hindi parity and applied revision difficulty. Final MTS g07 force along displacement/pressure×volume derived-unit comparison, g09 three lens statements, CPO g12 mass/radius scaling and force ratio, g21 demand shift new equilibrium. Earlier exact source fact checks remain applicable to unchanged 40 GA items.",
     "globalFlags": "All source and translation rows remain reviewed:false until authorized exact independent review and native admission."
   },
