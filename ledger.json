@@ -305,6 +305,52 @@
       "stems": [],
       "topic": "Gas exchange in the lungs"
     },
+    "2026-12-31-13": {
+      "caption": "\ud83e\ude7a Skeletal System | NORCET & Staff Nurse practice\n\nQ1: B. Epiphysis\nAn epiphysis is the expanded end of a long bone.\nRemember: Epiphysis = end.\n\nQ2: D. Trabeculae\nSpongy bone has a network of bony plates and struts called trabeculae.\nRemember: Trabeculae form the spongy framework.\n\nComment your answer to Q3 (A, B, C or D) and tell us why.\nOriginal nursing practice, not an official exam question. Free mock tests and practice: https://www.justmockai.com/ (link in bio).\nFollow @justmockai.nursing for daily practice.\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingOfficer #JustMockAINursing\nSources:\nhttps://training.seer.cancer.gov/anatomy/skeletal/review.html",
+      "content_generation": {
+        "origin": "verified-bank"
+      },
+      "content_mode": "practice",
+      "evidence": [
+        {
+          "difficulty": "Easy",
+          "exam": "NORCET-style practice",
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/skeletal/review.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv"
+        },
+        {
+          "difficulty": "Medium",
+          "exam": "NORCET-style practice",
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/skeletal/review.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv"
+        },
+        {
+          "difficulty": "Easy",
+          "exam": "NORCET-style practice",
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/skeletal/review.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv"
+        }
+      ],
+      "permalink_verified": false,
+      "questions": [
+        "fact:skeletal-ends",
+        "fact:skeletal-trabeculae",
+        "fact:skeletal-bonecount"
+      ],
+      "status": "reserved",
+      "stems": [
+        "5f0eb5250e59fb96ef1d3b0998c94cfcc2eaa18feb5db13922817ac528b56786",
+        "4c4da076bc558debaf89f87d55030e1d46c85896028a78308f0055a601119a2c",
+        "54cde2e6d1d3daead16f65b29aaebea384698a6def805e3ec44661b9ef0117bc"
+      ],
+      "topic": "Skeletal System"
+    },
     "manual-carousel-2026-12-29": {
       "caption": "\ud83e\ude7a Nursing visual concept | Layers of the skin\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NCI SEER\nhttps://training.seer.cancer.gov/melanoma/anatomy/layers.html\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
       "concept_id": "visual-skin-layers-v1",
@@ -768,7 +814,10 @@
     "fact:neuro-axon",
     "fact:skeletal-ossification",
     "fact:repro-ovary",
-    "fact:lymph-tonsils"
+    "fact:lymph-tonsils",
+    "fact:skeletal-ends",
+    "fact:skeletal-trabeculae",
+    "fact:skeletal-bonecount"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -776,6 +825,7 @@
     "a postoperative handover identifies a patient as having undergone a whipple procedure for a pancreatic head tumor which formal operation name refers to the same procedure",
     "a research programme examines all of an organism s dna including interactions among many genes rather than focusing on one inherited gene alone which field best describes its scope",
     "before fertilization sperm must pass through the hyaluronan rich matrix surrounding the oocyte which sperm associated enzyme helps break down that specific matrix component",
+    "how many named bones does a typical adult human skeleton contain",
     "the central nervous system consists of which two structures",
     "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
     "what is the name for the connected fluid filled spaces located inside the brain",
@@ -788,6 +838,8 @@
     "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
     "which structure forms clusters of lymphatic tissue near the throat openings",
     "which structure usually carries a nerve impulse away from its cell body",
+    "which structures form the internal lattice of spongy bone",
+    "which term describes the end portion of a long bone",
     "which term describes the fluid filled interconnected cavities inside the brain",
     "which type of lung cell makes surfactant the substance that helps keep a newborn s air sacs open"
   ],
@@ -810,7 +862,10 @@
     "7ae40dd3ae37bed79b2b97cf921d645604c79eb178d30472f900f0e350c614a9",
     "f5f06f534a0500c9916578d658bea37f8bd3a98c4a4820bcec21681a7dd4c1ef",
     "7cf02251bc16918d89bf8bc230a7945d1f440d67b280f5de9759289fb7d06899",
-    "76e7f49737c35f56a24803a0aa6a7ce0374a4e9f49a25a85b76baa291e30a817"
+    "76e7f49737c35f56a24803a0aa6a7ce0374a4e9f49a25a85b76baa291e30a817",
+    "5f0eb5250e59fb96ef1d3b0998c94cfcc2eaa18feb5db13922817ac528b56786",
+    "4c4da076bc558debaf89f87d55030e1d46c85896028a78308f0055a601119a2c",
+    "54cde2e6d1d3daead16f65b29aaebea384698a6def805e3ec44661b9ef0117bc"
   ],
   "version": 1
 }
