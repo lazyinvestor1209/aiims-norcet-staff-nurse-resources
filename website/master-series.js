@@ -115,15 +115,16 @@
   const weeklyHeading=node('div',undefined,'catalog-heading weekly-heading'),weeklyTitle=node('h2',"This week's mock"),available=node('span',undefined,'weekly-available');
   available.append(node('span',undefined,'weekly-dot'),document.createTextNode('Available now'));available.firstChild.setAttribute('aria-hidden','true');weeklyHeading.append(weeklyTitle,available);featured.append(weeklyHeading,node('p',weekly.range+' · Featured practice from published papers. No competition or deadline.','muted'));
   const featuredGrid=window.SarkariPeExamInstructions?.seriesGrid?.('cards weekly-card-grid')||node('div',undefined,'cards weekly-card-grid');featured.append(featuredGrid);catalog.append(featured);
-  const past=list.filter(r=>r!==weekly.paper),head=node('div',undefined,'catalog-heading');head.append(node('h2','Past mocks'),node('span',past.length+' available','count-chip'));catalog.append(head);
+  const past=list.filter(r=>r!==weekly.paper),head=node('div',undefined,'catalog-heading'),pastCount=node('span',past.length+' available','count-chip');head.append(node('h2','Past mocks'),pastCount);catalog.append(head);
   const grid=window.SarkariPeExamInstructions?.seriesGrid?.('cards')||node('div',undefined,'cards');catalog.append(grid);
   if(!past.length)grid.append(node('p','More practice papers will appear here when published.','muted'));
+  const releasedCards=[];
   function appendPaper(r,target,archived=false){
    const p=series.profiles[r.profile];
    const hist=archived?archivedHistory(r):getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt&&!saved.convertedToFlexible,stillRunning=active&&remaining(saved,p)>0;
    const flexSaved=get(liveKey(r,'flexible'),null),flexActive=validState(flexSaved,r,'flexible')&&!flexSaved.finishedAt,flexRunning=flexActive&&remaining(flexSaved,p)>0,flexHist=archived?archivedHistory(r,'flexible'):getHistory(r,'flexible');
    const stateLabel=stillRunning?'In progress':active?'Past attempt':hist.length?'Completed':archived?'Archived':'Not started';
-   const frame=window.SarkariPeExamInstructions?.seriesCard?.({title:r.title,state:stateLabel,running:stillRunning,meta:allMains?'':format(r),className:'card',actionsClass:'buttons'});
+   const frame=window.SarkariPeExamInstructions?.seriesCard?.({title:r.title,state:stateLabel,running:stillRunning,meta:allMains?'':format(r),className:'card',actionsClass:'buttons',mockDifficulty:r.mockDifficulty??null});
    const card=frame?.card||node('article',undefined,'card');card.dataset.paper=r.path;if(archived)card.dataset.archived='true';
    if(!frame){const cardHead=node('div',undefined,'card-heading'),state=node('span',stateLabel,stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'))}
    if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
@@ -140,9 +141,17 @@
    else if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
    if(hist.length){const h=node('details',undefined,'history'),seen=new Set(),ordered=hist.slice().sort((a,b)=>(Number(new Date(b.finishedAt))||0)-(Number(new Date(a.finishedAt))||0)||a.id.localeCompare(b.id)).filter(row=>!seen.has(row.id)&&seen.add(row.id)),latest=ordered[0],historyBody=node('div',undefined,'master-history-body');let page=0;h.append(node('summary','Saved results · '+ordered.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'),historyBody);function paintHistory(){historyBody.replaceChildren();const info=historyPageInfo(ordered.length,page);page=info.page;for(const row of ordered.slice(info.start,info.end)){const score=row.outcome.score.toFixed(2);historyBody.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}const nav=historyPager(info,'saved test results',(next,control)=>{page=next;paintHistory();focusHistoryPage(historyBody,control)});if(nav)historyBody.append(nav)}h.addEventListener('toggle',()=>{if(h.open&&!historyBody.children.length)paintHistory()});card.append(h)}
    if(flexHist.length){const h=node('details',undefined,'history flexible-history'),seen=new Set(),ordered=flexHist.slice().sort((a,b)=>(Number(new Date(b.finishedAt))||0)-(Number(new Date(a.finishedAt))||0)||a.id.localeCompare(b.id)).filter(row=>!seen.has(row.id)&&seen.add(row.id)),historyBody=node('div',undefined,'master-history-body');let page=0;h.append(node('summary','Flexible practice results · '+ordered.length),historyBody);function paintFlexHistory(){historyBody.replaceChildren();const info=historyPageInfo(ordered.length,page);page=info.page;for(const row of ordered.slice(info.start,info.end))historyBody.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+row.outcome.score.toFixed(2)+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row,'flexible')));const nav=historyPager(info,'flexible practice results',(next,control)=>{page=next;paintFlexHistory();focusHistoryPage(historyBody,control)});if(nav)historyBody.append(nav)}h.addEventListener('toggle',()=>{if(h.open&&!historyBody.children.length)paintFlexHistory()});card.append(h)}
-   target.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;const highlight=()=>{if(card.isConnected){card.focus({preventScroll:true});card.scrollIntoView({block:'center'})}};const registry=window.SarkariPeExams;if(registry?.afterStartup)registry.afterStartup(highlight);else highlight();linkedPaper=null}
+   target.append(card);if(!archived)releasedCards.push({record:r,card});if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;const highlight=()=>{if(card.isConnected){card.focus({preventScroll:true});card.scrollIntoView({block:'center'})}};const registry=window.SarkariPeExams;if(registry?.afterStartup)registry.afterStartup(highlight);else highlight();linkedPaper=null}
   }
   for(const r of [weekly.paper,...past])appendPaper(r,r===weekly.paper?featuredGrid:grid);
+  const difficultyUI=window.SarkariPeExamInstructions;if(difficultyUI?.mockDifficultyFilter){
+   const empty=node('p','No past mocks match this difficulty.','muted');empty.hidden=true;grid.append(empty);
+   const filter=difficultyUI.mockDifficultyFilter(list,level=>{
+    for(const {record,card} of releasedCards)card.hidden=!difficultyUI.mockDifficultyMatches(record,level);
+    featured.hidden=!difficultyUI.mockDifficultyMatches(weekly.paper,level);
+    const visible=past.filter(r=>difficultyUI.mockDifficultyMatches(r,level)).length;pastCount.textContent=visible+' available';empty.hidden=level==='all'||visible>0;
+   });catalog.insertBefore(filter,featured);
+  }
   const archiveRows=(Array.isArray(series.archives)?series.archives:[]).filter(r=>r.archived===true&&safePath(r.path)&&(hasArchivedAttempt(r)||linkedPaper===r.path));
   if(archiveRows.length){const archived=node('details',undefined,'history archived-master-history'),archiveGrid=window.SarkariPeExamInstructions?.seriesGrid?.('cards')||node('div',undefined,'cards');archived.append(node('summary','Previous mock versions · '+archiveRows.length),archiveGrid);archived.open=archiveRows.some(r=>linkedPaper===r.path||['strict','flexible'].some(mode=>{const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt}));catalog.append(archived);for(const r of archiveRows)appendPaper(r,archiveGrid,true)}
   // The approved NORCET-Mains-Series-Plan.md target is 100 distinct full tests.
@@ -156,7 +165,7 @@
   if(!instructions||!p){say('Test instructions could not load. Refresh this page and try again.',true);return}
   const flexibleRules=flexibleRecord(r)?instructions.masterRules(p,'flexible'):null;if(flexibleRules)flexibleRules.rules=flexibleRules.rules.map(rule=>rule.startsWith('Saving and leaving')?'Use Pause Timer to freeze flexible practice. Questions are hidden until you resume. Saving and leaving without pausing keeps the timer running.':rule);
   const modeOptions=flexibleRules?{flexible:flexibleRules,strict:instructions.masterRules(p,'strict')}:null;
-  const config={...instructions.masterRules(p,initialMode),title:r.title,preview:'Independent nursing mock · '+p.questions+' questions · '+p.minutes+' minutes. Read the official-pattern reference and practice controls before starting.',master:true,modeOptions,initialMode,
+  const config={...instructions.masterRules(p,initialMode),title:r.title,mockDifficulty:r.mockDifficulty??null,preview:'Independent nursing mock · '+p.questions+' questions · '+p.minutes+' minutes. Read the official-pattern reference and practice controls before starting.',master:true,modeOptions,initialMode,
    savedNotice(mode){const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt&&!saved.convertedToFlexible?'A saved unfinished attempt exists in this mode. Starting a replacement requires confirmation. Your completed results are retained.':'Your completed results are retained. The timer starts only when the approved paper opens after you are ready.'},
    onStart(mode){open(r,'new',null,mode)}
   };
@@ -347,6 +356,7 @@
   completionPending=false;window.SarkariPeExamInstructions?.dismissAction?.(exam);
   if(timer)clearInterval(timer);timer=null;visit=null;activeMode=modeOf(row);results.replaceChildren();results.classList.add('exam-result-surface');view(results);say('');
   const score=row.outcome,attempted=score.correct+score.wrong,accuracy=attempted?Math.round(score.correct*100/attempted)+'%':'No answers';results.append(node('p','Test Completed','exam-result-kicker'),node('h2',record.title,'result-title'),node('p',new Date(row.finishedAt).toLocaleString(),'muted result-date'));
+  const difficultyBadge=window.SarkariPeExamInstructions?.mockDifficultyBadge?.(record.mockDifficulty??null);if(difficultyBadge)results.append(difficultyBadge);
   if(activeMode==='flexible')results.append(node('p','Flexible practice · same marking, free section navigation, not official simulation or weekly ranking.','muted flex-result-note'));
   const top=node('section',undefined,'result-card result-summary'),scoreHead=node('div',undefined,'result-score-heading');scoreHead.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),btn('Back to Mock Series',drawCatalog,'primary exam-action-accent exam-result-back'));top.append(scoreHead);
   const stats=node('div',undefined,'result-stats');for(const [count,label,kind] of [[score.correct,'Correct','correct'],[score.wrong,'Incorrect','incorrect'],[score.skipped,'Unanswered','unanswered']]){const stat=node('div',undefined,'result-stat '+kind);stat.append(node('strong',String(count)),node('span',label));stats.append(stat)}top.append(stats);

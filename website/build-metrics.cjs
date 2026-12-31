@@ -277,6 +277,11 @@ const sourceLookup=row=>{
  return {q,category:'mcq',reviewable:true,blob,digest:createHash('sha256').update(raw).digest('hex'),active:true};
 };
 const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex'),sourceLookup,chapterMockStems},[...missionStems],masterArchiveManifest,masterComposites.papers);
+// Exact reviewed whole-mock difficulty is additive metadata only. Existing
+// item difficulty histograms, grading identities and question counts stay intact.
+const difficultyRecords=[...chapters.flatMap(c=>c.records),...historicalRecords,...masterSeries.records,...masterSeries.archives];
+const reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest});
+console.log('NURSING WHOLE-MOCK DIFFICULTY:',reviewedMockCount,'reviewed;',difficultyRecords.filter(r=>r.category==='mock').length-reviewedMockCount,'pending');
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
  const file=masterFiles.find(f=>f.path===record.path);

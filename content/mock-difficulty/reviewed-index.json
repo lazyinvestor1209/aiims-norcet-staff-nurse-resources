@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "kind": "reviewed-whole-mock-difficulty-cohorts",
+  "cohorts": [
+    {
+      "path": "content/mock-difficulty/reviewed-v1.json",
+      "sha256": "103d86295ebcff2abc658847f4fcdf880be5aa4ce40ad3f71c8d4cfe0df2bc68"
+    }
+  ]
+}

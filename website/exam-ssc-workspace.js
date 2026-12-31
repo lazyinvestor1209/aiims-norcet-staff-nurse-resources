@@ -176,15 +176,17 @@
    top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
    host.append(top);const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)host.append(rank);
    const shared=root.SarkariPeExamInstructions,grid=shared?.seriesGrid?.('ssc-mock-series-grid')||n('div','','ssc-mock-series-grid');
+   const mockCards=[];
    for(const m of tests){
     const meta=m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
-    const frame=shared?.seriesCard?.({title:m.title,meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions'});
+    const frame=shared?.seriesCard?.({title:m.title,meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:m.mockDifficulty??null});
     const item=frame?.card||n('article','','ssc-mock-series-card');item.dataset.sscMock=m.id;
     const open=link('Open Mock Test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action');
     if(frame){frame.actions.append(open);item.append(frame.actions)}else{const copy=n('div');copy.append(n('h2',m.title),n('p',meta,'muted'));item.append(copy,open)}
     const title=item.querySelector('h2');if(title){title.id='ssc-mock-card-title-'+m.id;open.setAttribute('aria-describedby',title.id)}
-    shared?.linkCard?.(item,open);grid.append(item)
+    shared?.linkCard?.(item,open);grid.append(item);mockCards.push({record:m,card:item})
    }
+   if(shared?.mockDifficultyFilter&&tests.length){const empty=n('p','No mock tests match this difficulty.','muted');empty.hidden=true;grid.append(empty);host.append(shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {record,card} of mockCards){card.hidden=!shared.mockDifficultyMatches(record,level);if(!card.hidden)shown++}empty.hidden=shown>0}));}
    host.append(sectionPanel('Available mock tests',grid),sectionPanel('Mock test history',history('resume',{series:route.series})));return host
   }
   function mountVerified(reader,load,mount){let generation=0;async function start(){const token=++generation,release=E.beginStartupWork?.(true),loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');reader.replaceChildren(loading);try{const data=await Promise.resolve().then(load);if(reader.isConnected&&token===generation)mount(data)}catch{if(!reader.isConnected||token!==generation)return;const error=n('p','Study resources could not be loaded. Your saved progress is safe.','ssc-mock-error');error.setAttribute('role','alert');const retry=n('button','Retry','studio-action');retry.type='button';retry.onclick=start;reader.replaceChildren(error,retry)}finally{release?.()}}start();}

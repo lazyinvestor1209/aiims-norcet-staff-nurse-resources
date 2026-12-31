@@ -4,7 +4,7 @@
 const MAX_PUBLIC_SHARD_BYTES=256*1024, MAX_PRACTICE_SHARD_QUESTIONS=50;
 const need=(ok,message)=>{if(!ok)throw Error(message)};
 const json=value=>JSON.stringify(value)+'\n';
-function composePublic(raw,{validate,profiles,catalogCounts,bytes,sha256}){
+function composePublic(raw,{validate,profiles,catalogCounts,bytes,sha256,mockDifficulty=new Map()}){
  const data=validate(JSON.parse(raw)),counts=catalogCounts(data),files=new Map();
  const byId=new Map(data.questions.map(q=>[q.id,q]));
  const practice=data.questions.filter(q=>q.purpose===undefined||q.purpose==='practice');
@@ -25,7 +25,7 @@ function composePublic(raw,{validate,profiles,catalogCounts,bytes,sha256}){
   if(pending.length)refs.push(shard(pending));return refs;
  }
  const chapters=data.chapters.map(ch=>{const rows=groups.get(ch.id);return {...ch,practiceCount:rows.length,topics:ch.topics.map(t=>({...t,practiceCount:rows.filter(q=>q.topicId===t.id).length})),practiceIds:rows.map(q=>q.id),practiceShards:pack(rows)}});
- const mocks=data.mocks.map(m=>{const profile=profiles.find(p=>p.id===m.profileId);let offset=0;const sections=profile.subjects.map((subject,i)=>{const rows=m.questionIds.slice(offset,offset+profile.counts[i]).map(id=>byId.get(id));offset+=rows.length;return {subject,...shard(rows)}});return {...m,sections}});
+ const mocks=data.mocks.map(m=>{const profile=profiles.find(p=>p.id===m.profileId);let offset=0;const sections=profile.subjects.map((subject,i)=>{const rows=m.questionIds.slice(offset,offset+profile.counts[i]).map(id=>byId.get(id));offset+=rows.length;return {subject,...shard(rows)}});return {...m,sections,...(mockDifficulty.has(m.id)?{mockDifficulty:mockDifficulty.get(m.id)}:{})}});
  const manifest={schema:2,exam:'ssc',catalogSha256:sha256(raw),questionCount:counts.total,practiceQuestionCount:counts.practice,mockQuestionCount:counts.mock,chapters,mocks};
  return {manifest:json(manifest),files};
 }

@@ -109,3 +109,25 @@ test('pagehide dismisses owned body-level completion or confirmation before BFCa
   assert.equal(nodes.filter(n=>n.tag==='dialog'&&n.open).length,0);
  }
 });
+
+test('six independent mock difficulty levels use six accessible ascending bars; unknown remains pending',()=>{
+ const {api}=fixture(),labels=['Very Easy','Easy','Moderate','Hard','Very Hard','Expert'];
+ for(const [i,label] of labels.entries()){
+  const level='L'+(i+1),meta={reviewed:true,level,confidence:'medium'},badge=api.mockDifficultyBadge(meta),svg=badge.children[0];
+  assert.equal(api.mockDifficultyLevel(meta),level);assert.equal(badge.dataset.mockDifficulty,level);
+  assert.equal(badge.children[1].textContent,level+' '+label);assert.equal(svg.attrs['aria-hidden'],'true');assert.equal(svg.attrs.focusable,'false');
+  assert.equal(svg.children.length,6);assert.equal(svg.children.filter(r=>r.attrs.class.includes('mock-difficulty-filled')).length,i+1);
+  assert.deepEqual(svg.children.map(r=>Number(r.attrs.height)),[3,5,7,9,11,13]);
+  const frame=api.seriesCard({title:'Mock',mockDifficulty:meta});assert.equal(frame.card.dataset.mockDifficulty,level);
+ }
+ for(const invalid of [undefined,null,{level:'L3'}, {reviewed:true,level:'L7',confidence:'medium'},{reviewed:true,level:'L3',confidence:'low'},{reviewed:false,level:'L6',confidence:'high'},{difficulty:'medium'}]){
+  const badge=api.mockDifficultyBadge(invalid);assert.equal(badge.dataset.mockDifficulty,'pending');assert.equal(badge.children[1].textContent,'Difficulty review pending');
+  assert.equal(badge.children[0].children.filter(r=>r.attrs.class.includes('mock-difficulty-filled')).length,0);
+ }
+ assert.equal(api.seriesCard({title:'Non-mock series'}).card.dataset.mockDifficulty,undefined);
+ const rows=[{mockDifficulty:{reviewed:true,level:'L3',confidence:'high'}},{mockDifficulty:{reviewed:true,level:'L3',confidence:'medium'}},{}];
+ let selected;const control=api.mockDifficultyFilter(rows,value=>selected=value),select=control.children[0].children[0],status=control.children[1];
+ assert.equal(select.children.length,8);assert.equal(status.textContent,'3 of 3 mock tests');
+ select.value='L3';select.listeners.change();assert.equal(selected,'L3');assert.equal(status.textContent,'2 of 3 mock tests');
+ select.value='pending';select.listeners.change();assert.equal(status.textContent,'1 of 3 mock tests');assert.equal(rows.filter(r=>api.mockDifficultyMatches(r,'pending')).length,1);
+});

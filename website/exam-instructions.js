@@ -20,13 +20,45 @@
   return {modeLabel:'Timed chapter practice',questions,minutes,correctMarks:1,penalty,flexible:true,rules:['All questions in this bank are available. Navigate freely, skip questions and change answers before you submit.','Choose one answer per question. You may clear it or bookmark a question for later revision.','Saving and exiting keeps your attempt, but the timer continues.','Submit manually or let the timer end; the test then shows your score, answers and explanations.'],disclaimer:'This is a timed practice bank with your selected duration and marking settings, not an official exam simulation.'};
  }
  function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+ // Whole-mock difficulty is a separate editorial rating, never inferred
+ // from the existing question-level labels, paper number or learner score.
+ const MOCK_LEVELS=Object.freeze({L1:'Very Easy',L2:'Easy',L3:'Moderate',L4:'Hard',L5:'Very Hard',L6:'Expert'});
+ function mockDifficultyLevel(meta){
+  return meta&&typeof meta==='object'&&!Array.isArray(meta)&&meta.reviewed===true&&Object.hasOwn(MOCK_LEVELS,meta.level)&&['medium','high'].includes(meta.confidence)?meta.level:'pending';
+ }
+ function mockDifficultyLabel(level){return Object.hasOwn(MOCK_LEVELS,level)?level+' '+MOCK_LEVELS[level]:'Difficulty review pending'}
+ function mockDifficultyBadge(meta){
+  const level=mockDifficultyLevel(meta),badge=node('span',undefined,'mock-difficulty-badge');
+  badge.dataset.mockDifficulty=level;
+  badge.title=level==='pending'?'Whole-mock difficulty has not been reviewed yet.':'Reviewed whole-mock editorial level, calibrated to this exam; not an official difficulty rating.';
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 16 16');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('class','mock-difficulty-bars');
+  const filled=level==='pending'?0:Number(level.slice(1));
+  for(let i=0;i<6;i++){
+   const bar=document.createElementNS('http://www.w3.org/2000/svg','rect'),height=3+i*2;
+   bar.setAttribute('x',String(.6+i*2.5));bar.setAttribute('y',String(15-height));bar.setAttribute('width','1.8');bar.setAttribute('height',String(height));bar.setAttribute('rx','.45');bar.setAttribute('class',i<filled?'mock-difficulty-bar mock-difficulty-filled':'mock-difficulty-bar');svg.append(bar);
+  }
+  badge.append(svg,node('span',mockDifficultyLabel(level)));return badge;
+ }
+ function mockDifficultyMatches(record,level){return level==='all'||mockDifficultyLevel(record?.mockDifficulty)===level}
+ function mockDifficultyFilter(records,onChange){
+  const controls=node('div',undefined,'mock-difficulty-controls'),label=node('label','Mock difficulty','mock-difficulty-filter'),select=node('select');
+  const status=node('span',undefined,'mock-difficulty-count');status.setAttribute('role','status');
+  const levels=['all',...Object.keys(MOCK_LEVELS),'pending'];
+  for(const level of levels){const count=records.filter(r=>mockDifficultyMatches(r,level)).length,option=node('option',(level==='all'?'All difficulties':mockDifficultyLabel(level))+' ('+count+')');option.value=level;select.append(option)}
+  label.append(select);controls.append(label,status);
+  const report=()=>{const count=records.filter(r=>mockDifficultyMatches(r,select.value||'all')).length;status.textContent=count+' of '+records.length+' mock tests'};
+  select.value='all';report();select.addEventListener('change',()=>{const selected=levels.includes(select.value)?select.value:'all';onChange(selected);report()});
+  return controls;
+ }
  // Shared paper card frame; exam-specific engines supply real metadata, status,
  // controls, and historical results without exposing their score/timer logic.
- function seriesCard({title,meta='',state='',running=false,headingTag='h3',className='',actionsClass=''}={}){
+ function seriesCard({title,meta='',state='',running=false,headingTag='h3',className='',actionsClass='',mockDifficulty=undefined}={}){
   const card=node('article',undefined,(className+' exam-series-card').trim());
   const head=node('div',undefined,'card-heading exam-series-card-heading');
   head.append(node(headingTag,title,'exam-series-card-title'));
-  if(state)head.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));
+  if(mockDifficulty!==undefined){const aside=node('div',undefined,'exam-series-card-info');card.dataset.mockDifficulty=mockDifficultyLevel(mockDifficulty);if(state)aside.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));aside.append(mockDifficultyBadge(mockDifficulty));head.append(aside)}
+  else if(state)head.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));
   card.append(head);if(meta)card.append(node('p',meta,'card-meta exam-series-card-meta'));
   const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());
   return {card,actions};
@@ -76,7 +108,7 @@
   const trigger=document.activeElement,dialog=node('dialog',undefined,'exam-instructions'),panel=node('div',undefined,'exam-instructions-panel');
   dialog.setAttribute('aria-labelledby','exam-instructions-title');dialog.setAttribute('aria-describedby','exam-instructions-summary');
   let started=false,page=1,chosen=config.initialMode||'default',current=config.modeOptions?.[chosen]||config;
-  const heading=(title,subtitle)=>{const head=node('header',undefined,'exam-instructions-head');head.append(node('span','Step '+page+' of 2','exam-instructions-badge'));const h=node('h2',title,'exam-instructions-title');h.id='exam-instructions-title';h.tabIndex=-1;const desc=node('p',subtitle,'exam-instructions-paper');desc.id='exam-instructions-summary';head.append(h,desc);panel.append(head);return h};
+  const heading=(title,subtitle)=>{const head=node('header',undefined,'exam-instructions-head');head.append(node('span','Step '+page+' of 2','exam-instructions-badge'));const h=node('h2',title,'exam-instructions-title');h.id='exam-instructions-title';h.tabIndex=-1;const desc=node('p',subtitle,'exam-instructions-paper');desc.id='exam-instructions-summary';head.append(h,desc);if(config.mockDifficulty!==undefined)head.append(mockDifficultyBadge(config.mockDifficulty));panel.append(head);return h};
   const button=(label,callback,cls)=>{const b=node('button',label,cls);b.type='button';b.addEventListener('click',callback);return b};
   function render(){
    panel.replaceChildren();current=config.modeOptions?.[chosen]||config;
@@ -242,5 +274,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
 })();

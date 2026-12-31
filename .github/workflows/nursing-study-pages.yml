@@ -6,6 +6,8 @@ on:
     paths:
       - 'website/**'
       - 'content/ssc/**'
+      - 'content/mock-difficulty/**'
+      - 'deployment/mock-difficulty.cjs'
       - 'content/nursing/**'
       - 'deployment/ssc/**'
       - 'deployment/nursing/**'

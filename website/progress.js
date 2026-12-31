@@ -36,7 +36,7 @@ function completionRecords(data){
    if(m.type==='Theory')kind='theory';else if(m.type==='Revision')kind='revision';
    if(!kind||!progressTypes[kind])continue;
    if(['Study guide','Research and evidence notes','Resource index','Study index','Chapter overview'].includes(m.type))continue;
-   out.push({path:p,chapter:c.id,title:m.title,kind,slots:b?.slots||0,scoreable:b?.scoreable||0,questionKeys:b?.questionKeys||null,signature:b?.signature||null});
+   out.push({path:p,chapter:c.id,title:m.title,kind,slots:b?.slots||0,scoreable:b?.scoreable||0,questionKeys:b?.questionKeys||null,signature:b?.signature||null,...(kind==='mock'&&b?.mockDifficulty?{mockDifficulty:b.mockDifficulty}:{})});
   }
  }
  return out.sort((a,b)=>a.chapter.localeCompare(b.chapter)||Object.keys(progressTypes).indexOf(a.kind)-Object.keys(progressTypes).indexOf(b.kind)||a.path.localeCompare(b.path,undefined,{numeric:true}));
@@ -230,6 +230,7 @@ function resourceCardWithProgress(anchor,p,options={}){
  if(surfaceKind==='theory'&&/^Chapters\/[^/]+\/Concepts\/[^/]+\.md$/i.test(p))anchor.querySelector('.study-tag[data-role=type]')?.remove();
  const priority=resourcePriorityTag(p);if(priority&&!anchor.querySelector('[data-role=priority]'))anchor.append(priority);
  const r=progressCatalog?.find(x=>x.path===p);
+ if(r?.kind==='mock'&&!anchor.querySelector('.mock-difficulty-badge')){const badge=window.SarkariPeExamInstructions?.mockDifficultyBadge?.(r.mockDifficulty??null);if(badge)anchor.append(badge)}
  if(!r){if(options.count!==false)addInventoryCount(anchor,p);return anchor}
  const snapshot=readProgressSnapshot();
  const card=node('div',undefined,'tracked-resource-card'),status=node('div',undefined,'tracked-resource-status'),line=node('div',undefined,'tracked-resource-line'),text=node('span'),percent=node('strong'),meter=completionMeter(0,r.title+' progress'),control=completionControl(r,snapshot);

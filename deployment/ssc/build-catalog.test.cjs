@@ -66,7 +66,20 @@ assert.equal(manifest.schema,2);assert.equal(manifest.exam,'ssc');assert.equal(m
 assert.equal(manifest.questionCount,data.questionCount);assert.equal(manifest.practiceQuestionCount,S.catalogCounts(data).practice);assert.equal(manifest.mockQuestionCount,S.catalogCounts(data).mock);
 assert.deepEqual(composePublic(raw,publicOpts),bundle);
 const publicDir=path.join(root,'website','ssc-data','v2'),seenIds=new Set,seenRefs=new Set,byId=new Map(data.questions.map(q=>[q.id,q]));
-assert.equal(fs.readFileSync(path.join(publicDir,'manifest.json'),'utf8'),bundle.manifest);
+// Difficulty metadata is an exact additive public-manifest projection only.
+const reviewAPI=require('../mock-difficulty.cjs'),reviewedLevels=reviewAPI.sscReviewLevels(root,data,S.profiles),labelledBundle=composePublic(raw,{...publicOpts,mockDifficulty:reviewedLevels});
+assert.equal(fs.readFileSync(path.join(publicDir,'manifest.json'),'utf8'),labelledBundle.manifest);
+assert.deepEqual(labelledBundle.files,bundle.files,'Mock reviews cannot alter question shard bytes');
+const labelledManifest=JSON.parse(labelledBundle.manifest);
+for(const mock of labelledManifest.mocks){if(reviewedLevels.has(mock.id))assert.deepEqual(mock.mockDifficulty,reviewedLevels.get(mock.id));else assert(!Object.hasOwn(mock,'mockDifficulty'));delete mock.mockDifficulty}
+assert.equal(JSON.stringify(labelledManifest)+'\n',bundle.manifest,'Removing only rating metadata must recover the original manifest');
+const registered=reviewAPI.loadReviews(root);
+if(registered.some(r=>r.family==='ssc'&&r.sourceId==='cgl-2026-tier1-mock-01')&&data.mocks.some(m=>m.id==='cgl-2026-tier1-mock-01')){
+ assert.deepEqual(reviewedLevels.get('cgl-2026-tier1-mock-01'),{reviewed:true,level:'L3',confidence:'medium'});
+ const registry=JSON.parse(fs.readFileSync(path.join(root,'content/mock-difficulty/reviewed-v1.json'),'utf8'));
+ const invalid=structuredClone(registry);invalid.reviews[0].level='L6';assert.throws(()=>reviewAPI.validateReviews(invalid),/level mismatch/);
+ const duplicate=structuredClone(registry);duplicate.reviews.push(duplicate.reviews[0]);assert.throws(()=>reviewAPI.validateReviews(duplicate),/Duplicate/);
+}
 assert.deepEqual(fs.readdirSync(publicDir).sort(),[...bundle.files.keys(),'manifest.json'].sort());
 const readPublic=ref=>{
  assert.match(ref.path,/^\.\/ssc-data\/v2\/[0-9a-f]{64}\.json$/);

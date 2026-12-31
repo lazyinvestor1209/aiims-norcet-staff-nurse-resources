@@ -1,0 +1,9 @@
+# Reviewed whole-mock difficulty
+
+The six-level standard in `.github/MOCK-DIFFICULTY-STANDARD.md` is exam-relative editorial review, independent of each item's Easy/Medium/Difficult label. No learner score, mock number or target distribution determines a whole-mock level.
+
+`reviewed-v1.json` and subsequent evidence cohorts retain exact reviewed source IDs, file SHA-256s, five integer dimensions and weighted rubric score, source/version identity, reviewed item mix and provenance notes. Only exact bytes listed in `reviewed-index.json` are eligible. Append cohorts in order (`evidence/cohort02.json`, `cohort03.json`, …) after independent review and CI, and append their exact SHA-256 pins to this pointer. Do not modify an earlier reviewed cohort or add duplicate/conflicting source IDs.
+
+The build checks exact released Nursing source/active-or-archive digest, parser signature and question count/labels; SSC checks the exact manifest/version and every ordered source-index section digest, question IDs, full rows and item mix. Missing/unreviewed/stale source pins render "Difficulty review pending", never an inferred label. Low-confidence/unsupported data may not activate a level. The existing scoreable sources and storage/attempt history stay intact. Only `{reviewed:true,level,confidence}` is emitted into existing Nursing inventory and SSC public v2 manifest; no source evidence, new fetch, changes to the compatibility SSC v1 catalog or question shards.
+
+The shared existing instructions asset renders an accessible 16px six-bar badge (unfilled for pending) and a filter for individual published mock cards. Results are linked only to matching paper versions. New/changed mock source cohorts require explicit review before claiming a level; pending labels remain honest during the retrospective rollout.
