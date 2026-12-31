@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parent
 REVIEW_PINS={
     "nursing-visual-pilot-001": "b5d0fe02fffb8df55c894ac9335e921ddb81ebec638b17c3edb767440a004b7e",
-    "nursing-visual-pilot-002": "ce676608ea8ea20ee736e0a1cce9a26d76284aacb722556710e8c0e7d0462490",
+    "nursing-visual-pilot-002": "56a958b2e87d126a27770978d19b4c3abda948c883d964056e0e8a7014c95543",
     "nursing-visual-pilot-003": "f1f249e4a8d814951a07a21d18f49e3da350e36a510bd7b3dc4741ff459761db",
     "nursing-visual-pilot-004": "518849ab06f862e762bbb7a5a64c636fc26168638064f4a8f3a05d27c8467acc"
 }
