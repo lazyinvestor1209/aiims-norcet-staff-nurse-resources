@@ -4960,7 +4960,9 @@ try:
         try:
             nav_page=nav_ctx.new_page()
             nav_page.goto(base+"?exam=nursing",wait_until="domcontentloaded")
-            ready(nav_page)
+            expect(nav_page.locator("#workspace-startup")).to_have_count(0,timeout=30000)
+            expect(nav_page.locator("#home")).to_be_visible()
+            expect(nav_page.locator("#master-series-nav")).to_be_visible()
             nav_page.locator("#master-series-nav").click()
             nav_page.wait_for_url("**/norcet/mock-tests/")
             nav_rec=next(r for r in native_inventory["masterSeries"]["records"] if r["profile"]=="norcet-mains-practice" and r["number"]==4)
