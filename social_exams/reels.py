@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw
 import approved_template as t
 from render import (NAVY, IVORY, AMBER, AMBER_DARK, MINT, GREEN, WHITE, LINE, MUTED,
                     fit, calculation_panel, published_ssc_counts, revealed_answer_notes, does_not_disclose)
-from carousel_lessons import LESSONS,hindi_fit,translated_question
+from carousel_lessons import LESSONS,hindi_fit,translated_question,hindi_answer,answer_detail,source_reference
 from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, wordmark_width, WORDMARK_NAVY
 from priority import eligible
 from bank import quiz_pair_distinct
@@ -115,20 +115,19 @@ def answer_frame(q,unanswered=None):
     t.tx(d,(93,549),f"CORRECT ANSWER  {q.answer}",29,GREEN,True)
     fit(d,93,608,q.correct,816,117,(57,51,46,40,34),NAVY,True,1.16)
     t.tx(d,(64,795),"STEP-BY-STEP CALCULATION" if q.calculation else "IN SIMPLE ENGLISH",27,AMBER_DARK,True)
+    hindi=hindi_answer(q)
+    show_hindi=bool(hindi and does_not_disclose(hindi,unanswered))
     if q.calculation:
-        calculation_panel(d,q,64,848,872,452,(43,40,37,34,32,30),NAVY)
+        calculation_panel(d,q,64,848,872,355 if show_hindi else 452,(43,40,37,34,32,30),NAVY)
     else:
-        detail=q.explanation
-        lesson=LESSONS[q.topic]
-        if len(detail)<130 and does_not_disclose(lesson.method,unanswered):detail+=" "+lesson.method
-        fit(d,64,848,detail,872,452,(44,40,37,34,32),NAVY,False,1.26)
+        detail=answer_detail(q)
+        if not does_not_disclose(detail,unanswered):detail=q.explanation
+        fit(d,64,848,detail,872,335 if show_hindi else 452,(44,40,37,34,32),NAVY,False,1.26)
+    if show_hindi:
+        hindi_fit(d,64,1218 if q.calculation else 1198,hindi,872,85 if q.calculation else 105,(36,34,32,30,28),GREEN,True)
     t.rr(d,(64,1330,944,1540),22,NAVY)
     t.tx(d,(93,1357),"QUICK REVISION",26,AMBER,True)
-    lesson=LESSONS[q.topic]
-    if lesson.hindi_short and does_not_disclose(lesson.hindi_short,unanswered):
-        fit(d,93,1404,q.tip,821,62,(32,30,28),WHITE,True,1.15)
-        hindi_fit(d,93,1471,lesson.hindi_short,821,63,(31,29,27),WHITE)
-    else:fit(d,93,1410,q.tip,821,114,(36,33,30,28),WHITE,True,1.22)
+    fit(d,93,1410,q.tip,821,114,(36,33,30,28),WHITE,True,1.22)
     return im
 
 def concept_frame(q,section,headline,copy,extra=None,worked=False,hindi_text=None):
@@ -256,8 +255,9 @@ def verify_video(folder,wanted):
 def reel_caption(qs,kind):
     what=(f"Learn the concept, rule, worked example and memory trick. Comment one {qs[0].topic.lower()} rule you will remember." if kind=="concept_reel" else f"You have {QUESTION_SECONDS} seconds to solve the first question. Read the explanation, then use {CHALLENGE_SECONDS} seconds for your turn: comment A, B, C or D for the second question. Save this for your next revision.")
     provenance="Spaced revision" if any(q.revision_of for q in qs) else "Original practice"
-    notes=revealed_answer_notes(qs[:1])
     lesson=LESSONS[qs[0].topic];bonus=qs[1] if kind=="mcq_reel" and len(qs)>1 else None
+    notes=revealed_answer_notes(qs[:1],bonus)
     additional=lesson.mistake+("\nआसान हिंदी: "+lesson.hindi if lesson.hindi else "")
     if does_not_disclose(additional,bonus):notes+="\n\n"+additional
-    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what}\n\n{notes}\n\nFollow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"
+    citation=source_reference(qs[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
+    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what}\n\n{notes}\n\n{citation}\n\nFollow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"

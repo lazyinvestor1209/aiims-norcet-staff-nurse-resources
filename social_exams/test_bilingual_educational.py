@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"social_carousel"))
 from bank import indexed_bank,choose,SCHEDULE_CUTOVER,format_for
-from carousel_lessons import LESSONS,verified_font,hindi_font,translated_question,FONT_SHA
+from carousel_lessons import LESSONS,verified_font,hindi_font,translated_question,FONT_SHA,carousel_bonus_safe,safe_carousel_group,hindi_answer,source_reference
 from priority import TOPICS
 import render
 import reels
@@ -75,12 +75,32 @@ class BilingualEducationalTests(TestCase):
                 self.assertEqual(frame.size,(1080,1920))
                 self.assertEqual(bool(hi.call_count),q.subject!="English")
 
+    def test_exact_known_cross_clues_and_post_ai_recheck(self):
+        bank=indexed_bank()
+        for first,bonus in ((bank["gk-015"],bank["gk-016"]),(bank["gk-013"],bank["gk-022"])):
+            unsafe=[first,bank["gk-001"],bonus]
+            self.assertFalse(carousel_bonus_safe(unsafe))
+            with self.assertRaisesRegex(ValueError,"overlaps revealed"):
+                render.mcq_carousel(unsafe)
+            qs=safe_carousel_group([*unsafe,*self.pool("General science")])
+            self.assertTrue(carousel_bonus_safe(qs))
+            # Simulate an otherwise approved AI wording disclosing the Q3
+            # choice: renderer must fail before any media or ledger creation.
+            bad=[replace(qs[0],explanation=qs[0].explanation+" "+qs[2].correct),*qs[1:]]
+            with self.assertRaisesRegex(ValueError,"overlaps revealed"):
+                render.mcq_carousel(bad)
+        math=self.pool("Percentage")[0]
+        self.assertIn(math.correct,hindi_answer(math))
+        self.assertIn("https://ssc.gov.in/",source_reference(math))
+        self.assertIn("ऑक्सीजन",hindi_answer(bank["gk-001"]))
+
     def test_scheduled_formats_stay_separate_and_challenge_answer_not_revealed(self):
         dates=[SCHEDULE_CUTOVER+dt.timedelta(days=i) for i in range(8)]
         for day in dates:
             self.assertIn(format_for(10,day),("concept_carousel","formula_carousel"))
             self.assertEqual(format_for(14,day),"mcq_carousel")
             qs=choose(14,day,set())
+            self.assertTrue(carousel_bonus_safe(qs))
             with patch("render.fit",wraps=render.fit) as drawn:
                 self.assertEqual(len(render.mcq_carousel(qs)),6)
                 text=[c.args[3] for c in drawn.call_args_list]
@@ -90,6 +110,7 @@ class BilingualEducationalTests(TestCase):
             self.assertNotIn("Q3 answer:",cap)
             self.assertNotIn(qs[2].explanation,cap)
             self.assertLessEqual(len(cap),2200)
+            self.assertIn("Topic reference:",cap)
         q=self.pool("Percentage")[0]
         plan=reels.concept_plan([q])
         self.assertEqual(plan.durations,[11,12,17,12,4])

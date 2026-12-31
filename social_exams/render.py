@@ -8,7 +8,7 @@ import json
 import approved_template as t
 from bank import subject_for
 from priority import eligible
-from carousel_lessons import LESSONS,hindi_fit,translated_question
+from carousel_lessons import LESSONS,hindi_fit,translated_question,hindi_answer,answer_detail,carousel_bonus_safe,source_reference
 from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, WORDMARK_NAVY
 
 LABEL="CGL PAST-EXAM TOPIC"
@@ -41,8 +41,10 @@ def published_ssc_counts(index_path=None):
 def does_not_disclose(text,unanswered):
     if unanswered is None:return True
     from bank import _quiz_words
-    answer=_quiz_words(unanswered.correct)
-    return bool(answer) and (" "+answer+" ") not in (" "+_quiz_words(text)+" ")
+    answers=[unanswered.correct];translation=translated_question(unanswered)
+    if translation and translation[1]:answers.append(translation[1]["ABCD".index(unanswered.answer)])
+    folded=" "+_quiz_words(text)+" "
+    return all(bool(_quiz_words(answer)) and (" "+_quiz_words(answer)+" ") not in folded for answer in answers)
 
 def revealed_answer_notes(questions,unanswered=None):
     """Only pass publicly revealed questions. Preserve whole checked source
@@ -62,6 +64,14 @@ def revealed_answer_notes(questions,unanswered=None):
         if not does_not_disclose("\n\n".join([*notes,primary]),unanswered):continue
         for extra in (contrast,"Remember: "+q.tip):
             if extra and does_not_disclose("\n\n".join([*notes,"\n".join([*lines,extra])]),unanswered):lines.append(extra)
+        # Extra reviewed explanation remains optional to keep the checked
+        # source answer, exact arithmetic, CTA and source link within bounds.
+        detail=answer_detail(q)
+        english_extra=detail[len(q.explanation):].strip() if detail.startswith(q.explanation) else ""
+        hindi=hindi_answer(q)
+        for extra in (english_extra,"आसान हिंदी: "+hindi if hindi else ""):
+            combined="\n\n".join([*notes,"\n".join([*lines,extra])])
+            if extra and len(combined)<=1350 and does_not_disclose(combined,unanswered):lines.append(extra)
         notes.append("\n".join(lines))
     return "\n\n".join(notes)
 
@@ -161,23 +171,21 @@ def answer(q,num,number,unanswered=None):
     t.tx(d,(206,405),f"CORRECT ANSWER  {q.answer}",26,GREEN,True)
     fit(d,206,451,q.correct,782,104,(49,45,41,37,34),NAVY,True,1.16)
     t.tx(d,(60,608),"STEP-BY-STEP CALCULATION" if q.calculation else "WHY IT IS CORRECT",26,AMBER_DARK,True)
+    hindi=hindi_answer(q)
+    show_hindi=bool(hindi and does_not_disclose(hindi,unanswered))
     if q.calculation:
-        calculation_panel(d,q,60,654,960,317,(36,34,32,30,28),NAVY)
+        calculation_panel(d,q,60,654,960,267 if show_hindi else 317,(36,34,32,30,28),NAVY)
     else:
-        detail=q.explanation
-        if len(detail)<130 and does_not_disclose(lesson.method,unanswered):detail+=" "+lesson.method
-        fit(d,60,654,detail,960,260,(43,40,37,34,32,30),NAVY,False,1.25)
-        # The checked rule is separate from the question-specific reason.
-        # Never append optional text that states the unanswered choice.
-        if does_not_disclose(lesson.mistake,unanswered):
+        detail=answer_detail(q)
+        if not does_not_disclose(detail,unanswered):detail=q.explanation
+        fit(d,60,654,detail,960,245 if show_hindi else 260,(43,40,37,34,32,30),NAVY,False,1.25)
+        if not show_hindi and does_not_disclose(lesson.mistake,unanswered):
             fit(d,60,932,lesson.mistake,960,68,(30,28,26),AMBER_DARK,True,1.12)
+    if show_hindi:
+        hindi_fit(d,60,930 if q.calculation else 906,hindi,960,68 if q.calculation else 92,(33,31,29,27),GREEN,True)
     t.rr(d,(60,1012,1020,1193),19,NAVY)
-    t.tx(d,(89,1030),"QUICK REVISION",24,AMBER,True)
-    if lesson.hindi_short and does_not_disclose(lesson.hindi_short,unanswered):
-        fit(d,89,1071,q.tip,902,60,(31,29,27,25),WHITE,True,1.15)
-        hindi_fit(d,89,1135,lesson.hindi_short,902,52,(30,28,26),WHITE)
-    else:
-        fit(d,89,1082,q.tip,902,92,(36,33,30,28),WHITE,True,1.23)
+    t.tx(d,(89,1036),"QUICK REVISION",24,AMBER,True)
+    fit(d,89,1082,q.tip,902,92,(36,33,30,28),WHITE,True,1.23)
     return im
 
 def promo(prompt="Comment your Q3 answer: A, B, C or D!"):
@@ -218,13 +226,18 @@ def promo(prompt="Comment your Q3 answer: A, B, C or D!"):
 def mcq_carousel(questions):
     if len(questions)!=3 or not all(eligible(q) for q in questions):
         raise ValueError("Exactly three historically supported topic questions required.")
+    if not carousel_bonus_safe(questions):raise ValueError("Unanswered carousel choice overlaps revealed material.")
     a,b,c=questions
     return [question(a,1,1),answer(a,1,2,c),question(b,2,3),answer(b,2,4,c),question(c,3,5),promo()]
 
 def formula_card(q,number,heading,title,copy=None,worked=False):
     im,d=page(number,q)
     t.tx(d,(60,331),heading,26,AMBER_DARK,True)
-    fit(d,60,389,title,960,219,(55,50,46,42,38),NAVY,True,1.18)
+    translated=translated_question(q) if worked else None
+    if translated:
+        fit(d,60,389,title,960,150,(48,44,40,36,32),NAVY,True,1.18)
+        hindi_fit(d,60,550,translated[0],960,73,(34,31,28),NAVY)
+    else:fit(d,60,389,title,960,219,(55,50,46,42,38),NAVY,True,1.18)
     t.rr(d,(60,636,1020,1000),22,WHITE,LINE,2)
     if worked:
         calculation_panel(d,q,90,667,900,302,(38,35,32,30,28),NAVY)
@@ -233,9 +246,10 @@ def formula_card(q,number,heading,title,copy=None,worked=False):
     t.rr(d,(60,1020,1020,1193),19,MINT)
     tip="Answer: "+q.correct if worked else q.tip
     lesson=LESSONS[q.topic]
-    if not worked and lesson.hindi_short:
-        fit(d,89,1040,tip,901,55,(31,29,27),GREEN,True,1.15)
-        hindi_fit(d,89,1110,lesson.hindi_short,901,65,(34,31,28),GREEN)
+    hindi=hindi_answer(q) if worked else lesson.hindi_short
+    if hindi:
+        fit(d,89,1040,tip,901,63,(31,29,27),GREEN,True,1.15)
+        hindi_fit(d,89,1108,hindi,901,77,(33,31,29,27),GREEN)
     else:fit(d,89,1051,tip,901,115,(36,33,30,28),GREEN,True,1.2)
     return im
 
@@ -298,7 +312,8 @@ def caption(questions,hour,day=None,*,forced_mode=None):
     if not does_not_disclose(additional,bonus):additional=""
     beginning=(f"SSC CGL-style {subject_for(hour,day).lower()} | Past-exam topics • {provenance}\n\n"
         +lead+"\n\n"+revealed_answer_notes(questions if formula else questions[:2],bonus)+"\n\n")
-    ending=(f"Save this for your next revision. Follow {current_handle()} for more. Visit {DOMAIN} to explore the free {NAME} study workspace.\n\n"
+    citation=source_reference(questions[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
+    ending=(citation+"\n\n"+f"Save this for your next revision. Follow {current_handle()} for more. Visit {DOMAIN} to explore the free {NAME} study workspace.\n\n"
         f"{provenance}, not an official previous-year paper. The topics are selected from reported past patterns and the SSC syllabus. "
         "Independent exam preparation.\n"
         "#SSC #SSCCGL #SSCCHSL #GovernmentExams #JustMockAI #ExamPreparation")

@@ -7,7 +7,7 @@ from renewable import variant, TOPIC_KEYS, KEY_TOPICS
 from reels import RULES, concept_plan, timed_plan, reel_caption
 from render import mcq_carousel, page, promo, fit, calculation_panel, revealed_answer_notes, lesson_summary, does_not_disclose, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE
 from branding import NAME, DOMAIN, current_handle
-from carousel_lessons import LESSONS,hindi_fit,translated_question
+from carousel_lessons import LESSONS,hindi_fit,translated_question,safe_carousel_group,answer_detail,source_reference,hindi_answer
 import approved_template as t
 
 COUNTS={"mcq":3,"concept":2,"visual":2,"quiz":2,"reel":1}
@@ -44,17 +44,20 @@ def select(command,key,used,prior_stems):
     for topic in topics:
         pool=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in stems]
         rng.shuffle(pool)
-        if len(pool)<count and topic in TOPIC_KEYS:
+        if (len(pool)<count or command=='mcq' and safe_carousel_group(pool) is None) and topic in TOPIC_KEYS:
             for _ in range(80):
                 q=variant(topic,rng)
                 if q.id not in used and q.fingerprint not in stems and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in pool):
                     pool.append(q)
-                if len(pool)>=count: break
+                if len(pool)>=count and (command!='mcq' or safe_carousel_group(pool) is not None):break
         distinct=[]
         for q in pool:
             if eligible(q) and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in distinct):
                 distinct.append(q)
-            if len(distinct)==count:return distinct
+            if len(distinct)==count and command!='mcq':return distinct
+        if command=='mcq':
+            selected=safe_carousel_group(distinct)
+            if selected is not None:return selected
     raise RuntimeError("No fresh reviewed Exams content available.")
 
 def teaching_card(number,q,heading,title,copy,tip=None,worked=False):
@@ -73,14 +76,18 @@ def teaching_card(number,q,heading,title,copy,tip=None,worked=False):
     if worked and q.calculation:
         calculation_panel(d,q,89,670,902,300,(38,35,32,30,28),NAVY)
     else:
-        if worked and len(copy)<130:copy+=" "+LESSONS[q.topic].method
+        if worked:copy=answer_detail(q)
         fit(d,89,670,copy,902,300,(42,38,35,32,30),NAVY,False,1.24)
     if number==1 and lesson.hindi_short:
         t.rr(d,(60,1020,1020,1193),20,MINT)
         hindi_fit(d,89,1060,lesson.hindi_short,902,112,(40,37,34),GREEN,True)
     elif tip:
         t.rr(d,(60,1020,1020,1193),20,MINT)
-        fit(d,89,1055,tip,902,113,(32,30,28),GREEN,True,1.2)
+        hindi=hindi_answer(q) if worked else ""
+        if hindi:
+            fit(d,89,1040,tip,902,48,(32,30,28),GREEN,True,1.15)
+            hindi_fit(d,89,1095,hindi,902,90,(34,32,30,28),GREEN)
+        else:fit(d,89,1055,tip,902,113,(32,30,28),GREEN,True,1.2)
     return im
 
 def diagram(q,number):
@@ -125,7 +132,8 @@ def manual_caption(questions,command):
     bonus=questions[2] if command=="mcq" and len(questions)>2 else None
     if not does_not_disclose(additional,bonus):additional=""
     beginning=f"SSC CGL-style {topic} | Past-exam topic • {provenance}\n\n{lead}\n\n{notes}\n\n"
-    ending=(f"Follow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
+    citation=source_reference(questions[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
+    ending=(citation+"\n\n"+f"Follow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
             f"{provenance}, not an official previous-year paper. Independent exam preparation.\n"
             "#SSC #SSCCGL #SSCCHSL #GovernmentExams #JustMockAI #ExamPreparation")
     if len(beginning)+len(additional)+len(ending)+2>2200:additional=""

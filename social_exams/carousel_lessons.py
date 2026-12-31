@@ -9,7 +9,6 @@ from functools import lru_cache
 from hashlib import sha1
 from pathlib import Path
 import re
-from PIL import ImageFont, features
 
 @dataclass(frozen=True)
 class Lesson:
@@ -88,12 +87,14 @@ FONT_SHA="163f04bddc5a96fc523e4080466cac5c588f6594"
 FONT_PATH=Path(__file__).resolve().parent/"fonts"/"NotoSansDevanagari.ttf"
 @lru_cache(maxsize=1)
 def verified_font():
+    from PIL import features
     data=FONT_PATH.read_bytes()
     if sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=FONT_SHA or not features.check("raqm"):
         raise ValueError("Unverified Hindi font or missing shaping support.")
     return FONT_PATH
 @lru_cache(maxsize=32)
 def hindi_font(size,bold=False):
+    from PIL import ImageFont
     font=ImageFont.truetype(str(verified_font()),size,layout_engine=ImageFont.Layout.RAQM)
     if bold:
         axes=font.get_variation_axes()
@@ -144,6 +145,10 @@ PATTERNS=(
 SCIENCE={
  "Which gas do plants absorb for photosynthesis?":("पौधे खाना बनाने की प्रक्रिया में कौन-सी गैस लेते हैं?",{"Carbon dioxide":"कार्बन डाइऑक्साइड","Oxygen":"ऑक्सीजन","Nitrogen":"नाइट्रोजन","Helium":"हीलियम"}),
  "Which organ pumps blood around the body?":("शरीर में खून पंप करने वाला अंग कौन-सा है?",{"Heart":"दिल","Liver":"लीवर","Lungs":"फेफड़े","Kidneys":"गुर्दे"}),
+ "Which part of a plant mainly absorbs water from soil?":("पौधे का कौन-सा हिस्सा मिट्टी से पानी लेता है?",{"Roots":"जड़ें","Flowers":"फूल","Fruits":"फल","Leaves":"पत्तियाँ"}),
+ "Which process changes water vapour into liquid water?":("जलवाष्प किस प्रक्रिया से पानी बनती है?",{"Condensation":"संघनन","Evaporation":"वाष्पीकरण","Sublimation":"उर्ध्वपातन","Melting":"पिघलना"}),
+ "Which metal has the chemical symbol Fe?":("Fe किस धातु का रासायनिक चिन्ह है?",{"Iron":"लोहा","Copper":"तांबा","Silver":"चाँदी","Gold":"सोना"}),
+ "Which material is strongly attracted by an ordinary magnet?":("आम चुंबक किस चीज को जोर से खींचता है?",{"Iron":"लोहा","Wood":"लकड़ी","Glass":"काँच","Paper":"कागज"}),
  "What is the SI unit of electric current?":("बिजली की धारा की SI इकाई क्या है?",{"Ampere":"एम्पियर","Volt":"वोल्ट","Watt":"वाट","Ohm":"ओम"}),
  "What is the SI unit of force?":("बल की SI इकाई क्या है?",{"Newton":"न्यूटन","Joule":"जूल","Pascal":"पास्कल","Watt":"वाट"}),
  "Which process changes a liquid into a gas at its surface?":("तरल की सतह से गैस बनने की प्रक्रिया क्या कहलाती है?",{"Evaporation":"वाष्पीकरण","Freezing":"जमना","Condensation":"संघनन","Melting":"पिघलना"}),
@@ -159,3 +164,102 @@ def translated_question(q):
             m=re.fullmatch(pattern,q.stem)
             if m:return translate(m),()
     return None
+
+# Source-specific Hindi explanations, bound to the exact reviewed science
+# question and correct choice. The original English answer stays visible.
+SCIENCE_EXPLANATIONS={
+ "Which gas do plants absorb for photosynthesis?":("Carbon dioxide","पौधे कार्बन डाइऑक्साइड, पानी और धूप से खाना बनाते हैं। इस दौरान ऑक्सीजन निकलती है।"),
+ "Which organ pumps blood around the body?":("Heart","दिल सिकुड़कर खून को नसों में धकेलता है। खून शरीर तक ऑक्सीजन और पोषण पहुँचाता है।"),
+ "Which part of a plant mainly absorbs water from soil?":("Roots","जड़ें मिट्टी से पानी और उसमें घुले खनिज लेती हैं। जड़ों के छोटे रोएँ पानी लेने का इलाका बढ़ाते हैं।"),
+ "What is the SI unit of electric current?":("Ampere","एक एम्पियर बताता है कि बिजली का आवेश कितनी तेजी से बह रहा है।"),
+ "What is the SI unit of force?":("Newton","न्यूटन बल की इकाई है। एक न्यूटन से एक किलो की वस्तु की गति हर सेकंड एक मीटर प्रति सेकंड बढ़ती है।"),
+ "Which process changes a liquid into a gas at its surface?":("Evaporation","तरल की सतह से कण बाहर निकलकर गैस बनते हैं। इसी को वाष्पीकरण कहते हैं।"),
+ "Which process changes water vapour into liquid water?":("Condensation","जलवाष्प ठंडी होकर पानी की बूंदें बनाती है। इसी को संघनन कहते हैं।"),
+ "Which blood cells mainly carry oxygen?":("Red blood cells","लाल रक्त कोशिकाओं में हीमोग्लोबिन होता है, जो फेफड़ों से ऑक्सीजन लेकर शरीर तक पहुँचाता है।"),
+ "Which metal has the chemical symbol Fe?":("Iron","Fe लोहे का रासायनिक चिन्ह है। तांबे का Cu, चाँदी का Ag और सोने का Au है।"),
+ "Which material is strongly attracted by an ordinary magnet?":("Iron","लोहे के चुंबकीय हिस्से चुंबक के खिंचाव की दिशा में आसानी से आ जाते हैं, इसलिए लोहा खिंचता है।"),
+}
+
+def hindi_answer(q):
+    lesson=LESSONS[q.topic]
+    if not lesson.hindi:return ""
+    exact=SCIENCE_EXPLANATIONS.get(q.stem)
+    if exact and q.correct==exact[0]:return exact[1]
+    if not translated_question(q) or not q.calculation:return lesson.hindi_short
+    numbers=re.findall(r"\d+",q.stem)
+    if q.topic=="Percentage" and len(numbers)==2:
+        # Initial bank says percent first; renewable source says whole first.
+        total,pct=numbers if q.stem.startswith("A shop") else numbers[::-1]
+        return f"{total} × {pct} ÷ 100 करें। जवाब {q.correct} है।"
+    if q.topic=="Averages" and len(numbers)==2:
+        return f"{numbers[0]} और {numbers[1]} जोड़ें, फिर 2 से भाग दें। जवाब {q.correct} है।"
+    if q.topic=="Ratio and proportion" and len(numbers)==3:
+        return f"{numbers[1]} और {numbers[2]} जोड़ें। {numbers[0]} को कुल हिस्सों से भाग देकर पहला हिस्सा निकालें।"
+    if q.topic=="Profit and loss" and len(numbers)==2:
+        return f"{numbers[1]} में से {numbers[0]} घटाकर नफा निकालें। खरीद की कीमत से भाग देकर 100 से गुणा करें।"
+    if q.topic=="Time and work" and len(numbers) in (1,2):
+        workers,days=("2",numbers[0]) if len(numbers)==1 else numbers
+        return f"{days} दिनों को {workers} से भाग दें। दोनों साथ काम करने पर जवाब {q.correct} दिन है।" if workers=="2" else f"{days} दिनों को {workers} से भाग दें। साथ काम करने पर जवाब {q.correct} दिन है।"
+    return lesson.hindi_short
+
+@lru_cache(maxsize=1)
+def _oneword_definitions():
+    from bank import indexed_bank
+    return {q.correct:q.explanation for q in indexed_bank().values() if q.topic=="One-word substitution"}
+
+def answer_detail(q):
+    """Only add distractor meaning from a separately reviewed source record."""
+    if len(q.explanation)>=130:return q.explanation
+    if q.topic=="One-word substitution":
+        definitions=_oneword_definitions()
+        for option in q.options:
+            if option!=q.correct and option in definitions:
+                contrast=definitions[option]
+                if len(q.explanation)+len(contrast)<=280:
+                    return q.explanation+" "+contrast+" That is a different meaning."
+    return q.explanation+" "+LESSONS[q.topic].method
+
+def _words(text):
+    return " "+re.sub(r"\W+"," ",text.casefold()).strip()+" "
+
+@lru_cache(maxsize=4096)
+def _visible_answer_text(q):
+    lesson=LESSONS[q.topic];translation=translated_question(q)
+    translated=() if not translation else (translation[0],*translation[1])
+    # All earlier source materials, options, answer rationale and optional
+    # visual teaching text (both languages) must not disclose the bonus.
+    return _words(" ".join((q.topic,q.stem,*q.options,q.correct,q.explanation,q.tip,*q.calculation,*translated,
+                           answer_detail(q),lesson.method,lesson.mistake,lesson.hindi_short,hindi_answer(q))))
+
+def bonus_safe(first,bonus):
+    if first.id==bonus.id or first.fingerprint==bonus.fingerprint:return False
+    sensitive=[bonus.correct];translation=translated_question(bonus)
+    if translation and translation[1]:sensitive.append(translation[1]["ABCD".index(bonus.answer)])
+    text=_visible_answer_text(first)
+    return all(_words(answer).strip() and _words(answer) not in text for answer in sensitive)
+
+def carousel_bonus_safe(questions):
+    if len(questions)!=3:return False
+    a,b,c=questions
+    return len({q.id for q in questions})==3 and len({q.fingerprint for q in questions})==3 and bonus_safe(a,c) and bonus_safe(b,c)
+
+def safe_carousel_group(pool,first_allowed=lambda q:True):
+    if len(pool)<3:return None
+    if first_allowed(pool[0]) and carousel_bonus_safe(pool[:3]):return pool[:3]
+    for bonus in [*pool[2:],*pool[:2]]:
+        previous=[]
+        for q in pool:
+            if bonus_safe(q,bonus) and (previous or first_allowed(q)) and all(q.id!=x.id and q.fingerprint!=x.fingerprint for x in previous):
+                previous.append(q)
+            if len(previous)==2:return [*previous,bonus]
+    return None
+
+def source_reference(q):
+    # SSC syllabus is the source for the assessed topic, not a claim that
+    # these authored question stems are official past papers.
+    from priority import SYLLABUS,CONSTITUTION,HISTORY,GEOGRAPHY
+    known={"Indian polity":("Constitution of India (Legislative Department)",CONSTITUTION),
+           "Indian history":("Know Your India (Embassy of India)",HISTORY),
+           "Indian geography":("India.gov.in physical features",GEOGRAPHY)}
+    title,url=known.get(q.topic,("SSC CGL official syllabus and examination notice",SYLLABUS))
+    return "Topic reference: "+title+" — "+url

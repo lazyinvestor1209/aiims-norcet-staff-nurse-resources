@@ -56,7 +56,11 @@ remain unchanged; no retroactive 20:00 or 22:00 slot.
   definition, an explicit method, at least two checked examples (three for the
   existing formula variant), a common mistake, then the free-practice CTA.
   14:00 MCQ carousels retain two source-specific explained answers and one
-  unanswered engagement question. Teach reasoning, not one-line answer
+  unanswered engagement question. Before selection and after any AI rewrite,
+  check the unmarked answer against both earlier questions, all options,
+  calculations, explanations, checked distractor definitions, topic/quick
+  revision notes and vetted Hindi glosses. If unsafe, choose another reviewed
+  challenge or fail before reservation; never redact a correct explanation. Teach reasoning, not one-line answer
   restatements; no padding or invented distractor facts. Keep six slides.
 - SSC CGL 2026 notice section 13.8.1 (official source page 25) permits English
   and Hindi except English Comprehension; use the same subject gate for SSC
@@ -65,7 +69,10 @@ remain unchanged; no retroactive 20:00 or 22:00 slot.
   Hindi in separate readable topic/explanation panels, plus bilingual questions
   only for exact reviewed translation templates or checked bilingual facts.
   If a translation is not verified, keep the source question English; never
-  claim every post or every exam is fully bilingual. Keep exact values, units,
+  claim every post or every exam is fully bilingual. Captions identify the
+  relevant official SSC syllabus or official topic reference (title/link),
+  unless the URL would disclose an unmarked answer; retain a safe source
+  title in that case. Keep exact values, units,
   answer order and original IDs unchanged. Hindi helps the learner understand
   the actual rule; avoid difficult formal terms and machine-sounding copy.
 - Hindi glyphs use the vendored Noto Sans Devanagari font from Google Fonts
