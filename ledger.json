@@ -830,6 +830,63 @@
       ],
       "trigger": "recover"
     },
+    "reel-2026-12-31-20": {
+      "asset_sha256": {
+        "cover.jpg": "4a94a4861bcb963abc1fc001ef8f51153cdf5f2b922d743f660f004c7c41de1a",
+        "reel.mp4": "bd5a312c0f8a5a37719785c8ab92ce9548cdb592920ac764bf84cb38bea8f0ed"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Cell Biology\n\nQuestion 1: What part of a typical human cell holds the majority of its genetic material?\n1. Correct answer: B. Nucleus\n2. Why this is right: The nucleus is correct because it stores most of the cellular DNA, which carries the vital genetic instructions for the body. The other options serve different functions like protection, transport, or structural support.\n3. Remember: Nucleus holds genetic instructions.\nOther choices (A. Extracellular matrix; C. Cytosol; D. Cell membrane) do not satisfy the specific clue in this question. Compare them with the reason above.\nReviewed source(s): https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/review.html\n\nYour turn \u2014 comment A, B, C or D for question 2. No answer reveal for question 2.\nSave this for your next revision; follow for free daily nursing practice. Free nursing mock tests: https://www.justmockai.com/ (link in bio). Follow @justmockai.nursing for more.\nOriginal exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #JustMockAINursing",
+      "clinical_scenario_selected": false,
+      "content_mode": "daily_reel",
+      "eligible_reel_candidates_remaining": 64,
+      "evidence": [
+        {
+          "answer_reveal_seconds": 15,
+          "difficulty": "Easy",
+          "duration_seconds": 53,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/review.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv",
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:cell-nucleus"
+        },
+        {
+          "answer_revealed": false,
+          "difficulty": "Easy",
+          "question_seconds": 15,
+          "question_start_seconds": 30,
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:digest-accessory"
+        }
+      ],
+      "github_run_id": "52989098894",
+      "local_date": "2026-12-31",
+      "nominal_ist": "20:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8257860298,
+      "permalink_verified": false,
+      "question_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite",
+        "source_stem_hash": "8550de7911401519a62d94678b1ea64140f08096f132e300b0df78ec6d5a1749"
+      },
+      "questions": [
+        "fact:cell-nucleus",
+        "fact:digest-accessory"
+      ],
+      "second_question_generation": {
+        "answer_revealed": false,
+        "origin": "verified-bank"
+      },
+      "status": "reserved",
+      "stems": [
+        "32690fa9f4568c28078dcd23b5c34eb0ee72ab12d357631c048e4c01f8fc884b",
+        "ed02ee9da1f1eec96e9ad16e58dd22be48704f267b9c1ae69ac4287b848d284d"
+      ],
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
@@ -884,7 +941,9 @@
     "fact:skeletal-trabeculae",
     "fact:skeletal-bonecount",
     "fact:repro-gonads",
-    "fact:skeletal-tissue"
+    "fact:skeletal-tissue",
+    "fact:cell-nucleus",
+    "fact:digest-accessory"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -896,13 +955,16 @@
     "the central nervous system consists of which two structures",
     "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
     "what is the name for the connected fluid filled spaces located inside the brain",
+    "what part of a typical human cell holds the majority of its genetic material",
     "what type of ossification replaces a hyaline cartilage model with bone",
     "which female reproductive structure functions as the primary gonad",
+    "which is an accessory digestive organ rather than part of the alimentary canal",
     "which is the innermost layer of the meninges that lies directly on the brain and spinal cord",
     "which meningeal layer is closely attached to the surface of the brain",
     "which organ is the female gonad",
     "which pair makes up the central nervous system",
     "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
+    "which structure contains most of the genetic material of a typical human cell",
     "which structure forms clusters of lymphatic tissue near the throat openings",
     "which structure usually carries a nerve impulse away from its cell body",
     "which structures form the internal lattice of spongy bone",
@@ -936,7 +998,10 @@
     "4c4da076bc558debaf89f87d55030e1d46c85896028a78308f0055a601119a2c",
     "54cde2e6d1d3daead16f65b29aaebea384698a6def805e3ec44661b9ef0117bc",
     "df3b97c3b32b2bb86c072a1d15ac64485083dd088da8e641b9b25e4a7b264ee8",
-    "a3844d9843650dc384a2c3b5dd50334b9979bfaf99cd3ee537f9bd4c5fd058fd"
+    "a3844d9843650dc384a2c3b5dd50334b9979bfaf99cd3ee537f9bd4c5fd058fd",
+    "32690fa9f4568c28078dcd23b5c34eb0ee72ab12d357631c048e4c01f8fc884b",
+    "ed02ee9da1f1eec96e9ad16e58dd22be48704f267b9c1ae69ac4287b848d284d",
+    "8550de7911401519a62d94678b1ea64140f08096f132e300b0df78ec6d5a1749"
   ],
   "version": 1
 }
