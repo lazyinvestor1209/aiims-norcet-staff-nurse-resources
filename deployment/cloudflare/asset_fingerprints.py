@@ -37,6 +37,8 @@ ALLOWED = frozenset([
   "progress.js",
   "progress-dashboard.css",
   "quiz.js",
+  "result-share.css",
+  "result-share.js",
   "routine.js",
   "ssc-catalog.js",
   "ssc-reader.js",

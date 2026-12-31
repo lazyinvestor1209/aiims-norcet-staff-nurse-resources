@@ -714,6 +714,71 @@ def submit_full_mock(page,cancel_first=False,acknowledge=True):
     if acknowledge:
         acknowledge_mock_completion(page,"#results" if page.locator("#results").count() else "#ssc-mock-result")
 
+
+def verify_result_share(page, score_text, mode, native=True):
+    """Actual PNG export is user-activated, local, and leaves learner data unchanged."""
+    card=page.locator('.result-share-card')
+    expect(card).to_have_count(1)
+    expect(card.locator('.result-share-panel')).to_be_hidden()
+    before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+    page.evaluate("""native=>{
+      window.__shareDescriptors={share:Object.getOwnPropertyDescriptor(navigator,'share'),canShare:Object.getOwnPropertyDescriptor(navigator,'canShare')};
+      window.__resultShareProbe={calls:0,cancel:true,files:[]};
+      Object.defineProperty(navigator,'canShare',{configurable:true,value:payload=>native&&payload.files.length===1&&payload.files[0].type==='image/png'});
+      Object.defineProperty(navigator,'share',{configurable:true,value:async payload=>{
+        const probe=window.__resultShareProbe;probe.calls++;probe.files.push(...payload.files.map(f=>[f.name,f.type,f.size]));if(probe.cancel)throw new DOMException('Cancelled','AbortError');
+      }});
+    }""",native)
+    card.get_by_role('button',name='Share result',exact=True).click()
+    preview=card.locator('.result-share-preview')
+    expect(preview).to_be_visible(timeout=10000)
+    expect(preview).to_have_attribute('alt',re.compile(re.escape(score_text)))
+    expect(preview).to_have_attribute('alt',re.compile(re.escape(mode)))
+    expect(preview).to_have_attribute('alt',re.compile('www.justmockai.com'))
+    assert preview.evaluate("async img=>{await img.decode();return img.naturalWidth===1080&&img.naturalHeight===1350&&img.src.startsWith('blob:')}")
+    share=card.get_by_role('button',name='Share PNG',exact=True)
+    if native:
+        expect(share).to_be_visible()
+        share.click()
+        expect(card.locator('.result-share-status')).to_contain_text('Share cancelled')
+        expect(card.get_by_role('link',name='Download PNG',exact=True)).to_be_visible()
+        page.evaluate("()=>window.__resultShareProbe.cancel=false")
+        share.click()
+        expect(card.locator('.result-share-status')).to_have_text('Shared.')
+        assert page.evaluate("()=>window.__resultShareProbe.calls===2&&window.__resultShareProbe.files.every(f=>f[0]==='justmockai-practice-result.png'&&f[1]==='image/png'&&f[2]>10000)")
+    else:
+        expect(card.locator('.result-share-native')).to_be_hidden()
+        expect(card.locator('.result-share-status')).to_contain_text('Download it')
+    with page.expect_download() as pending:
+        card.get_by_role('link',name='Download PNG',exact=True).click()
+    download=pending.value
+    assert download.suggested_filename=='justmockai-practice-result.png'
+    png=download.path().read_bytes()
+    assert png[:8]==b'\x89PNG\r\n\x1a\n' and int.from_bytes(png[16:20],'big')==1080 and int.from_bytes(png[20:24],'big')==1350
+    if native: assert page.evaluate("size=>window.__resultShareProbe.files.every(f=>f[2]===size)",len(png))
+    no_overflow(page)
+    card.get_by_role('button',name='Share result',exact=True).click()
+    expect(card.locator('.result-share-panel')).to_be_hidden()
+    assert before==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"),'Sharing a completed result must not write learner state'
+    page.evaluate("""()=>{for(const key of ['share','canShare']){const old=window.__shareDescriptors[key];if(old)Object.defineProperty(navigator,key,old);else delete navigator[key]}delete window.__shareDescriptors;delete window.__resultShareProbe}""")
+
+
+def verify_result_share_fixture(browser):
+    # Only a synthetic local preview for boundary values, never an invented saved attempt.
+    with browser.new_context(viewport={"width":320,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce") as context:
+        page=context.new_page()
+        page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
+        expect(page.locator("#catalog .series-overview")).to_be_visible(timeout=30000)
+        page.evaluate("""()=>{
+          const host=document.createElement('section');host.id='result-share-synthetic';document.querySelector('main').prepend(host);
+          const test={completed:false,title:'NORCET mock practice',mode:'flexible',score:0,maximum:160,expectedQuestions:160,correct:0,wrong:0,unanswered:160,durationMs:0};
+          if(JustMockAIResultShare.mount(host,test)!==null)throw Error('Incomplete export unexpectedly mounted');
+          JustMockAIResultShare.mount(host,{...test,completed:true});
+        }""")
+        verify_result_share(page,"Score: 0 / 160","Flexible practice",native=False)
+        page.evaluate("""()=>{const host=document.getElementById('result-share-synthetic');host.replaceChildren();JustMockAIResultShare.mount(host,{completed:true,title:'SSC MTS practice mock',mode:'strict',score:-1,maximum:150,expectedQuestions:90,correct:0,wrong:1,unanswered:89,scoreLabel:'Session II merit practice score'})}""")
+        verify_result_share(page,"Session II merit practice score: -1 / 150","Strict simulation",native=True)
+
 def verify_master_series(page, inventory):
     masters=inventory.get("masterSeries", {})
     records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
@@ -1171,6 +1236,7 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator("#results")).to_contain_text("Exam duration: 3h 0m 0s")
         expect(exam.locator("#results")).to_contain_text("Subject performance")
+        verify_result_share(exam,"Score: 0.67 / 160","Strict simulation",native=True)
         saved=exam.evaluate("k=>JSON.parse(localStorage.getItem(k))[0]","nursing-master-series-v1:history:"+rec["path"])
         assert saved["timing"]["durationMs"]==180*60000 and len(saved["timing"]["sectionElapsedMs"])==4
         assert len(saved["subjects"])==35 and sum(saved["timing"]["questionMs"].values())>0
@@ -1453,6 +1519,7 @@ def verify_master_series(page, inventory):
                 submit_full_mock(flex_page,cancel_first=True)
                 expect(flex_page.locator("#results")).to_contain_text("Score: 0.67 / 160")
                 expect(flex_page.locator("#results")).to_contain_text("Flexible practice")
+                verify_result_share(flex_page,"Score: 0.67 / 160","Flexible practice",native=False)
                 saved_flex=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))[0]",flex_history)
                 assert saved_flex["mode"]=="flexible" and "sectionElapsedMs" not in saved_flex["timing"] and saved_flex["outcome"]["correct"]==1
                 assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)==strict_bytes
@@ -2821,6 +2888,7 @@ def verify_mts_grouped_mock(browser):
             expect(result).to_have_attribute('data-right','2')
             expect(result).to_contain_text('Session I · 3 / 120')
             expect(result).to_contain_text('Session II · 2 / 150')
+            verify_result_share(page,'Session II merit practice score: 2 / 150','Strict simulation',native=False)
             strict=attempts()[0];assert strict['profileSnapshot']['mins']==[] and len(strict['profileSnapshot']['timedWindows'])==2
             page.reload(wait_until='domcontentloaded')
             expect(result).to_have_attribute('data-score','2',timeout=30000)
@@ -3018,6 +3086,7 @@ def verify_cgl_m08_mock(browser):
             expect(result).to_have_attribute('data-right','1')
             expect(result).to_have_attribute('data-wrong','1')
             expect(result).to_have_attribute('data-blank','98')
+            verify_result_share(page,'Score: 1.5 / 200','Strict simulation',native=width>600)
             saved=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
             assert len(saved)==1 and saved[0]['mockId']==mock['id'] and [q['id'] for q in saved[0]['questionOrder']]==mock['questionIds']
             page.reload(wait_until='domcontentloaded')
@@ -3669,6 +3738,7 @@ try:
         verify_mts_grouped_mock(browser)
         verify_cpo_scalar_mock(browser)
         verify_cgl_m08_mock(browser)
+        verify_result_share_fixture(browser)
         verify_chsl_m04_mock(browser)
         verify_held_ssc_mocks(browser)
         verify_study_backup(browser)
@@ -4535,6 +4605,8 @@ try:
         expect(page.locator(".result-heading")).to_be_visible()
         expect(page.locator(".result-score")).to_contain_text("1.00 / 44")
         expect(page.locator(".result-score")).to_contain_text("2.3%")
+        verify_result_share(page,"Score: 1 / 44","Timed practice",native=False)
+        expect(page.locator(".result-share-preview")).to_have_attribute("alt",re.compile("Accuracy 100.0%"))
         assert page.locator(".result-score strong").first.evaluate("e=>getComputedStyle(e).fontVariantNumeric.includes('tabular-nums')")
         expect(page.locator(".review-card").first.locator(".original-explanation")).to_be_visible()
         expect(page.locator(".review-card").first.locator(".answer-comparison")).to_contain_text("Your answer: B")
