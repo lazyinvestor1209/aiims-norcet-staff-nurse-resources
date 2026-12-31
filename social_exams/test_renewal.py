@@ -79,8 +79,9 @@ class RenewalTests(unittest.TestCase):
         used=set();stems=set();medium=0
         for offset in range(60):
             day=self.day+dt.timedelta(days=offset)
-            qs=choose(18,day,used,stems)
-            self.assertEqual(qs,choose(18,day,used,stems))
+            hour=16 if 16 in slots_for(day) else 18
+            qs=choose(hour,day,used,stems)
+            self.assertEqual(qs,choose(hour,day,used,stems))
             self.assertNotEqual(qs[0].topic,qs[1].topic)
             self.assertEqual(qs[0].subject,qs[1].subject)
             self.assertTrue(quiz_pair_distinct(qs[0],qs[1]))
@@ -105,7 +106,7 @@ class RenewalTests(unittest.TestCase):
             choose(hour,self.day,initial,history={qid:self.day for qid in initial})
 
     def test_five_years_without_provider_or_new_bank_files(self):
-        # Model historical four-slot days and the new six-slot plan for 1,827 days.
+        # Model two original four-slot days, two historical six-slot days, and the current four-slot plan (1,827 days).
         # No API calls, rendering or publication: exercise inventory, not uptime.
         used=set();stems=set();seen={};revision=0;generated=0;question_slots=0;slot_count=0
         for offset in range(1827):
@@ -131,8 +132,9 @@ class RenewalTests(unittest.TestCase):
                     used.add(q.id);stems.add(q.fingerprint);seen[original_id(q.id)]=day
             self.assertEqual(subjects,set(SUBJECTS))
         self.assertEqual(len(used),question_slots)
-        self.assertEqual(slot_count,4*2+6*1825)
-        self.assertGreater(generated,7000)
+        self.assertEqual(slot_count,4*2+6*2+4*1823)
+        # Retain the historical >7,000/21,918 fresh-variant share, scaled by actual question slots, not by post count.
+        self.assertGreater(generated*21918,7000*question_slots)
         self.assertGreater(revision,0)
         print(f"EXAMS_5_YEAR_SIMULATION_OK slots={slot_count} question_slots={len(used)} fresh_rule_variants={generated} spaced_revision_slots={revision}",flush=True)
 

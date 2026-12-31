@@ -6,28 +6,34 @@ export const CONTRACTS=Object.freeze({
     blocks:["slot_for","existing_slot","test_confirmed","fresh_state","State",
       "LEGACY_VERIFIED_CAROUSELS","unresolved_publication","authorized_carousel",
       "required_nursing_user_id","connected_meta","verify_nursing_account","Meta.verify"],
-    constants:['BRANCH="sarkaripe-social-publisher-state"','CRONS={"30 1 * * *":7,"30 7 * * *":13}','LEGACY_CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}'],
+    constants:['BRANCH="sarkaripe-social-publisher-state"','CRONS={"30 1 * * *":7,"30 7 * * *":13}','LEGACY_CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}','THREE_REEL_CRONS={"30 4 * * *":10}'],
     markers:['occupied=existing_slot(state.data,slot)','state.data["slots"][slot]=entry',
       'state.save("Reserve "+slot+" before sending media")','entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)',
       'state.save("Record " + slot + " publish intent")','media_id=meta.publish(user,container)'],
-    digest:"b3fceb84fe8d5319505d67d322885bb49ea72fcf2ca16b648112958754174ff1"
+    digest:"852599c1f24904e1b6018edc472f93d7b3e60bd05921d8b1b31d666766c0e125"
   },
   "social_carousel/daily_reel_publisher.py": {
     blocks:["reel_bootstrap_confirmed","paired_parent","require_trigger","paused"],
     constants:['PRIOR_TEST="reel-test-2026-12-28"'],
-    markers:['existing_key=existing_slot(state.data,trigger.slot)','existing=state.data["slots"].get(existing_key) if existing_key is not None else None','state.data["slots"][trigger.slot]=entry',
+    markers:['existing_key=existing_slot(state.data,trigger.slot)','existing=state.data["slots"].get(existing_key) if existing_key is not None else None','narrated=voice_required()','voice_client=narration_client(meta,state,trigger,authorize=authorize_voice)','questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,voice_client=voice_client)','state.data["slots"][trigger.slot]=entry',
       'state.save("Reserve fresh daily Reel "+trigger.slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record daily Reel publish intent "+trigger.slot)','media_id=meta.publish(user,container)'],
-    digest:"b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029"
+    digest:"f36e687197de7a50c7233d322b0a677b4d8935437882b43289c0b5c717e359fc"
   },
   "social_exams/publish.py": {
     blocks:["slot_for","authorize","authorize_owner","fresh","known_manual_failure","validate_state","State",
-      "required_exams_user_id","configured_exams_user_id","meta","verify_account","ExamsMeta.verify"],
+      "required_exams_user_id","configured_exams_user_id","meta","verify_account","ExamsMeta.verify","build_reel"],
     constants:['STATE_BRANCH="sarkaripe-exams-publisher-state"','ACCOUNT="sarkaripe.exams"'],
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
-      'state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
+      'narrated=planned_kind!="carousel" and voice_enabled(state.data,api,required=now.date()>=THREE_REELS_CUTOVER)','reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)','state.save("Reserve Exams voice quota "+slot)','hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])','state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459"
+    digest:"5d92e6421fda06bf1e997667c3729ce6986430991c8f359a4acca8e50099a9f6"
+  },
+  "social_carousel/nursing_voice.py": {
+    blocks:["voice_required","require_voice_evidence","reserve_voice_calls","narration_client"],constants:['CAP=7'],markers:[],digest:"26fd71cd4f7ba16b92d9f31be54681b151eaaee296217910281bd283b3b822c1"
+  },
+  "social_exams/voice_reels.py": {
+    blocks:["validate_voice_attempts","reserve_voice_attempt","voice_enabled"],constants:['DAILY_CALLS=7'],markers:[],digest:"1ed36d14651e9fdb280a5b45c477ea6615d5c6d9ea7aa8a9a183660dc016ce5a"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],
@@ -39,12 +45,12 @@ export const CONTRACTS=Object.freeze({
     constants:['EXACT_EXAMS_ID="17841476010893269"','LEGACY_ACCOUNT="sarkaripe.exams"','RENAMED_ACCOUNT="justmockai.exams"'],
     markers:[],digest:"05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
   },
-  "social_carousel/schedule_profile.py": {blocks:["carousel_hours","reel_hours","requires_pair","delivery_minutes","nominal_aliases"],constants:['SCHEDULE_CUTOVER=dt.date(2026,12,31)','LEGACY_CAROUSEL_HOURS=(6,13,18)','CAROUSEL_HOURS=(7,13)','LEGACY_REEL_HOURS=(7,20,22)','REEL_HOURS=(6,18,20,22)'],markers:[],digest:"ca7ec18da012acce919f28e5c84068eb3d68f66fb56fa65cf3a4ea6f013b23cc"},
-  "social_exams/bank.py": {blocks:["slots_for"],constants:['SCHEDULE_CUTOVER=Date(2026,12,31)','SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}','NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}','CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}'],markers:[],digest:"e0e072a2bc6310d584b72b735df9d1cd88e64951ca5613c1e0231f99d89ea429"}
+  "social_carousel/schedule_profile.py": {blocks:["carousel_hours","reel_hours","reel_kind","requires_pair","delivery_minutes","nominal_aliases"],constants:['SCHEDULE_CUTOVER=dt.date(2026,12,31)','LEGACY_CAROUSEL_HOURS=(6,13,18)','CAROUSEL_HOURS=(7,13)','LEGACY_REEL_HOURS=(7,20,22)','REEL_HOURS=(6,18,20,22)','THREE_REELS_CUTOVER=dt.date(2027,1,2)','THREE_REEL_CAROUSEL_HOURS=(10,)','THREE_REEL_HOURS=(6,16,20)'],markers:[],digest:"86f96c7e5975bf8eb13c359c58d38a8a6f6109c3a41882493e174160814e93a7"},
+  "social_exams/bank.py": {blocks:["slots_for"],constants:['SCHEDULE_CUTOVER=Date(2026,12,31)','SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}','NEW_SLOTS={6:"mcq_reel",10:"carousel",14:"carousel",18:"mcq_reel",20:"mcq_reel",22:"concept_reel"}','THREE_REELS_CUTOVER=Date(2027,1,2)','THREE_REEL_SLOTS={6:"mcq_reel",10:"carousel",16:"mcq_reel",20:"concept_reel"}','CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 10 * * *":16,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22}'],markers:[],digest:"ffd9184767fb1f5ff0bef91d2c9bdb40a7abef4a2693f0d5d83f795c3abc53fe"}
 });
 export const contractPaths=account=>account==="nursing"?
-  ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py","social_carousel/schedule_profile.py"]:
-  ["social_exams/publish.py","social_exams/bank.py","social_exams/branding.py"];
+  ["social_carousel/publisher.py","social_carousel/daily_reel_publisher.py","social_carousel/nursing_brand.py","social_carousel/schedule_profile.py","social_carousel/nursing_voice.py"]:
+  ["social_exams/publish.py","social_exams/bank.py","social_exams/branding.py","social_exams/voice_reels.py"];
 export function contractText(path,source){
   const contract=CONTRACTS[path];
   if(!contract||typeof source!=="string")throw new Error("contract-source-missing");

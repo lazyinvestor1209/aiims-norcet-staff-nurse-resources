@@ -2,6 +2,21 @@
 
 Project-local guide. Read [PUBLISHER_RULES.md](PUBLISHER_RULES.md) and [README.md](README.md), not a system-installed skill.
 
+## Latest owner-approved common schedule (prospective candidate; not activated)
+
+Exactly three Reels and one carousel, four posts daily per account, at identical IST times:
+
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Narrated reviewed MCQ Reel | 00:30 |
+| 10:00 | Original six-slide concept carousel (+ promo) | 04:30 |
+| 16:00 | Narrated reviewed MCQ Reel | 10:30 |
+| 20:00 | Narrated reviewed concept Reel | 14:30 |
+
+The prospective nominal-date epoch is 2027-01-02 IST; move it forward as a whole day if exact integration/CI/release checks are not ready before 06:00. No 07/13/14/18/22 slots on new-profile dates. Every date before this epoch (including the six-slot middle profile) keep their original nominal format, owner recovery route/key, state history and approved waivers. New nominal keys remain immutable. Every Reel uses the same stock Gemini Flash-Lite TTS Kore Indian female voice and useful source-reviewed explanations. Keep a clear 15-second solving timer, original quiet tick sound only while countdown runs, and never reveal the second challenge answer. Use simple English for Nursing and eligible Hindi/English SSC. Realistic AI audio must be explicitly disclosed using the supported official Meta publishing field at a verified API version plus plain caption disclosure. No voice substitution, silent downgrade or paid API fallback. Preserve same existing verified account IDs, locked owner gates, write-ahead reservation/intent, and deduplication. Free-tier project isolation and hard Pacific-day quota evidence required; no new spend or account access. A durable per-nominal voice attempt reservation prevents duplicate/retry of ambiguous TTS calls; watchdog and owner fallback must hold for reconciliation rather than comment again. The 10:00 carousel remains six static readable swipeable images; owner prefers soft original or rights-cleared music only when a supported, independently verified mechanism exists. Never inject undocumented audio fields or replace carousel with a video. This draft does not activate narration or scheduling; coordinate release, watchdog, all user-approved fallback automations and exact actual verification first.
+
+## Historical 31-Dec profile (retained for delayed recovery)
+
 | IST | Format | UTC |
 | --- | --- | --- |
 | 06:00 | Original independent MCQ Reel | 00:30 |
@@ -77,8 +92,10 @@ Keep all existing sky-blue layouts, typography, timing, promotional cards, offic
 The final MCQ Reel promotion is eight seconds and uses the approved full platform card: JustMockAI open-book wordmark, current confirmed handle and website, source-verified unique question and full/chapter mock counts (omit stale stats), free practice, daily streaks, accuracy/performance, daily/weekly history and warm save/follow CTA. The first answer presents correct answer, source-bound why and memory cue in three readable blocks. Captions preserve complete reviewed rationales, relevant alternative choices and source references within Instagram limits; teaching captions include all five reviewed explanations and memory cues where they fit. No generated new clinical claims, no answer to the final challenge, and no change to carousel/concept schedule or concept Reel duration.
 
 
-## Owner-approved date-effective schedule profile
+## Historical 31-Dec date-effective schedule profile
 
 The owner requested exactly four Reels and two carousels daily: 06:00 original MCQ Reel, 07:00 concept carousel, 13:00 original clinical MCQ carousel (image identification on one of every three nominal dates where reviewed unused artwork is available), 18:00 clinical case MCQ Reel, 20:00 two-question MCQ Reel, 22:00 animated concept Reel. All times IST. This code profile takes effect for nominal dates from 2026-12-31 only after the coordinated reviewed release, including the independent watchdog and fallback update. Historical schedules and ledger records remain valid; do not replay occupied slots or backfill a previously published post in a different format. No date override or live test.
 
 For every concept or visual lesson, put its exact topic in the top pill; for an image question use a neutral broad topic in the header (for example, Airway equipment rather than the correct device name). Preserve the approved brand, readable typography, original pinned line drawing or vector diagram, exact four options, source-checked answer and useful everyday-English explanation. Do not use copied diagrams, patient photographs, artificial hype or stock AI phrases, or claim a fixed number of image questions in the real NORCET exam. Teach the clue and why the answer is right. Include clinical details only when supported by the reviewed source; never introduce new medical facts. In MCQ carousels, use the approved six slides: Q1 and answer, Q2 and answer, Q3 for comments without revealing its answer, plus promo. Keep all three question identities and the image asset identity in the existing durable reservation when this format is activated; protect held/future morning pairs. Prefer clinically worded original questions; when a complete distinct set is unavailable, use broader source-reviewed original nursing science and foundation knowledge, never claim a clinical case where there is none. An exhausted image reserve may fall back to ordinary original MCQ, but a modified/unapproved asset fails closed. The date-effective route calls the reviewed content-preparation helper only for new-profile scheduled 13 slots, never manual visual or historical slots. Evening 18 prioritizes a reviewed scenario-worded original Easy anchor; when exhausted, log the reserve warning and use ordinary original MCQ without claiming a case. Replenish the reviewed scenario reserve separately.
+
+For timely, source-verified in-scope news only, a separately reviewed selector may replace the planned MCQ Reel at one nominal slot (never add a post): Nursing only staff nurse/NORCET/state nursing; Exams only SSC/RRB/Banking and eligible related exams. Do not claim viral/trending status without evidence. No live news override until reviewed; current schedule remains unchanged.

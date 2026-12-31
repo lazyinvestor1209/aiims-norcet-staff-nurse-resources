@@ -37,6 +37,18 @@ class ExamsRecoveryTests(unittest.TestCase):
         payload,env=fixture("exams-recover 2026-12-29 10",old)
         self.assertEqual(r.validate(payload,old+dt.timedelta(days=4),env),("recover","2026-12-29-1000",10))
 
+    def test_latest_16_20_slots_and_historical_14_18_22(self):
+        after=dt.datetime(2027,1,2,23,0,tzinfo=r.TZ)
+        for day in (dt.date(2026,12,31),dt.date(2027,1,2)):
+            for hour in (6,10,14,16,18,20,22):
+                stamp=dt.datetime.combine(day,dt.time(hour,5),tzinfo=r.TZ)
+                payload,env=fixture(f"exams-recover {day.isoformat()} {hour:02d}",stamp)
+                if hour in ({6,10,14,18,20,22} if day==dt.date(2026,12,31) else {6,10,16,20}):
+                    self.assertEqual(r.validate(payload,after,env),("recover",f"{day.isoformat()}-{hour:02d}00",hour))
+                    cron=next(k for k,v in p.CRONS.items() if v==hour)
+                    self.assertEqual(p.slot_for(stamp,cron),(f"{day.isoformat()}-{hour:02d}00",hour))
+                else:
+                    with self.assertRaises(ValueError):r.validate(payload,after,env)
     def test_owner_only_new_locked_issue_context(self):
         payload,env=fixture("exams-recover 2026-12-29 10",at(10,5))
         for path,value in [(("issue","number"),800),(("issue","locked"),False),(("issue","state"),"closed"),(("issue","pull_request"),{}),(("sender","id"),123),(("sender","login"),"other"),(("comment","user","id"),123),(("comment","author_association"),"MEMBER"),(("comment","updated_at"),"2026-12-29T00:00:00Z"),(("repository","id"),123),(("repository","default_branch"),"dev"),(("action",),"edited")]:

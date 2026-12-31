@@ -27,7 +27,7 @@ from verified_pyq import ROWS as RESERVED_PYQ
 from reel_test_publisher import (check_mp4_layout,check_checkout,verify_public_media,
                                  build_reel,verified_reel_permalink,MAX_VIDEO,MAX_COVER,FILES)
 from daily_reel_event import REPOSITORY,TZ,FIRST_DAY,event_trigger
-from schedule_profile import SCHEDULE_CUTOVER,carousel_hours,reel_hours,requires_pair
+from schedule_profile import SCHEDULE_CUTOVER,THREE_REELS_CUTOVER,carousel_hours,reel_hours,reel_kind,requires_pair
 
 AUDIO_DESCRIPTOR="Original programmed soft tonal mallet/piano harmony, two crisp accelerating countdowns, one bright answer reveal and gentle promotional outro; no sampled music, noise or rain"
 PRIOR_TEST="reel-test-2026-12-28"
@@ -86,7 +86,7 @@ def verify_daily_assets(folder,seconds=53):
         if (len(streams)!=2 or len(v)!=1 or len(a)!=1 or not seconds-.1<=duration<=seconds+.2
                 or v[0]["codec_name"]!="h264" or v[0]["width"]!=1080 or v[0]["height"]!=1920
                 or v[0]["pix_fmt"]!="yuv420p" or v[0].get("field_order")!="progressive"
-                or Fraction(v[0]["avg_frame_rate"])!=30 or int(v[0]["nb_frames"])!=seconds*30
+                or Fraction(v[0]["avg_frame_rate"])!=30 or int(v[0]["nb_frames"])!=round(seconds*30)
                 or int(v[0].get("bit_rate",probe["format"]["bit_rate"]))>25_000_000
                 or a[0]["codec_name"]!="aac" or not 0<int(a[0]["sample_rate"])<=48000
                 or a[0]["channels"] not in (1,2) or not 0<int(a[0]["bit_rate"])<=160000):
@@ -317,12 +317,26 @@ def gemini_draft(anchor,ledger,bank,required=False):
     return draft,{"origin":"gemini-reviewed","draft_model":model,"review_model":reviewer,
                   "source_stem_hash":anchor.stem_hash}
 
-def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False):
+def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False,voice_client=None):
     if hour not in reel_hours(day): raise RuntimeError("Unknown Reel slot for nominal date.")
-    if hour==22:
+    kind=reel_kind(day,hour)
+    if kind=="concept_reel":
         from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS,preflight_concept
         from gemini_concept import render_or_fallback
         lesson=select_concept_reel(root,ledger,day)
+        if voice_client is not None:
+            from nursing_voice import concept_plan,render_verified
+            from concept_reel_preview import concept_caption
+            used={entry.get(k) for entry in ledger["slots"].values() for k in
+                  ("concept_id","image_concept_id","revision_id","concept_reel_id")}
+            if lesson not in REEL_LESSONS or lesson["id"] in used or not lesson["source"].startswith("https://"):
+                raise RuntimeError("Narrated concept is not eligible in the reviewed inventory.")
+            caption,hashes,narration=render_verified(folder,concept_plan(lesson,day),concept_caption(lesson),voice_client)
+            return [],caption,hashes,{"content_mode":"concept_reel","concept_id":lesson["id"],
+                "concept_reel_id":lesson["id"],"topic":lesson["topic"],"questions":[],"stems":[],
+                "content_generation":{"origin":"verified-bank","reason":"source-exact narration"},
+                "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],
+                             "duration_seconds":narration["duration_seconds"]}],"narration":narration}
         selected,_,origin=render_or_fallback(lesson,"concept_reel",preflight_concept,gemini=gemini,required=require_gemini)
         draft=selected if origin["origin"]=="gemini-reviewed" else None
         render_concept_reel(folder,root=root,ledger=ledger,day=day,lesson=lesson,draft=draft)
@@ -336,13 +350,13 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     case_selected=False
     if requires_pair(day,hour):
         parent_key,parent,selected=paired_parent(ledger,day,bank)
-    elif day>=SCHEDULE_CUTOVER and hour==18:
+    elif kind=="clinical_mcq_reel":
         # Prefer an existing genuinely scenario-worded source-bound Easy
         # fact; no unreviewed clinical scenarios or fabricated case labels.
         cases=[q for q in candidates(root,ledger)
                if re.match(r"^(?:A|An|The) (?:nurse|healthcare worker|patient|client|caregiver|child|infant|newborn)\b",q.stem,re.I)]
         if cases:
-            selected=min(cases,key=lambda q:sha256((day.isoformat()+"|18|"+q.id).encode()).hexdigest())
+            selected=min(cases,key=lambda q:sha256((day.isoformat()+"|"+str(hour)+"|"+q.id).encode()).hexdigest())
             case_selected=True
         else:
             print("CLINICAL_REEL_CASE_RESERVE_LOW: no unused reviewed scenario; using ordinary original MCQ.",flush=True)
@@ -357,6 +371,28 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     unused={q.id:q for q in eligible_facts(root,ledger,bank,allow_medium=True)}
     if unused.get(second.id)!=second or not distinct_second(selected,second):
         raise RuntimeError("Second Reel question is not independently eligible or distinct.")
+    if voice_client is not None:
+        from nursing_voice import quiz_plan,render_verified
+        from daily_reel_preview import daily_caption
+        q=selected
+        caption,hashes,narration=render_verified(folder,quiz_plan(q,second,day),daily_caption(q,second),voice_client)
+        timing=narration["phase_seconds"]; remaining=len(set(unused)-{q.id,second.id})
+        metadata={"content_mode":"paired_mcq_reel" if requires_pair(day,hour) else "daily_reel",
+                  "clinical_scenario_selected":case_selected,"questions":[q.id,second.id],
+                  "stems":[q.stem_hash,second.stem_hash],"eligible_reel_candidates_remaining":remaining,
+                  "evidence":[{"path":q.path,"source_blob":source_blob(root),"source_locator":q.id,
+                               "links":list(q.evidence),"difficulty":q.difficulty,
+                               "answer_reveal_seconds":sum(timing[:2]),"duration_seconds":narration["duration_seconds"]},
+                              {"source_blob":source_blob(root),"source_locator":second.id,
+                               "difficulty":second.difficulty,"question_start_seconds":sum(timing[:3]),
+                               "countdown_start_seconds":sum(timing[:4]),"question_seconds":timing[3]+15,
+                               "answer_revealed":False}],
+                  "question_generation":{"origin":"verified-bank","reason":"source-exact narration"},
+                  "second_question_generation":{"origin":"verified-bank","answer_revealed":False},
+                  "narration":narration}
+        if parent_key:metadata.update(parent_slot=parent_key,paired_concept_id=parent["concept_id"])
+        if remaining<7:print(f"DAILY_REEL_RESERVE_LOW: {remaining} unused reviewed candidate facts after selection; replenish.",flush=True)
+        return [q,second],caption,hashes,metadata
     draft,origin=gemini_draft(selected,ledger,bank,required=require_gemini) if gemini and not case_selected else (None,{"origin":"verified-bank","reason":"approved clinical wording" if case_selected else "preview"})
     if draft is not None and not distinct_second(draft,second):
         if require_gemini:raise RuntimeError("Gemini review disclosed or overlapped the second question.")
@@ -403,7 +439,21 @@ def publish_daily(root):
         bank=load_bank(root)
         with tempfile.TemporaryDirectory() as td:
             folder=Path(td)
-            questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,gemini=True)
+            from nursing_voice import voice_required,narration_client
+            narrated=voice_required()
+            if narrated:
+                def authorize_voice():
+                    if require_trigger(initial=False)!=trigger or paused():
+                        raise RuntimeError("Daily Reel authorization changed before voice reservation.")
+                    check_checkout(root)
+                voice_client=narration_client(meta,state,trigger,authorize=authorize_voice)
+                questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,voice_client=voice_client)
+                if not metadata.get("narration",{}).get("meta_ai_generated"):
+                    raise RuntimeError("Required narrated Reel evidence missing; no publication.")
+            else:
+                questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,gemini=True)
+            if voice_required() and not narrated:
+                raise RuntimeError("Voice cutover occurred before reservation; no silent publish.")
             verify_nursing_account(meta,user)
             if require_trigger(initial=False)!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before reservation.")
             check_checkout(root)
@@ -429,7 +479,9 @@ def publish_daily(root):
             entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
             state.save("Record exact temporary daily Reel media ref")
             urls=hosted.urls();verify_public_media(urls,hashes,folder)
-            container=build_reel(meta,user,urls,caption)
+            if voice_required() and not narrated:
+                raise RuntimeError("Voice cutover occurred before media container; no silent publish.")
+            container=build_reel(meta,user,urls,caption,ai_generated=True) if narrated else build_reel(meta,user,urls,caption)
             verify_nursing_account(meta,user)
             if require_trigger(initial=False)!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before intent.")
             check_checkout(root)
@@ -441,6 +493,8 @@ def publish_daily(root):
                 check_checkout(root)
                 if require_trigger(initial=False)!=trigger or paused():
                     raise RuntimeError("Owner Reel authorization changed after intent.")
+            if voice_required() and not narrated:
+                raise RuntimeError("Voice cutover occurred before publish; no silent publication.")
             media_id=meta.publish(user,container)
             entry.update(status="published",media_id=media_id)
             state.save("Record confirmed daily Reel media ID "+trigger.slot)
@@ -463,7 +517,7 @@ def main():
     ap.add_argument("--preview-all",type=Path)
     ap.add_argument("--verify-gemini",type=Path,help="Read-only live API + reviewed Reel preview; never publish")
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
-    ap.add_argument("--gemini-slot",type=int,choices=(20,22),default=20,help="Manual verification only: MCQ or concept Reel")
+    ap.add_argument("--gemini-slot",type=int,choices=(6,16,18,20,22),default=6,help="Manual verification only: MCQ or concept Reel (nominal date gate applies)")
     opts=ap.parse_args()
     if opts.verify_gemini:
         if opts.preview_all or opts.date is not None:
