@@ -396,7 +396,10 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                 questions,images,cap,mode=build(hour,nominal_day,state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
                 kind=slots_for(nominal_day)[hour]
             if kind!=planned_kind:raise RuntimeError("Unexpected content format.")
-            if narrated:phases=voice_plan(kind,questions)
+            if narrated:
+                cap=cap+"\n\n"+DISCLOSURE
+                if len(cap)>2200:raise RuntimeError("Narrated caption exceeds platform limit.")
+                phases=voice_plan(kind,questions)
         if kind!="carousel":
             folder=Path(reel_tmp.name)
             if narrated:
@@ -409,7 +412,6 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                     state.save("Reserve Exams voice quota "+slot)
                     return True
                 hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])
-                cap=cap+"\n\n"+DISCLOSURE
             else:hashes=encode(images,folder)
         verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
