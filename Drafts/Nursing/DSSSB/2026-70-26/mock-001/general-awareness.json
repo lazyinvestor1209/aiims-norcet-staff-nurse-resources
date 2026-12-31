@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "dsssb:70-26:m001:g01",
+    "section": "general-awareness",
+    "topic": "current-sports",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "India's National Sports Day campaign from 28 to 30 August 2026 used which theme?",
+        "options": [
+          "Health through Reading",
+          "Learn, Work, and Rest",
+          "Tribute, Play, and Move",
+          "Sport for Climate"
+        ],
+        "optionRationales": [
+          "This phrase is unrelated to the announced sports theme.",
+          "This phrase does not match the announced sports campaign theme.",
+          "PIB's 2026 campaign release identifies this theme for the three-day campaign.",
+          "This was not the announced 2026 campaign theme."
+        ],
+        "rationale": "A. Incorrect: This phrase is unrelated to the announced sports theme.\n\nB. Incorrect: This phrase does not match the announced sports campaign theme.\n\nC. Correct: PIB's 2026 campaign release identifies this theme for the three-day campaign.\n\nD. Incorrect: This was not the announced 2026 campaign theme."
+      },
+      "hi": {
+        "text": "28 से 30 अगस्त 2026 तक भारत के राष्ट्रीय खेल दिवस अभियान की थीम क्या थी?",
+        "options": [
+          "पढ़ाई से स्वास्थ्य",
+          "सीखना, काम और विश्राम",
+          "Tribute, Play, and Move (श्रद्धांजलि, खेल और सक्रियता)",
+          "जलवायु के लिए खेल"
+        ],
+        "optionRationales": [
+          "इसका घोषित खेल थीम से संबंध नहीं है।",
+          "यह घोषित खेल अभियान की थीम से मेल नहीं खाती।",
+          "2026 के अभियान की PIB सूचना तीन दिवसीय कार्यक्रम की यही थीम बताती है।",
+          "यह 2026 की घोषित अभियान थीम नहीं थी।"
+        ],
+        "rationale": "A. गलत। इसका घोषित खेल थीम से संबंध नहीं है।\n\nB. गलत। यह घोषित खेल अभियान की थीम से मेल नहीं खाती।\n\nC. सही। 2026 के अभियान की PIB सूचना तीन दिवसीय कार्यक्रम की यही थीम बताती है।\n\nD. गलत। यह 2026 की घोषित अभियान थीम नहीं थी।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304313&lang=2&reg=48",
+      "locator": "PIB 2026 campaign explicitly identifies theme and dates.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g02",
+    "section": "general-awareness",
+    "topic": "space-current-affairs",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "After the January 2025 docking of India's SpaDeX satellites, what operation did ISRO report completing on 13 March 2025?",
+        "options": [
+          "Returning both to Earth in a capsule",
+          "Landing them on the Moon",
+          "Undocking the two satellites",
+          "Putting them into geostationary orbit"
+        ],
+        "optionRationales": [
+          "The reported March 2025 achievement was separation, not capsule recovery.",
+          "SpaDeX was an Earth-orbit demonstration, not a lunar landing.",
+          "ISRO reported successful separation after the earlier docking, demonstrating another key orbit operation.",
+          "The report is about undocking in orbit, not a geostationary transfer."
+        ],
+        "rationale": "A. Incorrect: The reported March 2025 achievement was separation, not capsule recovery.\n\nB. Incorrect: SpaDeX was an Earth-orbit demonstration, not a lunar landing.\n\nC. Correct: ISRO reported successful separation after the earlier docking, demonstrating another key orbit operation.\n\nD. Incorrect: The report is about undocking in orbit, not a geostationary transfer."
+      },
+      "hi": {
+        "text": "जनवरी 2025 में भारत के SpaDeX उपग्रह जुड़ने के बाद ISRO ने 13 मार्च 2025 को कौन-सा काम पूरा करने की सूचना दी?",
+        "options": [
+          "दोनों को कैप्सूल में पृथ्वी पर लाना",
+          "उन्हें चंद्रमा पर उतारना",
+          "दोनों उपग्रहों को अलग करना",
+          "उन्हें भूस्थिर कक्षा में भेजना"
+        ],
+        "optionRationales": [
+          "मार्च 2025 की उपलब्धि अलग करना थी, कैप्सूल से वापसी नहीं।",
+          "SpaDeX पृथ्वी की कक्षा का प्रयोग था, चंद्रमा पर उतरने का नहीं।",
+          "ISRO ने पहले जोड़ने के बाद उपग्रहों को सफलतापूर्वक अलग करने की सूचना दी। यह कक्षा में एक और महत्वपूर्ण उपलब्धि थी।",
+          "सूचना कक्षा में अलग करने की है, भूस्थिर कक्षा में भेजने की नहीं।"
+        ],
+        "rationale": "A. गलत। मार्च 2025 की उपलब्धि अलग करना थी, कैप्सूल से वापसी नहीं।\n\nB. गलत। SpaDeX पृथ्वी की कक्षा का प्रयोग था, चंद्रमा पर उतरने का नहीं।\n\nC. सही। ISRO ने पहले जोड़ने के बाद उपग्रहों को सफलतापूर्वक अलग करने की सूचना दी। यह कक्षा में एक और महत्वपूर्ण उपलब्धि थी।\n\nD. गलत। सूचना कक्षा में अलग करने की है, भूस्थिर कक्षा में भेजने की नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.isro.gov.in/ISRO_EN/spadex_undocking_successful.html",
+      "locator": "ISRO announcement 13 March 2025 undocking.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g03",
+    "section": "general-awareness",
+    "topic": "heritage-current-affairs",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "The 2026 UNESCO listing of the Ancient Buddhist Site of Sarnath refers to an early event in the life of the Buddha. Which event is associated with Sarnath?",
+        "options": [
+          "His birth",
+          "His final passing away",
+          "His attainment of enlightenment",
+          "His first sermon"
+        ],
+        "optionRationales": [
+          "His birthplace is associated with Lumbini, not Sarnath.",
+          "His final passing away is associated with Kushinagar.",
+          "Enlightenment is associated with Bodh Gaya.",
+          "UNESCO identifies Sarnath with the first sermon and meeting of the Buddha's earliest disciples."
+        ],
+        "rationale": "A. Incorrect: His birthplace is associated with Lumbini, not Sarnath.\n\nB. Incorrect: His final passing away is associated with Kushinagar.\n\nC. Incorrect: Enlightenment is associated with Bodh Gaya.\n\nD. Correct: UNESCO identifies Sarnath with the first sermon and meeting of the Buddha's earliest disciples."
+      },
+      "hi": {
+        "text": "2026 में UNESCO की प्राचीन बौद्ध स्थल सारनाथ की सूची बुद्ध के जीवन की एक शुरुआती घटना से जुड़ी है। कौन-सी घटना सारनाथ से संबंधित है?",
+        "options": [
+          "उनका जन्म",
+          "उनका महापरिनिर्वाण",
+          "ज्ञान प्राप्ति",
+          "पहला उपदेश"
+        ],
+        "optionRationales": [
+          "उनका जन्म लुंबिनी से जुड़ा है, सारनाथ से नहीं।",
+          "महापरिनिर्वाण कुशीनगर से जुड़ा है।",
+          "ज्ञान प्राप्ति बोधगया से जुड़ी है।",
+          "UNESCO सारनाथ को पहले उपदेश और शुरुआती शिष्यों से मिलने से जोड़ता है।"
+        ],
+        "rationale": "A. गलत। उनका जन्म लुंबिनी से जुड़ा है, सारनाथ से नहीं।\n\nB. गलत। महापरिनिर्वाण कुशीनगर से जुड़ा है।\n\nC. गलत। ज्ञान प्राप्ति बोधगया से जुड़ी है।\n\nD. सही। UNESCO सारनाथ को पहले उपदेश और शुरुआती शिष्यों से मिलने से जोड़ता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://whc.unesco.org/en/list/927/",
+      "locator": "UNESCO criterion vi explicitly identifies first sermon.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g04",
+    "section": "general-awareness",
+    "topic": "international-observance",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "What is the focus of the 2026 international year designated by UN General Assembly resolution A/RES/76/253?",
+        "options": [
+          "Deep-ocean mining",
+          "Urban electricity tariffs",
+          "Mountain railways",
+          "Rangelands and pastoralists"
+        ],
+        "optionRationales": [
+          "It concerns land-based pastoral systems, not seabed extraction.",
+          "The resolution does not designate an electricity-pricing year.",
+          "The cited resolution is not about rail transport.",
+          "The resolution designates 2026 to raise awareness of rangelands and pastoralism."
+        ],
+        "rationale": "A. Incorrect: It concerns land-based pastoral systems, not seabed extraction.\n\nB. Incorrect: The resolution does not designate an electricity-pricing year.\n\nC. Incorrect: The cited resolution is not about rail transport.\n\nD. Correct: The resolution designates 2026 to raise awareness of rangelands and pastoralism."
+      },
+      "hi": {
+        "text": "संयुक्त राष्ट्र महासभा के प्रस्ताव A/RES/76/253 से घोषित 2026 के अंतरराष्ट्रीय वर्ष का विषय क्या है?",
+        "options": [
+          "गहरे समुद्र का खनन",
+          "शहरी बिजली दरें",
+          "पर्वतीय रेलवे",
+          "चरागाह और पशुपालक"
+        ],
+        "optionRationales": [
+          "यह जमीन पर पशुपालन से जुड़ा है, समुद्र तल के खनन से नहीं।",
+          "यह प्रस्ताव बिजली की कीमतों का वर्ष घोषित नहीं करता।",
+          "यह प्रस्ताव रेल परिवहन से संबंधित नहीं है।",
+          "प्रस्ताव चरागाहों और पशुपालन के प्रति जागरूकता के लिए 2026 का वर्ष घोषित करता है।"
+        ],
+        "rationale": "A. गलत। यह जमीन पर पशुपालन से जुड़ा है, समुद्र तल के खनन से नहीं।\n\nB. गलत। यह प्रस्ताव बिजली की कीमतों का वर्ष घोषित नहीं करता।\n\nC. गलत। यह प्रस्ताव रेल परिवहन से संबंधित नहीं है।\n\nD. सही। प्रस्ताव चरागाहों और पशुपालन के प्रति जागरूकता के लिए 2026 का वर्ष घोषित करता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://mandates.un.org/mandate/A/RES/76/253",
+      "locator": "UN resolution exact title and 2026 designation.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g05",
+    "section": "general-awareness",
+    "topic": "heritage-geography",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "The Maratha Military Landscapes of India were added to the UNESCO World Heritage List in 2025. Which non-Maharashtra state contains a component of this listed property?",
+        "options": [
+          "Gujarat",
+          "Rajasthan",
+          "Tamil Nadu",
+          "Kerala"
+        ],
+        "optionRationales": [
+          "Gujarat is not the other state identified in the listed property.",
+          "Rajasthan is not the other state of the listed property.",
+          "UNESCO identifies Tamil Nadu as the location of one of the twelve components, Gingee Fort.",
+          "Kerala is not the other state of the listed property."
+        ],
+        "rationale": "A. Incorrect: Gujarat is not the other state identified in the listed property.\n\nB. Incorrect: Rajasthan is not the other state of the listed property.\n\nC. Correct: UNESCO identifies Tamil Nadu as the location of one of the twelve components, Gingee Fort.\n\nD. Incorrect: Kerala is not the other state of the listed property."
+      },
+      "hi": {
+        "text": "मराठा मिलिट्री लैंडस्केप्स ऑफ इंडिया को 2025 में UNESCO विश्व धरोहर सूची में जोड़ा गया। महाराष्ट्र के अलावा किस राज्य में इस धरोहर का एक हिस्सा है?",
+        "options": [
+          "गुजरात",
+          "राजस्थान",
+          "तमिलनाडु",
+          "केरल"
+        ],
+        "optionRationales": [
+          "इस सूचीबद्ध धरोहर में गुजरात दूसरा राज्य नहीं है।",
+          "इस सूचीबद्ध धरोहर में राजस्थान दूसरा राज्य नहीं है।",
+          "UNESCO बारह भागों में से एक, जिंजी किले का स्थान तमिलनाडु बताता है।",
+          "इस सूचीबद्ध धरोहर में केरल दूसरा राज्य नहीं है।"
+        ],
+        "rationale": "A. गलत। इस सूचीबद्ध धरोहर में गुजरात दूसरा राज्य नहीं है।\n\nB. गलत। इस सूचीबद्ध धरोहर में राजस्थान दूसरा राज्य नहीं है।\n\nC. सही। UNESCO बारह भागों में से एक, जिंजी किले का स्थान तमिलनाडु बताता है।\n\nD. गलत। इस सूचीबद्ध धरोहर में केरल दूसरा राज्य नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://whc.unesco.org/en/list/1739",
+      "locator": "Official listing identifies Maharashtra and one Tamil Nadu component.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g06",
+    "section": "general-awareness",
+    "topic": "delhi-geography",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "According to the Delhi Environment Department's 2025 study of the Yamuna, the river enters Delhi near which northern village?",
+        "options": [
+          "Jaitpur",
+          "Palla",
+          "Wazirabad",
+          "Okhla"
+        ],
+        "optionRationales": [
+          "The study describes Jaitpur as the exit near the southern boundary.",
+          "Palla is identified as the entry near the Haryana border.",
+          "Wazirabad is a point within the Delhi reach, not the entry village identified.",
+          "Okhla lies farther along the Delhi stretch."
+        ],
+        "rationale": "A. Incorrect: The study describes Jaitpur as the exit near the southern boundary.\n\nB. Correct: Palla is identified as the entry near the Haryana border.\n\nC. Incorrect: Wazirabad is a point within the Delhi reach, not the entry village identified.\n\nD. Incorrect: Okhla lies farther along the Delhi stretch."
+      },
+      "hi": {
+        "text": "दिल्ली पर्यावरण विभाग के 2025 के यमुना अध्ययन के अनुसार नदी दिल्ली में उत्तर की ओर किस गाँव के पास प्रवेश करती है?",
+        "options": [
+          "जैतपुर",
+          "पल्ला",
+          "वज़ीराबाद",
+          "ओखला"
+        ],
+        "optionRationales": [
+          "अध्ययन जैतपुर को दक्षिणी सीमा के पास निकास स्थान बताता है।",
+          "हरियाणा सीमा के पास पल्ला प्रवेश स्थान के रूप में बताया गया है।",
+          "वज़ीराबाद दिल्ली में नदी के रास्ते का एक स्थान है, बताया गया प्रवेश गाँव नहीं।",
+          "ओखला दिल्ली में नदी के आगे के हिस्से में है।"
+        ],
+        "rationale": "A. गलत। अध्ययन जैतपुर को दक्षिणी सीमा के पास निकास स्थान बताता है।\n\nB. सही। हरियाणा सीमा के पास पल्ला प्रवेश स्थान के रूप में बताया गया है।\n\nC. गलत। वज़ीराबाद दिल्ली में नदी के रास्ते का एक स्थान है, बताया गया प्रवेश गाँव नहीं।\n\nD. गलत। ओखला दिल्ली में नदी के आगे के हिस्से में है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://environment.delhi.gov.in/sites/default/files/environment/universal/study_on_yamuna_frothing_in_delhi_final_file_17-12-25.pdf#page=20",
+      "locator": "Section 1.1 identifies Palla and Jaitpur.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g07",
+    "section": "general-awareness",
+    "topic": "indian-history",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "During the civil disobedience campaign that began in 1930, which commodity did protesters deliberately produce in defiance of the colonial law?",
+        "options": [
+          "Cotton cloth imported from Britain",
+          "Salt",
+          "Jute",
+          "Tea"
+        ],
+        "optionRationales": [
+          "Imported cloth was not the commodity deliberately produced to break the salt law.",
+          "Making salt symbolically violated the colonial salt monopoly and law.",
+          "Jute was not the commodity targeted by the march.",
+          "The protest challenged the salt law rather than tea production."
+        ],
+        "rationale": "A. Incorrect: Imported cloth was not the commodity deliberately produced to break the salt law.\n\nB. Correct: Making salt symbolically violated the colonial salt monopoly and law.\n\nC. Incorrect: Jute was not the commodity targeted by the march.\n\nD. Incorrect: The protest challenged the salt law rather than tea production."
+      },
+      "hi": {
+        "text": "1930 में शुरू हुए सविनय अवज्ञा आंदोलन के दौरान प्रदर्शनकारियों ने औपनिवेशिक कानून की अवज्ञा करके कौन-सी वस्तु बनाई?",
+        "options": [
+          "ब्रिटेन से आयातित सूती कपड़ा",
+          "नमक",
+          "जूट",
+          "चाय"
+        ],
+        "optionRationales": [
+          "नमक कानून तोड़ने के लिए आयातित कपड़ा नहीं बनाया गया।",
+          "नमक बनाकर औपनिवेशिक नमक एकाधिकार और कानून का प्रतीकात्मक उल्लंघन किया गया।",
+          "मार्च में निशाना जूट नहीं था।",
+          "विरोध नमक कानून के विरुद्ध था, चाय उत्पादन के विरुद्ध नहीं।"
+        ],
+        "rationale": "A. गलत। नमक कानून तोड़ने के लिए आयातित कपड़ा नहीं बनाया गया।\n\nB. सही। नमक बनाकर औपनिवेशिक नमक एकाधिकार और कानून का प्रतीकात्मक उल्लंघन किया गया।\n\nC. गलत। मार्च में निशाना जूट नहीं था।\n\nD. गलत। विरोध नमक कानून के विरुद्ध था, चाय उत्पादन के विरुद्ध नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=14",
+      "locator": "NCERT Indian nationalism timeline and salt-manufacturing participation.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g08",
+    "section": "general-awareness",
+    "topic": "environment",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A policy workshop is focused specifically on conserving and sustainably using wetlands. Which international treaty is most directly relevant?",
+        "options": [
+          "The Convention on Wetlands (Ramsar)",
+          "A treaty on commercial aviation",
+          "A treaty on international postal services",
+          "A treaty on international patent filing"
+        ],
+        "optionRationales": [
+          "The Convention on Wetlands provides the intergovernmental framework for conservation and wise use.",
+          "Commercial aviation treaties address air transport.",
+          "Postal agreements do not have wetlands as their primary subject.",
+          "Patent filing concerns intellectual property, not wetland conservation."
+        ],
+        "rationale": "A. Correct: The Convention on Wetlands provides the intergovernmental framework for conservation and wise use.\n\nB. Incorrect: Commercial aviation treaties address air transport.\n\nC. Incorrect: Postal agreements do not have wetlands as their primary subject.\n\nD. Incorrect: Patent filing concerns intellectual property, not wetland conservation."
+      },
+      "hi": {
+        "text": "एक नीति कार्यशाला खास तौर पर आर्द्रभूमियों के संरक्षण और टिकाऊ उपयोग पर केंद्रित है। कौन-सी अंतरराष्ट्रीय संधि सबसे सीधे संबंधित है?",
+        "options": [
+          "आर्द्रभूमि संधि (रामसर)",
+          "वाणिज्यिक विमानन की संधि",
+          "अंतरराष्ट्रीय डाक सेवाओं की संधि",
+          "अंतरराष्ट्रीय पेटेंट आवेदन की संधि"
+        ],
+        "optionRationales": [
+          "आर्द्रभूमि संधि संरक्षण और समझदारी से उपयोग के लिए देशों को साझा व्यवस्था देती है।",
+          "विमानन संधियाँ हवाई परिवहन से संबंधित होती हैं।",
+          "डाक समझौतों का मुख्य विषय आर्द्रभूमि नहीं है।",
+          "पेटेंट आवेदन बौद्धिक संपदा से जुड़ा है, आर्द्रभूमि संरक्षण से नहीं।"
+        ],
+        "rationale": "A. सही। आर्द्रभूमि संधि संरक्षण और समझदारी से उपयोग के लिए देशों को साझा व्यवस्था देती है।\n\nB. गलत। विमानन संधियाँ हवाई परिवहन से संबंधित होती हैं।\n\nC. गलत। डाक समझौतों का मुख्य विषय आर्द्रभूमि नहीं है।\n\nD. गलत। पेटेंट आवेदन बौद्धिक संपदा से जुड़ा है, आर्द्रभूमि संरक्षण से नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ramsar.org/about-convention-wetlands",
+      "locator": "Convention purpose explicitly stated.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g09",
+    "section": "general-awareness",
+    "topic": "delhi-landforms",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A student maps the rocky Delhi Ridge. Which larger mountain system is the Ridge an extension of?",
+        "options": [
+          "Himalaya",
+          "Eastern Ghats",
+          "Satpura",
+          "Aravalli"
+        ],
+        "optionRationales": [
+          "Delhi's Ridge is not a Himalayan extension.",
+          "The Eastern Ghats are a different peninsular range.",
+          "Satpura is not the range identified in the NCT physical setting.",
+          "The NCT subregional plan identifies the Ridge as remnants of the Aravalli range."
+        ],
+        "rationale": "A. Incorrect: Delhi's Ridge is not a Himalayan extension.\n\nB. Incorrect: The Eastern Ghats are a different peninsular range.\n\nC. Incorrect: Satpura is not the range identified in the NCT physical setting.\n\nD. Correct: The NCT subregional plan identifies the Ridge as remnants of the Aravalli range."
+      },
+      "hi": {
+        "text": "एक विद्यार्थी चट्टानी दिल्ली रिज का नक्शा बनाता है। रिज किस बड़ी पर्वत प्रणाली का विस्तार है?",
+        "options": [
+          "हिमालय",
+          "पूर्वी घाट",
+          "सतपुड़ा",
+          "अरावली"
+        ],
+        "optionRationales": [
+          "दिल्ली रिज हिमालय का विस्तार नहीं है।",
+          "पूर्वी घाट एक अलग प्रायद्वीपीय पर्वतमाला है।",
+          "दिल्ली के भौतिक क्षेत्र में सतपुड़ा का विस्तार नहीं बताया गया है।",
+          "NCT उपक्षेत्रीय योजना रिज को अरावली पर्वतमाला के अवशेष बताती है।"
+        ],
+        "rationale": "A. गलत। दिल्ली रिज हिमालय का विस्तार नहीं है।\n\nB. गलत। पूर्वी घाट एक अलग प्रायद्वीपीय पर्वतमाला है।\n\nC. गलत। दिल्ली के भौतिक क्षेत्र में सतपुड़ा का विस्तार नहीं बताया गया है।\n\nD. सही। NCT उपक्षेत्रीय योजना रिज को अरावली पर्वतमाला के अवशेष बताती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://udd.delhi.gov.in/sites/default/files/2022-12/dsr2021_compressed_1.pdf#page=60",
+      "locator": "Physical Setting section 2.5 Delhi Ridge and Aravalli.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g10",
+    "section": "general-awareness",
+    "topic": "indian-geography",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A map shows a discontinuous hill system on the eastern edge of the Deccan Plateau, cut by rivers flowing toward the Bay of Bengal. Which feature is it?",
+        "options": [
+          "Karakoram",
+          "Western Ghats",
+          "Aravalli Range",
+          "Eastern Ghats"
+        ],
+        "optionRationales": [
+          "Karakoram is in the far north, not the Deccan Plateau.",
+          "The Western Ghats form the more continuous western edge of the plateau.",
+          "Aravalli is not the eastern boundary of the Deccan Plateau.",
+          "NCERT describes the Eastern Ghats as discontinuous, with gaps formed by east-flowing rivers."
+        ],
+        "rationale": "A. Incorrect: Karakoram is in the far north, not the Deccan Plateau.\n\nB. Incorrect: The Western Ghats form the more continuous western edge of the plateau.\n\nC. Incorrect: Aravalli is not the eastern boundary of the Deccan Plateau.\n\nD. Correct: NCERT describes the Eastern Ghats as discontinuous, with gaps formed by east-flowing rivers."
+      },
+      "hi": {
+        "text": "एक नक्शा दक्कन पठार के पूर्वी किनारे पर टूटी हुई पर्वत शृंखला दिखाता है, जिसे बंगाल की खाड़ी की ओर बहती नदियाँ काटती हैं। यह कौन-सा भूभाग है?",
+        "options": [
+          "काराकोरम",
+          "पश्चिमी घाट",
+          "अरावली पर्वतमाला",
+          "पूर्वी घाट"
+        ],
+        "optionRationales": [
+          "काराकोरम दूर उत्तर में है, दक्कन पठार में नहीं।",
+          "पश्चिमी घाट पठार के अधिक लगातार पश्चिमी किनारे पर हैं।",
+          "अरावली दक्कन पठार का पूर्वी किनारा नहीं है।",
+          "NCERT पूर्वी घाट को असतत बताता है, जहाँ पूर्व की ओर बहती नदियों ने अंतर बनाए हैं।"
+        ],
+        "rationale": "A. गलत। काराकोरम दूर उत्तर में है, दक्कन पठार में नहीं।\n\nB. गलत। पश्चिमी घाट पठार के अधिक लगातार पश्चिमी किनारे पर हैं।\n\nC. गलत। अरावली दक्कन पठार का पूर्वी किनारा नहीं है।\n\nD. सही। NCERT पूर्वी घाट को असतत बताता है, जहाँ पूर्व की ओर बहती नदियों ने अंतर बनाए हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6",
+      "locator": "Physical features text distinguishes Eastern and Western Ghats.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g11",
+    "section": "general-awareness",
+    "topic": "biology",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "In the usual stomatal mechanism, water enters the guard cells of a leaf and they swell. What happens to the pore between them?",
+        "options": [
+          "It closes because the cells lose water.",
+          "It opens.",
+          "It becomes a root hair.",
+          "It turns into a vascular tube."
+        ],
+        "optionRationales": [
+          "The question describes water entering the cells, not leaving them.",
+          "Water entry makes the guard cells swell in a way that opens the stomatal pore.",
+          "A root hair is a different structure and does not form from a stomatal pore.",
+          "A stomatal pore does not transform into a vascular tube."
+        ],
+        "rationale": "A. Incorrect: The question describes water entering the cells, not leaving them.\n\nB. Correct: Water entry makes the guard cells swell in a way that opens the stomatal pore.\n\nC. Incorrect: A root hair is a different structure and does not form from a stomatal pore.\n\nD. Incorrect: A stomatal pore does not transform into a vascular tube."
+      },
+      "hi": {
+        "text": "रंध्र की सामान्य प्रक्रिया में पत्ती की रक्षक कोशिकाओं में पानी जाता है और वे फूलती हैं। उनके बीच का छिद्र क्या करता है?",
+        "options": [
+          "पानी की कमी से बंद हो जाता है।",
+          "वह खुल जाता है।",
+          "वह मूल रोम बन जाता है।",
+          "वह संवहन नली बन जाता है।"
+        ],
+        "optionRationales": [
+          "सवाल में पानी कोशिकाओं के अंदर जा रहा है, बाहर नहीं।",
+          "पानी अंदर आने पर रक्षक कोशिकाएँ फूलती हैं और रंध्र खुलता है।",
+          "मूल रोम अलग संरचना है और रंध्र से नहीं बनता।",
+          "रंध्र संवहन नली में नहीं बदलता।"
+        ],
+        "rationale": "A. गलत। सवाल में पानी कोशिकाओं के अंदर जा रहा है, बाहर नहीं।\n\nB. सही। पानी अंदर आने पर रक्षक कोशिकाएँ फूलती हैं और रंध्र खुलता है।\n\nC. गलत। मूल रोम अलग संरचना है और रंध्र से नहीं बनता।\n\nD. गलत। रंध्र संवहन नली में नहीं बदलता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=5",
+      "locator": "NCERT Life Processes explains swelling guard cells opens the pore.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g12",
+    "section": "general-awareness",
+    "topic": "physics",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A vibrating bell is suspended without contact with the walls in a perfectly evacuated chamber. A transparent window still lets an outside observer see the bell. Why is direct sound through the chamber absent?",
+        "options": [
+          "There is no material medium to transmit the sound wave through the vacuum.",
+          "The light is too weak.",
+          "The bell must stop vibrating in vacuum.",
+          "The window converts sound into light."
+        ],
+        "optionRationales": [
+          "Sound is a mechanical wave requiring a medium; light can travel through vacuum.",
+          "Light visibility does not supply a medium for sound.",
+          "A vibrating object can still vibrate in vacuum.",
+          "The window does not convert sound into light in this experiment."
+        ],
+        "rationale": "A. Correct: Sound is a mechanical wave requiring a medium; light can travel through vacuum.\n\nB. Incorrect: Light visibility does not supply a medium for sound.\n\nC. Incorrect: A vibrating object can still vibrate in vacuum.\n\nD. Incorrect: The window does not convert sound into light in this experiment."
+      },
+      "hi": {
+        "text": "एक कंपन करती घंटी को पूर्ण निर्वात वाले कक्ष में दीवारों से बिना छुए लटकाया गया है। पारदर्शी खिड़की से बाहर का व्यक्ति घंटी देख सकता है। कक्ष से सीधे ध्वनि क्यों नहीं आती?",
+        "options": [
+          "निर्वात में ध्वनि तरंग पहुँचाने वाला पदार्थ माध्यम नहीं है।",
+          "रोशनी बहुत कम है।",
+          "निर्वात में घंटी को कंपन बंद करना होगा।",
+          "खिड़की ध्वनि को प्रकाश में बदल देती है।"
+        ],
+        "optionRationales": [
+          "ध्वनि यांत्रिक तरंग है जिसे माध्यम चाहिए; प्रकाश निर्वात से जा सकता है।",
+          "रोशनी दिखाई देने से ध्वनि के लिए माध्यम नहीं बन जाता।",
+          "निर्वात में वस्तु फिर भी कंपन कर सकती है।",
+          "इस प्रयोग में खिड़की ध्वनि को प्रकाश में नहीं बदलती।"
+        ],
+        "rationale": "A. सही। ध्वनि यांत्रिक तरंग है जिसे माध्यम चाहिए; प्रकाश निर्वात से जा सकता है।\n\nB. गलत। रोशनी दिखाई देने से ध्वनि के लिए माध्यम नहीं बन जाता।\n\nC. गलत। निर्वात में वस्तु फिर भी कंपन कर सकती है।\n\nD. गलत। इस प्रयोग में खिड़की ध्वनि को प्रकाश में नहीं बदलती।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=4",
+      "locator": "NCERT sound waves and evacuated bell-jar principle.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g13",
+    "section": "general-awareness",
+    "topic": "constitution-finance",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Which constitutional body recommends how the net proceeds of shareable Union taxes are distributed between the Union and the States?",
+        "options": [
+          "National Green Tribunal",
+          "Finance Commission",
+          "Election Commission",
+          "Union Public Service Commission"
+        ],
+        "optionRationales": [
+          "The Tribunal adjudicates specified environmental matters, not this constitutional tax distribution.",
+          "Article 280 assigns this recommendation to the Finance Commission.",
+          "Election Commission administers specified elections, rather than tax distribution.",
+          "UPSC is concerned with public service recruitment and related matters, not this recommendation."
+        ],
+        "rationale": "A. Incorrect: The Tribunal adjudicates specified environmental matters, not this constitutional tax distribution.\n\nB. Correct: Article 280 assigns this recommendation to the Finance Commission.\n\nC. Incorrect: Election Commission administers specified elections, rather than tax distribution.\n\nD. Incorrect: UPSC is concerned with public service recruitment and related matters, not this recommendation."
+      },
+      "hi": {
+        "text": "साझा किए जाने वाले संघीय करों की शुद्ध आय केंद्र और राज्यों में कैसे बाँटी जाए, इसकी सिफारिश कौन-सी संवैधानिक संस्था करती है?",
+        "options": [
+          "राष्ट्रीय हरित अधिकरण",
+          "वित्त आयोग",
+          "निर्वाचन आयोग",
+          "संघ लोक सेवा आयोग"
+        ],
+        "optionRationales": [
+          "अधिकरण पर्यावरण के तय मामलों का निर्णय करता है, यह संवैधानिक कर वितरण नहीं।",
+          "अनुच्छेद 280 यह सिफारिश वित्त आयोग को सौंपता है।",
+          "निर्वाचन आयोग तय चुनावों का संचालन करता है, करों का बँटवारा नहीं।",
+          "UPSC लोक सेवा भर्ती और संबंधित मामलों से जुड़ा है, इस सिफारिश से नहीं।"
+        ],
+        "rationale": "A. गलत। अधिकरण पर्यावरण के तय मामलों का निर्णय करता है, यह संवैधानिक कर वितरण नहीं।\n\nB. सही। अनुच्छेद 280 यह सिफारिश वित्त आयोग को सौंपता है।\n\nC. गलत। निर्वाचन आयोग तय चुनावों का संचालन करता है, करों का बँटवारा नहीं।\n\nD. गलत। UPSC लोक सेवा भर्ती और संबंधित मामलों से जुड़ा है, इस सिफारिश से नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=192",
+      "locator": "Article 280(3)(a).",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g14",
+    "section": "general-awareness",
+    "topic": "local-government",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Under Article 243G of the Constitution, which institution may make a law granting Panchayats powers to function as institutions of self-government?",
+        "options": [
+          "The village's private association",
+          "The district police only",
+          "The Finance Commission acting alone",
+          "The Legislature of the State"
+        ],
+        "optionRationales": [
+          "A private association cannot make the State law in this article.",
+          "Police do not have the legislative function provided in Article 243G.",
+          "The Finance Commission alone is not the law-making institution named here.",
+          "Article 243G enables the State Legislature to confer powers by law, subject to the Constitution."
+        ],
+        "rationale": "A. Incorrect: A private association cannot make the State law in this article.\n\nB. Incorrect: Police do not have the legislative function provided in Article 243G.\n\nC. Incorrect: The Finance Commission alone is not the law-making institution named here.\n\nD. Correct: Article 243G enables the State Legislature to confer powers by law, subject to the Constitution."
+      },
+      "hi": {
+        "text": "संविधान के अनुच्छेद 243G के तहत पंचायतों को स्वशासन संस्था के रूप में काम करने की शक्तियाँ देने वाला कानून कौन बना सकता है?",
+        "options": [
+          "गाँव की निजी संस्था",
+          "केवल जिला पुलिस",
+          "अकेले वित्त आयोग",
+          "राज्य का विधानमंडल"
+        ],
+        "optionRationales": [
+          "निजी संस्था इस अनुच्छेद वाला राज्य कानून नहीं बना सकती।",
+          "जिला पुलिस को अनुच्छेद 243G में कानून बनाने का काम नहीं दिया गया है।",
+          "अकेले वित्त आयोग को इसमें कानून बनाने वाली संस्था नहीं बताया गया।",
+          "अनुच्छेद 243G संविधान के अधीन राज्य विधानमंडल को कानून द्वारा शक्तियाँ देने की अनुमति देता है।"
+        ],
+        "rationale": "A. गलत। निजी संस्था इस अनुच्छेद वाला राज्य कानून नहीं बना सकती।\n\nB. गलत। जिला पुलिस को अनुच्छेद 243G में कानून बनाने का काम नहीं दिया गया है।\n\nC. गलत। अकेले वित्त आयोग को इसमें कानून बनाने वाली संस्था नहीं बताया गया।\n\nD. सही। अनुच्छेद 243G संविधान के अधीन राज्य विधानमंडल को कानून द्वारा शक्तियाँ देने की अनुमति देता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=278",
+      "locator": "Article 243G explicitly states State Legislature may by law endow Panchayats.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g15",
+    "section": "general-awareness",
+    "topic": "economics-banking",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "An analyst is comparing two bank reserve requirements. One refers to a proportion of net demand and time liabilities maintained as a cash balance with RBI. Which ratio is this?",
+        "options": [
+          "Cash Reserve Ratio",
+          "Statutory Liquidity Ratio",
+          "Credit-deposit ratio",
+          "A household savings rate"
+        ],
+        "optionRationales": [
+          "RBI defines CRR as the proportion of NDTL maintained as cash balances with RBI for scheduled commercial banks.",
+          "SLR concerns specified liquid assets, which can include government securities.",
+          "The credit-deposit ratio compares bank credit and deposits, rather than required RBI cash balances.",
+          "A household savings rate is not a bank reserve requirement."
+        ],
+        "rationale": "A. Correct: RBI defines CRR as the proportion of NDTL maintained as cash balances with RBI for scheduled commercial banks.\n\nB. Incorrect: SLR concerns specified liquid assets, which can include government securities.\n\nC. Incorrect: The credit-deposit ratio compares bank credit and deposits, rather than required RBI cash balances.\n\nD. Incorrect: A household savings rate is not a bank reserve requirement."
+      },
+      "hi": {
+        "text": "एक विश्लेषक बैंकों के दो रिज़र्व नियमों की तुलना करता है। एक में शुद्ध माँग और समय देनदारियों का एक भाग RBI के पास नकद शेष के रूप में रखना है। यह कौन-सा अनुपात है?",
+        "options": [
+          "नकद आरक्षित अनुपात (CRR)",
+          "वैधानिक तरलता अनुपात (SLR)",
+          "ऋण-जमा अनुपात",
+          "घरेलू बचत दर"
+        ],
+        "optionRationales": [
+          "RBI के अनुसार CRR अनुसूचित वाणिज्यिक बैंकों की NDTL का वह अनुपात है जो RBI के पास नकद शेष रखा जाता है।",
+          "SLR तय तरल संपत्तियों से जुड़ा है, जिसमें सरकारी प्रतिभूतियाँ हो सकती हैं।",
+          "ऋण-जमा अनुपात बैंक ऋण और जमा की तुलना करता है, अनिवार्य RBI नकद शेष की नहीं।",
+          "घरेलू बचत दर बैंक का रिज़र्व नियम नहीं है।"
+        ],
+        "rationale": "A. सही। RBI के अनुसार CRR अनुसूचित वाणिज्यिक बैंकों की NDTL का वह अनुपात है जो RBI के पास नकद शेष रखा जाता है।\n\nB. गलत। SLR तय तरल संपत्तियों से जुड़ा है, जिसमें सरकारी प्रतिभूतियाँ हो सकती हैं।\n\nC. गलत। ऋण-जमा अनुपात बैंक ऋण और जमा की तुलना करता है, अनिवार्य RBI नकद शेष की नहीं।\n\nD. गलत। घरेलू बचत दर बैंक का रिज़र्व नियम नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.rbi.org.in/scriptS/PublicationsView.aspx?id=24094",
+      "locator": "RBI Rates and Ratios 4.1 and 4.2.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g16",
+    "section": "general-awareness",
+    "topic": "economics-price-index",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A report describes CPI as an indicator of price variation. Whose purchases form the basis of the consumer basket described by India's statistics ministry?",
+        "options": [
+          "Only exporters",
+          "Households buying goods and services for consumption",
+          "Government offices alone",
+          "Only wholesale factories"
+        ],
+        "optionRationales": [
+          "The basket is not limited to export purchases.",
+          "The CPI tracks retail prices of selected items acquired by households for consumption.",
+          "Government office purchases alone do not define the consumer basket.",
+          "Factory wholesale prices are not the consumer retail basket."
+        ],
+        "rationale": "A. Incorrect: The basket is not limited to export purchases.\n\nB. Correct: The CPI tracks retail prices of selected items acquired by households for consumption.\n\nC. Incorrect: Government office purchases alone do not define the consumer basket.\n\nD. Incorrect: Factory wholesale prices are not the consumer retail basket."
+      },
+      "hi": {
+        "text": "एक रिपोर्ट CPI को कीमतों में बदलाव का संकेतक बताती है। भारत के सांख्यिकी मंत्रालय के अनुसार उपभोक्ता गणना की वस्तुओं और सेवाओं की टोकरी किसकी खरीद पर आधारित है?",
+        "options": [
+          "केवल निर्यातक",
+          "उपभोग के लिए वस्तुएँ और सेवाएँ खरीदने वाले परिवार",
+          "केवल सरकारी कार्यालय",
+          "केवल थोक कारखाने"
+        ],
+        "optionRationales": [
+          "यह टोकरी केवल निर्यात की खरीद तक सीमित नहीं है।",
+          "CPI परिवारों द्वारा उपभोग के लिए खरीदी गई चुनी वस्तुओं और सेवाओं की खुदरा कीमतों को मापता है।",
+          "केवल सरकारी कार्यालयों की खरीद उपभोक्ता टोकरी तय नहीं करती।",
+          "कारखानों के थोक मूल्य उपभोक्ता खुदरा टोकरी नहीं हैं।"
+        ],
+        "rationale": "A. गलत। यह टोकरी केवल निर्यात की खरीद तक सीमित नहीं है।\n\nB. सही। CPI परिवारों द्वारा उपभोग के लिए खरीदी गई चुनी वस्तुओं और सेवाओं की खुदरा कीमतों को मापता है।\n\nC. गलत। केवल सरकारी कार्यालयों की खरीद उपभोक्ता टोकरी तय नहीं करती।\n\nD. गलत। कारखानों के थोक मूल्य उपभोक्ता खुदरा टोकरी नहीं हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://mospi.gov.in/faq",
+      "locator": "Official MoSPI CPI description.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g17",
+    "section": "general-awareness",
+    "topic": "constitution-elections",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A handbook separates the authorities for Lok Sabha elections and elections to municipalities. Which pairing is consistent with Articles 324 and 243ZA?",
+        "options": [
+          "Lok Sabha: Election Commission of India; Municipalities: State Election Commission",
+          "Both: Union Public Service Commission",
+          "Both: Finance Commission",
+          "Lok Sabha: State Election Commission; Municipalities: Election Commission of India"
+        ],
+        "optionRationales": [
+          "Article 324 covers Parliament elections; Article 243ZA places municipal elections with the State Election Commission referred to in Article 243K.",
+          "UPSC's role is public service recruitment, not these elections.",
+          "The Finance Commission makes fiscal recommendations, not election arrangements.",
+          "This reverses the allocation of responsibilities."
+        ],
+        "rationale": "A. Correct: Article 324 covers Parliament elections; Article 243ZA places municipal elections with the State Election Commission referred to in Article 243K.\n\nB. Incorrect: UPSC's role is public service recruitment, not these elections.\n\nC. Incorrect: The Finance Commission makes fiscal recommendations, not election arrangements.\n\nD. Incorrect: This reverses the allocation of responsibilities."
+      },
+      "hi": {
+        "text": "एक पुस्तिका लोकसभा चुनाव और नगरपालिकाओं के चुनाव के अधिकारियों को अलग करती है। अनुच्छेद 324 और 243ZA से कौन-सा जोड़ा मेल खाता है?",
+        "options": [
+          "लोकसभा: भारत निर्वाचन आयोग; नगरपालिका: राज्य निर्वाचन आयोग",
+          "दोनों: संघ लोक सेवा आयोग",
+          "दोनों: वित्त आयोग",
+          "लोकसभा: राज्य निर्वाचन आयोग; नगरपालिका: भारत निर्वाचन आयोग"
+        ],
+        "optionRationales": [
+          "अनुच्छेद 324 संसद के चुनावों से जुड़ा है; 243ZA नगरपालिका चुनाव अनुच्छेद 243K के राज्य निर्वाचन आयोग को देता है।",
+          "UPSC लोक सेवा भर्ती से जुड़ा है, इन चुनावों से नहीं।",
+          "वित्त आयोग वित्तीय सिफारिश करता है, चुनाव व्यवस्था नहीं।",
+          "इसमें दोनों जिम्मेदारियाँ उलट दी गई हैं।"
+        ],
+        "rationale": "A. सही। अनुच्छेद 324 संसद के चुनावों से जुड़ा है; 243ZA नगरपालिका चुनाव अनुच्छेद 243K के राज्य निर्वाचन आयोग को देता है।\n\nB. गलत। UPSC लोक सेवा भर्ती से जुड़ा है, इन चुनावों से नहीं।\n\nC. गलत। वित्त आयोग वित्तीय सिफारिश करता है, चुनाव व्यवस्था नहीं।\n\nD. गलत। इसमें दोनों जिम्मेदारियाँ उलट दी गई हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=296",
+      "locator": "Article 243ZA municipal; Article 324 official same edition page396.",
+      "additionalSources": [
+        "https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=396"
+      ],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g18",
+    "section": "general-awareness",
+    "topic": "economics-inflation",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "In a fictional index series using the same base year, the retail CPI is 125 for a given month last year and 130 for the same month this year. What is the year-on-year inflation rate?",
+        "options": [
+          "3.85%",
+          "5%",
+          "4%",
+          "30%"
+        ],
+        "optionRationales": [
+          "3.85% incorrectly divides the increase by the current month's value 130.",
+          "Five is the change in index points; the percentage must use last year's index as the base.",
+          "Annual inflation=(130−125)/125×100=4%.",
+          "30% compares 130 to the base value 100, not to the same month last year."
+        ],
+        "rationale": "A. Incorrect: 3.85% incorrectly divides the increase by the current month's value 130.\n\nB. Incorrect: Five is the change in index points; the percentage must use last year's index as the base.\n\nC. Correct: Annual inflation=(130−125)/125×100=4%.\n\nD. Incorrect: 30% compares 130 to the base value 100, not to the same month last year."
+      },
+      "hi": {
+        "text": "एक काल्पनिक सूचकांक शृंखला में आधार वर्ष समान है। पिछले वर्ष के किसी महीने में खुदरा CPI 125 और इस वर्ष उसी महीने में 130 है। वार्षिक महँगाई दर क्या है?",
+        "options": [
+          "3.85%",
+          "5%",
+          "4%",
+          "30%"
+        ],
+        "optionRationales": [
+          "3.85% में वृद्धि को इस वर्ष के 130 से गलत भाग दिया गया है।",
+          "5 सूचकांक अंकों का बदलाव है; प्रतिशत के लिए पिछले वर्ष का सूचकांक आधार होना चाहिए।",
+          "वार्षिक महँगाई=(130−125)/125×100=4%।",
+          "30% में 130 की तुलना आधार 100 से की है, पिछले वर्ष इसी महीने से नहीं।"
+        ],
+        "rationale": "A. गलत। 3.85% में वृद्धि को इस वर्ष के 130 से गलत भाग दिया गया है।\n\nB. गलत। 5 सूचकांक अंकों का बदलाव है; प्रतिशत के लिए पिछले वर्ष का सूचकांक आधार होना चाहिए।\n\nC. सही। वार्षिक महँगाई=(130−125)/125×100=4%।\n\nD. गलत। 30% में 130 की तुलना आधार 100 से की है, पिछले वर्ष इसी महीने से नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1770893247472-Press%20Relase%20of%20CPI%20for%20Jan26.pdf#page=16",
+      "locator": "Official CPI FAQ year-on-year formula; values are fictional.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g19",
+    "section": "general-awareness",
+    "topic": "chemistry-acidity",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Two dilute aqueous samples X and Y have pH 4.5 and 6.5 respectively. Which comparison of hydrogen-ion activity is correct?",
+        "options": [
+          "The activity in Y is 100 times that in X.",
+          "The activity in X is twice that in Y.",
+          "The activity in X is 100 times that in Y.",
+          "Both have equal activity."
+        ],
+        "optionRationales": [
+          "The more acidic (lower-pH) X has the larger hydrogen-ion activity, not Y.",
+          "The pH scale is logarithmic, so a two-unit difference is a factor of 100, not 2.",
+          "pH=-log10(aH+). At pH 4.5 the activity is 10^-4.5, and at 6.5 it is 10^-6.5. Their ratio X/Y is 10²=100.",
+          "Different pH values imply different hydrogen-ion activities."
+        ],
+        "rationale": "A. Incorrect: The more acidic (lower-pH) X has the larger hydrogen-ion activity, not Y.\n\nB. Incorrect: The pH scale is logarithmic, so a two-unit difference is a factor of 100, not 2.\n\nC. Correct: pH=-log10(aH+). At pH 4.5 the activity is 10^-4.5, and at 6.5 it is 10^-6.5. Their ratio X/Y is 10²=100.\n\nD. Incorrect: Different pH values imply different hydrogen-ion activities."
+      },
+      "hi": {
+        "text": "दो तनु जलीय नमूने X और Y के pH क्रम से 4.5 और 6.5 हैं। हाइड्रोजन आयन की सक्रियता की कौन-सी तुलना सही है?",
+        "options": [
+          "Y की सक्रियता X की 100 गुना है।",
+          "X की सक्रियता Y की दुगुनी है।",
+          "X की सक्रियता Y की 100 गुना है।",
+          "दोनों की सक्रियता समान है।"
+        ],
+        "optionRationales": [
+          "अधिक अम्लीय (कम pH) X में हाइड्रोजन आयन सक्रियता ज्यादा है, Y में नहीं।",
+          "pH लघुगणकीय पैमाना है, इसलिए दो इकाई के अंतर का गुणक 100 है, 2 नहीं।",
+          "pH=-log10(aH+)। pH 4.5 पर सक्रियता 10^-4.5 और 6.5 पर 10^-6.5 है। X/Y=10²=100।",
+          "अलग pH मानों का अर्थ अलग हाइड्रोजन आयन सक्रियता है।"
+        ],
+        "rationale": "A. गलत। अधिक अम्लीय (कम pH) X में हाइड्रोजन आयन सक्रियता ज्यादा है, Y में नहीं।\n\nB. गलत। pH लघुगणकीय पैमाना है, इसलिए दो इकाई के अंतर का गुणक 100 है, 2 नहीं।\n\nC. सही। pH=-log10(aH+)। pH 4.5 पर सक्रियता 10^-4.5 और 6.5 पर 10^-6.5 है। X/Y=10²=100।\n\nD. गलत। अलग pH मानों का अर्थ अलग हाइड्रोजन आयन सक्रियता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ncert.nic.in/textbook/pdf/kech106.pdf#page=27",
+      "locator": "NCERT equilibrium pH logarithmic definition and factor 100 for 2 units.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:g20",
+    "section": "general-awareness",
+    "topic": "physics-heating",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Two identical resistors have the same constant resistance and no heat loss in a simplified calculation. The current through resistor B is twice that through resistor A, but B operates for half the time. What is the heat produced in B compared with A?",
+        "options": [
+          "Twice",
+          "Equal",
+          "Half",
+          "Four times"
+        ],
+        "optionRationales": [
+          "Joule's law gives H=I²Rt. The ratio is 2²×1/2=2, so B produces twice the heat.",
+          "Equal treats heat as directly proportional to current rather than current squared.",
+          "Half accounts for operating time but ignores the square of current.",
+          "Four times accounts for current squared but omits the halved time."
+        ],
+        "rationale": "A. Correct: Joule's law gives H=I²Rt. The ratio is 2²×1/2=2, so B produces twice the heat.\n\nB. Incorrect: Equal treats heat as directly proportional to current rather than current squared.\n\nC. Incorrect: Half accounts for operating time but ignores the square of current.\n\nD. Incorrect: Four times accounts for current squared but omits the halved time."
+      },
+      "hi": {
+        "text": "दो समान प्रतिरोधकों का प्रतिरोध स्थिर है और सरल गणना में ऊष्मा की हानि नहीं है। B में धारा A की दुगुनी है, लेकिन B आधे समय तक चलता है। B में उत्पन्न ऊष्मा A की तुलना में कितनी है?",
+        "options": [
+          "दुगुनी",
+          "बराबर",
+          "आधी",
+          "चार गुना"
+        ],
+        "optionRationales": [
+          "जूल का नियम H=I²Rt है। अनुपात=2²×1/2=2, इसलिए B में दुगुनी ऊष्मा बनती है।",
+          "बराबर में ऊष्मा को धारा के समानुपाती माना गया, धारा के वर्ग के नहीं।",
+          "आधी में समय का असर है लेकिन धारा के वर्ग को नहीं लिया गया।",
+          "चार गुना में धारा का वर्ग है पर आधा समय नहीं लिया।"
+        ],
+        "rationale": "A. सही। जूल का नियम H=I²Rt है। अनुपात=2²×1/2=2, इसलिए B में दुगुनी ऊष्मा बनती है।\n\nB. गलत। बराबर में ऊष्मा को धारा के समानुपाती माना गया, धारा के वर्ग के नहीं।\n\nC. गलत। आधी में समय का असर है लेकिन धारा के वर्ग को नहीं लिया गया।\n\nD. गलत। चार गुना में धारा का वर्ग है पर आधा समय नहीं लिया।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=19",
+      "locator": "NCERT Joule heating relation.",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  }
+]

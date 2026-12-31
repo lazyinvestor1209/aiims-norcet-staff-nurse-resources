@@ -6,7 +6,7 @@
   "title": "DSSSB Nursing Officer 2027 Preparation — Full Mock 001 (incomplete draft)",
   "releaseState": "held",
   "complete": false,
-  "questionsAuthored": 80,
+  "questionsAuthored": 100,
   "questionsRequired": 200,
   "minutes": 120,
   "correctMarks": 1,
@@ -25,8 +25,9 @@
     {
       "id": "general-awareness",
       "required": 20,
-      "authored": 0,
-      "languagePolicy": "en_hi"
+      "authored": 20,
+      "languagePolicy": "en_hi",
+      "file": "general-awareness.json"
     },
     {
       "id": "reasoning",
@@ -63,9 +64,29 @@
       "languagePolicy": "en_hi"
     }
   ],
-  "review": "Author solved or checked all 80 items; 40 bilingual items plus 20 Hindi-only and 20 English-only language items. Independent reviewed count 0; cross-inventory dedup and separate complete exam profile/runtime pending; no release or official previous-paper claim.",
-  "difficulty": "80 authored items: 32 easy, 32 medium, 16 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
+  "review": "Author checked all 100 items: 60 bilingual items plus 20 Hindi-only and 20 English-only language items; GA source evidence recorded individually. Independent reviewed count 0; known near-duplicate fixes in first 40 and full inventory dedup pending; no release or official previous-paper claim.",
+  "difficulty": "100 authored items: 40 easy, 40 medium, 20 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
   "questionIds": [
+    "dsssb:70-26:m001:g01",
+    "dsssb:70-26:m001:g02",
+    "dsssb:70-26:m001:g03",
+    "dsssb:70-26:m001:g04",
+    "dsssb:70-26:m001:g05",
+    "dsssb:70-26:m001:g06",
+    "dsssb:70-26:m001:g07",
+    "dsssb:70-26:m001:g08",
+    "dsssb:70-26:m001:g09",
+    "dsssb:70-26:m001:g10",
+    "dsssb:70-26:m001:g11",
+    "dsssb:70-26:m001:g12",
+    "dsssb:70-26:m001:g13",
+    "dsssb:70-26:m001:g14",
+    "dsssb:70-26:m001:g15",
+    "dsssb:70-26:m001:g16",
+    "dsssb:70-26:m001:g17",
+    "dsssb:70-26:m001:g18",
+    "dsssb:70-26:m001:g19",
+    "dsssb:70-26:m001:g20",
     "dsssb:70-26:m001:r01",
     "dsssb:70-26:m001:r02",
     "dsssb:70-26:m001:r03",
