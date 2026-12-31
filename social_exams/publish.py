@@ -310,6 +310,7 @@ def caption_for(questions,hour,day):
     return reel_caption(questions,fmt)
 
 def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None):
+    from quality import QUALITY_CUTOVER, accepted
     try: originals=choose(hour,date,used,prior_stems,history)
     except RuntimeError:
         print("EXAMS_INVENTORY_NO_ELIGIBLE_QUESTIONS: check source coverage and cooldown.")
@@ -326,10 +327,13 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
     if mode=="reviewed_bank":
         if any(q.revision_of for q in questions): mode="reviewed_revision"
         elif any(q.id.startswith("renew-") for q in questions): mode="validated_generator"
+    if date>=QUALITY_CUTOVER and not all(accepted(q) for q in questions):
+        raise RuntimeError("SSC editorial quality gate rejected scheduled content.")
     print("Content source: "+mode,flush=True)
     return questions,images,caption_for(questions,hour,date),mode
 
 def build_manual(event,used,prior_stems=()):
+    from quality import accepted
     command=event.command
     originals=manual_content.select(command,event.key,used,prior_stems)
     renderer=manual_content.renderer(command)
@@ -343,6 +347,7 @@ def build_manual(event,used,prior_stems=()):
         raise RuntimeError("Manual Exams content must be fresh.")
     if mode=="reviewed_bank" and any(q.id.startswith("renew-") for q in questions):
         mode="validated_generator"
+    if not all(accepted(q) for q in questions):raise RuntimeError("SSC editorial quality gate rejected manual content.")
     return questions,images,manual_content.manual_caption(questions,command),mode
 
 def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
@@ -382,7 +387,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
-        entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
+        entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(dict.fromkeys([*TOPICS[q.topic][2],*(x.evidence for x in questions if x.topic==q.topic and x.evidence)])) for q in questions}}
         if event:entry.update(content_type=event.command,comment_id=event.comment_id,workflow_run=event.run_id,publishing_source="owner_manual")
         if kind!="carousel":entry["asset_sha256"]=hashes
         state.data["slots"][slot]=entry

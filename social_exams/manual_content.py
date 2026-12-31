@@ -1,7 +1,8 @@
 """Reviewed, comment-keyed Exams content; no scheduled-slot side effects."""
 import random
 from collections import Counter
-from bank import indexed_bank, original_id, choose_quiz_pair
+from bank import indexed_bank, original_id, choose_quiz_pair, quality_bank
+from quality import KEYS, accepted, variant as quality_variant
 from priority import TOPICS, eligible
 from renewable import variant, TOPIC_KEYS, KEY_TOPICS
 from reels import RULES, concept_plan, timed_plan, reel_caption
@@ -28,7 +29,7 @@ def select(command,key,used,prior_stems):
     rng=random.Random("exams-manual-v1:"+key)
     used=set(used)
     stems=set(prior_stems)
-    base=indexed_bank()
+    base={k:q for k,q in quality_bank().items() if q.difficulty=="Easy"}
     consumed=Counter()
     for qid in used:
         original=original_id(qid)
@@ -44,15 +45,15 @@ def select(command,key,used,prior_stems):
     for topic in topics:
         pool=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in stems]
         rng.shuffle(pool)
-        if (len(pool)<count or command=='mcq' and safe_carousel_group(pool) is None) and topic in TOPIC_KEYS:
+        if (len(pool)<count or command=='mcq' and safe_carousel_group(pool) is None) and topic in KEYS:
             for _ in range(80):
-                q=variant(topic,rng)
-                if q.id not in used and q.fingerprint not in stems and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in pool):
+                q=quality_variant(topic,rng)
+                if q.difficulty=="Easy" and accepted(q) and q.id not in used and q.fingerprint not in stems and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in pool):
                     pool.append(q)
                 if len(pool)>=count and (command!='mcq' or safe_carousel_group(pool) is not None):break
         distinct=[]
         for q in pool:
-            if eligible(q) and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in distinct):
+            if accepted(q) and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in distinct):
                 distinct.append(q)
             if len(distinct)==count and command!='mcq':return distinct
         if command=='mcq':
@@ -78,9 +79,9 @@ def teaching_card(number,q,heading,title,copy,tip=None,worked=False):
     else:
         if worked:copy=answer_detail(q)
         fit(d,89,670,copy,902,300,(42,38,35,32,30),NAVY,False,1.24)
-    if number==1 and lesson.hindi_short:
+    if number==1 and (q.hindi_explanation or lesson.hindi_short):
         t.rr(d,(60,1020,1020,1193),20,MINT)
-        hindi_fit(d,89,1060,lesson.hindi_short,902,112,(40,37,34),GREEN,True)
+        hindi_fit(d,89,1060,q.hindi_explanation or lesson.hindi_short,902,112,(40,37,34),GREEN,True)
     elif tip:
         t.rr(d,(60,1020,1020,1193),20,MINT)
         hindi=hindi_answer(q) if worked else ""
@@ -93,7 +94,7 @@ def teaching_card(number,q,heading,title,copy,tip=None,worked=False):
 def diagram(q,number):
     im,d=page(number,q)
     t.tx(d,(60,330),"VISUAL METHOD",26,AMBER_DARK,True)
-    for index,label in enumerate(DIAGRAMS[q.topic]):
+    for index,label in enumerate(q.calculation if accepted(q) and q.calculation else DIAGRAMS[q.topic]):
         y=398+index*195
         t.rr(d,(100,y,980,y+132),20,MINT if index==3 else WHITE,LINE,2)
         t.tx(d,(136,y+22),f"STEP {index+1}",24,AMBER_DARK,True)
@@ -107,8 +108,9 @@ def teaching(questions,visual=False):
     a,b=questions
     if a.topic!=b.topic or a.id==b.id:raise ValueError("Distinct same-topic examples required.")
     lesson=LESSONS[a.topic]
-    return [teaching_card(1,a,"TODAY'S CONCEPT",a.topic,lesson.intro),
-            diagram(a,2) if visual else teaching_card(2,a,"STEP-BY-STEP METHOD","Remember this method",lesson.method),
+    upgraded=accepted(a)
+    return [teaching_card(1,a,"TODAY'S CONCEPT",a.topic,a.tip if upgraded else lesson.intro),
+            diagram(a,2) if visual else teaching_card(2,a,"STEP-BY-STEP METHOD","Remember this method",a.explanation if upgraded else lesson.method),
             teaching_card(3,a,"WORKED EXAMPLE 01",a.stem,a.explanation,"Answer: "+a.correct,worked=True),
             teaching_card(4,b,"WORKED EXAMPLE 02",b.stem,b.explanation,"Answer: "+b.correct,worked=True),
             lesson_summary(b,5),
@@ -127,11 +129,12 @@ def manual_caption(questions,command):
     notes=revealed_answer_notes(questions[:2],questions[2] if command=="mcq" and len(questions)>2 else None)
     provenance="Spaced revision" if any(q.revision_of for q in questions) else "Original practice"
     lesson=LESSONS[topic]
-    additional=("Concept: "+lesson.intro+"\nMethod: "+lesson.method+"\nCommon mistake: "+lesson.mistake) if command!="mcq" else "Method: "+lesson.method+"\nCommon mistake: "+lesson.mistake
-    if lesson.hindi:additional+="\nआसान हिंदी: "+lesson.hindi
+    additional=("Remember: "+questions[0].tip) if accepted(questions[0]) else ("Concept: "+lesson.intro+"\nMethod: "+lesson.method+"\nCommon mistake: "+lesson.mistake) if command!="mcq" else "Method: "+lesson.method+"\nCommon mistake: "+lesson.mistake
+    if accepted(questions[0]) and questions[0].hindi_explanation:additional+="\nआसान हिंदी: "+questions[0].hindi_explanation
+    elif lesson.hindi and not accepted(questions[0]):additional+="\nआसान हिंदी: "+lesson.hindi
     bonus=questions[2] if command=="mcq" and len(questions)>2 else None
     if not does_not_disclose(additional,bonus):additional=""
-    beginning=f"SSC CGL-style {topic} | Past-exam topic • {provenance}\n\n{lead}\n\n{notes}\n\n"
+    beginning=f"SSC CGL-style {topic} | SSC syllabus topic • {provenance}\n\n{lead}\n\n{notes}\n\n"
     citation=source_reference(questions[0]);citation=citation if does_not_disclose(citation,bonus) else "Topic reference: official SSC syllabus."
     ending=(citation+"\n\n"+f"Follow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
             f"{provenance}, not an official previous-year paper. Independent exam preparation.\n"

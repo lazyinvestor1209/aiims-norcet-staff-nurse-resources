@@ -156,6 +156,7 @@ SCIENCE={
 }
 def translated_question(q):
     if q.subject=="English":return None
+    if q.hindi_stem:return q.hindi_stem,q.hindi_options
     if q.stem in SCIENCE:
         stem,options=SCIENCE[q.stem]
         if set(q.options)==set(options):return stem,tuple(options[o] for o in q.options)
@@ -181,6 +182,7 @@ SCIENCE_EXPLANATIONS={
 }
 
 def hindi_answer(q):
+    if q.hindi_explanation:return q.hindi_explanation
     lesson=LESSONS[q.topic]
     if not lesson.hindi:return ""
     exact=SCIENCE_EXPLANATIONS.get(q.stem)
@@ -209,7 +211,8 @@ def _oneword_definitions():
 
 def answer_detail(q):
     """Only add distractor meaning from a separately reviewed source record."""
-    if len(q.explanation)>=130:return q.explanation
+    from quality import accepted
+    if accepted(q) or len(q.explanation)>=130:return q.explanation
     if q.topic=="One-word substitution":
         definitions=_oneword_definitions()
         for option in q.options:
@@ -255,6 +258,7 @@ def safe_carousel_group(pool,first_allowed=lambda q:True):
     return None
 
 def source_reference(q):
+    if q.evidence:return "Topic reference: "+q.evidence
     # SSC syllabus is the source for the assessed topic, not a claim that
     # these authored question stems are official past papers.
     from priority import SYLLABUS,CONSTITUTION,HISTORY,GEOGRAPHY

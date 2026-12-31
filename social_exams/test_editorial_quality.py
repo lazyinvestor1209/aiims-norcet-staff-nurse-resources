@@ -1,0 +1,55 @@
+"""SSC-only regression: no provider, account, secret or publication required."""
+import datetime as dt
+import random
+import unittest
+from unittest.mock import Mock
+from dataclasses import replace
+from bank import bank,choose,quality_bank,slots_for,format_for,original_id,quiz_pair_distinct
+from quality import QUALITY_CUTOVER,accepted,variant,KEYS
+from carousel_lessons import translated_question,carousel_bonus_safe
+from ai import prepare,Diagnostic
+from manual_content import select
+
+class EditorialQualityTests(unittest.TestCase):
+    def test_flagged_legacy_forms_are_excluded_without_rekeying(self):
+        by_id={q.id:q for q in bank()}
+        for qid in ("math-average-30","math-percent-51","reason-series-12","reason-analogy-10","reason-code-5"):
+            self.assertIn(qid,by_id)
+            self.assertFalse(accepted(by_id[qid]))
+            self.assertNotIn(qid,quality_bank())
+    def test_all_new_variants_are_applied_and_bilingual_where_appropriate(self):
+        for topic in KEYS:
+            for i in range(100):
+                q=variant(topic,random.Random(i))
+                self.assertTrue(accepted(q))
+                self.assertEqual(4,len(set(q.options)))
+                self.assertTrue(q.evidence)
+                self.assertGreaterEqual(len(q.explanation),95)
+                self.assertEqual(bool(translated_question(q)),q.subject!="English")
+                if q.calculation:self.assertEqual(4,len(q.calculation))
+                self.assertFalse(q.stem.startswith(("What is the average of ","What is 20% of ")))
+    def test_quality_gate_fallback_and_no_provider_weakening(self):
+        day=QUALITY_CUTOVER
+        for hour in slots_for(day):
+            qs=choose(hour,day,set())
+            self.assertTrue(all(accepted(q) for q in qs))
+            self.assertEqual(qs,prepare(qs,"",False,lambda q:[])[0])
+            client=Mock();client.call.side_effect=Diagnostic("HTTP_SERVER")
+            self.assertEqual(qs,prepare(qs,"synthetic",True,lambda q:[],client_factory=lambda _:client)[0])
+            if format_for(hour,day)=="mcq_reel":self.assertTrue(quiz_pair_distinct(*qs))
+            if format_for(hour,day)=="mcq_carousel":self.assertTrue(carousel_bonus_safe(qs))
+    def test_manual_quality(self):
+        for command in ("mcq","concept","visual","quiz","reel"):
+            self.assertTrue(all(accepted(q) for q in select(command,"editorial-test-"+command,set(),set())))
+    def test_first_month_preserves_ids_dedup_and_slot_counts(self):
+        used=set();stems=set();seen={}
+        for i in range(35):
+            day=QUALITY_CUTOVER+dt.timedelta(days=i)
+            self.assertEqual(6,len(slots_for(day)))
+            for h in slots_for(day):
+                qs=choose(h,day,used,stems,seen)
+                self.assertTrue(all(accepted(q) and q.id not in used for q in qs))
+                self.assertTrue(all(q.revision_of or q.fingerprint not in stems for q in qs))
+                used.update(q.id for q in qs);stems.update(q.fingerprint for q in qs)
+                seen.update({original_id(q.id):day for q in qs})
+if __name__=="__main__": unittest.main()
