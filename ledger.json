@@ -337,6 +337,8 @@
           "path": "social_carousel/verified_facts.tsv"
         }
       ],
+      "media_commit": "2aa11387dc5b39edc15acd787ffd82809ee42513",
+      "media_ref": "refs/heads/sarkaripe-social-media/2026-12-31-13",
       "permalink_verified": false,
       "questions": [
         "fact:skeletal-ends",
