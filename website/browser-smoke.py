@@ -788,6 +788,9 @@ def expected_ssc_mock_title(mock):
 
 def verify_compact_mock_series(browser):
     from datetime import datetime, timezone
+    import os
+    screenshot_dir=os.environ.get('MOCK_SERIES_SCREENSHOTS')
+    if screenshot_dir: Path(screenshot_dir).mkdir(parents=True,exist_ok=True)
     for width,height in ((320,740),(390,844),(430,932),(1440,900)):
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce",service_workers="block") as context:
             page=context.new_page()
@@ -801,6 +804,8 @@ def verify_compact_mock_series(browser):
                 live=root.locator(live_selector)
                 expect(live).to_have_count(1,timeout=30000)
                 expect(live).to_be_visible()
+                page.wait_for_function("!document.documentElement.dataset.workspaceBoot")
+                if screenshot_dir: page.screenshot(path=str(Path(screenshot_dir)/f"{'norcet' if path.startswith('norcet') else 'ssc'}-{width}.png"),animations="disabled")
                 expect(root.locator(".series-calendar-link")).to_have_attribute("href",calendar_url)
                 expect(root.locator(".series-calendar-link")).to_have_attribute("target","_blank")
                 expect(root.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
@@ -812,7 +817,9 @@ def verify_compact_mock_series(browser):
                 assert root.locator(".series-calendar-link").bounding_box()["height"]>=44
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
                 if width>=390:
-                    assert live.bounding_box()["y"]<height-44, f"Live card should start inside viewport: {path}, width={width}, box={live.bounding_box()}"
+                    action=live.get_by_text("Open Mock Test",exact=True)
+                    box=action.bounding_box()
+                    assert box and box["y"]>=0 and box["y"]+box["height"]<=height+1, f"Live test action must be inside viewport: {path}, width={width}, box={box}, card={live.bounding_box()}"
                 expect(live.locator(".exam-series-card-title")).to_contain_text("2027")
                 before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
                 rules.locator(":scope > summary").click()

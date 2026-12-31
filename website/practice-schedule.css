@@ -84,7 +84,7 @@
  .master-series-page #catalog .weekly-feature{margin-top:4px;padding:7px}
  .master-series-page #catalog .practice-schedule-section,.ssc-mock-series .practice-schedule-section{margin:3px 0;gap:4px}
  .ssc-mock-series{gap:5px!important}
- .ssc-mock-series .ssc-mock-series-heading{margin:0!important;padding:5px 0!important}
+ .ssc-mock-series .ssc-mock-series-heading{margin:0!important;padding-block:5px!important}
  .ssc-mock-series .ssc-mock-series-heading p{margin:2px 0;line-height:1.35}
  .master-series-page #catalog .master-chapter-actions,.ssc-mock-series .master-chapter-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
  .master-series-page #catalog .master-chapter-action,.ssc-mock-series .master-chapter-action{padding:6px 8px;min-height:64px}
@@ -93,3 +93,9 @@
  .compact-series-context>.exam-rank-notice{justify-self:stretch}
 }
 @media(max-width:340px){.master-series-page #catalog .overview-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.compact-series-context .exam-rank-label{font-size:12px;padding:5px}.compact-series-context .series-calendar-link{padding:4px 6px}}
+
+.master-series-page #catalog .overview-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 6px}
+.master-series-page #catalog .overview-heading>.eyebrow{flex:1 0 100%;font-size:12px;line-height:1.25;margin:0}
+.master-series-page #catalog .overview-heading h2{font-size:17px;line-height:1.3}
+.master-series-page #catalog .overview-heading p{font-size:12px;line-height:1.3}
+@media(max-width:340px){.master-series-page #catalog .overview-heading h2{font-size:16px}}
