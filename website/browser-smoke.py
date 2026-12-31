@@ -25,8 +25,8 @@ def ready(page):
         expect(page.locator(".bank-support-table a").first).to_be_attached()
     elif page.locator("#unified-pyq,#unified-mcq").count():
         expect(page.locator("#unified-pyq,#unified-mcq")).to_be_visible(timeout=10000)
-    elif page.locator(".chapter-destination-list").count():
-        expect(page.locator(".chapter-destination-list")).to_be_visible(timeout=10000)
+    elif page.locator("nav.primary-chapter-links").count():
+        expect(page.locator("nav.primary-chapter-links")).to_be_visible(timeout=10000)
         expect(page.locator("#reader-sections-panel")).to_be_hidden()
         expect(page.locator("#content h1:visible")).to_have_count(0)
     elif page.locator("#content>.folder-summary").count():
@@ -128,7 +128,7 @@ def verify_neutral_result_theme(page):
 
 
 def verify_chapter_folders(page):
-    destinations=page.locator(".chapter-destination-list")
+    destinations=page.locator("nav.primary-chapter-links")
     expect(destinations).to_be_visible()
     assert destinations.evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length>=2 && e.scrollWidth<=e.clientWidth+2")
     for folder in ("MCQs","Concepts","Mock-Tests","Previous-Year-Questions"):
@@ -502,9 +502,9 @@ def verify_video_folders(page):
         metric_status=tile.locator(".video-overall-status")
         expect(metric_status).to_have_attribute("data-video-total",str(page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")))
         metric_before=int(metric_status.get_attribute("data-video-completed"))
-        expect(tile.get_by_role("link",name="All videos")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=all&chapter=Nursing-Foundations")
+        expect(tile.get_by_role("link",name="All videos")).to_have_attribute("href","./nursing/nursing-foundations/#chapter-videos")
         if metric_before==0: expect(tile.locator("[data-pending-videos]")).to_be_hidden()
-        expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+        expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
         chapter_panel=metrics_page.locator("#metrics-video-chapters")
         expect(chapter_panel).to_be_visible()
         assert chapter_panel.get_attribute("open") is None
@@ -514,7 +514,7 @@ def verify_video_folders(page):
         chapter_status=chapter_row.locator(".chapter-video-status")
         expect(chapter_status).to_have_attribute("data-video-total",metric_status.get_attribute("data-video-total"))
         expect(chapter_status).to_have_attribute("data-video-completed",str(metric_before))
-        expect(chapter_row.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+        expect(chapter_row.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
         assert metrics_page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+2")
         done.click()
         expect(video_status).to_have_attribute("data-video-completed",str(completed_before+1))
@@ -531,8 +531,19 @@ def verify_video_folders(page):
         if kind=="theory":
             other=page.context.new_page()
             other.goto(page.url)
-            expect(other.locator("#progress-summary .progress-video-summary")).to_be_visible(timeout=30000)
+            # The scoped legacy Progress URL now resolves to its canonical chapter video chooser.
+            expect(other.locator("#chapter-videos")).to_be_visible(timeout=30000)
+            assert urlsplit(other.url).path=="/nursing/nursing-foundations/"
+            theory_tile=other.locator('#chapter-videos a[data-video-kind="theory"]')
+            expect(theory_tile).to_be_visible(timeout=30000)
+            assert theory_tile.bounding_box()['height']>=44
+            no_overflow(other)
+            theory_tile.click()
+            expect(other.locator("#reader-concept-videos")).to_be_visible(timeout=30000)
+            expect(other.locator(f'button[data-video-done="{vid}"]')).to_have_attribute("aria-pressed","true")
             assert other.evaluate("id=>loadVideoDone().has(id)",vid)
+            # Restore synthetic reader navigation bookkeeping only.
+            other.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",saved_before)
             other.close()
         done.click()
         expect(video_status).to_have_attribute("data-video-completed",str(completed_before))
@@ -557,25 +568,31 @@ def verify_video_folders(page):
             expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending")
             expect(chapter_panel.locator(".chapter-video-row")).to_have_count(metrics_page.evaluate("async()=> (await getMetrics()).chapters.length"))
             metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='Nursing-Foundations';s.dispatchEvent(new Event('change'))}")
-            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+            expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./nursing/nursing-foundations/?videoStatus=pending#chapter-videos")
             expect(chapter_panel.locator(".chapter-video-row")).to_have_count(1)
             storage_before_link=metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
             # When every video is pending the quick link is intentionally hidden; the chapter row still exposes the same pending filter.
             (tile.locator("[data-pending-videos]") if metric_before else chapter_row.locator("[data-pending-videos]")).click()
-            expect(metrics_page.locator("#progress-kind")).to_have_value("videos",timeout=30000)
-            expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-            expect(metrics_page.locator("#progress-filter")).to_have_value("pending")
+            expect(metrics_page.locator("#chapter-videos")).to_be_visible(timeout=30000)
+            assert urlsplit(metrics_page.url).path=="/nursing/nursing-foundations/" and urlsplit(metrics_page.url).query=="videoStatus=pending"
+            assert metrics_page.locator("#chapter-videos a[href]").evaluate_all("els=>els.every(a=>a.href.includes('/study/')&&new URL(a.href).searchParams.get('videoStatus')==='pending')")
             expected_pending=metrics_page.evaluate("async()=>{const d=await getMetrics();return videoCompletionMetrics(d.videoCatalog['Nursing-Foundations'],loadVideoDone()).pending}")
-            expect(metrics_page.locator("#progress-status")).to_have_text(f"{expected_pending} linked videos")
-            assert metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==storage_before_link
+            assert expected_pending>0
+            assert metrics_page.locator("#chapter-videos a[href]").count()>0
+            expected_kinds=metrics_page.evaluate("""async()=>{const d=await getMetrics(),v=d.videoCatalog['Nursing-Foundations'],done=loadVideoDone();return Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,videoCompletionMetrics(v,done,k).pending]).filter(([,count])=>count>0))}""")
+            actual_kinds=metrics_page.locator("#chapter-videos [data-video-kind]").evaluate_all("els=>Object.fromEntries(els.map(a=>[a.dataset.videoKind,Number(a.querySelector('[data-video-total]').dataset.videoTotal)]))")
+            assert actual_kinds==expected_kinds
+            nav_keys={"nursing-last","nursing-recent-v1"}
+            assert {k:v for k,v in metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in storage_before_link.items() if k not in nav_keys}
             metrics_page.goto(page.url.split("?")[0]+"?metrics=1&chapter=Nursing-Foundations")
             expect(chapter_panel).to_be_visible(timeout=30000)
             chapter_panel.locator(":scope > summary").click()
             chapter_row.locator("[data-pending-videos]").click()
-            expect(metrics_page.locator("#progress-filter")).to_have_value("pending",timeout=30000)
-            expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-            expect(metrics_page.locator("#progress-status")).to_have_text(f"{expected_pending} linked videos")
-            assert metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==storage_before_link
+            expect(metrics_page.locator("#chapter-videos")).to_be_visible(timeout=30000)
+            assert urlsplit(metrics_page.url).path=="/nursing/nursing-foundations/" and urlsplit(metrics_page.url).query=="videoStatus=pending"
+            assert {k:v for k,v in metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in storage_before_link.items() if k not in nav_keys}
+            # Revert only synthetic navigation bookkeeping so the enclosing video-state test retains its original exact baseline.
+            metrics_page.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",storage_before_link)
         metrics_page.close()
         expect(done).to_have_attribute("aria-pressed","false")
         assert not page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
@@ -612,14 +629,17 @@ def verify_video_folders(page):
     assert "kind=videos" in page.url and "videoStatus=pending" in page.url and "chapter=Nursing-Foundations" in page.url
     restored=page.context.new_page()
     restored.goto(page.url)
-    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos",timeout=30000)
-    expect(restored.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
-    expect(restored.locator("#progress-kind")).to_have_value("videos")
-    expect(restored.locator("#progress-filter")).to_have_value("pending")
+    expect(restored.locator("#chapter-videos")).to_be_visible(timeout=30000)
+    assert urlsplit(restored.url).path=="/nursing/nursing-foundations/" and urlsplit(restored.url).query=="videoStatus=pending"
+    expected_kinds=restored.evaluate("""async()=>{const d=await getMetrics(),v=d.videoCatalog['Nursing-Foundations'],done=loadVideoDone();return Object.fromEntries(['theory','mcq','pyq'].map(k=>[k,videoCompletionMetrics(v,done,k).pending]).filter(([,count])=>count>0))}""")
+    actual_kinds=restored.locator("#chapter-videos [data-video-kind]").evaluate_all("els=>Object.fromEntries(els.map(a=>[a.dataset.videoKind,Number(a.querySelector('[data-video-total]').dataset.videoTotal)]))")
+    assert actual_kinds==expected_kinds
     restored.reload()
-    expect(restored.locator("#progress-filter")).to_have_value("pending",timeout=30000)
-    expect(restored.locator("#progress-status")).to_have_text(f"{total} linked videos")
-    expect(restored.locator(".progress-video-summary [data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
+    expect(restored.locator("#chapter-videos")).to_be_visible(timeout=30000)
+    assert urlsplit(restored.url).query=="videoStatus=pending"
+    nav_keys={"nursing-last","nursing-recent-v1"}
+    assert {k:v for k,v in restored.evaluate("()=>Object.fromEntries(Object.entries(localStorage))").items() if k not in nav_keys}=={k:v for k,v in saved_storage.items() if k not in nav_keys}
+    restored.evaluate("before=>{for(const k of ['nursing-last','nursing-recent-v1']){if(Object.hasOwn(before,k))localStorage.setItem(k,before[k]);else localStorage.removeItem(k)}}",saved_storage)
     restored.close()
     assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==saved_storage
     page.locator("#progress-filter").select_option("")
@@ -3131,6 +3151,91 @@ def verify_cgl_m08_mock(browser):
             print(f'CGL M08 requeued lock, active resume, exact options, scoring and saved result {width}x{height} passed.',flush=True)
 
 
+def verify_canonical_chapter_pyq(browser):
+    # A single canonical collection renders all verified chapter questions,
+    # original notes and bank completion. Merely visiting does not write study data.
+    for width in (1440,390,320):
+        with browser.new_context(viewport={"width":width,"height":900},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as ctx:
+            page=ctx.new_page()
+            page.goto(base+"nursing/anatomy-and-physiology/",wait_until="domcontentloaded")
+            target=page.evaluate("""()=>new URL(SarkariPeStudyRoutes.nativeHref('Chapters/Anatomy-and-Physiology/Previous-Year-Questions/'),document.baseURI).href""")
+            assert ".md" not in target and "doc=" not in target
+            before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            page.goto(target,wait_until="domcontentloaded")
+            root=page.locator("#unified-pyq.progress-pyq-reader")
+            expect(root.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible(timeout=30000)
+            expected=page.evaluate("""()=>{const rows=progressCatalog.filter(r=>r.chapter==='Anatomy-and-Physiology'&&r.kind==='pyq');return {slots:rows.reduce((s,r)=>s+r.slots,0),scoreable:rows.reduce((s,r)=>s+r.scoreable,0),paths:rows.map(r=>r.path).sort()}}""")
+            expect(root).to_have_attribute("data-source-slots",str(expected["slots"]))
+            expect(root).to_have_attribute("data-interactive",str(expected["scoreable"]))
+            expect(root.locator('[data-pyq-count=reading] strong')).to_have_text(str(expected["slots"]-expected["scoreable"]))
+            expect(root.locator(".progress-pyq-notes")).not_to_have_attribute("open","")
+            expect(root.locator(".unified-pyq-resources")).not_to_have_attribute("open","")
+            for _ in range((max(0,expected["scoreable"]-12)+11)//12):root.locator(".unified-pyq-more").click()
+            expect(root.locator(".unified-pyq-list .unified-pyq-card[data-mode=interactive]")).to_have_count(expected["scoreable"])
+            assert root.locator(".unified-pyq-list .unified-pyq-source-link").evaluate_all("els=>els.every(a=>!a.href.includes('.md')&&!a.href.includes('doc='))")
+            root.locator(".unified-pyq-resources > summary").click()
+            assert sorted(root.locator("input[data-progress-path]").evaluate_all("els=>els.map(e=>e.dataset.progressPath)"))==expected["paths"]
+            root.locator(".progress-pyq-notes > summary").click()
+            expect(root.locator(".progress-pyq-note-list .unified-pyq-check")).to_have_count(0)
+            no_overflow(page)
+            readback=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            navigation={"nursing-last","nursing-recent-v1"}
+            assert readback.get("nursing-last")=="Chapters/Anatomy-and-Physiology/Previous-Year-Questions/"
+            assert {k:v for k,v in before.items() if k not in navigation}=={k:v for k,v in readback.items() if k not in navigation}
+            if width!=390:continue
+            # The validated legacy filter names retain their meaning on the sole canonical leaf.
+            page.goto(base+"nursing-progress/previous-year/?chapter=Anatomy-and-Physiology&q=Anatomy&status=not-started",wait_until="domcontentloaded")
+            page.wait_for_url(target+"?q=Anatomy&status=not-started")
+            expect(root.locator(".unified-pyq-summary")).to_be_visible(timeout=30000)
+            root.get_by_role("button",name="Show question filters").click()
+            expect(root.get_by_role("searchbox",name="Search previous year questions")).to_have_value("Anatomy")
+            expect(root.get_by_label("Bank completion",exact=True)).to_have_value("not-started")
+            source_query=page.evaluate("""()=>{const r=progressCatalog.find(r=>r.chapter==='Anatomy-and-Physiology'&&r.kind==='pyq'&&r.scoreable>0);return {term:r.path.split('/').at(-1).replace(/\\.md$/,''),path:r.path,scoreable:r.scoreable}}""")
+            page.goto(base+"?"+urlencode({"progress":"1","kind":"pyq","chapter":"Anatomy-and-Physiology","q":source_query["term"]}),wait_until="domcontentloaded")
+            expect(root.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible(timeout=30000)
+            assert urlsplit(page.url).path==urlsplit(target).path and ".md" not in page.url
+            assert root.locator(".unified-pyq-card[data-mode=interactive]").evaluate_all("els=>els.every(e=>e.dataset.sourcePath.endsWith('/'+new URLSearchParams(location.search).get('q')+'.md'))")
+            page.goto(target,wait_until="domcontentloaded")
+            card=root.locator(".unified-pyq-list .unified-pyq-card[data-mode=interactive]").first
+            expect(card).to_be_visible(timeout=30000)
+            path,key=card.get_attribute("data-source-path"),card.get_attribute("data-question-key")
+            expected_answer=page.evaluate("""async([path,key])=>{const metrics=await getMetrics(),record=metrics.chapters.flatMap(c=>c.records).find(r=>r.path===path),rows=await loadPyqSourceItems(record),row=rows.find(r=>r.mode==='interactive'&&practiceKey(r.q)===key);return row.q.key}""",[path,key])
+            card.locator('input[value="'+expected_answer+'"]').check()
+            card.get_by_role("button",name="Check answer").click()
+            expect(card.locator(".unified-pyq-feedback")).to_contain_text("Correct!")
+            assert page.evaluate("""([path,key])=>{const banks=loadRoutine().banks;return Object.keys(banks).length===1&&banks[path]?.questions?.[key]?.right===true}""",[path,key])
+            card.get_by_role("button",name="Bookmark",exact=True).click()
+            root.locator(".unified-pyq-resources > summary").click()
+            note=page.evaluate("""()=>progressCatalog.find(r=>r.chapter==='Anatomy-and-Physiology'&&r.kind==='pyq'&&r.scoreable===0)?.path""")
+            assert note
+            row=root.locator(".progress-pyq-source-row").filter(has=page.locator("input[data-progress-path="+json.dumps(note)+"]"))
+            checkbox=row.locator("input[data-progress-path]")
+            checkbox.check()
+            root.get_by_role("button",name="Show question filters").click()
+            root.get_by_label("Bank completion",exact=True).select_option("done")
+            expect(row).to_be_visible()
+            checkbox.uncheck()
+            expect(row).to_be_hidden(timeout=10000)
+            root.get_by_label("Bank completion",exact=True).select_option("all")
+            expect(row).to_be_visible()
+            preserved=page.evaluate("""()=>{const routine=loadRoutine();delete routine.banks;return {routine,other:Object.fromEntries(Object.entries(localStorage).filter(([k])=>!['nursing-routine-v1','nursing-completion-v1'].includes(k)))}}""")
+            reset=root.get_by_role("button",name="Reset all PYQ progress in this chapter")
+            page.once("dialog",lambda dialog:dialog.dismiss())
+            reset.click()
+            assert page.evaluate("""([path,key])=>loadRoutine().banks[path]?.questions?.[key]?.right===true""",[path,key])
+            exact_card=root.locator(".unified-pyq-list .unified-pyq-card[data-question-key="+json.dumps(key)+"]").first
+            expect(exact_card.get_by_role("button",name="Check answer")).to_be_disabled()
+            page.once("dialog",lambda dialog:dialog.accept())
+            reset.click()
+            expect(exact_card).to_have_attribute("data-previously-checked","false",timeout=30000)
+            expect(exact_card.locator('input[value="'+expected_answer+'"]')).to_be_enabled()
+            expect(exact_card.get_by_role("button",name="Remove bookmark",exact=True)).to_be_visible()
+            assert page.evaluate("""([path,key])=>!loadRoutine().banks[path]?.questions?.[key]""",[path,key])
+            assert page.evaluate("""()=>{const routine=loadRoutine();delete routine.banks;return {routine,other:Object.fromEntries(Object.entries(localStorage).filter(([k])=>!['nursing-routine-v1','nursing-completion-v1'].includes(k)))}}""")==preserved
+            assert page.url==target
+            no_overflow(page)
+
+
 def verify_progress_filter_loading(browser):
     metrics=json.loads((site/'study-metrics.json').read_bytes())
     nursing_chapters=metrics['chapters']
@@ -3149,24 +3254,69 @@ def verify_progress_filter_loading(browser):
             expect(page.locator('.progress-chapter-entry[data-progress-chapter="Anatomy-and-Physiology"] [data-progress-count=mock] strong')).to_have_text(str(anatomy_mocks))
             expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
             before_dashboard=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
-            for kind,slug in (("mock","mocks"),("mcq","practice"),("pyq","previous-year")):
+            # One native reader per category: compare the actual Library link
+            # to the Progress card before navigating either entrypoint.
+            library=ctx.new_page()
+            library.goto(base+"nursing/",wait_until="domcontentloaded")
+            # The pre-hydration no-JS fallback contains chapter cards too.
+            # Wait for the real interactive grouped Library, then inspect its links.
+            chapter_group=library.locator("#chapters details.chapter-group").filter(has=library.locator('a.chapter[href="./nursing/anatomy-and-physiology/"]'))
+            expect(chapter_group).to_have_count(1,timeout=30000)
+            if chapter_group.get_attribute("open") is None: chapter_group.locator(":scope > summary").click()
+            chapter_card=chapter_group.locator(".chapter-card").filter(has=library.locator('a.chapter[href="./nursing/anatomy-and-physiology/"]'))
+            expect(chapter_card).to_be_visible(timeout=30000)
+            for kind,folder in (("mock","Mock-Tests"),("mcq","MCQs"),("pyq","Previous-Year-Questions")):
                 page.locator('.progress-chapter-entry[data-progress-chapter="Anatomy-and-Physiology"]').click()
                 assert "/nursing-progress/chapters/anatomy-and-physiology/" in page.url and "chapter=" not in page.url
                 expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
                 expect(page.locator(".progress-heading h1")).to_have_text(anatomy_name)
-                page.locator(f'.progress-focus-card[data-progress-focus="{kind}"]').click()
-                assert "/nursing-progress/"+slug+"/" in page.url
+                target=chapter_card.locator(f'[data-study-section="{folder}"]').get_attribute("href")
+                action=page.locator(f'.progress-focus-card[data-progress-focus="{kind}"]')
+                expect(action).to_have_attribute("href",target)
+                action.click()
+                expect(page.locator("#reader")).to_be_visible(timeout=30000)
+                expect(page.locator("#reader")).to_have_attribute("data-surface","folder")
+                assert "/nursing/anatomy-and-physiology/study/" in page.url and ".md" not in page.url and "doc=" not in page.url
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
-                expect(page.locator(".completion-category .completion-resource").first).to_be_visible(timeout=30000)
-                assert "chapter=" in page.url
-                assert page.locator(".completion-resource-link").evaluate_all("els=>els.every(a=>!a.href.includes('.md')&&!a.href.includes('doc='))")
-                page.locator(".progress-dashboard-back").click()
+                assert page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")=="Chapters/Anatomy-and-Physiology/"+folder+"/"
+                page.wait_for_function("p=>localStorage.getItem('nursing-last')===p",arg="Chapters/Anatomy-and-Physiology/"+folder+"/")
+                page.go_back(wait_until="domcontentloaded")
                 expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
                 assert "/nursing-progress/chapters/anatomy-and-physiology/" in page.url
                 page.locator(".progress-dashboard-back").click()
                 expect(page.locator(".progress-chapter-entry")).to_have_count(nursing_count,timeout=30000)
+            # Concept and video entrypoints share the exact Library destinations.
+            foundation_name=next(c['name'] for c in nursing_chapters if c['id']=='Nursing-Foundations')
+            foundations=library.locator("#chapters details.chapter-group .chapter-card").filter(has=library.locator('a.chapter[href="./nursing/nursing-foundations/"]'))
+            page.locator('.progress-chapter-entry[data-progress-chapter="Nursing-Foundations"]').click()
+            expect(page.locator(".progress-heading h1")).to_have_text(foundation_name,timeout=30000)
+            for label,section in (("Theory →","Concepts"),("Videos →","videos")):
+                expect(page.get_by_role("link",name=label,exact=True)).to_have_attribute("href",foundations.locator(f'[data-study-section="{section}"]').get_attribute("href"))
+            page.locator(".progress-dashboard-back").click()
+            expect(page.locator(".progress-chapter-entry")).to_have_count(nursing_count,timeout=30000)
+            # Filtered chapter cards preserve supported q/status. Unsupported
+            # filters remain explicit analytics rather than dropping the query.
+            page.goto(base+"nursing-progress/previous-year/?q=Anatomy&status=not-started",wait_until="domcontentloaded")
+            pyq_card=page.locator('.progress-chapter-card[data-progress-chapter="Anatomy-and-Physiology"]')
+            expect(pyq_card).to_be_visible(timeout=30000)
+            assert "q=Anatomy" in pyq_card.get_attribute("href") and "status=not-started" in pyq_card.get_attribute("href")
+            pyq_card.click()
+            expect(page.locator("#unified-pyq")).to_be_visible(timeout=30000)
+            assert "q=Anatomy" in page.url and "status=not-started" in page.url
+            page.goto(base+"nursing-progress/practice/?q=Anatomy",wait_until="domcontentloaded")
+            analytics=page.locator('.progress-chapter-card[data-progress-chapter="Anatomy-and-Physiology"]')
+            expect(analytics).to_contain_text("View filtered progress",timeout=30000)
+            analytics.click()
+            expect(page.locator(".progress-filter-transfer")).to_contain_text("These filters stay in My Progress",timeout=30000)
+            assert "q=Anatomy" in page.url and "/nursing-progress/practice/" in page.url
+            expect(page.get_by_role("link",name="Open all chapter resources →")).to_have_attribute("href",chapter_card.locator('[data-study-section="MCQs"]').get_attribute("href"))
+            page.goto(base+"?progress=1&kind=pyq&kind=mcq&chapter=Anatomy-and-Physiology",wait_until="domcontentloaded")
+            expect(page.locator(".progress-filter-transfer")).to_contain_text("ambiguous filters",timeout=30000)
+            expect(page.locator("#reader")).to_be_hidden()
+            library.close()
             after_dashboard=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
-            assert before_dashboard==after_dashboard, "Reading progress routes must not change learner storage"
+            navigation_keys={"nursing-last","nursing-recent-v1"}
+            assert {k:v for k,v in before_dashboard.items() if k not in navigation_keys}=={k:v for k,v in after_dashboard.items() if k not in navigation_keys}, "Opening a canonical resource may remember only the normal study navigation, not learner progress"
             from datetime import datetime, timezone
             page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
             page.goto(base+"ssc-progress/",wait_until="domcontentloaded")
@@ -3187,6 +3337,15 @@ def verify_progress_filter_loading(browser):
                 else:
                     page.locator(".progress-chapter-entry").first.click()
                     page.locator('.progress-focus-card[data-progress-focus="mcq"]').click()
+                if kind=="mcq":
+                    expect(page.locator("#ssc-question-reader")).to_be_visible(timeout=30000)
+                    assert "/ssc/chapters/" in page.url and "chapter=" not in page.url
+                    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+                    page.go_back(wait_until="domcontentloaded")
+                    expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+                    page.locator(".progress-dashboard-back").click()
+                    expect(page.locator(".progress-chapter-entry")).to_have_count(ssc_count,timeout=30000)
+                    continue
                 expect(page.locator(".progress-chapter-card").first).to_be_visible(timeout=30000)
                 assert "/ssc-progress/"+slug+"/" in page.url
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
@@ -3224,6 +3383,17 @@ def verify_progress_filter_loading(browser):
                     page.locator(".progress-dashboard-back").click()
                 expect(page.locator(".progress-chapter-entry")).to_have_count(ssc_count,timeout=30000)
             assert before_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "SSC progress navigation must not write learner storage"
+            chapter_id=page.locator(".progress-chapter-entry").first.get_attribute("data-progress-chapter")
+            page.goto(base+"exams.html?"+urlencode({"exam":"ssc","progress":"1","kind":"mcq","chapter":chapter_id}),wait_until="domcontentloaded")
+            expect(page.locator("#ssc-question-reader")).to_be_visible(timeout=30000)
+            assert urlsplit(page.url).path=="/ssc/chapters/"+chapter_id+"/"
+            expected_legacy=dict(before_ssc);expected_legacy["sarkaripe-exam-v1"]="ssc"
+            assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==expected_legacy
+            page.goto(base+"exams.html?"+urlencode({"exam":"ssc","progress":"1","kind":"mcq","chapter":chapter_id,"q":"history"}),wait_until="domcontentloaded")
+            expect(page.get_by_role("link",name="Open all chapter practice →")).to_have_attribute("href","./ssc/chapters/"+chapter_id+"/",timeout=30000)
+            assert "q=history" in page.url
+            expect(page.locator("#ssc-question-reader")).to_have_count(0)
+            assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==expected_legacy
 
     # Hold the inventory fetch explicitly. No timing/sleep assumptions or shared learner state.
     gate = """(() => {
@@ -3282,10 +3452,11 @@ def verify_progress_filter_loading(browser):
             page.wait_for_function("window.__progressMetricsHeld===true")
             expect(page.locator("#progress-filter")).to_be_disabled()
             page.evaluate("window.__releaseProgressMetrics()")
-            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false",timeout=30000)
-            expect(page.locator("#progress-kind")).to_have_value("videos")
-            expect(page.locator("#progress-filter")).to_have_value("pending")
-            expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
+            page.wait_for_url("**/nursing/respiratory-system/?videoStatus=pending#chapter-videos")
+            page.wait_for_function("window.__progressMetricsHeld===true")
+            page.evaluate("window.__releaseProgressMetrics()")
+            expect(page.locator("#chapter-videos")).to_be_visible(timeout=30000)
+            assert urlsplit(page.url).query=="videoStatus=pending"
             no_overflow(page)
             # Failed inventory must leave controls inert and reveal a truthful status.
             page.route("**/study-metrics.json*",lambda route:route.abort())
@@ -3768,6 +3939,7 @@ try:
         browser = p.chromium.launch()
         verify_stable_workspace_paint(browser)
         verify_centered_route_data_gate(browser)
+        verify_canonical_chapter_pyq(browser)
         verify_progress_filter_loading(browser)
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
@@ -4141,8 +4313,13 @@ try:
         for href in shortcuts:
             assert href, "Unresolved native chapter shortcut"
             target=href.rstrip("/")
-            assert target in catalog_at_start["directories"], f"Missing navigation target: {target}"
-        print(f"All {len(shortcuts)} chapter resource shortcuts match real repository folders.",flush=True)
+            if href.endswith("/"):
+                assert target in catalog_at_start["directories"], f"Missing navigation directory: {target}"
+            else:
+                parent=target.rsplit("/",1)[0]
+                assert any(entry["path"]==target and entry["type"]=="file" for entry in catalog_at_start["directories"].get(parent,[])), f"Missing navigation document: {target}"
+                assert (site/"source-cache"/target).is_file(), f"Missing packaged source: {target}"
+        print(f"All {len(shortcuts)} chapter resource shortcuts match real repository folders or documents.",flush=True)
         no_overflow(page)
         for href in hrefs:
             page.goto(href)
