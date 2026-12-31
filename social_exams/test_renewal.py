@@ -105,7 +105,7 @@ class RenewalTests(unittest.TestCase):
             choose(hour,self.day,initial,history={qid:self.day for qid in initial})
 
     def test_five_years_without_provider_or_new_bank_files(self):
-        # Model historical four-slot days and the new six-slot plan for 1,827 days.
+        # Model two original four-slot days, one historical six-slot day, and the current four-slot plan (1,827 days).
         # No API calls, rendering or publication: exercise inventory, not uptime.
         used=set();stems=set();seen={};revision=0;generated=0;question_slots=0;slot_count=0
         for offset in range(1827):
@@ -131,7 +131,7 @@ class RenewalTests(unittest.TestCase):
                     used.add(q.id);stems.add(q.fingerprint);seen[original_id(q.id)]=day
             self.assertEqual(subjects,set(SUBJECTS))
         self.assertEqual(len(used),question_slots)
-        self.assertEqual(slot_count,4*2+6*1825)
+        self.assertEqual(slot_count,4*2+6+4*1824)
         self.assertGreater(generated,7000)
         self.assertGreater(revision,0)
         print(f"EXAMS_5_YEAR_SIMULATION_OK slots={slot_count} question_slots={len(used)} fresh_rule_variants={generated} spaced_revision_slots={revision}",flush=True)

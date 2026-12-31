@@ -2,6 +2,21 @@
 
 Publish only to immutable Nursing account ID 17841425951616122 via official Meta Graph API, with verified current @justmockai.nursing or legacy @sarkaripe.nursing username. No paid model, scheduler or service.
 
+## Latest owner-approved common schedule (date-bound schedule-only bridge)
+
+Exactly three Reels and one carousel, four posts daily per account, at identical IST times:
+
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Reviewed MCQ Reel | 00:30 |
+| 10:00 | Original six-slide concept carousel (+ promo) | 04:30 |
+| 16:00 | Reviewed MCQ Reel | 10:30 |
+| 20:00 | Reviewed concept Reel | 14:30 |
+
+The date-effective schedule-only epoch is 2027-01-01 IST; move it forward as a whole day if the exact native gates, CI and coordinated backup are not ready before the first 06:00 slot. No 07/13/14/18/22 slots on new-profile dates. Historical 31-Dec and earlier dates keep their original nominal formats, owner recovery routes/keys, state history and approved waivers. Existing verified legacy renderers produce both MCQ Reels and the 20:00 concept Reel; 10:00 stays a static six-slide teaching carousel. This bridge deliberately makes no new voice calls, provider changes, Meta disclosure changes, or publication retry. All existing account-ID, locked owner, write-ahead reservation/intent and deduplication gates remain mandatory. If the independent Worker still has old source pins, it must fail closed; ChatGPT's separately coordinated backup may use only exact new nominal slots after verified release. The separately held narrated rollout retains the owner's permanent requirements: the same stock Gemini Flash-Lite TTS Kore Indian female voice, English question/options followed by clear simple Hindi explanations, 15-second solving countdown with quiet original tick only during countdown, second challenge answer never revealed, reviewed accurate content, one natural relevant CTA. It requires actual separate free project isolation, Pacific daily quota proof, durable reservations and a supported explicit Meta AI-audio disclosure field plus caption before activation. No paid fallback, voice substitution, or silent downgrade after that activation. The static carousel may use soft original or rights-cleared music only through a verified supported mechanism; never invent API fields or replace it with video.
+
+## Historical pre-31-Dec schedule (retained)
+
 | IST | Format | UTC |
 | --- | --- | --- |
 | 06:00 | Five concept teaching cards + promo; reserve distinct 07 quiz | 00:30 |
