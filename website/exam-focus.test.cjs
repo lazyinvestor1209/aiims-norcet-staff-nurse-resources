@@ -3,7 +3,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),vm=requir
 const source=fs.readFileSync(path.join(__dirname,'exam-instructions.js'),'utf8');
 function fixture(getUserMedia){
  const nodes=[],dl={},wl={};
- const element=(tag)=>{const el={tag,children:[],dataset:{},attrs:{},listeners:{},isConnected:true,hidden:false,textContent:'',append(...v){this.children.push(...v)},setAttribute(k,v){this.attrs[k]=v},getAttribute(k){return this.attrs[k]??null},focus(){this.focused=true;document.activeElement=this},showModal(){this.open=true},close(value){this.returnValue=value;this.open=false;this.listeners.close?.()},remove(){this.isConnected=false},classList:{add(c){el.className=((el.className||'')+' '+c).trim()}},addEventListener(k,fn){this.listeners[k]=fn}};nodes.push(el);return el};
+ const element=(tag)=>{const el={tag,children:[],dataset:{},attrs:{},listeners:{},isConnected:true,hidden:false,textContent:'',append(...v){this.children.push(...v)},replaceChildren(...v){this.children=[...v]},setAttribute(k,v){this.attrs[k]=v},getAttribute(k){return this.attrs[k]??null},focus(){this.focused=true;document.activeElement=this},showModal(){this.open=true},close(value){this.returnValue=value;this.open=false;this.listeners.close?.()},remove(){this.isConnected=false},classList:{add(c){el.className=((el.className||'')+' '+c).trim()}},addEventListener(k,fn){this.listeners[k]=fn}};nodes.push(el);return el};
  const document={body:element('body'),documentElement:element('html'),createElement:element,createElementNS:(_,tag)=>element(tag),addEventListener:(k,v)=>dl[k]=v,fullscreenEnabled:true,fullscreenElement:null,hidden:false,querySelector(selector){return selector==='dialog[open]'?nodes.find(n=>n.tag==='dialog'&&n.open):null},activeElement:null};
  document.documentElement.requestFullscreen=async()=>{document.fullscreenElement=document.documentElement;dl.fullscreenchange?.()};
  document.exitFullscreen=async()=>{document.fullscreenElement=null;dl.fullscreenchange?.()};
@@ -147,3 +147,16 @@ test('saved results never inherit current mock difficulty from a different sourc
   assert.equal(api.mockDifficultyForSSCResult(data,mock,profile,stale),null);assert.equal(JSON.stringify(stale),before);
  }
 });
+
+test('pre-test language dropdown is shown only for eligible complete papers and requires an explicit selection',()=>{
+ const {api,nodes}=fixture();
+ const findChild=(el,predicate)=>{if(predicate(el))return el;for(const child of el.children||[]){const found=findChild(child,predicate);if(found)return found}return null};
+ const started=[];
+ const config={title:'Fixture',stage:'Tier I',modeLabel:'Strict',questions:100,minutes:60,correctMarks:2,penalty:.5,rules:[],disclaimer:'Fixture',onStart:(mode,language)=>started.push(language)};
+ const stepTwo=languages=>{api.open({...config,languageOptions:languages});const dialog=nodes.find(n=>n.tag==='dialog'&&n.open);findChild(dialog,n=>n.tag==='button'&&n.textContent==='Next').listeners.click();return dialog};
+ let dialog=stepTwo(['en','hi']),select=findChild(dialog,n=>n.tag==='select'),ack=findChild(dialog,n=>n.type==='checkbox'),begin=findChild(dialog,n=>n.tag==='button'&&n.textContent==='I am ready to begin');
+ assert.ok(select);ack.checked=true;ack.listeners.change();assert.equal(begin.disabled,true);begin.listeners.click();assert.deepEqual(started,[]);
+ select.value='hi';select.listeners.change();assert.equal(begin.disabled,false);begin.listeners.click();assert.deepEqual(started,['hi']);
+ dialog=stepTwo(['en']);assert.equal(findChild(dialog,n=>n.tag==='select'),null);ack=findChild(dialog,n=>n.type==='checkbox');begin=findChild(dialog,n=>n.tag==='button'&&n.textContent==='I am ready to begin');ack.checked=true;ack.listeners.change();begin.listeners.click();assert.deepEqual(started,['hi','en']);
+});
+require('./ssc-language.test.cjs');

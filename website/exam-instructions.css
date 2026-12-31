@@ -221,3 +221,6 @@ html[data-theme="dark"] .mock-difficulty-badge[data-mock-difficulty="L6"]{--mock
 .practice-intro>.mock-difficulty-badge,.result-copy>.mock-difficulty-badge,.ssc-mock-landing-heading>.mock-difficulty-badge,.ssc-mock-result-heading .mock-difficulty-badge,.exam-result-surface>.mock-difficulty-badge{align-self:flex-start;width:fit-content;margin-block:4px}
 .tracked-resource-card>a>.mock-difficulty-badge,.file-card>.mock-difficulty-badge{width:fit-content;max-width:100%;justify-self:start;margin-inline-start:auto}
 @media(forced-colors:active){.mock-difficulty-badge{border:1px solid CanvasText;color:CanvasText;background:Canvas}.mock-difficulty-bar{fill:GrayText}.mock-difficulty-filled{fill:CanvasText}}
+
+/* Only rendered for a fully localized, officially eligible SSC paper. */
+.exam-instructions-language{display:grid;gap:6px;margin:0 0 12px}.exam-instructions-language label{font-weight:650}.exam-instructions-language select{width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--ds-radius,10px);background:var(--paper);color:var(--ink);font:inherit}.exam-instructions-language select:focus-visible{outline:2px solid var(--exam-violet-action,#6355bb);outline-offset:2px}.exam-instructions-language small{font-size:12px}

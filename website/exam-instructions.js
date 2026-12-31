@@ -121,6 +121,8 @@
   const trigger=document.activeElement,dialog=node('dialog',undefined,'exam-instructions'),panel=node('div',undefined,'exam-instructions-panel');
   dialog.setAttribute('aria-labelledby','exam-instructions-title');dialog.setAttribute('aria-describedby','exam-instructions-summary');
   let started=false,page=1,chosen=config.initialMode||'default',current=config.modeOptions?.[chosen]||config;
+  const languages=Array.isArray(config.languageOptions)&&config.languageOptions.length===2&&config.languageOptions[0]==='en'&&config.languageOptions[1]==='hi'?config.languageOptions:null;
+  let selectedLanguage=languages?'':'en';
   const heading=(title,subtitle)=>{const head=node('header',undefined,'exam-instructions-head');head.append(node('span','Step '+page+' of 2','exam-instructions-badge'));const h=node('h2',title,'exam-instructions-title');h.id='exam-instructions-title';h.tabIndex=-1;const desc=node('p',subtitle,'exam-instructions-paper');desc.id='exam-instructions-summary';head.append(h,desc);if(config.mockDifficulty!==undefined)head.append(mockDifficultyBadge(config.mockDifficulty));panel.append(head);return h};
   const button=(label,callback,cls)=>{const b=node('button',label,cls);b.type='button';b.addEventListener('click',callback);return b};
   function render(){
@@ -140,6 +142,11 @@
    }else{
     h=heading(config.title||'Timed test',current.stage||current.modeLabel);
     if(config.modeOptions){const modes=node('fieldset',undefined,'exam-instructions-modes');modes.append(node('legend','Test mode'));for(const [key,mode] of Object.entries(config.modeOptions)){const label=node('label'),input=node('input');input.type='radio';input.name='exam-instructions-mode';input.value=key;input.checked=key===chosen;input.addEventListener('change',()=>{chosen=key;render();panel.querySelector('input[name=exam-instructions-mode]:checked')?.focus()});label.append(input,node('span',mode.modeLabel));modes.append(label)}panel.append(modes)}
+    let languageSelect;
+    if(languages){const wrap=node('div',undefined,'exam-instructions-language'),label=node('label','Test language'),select=node('select');select.id='exam-instructions-language';label.htmlFor=select.id;select.required=true;
+     for(const [value,display] of [['','Select language'],['en','English'],['hi','Hindi (हिन्दी)']]){const option=node('option',display);option.value=value;option.disabled=value==='';select.append(option)}
+     select.value=selectedLanguage;languageSelect=select;wrap.append(label,select,node('small','English Language questions remain in English.','muted'));panel.append(wrap);
+    }
     const facts=node('dl',undefined,'exam-instructions-facts');
     const fact=(label,value)=>{const cell=node('div');cell.append(node('dt',label),node('dd',value));facts.append(cell)};
     fact('Questions',String(current.questions));fact('Time limit',current.minutes+' min');fact('Maximum marks',current.maximumMarksLabel||String(current.questions*current.correctMarks));fact('Correct answer','+'+marks(current.correctMarks));fact('Incorrect answer',current.penaltyLabel||(current.penalty>0?'−'+marks(current.penalty):'0'));fact('Unanswered','0');
@@ -152,7 +159,8 @@
     if(saved)panel.append(node('p',saved,'exam-instructions-saved'));
     panel.append(node('p',current.disclaimer,'exam-instructions-disclaimer'));
     const controls=node('div',undefined,'exam-instructions-actions'),label=node('label',undefined,'exam-instructions-ack'),check=node('input'),ack=node('span','I have read and understood the instructions.');check.type='checkbox';label.append(check,ack);controls.append(label);
-    const actionRow=node('div',undefined,'exam-instructions-buttons'),start=button('I am ready to begin',()=>{if(started||!check.checked)return;started=true;start.disabled=true;dialog.close();config.onStart(chosen)},'exam-instructions-start');start.disabled=true;check.addEventListener('change',()=>{start.disabled=!check.checked});
+    const actionRow=node('div',undefined,'exam-instructions-buttons'),ready=()=>check.checked&&(!languages||languages.includes(selectedLanguage)),start=button('I am ready to begin',()=>{if(started||!ready())return;started=true;start.disabled=true;dialog.close();config.onStart(chosen,selectedLanguage)},'exam-instructions-start');
+    const refreshStart=()=>{start.disabled=!ready()};refreshStart();check.addEventListener('change',refreshStart);languageSelect?.addEventListener('change',()=>{selectedLanguage=languageSelect.value;refreshStart()});
     actionRow.append(button('Previous',()=>{page=1;render()}),button('Cancel',()=>dialog.close()),start);controls.append(actionRow);panel.append(controls);
    }
    panel.scrollTop=0;dialog.scrollTop=0;h.focus({preventScroll:true});

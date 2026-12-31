@@ -2957,7 +2957,7 @@ def verify_cpo_scalar_mock(browser):
                     fact=dialog.locator('.exam-instructions-facts > div').filter(has=page.get_by_text(label,exact=True))
                     expect(fact.locator('dd')).to_have_text(value)
                 expect(dialog.locator('a[href*="Notice_of_adv_CAPF_2026.pdf"]')).to_have_count(1)
-                expect(dialog).to_contain_text('English-only, standard-time practice')
+                expect(dialog).to_contain_text('Standard-time practice')
                 dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
                 dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
                 expect(page.locator('.ssc-mock-exam')).to_have_attribute('data-ssc-mode',mode,timeout=30000)
