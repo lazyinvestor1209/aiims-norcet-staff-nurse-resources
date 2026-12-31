@@ -391,9 +391,9 @@
       "id": "ssc:cgl-t1-m13-e13",
       "chapterId": "english-comprehension",
       "topicId": "sentence-order",
-      "objective": "Apply sequence to original SSC mock 13 English item 13",
+      "objective": "Sequence explicitly constrained packaging actions: prepare, insert, seal, then address the parcel",
       "difficulty": "medium",
-      "text": "Order these actions: P seal the parcel; Q write address; R put item in box; S prepare the item.",
+      "text": "A dispatch checklist specifies that the recipient's address must be written only after the parcel is sealed. Arrange these steps: P seal the parcel; Q write the address; R put the item in the box; S prepare the item.",
       "options": [
         "P-R-S-Q",
         "S-P-R-Q",
@@ -402,12 +402,12 @@
       ],
       "answer": 3,
       "optionRationales": [
-        "Incorrect: P-R-S-Q seals the parcel before placing and preparing the item.",
-        "Incorrect: S-P-R-Q seals the parcel before putting the item inside.",
-        "Incorrect: Q-P-R-S seals the parcel before inserting the item.",
-        "Correct: The item must be prepared, boxed, sealed and then addressed."
+        "Incorrect: P-R-S-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.",
+        "Incorrect: S-P-R-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.",
+        "Incorrect: Q-P-R-S violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.",
+        "Correct: The item must be prepared (S), placed in the box (R), sealed (P), and only then addressed (Q), as instructed."
       ],
-      "rationale": "The item must be prepared, boxed, sealed and then addressed.\n\nA. Incorrect: P-R-S-Q seals the parcel before placing and preparing the item.\n\nB. Incorrect: S-P-R-Q seals the parcel before putting the item inside.\n\nC. Incorrect: Q-P-R-S seals the parcel before inserting the item.\n\nD. Correct: The item must be prepared, boxed, sealed and then addressed.",
+      "rationale": "The instruction explicitly places addressing after sealing. First prepare the item (S), insert it (R), seal the parcel (P), and finally address it (Q).\n\nA. Incorrect: P-R-S-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.\n\nB. Incorrect: S-P-R-Q violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.\n\nC. Incorrect: Q-P-R-S violates the stated preparation/insertion/sealing sequence or the condition that the address is written after sealing.\n\nD. Correct: The item must be prepared (S), placed in the box (R), sealed (P), and only then addressed (Q), as instructed.",
       "reviewed": false,
       "source": {
         "kind": "original",
