@@ -3120,5 +3120,369 @@
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
+  },
+  {
+    "id": "dsssb:70-26:m001:n061",
+    "section": "nursing",
+    "topic": "neonatal-parenteral-nutrition-light-protection",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A term newborn requiring prescribed parenteral nutrition has separate aqueous and lipid solutions. During a line check, the nurse notices only the lipid bag is covered from light. Under NICE NG154, which correction is needed?",
+        "options": [
+          "Protect bags, syringes and infusion sets of both aqueous and lipid nutritional solutions from light",
+          "Cover only the lipid bag; the aqueous solution and tubing need no protection",
+          "Cover the intravenous cannula only",
+          "Remove all protection when the infusion begins"
+        ],
+        "optionRationales": [
+          "Both solution types and their delivery equipment require protection from light.",
+          "Protection limited to the lipid bag is incomplete.",
+          "Covering only the cannula leaves the solutions and tubing exposed.",
+          "Light protection applies during delivery as well as storage."
+        ],
+        "rationale": "A. Correct: Both solution types and their delivery equipment require protection from light.\n\nB. Incorrect: Protection limited to the lipid bag is incomplete.\n\nC. Incorrect: Covering only the cannula leaves the solutions and tubing exposed.\n\nD. Incorrect: Light protection applies during delivery as well as storage."
+      },
+      "hi": {
+        "text": "समय पर जन्मे नवजात को तय पैरेंट्रल पोषण की अलग पानी-आधारित और लिपिड घोल मिल रहे हैं। लाइन की जाँच में नर्स देखती है कि सिर्फ लिपिड बैग रोशनी से ढका है। NICE NG154 के अनुसार क्या सुधार चाहिए?",
+        "options": [
+          "दोनों पोषण घोल के बैग, सिरिंज और इन्फ्यूजन सेट को रोशनी से बचाएँ",
+          "सिर्फ लिपिड बैग ढकें; पानी-आधारित घोल और ट्यूब को ढकना जरूरी नहीं",
+          "सिर्फ नस की कैनुला ढकें",
+          "इन्फ्यूजन शुरू होते ही सारे कवर हटा दें"
+        ],
+        "optionRationales": [
+          "दोनों घोल और उन्हें देने वाले उपकरणों को रोशनी से सुरक्षा चाहिए।",
+          "सिर्फ लिपिड बैग की सुरक्षा अधूरी है।",
+          "केवल कैनुला ढकने से घोल और ट्यूब खुली रहती हैं।",
+          "घोल देने के दौरान भी रोशनी से सुरक्षा जरूरी रहती है।"
+        ],
+        "rationale": "A. सही। दोनों घोल और उन्हें देने वाले उपकरणों को रोशनी से सुरक्षा चाहिए।\n\nB. गलत। सिर्फ लिपिड बैग की सुरक्षा अधूरी है।\n\nC. गलत। केवल कैनुला ढकने से घोल और ट्यूब खुली रहती हैं।\n\nD. गलत। घोल देने के दौरान भी रोशनी से सुरक्षा जरूरी रहती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng154/resources/term-babies-algorithm-pdf-7084678574#page=1",
+      "locator": "NG154 neonatal PN term infant algorithm light protection",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n062",
+    "section": "nursing",
+    "topic": "kmc-cpap-assisted-transfer-role",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "The neonatal team has judged a preterm infant receiving nasal CPAP suitable for an assisted move onto the mother's chest for KMC. The first clinician supports the infant. What is an important role of another trained team member during the move?",
+        "options": [
+          "Switch off CPAP to simplify every transfer",
+          "Support the CPAP tubing to avoid displacing the interface and continuously watch oxygen saturation",
+          "Ask the mother to hold disconnected tubing until the infant settles",
+          "Delay checking the infant's clinical condition until the end of the KMC session"
+        ],
+        "optionRationales": [
+          "An interruption of support should not be routine during transfer.",
+          "Maintaining the interface and monitoring oxygenation help protect ongoing breathing support.",
+          "Disconnecting equipment unnecessarily risks destabilising the infant.",
+          "Monitoring should continue during and immediately after the move."
+        ],
+        "rationale": "A. Incorrect: An interruption of support should not be routine during transfer.\n\nB. Correct: Maintaining the interface and monitoring oxygenation help protect ongoing breathing support.\n\nC. Incorrect: Disconnecting equipment unnecessarily risks destabilising the infant.\n\nD. Incorrect: Monitoring should continue during and immediately after the move."
+      },
+      "hi": {
+        "text": "नवजात टीम ने माना कि नाक वाली CPAP पर समय से पहले जन्मे शिशु को मदद के साथ माँ की छाती पर KMC के लिए ले जाना संभव है। पहला स्वास्थ्यकर्मी शिशु को संभालता है। ले जाते समय दूसरे प्रशिक्षित सदस्य का जरूरी काम क्या है?",
+        "options": [
+          "हर बार ले जाना आसान करने के लिए CPAP बंद करें",
+          "CPAP की ट्यूब संभालें ताकि नाक पर लगा हिस्सा न हिले और ऑक्सीजन सैचुरेशन लगातार देखें",
+          "शिशु शांत हो तब तक माँ से अलग की हुई ट्यूब पकड़वाएँ",
+          "KMC सत्र खत्म होने तक शिशु की हालत जाँचना टालें"
+        ],
+        "optionRationales": [
+          "ले जाने के लिए साँस की मदद बंद करना सामान्य कदम नहीं होना चाहिए।",
+          "नाक पर लगा हिस्सा और ऑक्सीजन पर निगरानी बनाए रखने से चलती साँस की मदद सुरक्षित रहती है।",
+          "बिना जरूरत उपकरण अलग करने से शिशु की हालत बिगड़ सकती है।",
+          "ले जाने के दौरान और तुरंत बाद जाँच जारी रखनी चाहिए।"
+        ],
+        "rationale": "A. गलत। ले जाने के लिए साँस की मदद बंद करना सामान्य कदम नहीं होना चाहिए।\n\nB. सही। नाक पर लगा हिस्सा और ऑक्सीजन पर निगरानी बनाए रखने से चलती साँस की मदद सुरक्षित रहती है।\n\nC. गलत। बिना जरूरत उपकरण अलग करने से शिशु की हालत बिगड़ सकती है।\n\nD. गलत। ले जाने के दौरान और तुरंत बाद जाँच जारी रखनी चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://cdn.who.int/media/docs/default-source/newborn-health/kangaroo_mother_care_a_clinical_practice_guide.pdf?download=true#page=72",
+      "locator": "WHO KMC clinical practice guide 2025, table assisted transfer with CPAP",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n063",
+    "section": "nursing",
+    "topic": "pediatric-palliative-sibling-support",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A child with a life-limiting condition is receiving palliative care. The child's healthy younger sibling has become withdrawn as the parents are grieving and spending long hours in hospital. What should the nursing team include in the family support plan?",
+        "options": [
+          "Support only the parents because siblings do not experience grief",
+          "Make the sibling responsible for treatment decisions",
+          "Offer age-appropriate support for the sibling's own feelings and the effects of family grief",
+          "Avoid any information or conversation with the sibling regardless of age"
+        ],
+        "optionRationales": [
+          "Siblings may have their own emotional and practical needs.",
+          "Responsibility for difficult treatment decisions should not be placed on a sibling.",
+          "Support can address the child's illness, grief and changes at home in a way appropriate to the sibling's needs.",
+          "Automatic exclusion can leave the sibling without appropriate understanding or support."
+        ],
+        "rationale": "A. Incorrect: Siblings may have their own emotional and practical needs.\n\nB. Incorrect: Responsibility for difficult treatment decisions should not be placed on a sibling.\n\nC. Correct: Support can address the child's illness, grief and changes at home in a way appropriate to the sibling's needs.\n\nD. Incorrect: Automatic exclusion can leave the sibling without appropriate understanding or support."
+      },
+      "hi": {
+        "text": "जीवन सीमित करने वाली बीमारी वाले बच्चे को पैलिएटिव देखभाल मिल रही है। उसका स्वस्थ छोटा भाई या बहन चुप रहने लगा है क्योंकि माता-पिता दुख में हैं और अस्पताल में लंबे समय रहते हैं। नर्सिंग टीम परिवार की मदद की योजना में क्या जोड़े?",
+        "options": [
+          "सिर्फ माता-पिता को मदद क्योंकि भाई-बहनों को दुख नहीं होता",
+          "इलाज के फैसले छोटे भाई या बहन की जिम्मेदारी बना दें",
+          "भाई या बहन की अपनी भावनाओं और परिवार के दुख के असर के लिए उसकी उम्र के अनुसार मदद दें",
+          "उम्र की परवाह किए बिना भाई या बहन से कोई जानकारी या बात न करें"
+        ],
+        "optionRationales": [
+          "भाई-बहन की अपनी भावनात्मक और रोजमर्रा की जरूरतें हो सकती हैं।",
+          "मुश्किल इलाज के फैसलों का बोझ भाई या बहन पर नहीं डालना चाहिए।",
+          "मदद से बीमारी, दुख और घर के बदलावों को उसकी जरूरत के अनुसार समझने में सहारा मिलता है।",
+          "हर बात से दूर करने से उसे सही जानकारी और सहारा नहीं मिल सकता।"
+        ],
+        "rationale": "A. गलत। भाई-बहन की अपनी भावनात्मक और रोजमर्रा की जरूरतें हो सकती हैं।\n\nB. गलत। मुश्किल इलाज के फैसलों का बोझ भाई या बहन पर नहीं डालना चाहिए।\n\nC. सही। मदद से बीमारी, दुख और घर के बदलावों को उसकी जरूरत के अनुसार समझने में सहारा मिलता है।\n\nD. गलत। हर बात से दूर करने से उसे सही जानकारी और सहारा नहीं मिल सकता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng61/resources/end-of-life-care-for-infants-children-and-young-people-with-lifelimiting-conditions-planning-and-management-pdf-1837568722885#page=6",
+      "locator": "NG61 1.1.6 siblings' support in life-limiting illness",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n064",
+    "section": "nursing",
+    "topic": "cerebral-palsy-baseline-vision-assessment",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A child has newly diagnosed cerebral palsy. No obvious eye complaint has been reported, and the family asks whether assessment of vision can wait until symptoms appear. Under NICE NG62, what referral is appropriate?",
+        "options": [
+          "No eye assessment if the child tracks toys",
+          "Only a hearing test, because vision is unrelated to cerebral palsy",
+          "Eye assessment only for children with the most severe motor impairment",
+          "An initial baseline ophthalmological and orthoptic assessment at diagnosis"
+        ],
+        "optionRationales": [
+          "Tracking a toy does not exclude all forms of visual difficulty.",
+          "Children with cerebral palsy may have visual as well as hearing difficulties.",
+          "Visual problems can occur across functional levels.",
+          "A baseline assessment helps detect visual needs even when no obvious complaint has been reported."
+        ],
+        "rationale": "A. Incorrect: Tracking a toy does not exclude all forms of visual difficulty.\n\nB. Incorrect: Children with cerebral palsy may have visual as well as hearing difficulties.\n\nC. Incorrect: Visual problems can occur across functional levels.\n\nD. Correct: A baseline assessment helps detect visual needs even when no obvious complaint has been reported."
+      },
+      "hi": {
+        "text": "एक बच्चे में अभी सेरेब्रल पाल्सी का निदान हुआ है। आँख की कोई साफ शिकायत नहीं है। परिवार पूछता है कि लक्षण दिखने तक आँख की जाँच टाल सकते हैं या नहीं। NICE NG62 के अनुसार कौन-सा रेफरल उचित है?",
+        "options": [
+          "खिलौने को आँखों से देख पाता है तो आँख की जाँच नहीं",
+          "सिर्फ सुनने की जाँच क्योंकि देखने का सेरेब्रल पाल्सी से संबंध नहीं",
+          "सिर्फ सबसे गंभीर चलने-फिरने की समस्या वाले बच्चों की आँख जाँच",
+          "निदान के समय आँखों की शुरुआती विशेषज्ञ जाँच और आँखों के तालमेल की जाँच"
+        ],
+        "optionRationales": [
+          "खिलौने को देखने से देखने की हर समस्या का न होना तय नहीं होता।",
+          "सेरेब्रल पाल्सी में सुनने के साथ देखने की समस्या भी हो सकती है।",
+          "देखने की समस्या अलग-अलग काम करने की क्षमताओं वाले बच्चों में हो सकती है।",
+          "शुरुआती जाँच बिना साफ शिकायत के भी देखने की जरूरत पहचान सकती है।"
+        ],
+        "rationale": "A. गलत। खिलौने को देखने से देखने की हर समस्या का न होना तय नहीं होता।\n\nB. गलत। सेरेब्रल पाल्सी में सुनने के साथ देखने की समस्या भी हो सकती है।\n\nC. गलत। देखने की समस्या अलग-अलग काम करने की क्षमताओं वाले बच्चों में हो सकती है।\n\nD. सही। शुरुआती जाँच बिना साफ शिकायत के भी देखने की जरूरत पहचान सकती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/NG62/chapter/Recommendations",
+      "locator": "NG62 1.17.3 baseline ophthalmological and orthoptic assessment",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n065",
+    "section": "nursing",
+    "topic": "child-known-diabetes-normal-glucose-dka",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A child taking insulin for known diabetes develops vomiting, abdominal pain and deep rapid breathing. The point-of-care glucose is in the child's usual range. Under NICE NG18, what should the nurse recognise?",
+        "options": [
+          "Normal glucose does not exclude DKA; assess blood ketones if immediately available and arrange urgent acute paediatric assessment",
+          "DKA is impossible with a normal glucose reading",
+          "Stop all insulin and advise waiting until glucose becomes high",
+          "The child can be sent home solely because glucose is normal"
+        ],
+        "optionRationales": [
+          "Insulin-treated children can develop DKA despite normal glucose; elevated ketones or inability to measure them require immediate hospital care.",
+          "A normal glucose reading does not rule out this emergency.",
+          "Stopping insulin without the clinical plan may worsen metabolic risk.",
+          "Concerning symptoms require clinical assessment rather than glucose-based reassurance."
+        ],
+        "rationale": "A. Correct: Insulin-treated children can develop DKA despite normal glucose; elevated ketones or inability to measure them require immediate hospital care.\n\nB. Incorrect: A normal glucose reading does not rule out this emergency.\n\nC. Incorrect: Stopping insulin without the clinical plan may worsen metabolic risk.\n\nD. Incorrect: Concerning symptoms require clinical assessment rather than glucose-based reassurance."
+      },
+      "hi": {
+        "text": "पहले से मधुमेह वाला और इंसुलिन लेने वाला बच्चा उल्टी, पेट दर्द और गहरी तेज साँस के साथ आता है। तुरंत मापी गई खून की शुगर उसकी सामान्य सीमा में है। NICE NG18 के अनुसार नर्स क्या समझे?",
+        "options": [
+          "सामान्य शुगर से DKA नहीं नकार सकते; तुरंत उपलब्ध हो तो खून के कीटोन जाँचें और आपात बाल चिकित्सा जाँच करवाएँ",
+          "सामान्य शुगर में DKA संभव नहीं",
+          "सारा इंसुलिन बंद करें और शुगर बढ़ने तक इंतजार करें",
+          "सिर्फ शुगर सामान्य होने से बच्चे को घर भेज दें"
+        ],
+        "optionRationales": [
+          "इंसुलिन लेने वाले बच्चे को सामान्य शुगर में भी DKA हो सकता है; बढ़े कीटोन या उन्हें मापने की सुविधा न होना तुरंत अस्पताल देखभाल मांगता है।",
+          "सामान्य शुगर से यह आपात स्थिति नकारी नहीं जा सकती।",
+          "इलाज की योजना बिना इंसुलिन रोकने से शरीर के रासायनिक संतुलन का खतरा बढ़ सकता है।",
+          "चिंताजनक लक्षणों की चिकित्सकीय जाँच चाहिए, सिर्फ शुगर से भरोसा नहीं।"
+        ],
+        "rationale": "A. सही। इंसुलिन लेने वाले बच्चे को सामान्य शुगर में भी DKA हो सकता है; बढ़े कीटोन या उन्हें मापने की सुविधा न होना तुरंत अस्पताल देखभाल मांगता है।\n\nB. गलत। सामान्य शुगर से यह आपात स्थिति नकारी नहीं जा सकती।\n\nC. गलत। इलाज की योजना बिना इंसुलिन रोकने से शरीर के रासायनिक संतुलन का खतरा बढ़ सकता है।\n\nD. गलत। चिंताजनक लक्षणों की चिकित्सकीय जाँच चाहिए, सिर्फ शुगर से भरोसा नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng18/resources/diabetes-type-1-and-type-2-in-children-and-young-people-diagnosis-and-management-1837278149317#page=73",
+      "locator": "NG18 1.4.3–1.4.6 suspected DKA despite normal glucose",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n066",
+    "section": "nursing",
+    "topic": "expired-inactivated-vaccine-post-administration",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A clinic using CDC immunization best practices discovers that an eligible child was inadvertently given an expired inactivated vaccine dose. The child is well. After reporting the administration error, what correction plan should the immunization team review?",
+        "options": [
+          "Count the expired dose as valid because the child has no immediate symptoms",
+          "Generally treat the dose as invalid and arrange an appropriate replacement dose as soon as possible under programme guidance",
+          "Repeat the entire vaccination history from infancy",
+          "Wait for a vaccine-preventable infection before deciding if the dose worked"
+        ],
+        "optionRationales": [
+          "Absence of an immediate reaction does not establish vaccine effectiveness.",
+          "CDC guidance generally requires repetition of expired non-live doses without an arbitrary minimum delay; review the product and programme direction.",
+          "Only the invalid dose needs correction in the usual case, not all prior valid doses.",
+          "Waiting for infection is not an appropriate vaccine error correction."
+        ],
+        "rationale": "A. Incorrect: Absence of an immediate reaction does not establish vaccine effectiveness.\n\nB. Correct: CDC guidance generally requires repetition of expired non-live doses without an arbitrary minimum delay; review the product and programme direction.\n\nC. Incorrect: Only the invalid dose needs correction in the usual case, not all prior valid doses.\n\nD. Incorrect: Waiting for infection is not an appropriate vaccine error correction."
+      },
+      "hi": {
+        "text": "CDC टीकाकरण मार्गदर्शन अपनाने वाले क्लिनिक में पता चला कि पात्र बच्चे को गलती से एक्सपायर हो चुकी निष्क्रिय वैक्सीन की खुराक लगी है। बच्चा ठीक है। गलती दर्ज करने के बाद टीकाकरण टीम कौन-सी सुधार योजना जाँचे?",
+        "options": [
+          "तुरंत कोई लक्षण नहीं इसलिए एक्सपायर खुराक मान्य लिखें",
+          "सामान्यतः खुराक अमान्य मानें और कार्यक्रम की सलाह के अनुसार जल्द उचित नई खुराक का इंतजाम करें",
+          "बचपन से पूरा टीकाकरण फिर शुरू करें",
+          "वैक्सीन से बच सकने वाला संक्रमण होने तक इंतजार करें"
+        ],
+        "optionRationales": [
+          "तुरंत कोई प्रतिक्रिया नहीं होने से वैक्सीन के असर का पता नहीं चलता।",
+          "CDC में सामान्यतः एक्सपायर निष्क्रिय खुराक को बिना मनमानी न्यूनतम देरी के फिर देना होता है; उत्पाद और कार्यक्रम की सलाह देखें।",
+          "सामान्य स्थिति में केवल अमान्य खुराक सुधारी जाती है, पिछली सारी मान्य खुराक नहीं।",
+          "संक्रमण का इंतजार वैक्सीन गलती सुधारने का तरीका नहीं है।"
+        ],
+        "rationale": "A. गलत। तुरंत कोई प्रतिक्रिया नहीं होने से वैक्सीन के असर का पता नहीं चलता।\n\nB. सही। CDC में सामान्यतः एक्सपायर निष्क्रिय खुराक को बिना मनमानी न्यूनतम देरी के फिर देना होता है; उत्पाद और कार्यक्रम की सलाह देखें।\n\nC. गलत। सामान्य स्थिति में केवल अमान्य खुराक सुधारी जाती है, पिछली सारी मान्य खुराक नहीं।\n\nD. गलत। संक्रमण का इंतजार वैक्सीन गलती सुधारने का तरीका नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/storage-handling-immunobiologics.html",
+      "locator": "CDC general best practices expired dose non-live repeat",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n067",
+    "section": "nursing",
+    "topic": "neonatal-jaundice-total-not-subtracted",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "When a newborn's hyperbilirubinaemia is being managed using the NICE CG98 threshold chart, the laboratory gives total serum bilirubin 260 micromol/L and conjugated bilirubin 18 micromol/L. Which recorded value should the nurse compare with the applicable treatment threshold?",
+        "options": [
+          "242 micromol/L, obtained by subtracting conjugated bilirubin",
+          "18 micromol/L alone",
+          "260 micromol/L, while retaining the conjugated result for clinical evaluation as indicated",
+          "278 micromol/L, obtained by adding both values"
+        ],
+        "optionRationales": [
+          "The conjugated fraction is already included in the total and should not be subtracted for this threshold decision.",
+          "The conjugated fraction alone is not the threshold value.",
+          "The total value is used for the treatment chart; fraction results may separately help the clinical evaluation.",
+          "Adding the fraction would count it twice."
+        ],
+        "rationale": "A. Incorrect: The conjugated fraction is already included in the total and should not be subtracted for this threshold decision.\n\nB. Incorrect: The conjugated fraction alone is not the threshold value.\n\nC. Correct: The total value is used for the treatment chart; fraction results may separately help the clinical evaluation.\n\nD. Incorrect: Adding the fraction would count it twice."
+      },
+      "hi": {
+        "text": "नवजात के बढ़े बिलिरुबिन का इलाज NICE CG98 सीमा चार्ट से तय हो रहा है। लैब में कुल सीरम बिलिरुबिन 260 micromol/L और कंजुगेटेड बिलिरुबिन 18 micromol/L है। नर्स लागू इलाज सीमा से किस मान की तुलना करे?",
+        "options": [
+          "कंजुगेटेड घटाकर 242 micromol/L",
+          "अकेले 18 micromol/L",
+          "260 micromol/L, और जरूरत के अनुसार कंजुगेटेड नतीजा अलग चिकित्सकीय जाँच के लिए रखें",
+          "दोनों जोड़कर 278 micromol/L"
+        ],
+        "optionRationales": [
+          "कंजुगेटेड भाग कुल में पहले से है; इस सीमा के लिए उसे घटाना नहीं है।",
+          "अकेला कंजुगेटेड भाग सीमा का मान नहीं है।",
+          "इलाज चार्ट के लिए कुल मान लेते हैं; अलग भाग का नतीजा चिकित्सकीय जाँच में मदद कर सकता है।",
+          "भाग फिर जोड़ने से वह दो बार गिना जाएगा।"
+        ],
+        "rationale": "A. गलत। कंजुगेटेड भाग कुल में पहले से है; इस सीमा के लिए उसे घटाना नहीं है।\n\nB. गलत। अकेला कंजुगेटेड भाग सीमा का मान नहीं है।\n\nC. सही। इलाज चार्ट के लिए कुल मान लेते हैं; अलग भाग का नतीजा चिकित्सकीय जाँच में मदद कर सकता है।\n\nD. गलत। भाग फिर जोड़ने से वह दो बार गिना जाएगा।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg98/resources/jaundice-in-newborn-babies-under-28-days-975756073669#page=13",
+      "locator": "CG98 1.3.4–1.3.6 total bilirubin for thresholds",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
   }
 ]
