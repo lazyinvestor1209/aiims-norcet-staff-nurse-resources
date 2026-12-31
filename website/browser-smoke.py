@@ -2998,41 +2998,61 @@ def verify_cgl_m08_mock(browser):
 
 
 def verify_progress_filter_loading(browser):
-    for width,height in [(1440,900),(390,844)]:
+    metrics=json.loads((site/'study-metrics.json').read_bytes())
+    nursing_chapters=metrics['chapters']
+    nursing_count=len(nursing_chapters)
+    anatomy=next(c for c in nursing_chapters if c['id']=='Anatomy-and-Physiology')
+    anatomy_name=anatomy['name']
+    anatomy_mocks=sum(r.get('category')=='mock' and '/Mock-Tests/' in r['path'] and r.get('slots',0)>0 and metrics['resources'][r['path']].get('type')=='Mock test' and not metrics['resources'][r['path']].get('draft') and not metrics['resources'][r['path']].get('historical') for r in anatomy['records'])
+    ssc_count=sum(bool(c.get('practiceIds')) for c in json.loads((site/'ssc-data/v2/manifest.json').read_bytes())['chapters'])
+    for width,height in [(1440,900),(390,844),(320,844)]:
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as ctx:
             page=ctx.new_page()
             # Native private progress dashboard and focused routes reuse browser-local state.
             page.goto(base+"nursing-progress/",wait_until="domcontentloaded")
-            expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+            expect(page.locator(".progress-chapter-entry")).to_have_count(nursing_count,timeout=30000)
             expect(page.locator(".completion-chapter")).to_have_count(0)
+            expect(page.locator('.progress-chapter-entry[data-progress-chapter="Anatomy-and-Physiology"] [data-progress-count=mock] strong')).to_have_text(str(anatomy_mocks))
             expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
             before_dashboard=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
             for kind,slug in (("mock","mocks"),("mcq","practice"),("pyq","previous-year")):
+                page.locator('.progress-chapter-entry[data-progress-chapter="Anatomy-and-Physiology"]').click()
+                assert "/nursing-progress/chapters/anatomy-and-physiology/" in page.url and "chapter=" not in page.url
+                expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+                expect(page.locator(".progress-heading h1")).to_have_text(anatomy_name)
                 page.locator(f'.progress-focus-card[data-progress-focus="{kind}"]').click()
-                expect(page.locator(".progress-chapter-card").first).to_be_visible(timeout=30000)
                 assert "/nursing-progress/"+slug+"/" in page.url
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
-                page.locator(".progress-chapter-card").first.click()
                 expect(page.locator(".completion-category .completion-resource").first).to_be_visible(timeout=30000)
                 assert "chapter=" in page.url
                 assert page.locator(".completion-resource-link").evaluate_all("els=>els.every(a=>!a.href.includes('.md')&&!a.href.includes('doc='))")
                 page.locator(".progress-dashboard-back").click()
                 expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
-                assert "chapter=" in page.url
-                page.goto(base+"nursing-progress/",wait_until="domcontentloaded")
-                expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+                assert "/nursing-progress/chapters/anatomy-and-physiology/" in page.url
+                page.locator(".progress-dashboard-back").click()
+                expect(page.locator(".progress-chapter-entry")).to_have_count(nursing_count,timeout=30000)
             after_dashboard=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
             assert before_dashboard==after_dashboard, "Reading progress routes must not change learner storage"
             from datetime import datetime, timezone
             page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
             page.goto(base+"ssc-progress/",wait_until="domcontentloaded")
-            expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
-            expect(page.locator(".progress-focus-card[data-progress-focus=pyq]")).to_contain_text("Not available yet")
-            expect(page.locator("a.progress-focus-card[data-progress-focus=pyq]")).to_have_count(0)
+            expect(page.locator(".progress-chapter-entry")).to_have_count(ssc_count,timeout=30000)
             expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
             before_ssc=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            page.locator(".progress-chapter-entry").first.click()
+            assert "/ssc-progress/chapters/" in page.url and "chapter=" not in page.url
+            expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+            for unavailable in ("mock","pyq"):
+                expect(page.locator(f".progress-focus-card[data-progress-focus={unavailable}]")).to_contain_text("Not available yet")
+                expect(page.locator(f"a.progress-focus-card[data-progress-focus={unavailable}]")).to_have_count(0)
+            page.locator(".progress-dashboard-back").click()
+            expect(page.locator(".progress-chapter-entry")).to_have_count(ssc_count,timeout=30000)
             for kind,slug in (("mock","mocks"),("mcq","practice")):
-                page.locator(f'.progress-focus-card[data-progress-focus="{kind}"]').click()
+                if kind=="mock":
+                    page.get_by_role("link",name=re.compile("Full mock progress")).click()
+                else:
+                    page.locator(".progress-chapter-entry").first.click()
+                    page.locator('.progress-focus-card[data-progress-focus="mcq"]').click()
                 expect(page.locator(".progress-chapter-card").first).to_be_visible(timeout=30000)
                 assert "/ssc-progress/"+slug+"/" in page.url
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
@@ -3063,13 +3083,14 @@ def verify_progress_filter_loading(browser):
                     expect(upcoming.locator(".practice-lock-icon")).to_have_count(0)
                     expect(upcoming.locator(".practice-window-lock:visible")).to_have_count(0)
                 if kind=="mcq":
-                    page.locator(".progress-chapter-card").first.click()
-                    expect(page.locator(".progress-chapter-card").first).to_be_visible(timeout=30000)
                     assert "chapter=" in page.url
                     expect(page.locator(".progress-chapter-card progress")).to_have_count(0)
                     expect(page.locator(".progress-chapter-card").first).to_contain_text("reviewed practice questions")
                 page.locator(".progress-dashboard-back").click()
-                expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+                if kind=="mcq":
+                    expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
+                    page.locator(".progress-dashboard-back").click()
+                expect(page.locator(".progress-chapter-entry")).to_have_count(ssc_count,timeout=30000)
             assert before_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "SSC progress navigation must not write learner storage"
 
     # Hold the inventory fetch explicitly. No timing/sleep assumptions or shared learner state.
@@ -3524,7 +3545,7 @@ def verify_centered_route_data_gate(browser):
                 if ready=="#progress-filter-toggle":
                     expect(page.locator("#progress-filter")).to_be_enabled()
                     expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
-                    expect(page.locator(".progress-focus-card")).to_have_count(3)
+                    expect(page.locator(".progress-chapter-entry").first).to_be_visible()
                 if "ts-open" in ready:
                     expect(page.locator(ready)).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
                 if kind in ("metrics","home_metrics"):

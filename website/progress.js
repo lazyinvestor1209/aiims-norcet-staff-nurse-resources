@@ -457,7 +457,11 @@ async function showProgress(){
  if(focused)document.title=heading.textContent+' | JustMockAI Nursing';
  function focusHref(type='',chapterId=chapter.value){return window.SarkariPeExams.progressHref('nursing',type,{chapter:chapterId,q:query.value.trim().slice(0,150),status:kind.value!=='videos'&&type!=='videos'?filter.value:'',videoStatus:type==='videos'&&kind.value==='videos'?filter.value:''})||'./nursing-progress/';}
 
- function syncBack(){back.href=focusHref('');}syncBack();
+ function syncBack(){
+  const chosen=data.chapters.find(c=>c.id===chapter.value);
+  if(dashboard){heading.textContent=chosen?chosen.name:'My progress';document.title=(chosen?chosen.name+' progress':'My progress')+' | JustMockAI Nursing';back.hidden=!chosen;back.textContent='← All chapters';back.href=focusHref('','');}
+  else{back.textContent=chosen?'← '+chosen.name:'← My progress';back.href=focusHref('');}
+ }syncBack();
  const opened=new Set(),openedGroups=new Set(),openedVideos=new Set();
  const writtenOptions=[...filter.options].map(o=>[o.value,o.textContent]);let writtenFilter=writtenOptions.some(([value])=>value===params.get('status'))?params.get('status'):'',videoFilter=normalizeVideoStatus(params.get('videoStatus'));
  function syncVideoFilter(){
@@ -468,6 +472,26 @@ async function showProgress(){
  }
  syncVideoFilter();
  function scope(type=''){const rows=progressCategoryScope(records,type,chapter.value);return type==='mock'?rows.filter(r=>eligibleChapterMocks.has(r.path)):rows}
+ function chapterLandingCards(snapshot){
+  const grid=node('section',undefined,'progress-focus-chapters progress-chapter-directory');grid.setAttribute('aria-label','Progress by chapter');
+  const search=query.value.trim().toLowerCase(),show=filter.value,{marks,routine}=snapshot;
+  for(const c of data.chapters){
+   const rows=records.filter(r=>r.chapter===c.id),matched=rows.filter(r=>{const state=completionState(r,marks,routine);return (!search||(r.title+' '+r.path+' '+c.name).toLowerCase().includes(search))&&(!show||show==='pending'&&!state.done||progressTagInfo(state)[1]===(show==='not-started'?'neutral':show))});
+   if((search||show)&&!matched.length)continue;
+   const count=type=>rows.filter(r=>studyFolderKind(r.kind)===type).reduce((sum,r)=>sum+Math.max(0,Math.min(Number(r.slots)||0,Number(r.scoreable)||0)),0);
+   const mockCount=chapterInventory?rows.filter(r=>eligibleChapterMocks.has(r.path)).length:null;
+   const card=node('a',undefined,'progress-chapter-card progress-chapter-entry');card.href=focusHref('',c.id);card.dataset.progressChapter=c.id;
+   const title=node('strong',c.name),detail=node('div',undefined,'progress-chapter-counts'),status=node('small'),meter=completionMeter(0,c.name+' completion');
+   for(const [key,label,value] of [['mcq','Practice MCQs',count('mcq')],['pyq','PYQ practice',count('pyq')],['mock','Chapter mocks',mockCount]]){const cell=node('span',undefined,'progress-chapter-count');cell.dataset.progressCount=key;cell.append(node('strong',value===null?'—':value.toLocaleString('en-IN')),node('small',label));detail.append(cell)}
+   detail.title='Question counts are answerable slots; chapter mocks count eligible published banks.';
+   card.append(title,detail,status,meter,node('span','View chapter →','progress-focus-cta'));grid.append(card);
+   liveProgressRefresh(({marks,routine})=>{const cs=completionSummary(rows,marks,routine),a=aggregateProgress(rows,marks,routine);status.textContent=cs.done+' / '+cs.total+' study resources complete · '+a.percent+'%';meter.value=a.percent},card,snapshot);
+  }
+  list.append(grid);if(!grid.children.length)list.append(node('p','No matching chapters.','empty-state'));else list.append(node('p','Question counts are answerable slots. Chapter mock counts are published chapter banks.','muted progress-chapter-count-note'));
+  const shortcuts=node('nav',undefined,'progress-focus-shortcuts');shortcuts.setAttribute('aria-label','Other progress views');
+  for(const [type,title] of [['mock','All chapter mocks'],['mcq','All practice MCQs'],['pyq','All PYQ practice'],['all','Full chapter checklist']]){const a=node('a',title+' →','panel-text-link');a.href=focusHref(type,'');shortcuts.append(a)}
+  const full=(data.masterSeries?.records||[]).filter(r=>r.scoreable>0);if(full.length){const a=node('a',full.length+' full NORCET mocks →','panel-text-link');a.href='./norcet/mock-tests/';shortcuts.append(a)}list.append(shortcuts);return grid.children.length;
+ }
  function dashboardCards(snapshot){
   const cards=node('section',undefined,'progress-dashboard-cards');cards.setAttribute('aria-label','Study progress by category');
   for(const [type,title] of [['mock','Chapter mock tests'],['mcq','Practice MCQs'],['pyq','Previous-year practice']]){
@@ -493,7 +517,7 @@ async function showProgress(){
   opened.clear();openedGroups.clear();openedVideos.clear();if(!reset){for(const el of list.querySelectorAll('[data-video-disclosure][open]'))openedVideos.add(el.dataset.videoDisclosure);for(const card of list.querySelectorAll('.completion-chapter[open]'))opened.add(card.dataset.chapter);for(const group of list.querySelectorAll('.completion-category[open]'))openedGroups.add(group.dataset.group)}
 const snapshot=readProgressSnapshot(),{marks,routine}=snapshot,scoped=scope(focusedType),s=completionSummary(scoped,marks,routine);
   summary.replaceChildren();if(focusedType==='videos'){const videoPane=node('section',undefined,'completion-stat'),vids=data.chapters.filter(c=>!chapter.value||c.id===chapter.value).flatMap(c=>data.videoCatalog?.[c.id]||[]),meter=completionMeter(0,'Video completion');videoPane.append(node('strong','Video progress'),bindVideoProgress(node('small'),vids,undefined,meter),meter);summary.append(videoPane)}else summary.append(summaryBox(focused?heading.textContent:'Overall completion',s,aggregateProgress(scoped,marks,routine),snapshot));
-  if(dashboard){list.replaceChildren();dashboardCards(snapshot);message.textContent=chapter.value?'Selected chapter overview':'All chapters overview';$('clear-progress').hidden=!chapter.value&&!query.value&&!filter.value;syncBack();return;}
+  if(dashboard){list.replaceChildren();if(chapter.value){dashboardCards(snapshot);message.textContent='Choose a study category for this chapter.'}else{const shown=chapterLandingCards(snapshot);message.textContent=countPhrase(shown,'chapter')+' shown · choose a chapter'}$('clear-progress').hidden=!chapter.value&&!query.value&&!filter.value;syncBack();return;}
   if(focusedType==='mock'&&!chapterInventory){list.replaceChildren(node('p','Chapter mock inventory is temporarily unavailable. Your saved progress is unchanged.','empty-state'));message.textContent='Inventory unavailable';return;}
   if(focused&&!chapter.value){list.replaceChildren();const shown=categoryChapterCards(snapshot);message.textContent=countPhrase(shown,'chapter')+' shown';$('clear-progress').hidden=!filter.value&&!query.value;syncBack();return;}
   if(!focused){const inv=node('section',undefined,'completion-stat progress-inventory');

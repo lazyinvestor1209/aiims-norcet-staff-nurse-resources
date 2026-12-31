@@ -33,3 +33,18 @@ html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-act
 .master-chapter-action small{font-weight:400;font-size:.73rem;line-height:1.25}
 @media(max-width:420px){.master-chapter-actions{gap:6px;margin:3px 0}html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>.master-chapter-action{padding:6px 7px;gap:3px}.master-chapter-action strong{font-size:.77rem;gap:3px}.master-chapter-action small{font-size:.68rem}.master-chapter-action strong::before{width:.72rem;height:.8rem}}
 @media(max-width:300px){.master-chapter-actions{grid-template-columns:1fr}html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-actions>.master-chapter-action{grid-template-rows:auto auto}}
+
+/* Chapter-first dashboard: clear counts, compact equal faces and responsive navigation. */
+.progress-chapter-directory{grid-template-columns:repeat(3,minmax(0,1fr))}
+.progress-chapter-entry{min-height:158px;gap:8px;position:relative}
+.progress-chapter-entry>strong{font-size:1rem;line-height:1.35;overflow-wrap:anywhere;color:inherit}
+.progress-chapter-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.progress-chapter-count{min-width:0;display:grid;gap:3px;padding:7px 5px;border:1px solid var(--line,#dce0e9);border-radius:8px;background:var(--bg,#f7f8fb)}
+.progress-chapter-count strong{font-size:.95rem;color:var(--accent,#6554c0)}
+.progress-chapter-count small{font-size:.72rem;line-height:1.25;overflow-wrap:anywhere}
+.progress-chapter-entry[hidden]{display:none!important}
+.progress-chapter-search{min-height:44px;width:min(100%,420px);padding:8px 12px;border:1px solid var(--line,#dce0e9);border-radius:9px;background:var(--paper,#fff);color:inherit;margin-block:8px}
+.progress-focus-card[data-unavailable=true]{opacity:.85}
+.progress-focus-card[data-unavailable=true] .progress-focus-cta{color:var(--muted,#667085)}
+@media(max-width:960px){.progress-chapter-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:530px){.progress-chapter-directory{grid-template-columns:1fr}.progress-chapter-entry{min-height:140px;padding:12px}.progress-chapter-count{padding:7px 8px}.progress-chapter-entry>strong{font-size:1rem}}

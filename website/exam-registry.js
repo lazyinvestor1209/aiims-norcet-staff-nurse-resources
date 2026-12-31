@@ -79,12 +79,17 @@
  function progressHref(id,kind='',extra={}){
   const routes={mock:'mocks',mcq:'practice',pyq:'previous-year',theory:'theory',videos:'videos',other:'other',all:'all-resources'};
   if(!['nursing','ssc'].includes(id)||kind&&!Object.hasOwn(routes,kind)||id==='ssc'&&kind&&!['mock','mcq','pyq'].includes(kind))return null;
-  const u=new URL('https://www.justmockai.com/'+id+'-progress/'+(kind?routes[kind]+'/':''));
-  for(const key of ['chapter','q','status','videoStatus'])if(typeof extra[key]==='string'&&extra[key])u.searchParams.set(key,extra[key]);
-  const safe=progressParams(u);safe.delete('progress');safe.delete('kind');return '.'+u.pathname+(safe.size?'?'+safe:'');
+  const chapter=typeof extra.chapter==='string'&&validProgressChapter(id,extra.chapter)?extra.chapter:'';
+  const chapterPath=!kind&&chapter?'chapters/'+chapter.toLowerCase()+'/':'';
+  const u=new URL('https://www.justmockai.com/'+id+'-progress/'+(kind?routes[kind]+'/':chapterPath));
+  for(const key of ['chapter','q','status','videoStatus'])if(typeof extra[key]==='string'&&extra[key]&&!(key==='chapter'&&chapterPath))u.searchParams.set(key,extra[key]);
+  const safe=progressParams(u);safe.delete('progress');safe.delete('kind');if(chapterPath)safe.delete('chapter');return '.'+u.pathname+(safe.size?'?'+safe:'');
  }
+ function validProgressChapter(id,chapter){return id==='nursing'?publicChapters.has(chapter):id==='ssc'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(chapter)&&chapter.length<=80;}
  function progressView(url){
   const project='/aiims-norcet-staff-nurse-resources/',path=url.pathname,relative=path.startsWith(project)?'/'+path.slice(project.length):path;
+  const chapterMatch=/^\/(nursing|ssc)-progress\/chapters\/([a-z0-9]+(?:-[a-z0-9]+)*)(?:\/index\.html|\/)?$/.exec(relative);
+  if(chapterMatch){const family=chapterMatch[1],slug=chapterMatch[2],chapter=family==='nursing'?[...publicChapters].find(id=>id.toLowerCase()===slug):slug;if(!chapter||!validProgressChapter(family,chapter))return null;return {view:'progress',family,path:'/'+family+'-progress/chapters/'+slug+'/',kind:'',chapter};}
   const match=/^\/(nursing|ssc)-progress(?:\/(mocks|practice|previous-year|theory|videos|other|all-resources))?(?:\/index\.html|\/)?$/.exec(relative);
   if(!match)return null;
   const kinds={mocks:'mock',practice:'mcq','previous-year':'pyq',theory:'theory',videos:'videos',other:'other','all-resources':'all'};
@@ -94,7 +99,8 @@
  function progressParams(url){
   const view=progressView(url);if(!view)return null;
   const p=new URLSearchParams({progress:'1'});if(view.kind&&view.kind!=='all')p.set('kind',view.kind);
-  for(const name of ['chapter','q','status','videoStatus'])if(url.searchParams.getAll(name).length===1){const v=url.searchParams.get(name);if(name==='chapter'&&(view.family==='nursing'?publicChapters.has(v):/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v)&&v.length<=80)||name==='q'&&v.length<=150||name==='status'&&['not-started','active','done'].includes(v)||name==='videoStatus'&&['all','pending','done'].includes(v))p.set(name,v);}
+  if(view.chapter)p.set('chapter',view.chapter);
+  for(const name of ['chapter','q','status','videoStatus'])if(url.searchParams.getAll(name).length===1&&!(name==='chapter'&&view.chapter)){const v=url.searchParams.get(name);if(name==='chapter'&&validProgressChapter(view.family,v)||name==='q'&&v.length<=150||name==='status'&&['not-started','active','done'].includes(v)||name==='videoStatus'&&['all','pending','done'].includes(v))p.set(name,v);}
   return p;
  }
  function nativeNursingLibrary(path){
