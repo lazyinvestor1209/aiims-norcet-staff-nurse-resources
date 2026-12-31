@@ -49,6 +49,9 @@ function snapshotState(record,snapshot){return completionState(record,snapshot.m
 function writeCompletion(d){try{localStorage.setItem(completionKey,JSON.stringify(d));return true}catch{return false}}
 function completionState(record,marks,routine){
  const mark=marks[record.path],saved=routine.banks?.[record.path],known=saved?.questions||{};
+ // No local mark or bank means no answered keys can match. Avoid copying and
+ // deduplicating every untouched question key in a large library card draw.
+ if(!mark&&!saved){const checked=Math.min(record.scoreable,record.slots,0);return {done:false,changed:false,checked,slots:record.slots,covered:checked,automatic:false}}
  const keys=Array.isArray(record.questionKeys)?[...new Set(record.questionKeys)]:null;
  const checked=Math.min(record.scoreable,record.slots,keys?keys.filter(k=>Object.hasOwn(known,k)).length:Object.keys(known).length);
  const manual=!!mark&&mark.mode!=='pending'&&mark.slots===record.slots&&(!mark.signature||!record.signature||mark.signature===record.signature);
@@ -114,7 +117,7 @@ function readerCompletion(p){
 function registerLiveBank(p,md,items){
  let existing=progressCatalog?.find(x=>x.path===p);const meta=getResourceMeta(p),slots=countSlots(md);
  if(meta.historical||meta.draft||meta.type==='Draft question set'||!slots)return existing;
- if(!existing){const kind=({'Topic MCQs':'mcq','Mock test':'mock','Previous year questions':'pyq','Reported exam practice':'pyq','Theory':'theory','Revision':'revision','Imported practice':'imported'}[meta.type]);if(!kind)return null;existing={path:p,chapter:p.split('/')[1],title:meta.title,kind};(progressCatalog||=[]).push(existing)}
+ if(!existing){const kind=({'Topic MCQs':'mcq','Mock test':'mock','Previous year questions':'pyq','Reported exam practice':'pyq','Theory':'theory','Revision':'revision','Imported practice':'imported'}[meta.type]);if(!kind)return null;existing={path:p,chapter:p.split('/')[1],title:meta.title,kind};(progressCatalog||=[]).push(existing);invalidateProgressScopeEntries()}
  existing.slots=slots;existing.scoreable=items.length;existing.questionKeys=items.map(practiceKey);existing.signature=bankSignature(items);
  return existing;
 }
@@ -157,9 +160,27 @@ function scopedInventoryRecords(p,data=studyInventory){
  return p.endsWith('/')?c.records.filter(f=>resourceInScope(f.path,p,data)):c.records.filter(f=>f.path===p);
 }
 
+// Build ordered chapter path buckets once per inventory identity. Always read
+// current metadata; reader title/classification reconciliation may replace an
+// entry in place. Membership writers invalidate the path index explicitly.
+let theoryEntrySource=null,theoryEntriesByChapter=null;
+function invalidateTheoryScopeEntries(){theoryEntrySource=null;theoryEntriesByChapter=null}
+function theoryScopeEntries(data,scope){
+ const resources=data?.resources||{},match=/^Chapters\/([^/]+)\//.exec(scope);
+ if(!match)return Object.entries(resources);
+ if(theoryEntrySource!==resources){
+  theoryEntrySource=resources;theoryEntriesByChapter=new Map();
+  for(const path of Object.keys(resources)){
+   const chapter=/^Chapters\/([^/]+)\//.exec(path)?.[1];if(!chapter)continue;
+   if(!theoryEntriesByChapter.has(chapter))theoryEntriesByChapter.set(chapter,[]);
+   theoryEntriesByChapter.get(chapter).push(path);
+  }
+ }
+ return (theoryEntriesByChapter.get(match[1])||[]).filter(path=>Object.hasOwn(resources,path)).map(path=>[path,resources[path]]);
+}
 function theoryRecords(data,scope=''){
  const chapter=scope.split('/')[1],overview=scope==='Chapters/'+chapter+'/README.md';
- return Object.entries(data?.resources||{}).filter(([path,m])=>m.type==='Theory'&&!m.draft&&!(typeof isLearnerHiddenDoc==='function'&&isLearnerHiddenDoc(path,m))&&path.startsWith('Chapters/')&&(!scope||(overview?path.startsWith('Chapters/'+chapter+'/'):scope.endsWith('/')?path.startsWith(scope):path===scope))).map(([path,m])=>({path,title:m.title,category:'theory',slots:0,chapter:path.split('/')[1]}));
+ return theoryScopeEntries(data,scope).filter(([path,m])=>m.type==='Theory'&&!m.draft&&!(typeof isLearnerHiddenDoc==='function'&&isLearnerHiddenDoc(path,m))&&path.startsWith('Chapters/')&&(!scope||(overview?path.startsWith('Chapters/'+chapter+'/'):scope.endsWith('/')?path.startsWith(scope):path===scope))).map(([path,m])=>({path,title:m.title,category:'theory',slots:0,chapter:path.split('/')[1]}));
 }
 function theoryCountText(n){return countPhrase(n,'theory topic')}
 function videoCountText(n,kind){return countPhrase(n,({theory:'YouTube theory lecture',mcq:'YouTube MCQ practice video',pyq:'YouTube PYQ discussion video'})[kind]||'YouTube video')}
@@ -210,7 +231,23 @@ function progressTagInfo(x){return x.done?['Completed','done']:x.checked>0?['In 
 function resourceProgressPercent(x){return x.done?100:x.slots&&x.checked>0?Math.max(0.1,Math.min(99.9,completionPercent(x.checked,x.slots))):0}
 function aggregateProgress(records,marks,routine){const states=records.map(r=>completionState(r,marks,routine)),sum=states.reduce((n,x)=>n+resourceProgressPercent(x),0);const percent=states.length?(states.every(x=>x.done)?100:sum>0?Math.max(0.1,Math.min(99.9,completionPercent(sum,states.length*100))):0):0;return {percent,label:percent===100?'Completed':percent>0?'In progress':'Not started',kind:percent===100?'done':percent>0?'active':'neutral'}}
 function scopeProgressText(records,marks=loadCompletion(),routine=loadRoutine()){const x=aggregateProgress(records,marks,routine);return x.label+' · '+x.percent+'%'}
-function scopedProgressRecords(path){return (progressCatalog||[]).filter(r=>path.endsWith('/')?resourceInScope(r.path,path,studyInventory):path.endsWith('/README.md')&&path.split('/').length===3?r.chapter===path.split('/')[1]:r.path===path)}
+// Scope a single chapter before applying the original mixed-folder rules.
+let progressEntrySource=null,progressEntryLength=-1,progressEntriesByPathChapter=null;
+function invalidateProgressScopeEntries(){progressEntrySource=null;progressEntryLength=-1;progressEntriesByPathChapter=null}
+function scopedProgressRecordsFor(records,path,data){
+ const match=/^Chapters\/([^/]+)\//.exec(path);let candidates=records;
+ // The overview predicate uses the declared chapter rather than path, so keep
+ // its original full filter; other noncanonical scopes retain the same fallback.
+ if(match&&path.endsWith('/')){
+  if(progressEntrySource!==records||progressEntryLength!==records.length){
+   progressEntrySource=records;progressEntryLength=records.length;progressEntriesByPathChapter=new Map();
+   for(const r of records){const chapter=/^Chapters\/([^/]+)\//.exec(r.path)?.[1];if(!chapter)continue;if(!progressEntriesByPathChapter.has(chapter))progressEntriesByPathChapter.set(chapter,[]);progressEntriesByPathChapter.get(chapter).push(r)}
+  }
+  candidates=progressEntriesByPathChapter.get(match[1])||[];
+ }
+ return candidates.filter(r=>path.endsWith('/')?resourceInScope(r.path,path,data):path.endsWith('/README.md')&&path.split('/').length===3?r.chapter===path.split('/')[1]:r.path===path)
+}
+function scopedProgressRecords(path){return scopedProgressRecordsFor(progressCatalog||[],path,studyInventory)}
 function bindScopeStatus(element,records,prefix='',snapshot){liveProgressRefresh(({marks,routine})=>{const x=aggregateProgress(records,marks,routine);element.textContent=prefix+x.label+' · '+x.percent+'%';element.dataset.studyStatus=x.kind},element,snapshot??readProgressSnapshot());return element}
 
 function inventoryText(p){return inventoryLabelParts(p).map(x=>x.text).join(' · ')}
@@ -608,4 +645,4 @@ const snapshot=readProgressSnapshot(),{marks,routine}=snapshot,scoped=scope(focu
  controls.forEach(control=>control.disabled=false);
  }finally{if(load===progressPageLoad)list.setAttribute('aria-busy','false')}
 }
-if(typeof module!=='undefined')module.exports={progressCategoryScope,refreshProgressEntries,normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,verifiedVideoProvider,videoProviderBadge,videoCreatorLabel,videoDuration,noteVideoId,noteVideoTarget,videoRank,compareStudyVideos,recommendedStudyVideos,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
+if(typeof module!=='undefined')module.exports={invalidateTheoryScopeEntries,invalidateProgressScopeEntries,scopedProgressRecordsFor,progressCategoryScope,refreshProgressEntries,normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,verifiedVideoProvider,videoProviderBadge,videoCreatorLabel,videoDuration,noteVideoId,noteVideoTarget,videoRank,compareStudyVideos,recommendedStudyVideos,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
