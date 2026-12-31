@@ -14,12 +14,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 176, not the value or relation established by the data. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
-      "This gives 177, not the value or relation established by the data. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
+      "176 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
+      "177 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
       "Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
-      "This gives 513, not the value or relation established by the data. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178."
+      "513 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178."
     ],
-    "rationale": "A. Incorrect. This gives 176, not the value or relation established by the data. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nB. Incorrect. This gives 177, not the value or relation established by the data. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nC. Correct. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nD. Incorrect. This gives 513, not the value or relation established by the data. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
+    "rationale": "A. Incorrect. 176 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nB. Incorrect. 177 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nC. Correct. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.\n\nD. Incorrect. 513 does not match the derived 178. Multiply by 3, add 5, multiply by 3, add 6, multiply by 3, add 7. 171+7=178.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -29,25 +29,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "अगली संख्या: 4, 12, 17, 51, 57, 171, ?",
-        "options": [
-          "176",
-          "177",
-          "178",
-          "513"
-        ],
-        "optionRationales": [
-          "'176' दी गई शर्त पूरी नहीं करता। ×3, +5, ×3, +6, ×3, +7। अगला 178।",
-          "'177' दी गई शर्त पूरी नहीं करता। ×3, +5, ×3, +6, ×3, +7। अगला 178।",
-          "×3, +5, ×3, +6, ×3, +7। अगला 178।",
-          "'513' दी गई शर्त पूरी नहीं करता। ×3, +5, ×3, +6, ×3, +7। अगला 178।"
-        ],
-        "rationale": "A. गलत। '176' दी गई शर्त पूरी नहीं करता। ×3, +5, ×3, +6, ×3, +7। अगला 178।\n\nB. गलत। '177' दी गई शर्त पूरी नहीं करता। ×3, +5, ×3, +6, ×3, +7। अगला 178।\n\nC. सही। ×3, +5, ×3, +6, ×3, +7। अगला 178।\n\nD. गलत। '513' दी गई शर्त पूरी नहीं करता। ×3, +5, ×3, +6, ×3, +7। अगला 178।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r02",
@@ -64,12 +46,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives KQ, not the value or relation established by the data. First letters +2, second letters −2; I+2=K, R−2=P.",
-      "This gives LP, not the value or relation established by the data. First letters +2, second letters −2; I+2=K, R−2=P.",
-      "This gives JN, not the value or relation established by the data. First letters +2, second letters −2; I+2=K, R−2=P.",
+      "KQ does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.",
+      "LP does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.",
+      "JN does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.",
       "First letters +2, second letters −2; I+2=K, R−2=P."
     ],
-    "rationale": "A. Incorrect. This gives KQ, not the value or relation established by the data. First letters +2, second letters −2; I+2=K, R−2=P.\n\nB. Incorrect. This gives LP, not the value or relation established by the data. First letters +2, second letters −2; I+2=K, R−2=P.\n\nC. Incorrect. This gives JN, not the value or relation established by the data. First letters +2, second letters −2; I+2=K, R−2=P.\n\nD. Correct. First letters +2, second letters −2; I+2=K, R−2=P.",
+    "rationale": "A. Incorrect. KQ does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.\n\nB. Incorrect. LP does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.\n\nC. Incorrect. JN does not match the derived KP. First letters +2, second letters −2; I+2=K, R−2=P.\n\nD. Correct. First letters +2, second letters −2; I+2=K, R−2=P.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -79,25 +61,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "अगली जोड़ी: CX, EV, GT, IR, ?",
-        "options": [
-          "KQ",
-          "LP",
-          "JN",
-          "KP"
-        ],
-        "optionRationales": [
-          "'KQ' दी गई शर्त पूरी नहीं करता। पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।",
-          "'LP' दी गई शर्त पूरी नहीं करता। पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।",
-          "'JN' दी गई शर्त पूरी नहीं करता। पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।",
-          "पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।"
-        ],
-        "rationale": "A. गलत। 'KQ' दी गई शर्त पूरी नहीं करता। पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।\n\nB. गलत। 'LP' दी गई शर्त पूरी नहीं करता। पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।\n\nC. गलत। 'JN' दी गई शर्त पूरी नहीं करता। पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।\n\nD. सही। पहला अक्षर +2, दूसरा −2; I+2=K, R−2=P।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r03",
@@ -115,11 +79,11 @@
     "answer": 0,
     "optionRationales": [
       "F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
-      "This gives URHS, not the value or relation established by the data. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
-      "This gives SHIU, not the value or relation established by the data. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
-      "This gives RHUS, not the value or relation established by the data. F→U, I→R, S→H, H→S gives URHS; reverse SHRU."
+      "URHS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
+      "SHIU does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
+      "RHUS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU."
     ],
-    "rationale": "A. Correct. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nB. Incorrect. This gives URHS, not the value or relation established by the data. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nC. Incorrect. This gives SHIU, not the value or relation established by the data. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nD. Incorrect. This gives RHUS, not the value or relation established by the data. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
+    "rationale": "A. Correct. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nB. Incorrect. URHS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nC. Incorrect. SHIU does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.\n\nD. Incorrect. RHUS does not match the derived SHRU. F→U, I→R, S→H, H→S gives URHS; reverse SHRU.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -129,25 +93,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कोड में पहले हर अक्षर का विपरीत (A↔Z, B↔Y) लें, फिर शब्द उलटें। FISH का कोड?",
-        "options": [
-          "SHRU",
-          "URHS",
-          "SHIU",
-          "RHUS"
-        ],
-        "optionRationales": [
-          "F→U, I→R, S→H, H→S से URHS; उलट SHRU।",
-          "'URHS' दी गई शर्त पूरी नहीं करता। F→U, I→R, S→H, H→S से URHS; उलट SHRU।",
-          "'SHIU' दी गई शर्त पूरी नहीं करता। F→U, I→R, S→H, H→S से URHS; उलट SHRU।",
-          "'RHUS' दी गई शर्त पूरी नहीं करता। F→U, I→R, S→H, H→S से URHS; उलट SHRU।"
-        ],
-        "rationale": "A. सही। F→U, I→R, S→H, H→S से URHS; उलट SHRU।\n\nB. गलत। 'URHS' दी गई शर्त पूरी नहीं करता। F→U, I→R, S→H, H→S से URHS; उलट SHRU।\n\nC. गलत। 'SHIU' दी गई शर्त पूरी नहीं करता। F→U, I→R, S→H, H→S से URHS; उलट SHRU।\n\nD. गलत। 'RHUS' दी गई शर्त पूरी नहीं करता। F→U, I→R, S→H, H→S से URHS; उलट SHRU।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r04",
@@ -164,12 +110,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 26, not the value or relation established by the data. B is 14th from left and 14th from right; total=14+14−1=27.",
+      "26 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.",
       "B is 14th from left and 14th from right; total=14+14−1=27.",
-      "This gives 28, not the value or relation established by the data. B is 14th from left and 14th from right; total=14+14−1=27.",
-      "This gives 29, not the value or relation established by the data. B is 14th from left and 14th from right; total=14+14−1=27."
+      "28 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.",
+      "29 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27."
     ],
-    "rationale": "A. Incorrect. This gives 26, not the value or relation established by the data. B is 14th from left and 14th from right; total=14+14−1=27.\n\nB. Correct. B is 14th from left and 14th from right; total=14+14−1=27.\n\nC. Incorrect. This gives 28, not the value or relation established by the data. B is 14th from left and 14th from right; total=14+14−1=27.\n\nD. Incorrect. This gives 29, not the value or relation established by the data. B is 14th from left and 14th from right; total=14+14−1=27.",
+    "rationale": "A. Incorrect. 26 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.\n\nB. Correct. B is 14th from left and 14th from right; total=14+14−1=27.\n\nC. Incorrect. 28 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.\n\nD. Incorrect. 29 does not match the derived 27. B is 14th from left and 14th from right; total=14+14−1=27.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -179,25 +125,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "A बाएँ से 9वाँ। B दाएँ से 14वाँ और A से 5 स्थान दाएँ है। कुल व्यक्ति?",
-        "options": [
-          "26",
-          "27",
-          "28",
-          "29"
-        ],
-        "optionRationales": [
-          "'26' दी गई शर्त पूरी नहीं करता। B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।",
-          "B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।",
-          "'28' दी गई शर्त पूरी नहीं करता। B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।",
-          "'29' दी गई शर्त पूरी नहीं करता। B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।"
-        ],
-        "rationale": "A. गलत। '26' दी गई शर्त पूरी नहीं करता। B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।\n\nB. सही। B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।\n\nC. गलत। '28' दी गई शर्त पूरी नहीं करता। B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।\n\nD. गलत। '29' दी गई शर्त पूरी नहीं करता। B बाएँ और दाएँ दोनों से 14वाँ; कुल=14+14−1=27।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r05",
@@ -214,12 +142,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives √65, not the value or relation established by the data. Net 8 south,9 west; √(8²+9²)=√145.",
-      "This gives 17, not the value or relation established by the data. Net 8 south,9 west; √(8²+9²)=√145.",
+      "√65 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.",
+      "17 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.",
       "Net 8 south,9 west; √(8²+9²)=√145.",
-      "This gives 25, not the value or relation established by the data. Net 8 south,9 west; √(8²+9²)=√145."
+      "25 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145."
     ],
-    "rationale": "A. Incorrect. This gives √65, not the value or relation established by the data. Net 8 south,9 west; √(8²+9²)=√145.\n\nB. Incorrect. This gives 17, not the value or relation established by the data. Net 8 south,9 west; √(8²+9²)=√145.\n\nC. Correct. Net 8 south,9 west; √(8²+9²)=√145.\n\nD. Incorrect. This gives 25, not the value or relation established by the data. Net 8 south,9 west; √(8²+9²)=√145.",
+    "rationale": "A. Incorrect. √65 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.\n\nB. Incorrect. 17 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.\n\nC. Correct. Net 8 south,9 west; √(8²+9²)=√145.\n\nD. Incorrect. 25 does not match the derived √145. Net 8 south,9 west; √(8²+9²)=√145.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -229,25 +157,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक अधिकारी 12 मी दक्षिण, 9 मी पश्चिम फिर 4 मी उत्तर चलता है। आरंभ से न्यूनतम दूरी मीटर में?",
-        "options": [
-          "√65",
-          "17",
-          "√145",
-          "25"
-        ],
-        "optionRationales": [
-          "'√65' दी गई शर्त पूरी नहीं करता। शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।",
-          "'17' दी गई शर्त पूरी नहीं करता। शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।",
-          "शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।",
-          "'25' दी गई शर्त पूरी नहीं करता। शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।"
-        ],
-        "rationale": "A. गलत। '√65' दी गई शर्त पूरी नहीं करता। शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।\n\nB. गलत। '17' दी गई शर्त पूरी नहीं करता। शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।\n\nC. सही। शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।\n\nD. गलत। '25' दी गई शर्त पूरी नहीं करता। शुद्ध 8 दक्षिण,9 पश्चिम; √(8²+9²)=√145।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r06",
@@ -264,12 +174,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 8, not the value or relation established by the data. Becomes 24÷6+5×2=4+10=14.",
-      "This gives 18, not the value or relation established by the data. Becomes 24÷6+5×2=4+10=14.",
-      "This gives 28, not the value or relation established by the data. Becomes 24÷6+5×2=4+10=14.",
+      "8 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.",
+      "18 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.",
+      "28 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.",
       "Becomes 24÷6+5×2=4+10=14."
     ],
-    "rationale": "A. Incorrect. This gives 8, not the value or relation established by the data. Becomes 24÷6+5×2=4+10=14.\n\nB. Incorrect. This gives 18, not the value or relation established by the data. Becomes 24÷6+5×2=4+10=14.\n\nC. Incorrect. This gives 28, not the value or relation established by the data. Becomes 24÷6+5×2=4+10=14.\n\nD. Correct. Becomes 24÷6+5×2=4+10=14.",
+    "rationale": "A. Incorrect. 8 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.\n\nB. Incorrect. 18 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.\n\nC. Incorrect. 28 does not match the derived 14. Becomes 24÷6+5×2=4+10=14.\n\nD. Correct. Becomes 24÷6+5×2=4+10=14.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -279,25 +189,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "यदि + का अर्थ ÷, ÷ का +, × का − और − का × है, तो 24 + 6 ÷ 5 − 2?",
-        "options": [
-          "8",
-          "18",
-          "28",
-          "14"
-        ],
-        "optionRationales": [
-          "'8' दी गई शर्त पूरी नहीं करता। 24÷6+5×2=4+10=14।",
-          "'18' दी गई शर्त पूरी नहीं करता। 24÷6+5×2=4+10=14।",
-          "'28' दी गई शर्त पूरी नहीं करता। 24÷6+5×2=4+10=14।",
-          "24÷6+5×2=4+10=14।"
-        ],
-        "rationale": "A. गलत। '8' दी गई शर्त पूरी नहीं करता। 24÷6+5×2=4+10=14।\n\nB. गलत। '18' दी गई शर्त पूरी नहीं करता। 24÷6+5×2=4+10=14।\n\nC. गलत। '28' दी गई शर्त पूरी नहीं करता। 24÷6+5×2=4+10=14।\n\nD. सही। 24÷6+5×2=4+10=14।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r07",
@@ -315,11 +207,11 @@
     "answer": 0,
     "optionRationales": [
       "The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
-      "This gives No painter is a swimmer, not the value or relation established by the data. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
-      "This gives Some swimmers are cyclists, not the value or relation established by the data. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
-      "This gives All painters are athletes, not the value or relation established by the data. The painters who are cyclists are athletes and therefore not swimmers; others unknown."
+      "No painter is a swimmer does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
+      "Some swimmers are cyclists does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
+      "All painters are athletes does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown."
     ],
-    "rationale": "A. Correct. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nB. Incorrect. This gives No painter is a swimmer, not the value or relation established by the data. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nC. Incorrect. This gives Some swimmers are cyclists, not the value or relation established by the data. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nD. Incorrect. This gives All painters are athletes, not the value or relation established by the data. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
+    "rationale": "A. Correct. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nB. Incorrect. No painter is a swimmer does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nC. Incorrect. Some swimmers are cyclists does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.\n\nD. Incorrect. All painters are athletes does not match the derived Some painters are not swimmers. The painters who are cyclists are athletes and therefore not swimmers; others unknown.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -329,25 +221,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कुछ चित्रकार साइकिल चालक हैं। सभी साइकिल चालक खिलाड़ी हैं। कोई खिलाड़ी तैराक नहीं। क्या आवश्यक है?",
-        "options": [
-          "कुछ चित्रकार तैराक नहीं हैं",
-          "कोई चित्रकार तैराक नहीं",
-          "कुछ तैराक साइकिल चालक हैं",
-          "सभी चित्रकार खिलाड़ी हैं"
-        ],
-        "optionRationales": [
-          "जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।",
-          "'कोई चित्रकार तैराक नहीं' दी गई शर्त पूरी नहीं करता। जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।",
-          "'कुछ तैराक साइकिल चालक हैं' दी गई शर्त पूरी नहीं करता। जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।",
-          "'सभी चित्रकार खिलाड़ी हैं' दी गई शर्त पूरी नहीं करता। जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।"
-        ],
-        "rationale": "A. सही। जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।\n\nB. गलत। 'कोई चित्रकार तैराक नहीं' दी गई शर्त पूरी नहीं करता। जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।\n\nC. गलत। 'कुछ तैराक साइकिल चालक हैं' दी गई शर्त पूरी नहीं करता। जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।\n\nD. गलत। 'सभी चित्रकार खिलाड़ी हैं' दी गई शर्त पूरी नहीं करता। जो चित्रकार साइकिल चालक हैं वे खिलाड़ी और तैराक नहीं; बाकियों की जानकारी नहीं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r08",
@@ -364,12 +238,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 8, not the value or relation established by the data. Union=80−8=72; intersection=47+35−72=10.",
+      "8 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.",
       "Union=80−8=72; intersection=47+35−72=10.",
-      "This gives 12, not the value or relation established by the data. Union=80−8=72; intersection=47+35−72=10.",
-      "This gives 18, not the value or relation established by the data. Union=80−8=72; intersection=47+35−72=10."
+      "12 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.",
+      "18 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10."
     ],
-    "rationale": "A. Incorrect. This gives 8, not the value or relation established by the data. Union=80−8=72; intersection=47+35−72=10.\n\nB. Correct. Union=80−8=72; intersection=47+35−72=10.\n\nC. Incorrect. This gives 12, not the value or relation established by the data. Union=80−8=72; intersection=47+35−72=10.\n\nD. Incorrect. This gives 18, not the value or relation established by the data. Union=80−8=72; intersection=47+35−72=10.",
+    "rationale": "A. Incorrect. 8 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.\n\nB. Correct. Union=80−8=72; intersection=47+35−72=10.\n\nC. Incorrect. 12 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.\n\nD. Incorrect. 18 does not match the derived 10. Union=80−8=72; intersection=47+35−72=10.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -379,25 +253,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "80 लोगों में 47 के पास साइकिल, 35 के पास स्कूटर, 8 के पास कोई नहीं। दोनों कितनों के पास?",
-        "options": [
-          "8",
-          "10",
-          "12",
-          "18"
-        ],
-        "optionRationales": [
-          "'8' दी गई शर्त पूरी नहीं करता। संघ=80−8=72; प्रतिच्छेद=47+35−72=10।",
-          "संघ=80−8=72; प्रतिच्छेद=47+35−72=10।",
-          "'12' दी गई शर्त पूरी नहीं करता। संघ=80−8=72; प्रतिच्छेद=47+35−72=10।",
-          "'18' दी गई शर्त पूरी नहीं करता। संघ=80−8=72; प्रतिच्छेद=47+35−72=10।"
-        ],
-        "rationale": "A. गलत। '8' दी गई शर्त पूरी नहीं करता। संघ=80−8=72; प्रतिच्छेद=47+35−72=10।\n\nB. सही। संघ=80−8=72; प्रतिच्छेद=47+35−72=10।\n\nC. गलत। '12' दी गई शर्त पूरी नहीं करता। संघ=80−8=72; प्रतिच्छेद=47+35−72=10।\n\nD. गलत। '18' दी गई शर्त पूरी नहीं करता। संघ=80−8=72; प्रतिच्छेद=47+35−72=10।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r09",
@@ -414,12 +270,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives Brother, not the value or relation established by the data. Father's sister is paternal aunt; her son is Anu's cousin.",
-      "This gives Uncle, not the value or relation established by the data. Father's sister is paternal aunt; her son is Anu's cousin.",
+      "Brother does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.",
+      "Uncle does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.",
       "Father's sister is paternal aunt; her son is Anu's cousin.",
-      "This gives Nephew, not the value or relation established by the data. Father's sister is paternal aunt; her son is Anu's cousin."
+      "Nephew does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin."
     ],
-    "rationale": "A. Incorrect. This gives Brother, not the value or relation established by the data. Father's sister is paternal aunt; her son is Anu's cousin.\n\nB. Incorrect. This gives Uncle, not the value or relation established by the data. Father's sister is paternal aunt; her son is Anu's cousin.\n\nC. Correct. Father's sister is paternal aunt; her son is Anu's cousin.\n\nD. Incorrect. This gives Nephew, not the value or relation established by the data. Father's sister is paternal aunt; her son is Anu's cousin.",
+    "rationale": "A. Incorrect. Brother does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.\n\nB. Incorrect. Uncle does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.\n\nC. Correct. Father's sister is paternal aunt; her son is Anu's cousin.\n\nD. Incorrect. Nephew does not match the derived Cousin. Father's sister is paternal aunt; her son is Anu's cousin.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -429,25 +285,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "मोहन, अनु के पिता की इकलौती बहन का बेटा है। मोहन अनु का क्या लगता है?",
-        "options": [
-          "सगा भाई",
-          "चाचा",
-          "फुफेरा भाई",
-          "भतीजा"
-        ],
-        "optionRationales": [
-          "'सगा भाई' दी गई शर्त पूरी नहीं करता। पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।",
-          "'चाचा' दी गई शर्त पूरी नहीं करता। पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।",
-          "पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।",
-          "'भतीजा' दी गई शर्त पूरी नहीं करता। पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।"
-        ],
-        "rationale": "A. गलत। 'सगा भाई' दी गई शर्त पूरी नहीं करता। पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।\n\nB. गलत। 'चाचा' दी गई शर्त पूरी नहीं करता। पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।\n\nC. सही। पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।\n\nD. गलत। 'भतीजा' दी गई शर्त पूरी नहीं करता। पिता की बहन बुआ; उनका बेटा फुफेरा भाई है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r10",
@@ -464,12 +302,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives Monday, not the value or relation established by the data. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
-      "This gives Wednesday, not the value or relation established by the data. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
-      "This gives Sunday, not the value or relation established by the data. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
+      "Monday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
+      "Wednesday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
+      "Sunday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
       "365 days=52 weeks+1 day; Monday+1=Tuesday."
     ],
-    "rationale": "A. Incorrect. This gives Monday, not the value or relation established by the data. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nB. Incorrect. This gives Wednesday, not the value or relation established by the data. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nC. Incorrect. This gives Sunday, not the value or relation established by the data. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nD. Correct. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
+    "rationale": "A. Incorrect. Monday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nB. Incorrect. Wednesday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nC. Incorrect. Sunday does not match the derived Tuesday. 365 days=52 weeks+1 day; Monday+1=Tuesday.\n\nD. Correct. 365 days=52 weeks+1 day; Monday+1=Tuesday.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -479,25 +317,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "यदि 14 जुलाई 2025 सोमवार था तो 14 जुलाई 2026 कौन सा दिन था?",
-        "options": [
-          "सोमवार",
-          "बुधवार",
-          "रविवार",
-          "मंगलवार"
-        ],
-        "optionRationales": [
-          "'सोमवार' दी गई शर्त पूरी नहीं करता। 365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।",
-          "'बुधवार' दी गई शर्त पूरी नहीं करता। 365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।",
-          "'रविवार' दी गई शर्त पूरी नहीं करता। 365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।",
-          "365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।"
-        ],
-        "rationale": "A. गलत। 'सोमवार' दी गई शर्त पूरी नहीं करता। 365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।\n\nB. गलत। 'बुधवार' दी गई शर्त पूरी नहीं करता। 365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।\n\nC. गलत। 'रविवार' दी गई शर्त पूरी नहीं करता। 365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।\n\nD. सही। 365 दिन=52 सप्ताह+1 दिन; सोमवार+1=मंगलवार।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r11",
@@ -515,11 +335,11 @@
     "answer": 0,
     "optionRationales": [
       "True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
-      "This gives 10:31, not the value or relation established by the data. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
-      "This gives 10:39, not the value or relation established by the data. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
-      "This gives 10:46, not the value or relation established by the data. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min."
+      "10:31 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
+      "10:39 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
+      "10:46 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min."
     ],
-    "rationale": "A. Correct. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nB. Incorrect. This gives 10:31, not the value or relation established by the data. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nC. Incorrect. This gives 10:39, not the value or relation established by the data. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nD. Incorrect. This gives 10:46, not the value or relation established by the data. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
+    "rationale": "A. Correct. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nB. Incorrect. 10:31 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nC. Incorrect. 10:39 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.\n\nD. Incorrect. 10:46 does not match the derived 10:53. True time=10:46; A adds 7 minutes=10:53. Difference between displays 18 min.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -529,25 +349,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "घड़ी A हमेशा 7 मिनट आगे, B 11 मिनट पीछे है। B पर 10:35 होने पर A पर क्या होगा?",
-        "options": [
-          "10:53",
-          "10:31",
-          "10:39",
-          "10:46"
-        ],
-        "optionRationales": [
-          "सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।",
-          "'10:31' दी गई शर्त पूरी नहीं करता। सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।",
-          "'10:39' दी गई शर्त पूरी नहीं करता। सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।",
-          "'10:46' दी गई शर्त पूरी नहीं करता। सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।"
-        ],
-        "rationale": "A. सही। सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।\n\nB. गलत। '10:31' दी गई शर्त पूरी नहीं करता। सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।\n\nC. गलत। '10:39' दी गई शर्त पूरी नहीं करता। सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।\n\nD. गलत। '10:46' दी गई शर्त पूरी नहीं करता। सही समय=10:46; A में 7 और=10:53। दोनों का अंतर 18 मिनट।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r12",
@@ -555,7 +357,7 @@
     "topicId": "number-analogy",
     "objective": "Infer cube plus second input relation",
     "difficulty": "medium",
-    "text": "3:30 :: 6:?",
+    "text": "A rule maps 3 to 30 and 4 to 68 by adding the original number to its cube. What does it map 6 to?",
     "options": [
       "216",
       "222",
@@ -564,12 +366,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 216, not the value or relation established by the data. 3³+3=30; 6³+6=222.",
+      "216 does not match the derived 222. 3³+3=30; 6³+6=222.",
       "3³+3=30; 6³+6=222.",
-      "This gives 228, not the value or relation established by the data. 3³+3=30; 6³+6=222.",
-      "This gives 252, not the value or relation established by the data. 3³+3=30; 6³+6=222."
+      "228 does not match the derived 222. 3³+3=30; 6³+6=222.",
+      "252 does not match the derived 222. 3³+3=30; 6³+6=222."
     ],
-    "rationale": "A. Incorrect. This gives 216, not the value or relation established by the data. 3³+3=30; 6³+6=222.\n\nB. Correct. 3³+3=30; 6³+6=222.\n\nC. Incorrect. This gives 228, not the value or relation established by the data. 3³+3=30; 6³+6=222.\n\nD. Incorrect. This gives 252, not the value or relation established by the data. 3³+3=30; 6³+6=222.",
+    "rationale": "A. Incorrect. 216 does not match the derived 222. 3³+3=30; 6³+6=222.\n\nB. Correct. 3³+3=30; 6³+6=222.\n\nC. Incorrect. 228 does not match the derived 222. 3³+3=30; 6³+6=222.\n\nD. Incorrect. 252 does not match the derived 222. 3³+3=30; 6³+6=222.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -579,25 +381,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "3:30 :: 6:?",
-        "options": [
-          "216",
-          "222",
-          "228",
-          "252"
-        ],
-        "optionRationales": [
-          "'216' दी गई शर्त पूरी नहीं करता। 3³+3=30; 6³+6=222।",
-          "3³+3=30; 6³+6=222।",
-          "'228' दी गई शर्त पूरी नहीं करता। 3³+3=30; 6³+6=222।",
-          "'252' दी गई शर्त पूरी नहीं करता। 3³+3=30; 6³+6=222।"
-        ],
-        "rationale": "A. गलत। '216' दी गई शर्त पूरी नहीं करता। 3³+3=30; 6³+6=222।\n\nB. सही। 3³+3=30; 6³+6=222।\n\nC. गलत। '228' दी गई शर्त पूरी नहीं करता। 3³+3=30; 6³+6=222।\n\nD. गलत। '252' दी गई शर्त पूरी नहीं करता। 3³+3=30; 6³+6=222।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r13",
@@ -614,12 +398,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 135, not the value or relation established by the data. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
-      "This gives 126, not the value or relation established by the data. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
+      "135 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
+      "126 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
       "135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
-      "This gives 162, not the value or relation established by the data. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole."
+      "162 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole."
     ],
-    "rationale": "A. Incorrect. This gives 135, not the value or relation established by the data. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nB. Incorrect. This gives 126, not the value or relation established by the data. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nC. Correct. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nD. Incorrect. This gives 162, not the value or relation established by the data. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
+    "rationale": "A. Incorrect. 135 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nB. Incorrect. 126 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nC. Correct. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.\n\nD. Incorrect. 162 does not match the derived 143. 135/9=15,126/9=14,162/9=18; 143/(1+4+3)=143/8 not whole.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -629,25 +413,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कौन सी संख्या अपने अंकों के योग से विभाज्य नहीं: 135, 126, 162, 143?",
-        "options": [
-          "135",
-          "126",
-          "143",
-          "162"
-        ],
-        "optionRationales": [
-          "'135' दी गई शर्त पूरी नहीं करता। 135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।",
-          "'126' दी गई शर्त पूरी नहीं करता। 135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।",
-          "135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।",
-          "'162' दी गई शर्त पूरी नहीं करता। 135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।"
-        ],
-        "rationale": "A. गलत। '135' दी गई शर्त पूरी नहीं करता। 135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।\n\nB. गलत। '126' दी गई शर्त पूरी नहीं करता। 135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।\n\nC. सही। 135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।\n\nD. गलत। '162' दी गई शर्त पूरी नहीं करता। 135/9=15,126/9=14,162/9=18; 143/8 पूर्णांक नहीं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r14",
@@ -664,12 +430,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives I alone, not the value or relation established by the data. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
-      "This gives II alone, not the value or relation established by the data. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
-      "This gives Neither together, not the value or relation established by the data. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+      "I alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+      "II alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+      "Neither together does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
       "I alone leaves y unknown, II alone leaves x unknown; together x=11."
     ],
-    "rationale": "A. Incorrect. This gives I alone, not the value or relation established by the data. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nB. Incorrect. This gives II alone, not the value or relation established by the data. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nC. Incorrect. This gives Neither together, not the value or relation established by the data. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nD. Correct. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
+    "rationale": "A. Incorrect. I alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nB. Incorrect. II alone does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nC. Incorrect. Neither together does not match the derived Both together. I alone leaves y unknown, II alone leaves x unknown; together x=11.\n\nD. Correct. I alone leaves y unknown, II alone leaves x unknown; together x=11.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -679,25 +445,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "x ज्ञात करें। कथन I: x+y=18। कथन II: y=7। कौन सी जानकारी पर्याप्त है?",
-        "options": [
-          "केवल I",
-          "केवल II",
-          "दोनों भी नहीं",
-          "दोनों साथ"
-        ],
-        "optionRationales": [
-          "'केवल I' दी गई शर्त पूरी नहीं करता। I से y अज्ञात, II से x अज्ञात; दोनों से x=11।",
-          "'केवल II' दी गई शर्त पूरी नहीं करता। I से y अज्ञात, II से x अज्ञात; दोनों से x=11।",
-          "'दोनों भी नहीं' दी गई शर्त पूरी नहीं करता। I से y अज्ञात, II से x अज्ञात; दोनों से x=11।",
-          "I से y अज्ञात, II से x अज्ञात; दोनों से x=11।"
-        ],
-        "rationale": "A. गलत। 'केवल I' दी गई शर्त पूरी नहीं करता। I से y अज्ञात, II से x अज्ञात; दोनों से x=11।\n\nB. गलत। 'केवल II' दी गई शर्त पूरी नहीं करता। I से y अज्ञात, II से x अज्ञात; दोनों से x=11।\n\nC. गलत। 'दोनों भी नहीं' दी गई शर्त पूरी नहीं करता। I से y अज्ञात, II से x अज्ञात; दोनों से x=11।\n\nD. सही। I से y अज्ञात, II से x अज्ञात; दोनों से x=11।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r15",
@@ -710,16 +458,16 @@
       "CATTLEMAN",
       "COUNT",
       "ABILITY",
-      "TALLY"
+      "TAIL"
     ],
     "answer": 0,
     "optionRationales": [
       "CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.",
-      "This gives COUNT, not the value or relation established by the data. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.",
-      "This gives ABILITY, not the value or relation established by the data. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.",
-      "This gives TALLY, not the value or relation established by the data. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts."
+      "The letters C,O,U,N,T each occur in ACCOUNTABILITY.",
+      "A,B,I,L,I,T,Y are available, including two I occurrences.",
+      "T,A,I,L each occurs, so TAIL can be formed."
     ],
-    "rationale": "A. Correct. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.\n\nB. Incorrect. This gives COUNT, not the value or relation established by the data. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.\n\nC. Incorrect. This gives ABILITY, not the value or relation established by the data. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.\n\nD. Incorrect. This gives TALLY, not the value or relation established by the data. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.",
+    "rationale": "A. Correct. CATTLEMAN needs E and M, neither is present. Other words use existing letters within their counts.\n\nB. Incorrect. The letters C,O,U,N,T each occur in ACCOUNTABILITY.\n\nC. Incorrect. A,B,I,L,I,T,Y are available, including two I occurrences.\n\nD. Incorrect. T,A,I,L each occurs, so TAIL can be formed.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -729,25 +477,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "ACCOUNTABILITY के उपलब्ध अक्षरों से कौन सा शब्द नहीं बनाया जा सकता?",
-        "options": [
-          "CATTLEMAN",
-          "COUNT",
-          "ABILITY",
-          "TALLY"
-        ],
-        "optionRationales": [
-          "CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।",
-          "'COUNT' दी गई शर्त पूरी नहीं करता। CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।",
-          "'ABILITY' दी गई शर्त पूरी नहीं करता। CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।",
-          "'TALLY' दी गई शर्त पूरी नहीं करता। CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।"
-        ],
-        "rationale": "A. सही। CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।\n\nB. गलत। 'COUNT' दी गई शर्त पूरी नहीं करता। CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।\n\nC. गलत। 'ABILITY' दी गई शर्त पूरी नहीं करता। CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।\n\nD. गलत। 'TALLY' दी गई शर्त पूरी नहीं करता। CATTLEMAN में E और M चाहिए, दोनों नहीं हैं। शेष शब्द उपलब्ध अक्षरों से बनते हैं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r16",
@@ -764,12 +494,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives No, photo ID is always mandatory, not the value or relation established by the data. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
+      "No, photo ID is always mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
       "Pass mandatory; either ID or approval suffices. R meets pass+approval.",
-      "This gives No, both alternative conditions are mandatory, not the value or relation established by the data. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
-      "This gives Only if R owns the building, not the value or relation established by the data. Pass mandatory; either ID or approval suffices. R meets pass+approval."
+      "No, both alternative conditions are mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
+      "Only if R owns the building does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval."
     ],
-    "rationale": "A. Incorrect. This gives No, photo ID is always mandatory, not the value or relation established by the data. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nB. Correct. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nC. Incorrect. This gives No, both alternative conditions are mandatory, not the value or relation established by the data. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nD. Incorrect. This gives Only if R owns the building, not the value or relation established by the data. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
+    "rationale": "A. Incorrect. No, photo ID is always mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nB. Correct. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nC. Incorrect. No, both alternative conditions are mandatory does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.\n\nD. Incorrect. Only if R owns the building does not match the derived Yes, pass and approval suffice. Pass mandatory; either ID or approval suffices. R meets pass+approval.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -779,25 +509,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "प्रवेश के लिए वैध पास और फोटो पहचान या पर्यवेक्षक अनुमति चाहिए। R के पास वैध पास, फोटो पहचान नहीं, लिखित अनुमति है। प्रवेश?",
-        "options": [
-          "नहीं, फोटो पहचान हमेशा आवश्यक",
-          "हाँ, पास और अनुमति पर्याप्त",
-          "नहीं, दोनों विकल्प आवश्यक",
-          "केवल यदि इमारत का मालिक हो"
-        ],
-        "optionRationales": [
-          "'नहीं, फोटो पहचान हमेशा आवश्यक' दी गई शर्त पूरी नहीं करता। पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।",
-          "पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।",
-          "'नहीं, दोनों विकल्प आवश्यक' दी गई शर्त पूरी नहीं करता। पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।",
-          "'केवल यदि इमारत का मालिक हो' दी गई शर्त पूरी नहीं करता। पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।"
-        ],
-        "rationale": "A. गलत। 'नहीं, फोटो पहचान हमेशा आवश्यक' दी गई शर्त पूरी नहीं करता। पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।\n\nB. सही। पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।\n\nC. गलत। 'नहीं, दोनों विकल्प आवश्यक' दी गई शर्त पूरी नहीं करता। पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।\n\nD. गलत। 'केवल यदि इमारत का मालिक हो' दी गई शर्त पूरी नहीं करता। पास अनिवार्य; पहचान या अनुमति में से एक पर्याप्त। R योग्य है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r17",
@@ -814,12 +526,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 45, not the value or relation established by the data. D=23, O=12, G=20; sum=55.",
-      "This gives 52, not the value or relation established by the data. D=23, O=12, G=20; sum=55.",
+      "45 does not match the derived 55. D=23, O=12, G=20; sum=55.",
+      "52 does not match the derived 55. D=23, O=12, G=20; sum=55.",
       "D=23, O=12, G=20; sum=55.",
-      "This gives 56, not the value or relation established by the data. D=23, O=12, G=20; sum=55."
+      "56 does not match the derived 55. D=23, O=12, G=20; sum=55."
     ],
-    "rationale": "A. Incorrect. This gives 45, not the value or relation established by the data. D=23, O=12, G=20; sum=55.\n\nB. Incorrect. This gives 52, not the value or relation established by the data. D=23, O=12, G=20; sum=55.\n\nC. Correct. D=23, O=12, G=20; sum=55.\n\nD. Incorrect. This gives 56, not the value or relation established by the data. D=23, O=12, G=20; sum=55.",
+    "rationale": "A. Incorrect. 45 does not match the derived 55. D=23, O=12, G=20; sum=55.\n\nB. Incorrect. 52 does not match the derived 55. D=23, O=12, G=20; sum=55.\n\nC. Correct. D=23, O=12, G=20; sum=55.\n\nD. Incorrect. 56 does not match the derived 55. D=23, O=12, G=20; sum=55.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -829,25 +541,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "A=26, B=25, ..., Z=1। DOG का तीन अक्षरों का योग?",
-        "options": [
-          "45",
-          "52",
-          "55",
-          "56"
-        ],
-        "optionRationales": [
-          "'45' दी गई शर्त पूरी नहीं करता। D=23, O=12, G=20; योग=55।",
-          "'52' दी गई शर्त पूरी नहीं करता। D=23, O=12, G=20; योग=55।",
-          "D=23, O=12, G=20; योग=55।",
-          "'56' दी गई शर्त पूरी नहीं करता। D=23, O=12, G=20; योग=55।"
-        ],
-        "rationale": "A. गलत। '45' दी गई शर्त पूरी नहीं करता। D=23, O=12, G=20; योग=55।\n\nB. गलत। '52' दी गई शर्त पूरी नहीं करता। D=23, O=12, G=20; योग=55।\n\nC. सही। D=23, O=12, G=20; योग=55।\n\nD. गलत। '56' दी गई शर्त पूरी नहीं करता। D=23, O=12, G=20; योग=55।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r18",
@@ -864,12 +558,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 5, not the value or relation established by the data. Each trip carries 5 passengers; ceil(29/5)=6.",
-      "This gives 7, not the value or relation established by the data. Each trip carries 5 passengers; ceil(29/5)=6.",
-      "This gives 8, not the value or relation established by the data. Each trip carries 5 passengers; ceil(29/5)=6.",
+      "5 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.",
+      "7 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.",
+      "8 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.",
       "Each trip carries 5 passengers; ceil(29/5)=6."
     ],
-    "rationale": "A. Incorrect. This gives 5, not the value or relation established by the data. Each trip carries 5 passengers; ceil(29/5)=6.\n\nB. Incorrect. This gives 7, not the value or relation established by the data. Each trip carries 5 passengers; ceil(29/5)=6.\n\nC. Incorrect. This gives 8, not the value or relation established by the data. Each trip carries 5 passengers; ceil(29/5)=6.\n\nD. Correct. Each trip carries 5 passengers; ceil(29/5)=6.",
+    "rationale": "A. Incorrect. 5 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.\n\nB. Incorrect. 7 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.\n\nC. Incorrect. 8 does not match the derived 6. Each trip carries 5 passengers; ceil(29/5)=6.\n\nD. Correct. Each trip carries 5 passengers; ceil(29/5)=6.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -879,25 +573,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "लिफ्ट में अधिकतम 6 व्यक्ति जा सकते हैं। 29 यात्री और एक चालक हर बार रहता है। न्यूनतम यात्री चक्कर?",
-        "options": [
-          "5",
-          "7",
-          "8",
-          "6"
-        ],
-        "optionRationales": [
-          "'5' दी गई शर्त पूरी नहीं करता। हर चक्कर में 5 यात्री; ceil(29/5)=6।",
-          "'7' दी गई शर्त पूरी नहीं करता। हर चक्कर में 5 यात्री; ceil(29/5)=6।",
-          "'8' दी गई शर्त पूरी नहीं करता। हर चक्कर में 5 यात्री; ceil(29/5)=6।",
-          "हर चक्कर में 5 यात्री; ceil(29/5)=6।"
-        ],
-        "rationale": "A. गलत। '5' दी गई शर्त पूरी नहीं करता। हर चक्कर में 5 यात्री; ceil(29/5)=6।\n\nB. गलत। '7' दी गई शर्त पूरी नहीं करता। हर चक्कर में 5 यात्री; ceil(29/5)=6।\n\nC. गलत। '8' दी गई शर्त पूरी नहीं करता। हर चक्कर में 5 यात्री; ceil(29/5)=6।\n\nD. सही। हर चक्कर में 5 यात्री; ceil(29/5)=6।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r19",
@@ -915,11 +591,11 @@
     "answer": 0,
     "optionRationales": [
       "First expression=6; other three each equal 12.",
-      "This gives 3×4, not the value or relation established by the data. First expression=6; other three each equal 12.",
-      "This gives 2³+4, not the value or relation established by the data. First expression=6; other three each equal 12.",
-      "This gives 20−8, not the value or relation established by the data. First expression=6; other three each equal 12."
+      "3×4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.",
+      "2³+4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.",
+      "20−8 does not match the derived (16−4)/2. First expression=6; other three each equal 12."
     ],
-    "rationale": "A. Correct. First expression=6; other three each equal 12.\n\nB. Incorrect. This gives 3×4, not the value or relation established by the data. First expression=6; other three each equal 12.\n\nC. Incorrect. This gives 2³+4, not the value or relation established by the data. First expression=6; other three each equal 12.\n\nD. Incorrect. This gives 20−8, not the value or relation established by the data. First expression=6; other three each equal 12.",
+    "rationale": "A. Correct. First expression=6; other three each equal 12.\n\nB. Incorrect. 3×4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.\n\nC. Incorrect. 2³+4 does not match the derived (16−4)/2. First expression=6; other three each equal 12.\n\nD. Incorrect. 20−8 does not match the derived (16−4)/2. First expression=6; other three each equal 12.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -929,25 +605,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कौन सा व्यंजक अन्य तीन से अलग है?",
-        "options": [
-          "(16−4)/2",
-          "3×4",
-          "2³+4",
-          "20−8"
-        ],
-        "optionRationales": [
-          "पहला=6; शेष तीन=12।",
-          "'3×4' दी गई शर्त पूरी नहीं करता। पहला=6; शेष तीन=12।",
-          "'2³+4' दी गई शर्त पूरी नहीं करता। पहला=6; शेष तीन=12।",
-          "'20−8' दी गई शर्त पूरी नहीं करता। पहला=6; शेष तीन=12।"
-        ],
-        "rationale": "A. सही। पहला=6; शेष तीन=12।\n\nB. गलत। '3×4' दी गई शर्त पूरी नहीं करता। पहला=6; शेष तीन=12।\n\nC. गलत। '2³+4' दी गई शर्त पूरी नहीं करता। पहला=6; शेष तीन=12।\n\nD. गलत। '20−8' दी गई शर्त पूरी नहीं करता। पहला=6; शेष तीन=12।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r20",
@@ -964,12 +622,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives X must be stamped, not the value or relation established by the data. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
+      "X must be stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
       "Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
-      "This gives X was filed, not the value or relation established by the data. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
-      "This gives X was approved but not stamped, not the value or relation established by the data. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved."
+      "X was filed does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
+      "X was approved but not stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved."
     ],
-    "rationale": "A. Incorrect. This gives X must be stamped, not the value or relation established by the data. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nB. Correct. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nC. Incorrect. This gives X was filed, not the value or relation established by the data. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nD. Incorrect. This gives X was approved but not stamped, not the value or relation established by the data. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
+    "rationale": "A. Incorrect. X must be stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nB. Correct. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nC. Incorrect. X was filed does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.\n\nD. Incorrect. X was approved but not stamped does not match the derived X was not approved. Approved implies stamped implies filed. Not filed contradicts approval; by contraposition not approved.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -979,47 +637,29 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "स्वीकृत फाइल पर मुहर लगती है। मुहर लगी फाइल दर्ज होती है। X दर्ज नहीं हुई। क्या आवश्यक है?",
-        "options": [
-          "X पर मुहर लगी",
-          "X स्वीकृत नहीं हुई",
-          "X दर्ज हुई",
-          "X स्वीकृत पर मुहर नहीं"
-        ],
-        "optionRationales": [
-          "'X पर मुहर लगी' दी गई शर्त पूरी नहीं करता। स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।",
-          "स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।",
-          "'X दर्ज हुई' दी गई शर्त पूरी नहीं करता। स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।",
-          "'X स्वीकृत पर मुहर नहीं' दी गई शर्त पूरी नहीं करता। स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।"
-        ],
-        "rationale": "A. गलत। 'X पर मुहर लगी' दी गई शर्त पूरी नहीं करता। स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।\n\nB. सही। स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।\n\nC. गलत। 'X दर्ज हुई' दी गई शर्त पूरी नहीं करता। स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।\n\nD. गलत। 'X स्वीकृत पर मुहर नहीं' दी गई शर्त पूरी नहीं करता। स्वीकृति से मुहर और दर्ज होना आवश्यक; दर्ज नहीं तो स्वीकृत नहीं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r21",
     "chapterId": "reasoning-logical",
     "topicId": "semantic-analogy",
-    "objective": "Recognize instrument and quantity physically measured",
+    "objective": "Relate protractor to angles and odometer to measured cumulative distance",
     "difficulty": "medium",
-    "text": "Anemometer : Wind speed :: Hygrometer : ?",
+    "text": "Protractor : Angle :: Odometer : ?",
     "options": [
-      "Air pressure",
-      "Wind direction",
-      "Humidity",
-      "Sound intensity"
+      "Air temperature",
+      "Mass",
+      "Distance travelled",
+      "Elapsed time"
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives Air pressure, not the value or relation established by the data. Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction.",
-      "This gives Wind direction, not the value or relation established by the data. Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction.",
-      "Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction.",
-      "This gives Sound intensity, not the value or relation established by the data. Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction."
+      "Air temperature does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.",
+      "Mass does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.",
+      "An odometer records cumulative distance travelled, just as a protractor measures angle.",
+      "Elapsed time does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle."
     ],
-    "rationale": "A. Incorrect. This gives Air pressure, not the value or relation established by the data. Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction.\n\nB. Incorrect. This gives Wind direction, not the value or relation established by the data. Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction.\n\nC. Correct. Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction.\n\nD. Incorrect. This gives Sound intensity, not the value or relation established by the data. Anemometer measures wind speed; hygrometer measures humidity. Barometer measures pressure; vane indicates direction.",
+    "rationale": "A. Incorrect. Air temperature does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.\n\nB. Incorrect. Mass does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.\n\nC. Correct. An odometer records cumulative distance travelled, just as a protractor measures angle.\n\nD. Incorrect. Elapsed time does not match the derived Distance travelled. An odometer records cumulative distance travelled, just as a protractor measures angle.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1029,25 +669,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एनीमोमीटर : हवा की चाल :: हाइग्रोमीटर : ?",
-        "options": [
-          "वायु दाब",
-          "हवा की दिशा",
-          "आर्द्रता",
-          "ध्वनि की तीव्रता"
-        ],
-        "optionRationales": [
-          "'वायु दाब' दी गई शर्त पूरी नहीं करता। एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।",
-          "'हवा की दिशा' दी गई शर्त पूरी नहीं करता। एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।",
-          "एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।",
-          "'ध्वनि की तीव्रता' दी गई शर्त पूरी नहीं करता। एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।"
-        ],
-        "rationale": "A. गलत। 'वायु दाब' दी गई शर्त पूरी नहीं करता। एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।\n\nB. गलत। 'हवा की दिशा' दी गई शर्त पूरी नहीं करता। एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।\n\nC. सही। एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।\n\nD. गलत। 'ध्वनि की तीव्रता' दी गई शर्त पूरी नहीं करता। एनीमोमीटर हवा की चाल और हाइग्रोमीटर आर्द्रता मापता है। बैरोमीटर दाब, वायु दिशासूचक दिशा।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r22",
@@ -1064,12 +686,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives Colour of counter, not the value or relation established by the data. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
-      "This gives Number of chairs purchased, not the value or relation established by the data. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
-      "This gives Address of the office, not the value or relation established by the data. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+      "Colour of counter does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+      "Number of chairs purchased does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+      "Address of the office does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
       "Before/after queue lengths under comparable demand directly assess the claim; other details do not."
     ],
-    "rationale": "A. Incorrect. This gives Colour of counter, not the value or relation established by the data. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nB. Incorrect. This gives Number of chairs purchased, not the value or relation established by the data. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nC. Incorrect. This gives Address of the office, not the value or relation established by the data. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nD. Correct. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
+    "rationale": "A. Incorrect. Colour of counter does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nB. Incorrect. Number of chairs purchased does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nC. Incorrect. Address of the office does not match the derived Comparable queue lengths before and after. Before/after queue lengths under comparable demand directly assess the claim; other details do not.\n\nD. Correct. Before/after queue lengths under comparable demand directly assess the claim; other details do not.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1079,25 +701,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "दावा है कि नया काउंटर लगने से कतार छोटी हुई। कौन सा प्रमाण सर्वोत्तम है?",
-        "options": [
-          "काउंटर का रंग",
-          "खरीदी कुर्सियाँ",
-          "कार्यालय का पता",
-          "तुलनीय पहले/बाद कतार लंबाई"
-        ],
-        "optionRationales": [
-          "'काउंटर का रंग' दी गई शर्त पूरी नहीं करता। समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।",
-          "'खरीदी कुर्सियाँ' दी गई शर्त पूरी नहीं करता। समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।",
-          "'कार्यालय का पता' दी गई शर्त पूरी नहीं करता। समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।",
-          "समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।"
-        ],
-        "rationale": "A. गलत। 'काउंटर का रंग' दी गई शर्त पूरी नहीं करता। समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।\n\nB. गलत। 'खरीदी कुर्सियाँ' दी गई शर्त पूरी नहीं करता। समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।\n\nC. गलत। 'कार्यालय का पता' दी गई शर्त पूरी नहीं करता। समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।\n\nD. सही। समान माँग में पहले और बाद की कतार लंबाई दावा जाँचती है; बाकी अप्रासंगिक।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r23",
@@ -1115,11 +719,11 @@
     "answer": 0,
     "optionRationales": [
       "Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
-      "This gives 79, not the value or relation established by the data. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
-      "This gives 81, not the value or relation established by the data. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
-      "This gives 89, not the value or relation established by the data. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87."
+      "79 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
+      "81 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
+      "89 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87."
     ],
-    "rationale": "A. Correct. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nB. Incorrect. This gives 79, not the value or relation established by the data. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nC. Incorrect. This gives 81, not the value or relation established by the data. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nD. Incorrect. This gives 89, not the value or relation established by the data. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
+    "rationale": "A. Correct. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nB. Incorrect. 79 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nC. Incorrect. 81 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.\n\nD. Incorrect. 89 does not match the derived 87. Differences 5,9,15,23; increase 4,6,8 so next increase 10: next gap33; 54+33=87.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1129,25 +733,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "अगली संख्या: 2, 7, 16, 31, 54, ?",
-        "options": [
-          "87",
-          "79",
-          "81",
-          "89"
-        ],
-        "optionRationales": [
-          "अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।",
-          "'79' दी गई शर्त पूरी नहीं करता। अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।",
-          "'81' दी गई शर्त पूरी नहीं करता। अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।",
-          "'89' दी गई शर्त पूरी नहीं करता। अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।"
-        ],
-        "rationale": "A. सही। अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।\n\nB. गलत। '79' दी गई शर्त पूरी नहीं करता। अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।\n\nC. गलत। '81' दी गई शर्त पूरी नहीं करता। अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।\n\nD. गलत। '89' दी गई शर्त पूरी नहीं करता। अंतर 5,9,15,23; वृद्धि 4,6,8, अगली 10; अगला अंतर 33; 54+33=87।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r24",
@@ -1164,12 +750,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives GLEAM, not the value or relation established by the data. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
+      "GLEAM does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
       "Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
-      "This gives GLOVE, not the value or relation established by the data. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
-      "This gives GLOW, not the value or relation established by the data. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE."
+      "GLOVE does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
+      "GLOW does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE."
     ],
-    "rationale": "A. Incorrect. This gives GLEAM, not the value or relation established by the data. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nB. Correct. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nC. Incorrect. This gives GLOVE, not the value or relation established by the data. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nD. Incorrect. This gives GLOW, not the value or relation established by the data. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
+    "rationale": "A. Incorrect. GLEAM does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nB. Correct. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nC. Incorrect. GLOVE does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.\n\nD. Incorrect. GLOW does not match the derived GLIDE. Order GLAZE, GLEAM, GLIDE, GLOVE, GLOW; third GLIDE.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1179,25 +765,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "शब्दकोश क्रम में GLOVE, GLOW, GLAZE, GLEAM, GLIDE रखें। तीसरा?",
-        "options": [
-          "GLEAM",
-          "GLIDE",
-          "GLOVE",
-          "GLOW"
-        ],
-        "optionRationales": [
-          "'GLEAM' दी गई शर्त पूरी नहीं करता। क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।",
-          "क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।",
-          "'GLOVE' दी गई शर्त पूरी नहीं करता। क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।",
-          "'GLOW' दी गई शर्त पूरी नहीं करता। क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।"
-        ],
-        "rationale": "A. गलत। 'GLEAM' दी गई शर्त पूरी नहीं करता। क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।\n\nB. सही। क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।\n\nC. गलत। 'GLOVE' दी गई शर्त पूरी नहीं करता। क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।\n\nD. गलत। 'GLOW' दी गई शर्त पूरी नहीं करता। क्रम GLAZE, GLEAM, GLIDE, GLOVE, GLOW; तीसरा GLIDE।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-r25",
@@ -1214,12 +782,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives East, not the value or relation established by the data. Net angle +90−180+90=0; initial west.",
-      "This gives North, not the value or relation established by the data. Net angle +90−180+90=0; initial west.",
+      "East does not match the derived West. Net angle +90−180+90=0; initial west.",
+      "North does not match the derived West. Net angle +90−180+90=0; initial west.",
       "Net angle +90−180+90=0; initial west.",
-      "This gives South, not the value or relation established by the data. Net angle +90−180+90=0; initial west."
+      "South does not match the derived West. Net angle +90−180+90=0; initial west."
     ],
-    "rationale": "A. Incorrect. This gives East, not the value or relation established by the data. Net angle +90−180+90=0; initial west.\n\nB. Incorrect. This gives North, not the value or relation established by the data. Net angle +90−180+90=0; initial west.\n\nC. Correct. Net angle +90−180+90=0; initial west.\n\nD. Incorrect. This gives South, not the value or relation established by the data. Net angle +90−180+90=0; initial west.",
+    "rationale": "A. Incorrect. East does not match the derived West. Net angle +90−180+90=0; initial west.\n\nB. Incorrect. North does not match the derived West. Net angle +90−180+90=0; initial west.\n\nC. Correct. Net angle +90−180+90=0; initial west.\n\nD. Incorrect. South does not match the derived West. Net angle +90−180+90=0; initial west.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -1229,24 +797,6 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक प्रहरी पश्चिम की ओर है। 90° दक्षिणावर्त, 180° वामावर्त, फिर 90° दक्षिणावर्त मुड़ता है। अंत में दिशा?",
-        "options": [
-          "पूर्व",
-          "उत्तर",
-          "पश्चिम",
-          "दक्षिण"
-        ],
-        "optionRationales": [
-          "'पूर्व' दी गई शर्त पूरी नहीं करता। कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।",
-          "'उत्तर' दी गई शर्त पूरी नहीं करता। कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।",
-          "कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।",
-          "'दक्षिण' दी गई शर्त पूरी नहीं करता। कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।"
-        ],
-        "rationale": "A. गलत। 'पूर्व' दी गई शर्त पूरी नहीं करता। कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।\n\nB. गलत। 'उत्तर' दी गई शर्त पूरी नहीं करता। कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।\n\nC. सही। कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।\n\nD. गलत। 'दक्षिण' दी गई शर्त पूरी नहीं करता। कुल घुमाव +90−180+90=0; प्रारंभिक पश्चिम।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   }
 ]
