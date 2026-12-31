@@ -8,18 +8,18 @@
     "text": "A party seeks the Supreme Court's review of its own judgment, subject to applicable rules. Which Article provides this power?",
     "options": [
       "Article 143",
+      "Article 137",
       "Article 226",
-      "Article 280",
-      "Article 137"
+      "Article 280"
     ],
-    "answer": 3,
+    "answer": 1,
     "optionRationales": [
       "'Article 143' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.",
+      "Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.",
       "'Article 226' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.",
-      "'Article 280' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.",
-      "Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission."
+      "'Article 280' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission."
     ],
-    "rationale": "A. Incorrect. 'Article 143' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.\n\nB. Incorrect. 'Article 226' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.\n\nC. Incorrect. 'Article 280' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.\n\nD. Correct. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.",
+    "rationale": "A. Incorrect. 'Article 143' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.\n\nB. Correct. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.\n\nC. Incorrect. 'Article 226' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.\n\nD. Incorrect. 'Article 280' does not satisfy the specific condition. Article 137 permits the Supreme Court to review its judgments/orders subject to applicable law and rules; 143 advisory, 226 High Court writs, 280 Finance Commission.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -40,18 +40,18 @@
     "text": "The Constitution requires all civil and judicial authorities in India to act in aid of which body?",
     "options": [
       "Supreme Court",
-      "Finance Commission",
       "Rajya Sabha Secretariat",
-      "State Election Commission"
+      "State Election Commission",
+      "Finance Commission"
     ],
     "answer": 0,
     "optionRationales": [
       "Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.",
-      "'Finance Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.",
       "'Rajya Sabha Secretariat' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.",
-      "'State Election Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court."
+      "'State Election Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.",
+      "'Finance Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court."
     ],
-    "rationale": "A. Correct. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.\n\nB. Incorrect. 'Finance Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.\n\nC. Incorrect. 'Rajya Sabha Secretariat' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.\n\nD. Incorrect. 'State Election Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.",
+    "rationale": "A. Correct. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.\n\nB. Incorrect. 'Rajya Sabha Secretariat' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.\n\nC. Incorrect. 'State Election Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.\n\nD. Incorrect. 'Finance Commission' does not satisfy the specific condition. Article 144 directly provides for civil and judicial authorities to aid the Supreme Court.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -71,19 +71,19 @@
     "difficulty": "difficult",
     "text": "A member of Parliament cannot adequately express herself in Hindi or English. Assess these propositions under Article 120: I. With permission of the presiding officer she may use her mother tongue. II. Such permission automatically makes that language an official language of Parliament for all business. Which is correct?",
     "options": [
-      "Only II",
+      "Neither I nor II",
       "Only I",
       "Both I and II",
-      "Neither I nor II"
+      "Only II"
     ],
     "answer": 1,
     "optionRationales": [
-      "Only II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
+      "Neither I nor II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
       "Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
       "Both I and II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
-      "Neither I nor II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules."
+      "Only II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules."
     ],
-    "rationale": "A. Incorrect. Only II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nB. Correct. Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nC. Incorrect. Both I and II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nD. Incorrect. Neither I nor II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
+    "rationale": "A. Incorrect. Neither I nor II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nB. Correct. Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nC. Incorrect. Both I and II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nD. Incorrect. Only II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -103,19 +103,19 @@
     "difficulty": "easy",
     "text": "Proceedings in Parliament are challenged solely on an alleged irregularity of procedure. What does Article 122 say?",
     "options": [
-      "Every procedural irregularity must nullify the law",
       "Finance Commission decides validity",
-      "Validity cannot be questioned on that ground",
-      "All legislative acts are immune even if unconstitutional"
+      "All legislative acts are immune even if unconstitutional",
+      "Every procedural irregularity must nullify the law",
+      "Validity cannot be questioned on that ground"
     ],
-    "answer": 2,
+    "answer": 3,
     "optionRationales": [
-      "'Every procedural irregularity must nullify the law' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.",
       "'Finance Commission decides validity' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.",
-      "Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.",
-      "'All legislative acts are immune even if unconstitutional' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations."
+      "'All legislative acts are immune even if unconstitutional' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.",
+      "'Every procedural irregularity must nullify the law' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.",
+      "Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations."
     ],
-    "rationale": "A. Incorrect. 'Every procedural irregularity must nullify the law' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.\n\nB. Incorrect. 'Finance Commission decides validity' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.\n\nC. Correct. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.\n\nD. Incorrect. 'All legislative acts are immune even if unconstitutional' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.",
+    "rationale": "A. Incorrect. 'Finance Commission decides validity' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.\n\nB. Incorrect. 'All legislative acts are immune even if unconstitutional' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.\n\nC. Incorrect. 'Every procedural irregularity must nullify the law' does not satisfy the specific condition. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.\n\nD. Correct. Article 122 protects validity of proceedings against alleged procedural irregularity; it is not blanket immunity for constitutional violations.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -135,19 +135,19 @@
     "difficulty": "medium",
     "text": "Who normally administers the oath of office to a State Governor?",
     "options": [
-      "President personally in every case",
-      "Chief Minister",
+      "Chief Justice of the High Court exercising jurisdiction",
       "State Legislative Assembly Speaker",
-      "Chief Justice of the High Court exercising jurisdiction"
+      "President personally in every case",
+      "Chief Minister"
     ],
-    "answer": 3,
+    "answer": 0,
     "optionRationales": [
-      "'President personally in every case' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.",
-      "'Chief Minister' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.",
+      "Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.",
       "'State Legislative Assembly Speaker' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.",
-      "Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence."
+      "'President personally in every case' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.",
+      "'Chief Minister' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence."
     ],
-    "rationale": "A. Incorrect. 'President personally in every case' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.\n\nB. Incorrect. 'Chief Minister' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.\n\nC. Incorrect. 'State Legislative Assembly Speaker' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.\n\nD. Correct. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.",
+    "rationale": "A. Correct. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.\n\nB. Incorrect. 'State Legislative Assembly Speaker' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.\n\nC. Incorrect. 'President personally in every case' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.\n\nD. Incorrect. 'Chief Minister' does not satisfy the specific condition. Article 159 specifies the Chief Justice of the relevant High Court or senior-most available judge in absence.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -167,19 +167,19 @@
     "difficulty": "easy",
     "text": "A State Assembly has 240 members. Under Article 171, maximum Legislative Council strength is normally what?",
     "options": [
-      "80",
       "60",
       "100",
+      "80",
       "120"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionRationales": [
-      "The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.",
       "'60' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.",
       "'100' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.",
+      "The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.",
       "'120' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80."
     ],
-    "rationale": "A. Correct. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.\n\nB. Incorrect. '60' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.\n\nC. Incorrect. '100' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.\n\nD. Incorrect. '120' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.",
+    "rationale": "A. Incorrect. '60' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.\n\nB. Incorrect. '100' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.\n\nC. Correct. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.\n\nD. Incorrect. '120' does not satisfy the specific condition. The Council normally cannot exceed one-third of Assembly strength, provided not below 40; 240/3=80.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -199,19 +199,19 @@
     "difficulty": "easy",
     "text": "Who appoints the Chairman and members of a Joint State Public Service Commission?",
     "options": [
+      "Chief Justice of India",
       "All participating Chief Ministers jointly",
-      "President",
       "Governor of the largest participating State",
-      "Chief Justice of India"
+      "President"
     ],
-    "answer": 1,
+    "answer": 3,
     "optionRationales": [
+      "'Chief Justice of India' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.",
       "'All participating Chief Ministers jointly' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.",
-      "Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.",
       "'Governor of the largest participating State' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.",
-      "'Chief Justice of India' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor."
+      "Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor."
     ],
-    "rationale": "A. Incorrect. 'All participating Chief Ministers jointly' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.\n\nB. Correct. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.\n\nC. Incorrect. 'Governor of the largest participating State' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.\n\nD. Incorrect. 'Chief Justice of India' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.",
+    "rationale": "A. Incorrect. 'Chief Justice of India' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.\n\nB. Incorrect. 'All participating Chief Ministers jointly' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.\n\nC. Incorrect. 'Governor of the largest participating State' does not satisfy the specific condition. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.\n\nD. Correct. Article 316 places appointments for Union or Joint Commission with the President, while a State Commission is appointed by Governor.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -231,19 +231,19 @@
     "difficulty": "medium",
     "text": "An object stands 2.2 m in front of a plane mirror. How far apart are object and image?",
     "options": [
-      "1.1 m",
       "2.2 m",
+      "1.1 m",
       "4.4 m",
       "6.6 m"
     ],
     "answer": 2,
     "optionRationales": [
-      "'1.1 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.",
       "'2.2 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.",
+      "'1.1 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.",
       "A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.",
       "'6.6 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m."
     ],
-    "rationale": "A. Incorrect. '1.1 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.\n\nB. Incorrect. '2.2 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.\n\nC. Correct. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.\n\nD. Incorrect. '6.6 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.",
+    "rationale": "A. Incorrect. '2.2 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.\n\nB. Incorrect. '1.1 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.\n\nC. Correct. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.\n\nD. Incorrect. '6.6 m' does not satisfy the specific condition. A plane mirror image is equally far behind mirror; separation=2.2+2.2=4.4 m.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -263,19 +263,19 @@
     "difficulty": "difficult",
     "text": "Two resistors of 4Ω and 12Ω are separately connected across the same ideal 12V source. The connection of the 4Ω resistor is switched to an ideal 6V source. Find the ratio of its new power to the unchanged power in the 12Ω resistor.",
     "options": [
-      "4:3",
       "3:1",
-      "1:3",
-      "3:4"
+      "4:3",
+      "3:4",
+      "1:3"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
-      "4:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
       "3:1 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
-      "1:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
-      "P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4."
+      "4:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
+      "P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
+      "1:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4."
     ],
-    "rationale": "A. Incorrect. 4:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nB. Incorrect. 3:1 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nC. Incorrect. 1:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nD. Correct. P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
+    "rationale": "A. Incorrect. 3:1 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nB. Incorrect. 4:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nC. Correct. P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nD. Incorrect. 1:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -295,19 +295,19 @@
     "difficulty": "medium",
     "text": "The Government's December 2026 disaster management review describes a unified pan-India early-warning architecture implemented in collaboration with DoT and C-DOT. Which disaster management authority leads this work?",
     "options": [
-      "NDMA",
       "NITI Aayog",
       "University Grants Commission",
-      "Food Corporation of India"
+      "Food Corporation of India",
+      "NDMA"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "The review explicitly identifies the National Disaster Management Authority working with DoT and C-DOT.",
       "NITI Aayog is a policy institution, not the named disaster authority.",
       "UGC concerns higher education, not the named alerting framework.",
-      "FCI concerns food management, not the named disaster authority."
+      "FCI concerns food management, not the named disaster authority.",
+      "The review explicitly identifies the National Disaster Management Authority working with DoT and C-DOT."
     ],
-    "rationale": "A. Correct. The review explicitly identifies the National Disaster Management Authority working with DoT and C-DOT.\n\nB. Incorrect. NITI Aayog is a policy institution, not the named disaster authority.\n\nC. Incorrect. UGC concerns higher education, not the named alerting framework.\n\nD. Incorrect. FCI concerns food management, not the named disaster authority.",
+    "rationale": "A. Incorrect. NITI Aayog is a policy institution, not the named disaster authority.\n\nB. Incorrect. UGC concerns higher education, not the named alerting framework.\n\nC. Incorrect. FCI concerns food management, not the named disaster authority.\n\nD. Correct. The review explicitly identifies the National Disaster Management Authority working with DoT and C-DOT.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -328,18 +328,18 @@
     "text": "Which SI unit measures absorbed ionizing radiation dose as energy per unit mass?",
     "options": [
       "becquerel",
+      "tesla",
       "gray",
-      "coulomb",
-      "tesla"
+      "coulomb"
     ],
-    "answer": 1,
+    "answer": 2,
     "optionRationales": [
       "'becquerel' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.",
+      "'tesla' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.",
       "Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.",
-      "'coulomb' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.",
-      "'tesla' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density."
+      "'coulomb' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density."
     ],
-    "rationale": "A. Incorrect. 'becquerel' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.\n\nB. Correct. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.\n\nC. Incorrect. 'coulomb' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.\n\nD. Incorrect. 'tesla' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.",
+    "rationale": "A. Incorrect. 'becquerel' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.\n\nB. Incorrect. 'tesla' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.\n\nC. Correct. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.\n\nD. Incorrect. 'coulomb' does not satisfy the specific condition. Gray equals joule per kilogram absorbed dose; becquerel activity, coulomb charge and tesla magnetic flux density.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -360,18 +360,18 @@
     "text": "Imagine a spherical planet with twice Earth's mass and twice Earth's radius. Two bodies of mass m and 4m fall near its surface in vacuum. Relative to Earth's surface, what is the planet's surface gravitational acceleration, and what is the ratio of gravitational forces on the heavier and lighter bodies there?",
     "options": [
       "g, 1:1",
+      "g/4, 1:4",
       "2g, 4:1",
-      "g/2, 4:1",
-      "g/4, 1:4"
+      "g/2, 4:1"
     ],
-    "answer": 2,
+    "answer": 3,
     "optionRationales": [
       "g, 1:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
+      "g/4, 1:4 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
       "2g, 4:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
-      "Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
-      "g/4, 1:4 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1."
+      "Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1."
     ],
-    "rationale": "A. Incorrect. g, 1:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nB. Incorrect. 2g, 4:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nC. Correct. Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nD. Incorrect. g/4, 1:4 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
+    "rationale": "A. Incorrect. g, 1:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nB. Incorrect. g/4, 1:4 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nC. Incorrect. 2g, 4:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nD. Correct. Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -392,18 +392,18 @@
     "text": "A neutral atom has atomic number 19 and mass number 41. How many neutrons?",
     "options": [
       "19",
-      "41",
+      "22",
       "60",
-      "22"
+      "41"
     ],
-    "answer": 3,
+    "answer": 1,
     "optionRationales": [
       "'19' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.",
-      "'41' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.",
+      "Atomic number is protons; mass number protons+neutrons; 41−19=22.",
       "'60' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.",
-      "Atomic number is protons; mass number protons+neutrons; 41−19=22."
+      "'41' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22."
     ],
-    "rationale": "A. Incorrect. '19' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.\n\nB. Incorrect. '41' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.\n\nC. Incorrect. '60' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.\n\nD. Correct. Atomic number is protons; mass number protons+neutrons; 41−19=22.",
+    "rationale": "A. Incorrect. '19' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.\n\nB. Correct. Atomic number is protons; mass number protons+neutrons; 41−19=22.\n\nC. Incorrect. '60' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.\n\nD. Incorrect. '41' does not satisfy the specific condition. Atomic number is protons; mass number protons+neutrons; 41−19=22.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -424,18 +424,18 @@
     "text": "What SI derived unit is equivalent to an ampere-second?",
     "options": [
       "coulomb",
-      "ohm",
       "volt",
-      "watt"
+      "watt",
+      "ohm"
     ],
     "answer": 0,
     "optionRationales": [
       "Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.",
-      "'ohm' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.",
       "'volt' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.",
-      "'watt' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power."
+      "'watt' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.",
+      "'ohm' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power."
     ],
-    "rationale": "A. Correct. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.\n\nB. Incorrect. 'ohm' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.\n\nC. Incorrect. 'volt' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.\n\nD. Incorrect. 'watt' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.",
+    "rationale": "A. Correct. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.\n\nB. Incorrect. 'volt' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.\n\nC. Incorrect. 'watt' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.\n\nD. Incorrect. 'ohm' does not satisfy the specific condition. Charge Q=It, so A·s is coulomb; ohm resistance, volt potential, watt power.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -455,19 +455,19 @@
     "difficulty": "easy",
     "text": "Saturn is composed primarily of which two elements?",
     "options": [
-      "Nitrogen and oxygen",
       "Hydrogen and helium",
+      "Nitrogen and oxygen",
       "Iron and nickel",
       "Carbon and silicon"
     ],
-    "answer": 1,
+    "answer": 0,
     "optionRationales": [
-      "'Nitrogen and oxygen' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.",
       "NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.",
+      "'Nitrogen and oxygen' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.",
       "'Iron and nickel' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.",
       "'Carbon and silicon' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter."
     ],
-    "rationale": "A. Incorrect. 'Nitrogen and oxygen' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.\n\nB. Correct. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.\n\nC. Incorrect. 'Iron and nickel' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.\n\nD. Incorrect. 'Carbon and silicon' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.",
+    "rationale": "A. Correct. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.\n\nB. Incorrect. 'Nitrogen and oxygen' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.\n\nC. Incorrect. 'Iron and nickel' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.\n\nD. Incorrect. 'Carbon and silicon' does not satisfy the specific condition. NASA describes Saturn as mostly hydrogen and helium, as with Jupiter.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -487,19 +487,19 @@
     "difficulty": "medium",
     "text": "Rashtriya Raksha University hosted an inter-university championship in December 2026 featuring Sanda and Taolu. These are disciplines of which sport?",
     "options": [
-      "Badminton",
       "Fencing",
       "Wushu",
-      "Kabaddi"
+      "Kabaddi",
+      "Badminton"
     ],
-    "answer": 2,
+    "answer": 1,
     "optionRationales": [
-      "Badminton has singles and doubles, not the named Wushu disciplines.",
       "Fencing categories are based on weapon disciplines; this event was Wushu.",
       "PIB's 26 December RRU release identifies the championships as Wushu with Sanda and Taolu disciplines.",
-      "Kabaddi is a different team sport, not the event described."
+      "Kabaddi is a different team sport, not the event described.",
+      "Badminton has singles and doubles, not the named Wushu disciplines."
     ],
-    "rationale": "A. Incorrect. Badminton has singles and doubles, not the named Wushu disciplines.\n\nB. Incorrect. Fencing categories are based on weapon disciplines; this event was Wushu.\n\nC. Correct. PIB's 26 December RRU release identifies the championships as Wushu with Sanda and Taolu disciplines.\n\nD. Incorrect. Kabaddi is a different team sport, not the event described.",
+    "rationale": "A. Incorrect. Fencing categories are based on weapon disciplines; this event was Wushu.\n\nB. Correct. PIB's 26 December RRU release identifies the championships as Wushu with Sanda and Taolu disciplines.\n\nC. Incorrect. Kabaddi is a different team sport, not the event described.\n\nD. Incorrect. Badminton has singles and doubles, not the named Wushu disciplines.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -519,19 +519,19 @@
     "difficulty": "medium",
     "text": "India joined an extended multinational inscription on UNESCO's Intangible Cultural Heritage list on 3 December 2026. Which living practice was recognised?",
     "options": [
-      "Stone carving only",
       "Glass blowing",
+      "Stone carving only",
       "Silk weaving only",
       "Henna practices"
     ],
     "answer": 3,
     "optionRationales": [
-      "Stone carving alone is not the named living tradition.",
       "Glass blowing is not the practice named in this decision.",
+      "Stone carving alone is not the named living tradition.",
       "Silk weaving alone is not the subject of this December inscription.",
       "The Ministry of Culture confirms the multinational extension for henna on 3 December 2026, including its rituals and social practices."
     ],
-    "rationale": "A. Incorrect. Stone carving alone is not the named living tradition.\n\nB. Incorrect. Glass blowing is not the practice named in this decision.\n\nC. Incorrect. Silk weaving alone is not the subject of this December inscription.\n\nD. Correct. The Ministry of Culture confirms the multinational extension for henna on 3 December 2026, including its rituals and social practices.",
+    "rationale": "A. Incorrect. Glass blowing is not the practice named in this decision.\n\nB. Incorrect. Stone carving alone is not the named living tradition.\n\nC. Incorrect. Silk weaving alone is not the subject of this December inscription.\n\nD. Correct. The Ministry of Culture confirms the multinational extension for henna on 3 December 2026, including its rituals and social practices.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -552,18 +552,18 @@
     "text": "On 3 August 2026, Glaw Lake was announced as India's 101st Ramsar site and the first such site in its state. Which state?",
     "options": [
       "Arunachal Pradesh",
-      "Sikkim",
       "Assam",
+      "Sikkim",
       "Tripura"
     ],
     "answer": 0,
     "optionRationales": [
       "PIB's dated Environment Ministry announcement identifies Glaw Lake as Arunachal Pradesh's first Ramsar site.",
-      "Sikkim is not the state identified for Glaw Lake in this notice.",
       "Assam has other Ramsar sites, but this announcement names Arunachal Pradesh.",
+      "Sikkim is not the state identified for Glaw Lake in this notice.",
       "Tripura is not the state named in the announcement."
     ],
-    "rationale": "A. Correct. PIB's dated Environment Ministry announcement identifies Glaw Lake as Arunachal Pradesh's first Ramsar site.\n\nB. Incorrect. Sikkim is not the state identified for Glaw Lake in this notice.\n\nC. Incorrect. Assam has other Ramsar sites, but this announcement names Arunachal Pradesh.\n\nD. Incorrect. Tripura is not the state named in the announcement.",
+    "rationale": "A. Correct. PIB's dated Environment Ministry announcement identifies Glaw Lake as Arunachal Pradesh's first Ramsar site.\n\nB. Incorrect. Assam has other Ramsar sites, but this announcement names Arunachal Pradesh.\n\nC. Incorrect. Sikkim is not the state identified for Glaw Lake in this notice.\n\nD. Incorrect. Tripura is not the state named in the announcement.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -583,19 +583,19 @@
     "difficulty": "medium",
     "text": "Under the National Policy for Heritage Public-Private Partnerships approved on 9 December 2026, which responsibility remains with government?",
     "options": [
-      "All conservation moves exclusively to private investors",
       "Conservation, preservation and regulatory functions",
-      "All monuments lose protected status",
-      "Ownership transfers automatically to tourism firms"
+      "All conservation moves exclusively to private investors",
+      "Ownership transfers automatically to tourism firms",
+      "All monuments lose protected status"
     ],
-    "answer": 1,
+    "answer": 0,
     "optionRationales": [
-      "The policy does not transfer all conservation exclusively to investors.",
       "PIB's factsheet explicitly states these government functions remain, while partnerships improve visitor infrastructure.",
-      "No such removal of protected status is stated.",
-      "No automatic ownership transfer is stated."
+      "The policy does not transfer all conservation exclusively to investors.",
+      "No automatic ownership transfer is stated.",
+      "No such removal of protected status is stated."
     ],
-    "rationale": "A. Incorrect. The policy does not transfer all conservation exclusively to investors.\n\nB. Correct. PIB's factsheet explicitly states these government functions remain, while partnerships improve visitor infrastructure.\n\nC. Incorrect. No such removal of protected status is stated.\n\nD. Incorrect. No automatic ownership transfer is stated.",
+    "rationale": "A. Correct. PIB's factsheet explicitly states these government functions remain, while partnerships improve visitor infrastructure.\n\nB. Incorrect. The policy does not transfer all conservation exclusively to investors.\n\nC. Incorrect. No automatic ownership transfer is stated.\n\nD. Incorrect. No such removal of protected status is stated.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -615,19 +615,19 @@
     "difficulty": "easy",
     "text": "Government receives interest on a loan it previously gave. Which budget receipt type is this interest?",
     "options": [
-      "Fresh borrowing",
-      "Recovery of principal as capital receipt",
+      "Capital expenditure",
       "Revenue receipt",
-      "Capital expenditure"
+      "Recovery of principal as capital receipt",
+      "Fresh borrowing"
     ],
-    "answer": 2,
+    "answer": 1,
     "optionRationales": [
-      "'Fresh borrowing' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.",
-      "'Recovery of principal as capital receipt' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.",
+      "'Capital expenditure' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.",
       "Interest earned is revenue receipt; repayment of loan principal is a capital receipt.",
-      "'Capital expenditure' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt."
+      "'Recovery of principal as capital receipt' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.",
+      "'Fresh borrowing' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt."
     ],
-    "rationale": "A. Incorrect. 'Fresh borrowing' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.\n\nB. Incorrect. 'Recovery of principal as capital receipt' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.\n\nC. Correct. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.\n\nD. Incorrect. 'Capital expenditure' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.",
+    "rationale": "A. Incorrect. 'Capital expenditure' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.\n\nB. Correct. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.\n\nC. Incorrect. 'Recovery of principal as capital receipt' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.\n\nD. Incorrect. 'Fresh borrowing' does not satisfy the specific condition. Interest earned is revenue receipt; repayment of loan principal is a capital receipt.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -649,17 +649,17 @@
     "options": [
       "₹20; excess supply of 40 units",
       "₹25; no imbalance",
-      "₹30; excess supply of 40 units",
-      "₹30; excess demand of 40 units"
+      "₹30; excess demand of 40 units",
+      "₹30; excess supply of 40 units"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
       "₹20; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
       "₹25; no imbalance is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
-      "₹30; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
-      "Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium."
+      "Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
+      "₹30; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium."
     ],
-    "rationale": "A. Incorrect. ₹20; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nB. Incorrect. ₹25; no imbalance is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nC. Incorrect. ₹30; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nD. Correct. Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
+    "rationale": "A. Incorrect. ₹20; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nB. Incorrect. ₹25; no imbalance is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nC. Correct. Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nD. Incorrect. ₹30; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -679,19 +679,19 @@
     "difficulty": "difficult",
     "text": "At the same instant, local mean solar time at 60°E is 14:00. Two observatories at 15°E and 15°W report local mean solar time. Which pair is correct, in that order?",
     "options": [
-      "11:00, 09:00",
       "17:00, 19:00",
+      "10:00, 08:00",
       "13:00, 12:00",
-      "10:00, 08:00"
+      "11:00, 09:00"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
       "17:00, 19:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
+      "10:00, 08:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
       "13:00, 12:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
-      "10:00, 08:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00."
+      "Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00."
     ],
-    "rationale": "A. Correct. Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nB. Incorrect. 17:00, 19:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nC. Incorrect. 13:00, 12:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nD. Incorrect. 10:00, 08:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
+    "rationale": "A. Incorrect. 17:00, 19:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nB. Incorrect. 10:00, 08:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nC. Incorrect. 13:00, 12:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nD. Correct. Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -711,19 +711,19 @@
     "difficulty": "medium",
     "text": "ISRO reported that on 27 December 2026 the orbital module for which mission completed environmental tests at UR Rao Satellite Centre, Bengaluru?",
     "options": [
-      "Chandrayaan-3",
-      "Gaganyaan G1",
       "Aditya-L1",
-      "Mars Orbiter Mission"
+      "Gaganyaan G1",
+      "Mars Orbiter Mission",
+      "Chandrayaan-3"
     ],
     "answer": 1,
     "optionRationales": [
-      "Chandrayaan-3 is a different lunar mission, not the module named by the notice.",
-      "ISRO's dated announcement names the Gaganyaan G1 orbital module; it reports a testing milestone, not a completed launch.",
       "Aditya-L1 is a different Sun-observation mission, not this module.",
-      "Mars Orbiter Mission is a different planetary mission."
+      "ISRO's dated announcement names the Gaganyaan G1 orbital module; it reports a testing milestone, not a completed launch.",
+      "Mars Orbiter Mission is a different planetary mission.",
+      "Chandrayaan-3 is a different lunar mission, not the module named by the notice."
     ],
-    "rationale": "A. Incorrect. Chandrayaan-3 is a different lunar mission, not the module named by the notice.\n\nB. Correct. ISRO's dated announcement names the Gaganyaan G1 orbital module; it reports a testing milestone, not a completed launch.\n\nC. Incorrect. Aditya-L1 is a different Sun-observation mission, not this module.\n\nD. Incorrect. Mars Orbiter Mission is a different planetary mission.",
+    "rationale": "A. Incorrect. Aditya-L1 is a different Sun-observation mission, not this module.\n\nB. Correct. ISRO's dated announcement names the Gaganyaan G1 orbital module; it reports a testing milestone, not a completed launch.\n\nC. Incorrect. Mars Orbiter Mission is a different planetary mission.\n\nD. Incorrect. Chandrayaan-3 is a different lunar mission, not the module named by the notice.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -743,19 +743,19 @@
     "difficulty": "medium",
     "text": "RBI's Monetary Policy overview records the central government's March 2026 renewal of India's CPI inflation target through March 2031. Which target and tolerance band were retained?",
     "options": [
+      "8%, with 6%–10% band",
       "6%, with 4%–8% band",
       "2%, with 0%–4% band",
-      "4%, with 2%–6% tolerance band",
-      "8%, with 6%–10% band"
+      "4%, with 2%–6% tolerance band"
     ],
-    "answer": 2,
+    "answer": 3,
     "optionRationales": [
+      "8% is neither the notified target nor upper tolerance.",
       "A 6% target confuses the actual upper tolerance with the midpoint.",
       "2% is the lower tolerance threshold rather than target.",
-      "RBI records retention of 4% target with lower tolerance 2% and upper tolerance 6%, April 2026–March 2031.",
-      "8% is neither the notified target nor upper tolerance."
+      "RBI records retention of 4% target with lower tolerance 2% and upper tolerance 6%, April 2026–March 2031."
     ],
-    "rationale": "A. Incorrect. A 6% target confuses the actual upper tolerance with the midpoint.\n\nB. Incorrect. 2% is the lower tolerance threshold rather than target.\n\nC. Correct. RBI records retention of 4% target with lower tolerance 2% and upper tolerance 6%, April 2026–March 2031.\n\nD. Incorrect. 8% is neither the notified target nor upper tolerance.",
+    "rationale": "A. Incorrect. 8% is neither the notified target nor upper tolerance.\n\nB. Incorrect. A 6% target confuses the actual upper tolerance with the midpoint.\n\nC. Incorrect. 2% is the lower tolerance threshold rather than target.\n\nD. Correct. RBI records retention of 4% target with lower tolerance 2% and upper tolerance 6%, April 2026–March 2031.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -776,18 +776,18 @@
     "text": "Article 121 ordinarily bars Parliament from discussing a Supreme Court or High Court judge's conduct in discharge of duties. What is the constitutional exception?",
     "options": [
       "Any private member's bill on taxation",
-      "Annual budget discussion",
       "A state government appointment",
-      "A motion for presenting an address to President seeking removal of judge"
+      "A motion for presenting an address to President seeking removal of judge",
+      "Annual budget discussion"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
       "'Any private member's bill on taxation' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.",
-      "'Annual budget discussion' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.",
       "'A state government appointment' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.",
-      "Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided."
+      "Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.",
+      "'Annual budget discussion' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided."
     ],
-    "rationale": "A. Incorrect. 'Any private member's bill on taxation' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.\n\nB. Incorrect. 'Annual budget discussion' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.\n\nC. Incorrect. 'A state government appointment' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.\n\nD. Correct. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.",
+    "rationale": "A. Incorrect. 'Any private member's bill on taxation' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.\n\nB. Incorrect. 'A state government appointment' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.\n\nC. Correct. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.\n\nD. Incorrect. 'Annual budget discussion' does not satisfy the specific condition. Article 121 allows discussion on a motion for presenting an address to the President praying for removal as constitutionally provided.",
     "reviewed": false,
     "source": {
       "kind": "original",
