@@ -4921,6 +4921,7 @@ try:
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="Free 2027 practice")).to_have_count(native_inventory["masterSeries"]["banks"])
             expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")
+            assert native_page.evaluate("""()=>{const featured=document.querySelector(".weekly-feature"),upcoming=document.querySelector("[data-upcoming-family=nursing]"),past=[...document.querySelectorAll(".catalog-heading")].find(e=>e.textContent.includes("Past mocks"));return Boolean(featured&&upcoming&&past&&(featured.compareDocumentPosition(upcoming)&Node.DOCUMENT_POSITION_FOLLOWING)&&(upcoming.compareDocumentPosition(past)&Node.DOCUMENT_POSITION_FOLLOWING))}"""),"Current mock, upcoming, then past mocks expected"
             expect(native_page.locator("#norcet-native-guide")).to_be_visible()
             expect(native_page.locator("#catalog .public-study-card")).to_have_count(0)
             expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")

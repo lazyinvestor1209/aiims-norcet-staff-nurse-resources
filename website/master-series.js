@@ -159,7 +159,7 @@
   // The approved NORCET-Mains-Series-Plan.md target is 100 distinct full tests.
   // Upcoming is an editorial status only: never add held/pending papers to the grid.
   const plannedMore=mains.length>0&&mains.length<100,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
-  if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More NORCET Mains mock tests in preparation.'));upcoming.dataset.upcomingFamily='nursing';catalog.insertBefore(upcoming,featured)}
+  if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More NORCET Mains mock tests in preparation.'));upcoming.dataset.upcomingFamily='nursing';catalog.insertBefore(upcoming,head)}
  }
  function previewTest(r,initialMode){
   if(opening||r.archived===true)return;
