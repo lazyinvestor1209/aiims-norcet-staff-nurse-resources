@@ -715,31 +715,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q023",
       "chapter": "Pharmacology",
-      "topic": "Vancomycin infusion rate bound using two time criteria",
+      "topic": "Comparing vaccine expiry and beyond-use deadlines in a simulated stock register",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A prescribed vancomycin dose is 750 mg diluted to a total of 250 mL. The pharmacist confirms the hospital is following a product label requiring no more than 10 mg/min and at least 60 minutes, whichever requires longer. Which proposed pump setting meets both limits for this preparation?",
+      "stem": "In a cold-chain training exercise, mock vial A expires at 12:00 on 8 January and its simulated beyond-use deadline is 09:00 on 7 January. Mock vial B expires at 08:00 on 7 January and its simulated beyond-use deadline is 14:00 on 7 January. All other conditions are satisfactory. At 08:30 on 7 January, and again at 09:30, which inventory classification correctly applies the earlier-deadline principle?",
       "options": {
-        "A": "250 mL/hour over 60 minutes",
-        "B": "300 mL/hour over 50 minutes",
-        "C": "375 mL/hour over 40 minutes",
-        "D": "200 mL/hour over 75 minutes"
+        "D": "At 08:30 A remains in-date and B is expired; at 09:30 neither remains in-date",
+        "A": "At both times both remain in-date because one of each vial's deadlines is still in the future",
+        "B": "At 08:30 B remains in-date and A is expired; at 09:30 only B remains in-date",
+        "C": "At 08:30 neither remains in-date; at 09:30 A becomes in-date again"
       },
       "answer": "D",
       "rationales": {
-        "A": "60 minutes delivers 12.5 mg/min, above the rate limit.",
-        "B": "50 minutes delivers 15 mg/min and is shorter than the minimum duration.",
-        "C": "40 minutes delivers 18.75 mg/min and also violates both requirements.",
-        "D": "At 10 mg/min, 750 mg takes at least 75 minutes, exceeding the 60-minute minimum. Delivering 250 mL over 1.25 hours requires 200 mL/hour. Actual administration follows the authorised plan and product precautions."
+        "D": "For A, the earlier deadline is 09:00 on 7 January; for B, 08:00 on the same day. Compare each independently with both observation times. These are fictional staff-training times, not real vaccine specifications.",
+        "A": "A later deadline cannot extend an earlier applicable one.",
+        "B": "The earlier deadline belongs to B, not A.",
+        "C": "Passing time cannot restore an expired mock vial."
       },
       "references": [
         {
-          "sourceId": "replacement023",
-          "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=00946db3-d6c5-4534-a870-1ec6e63eda43&type=display",
-          "title": "DailyMed Vancomycin hydrochloride for injection USP",
-          "date": "2026 label",
-          "scope": "Dosage and administration: exact product label limits",
+          "sourceId": "cdc-bud-earlier",
+          "url": "https://www2.cdc.gov/vaccines/ed/pinkbook/2024/pb5/PB_StorageHandling.pdf#page=49",
+          "title": "CDC Pink Book vaccine storage and handling webinar",
+          "date": "2024",
+          "scope": "Beyond-use deadline cannot extend manufacturer expiry",
           "checked": "2026-12-31"
         }
       ]
@@ -843,31 +843,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q027",
       "chapter": "Neonatal-Nursing",
-      "topic": "Purpose of immediate skin-to-skin contact",
+      "topic": "Newborn discharge counselling about birth registration",
       "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A stable newborn is placed directly on the mother's chest after birth with appropriate monitoring. Which immediate nursing goal does this help achieve?",
+      "stem": "The newborn discharge counselling checklist includes feeding, danger signs, follow-up and immunisation. A parent also says the family does not know where to obtain the child's birth registration. What is the appropriate nursing response?",
       "options": {
-        "A": "Support warmth and the start of breastfeeding",
-        "B": "Replace all temperature assessments",
-        "C": "Prevent every newborn infection without further care",
-        "D": "Remove the need for newborn examination"
+        "A": "Explain how and where the family can complete birth registration according to local arrangements",
+        "B": "Say that only the school can arrange birth registration",
+        "C": "Advise that immunisation records automatically replace civil registration",
+        "D": "Remove the question from counselling because registration occurs outside the ward"
       },
       "answer": "A",
       "rationales": {
-        "A": "Early skin-to-skin contact helps support thermal protection and breastfeeding. Clinical observation remains necessary.",
-        "B": "Temperature assessment still matters.",
-        "C": "No single intervention prevents every infection.",
-        "D": "Routine and indicated newborn examinations are still required."
+        "A": "WHO's discharge and follow-up educational checklist includes helping families know how and where to register the birth.",
+        "B": "Waiting for school is not the purpose of newborn discharge counselling.",
+        "C": "Health and civil-registration documents have different purposes.",
+        "D": "Discharge counselling covers practical access to services as well as clinical care."
       },
       "references": [
         {
-          "sourceId": "eenc",
-          "url": "https://www.who.int/news-room/questions-and-answers/item/early-essential-newborn-care",
-          "title": "WHO Early Essential Newborn Care",
-          "date": "2022",
-          "scope": "Skin-to-skin care and feeding",
+          "sourceId": "who-enc-registration",
+          "url": "https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/revised-resources/clinical-practice-cards_march-20.2024.pdf#page=19",
+          "title": "WHO Essential Newborn Care Course: Clinical Practice Cards",
+          "date": "2024-03-20",
+          "scope": "Discharge and follow-up counselling includes birth registration",
           "checked": "2026-12-31"
         }
       ]
@@ -1011,31 +1011,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q032",
       "chapter": "Community-Health-Nursing",
-      "topic": "TB-diabetes clinic waiting area infection control",
+      "topic": "Using programme tools to track post-treatment tuberculosis follow-up",
       "difficulty": "Medium",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An outpatient diabetes clinic shares a crowded waiting hall with patients presenting with respiratory symptoms suggestive of tuberculosis. The existing air conditioning only recirculates indoor air. Which improvement is supported by the Indian TB-diabetes framework?",
+      "stem": "A district tuberculosis team wants to distinguish patients who have completed treatment from patients who have completed the later scheduled follow-up contacts. Which use of Ni-kshay described in the India TB Report 2023 best addresses this distinction?",
       "options": {
-        "A": "Move all respiratory-symptomatic patients closer to the only recirculating air conditioner",
-        "B": "Create a separate well-ventilated waiting area for respiratory-symptomatic patients where feasible",
-        "C": "Close windows in the shared waiting area to prevent outdoor air entry",
-        "D": "Remove respiratory screening and depend entirely on surface cleaning"
+        "B": "Use the post-treatment follow-up module to record individual follow-up contacts and review the resulting reports",
+        "A": "Enter everyone again as a new active TB case to track the appointments",
+        "C": "Use the donor-registration module as the clinical follow-up record",
+        "D": "Count treatment completion itself as evidence that subsequent visits occurred"
       },
       "answer": "B",
       "rationales": {
-        "A": "Recirculation without adequate air exchange does not dilute infectious air appropriately.",
-        "B": "Separation and adequate fresh-air ventilation reduce exposure to infectious airborne particles. The India framework supports a separate well-ventilated respiratory waiting area when feasible.",
-        "C": "Closing windows may reduce ventilation.",
-        "D": "Surface cleaning alone does not address airborne transmission or early identification."
+        "B": "The report describes a distinct post-treatment follow-up module for patient-level visit data and monitoring.",
+        "A": "Completing treatment does not justify falsely notifying a new active case.",
+        "C": "Donor linkage is a different system activity.",
+        "D": "The end of treatment and later follow-up are separate milestones."
       },
       "references": [
         {
-          "sourceId": "tb",
-          "url": "https://cdn.who.int/media/docs/default-source/searo/india/publications/tb-diabetes-collaborative-framework-2018.pdf#page=50",
-          "title": "India national framework for joint TB-diabetes activities",
-          "date": "2017/2018",
-          "scope": "Annexure 12 infection control; current corroborating WHO TB guide",
+          "sourceId": "india-tb-post-treatment",
+          "url": "https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/06/5646719104TB_AR_2023_04-04-2023_LRP_final.pdf#page=188",
+          "title": "India TB Report 2023",
+          "date": "2023",
+          "scope": "Ni-kshay post-treatment follow-up module",
           "checked": "2026-12-31"
         }
       ]

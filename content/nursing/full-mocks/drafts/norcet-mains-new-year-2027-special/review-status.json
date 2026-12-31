@@ -95,26 +95,26 @@
     5,
     14,
     22,
-    26,
-    30,
-    44,
-    62
-  ],
-  "remainingReplacementOrReconcilation": [
     23,
+    26,
     27,
+    30,
     32,
+    44,
     59,
     61,
+    62,
     75,
-    82,
     98,
     101,
     104,
-    111,
     112,
     117,
-    120,
+    120
+  ],
+  "remainingReplacementOrReconcilation": [
+    82,
+    111,
     121,
     123,
     124,
@@ -139,8 +139,8 @@
     145
   ],
   "difficultyActual": {
-    "Easy": 54,
-    "Medium": 74,
+    "Easy": 59,
+    "Medium": 69,
     "Difficult": 32
   },
   "difficultyTarget": {
@@ -167,13 +167,13 @@
       "Difficult": 8
     },
     {
-      "Easy": 14,
-      "Medium": 18,
+      "Easy": 16,
+      "Medium": 16,
       "Difficult": 8
     },
     {
-      "Easy": 12,
-      "Medium": 20,
+      "Easy": 15,
+      "Medium": 17,
       "Difficult": 8
     },
     {

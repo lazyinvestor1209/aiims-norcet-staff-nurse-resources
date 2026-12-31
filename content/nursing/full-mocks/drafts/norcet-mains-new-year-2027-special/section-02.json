@@ -587,31 +587,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q059",
       "chapter": "Neurological-System",
-      "topic": "EEG diagnostic limitation",
-      "difficulty": "Medium",
+      "topic": "Recognising a suboptimal epilepsy MRI study",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A patient is referred after a witnessed event strongly suggestive of a first epileptic seizure. The routine EEG is reported normal. Which conclusion is appropriate?",
+      "stem": "A person being assessed for epilepsy has an MRI study. The radiographer reports marked movement-related distortion, so several images cannot be interpreted reliably. How should the nurse understand this description?",
       "options": {
-        "A": "Normal EEG confirms a psychogenic event",
-        "B": "Normal EEG confirms syncope rather than seizure",
-        "C": "The EEG result does not exclude epilepsy; further clinical evaluation may still be needed",
-        "D": "No further history or witness description is useful"
+        "C": "The scan quality is suboptimal; it should not be treated as a confidently normal scan",
+        "A": "The absence of a readable abnormality proves that epilepsy is absent",
+        "B": "Motion artefact is itself a specific diagnosis of epilepsy",
+        "D": "The unreadable study provides the same evidence as a complete diagnostic-quality scan"
       },
       "answer": "C",
       "rationales": {
-        "A": "A normal tracing alone cannot determine that diagnosis.",
-        "B": "The EEG alone cannot establish a cardiac or other syncope cause.",
-        "C": "Routine EEG may be normal between seizures; the clinical assessment remains important.",
-        "D": "Witness history and examination still contribute useful diagnostic information."
+        "C": "NICE describes inadequate sequences or movement-degraded image quality as suboptimal MRI. The clinical team must decide appropriate next steps.",
+        "A": "An unreadable image cannot exclude a structural cause or epilepsy.",
+        "B": "Artefact reflects image quality rather than a diagnosis.",
+        "D": "Diagnostic confidence depends on adequate images and sequences."
       },
       "references": [
         {
-          "sourceId": "s2-59",
-          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=14",
+          "sourceId": "ng217-mri-quality",
+          "url": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=148",
           "title": "NICE NG217 Epilepsies",
-          "date": "2022, updated 2026",
-          "scope": "Recommendation 1.2.6",
+          "date": "2026",
+          "scope": "Definition of suboptimal MRI",
           "checked": "2026-12-31"
         }
       ]
@@ -651,31 +651,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q061",
       "chapter": "Obstetric-and-Midwifery-Nursing",
-      "topic": "VTE prophylaxis when labour starts",
-      "difficulty": "Medium",
+      "topic": "Access to maternity care when woman-held notes are unavailable",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An inpatient taking prescribed low-molecular-weight heparin solely for VTE prophylaxis enters active labour. A scheduled injection is due. Which action follows the NICE NG89 approach?",
+      "stem": "A pregnant woman arrives at a health facility without the antenatal record that she has been encouraged to carry. Under WHO guidance on women-held case notes, which principle should the receiving nurse follow?",
       "options": {
-        "A": "Give the routine dose on time regardless of labour",
-        "B": "Withhold the scheduled prophylactic dose and alert the maternity team for the labour and anaesthesia plan",
-        "C": "Double the next dose to cover the delivery period",
-        "D": "Resume the medicine automatically immediately after birth without risk review"
+        "B": "Do not make admission conditional on presentation of the record",
+        "A": "Refuse to register her until a family member brings the original notes",
+        "C": "Assume the absence of notes proves she has never attended antenatal care",
+        "D": "Give the woman only paperwork and defer any clinical assessment"
       },
       "answer": "B",
       "rationales": {
-        "A": "Continuing a routine dose without reassessment may increase bleeding and anaesthesia-related risk.",
-        "B": "Pharmacological prophylaxis is stopped during labour; exact timing and later resumption need clinical review.",
-        "C": "Doubling is not the recommended response and raises bleeding risk.",
-        "D": "Postpartum prophylaxis needs a planned reassessment."
+        "B": "Carrying case notes improves continuity, but WHO cautions that access to facility admission should not depend on having them.",
+        "A": "A missing record must not become a barrier to necessary care.",
+        "C": "The record may simply be unavailable or forgotten.",
+        "D": "Clinical needs and appropriate assessment still take priority; reconstruct information through safe available channels."
       },
       "references": [
         {
-          "sourceId": "s2-61",
-          "url": "https://www.nice.org.uk/guidance/ng89/resources/%20venous-thromboembolism-in-over-16s-reducing-the-riskof-hospitalacquired-deep-vein-thrombosis-or-pulmonaryembolism-pdf-1837703092165#page=34",
-          "title": "NICE NG89 VTE prevention",
-          "date": "2018, updated 2019",
-          "scope": "Recommendations 1.16.2–1.16.3",
+          "sourceId": "who-anc-held-notes",
+          "url": "https://iris.who.int/bitstream/10665/250796/1/9789241549912-eng.pdf#page=105",
+          "title": "WHO Recommendations on antenatal care for a positive pregnancy experience",
+          "date": "2016",
+          "scope": "Recommendation E.1 and its remarks about women-held case notes",
           "checked": "2026-12-31"
         }
       ]
@@ -1107,31 +1107,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q075",
       "chapter": "Gynecological-and-Reproductive-Nursing",
-      "topic": "First-line investigations for heavy menstrual bleeding",
+      "topic": "Linking self-collected HPV screening specimens to client forms",
       "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A woman seeks initial assessment for heavy menstrual bleeding. A student suggests automatically arranging saline infusion sonography as the first investigation before review of symptoms and history. Which response follows NICE NG88?",
+      "stem": "A cervical-screening programme allows patients to return their validated HPV self-sampling kits through a collection box instead of meeting a staff member. Which documentation step is necessary to preserve continuity of screening?",
       "options": {
-        "A": "The test must be first for all patients",
-        "B": "Do not use saline infusion sonography as the first-line diagnostic tool for heavy menstrual bleeding",
-        "C": "The procedure replaces the clinical history",
-        "D": "Every patient should have the procedure weekly"
+        "B": "Ensure the required client-level data accompanies each sample using the approved form or label",
+        "A": "Keep all returned samples unlabelled until the end of the day",
+        "C": "Record only the total number of kits collected and omit individual identifiers",
+        "D": "Identify positive specimens later by recalling the order of collection"
       },
       "answer": "B",
       "rationales": {
-        "A": "The initial diagnostic investigation is selected according to clinical assessment.",
-        "B": "NICE specifically advises against this technique as the initial diagnostic tool.",
-        "C": "History and appropriate assessment guide investigation.",
-        "D": "Serial use is not recommended as routine assessment."
+        "B": "WHO programme guidance calls for the minimum necessary data on a form or label with each self-collected sample when no direct handover occurs.",
+        "A": "Delaying identification creates risks of mismatched results.",
+        "C": "Aggregate counts cannot link a result to an individual follow-up.",
+        "D": "Collection order cannot reliably identify the patient."
       },
       "references": [
         {
-          "sourceId": "s2-75",
-          "url": "https://www.nice.org.uk/guidance/ng88/resources/heavy-menstrual-bleedingassessment-and-management-pdf-1837701412549#page=9",
-          "title": "NICE NG88 Heavy menstrual bleeding",
-          "date": "2018, updated 2021",
-          "scope": "1.3.16",
+          "sourceId": "who-hpv-monitoring",
+          "url": "https://www.who.int/docs/default-source/ncds/ncd-surveillance/cxca/idccp-toolkit-section-3-patient-and-programme-monitoring.pdf#page=18",
+          "title": "WHO Patient and programme monitoring for cervical cancer prevention",
+          "date": "2018",
+          "scope": "Data requirements accompanying self-collected HPV specimens",
           "checked": "2026-12-31"
         }
       ]

@@ -555,31 +555,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q098",
       "chapter": "Perioperative-Nursing",
-      "topic": "Temperature monitoring after surgery by location",
+      "topic": "Comparing preoperative ECG recommendations across surgery and ASA grades",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Under NICE CG65, adult postoperative patient X is in the recovery room with a temperature of 35.8°C. Adult postoperative patient Y has already returned to the ward but temperature has fallen to 35.8°C. Both are receiving indicated active warming. Which comparison of minimum temperature measurement frequency is correct?",
+      "stem": "The nurse is reviewing three adult elective surgical referrals using NICE NG45. Patient P is ASA 1, aged 69, undergoing major joint replacement; no ECG is available from the last year. Patient Q is ASA 3, undergoing minor skin lesion excision, with an ECG result from the last 6 months. Patient R is ASA 3, undergoing intermediate surgery. No extra individualized test indication has been identified. Which interpretation of the ECG table is correct?",
       "options": {
-        "A": "X every 15 minutes; Y at least every 30 minutes while being warmed",
-        "B": "X every 30 minutes; Y every four hours while being warmed",
-        "C": "Both every four hours despite hypothermia",
-        "D": "X every hour; Y every 15 minutes only"
+        "A": "Consider ECG for P; no routine repeat ECG is indicated for Q by that table; offer ECG for R",
+        "B": "Offer ECG routinely for all three because any elective surgery requires ECG",
+        "C": "Do not routinely offer ECG for P or R; consider a repeat ECG for Q solely because he is ASA 3",
+        "D": "Offer ECG for P and Q as mandatory and omit ECG for R because surgery is intermediate"
       },
       "answer": "A",
       "rationales": {
-        "A": "Recovery monitoring is at 15-minute intervals; active warming of hypothermia on the ward requires at least 30-minute temperature checks.",
-        "B": "Both stated timings are too infrequent for the described situations.",
-        "C": "Routine ward observations cannot replace closer monitoring during warming.",
-        "D": "These intervals do not match the location-specific minimums."
+        "A": "Major surgery in ASA 1 people over 65 without an ECG in the prior 12 months merits consideration; minor surgery in ASA 3/4 has a conditional rule if no ECG from past 12 months; intermediate ASA 3/4 merits an ECG offer. These tables guide test planning, not an independent nursing order.",
+        "B": "The table distinguishes surgery and ASA grade rather than recommending every ECG routinely.",
+        "C": "The age, prior ECG and grade-specific conditions are reversed here.",
+        "D": "The table specifies consideration, not mandatory testing in P, and an offer in R."
       },
       "references": [
         {
-          "sourceId": "s3-98",
-          "url": "https://www.nice.org.uk/guidance/cg65/resources/hypothermia-prevention-and-management-in-adults-having-surgery-975569636293#page=10",
-          "title": "NICE CG65 Perioperative hypothermia",
-          "date": "2008, updated 2016",
-          "scope": "Recommendations 1.4.1 and 1.4.3",
+          "sourceId": "ng45-ecg-grade",
+          "url": "https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997#page=11",
+          "title": "NICE NG45 Routine preoperative tests for elective surgery",
+          "date": "2016",
+          "scope": "Tables 1–3 pp11–14; ECG by procedure and ASA grade",
           "checked": "2026-12-31"
         }
       ]
@@ -651,31 +651,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q101",
       "chapter": "Immunology-Allergy-and-Rheumatology",
-      "topic": "Observation after anaphylaxis and risk features",
+      "topic": "Distinguishing histories of allergy before vaccination",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Under NICE NG258 in 2026, three adults recovered completely from suspected anaphylaxis outside supervised allergy challenges. P recovered within five minutes of one IM adrenaline dose given within 30 minutes of symptom onset, already has two in-date auto-injectors and understands their use, with stable blood pressure, heart rate and breathing, adequate supervision after discharge and no other risk factors. Q needed two doses but no additional risk factors. R needed three doses. Which comparison matches the specified observation pathways from resolution?",
+      "stem": "A clinic uses CDC general vaccine best practices. Patient P reports a dermatologist-confirmed delayed contact reaction to neomycin, never anaphylaxis. Patient Q reports anaphylaxis after gelatin ingestion, and the planned vaccine contains gelatin. Patient R reports prior severe latex anaphylaxis and the available syringe packaging contains natural rubber latex. Which triage plan correctly distinguishes all three?",
       "options": {
-        "A": "All may be discharged after two hours once symptoms resolve",
-        "B": "P may be considered for discharge after two hours; Q needs at least six hours; R at least 12 hours",
-        "C": "P needs at least six hours; Q and R at least two hours",
-        "D": "P and Q need at least 12 hours; R needs six hours"
+        "B": "P's delayed reaction alone is not a contraindication; seek allergist evaluation for Q; avoid the latex-containing package for R if possible and have clinical staff assess alternatives",
+        "A": "Decline vaccination for P due to any neomycin reaction, but proceed routinely with Q and R",
+        "C": "Treat every reported reaction as a minor local response and vaccinate all three without review",
+        "D": "Give a gelatin-containing vaccine to Q first to determine whether the reported allergy is genuine"
       },
       "answer": "B",
       "rationales": {
-        "A": "Different treatment requirements indicate different observation periods.",
-        "B": "All stated low-risk conditions support consideration of a two-hour pathway for P; two doses indicate six hours for Q; more than two indicates 12 hours for R.",
-        "C": "This reverses the escalation of duration for additional adrenaline doses.",
-        "D": "This reverses the shortest and longest pathways."
+        "B": "The CDC distinguishes delayed neomycin dermatitis from immediate severe allergy; previous gelatin anaphylaxis warrants allergy evaluation, and severe latex anaphylaxis requires avoiding natural-rubber packaging when feasible. Follow product-specific and local clinical guidance.",
+        "A": "This reverses which histories require clinical precautions.",
+        "C": "Immediate severe allergy is not equivalent to delayed local contact dermatitis.",
+        "D": "A suspected serious allergy must not be tested through routine unsupervised vaccination."
       },
       "references": [
         {
-          "sourceId": "s3-101",
-          "url": "https://www.nice.org.uk/guidance/ng258/resources/anaphylaxis-assessment-and-referral-after-emergency-treatment-pdf-66144023784133#page=8",
-          "title": "NICE NG258 Anaphylaxis",
+          "sourceId": "cdc-vaccine-allergy-triage",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html",
+          "title": "CDC Preventing and Managing Adverse Reactions",
           "date": "2026",
-          "scope": "Recommendations 1.1.7–1.1.9",
+          "scope": "Gelatin, neomycin and latex histories",
           "checked": "2026-12-31"
         }
       ]
@@ -747,31 +747,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q104",
       "chapter": "Pharmacology",
-      "topic": "Methotrexate and trimethoprim-sulfamethoxazole",
-      "difficulty": "Medium",
+      "topic": "Recognising a spontaneous pharmacovigilance report",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An adult taking prescribed methotrexate for inflammatory arthritis is offered trimethoprim-sulfamethoxazole by a different provider. Which potential interaction should the nurse flag before co-administration?",
+      "stem": "A nurse voluntarily sends a suspected medicine reaction report to the regional pharmacovigilance centre from ordinary clinical practice; no study or organised data-collection programme prompted the report. What reporting category does this illustrate?",
       "options": {
-        "A": "Guaranteed improvement in marrow function",
-        "B": "No interaction because the drugs have different uses",
-        "C": "Protection against cytopenia",
-        "D": "Increased risk of bone marrow suppression"
+        "D": "Spontaneous reporting",
+        "A": "A randomised medicine trial",
+        "B": "A compulsory patient census",
+        "C": "An experimental dose-escalation study"
       },
       "answer": "D",
       "rationales": {
-        "A": "This combination is not used to increase marrow function.",
-        "B": "Different indications do not prevent drug interactions.",
-        "C": "The combination may increase rather than decrease cytopenia risk.",
-        "D": "The methotrexate prescribing information identifies relevant antifolate interactions; coordinate prescriber review."
+        "D": "A spontaneous report arises from a patient or healthcare professional's unsolicited notification of suspected medicine reactions outside organised study-based collection.",
+        "A": "No random allocation to treatment occurred.",
+        "B": "A census collects population data rather than a suspected drug reaction report.",
+        "C": "No experimental dose escalation occurred."
       },
       "references": [
         {
-          "sourceId": "s3-104",
-          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0075461-0e7e-4967-9c9b-d6440e912c0e",
-          "title": "DailyMed Rasuvo methotrexate prescribing information",
-          "date": "2026",
-          "scope": "Section 7.1",
+          "sourceId": "pvpi-spontaneous",
+          "url": "https://www.ipc.gov.in/PvPI/toolkit.html",
+          "title": "Indian Pharmacopoeia Commission: Pharmacovigilance toolkit",
+          "date": "undated",
+          "scope": "Definition of spontaneous adverse reaction reporting",
           "checked": "2026-12-31"
         }
       ]
@@ -1003,31 +1003,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q112",
       "chapter": "Hematology-and-Blood-Disorders",
-      "topic": "Follow-up during intramuscular B12 replacement",
-      "difficulty": "Medium",
+      "topic": "Eye assessment following trauma in sickle cell trait",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "An adult receiving scheduled intramuscular vitamin B12 replacement for established deficiency reports improving symptoms. A colleague proposes routinely repeating the original diagnostic B12 test solely to assess whether injections worked. What approach matches NICE NG239?",
+      "stem": "A young adult with confirmed sickle cell trait sustains a blunt eye injury while playing sport. The eye looks mildly bruised and the patient asks if the trait is relevant. Which response by the nurse is safest?",
       "options": {
-        "A": "Stop injections whenever a repeated B12 value is within range",
-        "B": "Use the initial diagnostic test after every injection to select dose",
-        "C": "Review symptoms and the treatment plan without routinely repeating the initial diagnostic test",
-        "D": "Stop all follow-up because injections have started"
+        "C": "Explain the trait to the treating team and arrange prompt specialist eye assessment",
+        "A": "Reassure him that sickle cell trait rules out complications from eye injury",
+        "B": "Wait until vision is completely lost before referral",
+        "D": "Advise that his blood condition matters only for inherited disorders in children"
       },
       "answer": "C",
       "rationales": {
-        "A": "A treated blood value alone does not resolve the underlying indication.",
-        "B": "Replacement changes measured concentrations, making routine repetition unhelpful.",
-        "C": "The guideline advises against repeating the original diagnostic test during intramuscular replacement.",
-        "D": "Clinical review remains important, especially if symptoms persist or worsen."
+        "C": "CDC notes that eye injury in people with sickle cell trait may be followed by bleeding and increased intraocular pressure, so prompt examination is important.",
+        "A": "Trait does not eliminate that risk.",
+        "B": "Waiting for profound visual loss can delay needed care.",
+        "D": "Trait has implications beyond inheritance in some clinical circumstances."
       },
       "references": [
         {
-          "sourceId": "s3-112",
-          "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations",
-          "title": "NICE NG239 Vitamin B12 deficiency in over 16s",
+          "sourceId": "cdc-sct-eye",
+          "url": "https://www.cdc.gov/sickle-cell/sickle-cell-trait/",
+          "title": "CDC What Is Sickle Cell Trait?",
           "date": "2024",
-          "scope": "1.6.10",
+          "scope": "Eye injury complications and prompt assessment",
           "checked": "2026-12-31"
         }
       ]
@@ -1163,31 +1163,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q117",
       "chapter": "Cardiovascular-System",
-      "topic": "Air travel and current clinical condition in heart failure",
-      "difficulty": "Medium",
+      "topic": "MUGA scan as a ventricular ejection fraction investigation",
+      "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Two adults with chronic heart failure ask about air travel. One is stable on treatment; the other recently developed breathlessness at rest and increasing oedema. Under NICE NG106, what counselling is appropriate?",
+      "stem": "A patient being evaluated for ventricular pumping function sees 'MUGA scan' listed on the cardiology investigation plan. Which parameter can this test help measure?",
       "options": {
-        "A": "Automatically clear both because their diagnosis is identical",
-        "B": "Permanently prohibit air travel for everyone with heart failure",
-        "C": "Advise the symptomatic adult to travel before assessment",
-        "D": "Travel may be possible for the stable patient after review; the symptomatic person needs reassessment before a travel decision"
+        "D": "Left ventricular ejection fraction",
+        "A": "Forced expiratory volume in one second",
+        "B": "Glomerular filtration rate",
+        "C": "Peripheral nerve conduction velocity"
       },
       "answer": "D",
       "rationales": {
-        "A": "Fitness to travel depends on current clinical condition.",
-        "B": "The guideline does not impose a blanket prohibition.",
-        "C": "New symptoms warrant clinical review before a travel decision.",
-        "D": "Advice reflects the person's condition at the time of travel."
+        "D": "A multigated acquisition scan is one method of measuring ventricular ejection fraction.",
+        "A": "Forced expiratory volume is a pulmonary function measure.",
+        "B": "Glomerular filtration concerns renal function.",
+        "C": "Nerve conduction studies evaluate peripheral nerve function."
       },
       "references": [
         {
-          "sourceId": "s3-117",
-          "url": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-andmanagement-pdf-66141541311685#page=24",
-          "title": "NICE NG106 Chronic heart failure in adults",
-          "date": "2018, updated 2025",
-          "scope": "1.9.12",
+          "sourceId": "aha-ef-tests",
+          "url": "https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement",
+          "title": "American Heart Association: Ejection Fraction Heart Failure Measurement",
+          "date": "2025-05-30",
+          "scope": "Tests for measuring ejection fraction include MUGA",
           "checked": "2026-12-31"
         }
       ]
@@ -1259,31 +1259,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q120",
       "chapter": "Nursing-Management-and-Education",
-      "topic": "Clinical audit remeasurement",
+      "topic": "Choosing the reference line for a run chart",
       "difficulty": "Easy",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "A ward team compares practice with a documented standard, identifies a gap and introduces a change. What next step establishes whether the change worked?",
+      "stem": "A nurse manager is preparing a run chart to review repeated ward waiting-time measurements after a service change. Which statistic is conventionally drawn as the central reference line in the NHS run-chart method?",
       "options": {
-        "A": "Close the audit after training",
-        "B": "Alter the original criteria to look compliant",
-        "C": "Remeasure using the same criteria and comparable data collection",
-        "D": "Replace measurement with informal impressions"
+        "C": "The median of the observations",
+        "A": "The largest observation only",
+        "B": "The sum of all observations",
+        "D": "The total number of patient beds"
       },
       "answer": "C",
       "rationales": {
-        "A": "Introducing a change does not establish effectiveness.",
-        "B": "Changing criteria undermines meaningful comparison.",
-        "C": "Comparable follow-up measures show whether practice improved.",
-        "D": "Impressions cannot establish objective compliance with the standard."
+        "C": "The median is the middle value used as a centreline to help interpret data variation over time.",
+        "A": "The maximum represents one extreme rather than central position.",
+        "B": "The sum increases with the number of measurements and is not a centreline.",
+        "D": "Bed numbers are not the measured waiting-time statistic."
       },
       "references": [
         {
-          "sourceId": "s3-120",
-          "url": "https://www.nice.org.uk/media/default/About/what-we-do/Into-practice/principles-for-best-practice-in-clinical-audit.pdf#page=70",
-          "title": "NICE Principles for Best Practice in Clinical Audit",
-          "date": "2002",
-          "scope": "Stage 5, sustaining improvement",
+          "sourceId": "nhs-run-chart",
+          "url": "https://www.england.nhs.uk/long-read/how-to-align-capacity-with-demand-in-general-practice/",
+          "title": "NHS England How to align capacity with demand",
+          "date": "2024",
+          "scope": "Run chart median as centreline",
           "checked": "2026-12-31"
         }
       ]
