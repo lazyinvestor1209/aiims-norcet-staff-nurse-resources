@@ -2864,7 +2864,7 @@
   {
     "id": "dsssb:70-26:m001:n056",
     "section": "nursing",
-    "topic": "pediatric-uti-ultrasound-pre-post-void",
+    "topic": "Child health — middle ear effusion without hearing loss",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -2872,42 +2872,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A toilet-trained six-year-old has been scheduled for a urinary tract ultrasound after UTI. The nurse checks the preparation plan. What specific approach is described in NICE NG224?",
+        "text": "A 7-year-old has confirmed otitis media with effusion (OME) but normal hearing on assessment. The child is comfortable and no other indication for treatment has been identified. Which advice is appropriate under NICE NG233?",
         "options": [
-          "Ask the child to empty the bladder before arrival and assess kidneys only",
-          "Require a fasting scan without any bladder evaluation",
-          "Measure urine output at home instead of attending ultrasound",
-          "Arrange a full-bladder scan with estimated bladder volume before and after urination"
+          "All such children need immediate insertion of ventilation tubes",
+          "Start an antibiotic course to clear the fluid in every child",
+          "Once hearing is normal, future hearing concerns can be ignored",
+          "Explain that the fluid often clears without treatment and advise review if hearing concerns arise"
         ],
         "optionRationales": [
-          "An empty bladder on arrival can prevent the specified functional assessment.",
-          "The guidance concerns bladder evaluation; fasting alone does not provide it.",
-          "Home measurements cannot substitute for the planned imaging assessment.",
-          "The paired estimates help evaluate bladder filling and residual volume in toilet-trained children."
+          "OME without hearing impairment does not by itself require immediate surgery.",
+          "Routine antibiotics are not indicated for OME alone.",
+          "Hearing may change; new concerns warrant assessment.",
+          "The recommendation supports reassurance, no active treatment for OME without hearing loss and advice to seek help for future hearing concerns."
         ],
-        "rationale": "A. Incorrect: An empty bladder on arrival can prevent the specified functional assessment.\n\nB. Incorrect: The guidance concerns bladder evaluation; fasting alone does not provide it.\n\nC. Incorrect: Home measurements cannot substitute for the planned imaging assessment.\n\nD. Correct: The paired estimates help evaluate bladder filling and residual volume in toilet-trained children."
+        "rationale": "A. Incorrect: OME without hearing impairment does not by itself require immediate surgery.\n\nB. Incorrect: Routine antibiotics are not indicated for OME alone.\n\nC. Incorrect: Hearing may change; new concerns warrant assessment.\n\nD. Correct: The recommendation supports reassurance, no active treatment for OME without hearing loss and advice to seek help for future hearing concerns."
       },
       "hi": {
-        "text": "शौचालय का इस्तेमाल करने में समर्थ छह साल के बच्चे को UTI के बाद मूत्र मार्ग का अल्ट्रासाउंड कराया जाना है। नर्स तैयारी की योजना जाँचती है। NICE NG224 के अनुसार कौन-सा तरीका सही है?",
+        "text": "सात साल के बच्चे के मध्य कान में तरल जमा है (OME), लेकिन जाँच में सुनने की क्षमता सामान्य है। बच्चे को तकलीफ नहीं है और इलाज का कोई दूसरा कारण नहीं मिला। NICE NG233 के अनुसार क्या सलाह उचित है?",
         "options": [
-          "आने से पहले मूत्राशय खाली करवाएँ और सिर्फ गुर्दे देखें",
-          "मूत्राशय देखे बिना खाली पेट की जाँच ही जरूरी मानें",
-          "अल्ट्रासाउंड के बदले घर पर पेशाब की मात्रा मापें",
-          "भरे मूत्राशय में अल्ट्रासाउंड और पेशाब से पहले व बाद उसकी मात्रा का अनुमान लगाएँ"
+          "ऐसे सभी बच्चों में तुरंत कान की वेंटिलेशन ट्यूब लगाना",
+          "हर बच्चे को जमा तरल हटाने के लिए एंटीबायोटिक देना",
+          "सुनने की क्षमता सामान्य है तो आगे सुनने की शिकायतों को अनदेखा करना",
+          "समझाना कि तरल अक्सर बिना इलाज ठीक हो जाता है और सुनने की शिकायत होने पर फिर जाँच करवाना"
         ],
         "optionRationales": [
-          "खाली मूत्राशय होने से बताई गई काम की जाँच नहीं हो सकती।",
-          "यह मार्गदर्शन मूत्राशय की जाँच के बारे में है; केवल खाली पेट रहना यह जानकारी नहीं देता।",
-          "घर की मात्रा तय इमेजिंग की जगह नहीं ले सकती।",
-          "दोनों माप से मूत्राशय के भरने और पेशाब के बाद बची मात्रा की जानकारी मिलती है।"
+          "बिना सुनने की समस्या वाले OME में तुरंत ऑपरेशन आवश्यक नहीं।",
+          "केवल OME के लिए नियमित एंटीबायोटिक जरूरी नहीं।",
+          "बाद में सुनने की क्षमता बदल सकती है; नई शिकायत पर जाँच होनी चाहिए।",
+          "सुनने की क्षमता सामान्य होने पर आश्वासन देना और भविष्य की सुनने की शिकायत पर दोबारा मदद लेने की सलाह उचित है।"
         ],
-        "rationale": "A. गलत। खाली मूत्राशय होने से बताई गई काम की जाँच नहीं हो सकती।\n\nB. गलत। यह मार्गदर्शन मूत्राशय की जाँच के बारे में है; केवल खाली पेट रहना यह जानकारी नहीं देता।\n\nC. गलत। घर की मात्रा तय इमेजिंग की जगह नहीं ले सकती।\n\nD. सही। दोनों माप से मूत्राशय के भरने और पेशाब के बाद बची मात्रा की जानकारी मिलती है।"
+        "rationale": "A. गलत। बिना सुनने की समस्या वाले OME में तुरंत ऑपरेशन आवश्यक नहीं।\n\nB. गलत। केवल OME के लिए नियमित एंटीबायोटिक जरूरी नहीं।\n\nC. गलत। बाद में सुनने की क्षमता बदल सकती है; नई शिकायत पर जाँच होनी चाहिए।\n\nD. सही। सुनने की क्षमता सामान्य होने पर आश्वासन देना और भविष्य की सुनने की शिकायत पर दोबारा मदद लेने की सलाह उचित है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng224/resources/urinary-tract-infection-in-under-16s-diagnosis-and-management-pdf-66143835667141#page=19",
-      "locator": "NG224 p19 ultrasound in toilet-trained children",
+      "url": "https://www.nice.org.uk/guidance/ng233/resources/otitis-media-with-effusion-in-under-12s-pdf-66143894453701#page=7",
+      "locator": "NG233 1.1.3–1.1.4",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -2916,7 +2916,7 @@
   {
     "id": "dsssb:70-26:m001:n057",
     "section": "nursing",
-    "topic": "pediatric-fever-reassessment-after-antipyretic",
+    "topic": "Child health — selecting an appropriate communicator",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -2924,42 +2924,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A three-year-old in hospital has fever and amber features under the NICE traffic-light assessment. The temperature falls an hour after prescribed paracetamol. What should the nurse do about the planned reassessment?",
+        "text": "A teenager on a paediatric ward wants to discuss worries about returning to school with a familiar youth worker, rather than during the doctor's morning round. There is no immediate safety concern. How should the nursing team plan this conversation?",
         "options": [
-          "Continue the planned reassessment at 1–2 hours; lower temperature alone does not establish that the illness is mild",
-          "Cancel reassessment because a fall in temperature proves a viral infection",
-          "Wait until the next day unless fever returns",
-          "Use the temperature response alone to change the child to the green group"
+          "Consider the topic, clinical situation and young person's preference to identify the appropriate team professional",
+          "Insist the senior doctor must lead every discussion",
+          "Always route concerns only through the parent",
+          "Choose whoever is available first, regardless of topic or preference"
         ],
         "optionRationales": [
-          "Reassessment remains important for detecting deterioration regardless of the temperature response.",
-          "Response to medicine does not distinguish viral from serious bacterial illness reliably.",
-          "Delay can miss progression of concerning signs.",
-          "Risk assessment includes the child's clinical findings, not only the thermometer reading."
+          "The most suitable communicator depends on clinical circumstances, topic and the young person's preferences.",
+          "A senior doctor is not necessarily best placed for every non-medical discussion.",
+          "This can exclude the young person from direct communication.",
+          "Availability alone ignores the purpose and the patient's preference."
         ],
-        "rationale": "A. Correct: Reassessment remains important for detecting deterioration regardless of the temperature response.\n\nB. Incorrect: Response to medicine does not distinguish viral from serious bacterial illness reliably.\n\nC. Incorrect: Delay can miss progression of concerning signs.\n\nD. Incorrect: Risk assessment includes the child's clinical findings, not only the thermometer reading."
+        "rationale": "A. Correct: The most suitable communicator depends on clinical circumstances, topic and the young person's preferences.\n\nB. Incorrect: A senior doctor is not necessarily best placed for every non-medical discussion.\n\nC. Incorrect: This can exclude the young person from direct communication.\n\nD. Incorrect: Availability alone ignores the purpose and the patient's preference."
       },
       "hi": {
-        "text": "अस्पताल में तीन साल के बच्चे को बुखार है और NICE ट्रैफिक-लाइट आकलन में एम्बर संकेत हैं। तय पैरासिटामोल देने के एक घंटे बाद तापमान कम होता है। नर्स पहले से तय दोबारा जाँच के बारे में क्या करे?",
+        "text": "बाल वार्ड में एक किशोर स्कूल लौटने की अपनी चिंताओं पर डॉक्टर की सुबह की राउंड के बजाय परिचित युवा सहायता कार्यकर्ता से बात करना चाहता है। तत्काल सुरक्षा की कोई चिंता नहीं है। नर्सिंग दल बातचीत की व्यवस्था कैसे करे?",
         "options": [
-          "1–2 घंटे में तय दोबारा जाँच जारी रखें; केवल तापमान कम होना हल्की बीमारी साबित नहीं करता",
-          "दोबारा जाँच रद्द करें क्योंकि तापमान गिरने से वायरल संक्रमण पक्का है",
-          "बुखार फिर न आए तो अगले दिन तक इंतजार करें",
-          "सिर्फ तापमान के जवाब से बच्चे को ग्रीन समूह में डालें"
+          "बात का विषय, इलाज की स्थिति और किशोर की पसंद देखकर उचित टीम सदस्य चुनना",
+          "हर चर्चा केवल वरिष्ठ डॉक्टर से करवाना",
+          "सभी चिंताएं केवल माता-पिता के माध्यम से सुनना",
+          "विषय या पसंद की परवाह किए बिना जो पहले मिले उसे चुनना"
         ],
         "optionRationales": [
-          "तापमान का जवाब जो भी हो, बिगड़ती हालत पहचानने के लिए दोबारा जाँच जरूरी है।",
-          "दवा का जवाब वायरल और गंभीर बैक्टीरिया बीमारी को भरोसेमंद ढंग से अलग नहीं करता।",
-          "देर से चिंताजनक लक्षण बढ़ने का पता नहीं चल सकता।",
-          "जोखिम आकलन में बच्चे की पूरी स्थिति आती है, केवल थर्मामीटर का मान नहीं।"
+          "उचित व्यक्ति का चयन इलाज की स्थिति, चर्चा के विषय और किशोर की पसंद के आधार पर करना चाहिए।",
+          "हर गैर-चिकित्सकीय चर्चा के लिए वरिष्ठ डॉक्टर ही सबसे उपयुक्त हों, यह जरूरी नहीं।",
+          "इससे किशोर को सीधे अपनी बात कहने का अवसर नहीं मिल सकता।",
+          "केवल उपलब्धता देखकर विषय और मरीज की पसंद छूट जाती है।"
         ],
-        "rationale": "A. सही। तापमान का जवाब जो भी हो, बिगड़ती हालत पहचानने के लिए दोबारा जाँच जरूरी है।\n\nB. गलत। दवा का जवाब वायरल और गंभीर बैक्टीरिया बीमारी को भरोसेमंद ढंग से अलग नहीं करता।\n\nC. गलत। देर से चिंताजनक लक्षण बढ़ने का पता नहीं चल सकता।\n\nD. गलत। जोखिम आकलन में बच्चे की पूरी स्थिति आती है, केवल थर्मामीटर का मान नहीं।"
+        "rationale": "A. सही। उचित व्यक्ति का चयन इलाज की स्थिति, चर्चा के विषय और किशोर की पसंद के आधार पर करना चाहिए।\n\nB. गलत। हर गैर-चिकित्सकीय चर्चा के लिए वरिष्ठ डॉक्टर ही सबसे उपयुक्त हों, यह जरूरी नहीं।\n\nC. गलत। इससे किशोर को सीधे अपनी बात कहने का अवसर नहीं मिल सकता।\n\nD. गलत। केवल उपलब्धता देखकर विषय और मरीज की पसंद छूट जाती है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng143/resources/fever-inunder-%205s-assessment-and-initial-management-pdf-66141778137541#page=24",
-      "locator": "NG143 1.5.15 hospital reassessment",
+      "url": "https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=13",
+      "locator": "NG204 1.2.5",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -2968,50 +2968,50 @@
   {
     "id": "dsssb:70-26:m001:n058",
     "section": "nursing",
-    "topic": "bronchiolitis-apnoea-suction-exception",
-    "difficulty": "difficult",
+    "topic": "Child health — stool investigation in prolonged diarrhoea",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 1,
     "locales": {
       "en": {
-        "text": "An infant with bronchiolitis presents with episodes of apnoea. The emergency team is providing airway and breathing support, but no upper airway secretions are visible. Under NICE NG9, which additional intervention is specifically supported in this situation?",
+        "text": "A 3-year-old with suspected gastroenteritis remains clinically stable, but diarrhoea has not improved by the seventh day despite appropriate supportive care. There is no blood in the stool. Which investigation should the nurse discuss with the clinical team under NICE CG84?",
         "options": [
-          "Avoid all suction because routine suction is not recommended for uncomplicated bronchiolitis",
-          "Perform upper airway suctioning despite the lack of visible secretions, as part of emergency care",
-          "Wait for visible mucus before escalating recurrent apnoea",
-          "Replace ventilatory support by suctioning alone"
+          "No evaluation is needed until symptoms last a month",
+          "Consider stool microbiological testing",
+          "Order a routine chest radiograph to identify the cause",
+          "Use urine glucose testing as the primary test for the diarrhoea"
         ],
         "optionRationales": [
-          "The guideline makes a specific exception to non-routine suction for apnoea.",
-          "Apnoea is the named exception even without visible secretions; airway management and urgent care continue.",
-          "Apnoea needs emergency assessment regardless of visible mucus.",
-          "Suction does not replace essential breathing support or escalation."
+          "Persisting symptoms deserve review earlier than a month.",
+          "Lack of improvement by day seven is one reason stool microbiological testing may be appropriate.",
+          "Chest imaging does not identify the usual intestinal pathogens in this setting.",
+          "Urine glucose testing does not identify infectious causes of diarrhoea."
         ],
-        "rationale": "A. Incorrect: The guideline makes a specific exception to non-routine suction for apnoea.\n\nB. Correct: Apnoea is the named exception even without visible secretions; airway management and urgent care continue.\n\nC. Incorrect: Apnoea needs emergency assessment regardless of visible mucus.\n\nD. Incorrect: Suction does not replace essential breathing support or escalation."
+        "rationale": "A. Incorrect: Persisting symptoms deserve review earlier than a month.\n\nB. Correct: Lack of improvement by day seven is one reason stool microbiological testing may be appropriate.\n\nC. Incorrect: Chest imaging does not identify the usual intestinal pathogens in this setting.\n\nD. Incorrect: Urine glucose testing does not identify infectious causes of diarrhoea."
       },
       "hi": {
-        "text": "ब्रोंकियोलाइटिस वाले शिशु में साँस रुकने (एपनिया) के एपिसोड हैं। आपात टीम साँस और वायुमार्ग की मदद दे रही है, लेकिन ऊपर के वायुमार्ग में कफ दिखाई नहीं देता। NICE NG9 के अनुसार इस स्थिति में कौन-सा अतिरिक्त कदम बताया गया है?",
+        "text": "तीन साल के बच्चे में गैस्ट्रोएंटेराइटिस का संदेह है। उचित सहायक देखभाल के बाद भी सातवें दिन तक दस्त में सुधार नहीं है, हालांकि बच्चे की हालत स्थिर है। मल में खून नहीं है। NICE CG84 के अनुसार नर्स इलाज करने वाले दल से किस जाँच पर चर्चा करे?",
         "options": [
-          "सारी सक्शन छोड़ दें क्योंकि सामान्य ब्रोंकियोलाइटिस में नियमित सक्शन नहीं होता",
-          "कफ न दिखने पर भी आपात देखभाल के हिस्से के रूप में ऊपर के वायुमार्ग की सक्शन करें",
-          "बार-बार साँस रुकने पर कफ दिखने तक आगे की मदद रोकें",
-          "साँस की मदद के बदले सिर्फ सक्शन करें"
+          "एक महीने तक दस्त रहने से पहले किसी जाँच की जरूरत नहीं",
+          "मल की सूक्ष्मजीव संबंधी जाँच पर विचार",
+          "कारण के लिए नियमित छाती का एक्स-रे",
+          "दस्त के कारण की मुख्य जाँच के रूप में पेशाब की शर्करा जाँचना"
         ],
         "optionRationales": [
-          "एपनिया में नियमित सक्शन न करने के नियम का विशेष अपवाद है।",
-          "कफ न दिखे तब भी एपनिया में यह कदम बताया गया है; वायुमार्ग और आपात मदद जारी रहती है।",
-          "कफ दिखाई दे या नहीं, साँस रुकने में आपात जाँच चाहिए।",
-          "सक्शन जरूरी साँस की मदद या आगे के इलाज की जगह नहीं लेती।"
+          "सुधार न होने पर एक महीने से पहले स्थिति की समीक्षा जरूरी है।",
+          "सातवें दिन तक दस्त में सुधार न होना मल में सूक्ष्मजीवों की जाँच पर विचार करने का एक कारण है।",
+          "इस स्थिति में छाती का एक्स-रे आंत के सामान्य रोगजनकों की पहचान नहीं करता।",
+          "पेशाब की शर्करा से दस्त के संक्रामक कारणों की पहचान नहीं होती।"
         ],
-        "rationale": "A. गलत। एपनिया में नियमित सक्शन न करने के नियम का विशेष अपवाद है।\n\nB. सही। कफ न दिखे तब भी एपनिया में यह कदम बताया गया है; वायुमार्ग और आपात मदद जारी रहती है।\n\nC. गलत। कफ दिखाई दे या नहीं, साँस रुकने में आपात जाँच चाहिए।\n\nD. गलत। सक्शन जरूरी साँस की मदद या आगे के इलाज की जगह नहीं लेती।"
+        "rationale": "A. गलत। सुधार न होने पर एक महीने से पहले स्थिति की समीक्षा जरूरी है।\n\nB. सही। सातवें दिन तक दस्त में सुधार न होना मल में सूक्ष्मजीवों की जाँच पर विचार करने का एक कारण है।\n\nC. गलत। इस स्थिति में छाती का एक्स-रे आंत के सामान्य रोगजनकों की पहचान नहीं करता।\n\nD. गलत। पेशाब की शर्करा से दस्त के संक्रामक कारणों की पहचान नहीं होती।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng9/resources/bronchiolitis-inchildren-diagnosis-and-management-pdf-51048523717#page=12",
-      "locator": "NG9 1.4.6–1.4.8 upper airway suction exception in apnoea",
+      "url": "https://www.nice.org.uk/guidance/cg84/resources/diarrhoea-and-vomiting-caused-by-gastroenteritis-in-under-5s-diagnosis-and-management-975688889029#page=12",
+      "locator": "CG84 1.1.1.5",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"

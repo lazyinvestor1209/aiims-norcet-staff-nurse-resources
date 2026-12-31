@@ -20,4 +20,4 @@ for(const s of m.sections){
    assert.equal(v.rationale,v.optionRationales.map((x,j)=>'ABCD'[j]+'. '+(l==='en'?(j===q.answer?'Correct':'Incorrect'):(j===q.answer?'सही':'गलत'))+(l==='en'?': ':'। ')+x).join('\n\n'));
   }
  }assert.deepEqual(keys,s.id==='nursing'?[25,25,25,25]:[5,5,5,5]);
-}assert.deepEqual([...ids],m.questionIds);assert.deepEqual(mix,{easy:53,medium:111,difficult:36});console.log('Held 200/200 authored items (known duplicate corrections and review pending), 360 locale rows, 1440 option explanations, exact IDs/key parity. Independent review and repository-wide dedup pending. No publication.');
+}assert.deepEqual([...ids],m.questionIds);assert.deepEqual(mix,{easy:53,medium:112,difficult:35});console.log('Held 200/200 authored items (independent review pending), 360 locale rows, 1440 option explanations, exact IDs/key parity. Independent review and repository-wide dedup pending. No publication.');
