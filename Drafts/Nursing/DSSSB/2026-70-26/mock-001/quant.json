@@ -194,7 +194,7 @@
   {
     "id": "dsssb:70-26:m001:q05",
     "section": "quant",
-    "topic": "fraction-comparison",
+    "topic": "clock-time-across-midnight",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -202,36 +202,36 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "Which fraction is strictly between 2/5 and 1/2?",
+        "text": "A recording starts at 23:48 and lasts 37 minutes without interruption. At what 24-hour clock time does it finish?",
         "options": [
-          "3/10",
-          "5/9",
-          "1/2",
-          "11/25"
+          "00:15",
+          "23:25",
+          "00:37",
+          "00:25"
         ],
         "optionRationales": [
-          "3/10=0.30 is below 0.40.",
-          "5/9≈0.556 is above 0.50.",
-          "1/2 equals the upper boundary, not strictly between.",
-          "11/25=0.44, which is greater than 0.40 and less than 0.50."
+          "00:15 is only 27 minutes after the start.",
+          "23:25 is earlier than the start on the same day.",
+          "00:37 incorrectly adds the entire duration after midnight.",
+          "From 23:48 to 00:00 is 12 minutes. The remaining 25 minutes end at 00:25 next day."
         ],
-        "rationale": "A. Incorrect: 3/10=0.30 is below 0.40.\n\nB. Incorrect: 5/9≈0.556 is above 0.50.\n\nC. Incorrect: 1/2 equals the upper boundary, not strictly between.\n\nD. Correct: 11/25=0.44, which is greater than 0.40 and less than 0.50."
+        "rationale": "A. Incorrect: 00:15 is only 27 minutes after the start.\n\nB. Incorrect: 23:25 is earlier than the start on the same day.\n\nC. Incorrect: 00:37 incorrectly adds the entire duration after midnight.\n\nD. Correct: From 23:48 to 00:00 is 12 minutes. The remaining 25 minutes end at 00:25 next day."
       },
       "hi": {
-        "text": "कौन-सा भिन्न 2/5 और 1/2 के ठीक बीच में है?",
+        "text": "एक रिकॉर्डिंग 23:48 पर शुरू होती है और बिना रुके 37 मिनट चलती है। 24 घंटे वाली घड़ी में यह किस समय खत्म होगी?",
         "options": [
-          "3/10",
-          "5/9",
-          "1/2",
-          "11/25"
+          "00:15",
+          "23:25",
+          "00:37",
+          "00:25"
         ],
         "optionRationales": [
-          "3/10=0.30 है, जो 0.40 से कम है।",
-          "5/9≈0.556 है, जो 0.50 से अधिक है।",
-          "1/2 ऊपरी सीमा के बराबर है, ठीक बीच में नहीं।",
-          "11/25=0.44 है, जो 0.40 से अधिक और 0.50 से कम है।"
+          "00:15 शुरू होने के केवल 27 मिनट बाद है।",
+          "23:25 उसी दिन शुरू होने के समय से पहले है।",
+          "00:37 में पूरे 37 मिनट आधी रात के बाद गलत तरीके से जोड़े हैं।",
+          "23:48 से 00:00 तक 12 मिनट हैं। बाकी 25 मिनट अगले दिन 00:25 पर पूरे होंगे।"
         ],
-        "rationale": "A. गलत। 3/10=0.30 है, जो 0.40 से कम है।\n\nB. गलत। 5/9≈0.556 है, जो 0.50 से अधिक है।\n\nC. गलत। 1/2 ऊपरी सीमा के बराबर है, ठीक बीच में नहीं।\n\nD. सही। 11/25=0.44 है, जो 0.40 से अधिक और 0.50 से कम है।"
+        "rationale": "A. गलत। 00:15 शुरू होने के केवल 27 मिनट बाद है।\n\nB. गलत। 23:25 उसी दिन शुरू होने के समय से पहले है।\n\nC. गलत। 00:37 में पूरे 37 मिनट आधी रात के बाद गलत तरीके से जोड़े हैं।\n\nD. सही। 23:48 से 00:00 तक 12 मिनट हैं। बाकी 25 मिनट अगले दिन 00:25 पर पूरे होंगे।"
       }
     },
     "source": {
@@ -482,7 +482,7 @@
   {
     "id": "dsssb:70-26:m001:q11",
     "section": "quant",
-    "topic": "recurring-decimal",
+    "topic": "area-unit-scaling",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -490,36 +490,36 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "Which exact fraction equals the recurring decimal 0.363636… (36 repeats forever)?",
+        "text": "A square outline is enlarged in a drawing so that each side becomes 150% of its original length. The original area was 80 cm². How much larger is the new area?",
         "options": [
-          "9/25",
-          "36/100",
-          "4/11",
-          "11/4"
+          "40 cm²",
+          "80 cm²",
+          "100 cm²",
+          "180 cm²"
         ],
         "optionRationales": [
-          "9/25 equals the terminating decimal 0.36.",
-          "36/100=0.36 does not include the infinite repeating part.",
-          "Let x=0.3636…; then 100x=36.3636… . Subtract x:99x=36, so x=36/99=4/11.",
-          "11/4=2.75, the reciprocal of the correct fraction."
+          "40 is a 50% area rise, but both dimensions increase.",
+          "80 is the original area itself, not the increase.",
+          "Area factor=1.5×1.5=2.25. New area=180 cm²; increase=180−80=100 cm².",
+          "180 cm² is the new area, not the amount added."
         ],
-        "rationale": "A. Incorrect: 9/25 equals the terminating decimal 0.36.\n\nB. Incorrect: 36/100=0.36 does not include the infinite repeating part.\n\nC. Correct: Let x=0.3636…; then 100x=36.3636… . Subtract x:99x=36, so x=36/99=4/11.\n\nD. Incorrect: 11/4=2.75, the reciprocal of the correct fraction."
+        "rationale": "A. Incorrect: 40 is a 50% area rise, but both dimensions increase.\n\nB. Incorrect: 80 is the original area itself, not the increase.\n\nC. Correct: Area factor=1.5×1.5=2.25. New area=180 cm²; increase=180−80=100 cm².\n\nD. Incorrect: 180 cm² is the new area, not the amount added."
       },
       "hi": {
-        "text": "आवर्ती दशमलव 0.363636… (36 लगातार दोहराता है) किस ठीक भिन्न के बराबर है?",
+        "text": "एक चित्र में वर्ग की हर भुजा की लंबाई मूल लंबाई की 150% कर दी जाती है। मूल क्षेत्रफल 80 सेमी² था। नए क्षेत्रफल में कितनी बढ़ोतरी होगी?",
         "options": [
-          "9/25",
-          "36/100",
-          "4/11",
-          "11/4"
+          "40 सेमी²",
+          "80 सेमी²",
+          "100 सेमी²",
+          "180 सेमी²"
         ],
         "optionRationales": [
-          "9/25 सीमित दशमलव 0.36 है।",
-          "36/100=0.36 है, इसमें अनंत आवर्ती भाग नहीं है।",
-          "मानें x=0.3636…; तब 100x=36.3636…। x घटाएँ:99x=36, इसलिए x=36/99=4/11।",
-          "11/4=2.75 सही भिन्न का व्युत्क्रम है।"
+          "40 में केवल 50% क्षेत्रफल बढ़ाया है, जबकि दोनों आयाम बढ़ते हैं।",
+          "80 मूल क्षेत्रफल है, बढ़ोतरी नहीं।",
+          "क्षेत्रफल का गुणक=1.5×1.5=2.25। नया क्षेत्रफल=180 सेमी²; बढ़ोतरी=180−80=100 सेमी²।",
+          "180 सेमी² नया क्षेत्रफल है, उसमें हुई बढ़ोतरी नहीं।"
         ],
-        "rationale": "A. गलत। 9/25 सीमित दशमलव 0.36 है।\n\nB. गलत। 36/100=0.36 है, इसमें अनंत आवर्ती भाग नहीं है।\n\nC. सही। मानें x=0.3636…; तब 100x=36.3636…। x घटाएँ:99x=36, इसलिए x=36/99=4/11।\n\nD. गलत। 11/4=2.75 सही भिन्न का व्युत्क्रम है।"
+        "rationale": "A. गलत। 40 में केवल 50% क्षेत्रफल बढ़ाया है, जबकि दोनों आयाम बढ़ते हैं।\n\nB. गलत। 80 मूल क्षेत्रफल है, बढ़ोतरी नहीं।\n\nC. सही। क्षेत्रफल का गुणक=1.5×1.5=2.25। नया क्षेत्रफल=180 सेमी²; बढ़ोतरी=180−80=100 सेमी²।\n\nD. गलत। 180 सेमी² नया क्षेत्रफल है, उसमें हुई बढ़ोतरी नहीं।"
       }
     },
     "source": {
@@ -530,7 +530,7 @@
   {
     "id": "dsssb:70-26:m001:q12",
     "section": "quant",
-    "topic": "weighted-mean",
+    "topic": "interpret-cumulative-meter",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -538,36 +538,36 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "One team checked 18 forms at an average of 4 minutes per form. A second team checked 12 forms at an average of 7 minutes per form. What was the average checking time across all 30 forms?",
+        "text": "A meter displays cumulative water use of 120 L at 08:00, 165 L at 10:00, and 209 L at 14:00. Which statement correctly compares average use per hour in the first and second intervals?",
         "options": [
-          "5.5 min",
-          "6.1 min",
-          "5.2 min",
-          "4.8 min"
+          "Both are equal",
+          "The second is 0.5 L/h faster",
+          "The first is 11.5 L/h faster",
+          "The first is 1 L/h faster"
         ],
         "optionRationales": [
-          "5.5 is the unweighted average of 4 and 7; the two groups have different sizes.",
-          "6.1 gives too much weight to the smaller, slower group.",
-          "Total checking time=18×4+12×7=72+84=156 form-minutes. Mean=156/30=5.2 min.",
-          "4.8 underestimates the total sum of 156 form-minutes."
+          "Equal rates would require equal consumption per hour, not similar total volumes.",
+          "The second interval lasts twice as long and its rate is lower.",
+          "First rate=(165−120)/2=22.5 L/h; second=(209−165)/4=11 L/h. Difference=11.5 L/h.",
+          "1 L is the difference between the interval totals 45 and 44, not their hourly rates."
         ],
-        "rationale": "A. Incorrect: 5.5 is the unweighted average of 4 and 7; the two groups have different sizes.\n\nB. Incorrect: 6.1 gives too much weight to the smaller, slower group.\n\nC. Correct: Total checking time=18×4+12×7=72+84=156 form-minutes. Mean=156/30=5.2 min.\n\nD. Incorrect: 4.8 underestimates the total sum of 156 form-minutes."
+        "rationale": "A. Incorrect: Equal rates would require equal consumption per hour, not similar total volumes.\n\nB. Incorrect: The second interval lasts twice as long and its rate is lower.\n\nC. Correct: First rate=(165−120)/2=22.5 L/h; second=(209−165)/4=11 L/h. Difference=11.5 L/h.\n\nD. Incorrect: 1 L is the difference between the interval totals 45 and 44, not their hourly rates."
       },
       "hi": {
-        "text": "एक दल ने 18 फॉर्म प्रति फॉर्म औसतन 4 मिनट में जाँचे। दूसरे दल ने 12 फॉर्म प्रति फॉर्म औसतन 7 मिनट में जाँचे। सभी 30 फॉर्म जाँचने का औसत समय कितना था?",
+        "text": "एक मीटर कुल पानी की खपत 08:00 पर 120 लीटर, 10:00 पर 165 लीटर और 14:00 पर 209 लीटर दिखाता है। पहले और दूसरे समय अंतराल की प्रति घंटे औसत खपत की सही तुलना कौन-सी है?",
         "options": [
-          "5.5 मिनट",
-          "6.1 मिनट",
-          "5.2 मिनट",
-          "4.8 मिनट"
+          "दोनों बराबर हैं",
+          "दूसरे में 0.5 लीटर/घंटा अधिक है",
+          "पहले में 11.5 लीटर/घंटा अधिक है",
+          "पहले में 1 लीटर/घंटा अधिक है"
         ],
         "optionRationales": [
-          "5.5, 4 और 7 का साधारण औसत है; दोनों दलों के फॉर्म की संख्या अलग है।",
-          "6.1 में छोटे और धीमे दल को ज्यादा महत्व मिला है।",
-          "कुल जाँच समय=18×4+12×7=72+84=156 फॉर्म-मिनट। औसत=156/30=5.2 मिनट।",
-          "4.8, कुल 156 फॉर्म-मिनट से मिलने वाले औसत से कम है।"
+          "बराबर दर के लिए प्रति घंटे खपत बराबर होनी चाहिए, सिर्फ लगभग बराबर कुल खपत नहीं।",
+          "दूसरा अंतराल दोगुना लंबा है और उसकी प्रति घंटे खपत कम है।",
+          "पहली दर=(165−120)/2=22.5 लीटर/घंटा; दूसरी=(209−165)/4=11 लीटर/घंटा। अंतर=11.5 लीटर/घंटा।",
+          "1 लीटर, 45 और 44 की कुल खपत का अंतर है, प्रति घंटे की दर का नहीं।"
         ],
-        "rationale": "A. गलत। 5.5, 4 और 7 का साधारण औसत है; दोनों दलों के फॉर्म की संख्या अलग है।\n\nB. गलत। 6.1 में छोटे और धीमे दल को ज्यादा महत्व मिला है।\n\nC. सही। कुल जाँच समय=18×4+12×7=72+84=156 फॉर्म-मिनट। औसत=156/30=5.2 मिनट।\n\nD. गलत। 4.8, कुल 156 फॉर्म-मिनट से मिलने वाले औसत से कम है।"
+        "rationale": "A. गलत। बराबर दर के लिए प्रति घंटे खपत बराबर होनी चाहिए, सिर्फ लगभग बराबर कुल खपत नहीं।\n\nB. गलत। दूसरा अंतराल दोगुना लंबा है और उसकी प्रति घंटे खपत कम है।\n\nC. सही। पहली दर=(165−120)/2=22.5 लीटर/घंटा; दूसरी=(209−165)/4=11 लीटर/घंटा। अंतर=11.5 लीटर/घंटा।\n\nD. गलत। 1 लीटर, 45 और 44 की कुल खपत का अंतर है, प्रति घंटे की दर का नहीं।"
       }
     },
     "source": {
@@ -722,7 +722,7 @@
   {
     "id": "dsssb:70-26:m001:q16",
     "section": "quant",
-    "topic": "highest-common-factor",
+    "topic": "coordinate-grid-distance",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -730,36 +730,36 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A storeroom has 84 blue folders and 126 white folders. It must make the greatest possible number of identical packs, using every folder, with the same positive number of each colour in every pack. How many packs can be made?",
+        "text": "On a square grid, each horizontal or vertical grid interval represents 2 m. One endpoint of a straight cable is at (1,2) and the other at (7,10). What is its length?",
         "options": [
-          "21",
-          "63",
-          "84",
-          "42"
+          "14 m",
+          "28 m",
+          "10 m",
+          "20 m"
         ],
         "optionRationales": [
-          "21 divides both totals, but 42 also divides both and is larger.",
-          "63 does not divide 84 exactly.",
-          "84 does not divide 126 exactly.",
-          "The number of packs must divide 84 and 126. HCF(84,126)=42, giving 2 blue and 3 white per pack."
+          "14 uses the sum of coordinate differences, not the straight distance or scale.",
+          "28 m is the distance along horizontal and vertical grid segments, not the straight cable.",
+          "10 is the straight distance in grid units; each unit represents 2 m.",
+          "Coordinate differences are 6 and 8; the straight distance is √(6²+8²)=10 grid units, or 20 m."
         ],
-        "rationale": "A. Incorrect: 21 divides both totals, but 42 also divides both and is larger.\n\nB. Incorrect: 63 does not divide 84 exactly.\n\nC. Incorrect: 84 does not divide 126 exactly.\n\nD. Correct: The number of packs must divide 84 and 126. HCF(84,126)=42, giving 2 blue and 3 white per pack."
+        "rationale": "A. Incorrect: 14 uses the sum of coordinate differences, not the straight distance or scale.\n\nB. Incorrect: 28 m is the distance along horizontal and vertical grid segments, not the straight cable.\n\nC. Incorrect: 10 is the straight distance in grid units; each unit represents 2 m.\n\nD. Correct: Coordinate differences are 6 and 8; the straight distance is √(6²+8²)=10 grid units, or 20 m."
       },
       "hi": {
-        "text": "एक स्टोर में 84 नीले और 126 सफेद फोल्डर हैं। हर फोल्डर का उपयोग करके अधिकतम एक जैसे पैक बनाने हैं, जिनमें हर रंग के फोल्डर की समान धनात्मक संख्या हो। अधिकतम कितने पैक बनेंगे?",
+        "text": "एक वर्गाकार ग्रिड में हर क्षैतिज या ऊर्ध्वाधर खाने की दूरी 2 मीटर है। एक सीधी केबल का एक सिरा (1,2) और दूसरा (7,10) पर है। केबल की लंबाई कितनी है?",
         "options": [
-          "21",
-          "63",
-          "84",
-          "42"
+          "14 मीटर",
+          "28 मीटर",
+          "10 मीटर",
+          "20 मीटर"
         ],
         "optionRationales": [
-          "21 दोनों संख्याओं को पूरा भाग देता है, लेकिन 42 भी दोनों को पूरा भाग देता है और बड़ा है।",
-          "63, 84 को पूरा भाग नहीं देता।",
-          "84, 126 को पूरा भाग नहीं देता।",
-          "पैक की संख्या 84 और 126 दोनों को पूरा भाग देनी चाहिए। महत्तम समापवर्तक 42 है; हर पैक में 2 नीले और 3 सफेद होंगे।"
+          "14 में निर्देशांकों के अंतर जोड़े हैं; यह सीधी दूरी नहीं है और पैमाना भी नहीं लगाया।",
+          "28 मीटर ग्रिड की आड़ी और खड़ी रेखाओं के रास्ते की दूरी है, सीधी केबल की नहीं।",
+          "10 ग्रिड की इकाइयों में सीधी दूरी है; हर इकाई 2 मीटर की है।",
+          "निर्देशांकों का अंतर 6 और 8 है। सीधी दूरी √(6²+8²)=10 ग्रिड इकाई, यानी 20 मीटर।"
         ],
-        "rationale": "A. गलत। 21 दोनों संख्याओं को पूरा भाग देता है, लेकिन 42 भी दोनों को पूरा भाग देता है और बड़ा है।\n\nB. गलत। 63, 84 को पूरा भाग नहीं देता।\n\nC. गलत। 84, 126 को पूरा भाग नहीं देता।\n\nD. सही। पैक की संख्या 84 और 126 दोनों को पूरा भाग देनी चाहिए। महत्तम समापवर्तक 42 है; हर पैक में 2 नीले और 3 सफेद होंगे।"
+        "rationale": "A. गलत। 14 में निर्देशांकों के अंतर जोड़े हैं; यह सीधी दूरी नहीं है और पैमाना भी नहीं लगाया।\n\nB. गलत। 28 मीटर ग्रिड की आड़ी और खड़ी रेखाओं के रास्ते की दूरी है, सीधी केबल की नहीं।\n\nC. गलत। 10 ग्रिड की इकाइयों में सीधी दूरी है; हर इकाई 2 मीटर की है।\n\nD. सही। निर्देशांकों का अंतर 6 और 8 है। सीधी दूरी √(6²+8²)=10 ग्रिड इकाई, यानी 20 मीटर।"
       }
     },
     "source": {
@@ -794,7 +794,7 @@
         "rationale": "A. Correct: Initially 6 L juice. Removing 8 L removes 2 L juice; 4 L stays. Add 8 L pure juice: 12 L out of 24=50%.\n\nB. Incorrect: 33⅓% counts only the added 8 L and overlooks the juice remaining.\n\nC. Incorrect: 58⅓% adds 8 to 6 without subtracting the removed 2.\n\nD. Incorrect: The composition changes even though total volume stays constant."
       },
       "hi": {
-        "text": "एक पात्र में 24 लीटर मिश्रण है जिसमें 25% रस है। अच्छी तरह मिला हुआ मिश्रण में से 8 लीटर निकालकर उसकी जगह 8 लीटर शुद्ध रस डालते हैं। मात्रा के आधार पर रस की नई सांद्रता कितनी है?",
+        "text": "एक पात्र में 24 लीटर मिश्रण है जिसमें 25% रस है। अच्छी तरह मिले हुए मिश्रण में से 8 लीटर निकालकर उसकी जगह 8 लीटर शुद्ध रस डालते हैं। मात्रा के आधार पर रस की नई सांद्रता कितनी है?",
         "options": [
           "50%",
           "33⅓%",

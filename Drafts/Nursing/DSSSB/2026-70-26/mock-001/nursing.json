@@ -1,0 +1,782 @@
+[
+  {
+    "id": "dsssb:70-26:m001:n001",
+    "section": "nursing",
+    "topic": "surface-disinfection-contact-time",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A nurse disinfects a reusable trolley. The product requires the surface to remain wet for a stated contact time, but it dries early. What is the most appropriate next action?",
+        "options": [
+          "Use the trolley since it looks clean",
+          "Wipe it with plain water and use it",
+          "Repeat or restore the wet application according to the product instructions before use",
+          "Mix with a second disinfectant to increase its strength"
+        ],
+        "optionRationales": [
+          "Appearance does not establish adequate disinfection.",
+          "Water alone does not establish that the stated exposure was achieved.",
+          "The disinfectant must be used as directed, including the required wet exposure; follow the approved product and facility protocol.",
+          "Combining chemicals without approved instructions can cause harm or reduce effectiveness."
+        ],
+        "rationale": "A. Incorrect: Appearance does not establish adequate disinfection.\n\nB. Incorrect: Water alone does not establish that the stated exposure was achieved.\n\nC. Correct: The disinfectant must be used as directed, including the required wet exposure; follow the approved product and facility protocol.\n\nD. Incorrect: Combining chemicals without approved instructions can cause harm or reduce effectiveness."
+      },
+      "hi": {
+        "text": "नर्स दोबारा इस्तेमाल होने वाली ट्रॉली को कीटाणुरहित करती है। दवा के निर्देश में सतह कुछ समय तक गीली रखनी है, लेकिन वह जल्दी सूख जाती है। अब सबसे सही कदम क्या है?",
+        "options": [
+          "साफ दिखने पर ट्रॉली इस्तेमाल करें",
+          "सादे पानी से पोंछकर इस्तेमाल करें",
+          "इस्तेमाल से पहले दवा के निर्देश के अनुसार गीला रखने की प्रक्रिया पूरी करें",
+          "असर बढ़ाने के लिए दूसरी दवा मिला दें"
+        ],
+        "optionRationales": [
+          "साफ दिखने से पर्याप्त कीटाणुशोधन की पुष्टि नहीं होती।",
+          "सिर्फ पानी से पोंछने से जरूरी संपर्क समय पूरा होने की पुष्टि नहीं होती।",
+          "दवा तय तरीके से इस्तेमाल करें और जरूरी गीला संपर्क समय पूरा करें; अस्पताल के नियम भी मानें।",
+          "बिना मान्य निर्देश के रसायन मिलाना नुकसान कर सकता है या असर कम कर सकता है।"
+        ],
+        "rationale": "A. गलत। साफ दिखने से पर्याप्त कीटाणुशोधन की पुष्टि नहीं होती।\n\nB. गलत। सिर्फ पानी से पोंछने से जरूरी संपर्क समय पूरा होने की पुष्टि नहीं होती।\n\nC. सही। दवा तय तरीके से इस्तेमाल करें और जरूरी गीला संपर्क समय पूरा करें; अस्पताल के नियम भी मानें।\n\nD. गलत। बिना मान्य निर्देश के रसायन मिलाना नुकसान कर सकता है या असर कम कर सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.cdc.gov/infection-control/hcp/core-practices/",
+      "locator": "Environmental cleaning and disinfection, manufacturer's contact time",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n002",
+    "section": "nursing",
+    "topic": "sterile-package-integrity",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Before an injection, a nurse notices that a new single-use sterile syringe packet has a small tear. What should the nurse do?",
+        "options": [
+          "Discard it using facility procedure and obtain an intact sterile packet",
+          "Use it because it is unopened at the labelled seal",
+          "Clean the syringe exterior with alcohol and use it",
+          "Reserve it for injecting a different patient"
+        ],
+        "optionRationales": [
+          "A damaged barrier can no longer assure sterility; replace the item.",
+          "An intact labelled seal does not compensate for a tear elsewhere.",
+          "Wiping the exterior cannot restore assured sterility.",
+          "Changing the patient does not remove contamination risk."
+        ],
+        "rationale": "A. Correct: A damaged barrier can no longer assure sterility; replace the item.\n\nB. Incorrect: An intact labelled seal does not compensate for a tear elsewhere.\n\nC. Incorrect: Wiping the exterior cannot restore assured sterility.\n\nD. Incorrect: Changing the patient does not remove contamination risk."
+      },
+      "hi": {
+        "text": "इंजेक्शन से पहले नर्स देखती है कि नई एक बार इस्तेमाल वाली स्टेराइल सिरिंज के पैकेट में छोटा छेद है। क्या करना चाहिए?",
+        "options": [
+          "अस्पताल के नियम से उसे हटाकर सही सीलबंद स्टेराइल पैकेट लें",
+          "मुख्य सील बंद है इसलिए इस्तेमाल करें",
+          "सिरिंज के बाहर अल्कोहल लगाकर इस्तेमाल करें",
+          "दूसरे मरीज के लिए रख दें"
+        ],
+        "optionRationales": [
+          "फटे पैकेट से स्टेराइल होने का भरोसा नहीं रहता; नया पैकेट लें।",
+          "एक जगह सील ठीक होने से दूसरी जगह का छेद सुरक्षित नहीं हो जाता।",
+          "बाहर पोंछने से स्टेराइल होने की पुष्टि नहीं होती।",
+          "मरीज बदलने से संक्रमण का खतरा नहीं हटता।"
+        ],
+        "rationale": "A. सही। फटे पैकेट से स्टेराइल होने का भरोसा नहीं रहता; नया पैकेट लें।\n\nB. गलत। एक जगह सील ठीक होने से दूसरी जगह का छेद सुरक्षित नहीं हो जाता।\n\nC. गलत। बाहर पोंछने से स्टेराइल होने की पुष्टि नहीं होती।\n\nD. गलत। मरीज बदलने से संक्रमण का खतरा नहीं हटता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf#page=70",
+      "locator": "Injection safety and equipment integrity",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n003",
+    "section": "nursing",
+    "topic": "patient-identification-discrepancy",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Two patients on a ward have the same name. Before a scheduled nonurgent specimen collection, the date of birth on the printed label conflicts with the patient's wristband. What is the safest response?",
+        "options": [
+          "Proceed using the bed number",
+          "Ask the other patient whether the label is correct",
+          "Use the ward register alone because the names match",
+          "Pause the collection and resolve the mismatch with two approved identifiers and facility procedure"
+        ],
+        "optionRationales": [
+          "Bed location may change and is not a reliable identifier.",
+          "Another patient's opinion cannot verify identity.",
+          "Matching one name is inadequate when a discrepancy exists.",
+          "Resolve the conflicting identifiers before collecting or labelling a specimen to prevent wrong-patient errors."
+        ],
+        "rationale": "A. Incorrect: Bed location may change and is not a reliable identifier.\n\nB. Incorrect: Another patient's opinion cannot verify identity.\n\nC. Incorrect: Matching one name is inadequate when a discrepancy exists.\n\nD. Correct: Resolve the conflicting identifiers before collecting or labelling a specimen to prevent wrong-patient errors."
+      },
+      "hi": {
+        "text": "वार्ड में दो मरीजों के नाम एक जैसे हैं। एक गैर-आपात सैंपल लेने से पहले लेबल की जन्मतिथि मरीज के रिस्टबैंड से अलग है। सबसे सुरक्षित कदम क्या है?",
+        "options": [
+          "बेड नंबर देखकर आगे बढ़ें",
+          "दूसरे मरीज से लेबल की पुष्टि करवाएँ",
+          "नाम मिल रहा है इसलिए सिर्फ वार्ड रजिस्टर देखें",
+          "सैंपल रोककर दो मान्य पहचान सूचनाओं और अस्पताल के नियम से अंतर सुलझाएँ"
+        ],
+        "optionRationales": [
+          "बेड बदल सकता है और भरोसेमंद पहचान नहीं है।",
+          "दूसरे मरीज की राय पहचान साबित नहीं कर सकती।",
+          "नाम अकेला पर्याप्त नहीं है, खासकर जब जानकारी अलग हो।",
+          "गलत मरीज का सैंपल या लेबल लगने से रोकने के लिए पहले पहचान का अंतर सुलझाएँ।"
+        ],
+        "rationale": "A. गलत। बेड बदल सकता है और भरोसेमंद पहचान नहीं है।\n\nB. गलत। दूसरे मरीज की राय पहचान साबित नहीं कर सकती।\n\nC. गलत। नाम अकेला पर्याप्त नहीं है, खासकर जब जानकारी अलग हो।\n\nD. सही। गलत मरीज का सैंपल या लेबल लगने से रोकने के लिए पहले पहचान का अंतर सुलझाएँ।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf#page=3",
+      "locator": "Patient identifiers",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n004",
+    "section": "nursing",
+    "topic": "hand-hygiene-aseptic-transition",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "After adjusting a patient's bedside table, a nurse is about to prepare a sterile dressing. What hand hygiene decision applies at this transition?",
+        "options": [
+          "No hand hygiene because the patient was not touched",
+          "Perform hand hygiene before the aseptic task, even if gloves will be used",
+          "Wait until the dressing is finished",
+          "Clean only the glove surfaces"
+        ],
+        "optionRationales": [
+          "Surrounding objects may carry organisms even without direct patient touch.",
+          "A clean/aseptic task requires hand hygiene before it begins; gloves do not replace hand hygiene.",
+          "Waiting until after the procedure misses the preventive opportunity.",
+          "Glove cleaning does not replace appropriate hand hygiene and fresh protective equipment."
+        ],
+        "rationale": "A. Incorrect: Surrounding objects may carry organisms even without direct patient touch.\n\nB. Correct: A clean/aseptic task requires hand hygiene before it begins; gloves do not replace hand hygiene.\n\nC. Incorrect: Waiting until after the procedure misses the preventive opportunity.\n\nD. Incorrect: Glove cleaning does not replace appropriate hand hygiene and fresh protective equipment."
+      },
+      "hi": {
+        "text": "मरीज की साइड टेबल ठीक करने के बाद नर्स स्टेराइल ड्रेसिंग तैयार करने वाली है। इस बदलाव पर हाथों की सफाई का सही फैसला क्या है?",
+        "options": [
+          "मरीज को नहीं छुआ इसलिए हाथ साफ न करें",
+          "दस्ताने पहनने हों तब भी स्टेराइल काम से पहले हाथ साफ करें",
+          "ड्रेसिंग खत्म होने तक रुकें",
+          "सिर्फ दस्ताने की सतह साफ करें"
+        ],
+        "optionRationales": [
+          "मरीज को सीधे न छूने पर भी आसपास की चीजों पर कीटाणु हो सकते हैं।",
+          "साफ और स्टेराइल काम शुरू करने से पहले हाथों की सफाई जरूरी है; दस्ताने उसका विकल्प नहीं हैं।",
+          "बाद में हाथ साफ करने से पहले का बचाव छूट जाता है।",
+          "दस्ताने पोंछना सही हाथ सफाई और नए सुरक्षा उपकरण का विकल्प नहीं है।"
+        ],
+        "rationale": "A. गलत। मरीज को सीधे न छूने पर भी आसपास की चीजों पर कीटाणु हो सकते हैं।\n\nB. सही। साफ और स्टेराइल काम शुरू करने से पहले हाथों की सफाई जरूरी है; दस्ताने उसका विकल्प नहीं हैं।\n\nC. गलत। बाद में हाथ साफ करने से पहले का बचाव छूट जाता है।\n\nD. गलत। दस्ताने पोंछना सही हाथ सफाई और नए सुरक्षा उपकरण का विकल्प नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/hand-hygiene/d_allmoments_a2_en.pdf#page=1",
+      "locator": "Before clean/aseptic procedure",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n005",
+    "section": "nursing",
+    "topic": "medication-reconciliation",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "At transfer from ICU to a general ward, the active electronic order list omits a long-term medicine which had been deliberately held on admission. The nurse also sees the medicine on an old home list. The patient's current ward order does not authorize it. What is the appropriate action?",
+        "options": [
+          "Restart the medicine using the old home list",
+          "Delete it from the home list permanently",
+          "Compare the lists, document the discrepancy, and clarify the intended current treatment with the prescriber",
+          "Assume every medication omitted on transfer was intentionally discontinued"
+        ],
+        "optionRationales": [
+          "An old list alone is not authority to administer it.",
+          "Removing accurate historical information may obscure a future treatment decision.",
+          "Reconciliation identifies whether an omission or change is intended; confirm and document the authorized plan before administration.",
+          "Assuming intent may miss an accidental omission."
+        ],
+        "rationale": "A. Incorrect: An old list alone is not authority to administer it.\n\nB. Incorrect: Removing accurate historical information may obscure a future treatment decision.\n\nC. Correct: Reconciliation identifies whether an omission or change is intended; confirm and document the authorized plan before administration.\n\nD. Incorrect: Assuming intent may miss an accidental omission."
+      },
+      "hi": {
+        "text": "आईसीयू से सामान्य वार्ड में जाते समय नई दवा सूची में एक पुरानी नियमित दवा नहीं है, जिसे भर्ती पर जानबूझकर रोका गया था। घर की पुरानी सूची में वह अभी भी है। वर्तमान वार्ड आदेश में उसे देने की अनुमति नहीं है। सही कदम क्या है?",
+        "options": [
+          "पुरानी घरेलू सूची देखकर दवा फिर शुरू करें",
+          "घरेलू सूची से दवा हमेशा के लिए मिटाएँ",
+          "सूचियों की तुलना करें, अंतर दर्ज करें और डॉक्टर से वर्तमान इलाज की पुष्टि करें",
+          "मान लें कि ट्रांसफर में छूटी हर दवा जानबूझकर बंद हुई है"
+        ],
+        "optionRationales": [
+          "सिर्फ पुरानी सूची दवा देने की अनुमति नहीं है।",
+          "सही पुरानी जानकारी मिटाने से आगे इलाज का फैसला मुश्किल हो सकता है।",
+          "दवा मिलान से पता चलता है कि बदलाव जानबूझकर है या नहीं; दवा देने से पहले डॉक्टर से मान्य योजना की पुष्टि और रिकॉर्ड करें।",
+          "अनुमान से गलती से छूटी दवा का पता नहीं चलेगा।"
+        ],
+        "rationale": "A. गलत। सिर्फ पुरानी सूची दवा देने की अनुमति नहीं है।\n\nB. गलत। सही पुरानी जानकारी मिटाने से आगे इलाज का फैसला मुश्किल हो सकता है।\n\nC. सही। दवा मिलान से पता चलता है कि बदलाव जानबूझकर है या नहीं; दवा देने से पहले डॉक्टर से मान्य योजना की पुष्टि और रिकॉर्ड करें।\n\nD. गलत। अनुमान से गलती से छूटी दवा का पता नहीं चलेगा।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/appendix/app-7.html",
+      "locator": "Transfer reconciliation and prescriber confirmation",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n006",
+    "section": "nursing",
+    "topic": "pressure-risk-change",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A mobile patient was assessed as low pressure-injury risk yesterday. Today severe weakness prevents independent repositioning. What should the nurse do?",
+        "options": [
+          "Reassess risk now and revise the individualized prevention plan",
+          "Keep yesterday's score until discharge",
+          "Reassess only if an ulcer develops",
+          "Replace clinical judgment with a score alone"
+        ],
+        "optionRationales": [
+          "Mobility changed, so risk and appropriate preventive care may have changed.",
+          "The old assessment may no longer reflect the patient.",
+          "Prevention must begin before skin injury occurs.",
+          "Risk scores support rather than replace professional assessment."
+        ],
+        "rationale": "A. Correct: Mobility changed, so risk and appropriate preventive care may have changed.\n\nB. Incorrect: The old assessment may no longer reflect the patient.\n\nC. Incorrect: Prevention must begin before skin injury occurs.\n\nD. Incorrect: Risk scores support rather than replace professional assessment."
+      },
+      "hi": {
+        "text": "कल चलने-फिरने वाले मरीज में दबाव से घाव का कम खतरा था। आज बहुत कमजोरी है और वह अपने आप करवट नहीं बदल सकता। नर्स क्या करे?",
+        "options": [
+          "अभी खतरे का फिर आकलन करें और बचाव की योजना बदलें",
+          "छुट्टी तक कल का स्कोर रखें",
+          "घाव होने पर ही फिर आकलन करें",
+          "सिर्फ स्कोर पर फैसला करें"
+        ],
+        "optionRationales": [
+          "चलने-फिरने की क्षमता बदली है, इसलिए खतरा और बचाव भी बदल सकते हैं।",
+          "पुराना आकलन अब सही स्थिति नहीं दिखा सकता।",
+          "त्वचा को नुकसान होने से पहले बचाव शुरू होना चाहिए।",
+          "स्कोर नर्स के पेशेवर आकलन में मदद करता है, उसका विकल्प नहीं है।"
+        ],
+        "rationale": "A. सही। चलने-फिरने की क्षमता बदली है, इसलिए खतरा और बचाव भी बदल सकते हैं।\n\nB. गलत। पुराना आकलन अब सही स्थिति नहीं दिखा सकता।\n\nC. गलत। त्वचा को नुकसान होने से पहले बचाव शुरू होना चाहिए।\n\nD. गलत। स्कोर नर्स के पेशेवर आकलन में मदद करता है, उसका विकल्प नहीं है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-pdf-35109760631749#page=11",
+      "locator": "Risk reassessment following clinical change",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n007",
+    "section": "nursing",
+    "topic": "heel-pressure-offloading",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "An immobile patient has an identified risk of heel pressure injury. Which measure directly addresses the pressure at the heels?",
+        "options": [
+          "Massage the heels firmly",
+          "Use an appropriate heel-offloading method in the care plan",
+          "Place more weight on the heels",
+          "Wait until the skin breaks"
+        ],
+        "optionRationales": [
+          "Massage can damage vulnerable tissue.",
+          "Offloading reduces sustained pressure on the heels; select a method with the individual care plan.",
+          "More pressure increases exposure to injury.",
+          "Prevention should not wait for skin breakdown."
+        ],
+        "rationale": "A. Incorrect: Massage can damage vulnerable tissue.\n\nB. Correct: Offloading reduces sustained pressure on the heels; select a method with the individual care plan.\n\nC. Incorrect: More pressure increases exposure to injury.\n\nD. Incorrect: Prevention should not wait for skin breakdown."
+      },
+      "hi": {
+        "text": "बिस्तर पर पड़े मरीज की एड़ियों पर दबाव से घाव का खतरा है। एड़ियों का दबाव कम करने का सीधा तरीका क्या है?",
+        "options": [
+          "एड़ियों की जोर से मालिश करें",
+          "देखभाल योजना के अनुसार एड़ियों का दबाव हटाने वाला उपाय करें",
+          "एड़ियों पर ज्यादा वजन रखें",
+          "त्वचा फटने तक रुकें"
+        ],
+        "optionRationales": [
+          "मालिश से कमजोर ऊतक को नुकसान हो सकता है।",
+          "दबाव हटाने से एड़ी पर लगातार दबाव कम होता है; मरीज के अनुसार उपाय चुनें।",
+          "ज्यादा दबाव से चोट का खतरा बढ़ता है।",
+          "बचाव त्वचा खराब होने से पहले होना चाहिए।"
+        ],
+        "rationale": "A. गलत। मालिश से कमजोर ऊतक को नुकसान हो सकता है।\n\nB. सही। दबाव हटाने से एड़ी पर लगातार दबाव कम होता है; मरीज के अनुसार उपाय चुनें।\n\nC. गलत। ज्यादा दबाव से चोट का खतरा बढ़ता है।\n\nD. गलत। बचाव त्वचा खराब होने से पहले होना चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-pdf-35109760631749#page=13",
+      "locator": "Heel pressure redistribution",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n008",
+    "section": "nursing",
+    "topic": "teach-back-correction",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "During discharge teaching, a patient repeats the nurse's instructions accurately but describes a conflicting action when asked how they will use them at home. What should the nurse do?",
+        "options": [
+          "Mark the teaching complete because the words were repeated",
+          "Tell the patient to memorize the instructions",
+          "Ask only whether the patient understands",
+          "Explain the confusing point differently and ask the patient to show or describe the action again"
+        ],
+        "optionRationales": [
+          "Repeating words does not establish practical understanding.",
+          "Memorizing may not correct the misunderstanding.",
+          "A yes/no answer may conceal confusion.",
+          "Teach-back checks understanding and allows re-teaching without blaming the patient."
+        ],
+        "rationale": "A. Incorrect: Repeating words does not establish practical understanding.\n\nB. Incorrect: Memorizing may not correct the misunderstanding.\n\nC. Incorrect: A yes/no answer may conceal confusion.\n\nD. Correct: Teach-back checks understanding and allows re-teaching without blaming the patient."
+      },
+      "hi": {
+        "text": "छुट्टी के समय मरीज नर्स के निर्देश ठीक-ठीक दोहराता है, लेकिन घर पर क्या करेगा पूछने पर उलटा तरीका बताता है। नर्स क्या करे?",
+        "options": [
+          "शब्द सही दोहराए हैं इसलिए समझाना पूरा मानें",
+          "निर्देश रटने को कहें",
+          "बस पूछें कि समझ आया या नहीं",
+          "उलझन वाली बात दूसरे तरीके से समझाकर मरीज से फिर करके दिखाने या बताने को कहें"
+        ],
+        "optionRationales": [
+          "शब्द दोहराने से काम की सही समझ की पुष्टि नहीं होती।",
+          "रटने से गलत समझ दूर होना जरूरी नहीं।",
+          "हाँ या नहीं से उलझन छिप सकती है।",
+          "दोबारा अपने शब्दों में बताने से समझ की जाँच और बिना दोष दिए सुधार हो सकता है।"
+        ],
+        "rationale": "A. गलत। शब्द दोहराने से काम की सही समझ की पुष्टि नहीं होती।\n\nB. गलत। रटने से गलत समझ दूर होना जरूरी नहीं।\n\nC. गलत। हाँ या नहीं से उलझन छिप सकती है।\n\nD. सही। दोबारा अपने शब्दों में बताने से समझ की जाँच और बिना दोष दिए सुधार हो सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+      "locator": "Teach-back and re-explanation",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n009",
+    "section": "nursing",
+    "topic": "closed-loop-handoff",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A nurse asks a colleague to contact a clinician for a patient in bed 12. The colleague reads back 'bed 21'. Which response completes safe closed-loop communication?",
+        "options": [
+          "Say 'yes' because the colleague heard the message",
+          "Correct the bed number and obtain confirmation of the corrected message",
+          "Write it down later after the colleague leaves",
+          "Assume the colleague will check the number independently"
+        ],
+        "optionRationales": [
+          "An incorrect read-back identifies a communication mismatch.",
+          "The sender verifies the received message, corrects the mismatch, and obtains accurate confirmation.",
+          "Delayed correction risks the wrong task being performed.",
+          "Assumptions do not close the communication loop."
+        ],
+        "rationale": "A. Incorrect: An incorrect read-back identifies a communication mismatch.\n\nB. Correct: The sender verifies the received message, corrects the mismatch, and obtains accurate confirmation.\n\nC. Incorrect: Delayed correction risks the wrong task being performed.\n\nD. Incorrect: Assumptions do not close the communication loop."
+      },
+      "hi": {
+        "text": "नर्स साथी से बेड 12 के मरीज के लिए डॉक्टर को बुलाने को कहती है। साथी लौटाकर 'बेड 21' कहता है। सुरक्षित बंद-चक्र संवाद कैसे पूरा होगा?",
+        "options": [
+          "हाँ कहें क्योंकि साथी ने बात सुनी",
+          "बेड नंबर ठीक करें और सही संदेश की फिर पुष्टि लें",
+          "साथी जाने के बाद लिखें",
+          "मान लें साथी खुद नंबर जाँच लेगा"
+        ],
+        "optionRationales": [
+          "गलत दोहराया गया संदेश संवाद की गलती बताता है।",
+          "भेजने वाला सुना गया संदेश जाँचता है, गलती सुधारता है और सही पुष्टि लेता है।",
+          "देर से सुधार करने पर गलत काम हो सकता है।",
+          "अनुमान लगाने से संवाद की पुष्टि पूरी नहीं होती।"
+        ],
+        "rationale": "A. गलत। गलत दोहराया गया संदेश संवाद की गलती बताता है।\n\nB. सही। भेजने वाला सुना गया संदेश जाँचता है, गलती सुधारता है और सही पुष्टि लेता है।\n\nC. गलत। देर से सुधार करने पर गलत काम हो सकता है।\n\nD. गलत। अनुमान लगाने से संवाद की पुष्टि पूरी नहीं होती।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html",
+      "locator": "Check-back confirmation",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n010",
+    "section": "nursing",
+    "topic": "catheter-culture-collection",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A clinician orders a small fresh urine sample for culture from a patient with a closed indwelling catheter system. Which collection approach is appropriate for a trained nurse?",
+        "options": [
+          "Use the designated disinfected sampling port with sterile equipment and aseptic technique",
+          "Pour standing urine from the drainage bag into a sterile container",
+          "Disconnect the catheter tubing to collect the sample",
+          "Collect urine from the outside of the drainage tap"
+        ],
+        "optionRationales": [
+          "The designated sampling port enables fresh sampling while protecting the drainage system.",
+          "Standing bag urine is not the recommended source for a fresh culture.",
+          "Unnecessary disconnection disrupts the closed system.",
+          "External tap surfaces can contaminate the specimen."
+        ],
+        "rationale": "A. Correct: The designated sampling port enables fresh sampling while protecting the drainage system.\n\nB. Incorrect: Standing bag urine is not the recommended source for a fresh culture.\n\nC. Incorrect: Unnecessary disconnection disrupts the closed system.\n\nD. Incorrect: External tap surfaces can contaminate the specimen."
+      },
+      "hi": {
+        "text": "बंद कैथेटर सिस्टम वाले मरीज के लिए ताजा पेशाब का थोड़ा सैंपल कल्चर के लिए माँगा गया है। प्रशिक्षित नर्स कौन-सा तरीका अपनाए?",
+        "options": [
+          "तय सैंपलिंग पोर्ट साफ करके स्टेराइल उपकरण और संक्रमण-रोधी तकनीक से लें",
+          "बैग में जमा पेशाब स्टेराइल डिब्बे में डालें",
+          "कैथेटर की नली अलग करके लें",
+          "ड्रेनेज टोंटी की बाहर की सतह से लें"
+        ],
+        "optionRationales": [
+          "तय पोर्ट से बंद सिस्टम सुरक्षित रखते हुए ताजा सैंपल लिया जा सकता है।",
+          "बैग में जमा पेशाब ताजा कल्चर का सही स्रोत नहीं है।",
+          "बिना जरूरत नली अलग करने से बंद सिस्टम टूटता है।",
+          "बाहरी टोंटी सैंपल को दूषित कर सकती है।"
+        ],
+        "rationale": "A. सही। तय पोर्ट से बंद सिस्टम सुरक्षित रखते हुए ताजा सैंपल लिया जा सकता है।\n\nB. गलत। बैग में जमा पेशाब ताजा कल्चर का सही स्रोत नहीं है।\n\nC. गलत। बिना जरूरत नली अलग करने से बंद सिस्टम टूटता है।\n\nD. गलत। बाहरी टोंटी सैंपल को दूषित कर सकती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+      "locator": "III.U.1 fresh urine specimen",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n011",
+    "section": "nursing",
+    "topic": "sharps-container-fill-line",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "At a vaccination station the sharps container has reached its marked maximum fill line. Another empty approved container is available. What should the nurse do before the next injection?",
+        "options": [
+          "Push the used contents down",
+          "Use it until no more needles fit",
+          "Remove some needles by hand",
+          "Close and replace the container according to local waste procedure"
+        ],
+        "optionRationales": [
+          "Compressing sharps risks puncture injuries.",
+          "Continuing beyond the fill line increases injury risk.",
+          "Manual removal creates unsafe exposure.",
+          "A container at its fill line must be closed and replaced using the approved disposal process."
+        ],
+        "rationale": "A. Incorrect: Compressing sharps risks puncture injuries.\n\nB. Incorrect: Continuing beyond the fill line increases injury risk.\n\nC. Incorrect: Manual removal creates unsafe exposure.\n\nD. Correct: A container at its fill line must be closed and replaced using the approved disposal process."
+      },
+      "hi": {
+        "text": "टीकाकरण केंद्र में नुकीले कचरे का डिब्बा अपनी अधिकतम भरने वाली लाइन तक पहुँच गया है। दूसरा मान्य खाली डिब्बा मौजूद है। अगले इंजेक्शन से पहले नर्स क्या करे?",
+        "options": [
+          "पुराना कचरा दबाकर नीचे करें",
+          "जब तक सुई और समा सके इस्तेमाल करें",
+          "कुछ सुइयाँ हाथ से निकालें",
+          "स्थानीय कचरा नियम के अनुसार डिब्बा बंद करके नया लगाएँ"
+        ],
+        "optionRationales": [
+          "नुकीला कचरा दबाने से चुभने का खतरा है।",
+          "लाइन के ऊपर भरने से चोट का खतरा बढ़ता है।",
+          "हाथ से सुई निकालना खतरनाक है।",
+          "लाइन तक भरने पर मान्य तरीके से डिब्बा बंद और बदलना जरूरी है।"
+        ],
+        "rationale": "A. गलत। नुकीला कचरा दबाने से चुभने का खतरा है।\n\nB. गलत। लाइन के ऊपर भरने से चोट का खतरा बढ़ता है।\n\nC. गलत। हाथ से सुई निकालना खतरनाक है।\n\nD. सही। लाइन तक भरने पर मान्य तरीके से डिब्बा बंद और बदलना जरूरी है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.cdc.gov/niosh/healthcare/hcp/pandemic/sharps-disposal-mass-vaccination.html",
+      "locator": "Sharps disposal container fill line",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n012",
+    "section": "nursing",
+    "topic": "individual-falls-prevention",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "An older inpatient repeatedly gets up without calling because the call button is beyond easy reach. Which intervention addresses the identified factor while supporting safe mobility?",
+        "options": [
+          "Tell the patient that falls are solely their responsibility",
+          "Prohibit all movement for every older inpatient",
+          "Put the call button within reach, confirm its use and arrange individualized assistance",
+          "Remove the call button to avoid confusion"
+        ],
+        "optionRationales": [
+          "Blaming the patient does not address the environment.",
+          "Blanket restriction may harm function and does not individualize care.",
+          "Access to help and a tailored support plan address the actual reason for unsafe movement.",
+          "Removing access to help can worsen the risk."
+        ],
+        "rationale": "A. Incorrect: Blaming the patient does not address the environment.\n\nB. Incorrect: Blanket restriction may harm function and does not individualize care.\n\nC. Correct: Access to help and a tailored support plan address the actual reason for unsafe movement.\n\nD. Incorrect: Removing access to help can worsen the risk."
+      },
+      "hi": {
+        "text": "बुजुर्ग भर्ती मरीज बार-बार बिना बुलाए उठता है क्योंकि कॉल बटन आसानी से हाथ नहीं आता। सुरक्षित चलने-फिरने में मदद करते हुए इस समस्या का उपाय क्या है?",
+        "options": [
+          "कहें कि गिरने की पूरी जिम्मेदारी मरीज की है",
+          "सभी बुजुर्ग मरीजों का चलना बंद करें",
+          "कॉल बटन पास रखें, उसका इस्तेमाल समझाएँ और मरीज के हिसाब से सहायता तय करें",
+          "उलझन से बचाने के लिए कॉल बटन हटाएँ"
+        ],
+        "optionRationales": [
+          "मरीज को दोष देने से आसपास की समस्या दूर नहीं होगी।",
+          "सबकी आवाजाही रोकने से क्षमता घट सकती है और व्यक्तिगत देखभाल नहीं होती।",
+          "मदद मिलने की सुविधा और मरीज के हिसाब से योजना असुरक्षित उठने की असली वजह दूर करती है।",
+          "मदद बुलाने की सुविधा हटाने से खतरा बढ़ सकता है।"
+        ],
+        "rationale": "A. गलत। मरीज को दोष देने से आसपास की समस्या दूर नहीं होगी।\n\nB. गलत। सबकी आवाजाही रोकने से क्षमता घट सकती है और व्यक्तिगत देखभाल नहीं होती।\n\nC. सही। मदद मिलने की सुविधा और मरीज के हिसाब से योजना असुरक्षित उठने की असली वजह दूर करती है।\n\nD. गलत। मदद बुलाने की सुविधा हटाने से खतरा बढ़ सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng249/resources/falls-assess-ment-and-prevention-in-older-people-and-in-people-50-and-over-at-higher-risk-pdf-66143964997573#page=13",
+      "locator": "Hospital recommendations 1.3.15",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n013",
+    "section": "nursing",
+    "topic": "standard-precautions-risk-assessment",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A patient has no diagnosed infection. The planned nursing procedure may splash body fluid. Which factor should determine protective equipment under standard precautions?",
+        "options": [
+          "Whether the patient's diagnosis is already confirmed",
+          "Anticipated exposure from the procedure",
+          "Whether the patient is in a private room",
+          "Whether this is the nurse's first procedure today"
+        ],
+        "optionRationales": [
+          "Standard precautions do not depend on a confirmed diagnosis.",
+          "Select protective barriers according to the anticipated contact and splash risk.",
+          "Room type does not remove exposure.",
+          "Procedure sequence is irrelevant to exposure risk."
+        ],
+        "rationale": "A. Incorrect: Standard precautions do not depend on a confirmed diagnosis.\n\nB. Correct: Select protective barriers according to the anticipated contact and splash risk.\n\nC. Incorrect: Room type does not remove exposure.\n\nD. Incorrect: Procedure sequence is irrelevant to exposure risk."
+      },
+      "hi": {
+        "text": "मरीज में कोई संक्रमण साबित नहीं है। होने वाली नर्सिंग प्रक्रिया में शरीर के तरल के छींटे पड़ सकते हैं। सामान्य संक्रमण बचाव नियमों में सुरक्षा उपकरण किस आधार पर चुनें?",
+        "options": [
+          "मरीज का संक्रमण साबित हुआ है या नहीं",
+          "प्रक्रिया में तरल या छींटे पड़ने का अनुमानित खतरा",
+          "मरीज अलग कमरे में है या नहीं",
+          "आज नर्स की पहली प्रक्रिया है या नहीं"
+        ],
+        "optionRationales": [
+          "सामान्य सावधानियाँ पक्के संक्रमण निदान पर निर्भर नहीं करतीं।",
+          "संभावित संपर्क और छींटे के खतरे के अनुसार सुरक्षा उपकरण चुनें।",
+          "कमरे का प्रकार खतरा खत्म नहीं करता।",
+          "दिन की पहली या दूसरी प्रक्रिया होने से खतरे का निर्णय नहीं होता।"
+        ],
+        "rationale": "A. गलत। सामान्य सावधानियाँ पक्के संक्रमण निदान पर निर्भर नहीं करतीं।\n\nB. सही। संभावित संपर्क और छींटे के खतरे के अनुसार सुरक्षा उपकरण चुनें।\n\nC. गलत। कमरे का प्रकार खतरा खत्म नहीं करता।\n\nD. गलत। दिन की पहली या दूसरी प्रक्रिया होने से खतरे का निर्णय नहीं होता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/National-Guidelines-for-IPC-in-HCF-final1.pdf#page=53",
+      "locator": "Standard precautions for all patients",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n014",
+    "section": "nursing",
+    "topic": "catheter-drainage-position",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "While preparing a patient with an indwelling catheter for transport, the nurse notices the drainage tubing has become kinked under the wheelchair cushion. What is appropriate?",
+        "options": [
+          "Remove the kink and secure the bag below bladder level without placing it on the floor",
+          "Raise the bag above bladder level",
+          "Leave the kink until transport is complete",
+          "Disconnect the system to improve drainage"
+        ],
+        "optionRationales": [
+          "Maintain an open flow path and suitable bag position while preserving the closed system.",
+          "A high bag may permit urine to flow backward.",
+          "A kink can block urine flow.",
+          "Unnecessary disconnection defeats closed drainage."
+        ],
+        "rationale": "A. Correct: Maintain an open flow path and suitable bag position while preserving the closed system.\n\nB. Incorrect: A high bag may permit urine to flow backward.\n\nC. Incorrect: A kink can block urine flow.\n\nD. Incorrect: Unnecessary disconnection defeats closed drainage."
+      },
+      "hi": {
+        "text": "कैथेटर वाले मरीज को व्हीलचेयर में ले जाते समय नर्स देखती है कि तकिए के नीचे ड्रेनेज नली मुड़कर दब गई है। सही कदम क्या है?",
+        "options": [
+          "नली सीधी करें और बैग मूत्राशय से नीचे सुरक्षित रखें, फर्श पर नहीं",
+          "बैग मूत्राशय से ऊपर रखें",
+          "ले जाने तक नली दबी रहने दें",
+          "ड्रेनेज सुधारने के लिए सिस्टम अलग करें"
+        ],
+        "optionRationales": [
+          "बंद सिस्टम बनाए रखते हुए पेशाब का रास्ता खुला और बैग सही जगह रखें।",
+          "ऊँचा बैग पेशाब वापस बहने का खतरा बढ़ा सकता है।",
+          "दबी नली पेशाब का बहाव रोक सकती है।",
+          "बिना जरूरत अलग करने से बंद ड्रेनेज सिस्टम टूटता है।"
+        ],
+        "rationale": "A. सही। बंद सिस्टम बनाए रखते हुए पेशाब का रास्ता खुला और बैग सही जगह रखें।\n\nB. गलत। ऊँचा बैग पेशाब वापस बहने का खतरा बढ़ा सकता है।\n\nC. गलत। दबी नली पेशाब का बहाव रोक सकती है।\n\nD. गलत। बिना जरूरत अलग करने से बंद ड्रेनेज सिस्टम टूटता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
+      "locator": "III.B.1–2 unobstructed flow",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n015",
+    "section": "nursing",
+    "topic": "visible-soil-handwashing",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "After removing protective gloves, a nurse sees visible dirt on the hands. What is the appropriate hand hygiene method?",
+        "options": [
+          "Put on clean gloves immediately",
+          "Use a dry tissue only",
+          "Wash with soap and water",
+          "Use the next patient's towel"
+        ],
+        "optionRationales": [
+          "New gloves do not remove visible contamination.",
+          "Dry wiping does not adequately clean visibly dirty hands.",
+          "Soap and water are appropriate when hands are visibly soiled.",
+          "Sharing a patient's towel can spread contamination."
+        ],
+        "rationale": "A. Incorrect: New gloves do not remove visible contamination.\n\nB. Incorrect: Dry wiping does not adequately clean visibly dirty hands.\n\nC. Correct: Soap and water are appropriate when hands are visibly soiled.\n\nD. Incorrect: Sharing a patient's towel can spread contamination."
+      },
+      "hi": {
+        "text": "सुरक्षा दस्ताने हटाने पर नर्स को हाथों पर दिखने वाली गंदगी नजर आती है। हाथ साफ करने का सही तरीका क्या है?",
+        "options": [
+          "तुरंत नए दस्ताने पहनें",
+          "सिर्फ सूखे टिश्यू से पोंछें",
+          "साबुन और पानी से धोएँ",
+          "अगले मरीज का तौलिया इस्तेमाल करें"
+        ],
+        "optionRationales": [
+          "नए दस्ताने गंदगी नहीं हटाते।",
+          "सूखे टिश्यू से दिखने वाली गंदगी पर्याप्त साफ नहीं होती।",
+          "हाथ गंदे दिखने पर साबुन और पानी से धोना सही है।",
+          "मरीज का तौलिया साझा करने से संक्रमण फैल सकता है।"
+        ],
+        "rationale": "A. गलत। नए दस्ताने गंदगी नहीं हटाते।\n\nB. गलत। सूखे टिश्यू से दिखने वाली गंदगी पर्याप्त साफ नहीं होती।\n\nC. सही। हाथ गंदे दिखने पर साबुन और पानी से धोना सही है।\n\nD. गलत। मरीज का तौलिया साझा करने से संक्रमण फैल सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.who.int/news/item/02-05-2014-good-hand-hygiene-by-health-workers-protects-patients-from-drug-resistant-infections",
+      "locator": "Hand hygiene when visibly dirty",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  }
+]
