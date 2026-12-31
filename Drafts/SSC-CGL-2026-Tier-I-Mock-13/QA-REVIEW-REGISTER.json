@@ -25,7 +25,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -49,7 +52,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -73,7 +79,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -97,7 +106,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -121,7 +133,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -145,7 +160,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -169,7 +187,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -193,7 +214,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -217,7 +241,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -241,7 +268,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "new_stem_requires_recalibration"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -265,7 +295,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "new_stem_requires_recalibration"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -289,7 +322,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -313,7 +349,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -337,7 +376,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -361,7 +403,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -385,7 +430,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -409,7 +457,10 @@
         "timeDemand": "longer",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -433,7 +484,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -457,7 +511,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -481,7 +538,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -495,7 +555,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_unverified",
+      "difficultyConcern": "Review multi-step reasoning and time estimates before accepting",
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L3",
@@ -505,7 +565,10 @@
         "timeDemand": "longer",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "difficult",
+        "reason": "Several steps or increased inference demand",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -519,7 +582,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_unverified",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L2",
@@ -529,7 +592,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -543,7 +609,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_unverified",
+      "difficultyConcern": "Review multi-step reasoning and time estimates before accepting",
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L3",
@@ -553,7 +619,10 @@
         "timeDemand": "longer",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "difficult",
+        "reason": "Several steps or increased inference demand",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -567,7 +636,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_unverified",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L2",
@@ -577,7 +646,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -591,7 +663,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_unverified",
+      "difficultyConcern": "Review multi-step reasoning and time estimates before accepting",
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L3",
@@ -601,7 +673,10 @@
         "timeDemand": "longer",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "difficult",
+        "reason": "Several steps or increased inference demand",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -625,7 +700,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "new_stem_requires_recalibration"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -649,7 +727,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -673,7 +754,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -697,7 +781,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -721,7 +808,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "new_stem_requires_recalibration"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -745,7 +835,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -769,7 +862,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -793,7 +889,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -817,7 +916,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -841,7 +943,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -865,7 +970,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -889,7 +997,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -913,7 +1024,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -937,7 +1051,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -961,7 +1078,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -985,7 +1105,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1009,7 +1132,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1033,7 +1159,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1057,7 +1186,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1081,7 +1213,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1095,7 +1230,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -1105,7 +1240,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1119,7 +1257,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -1129,7 +1267,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1143,7 +1284,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -1153,7 +1294,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1167,7 +1311,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_unverified",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L2",
@@ -1177,7 +1321,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1191,7 +1338,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -1201,7 +1348,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1225,7 +1375,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1249,7 +1402,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1273,7 +1429,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1297,7 +1456,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1321,7 +1483,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1345,7 +1510,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1369,7 +1537,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1393,7 +1564,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1417,7 +1591,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1441,7 +1618,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1465,7 +1645,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1489,7 +1672,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1513,7 +1699,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1537,7 +1726,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1561,7 +1753,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1585,7 +1780,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1609,7 +1807,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1633,7 +1834,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1657,7 +1861,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1681,7 +1888,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1695,7 +1905,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -1705,7 +1915,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1719,7 +1932,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -1729,7 +1942,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1743,7 +1959,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -1753,7 +1969,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1767,7 +1986,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L2",
@@ -1777,7 +1996,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1791,7 +2013,7 @@
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "english_only",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L2",
@@ -1801,7 +2023,10 @@
         "timeDemand": "moderate",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1811,7 +2036,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1825,7 +2050,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1835,7 +2063,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1849,7 +2077,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1859,7 +2090,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "specific_primary_source_spot_checked_not_signed_off",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1873,7 +2104,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1883,7 +2117,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1897,7 +2131,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1907,7 +2144,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1921,7 +2158,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1931,7 +2171,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1945,7 +2185,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1955,7 +2198,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1969,7 +2212,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -1979,7 +2225,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -1993,7 +2239,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2003,7 +2252,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2017,7 +2266,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2027,7 +2279,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2041,7 +2293,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2051,7 +2306,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2065,7 +2320,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2075,7 +2333,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2089,7 +2347,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2099,7 +2360,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2113,7 +2374,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2123,7 +2387,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2137,7 +2401,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2147,7 +2414,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2161,7 +2428,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2171,7 +2441,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2185,7 +2455,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2195,7 +2468,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2209,7 +2482,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2219,7 +2495,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2233,7 +2509,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2243,7 +2522,7 @@
       "reviewed": false,
       "answerAccuracy": "corrected_question_requires_new_independent_recalculation",
       "distractorRationales": "fresh_distractor_review_required_after_replacement",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "replaced_after_pending_GovPrep_fixed_mock_overlap; fresh semantic recheck required",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2257,7 +2536,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "new_stem_requires_recalibration"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2267,7 +2549,7 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
@@ -2281,7 +2563,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2291,11 +2576,11 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -2305,7 +2590,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2315,11 +2603,11 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "specific_primary_source_spot_checked_not_signed_off",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -2329,7 +2617,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2339,11 +2630,11 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -2353,7 +2644,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2363,11 +2657,11 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "authoritative_public_source_located_requires_independent_page_review",
+      "sourceVerification": "official_or_NCERT_source_located_claim_spot_checked_distractors_pending",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -2377,7 +2671,10 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "medium",
+        "reason": "Two connected operations, conditional reasoning or discriminating language choice",
+        "sixLevelCandidate": null
       }
     },
     {
@@ -2387,11 +2684,11 @@
       "reviewed": false,
       "answerAccuracy": "pending_independent_recalculation",
       "distractorRationales": "pending_independent_verification",
-      "sourceVerification": "needs_item_specific_primary_source",
+      "sourceVerification": "specific_authoritative_source_pending_independent_review",
       "semanticUniqueness": "exact_match_checked_main_and_chsl08_semantic_pending",
       "bilingualEligibility": "hindi_allowed_translation_not_verified",
       "sixLevelDifficulty": "uncalibrated",
-      "difficultyConcern": "legacy_difficult_label_seems_too_high_review_required",
+      "difficultyConcern": null,
       "publication": "blocked",
       "calibration": {
         "levelCandidate": "L1",
@@ -2401,30 +2698,20 @@
         "timeDemand": "short",
         "distractorComplexity": "not independently calibrated",
         "confidence": "low",
-        "status": "provisional_item_evidence_not_whole_mock_label"
+        "status": "editorial_triage_not_certified",
+        "legacyCategoryNow": "easy",
+        "reason": "One-step arithmetic, direct language recognition or factual recall",
+        "sixLevelCandidate": null
       }
     }
   ],
-  "reviewMethod": "Manual rubric estimate for triage only; not an independent second reviewer. Whole-mock L1-L6 status unreviewed. No forced distribution.",
+  "reviewMethod": "Prior positional quotas removed. Legacy easy/medium/difficult corrected via item-by-item editorial triage; mock-level L1-L6 remains deliberately uncertified.",
   "wholeMockDifficulty": {
-    "status": "unreviewed",
-    "candidate": "L2–L3 boundary",
-    "rubric": {
-      "conceptualComplexity": 30,
-      "questionDifficulty": 25,
-      "timeDemand": 20,
-      "multiStepReasoning": 15,
-      "distractorComplexity": 10
-    },
-    "rationale": "Most stems are short recall/one- or two-step problems; no measured solving-time cohort; several previous 'difficult' questions are simple recall.",
-    "confidence": "low",
-    "certifiedLevel": null
+    "status": "blocked_uncertified",
+    "certifiedLevel": null,
+    "reason": "Paper skewed to direct recall and simple operations; no student time data or independent difficulty reviewer; policy PR #990 forbids forced quota."
   },
-  "previewItemLevelCounts": {
-    "L1": 61,
-    "L2": 35,
-    "L3": 4
-  },
+  "previewItemLevelCounts": null,
   "pendingImportReview": {
     "fixedMockItemsScreened": 940,
     "exactness": "token similarity and direct editorial spot check, not exhaustive conceptual uniqueness proof",
@@ -2438,5 +2725,10 @@
     "practiceItemsNotFullyScreened": 848,
     "additionalHeldItemsNotFullyScreened": 21,
     "sourcePR": 958
+  },
+  "referenceReview": {
+    "locatedSourceCount": 10,
+    "remainingGACount": 15,
+    "qualified": "Primary and NCERT reference locations independently searched for supporting facts; full reviewer signoff missing."
   }
 }

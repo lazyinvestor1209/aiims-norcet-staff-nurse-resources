@@ -681,7 +681,7 @@
       "chapterId": "quant-arithmetic",
       "topicId": "mixture-alligation",
       "objective": "compute milk replacement to target fraction in an original SSC CGL Tier-I scenario",
-      "difficulty": "difficult",
+      "difficulty": "medium",
       "text": "A vessel holds 40 L pure milk. How many litres should be replaced with water to leave 70% milk by volume?",
       "options": [
         "12 L",
@@ -745,7 +745,7 @@
       "chapterId": "quant-algebra",
       "topicId": "coordinates",
       "objective": "apply Cartesian distance formula in an original SSC CGL Tier-I scenario",
-      "difficulty": "difficult",
+      "difficulty": "medium",
       "text": "Calculate the distance between (−3,4) and (5,−2).",
       "options": [
         "√52",

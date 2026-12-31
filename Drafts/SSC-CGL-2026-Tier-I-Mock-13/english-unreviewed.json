@@ -296,7 +296,7 @@
       "chapterId": "english-grammar",
       "topicId": "comparatives",
       "objective": "Apply comparative to original SSC mock 13 English item 10",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "text": "Choose the correct comparison within one group.",
       "options": [
         "This machine is faster than any other machine in the lab.",
@@ -360,7 +360,7 @@
       "chapterId": "english-vocabulary",
       "topicId": "one-word-substitution",
       "objective": "Apply one-word to original SSC mock 13 English item 12",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "text": "A scholar of ancient inscriptions is called a(n) ___.",
       "options": [
         "ornithologist",
@@ -456,7 +456,7 @@
       "chapterId": "english-comprehension",
       "topicId": "cloze-test",
       "objective": "Apply cloze to original SSC mock 13 English item 15",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "text": "Receipts were kept so that expenses could be ___.",
       "options": [
         "concealed",
@@ -552,7 +552,7 @@
       "chapterId": "english-vocabulary",
       "topicId": "synonyms",
       "objective": "Apply vocabulary to original SSC mock 13 English item 18",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "text": "What does concise mean in 'a concise explanation'?",
       "options": [
         "Brief and clear",
@@ -584,7 +584,7 @@
       "chapterId": "english-grammar",
       "topicId": "subject-verb-agreement",
       "objective": "Apply agreement-each to original SSC mock 13 English item 19",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "text": "Select the correct present-perfect sentence beginning with 'Each of the students'.",
       "options": [
         "Each of the students have arrived.",
@@ -648,7 +648,7 @@
       "chapterId": "english-comprehension",
       "topicId": "reading-comprehension",
       "objective": "Apply reading to original SSC mock 13 English item 21",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "text": "Notice: 'The garden is closed on Mondays; it opens at 9 a.m. on other weekdays.' When is it closed?",
       "options": [
         "Tuesday",
@@ -680,7 +680,7 @@
       "chapterId": "english-grammar",
       "topicId": "quantifiers",
       "objective": "Apply countability to original SSC mock 13 English item 22",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "text": "Select the correct comparison for a countable number of passengers.",
       "options": [
         "Fewer passengers boarded today than yesterday.",
@@ -712,7 +712,7 @@
       "chapterId": "english-comprehension",
       "topicId": "interpretation",
       "objective": "Apply equivalence to original SSC mock 13 English item 23",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "text": "Which means the same as 'Only Ira had the key'?",
       "options": [
         "Everybody except Ira had the key.",
@@ -744,7 +744,7 @@
       "chapterId": "english-grammar",
       "topicId": "modal-verbs",
       "objective": "Apply modal-deduction to original SSC mock 13 English item 24",
-      "difficulty": "difficult",
+      "difficulty": "medium",
       "text": "The envelope has a signed receipt. Someone ___ it earlier.",
       "options": [
         "must receive",
@@ -776,7 +776,7 @@
       "chapterId": "english-grammar",
       "topicId": "adverbs",
       "objective": "Apply inversion to original SSC mock 13 English item 25",
-      "difficulty": "difficult",
+      "difficulty": "medium",
       "text": "After placing the negative-frequency adverb 'rarely' at the beginning, which sentence uses the required auxiliary–subject inversion correctly?",
       "options": [
         "Rarely they have witnessed such progress.",

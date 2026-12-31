@@ -41,7 +41,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "number-series",
       "objective": "identify alternating increment sequence in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "text": "Find the next term: 4, 9, 17, 28, 42, ?",
       "options": [
         "59",
@@ -73,7 +73,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "letter-series",
       "objective": "extend a progressive alphabet skip in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "text": "Find the next letter: B, E, I, N, T, ?",
       "options": [
         "B",
@@ -105,7 +105,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "coding",
       "objective": "apply a consistent letter shift in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "text": "If GLASS is encoded as HMBTT by shifting every letter forward one place, what is coded form of BRICK?",
       "options": [
         "CRJDL",
@@ -201,7 +201,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "number-classification",
       "objective": "identify odd one from mathematical property in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "text": "Which number does not belong with the others: 121, 169, 196, 225?",
       "options": [
         "121",
@@ -297,7 +297,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "clock-reasoning",
       "objective": "find angle between clock hands at half hour in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "text": "What is the smaller angle between the hands of a clock at 3:30?",
       "options": [
         "75°",
@@ -361,7 +361,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "calendar",
       "objective": "compute day after specified offset in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "text": "If 1 March in a non-leap year is Monday, which day is 15 March?",
       "options": [
         "Sunday",
@@ -521,7 +521,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "coding",
       "objective": "decode word by letter reversal in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "text": "Under a code that reverses the order of letters, how is PLANET written?",
       "options": [
         "TENAPL",
@@ -617,7 +617,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "semantic-analogy",
       "objective": "connect author to created written work in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "medium",
+      "difficulty": "easy",
       "text": "Poet : Poem :: Composer : ?",
       "options": [
         "Canvas",
@@ -649,7 +649,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "arrangement",
       "objective": "solve circular arrangement with constrained adjacency in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "text": "Five friends A, B, C, D and E sit around a circular table facing its centre. In clockwise order from A are B, C, D, E. Who sits immediately anticlockwise of A?",
       "options": [
         "B",
@@ -681,7 +681,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "syllogism",
       "objective": "check existential conclusion from two particular premises in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "text": "Statements: Some books are journals. All journals are publications. Which conclusion is certain?",
       "options": [
         "Some books are publications",
@@ -713,7 +713,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "symbolic-operations",
       "objective": "infer strict relation through mixed comparison in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "text": "Given P > Q, Q = R and R ≥ S, what must be true?",
       "options": [
         "P and S are equal",
@@ -745,7 +745,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "data-sufficiency",
       "objective": "evaluate whether two constraints determine an integer in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "difficult",
+      "difficulty": "medium",
       "text": "Find positive integer n. Statement I: n is divisible by 4. Statement II: n is greater than 10 but less than 14. Which statements are sufficient?",
       "options": [
         "I alone",
@@ -777,7 +777,7 @@
       "chapterId": "reasoning-logical",
       "topicId": "inference",
       "objective": "deduce truth from conditional and negation in an original CGL 2026 mock-13 reasoning problem",
-      "difficulty": "difficult",
+      "difficulty": "easy",
       "text": "Rule: If the device is charging, its indicator is lit. The indicator is not lit. What follows, assuming the rule always holds?",
       "options": [
         "The device is charging",
