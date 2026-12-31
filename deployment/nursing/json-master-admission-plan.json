@@ -32,6 +32,28 @@
       "difficult": 32
     },
     "state": "held",
-    "activation": "No actual build admission until exact five-paper release proof, clinical and semantic evidence, actual preview and new future boundary. Preserve normal numeric profile and weekly challenge. Draft #1066 is not a reviewed release."
+    "activation": "No actual build admission until exact five-paper release proof, clinical and semantic evidence, actual preview and new future boundary. Preserve normal numeric profile and weekly challenge. Draft #1066 is not a reviewed release.",
+    "referenceHosts": {
+      "scope": "Exact hostname allowlist additions; no wildcard, TLS/URL validation unchanged. Allows source URL syntax only, not release or clinical approval.",
+      "sourceReview": "Primary official source identity and relevant indexed source evidence reviewed independently. Some direct document opens were unavailable; those are explicitly distinguished below. Exact candidate #1066 source-only correction 8df2c2c3327ef16ee9b3023283098e0ff9bd18cf.",
+      "directOrCanonicalPrimary": [
+        "archive.cdc.gov",
+        "cdc.gov",
+        "dailymed.nlm.nih.gov",
+        "doclibrary-rcht.cornwall.nhs.uk",
+        "trauma.reach.vic.gov.au",
+        "www.fao.org",
+        "www.heart.org",
+        "www.icn.ch",
+        "www.ipc.gov.in"
+      ],
+      "indexedPrimaryDirectReaderLimited": [
+        "ncdc.mohfw.gov.in",
+        "tbcindia.mohfw.gov.in",
+        "www.niddk.nih.gov",
+        "www2.cdc.gov"
+      ],
+      "remaining": "Repeat exact payload preflight on corrected bytes. Admission still requires independent locked review proof, exclusive allocation, actual preview, exact CI and explicit activation."
+    }
   }
 }
