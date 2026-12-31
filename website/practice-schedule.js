@@ -12,7 +12,62 @@
   'chsl-2026-tier1':Object.freeze(['chsl-2026-tier1-mock-05','chsl-2026-tier1-mock-06','chsl-2026-tier1-mock-07']),
   'mts-2025-cbe':Object.freeze(['mts-2025-cbe-mock-03'])
  });
+ // Reserved identities are inert until every exact paper/deployment gate is approved.
+ // They must never be inserted into a regular 48-hour group.
+ const SPECIAL_ID='new-year-special-2027',specialWindowMs=5*24*60*60*1000;
+ const specialCandidates=Object.freeze([
+  Object.freeze({group:'norcet-mains-practice',id:'norcet-mains-new-year-2027-special',family:'nursing',questions:160,minutes:180,marks:160}),
+  Object.freeze({group:'cgl-2026-tier1',id:'cgl-2026-tier1-mock-14',family:'ssc',questions:100,minutes:60,marks:200}),
+  Object.freeze({group:'chsl-2026-tier1',id:'chsl-2026-tier1-mock-08',family:'ssc',questions:100,minutes:60,marks:200}),
+  Object.freeze({group:'mts-2025-cbe',id:'mts-2025-cbe-new-year-2027',family:'ssc',questions:90,minutes:90,marks:270}),
+  Object.freeze({group:'cpo-2026-paper1',id:'cpo-2026-paper1-new-year-2027',family:'ssc',questions:100,minutes:60,marks:100})
+ ]);
+ // HELD. This value may be replaced only by an independently reviewed,
+ // build-verified release after all five native papers, language policies,
+ // checks, deployment proof and explicit future IST window are approved.
+ // Do not populate it from URL/localStorage, external data, or a timer.
+ const SPECIAL_RELEASE=null;
+ const hex64=v=>typeof v==='string'&&/^[a-f0-9]{64}$/.test(v);
+ const hex40=v=>typeof v==='string'&&/^[a-f0-9]{40}$/.test(v);
+ function exactKeys(value,names){
+  return value!==null&&typeof value==='object'&&!Array.isArray(value)
+    &&Object.keys(value).sort().join('|')===names.slice().sort().join('|');
+ }
+ function nativeSpecialRoute(row,result=false){
+  return '/'+(row.family==='nursing'?'norcet':'ssc')+'/mock-tests/'+row.id+'/'+(result?'result/':'');
+ }
+ function validateSpecialRelease(release){
+  if(!exactKeys(release,['eventId','start','end','approvedAt','verifiedAt','integrationCommit','admissions']))return null;
+  if(release.eventId!==SPECIAL_ID||!hex40(release.integrationCommit)||!Array.isArray(release.admissions)||release.admissions.length!==specialCandidates.length)return null;
+  const ist=x=>typeof x==='string'&&/^2027-01-[0-9]{2}T[0-9]{2}:[0-9]{2}:00\+05:30$/.test(x);
+  if(!ist(release.start)||!ist(release.end))return null;
+  const start=Date.parse(release.start),end=Date.parse(release.end);
+  const timestamp=x=>typeof x==='string'&&/^202[67]-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,3})?(?:Z|\+05:30)$/.test(x);
+  if(!timestamp(release.approvedAt)||!timestamp(release.verifiedAt))return null;
+  const approved=Date.parse(release.approvedAt),verified=Date.parse(release.verifiedAt);
+  if(![start,end,approved,verified].every(Number.isFinite)||end-start!==specialWindowMs||start<Date.parse('2027-01-01T11:00:00+05:30')||Math.max(approved,verified)>=start)return null;
+  if(Object.values(groups).some(ids=>specialCandidates.some(row=>ids.includes(row.id))))return null;
+  for(const row of specialCandidates){
+   const matches=release.admissions.filter(x=>x?.id===row.id);
+   if(matches.length!==1)return null;
+   const item=matches[0];
+   if(!exactKeys(item,['group','id','route','resultRoute','questions','minutes','marks','manifestSha256','paperSha256','reviewCommit','reviewed','nativeVerified','languageVerified','scoringVerified','releaseVerified']))return null;
+   if(item.group!==row.group||item.route!==nativeSpecialRoute(row)||item.resultRoute!==nativeSpecialRoute(row,true)
+     ||item.questions!==row.questions||item.minutes!==row.minutes||item.marks!==row.marks
+     ||!hex64(item.manifestSha256)||!hex64(item.paperSha256)||!hex40(item.reviewCommit)
+     ||!['reviewed','nativeVerified','languageVerified','scoringVerified','releaseVerified'].every(key=>item[key]===true))return null;
+  }
+  return Object.freeze({eventId:SPECIAL_ID,start,end});
+ }
+ function makeCalendar(release){
+ const special=validateSpecialRelease(release);
  function state(group,id,now=Date.now()){
+  const candidate=specialCandidates.find(x=>x.id===id);
+  if(candidate){
+   if(!special||candidate.group!==group)return {phase:'held',scheduled:false,special:true};
+   const {start,end,eventId}=special;
+   return {phase:!Number.isFinite(now)||now<start?'upcoming':now<end?'live':'past',scheduled:true,special:true,eventId,start,end};
+  }
   const index=Object.hasOwn(groups,group)?groups[group].indexOf(id):-1;
   if(index<0)return {phase:'past',scheduled:false};
   const start=anchor+index*windowMs,end=start+windowMs;
@@ -20,8 +75,10 @@
  }
  function partition(records,identify,now=Date.now()){
   const out={live:[],upcoming:[],past:[]};
-  for(const record of records){const [group,id]=identify(record),slot=state(group,id,now);out[slot.phase].push({record,slot,id});}
-  for(const phase of ['live','upcoming'])out[phase].sort((a,b)=>a.slot.start-b.slot.start||String(a.id).localeCompare(String(b.id)));
+  const specialCounts=new Map();
+  for(const record of records){const [,id]=identify(record);if(specialCandidates.some(x=>x.id===id))specialCounts.set(id,(specialCounts.get(id)||0)+1);}
+  for(const record of records){const [group,id]=identify(record),slot=state(group,id,now);if(slot.phase==='held'||slot.special&&specialCounts.get(id)!==1)continue;out[slot.phase].push({record,slot,id});}
+  for(const phase of ['live','upcoming'])out[phase].sort((a,b)=>a.slot.start-b.slot.start||Number(Boolean(a.slot.special))-Number(Boolean(b.slot.special))||String(a.id).localeCompare(String(b.id)));
   out.past.sort((a,b)=>(b.slot.end||0)-(a.slot.end||0)||String(b.id).localeCompare(String(a.id),undefined,{numeric:true}));
   return out;
  }
@@ -29,6 +86,7 @@
  const date=ms=>dateFormat.format(new Date(ms))+' IST';
  function remaining(ms){const seconds=Number.isFinite(ms)?Math.max(0,Math.ceil(ms/1000)):0,d=Math.floor(seconds/86400),h=Math.floor(seconds%86400/3600),m=Math.floor(seconds%3600/60),s=seconds%60,pad=n=>String(n).padStart(2,'0');return(d?d+'d ':'')+((d||h)?(d?pad(h):h)+'h ':'')+((d||h)?pad(m):m)+'m '+pad(s)+'s';}
  function description(slot,now=Date.now()){
+  if(slot.phase==='held')return 'Release unavailable';
   if(slot.phase==='live')return 'Ends in '+remaining(slot.end-now)+' · Ends '+date(slot.end);
   if(slot.phase==='upcoming')return 'Starts in '+remaining(slot.start-now)+' · Opens '+date(slot.start);
   return slot.scheduled?'Ended '+date(slot.end)+' · Available for practice':'Available for practice';
@@ -44,19 +102,25 @@
   const shackle=doc.createElementNS(ns,'path');shackle.setAttribute('d','M8 10V7a4 4 0 0 1 8 0v3M12 14v3');svg.append(body,shackle);return svg;
  }
  function renderBadge(el,slot){
-  const doc=el.ownerDocument;el.dataset.practicePhase=slot.phase;el.hidden=slot.phase==='past'&&!slot.scheduled;
-  if(slot.phase==='past'){el.textContent=slot.scheduled?'Ended '+date(slot.end):'';return;}
+  const doc=el.ownerDocument;el.dataset.practicePhase=slot.phase;
+  el.hidden=slot.phase==='held'||slot.phase==='past'&&!slot.scheduled;
+  el.classList.toggle('practice-special',Boolean(slot.special&&slot.scheduled));
+  if(slot.special&&slot.scheduled)el.dataset.practiceSpecial='new-year';else delete el.dataset.practiceSpecial;
+  if(slot.phase==='held'){el.textContent='';return;}
+  const festive=slot.special?piece(doc,'span','practice-special-label'):null;
+  if(festive)festive.textContent='New Year Special 2027';
+  if(slot.phase==='past'){const note=slot.scheduled?'Ended '+date(slot.end):'';el.replaceChildren(...(festive?[festive,' ']:[]),note);return;}
   const status=piece(doc,'span','practice-window-status');status.dataset.practiceStatus=slot.phase;
   if(slot.phase==='upcoming')status.append(lockIcon(doc),'Locked');
   else {const dot=piece(doc,'span','practice-live-dot');dot.setAttribute('aria-hidden','true');status.append(dot,'LIVE');}
   const counter=piece(doc,'span','practice-window-countdown');counter.dataset.practiceCountdown='true';counter.setAttribute('aria-hidden','true');
   const context=piece(doc,'span','practice-window-date'),time=doc.createElement('time'),boundary=slot.phase==='upcoming'?slot.start:slot.end;
   time.dateTime=new Date(boundary).toISOString();time.textContent=date(boundary);context.append(slot.phase==='upcoming'?'Opens ':'Ends ',time);
-  el.replaceChildren(status,' ',counter,' ',context);
+  el.replaceChildren(...(festive?[festive,' ']:[]),status,' ',counter,' ',context);
  }
  function paint(el,now=Date.now()){
   const slot=state(el.dataset.practiceGroup,el.dataset.practiceId,now);
-  if(el.dataset.practicePhase!==slot.phase||(slot.phase!=='past'&&!el.querySelector('[data-practice-countdown]')))renderBadge(el,slot);
+  if(el.dataset.practicePhase!==slot.phase||((slot.phase==='live'||slot.phase==='upcoming')&&!el.querySelector('[data-practice-countdown]')))renderBadge(el,slot);
   const counter=el.querySelector('[data-practice-countdown]');
   if(counter){const copy=(slot.phase==='upcoming'?'Starts in '+remaining(slot.start-now):'Ends in '+remaining(slot.end-now));if(counter.textContent!==copy)counter.textContent=copy;}
   return slot.phase;
@@ -72,6 +136,9 @@
   }
   timer=setInterval(tick,1000);root.document?.addEventListener('visibilitychange',tick);return stop;
  }
- const api=Object.freeze({anchor,windowMs,groups,state,partition,description,badge,refreshBadge:paint,watch,formatDate:date,canStart:(g,id,now)=>state(g,id,now).phase!=='upcoming'});
- if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SarkariPePracticeSchedule=api;
+ const api=Object.freeze({anchor,windowMs,groups,specialCandidates,specialWindowMs,state,partition,description,badge,refreshBadge:paint,watch,formatDate:date,canStart:(g,id,now)=>!['upcoming','held'].includes(state(g,id,now).phase)});
+ return api;
+ }
+ const api=makeCalendar(SPECIAL_RELEASE);
+ if(typeof module!=='undefined'&&module.exports)module.exports=Object.freeze({...api,makeTestCalendar:makeCalendar,nativeSpecialRoute,validateSpecialRelease});else root.SarkariPePracticeSchedule=api;
 })(typeof window==='undefined'?globalThis:window);
