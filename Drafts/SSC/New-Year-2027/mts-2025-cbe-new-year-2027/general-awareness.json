@@ -33,29 +33,29 @@
   },
   {
     "id": "ssc:mts-2025-ny2027-g02",
-    "chapterId": "ga-polity",
-    "topicId": "constitutional-offices",
-    "objective": "Determine Vice President oath administrator under Article69",
-    "difficulty": "easy",
-    "text": "The Vice-President's oath is taken before whom, normally?",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Associate Krishnadeva Raya's Amuktamalyada with Telugu literary heritage",
+    "difficulty": "medium",
+    "text": "Krishnadeva Raya, a noted Vijayanagara ruler, composed Amuktamalyada, a work on governance. In which language did he write it?",
     "options": [
-      "Chief Election Commissioner",
-      "Lok Sabha Speaker",
-      "Chief Justice of India",
-      "President"
+      "Sanskrit",
+      "Kannada",
+      "Tamil",
+      "Telugu"
     ],
     "answer": 3,
     "optionRationales": [
-      "'Chief Election Commissioner' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
-      "'Lok Sabha Speaker' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
-      "'Chief Justice of India' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
-      "Under Article 69, oath is before the President or a person the President appoints for this purpose."
+      "The work named in the question was written in Telugu, not Sanskrit.",
+      "Krishnadeva Raya patronised multiple languages, but this title is in Telugu.",
+      "The work is not in Tamil.",
+      "NCERT identifies Amuktamalyada as Krishnadeva Raya's Telugu composition on governance."
     ],
-    "rationale": "A. Incorrect. 'Chief Election Commissioner' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.\n\nB. Incorrect. 'Lok Sabha Speaker' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.\n\nC. Incorrect. 'Chief Justice of India' does not satisfy the specific condition. Under Article 69, oath is before the President or a person the President appoints for this purpose.\n\nD. Correct. Under Article 69, oath is before the President or a person the President appoints for this purpose.",
+    "rationale": "A. Incorrect. The work named in the question was written in Telugu, not Sanskrit.\n\nB. Incorrect. Krishnadeva Raya patronised multiple languages, but this title is in Telugu.\n\nC. Incorrect. The work is not in Tamil.\n\nD. Correct. NCERT identifies Amuktamalyada as Krishnadeva Raya's Telugu composition on governance.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 69: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=63 Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT Themes in Indian History Part II, An Imperial Capital: Vijayanagara, p173, box on Krishnadeva Raya https://ncert.nic.in/textbook/pdf/lehs203.pdf#page=4. Independent review required before admission."
     },
     "examProfiles": [
       "mts-2025-cbe"
@@ -161,29 +161,29 @@
   },
   {
     "id": "ssc:mts-2025-ny2027-g06",
-    "chapterId": "ga-polity",
-    "topicId": "legislature",
-    "objective": "Recognize separate rules of procedure for each Parliament House",
+    "chapterId": "ga-geography",
+    "topicId": "coastal-landforms",
+    "objective": "Distinguish emergent broad eastern coastal plain with river deltas from submerged western coast",
     "difficulty": "medium",
-    "text": "Who may make rules for regulating procedure and conduct of business of a House of Parliament, subject to the Constitution?",
+    "text": "An Indian coastal region is broad and has large deltas built by rivers flowing into the Bay of Bengal. Which physiographic region best matches these features?",
     "options": [
-      "Finance Commission",
-      "Supreme Court",
-      "Election Commission",
-      "That House itself"
+      "Western coastal plains",
+      "Thar Desert",
+      "Northern Himalayan belt",
+      "Eastern coastal plains"
     ],
     "answer": 3,
     "optionRationales": [
-      "'Finance Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
-      "'Supreme Court' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
-      "'Election Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
-      "Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions."
+      "The western coastal region is generally narrower and has a submerged rather than emergent coast.",
+      "The Thar is an arid inland region, not the delta-bearing coast described.",
+      "The Himalayan region is mountainous, not the coastal plain described.",
+      "The eastern coastal plain is broad and contains major river deltas such as those of the Mahanadi and Godavari."
     ],
-    "rationale": "A. Incorrect. 'Finance Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.\n\nB. Incorrect. 'Supreme Court' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.\n\nC. Incorrect. 'Election Commission' does not satisfy the specific condition. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.\n\nD. Correct. Article 118(1) allows each House to make its own procedural rules subject to constitutional provisions.",
+    "rationale": "A. Incorrect. The western coastal region is generally narrower and has a submerged rather than emergent coast.\n\nB. Incorrect. The Thar is an arid inland region, not the delta-bearing coast described.\n\nC. Incorrect. The Himalayan region is mountainous, not the coastal plain described.\n\nD. Correct. The eastern coastal plain is broad and contains major river deltas such as those of the Mahanadi and Godavari.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Constitution Article 118: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=86 Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NCERT India: Physical Environment, Structure and Physiography, The Coastal Plains printed p14 https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=8. Independent review required before admission."
     },
     "examProfiles": [
       "mts-2025-cbe"
