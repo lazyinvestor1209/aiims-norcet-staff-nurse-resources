@@ -6,9 +6,9 @@ import subprocess
 import tempfile
 from pathlib import Path
 from seo import add_seo_metadata
-from favicon import render_png
 from public_index_policy import validate_public_index_policy
 from trust import apply_trust_footers
+from library_alias import apply_library_alias
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -103,10 +103,12 @@ def main():
         stage = Path(temp) / "public"
         stage.mkdir()
         count, size = package(SITE, stage, commit)
+        apply_library_alias(stage)
         apply_trust_footers(stage)
-        # Google Search favicons require a supported raster format.
-        # Keep the SVG for browsers while providing the same open-book mark as PNG.
-        render_png(stage / "favicon.png")
+        if not (stage / "favicon.png").read_bytes().startswith(bytes.fromhex("89504e470d0a1a0a")):
+            raise RuntimeError("Invalid packaged PNG favicon")
+        if not (stage / "favicon.ico").read_bytes().startswith(bytes.fromhex("00000100")):
+            raise RuntimeError("Invalid packaged ICO favicon")
         add_seo_metadata(stage)
         validate_public_index_policy(stage)
         size = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())

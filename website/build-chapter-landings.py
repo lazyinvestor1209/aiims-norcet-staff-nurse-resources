@@ -108,6 +108,10 @@ def build(site):
     ids = [c["id"] for c in chapters]
     if len(ids) != len(set(ids)) or set(ids) != set(GUIDES):
         raise ValueError("Review the editorial chapter guides before publishing a changed chapter list")
+    route_source=(site/"study-routes.js").read_text(encoding="utf-8")
+    overview_ids=re.search(r'const OVERVIEW_IDS=Object.freeze\((\[[^\n]+\])\);',route_source)
+    if not overview_ids or json.loads(overview_ids.group(1))!=sorted(json.loads(overview_ids.group(1))) or set(json.loads(overview_ids.group(1)))!=set(ids) or len(json.loads(overview_ids.group(1)))!=len(ids):
+        raise ValueError("Canonical overview binding list must exactly match published chapter inventory")
     if len({slug(c) for c in ids}) != len(ids):
         raise ValueError("Duplicate public chapter URL")
     directory = (site / "study-directory.html").read_text(encoding="utf-8")
@@ -119,7 +123,7 @@ def build(site):
     if not wanted.issubset(set(directory_parser.links)):
         raise ValueError("A public chapter page is missing its directory link")
     locations = [p.text for p in ET.parse(site/"sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-    chapter_locations = {ORIGIN + "/nursing/" + slug(c) + "/" for c in ids}
+    chapter_locations = {ORIGIN + "/nursing/"} | {ORIGIN + "/nursing/" + slug(c) + "/" for c in ids}
     if len(locations) != len(set(locations)) or {p for p in locations if p.startswith(ORIGIN+"/nursing/")} != chapter_locations or any("?doc=" in p for p in locations):
         raise ValueError("Canonical chapter sitemap does not match the static landing inventory")
 
@@ -194,7 +198,7 @@ def build(site):
     mains=[row for row in active if row["profile"]=="norcet-mains-practice"]
     assert mains, "NORCET full-mock page requires released Mains practice papers"
     mains_slots=sum(row["scoreable"] for row in mains)
-    mains_summary=f'{len(mains)} full NORCET Mains mock tests are available, with {mains_slots:,} scored practice question slots.'
+    mains_summary=f'{len(mains)} full NORCET Mains mock tests are published, with {mains_slots:,} scored practice question slots.'
     other_count=len(active)-len(mains)
     if other_count:
         mains_summary += f' The catalog also includes {other_count} other full NORCET practice tests.'
@@ -223,21 +227,22 @@ def build(site):
     # The canonical landing is the real master-series shell, not a parallel UI.
     # A relative base preserves the GitHub Pages project-prefix deployment too.
     shell=(site/"master-series.html").read_text(encoding="utf-8")
-    title="Free NORCET Full Mock Tests | JustMockAI"
-    description="Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up."
+    title="Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
+    description="Free NORCET 12 Mains mock tests for 2027 preparation based on the reviewed NORCET-11 pattern. Timed 160-question practice, explanations and saved results."
     fallback=(f'<p>{e(mains_summary)}</p><p><a class="policy-navlink" href="{e(first_mains_href)}">Open Full Mock Test</a></p>'
-              '<noscript><p>Enable JavaScript to use the timed mock workspace. The reviewed papers and exam-pattern guide are listed below.</p></noscript>'
-              f'<h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')
-    guide=(f'<article id="norcet-native-guide" class="policy-article"><h2>NORCET Mains exam pattern and 2027 preparation</h2>'
+              '<noscript><p>Enable JavaScript to see current, upcoming and past practice windows before starting. Upcoming papers unlock at the published IST start time; past papers remain available.</p></noscript>'
+              f'<h2>Published full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')
+    guide=(f'<article id="norcet-native-guide" class="policy-article"><h2>NORCET 12 Mains exam pattern and 2027 preparation</h2>'
            f'<p>{e(mains_summary)} Use these free independent practice papers for 2027 preparation. No account or subscription is required. '
            'The current practice profile is based on the published NORCET-11 Stage II scheme (AIIMS Notice No. 103/2026, 24 July 2026, pages 10–11), not a claim about a future official notice.</p>'
+           '<p>Tentative AIIMS calendar: NORCET 12 Stage I on 10 April 2027 and Stage II on 30 April 2027. <a href="https://www.aiimsexams.ac.in/landingpage/key-dates">See the official examination calendar</a> for changes.</p>'
            '<ul><li>160 nursing questions for 160 marks, with four choices per question.</li>'
            '<li>180 minutes in total: four sections of 40 questions, with 45 minutes per section.</li>'
            '<li>Scoring: +1 for a correct answer, minus one-third mark for a wrong answer, and zero for an unattempted question.</li>'
            '<li>Strict practice mode follows the timed section sequence; previous sections close once their time is up. Flexible practice mode is available for revision and is not the official exam format.</li></ul>'
            '<h2>How to use the free mock test series</h2>'
            '<p>Choose an available full test and read the instructions. Set aside three hours for strict Mains practice. After submitting, review your wrong and skipped questions with the answer explanations, revise weak chapters, then try another full paper. Results and study progress are saved on your browser; no login is required.</p>'
-           '<p><a href="./?library=1">Open the interactive chapter library</a> · <a href="./study-directory.html">Nursing chapter guides</a></p>'
+           '<p><a href="./nursing/">Open the interactive chapter library</a></p>'
            '<p>JustMockAI is an independent educational practice resource, not AIIMS or an official examination. Check the applicable official AIIMS exam notice for eligibility and current examination rules. '
            '<a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="./editorial.html">Editorial policy</a> · <a href="./contact.html">Report a correction</a></p></article>')
     def replace_shell(html,before,after):
@@ -252,7 +257,7 @@ def build(site):
     mock_page=replace_shell(mock_page,'href="#main"','href="./norcet/mock-tests/#main"')
     if mock_page.count('id="master-series-nav" href="./norcet/mock-tests/"')!=1:
         raise ValueError("Shared master-series navigation must use the native catalog")
-    mock_page=replace_shell(mock_page,'<h1>NORCET mock test series</h1>','<h1>Free NORCET Full Mock Tests</h1>')
+    mock_page=replace_shell(mock_page,'<h1>NORCET mock test series</h1>','<h1>Free NORCET 12 Mains Mock Tests</h1>')
     mock_page=replace_shell(mock_page,'<section id="catalog" aria-label="Mock series"></section>',f'<section id="catalog" aria-label="Mock series">{fallback}</section>')
     mock_page=replace_shell(mock_page,'</main>',guide+'</main>')
     template=OverviewParser();template.feed(shell)
@@ -285,23 +290,59 @@ def build(site):
             paper_page=replace_shell(mock_page,'<base href="../../">','<base href="../../../">')
             paper_page=replace_shell(paper_page,'href="./norcet/mock-tests/#main"','href="'+paper_route+'#main"')
             paper_page=replace_shell(paper_page,f'<title>{e(title)}</title>',f'<title>{e(row["title"])} | JustMockAI</title><meta name="robots" content="noindex, follow">')
-            selected_fallback=(f'<p>{e(row["title"])} · {row["slots"]} questions. Enable JavaScript to open the selected practice paper.</p>'
-                               '<p><a href="./norcet/mock-tests/">Browse all available full mock tests</a></p>')
+            selected_fallback=(f'<p>{e(row["title"])} · {row["slots"]} questions. Enable JavaScript to see the release status and open eligible practice or saved attempts.</p>'
+                               '<p><a href="./norcet/mock-tests/">Browse all published full mock tests</a></p>')
             paper_page=replace_shell(paper_page,f'<section id="catalog" aria-label="Mock series">{fallback}</section>',f'<section id="catalog" aria-label="Mock series">{selected_fallback}</section>')
             pp=OverviewParser();pp.feed(paper_page)
             assert pp.headings==1 and pp.canonicals==[canonical] and pp.scripts==template.scripts
             target=stage/paper_id;target.mkdir()
             (target/"index.html").write_text(paper_page,encoding="utf-8")
+            result_route=paper_route+"result/"
+            result_page=replace_shell(paper_page,'<base href="../../../">','<base href="../../../../">')
+            result_page=replace_shell(result_page,'href="'+paper_route+'#main"','href="'+result_route+'#main"')
+            result_page=replace_shell(result_page,f'<title>{e(row["title"])} | JustMockAI</title>',f'<title>{e(row["title"])} result | JustMockAI</title>')
+            result_fallback='<p>Enable JavaScript to view an existing completed result saved on this device. No test starts on this page.</p><p><a href="./norcet/mock-tests/">Back to Mock Series</a></p>'
+            result_page=replace_shell(result_page,selected_fallback,result_fallback)
+            rp=OverviewParser();rp.feed(result_page)
+            assert rp.headings==1 and rp.canonicals==[canonical] and rp.scripts==template.scripts
+            (target/"result").mkdir()
+            (target/"result"/"index.html").write_text(result_page,encoding="utf-8")
         if native.exists():
             shutil.rmtree(native)
         stage.rename(native)
-    assert all((native/ident/"index.html").is_file() for ident in papers)
+    assert all((native/ident/"index.html").is_file() and (native/ident/"result"/"index.html").is_file() for ident in papers)
 
     canonical_seen = set()
     with tempfile.TemporaryDirectory(prefix="chapter-landings-", dir=site) as tmp:
         stage = Path(tmp) / "nursing"
         stage.mkdir()
         (stage/MARKER).write_text("Generated by build-chapter-landings.py\n", encoding="utf-8")
+        # The clean library is the same workspace with a static chapter fallback.
+        # Keep the former directory source and every learner identity unchanged.
+        library_canonical = ORIGIN + "/nursing/"
+        library_title = "Nursing Chapter Library | Free NORCET & Staff Nurse Practice | JustMockAI"
+        library_description = "Browse all 36 nursing chapters for NORCET and Staff Nurse preparation, with free topic MCQs, chapter mock tests, theory guides and revision resources."
+        library = (site/"index.html").read_text(encoding="utf-8")
+        template = OverviewParser(); template.feed(library)
+        library = library.replace('<html lang="en">','<html lang="en" data-initial-page="inner">',1)
+        library = library.replace("<head>",'<head><base href="../"><link rel="canonical" href="'+e(library_canonical)+'">',1)
+        library = re.sub(r"<title>[^<]*</title>",lambda _: "<title>"+e(library_title)+"</title>",library,count=1)
+        library = re.sub(r'<meta name="description" content="[^"]*">',lambda _: '<meta name="description" content="'+e(library_description)+'">',library,count=1)
+        library = library.replace('href="#main"','href="./nursing/#main"',1)
+        library = library.replace('<section id="home">','<section id="home" hidden>',1)
+        library = library.replace('<section id="library" class="library compact-library" hidden>','<section id="library" class="library compact-library">',1)
+        library = re.sub(r'<h1(.*?)>(.*?)</h1>',r'<h2\1>\2</h2>',library,flags=re.S)
+        library = library.replace('<div class="library-toolbar"><h2>Chapters</h2>','<div class="library-toolbar"><h1>Nursing chapter library</h1>',1)
+        links = ''.join('<div class="chapter-card"><a class="chapter" href="./nursing/'+slug(ch["id"])+'/"><div><strong>'+e(ch["name"])+'</strong></div></a></div>' for ch in chapters)
+        library = library.replace('<div id="chapters" class="cards"></div>','<div id="chapters" class="cards"><div class="chapter-grid">'+links+'</div></div>',1)
+        library = library.replace('Loading chapter library…',str(len(chapters))+' chapters',1)
+        library = library.replace('id="chapter-total">—','id="chapter-total">'+str(len(chapters)),1)
+        library = library.replace('href="./norcet/mock-tests/" hidden>Full NORCET Mains mock series ›','href="./norcet/mock-tests/">Free NORCET full mock tests',1)
+        library = library.replace('</head>','<noscript><style>#library-overview,#library-search-toggle,#library-panel-toggle,#library-filters{display:none!important}</style></noscript></head>',1)
+        proof = OverviewParser(); proof.feed(library)
+        if proof.headings != 1 or proof.scripts != template.scripts or proof.canonicals != [library_canonical] or proof.description != [library_description] or not wanted.issubset(set(proof.links)):
+            raise ValueError("Native library shared shell or chapter fallback mismatch")
+        (stage/"index.html").write_text(library,encoding="utf-8")
         for chapter in chapters:
             ident, name = chapter["id"], chapter["name"]
             intro, revision = GUIDES[ident]
@@ -326,14 +367,14 @@ def build(site):
 <title>{e(name)} | Nursing MCQs &amp; Revision | JustMockAI</title>
 <meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
 <link rel="icon" href="../../favicon.svg?v=3-justmockai"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="../../community-footer.css?v=1-justmockai"><link rel="stylesheet" href="../../public-study.css?v=1">
-<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header>
+<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../nursing/">Study library</a></div></header>
 <main class="policy-main"><article class="policy-article">
-<nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../study-directory.html">Chapter directory</a> / {e(name)}</nav>
+<nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../nursing/">Study library</a> / {e(name)}</nav>
 <h1>{e(name)}</h1><p>{e(intro)}</p>
 <p>{doc_link(overview, "Open interactive chapter")}</p>
 {editorial_example(chapter)}{theory}{study}{mocks}{pyq}
 <h2>How to revise this chapter</h2><p>{e(revision)}</p><p>Review the explanation after each answer. Revisit mistakes before moving on to timed practice. The interactive study workspace retains your existing study progress on this browser.</p>
-<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a> · <a href="../../study-directory.html">All chapters</a></p>
+<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a> · <a href="../../nursing/">All chapters</a></p>
 <p>Independent educational study resource, not an official examination or clinical care service. <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a question or source concern</a>.</p>
 </article></main>{footer}</body></html>
 """
@@ -356,6 +397,10 @@ def build(site):
                     if not url.path.startswith("../../"):
                         raise ValueError("Invalid static link: " + href)
                     relative = url.path[6:]
+                    if relative=="nursing/":
+                        if ORIGIN+"/nursing/" not in locations or not (stage/"index.html").is_file():
+                            raise ValueError("Missing native Nursing library target")
+                        continue
                     # Reader aliases are generated immediately after these guides.
                     if '/'+relative in planned_native:
                         if not exists(planned_native['/'+relative]):
@@ -372,6 +417,44 @@ def build(site):
                         target = (target / "index.html").resolve()
                     if not target.is_relative_to(site.resolve()) or not target.is_file():
                         raise ValueError("Invalid static link: " + href)
+            # Every canonical chapter uses the same reviewed shared shell. Keep source identity and
+            # every existing alias exactly as before. Static guide is a visible
+            # optional resource panel in the very same reader, not another UI.
+            shell = (site/"index.html").read_text(encoding="utf-8")
+            template = OverviewParser()
+            template.feed(shell)
+            if shell.count('<section id="reader" hidden>') != 1 or shell.count('<article id="content" class="study-ui"></article>') != 1:
+                raise ValueError("Changed shared chapter reader shell")
+            binding = ('<head><base href="../../"><meta name="nursing-native-source" content="'+e(overview)+'">'
+                       '<link rel="canonical" href="'+e(canonical)+'">')
+            shell = shell.replace("<head>", binding, 1)
+            shell = re.sub(r"<title>[^<]*</title>", lambda _: "<title>"+e(name)+" | Nursing MCQs &amp; Revision | JustMockAI</title>", shell, count=1)
+            shell = re.sub(r'<meta name="description" content="[^"]*">', lambda _: '<meta name="description" content="'+e(description)+'">', shell, count=1)
+            shell = shell.replace('href="#main"', 'href="./nursing/'+slug(ident)+'/#main"', 1)
+            shell = shell.replace('<section id="home">','<section id="home" hidden>',1)
+            shell = shell.replace('<section id="reader" hidden>','<section id="reader">',1)
+            # One real chapter heading in initial HTML; other surfaces stay
+            # hidden, intact and never render on the bound reader route.
+            shell = re.sub(r'<h1(?! id="reader-title")(.*?)>(.*?)</h1>', r'<h2\1>\2</h2>', shell, flags=re.S)
+            shell = shell.replace('<h1 id="reader-title">Chapter resources</h1>', '<h1 id="reader-title">'+e(name)+'</h1>', 1)
+            item = examples.get(ident)
+            reference = ""
+            if item:
+                reference = '<p>Reviewed example source: <a href="'+e(item["url"])+'">'+e(item["source"])+'</a> · '+doc_link(item["path"], "Practise the original question bank")+'.</p><small>Source checked '+e(example_catalog["sourceChecked"])+'; not a clinician certification.</small>'
+            guide = ('<p id="chapter-guide-intro">'+e(intro)+'</p><details id="chapter-source-guide" class="study-panel"><summary>Chapter guide and reference links</summary><div class="study-panel-body">'
+                     +theory+study+mocks+pyq+'<h2>How to revise this chapter</h2><p>'+e(revision)+'</p>'
+                     '<p>Review the explanation after each answer, revisit mistakes and use timed practice.</p>'+reference+
+                     '<p>Independent educational study resource, not an official examination or clinical care service.</p></div></details>'
+                     '<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a></p>')
+            # The old guide used depth-relative links. The shared shell has
+            # a root-relative base, so convert only the validated guide links.
+            guide = guide.replace('href="../../','href="./')
+            shell = shell.replace('<article id="content" class="study-ui"></article>', '<article id="content" class="study-ui"></article>'+guide,1)
+            shell = shell.replace('Loading study material…', 'Study material loads here. Enable JavaScript to use interactive practice.',1)
+            proof = OverviewParser(); proof.feed(shell)
+            if proof.headings != 1 or proof.scripts != template.scripts or proof.canonicals != [canonical] or proof.description != [description]:
+                raise ValueError("Canonical overview shared-shell metadata mismatch")
+            html = shell
             out = stage / slug(ident)
             out.mkdir()
             (out/"index.html").write_text(html, encoding="utf-8")

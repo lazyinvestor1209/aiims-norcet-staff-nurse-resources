@@ -10,6 +10,7 @@ from seo import add_seo_metadata, Head, ORIGIN
 from public_index_policy import (PRIMARY_ORIGIN, PUBLIC_ORIGINS, public_rule,
                                  verify_header_config, validate_public_index_policy)
 from trust import add_trust_footer, NOTICE, LINK, apply_trust_footers
+from library_alias import apply_library_alias, SCRIPT as LIBRARY_ALIAS_SCRIPT
 import re
 import subprocess
 import importlib.util
@@ -68,7 +69,7 @@ class PackagingTest(unittest.TestCase):
             self.assertIn(NOTICE, missing)
 
             public = ("", "exams", "about", "editorial", "privacy", "terms", "contact", "disclaimer",
-                      "study-directory", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
+                      "nursing/", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
             chapter_ids = ["anatomy-and-physiology","biochemistry-and-pathology","cardiovascular-system","child-health-nursing","communicable-and-tropical-diseases","community-health-nursing","emergency-and-critical-care-nursing","endocrine-system","eye-and-ent-nursing","fluids-electrolytes-and-acid-base","gastrointestinal-system","general-knowledge-and-aptitude","geriatric-nursing","gynecological-and-reproductive-nursing","hematology-and-blood-disorders","hepatobiliary-and-pancreatic-system","immunology-allergy-and-rheumatology","infection-control-and-microbiology","integumentary-system-and-burns","mental-health-nursing","musculoskeletal-system","neonatal-nursing","nervous-system","neurological-system","nursing-foundations","nursing-management-and-education","nursing-research-and-statistics","nutrition-and-dietetics","obstetric-and-midwifery-nursing","oncology-and-palliative-care","perioperative-nursing","pharmacology","professional-ethics-law-and-informatics","psychology-and-sociology","renal-and-urinary-system","respiratory-system"]
             public += tuple("nursing/" + chapter + "/" for chapter in chapter_ids)
             root = Path(__file__).resolve().parents[2]
@@ -85,7 +86,7 @@ class PackagingTest(unittest.TestCase):
                     rule = public_rule(host + "/" + path)
                     self.assertIsNotNone(rule, (host, path))
                     self.assertIn(rule + "\n  ! X-Robots-Tag\n", headers)
-                for private in ("source-cache/Chapters/example.md", "study-backup.html",
+                for private in ("source-cache/Chapters/example.md", "study-backup.html", "study-directory", "study-directory.html",
                                 "master-series", "ssc-data/v2/manifest.json",
                                 "_static/" + "a" * 64 + "/studio.css",
                                 "nursing/hidden/nested/", "ssc/chapters/hidden/private/",
@@ -137,6 +138,7 @@ class PublicIndexPolicyTest(unittest.TestCase):
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text('<html><head><link rel="canonical" href="' + url +
                                 '"></head></html>', encoding="utf-8")
+            (site/"study-directory.html").write_text('<html><head><link rel="canonical" href="'+ORIGIN+'/nursing/"><meta name="robots" content="noindex, follow">' + LIBRARY_ALIAS_SCRIPT + '</head></html>',encoding="utf-8")
             validate_public_index_policy(site)
             # The bounded rule only has an unknown-slug match at this one level,
             # but its asset must not exist. Live Pages should return noindex 404.
@@ -179,6 +181,25 @@ class PublicIndexPolicyTest(unittest.TestCase):
                 validate_public_index_policy(site)
 
 
+class LibraryAliasTest(unittest.TestCase):
+    def test_alias_is_native_noindex_and_source_unchanged(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);(root/"nursing").mkdir()
+            native=root/"nursing/index.html"
+            fixture='<html><head><base href="../"><link rel="canonical" href="'+ORIGIN+'/nursing/"></head><body><a href="./nursing/#main">Skip</a><section id="library"></section></body></html>'
+            native.write_text(fixture,encoding="utf-8")
+            alias=root/"study-directory.html";alias.write_text("old directory",encoding="utf-8")
+            apply_library_alias(root)
+            self.assertEqual(native.read_text(encoding="utf-8"),fixture)
+            actual=alias.read_text(encoding="utf-8")
+            self.assertEqual(actual.count(LIBRARY_ALIAS_SCRIPT),1)
+            self.assertIn('<base href="./">',actual)
+            self.assertIn('<meta name="robots" content="noindex, follow">',actual)
+            self.assertIn('href="./study-directory#main"',actual)
+            self.assertEqual(actual.count('href="'+ORIGIN+'/nursing/"'),1)
+            self.assertIn('id="library"',actual)
+
+
 class StartupPackagingTest(unittest.TestCase):
     def test_branded_interactive_entry_startup_assets_and_trust(self):
         """Package actual entry HTML, apply production branding/trust, and
@@ -212,7 +233,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.9-native-norcet-and-ssc",
+                for ref in ("exam-registry.js?v=8-chapter-paper-routes",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -346,16 +367,45 @@ function boot(serving, path, entry, expected, noindex, schema) {
   assert.equal(nodes.has('schema'), schema);
 }
 const origin='https://www.justmockai.com';
+for(const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev']){
+ const u=new URL(serving+'/nursing-progress/mocks/?chapter=Nursing-Foundations&kind=mcq&doc=private&status=done');
+ assert.equal(E.resolve(u,'ssc').view,'progress');assert.equal(E.resolve(u,'ssc').id,'nursing');
+ assert.equal(E.progressView(u).kind,'mock');assert.deepEqual([...E.progressParams(u)],[['progress','1'],['kind','mock'],['chapter','Nursing-Foundations'],['status','done']]);
+ assert.equal(E.progressParams(new URL(serving+'/nursing-progress/private/')),null);
+ const ssc=new URL(serving+'/ssc-progress/practice/?chapter=ga-history&kind=mock');
+ assert.equal(E.resolve(ssc,'nursing').id,'ssc');assert.equal(E.resolve(ssc,'nursing').view,'progress');
+ assert.deepEqual([...E.progressParams(ssc)],[['progress','1'],['kind','mcq'],['chapter','ga-history']]);
+ assert.equal(E.progressParams(new URL(serving+'/ssc-progress/videos/')),null);
+ assert.equal(E.progressHref('ssc','mcq',{chapter:'ga-history'}),'./ssc-progress/practice/?chapter=ga-history');
+ assert.equal(E.progressHref('nursing','',{chapter:'Nursing-Foundations'}),'./nursing-progress/chapters/nursing-foundations/');
+ assert.equal(E.progressHref('ssc','',{chapter:'ga-history'}),'./ssc-progress/chapters/ga-history/');
+ assert.equal(E.progressParams(new URL(serving+'/nursing-progress/chapters/nursing-foundations/?chapter=Respiratory-System')).get('chapter'),'Nursing-Foundations');
+ assert.equal(E.progressParams(new URL(serving+'/ssc-progress/chapters/ga-history/?chapter=ga-polity')).get('chapter'),'ga-history');
+ assert.equal(E.progressParams(new URL(serving+'/nursing-progress/chapters/not-real/')),null);
+}
+for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
+  const u=new URL(serving+'/nursing/?q=Respiratory&doc=private&progress=1');
+  const r=E.resolve(u,'ssc');
+  assert.equal(r.id,'nursing');assert.equal(r.view,'library');assert.equal(r.native.path,'/nursing/');
+  assert.equal(r.explicit,null);assert.equal(r.legacy,false);
+  assert.deepEqual([...E.libraryParams(u)],[['library','1'],['q','Respiratory']]);
+  assert.equal(E.libraryParams(new URL(serving+'/nursing/nursing-foundations/')),null);
+  assert.equal(E.libraryParams(new URL(serving+'/nursing/?q=a&q=b')).has('q'),false);
+  assert.equal(E.resolve(new URL(serving+'/study-directory.html'),'ssc').native.path,'/nursing/');
+  assert.equal(E.href('nursing','library'),'./nursing/');
+}
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
 boot(serving,'/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
 boot(serving,'/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
-boot(serving,'/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
+boot(serving,'/?library=1','nursing',origin+'/nursing/',true,false);
 boot(serving,'/?saved=1','nursing',origin+'/?exam=nursing',true,false);
 boot(serving,'/exams?exam=ssc','shared',origin+'/ssc/',true,false);
 boot(serving,'/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origin+'/exams?exam=ssc&library=1',true,false);
 boot(serving,'/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
+boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FMCQs%2FBank.md','nursing',origin+'/nursing/nursing-foundations/',true,false);
+boot(serving,'/?doc=Chapters%2FUnknown%2FMCQs%2FBank.md','nursing',origin+'/nursing/',true,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01&attempt=private-attempt','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 }
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev']) {
@@ -390,6 +440,15 @@ for(const root of [origin+'/',project]){
  assert.equal(selected.id,'nursing');assert.equal(selected.view,'mocks');assert.equal(selected.native.path,'/norcet/mock-tests/');
  const paper=E.resolve(new URL('norcet/mock-tests/mock-004/?exam=ssc',root),'ssc');
  assert.equal(paper.id,'nursing');assert.equal(paper.native.paperId,'mock-004');
+ const result=new URL('norcet/mock-tests/mock-004/result/',root),nr=E.resolve(result,'ssc');
+ assert.equal(nr.native.paperId,'mock-004');assert.equal(nr.native.result,true);
+ const sr=new URL('ssc/mock-tests/cgl-2026-tier1-mock-01/result/?attempt=ignored',root);
+ assert.equal(E.routeParams(sr).get('series'),'cgl-2026-tier1');assert.equal(E.routeParams(sr).get('mock'),'cgl-2026-tier1-mock-01');
+ assert.equal(E.routeParams(sr).get('result'),'1');assert.equal(E.routeParams(sr).get('attempt'),null);
+ assert.equal(E.sscMockHref('cgl-2026-tier1','cgl-2026-tier1-mock-01',true),'./ssc/mock-tests/cgl-2026-tier1-mock-01/result/');
+ const recovered=new URL(E.sscSavedHref('cgl-2026-tier1','cgl-2026-tier1-mock-999',true),root);
+ assert.equal(E.routeParams(recovered).get('saved-paper'),'1');assert.equal(E.routeParams(recovered).get('mock'),'cgl-2026-tier1-mock-999');assert.equal(E.routeParams(recovered).get('result'),'1');
+ recovered.searchParams.append('result','1');assert.deepEqual(E.routeParams(recovered).getAll('result'),['1','1']);
  assert.equal(new URL('../../',direct).href,root);
 }
 const active={path:'Mock-Tests/NORCET-Mains-Test-Series-004-160-v2.md',profile:'norcet-mains-practice',number:4};
@@ -397,6 +456,12 @@ assert.equal(E.masterPublicId(active),'mock-004');
 assert.equal(E.masterPublicHref(active),'./norcet/mock-tests/mock-004/');
 assert.equal(E.masterPublicId({...active,path:'Mock-Tests/NORCET-Mains-Test-Series-004-160.md'}),'mock-004');
 assert.equal(E.masterPublicId({...active,archived:true}),null);
+assert.equal(E.masterPathAlias(active.path),'mains-004-v2');
+assert.equal(E.masterAliasSource('mains-004-v2'),active.path);
+assert.equal(E.masterAliasSource('mains-004-v1'),'Mock-Tests/NORCET-Mains-Test-Series-004-160.md');
+assert.notEqual(E.masterPathAlias(active.path),E.masterPathAlias('Mock-Tests/NORCET-Mains-Test-Series-004-160.md'));
+assert.equal(E.masterAliasSource('prelims-001-v1'),'Mock-Tests/NORCET-12-Staff-Nurse-Test-Series-001-100.md');
+for(const bad of ['../private.md','mains-004-v01','mains-004-v1.md','mains-004-v100','unavailable'])assert.equal(E.masterAliasSource(bad),null);
 assert.equal(E.masterPublicId({...active,number:5}),null);
 assert.equal(E.masterPublicId({...active,path:'../private.md'}),null);
 assert.equal(E.resolve(new URL('/norcet/mock-tests/mock-000/',origin),'ssc').native,undefined);
@@ -438,16 +503,20 @@ class SscLandingTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp)
             (site/"ssc-catalog.json").write_text(json.dumps(data), encoding="utf-8")
-            for name in ("sitemap.xml", "exams.html", "editorial.html", "contact.html",
+            for name in ("sitemap.xml", "index.html", "exams.html", "editorial.html", "contact.html",
                          "about.html", "privacy.html", "terms.html", "study-directory.html", "seo-share.png"):
                 (site/name).write_bytes((root/"website"/name).read_bytes())
+            (site/"nursing").mkdir()
+            (site/"nursing/index.html").write_text("<h1>Native library fixture</h1>",encoding="utf-8")
             builder.build(site, guides_path)
             first = {p.relative_to(site).as_posix(): p.read_bytes() for p in (site/"ssc").rglob("*.html")}
-            self.assertEqual(len(first), len(paths))
+            self.assertEqual(len(first), len(paths)+1+2*len(mocks)+len({m['seriesId'] for m in mocks}))
             builder.build(site, guides_path)
             self.assertEqual(first, {p.relative_to(site).as_posix(): p.read_bytes()
                                      for p in (site/"ssc").rglob("*.html")})
             all_html = "".join(x.decode() for x in first.values())
+            self.assertNotIn("study-directory", all_html)
+            self.assertIn('href="./nursing/"', first["ssc/index.html"].decode())
             self.assertEqual(all_html.count('class="study-example"'), 0)
             self.assertNotIn("source-cache", all_html)
             self.assertNotIn("github.com/", all_html)
@@ -472,7 +541,13 @@ class SscLandingTest(unittest.TestCase):
                     for url, label in builder.reviewed_references(q):
                         self.assertIn(url, unescape(html))
                         self.assertIn(label, unescape(html))
-            self.assertEqual(first["ssc/mock-tests/index.html"].decode().count("mocks=1&amp;series="), len(mocks))
+            for mock in mocks:
+                path=f"ssc/mock-tests/{mock['id']}/"
+                self.assertIn(f'href="./{path}"',first["ssc/mock-tests/index.html"].decode())
+                for suffix in ("index.html","result/index.html"):
+                    private=first[path+suffix].decode()
+                    self.assertIn('<meta name="robots" content="noindex, follow">',private)
+                    self.assertIn('<link rel="canonical" href="https://www.justmockai.com/ssc/mock-tests/">',private)
             mts_mocks = [m for m in mocks if m["profileId"] == "mts-2025-cbe"]
             self.assertTrue(mts_mocks, "Reviewed MTS grouped-session candidate is required")
             mock_html = first["ssc/mock-tests/index.html"].decode()

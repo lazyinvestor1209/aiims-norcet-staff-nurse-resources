@@ -4,7 +4,6 @@ Single source of truth: existing exact public URL list. Never change private
 query routing, preview HTTP protection, study content or learner storage.
 """
 from html import escape
-from favicon import render_png
 from html.parser import HTMLParser
 from pathlib import Path
 import json
@@ -28,7 +27,6 @@ DESCRIPTIONS = {
     "/privacy": "Understand how JustMockAI stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
     "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
     "/contact": "Contact JustMockAI for study resource feedback, question corrections or technical problems. Find the project's official support and community links.",
-    "/study-directory": "Browse JustMockAI's nursing chapter directory for NORCET and Staff Nurse preparation, including chapter study guides, revision topics and question banks.",
     "/norcet/mock-tests/": "Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up.",
 }
 
@@ -96,16 +94,16 @@ def schema_for(key, title, url, description, heading):
     website = {"@type": "WebSite", "@id": ORIGIN + "/#website",
                "name": "JustMockAI", "alternateName": "Just Mock AI", "url": ORIGIN + "/",
                "publisher": {"@id": org["@id"]}}
-    page = {"@type": "CollectionPage" if key in HUBS or key == "/study-directory" or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
+    page = {"@type": "CollectionPage" if key in HUBS or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
             "@id": url + "#webpage", "url": url, "name": title,
             "description": description, "inLanguage": "en",
             "isPartOf": {"@id": website["@id"]}, "publisher": {"@id": org["@id"]}}
     graph = [org, website, page]
-    if key.startswith("/nursing/"):
+    if key.startswith("/nursing/") and key != "/nursing/":
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
                           {"@type": "ListItem", "position": 1, "name": "Nursing", "item": ORIGIN + "/?exam=nursing"},
-                          {"@type": "ListItem", "position": 2, "name": "Chapter directory", "item": ORIGIN + "/study-directory"},
+                          {"@type": "ListItem", "position": 2, "name": "Chapter library", "item": ORIGIN + "/nursing/"},
                           {"@type": "ListItem", "position": 3, "name": heading, "item": url},
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
@@ -113,10 +111,8 @@ def schema_for(key, title, url, description, heading):
     if key == "/norcet/mock-tests/":
         breadcrumb = {"@type": "BreadcrumbList", "@id": url + "#breadcrumb",
                       "itemListElement": [
-                          {"@type": "ListItem", "position": 1,
-                           "name": "Nursing preparation", "item": ORIGIN + "/?exam=nursing"},
-                          {"@type": "ListItem", "position": 2,
-                           "name": "Free NORCET mock tests", "item": url},
+                          {"@type": "ListItem", "position": 1, "name": "Nursing preparation", "item": ORIGIN + "/?exam=nursing"},
+                          {"@type": "ListItem", "position": 2, "name": "Free NORCET mock tests", "item": url},
                       ]}
         page["breadcrumb"] = {"@id": breadcrumb["@id"]}
         graph.append(breadcrumb)
@@ -135,12 +131,6 @@ def add_seo_metadata(site):
     site = Path(site)
     if not (site / "seo-share.png").is_file():
         raise ValueError("Missing public social image")
-    # Standalone offline SEO checks also invoke this decorator without build.py.
-    # Generate the same favicon here so CI and the production build stay aligned.
-    if not (site / "favicon.png").is_file():
-        render_png(site / "favicon.png")
-    if (site / "favicon.png").read_bytes()[:8] != bytes.fromhex("89504e470d0a1a0a"):
-        raise ValueError("Invalid Google-compatible PNG favicon")
     urls = [p.text for p in ET.parse(site / "sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     if not urls or len(urls) != len(set(urls)):
         raise ValueError("Empty or duplicate sitemap")
@@ -154,8 +144,9 @@ def add_seo_metadata(site):
         head.feed(original)
         title = HUBS[key][1] if key in HUBS else head.title
         description = (HUBS[key][2] if key in HUBS else
+                       head.meta.get("description") if key == "/nursing/" else
                        chapter_description(head.h1) if key.startswith("/nursing/") else
-                       head.meta.get("description") if key.startswith("/ssc/") else DESCRIPTIONS[key])
+                       head.meta.get("description") if key.startswith("/ssc/") or key=="/norcet/mock-tests/" else DESCRIPTIONS[key])
         if not title or not isinstance(description, str) or not 130 <= len(description) <= 160 or title in seen_titles or description in seen_descriptions:
             raise ValueError("Missing or duplicate public metadata: " + url)
         seen_titles.add(title)
@@ -171,7 +162,8 @@ def add_seo_metadata(site):
             raise ValueError("Shared shell needs a route-specific canonical")
         if key not in HUBS and head.canonicals != [url]:
             raise ValueError("Native landing needs a static canonical")
-        # Use a stable, root-level favicon on every public page, independent of base href.
+        # Keep the existing SVG source for UI branding. All public HTML uses
+        # the same raster favicon even when its relative path differs.
         original = re.sub(r'<link\b(?=[^>]*\brel=["\'](?:shortcut )?icon["\'])[^>]*>', "", original, flags=re.I)
         tags = [f'<link rel="icon" type="image/png" sizes="64x64" href="{FAVICON}">']
         if key in HUBS:

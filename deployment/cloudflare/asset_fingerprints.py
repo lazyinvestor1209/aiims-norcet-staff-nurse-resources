@@ -32,8 +32,13 @@ ALLOWED = frozenset([
   "master-series.css",
   "master-series.js",
   "practice-compact.css",
+  "practice-schedule.css",
+  "practice-schedule.js",
   "progress.js",
+  "progress-dashboard.css",
   "quiz.js",
+  "result-share.css",
+  "result-share.js",
   "routine.js",
   "ssc-catalog.js",
   "ssc-reader.js",
@@ -139,6 +144,18 @@ def native_ssc_entries(root):
         raise ValueError("Invalid SSC cache entry inventory")
     entries = ("ssc/index.html", "ssc/mock-tests/index.html",
                *(f"ssc/chapters/{cid}/index.html" for cid in sorted(ids)))
+    mocks=catalog.get("mocks")
+    if not isinstance(mocks,list):raise ValueError("Missing SSC mock inventory")
+    paper_ids=set();series_ids=set()
+    for mock in mocks:
+        ident,profile=mock.get("id"),mock.get("profileId")
+        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in paper_ids:
+            raise ValueError("Invalid SSC private mock identity")
+        paper_ids.add(ident);series_ids.add(profile)
+    if paper_ids & series_ids:raise ValueError("Overlapping SSC private route identity")
+    entries+=("ssc/mock-tests/saved/index.html",)
+    entries+=tuple(f"ssc/mock-tests/{i}/index.html" for i in sorted(series_ids|paper_ids))
+    entries+=tuple(f"ssc/mock-tests/{i}/result/index.html" for i in sorted(paper_ids))
     actual = {path.relative_to(root).as_posix() for path in (root / "ssc").rglob("*.html")}
     if actual != set(entries):
         raise ValueError("Unexpected or missing SSC cache entry")
@@ -148,7 +165,10 @@ def native_ssc_entries(root):
             raise ValueError("Unsafe SSC cache entry: " + entry)
         # The shared asset references are intentionally rooted through this
         # exact depth-relative base on native SSC documents.
-        if AssetTags(path.read_text(encoding="utf-8")).bases != ["../" * (len(Path(entry).parts)-1)]:
+        html=path.read_text(encoding="utf-8")
+        if entry.startswith("ssc/mock-tests/") and entry!="ssc/mock-tests/index.html" and '<meta name="robots" content="noindex, follow">' not in html:
+            raise ValueError("SSC private mock route must remain noindex")
+        if AssetTags(html).bases != ["../" * (len(Path(entry).parts)-1)]:
             raise ValueError("Unexpected SSC cache entry base: " + entry)
     return entries
 
@@ -166,14 +186,17 @@ def native_norcet_entries(root):
         ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
         if ident in ids:raise ValueError("Duplicate NORCET cache paper identity")
         ids.add(ident)
-    entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)))
+    entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)),*(f"norcet/mock-tests/{ident}/result/index.html" for ident in sorted(ids)))
     actual={p.relative_to(root).as_posix() for p in (root/"norcet").rglob("*.html")}
     if actual!=set(entries):raise ValueError("Unexpected NORCET native cache entries")
     for entry in entries:
         path=root/entry
         if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):
             raise ValueError("Unsafe NORCET native cache entry")
-        if AssetTags(path.read_text(encoding="utf-8")).bases!=["../"*(len(Path(entry).parts)-1)]:
+        html=path.read_text(encoding="utf-8")
+        if entry!="norcet/mock-tests/index.html" and '<meta name="robots" content="noindex, follow">' not in html:
+            raise ValueError("NORCET private mock route must remain noindex")
+        if AssetTags(html).bases!=["../"*(len(Path(entry).parts)-1)]:
             raise ValueError("Unexpected NORCET native cache entry base")
     return entries
 
@@ -202,9 +225,77 @@ def native_nursing_reader_entries(root):
     return tuple(entries)
 
 
+def native_nursing_chapter_entries(root):
+    if not (root/"nursing").exists():
+        return ()
+    metrics=root/"study-metrics.json"
+    if not metrics.is_file():
+        return ()  # Non-production isolated asset fixtures.
+    chapters=json.loads(metrics.read_text(encoding="utf-8")).get("chapters")
+    if not chapters:
+        return ()
+    ids=[chapter["id"] for chapter in chapters]
+    if len(ids)!=36 or len(set(ids))!=len(ids) or not all(re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*",ident) for ident in ids):
+        raise ValueError("Invalid canonical Nursing chapter inventory")
+    library=root/"nursing/index.html"
+    if not library.is_file() or library.is_symlink() or any(p.is_symlink() for p in library.parents if p!=root.parent):
+        raise ValueError("Unsafe or missing native Nursing library")
+    library_text=library.read_text(encoding="utf-8")
+    if AssetTags(library_text).bases!=["../"] or '<link rel="canonical" href="https://www.justmockai.com/nursing/">' not in library_text:
+        raise ValueError("Invalid native Nursing library binding")
+    alias=root/"study-directory.html"
+    if not alias.is_file() or alias.is_symlink() or any(p.is_symlink() for p in alias.parents if p!=root.parent):
+        raise ValueError("Unsafe or missing native Nursing library alias")
+    alias_text=alias.read_text(encoding="utf-8")
+    if AssetTags(alias_text).bases!=["./"] or 'id="legacy-library-route"' not in alias_text or '<link rel="canonical" href="https://www.justmockai.com/nursing/">' not in alias_text:
+        raise ValueError("Invalid native Nursing library alias binding")
+    entries=["nursing/index.html","study-directory.html"]
+    for ident in ids:
+        entry="nursing/"+ident.lower()+"/index.html"; path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p != root.parent):
+            raise ValueError("Unsafe or missing canonical Nursing shell")
+        text=path.read_text(encoding="utf-8")
+        if AssetTags(text).bases!=["../../"] or '<meta name="nursing-native-source" content="Chapters/'+ident+'/README.md">' not in text:
+            raise ValueError("Invalid canonical Nursing overview binding")
+        entries.append(entry)
+    return tuple(entries)
+
+
+def native_private_progress_entries(root):
+    all_entries=[]
+    families={"nursing":("","mocks","practice","previous-year","theory","videos","other","all-resources"),"ssc":("","mocks","practice","previous-year")}
+    for family,names in families.items():
+        path=root/(family+"-progress")
+        if not path.exists():
+            continue
+        source=root/("study-metrics.json" if family=="nursing" else "ssc-catalog.json")
+        chapters=json.loads(source.read_text(encoding="utf-8")).get("chapters",[])
+        ids=[c.get("id") for c in chapters]
+        if not ids or len(ids)>100 or any(not isinstance(i,str) or len(i)>80 or not re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*",i) for i in ids):
+            raise ValueError("Unexpected progress chapter inventory")
+        slugs=[i.lower() for i in ids]
+        if len(slugs)!=len(set(slugs)):
+            raise ValueError("Duplicate progress chapter route")
+        names=(*names,*("chapters/"+slug for slug in slugs))
+        entries=tuple((path/slug/"index.html").relative_to(root).as_posix() for slug in names)
+        actual={p.relative_to(root).as_posix() for p in path.rglob("*.html")}
+        if set(entries)!=actual:
+            raise ValueError("Unexpected private progress route inventory")
+        for entry in entries:
+            file=root/entry
+            if file.is_symlink() or any(p.is_symlink() for p in file.parents) or not file.is_file():
+                raise ValueError("Unsafe private progress route")
+            text=file.read_text(encoding="utf-8")
+            base="../"*(len(Path(entry).parts)-1)
+            if AssetTags(text).bases!=[base] or '<meta name="robots" content="noindex, follow">' not in text:
+                raise ValueError("Private progress must remain noindex")
+        all_entries.extend(entries)
+    return tuple(all_entries)
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root) + native_private_progress_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}

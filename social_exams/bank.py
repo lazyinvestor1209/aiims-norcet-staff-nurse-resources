@@ -278,7 +278,8 @@ def quiz_pair_distinct(first,second):
     # Even an answer printed in Q1's options or worked calculation can
     # compromise the unanswered challenge. Recheck after Gemini rewording.
     answer=_quiz_words(second.correct)
-    return bool(answer) and (" "+answer+" ") not in _quiz_revealed(first)
+    from carousel_lessons import bonus_safe
+    return bool(answer) and (" "+answer+" ") not in _quiz_revealed(first) and bonus_safe(first,second)
 
 def topics_used_on(day,history):
     from renewable import KEY_TOPICS
@@ -367,6 +368,7 @@ def choose(hour,day,used,prior_stems=(),history=None):
     from collections import Counter
     from priority import TOPICS
     from renewable import candidates, KEY_TOPICS
+    from carousel_lessons import safe_carousel_group
     base=indexed_bank()
     rng=random.Random(f"exams-v4-{day.isoformat()}-{hour}")
     used=set(used); prior=set(prior_stems); history=history or {}
@@ -380,17 +382,27 @@ def choose(hour,day,used,prior_stems=(),history=None):
             topic=KEY_TOPICS.get(original.split("-")[1])
             if topic: consumed[topic]+=1
     groups={}
+    # Keep original six-slide formula behavior for historical nominal slots.
+    # Only ordinary MCQ carousel examples need an unrevealed third answer.
+    def group(pool):
+        if len(pool)<count:return None
+        if fmt not in ('carousel','mcq_carousel'):return pool[:count]
+        historical_formula=lambda q: bool(q.calculation and int(sha256(q.id.encode()).hexdigest()[:8],16)%3==0)
+        if fmt=='carousel' and historical_formula(pool[0]):return pool[:count]
+        return safe_carousel_group(pool,(lambda q:not historical_formula(q)) if fmt=='carousel' else (lambda q:True))
     for topic,(section,weight,_) in TOPICS.items():
         if section!=subject: continue
         unused=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in prior]
         rng.shuffle(unused)
         # Formula/grammar examples replenish from checked rules, not a finite
         # list. Reserve their actual parameter identity and stem as usual.
-        if len(unused)<count:
-            fresh=[q for q in candidates(topic,day,hour) if q.id not in used and q.fingerprint not in prior]
+        selected=group(unused)
+        if selected is None:
+            fresh=[q for q in candidates(topic,day,hour) if q.id not in used and q.fingerprint not in prior and all(q.id!=x.id and q.fingerprint!=x.fingerprint for x in unused)]
             unused+=fresh
-        if len(unused)>=count:
-            groups[topic]=unused[:count];continue
+            selected=group(unused)
+        if selected is not None:
+            groups[topic]=selected;continue
         # Verified fact/definition recall deliberately revisits anchors only
         # after cooldown. A revision is never represented as a fresh fact.
         old=[q for q in base.values() if q.topic==topic and q.id in history
@@ -398,8 +410,9 @@ def choose(hour,day,used,prior_stems=(),history=None):
              and "revision--"+q.id+"--"+day.isoformat() not in used]
         old.sort(key=lambda q:(history[q.id],q.id))
         if len(unused)+len(old)>=count:
-            groups[topic]=unused+[replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id)
-                                  for q in old[:count-len(unused)]]
+            revised=[replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id) for q in old]
+            selected=group(unused+revised)
+            if selected is not None:groups[topic]=selected
     if not groups: raise RuntimeError("No new or cooldown-eligible reviewed topic questions.")
     # Randomize equally underserved important topics with their vetted
     # editorial weights. A slot/date remains deterministic across retries.
