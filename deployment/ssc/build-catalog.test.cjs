@@ -66,7 +66,80 @@ assert.equal(manifest.schema,2);assert.equal(manifest.exam,'ssc');assert.equal(m
 assert.equal(manifest.questionCount,data.questionCount);assert.equal(manifest.practiceQuestionCount,S.catalogCounts(data).practice);assert.equal(manifest.mockQuestionCount,S.catalogCounts(data).mock);
 assert.deepEqual(composePublic(raw,publicOpts),bundle);
 const publicDir=path.join(root,'website','ssc-data','v2'),seenIds=new Set,seenRefs=new Set,byId=new Map(data.questions.map(q=>[q.id,q]));
-assert.equal(fs.readFileSync(path.join(publicDir,'manifest.json'),'utf8'),bundle.manifest);
+// Difficulty metadata is an exact additive public-manifest projection only.
+const reviewAPI=require('../mock-difficulty.cjs'),reviewedLevels=reviewAPI.sscReviewLevels(root,data,S.profiles),labelledBundle=composePublic(raw,{...publicOpts,mockDifficulty:reviewedLevels});
+assert.equal(fs.readFileSync(path.join(publicDir,'manifest.json'),'utf8'),labelledBundle.manifest);
+assert.deepEqual(labelledBundle.files,bundle.files,'Mock reviews cannot alter question shard bytes');
+const forged=structuredClone(data);forged.mocks[0].mockDifficulty={reviewed:true,level:'L6',confidence:'high'};assert.throws(()=>composePublic(json(forged),publicOpts),/unverified whole-mock difficulty/);
+const labelledManifest=JSON.parse(labelledBundle.manifest);
+for(const mock of labelledManifest.mocks){if(reviewedLevels.has(mock.id))assert.deepEqual(mock.mockDifficulty,reviewedLevels.get(mock.id));else assert(!Object.hasOwn(mock,'mockDifficulty'));delete mock.mockDifficulty}
+assert.equal(JSON.stringify(labelledManifest)+'\n',bundle.manifest,'Removing only rating metadata must recover the original manifest');
+const registered=reviewAPI.loadReviews(root);
+if(registered.some(r=>r.family==='ssc'&&r.sourceId==='cgl-2026-tier1-mock-01')&&data.mocks.some(m=>m.id==='cgl-2026-tier1-mock-01')){
+ assert.deepEqual(reviewedLevels.get('cgl-2026-tier1-mock-01'),{reviewed:true,level:'L3',confidence:'medium'});
+ const registry=JSON.parse(fs.readFileSync(path.join(root,'content/mock-difficulty/reviewed-v1.json'),'utf8'));
+ const invalid=structuredClone(registry);invalid.reviews[0].level='L6';assert.throws(()=>reviewAPI.validateReviews(invalid),/level mismatch/);
+ const duplicate=structuredClone(registry);duplicate.reviews.push(duplicate.reviews[0]);assert.throws(()=>reviewAPI.validateReviews(duplicate),/Duplicate/);
+ const unknown=structuredClone(registry);unknown.reviews[0].level='L7';assert.throws(()=>reviewAPI.validateReviews(unknown),/identity/);
+ const uncertain=structuredClone(registry);uncertain.reviews[0].confidence='low';assert.throws(()=>reviewAPI.validateReviews(uncertain),/identity/);
+ // Stale or missing actual section bytes cannot yield an old whole-mock
+ // rating. Use an isolated source-only copy; no production files are edited.
+ const temp=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'mock-difficulty-test-'));
+ try{
+  const review=registry.reviews.find(r=>r.family==='ssc'),refs=review.sourceFiles.map(f=>f.path);
+  const copy=rel=>{const dest=path.join(temp,rel);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(path.join(root,rel),dest);};
+  for(const rel of ['content/mock-difficulty/reviewed-v1.json','content/ssc/source-index.json',...refs])copy(rel);
+  // Authorize only v1 inside this fixture, irrespective of later cohorts.
+  const pointer={schema:1,kind:'reviewed-whole-mock-difficulty-cohorts',cohorts:[{path:'content/mock-difficulty/reviewed-v1.json',sha256:sha(fs.readFileSync(path.join(temp,'content/mock-difficulty/reviewed-v1.json'),'utf8'))}]};
+  fs.writeFileSync(path.join(temp,'content/mock-difficulty/reviewed-index.json'),json(pointer));
+  const exact=reviewAPI.sscReviewLevels(temp,data,S.profiles);assert.deepEqual(exact.get(review.sourceId),{reviewed:true,level:'L3',confidence:'medium'});
+  const changedSSCProfiles=structuredClone(S.profiles);changedSSCProfiles.find(p=>p.id==='cgl-2026-tier1').mins=[14,16,15,15];
+  assert(!reviewAPI.sscReviewLevels(temp,data,changedSSCProfiles).has(review.sourceId),'Altered sectional timing must stay pending even with unchanged overall minutes');
+  // A pinned manifest may intentionally shuffle IDs inside one subject.
+  // Re-pin only this isolated in-memory fixture; cross-subject or duplicate
+  // membership stays pending even with a matching synthetic review pin.
+  const originalManifest=fs.readFileSync(path.join(temp,refs[0]),'utf8'),originalIndex=fs.readFileSync(path.join(temp,'content/ssc/source-index.json'),'utf8'),originalReview=fs.readFileSync(path.join(temp,'content/mock-difficulty/reviewed-v1.json'),'utf8');
+  const writeManifestFixture=mutate=>{
+   const altered=JSON.parse(originalManifest);mutate(altered.questionIds);
+   const raw=json(altered),digest=sha(raw),idx=JSON.parse(originalIndex),reviewFile=JSON.parse(originalReview);
+   idx.mockManifests.find(m=>m.path===refs[0].slice('content/ssc/'.length)).sha256=digest;
+   const entry=reviewFile.reviews.find(r=>r.sourceId===review.sourceId);entry.sourceDigest=digest;entry.sourceFiles[0].sha256=digest;
+   const reviewedRaw=json(reviewFile);
+   fs.writeFileSync(path.join(temp,refs[0]),raw);
+   fs.writeFileSync(path.join(temp,'content/ssc/source-index.json'),json(idx));
+   fs.writeFileSync(path.join(temp,'content/mock-difficulty/reviewed-v1.json'),reviewedRaw);
+   fs.writeFileSync(path.join(temp,'content/mock-difficulty/reviewed-index.json'),json({...pointer,cohorts:[{...pointer.cohorts[0],sha256:sha(reviewedRaw)}]}));
+   return {...data,mocks:data.mocks.map(m=>m.id===altered.id?altered:m)};
+  };
+  const within=writeManifestFixture(ids=>{[ids[0],ids[1]]=[ids[1],ids[0]]});
+  assert.deepEqual(reviewAPI.sscReviewLevels(temp,within,S.profiles).get(review.sourceId),exact.get(review.sourceId),'Exact pinned within-subject shuffle remains reviewed');
+  const cross=writeManifestFixture(ids=>{[ids[0],ids[25]]=[ids[25],ids[0]]});
+  assert(!reviewAPI.sscReviewLevels(temp,cross,S.profiles).has(review.sourceId),'Cross-subject shuffled membership must stay pending');
+  const duplicated=writeManifestFixture(ids=>{ids[0]=ids[1]});
+  assert(!reviewAPI.sscReviewLevels(temp,duplicated,S.profiles).has(review.sourceId),'Duplicate manifest IDs must stay pending');
+  fs.writeFileSync(path.join(temp,refs[0]),originalManifest);fs.writeFileSync(path.join(temp,'content/ssc/source-index.json'),originalIndex);fs.writeFileSync(path.join(temp,'content/mock-difficulty/reviewed-v1.json'),originalReview);fs.writeFileSync(path.join(temp,'content/mock-difficulty/reviewed-index.json'),json(pointer));
+  const changed=path.join(temp,refs[1]);fs.appendFileSync(changed,'\n');assert(!reviewAPI.sscReviewLevels(temp,data,S.profiles).has(review.sourceId),'Stale reviewed source must stay pending');copy(refs[1]);
+  fs.unlinkSync(changed);assert(!reviewAPI.sscReviewLevels(temp,data,S.profiles).has(review.sourceId),'Missing reviewed source must stay pending');copy(refs[1]);
+  const absent={...data,mocks:data.mocks.filter(m=>m.id!==review.sourceId)};assert(!reviewAPI.sscReviewLevels(temp,absent,S.profiles).has(review.sourceId),'Unknown/mock version mismatch must stay pending');
+  // Nursing Mains review also binds the exact current timed/marking
+  // profile and the release digest, not only the identical question bytes.
+  const nReview=registry.reviews.find(r=>r.family==='nursing');copy(nReview.sourcePath);
+  const quiz=require('../../website/quiz.js'),progress=require('../../website/progress.js'),master=require('../../website/master-mocks.cjs');
+  const bank=quiz.parseBank(fs.readFileSync(path.join(temp,nReview.sourcePath),'utf8'));
+  const record={path:nReview.sourcePath,category:'mock',profile:'norcet-mains-practice',scoreable:bank.items.length,slots:bank.total,signature:quiz.bankSignature(bank.items)};
+  const identity={parseBank:quiz.parseBank,bankSignature:quiz.bankSignature,questionDifficulty:quiz.questionDifficulty,countSlots:progress.countSlots};
+  const activeDigests=JSON.parse(fs.readFileSync(path.join(root,'website/master-mock-releases.json'),'utf8')),archiveManifest=JSON.parse(fs.readFileSync(path.join(root,'website/master-mock-archives.json'),'utf8'));
+  const bind=profiles=>reviewAPI.applyNursingReviews(temp,[record],identity,{activeDigests,archiveManifest,profiles});
+  assert.equal(bind(master.PROFILES),1);assert.deepEqual(record.mockDifficulty,{reviewed:true,level:'L3',confidence:'medium'});
+  for(const [field,changed] of [['id','other-profile'],['questions',161],['minutes',181],['sections',5],['sectionQuestions',41],['sectionMinutes',46],['correctMarks',2],['penalty',.25],['nursing',159],['general',1]]){
+   const profiles=structuredClone(master.PROFILES);profiles['norcet-mains-practice'][field]=changed;
+   assert.equal(bind(profiles),0,'Changed master profile must remain pending: '+field);assert(!Object.hasOwn(record,'mockDifficulty'));
+  }
+  assert.equal(bind(master.PROFILES),1);
+  record.profile='norcet-prelims-practice';assert.equal(bind(master.PROFILES),0);assert(!Object.hasOwn(record,'mockDifficulty'));
+  fs.appendFileSync(path.join(temp,'content/mock-difficulty/reviewed-v1.json'),'\n');assert.equal(reviewAPI.loadReviews(temp).length,0,'Changed cohort bytes must not activate a review');
+ }finally{fs.rmSync(temp,{recursive:true,force:true})}
+}
 assert.deepEqual(fs.readdirSync(publicDir).sort(),[...bundle.files.keys(),'manifest.json'].sort());
 const readPublic=ref=>{
  assert.match(ref.path,/^\.\/ssc-data\/v2\/[0-9a-f]{64}\.json$/);

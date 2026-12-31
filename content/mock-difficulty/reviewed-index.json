@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "kind": "reviewed-whole-mock-difficulty-cohorts",
+  "cohorts": [
+    {
+      "path": "content/mock-difficulty/reviewed-v1.json",
+      "sha256": "103d86295ebcff2abc658847f4fcdf880be5aa4ce40ad3f71c8d4cfe0df2bc68"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort02.json",
+      "sha256": "097eadf4200a50750605b755f7850e59b7a01d4d44b649688182ccbe9b5bb945"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort03.json",
+      "sha256": "2e9cfeffd63b468a64e0397561f3643acc5a18f905d7882495396c7ab8a0257e"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort04.json",
+      "sha256": "fcb4aa729b5cda8cd401fe2d3bad86aee6a492b221957081545862110a2d35e6"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort05.json",
+      "sha256": "f99b1f4cf13d7213e7e2b24bb76e276fd612d5384ced04e8746720ea44309729"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort06.json",
+      "sha256": "22019c356289b9b72b44fdf748cb903a56ebebdb711b93327c7bfa2fb0ba56d8"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort07.json",
+      "sha256": "3889dde030b9e190b9f25fb238a1da351920d734f2a90166cccb6371cf7f9386"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort08.json",
+      "sha256": "10ca9d3ef4da13518470cd0ccdc743e0630d04944353f47aa8d47b6c65498cd0"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort09.json",
+      "sha256": "789de11b6232982a433c97e78c64591235e0b958f9bda205887ee6cb88ec5d71"
+    }
+  ]
+}

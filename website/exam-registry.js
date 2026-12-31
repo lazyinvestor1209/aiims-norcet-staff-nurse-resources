@@ -2,6 +2,20 @@
 (function(global){
  'use strict';
  const preferenceKey='sarkaripe-exam-v1';
+ // Preparation labels only; no changes to exam profiles, IDs, question data or history.
+ const cycleConfig=Object.freeze({"year":2027,"norcet":{"name":"NORCET 12","prelims":"2027-04-10","mains":"2027-04-30","calendar":"https://www.aiimsexams.ac.in/landingpage/key-dates","pattern":"NORCET-11 Stage II (2026)"},"ssc":{"names":{"cgl":"SSC CGL","chsl":"SSC CHSL","gd":"SSC GD","mts":"SSC MTS","cpo":"SSC CPO"},"calendar":"https://ssc.gov.in/for-candidates/examination-calendar"},"railway":{"name":"RRB Group D","availability":"coming-soon"},"reviewed":"2026-12-31"});
+ function preparationLabel(family,series=''){
+  if(family==='nursing')return cycleConfig.norcet.name+' '+cycleConfig.year+' preparation';
+  if(family==='railway')return cycleConfig.railway.name+' '+cycleConfig.year+' preparation';
+  if(family==='ssc'){const prefix=String(series).toLowerCase().split('-')[0];return (cycleConfig.ssc.names[prefix]||'SSC')+' '+cycleConfig.year+' preparation'}
+  return 'Independent exam preparation';
+ }
+ function norcetPrelimsDays(now=new Date()){
+  if(!Number.isFinite(now.getTime()))return null;
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now).map(x=>[x.type,x.value]));
+  const days=(Date.parse(cycleConfig.norcet.prelims)-Date.parse(p.year+'-'+p.month+'-'+p.day))/86400000;
+  return Number.isInteger(days)&&days>=0?days:null;
+ }
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
   Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'})
@@ -18,6 +32,10 @@
  function overviewCanonical(path){
   const m=/^Chapters\/([^/]+)\/README\.md$/.exec(path||'');
   return m&&publicChapters.has(m[1])?'/nursing/'+m[1].toLowerCase()+'/':null;
+ }
+ function readerLandingCanonical(path){
+  const chapter=/^Chapters\/([^/]+)\//.exec(path||'')?.[1];
+  return publicChapters.has(chapter)?'/nursing/'+chapter.toLowerCase()+'/':'/nursing/';
  }
  function viewOf(params,hash=''){
   if(params.get('doc')||params.has('study'))return 'reader';
@@ -45,6 +63,17 @@
   if(native.chapter){p.set('chapter',native.chapter);const topic=url.searchParams.get('topic');if(url.searchParams.getAll('topic').length===1&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(topic||''))p.set('topic',topic);}
   return p;
  }
+ function nativeNursingLibrary(path){
+  const project='/aiims-norcet-staff-nurse-resources/';
+  const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
+  return (/^\/nursing(?:\/index\.html|\/)?$/.test(relative)||/^\/study-directory(?:\.html)?\/?$/.test(relative))?{view:'library',path:'/nursing/'}:null;
+ }
+ function libraryParams(url){
+  if(!nativeNursingLibrary(url.pathname))return null;
+  const p=new URLSearchParams({library:'1'});
+  if(url.searchParams.getAll('q').length===1)p.set('q',url.searchParams.get('q').slice(0,150));
+  return p;
+ }
  function nativeNorcetMock(path){
   const project='/aiims-norcet-staff-nurse-resources/';
   const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
@@ -60,8 +89,25 @@
   return match&&Number(match[1])===record.number?(mains?'mock-':'prelims-mock-')+String(record.number).padStart(3,'0'):null;
  }
  function masterPublicHref(record){const id=masterPublicId(record);return id?'./norcet/mock-tests/'+id+'/':'./norcet/mock-tests/';}
+ // Version-specific, reversible public aliases. Unlike masterPublicId,
+ // these preserve historical source identity even after another revision.
+ function masterPathAlias(path){
+  if(typeof path!=='string')return null;
+  const mains=/^Mock-Tests\/NORCET-Mains-Test-Series-(\d{3})-160(?:-v([2-9]|[1-9]\d))?\.md$/.exec(path);
+  if(mains)return 'mains-'+mains[1]+'-v'+(mains[2]||'1');
+  const prelims=/^Mock-Tests\/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md$/.exec(path);
+  return prelims?'prelims-'+prelims[1]+'-v1':null;
+ }
+ function masterAliasSource(alias){
+  if(typeof alias!=='string')return null;
+  const mains=/^mains-(\d{3})-v(1|[2-9]|[1-9]\d)$/.exec(alias),prelims=/^prelims-(\d{3})-v1$/.exec(alias);
+  const path=mains?'Mock-Tests/NORCET-Mains-Test-Series-'+mains[1]+'-160'+(mains[2]==='1'?'':'-v'+mains[2])+'.md':prelims?'Mock-Tests/NORCET-12-Staff-Nurse-Test-Series-'+prelims[1]+'-100.md':null;
+  return path&&masterPathAlias(path)===alias?path:null;
+ }
  function resolve(url,preference='all'){
-  const study=global.SarkariPeStudyRoutes;if(study?.nativeNamespace(url.pathname))return {id:'nursing',view:'reader',explicit:null,legacy:false,native:{view:'reader',path:study.nativeRoute(url.pathname)}};
+  const library=nativeNursingLibrary(url.pathname);
+  if(library)return {id:'nursing',view:'library',explicit:null,legacy:false,native:library};
+  const study=global.SarkariPeStudyRoutes;if(study?.nativeNamespace(url.pathname))return {id:'nursing',view:'reader',explicit:null,legacy:false,native:{view:'reader',path:study.nativeRoute(url.pathname),chapterOverview:study.isOverviewRoute?.(url.pathname)===true}};
   const nursingMock=nativeNorcetMock(url.pathname);
   if(nursingMock)return {id:'nursing',view:'mocks',explicit:null,legacy:false,native:nursingMock};
   const native=nativeSSC(url.pathname);if(native)return {id:'ssc',view:native.view,explicit:null,legacy:false,native};
@@ -78,6 +124,7 @@
  function href(id,view='home',extra={}){
   if(!valid(id))id='all';
   if(!pages.includes(view))view='home';
+  if(id==='nursing'&&view==='library'&&Object.keys(extra).every(k=>k==='q')){const q=typeof extra.q==='string'?extra.q.slice(0,150):'';return './nursing/'+(q?'?q='+encodeURIComponent(q):'')}
   if(id==='ssc'&&view==='home'&&Object.keys(extra).length===0)return './ssc/';
   if(id==='ssc'&&view==='mocks'&&Object.keys(extra).length===0)return './ssc/mock-tests/';
   if(id==='ssc'&&view==='library'&&Object.keys(extra).every(key=>key==='chapter'||key==='topic')&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.chapter||'')&&(!extra.topic||/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.topic))){
@@ -98,7 +145,7 @@
   if(selection.native){
    // The generated native SSC/NORCET document owns its exact title, description and canonical.
    // Query variants are not separately indexable; never change preview HTTP guards.
-   if(selection.native.view==='reader'||selection.native.paperId||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+   if((selection.native.view==='reader'&&!selection.native.chapterOverview)||selection.native.paperId||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
@@ -108,9 +155,10 @@
   const chapterLanding=selection.view==='reader'?overviewCanonical(global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc')):null;
   const privateReader=selection.view==='reader'&&!chapterLanding;
   if(chapterLanding)canonical=new URL(chapterLanding,origin);
-  else if(selection.view==='reader'){canonical.searchParams.set('doc',global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc'));}
+  else if(selection.view==='reader'){canonical=new URL(readerLandingCanonical(global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc')),origin);}
   else{
-   if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
+   if(selection.id==='nursing'&&selection.view==='library')canonical=new URL('/nursing/',origin);
+   else if(selection.id==='ssc'&&selection.view==='home')canonical=new URL('/ssc/',origin);
    else if(selection.id==='ssc'&&selection.view==='mocks'&&!['series','mock','attempt'].some(key=>p.has(key)))canonical=new URL('/ssc/mock-tests/',origin);
    else {canonical.searchParams.set('exam',selection.id);if(selection.view!=='home'&&pages.includes(selection.view)&&!privateView)canonical.searchParams.set(selection.view,'1');}
   }
@@ -258,5 +306,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,displayOrder,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,masterPublicId,masterPublicHref,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,libraryParams,masterPublicId,masterPublicHref,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

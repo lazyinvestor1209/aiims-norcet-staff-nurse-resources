@@ -20,7 +20,9 @@ const enc=encodeURIComponent;
 const repoPath="/repos/"+REPO;
 const ts=x=>typeof x==="string" && Number.isFinite(Date.parse(x))?Date.parse(x):NaN;
 export class GitHub {
-  constructor(token,fetcher=fetch) {
+  // Native Workers fetch requires the global receiver. A stored bare function
+  // called as this.fetcher would receive the GitHub instance instead.
+  constructor(token,fetcher=(...args)=>globalThis.fetch(...args)) {
     if(typeof token!=="string" || !token.trim() || /\s/.test(token)) fail("token-not-configured");
     this.token=token; this.fetcher=fetcher; this.calls=0;
   }
@@ -29,6 +31,7 @@ export class GitHub {
     if(++this.calls>48)fail("github-request-budget");
     const controller=new AbortController();
     const timer=setTimeout(()=>controller.abort(),12_000);
+    let stage="transport";
     try {
       const response=await this.fetcher(API+path,{
         method,redirect:"error",signal:controller.signal,
@@ -43,8 +46,11 @@ export class GitHub {
         if(response.status===401)fail("github-token-invalid-or-expired");
         if(response.status===403)fail("github-permission-or-rate-limit");
         if(response.status===429)fail("github-rate-limited");
+        if(response.status===404)fail("github-read-not-found");
+        if(response.status>=500&&response.status<=599)fail("github-read-server-error");
         fail("github-read-unavailable");
       }
+      stage="response";
       if(!response.body) fail("github-empty-response");
       const reader=response.body.getReader();
       const dec=new TextDecoder("utf-8",{fatal:true});
@@ -54,13 +60,15 @@ export class GitHub {
         if(done)break;
         length+=value.byteLength;
         if(length>MAX_JSON) { await reader.cancel(); fail("response-too-large"); }
-        text+=dec.decode(value,{stream:true});
+        stage="decode";text+=dec.decode(value,{stream:true});stage="response";
       }
-      text+=dec.decode();
-      return {value:plain?text:JSON.parse(text),next:/rel="next"/.test(response.headers.get("link")??"")};
+      stage="decode";text+=dec.decode();
+      stage="parse";const value=plain?text:JSON.parse(text);
+      stage="response";return {value,next:/rel="next"/.test(response.headers.get("link")??"")};
     } catch(e) {
       if(e instanceof Closed) throw e;
-      fail(method==="POST"?"comment-response-unconfirmed":"github-read-unavailable");
+      // Fixed classifications only; never log exception text, URL, body or token.
+      fail(method==="POST"?"comment-response-unconfirmed":stage==="transport"?"github-read-transport":stage==="decode"?"github-read-invalid-utf8":stage==="parse"?"github-read-invalid-json":"github-read-response-failed");
     } finally { clearTimeout(timer); }
   }
   async get(path,options) { return (await this.request(path,options)).value; }

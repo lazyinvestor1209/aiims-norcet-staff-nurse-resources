@@ -32,6 +32,8 @@ ALLOWED = frozenset([
   "master-series.css",
   "master-series.js",
   "practice-compact.css",
+  "practice-schedule.css",
+  "practice-schedule.js",
   "progress.js",
   "quiz.js",
   "routine.js",
@@ -202,9 +204,45 @@ def native_nursing_reader_entries(root):
     return tuple(entries)
 
 
+def native_nursing_chapter_entries(root):
+    if not (root/"nursing").exists():
+        return ()
+    metrics=root/"study-metrics.json"
+    if not metrics.is_file():
+        return ()  # Non-production isolated asset fixtures.
+    chapters=json.loads(metrics.read_text(encoding="utf-8")).get("chapters")
+    if not chapters:
+        return ()
+    ids=[chapter["id"] for chapter in chapters]
+    if len(ids)!=36 or len(set(ids))!=len(ids) or not all(re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*",ident) for ident in ids):
+        raise ValueError("Invalid canonical Nursing chapter inventory")
+    library=root/"nursing/index.html"
+    if not library.is_file() or library.is_symlink() or any(p.is_symlink() for p in library.parents if p!=root.parent):
+        raise ValueError("Unsafe or missing native Nursing library")
+    library_text=library.read_text(encoding="utf-8")
+    if AssetTags(library_text).bases!=["../"] or '<link rel="canonical" href="https://www.justmockai.com/nursing/">' not in library_text:
+        raise ValueError("Invalid native Nursing library binding")
+    alias=root/"study-directory.html"
+    if not alias.is_file() or alias.is_symlink() or any(p.is_symlink() for p in alias.parents if p!=root.parent):
+        raise ValueError("Unsafe or missing native Nursing library alias")
+    alias_text=alias.read_text(encoding="utf-8")
+    if AssetTags(alias_text).bases!=["./"] or 'id="legacy-library-route"' not in alias_text or '<link rel="canonical" href="https://www.justmockai.com/nursing/">' not in alias_text:
+        raise ValueError("Invalid native Nursing library alias binding")
+    entries=["nursing/index.html","study-directory.html"]
+    for ident in ids:
+        entry="nursing/"+ident.lower()+"/index.html"; path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p != root.parent):
+            raise ValueError("Unsafe or missing canonical Nursing shell")
+        text=path.read_text(encoding="utf-8")
+        if AssetTags(text).bases!=["../../"] or '<meta name="nursing-native-source" content="Chapters/'+ident+'/README.md">' not in text:
+            raise ValueError("Invalid canonical Nursing overview binding")
+        entries.append(entry)
+    return tuple(entries)
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}

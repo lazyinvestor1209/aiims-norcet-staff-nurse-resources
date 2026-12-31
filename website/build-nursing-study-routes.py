@@ -131,7 +131,7 @@ def build(site, held_path):
         # Archived/evidence files stay noindex; only substantive,
         # existing canonical chapter guides or the directory receive authority.
         target = site/"nursing"/chapter/"index.html"
-        canonical = ORIGIN+"/nursing/"+chapter+"/" if target.is_file() else ORIGIN+"/study-directory"
+        canonical = ORIGIN+"/nursing/"+chapter+"/" if target.is_file() else ORIGIN+"/nursing/"
         path = route_target(site, route)
         if path.exists() and f'<meta name="nursing-native-source" content="{html.escape(source, quote=True)}">' not in path.read_text(encoding="utf-8"):
             raise ValueError("Refusing to overwrite non-native public page")

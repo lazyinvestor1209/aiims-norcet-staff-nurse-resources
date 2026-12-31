@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright, expect
 
 SITE = Path(__file__).resolve().parent
 PUBLIC_FILES = [
-    "index.html", "exams.html", "master-series.html", "study-directory.html",
+    "index.html", "exams.html", "master-series.html", "study-directory.html", "nursing/index.html",
     "study-backup.html", "weekly-competition.html", "about.html",
     "editorial.html", "privacy.html", "terms.html", "contact.html", "disclaimer.html", "norcet/mock-tests/index.html",
 ]
@@ -122,6 +122,8 @@ try:
                         page.evaluate("t=>SarkariPeThemes.set(t)",preset)
                         check_brand(page,"header .brand")
                         check_brand(page,"footer .footer-wordmark")
+                        if url=="master-series.html":
+                            assert page.locator(".master-topbar .brand").evaluate("e=>getComputedStyle(e).fontWeight")=="750"
                         assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')") == preset
                 page.goto(base+"about.html",wait_until="load")
                 about=page.locator(".policy-article").inner_text()
@@ -129,11 +131,24 @@ try:
                 page.goto(base+"exams.html?exam=all",wait_until="domcontentloaded")
                 expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2,timeout=30000)
                 assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
-                for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".policy-brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
+                for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("nursing/index.html",".brand"),("ssc/index.html",".brand"),("nursing/nursing-foundations/index.html",".brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
                     page.goto(base+url,wait_until="load")
                     check_brand(page,selector)
                 for mode in ("light","dark"):
                     page.evaluate("t=>localStorage.setItem('nursing-theme',t)",mode)
+                    for policy in ("about.html","contact.html","study-directory.html"):
+                        page.goto(base+policy,wait_until="load")
+                        assert page.evaluate("document.documentElement.dataset.theme")==mode
+                        check_brand(page,".policy-brand")
+                        nav=page.locator(".policy-header .policy-navlink")
+                        assert page.locator(".policy-header > div").evaluate("e=>getComputedStyle(e).flexWrap")=="wrap"
+                        assert nav.evaluate("e=>{const b=e.getBoundingClientRect();return b.height>=44&&b.left>=0&&b.right<=innerWidth+1&&e.scrollWidth<=e.clientWidth+1}"), (page.url,width,mode)
+                        page.locator(".policy-header .policy-brand").press("Tab")
+                        expect(nav).to_be_focused()
+                        assert nav.evaluate("e=>e.matches(':focus-visible')&&getComputedStyle(e).outlineStyle==='solid'&&parseFloat(getComputedStyle(e).outlineWidth)>=2"), (page.url,width,mode)
+                        footer_link=page.locator(".policy-footer a").first
+                        footer_link.focus()
+                        assert footer_link.evaluate("e=>e.matches(':focus-visible')&&getComputedStyle(e).outlineStyle==='solid'&&parseFloat(getComputedStyle(e).outlineWidth)>=2"), (page.url,width,mode)
                     page.goto(base+"study-backup.html",wait_until="load")
                     check_brand(page,".utility-brand")
                     page.emulate_media(color_scheme=mode)

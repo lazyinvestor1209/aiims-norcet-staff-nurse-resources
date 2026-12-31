@@ -76,6 +76,20 @@ assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com/nursing/nu
 assert.throws(()=>routes.nativeHref(sample,'&doc=other'),TypeError);
 assert.throws(()=>routes.nativeHref(sample,'&study=other'),TypeError);
 assert.equal(routes.sourceFromURL(old),sample);
+const manifest={schema:1,routes:{[pathFor]:sample}};
+const published=routes.publishedLegacyDestination(old,manifest,'https://sarkaripe.pages.dev/');
+assert.equal(published.pathname,pathFor);assert.equal(published.hash,old.hash);
+assert.equal(published.searchParams.has('doc'),false);assert.equal(published.searchParams.has('study'),false);
+for(const key of ['question','session','build','extra'])assert.deepEqual(published.searchParams.getAll(key),old.searchParams.getAll(key),key);
+assert.equal(routes.publishedLegacyDestination(clean,manifest,'https://sarkaripe.pages.dev/').href,published.href);
+assert.equal(routes.publishedLegacyDestination(old,{schema:1,routes:{}},old.origin+'/'),null);
+assert.equal(routes.publishedLegacyDestination(old,{schema:1,routes:{[pathFor]:'Chapters/Other/README.md'}},old.origin+'/'),null);
+assert.equal(routes.publishedLegacyDestination(old,manifest,'https://unrelated.example/'),null);
+assert.equal(routes.publishedLegacyDestination(published,manifest,old.origin+'/'),null);
+const ambiguous=new URL(old);ambiguous.searchParams.append('doc',sample);
+assert.equal(routes.publishedLegacyDestination(ambiguous,manifest,old.origin+'/'),null);
+const project=new URL('https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/');const legacyProject=new URL(project);legacyProject.search=old.search;legacyProject.hash=old.hash;
+assert.equal(routes.publishedLegacyDestination(legacyProject,manifest,project).pathname,project.pathname.replace(/\/$/,'')+pathFor);
 const nativeSet=new Map();
 function nativeRoundtrip(dir){
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
@@ -96,6 +110,41 @@ assert.equal(routes.registerSourcePaths(nativeSet.values()),nativeSet.size);
 for(const [route,source] of nativeSet)assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+route)),source);
 console.log('Native route aliases:',nativeSet.size,'exact source paths; no identity mutation or legacy loss');
 
+// The reviewed canonical overview pilot aliases one exact legacy source.
+// The old hash and all persisted source identities remain unchanged.
+const anatomy='Chapters/Anatomy-and-Physiology/README.md';
+const anatomyRoute='/nursing/anatomy-and-physiology/';
+const anatomyHash=routes.nativePath(anatomy);
+assert.notEqual(anatomyHash,anatomyRoute);
+assert.equal(routes.nativeHref(anatomy),'.'+anatomyRoute);
+assert.equal(routes.nativePath(anatomy),anatomyHash);
+assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+anatomyRoute),doc(anatomy)),anatomy);
+assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+anatomyRoute),doc(sample)),null);
+assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+anatomyRoute+'?doc='+encodeURIComponent(anatomy)),doc(anatomy)),null);
+assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+anatomyHash)),anatomy);
+const anatomyLegacy=new URL('https://www.justmockai.com/?doc='+encodeURIComponent(anatomy)+'&session=saved#section');
+const anatomyManifest={schema:1,routes:{[anatomyHash]:anatomy}};
+assert.equal(routes.publishedLegacyDestination(anatomyLegacy,anatomyManifest,'https://www.justmockai.com/').href,'https://www.justmockai.com'+anatomyRoute+'?session=saved#section');
+assert.equal(routes.publishedLegacyDestination(anatomyLegacy,{schema:1,routes:{}},'https://www.justmockai.com/'),null);
+
+// Every published exact chapter overview has one native canonical reader,
+// while the old hashed source identity and manifest remain authoritative.
+let overviewCount=0;
+for(const [hashed,source] of nativeSet){
+  const canonical=routes.overviewPath(source);
+  if(!canonical)continue;
+  overviewCount++;
+  assert.notEqual(hashed,canonical);
+  assert.equal(routes.nativePath(source),hashed);
+  assert.equal(routes.nativeHref(source),'.'+canonical);
+  assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+canonical),doc(source)),source);
+  assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+hashed),doc(source)),source);
+  const u=new URL('https://www.justmockai.com/?doc='+encodeURIComponent(source)+'&question=example#part');
+  assert.equal(routes.publishedLegacyDestination(u,{schema:1,routes:{[hashed]:source}},u.origin+'/').href,u.origin+canonical+'?question=example#part');
+}
+assert.equal(overviewCount,36);
+assert.equal(routes.overviewPath('Chapters/Unknown/README.md'),null);
+
 // Learner links must pass query tails into the adapter, never append an old
 // &session or &question directly to a native directory URL.
 for(const file of ['app.js','routine.js','study-ui.js','quiz.js','learning-insights.js','media.js','progress.js']){
@@ -103,3 +152,14 @@ for(const file of ['app.js','routine.js','study-ui.js','quiz.js','learning-insig
   assert.doesNotMatch(source,/\broute\([^,;\n]*?\)\s*\+\s*['"`][?&]/,file);
   assert.doesNotMatch(source,/\broute\([^,;\n]*?\)\s*\+\s*\([^;\n]*?['"`][?&]/,file);
 }
+
+// Preparation labels never determine profile identity or availability.
+require('./exam-registry.js');
+const cycles=globalThis.SarkariPeExams;
+assert.equal(cycles.preparationLabel('nursing'),'NORCET 12 2027 preparation');
+for (const exam of ['cgl','chsl','gd','mts','cpo']) assert.equal(cycles.preparationLabel('ssc',exam+'-2026-tier1'),'SSC '+exam.toUpperCase()+' 2027 preparation');
+assert.equal(cycles.preparationLabel('railway'),'RRB Group D 2027 preparation');
+assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-09T18:29:59Z')),1);
+assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-09T18:30:00Z')),0);
+assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-10T18:30:00Z')),null);
+assert.equal(cycles.norcetPrelimsDays(new Date(NaN)),null);

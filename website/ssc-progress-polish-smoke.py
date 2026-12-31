@@ -139,38 +139,80 @@ try:
                     assert abs(g["left"]-gutter)<=2,(width,title,g)
                     shared_action(top.get_by_role("link",name="Library",exact=True))
                     no_overflow(page)
+                # The study progress assertions above use their original fixed day.
+                # Move only this catalogue phase to the fixed IST release anchor.
+                page.clock.set_system_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
                 series,geometry=header(page,mocks[0]["seriesTitle"],kicker_visible)
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
                 compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
                 expect(series).to_contain_text("100 questions · 60 min · +2 correct / −0.5 incorrect")
                 rank_notice(page)
+                # Whole-mock labels are distinct from question difficulty.
+                cards=page.locator(".ssc-mock-series-card")
+                reviewed=page.locator(".ssc-mock-series-card[data-ssc-mock='cgl-2026-tier1-mock-01'] .mock-difficulty-badge")
+                expect(reviewed).to_have_text("L3 Moderate")
+                expect(reviewed.locator("rect")).to_have_count(6)
+                expect(reviewed.locator("rect.mock-difficulty-filled")).to_have_count(3)
+                expect(reviewed.locator("svg")).to_have_attribute("aria-hidden","true")
+                difficulty_filter=page.get_by_label("Mock difficulty",exact=True)
+                expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
+                difficulty_filter.select_option("L3")
+                assert page.locator(".ssc-mock-series-card:visible").count()>=1
+                assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=L3])").count()==0
+                difficulty_filter.select_option("pending")
+                assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=pending])").count()==0
+                difficulty_filter.select_option("all")
+                expect(cards.locator(".mock-difficulty-badge")).to_have_count(len(mocks))
+                assert state_snapshot(page)==snapshot
                 actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open Mock Test",exact=True)
-                expect(actions).to_have_count(len(mocks))
+                scheduled=page.evaluate("ids=>Object.fromEntries(ids.map(id=>[id,SarkariPePracticeSchedule.state('cgl-2026-tier1',id).phase]))",[m["id"] for m in mocks])
+                assert set(scheduled)=={m["id"] for m in mocks}
+                assert {i for i,v in scheduled.items() if v=="live"}=={"cgl-2026-tier1-mock-09"}
+                assert {i for i,v in scheduled.items() if v=="upcoming"}=={"cgl-2026-tier1-mock-10","cgl-2026-tier1-mock-11","cgl-2026-tier1-mock-12"}
+                expect(cards).to_have_count(len(mocks))
+                for m in mocks:
+                    exact=page.locator('[data-ssc-mock="'+m["id"]+'"]')
+                    expect(exact).to_have_count(1)
+                    expect(exact.locator(".practice-window")).to_have_attribute("data-practice-phase",scheduled[m["id"]])
+                    if scheduled[m["id"]]=="upcoming":
+                        expect(exact.get_by_role("link",name="Open Mock Test",exact=True)).to_have_count(0)
+                        expect(exact.locator(".practice-window-lock")).to_be_visible()
+                    else:
+                        expect(exact.get_by_role("link",name="Open Mock Test",exact=True)).to_have_count(1)
+                expect(actions).to_have_count(sum(phase!="upcoming" for phase in scheduled.values()))
+                primary=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]').get_by_role("link",name="Open Mock Test",exact=True)
                 for action in actions.all():
                     visual=shared_action(action)
                     assert visual["font"]==library_action["font"] and visual["weight"]==library_action["weight"],visual
                 for preset in ("system","sky","mint","sand","midnight","forest"):
                     page.evaluate("p=>SarkariPeThemes.set(p)",preset)
-                    shared_action(actions.first)
+                    shared_action(primary)
                     shared_action(series.get_by_role("link",name="← All SSC test series",exact=True))
                     rank_notice(page)
                     no_overflow(page)
                 # Keyboard focus and the actual Open Mock Test route. Do not start a test.
-                actions.first.focus()
+                primary.focus()
                 page.keyboard.press("Tab")
                 page.keyboard.press("Shift+Tab")
-                expect(actions.first).to_be_focused()
-                assert actions.first.evaluate("a=>parseFloat(getComputedStyle(a).outlineWidth)>=2")
-                target=actions.first.get_attribute("href")
+                expect(primary).to_be_focused()
+                assert primary.evaluate("a=>parseFloat(getComputedStyle(a).outlineWidth)>=2")
+                target=primary.get_attribute("href")
                 assert "mock=" in target and f"series={series_id}" in target
-                assert actions.first.get_attribute("aria-describedby")
+                assert primary.get_attribute("aria-describedby")
                 page.keyboard.press("Enter")
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
+                expect(page.locator(".ssc-mock-landing-heading .mock-difficulty-badge")).to_have_text("L3 Moderate")
+                page.get_by_role("button",name="Open Mock Test",exact=True).click()
+                dialog=page.locator("dialog.exam-instructions[open]")
+                expect(dialog.locator(".mock-difficulty-badge")).to_have_text("L3 Moderate")
+                dialog.get_by_role("button",name="Next",exact=True).click()
+                expect(dialog.locator(".mock-difficulty-badge")).to_have_text("L3 Moderate")
+                dialog.get_by_role("button",name="Cancel",exact=True).click()
                 assert state_snapshot(page)==snapshot
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
-                card=page.locator(".ssc-mock-series-card").first
+                card=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]')
                 expect(card).to_have_class(re.compile("exam-clickable-card"))
                 expect(card.locator("a")).to_have_count(1)
                 expect(card.locator("[tabindex],button")).to_have_count(0)
@@ -219,6 +261,17 @@ try:
                 for url in (route(mocks=1),origin+'/exams.html?exam=all&mocks=1',origin+'/master-series.html'):
                     page.goto(url,wait_until='domcontentloaded')
                     rank_notice(page)
+                    if url.endswith('/master-series.html'):
+                        nursing_badge=page.locator("#catalog .card[data-paper='Mock-Tests/NORCET-Mains-Test-Series-001-160-v2.md'] .mock-difficulty-badge")
+                        expect(nursing_badge).to_have_text("L3 Moderate",timeout=30000)
+                        expect(nursing_badge.locator("rect")).to_have_count(6)
+                        expect(nursing_badge.locator("rect.mock-difficulty-filled")).to_have_count(3)
+                        master_filter=page.get_by_label("Mock difficulty",exact=True)
+                        expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
+                        master_filter.select_option("L3")
+                        assert page.locator("#catalog .card[data-paper]:visible:not([data-archived]):not([data-mock-difficulty=L3])").count()==0
+                        master_filter.select_option("all")
+                        no_overflow(page)
                     for preset in ('system','sky','mint','sand','midnight','forest'):
                         page.evaluate('p=>SarkariPeThemes.set(p)',preset)
                         rank_notice(page)

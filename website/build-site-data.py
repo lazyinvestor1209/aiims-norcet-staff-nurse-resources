@@ -244,6 +244,9 @@ for projection in reference_projections:
 
 # Structured question presentation indexes use the same exact active parser identities.
 subprocess.run(['node',str(site/'build-question-index.cjs')],check=True)
+# Only the exact released two-bank cohort receives JSON-first runtime payloads.
+# The original sources and all catalogue identities remain preserved.
+subprocess.run(['node',str(root/'deployment/nursing/structured-bank-pilot/build-canonical-reader-release.cjs')],check=True)
 
 # Publish native indexable chapter landing pages from this exact inventory.
 subprocess.run(['python3',str(site/'build-chapter-landings.py')],check=True)

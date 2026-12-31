@@ -1,6 +1,6 @@
 'use strict';
 const metricLabels={mcq:'Topic MCQs',mock:'Mock questions',pyq:'PYQ / reported practice',imported:'Imported practice',embedded:'Embedded questions'};
-let metricsPromise,homeMetricsPromise,resourceCatalog={};
+let metricsPromise,homeMetricsPromise,homeDisplayPromise,resourceCatalog={};
 function getResourceMeta(p,heading='',slots=null){return heading?resourceMeta(p,heading,slots??resourceCatalog[p]?.slots??null):(resourceCatalog[p]||resourceMeta(p,'',slots))}
 function knownTitle(p){return getResourceMeta(p).title}
 // Editorial checklists are not learning topics. Only suppress verified, zero-slot maps; never hide a question-bearing source.
@@ -25,7 +25,48 @@ function isLearnerHiddenDoc(p,meta=getResourceMeta(p)){return isEditorialCoverag
 function coverageMapDestination(p){const parts=p.split('/'),chapter='Chapters/'+parts[1]+'/';return parts.length>3&&['Concepts','MCQs','Mock-Tests','Previous-Year-Questions','External-Practice-MCQs','Revision'].includes(parts[2])?chapter+parts[2]+'/':chapter+'README.md'}
 function linkTitle(target,href,original){try{const hash=new URL(href).hash;if(hash){const label=cleanTitle(original),section=resourceCatalog[target]?.anchors?.[decodeURIComponent(hash.slice(1))];return /^(?:open|read|view|click|go to)(?:\s|$)|^(?:theory|MCQs?|notes|revision|details|source|here)$/i.test(label)?cleanTitle(section)||knownTitle(target):label||knownTitle(target)}}catch{}return knownTitle(target)}
 function installMetrics(data){resourceCatalog=data.resources||{};studyInventory=data;if(typeof refreshPendingVideoLinks==='function')refreshPendingVideoLinks();return data}
-function getMetrics(){if(!metricsPromise)metricsPromise=fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inventory is unavailable');return r.json()}).then(installMetrics).catch(()=>null);return metricsPromise}
+// Bound network and response-body reads as well as the visible startup gate.
+// AbortController cannot interrupt synchronous JSON parsing; the smaller Home
+// projection is therefore the only inventory required before returning Home.
+function inventoryDeadline(work,ms,abort){
+ if(typeof setTimeout!=='function')return work;
+ let timer;const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>{abort?.();reject(Error('Inventory request timed out'))},ms)});
+ return Promise.race([work,timeout]).finally(()=>clearTimeout(timer));
+}
+function inventoryJSON(path,ms){
+ const controller=typeof AbortController==='function'?new AbortController():null;
+ const work=fetch(path,{cache:'no-cache',...(controller?{signal:controller.signal}:{})}).then(r=>{if(!r.ok)throw Error('Inventory is unavailable');return r.json()});
+ return inventoryDeadline(work,ms,()=>controller?.abort());
+}
+function getMetrics(){
+ if(!metricsPromise){const pending=inventoryJSON('./study-metrics.json',30000).then(data=>{if(!validStudyInventory(data,false))throw Error('Invalid full inventory');return installMetrics(data)}).catch(()=>{if(metricsPromise===pending)metricsPromise=null;return null});metricsPromise=pending}
+ return metricsPromise
+}
+function inventoryObject(value){return value!==null&&typeof value==='object'&&!Array.isArray(value)}
+function validStudyInventory(data,summary){
+ if(!inventoryObject(data)||data.schema!==1||(data.homeSummary===true)!==summary||typeof data.sourceCommit!=='string'||!data.sourceCommit||
+    !inventoryObject(data.totals)||!inventoryObject(data.resources)||!Object.values(data.resources).every(inventoryObject)||
+    !Array.isArray(data.chapters)||!inventoryObject(data.masterSeries)||!Array.isArray(data.masterSeries.records))return false;
+ const record=r=>inventoryObject(r)&&typeof r.path==='string'&&r.path.length>0&&Number.isSafeInteger(r.slots)&&r.slots>=0&&Number.isSafeInteger(r.scoreable)&&r.scoreable>=0&&
+    (summary?!Object.hasOwn(r,'questionKeys'):Array.isArray(r.questionKeys)&&r.questionKeys.every(k=>typeof k==='string'));
+ return data.chapters.every(c=>inventoryObject(c)&&typeof c.id==='string'&&Array.isArray(c.records)&&c.records.every(record))&&
+  data.masterSeries.records.every(record)&&
+  ['historicalRecords'].every(key=>data[key]===undefined||Array.isArray(data[key])&&data[key].every(record));
+}
+function validHomeInventory(data){return validStudyInventory(data,true)}
+// Only public counts/metadata, never personalized question completion. Return
+// immediately even if the detailed inventory is separately being fetched.
+function getHomeDisplayMetrics(){
+ if(studyInventory?.schema===1&&studyInventory.homeSummary!==true)return Promise.resolve(studyInventory);
+ if(!homeDisplayPromise){
+  const early=globalThis.SarkariPeExams?.earlyHomeInventory?.();
+  homeDisplayPromise=(early?inventoryDeadline(Promise.resolve(early).catch(()=>null).then(data=>validHomeInventory(data)?data:inventoryJSON('./study-home-metrics.json',10000)),10000):inventoryJSON('./study-home-metrics.json',10000)).then(data=>{
+   if(!validHomeInventory(data))throw Error('Invalid Home inventory');
+   return studyInventory?.schema===1&&studyInventory.homeSummary!==true?studyInventory:installMetrics(data)
+  }).catch(()=>{homeDisplayPromise=null;return null});
+ }
+ return homeDisplayPromise
+}
 // Never calculate returning-learner question completion from a projection
 // without question keys. Detailed routes always call getMetrics directly.
 function hasHomeStudyActivity(){

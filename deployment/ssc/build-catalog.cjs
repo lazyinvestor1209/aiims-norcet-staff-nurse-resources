@@ -45,7 +45,9 @@ function build(root){
  const raw=compose({read:p=>{need(inventory.includes(p),'Missing SSC source: '+p);return decoder.decode(fs.readFileSync(path.join(base,p)))},list:()=>inventory,bytes:s=>Buffer.byteLength(s,'utf8'),sha256:s=>crypto.createHash('sha256').update(s,'utf8').digest('hex'),validate:S.validate,catalogCounts:S.catalogCounts});
  // Generate public v2 artifacts even if the unchanged v1 already exists.
  const {composePublic,writePublic}=require('./build-public-catalog.cjs');
- const bundle=composePublic(raw,{validate:S.validate,profiles:S.profiles,catalogCounts:S.catalogCounts,bytes:s=>Buffer.byteLength(s,'utf8'),sha256:s=>crypto.createHash('sha256').update(s,'utf8').digest('hex')});
+ const data=JSON.parse(raw),mockDifficulty=require('../mock-difficulty.cjs').sscReviewLevels(root,data,S.profiles);
+ console.log('SSC WHOLE-MOCK DIFFICULTY:',mockDifficulty.size,'reviewed;',data.mocks.length-mockDifficulty.size,'pending');
+ const bundle=composePublic(raw,{validate:S.validate,profiles:S.profiles,catalogCounts:S.catalogCounts,bytes:s=>Buffer.byteLength(s,'utf8'),sha256:s=>crypto.createHash('sha256').update(s,'utf8').digest('hex'),mockDifficulty});
  if(fs.existsSync(output)){need(!fs.lstatSync(output).isSymbolicLink()&&fs.lstatSync(output).isFile(),'Unsafe SSC output');if(fs.readFileSync(output,'utf8')===raw){writePublic(root,bundle);return raw;}}
  const temp=fs.mkdtempSync(path.join(path.dirname(output),'.ssc-build-'));try{const file=path.join(temp,'catalog.json');fs.writeFileSync(file,raw,'utf8');fs.renameSync(file,output)}finally{fs.rmSync(temp,{recursive:true,force:true})}
  writePublic(root,bundle);

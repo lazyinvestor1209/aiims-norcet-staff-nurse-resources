@@ -41,7 +41,10 @@ SOURCE_LABELS = {
     "ccrtindia.gov.in": "Centre for Cultural Resources and Training",
 }
 HOME_DESCRIPTION = "Prepare for SSC exams in 2027 with free chapter-wise MCQs, step-by-step answers and full CGL, CHSL, MTS and CPO practice tests on independent JustMockAI."
-MOCK_DESCRIPTION = "Practise free SSC CGL Tier I, CHSL Tier I, MTS and CPO Paper I mock tests for 2027 preparation, with timed sections, scoring and detailed explanations."
+def mock_description(gd_published):
+    if gd_published:
+        return "Free SSC CGL, CHSL, MTS, CPO and GD mock tests for 2027 preparation, using reviewed exam patterns, timed sections and detailed answer explanations."
+    return "Free SSC CGL, CHSL, MTS and CPO mock tests for 2027 preparation, using reviewed exam patterns. GD mock tests are coming soon; check official notices."
 
 
 def e(value):
@@ -253,6 +256,8 @@ def build(site, guides_path=None):
     by_id = {q["id"]: q for q in questions}
     practice = [q for q in questions if q.get("purpose", "practice") == "practice"]
     mocks = data["mocks"]
+    gd_published = any(m["seriesId"].startswith("gd-") for m in mocks)
+    mock_desc = mock_description(gd_published)
     need(len(by_id) == len(questions) == data["questionCount"]
          and len(practice) == data["practiceQuestionCount"]
          and len(questions) - len(practice) == data["mockQuestionCount"]
@@ -294,12 +299,12 @@ def build(site, guides_path=None):
             + '<h2>How to use the study guides</h2><p>Start by recalling the topic rule without looking at the answer. '
             'Try a question, read its explanation after checking your answer, and work through another in the practice library. '
             'Use full mock tests when ready to practise multiple sections together. Review the official exam notice for current eligibility, syllabus and exam rules.</p>'
-            f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../study-directory.html", "Nursing chapter guides")}</p>')
+            f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../nursing/", "Nursing study library")}</p>')
     pages["index.html"] = render_page("../", "/ssc/", "SSC 2027 Preparation: Free MCQs & Mock Tests | JustMockAI",
                                       HOME_DESCRIPTION, "SSC exam preparation for 2027", home, shell)
 
     titles = set()
-    descriptions = {HOME_DESCRIPTION, MOCK_DESCRIPTION}
+    descriptions = {HOME_DESCRIPTION, mock_desc}
     sample_seen = set()
     for ch in chapters:
         cid, name = ch["id"], ch["name"]
@@ -371,17 +376,19 @@ def build(site, guides_path=None):
                     f'+{e(mock["correctMarks"])} correct, {e(marking)}</span></a></li>')
     mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
                  f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
-                 'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'
-                 '<p>Use these published 2025/2026 exam-pattern practice papers for your 2027 preparation. Check the newest official notice for any pattern changes before your exam.</p>'
+                 'Each test displays its applicable profile, duration and marking scheme. Some published tests have scheduled 48-hour practice windows; upcoming papers unlock at the listed IST start time, while past papers remain open. These tests are independent practice papers, not official previous-year examinations.</p>'
+                 '<p>Use these published 2025/2026 exam-pattern practice papers for your SSC CGL, CHSL, MTS and CPO 2027 preparation. '
+                  + ('SSC GD 2027 preparation mocks are available. ' if gd_published else 'SSC GD 2027 mocks are coming soon. ')
+                  + 'Check the newest official notice for any pattern changes before your exam.</p>'
                  + published_mock_overview(mocks)
-                 + f'<div data-ssc-fallback><h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
+                 + f'<div data-ssc-fallback><h2>Published full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
                  '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '
                  'Review unanswered or marked questions using the question navigation, subject to the selected mode. '
                  'Strict mode follows the listed sectional timing rules; flexible practice allows you to practise at your own pace. '
                  'Check your score, answer explanations and mistakes after submitting a test, then revise the weaker topics separately.</p>'
                  f'<p>{link(workspace("../../", mocks=1), "Open the mock test workspace")} · {link("../", "Revise SSC chapter practice")}</p>')
     pages["mock-tests/index.html"] = render_page("../../", "/ssc/mock-tests/", "Free SSC Mock Tests for 2027 Preparation | JustMockAI",
-                                                 MOCK_DESCRIPTION, "Free SSC mock tests for 2027 preparation", mock_body, shell)
+                                                 mock_desc, "Free SSC mock tests for 2027 preparation", mock_body, shell)
     need(len(pages) == len(paths) and len(sample_seen) == 3 * len(ids), "Incomplete SSC static inventory")
     # Verify every generated internal link against an exact landing or existing
     # static workspace/trust file; external links have already been validated.
@@ -396,9 +403,9 @@ def build(site, guides_path=None):
             if target.path.startswith("/ssc/"):
                 need(target.path in paths and (not target.query or (target.path.startswith("/ssc/chapters/") and re.fullmatch(r"topic=[a-z0-9]+(?:-[a-z0-9]+)*", target.query))), "Broken SSC canonical link: " + href)
             else:
-                need(target.path in {"/exams.html", "/editorial.html", "/contact.html",
-                                     "/about.html", "/privacy.html", "/terms.html", "/study-directory.html", "/disclaimer"}
-                     and ((site/target.path.lstrip("/")).is_file() or (site/(target.path.lstrip("/")+".html")).is_file()), "Broken shared-site link: " + href)
+                need(target.path in {"/", "/nursing/", "/exams.html", "/editorial.html", "/contact.html",
+                                     "/about.html", "/privacy.html", "/terms.html", "/disclaimer"}
+                     and ((target.path == "/nursing/" and not target.query and (site/"nursing/index.html").is_file()) or (site/target.path.lstrip("/")).is_file() or (site/(target.path.lstrip("/")+".html")).is_file()), "Broken shared-site link: " + href)
     destination = site/"ssc"
     need(not destination.is_symlink() and (not destination.exists() or
          ((destination/MARKER).is_file() and not (destination/MARKER).is_symlink())),
