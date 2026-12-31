@@ -87,7 +87,15 @@ def check_page(page, width, route, canonical):
         assert page.locator("base").get_attribute("href")=="../../"
         assert page.locator(".master-topbar").count()==1
         assert page.locator("#norcet-native-guide").is_visible()
-    if canonical.startswith(ORIGIN+"/nursing/"):
+    if canonical == ORIGIN+"/nursing/":
+        chapters=json.loads((ROOT/"study-metrics.json").read_text())["chapters"]
+        assert page.locator("#library").is_visible() and not page.locator("#home").is_visible()
+        assert page.locator("h1").inner_text()=="Nursing chapter library"
+        expected={"./nursing/"+c["id"].lower()+"/" for c in chapters}
+        observed=set(page.locator("#chapters a").evaluate_all("els=>els.map(el=>el.getAttribute('href'))"))
+        assert expected==observed and len(expected)==36, observed
+        assert page.locator("base").get_attribute("href")=="../"
+    if canonical.startswith(ORIGIN+"/nursing/") and canonical!=ORIGIN+"/nursing/":
         chapters=json.loads((ROOT/"study-metrics.json").read_text())["chapters"]
         chapter=next(c for c in chapters if canonical==ORIGIN+"/nursing/"+c["id"].lower()+"/")
         assert page.title()==chapter["name"]+" | Nursing MCQs & Revision | JustMockAI"
@@ -404,6 +412,22 @@ def main():
                 # Same canonical chapter and real reader when opened directly or
                 # through the current chapter library. Exercise only this isolated browser.
                 anatomy = "/nursing/anatomy-and-physiology/"
+                # Exact clean library route, same native cards and learner identity.
+                page.goto(base+"/nursing/",wait_until="domcontentloaded")
+                page.locator('.chapter-card a[href="./nursing/anatomy-and-physiology/"]').first.wait_for(state="visible",timeout=30000)
+                page.locator("#count",has_text="36 of 36 chapters").wait_for(state="visible",timeout=30000)
+                assert urlsplit(page.url).path=="/nursing/" and page.locator("#library").is_visible()
+                assert not page.locator("#home").is_visible()
+                assert page.locator(".studio-nav a[aria-current=page]").first.inner_text()=="Library"
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/nursing/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==0
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                page.goto(base+"/nursing/?q=Respiratory",wait_until="domcontentloaded")
+                page.locator("#count",has_text="1 of 36 chapters").wait_for(state="visible",timeout=30000)
+                assert page.locator('#chapters .chapter-card a[href="./nursing/respiratory-system/"]').is_visible()
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/nursing/"
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                # Preserve the legacy interactive query entry (not a second UI).
                 page.goto(base+"/?exam=nursing&library=1",wait_until="domcontentloaded")
                 page.locator('.chapter-card a[href="./nursing/anatomy-and-physiology/"]').first.wait_for(state="visible",timeout=30000)
                 before=page.evaluate("""()=>{

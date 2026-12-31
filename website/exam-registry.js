@@ -63,6 +63,17 @@
   if(native.chapter){p.set('chapter',native.chapter);const topic=url.searchParams.get('topic');if(url.searchParams.getAll('topic').length===1&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(topic||''))p.set('topic',topic);}
   return p;
  }
+ function nativeNursingLibrary(path){
+  const project='/aiims-norcet-staff-nurse-resources/';
+  const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
+  return /^\/nursing(?:\/index\.html|\/)?$/.test(relative)?{view:'library',path:'/nursing/'}:null;
+ }
+ function libraryParams(url){
+  if(!nativeNursingLibrary(url.pathname))return null;
+  const p=new URLSearchParams({library:'1'});
+  if(url.searchParams.getAll('q').length===1)p.set('q',url.searchParams.get('q').slice(0,150));
+  return p;
+ }
  function nativeNorcetMock(path){
   const project='/aiims-norcet-staff-nurse-resources/';
   const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
@@ -94,6 +105,8 @@
   return path&&masterPathAlias(path)===alias?path:null;
  }
  function resolve(url,preference='all'){
+  const library=nativeNursingLibrary(url.pathname);
+  if(library)return {id:'nursing',view:'library',explicit:null,legacy:false,native:library};
   const study=global.SarkariPeStudyRoutes;if(study?.nativeNamespace(url.pathname))return {id:'nursing',view:'reader',explicit:null,legacy:false,native:{view:'reader',path:study.nativeRoute(url.pathname),chapterOverview:study.isOverviewRoute?.(url.pathname)===true}};
   const nursingMock=nativeNorcetMock(url.pathname);
   if(nursingMock)return {id:'nursing',view:'mocks',explicit:null,legacy:false,native:nursingMock};
@@ -291,5 +304,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,masterPublicId,masterPublicHref,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,libraryParams,masterPublicId,masterPublicHref,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

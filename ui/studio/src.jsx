@@ -9,9 +9,9 @@ const mockSeries=['master-series-nav','./norcet/mock-tests/','Mock series',ListC
 const extra=[mockSeries,['saved-link','./?saved=1','Saved',Bookmark],['resume','./?resume=1','Resume',History]];
 // Only link implemented categories. Future exams are added here without changing the main navigation.
 const examCategories=[{id:'nursing',name:'Nursing',href:'./',label:'NORCET · STAFF NURSE'},{id:'ssc',name:'SSC',href:null}];
-const params=new URLSearchParams(location.search);
+const params=window.SarkariPeExams?.libraryParams?.(new URL(location.href))||new URLSearchParams(location.search);
 const legacyLibrary=!(window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||params.get('doc'))&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library',legacySaved=!(window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||params.get('doc'))&&params.get('progress')!=='1'&&params.get('metrics')!=='1'&&!params.has('library')&&!params.has('resume')&&location.hash==='#bookmarks';
-const current=window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||params.get('doc')?'Study':params.get('library')==='1'||legacyLibrary?'Library':params.get('progress')==='1'?'My progress':params.get('metrics')==='1'?'Metrics':params.get('saved')==='1'||legacySaved?'Saved questions':params.get('resume')==='1'?'Resume study':'Home';
+const current=window.SarkariPeExams?.libraryParams?.(new URL(location.href))?'Library':window.SarkariPeStudyRoutes.sourceFromURL(new URL(location.href),document)||params.get('doc')?'Study':params.get('library')==='1'||legacyLibrary?'Library':params.get('progress')==='1'?'My progress':params.get('metrics')==='1'?'Metrics':params.get('saved')==='1'||legacySaved?'Saved questions':params.get('resume')==='1'?'Resume study':'Home';
 const activeNavId=current==='Study'||current==='Library'?'library-link':current==='My progress'?'progress-link':current==='Metrics'?'metrics-link':current==='Saved questions'?'saved-link':current==='Resume study'?'resume':'home-link';
 function NavLink({item}){const [id,href,label,Icon]=item;return <a id={id} href={href} title={label} aria-current={id===activeNavId?'page':undefined}><Icon size={19} strokeWidth={1.8} aria-hidden="true"/><span>{label}</span></a>}
 function QuickFind({close}){

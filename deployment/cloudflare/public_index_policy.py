@@ -17,7 +17,7 @@ PRIMARY_ORIGIN = "https://www.justmockai.com"
 PUBLIC_ORIGINS = (PRIMARY_ORIGIN, "https://justmockai.com", "https://sarkaripe.pages.dev")
 TOP_LEVEL = (
     "/", "/exams", "/about", "/editorial", "/privacy", "/terms", "/contact",
-    "/disclaimer", "/study-directory", "/norcet/mock-tests/", "/robots.txt",
+    "/disclaimer", "/study-directory", "/nursing/", "/norcet/mock-tests/", "/robots.txt",
     "/sitemap.xml", "/ssc/", "/ssc/mock-tests/",
 )
 CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/")
@@ -126,6 +126,14 @@ def validate_public_index_policy(site):
             raise ValueError("Missing generated chapter namespace: " + prefix)
         actual_chapters.update(p.relative_to(site).as_posix()
                                for p in path.rglob("*") if p.is_file())
+    # Library is a separate exact public top-level route, not a chapter.
+    library_path="nursing/index.html"
+    if library_path not in actual_chapters:
+        raise ValueError("Native Nursing library missing")
+    library_head=Head();library_head.feed((site/library_path).read_text(encoding="utf-8"))
+    if library_head.canonicals != [PRIMARY_ORIGIN+"/nursing/"] or "noindex" in library_head.meta.get("robots","").lower():
+        raise ValueError("Native Nursing library must be clearly canonical and indexable")
+    actual_chapters.remove(library_path)
     native_manifest=site/'native-nursing-study-routes.json'
     if native_manifest.exists():
         manifest=json.loads(native_manifest.read_text(encoding='utf-8'))

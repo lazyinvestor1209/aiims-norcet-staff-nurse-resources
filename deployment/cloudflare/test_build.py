@@ -68,7 +68,7 @@ class PackagingTest(unittest.TestCase):
             self.assertIn(NOTICE, missing)
 
             public = ("", "exams", "about", "editorial", "privacy", "terms", "contact", "disclaimer",
-                      "study-directory", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
+                      "study-directory", "nursing/", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
             chapter_ids = ["anatomy-and-physiology","biochemistry-and-pathology","cardiovascular-system","child-health-nursing","communicable-and-tropical-diseases","community-health-nursing","emergency-and-critical-care-nursing","endocrine-system","eye-and-ent-nursing","fluids-electrolytes-and-acid-base","gastrointestinal-system","general-knowledge-and-aptitude","geriatric-nursing","gynecological-and-reproductive-nursing","hematology-and-blood-disorders","hepatobiliary-and-pancreatic-system","immunology-allergy-and-rheumatology","infection-control-and-microbiology","integumentary-system-and-burns","mental-health-nursing","musculoskeletal-system","neonatal-nursing","nervous-system","neurological-system","nursing-foundations","nursing-management-and-education","nursing-research-and-statistics","nutrition-and-dietetics","obstetric-and-midwifery-nursing","oncology-and-palliative-care","perioperative-nursing","pharmacology","professional-ethics-law-and-informatics","psychology-and-sociology","renal-and-urinary-system","respiratory-system"]
             public += tuple("nursing/" + chapter + "/" for chapter in chapter_ids)
             root = Path(__file__).resolve().parents[2]
@@ -212,7 +212,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=3-cycle-preparation",
+                for ref in ("exam-registry.js?v=4-native-library",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -346,6 +346,15 @@ function boot(serving, path, entry, expected, noindex, schema) {
   assert.equal(nodes.has('schema'), schema);
 }
 const origin='https://www.justmockai.com';
+for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
+  const u=new URL(serving+'/nursing/?q=Respiratory&doc=private&progress=1');
+  const r=E.resolve(u,'ssc');
+  assert.equal(r.id,'nursing');assert.equal(r.view,'library');assert.equal(r.native.path,'/nursing/');
+  assert.equal(r.explicit,null);assert.equal(r.legacy,false);
+  assert.deepEqual([...E.libraryParams(u)],[['library','1'],['q','Respiratory']]);
+  assert.equal(E.libraryParams(new URL(serving+'/nursing/nursing-foundations/')),null);
+  assert.equal(E.libraryParams(new URL(serving+'/nursing/?q=a&q=b')).has('q'),false);
+}
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
 boot(serving,'/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
 boot(serving,'/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
