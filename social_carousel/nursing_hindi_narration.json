@@ -19,7 +19,7 @@
     },
     "fact:muscular-link": {
       "source_sha256": "ece4e9732966d5c2f53302393c133bbef46281a84b187e04a0248d3e3b67f605",
-      "body_hi": "जब muscle खिंचती है, तो tendon उसका खिंचाव bone तक पहुंचाता है। इससे skeleton हिल पाता है। याद रखें, Tendon muscle को bone से जोड़ता है।"
+      "body_hi": "जब muscle सिकुड़ती है, तो tendon उसके खींचने की ताकत bone तक पहुंचाता है। इससे skeleton हिल पाता है। याद रखें, tendon आमतौर पर skeletal muscle को bone से जोड़ता है।"
     },
     "fact:muscular-types": {
       "source_sha256": "5fe7748a02a247a9f83bab0d2ac01b35433bd53f0090e0d61be9cb1c55bf119c",
@@ -139,7 +139,7 @@
     },
     "fact:lymph-spleen": {
       "source_sha256": "6bec4168d322d5a8616e09409ecf7be3336cb13e41eac407297b92d2ef97694c",
-      "body_hi": "Spleen blood को filter करती है, सिर्फ lymph को नहीं। याद रखें, Spleen blood filter करती है।"
+      "body_hi": "Spleen, lymph की बजाय blood को filter करती है। याद रखें, Spleen blood filter करती है।"
     },
     "fact:ipc-all": {
       "source_sha256": "357ff79506ec9b23df2da49c9da6e4e2a946d5a752ff782c685e8e541387bbe4",
@@ -151,7 +151,7 @@
     },
     "fact:ipc-gloved": {
       "source_sha256": "fa5241f068d1655fb1814bfcd30758c3df7c68ba225e627f39fdd8bd3911b0a2",
-      "body_hi": "Gloves उतारने से हाथ साफ करने की जरूरत खत्म नहीं होती। याद रखें, gloves उतारने के बाद hand hygiene करें।"
+      "body_hi": "Gloves उतारने से हाथ साफ करने की जरूरत खत्म नहीं होती। याद रखें, gloves उतारने के तुरंत बाद hand hygiene करें।"
     },
     "fact:ipc-syringe": {
       "source_sha256": "53edf9316786d02e7f639e9554d5e64c84bf6e7d48651d8523db88689c81232b",
@@ -171,14 +171,14 @@
     },
     "fact:ipc-before-contact": {
       "source_sha256": "b2f239b19fec3f07929b8b69ca4f1ed7f83e9b89d9602d81518ba5bf0d120e44",
-      "body_hi": "Patient को छूने से पहले हाथ साफ करने से germs फैलने का खतरा कम होता है। Gloves hand hygiene की जगह नहीं लेते। याद रखें, patient contact से पहले hand hygiene करें।"
+      "body_hi": "Patient को छूने से ठीक पहले हाथ साफ करने से germs फैलने का खतरा कम होता है। Gloves hand hygiene की जगह नहीं लेते। याद रखें, patient contact से पहले hand hygiene करें।"
     }
   },
   "concepts": {
     "reel-concept-cns-protection-v1": {
       "source_sha256": "47730f521ceccf29b029d8ef2245fe99de0fdba0233cb231c5f13a9f4d6fe02a",
       "cards_hi": [
-        "Skull brain को चारों तरफ से घेरे रहती है। Vertebrae spinal cord के चारों तरफ हड्डी की सुरक्षा देती हैं। हड्डी बाहर की ढाल है।",
+        "खोपड़ी brain को चारों तरफ से घेरती है। Vertebrae spinal cord के चारों तरफ हड्डी की सुरक्षा देती हैं। हड्डी बाहर की ढाल है।",
         "Dura एक मजबूत बाहरी membrane है जो brain और spinal cord को घेरती है। Dura meninges की सबसे बाहरी layer है।",
         "Arachnoid, dura के अंदर होती है। इसमें जाल जैसी पतली strands होती हैं। यह बीच की layer है।",
         "Cerebrospinal fluid, यानी CSF, arachnoid के नीचे और pia के ऊपर वाली जगह में रहता है। इस जगह को subarachnoid space कहते हैं।",
