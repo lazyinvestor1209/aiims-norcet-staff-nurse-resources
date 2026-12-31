@@ -256,7 +256,7 @@
   };
   instructions.open(config);
   const dialog=document.querySelector('dialog.exam-instructions[open]');
-  if(dialog){mockPreview=dialog;reserveMockNav();dialog.addEventListener('close',()=>{if(mockPreview===dialog)mockPreview=null;if(!started&&!mockNavClosing&&mockNavState()?.view==='detail')consumeMockNav()},{once:true})}
+  if(dialog){mockPreview=dialog;reserveMockNav();dialog.addEventListener('close',()=>{if(mockPreview!==dialog)return;mockPreview=null;if(!started&&!mockNavClosing&&mockNavState()?.view==='detail')consumeMockNav()},{once:true})}
  }
  async function open(r,mode,row,practiceMode='strict'){
   if(opening||mockNavBackPending)return;
