@@ -117,3 +117,176 @@ html[data-exam=ssc] .ssc-mock-series [data-schedule-section=live] .exam-series-g
  .master-series-page #catalog .series-overview .overview-heading>.eyebrow{letter-spacing:.03em}
  .master-series-page #catalog>.series-rules,.ssc-mock-series>.compact-series-rules{margin:0}
 }
+
+
+/* Premium mock discovery. Scoped to the shared catalog, never the simulator.
+ * The primary live test is visually distinct. Real status, links, attempts
+ * and schedule remain the original engine-owned DOM and data. */
+.mock-series-premium{
+ --series-paper:var(--paper);--series-edge:var(--line);
+ --series-brand:var(--ds-action,var(--accent));--series-ink:var(--ink);
+ --series-tint:color-mix(in srgb,var(--series-paper) 92%,var(--series-brand));
+ --series-shadow:0 3px 14px color-mix(in srgb,var(--ink) 7%,transparent);
+ --series-radius:16px;min-width:0;display:grid;gap:14px;
+}
+body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .series-premium-hero{
+ border:1px solid var(--series-edge);border-radius:var(--series-radius);box-shadow:var(--series-shadow);
+ background-color:var(--series-paper);background-image:linear-gradient(120deg,var(--series-tint),var(--series-paper) 65%);
+ padding:15px;gap:9px 12px;min-width:0;
+}
+.master-series-page #catalog.mock-series-premium .overview-heading{display:flex;justify-content:flex-start;align-items:baseline;gap:4px 8px}
+.master-series-page #catalog.mock-series-premium .overview-heading h2{font-size:19px;letter-spacing:-.025em;line-height:1.25}
+.master-series-page #catalog.mock-series-premium .overview-heading p{border-radius:999px;padding:3px 8px;background:var(--series-paper);border:1px solid var(--series-edge);font-size:12px;white-space:nowrap}
+.master-series-page #catalog.mock-series-premium .overview-heading .eyebrow{letter-spacing:.055em;color:var(--ds-action-ink,var(--link));font-size:12px}
+.master-series-page #catalog.mock-series-premium .overview-metrics{gap:0;align-items:stretch;min-width:0;border:1px solid var(--series-edge);border-radius:11px;background:var(--series-paper);overflow:hidden}
+.master-series-page #catalog.mock-series-premium .overview-metric{padding:9px 5px;border:0;border-radius:0;background:transparent;min-width:0;text-align:center}
+.master-series-page #catalog.mock-series-premium .overview-metric:not(:last-child){border-inline-end:1px solid var(--series-edge)}
+.master-series-page #catalog.mock-series-premium .overview-metric strong{font-size:17px;line-height:1.2;font-variant-numeric:tabular-nums}
+.master-series-page #catalog.mock-series-premium .overview-metric span{font-size:12px;line-height:1.35}
+.mock-series-premium .compact-series-context{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0;grid-column:1/-1;justify-content:flex-start}
+.mock-series-premium .compact-series-context .practice-cycle-date{font-size:13px;line-height:1.45;flex:1 0 100%;margin:0}
+.mock-series-premium .series-calendar-link{border-radius:10px;padding:6px 12px;min-height:44px;font-weight:700;white-space:nowrap;align-self:stretch}
+.mock-series-premium .compact-series-context>.exam-rank-notice{margin:0;padding:0;background:none;display:flex;align-items:center}
+.mock-series-premium .compact-series-context .exam-rank-label{font-size:12px;border-radius:10px;padding:7px 10px;white-space:normal}
+.mock-series-premium .ssc-mock-series-heading{margin:0!important}
+.mock-series-premium .series-filter-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;min-width:0}
+.mock-series-premium .series-jump-nav{display:flex;flex-wrap:nowrap;gap:0;align-items:center;min-width:0;max-width:100%;padding:2px;background:var(--series-paper);border:1px solid var(--series-edge);border-radius:12px}
+.mock-series-premium .series-jump-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;min-width:0;border:0;border-radius:9px;background:transparent;color:var(--series-ink);padding:5px 11px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.mock-series-premium .series-jump-button:first-child{background:color-mix(in srgb,var(--series-brand) 9%,var(--series-paper));color:var(--ds-action-ink,var(--link))}
+.mock-series-premium .series-jump-button[hidden]{display:none}
+.mock-series-premium .series-jump-count{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;padding:2px 5px;min-width:18px;text-align:center;border-radius:6px;background:color-mix(in srgb,var(--series-ink) 6%,var(--series-paper))}
+.mock-series-premium .mock-difficulty-controls{display:flex;flex:1 1 auto;min-width:0;justify-content:flex-end;align-items:center;gap:8px;margin:0}
+.mock-series-premium .mock-difficulty-count{order:-1;font-size:13px;color:var(--muted);white-space:normal}
+.mock-series-premium .mock-difficulty-filter{display:flex;margin:0;gap:0;font-size:0;min-width:0;max-width:100%}
+.mock-series-premium .mock-difficulty-filter select{font-size:13px;line-height:1.3;min-height:44px;width:10.8rem;max-width:100%;border-radius:10px;padding:5px 8px}
+.mock-series-premium .practice-schedule-section{min-width:0;margin:0;gap:9px;scroll-margin-top:88px}
+.mock-series-premium .practice-section-heading{margin:0;padding:0 1px;gap:8px}
+.mock-series-premium .practice-section-heading h2{font-size:20px;line-height:1.2;font-weight:750;letter-spacing:-.025em}
+.mock-series-premium .practice-section-count{border-radius:100px;padding:4px 9px;min-width:27px;line-height:1.2;font-size:13px;background:var(--series-paper)}
+.mock-series-premium [data-schedule-section=live] .practice-section-count{color:#991b1b;background:#fff1f2;border-color:#fecaca}
+.mock-series-premium [data-schedule-section=upcoming] .practice-section-count{color:#166534;background:#f0fdf4;border-color:#bbf7d0}
+[data-theme=dark] .mock-series-premium [data-schedule-section=live] .practice-section-count{color:#fecaca;background:#451a1a;border-color:#8b3030}
+[data-theme=dark] .mock-series-premium [data-schedule-section=upcoming] .practice-section-count{color:#bbf7d0;background:#153525;border-color:#346e49}
+.master-series-page #catalog.mock-series-premium .weekly-feature{margin:0;padding:0;border:0;background:none;box-shadow:none;gap:9px}
+html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium .exam-series-grid>.exam-series-card{
+ padding:14px;gap:9px;background-color:var(--series-paper);background-image:none;border:1px solid var(--series-edge);
+ border-radius:var(--series-radius);box-shadow:var(--series-shadow);align-content:start;min-width:0
+}
+html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium [data-schedule-section=live] .exam-series-grid>.exam-series-card{
+ border:1px solid color-mix(in srgb,#be123c 37%,var(--series-edge));border-inline-start:4px solid #be123c;
+ background-image:linear-gradient(135deg,color-mix(in srgb,#be123c 4%,var(--series-paper)),var(--series-paper) 65%);
+ box-shadow:0 5px 18px color-mix(in srgb,#be123c 9%,transparent)
+}
+html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium [data-schedule-section=upcoming] .exam-series-grid>.exam-series-card{border-inline-start:3px solid #15803d}
+.mock-series-premium .exam-series-card-heading{align-items:flex-start;gap:6px 8px}
+.mock-series-premium .exam-series-card-title{font-size:17px;line-height:1.3;font-weight:750;color:var(--series-ink)}
+.mock-series-premium [data-schedule-section=live] .exam-series-card-title{font-size:20px;line-height:1.25}
+.mock-series-premium .exam-series-card-info{gap:5px}
+.mock-series-premium .exam-series-card-state{font-size:12px}
+.mock-series-premium .exam-series-card-meta{font-size:13px;line-height:1.4}
+.mock-series-premium .practice-window{margin:0;padding:9px 10px;border-radius:10px;column-gap:7px;row-gap:4px;min-width:0}
+.mock-series-premium .practice-window-status{font-size:12px;border-radius:999px;padding:3px 7px;gap:4px}
+.mock-series-premium .practice-window-countdown{font-size:14px;font-weight:800;white-space:normal;font-variant-numeric:tabular-nums;min-width:0}
+.mock-series-premium .practice-window-date{font-size:12px;line-height:1.4;font-weight:550}
+.mock-series-premium .exam-series-card-actions{gap:7px;min-width:0}
+.mock-series-premium .exam-series-card-actions :is(a,button){font-size:14px;border-radius:10px;min-height:44px;line-height:1.28}
+.mock-series-premium [data-schedule-section=live] .exam-series-card-actions a{min-width:min(100%,160px)}
+.mock-series-premium .series-study-tools{border:1px solid var(--series-edge);border-radius:var(--series-radius);padding:12px 12px 5px;background:var(--series-paper);box-shadow:var(--series-shadow);min-width:0;display:grid;gap:6px}
+.mock-series-premium .series-tools-heading{display:flex;align-items:baseline;justify-content:space-between;padding:0 2px;gap:6px}
+.mock-series-premium .series-tools-heading h3{margin:0;font-size:16px;font-weight:750;line-height:1.35}
+.mock-series-premium .series-tools-subtitle{font-size:12px;color:var(--muted)}
+.mock-series-premium .series-tools-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:0!important;min-width:0}
+html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premium) nav.series-tools-links>.master-chapter-action{
+ display:grid;grid-template-columns:34px minmax(0,1fr) auto;grid-template-rows:auto auto;align-content:center;align-items:center;
+ gap:3px 9px;padding:10px 7px;min-height:66px;border:1px solid transparent;border-radius:11px;background:var(--series-tint);box-shadow:none;color:var(--series-ink);text-decoration:none;text-align:left
+}
+.mock-series-premium .series-tools-links>.master-chapter-action::before{content:none!important;display:none!important}
+.mock-series-premium .series-tool-art{grid-column:1;grid-row:1/3;width:34px;height:34px;border-radius:9px;background:var(--series-paper);color:var(--ds-action-ink,var(--link));display:grid;place-items:center;flex:none}
+.mock-series-premium .series-tool-icon{width:20px;height:20px;display:block}
+.mock-series-premium .series-tools-links>.master-chapter-action strong{grid-column:2;grid-row:1;font-size:14px;line-height:1.25;min-width:0}
+.mock-series-premium .series-tools-links>.master-chapter-action small{grid-column:2;grid-row:2;font-size:12px;line-height:1.35;min-width:0;color:var(--muted);overflow-wrap:anywhere;white-space:normal}
+.mock-series-premium .series-tools-links>a.master-chapter-action::after{content:"";width:7px;height:7px;grid-column:3;grid-row:1/3;border-block-start:1.7px solid currentColor;border-inline-end:1.7px solid currentColor;transform:rotate(45deg);margin-inline-end:3px;color:var(--ds-action-ink,var(--link))}
+.mock-series-premium .series-tools-links>.chapter-action-unavailable{color:var(--muted);cursor:default;background:color-mix(in srgb,var(--series-ink) 3%,var(--series-paper))!important}
+.mock-series-premium .series-tools-links>.chapter-action-unavailable .series-tool-art{color:var(--muted)}
+.mock-series-premium .series-tools-rules{border:0;border-top:1px solid var(--series-edge);padding:0 3px;margin:0;box-shadow:none;background:transparent;min-width:0}
+.mock-series-premium .series-tools-rules>summary{display:flex;align-items:center;gap:9px;min-height:48px;width:100%;font-size:14px;font-weight:700;color:var(--series-ink);cursor:pointer;list-style:none;box-sizing:border-box;padding:5px 0}
+.mock-series-premium .series-tools-rules>summary::-webkit-details-marker{display:none}
+.mock-series-premium .series-tools-rules>summary .series-tool-art{width:32px;height:32px;background:var(--series-tint)}
+.mock-series-premium .series-tools-rules>summary::after{content:"";flex:none;width:8px;height:8px;margin-inline-start:auto;margin-inline-end:5px;border-bottom:1.6px solid currentColor;border-right:1.6px solid currentColor;transform:rotate(45deg)}
+.mock-series-premium .series-tools-rules[open]>summary::after{transform:rotate(225deg)}
+.mock-series-premium .series-tools-rules[open]{padding-bottom:9px}
+.mock-series-premium .series-tools-rules>p{font-size:13px;line-height:1.55;margin:4px 0 8px}
+.mock-series-premium :is(.series-jump-button,.series-tools-rules>summary,.series-tools-links a,.series-calendar-link):focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:2px}
+@media(hover:hover) and (pointer:fine){
+ .mock-series-premium .series-jump-button:hover,.mock-series-premium .series-tools-links>a:hover{background:var(--ds-action-subtle,var(--accent-bg));color:var(--ds-action-ink,var(--link))}
+}
+@media(min-width:701px){
+ .mock-series-premium .series-study-tools{grid-template-columns:minmax(0,1fr) minmax(200px,.4fr);gap:7px 12px;align-items:center;padding:12px}
+ .mock-series-premium .series-tools-heading{grid-column:1/-1}
+ .mock-series-premium .series-tools-rules{border-top:0;border-inline-start:1px solid var(--series-edge);padding-inline-start:12px}
+ .mock-series-premium .series-study-tools:has(.series-tools-rules[open]) .series-tools-rules{grid-column:1/-1;border-inline-start:0;border-top:1px solid var(--series-edge);padding-inline-start:3px}
+ .mock-series-premium .series-study-tools:has(.series-tools-rules[open]) .series-tools-links{grid-column:1/-1}
+ .mock-series-premium [data-schedule-section=live] .exam-series-grid{grid-template-columns:minmax(0,1fr)}
+ .mock-series-premium [data-schedule-section=upcoming] .exam-series-grid,.mock-series-premium [data-schedule-section=past] .exam-series-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
+ html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium [data-schedule-section=live] .exam-series-grid>.exam-series-card{padding:17px;gap:10px}
+ .mock-series-premium [data-schedule-section=live] .exam-series-card-heading{align-items:center}
+}
+@media(max-width:700px){
+ .mock-series-premium{gap:10px!important}
+ body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .series-premium-hero{padding:10px;gap:7px}
+ .master-series-page #catalog.mock-series-premium .overview-heading h2{font-size:18px}
+ .master-series-page #catalog.mock-series-premium .overview-metric{padding:7px 2px}
+ .master-series-page #catalog.mock-series-premium .overview-metric strong{font-size:15px}
+ .mock-series-premium .compact-series-context .practice-cycle-date{font-size:12px}
+ .mock-series-premium .compact-series-context .series-calendar-link{flex:1 1 auto;padding-inline:7px;font-size:13px;white-space:normal;line-height:1.2}
+ .mock-series-premium .compact-series-context>.exam-rank-notice{flex:1 1 128px;min-width:0}
+ .mock-series-premium .compact-series-context .exam-rank-label{width:100%}
+ .mock-series-premium .series-filter-toolbar{display:grid;gap:5px}
+ .mock-series-premium .series-jump-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:1px}
+ .mock-series-premium .series-jump-button{padding:3px 5px;gap:3px;font-size:12px}
+ .mock-series-premium .mock-difficulty-controls{justify-content:space-between}
+ .mock-series-premium .mock-difficulty-filter{max-width:56%}
+ .mock-series-premium .practice-section-heading h2{font-size:18px}
+ .mock-series-premium .practice-schedule-section{gap:7px;margin:0!important}
+ html.studio-react body:is(.master-series-page,.exam-workspace-page) .mock-series-premium .exam-series-grid>.exam-series-card{padding:11px;gap:7px}
+ .mock-series-premium [data-schedule-section=live] .exam-series-card-title{font-size:17px}
+ .mock-series-premium .practice-window{padding:7px 8px}
+ .mock-series-premium .practice-window-countdown{font-size:13px}
+ .mock-series-premium .series-study-tools{padding:10px 9px 3px}
+ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premium) nav.series-tools-links>.master-chapter-action{grid-template-columns:26px minmax(0,1fr);grid-template-rows:auto auto;gap:4px 5px;padding:9px 6px;min-height:71px}
+ .mock-series-premium .series-tools-links>.master-chapter-action::after{display:none}
+ .mock-series-premium .series-tools-links .series-tool-art{width:26px;height:29px;grid-row:1}
+ .mock-series-premium .series-tools-links .series-tool-icon{width:17px;height:17px}
+ .mock-series-premium .series-tools-links>.master-chapter-action strong{font-size:13px;grid-column:2}
+ .mock-series-premium .series-tools-links>.master-chapter-action small{grid-column:1/-1;font-size:12px;padding-inline-start:2px}
+}
+@media(max-width:340px){
+ .master-series-page #catalog.mock-series-premium .overview-metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .master-series-page #catalog.mock-series-premium .overview-metric strong{font-size:14px}
+ .master-series-page #catalog.mock-series-premium .overview-metric span{font-size:12px}
+ .mock-series-premium .series-jump-count{font-size:11px;padding:2px 3px;min-width:15px}
+ .mock-series-premium .series-jump-button{font-size:12px;gap:2px;padding:3px}
+}
+
+html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premium) nav.series-tools-links>.master-chapter-action strong::before{content:none!important;display:none}
+html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premium) nav.series-tools-links>.master-chapter-action{justify-items:stretch;align-content:center;align-self:stretch;justify-self:stretch;white-space:normal!important}
+.mock-series-premium .ssc-mock-series-heading{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 9px}
+.mock-series-premium .ssc-mock-series-heading>.compact-series-context{grid-column:1/-1;display:flex}
+.mock-series-premium .ssc-mock-series-heading>.ssc-mock-back{align-self:start;text-align:center;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:340px){.mock-series-premium .ssc-mock-series-heading>.ssc-mock-back{font-size:12px;max-width:125px;white-space:normal;padding-inline:7px}.mock-series-premium .ssc-mock-series-heading h1{font-size:21px;line-height:1.2}}
+
+.mock-series-premium[hidden],.mock-series-premium .practice-schedule-section[hidden],.mock-series-premium .exam-series-card[hidden]{display:none!important}
+
+/* Shared heading gutters match the remaining SSC workspace; live card always precedes jump controls. */
+body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .ssc-mock-series-heading.series-premium-hero{padding-inline:12px}
+.master-series-page #catalog.mock-series-premium .overview-heading .eyebrow{flex:0 0 auto;width:auto}
+.master-series-page #catalog.mock-series-premium .overview-heading h2{flex:1 0 100%;order:1}
+@media(max-width:700px){body:is(.master-series-page,.exam-workspace-page) :is(#catalog.mock-series-premium,.ssc-mock-series.mock-series-premium) .ssc-mock-series-heading.series-premium-hero{padding-inline:9px}}
+@media(max-width:340px){.master-series-page #catalog.mock-series-premium .overview-heading{gap:3px 6px}.master-series-page #catalog.mock-series-premium .overview-heading .eyebrow{letter-spacing:0}.master-series-page #catalog.mock-series-premium .overview-heading p{padding:2px 5px}.master-series-page #catalog.mock-series-premium .overview-metric{padding-block:5px}.mock-series-premium .series-premium-hero{gap:5px}.mock-series-premium{gap:8px!important}}
+
+html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premium) nav.series-tools-links>.master-chapter-action{grid-template-rows:auto 1fr;align-content:stretch;align-items:start}
+.mock-series-premium .series-tools-links>.master-chapter-action strong{align-self:start}
+.mock-series-premium .series-tools-links>.master-chapter-action small{align-self:end}
+@media(min-width:701px){.mock-series-premium .series-tools-links .series-tool-art{align-self:center}}
+
+@media(max-width:700px){.mock-series-premium .mock-difficulty-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(56%,10.8rem));width:100%;gap:8px;align-items:center}.mock-series-premium .mock-difficulty-count{min-width:0;overflow-wrap:anywhere;line-height:1.3}.mock-series-premium .mock-difficulty-filter{width:100%;max-width:100%;min-width:0}.mock-series-premium .mock-difficulty-filter select{width:100%;min-width:0;max-width:100%;box-sizing:border-box;min-height:44px}}

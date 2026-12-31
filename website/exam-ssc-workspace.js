@@ -176,18 +176,18 @@
    if(preview)host.append(link('Open Resume study →',href('resume'),'panel-text-link personal-preview-link'));draw();return host;
   }
   function mockSeries(){
-   const host=n('section','','ssc-mock-series');host.dataset.sscSeries=route.series;
+   const host=n('section','','ssc-mock-series mock-series-premium');host.dataset.sscSeries=route.series;
    const tests=route.seriesMocks||[],first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
    const title=first?.seriesTitle||'SSC mock series';
    const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' min · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:(root.SarkariPeExams?.preparationLabel?.('ssc',route.series)||'SSC preparation')+' · Free mock tests',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
-   top.classList.add('exam-page-heading','ssc-mock-series-heading');
+   top.classList.add('exam-page-heading','ssc-mock-series-heading','series-premium-hero');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
    const personal=stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]);
    const context=n('div','','practice-series-context compact-series-context'),rank=root.SarkariPeExamInstructions?.rankNotice?.();
    const calendarLink=link('Official calendar ↗',E.cycleConfig.ssc.calendar,'series-calendar-link');calendarLink.target='_blank';calendarLink.rel='noopener noreferrer';context.append(calendarLink);
    if(rank){rank.querySelector('.exam-rank-copy')?.remove();context.append(rank)}
    const rules=n('details','','series-rules compact-series-rules');rules.append(n('summary','Exam rules & your progress'),n('p','Independent practice based on the cited exam pattern. Check the latest official SSC notice and tentative calendar. 48-hour windows; past mocks stay open.','muted'),personal);
-   host.append(top,context);
+   top.append(context);host.append(top);
    const shared=root.SarkariPeExamInstructions,calendar=root.SarkariPePracticeSchedule;
    const partition=calendar?calendar.partition(tests,m=>[route.series,m.id]):{live:[],upcoming:[],past:tests.map(record=>({record}))};
    const buckets={};
@@ -197,9 +197,9 @@
     const heading=n('div','','practice-section-heading'),count=n('span',String(partition[phase].length),'practice-section-count');heading.append(n('h2',label),count);region.append(heading,grid);host.append(region);region.hidden=phase==='upcoming'&&!partition[phase].length;
     if(!partition[phase].length&&phase!=='upcoming')grid.append(n('p',phase==='live'?'No live practice window right now.':'No past mocks currently available.','muted'));
     buckets[phase]={region,grid,count};
-    if(phase==='live')host.append(rules,chapterStudyActions());
+    if(phase==='live'){const explore=chapterStudyActions(),dock=shared?.seriesTools?.(rules,explore);if(dock)host.append(dock);else host.append(rules,explore)}
    }
-   const mockCards=[];
+   const jump=shared?.seriesSectionNav?.(buckets);const mockCards=[];
    for(const phase of ['live','upcoming','past'])for(const {record:m} of partition[phase]){
     const grid=buckets[phase].grid,locked=!calendar||phase==='upcoming';
     const meta=m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
@@ -211,7 +211,7 @@
     const title=item.querySelector('h2');if(title){title.id='ssc-mock-card-title-'+m.id;open.setAttribute('aria-describedby',title.id)}
     if(!locked)shared?.linkCard?.(item,open);grid.append(item);mockCards.push({record:m,card:item,phase})
    }
-   if(shared?.mockDifficultyFilter&&tests.length){const empty=n('p','No mock tests match this difficulty.','muted');empty.hidden=true;const filter=shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {record,card} of mockCards){card.hidden=!shared.mockDifficultyMatches(record,level);if(!card.hidden)shown++}for(const phase of ['live','upcoming','past']){const visible=mockCards.filter(x=>x.phase===phase&&!x.card.hidden).length;buckets[phase].count.textContent=String(visible);buckets[phase].region.hidden=level==='all'?phase==='upcoming'&&!partition[phase].length:visible===0;}empty.hidden=shown>0});host.insertBefore(filter,buckets.live.region);host.insertBefore(empty,buckets.live.region);}
+   if(shared?.mockDifficultyFilter&&tests.length){const empty=n('p','No mock tests match this difficulty.','muted');empty.hidden=true;const filter=shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {record,card} of mockCards){card.hidden=!shared.mockDifficultyMatches(record,level);if(!card.hidden)shown++}for(const phase of ['live','upcoming','past']){const visible=mockCards.filter(x=>x.phase===phase&&!x.card.hidden).length;buckets[phase].count.textContent=String(visible);buckets[phase].region.hidden=level==='all'?phase==='upcoming'&&!partition[phase].length:visible===0;}empty.hidden=shown>0;jump?.update()});const toolbar=n('div','','series-filter-toolbar');toolbar.append(filter);host.insertBefore(toolbar,buckets.live.region);host.insertBefore(empty,buckets.live.region);}if(jump)buckets.live.region.after(jump.nav);
    const upcoming=n('p','More SSC mock tests are in preparation.','muted');upcoming.dataset.upcomingFamily='ssc';host.append(upcoming);
    host.append(sectionPanel('Mock test history',history('resume',{series:route.series})));
    const stop=calendar?.watch(host,()=>{stop?.();if(host.isConnected)host.replaceWith(mockSeries())});return host
@@ -268,8 +268,8 @@
   function publishedCompletedMocks(){if(!ready)return null;const status=historyState();if(status.parseError||status.unreadable>0)return null;const current=new Map((row.catalog?.mocks||[]).map(m=>[m.id,m.profileId]));return new Set(attempts().filter(a=>a.completedAt!==null&&current.get(a.mockId)===a.profileId).map(a=>a.mockId)).size}
   function chapterStudyActions(){
    const nav=n('nav','','master-chapter-actions');nav.setAttribute('aria-label','Chapter-wise study');
-   const practiceLink=link('',E.href('ssc','library'),'master-chapter-action chapter-action-link');practiceLink.append(n('strong','Practice Questions by Chapter'),n('small',ready?amount(counts.practice)+' reviewed practice questions':'Count temporarily unavailable'));nav.append(practiceLink);
-   const unavailable=n('div','','master-chapter-action chapter-action-unavailable');unavailable.append(n('strong','Chapter-wise Mock Tests'),n('small',ready?'Coming soon · no separately published chapter mocks':'Availability temporarily unavailable','muted'));nav.append(unavailable);return nav
+   const practiceLink=link('',E.href('ssc','library'),'master-chapter-action chapter-action-link series-tool-practice');practiceLink.append(n('strong','Practice Questions by Chapter'),n('small',ready?amount(counts.practice)+' reviewed practice questions':'Count temporarily unavailable'));nav.append(practiceLink);
+   const unavailable=n('div','','master-chapter-action chapter-action-unavailable series-tool-chapter');unavailable.append(n('strong','Chapter-wise Mock Tests'),n('small',ready?'Coming soon · no separately published chapter mocks':'Availability temporarily unavailable','muted'));nav.append(unavailable);return nav
   }
   const progressChapter=progressParams?.get('chapter')||'';
   const progressChapterIds=c=>row.catalog.schema===2?c.practiceIds||[]:dataAPI.practiceQuestions(row.catalog).filter(q=>q.chapterId===c.id).map(q=>q.id);
