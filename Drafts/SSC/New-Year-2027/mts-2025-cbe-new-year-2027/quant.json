@@ -3,23 +3,23 @@
     "id": "ssc:mts-2025-ny2027-q01",
     "chapterId": "quant-arithmetic",
     "topicId": "percentages",
-    "objective": "Find final price after percentage discount then a fixed coupon",
-    "difficulty": "medium",
-    "text": "A ₹960 jacket is discounted by 12.5%. A ₹40 coupon is then used. What is the price?",
+    "objective": "Calculate a quarter discount on jacket price",
+    "difficulty": "easy",
+    "text": "A ₹960 jacket is discounted by 25%. What is the discount amount?",
     "options": [
-      "800",
-      "760",
-      "840",
-      "880"
+      "240",
+      "120",
+      "720",
+      "192"
     ],
     "answer": 0,
     "optionRationales": [
-      "960×7/8−40=840−40=800.",
-      "760 subtracts an extra ₹40 after the correct ₹800 result.",
-      "840 is the discounted price before the fixed ₹40 coupon.",
-      "880 ignores the exact 12.5% discount; the coupon must be applied to ₹840."
+      "25% of ₹960 is 960/4 = ₹240.",
+      "120 is inconsistent with the calculation or rule: 25% of ₹960 is 960/4 = ₹240.",
+      "720 is inconsistent with the calculation or rule: 25% of ₹960 is 960/4 = ₹240.",
+      "192 is inconsistent with the calculation or rule: 25% of ₹960 is 960/4 = ₹240."
     ],
-    "rationale": "A. Correct. 960×7/8−40=840−40=800.\n\nB. Incorrect. 760 subtracts an extra ₹40 after the correct ₹800 result.\n\nC. Incorrect. 840 is the discounted price before the fixed ₹40 coupon.\n\nD. Incorrect. 880 ignores the exact 12.5% discount; the coupon must be applied to ₹840.",
+    "rationale": "A. Correct. 25% of ₹960 is 960/4 = ₹240.\n\nB. Incorrect. 120 is inconsistent with the calculation or rule: 25% of ₹960 is 960/4 = ₹240.\n\nC. Incorrect. 720 is inconsistent with the calculation or rule: 25% of ₹960 is 960/4 = ₹240.\n\nD. Incorrect. 192 is inconsistent with the calculation or rule: 25% of ₹960 is 960/4 = ₹240.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -99,23 +99,23 @@
     "id": "ssc:mts-2025-ny2027-q04",
     "chapterId": "quant-arithmetic",
     "topicId": "averages",
-    "objective": "Recalculate daily mean after removing one invalid tally",
-    "difficulty": "medium",
-    "text": "A clerk records 32, 41, 35, 48 and 44 files. The 48-file count was an error and is removed. What is the mean of the valid counts?",
+    "objective": "Obtain mean directly from four-day total",
+    "difficulty": "easy",
+    "text": "The sum of four daily file counts is 156. What is the mean count?",
     "options": [
       "36",
       "40",
       "42",
-      "38"
+      "39"
     ],
     "answer": 3,
     "optionRationales": [
-      "36 does not match the derived 38. (32+41+35+44)/4=152/4=38.",
-      "40 does not match the derived 38. (32+41+35+44)/4=152/4=38.",
-      "42 does not match the derived 38. (32+41+35+44)/4=152/4=38.",
-      "(32+41+35+44)/4=152/4=38."
+      "36 is inconsistent with the calculation or rule: Divide the total by four: 156/4 = 39.",
+      "40 is inconsistent with the calculation or rule: Divide the total by four: 156/4 = 39.",
+      "42 is inconsistent with the calculation or rule: Divide the total by four: 156/4 = 39.",
+      "Divide the total by four: 156/4 = 39."
     ],
-    "rationale": "A. Incorrect. 36 does not match the derived 38. (32+41+35+44)/4=152/4=38.\n\nB. Incorrect. 40 does not match the derived 38. (32+41+35+44)/4=152/4=38.\n\nC. Incorrect. 42 does not match the derived 38. (32+41+35+44)/4=152/4=38.\n\nD. Correct. (32+41+35+44)/4=152/4=38.",
+    "rationale": "A. Incorrect. 36 is inconsistent with the calculation or rule: Divide the total by four: 156/4 = 39.\n\nB. Incorrect. 40 is inconsistent with the calculation or rule: Divide the total by four: 156/4 = 39.\n\nC. Incorrect. 42 is inconsistent with the calculation or rule: Divide the total by four: 156/4 = 39.\n\nD. Correct. Divide the total by four: 156/4 = 39.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -227,23 +227,23 @@
     "id": "ssc:mts-2025-ny2027-q08",
     "chapterId": "quant-arithmetic",
     "topicId": "mixture-alligation",
-    "objective": "Find milk share after adding water to fixed-ratio mixture",
-    "difficulty": "medium",
-    "text": "A 24-litre mixture has milk and water in ratio 5:3. Six litres of water are added. What fraction of the final mixture is milk?",
+    "objective": "Find water amount from total and component ratio",
+    "difficulty": "easy",
+    "text": "A 36-litre mixture has milk and water in ratio 5:4. How many litres of water are present?",
     "options": [
-      "2/3",
-      "3/5",
-      "5/8",
-      "1/2"
+      "20",
+      "12",
+      "18",
+      "16"
     ],
     "answer": 3,
     "optionRationales": [
-      "2/3 does not match the derived 1/2. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
-      "3/5 does not match the derived 1/2. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
-      "5/8 does not match the derived 1/2. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
-      "Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2."
+      "20 is inconsistent with the calculation or rule: Water is 4 out of 9 parts: 36×4/9 = 16 L.",
+      "12 is inconsistent with the calculation or rule: Water is 4 out of 9 parts: 36×4/9 = 16 L.",
+      "18 is inconsistent with the calculation or rule: Water is 4 out of 9 parts: 36×4/9 = 16 L.",
+      "Water is 4 out of 9 parts: 36×4/9 = 16 L."
     ],
-    "rationale": "A. Incorrect. 2/3 does not match the derived 1/2. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.\n\nB. Incorrect. 3/5 does not match the derived 1/2. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.\n\nC. Incorrect. 5/8 does not match the derived 1/2. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.\n\nD. Correct. Milk=24×5/8=15 L; total=30 L. Fraction=15/30=1/2.",
+    "rationale": "A. Incorrect. 20 is inconsistent with the calculation or rule: Water is 4 out of 9 parts: 36×4/9 = 16 L.\n\nB. Incorrect. 12 is inconsistent with the calculation or rule: Water is 4 out of 9 parts: 36×4/9 = 16 L.\n\nC. Incorrect. 18 is inconsistent with the calculation or rule: Water is 4 out of 9 parts: 36×4/9 = 16 L.\n\nD. Correct. Water is 4 out of 9 parts: 36×4/9 = 16 L.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -291,23 +291,23 @@
     "id": "ssc:mts-2025-ny2027-q10",
     "chapterId": "quant-number-system",
     "topicId": "fractions",
-    "objective": "Compute unused fraction after two portions measured from original quantity",
-    "difficulty": "medium",
-    "text": "A spool of wire is cut so that 2/9 of the original is used first and 5/12 of the original next. What fraction remains?",
+    "objective": "Compute remaining fraction after one rope cut",
+    "difficulty": "easy",
+    "text": "A worker uses 7/15 of a rope. What fraction is still unused?",
     "options": [
-      "11/36",
-      "13/36",
-      "17/36",
-      "23/36"
+      "7/15",
+      "8/15",
+      "2/5",
+      "1/3"
     ],
     "answer": 1,
     "optionRationales": [
-      "11/36 does not match the derived 13/36. 1−2/9−5/12=(36−8−15)/36=13/36.",
-      "1−2/9−5/12=(36−8−15)/36=13/36.",
-      "17/36 does not match the derived 13/36. 1−2/9−5/12=(36−8−15)/36=13/36.",
-      "23/36 does not match the derived 13/36. 1−2/9−5/12=(36−8−15)/36=13/36."
+      "7/15 is inconsistent with the calculation or rule: Subtract the used fraction from one: 1−7/15 = 8/15.",
+      "Subtract the used fraction from one: 1−7/15 = 8/15.",
+      "2/5 is inconsistent with the calculation or rule: Subtract the used fraction from one: 1−7/15 = 8/15.",
+      "1/3 is inconsistent with the calculation or rule: Subtract the used fraction from one: 1−7/15 = 8/15."
     ],
-    "rationale": "A. Incorrect. 11/36 does not match the derived 13/36. 1−2/9−5/12=(36−8−15)/36=13/36.\n\nB. Correct. 1−2/9−5/12=(36−8−15)/36=13/36.\n\nC. Incorrect. 17/36 does not match the derived 13/36. 1−2/9−5/12=(36−8−15)/36=13/36.\n\nD. Incorrect. 23/36 does not match the derived 13/36. 1−2/9−5/12=(36−8−15)/36=13/36.",
+    "rationale": "A. Incorrect. 7/15 is inconsistent with the calculation or rule: Subtract the used fraction from one: 1−7/15 = 8/15.\n\nB. Correct. Subtract the used fraction from one: 1−7/15 = 8/15.\n\nC. Incorrect. 2/5 is inconsistent with the calculation or rule: Subtract the used fraction from one: 1−7/15 = 8/15.\n\nD. Incorrect. 1/3 is inconsistent with the calculation or rule: Subtract the used fraction from one: 1−7/15 = 8/15.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -355,23 +355,23 @@
     "id": "ssc:mts-2025-ny2027-q12",
     "chapterId": "quant-mensuration",
     "topicId": "rectangular-surfaces",
-    "objective": "Calculate tiled floor area after excluding a square recess",
-    "difficulty": "medium",
-    "text": "A rectangular veranda measures 9 m by 6 m. A square recess of side 1.5 m is not tiled. Find tiled area in m².",
+    "objective": "Compute rectangular veranda area with decimal dimension",
+    "difficulty": "easy",
+    "text": "A rectangular veranda is 8.4 m long and 5 m wide. Its area in m² is:",
     "options": [
-      "49.5",
-      "52.5",
-      "54",
-      "51.75"
+      "13.4",
+      "40",
+      "44",
+      "42"
     ],
     "answer": 3,
     "optionRationales": [
-      "49.5 does not match the derived 51.75. Area=9×6−1.5²=54−2.25=51.75.",
-      "52.5 does not match the derived 51.75. Area=9×6−1.5²=54−2.25=51.75.",
-      "54 does not match the derived 51.75. Area=9×6−1.5²=54−2.25=51.75.",
-      "Area=9×6−1.5²=54−2.25=51.75."
+      "13.4 is inconsistent with the calculation or rule: Length × breadth = 8.4×5 = 42 m².",
+      "40 is inconsistent with the calculation or rule: Length × breadth = 8.4×5 = 42 m².",
+      "44 is inconsistent with the calculation or rule: Length × breadth = 8.4×5 = 42 m².",
+      "Length × breadth = 8.4×5 = 42 m²."
     ],
-    "rationale": "A. Incorrect. 49.5 does not match the derived 51.75. Area=9×6−1.5²=54−2.25=51.75.\n\nB. Incorrect. 52.5 does not match the derived 51.75. Area=9×6−1.5²=54−2.25=51.75.\n\nC. Incorrect. 54 does not match the derived 51.75. Area=9×6−1.5²=54−2.25=51.75.\n\nD. Correct. Area=9×6−1.5²=54−2.25=51.75.",
+    "rationale": "A. Incorrect. 13.4 is inconsistent with the calculation or rule: Length × breadth = 8.4×5 = 42 m².\n\nB. Incorrect. 40 is inconsistent with the calculation or rule: Length × breadth = 8.4×5 = 42 m².\n\nC. Incorrect. 44 is inconsistent with the calculation or rule: Length × breadth = 8.4×5 = 42 m².\n\nD. Correct. Length × breadth = 8.4×5 = 42 m².",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -387,23 +387,23 @@
     "id": "ssc:mts-2025-ny2027-q13",
     "chapterId": "quant-mensuration",
     "topicId": "cuboids",
-    "objective": "Calculate number of identical unit cubes fitting rectangular carton",
-    "difficulty": "medium",
-    "text": "A carton has internal dimensions 30 cm, 24 cm and 18 cm. How many cubes of side 6 cm fit without gaps?",
+    "objective": "Compute equal shelf row total",
+    "difficulty": "easy",
+    "text": "A shelf holds 7 identical boxes in each of 9 rows. How many boxes?",
     "options": [
-      "60",
-      "48",
+      "63",
+      "56",
       "72",
-      "90"
+      "16"
     ],
     "answer": 0,
     "optionRationales": [
-      "Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
-      "48 does not match the derived 60. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
-      "72 does not match the derived 60. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
-      "90 does not match the derived 60. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60."
+      "7 boxes per row × 9 rows = 63.",
+      "56 is inconsistent with the calculation or rule: 7 boxes per row × 9 rows = 63.",
+      "72 is inconsistent with the calculation or rule: 7 boxes per row × 9 rows = 63.",
+      "16 is inconsistent with the calculation or rule: 7 boxes per row × 9 rows = 63."
     ],
-    "rationale": "A. Correct. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.\n\nB. Incorrect. 48 does not match the derived 60. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.\n\nC. Incorrect. 72 does not match the derived 60. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.\n\nD. Incorrect. 90 does not match the derived 60. Along dimensions fit 5,4,3 cubes respectively; 5×4×3=60.",
+    "rationale": "A. Correct. 7 boxes per row × 9 rows = 63.\n\nB. Incorrect. 56 is inconsistent with the calculation or rule: 7 boxes per row × 9 rows = 63.\n\nC. Incorrect. 72 is inconsistent with the calculation or rule: 7 boxes per row × 9 rows = 63.\n\nD. Incorrect. 16 is inconsistent with the calculation or rule: 7 boxes per row × 9 rows = 63.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -451,23 +451,23 @@
     "id": "ssc:mts-2025-ny2027-q15",
     "chapterId": "quant-arithmetic",
     "topicId": "partnership",
-    "objective": "Compute profit share with equal capital but unequal investment periods",
-    "difficulty": "medium",
-    "text": "Two partners invest the same capital. One keeps it for 7 months, the other for 5 months. Divide ₹3,600 profit; what is the longer partner's share?",
+    "objective": "Compute daily earnings from equal work days",
+    "difficulty": "easy",
+    "text": "A worker earns ₹2,160 for 6 equal working days. Daily earnings?",
     "options": [
-      "1500",
-      "1800",
-      "2100",
-      "2520"
+      "320",
+      "350",
+      "360",
+      "420"
     ],
     "answer": 2,
     "optionRationales": [
-      "1500 does not match the derived 2100. Capital equal, ratio of time 7:5. 3600×7/12=2100.",
-      "1800 does not match the derived 2100. Capital equal, ratio of time 7:5. 3600×7/12=2100.",
-      "Capital equal, ratio of time 7:5. 3600×7/12=2100.",
-      "2520 does not match the derived 2100. Capital equal, ratio of time 7:5. 3600×7/12=2100."
+      "320 is inconsistent with the calculation or rule: Daily earnings = 2160/6 = ₹360.",
+      "350 is inconsistent with the calculation or rule: Daily earnings = 2160/6 = ₹360.",
+      "Daily earnings = 2160/6 = ₹360.",
+      "420 is inconsistent with the calculation or rule: Daily earnings = 2160/6 = ₹360."
     ],
-    "rationale": "A. Incorrect. 1500 does not match the derived 2100. Capital equal, ratio of time 7:5. 3600×7/12=2100.\n\nB. Incorrect. 1800 does not match the derived 2100. Capital equal, ratio of time 7:5. 3600×7/12=2100.\n\nC. Correct. Capital equal, ratio of time 7:5. 3600×7/12=2100.\n\nD. Incorrect. 2520 does not match the derived 2100. Capital equal, ratio of time 7:5. 3600×7/12=2100.",
+    "rationale": "A. Incorrect. 320 is inconsistent with the calculation or rule: Daily earnings = 2160/6 = ₹360.\n\nB. Incorrect. 350 is inconsistent with the calculation or rule: Daily earnings = 2160/6 = ₹360.\n\nC. Correct. Daily earnings = 2160/6 = ₹360.\n\nD. Incorrect. 420 is inconsistent with the calculation or rule: Daily earnings = 2160/6 = ₹360.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -611,23 +611,23 @@
     "id": "ssc:mts-2025-ny2027-q20",
     "chapterId": "quant-number-system",
     "topicId": "whole-number-computation",
-    "objective": "Find expenditure after counting packs and leftover individual units",
-    "difficulty": "medium",
-    "text": "A worker needs 83 masks. Packs of 12 cost ₹72; individual masks cost ₹8. If six packs are bought and remaining masks individually, total price?",
+    "objective": "Find unit price of mask pack",
+    "difficulty": "easy",
+    "text": "A pack of 12 masks costs ₹84. Cost per mask?",
     "options": [
-      "498",
-      "504",
-      "560",
-      "520"
+      "6",
+      "8",
+      "9",
+      "7"
     ],
     "answer": 3,
     "optionRationales": [
-      "498 does not match the derived 520. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
-      "504 does not match the derived 520. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
-      "560 does not match the derived 520. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
-      "Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520."
+      "6 is inconsistent with the calculation or rule: 84/12 = ₹7 per mask.",
+      "8 is inconsistent with the calculation or rule: 84/12 = ₹7 per mask.",
+      "9 is inconsistent with the calculation or rule: 84/12 = ₹7 per mask.",
+      "84/12 = ₹7 per mask."
     ],
-    "rationale": "A. Incorrect. 498 does not match the derived 520. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.\n\nB. Incorrect. 504 does not match the derived 520. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.\n\nC. Incorrect. 560 does not match the derived 520. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.\n\nD. Correct. Six packs give 72 masks for ₹432; 11 individual masks cost ₹88; total ₹520.",
+    "rationale": "A. Incorrect. 6 is inconsistent with the calculation or rule: 84/12 = ₹7 per mask.\n\nB. Incorrect. 8 is inconsistent with the calculation or rule: 84/12 = ₹7 per mask.\n\nC. Incorrect. 9 is inconsistent with the calculation or rule: 84/12 = ₹7 per mask.\n\nD. Correct. 84/12 = ₹7 per mask.",
     "reviewed": false,
     "source": {
       "kind": "original",
