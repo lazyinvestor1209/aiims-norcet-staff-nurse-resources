@@ -35,6 +35,7 @@ ALLOWED = frozenset([
   "practice-schedule.css",
   "practice-schedule.js",
   "progress.js",
+  "progress-dashboard.css",
   "quiz.js",
   "routine.js",
   "ssc-catalog.js",
@@ -240,9 +241,32 @@ def native_nursing_chapter_entries(root):
     return tuple(entries)
 
 
+def native_private_progress_entries(root):
+    all_entries=[]
+    families={"nursing":("","mocks","practice","previous-year","theory","videos","other","all-resources"),"ssc":("","mocks","practice","previous-year")}
+    for family,names in families.items():
+        path=root/(family+"-progress")
+        if not path.exists():
+            continue
+        entries=tuple((path/slug/"index.html").relative_to(root).as_posix() for slug in names)
+        actual={p.relative_to(root).as_posix() for p in path.rglob("*.html")}
+        if set(entries)!=actual:
+            raise ValueError("Unexpected private progress route inventory")
+        for entry in entries:
+            file=root/entry
+            if file.is_symlink() or any(p.is_symlink() for p in file.parents) or not file.is_file():
+                raise ValueError("Unsafe private progress route")
+            text=file.read_text(encoding="utf-8")
+            base="../" if entry==family+"-progress/index.html" else "../../"
+            if AssetTags(text).bases!=[base] or '<meta name="robots" content="noindex, follow">' not in text:
+                raise ValueError("Private progress must remain noindex")
+        all_entries.extend(entries)
+    return tuple(all_entries)
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root) + native_private_progress_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}

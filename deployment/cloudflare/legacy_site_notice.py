@@ -6,6 +6,9 @@ TOP_LEVEL = frozenset((
     "index.html", "exams.html", "master-series.html", "weekly-competition.html",
     "study-backup.html", "study-directory.html", "nursing/index.html", "about.html", "contact.html",
     "editorial.html", "privacy.html", "terms.html", "disclaimer.html", "404.html",
+    "nursing-progress/index.html","ssc-progress/index.html",
+    *("ssc-progress/"+slug+"/index.html" for slug in ("mocks","practice","previous-year")),
+    *("nursing-progress/"+slug+"/index.html" for slug in ("mocks","practice","previous-year","theory","videos","other","all-resources")),
 ))
 # Only packaged, already validated learner HTML, never raw source/cache, reports,
 # arbitrary files or previews. Future generated Nursing aliases use this pattern.

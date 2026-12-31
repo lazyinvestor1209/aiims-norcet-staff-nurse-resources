@@ -219,3 +219,15 @@ assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equa
  assert.deepEqual(result.filter(r=>r.chapter==='X/Nested').map(r=>r.path),[nested]);
  assert.equal(result.some(r=>r.path===draft||r.path.startsWith('Other/')),false);
 }
+
+{
+ const {progressCategoryScope}=require('./progress.js');
+ const records=[{path:'A-mock',chapter:'A',kind:'mock'},{path:'A-mcq',chapter:'A',kind:'mcq'},{path:'A-import',chapter:'A',kind:'imported'},{path:'A-embedded',chapter:'A',kind:'embedded'},{path:'B-mock',chapter:'B',kind:'mock'},{path:'A-pyq',chapter:'A',kind:'pyq'},{path:'A-revision',chapter:'A',kind:'revision'}];
+ const assert=require('node:assert/strict');
+ assert.deepEqual(progressCategoryScope(records,'mock','A').map(r=>r.path),['A-mock']);
+ assert.deepEqual(progressCategoryScope(records,'mcq','A').map(r=>r.path),['A-mcq','A-import','A-embedded']);
+ assert.deepEqual(progressCategoryScope(records,'pyq','A').map(r=>r.path),['A-pyq']);
+ assert.deepEqual(progressCategoryScope(records,'other','A').map(r=>r.path),['A-revision']);
+ assert.deepEqual(progressCategoryScope(records,'videos','A'),[]);
+ assert.equal(progressCategoryScope(records,'all','A').length,6);
+}

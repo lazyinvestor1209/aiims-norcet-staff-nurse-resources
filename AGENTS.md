@@ -1,5 +1,9 @@
 # AGENTS.md — instructions for AI assistants working on this repository
 
+## Binding platform-wide workflow rule — 31 December 2026
+
+Develop common learner UI and workflows as shared site-wide features for every supported exam (Nursing and SSC today, Railway and additional exams when available). Preserve exam-specific formats, verified inventory, difficulty, progress/storage identities and unavailable content distinctions. Do not silently implement a common feature for Nursing alone or invent tests, PYQs or counts for another exam. Use the same native workspace and components, test each supported exam and mobile/desktop paths, and explicitly record any pending exam adapter work before release.
+
 ## Binding SarkariPe brand and plain-English rule — 27 December 2026
 
 Use **SarkariPe** as the platform's public brand and **SarkariPe Nursing** for its nursing preparation area. The public site is https://sarkaripe.pages.dev/. Use the approved brand consistently on every learner-facing page, including Home, Library, chapter and topic views, mock tests, PYQs, practice, results, progress, account, navigation, dialogs, document titles, error states and public metadata. Preserve existing repository names, URLs, anchors, storage keys, question IDs, backup formats and learner history. Do not rename official examination authorities, quoted sources, channel names or historical provenance.

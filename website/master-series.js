@@ -17,7 +17,7 @@
   if(alias)paperParams.set('paper-id',alias);
   try{history.replaceState(history.state,'',paperURL.href)}catch{}
  }
- let opening=false,completionPending=false,series=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,shownQuestion=-1,activeMode='strict',paperImages=new Map(),visit=null,lastTimingSave=0,linkedPaper=alias?registryAPI?.masterAliasSource(alias)||null:null;
+ let opening=false,completionPending=false,series=null,chapterStudyInventory=null,bank=null,record=null,profile=null,attempt=null,current=0,timer=null,shownSection=-1,shownQuestion=-1,activeMode='strict',paperImages=new Map(),visit=null,lastTimingSave=0,linkedPaper=alias?registryAPI?.masterAliasSource(alias)||null:null;
  function node(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
  function btn(txt,cb,cls){const b=node('button',txt,cls);b.type='button';b.addEventListener('click',cb);return b}
  function say(msg,bad=false){status.textContent=msg;status.className=bad?'status-error':''}
@@ -180,6 +180,7 @@
  async function loadPromptImages(items){const refs=new Map();for(const q of items){const found=promptImageRefs(q);if(found.length)refs.set(q.id,found)}if(!refs.size)return refs;const res=await fetch('./site-catalog.json',{cache:'no-cache'});if(!res.ok)throw Error('The approved image catalog could not be loaded.');const data=await res.json(),allowed=new Set(Array.isArray(data.assets)?data.assets:[]);const paths=new Set([...refs.values()].flat().map(x=>x.path));for(const path of paths)if(!allowed.has(path))throw Error('An approved question image is unavailable.');await Promise.all([...paths].map(path=>new Promise((resolve,reject)=>{const img=new Image(),timeout=setTimeout(()=>reject(Error('A question image could not load. Please retry.')),12000);img.onload=()=>{clearTimeout(timeout);resolve()};img.onerror=()=>{clearTimeout(timeout);reject(Error('A question image could not load. Please retry.'))};img.src='./media-cache/'+path.split('/').map(encodeURIComponent).join('/')})));return refs}
  function appendPromptImages(host,q){for(const ref of paperImages.get(q.id)||[]){const figure=node('figure',undefined,'master-image-prompt'),img=node('img');img.alt=ref.alt;img.src='./media-cache/'+ref.path.split('/').map(encodeURIComponent).join('/');img.decoding='async';figure.append(img);host.append(figure)}}
  function format(r){const p=series.profiles[r.profile];return p.questions+' questions · '+p.minutes+' min · '+p.sections+' locked sections'}
+
  let cycleCountdownTimer=null;
  function refreshCycleCountdown(){
   clearTimeout(cycleCountdownTimer);cycleCountdownTimer=null;
@@ -211,6 +212,11 @@
   const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Regular practice allows free navigation between all sections. Strict simulation follows the official section limits. '+(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving alone does not pause the timer. In flexible practice, Pause Timer freezes time until you resume. Strict simulation never pauses. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
   if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(node('p','Stage I (Prelims) is a qualifying exam: 100 questions in 90 minutes (80 nursing + 20 general knowledge and aptitude). Stage II (Mains) tests nursing knowledge and clinical application: 160 questions in 180 minutes.','muted'),source)}
   ready.append(rules);catalog.append(ready);refreshCycleCountdown();
+  const explore=node('nav',undefined,'master-chapter-actions');explore.setAttribute('aria-label','Chapter-wise study');
+  for(const [name,href,count,unit] of [['Chapter-wise Mock Tests','./nursing-progress/mocks/',chapterStudyInventory?.chapterMockPaths?.length,'chapter mock tests'],['Practice Questions by Chapter','./nursing-progress/practice/',chapterStudyInventory?.practiceCount,'unique answerable questions']]){
+   const a=node('a',undefined,'master-chapter-action studio-action');a.href=href;a.append(node('strong',name),node('small',Number.isSafeInteger(count)?count.toLocaleString('en-IN')+' '+unit:'Count temporarily unavailable','muted'));explore.append(a);
+  }catalog.append(explore);
+
   if(!calendar)catalog.append(node('p','Practice calendar unavailable. Refresh this page to start a new attempt. Existing attempts and results remain accessible.','muted'));
   const scheduled=calendar?calendar.partition(list,r=>[r.profile,paperId(r)]):{live:[],upcoming:[],past:list.map(record=>({record}))},past=scheduled.past.map(x=>x.record);
   const featured=node('section',undefined,'weekly-feature practice-schedule-section');featured.setAttribute('aria-label','Current mock tests');
@@ -494,7 +500,7 @@
  async function init(){
   try{
    const response=await fetch('./study-metrics.json',{cache:'no-cache'});if(!response.ok)throw Error('Mock catalog unavailable.');
-   const data=await response.json();series=data.masterSeries||{profiles:{},records:[]};
+   const data=await response.json();series=data.masterSeries||{profiles:{},records:[]};chapterStudyInventory=registryAPI?.chapterStudyInventory?.(data)||null;
    if(nativePaperId){
     const matches=series.records.filter(r=>registryAPI?.masterPublicId(r)===nativePaperId);
     if(matches.length===1)linkedPaper=matches[0].path;

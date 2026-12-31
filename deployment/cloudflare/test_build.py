@@ -233,7 +233,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=5-native-library-alias",
+                for ref in ("exam-registry.js?v=6-library-progress",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -367,6 +367,17 @@ function boot(serving, path, entry, expected, noindex, schema) {
   assert.equal(nodes.has('schema'), schema);
 }
 const origin='https://www.justmockai.com';
+for(const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev']){
+ const u=new URL(serving+'/nursing-progress/mocks/?chapter=Nursing-Foundations&kind=mcq&doc=private&status=done');
+ assert.equal(E.resolve(u,'ssc').view,'progress');assert.equal(E.resolve(u,'ssc').id,'nursing');
+ assert.equal(E.progressView(u).kind,'mock');assert.deepEqual([...E.progressParams(u)],[['progress','1'],['kind','mock'],['chapter','Nursing-Foundations'],['status','done']]);
+ assert.equal(E.progressParams(new URL(serving+'/nursing-progress/private/')),null);
+ const ssc=new URL(serving+'/ssc-progress/practice/?chapter=ga-history&kind=mock');
+ assert.equal(E.resolve(ssc,'nursing').id,'ssc');assert.equal(E.resolve(ssc,'nursing').view,'progress');
+ assert.deepEqual([...E.progressParams(ssc)],[['progress','1'],['kind','mcq'],['chapter','ga-history']]);
+ assert.equal(E.progressParams(new URL(serving+'/ssc-progress/videos/')),null);
+ assert.equal(E.progressHref('ssc','mcq',{chapter:'ga-history'}),'./ssc-progress/practice/?chapter=ga-history');
+}
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
   const u=new URL(serving+'/nursing/?q=Respiratory&doc=private&progress=1');
   const r=E.resolve(u,'ssc');
