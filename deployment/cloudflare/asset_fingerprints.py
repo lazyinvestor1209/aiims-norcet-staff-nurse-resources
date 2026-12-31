@@ -29,6 +29,7 @@ ALLOWED = frozenset([
   "learning-insights.css",
   "learning-insights.js",
   "master-entry.js",
+  "master-json-paper.js",
   "master-series.css",
   "master-series.js",
   "practice-compact.css",
@@ -152,7 +153,7 @@ def native_ssc_entries(root):
     paper_ids=set();series_ids=set()
     for mock in mocks:
         ident,profile=mock.get("id"),mock.get("profileId")
-        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in paper_ids:
+        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not (re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or {"mts-2025-cbe-new-year-2027":"mts-2025-cbe","cpo-2026-paper1-new-year-2027":"cpo-2026-paper1"}.get(ident)==profile) or mock.get("seriesId")!=profile or ident in paper_ids:
             raise ValueError("Invalid SSC private mock identity")
         paper_ids.add(ident);series_ids.add(profile)
     if paper_ids & series_ids:raise ValueError("Overlapping SSC private route identity")
@@ -184,9 +185,12 @@ def native_norcet_entries(root):
     for row in series["records"]:
         profile=row["profile"]
         mains=profile=="norcet-mains-practice"
-        if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
-            raise ValueError("Invalid NORCET cache paper identity")
-        ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
+        if (mains and row.get("format")=="nursing-json-v1" and row.get("number") is None and row.get("paperId")=="norcet-mains-new-year-2027-special" and row.get("path")=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"):
+            ident=row["paperId"]
+        else:
+            if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                raise ValueError("Invalid NORCET cache paper identity")
+            ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
         if ident in ids:raise ValueError("Duplicate NORCET cache paper identity")
         ids.add(ident)
     entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)),*(f"norcet/mock-tests/{ident}/result/index.html" for ident in sorted(ids)))

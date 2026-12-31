@@ -14,6 +14,17 @@ manifest = json.loads((site / "ssc-data/v2/manifest.json").read_bytes())
 series_id = "cgl-2026-tier1"
 mocks = [m for m in manifest["mocks"] if m["seriesId"] == series_id]
 assert mocks, "A reviewed CGL series is required"
+# Exact admitted special is not an ordinary serial slot. Keep the reviewed
+# regular schedule unchanged; only a genuine active pointer can add CGL14.
+special_id="cgl-2026-tier1-mock-14"
+literals=re.findall(r"(?m)^\s*const SPECIAL_RELEASE=(null|\{[^\n]*\});\s*$",(site/"practice-schedule.js").read_text())
+assert len(literals)==1
+release=json.loads(literals[0])
+special_admitted=release is not None
+if special_admitted:
+    exact=[r for r in release["admissions"] if r["id"]==special_id and r["group"]==series_id]
+    assert len(exact)==1 and all(exact[0][k] is True for k in ("reviewed","nativeVerified","languageVerified","scoringVerified","releaseVerified"))
+assert sum(m["id"]==special_id for m in mocks)==int(special_admitted)
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(site)))
 Thread(target=server.serve_forever, daemon=True).start()
 base = f"http://127.0.0.1:{server.server_port}/exams.html?"
@@ -188,7 +199,13 @@ try:
                 scheduled=page.evaluate("ids=>Object.fromEntries(ids.map(id=>[id,SarkariPePracticeSchedule.state('cgl-2026-tier1',id).phase]))",[m["id"] for m in mocks])
                 assert set(scheduled)=={m["id"] for m in mocks}
                 assert {i for i,v in scheduled.items() if v=="live"}=={"cgl-2026-tier1-mock-05"}
-                assert {i for i,v in scheduled.items() if v=="upcoming"}=={'cgl-2026-tier1-mock-%02d'%n for n in (6,7,8,9,10,11,12)}
+                regular_upcoming={'cgl-2026-tier1-mock-%02d'%n for n in (6,7,8,9,10,11,12)}
+                expected_upcoming=regular_upcoming|({special_id} if special_admitted else set())
+                assert {i for i,v in scheduled.items() if v=="upcoming"}==expected_upcoming
+                if special_admitted:
+                    special_card=page.locator('[data-ssc-mock="'+special_id+'"]')
+                    expect(special_card).to_contain_text('SSC CGL Tier I · New Year 2027 Special Mock')
+                    expect(special_card.locator('.practice-window-status')).to_have_text('Locked')
                 assert {i for i,v in scheduled.items() if v=="past"}=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
                 expect(cards).to_have_count(len(mocks))
                 for m in mocks:

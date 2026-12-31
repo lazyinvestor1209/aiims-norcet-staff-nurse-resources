@@ -46,6 +46,15 @@
   if(hash==='#bookmarks')return 'saved';
   return 'home';
  }
+ // Exact reserved identities, not a wildcard new-year suffix route.
+ const reservedSpecialMocks=Object.freeze({
+  'norcet-mains-new-year-2027-special':'norcet-mains-practice',
+  'cgl-2026-tier1-mock-14':'cgl-2026-tier1',
+  'chsl-2026-tier1-mock-08':'chsl-2026-tier1',
+  'mts-2025-cbe-new-year-2027':'mts-2025-cbe',
+  'cpo-2026-paper1-new-year-2027':'cpo-2026-paper1'
+ });
+ const isReservedSpecialMock=id=>typeof id==='string'&&Object.hasOwn(reservedSpecialMocks,id);
  function nativeSSC(path){
   // Recognize directory and historical index.html spellings, retaining the
   // clean canonical path rather than creating a second public route.
@@ -57,6 +66,8 @@
   if(canonical==='/ssc/')return {view:'home',path:canonical};
   if(canonical==='/ssc/mock-tests/')return {view:'mocks',path:canonical};
   if(canonical==='/ssc/mock-tests/saved/')return {view:'mocks',path:canonical,saved:true};
+  const special=/^\/ssc\/mock-tests\/(mts-2025-cbe-new-year-2027|cpo-2026-paper1-new-year-2027)\/(result\/)?$/.exec(canonical);
+  if(special)return {view:'mocks',path:canonical,paperId:special[1],series:reservedSpecialMocks[special[1]],result:Boolean(special[2])};
   const paper=/^\/ssc\/mock-tests\/(([a-z0-9]+(?:-[a-z0-9]+)*)-mock-[0-9]{2,3})\/(result\/)?$/.exec(canonical);
   if(paper)return {view:'mocks',path:canonical,paperId:paper[1],series:paper[2],result:Boolean(paper[3])};
   const series=/^\/ssc\/mock-tests\/([a-z0-9]+(?:-[a-z0-9]+)*)\/$/.exec(canonical);
@@ -128,12 +139,17 @@
   const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
   const canonical=relative.endsWith('/index.html')?relative.slice(0,-'index.html'.length):relative;
   if(canonical==='/norcet/mock-tests/')return {view:'mocks',path:canonical};
+  const special=/^\/norcet\/mock-tests\/(norcet-mains-new-year-2027-special)\/(result\/)?$/.exec(canonical);
+  if(special)return {view:'mocks',path:canonical,paperId:special[1],result:Boolean(special[2])};
   const match=/^\/norcet\/mock-tests\/((?:prelims-)?mock-(?:0[0-9][0-9]|100))\/(result\/)?$/.exec(canonical);
   return match&&Number(match[1].slice(-3))>0?{view:'mocks',path:canonical,paperId:match[1],result:Boolean(match[2])}:null;
  }
  function masterPublicId(record){
+  if(record?.format==='nursing-json-v1'&&record.profile==='norcet-mains-practice'&&record.paperId==='norcet-mains-new-year-2027-special'&&record.path==='Mock-Tests/norcet-mains-new-year-2027-special-v1.json'&&record.number===null&&record.archived!==true)return record.paperId;
   if(!record||record.archived===true||!Number.isSafeInteger(record.number)||record.number<1||record.number>100||typeof record.path!=='string')return null;
   const mains=record.profile==='norcet-mains-practice',prelims=record.profile==='norcet-prelims-practice';
+  const json=record.format==='nursing-json-v1'&&mains?/^Mock-Tests\/norcet-mains-(\d{3})-v1\.json$/.exec(record.path):null;
+  if(record.format==='nursing-json-v1')return json&&Number(json[1])===record.number?'mock-'+json[1]:null;
   const match=mains?/^Mock-Tests\/NORCET-Mains-Test-Series-(\d{3})-160(?:-v(?:[2-9]|[1-9]\d))?\.md$/.exec(record.path):prelims?/^Mock-Tests\/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md$/.exec(record.path):null;
   return match&&Number(match[1])===record.number?(mains?'mock-':'prelims-mock-')+String(record.number).padStart(3,'0'):null;
  }
@@ -141,6 +157,10 @@
  function sscMockHref(series,mock=null,result=false){
   if(typeof series!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(series)||series.length>80)return null;
   if(mock===null)return './ssc/mock-tests/'+series+'/';
+  if(isReservedSpecialMock(mock)){
+   if(reservedSpecialMocks[mock]!==series||series==='norcet-mains-practice')return null;
+   return './ssc/mock-tests/'+mock+'/'+(result?'result/':'');
+  }
   if(typeof mock!=='string'||!mock.startsWith(series+'-mock-')||!/^[0-9]{2,3}$/.test(mock.slice((series+'-mock-').length)))return null;
   return './ssc/mock-tests/'+mock+'/'+(result?'result/':'');
  }
@@ -169,6 +189,9 @@
  // these preserve historical source identity even after another revision.
  function masterPathAlias(path){
   if(typeof path!=='string')return null;
+  if(path==='Mock-Tests/norcet-mains-new-year-2027-special-v1.json')return 'json-mains-new-year-2027-special-v1';
+  const json=/^Mock-Tests\/norcet-mains-(\d{3})-v(1)\.json$/.exec(path);
+  if(json&&Number(json[1])>=1&&Number(json[1])<=100)return 'json-mains-'+json[1]+'-v'+json[2];
   const mains=/^Mock-Tests\/NORCET-Mains-Test-Series-(\d{3})-160(?:-v([2-9]|[1-9]\d))?\.md$/.exec(path);
   if(mains)return 'mains-'+mains[1]+'-v'+(mains[2]||'1');
   const prelims=/^Mock-Tests\/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md$/.exec(path);
@@ -176,6 +199,9 @@
  }
  function masterAliasSource(alias){
   if(typeof alias!=='string')return null;
+  if(alias==='json-mains-new-year-2027-special-v1')return 'Mock-Tests/norcet-mains-new-year-2027-special-v1.json';
+  const json=/^json-mains-(\d{3})-v(1)$/.exec(alias);
+  if(json){const path='Mock-Tests/norcet-mains-'+json[1]+'-v'+json[2]+'.json';return masterPathAlias(path)===alias?path:null}
   const mains=/^mains-(\d{3})-v(1|[2-9]|[1-9]\d)$/.exec(alias),prelims=/^prelims-(\d{3})-v1$/.exec(alias);
   const path=mains?'Mock-Tests/NORCET-Mains-Test-Series-'+mains[1]+'-160'+(mains[2]==='1'?'':'-v'+mains[2])+'.md':prelims?'Mock-Tests/NORCET-12-Staff-Nurse-Test-Series-'+prelims[1]+'-100.md':null;
   return path&&masterPathAlias(path)===alias?path:null;
@@ -394,5 +420,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,libraryParams,chapterStudyInventory,progressHref,progressView,progressParams,masterPublicId,masterPublicHref,sscMockHref,sscSavedHref,writeRoute,writeSSCUnavailable,sscAttemptSelection,sscAttemptHref,writeSSCAttempt,bindSSCAttemptLink,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,libraryParams,chapterStudyInventory,progressHref,progressView,progressParams,masterPublicId,masterPublicHref,isReservedSpecialMock,sscMockHref,sscSavedHref,writeRoute,writeSSCUnavailable,sscAttemptSelection,sscAttemptHref,writeSSCAttempt,bindSSCAttemptLink,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

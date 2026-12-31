@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from asset_fingerprints import ALLOWED, AssetTags, ENTRIES, fingerprint_assets, verify_movable
+from asset_fingerprints import ALLOWED, AssetTags, ENTRIES, fingerprint_assets, verify_movable, native_ssc_entries
 
 class AssetTests(unittest.TestCase):
     def fixture(self, root, payload=b"body { color: blue }"):
@@ -53,6 +53,33 @@ class AssetTests(unittest.TestCase):
             self.assertEqual((root/"study-metrics.json").read_text(),'{"fresh":true}')
             self.assertEqual(fingerprint_assets(root,allowed),inventory)
             self.assertEqual((root/"media.js").read_text(),"import('./vendor/demo.mjs')")
+
+    def test_exact_named_ssc_special_cache_routes_only(self):
+        import json
+        with TemporaryDirectory() as temp:
+            root=Path(temp)
+            mocks=[{"id":"mts-2025-cbe-new-year-2027","profileId":"mts-2025-cbe","seriesId":"mts-2025-cbe"},{"id":"cpo-2026-paper1-new-year-2027","profileId":"cpo-2026-paper1","seriesId":"cpo-2026-paper1"}]
+            catalog={"schema":1,"exam":"ssc","chapters":[],"mocks":mocks}
+            source=root/"ssc-catalog.json";source.write_text(json.dumps(catalog))
+            paths=["ssc/index.html","ssc/mock-tests/index.html","ssc/mock-tests/saved/index.html"]
+            for row in mocks:
+                paths.extend(["ssc/mock-tests/"+row["profileId"]+"/index.html","ssc/mock-tests/"+row["id"]+"/index.html","ssc/mock-tests/"+row["id"]+"/result/index.html"])
+            for entry in paths:
+                target=root/entry;target.parent.mkdir(parents=True,exist_ok=True)
+                base="../"*(len(Path(entry).parts)-1)
+                robots='<meta name="robots" content="noindex, follow">' if entry.startswith("ssc/mock-tests/") and entry!="ssc/mock-tests/index.html" else ""
+                target.write_text(f'<html><head><base href="{base}">{robots}</head></html>')
+            self.assertEqual(set(native_ssc_entries(root)),set(paths))
+            for wrong in [{"id":"mts-2025-cbe-new-year-2028"}, {"profileId":"cpo-2026-paper1","seriesId":"cpo-2026-paper1"}, {"id":"mts-2025-cbe-arbitrary"}]:
+                catalog["mocks"][0]={**mocks[0],**wrong};source.write_text(json.dumps(catalog))
+                with self.assertRaisesRegex(ValueError,"Invalid SSC private mock identity"):
+                    native_ssc_entries(root)
+                catalog["mocks"][0]={"id":"mts-2025-cbe-new-year-2027","profileId":"mts-2025-cbe","seriesId":"mts-2025-cbe"}
+            source.write_text(json.dumps(catalog))
+            bad=root/"ssc/mock-tests/mts-2025-cbe-new-year-2027/result/index.html"
+            bad.write_text(bad.read_text().replace('<meta name="robots" content="noindex, follow">',''))
+            with self.assertRaisesRegex(ValueError,"private mock route must remain noindex"):
+                native_ssc_entries(root)
 
     def test_native_ssc_shell_reuses_exact_content_addressed_assets(self):
         with TemporaryDirectory() as temp:
