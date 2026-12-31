@@ -1,0 +1,218 @@
+name: One-off Moon creator voice A B preview (two requests maximum)
+on:
+  push:
+    branches: [preview/moon-creator-voice-ab-20270101]
+    paths: [.github/workflows/moon-creator-voice-ab-preview.yml]
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/preview/moon-creator-voice-ab-20270101' && github.actor == 'lazyinvestor1209' && github.event_name == 'push' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Owner-approved two stock voice samples on full Flash TTS, no publishing
+        env:
+          PREVIEW_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import array, base64, hashlib, io, json, math, os, pathlib, re, statistics, time, urllib.error, urllib.parse, urllib.request, wave
+          key = os.environ.get("PREVIEW_GEMINI_KEY")
+          if not key:
+              raise SystemExit("Existing Exams Gemini key unavailable")
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):
+                  return None
+          opener = urllib.request.build_opener(NoRedirect())
+          origin = "https://generativelanguage.googleapis.com/v1beta/"
+          out = pathlib.Path("creator-voice-audition")
+          out.mkdir()
+          script = "कभी सोचा है, चाँद रोज़ अपना आकार क्यों बदलता है? <short pause> कमाल की बात ये है, चाँद बदलता ही नहीं! बदलता है हमारा नज़रिया।"
+          style = (
+              "Original young adult Indian female educational creator voice, speaking in natural everyday Hindi directly to one friend on a close microphone. "
+              "Start 'कभी सोचा है' with an inviting, curious rising inflection and playful energy. "
+              "Then lower the voice slightly and slow for suspense as you ask why the moon changes shape. Respect the inline pause. "
+              "Deliver 'कमाल की बात' with a lively upward inflection and genuine surprise; put punchy natural emphasis on 'बदलता ही नहीं!' without shouting. "
+              "Finish with the clear warm insight in a gentle falling cadence. Natural expressive rises and falls, brisk but intelligible everyday Indian Hindi pronunciation, not a formal teacher or robotic announcer. "
+              "Aim for 8 to 14 seconds. Read the transcript verbatim, no additional spoken words or music."
+          )
+          model = "gemini-3.8-flash-tts"
+          receipt={"model":model,"inputTranscript":script,"style":style,"generationRequests":0,"catalogRequests":0,"samples":[],"targetSeconds":[8,14],"status":"started"}
+          def save_receipt():
+              (out/"receipt.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2),encoding="utf-8")
+          def request(path,method,data=None,limit=2_000_000,timeout=75):
+              headers={"Accept":"application/json","x-goog-api-key":key}
+              if data is not None:
+                  headers["Content-Type"]="application/json"
+              body=None if data is None else json.dumps(data,ensure_ascii=False).encode("utf-8")
+              req=urllib.request.Request(origin+path,data=body,headers=headers,method=method)
+              with opener.open(req,timeout=timeout) as resp:
+                  raw=resp.read(limit+1)
+              if len(raw)>limit:
+                  raise ValueError("oversize response")
+              result=json.loads(raw)
+              if not isinstance(result,dict):
+                  raise ValueError("unexpected response")
+              return result
+          def get(v,snake,camel):
+              return v.get(snake,v.get(camel))
+          def field(v,snake,camel):
+              x=get(v,snake,camel)
+              if isinstance(x,list):
+                  return " ".join(str(i) for i in x if isinstance(i,str))
+              return x if isinstance(x,str) else ""
+          def public_candidate(v):
+              if not isinstance(v,dict):
+                  return None
+              ident=field(v,"id","id")
+              display=field(v,"display_name","displayName")
+              gender=field(v,"gender","gender").lower()
+              kind=field(v,"type","type").lower()
+              language=field(v,"language_code","languageCode")
+              region=field(v,"region_code","regionCode")
+              if kind not in ("prebuilt","voice_type_prebuilt") or gender!="female":
+                  return None
+              if not re.fullmatch(r"[A-Za-z0-9_-]{1,120}",ident) or language.lower() not in ("hi-in","hi","en-in"):
+                  return None
+              return {"id":ident,"displayName":display[:100],"gender":gender,"type":"prebuilt","language":language,"region":region[:20],
+                      "accent":field(v,"accent","accent")[:120],"pitch":field(v,"pitch","pitch")[:30],
+                      "persona":field(v,"persona","persona")[:200],"description":field(v,"description","description")[:300],
+                      "metadataVerified":True}
+          def select_voices(catalog):
+              voices=sorted({v["id"]:v for v in (public_candidate(x) for x in catalog.get("voices",[])) if v}.values(),key=lambda v:v["id"])
+              def quality(v):
+                  text=" ".join([v["displayName"],v["persona"],v["description"],v["accent"]]).lower()
+                  return (int(v["language"].lower().startswith("hi"))*4 + sum(weight for word,weight in (
+                      ("upbeat",5),("youthful",5),("conversational",4),("playful",4),("casual",3),("energetic",3),
+                      ("bright",2),("lively",3),("friendly",3),("warm",2),("natural",2),("indian",2)
+                  ) if word in text)-sum(5 for word in ("formal","robotic","newsreader") if word in text))
+              chosen=[]
+              for name in ("Laomedeia","Leda"):
+                  hit=next((v for v in voices if name.lower() in (v["id"].lower(),v["displayName"].lower()) and v not in chosen),None)
+                  if hit:
+                      chosen.append(hit)
+              for v in sorted(voices,key=lambda v:(-quality(v),v["id"])):
+                  if len(chosen)>=2:
+                      break
+                  if v not in chosen:
+                      chosen.append(v)
+              for ident,persona in (("Laomedeia","Upbeat"),("Leda","Youthful")):
+                  if len(chosen)>=2:
+                      break
+                  if not any(ident.lower() in (v["id"].lower(),v["displayName"].lower()) for v in chosen):
+                      chosen.append({"id":ident,"displayName":ident,"type":"documented studio stock voice","persona":persona,"metadataVerified":False,
+                                     "gender":"unverified","language":"natural Hindi delivery requested"})
+              if len(chosen)!=2 or chosen[0]["id"]==chosen[1]["id"]:
+                  raise ValueError("two distinct stock voices unavailable")
+              return chosen
+          def quantile(values,q):
+              xs=sorted(values); n=(len(xs)-1)*q; i=int(n)
+              return xs[i]*(1-(n-i))+xs[min(i+1,len(xs)-1)]*(n-i)
+          def audio_stats(data):
+              with wave.open(io.BytesIO(data),"rb") as w:
+                  channels=w.getnchannels();rate=w.getframerate();width=w.getsampwidth();n=w.getnframes()
+                  if channels not in (1,2) or width!=2 or not 16000<=rate<=48000 or w.getcomptype()!="NONE" or n<=0:
+                      raise ValueError("unexpected PCM parameters")
+                  raw=w.readframes(n)
+              duration=n/rate
+              if not 6<=duration<=18:
+                  raise ValueError("audio duration outside bounded audition")
+              if len(raw)!=n*channels*2:
+                  raise ValueError("truncated PCM")
+              pcm=array.array("h");pcm.frombytes(raw)
+              import sys
+              if sys.byteorder!="little": pcm.byteswap()
+              peak=max(abs(x) for x in pcm)
+              if peak<50:
+                  raise ValueError("silent audio")
+              clip_fraction=sum(abs(x)>=32767 for x in pcm)/len(pcm)
+              factor=max(1,rate//8000)
+              reduced=[sum(pcm[i:i+channels])/channels for i in range(0,len(pcm),channels*factor)]
+              sr=rate/factor; window=round(sr*0.045); hop=round(sr*0.02)
+              frames=[reduced[i:i+window] for i in range(0,len(reduced)-window+1,hop)]
+              rms=[math.sqrt(sum(x*x for x in fr)/len(fr)) for fr in frames]
+              threshold=max(25,max(rms)*0.035)
+              active=[i for i,v in enumerate(rms) if v>=threshold]
+              f0=[]
+              for i in active:
+                  fr=frames[i]
+                  mean=sum(fr)/len(fr); fr=[x-mean for x in fr]
+                  lags=range(round(sr/450),round(sr/90)+1)
+                  cor=[]
+                  for lag in lags:
+                      a=fr[:-lag]; b=fr[lag:]
+                      energy=math.sqrt(sum(x*x for x in a)*sum(y*y for y in b))
+                      cor.append(sum(x*y for x,y in zip(a,b))/energy if energy else 0)
+                  best=max(cor)
+                  if best<0.72: continue
+                  indices=[j for j in range(1,len(cor)-1) if cor[j]>=cor[j-1] and cor[j]>=cor[j+1] and cor[j]>=max(0.72,0.9*best)]
+                  j=indices[0] if indices else cor.index(best)
+                  f0.append(sr/(lags.start+j))
+              quiet_gaps=[]; start=None
+              if active:
+                  for i in range(active[0],active[-1]+1):
+                      if rms[i]<threshold and start is None: start=i
+                      if rms[i]>=threshold and start is not None:
+                          seconds=(i-start)*hop/sr
+                          if seconds>=0.12: quiet_gaps.append(round(seconds,2))
+                          start=None
+              speech_span=(active[-1]-active[0])*hop/sr+window/sr if active else 0
+              result={"seconds":round(duration,3),"sampleRate":rate,"channels":channels,"sampleWidth":width,"bytes":len(data),
+                      "peakDbFS":round(20*math.log10(peak/32768),2),"clipFraction":round(clip_fraction,7),
+                      "speechSpanApproxSeconds":round(speech_span,2),"quietGapsApproxSeconds":quiet_gaps,
+                      "pitchMethod":"Approximate normalized autocorrelation on 45ms PCM windows, 20ms hop, 90–450 Hz; not a validated identity or accent classifier",
+                      "voicedFrames":len(f0)}
+              if len(f0)>=15:
+                  p10=quantile(f0,0.10);p90=quantile(f0,0.90)
+                  result.update({"medianF0Hz":round(statistics.median(f0),1),"F0P10Hz":round(p10,1),"F0P90Hz":round(p90,1),"F0RangeSemitones":round(12*math.log2(p90/p10),2)})
+              return result
+          try:
+              params=urllib.parse.urlencode([("language_code","hi-IN"),("language_code","hi"),("language_code","en-IN"),("gender","female"),("type","prebuilt"),("page_size","100")])
+              receipt["catalogRequests"]+=1; save_receipt()
+              catalog=request("voices?"+params,"GET",limit=2_000_000,timeout=45)
+              voices=select_voices(catalog)
+              for voice in voices:
+                  # Only filtered, explicit public-stock metadata or officially documented
+                  # studio names are recorded, never project custom/replicated voices.
+                  print("Selected stock candidate",voice["id"],voice["displayName"],voice["gender"],voice["language"])
+              receipt["selectedVoices"]=voices
+              for index,voice in enumerate(voices):
+                  if index: time.sleep(25)
+                  payload={"model":model,"input":[{"type":"user_input","content":[{"type":"text","text":script,
+                      "annotations":[{"type":"speech_metadata","style":style}]}]}],
+                      "response_format":{"type":"audio","mime_type":"audio/wav"},"generation_config":{"speech_config":[{"voice":voice["id"]}]}}
+                  receipt["generationRequests"]+=1; save_receipt()
+                  result=request("interactions","POST",data=payload,limit=4_000_000,timeout=100)
+                  blocks=[c for s in result.get("steps",[]) if s.get("type")=="model_output" for c in s.get("content",[]) if c.get("type")=="audio"]
+                  if len(blocks)!=1:
+                      raise ValueError("expected one audio block")
+                  mime=blocks[0].get("mime_type",blocks[0].get("mimeType",""))
+                  if mime and mime not in ("audio/wav","audio/x-wav"):
+                      raise ValueError("unexpected audio MIME")
+                  data=base64.b64decode(blocks[0]["data"],validate=True)
+                  stats=audio_stats(data)
+                  filename=f"{'A' if index==0 else 'B'}-{voice['id']}.wav"
+                  (out/filename).write_bytes(data)
+                  receipt["samples"].append({"label":"A" if index==0 else "B","voice":voice,"file":filename,
+                      "responseMime":mime or "WAV RIFF validated","sha256":hashlib.sha256(data).hexdigest(),
+                      "withinTargetDuration":8<=stats["seconds"]<=14,**stats})
+                  save_receipt()
+                  print("Generated",filename,stats["seconds"],"seconds; pitch median/range",stats.get("medianF0Hz"),stats.get("F0RangeSemitones"))
+                  if not 8<=stats["seconds"]<=14:
+                      receipt["status"]="out_of_target_duration_no_retry";save_receipt()
+                      raise SystemExit("Audition duration outside requested range; stopping without retry")
+              receipt["status"]="completed";save_receipt()
+          except urllib.error.HTTPError as e:
+              receipt["status"]="http_error_no_retry";receipt["httpStatus"]=e.code;save_receipt()
+              raise SystemExit("Gemini audition HTTP "+str(e.code)+"; stopped without retry") from None
+          except (ValueError,KeyError,IndexError,wave.Error,TimeoutError,OSError,TypeError):
+              receipt["status"]="invalid_or_connection_error_no_retry";save_receipt()
+              raise SystemExit("Gemini audition output or connection failed safely; no retry") from None
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: moon-creator-voice-audition
+          path: creator-voice-audition/
+          retention-days: 1
+          if-no-files-found: warn
