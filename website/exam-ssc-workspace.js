@@ -175,20 +175,32 @@
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
    top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
    host.append(top,n('p','Independent practice using the cited exam pattern. Check the latest official SSC notice for any changes.','muted'));const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)host.append(rank);
-    const upcoming=n('p','Coming soon · More SSC mock tests in preparation.','muted');upcoming.dataset.upcomingFamily='ssc';host.append(upcoming);
-   const shared=root.SarkariPeExamInstructions,grid=shared?.seriesGrid?.('ssc-mock-series-grid')||n('div','','ssc-mock-series-grid');
+   const shared=root.SarkariPeExamInstructions,calendar=root.SarkariPePracticeSchedule;
+   const partition=calendar?calendar.partition(tests,m=>[route.series,m.id]):{live:[],upcoming:[],past:tests.map(record=>({record}))};
+   const buckets={};host.append(n('p','Independent 48-hour practice windows. No official ranking. Past papers remain open for practice.','muted'));
+   if(!calendar)host.append(n('p','Practice calendar unavailable. Refresh before starting a new attempt. Saved attempts and results remain available.','muted'));
+   for(const [phase,label] of [['live','Live mock tests'],['upcoming','Upcoming mock tests'],['past','Past mocks']]){
+    const region=n('section','','practice-schedule-section'),grid=shared?.seriesGrid?.('ssc-mock-series-grid')||n('div','','ssc-mock-series-grid');region.dataset.scheduleSection=phase;
+    region.append(n('h2',label),grid);host.append(region);region.hidden=phase==='upcoming'&&!partition[phase].length;
+    if(!partition[phase].length&&phase!=='upcoming')grid.append(n('p',phase==='live'?'No live practice window right now.':'No past mocks currently available.','muted'));
+    buckets[phase]={region,grid};
+   }
    const mockCards=[];
-   for(const m of tests){
+   for(const phase of ['live','upcoming','past'])for(const {record:m} of partition[phase]){
+    const grid=buckets[phase].grid,locked=!calendar||phase==='upcoming';
     const meta=(root.SarkariPeExams?.preparationLabel?.('ssc',route.series)||'SSC preparation')+' · Free practice · '+m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
     const frame=shared?.seriesCard?.({title:m.title,meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:m.mockDifficulty??null});
     const item=frame?.card||n('article','','ssc-mock-series-card');item.dataset.sscMock=m.id;
     const open=link('Open Mock Test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action');
-    if(frame){frame.actions.append(open);item.append(frame.actions)}else{const copy=n('div');copy.append(n('h2',m.title),n('p',meta,'muted'));item.append(copy,open)}
+    if(frame){if(!locked)frame.actions.append(open);item.append(frame.actions)}else{const copy=n('div');copy.append(n('h2',m.title),n('p',meta,'muted'));item.append(copy);if(!locked)item.append(open)}
+    if(calendar)item.append(calendar.badge(surface.ownerDocument,route.series,m.id));if(locked)item.append(n('p','Locked for new attempts. Saved attempts and results remain available below.','practice-window-lock'));
     const title=item.querySelector('h2');if(title){title.id='ssc-mock-card-title-'+m.id;open.setAttribute('aria-describedby',title.id)}
-    shared?.linkCard?.(item,open);grid.append(item);mockCards.push({record:m,card:item})
+    if(!locked)shared?.linkCard?.(item,open);grid.append(item);mockCards.push({record:m,card:item,phase})
    }
-   if(shared?.mockDifficultyFilter&&tests.length){const empty=n('p','No mock tests match this difficulty.','muted');empty.hidden=true;grid.append(empty);host.append(shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {record,card} of mockCards){card.hidden=!shared.mockDifficultyMatches(record,level);if(!card.hidden)shown++}empty.hidden=shown>0}));}
-   host.append(sectionPanel('Available mock tests',grid),sectionPanel('Mock test history',history('resume',{series:route.series})));return host
+   if(shared?.mockDifficultyFilter&&tests.length){const empty=n('p','No mock tests match this difficulty.','muted');empty.hidden=true;const filter=shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {record,card} of mockCards){card.hidden=!shared.mockDifficultyMatches(record,level);if(!card.hidden)shown++}for(const phase of ['live','upcoming','past'])buckets[phase].region.hidden=level==='all'?phase==='upcoming'&&!partition[phase].length:!mockCards.some(x=>x.phase===phase&&!x.card.hidden);empty.hidden=shown>0});host.insertBefore(filter,buckets.live.region);host.insertBefore(empty,buckets.live.region);}
+   const upcoming=n('p','In preparation · More SSC mock tests in preparation.','muted');upcoming.dataset.upcomingFamily='ssc';host.append(upcoming);
+   host.append(sectionPanel('Mock test history',history('resume',{series:route.series})));
+   const stop=calendar?.watch(host,()=>{stop?.();if(host.isConnected)host.replaceWith(mockSeries())});return host
   }
   function mountVerified(reader,load,mount){let generation=0;async function start(){const token=++generation,release=E.beginStartupWork?.(true),loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');reader.replaceChildren(loading);try{const data=await Promise.resolve().then(load);if(reader.isConnected&&token===generation)mount(data)}catch{if(!reader.isConnected||token!==generation)return;const error=n('p','Study resources could not be loaded. Your saved progress is safe.','ssc-mock-error');error.setAttribute('role','alert');const retry=n('button','Retry','studio-action');retry.type='button';retry.onclick=start;reader.replaceChildren(error,retry)}finally{release?.()}}start();}
   function catalog(kind){

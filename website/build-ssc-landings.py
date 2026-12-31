@@ -376,12 +376,12 @@ def build(site, guides_path=None):
                     f'+{e(mock["correctMarks"])} correct, {e(marking)}</span></a></li>')
     mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
                  f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
-                 'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'
+                 'Each test displays its applicable profile, duration and marking scheme. Some published tests have scheduled 48-hour practice windows; upcoming papers unlock at the listed IST start time, while past papers remain open. These tests are independent practice papers, not official previous-year examinations.</p>'
                  '<p>Use these published 2025/2026 exam-pattern practice papers for your SSC CGL, CHSL, MTS and CPO 2027 preparation. '
                   + ('SSC GD 2027 preparation mocks are available. ' if gd_published else 'SSC GD 2027 mocks are coming soon. ')
                   + 'Check the newest official notice for any pattern changes before your exam.</p>'
                  + published_mock_overview(mocks)
-                 + f'<div data-ssc-fallback><h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
+                 + f'<div data-ssc-fallback><h2>Published full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
                  '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '
                  'Review unanswered or marked questions using the question navigation, subject to the selected mode. '
                  'Strict mode follows the listed sectional timing rules; flexible practice allows you to practise at your own pace. '

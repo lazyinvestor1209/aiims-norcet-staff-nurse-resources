@@ -802,9 +802,8 @@ def verify_master_series(page, inventory):
             more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
         weekly=exam.locator(".weekly-feature")
-        expect(weekly.get_by_role("heading",name="This week's mock")).to_be_visible()
-        expect(weekly.locator(".weekly-available")).to_have_text("Available now")
-        expect(weekly.locator(".card[data-paper]")).to_have_count(1)
+        expect(weekly.get_by_role("heading",name="Live mock tests")).to_be_visible()
+        assert weekly.locator(".practice-window[data-practice-phase=live]").count()<=1
         expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
         assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
         start=card.get_by_role("button",name="Open Mock Test")
