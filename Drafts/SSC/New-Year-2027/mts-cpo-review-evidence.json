@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "held-unreviewed-no-publication",
+  "status": "held-independent-review-in-progress-no-publication",
   "sourceBase": "b025b24418c6ef5cc964632afe489e6b78548abe",
   "expected": {
     "mts": {
@@ -34,27 +34,53 @@
       1064
     ],
     "exactNormalizedCollisions": 0,
-    "nearMatchReview": "Identified and replaced repeated compounded-interest differential, reciprocal-square algebra, exact half-hour clock-angle paradigms and curator-archivist analogy; remaining source/topic overlap requires independent review.",
+    "nearMatchReview": "Replaced repeated compounded-interest differential, reciprocal-square algebra, exact half-hour clock-angle paradigms, curator-archivist analogy, English idiom, hygrometer and sound wavelength overlap, and two GA cross-clues; 2 repetitive MTS constitutional topics replaced with distinct history and geography facts. Final recheck against concurrent candidates remains required.",
     "questionCount": "90/100",
     "difficultyTentative": {
       "mts": {
-        "easy": 38,
-        "medium": 47,
-        "difficult": 5
+        "medium": 49,
+        "difficult": 5,
+        "easy": 36
       },
       "cpo": {
-        "easy": 12,
-        "medium": 70,
-        "difficult": 18
+        "medium": 74,
+        "difficult": 18,
+        "easy": 8
       }
+    },
+    "exactFetchedLanguageParity": {
+      "eligibleHindi": 140,
+      "signedOrderedStemAndOptionTokens": "pass",
+      "idAnswerOrder": "pass",
+      "errors": [],
+      "localizationSidecars": 6,
+      "exceptionCount": 0
+    },
+    "answerPositionBalance": {
+      "M": [
+        22,
+        22,
+        23,
+        23
+      ],
+      "C": [
+        25,
+        25,
+        25,
+        25
+      ]
     }
   },
   "blockers": [
-    "Author original draft; independent full content/Hindi/answer choice rationale verification has not been performed. No question is marked reviewed.",
-    "Several GA references still require exact source locator and fact readback; broad official textbook landing references must not be accepted as verified.",
-    "MTS draft needs independent exam-relative difficulty evaluation and possible stronger items; L3 whole-paper review not assigned yet.",
-    "Native special suffix should be supported by exact released scheduler/route/index/difficulty validation. No source-index admission, calendar, website or account change.",
-    "Before admission, compare with concurrent final special candidates and latest main, verify complete source-index pins, test strict and flexible + Hindi presentation, exact timing and scores, accessibility and recovery."
+    "Exact independent final approval and paper-level L3 classification remain outstanding. No rows marked reviewed.",
+    "Native special suffix requires released scheduler/route/index/difficulty validation. No source-index admission, calendar or release.",
+    "Recheck concurrent content and latest main, complete source-index pins, load bilingual sidecars, test strict/flexible native mock flow, exact timing/scoring and accessibility."
   ],
-  "publication": "No dates, no mock source-index changes, no production deployment."
+  "publication": "No dates, no mock source-index changes, no production deployment.",
+  "reviewedQuestionContentHead": "312bc14df0d05737e09782238306c4f32738a2b1",
+  "independentReview": {
+    "parentPeer": "Independently recalculated 45 quantitative, 45 reasoning and 50 English questions; conditional pass after precise ambiguity/distractor and language corrections. Author applied and read back corrections. Parent should confirm final exact review.",
+    "gaPeer": "Independent GA source/translation peer verified revised current facts including all nine dated or designated official updates, Constitution 17 prior article locators, precise NCERT pages, NIST and NASA evidence, UNESCO and two added unique history/geography source anchors. Author applied requested Hindi clarity and exact references. Final exact-head GA signoff awaited.",
+    "globalFlags": "All source and translation rows remain reviewed:false until authorized exact independent review and native admission."
+  }
 }
