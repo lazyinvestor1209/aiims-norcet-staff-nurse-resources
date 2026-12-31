@@ -100,3 +100,57 @@ test('exact new authoritative reference hosts admit HTTPS only without wildcard,
   for(const invalid of ['http://'+host+'/source','https://'+host+'.example.org/source','https://sub.'+host+'/source','https://user@'+host+'/source','https://'+host+':8443/source','https://'+host+':443/source'])assert.equal(J.referenceURL(invalid),null);
  }
 });
+
+// Synthetic held DSSSB proof tests. No draft JS execution or release record.
+const D=require('./dsssb-held-evidence.cjs');
+function dsssbFixture(){
+ const files=new Map(),prefix=D.PREFIX,put=(n,o)=>files.set(prefix+n,Buffer.from(JSON.stringify(o))),get=p=>JSON.parse(files.get(p)),read=p=>files.get(p),tracked=new Set();
+ const keySequence=[...'2312230133123121012301210121322110223322300302103301001013020231010100330221203323230132101033210312'].map(Number);
+ const oldSwapped=[0,0,0,0],records=[],ids=[],sections=[];let pos=0;
+ for(const [id,n,policy] of D.SECTIONS){
+  const code={'general-awareness':'g',reasoning:'r',quant:'q','hindi-language':'h','english-language':'e',nursing:'n'}[id],rows=[];
+  for(let i=0;i<n;i++){
+   const qid='dsssb:70-26:m001:'+code+String(i+1).padStart(id==='nursing'?3:2,'0'),answer=id==='nursing'?keySequence[i]:i%4;
+   ids.push(qid);
+   const difficulty=pos<52?'easy':pos<182?'medium':'difficult';pos++;
+   const locales={};
+   for(const l of policy==='en_hi'?['en','hi']:policy==='en_only'?['en']:['hi']){
+    const options=['Alpha','Beta','Gamma','Delta'].map(x=>l==='en'?x:'प्रतीक '+x),optionRationales=options.map(x=>l==='en'?'Synthetic '+x:'काल्पनिक '+x);
+    locales[l]={text:l==='en'?'Synthetic stem '+pos:'काल्पनिक प्रश्न '+pos,options,optionRationales,rationale:optionRationales.map((x,j)=>'ABCD'[j]+'. '+(l==='en'?(j===answer?'Correct':'Incorrect'):(j===answer?'सही':'गलत'))+(l==='en'?': ':'। ')+x).join('\n\n')};
+   }
+   const q={id:qid,section:id,origin:'original',reviewStatus:'held-independent-review-pending',languagePolicy:policy,difficulty,answer,locales};rows.push(q);
+   if(id==='nursing'){
+    const oldKey=oldSwapped[answer]++<18?(answer+1)%4:answer,newToOld=[0,1,2,3];[newToOld[answer],newToOld[oldKey]]=[newToOld[oldKey],newToOld[answer]];
+    records.push({id:qid,oldKey,newKey:answer,newToOld,semanticSha256:D.semanticSha(q),...(i===55?{numericStyleOnly:'सात → 7 (same age)'}:i===57?{numericStyleOnly:'दस → 10 (same age)'}:{})});
+   }
+  }
+  put(id+'.json',rows);sections.push({id,required:n,authored:n,languagePolicy:policy,file:id+'.json'});
+ }
+ const manifest={kind:'held-original-exam-practice',releaseState:'held',complete:false,profileId:'dsssb-2026-70-26',id:'dsssb-2026-70-26-mock-001',questionsAuthored:200,questionsRequired:200,minutes:120,correctMarks:1,penalty:0.25,blankMarks:0,languageModes:['en','hi','bilingual_en_hi'],sections,questionIds:ids,reviewEvidence:D.REVIEW};
+ put('manifest.json',manifest);put(D.ORDER,{schema:1,state:'held',seedLabel:'dsssb:70-26:m001:nursing:balanced-answer-order:v1',count:100,keyCounts:[25,25,25,25],changedKeyCount:72,records});
+ files.set(prefix+D.VERIFIER,Buffer.from('throw Error("Draft code must never execute")'));
+ const review={schema:1,state:'held',date:'2027-01-01',independentReview:'Synthetic editorial review; not an external human',reviewedAgainstMain:'a'.repeat(40),priorHeldSourceCommit:'b'.repeat(40),officialPattern:{},officialPreviousPapers:{},corpusScreen:{},questionRevisions:{},numericStyleOnly:[],answerOrder:{},reviewCoverage:{},releaseGates:['Held fixture'],sha256Pins:{}};
+ const repin=()=>{review.sha256Pins=Object.fromEntries(D.PIN_NAMES.map(n=>[n,hash(read(prefix+n))]));put(D.REVIEW,review);};repin();
+ for(const p of files.keys())tracked.add(p);
+ const verify=()=>D.verifyHeldDsssbEvidence(prefix,get(prefix+'manifest.json'),tracked,get,read);
+ return {prefix,files,tracked,get,read,put,repin,verify};
+}
+test('exact held DSSSB evidence is classified without executing draft code or admitting questions',()=>{
+ const f=dsssbFixture();assert.equal(f.verify(),true);
+ const manifest=f.get(f.prefix+'manifest.json');delete manifest.reviewEvidence;
+ assert.throws(()=>D.verifyHeldDsssbEvidence(f.prefix,manifest,f.tracked,f.get,f.read),/unbound evidence/);
+ f.tracked.delete(f.prefix+D.REVIEW);f.tracked.delete(f.prefix+D.ORDER);
+ assert.equal(D.verifyHeldDsssbEvidence(f.prefix,manifest,f.tracked,f.get,f.read),false);
+});
+test('held DSSSB evidence rejects mismatched manifest, untracked proof, bad pins and unexpected receipts',()=>{
+ let f=dsssbFixture(),m=f.get(f.prefix+'manifest.json');m.releaseState='released';f.put('manifest.json',m);f.repin();assert.throws(f.verify,/manifest identity/);
+ f=dsssbFixture();f.tracked.delete(f.prefix+D.ORDER);assert.throws(f.verify,/missing tracked receipt/);
+ f=dsssbFixture();f.files.set(f.prefix+D.VERIFIER,Buffer.from('tampered'));assert.throws(f.verify,/source pin verify-held/);
+ f=dsssbFixture();const review=f.get(f.prefix+D.REVIEW);review.questions=[];f.put(D.REVIEW,review);assert.throws(f.verify,/review receipt schema/);
+ f=dsssbFixture();m=f.get(f.prefix+'manifest.json');m.reviewEvidence='unlisted.json';f.put('manifest.json',m);f.repin();assert.throws(f.verify,/manifest identity/);
+});
+test('held DSSSB evidence rejects repinned changed semantic answer, bad permutation or bilingual numeral',()=>{
+ let f=dsssbFixture(),rows=f.get(f.prefix+'nursing.json');rows[0].locales.en.options[rows[0].answer]='Changed correct meaning';f.put('nursing.json',rows);f.repin();assert.throws(f.verify,/order semantic mapping/);
+ f=dsssbFixture();let proof=f.get(f.prefix+D.ORDER);proof.records[0].newToOld=[0,0,1,2];f.put(D.ORDER,proof);f.repin();assert.throws(f.verify,/order semantic mapping/);
+ f=dsssbFixture();rows=f.get(f.prefix+'quant.json');rows[0].locales.hi.text+=' 999';f.put('quant.json',rows);f.repin();assert.throws(f.verify,/numeric parity/);
+});

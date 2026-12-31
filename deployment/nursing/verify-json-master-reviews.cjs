@@ -5,6 +5,7 @@
 const {createHash}=require('node:crypto'),fs=require('node:fs'),path=require('node:path');
 const {buildJsonMasterCatalog}=require('../../website/master-json-mocks.cjs');
 const J=require('../../website/master-json-paper.js'),{parseBank}=require('../../website/quiz.js'),{practiceKey}=require('../../website/routine.js'),{seriesNumber,masterPaperProfile}=require('../../website/master-mocks.cjs'),{execFileSync}=require('node:child_process');
+const D=require('./dsssb-held-evidence.cjs');
 const gitBlob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
 const exact=(o,k)=>o!==null&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).length===k.length&&k.every(s=>Object.hasOwn(o,s));
 const sha=s=>typeof s==='string'&&/^[a-f0-9]{40}$/.test(s);
@@ -146,6 +147,13 @@ function reviewedCorpus(root,index,chapterIds){
    }
   }
   if(ids.length!==d.questionsAuthored||new Set(ids).size!==ids.length||JSON.stringify(ids)!==JSON.stringify(d.questionIds))throw Error('Held DSSSB identity order mismatch');
+  // Only exact held DSSSB evidence names are classified. The verifier is
+  // inspected as bytes and never executed; arbitrary new JSON still fails.
+  D.verifyHeldDsssbEvidence(prefix,d,tracked,get,name=>{
+   if(name!==D.PREFIX+D.VERIFIER)return repoRead(root,name);
+   let file=root;for(const part of name.split('/')){file=path.join(file,part);if(fs.lstatSync(file).isSymbolicLink())throw Error('Symlink held DSSSB verifier');}
+   const st=fs.statSync(file);if(!st.isFile()||st.size>100_000)throw Error('Invalid held DSSSB verifier size');return fs.readFileSync(file);
+  });
  }
  // Unknown tracked Nursing JSON schema is an explicit hold, not a silent skip.
  for(const p of files.filter(p=>/^(?:content\/nursing|Drafts\/Nursing|Evidence\/nursing)\/.+\.json$/.test(p))){
