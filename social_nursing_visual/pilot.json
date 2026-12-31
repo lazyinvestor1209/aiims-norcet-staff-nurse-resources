@@ -52,7 +52,7 @@
       "key": "C",
       "answer": "Bag-valve-mask resuscitator",
       "explanation_en": "The large self-inflating ventilation bag is connected through a valve assembly to a face mask. The optional reservoir is shown at the opposite end. A bag-valve-mask device is used by trained personnel for manual ventilation. A non-rebreather mask may also have valves and a reservoir, but does not have this separate manually compressible self-inflating ventilation bag.",
-      "cue_hi": "बीच में खुद फुलने वाला बड़ा bag, आगे valve और face mask देखें। पीछे अलग reservoir bag भी दिख रहा है। Non-rebreather mask में भी valves और reservoir हो सकते हैं, लेकिन हाथ से ventilation देने के लिए यह अलग self-inflating bag नहीं होता। यही bag-valve-mask की पहचान है। इसका इस्तेमाल trained staff करते हैं।",
+      "cue_hi": "बीच में अपने-आप फूलने वाला बड़ा bag, आगे valve और face mask देखें। पीछे अलग reservoir bag भी दिख रहा है। Non-rebreather mask में भी valves और reservoir हो सकते हैं, लेकिन हाथ से ventilation देने के लिए यह अलग self-inflating bag नहीं होता। यही bag-valve-mask की पहचान है। इसका इस्तेमाल trained staff करते हैं।",
       "sources": [
         {
           "url": "https://accessgudid.nlm.nih.gov/devices/07540195000162",
@@ -67,7 +67,7 @@
       ],
       "art_note": "Generic self-inflating bag, valve block, mask and optional reservoir. Not a particular commercial model; no person, ventilation sequence, oxygen setting, dose or pressure.",
       "asset_sha256": "5893e3ad84a591c4d90d29e70e0e3c212c503c5bb593553205f8f14995a72a60",
-      "record_sha256": "ce676608ea8ea20ee736e0a1cce9a26d76284aacb722556710e8c0e7d0462490"
+      "record_sha256": "56a958b2e87d126a27770978d19b4c3abda948c883d964056e0e8a7014c95543"
     },
     {
       "id": "nursing-visual-pilot-003",
