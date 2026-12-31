@@ -154,3 +154,5 @@ ledger state manually before enabling more posts. Reverify credential access aft
   question and all options large, strongly contrasting and within mobile-safe zones.
 - Do not change publishing schedule, credentials, owner gates, ledgers, question
   identities, recovery controls, duplicate prevention, approved JustMockAI brand colours or audio source.
+
+For timely, source-verified in-scope news only, a separately reviewed selector may replace the planned MCQ Reel at one nominal slot (never add a post): Nursing only staff nurse/NORCET/state nursing; Exams only SSC/RRB/Banking and eligible related exams. Do not claim viral/trending status without evidence. No live news override until reviewed; current schedule remains unchanged.
