@@ -7,7 +7,7 @@ from pathlib import Path
 from build import package, REQUIRED
 from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG, brand, HTML_FILES
 from seo import add_seo_metadata, Head, ORIGIN
-from public_index_policy import (PRIMARY_ORIGIN, PUBLIC_ORIGINS, public_rule,
+from public_index_policy import (PRIMARY_ORIGIN, PUBLIC_ORIGINS, RAILWAY_PUBLIC_ROUTES, public_rule,
                                  verify_header_config, validate_public_index_policy)
 from trust import add_trust_footer, NOTICE, LINK, apply_trust_footers
 from library_alias import apply_library_alias, SCRIPT as LIBRARY_ALIAS_SCRIPT
@@ -100,6 +100,14 @@ class PackagingTest(unittest.TestCase):
                          "https://unknown.justmockai.com", "https://other.example"):
                 for path in public:
                     self.assertIsNone(public_rule(host + "/" + path), (host, path))
+            for route in RAILWAY_PUBLIC_ROUTES:
+                self.assertEqual(public_rule(PRIMARY_ORIGIN + route), PRIMARY_ORIGIN + route)
+                self.assertIn(PRIMARY_ORIGIN + route + "\n  ! X-Robots-Tag\n", headers)
+                for host in (*PUBLIC_ORIGINS[1:], "https://branch.sarkaripe.pages.dev"):
+                    self.assertIsNone(public_rule(host + route))
+            for route in ("/railway/mock-tests/saved/", "/railway/mock-tests/rrb-level1-cen09-2025-cbt-mock-01/",
+                          "/railway/mock-tests/rrb-level1-cen09-2025-cbt-mock-01/result/", "/railway-catalog.json", "/railway-manifest.json"):
+                self.assertIsNone(public_rule(PRIMARY_ORIGIN + route))
             self.assertTrue((output / "exams/ssc/src/app.js").exists())
             for name in ("quiz.test.cjs", "build-site-data.py", ".env"):
                 self.assertFalse((output / name).exists())
@@ -139,7 +147,40 @@ class PublicIndexPolicyTest(unittest.TestCase):
                 path.write_text('<html><head><link rel="canonical" href="' + url +
                                 '"></head></html>', encoding="utf-8")
             (site/"study-directory.html").write_text('<html><head><link rel="canonical" href="'+ORIGIN+'/nursing/"><meta name="robots" content="noindex, follow">' + LIBRARY_ALIAS_SCRIPT + '</head></html>',encoding="utf-8")
+            # Generate both Railway guides and the exact private paper/saved routes
+            # using the real builder and a minimal reviewed summary fixture.
+            (site/"exams.html").write_bytes((root/"website"/"exams.html").read_bytes())
+            paper_id="rrb-level1-cen09-2025-cbt-mock-01"
+            profile_id="rrb-level1-cen09-2025-cbt"
+            (site/"railway-manifest.json").write_text(json.dumps({
+                "schema":1,"exam":"railway","profileId":profile_id,"questionCount":100,
+                "mocks":[{"id":paper_id,"title":"Railway Group D Level-1 CBT Mock 01","profileId":profile_id,
+                          "questions":100,"minutes":90,"languages":["en","hi"]}]
+            }),encoding="utf-8")
+            spec=importlib.util.spec_from_file_location("railway_public_builder",root/"website"/"build-railway-landings.py")
+            railway=importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(railway)
+            railway.pages(site)
             validate_public_index_policy(site)
+            for route in RAILWAY_PUBLIC_ROUTES:
+                html=(site/route.lstrip("/")/"index.html").read_text()
+                self.assertIn('id="railway-native-guide"',html)
+                self.assertIn("100 questions in 90 minutes",html)
+                self.assertIn('href="'+railway.NOTICE+'"',html)
+                self.assertNotIn('content="noindex, follow"',html)
+                self.assertNotIn('railway-native-paper',html)
+            private=site/"railway/mock-tests"/paper_id/"result/index.html"
+            original=private.read_text()
+            private.write_text(original.replace('<meta name="robots" content="noindex, follow">',''))
+            with self.assertRaisesRegex(ValueError,"Railway route must remain private"):
+                validate_public_index_policy(site)
+            private.write_text(original)
+            public=site/"railway/mock-tests/index.html"
+            original=public.read_text()
+            public.write_text(original.replace("</head>", '<meta name="robots" content="noindex, follow"></head>'))
+            with self.assertRaisesRegex(ValueError,"Railway public guide"):
+                validate_public_index_policy(site)
+            public.write_text(original)
             # The bounded rule only has an unknown-slug match at this one level,
             # but its asset must not exist. Live Pages should return noindex 404.
             missing = site/"nursing/not-a-real-chapter/index.html"
@@ -163,6 +204,10 @@ class PublicIndexPolicyTest(unittest.TestCase):
                 verify_header_config(headers + "\nhttps://unknown.justmockai.com/\n  ! X-Robots-Tag\n")
             with self.assertRaisesRegex(ValueError, "Unexpected public-index"):
                 verify_header_config(headers.replace("/nursing/:chapter/", "/nursing/*"))
+            with self.assertRaisesRegex(ValueError, "Unexpected public-index"):
+                verify_header_config(headers + "\nhttps://justmockai.com/railway/\n  ! X-Robots-Tag\n")
+            with self.assertRaisesRegex(ValueError, "Unexpected public-index"):
+                verify_header_config(headers + "\nhttps://www.justmockai.com/railway/mock-tests/*\n  ! X-Robots-Tag\n")
             with self.assertRaisesRegex(ValueError, "at most 100"):
                 verify_header_config(headers+"".join(
                     f"\n/unreviewed-{i}\n  X-Robots-Tag: noindex\n" for i in range(101)))
