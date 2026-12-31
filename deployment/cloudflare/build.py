@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 from seo import add_seo_metadata
+from favicon import render_png
 from public_index_policy import validate_public_index_policy
 from trust import apply_trust_footers
 
@@ -103,6 +104,9 @@ def main():
         stage.mkdir()
         count, size = package(SITE, stage, commit)
         apply_trust_footers(stage)
+        # Google Search favicons require a supported raster format.
+        # Keep the SVG for browsers while providing the same open-book mark as PNG.
+        render_png(stage / "favicon.png")
         add_seo_metadata(stage)
         validate_public_index_policy(stage)
         size = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())
