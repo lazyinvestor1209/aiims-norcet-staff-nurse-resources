@@ -112,7 +112,7 @@
   const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NURSING':'EXAM PRACTICE';if(!nativeGuide)document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · JustMockAI';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
   const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160),allMains=mains.length===list.length;
   const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');
-  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','PRACTICE EXAM','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Stage II is the nursing mains exam · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
+  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','FREE MOCK TESTS · 2027 PREPARATION','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Stage II is the nursing mains exam · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
   const metrics=node('div',undefined,'overview-metrics');
   const p=mains.length?series.profiles[mains[0].profile]:null;
   if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Exam duration'],[String(p.sections)+' × '+p.sectionQuestions,'Sections'],[Math.abs(p.penalty-1/3)<1e-9?'−⅓':String(-Math.abs(p.penalty)),'Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
@@ -136,7 +136,8 @@
    const frame=window.SarkariPeExamInstructions?.seriesCard?.({title:r.title,state:stateLabel,running:stillRunning,meta:allMains?'':format(r),className:'card',actionsClass:'buttons'});
    const card=frame?.card||node('article',undefined,'card');card.dataset.paper=r.path;if(archived)card.dataset.archived='true';
    if(!frame){const cardHead=node('div',undefined,'card-heading'),state=node('span',stateLabel,stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'))}
-   if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
+   if(!archived)card.append(node('p','Free 2027 practice','card-meta muted'));
+    if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=frame?.actions||node('div',undefined,'buttons');let regularPrimary=null;
    if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View past attempt',()=>open(r,'resume'),'primary'));
    if(!archived){regularPrimary=btn('Open Mock Test',()=>previewTest(r,flexibleRecord(r)?'flexible':'strict'),'primary');buttons.append(regularPrimary)}
@@ -166,7 +167,7 @@
   if(!instructions||!p){say('Test instructions could not load. Refresh this page and try again.',true);return}
   const flexibleRules=flexibleRecord(r)?instructions.masterRules(p,'flexible'):null;if(flexibleRules)flexibleRules.rules=flexibleRules.rules.map(rule=>rule.startsWith('Saving and leaving')?'Use Pause Timer to freeze flexible practice. Questions are hidden until you resume. Saving and leaving without pausing keeps the timer running.':rule);
   const modeOptions=flexibleRules?{flexible:flexibleRules,strict:instructions.masterRules(p,'strict')}:null;
-  const config={...instructions.masterRules(p,initialMode),title:r.title,preview:'Independent nursing mock · '+p.questions+' questions · '+p.minutes+' minutes. Read the official-pattern reference and practice controls before starting.',master:true,modeOptions,initialMode,
+  const config={...instructions.masterRules(p,initialMode),title:r.title,preview:'Free independent nursing practice for 2027 · '+p.questions+' questions · '+p.minutes+' minutes. Read the official-pattern reference and practice controls before starting.',master:true,modeOptions,initialMode,
    savedNotice(mode){const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt&&!saved.convertedToFlexible?'A saved unfinished attempt exists in this mode. Starting a replacement requires confirmation. Your completed results are retained.':'Your completed results are retained. The timer starts only when the approved paper opens after you are ready.'},
    onStart(mode){open(r,'new',null,mode)}
   };

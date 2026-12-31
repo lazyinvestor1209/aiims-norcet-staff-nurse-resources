@@ -223,8 +223,8 @@ def build(site):
     # The canonical landing is the real master-series shell, not a parallel UI.
     # A relative base preserves the GitHub Pages project-prefix deployment too.
     shell=(site/"master-series.html").read_text(encoding="utf-8")
-    title="Free NORCET Full Mock Tests | JustMockAI"
-    description="Prepare for NORCET Mains with free full mock tests, 160 questions in 180 minutes, locked sections, answer explanations and saved results. No sign-up."
+    title="Free NORCET Mock Tests for 2027 Preparation | JustMockAI"
+    description="Free full mock tests for 2027 NORCET Mains preparation using the published practice profile: 160 questions in 180 minutes, answer explanations and saved results. No sign-up."
     fallback=(f'<p>{e(mains_summary)}</p><p><a class="policy-navlink" href="{e(first_mains_href)}">Open Full Mock Test</a></p>'
               '<noscript><p>Enable JavaScript to use the timed mock workspace. The reviewed papers and exam-pattern guide are listed below.</p></noscript>'
               f'<h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul>')

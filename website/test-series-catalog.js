@@ -82,7 +82,7 @@
   function n(tag,text='',cls=''){const el=doc.createElement(tag);if(text)el.textContent=text;if(cls)el.className=cls;return el;}
   function link(text,href,cls=''){const a=n('a',text,cls);a.href=href;return a;}
   const section=n('section','','ts-catalog'),hero=n('header','','ts-heading');
-  hero.append(n('p','EXPLORE TEST SERIES','kicker'),n('h1',rows.length===1&&rows[0].f.id==='ssc'?'SSC test series':'Test series'),n('p','Browse free, published full mock tests. Other series will appear only when they are ready to practise.','muted'));
+  hero.append(n('p','FREE MOCK TESTS · 2027 PREPARATION','kicker'),n('h1',rows.length===1&&rows[0].f.id==='ssc'?'SSC test series':'Test series'),n('p','Prepare for your 2027 exams with free, published full mock tests based on the cited exam patterns. Other series appear only when ready to practise.','muted'));
   section.append(hero);const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)section.append(rank);
   const controls=n('div','','ts-controls'),searchLabel=n('label','Search test series','ts-search-label'),search=n('input','','ts-search');
   search.type='search';search.placeholder='Search exam, stage or subject';search.autocomplete='off';searchLabel.append(search);controls.append(searchLabel);
@@ -105,7 +105,8 @@
    const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
    const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity,state);
    const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');title.id='ts-series-title-'+item.id;a.append(top,title);if(item.stage&&!item.title.toLowerCase().includes(item.stage.toLowerCase()))a.append(stage);
-   if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
+   if(item.status==='available')a.append(n('p','Free 2027 practice','ts-description muted'));
+    if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
    const facts=n('div','','ts-facts'),metric=(value,label)=>{const box=n('div','','ts-fact');box.append(n('strong',value),n('span',label));return box};
    facts.append(metric(item.count===null?'—':String(item.count),item.count===1?'Published Test':'Published Tests'));
    if(finite(item.questions)!==null)facts.append(metric(String(item.questions),'Questions / Test'));
@@ -123,7 +124,7 @@
   }
   function draw(){
    const term=search.value.trim().toLowerCase();
-   const shown=entries.filter(x=>(selected==='all'||x.family===selected)&&[x.title,x.stage,x.familyName,x.description||''].join(' ').toLowerCase().includes(term));
+   const shown=entries.filter(x=>(selected==='all'||x.family===selected)&&[x.title,x.stage,x.familyName,x.description||'','free 2027 mock test practice'].join(' ').toLowerCase().includes(term));
    result.textContent=shown.length===1?'1 available series':shown.length+' available series';grid.replaceChildren();
    if(!shown.length){const hasPublished=entries.some(x=>selected==='all'||x.family===selected);grid.append(n('p',hasPublished?'No published series match this search.':'No full mock tests are published for this exam yet.','empty-state'));if(!hasPublished&&rows.some(x=>x.f.id==='ssc'&&x.loaded&&x.questions>0)&&(selected==='ssc'||rows.length===1))grid.append(link('Practise SSC questions','./exams?exam=ssc&library=1','ts-open'));}
    else for(const item of shown)grid.append(card(item));
