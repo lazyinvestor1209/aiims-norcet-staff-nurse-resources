@@ -3,6 +3,8 @@ import copy
 import datetime as dt
 import tempfile
 import unittest
+import subprocess
+import sys
 from pathlib import Path
 from unittest.mock import patch,Mock
 from zoneinfo import ZoneInfo
@@ -24,6 +26,11 @@ def oneoff(comment_id=777):
     return payload,env
 
 class DSSSBNoticeTest(unittest.TestCase):
+    def test_read_only_gate_imports_under_stdlib_only_python(self):
+        # -S disables site packages; the actual gate must not import renderers.
+        script = "import sys;sys.path.insert(0, 'social_carousel');import dsssb_notice_publish;assert all(x not in sys.modules for x in ('PIL','publisher','dsssb_notice','nursing_brand'))"
+        subprocess.run([sys.executable, '-S', '-c', script],cwd=p.ROOT,check=True,timeout=20)
+
     def test_exact_workflow_owner_date_no_general_command(self):
         payload,env=oneoff()
         event=one.validate_event(payload,NOW,env)

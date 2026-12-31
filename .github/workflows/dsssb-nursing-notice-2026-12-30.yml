@@ -44,14 +44,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Install rendering imports
-        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
       - id: gate
         name: Verify exact new owner comment without Instagram credentials
         env:
           DSSSB_READ_TOKEN: ${{ github.token }}
           IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
-        run: /usr/bin/python3 social_carousel/dsssb_notice_publish.py --gate
+        run: /usr/bin/python3 -S social_carousel/dsssb_notice_publish.py --gate
   publish:
     needs: owner-gate
     if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && needs.owner-gate.outputs.authorized == 'true' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')
@@ -68,8 +66,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
-      - name: Install rendering tools
-        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Check and prepare rendering tools (bounded; before any reservation)
+        timeout-minutes: 6
+        run: |
+          ready() {
+            /usr/bin/python3 -c 'from PIL import Image' >/dev/null 2>&1 &&
+            command -v inkscape >/dev/null &&
+            fc-match -f '%{family}' Inter | grep -qi 'Inter'
+          }
+          if ! ready; then
+            sudo timeout 120s apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=20 update -qq
+            sudo timeout 180s apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=20 install -y --no-install-recommends python3-pil fonts-inter inkscape
+          fi
+          ready
       - name: Publish exactly one authorized DSSSB feed carousel through existing Nursing ledger
         env:
           DSSSB_READ_TOKEN: ${{ github.token }}
