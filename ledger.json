@@ -401,6 +401,7 @@
         "cover.jpg": "fcf756322669a185d2b02d4d3bed083b5e24a67ba6351ecf6e116ea08e2b8f31",
         "reel.mp4": "07879a3fc4a1189e604256dd136ab1dc970413c9f58635d48c1b9a25a707b4fe"
       },
+      "creation_id": "17891696859533697",
       "kind": "mcq_reel",
       "media_commit": "c055a29958486abe51e47cb45647d7383b722dbe",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-1800",
@@ -409,7 +410,7 @@
         "math-percent-51"
       ],
       "source": "reviewed_bank",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Averages": [
           "https://www.nextgenpsc.com/ssc/cgl/previous-year-papers/cgl-2024-09-25-s1"
