@@ -770,6 +770,61 @@
       ],
       "trigger": "recover"
     },
+    "reel-2026-12-31-18": {
+      "asset_sha256": {
+        "cover.jpg": "2a245ea2f60557a15ee5d78583ed74db2e893725eb3dbf509dd084f61700c134",
+        "reel.mp4": "4d6d48052760285f009009e3c62701645ecc3c6a7fb94de38ed1e1e4289c6b5d"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Reproductive System\n\nQuestion 1: Which term describes the primary organs that produce reproductive cells and sex hormones?\n1. Correct answer: A. Gonads\n2. Why this is right: The ovaries and testes are gonads that produce eggs or sperm and hormones.\n3. Remember: Gonads make gametes.\nOther choices (B. Salivary glands; C. Kidneys; D. Adrenal glands) do not satisfy the specific clue in this question. Compare them with the reason above.\nReviewed source(s): https://training.seer.cancer.gov/anatomy/reproductive/review.html\n\nYour turn \u2014 comment A, B, C or D for question 2. No answer reveal for question 2.\nSave this for your next revision; follow for free daily nursing practice. Free nursing mock tests: https://www.justmockai.com/ (link in bio). Follow @justmockai.nursing for more.\nOriginal exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #JustMockAINursing",
+      "clinical_scenario_selected": false,
+      "content_mode": "daily_reel",
+      "eligible_reel_candidates_remaining": 66,
+      "evidence": [
+        {
+          "answer_reveal_seconds": 15,
+          "difficulty": "Easy",
+          "duration_seconds": 53,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/reproductive/review.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv",
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:repro-gonads"
+        },
+        {
+          "answer_revealed": false,
+          "difficulty": "Easy",
+          "question_seconds": 15,
+          "question_start_seconds": 30,
+          "source_blob": "e259cb40fc4c861f5c5f959d4c9364d937446af5",
+          "source_locator": "fact:skeletal-tissue"
+        }
+      ],
+      "github_run_id": "52988388566",
+      "local_date": "2026-12-31",
+      "nominal_ist": "18:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8257749370,
+      "permalink_verified": false,
+      "question_generation": {
+        "origin": "verified-bank",
+        "reason": "Gemini HTTP 503"
+      },
+      "questions": [
+        "fact:repro-gonads",
+        "fact:skeletal-tissue"
+      ],
+      "second_question_generation": {
+        "answer_revealed": false,
+        "origin": "verified-bank"
+      },
+      "status": "reserved",
+      "stems": [
+        "df3b97c3b32b2bb86c072a1d15ac64485083dd088da8e641b9b25e4a7b264ee8",
+        "a3844d9843650dc384a2c3b5dd50334b9979bfaf99cd3ee537f9bd4c5fd058fd"
+      ],
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
@@ -822,7 +877,9 @@
     "fact:lymph-tonsils",
     "fact:skeletal-ends",
     "fact:skeletal-trabeculae",
-    "fact:skeletal-bonecount"
+    "fact:skeletal-bonecount",
+    "fact:repro-gonads",
+    "fact:skeletal-tissue"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -844,8 +901,10 @@
     "which structure forms clusters of lymphatic tissue near the throat openings",
     "which structure usually carries a nerve impulse away from its cell body",
     "which structures form the internal lattice of spongy bone",
+    "which term describes dense bone tissue built from closely arranged osteons",
     "which term describes the end portion of a long bone",
     "which term describes the fluid filled interconnected cavities inside the brain",
+    "which term describes the primary organs that produce reproductive cells and sex hormones",
     "which type of lung cell makes surfactant the substance that helps keep a newborn s air sacs open"
   ],
   "used_stems": [
@@ -870,7 +929,9 @@
     "76e7f49737c35f56a24803a0aa6a7ce0374a4e9f49a25a85b76baa291e30a817",
     "5f0eb5250e59fb96ef1d3b0998c94cfcc2eaa18feb5db13922817ac528b56786",
     "4c4da076bc558debaf89f87d55030e1d46c85896028a78308f0055a601119a2c",
-    "54cde2e6d1d3daead16f65b29aaebea384698a6def805e3ec44661b9ef0117bc"
+    "54cde2e6d1d3daead16f65b29aaebea384698a6def805e3ec44661b9ef0117bc",
+    "df3b97c3b32b2bb86c072a1d15ac64485083dd088da8e641b9b25e4a7b264ee8",
+    "a3844d9843650dc384a2c3b5dd50334b9979bfaf99cd3ee537f9bd4c5fd058fd"
   ],
   "version": 1
 }
