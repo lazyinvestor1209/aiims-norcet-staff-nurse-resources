@@ -5809,7 +5809,7 @@ try:
             assert native_page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
 
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
-            expect(native_page.locator(".series-overview")).to_contain_text("2027 · Free mock tests")
+            expect(native_page.locator(".series-overview")).to_contain_text("NORCET 12 · 2027 free mocks")
             expect(native_page.get_by_role("heading",name="Free NORCET 12 Mains Mock Tests",exact=True)).to_be_visible()
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="NORCET 12 2027 preparation")).to_have_count(0)
             expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")
