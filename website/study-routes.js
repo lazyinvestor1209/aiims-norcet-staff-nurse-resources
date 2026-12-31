@@ -73,6 +73,9 @@
   const PROJECT_PREFIX='/aiims-norcet-staff-nurse-resources';
   const nativePattern=/^\/nursing\/[a-z0-9-]+\/study\/[a-z0-9-]+\/[a-z0-9-]+-[0-9a-f]{16}\/$/;
   const sourceByRoute=new Map();
+  const OVERVIEW_SOURCE='Chapters/Anatomy-and-Physiology/README.md';
+  const OVERVIEW_ROUTE='/nursing/anatomy-and-physiology/';
+  const overviewPath=source=>source===OVERVIEW_SOURCE?OVERVIEW_ROUTE:null;
   function slug(value){
     return value.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'')
       .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,72).replace(/-+$/g,'')||'study';
@@ -97,13 +100,13 @@
   function nativeRoute(pathname){
     const path=withoutProjectPrefix(pathname);
     const canonical=typeof path==='string'&&path.endsWith('/index.html')?path.slice(0,-10):path;
-    return typeof canonical==='string'&&nativePattern.test(canonical)?canonical:null;
+    return typeof canonical==='string'&&(canonical===OVERVIEW_ROUTE||nativePattern.test(canonical))?canonical:null;
   }
   function nativeNamespace(pathname){
-    return /^\/nursing\/[^/]+\/study(?:\/|$)/.test(withoutProjectPrefix(pathname)||'');
+    return nativeRoute(pathname)===OVERVIEW_ROUTE||/^\/nursing\/[^/]+\/study(?:\/|$)/.test(withoutProjectPrefix(pathname)||'');
   }
   function nativeHref(path,tail=''){
-    const route=nativePath(path);
+    const route=overviewPath(path)||nativePath(path);
     if(!route)throw new TypeError('Invalid study source path.');
     if(typeof tail!=='string'||tail&&!/^[?&#]/.test(tail))throw new TypeError('Invalid study route suffix.');
     if(tail.startsWith('&'))tail='?'+tail.slice(1);
@@ -124,8 +127,8 @@
     const source=sourceFromParams(url.searchParams), route=nativePath(source);
     if(!route||manifest?.schema!==1||!manifest.routes||typeof manifest.routes!=='object'||
        !Object.hasOwn(manifest.routes,route)||manifest.routes[route]!==source)return null;
-    const target=new URL('.'+route,baseUrl);
-    if(target.origin!==url.origin||nativeRoute(target.pathname)!==route)return null;
+    const destination=overviewPath(source)||route,target=new URL('.'+destination,baseUrl);
+    if(target.origin!==url.origin||nativeRoute(target.pathname)!==destination)return null;
     for(const [key,value] of url.searchParams)if(key!==DOC&&key!==STUDY)target.searchParams.append(key,value);
     target.hash=url.hash;
     return target;
@@ -152,7 +155,7 @@
     const matches=doc.querySelectorAll('meta[name="nursing-native-source"]');
     if(matches.length!==1)return null;
     const source=matches[0].getAttribute('content');
-    return nativePath(source)===route?source:null;
+    return (nativePath(source)===route||overviewPath(source)===route)?source:null;
   }
   function sourceFromURL(url,doc){
     const route=nativeRoute(url.pathname);
@@ -160,10 +163,10 @@
     if(url.searchParams.has(DOC)||url.searchParams.has(STUDY))return null;
     // Only the generated shell's exact source binding or a registered
     // published path can resolve a native URL. No guessing from slugs.
-    return doc?nativeSourceFromDocument(url,doc):sourceByRoute.get(route)||null;
+    return doc?nativeSourceFromDocument(url,doc):sourceByRoute.get(route===OVERVIEW_ROUTE?nativePath(OVERVIEW_SOURCE):route)||null;
   }
 
-  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,publishedLegacyDestination,nativePath,nativeHref,nativeRoute,nativeNamespace,registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
+  const api=Object.freeze({validSource,aliasFor,sourceFor,sourceFromParams,isReaderRoute,href,normalizedLegacyURL,publishedLegacyDestination,nativePath,nativeHref,nativeRoute,nativeNamespace,overviewPath,isOverviewRoute:path=>nativeRoute(path)===OVERVIEW_ROUTE,registerSourcePaths,nativeSourceFromDocument,sourceFromURL});
   if (typeof module!=='undefined'&&module.exports) module.exports=api;
   else global.SarkariPeStudyRoutes=api;
 })(typeof window==='undefined'?globalThis:window);

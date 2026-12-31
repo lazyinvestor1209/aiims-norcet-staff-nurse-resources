@@ -202,9 +202,24 @@ def native_nursing_reader_entries(root):
     return tuple(entries)
 
 
+def native_nursing_chapter_entries(root):
+    entry = "nursing/anatomy-and-physiology/index.html"
+    path = root/entry
+    if not path.exists():
+        return ()
+    text = path.read_text(encoding="utf-8")
+    if '<meta name="nursing-native-source"' not in text:
+        return ()  # Existing non-pilot fixtures may contain a static guide.
+    if path.is_symlink() or any(p.is_symlink() for p in path.parents if p != root.parent):
+        raise ValueError("Unsafe canonical Nursing shell")
+    if AssetTags(text).bases != ["../../"] or '<meta name="nursing-native-source" content="Chapters/Anatomy-and-Physiology/README.md">' not in text:
+        raise ValueError("Invalid canonical Nursing overview binding")
+    return (entry,)
+
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}

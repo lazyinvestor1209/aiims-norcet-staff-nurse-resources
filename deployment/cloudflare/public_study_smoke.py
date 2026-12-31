@@ -387,6 +387,28 @@ def main():
                 assert page.locator('.ts-card img[src="./exam-icon-ssc.svg?v=2-violet-book-check"]').count() >= 1
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() == 0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+                # Same canonical chapter and real reader when opened directly or
+                # through the current chapter library. Exercise only this isolated browser.
+                anatomy = "/nursing/anatomy-and-physiology/"
+                page.goto(base+anatomy, wait_until="domcontentloaded")
+                page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
+                assert page.locator("#reader").get_attribute("data-surface") == "overview"
+                assert page.locator('meta[name="nursing-native-source"]').get_attribute("content") == "Chapters/Anatomy-and-Physiology/README.md"
+                assert page.locator('link[rel="canonical"]').get_attribute("href") == ORIGIN+anatomy
+                assert page.locator('meta[name="robots"][content*=noindex]').count() == 0
+                title=page.locator("#reader-title").inner_text()
+                assert page.locator("#chapter-source-guide").count()==1
+                assert page.locator(".policy-header").count()==0
+                assert page.locator(".topbar").count()==1
+                page.goto(base+"/?exam=nursing&library=1",wait_until="domcontentloaded")
+                target=page.locator('.chapter-card a[href="./nursing/anatomy-and-physiology/"]').first
+                target.wait_for(state="visible",timeout=30000)
+                target.click()
+                page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
+                assert urlsplit(page.url).path==anatomy
+                assert page.locator("#reader-title").inner_text()==title
+                assert page.locator("#chapter-source-guide").count()==1
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 # Direct Nursing mock URL is the existing real master-series
                 # workspace, not a second static directory. No synthetic answers
                 # or camera access are needed for the route parity check.

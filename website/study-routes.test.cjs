@@ -110,6 +110,23 @@ assert.equal(routes.registerSourcePaths(nativeSet.values()),nativeSet.size);
 for(const [route,source] of nativeSet)assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+route)),source);
 console.log('Native route aliases:',nativeSet.size,'exact source paths; no identity mutation or legacy loss');
 
+// The reviewed canonical overview pilot aliases one exact legacy source.
+// The old hash and all persisted source identities remain unchanged.
+const anatomy='Chapters/Anatomy-and-Physiology/README.md';
+const anatomyRoute='/nursing/anatomy-and-physiology/';
+const anatomyHash=routes.nativePath(anatomy);
+assert.notEqual(anatomyHash,anatomyRoute);
+assert.equal(routes.nativeHref(anatomy),'.'+anatomyRoute);
+assert.equal(routes.nativePath(anatomy),anatomyHash);
+assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+anatomyRoute),doc(anatomy)),anatomy);
+assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+anatomyRoute),doc(sample)),null);
+assert.equal(routes.nativeSourceFromDocument(new URL('https://www.justmockai.com'+anatomyRoute+'?doc='+encodeURIComponent(anatomy)),doc(anatomy)),null);
+assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com'+anatomyHash)),anatomy);
+const anatomyLegacy=new URL('https://www.justmockai.com/?doc='+encodeURIComponent(anatomy)+'&session=saved#section');
+const anatomyManifest={schema:1,routes:{[anatomyHash]:anatomy}};
+assert.equal(routes.publishedLegacyDestination(anatomyLegacy,anatomyManifest,'https://www.justmockai.com/').href,'https://www.justmockai.com'+anatomyRoute+'?session=saved#section');
+assert.equal(routes.publishedLegacyDestination(anatomyLegacy,{schema:1,routes:{}},'https://www.justmockai.com/'),null);
+
 // Learner links must pass query tails into the adapter, never append an old
 // &session or &question directly to a native directory URL.
 for(const file of ['app.js','routine.js','study-ui.js','quiz.js','learning-insights.js','media.js','progress.js']){

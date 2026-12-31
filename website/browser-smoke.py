@@ -4874,6 +4874,16 @@ try:
             native_page=native_ctx.new_page()
             for chapter,item in native_samples.items():
                 native_page.goto(base+"nursing/"+chapter.lower()+"/",wait_until="domcontentloaded")
+                if chapter=="Anatomy-and-Physiology":
+                    expect(native_page.locator("body.reader-ready #reader")).to_be_visible(timeout=30000)
+                    expect(native_page.locator("#reader")).to_have_attribute("data-surface","overview")
+                    expect(native_page.locator(".study-example")).to_have_count(0)
+                    guide=native_page.locator("#chapter-source-guide")
+                    guide.locator("summary").click()
+                    expect(guide.get_by_role("link",name="Practise the original question bank",exact=True)).to_have_attribute("href","./"+native_route_by_source[item["path"]].lstrip("/"))
+                    expect(guide.get_by_role("link",name=item["source"],exact=True)).to_have_attribute("href",item["url"])
+                    no_overflow(native_page)
+                    continue
                 expect(native_page.locator(".study-example")).to_be_visible()
                 expect(native_page.locator(".study-example ol > li")).to_have_text(item["options"])
                 expect(native_page.locator(".study-example")).to_contain_text(item["stem"])

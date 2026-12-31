@@ -372,6 +372,45 @@ def build(site):
                         target = (target / "index.html").resolve()
                     if not target.is_relative_to(site.resolve()) or not target.is_file():
                         raise ValueError("Invalid static link: " + href)
+            # First canonical chapter shared-shell proof. Keep source identity and
+            # every existing alias exactly as before. Static guide is a visible
+            # optional resource panel in the very same reader, not another UI.
+            if ident == "Anatomy-and-Physiology":
+                shell = (site/"index.html").read_text(encoding="utf-8")
+                template = OverviewParser()
+                template.feed(shell)
+                if shell.count('<section id="reader" hidden>') != 1 or shell.count('<article id="content" class="study-ui"></article>') != 1:
+                    raise ValueError("Changed shared chapter reader shell")
+                binding = ('<head><base href="../../"><meta name="nursing-native-source" content="'+e(overview)+'">'
+                           '<link rel="canonical" href="'+e(canonical)+'">')
+                shell = shell.replace("<head>", binding, 1)
+                shell = re.sub(r"<title>[^<]*</title>", lambda _: "<title>"+e(name)+" | Nursing MCQs &amp; Revision | JustMockAI</title>", shell, count=1)
+                shell = re.sub(r'<meta name="description" content="[^"]*">', lambda _: '<meta name="description" content="'+e(description)+'">', shell, count=1)
+                shell = shell.replace('href="#main"', 'href="./nursing/'+slug(ident)+'/#main"', 1)
+                shell = shell.replace('<section id="home">','<section id="home" hidden>',1)
+                shell = shell.replace('<section id="reader" hidden>','<section id="reader">',1)
+                # One real chapter heading in initial HTML; other surfaces stay
+                # hidden, intact and never render on the bound reader route.
+                shell = re.sub(r'<h1(?! id="reader-title")(.*?)>(.*?)</h1>', r'<h2\1>\2</h2>', shell, flags=re.S)
+                shell = shell.replace('<h1 id="reader-title">Chapter resources</h1>', '<h1 id="reader-title">'+e(name)+'</h1>', 1)
+                item = examples.get(ident)
+                reference = ""
+                if item:
+                    reference = '<p>Reviewed example source: <a href="'+e(item["url"])+'">'+e(item["source"])+'</a> · '+doc_link(item["path"], "Practise the original question bank")+'.</p><small>Source checked '+e(example_catalog["sourceChecked"])+'; not a clinician certification.</small>'
+                guide = ('<details id="chapter-source-guide" class="study-panel"><summary>Chapter guide and reference links</summary><div class="study-panel-body">'
+                         '<p>'+e(intro)+'</p>'+theory+study+mocks+pyq+'<h2>How to revise this chapter</h2><p>'+e(revision)+'</p>'
+                         '<p>Review the explanation after each answer, revisit mistakes and use timed practice.</p>'+reference+
+                         '<p>Independent educational study resource, not an official examination or clinical care service.</p></div></details>'
+                         '<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a></p>')
+                # The old guide used depth-relative links. The shared shell has
+                # a root-relative base, so convert only the validated guide links.
+                guide = guide.replace('href="../../','href="./')
+                shell = shell.replace('<article id="content" class="study-ui"></article>', '<article id="content" class="study-ui"></article>'+guide,1)
+                shell = shell.replace('Loading study material…', 'Study material loads here. Enable JavaScript to use interactive practice.',1)
+                proof = OverviewParser(); proof.feed(shell)
+                if proof.headings != 1 or proof.scripts != template.scripts or proof.canonicals != [canonical] or proof.description != [description]:
+                    raise ValueError("Canonical overview shared-shell metadata mismatch")
+                html = shell
             out = stage / slug(ident)
             out.mkdir()
             (out/"index.html").write_text(html, encoding="utf-8")
