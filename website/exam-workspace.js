@@ -113,17 +113,21 @@
   }return grid
  }
  function nursingHistory(kind,row){
-  const out=[],raw=read(kind==='saved'?'nursing-marks-v1':'nursing-recent-v1',[]);
+  const out=[],raw=read(kind==='saved'?'nursing-marks-v1':'nursing-recent-v1',[]),routes=window.SarkariPeStudyRoutes;
+  if(!routes)return out;
   if(!Array.isArray(raw))return out;
   const seen=new Set();
   for(const entry of (kind==='saved'?[...raw].reverse():raw)){if(!entry||!nursingPath(entry.path)||kind==='saved'&&typeof entry.stem!=='string')continue;
    if(kind==='resume'&&isLearnerHiddenDoc(entry.path))continue;
    const key=kind==='saved'?entry.path+'\n'+entry.stem:entry.path;if(seen.has(key))continue;seen.add(key);
-   const q={doc:entry.path};if(kind==='saved')q.question=entry.stem;
+   // Use an exact reversible study alias. The reader resolves the native
+   // route only from the published manifest; local history remains unchanged.
+   const alias=routes.aliasFor(entry.path);if(alias===null)continue;
+   const q={study:alias};if(kind==='saved')q.question=entry.stem;
    const practice=kind==='saved'?E.href('nursing','home',{...q,session:'saved',...(typeof entry.questionKey==='string'?{questionKey:entry.questionKey}:{})}):null;
    out.push({family:row.f.name,title:kind==='saved'?entry.stem:knownTitle(entry.path),detail:entry.path.split('/')[1].replace(/-/g,' '),href:E.href('nursing','home',q),practice});
   }
-  if(kind==='resume'){try{const p=localStorage.getItem('nursing-last');if(nursingPath(p)&&!seen.has(p)&&!isLearnerHiddenDoc(p))out.unshift({family:row.f.name,title:knownTitle(p),detail:p.split('/')[1].replace(/-/g,' '),href:E.href('nursing','home',{doc:p})})}catch{}}
+  if(kind==='resume'){try{const p=localStorage.getItem('nursing-last');const alias=routes.aliasFor(p);if(alias!==null&&nursingPath(p)&&!seen.has(p)&&!isLearnerHiddenDoc(p))out.unshift({family:row.f.name,title:knownTitle(p),detail:p.split('/')[1].replace(/-/g,' '),href:E.href('nursing','home',{study:alias})})}catch{}}
   return out
  }
  function historyEntries(rows,kind){
