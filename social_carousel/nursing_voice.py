@@ -131,21 +131,20 @@ def spoken_question(q):
             for letter,option in zip("ABCD",q.options)))
 
 def spoken_answer(q):
-    if q.letter not in "ABCD" or not q.explanation.strip() or not q.tip.strip():
-        raise VoiceError("NURSING_VOICE_ANSWER_INVALID")
-    return ("The correct answer is option "+q.letter+". "+q.options["ABCD".index(q.letter)].rstrip(".")+". "+
-            q.explanation.strip()+" "+q.tip.strip())
+    from nursing_hindi import answer_transcript
+    return answer_transcript(q)
 
 def quiz_plan(q,second,day):
     from daily_reel_preview import question_frame,answer_frame,daily_promo,design,distinct_second
-    if not distinct_second(q,second):
+    from nursing_hindi import no_hindi_cross_clue
+    if not distinct_second(q,second) or not no_hindi_cross_clue(q,second):
         raise VoiceError("NURSING_VOICE_SECOND_QUESTION_NOT_DISTINCT")
     base=design.background()
     return (
-        SpeechPhase(spoken_question(q),(listening_frame(base,q),),min_seconds=4),
+        SpeechPhase(spoken_question(q),(listening_frame(base,q),),language="en",min_seconds=4),
         CountdownPhase(tuple(disclose(question_frame(base,q,n)) for n in range(15,0,-1))),
-        SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),min_seconds=6),
-        SpeechPhase(spoken_question(second),(listening_frame(base,second,True),),min_seconds=4),
+        SpeechPhase(spoken_answer(q),(disclose(answer_frame(base,q)),),language="hi",min_seconds=6),
+        SpeechPhase(spoken_question(second),(listening_frame(base,second,True),),language="en",min_seconds=4),
         CountdownPhase(tuple(disclose(question_frame(base,second,n,second=True)) for n in range(15,0,-1))),
         HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
     )
@@ -157,14 +156,17 @@ def concept_plan(lesson,day):
     if len(lesson["cards"])!=5:
         raise VoiceError("NURSING_VOICE_CONCEPT_INVALID")
     base=design.background()
-    # Narrate each complete reviewed explanation and memory tip without AI
-    # rewriting, abbreviating, or adding clinical claims. Visual headings/nodes
-    # remain onscreen. One provider request; weights are approximate cue timing.
-    sections=[explain.strip()+" "+tip.strip() for _,_,explain,tip in lesson["cards"]]
+    # Each Hindi section independently preserves the reviewed English explanation
+    # and memory tip. Source pin covers every visible card and official URL.
+    # The original English lesson and visuals remain unchanged.
+    from nursing_hindi import concept_sections
+    sections=concept_sections(lesson)
+    if sections is None:
+        raise VoiceError("NURSING_HINDI_CONCEPT_REVIEW_REQUIRED")
     spoken=[lesson["topic"].rstrip(".")+". "+sections[0],*sections[1:]]
     return (
         SpeechPhase(" ".join(spoken),tuple(disclose(teaching_frame(base,lesson,i,0.0)) for i in range(5)),
-                    min_seconds=30,weights=tuple(len(s.split()) for s in spoken)),
+                    language="hi",min_seconds=30,weights=tuple(len(s.split()) for s in spoken)),
         HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
     )
 
@@ -209,9 +211,11 @@ def render_verified(folder,phases,caption,client):
         raise VoiceError("NURSING_VOICE_CAPTION_TOO_LONG")
     result=assemble_reel(phases,folder/"reel.mp4",client,cover_path=folder/"cover.jpg")
     transcripts=tuple(p for p in phases if isinstance(p,SpeechPhase))
-    if (result.model!=MODEL or result.voice!=VOICE or result.speech_requests!=len(transcripts)
+    expected_languages=("en","hi","en") if len(transcripts)==3 else ("hi",)
+    if (tuple(p.language for p in transcripts)!=expected_languages
+            or result.model!=MODEL or result.voice!=VOICE or result.speech_requests!=len(transcripts)
             or len(result.phase_seconds)!=len(phases) or len(result.speech_receipts)!=len(transcripts)
-            or any(p.language!="en" or r.language!="en" or r.transcript_sha256!=sha256(p.transcript.encode()).hexdigest()
+            or any(r.language!=p.language or r.transcript_sha256!=sha256(p.transcript.encode()).hexdigest()
                    for p,r in zip(transcripts,result.speech_receipts))
             or any(seconds!=15 for p,seconds in zip(phases,result.phase_seconds) if isinstance(p,CountdownPhase))
             or abs(sum(result.phase_seconds)-result.seconds)>.01):
@@ -224,6 +228,7 @@ def render_verified(folder,phases,caption,client):
               "duration_seconds":result.seconds,"phase_seconds":list(result.phase_seconds),
               "speech_receipts":[asdict(r) for r in result.speech_receipts],
               "video_sha256":result.video_sha256,"cover_sha256":result.cover_sha256,
-              "disclosure":DISCLOSURE,"meta_ai_generated":True}
+              "disclosure":DISCLOSURE,"meta_ai_generated":True,
+              "spoken_languages":list(expected_languages),"narration_provenance":"source-pinned-reviewed-hindi-v1"}
     (folder/"caption.txt").write_text(caption,encoding="utf-8")
     return caption,hashes,metadata
