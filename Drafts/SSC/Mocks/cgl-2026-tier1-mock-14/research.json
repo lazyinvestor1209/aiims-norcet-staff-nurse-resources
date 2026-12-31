@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-31",
+  "goal": 100,
+  "targetDefinition": "Complete original SSC full exam mock papers; no chapter or sectional practice, no PYQ or duplicate paper count.",
+  "indexedBaseline": {"fullPapers": 23, "mockQuestionSlots": 2270, "byExam": {"CGL Tier I": 12, "CHSL Tier I": 7, "MTS CBE": 3, "CPO Paper I": 1}, "sourceIndexBlob": "45367ef50dd418dc585e816c4d634af2cbe5be08"},
+  "proposedPlanningAllocation": {"CGL Tier I":40, "CHSL Tier I":25, "MTS CBE":15, "GD CBE":10, "CPO Paper I":10},
+  "planningNote": "Proposed allocation only; prioritise CGL and CHSL first and adapt to verified exam demand and current-cycle notices. GD requires a supported and verified exam profile. Do not count candidate or future papers as live.",
+  "formats": [
+    {"exam":"CGL 2026 Tier I","questions":100,"marks":200,"minutes":60,"sections":[25,25,25,25],"sectionMinutes":[15,15,15,15],"correct":2,"wrong":-0.5,"source":"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25","status":"official-verified","language":"English and Hindi except English Comprehension"},
+    {"exam":"CHSL 2026 Tier I","questions":100,"marks":200,"minutes":60,"sections":[25,25,25,25],"sectionMinutes":[15,15,15,15],"correct":2,"wrong":-0.5,"source":"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf#page=17","status":"official-verified","language":"English and Hindi plus notified regional languages except English section"},
+    {"exam":"MTS 2025 CBE","questions":90,"marks":270,"minutes":90,"sessions":[{"questions":40,"minutes":45,"wrong":0},{"questions":50,"minutes":45,"wrong":-1}],"correct":3,"source":"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf","status":"previous-profile; official PDF retrieval unavailable in this batch. Reverify current notice before new publication.","secondarySource":"https://sarkariunit.com/wp-content/uploads/2026/12/ssc-notice-mts.pdf#page=19"},
+    {"exam":"CPO 2026 Paper I","questions":100,"marks":100,"minutes":60,"sections":[25,25,25,25],"sectionMinutes":[15,15,15,15],"correct":1,"wrong":-0.25,"source":"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf#page=16","status":"official-verified; do not use historical 200-question pattern for this cycle"},
+    {"exam":"GD 2026 CBE","questions":80,"marks":160,"minutes":60,"sections":[20,20,20,20],"correct":2,"wrong":-0.25,"source":"https://karnatakahelp.in/wp-content/uploads/2025/12/SSC-GD-2026-Detailed-Notification.pdf#page=15","status":"third-party copy of notice; official source and current-cycle rules must be verified before profile activation"}
+  ],
+  "research": [
+    {"provider":"SSC","url":"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25","observed":"Official pattern is four 25-question sections with 15-minute sectional timings and negative marking."},
+    {"provider":"SSC","url":"https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf","observed":"Candidate-saved 2026 Tier I question papers are for personal use and self-analysis; no republication or login attempted."},
+    {"provider":"Adda247","url":"https://www.adda247.com/exams/ssc/ssc-cgl-exam-analysis-2026/","observed":"Reported 30 September 2026 overall moderate, with GA/Quant moderate and Reasoning/English easy-to-moderate. Third-party report, not official item counts, and no questions copied."},
+    {"provider":"Testbook","url":"https://testbook.com/news/ssc-cgl-exam-analysis-2026/","observed":"Reported 28 October shifts: familiar Reasoning formats, moderately demanding GK and English, and some time-consuming maths. No official measured difficulty or question transcription inferred."},
+    {"provider":"PracticeMock","url":"https://www.practicemock.com/blog/ssc-cgl-exam-analysis-2026/","observed":"Reported moderate opening-day paper and relative variation across sections. Used for broad calibration only."},
+    {"provider":"Physics Wallah","url":"https://www.pw.live/ssc/exams/ssc-cgl-mock-test","observed":"Distinguishes full-length, sectional and other practice formats. No proprietary paper accessed."},
+    {"provider":"Parmar SSC YouTube","url":"https://www.youtube.com/watch?v=krzx77Uvtp4","title":"SSC CGL 2026 BLITZ SERIES MATHS MOCK TEST 01","observed":"Public video title and description verified: 25 questions in 15 minutes, arithmetic, geometry, algebra, DI and speed/selection. Video not watched in full; no question-level video evidence or exact item copying claimed."},
+    {"provider":"Parmar SSC YouTube","url":"https://www.youtube.com/watch?v=KrBF4g_LjeE","title":"SSC CGL 2026 BLITZ SERIES MATHS MOCK TEST 52","observed":"Public title and description corroborate the series and sectional time emphasis. Full playback/transcript not independently inspected."}
+  ],
+  "difficultyStandard": {"L1":"Very Easy","L2":"Easy","L3":"Moderate","L4":"Hard","L5":"Very Hard","L6":"Expert","targetDistribution":[5,15,40,25,10,5],"weights":{"conceptualComplexity":30,"itemDifficulty":25,"timeDemand":20,"multiStepReasoning":15,"distractorComplexity":10},"policy":"Planning guidance only. Apply exact official format and review actual content before publication."}
+}

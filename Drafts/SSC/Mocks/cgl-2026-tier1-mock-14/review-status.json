@@ -1,0 +1,13 @@
+{
+  "mockId":"cgl-2026-tier1-mock-14",
+  "status":"complete-first-draft-not-published",
+  "questionCount":100,
+  "sections":{"reasoning":25,"general-awareness":25,"quant":25,"english":25},
+  "difficultyMix":{"easy":40,"medium":40,"difficult":20},
+  "answerPositionCounts":{"A":25,"B":25,"C":25,"D":25},
+  "provisionalWholeMockDifficulty":"L3 Moderate",
+  "comparison":{"activeSourceIndexBlob":"45367ef50dd418dc585e816c4d634af2cbe5be08","activeQuestionRecords":2510,"pendingBranches":[{"pr":969,"head":"031f7059d73f3f39f5f2ab84c158ce1631221b6f"},{"pr":979,"head":"25df71e91a7e8a0c7c177cca7337295ef3623bea"},{"pr":958,"head":"a363b7d80c53cd6dda2fb74a8cda475e55245e23"}],"comparedRecordsIncludingPriorAndRefreshedMock13":4619,"exactNormalizedStemOrObjectiveCollisions":0,"method":"Fetched indexed 104 shards plus draft and staged import records. Normalized stems and objectives; char-ngram lexical similarity screening and author replacements of close matches. Not a semantic guarantee."},
+  "remaining":["Independent solve-and-review of all 100 answers, option rationales and factual sourcing; review exact content hashes.","Independent semantic deduplication across current active and pending SSC inventory, including any concurrent changes after the pinned comparison.","Translate and independently review all 75 eligible questions in Hindi; English Comprehension remains English.","Confirm six-level evidence rubric and stage-specific difficulty against actual question complexity; potential changes to some difficult question labels.","Only then add reviewed canonical manifest and four JSON shards to content/ssc/mocks; append source-index digest records and counts, preserve all concurrent changes.","Verify existing full repo build and exact-head CI before authorized safe merge, then deployed counts and test launch. No independent reviewer, CI, or deployment success asserted here."],
+  "publishedPapersAdded":0,
+  "publishedQuestionSlotsAdded":0
+}
