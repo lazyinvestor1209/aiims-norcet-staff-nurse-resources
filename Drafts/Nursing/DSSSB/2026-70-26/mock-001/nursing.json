@@ -3796,5 +3796,317 @@
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
+  },
+  {
+    "id": "dsssb:70-26:m001:n074",
+    "section": "nursing",
+    "topic": "rbsk-digital-stage-open-loop",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "An RBSK 2.0 digital record shows that a referred child attended the DEIC, but there is no treatment or follow-up entry. Which interpretation best reflects the digital monitoring pathway?",
+        "options": [
+          "A DEIC visit by itself means that all care is complete",
+          "The later care stages remain unverified; flag the open loop and establish the treatment and follow-up status",
+          "Delete the DEIC visit and count the child as unscreened",
+          "Automatically enter successful treatment to close the record"
+        ],
+        "optionRationales": [
+          "Attendance is one step rather than proof of treatment completion.",
+          "Tracking each stage allows missing information and unfinished care to be investigated.",
+          "Removing a valid record loses useful continuity information.",
+          "Completion must be verified, not invented."
+        ],
+        "rationale": "A. Incorrect: Attendance is one step rather than proof of treatment completion.\n\nB. Correct: Tracking each stage allows missing information and unfinished care to be investigated.\n\nC. Incorrect: Removing a valid record loses useful continuity information.\n\nD. Incorrect: Completion must be verified, not invented."
+      },
+      "hi": {
+        "text": "RBSK 2.0 के डिजिटल रिकॉर्ड में रेफर बच्चा DEIC गया है, लेकिन इलाज या आगे की जाँच की एंट्री नहीं है। डिजिटल निगरानी के अनुसार सही समझ क्या है?",
+        "options": [
+          "DEIC जाना अपने आप पूरी देखभाल है",
+          "आगे की देखभाल के चरणों की पुष्टि बाकी है; अधूरी कड़ी चिन्हित करें और इलाज व आगे की जाँच की स्थिति पता करें",
+          "DEIC की मुलाकात हटाकर बच्चे को बिना स्क्रीनिंग वाला लिखें",
+          "रिकॉर्ड बंद करने के लिए सफल इलाज खुद लिख दें"
+        ],
+        "optionRationales": [
+          "केंद्र जाना एक चरण है, पूरे इलाज का प्रमाण नहीं।",
+          "हर चरण की निगरानी से छूटी जानकारी और अधूरी सेवा पता चल सकती है।",
+          "सही रिकॉर्ड हटाने से आगे की देखभाल की जानकारी खो जाती है।",
+          "पूरा इलाज पुष्टि के बाद लिखना चाहिए, बनाकर नहीं।"
+        ],
+        "rationale": "A. गलत। केंद्र जाना एक चरण है, पूरे इलाज का प्रमाण नहीं।\n\nB. सही। हर चरण की निगरानी से छूटी जानकारी और अधूरी सेवा पता चल सकती है।\n\nC. गलत। सही रिकॉर्ड हटाने से आगे की देखभाल की जानकारी खो जाती है।\n\nD. गलत। पूरा इलाज पुष्टि के बाद लिखना चाहिए, बनाकर नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=72",
+      "locator": "RBSK 2.0 digital monitoring and open loops",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n075",
+    "section": "nursing",
+    "topic": "malaria-elimination-1-3-7-sequence",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A district malaria surveillance team is reviewing its 1–3–7 target schedule under India's National Strategic Plan 2023–27. Which sequence is correct?",
+        "options": [
+          "Case notification by day 7, investigation by day 3, focus response by day 1",
+          "Notification and focus response after one month only",
+          "Case notification within 1 day, case investigation within 3 days, appropriate focus response within 7 days",
+          "Notification within 1 day, then no investigation for confirmed cases"
+        ],
+        "optionRationales": [
+          "The sequence is reversed.",
+          "Monthly-only action does not meet the rapid surveillance timeline.",
+          "The three targets support increasingly detailed action after detection.",
+          "Confirmed cases still require investigation and appropriate response."
+        ],
+        "rationale": "A. Incorrect: The sequence is reversed.\n\nB. Incorrect: Monthly-only action does not meet the rapid surveillance timeline.\n\nC. Correct: The three targets support increasingly detailed action after detection.\n\nD. Incorrect: Confirmed cases still require investigation and appropriate response."
+      },
+      "hi": {
+        "text": "भारत की राष्ट्रीय मलेरिया रणनीतिक योजना 2023–27 के तहत जिला टीम 1–3–7 लक्ष्य देख रही है। सही क्रम कौन-सा है?",
+        "options": [
+          "केस सूचना 7 दिन में, केस जाँच 3 दिन में और प्रभावित क्षेत्र में कदम 1 दिन में",
+          "केस सूचना और प्रभावित क्षेत्र में कदम सिर्फ एक महीने बाद",
+          "केस सूचना 1 दिन में, केस जाँच 3 दिन में और प्रभावित क्षेत्र में उचित कदम 7 दिन में",
+          "1 दिन में सूचना दें, फिर पक्के केस में कोई जाँच नहीं"
+        ],
+        "optionRationales": [
+          "यह सही क्रम उल्टा है।",
+          "केवल महीने बाद कदम तेजी से निगरानी के लक्ष्य को पूरा नहीं करता।",
+          "तीनों लक्ष्य केस मिलने के बाद तेजी से आगे की विस्तृत कार्रवाई में मदद करते हैं।",
+          "पक्के केस में भी जाँच और उचित आगे के कदम जरूरी हैं।"
+        ],
+        "rationale": "A. गलत। यह सही क्रम उल्टा है।\n\nB. गलत। केवल महीने बाद कदम तेजी से निगरानी के लक्ष्य को पूरा नहीं करता।\n\nC. सही। तीनों लक्ष्य केस मिलने के बाद तेजी से आगे की विस्तृत कार्रवाई में मदद करते हैं।\n\nD. गलत। पक्के केस में भी जाँच और उचित आगे के कदम जरूरी हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ncvbdc.mohfw.gov.in/index4.php?Background=Light&lang=1&level=0&lid=3707&linkid=421&theme=Green",
+      "locator": "NCVBDC national strategic plan 2023–27 case-based surveillance 1–3–7",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n076",
+    "section": "nursing",
+    "topic": "amb-endemic-nonnutritional-causes",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A community team working in an endemic area finds anaemia among residents despite ongoing iron and folic acid support. Which broader cause-assessment component is specified in India's Anaemia Mukt Bharat strategy?",
+        "options": [
+          "Assume all remaining cases are due to missed tablets",
+          "Stop all nutritional interventions in the area",
+          "Screen only for high blood pressure",
+          "Strengthen awareness, appropriate screening and treatment for non-nutritional causes such as malaria, haemoglobinopathies and fluorosis"
+        ],
+        "optionRationales": [
+          "Adherence is important but not the only possible explanation.",
+          "Nutritional support remains relevant for appropriate patients.",
+          "Blood pressure alone does not address the anaemia causes listed.",
+          "The programme specifically includes non-nutritional causes in endemic pockets."
+        ],
+        "rationale": "A. Incorrect: Adherence is important but not the only possible explanation.\n\nB. Incorrect: Nutritional support remains relevant for appropriate patients.\n\nC. Incorrect: Blood pressure alone does not address the anaemia causes listed.\n\nD. Correct: The programme specifically includes non-nutritional causes in endemic pockets."
+      },
+      "hi": {
+        "text": "स्थानिक बीमारी वाले क्षेत्र में सामुदायिक टीम देखती है कि आयरन-फोलिक एसिड की मदद के बावजूद कुछ लोगों में एनीमिया है। भारत की एनीमिया मुक्त भारत रणनीति में कारणों की कौन-सी विस्तृत जाँच शामिल है?",
+        "options": [
+          "बाकी सभी केस को गोली छूटने से हुआ मानें",
+          "क्षेत्र में पोषण की सारी मदद बंद करें",
+          "सिर्फ ऊँचे ब्लड प्रेशर की जाँच करें",
+          "मलेरिया, हीमोग्लोबिन की आनुवंशिक बीमारियाँ और फ्लोरोसिस जैसे पोषण से अलग कारणों की जागरूकता, उचित स्क्रीनिंग और इलाज बढ़ाएँ"
+        ],
+        "optionRationales": [
+          "दवा लेने का पालन जरूरी है लेकिन अकेला संभावित कारण नहीं।",
+          "जिन मरीजों को जरूरत है उनके लिए पोषण मदद अभी भी जरूरी है।",
+          "सिर्फ ब्लड प्रेशर यहाँ बताए एनीमिया के कारणों की जाँच नहीं करता।",
+          "कार्यक्रम में स्थानिक क्षेत्रों के पोषण से अलग कारण स्पष्ट रूप से शामिल हैं।"
+        ],
+        "rationale": "A. गलत। दवा लेने का पालन जरूरी है लेकिन अकेला संभावित कारण नहीं।\n\nB. गलत। जिन मरीजों को जरूरत है उनके लिए पोषण मदद अभी भी जरूरी है।\n\nC. गलत। सिर्फ ब्लड प्रेशर यहाँ बताए एनीमिया के कारणों की जाँच नहीं करता।\n\nD. सही। कार्यक्रम में स्थानिक क्षेत्रों के पोषण से अलग कारण स्पष्ट रूप से शामिल हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448",
+      "locator": "Anaemia Mukt Bharat intervention vi non-nutritional causes endemic pockets",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n077",
+    "section": "nursing",
+    "topic": "rabies-line-list-pep-status",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A facility is preparing a line list for a suspected human rabies case under India's NRCP format. Exposure details and current clinical status are recorded. Which additional treatment-history field is specifically included in the national line-list form?",
+        "options": [
+          "Post-exposure prophylaxis status: complete, partial, nil or not applicable, based on verified information",
+          "The patient's favourite vaccine brand, without checking records",
+          "A compulsory entry that every patient received complete prophylaxis",
+          "Only the price paid for the first dressing"
+        ],
+        "optionRationales": [
+          "The line list distinguishes actual prophylaxis status and helps identify prevention gaps.",
+          "Preference is not equivalent to treatment history.",
+          "The status must reflect information obtained, not assumed completion.",
+          "The dressing price does not indicate whether prophylaxis was completed."
+        ],
+        "rationale": "A. Correct: The line list distinguishes actual prophylaxis status and helps identify prevention gaps.\n\nB. Incorrect: Preference is not equivalent to treatment history.\n\nC. Incorrect: The status must reflect information obtained, not assumed completion.\n\nD. Incorrect: The dressing price does not indicate whether prophylaxis was completed."
+      },
+      "hi": {
+        "text": "भारत के NRCP फॉर्मेट में स्वास्थ्य केंद्र संदिग्ध मानव रेबीज केस की लाइन लिस्ट बना रहा है। संपर्क और वर्तमान हालत दर्ज हैं। राष्ट्रीय फॉर्म में इलाज के इतिहास का कौन-सा अतिरिक्त भाग है?",
+        "options": [
+          "संपर्क के बाद बचाव का इलाज (PEP) पूरा, अधूरा, नहीं लिया या लागू नहीं, पुष्टि की जानकारी के आधार पर",
+          "रिकॉर्ड देखे बिना मरीज की पसंदीदा वैक्सीन का ब्रांड",
+          "हर मरीज ने पूरा बचाव इलाज लिया यह अनिवार्य रूप से लिखें",
+          "सिर्फ पहली ड्रेसिंग का खर्च"
+        ],
+        "optionRationales": [
+          "लाइन लिस्ट वास्तविक बचाव इलाज की स्थिति अलग बताती है जिससे रोकथाम की कमी पहचानी जा सकती है।",
+          "पसंद इलाज के इतिहास के बराबर नहीं है।",
+          "स्थिति मिली जानकारी के अनुसार होनी चाहिए, अपने आप पूरा नहीं मानना चाहिए।",
+          "ड्रेसिंग की कीमत से बचाव इलाज पूरा हुआ या नहीं नहीं पता चलता।"
+        ],
+        "rationale": "A. सही। लाइन लिस्ट वास्तविक बचाव इलाज की स्थिति अलग बताती है जिससे रोकथाम की कमी पहचानी जा सकती है।\n\nB. गलत। पसंद इलाज के इतिहास के बराबर नहीं है।\n\nC. गलत। स्थिति मिली जानकारी के अनुसार होनी चाहिए, अपने आप पूरा नहीं मानना चाहिए।\n\nD. गलत। ड्रेसिंग की कीमत से बचाव इलाज पूरा हुआ या नहीं नहीं पता चलता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://ncdc.mohfw.gov.in/uploads/resource/1769335160_TRAINING-MODULE-FOR-MEDICAL-OFFICERS.pdf#page=82",
+      "locator": "NRCP medical officer training Annexure 7 rabies line list PEP status",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n078",
+    "section": "nursing",
+    "topic": "nlep-index-case-identity-consent",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Under India's leprosy post-exposure prophylaxis programme, a worker is planning a household visit after confirmation of an index case. Before disclosing that person's identity as part of contacting others, what must the worker obtain?",
+        "options": [
+          "Permission from any neighbour instead of the affected person",
+          "Informed consent from the index case regarding identity disclosure and the planned contact process",
+          "A public announcement containing the patient's name",
+          "The consent of a contact only after disclosing the index patient's identity"
+        ],
+        "optionRationales": [
+          "A neighbour cannot replace the index person's informed choice.",
+          "The flow chart places informed consent about identity disclosure before the contact process.",
+          "Publicly identifying a patient without authority undermines confidentiality and may increase stigma.",
+          "Consent after disclosure cannot protect the patient's prior choice about disclosure."
+        ],
+        "rationale": "A. Incorrect: A neighbour cannot replace the index person's informed choice.\n\nB. Correct: The flow chart places informed consent about identity disclosure before the contact process.\n\nC. Incorrect: Publicly identifying a patient without authority undermines confidentiality and may increase stigma.\n\nD. Incorrect: Consent after disclosure cannot protect the patient's prior choice about disclosure."
+      },
+      "hi": {
+        "text": "भारत के कुष्ठ रोग संपर्क-बचाव कार्यक्रम में शुरुआती पक्के मरीज की पहचान के बाद स्वास्थ्यकर्मी घर जाने की योजना बनाता है। दूसरे लोगों से संपर्क करते समय उस मरीज की पहचान बताने से पहले क्या लेना जरूरी है?",
+        "options": [
+          "मरीज के बदले किसी पड़ोसी की अनुमति",
+          "शुरुआती मरीज से उसकी पहचान बताने और संपर्क प्रक्रिया की जानकारी के बाद सहमति",
+          "मरीज का नाम लेकर सार्वजनिक घोषणा",
+          "पहचान बताने के बाद केवल संपर्क वाले व्यक्ति की सहमति"
+        ],
+        "optionRationales": [
+          "पड़ोसी शुरुआती मरीज की जानकारी पर आधारित पसंद की जगह नहीं ले सकता।",
+          "फ्लो चार्ट संपर्क प्रक्रिया से पहले पहचान बताने की सहमति रखता है।",
+          "बिना अधिकार मरीज की सार्वजनिक पहचान गोपनीयता तोड़ सकती है और भेदभाव बढ़ा सकती है।",
+          "बाद में सहमति लेने से पहले पहचान बताने पर मरीज की पसंद सुरक्षित नहीं रहती।"
+        ],
+        "rationale": "A. गलत। पड़ोसी शुरुआती मरीज की जानकारी पर आधारित पसंद की जगह नहीं ले सकता।\n\nB. सही। फ्लो चार्ट संपर्क प्रक्रिया से पहले पहचान बताने की सहमति रखता है।\n\nC. गलत। बिना अधिकार मरीज की सार्वजनिक पहचान गोपनीयता तोड़ सकती है और भेदभाव बढ़ा सकती है।\n\nD. गलत। बाद में सहमति लेने से पहले पहचान बताने पर मरीज की पसंद सुरक्षित नहीं रहती।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://dghs.mohfw.gov.in/uploads/assets/mPt5oejNXg2mQKbjwPHGQeei0fWEbxCEPntuPKav.pdf#page=7",
+      "locator": "NLEP post-exposure prophylaxis flow chart step2 index case identity disclosure informed consent",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n079",
+    "section": "nursing",
+    "topic": "np-ncd-oral-biopsy-laboratory-linkage",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "An adult has a positive oral visual screen and has been referred for specialist assessment under India's NP-NCD pathway. A biopsy specimen is collected by the receiving clinician for confirmation. Which laboratory linkage is described in the medical officer training module?",
+        "options": [
+          "Send the specimen to a pharmacy to substitute for histopathology",
+          "Discard it because a positive oral visual examination is already definitive",
+          "Send it to the nearest medical college or NABL-certified laboratory under the NHM Free Diagnostics initiative",
+          "Store the specimen indefinitely until another case occurs"
+        ],
+        "optionRationales": [
+          "A pharmacy cannot provide the required diagnostic pathology service.",
+          "A screen raises suspicion and does not alone confirm the diagnosis.",
+          "The published pathway specifies this laboratory linkage for biopsy confirmation.",
+          "Delayed handling without a clinical reason risks loss of diagnostic opportunity."
+        ],
+        "rationale": "A. Incorrect: A pharmacy cannot provide the required diagnostic pathology service.\n\nB. Incorrect: A screen raises suspicion and does not alone confirm the diagnosis.\n\nC. Correct: The published pathway specifies this laboratory linkage for biopsy confirmation.\n\nD. Incorrect: Delayed handling without a clinical reason risks loss of diagnostic opportunity."
+      },
+      "hi": {
+        "text": "एक वयस्क के मुँह की विजुअल स्क्रीनिंग पॉजिटिव है और भारत के NP-NCD तरीके से विशेषज्ञ के पास भेजा गया है। पुष्टि के लिए डॉक्टर बायोप्सी सैंपल लेते हैं। मेडिकल अधिकारी प्रशिक्षण मॉड्यूल में कौन-सा लैब संपर्क बताया है?",
+        "options": [
+          "हिस्टोपैथोलॉजी की जगह सैंपल दवा दुकान भेजें",
+          "मुँह की स्क्रीनिंग पॉजिटिव ही पक्का निदान है इसलिए सैंपल फेंक दें",
+          "NHM मुफ्त जाँच पहल में नजदीकी मेडिकल कॉलेज या NABL प्रमाणित लैब भेजें",
+          "दूसरा केस आने तक सैंपल अनिश्चित समय रखें"
+        ],
+        "optionRationales": [
+          "दवा दुकान जरूरी पैथोलॉजी जाँच नहीं करती।",
+          "स्क्रीनिंग आशंका बताती है, अपने आप निदान पक्का नहीं करती।",
+          "बताए तरीके में बायोप्सी की पुष्टि के लिए यही लैब संपर्क है।",
+          "बिना चिकित्सकीय कारण सैंपल में देरी से निदान का मौका खो सकता है।"
+        ],
+        "rationale": "A. गलत। दवा दुकान जरूरी पैथोलॉजी जाँच नहीं करती।\n\nB. गलत। स्क्रीनिंग आशंका बताती है, अपने आप निदान पक्का नहीं करती।\n\nC. सही। बताए तरीके में बायोप्सी की पुष्टि के लिए यही लैब संपर्क है।\n\nD. गलत। बिना चिकित्सकीय कारण सैंपल में देरी से निदान का मौका खो सकता है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=82",
+      "locator": "NP-NCD training module §5.3.1 oral cancer biopsy specimen referral",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
   }
 ]
