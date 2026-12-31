@@ -293,6 +293,6 @@ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premi
 
 /* Unwindowed reviewed Railway tests use the same full mock frame without an artificial live window. */
 @media(min-width:701px){
- .railway-mock-series [data-schedule-section=available] .exam-series-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
- .railway-mock-series [data-schedule-section=available] .exam-series-card-heading{align-items:center}
+ html.studio-react[data-exam=railway] .railway-mock-series [data-schedule-section=available] .exam-series-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
+ html.studio-react[data-exam=railway] .railway-mock-series [data-schedule-section=available] .exam-series-card-heading{align-items:center}
 }
