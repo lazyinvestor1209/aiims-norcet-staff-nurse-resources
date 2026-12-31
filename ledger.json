@@ -312,13 +312,15 @@
       "creation_id": "17891511744533697",
       "kind": "mcq_reel",
       "media_commit": "31c45972faf1e6b8347ecf2cd1d837380d3c1260",
+      "media_id": "18040925090884902",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-0600",
+      "permalink_verified": false,
       "questions": [
         "gk-polity-7",
         "gk-030"
       ],
       "source": "gemini",
-      "status": "publishing",
+      "status": "published",
       "topic_evidence": {
         "General science": [
           "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
