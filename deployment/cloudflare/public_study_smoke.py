@@ -109,7 +109,7 @@ def check_page(page, width, route, canonical):
             assert guide.locator('a[href^="https://"]').first.is_visible()
         assert guide.locator('a[href^="./nursing/"]').first.is_visible()
         guide.locator("summary").click()
-    if canonical.startswith(ORIGIN + "/nursing/") or canonical == ORIGIN + "/study-directory":
+    if canonical.startswith(ORIGIN + "/nursing/"):
         links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
         assert links.count() == 1 and links.is_visible()
         assert urlsplit(links.evaluate("e=>e.href")).path == "/norcet/mock-tests/"
@@ -338,7 +338,7 @@ def main():
     assert len(ss) == 21
     # Verify existing native Nursing and legal pages along with every new SSC route.
     routes = ss + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
-                   or urlsplit(url).path in ("/norcet/mock-tests/", "/study-directory", "/about",
+                   or urlsplit(url).path in ("/norcet/mock-tests/", "/about",
                                              "/contact", "/editorial", "/privacy", "/terms", "/disclaimer")]
     headers = (ROOT/"_headers").read_text()
     assert "/*\n" in headers and "X-Robots-Tag: noindex" in headers
@@ -374,8 +374,10 @@ def main():
                 assert page.locator('#exam-main a[href="./ssc/mock-tests/"]').count()==0
                 response = page.goto(base + "/study-directory.html", wait_until="domcontentloaded")
                 assert response and response.status == 200
-                brand = page.get_by_role("link", name="JustMockAI Nursing home", exact=True)
-                assert brand.is_visible() and brand.get_attribute("href") == "./?exam=nursing"
+                assert page.locator("#library").is_visible() and page.locator("#chapters a").count()==36
+                assert page.locator("meta[name=robots][content*=noindex]").count()==1
+                assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+"/nursing/"
+                assert page.locator(".policy-header").count()==0
                 context.close()
                 # Verify actual interactive home and exam-filter controls without modifying study state.
                 context = browser.new_context(viewport={"width": width, "height": 900})

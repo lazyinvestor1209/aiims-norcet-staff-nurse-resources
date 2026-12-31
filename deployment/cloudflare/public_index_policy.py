@@ -12,12 +12,13 @@ import re
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 from seo import Head
+from library_alias import SCRIPT as LIBRARY_ALIAS_SCRIPT
 
 PRIMARY_ORIGIN = "https://www.justmockai.com"
 PUBLIC_ORIGINS = (PRIMARY_ORIGIN, "https://justmockai.com", "https://sarkaripe.pages.dev")
 TOP_LEVEL = (
     "/", "/exams", "/about", "/editorial", "/privacy", "/terms", "/contact",
-    "/disclaimer", "/study-directory", "/nursing/", "/norcet/mock-tests/", "/robots.txt",
+    "/disclaimer", "/nursing/", "/norcet/mock-tests/", "/robots.txt",
     "/sitemap.xml", "/ssc/", "/ssc/mock-tests/",
 )
 CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/")
@@ -134,6 +135,11 @@ def validate_public_index_policy(site):
     if library_head.canonicals != [PRIMARY_ORIGIN+"/nursing/"] or "noindex" in library_head.meta.get("robots","").lower():
         raise ValueError("Native Nursing library must be clearly canonical and indexable")
     actual_chapters.remove(library_path)
+    alias=site/"study-directory.html"
+    alias_html=alias.read_text(encoding="utf-8")
+    alias_head=Head();alias_head.feed(alias_html)
+    if alias_head.canonicals != [PRIMARY_ORIGIN+"/nursing/"] or "noindex" not in alias_head.meta.get("robots","").lower() or alias_html.count(LIBRARY_ALIAS_SCRIPT)!=1 or any(public_rule(host+path) for host in PUBLIC_ORIGINS for path in ("/study-directory","/study-directory.html")):
+        raise ValueError("Legacy directory must remain a noindex native library alias")
     native_manifest=site/'native-nursing-study-routes.json'
     if native_manifest.exists():
         manifest=json.loads(native_manifest.read_text(encoding='utf-8'))
@@ -144,7 +150,7 @@ def validate_public_index_policy(site):
                 raise ValueError('Invalid native reader identity')
             path=site/(route.lstrip('/')+'index.html'); head=Head();head.feed(path.read_text(encoding='utf-8'))
             chapter=route.split('/')[2]; guide='/nursing/'+chapter+'/'
-            canonical=PRIMARY_ORIGIN+(guide if guide.lstrip('/')+'index.html' in expected_chapters else '/study-directory')
+            canonical=PRIMARY_ORIGIN+(guide if guide.lstrip('/')+'index.html' in expected_chapters else '/nursing/')
             if head.canonicals!=[canonical] or 'noindex' not in head.meta.get('robots','').lower() or head.meta.get('nursing-native-source')!=source or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
                 raise ValueError('Native reader must remain bound and noindex: '+route)
             packaged=path.relative_to(site).as_posix()

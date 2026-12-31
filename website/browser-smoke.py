@@ -1583,7 +1583,7 @@ def verify_exam_switcher(browser):
             assert published_chapter_mocks>0
             expect(chapter_mocks).to_contain_text(str(published_chapter_mocks)+" published chapter-wise mock")
             expect(chapter_mocks.get_by_role("link",name="Explore Nursing chapters ›")).to_be_visible()
-            expect(chapter_mocks.get_by_role("link",name="Explore Nursing chapters ›")).to_have_attribute("href","./?library=1")
+            expect(chapter_mocks.get_by_role("link",name="Explore Nursing chapters ›")).to_have_attribute("href","./nursing/")
             expect(page.locator("[data-upcoming-family]")).to_have_count(3)
             expect(page.locator('[data-upcoming-family="railway"]')).to_contain_text("RRB Group D (Level 1)")
             expect(page.locator('[data-upcoming-family="railway"]')).to_contain_text("Coming soon")
@@ -3393,7 +3393,7 @@ try:
         verify_compact_challenges(page)
         verify_daily_palette(page)
         expect(page.locator(".hero-library")).to_be_visible()
-        expect(page.locator(".hero-library")).to_have_attribute("href","./?library=1")
+        expect(page.locator(".hero-library")).to_have_attribute("href","./nursing/")
         assert page.locator(".hero").evaluate("e=>getComputedStyle(e).animationName==='none'")
         assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         assert page.locator(".topbar nav > a, .topbar nav > details > summary").all_text_contents() == ["Home", "Library", "Mock series", "My Progress", "Metrics", "Saved", "Resume"]
@@ -3450,7 +3450,7 @@ try:
         page.locator(".studio-search-box input").fill("respiratory")
         expect(page.locator(".studio-search-results a[href='./nursing/respiratory-system/']")).to_be_visible()
         expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/folders/mcqs-']")).to_be_visible()
-        expect(page.locator(".studio-search-results a").last).to_have_attribute("href","./?library=1&q=respiratory")
+        expect(page.locator(".studio-search-results a").last).to_have_attribute("href","./nursing/?q=respiratory")
         page.keyboard.press("Escape")
         expect(page.locator(".studio-search-dialog")).to_be_hidden()
         expect(page.locator(".studio-find")).to_be_focused()
@@ -3522,7 +3522,7 @@ try:
         expect(page.locator("#library")).to_be_visible()
         expect(page.locator("#home")).to_be_hidden()
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
-        assert __import__("urllib.parse",fromlist=["parse_qs"]).parse_qs(__import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(page.url).query)["library"]==["1"]
+        assert __import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(page.url).path.endswith("/nursing/")
         expect(cards).to_have_count(count,timeout=30000)
         expect(page.locator("#library #library-overview")).to_be_visible()
         expect(page.locator("#library .library-deck-title")).to_have_text("Staff Nurse chapter library")
@@ -4556,7 +4556,7 @@ try:
             if width<=600:
                 assert mobile.locator(".stats").bounding_box()["height"]<=255
             expect(mobile.locator("#library-link")).to_have_attribute("aria-current","page")
-            assert "?library=1" in mobile.url
+            assert __import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(mobile.url).path.endswith("/nursing/")
             if width<=600:
                 expect(mobile.locator("#library-filters")).to_be_hidden()
                 assert mobile.locator(".library-toolbar").bounding_box()["height"]<=60
@@ -4962,7 +4962,7 @@ try:
             expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")
             assert native_page.evaluate("""()=>{const featured=document.querySelector(".weekly-feature"),upcoming=document.querySelector("[data-upcoming-family=nursing]"),past=[...document.querySelectorAll(".catalog-heading")].find(e=>e.textContent.includes("Past mocks"));return Boolean(featured&&upcoming&&past&&(featured.compareDocumentPosition(upcoming)&Node.DOCUMENT_POSITION_FOLLOWING)&&(upcoming.compareDocumentPosition(past)&Node.DOCUMENT_POSITION_FOLLOWING))}"""),"Current mock, upcoming, then past mocks expected"
             expect(native_page.locator("#norcet-native-guide")).to_be_visible()
-            expect(native_page.locator('#norcet-native-guide a[href="./?library=1"]')).to_have_count(1)
+            expect(native_page.locator('#norcet-native-guide a[href="./nursing/"]')).to_have_count(1)
             expect(native_page.locator('#norcet-native-guide a[href*="study-directory"]')).to_have_count(0)
             expect(native_page.locator("#catalog .public-study-card")).to_have_count(0)
             expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")

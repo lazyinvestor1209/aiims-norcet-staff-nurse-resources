@@ -27,8 +27,10 @@ class Handler(SimpleHTTPRequestHandler):
             time.sleep(RTT)
         # Baseline serves exactly the candidate HTML except replacing hashes
         # with original, revalidating aliases of the exact same bytes.
-        if self.server.baseline and path in ("/","/index.html","/exams.html","/master-series.html","/ssc/"):
-            file = ROOT / ("index.html" if path == "/" else "ssc/index.html" if path == "/ssc/" else path[1:])
+        entries={"/":"index.html","/index.html":"index.html","/exams.html":"exams.html",
+                 "/master-series.html":"master-series.html","/ssc/":"ssc/index.html","/nursing/":"nursing/index.html"}
+        if self.server.baseline and path in entries:
+            file = ROOT / entries[path]
             data = FP.sub(lambda m:"./"+m[2]+"?v=baseline-"+m[1],file.read_text(encoding="utf-8")).encode()
             self.send_response(200)
             self.send_header("Content-Type","text/html; charset=utf-8")
@@ -99,7 +101,11 @@ def check(browser,width,baseline):
             return lambda:page.locator(f'.studio-nav a[title="{title}"]').click()
         for title,selector,query in [("My Progress","#progress-filter-toggle","progress=1"),("Metrics","#metrics-totals","metrics=1"),("Library","#chapters .chapter","library=1")]:
             hit,timing,ms=traffic(page,server,label+" Nursing "+title,nav(title),selector)
-            assert query in page.url and "exam=ssc" not in page.url
+            if title=="Library":
+                destination=urlsplit(page.url)
+                assert destination.path=="/nursing/" and not destination.query and not destination.fragment, page.url
+            else:
+                assert query in page.url and "exam=ssc" not in page.url
             if baseline:
                 # Unfingerprinted root scripts/styles must actually revalidate.
                 assert "/studio.js" in hit and "/styles.css" in hit,hit
@@ -114,6 +120,8 @@ def check(browser,width,baseline):
             assert any(r["path"].endswith("/studio.css") and r["size"]==0 for r in timing["hashed"]),timing
             assert not any(k.endswith("/studio.css") for k in hit),hit
         hit,timing,ms=traffic(page,server,label+" Nursing Library return",nav("Library"),"#chapters .chapter")
+        destination=urlsplit(page.url)
+        assert destination.path=="/nursing/" and not destination.query and not destination.fragment, page.url
         if not baseline:
             assert not any(k.startswith("/_static/") for k in hit),hit
         # Same origin, genuinely changed family: only never-before-loaded hashed

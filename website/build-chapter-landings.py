@@ -242,7 +242,7 @@ def build(site):
            '<li>Strict practice mode follows the timed section sequence; previous sections close once their time is up. Flexible practice mode is available for revision and is not the official exam format.</li></ul>'
            '<h2>How to use the free mock test series</h2>'
            '<p>Choose an available full test and read the instructions. Set aside three hours for strict Mains practice. After submitting, review your wrong and skipped questions with the answer explanations, revise weak chapters, then try another full paper. Results and study progress are saved on your browser; no login is required.</p>'
-           '<p><a href="./?library=1">Open the interactive chapter library</a></p>'
+           '<p><a href="./nursing/">Open the interactive chapter library</a></p>'
            '<p>JustMockAI is an independent educational practice resource, not AIIMS or an official examination. Check the applicable official AIIMS exam notice for eligibility and current examination rules. '
            '<a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="./editorial.html">Editorial policy</a> · <a href="./contact.html">Report a correction</a></p></article>')
     def replace_shell(html,before,after):
@@ -357,14 +357,14 @@ def build(site):
 <title>{e(name)} | Nursing MCQs &amp; Revision | JustMockAI</title>
 <meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
 <link rel="icon" href="../../favicon.svg?v=3-justmockai"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="../../community-footer.css?v=1-justmockai"><link rel="stylesheet" href="../../public-study.css?v=1">
-<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../?exam=nursing&amp;library=1">Study library</a></div></header>
+<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../nursing/">Study library</a></div></header>
 <main class="policy-main"><article class="policy-article">
-<nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../?exam=nursing&amp;library=1">Study library</a> / {e(name)}</nav>
+<nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../nursing/">Study library</a> / {e(name)}</nav>
 <h1>{e(name)}</h1><p>{e(intro)}</p>
 <p>{doc_link(overview, "Open interactive chapter")}</p>
 {editorial_example(chapter)}{theory}{study}{mocks}{pyq}
 <h2>How to revise this chapter</h2><p>{e(revision)}</p><p>Review the explanation after each answer. Revisit mistakes before moving on to timed practice. The interactive study workspace retains your existing study progress on this browser.</p>
-<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a> · <a href="../../?exam=nursing&amp;library=1">All chapters</a></p>
+<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a> · <a href="../../nursing/">All chapters</a></p>
 <p>Independent educational study resource, not an official examination or clinical care service. <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a question or source concern</a>.</p>
 </article></main>{footer}</body></html>
 """
@@ -387,6 +387,10 @@ def build(site):
                     if not url.path.startswith("../../"):
                         raise ValueError("Invalid static link: " + href)
                     relative = url.path[6:]
+                    if relative=="nursing/":
+                        if ORIGIN+"/nursing/" not in locations or not (stage/"index.html").is_file():
+                            raise ValueError("Missing native Nursing library target")
+                        continue
                     # Reader aliases are generated immediately after these guides.
                     if '/'+relative in planned_native:
                         if not exists(planned_native['/'+relative]):

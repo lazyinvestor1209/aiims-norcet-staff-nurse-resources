@@ -1309,7 +1309,7 @@ with sync_playwright() as p:
         assert page.locator("#chapters .chapter-card, #chapters .chapter-links a").evaluate_all("els=>els.length>0&&els.every(e=>parseFloat(getComputedStyle(e).borderTopWidth)<=1)")
         expect(page.locator("#home")).to_be_hidden()
         expect(page.locator("#library-link")).to_have_attribute("aria-current","page")
-        assert "?library=1" in page.url
+        assert urlsplit(page.url).path.endswith("/nursing/")
         page.goto(base+"?build="+commit+"#library")
         expect(page.locator("#chapters .chapter").first).to_be_visible(timeout=30000)
         expect(page.locator("#home")).to_be_hidden()

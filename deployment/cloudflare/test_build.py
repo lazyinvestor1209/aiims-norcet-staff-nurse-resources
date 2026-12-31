@@ -10,6 +10,7 @@ from seo import add_seo_metadata, Head, ORIGIN
 from public_index_policy import (PRIMARY_ORIGIN, PUBLIC_ORIGINS, public_rule,
                                  verify_header_config, validate_public_index_policy)
 from trust import add_trust_footer, NOTICE, LINK, apply_trust_footers
+from library_alias import apply_library_alias, SCRIPT as LIBRARY_ALIAS_SCRIPT
 import re
 import subprocess
 import importlib.util
@@ -68,7 +69,7 @@ class PackagingTest(unittest.TestCase):
             self.assertIn(NOTICE, missing)
 
             public = ("", "exams", "about", "editorial", "privacy", "terms", "contact", "disclaimer",
-                      "study-directory", "nursing/", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
+                      "nursing/", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
             chapter_ids = ["anatomy-and-physiology","biochemistry-and-pathology","cardiovascular-system","child-health-nursing","communicable-and-tropical-diseases","community-health-nursing","emergency-and-critical-care-nursing","endocrine-system","eye-and-ent-nursing","fluids-electrolytes-and-acid-base","gastrointestinal-system","general-knowledge-and-aptitude","geriatric-nursing","gynecological-and-reproductive-nursing","hematology-and-blood-disorders","hepatobiliary-and-pancreatic-system","immunology-allergy-and-rheumatology","infection-control-and-microbiology","integumentary-system-and-burns","mental-health-nursing","musculoskeletal-system","neonatal-nursing","nervous-system","neurological-system","nursing-foundations","nursing-management-and-education","nursing-research-and-statistics","nutrition-and-dietetics","obstetric-and-midwifery-nursing","oncology-and-palliative-care","perioperative-nursing","pharmacology","professional-ethics-law-and-informatics","psychology-and-sociology","renal-and-urinary-system","respiratory-system"]
             public += tuple("nursing/" + chapter + "/" for chapter in chapter_ids)
             root = Path(__file__).resolve().parents[2]
@@ -85,7 +86,7 @@ class PackagingTest(unittest.TestCase):
                     rule = public_rule(host + "/" + path)
                     self.assertIsNotNone(rule, (host, path))
                     self.assertIn(rule + "\n  ! X-Robots-Tag\n", headers)
-                for private in ("source-cache/Chapters/example.md", "study-backup.html",
+                for private in ("source-cache/Chapters/example.md", "study-backup.html", "study-directory", "study-directory.html",
                                 "master-series", "ssc-data/v2/manifest.json",
                                 "_static/" + "a" * 64 + "/studio.css",
                                 "nursing/hidden/nested/", "ssc/chapters/hidden/private/",
@@ -137,6 +138,7 @@ class PublicIndexPolicyTest(unittest.TestCase):
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text('<html><head><link rel="canonical" href="' + url +
                                 '"></head></html>', encoding="utf-8")
+            (site/"study-directory.html").write_text('<html><head><link rel="canonical" href="'+ORIGIN+'/nursing/"><meta name="robots" content="noindex, follow">' + LIBRARY_ALIAS_SCRIPT + '</head></html>',encoding="utf-8")
             validate_public_index_policy(site)
             # The bounded rule only has an unknown-slug match at this one level,
             # but its asset must not exist. Live Pages should return noindex 404.
@@ -179,6 +181,25 @@ class PublicIndexPolicyTest(unittest.TestCase):
                 validate_public_index_policy(site)
 
 
+class LibraryAliasTest(unittest.TestCase):
+    def test_alias_is_native_noindex_and_source_unchanged(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);(root/"nursing").mkdir()
+            native=root/"nursing/index.html"
+            fixture='<html><head><base href="../"><link rel="canonical" href="'+ORIGIN+'/nursing/"></head><body><a href="./nursing/#main">Skip</a><section id="library"></section></body></html>'
+            native.write_text(fixture,encoding="utf-8")
+            alias=root/"study-directory.html";alias.write_text("old directory",encoding="utf-8")
+            apply_library_alias(root)
+            self.assertEqual(native.read_text(encoding="utf-8"),fixture)
+            actual=alias.read_text(encoding="utf-8")
+            self.assertEqual(actual.count(LIBRARY_ALIAS_SCRIPT),1)
+            self.assertIn('<base href="./">',actual)
+            self.assertIn('<meta name="robots" content="noindex, follow">',actual)
+            self.assertIn('href="./study-directory#main"',actual)
+            self.assertEqual(actual.count('href="'+ORIGIN+'/nursing/"'),1)
+            self.assertIn('id="library"',actual)
+
+
 class StartupPackagingTest(unittest.TestCase):
     def test_branded_interactive_entry_startup_assets_and_trust(self):
         """Package actual entry HTML, apply production branding/trust, and
@@ -212,7 +233,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=4-native-library",
+                for ref in ("exam-registry.js?v=5-native-library-alias",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -354,11 +375,13 @@ for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.
   assert.deepEqual([...E.libraryParams(u)],[['library','1'],['q','Respiratory']]);
   assert.equal(E.libraryParams(new URL(serving+'/nursing/nursing-foundations/')),null);
   assert.equal(E.libraryParams(new URL(serving+'/nursing/?q=a&q=b')).has('q'),false);
+  assert.equal(E.resolve(new URL(serving+'/study-directory.html'),'ssc').native.path,'/nursing/');
+  assert.equal(E.href('nursing','library'),'./nursing/');
 }
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
 boot(serving,'/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
 boot(serving,'/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
-boot(serving,'/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
+boot(serving,'/?library=1','nursing',origin+'/nursing/',true,false);
 boot(serving,'/?saved=1','nursing',origin+'/?exam=nursing',true,false);
 boot(serving,'/exams?exam=ssc','shared',origin+'/ssc/',true,false);
 boot(serving,'/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origin+'/exams?exam=ssc&library=1',true,false);
@@ -366,7 +389,7 @@ boot(serving,'/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,fa
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
 boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FMCQs%2FBank.md','nursing',origin+'/nursing/nursing-foundations/',true,false);
-boot(serving,'/?doc=Chapters%2FUnknown%2FMCQs%2FBank.md','nursing',origin+'/study-directory',true,false);
+boot(serving,'/?doc=Chapters%2FUnknown%2FMCQs%2FBank.md','nursing',origin+'/nursing/',true,false);
 boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01&attempt=private-attempt','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
 }
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev']) {
@@ -458,6 +481,8 @@ class SscLandingTest(unittest.TestCase):
             for name in ("sitemap.xml", "index.html", "exams.html", "editorial.html", "contact.html",
                          "about.html", "privacy.html", "terms.html", "study-directory.html", "seo-share.png"):
                 (site/name).write_bytes((root/"website"/name).read_bytes())
+            (site/"nursing").mkdir()
+            (site/"nursing/index.html").write_text("<h1>Native library fixture</h1>",encoding="utf-8")
             builder.build(site, guides_path)
             first = {p.relative_to(site).as_posix(): p.read_bytes() for p in (site/"ssc").rglob("*.html")}
             self.assertEqual(len(first), len(paths))
@@ -466,7 +491,7 @@ class SscLandingTest(unittest.TestCase):
                                      for p in (site/"ssc").rglob("*.html")})
             all_html = "".join(x.decode() for x in first.values())
             self.assertNotIn("study-directory", all_html)
-            self.assertIn('href="./?exam=nursing&amp;library=1"', first["ssc/index.html"].decode())
+            self.assertIn('href="./nursing/"', first["ssc/index.html"].decode())
             self.assertEqual(all_html.count('class="study-example"'), 0)
             self.assertNotIn("source-cache", all_html)
             self.assertNotIn("github.com/", all_html)
