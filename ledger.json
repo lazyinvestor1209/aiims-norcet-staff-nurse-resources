@@ -864,6 +864,7 @@
       "github_run_id": "52989098894",
       "local_date": "2026-12-31",
       "media_commit": "45ffdb27f8dd9e34605ea2b3fe793e14fec8f477",
+      "media_id": "18100811432448477",
       "media_ref": "refs/heads/sarkaripe-social-media/reel-2026-12-31-20",
       "nominal_ist": "20:00",
       "nominal_slot": false,
@@ -883,7 +884,7 @@
         "answer_revealed": false,
         "origin": "verified-bank"
       },
-      "status": "publishing",
+      "status": "published",
       "stems": [
         "32690fa9f4568c28078dcd23b5c34eb0ee72ab12d357631c048e4c01f8fc884b",
         "ed02ee9da1f1eec96e9ad16e58dd22be48704f267b9c1ae69ac4287b848d284d"
