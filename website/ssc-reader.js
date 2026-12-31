@@ -79,14 +79,14 @@ function mountMock(host,data,mockId,storage,options={}){
  // The shared workspace re-mounts the saved reader on persisted pageshow.
  // Dispose the previous reader here instead of retaining stale attempt listeners.
  function attach(){if(!listeners){document.addEventListener('visibilitychange',onVisibility);g.addEventListener('pagehide',onLeave);listeners=true}}
- function attemptLink(a){return g.SarkariPeExams.href('ssc','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})}
+ function attemptLink(a){return g.SarkariPeExams.sscAttemptHref(a)}
  function checkAttempt(a){
   const p=profileFor(a);return a&&p&&p.id===a.profileId&&Array.isArray(p.counts)&&Array.isArray(p.subjects)&&Array.isArray(p.mins)&&Array.isArray(p.qualifying)&&a.family==='ssc'&&a.schema===1&&a.mockId===mockId&&Array.isArray(a.questionOrder)&&a.questionOrder.length===p.counts.reduce((n,x)=>n+x,0)&&a.questionOrder.every(q=>q&&typeof q.id==='string'&&typeof q.text==='string'&&Array.isArray(q.options)&&q.options.length===4&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&typeof q.rationale==='string')&&a.answers&&Array.isArray(a.marked);
  }
  function setAttempt(a,newRoute=false){
   if(!checkAttempt(a)){fail('This saved attempt could not be restored. Its stored record has not been changed.');return}
   attempt=a;index=Number.isInteger(a.lastIndex)?a.lastIndex:0;reviewPage=0;noteSaved();
-  if(newRoute){try{g.history.replaceState(null,'',attemptLink(a))}catch{}}
+  g.SarkariPeExams.writeSSCAttempt(a,false,Boolean(data||options.knownPaper));
   if(a.completedAt!==null){showResult();return}
   attach();displayExam(undefined,true);
  }
@@ -94,7 +94,11 @@ function mountMock(host,data,mockId,storage,options={}){
   if(resultPending||blocked||!attempt)return;
   const justCompleted=attempt.completedAt===null;
   stop();examUI=null;
-  let score;try{score=S.finish(attempt,Date.now());if(!protectedSave())return;score=attempt.result||score}catch{fail('This result could not be read. Your stored attempt is unchanged.');return}
+  let score;try{
+   if(justCompleted){score=S.finish(attempt,Date.now());if(!protectedSave())return;score=attempt.result||score}
+   else{attempt=JSON.parse(JSON.stringify(attempt));score=attempt.result||S.finish(attempt,attempt.completedAt)}
+   g.SarkariPeExams.writeSSCAttempt(attempt,false,Boolean(data||options.knownPaper));
+  }catch{fail('This result could not be read. Your stored attempt is unchanged.');return}
   if(justCompleted&&g.SarkariPeExamInstructions?.completedAction){
    const id=attempt.id;resultPending=true;host.replaceChildren(el('p','Test completed. Your results are ready.','ssc-mock-completion-pending'));
    g.SarkariPeExamInstructions.completedAction({owner:host}).then(()=>{resultPending=false;if(!blocked&&host.isConnected&&attempt?.id===id)renderResult(score)});return
@@ -231,11 +235,13 @@ function mountMock(host,data,mockId,storage,options={}){
   const flexible={...common,maximumMarksLabel:grouped?(profile.questions*profile.mark)+' combined practice':undefined,modeLabel:'Flexible timed practice',flexible:true,rules:[(grouped?'Move freely between all 90 questions in flexible practice; combined practice out of 270. Session I has no negative marking; Session II deducts 1 per incorrect answer. Session scores are shown separately. This is not official timed-session simulation. Questions are in English only; official language and eligible accommodation options are not simulated.':'Move freely between all questions and sections. This mode is flexible practice, not the official sectional exam.'),'Use Pause Timer to pause explicitly, and Resume Timer to continue. Leaving without pausing keeps the clock running.','Choose one answer, clear it or mark it for review. Answers appear only after submission.','Submit manually or when the overall timer runs out.']};
   I.open({title:m.title,mockDifficulty:m.mockDifficulty??null,preview:'Free independent 2027 preparation for '+(m.stage||'this exam')+' · '+profile.questions+' questions · '+profile.minutes+' minutes. Choose strict simulation or flexible timed practice on the next step.',master:true,initialMode:'strict',modeOptions:{strict,flexible},savedNotice:'Your saved attempts remain available in test history.',onStart:mode=>{if(!allowNew()){refreshLock();return}try{const fresh=S.makeAttempt(data,m.id,Date.now(),mode);attempt=fresh;if(protectedSave())setAttempt(fresh,true)}catch{fail('Could not start and save a new attempt. No test is available until local storage works.')}}})
  }
+ if(options.resultUnavailable){const href=options.knownPaper?g.SarkariPeExams.sscMockHref(options.seriesId,mockId,true):g.SarkariPeExams.sscSavedHref(options.seriesId,mockId,true);if(href)g.SarkariPeExams.writeSSCUnavailable(href,options.seriesId,mockId,options.explicitUnavailable);fail(historyState().parseError?'Saved mock history is unavailable. Existing data was kept.':'No matching completed result is saved on this device. Open your saved test history.');return stop}
  if(options.attemptId){
   const selected=saved.find(a=>a.id===options.attemptId&&a.mockId===mockId&&a.profileId===options.seriesId);
   if(!selected){fail(historyState().parseError?'Saved mock history is unavailable. Existing data was kept.':'Saved attempt not found on this device.');return stop}setAttempt(selected);return stop
  }
  if(!m||!profile){fail('This mock is not currently published. Open a saved attempt from Resume study if available.');return stop}
+ const route=g.SarkariPeExams.sscMockHref(m.profileId,m.id);if(route)g.SarkariPeExams.writeRoute(route,null);
  const top=el('header','','ssc-mock-landing-heading');top.append(backLink(),el('h2',m.title),el('p','Free exam-style practice for 2027 · '+profile.questions+' questions · '+profile.minutes+' minutes','muted'));
  const difficultyBadge=g.SarkariPeExamInstructions?.mockDifficultyBadge?.(m.mockDifficulty??null);if(difficultyBadge)top.append(difficultyBadge);
  const facts=el('div','','ssc-mock-landing-facts');facts.append(el('span','+'+profile.mark+' correct'),el('span',profile.timedWindows?S.penaltySummary(profile):'−'+profile.penalty+' incorrect'),el('span','0 unanswered'),el('span',profile.timedWindows?profile.timedWindows.length+' timed sessions':profile.counts.length+' sections'));
@@ -251,7 +257,7 @@ function mountMock(host,data,mockId,storage,options={}){
  }
  refreshLock();
  const previous=saved.filter(a=>a.mockId===mockId&&checkAttempt(a)).sort((a,b)=>(b.startedAt||0)-(a.startedAt||0)).find(a=>a.completedAt===null);
- if(previous){const resume=el('a','Resume Saved Test','panel-text-link ssc-mock-back');resume.href=attemptLink(previous);choices.append(resume)}
+ if(previous){const resume=el('a','Resume Saved Test','panel-text-link ssc-mock-back');g.SarkariPeExams.bindSSCAttemptLink(resume,previous,Boolean(data||options.knownPaper));choices.append(resume)}
  host.replaceChildren(top,facts,...(scheduleBadge?[scheduleBadge]:[]),lockNote,choices,el('p','Strict exam simulation or flexible timed practice. The timer starts only after you accept the instructions.','muted'));
  stopCalendar=calendar?.watch(host,refreshLock);
  if(historyStatus.parseError||historyStatus.unreadable>0){const note=el('p',historyStatus.parseError?'Saved mock history is unavailable. Existing data was kept. New attempts are disabled.':'Some saved mock records ('+historyStatus.unreadable+') could not be read and remain stored.','ssc-mock-error');note.setAttribute('role','status');host.append(note)}

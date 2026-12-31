@@ -1731,7 +1731,7 @@ def verify_exam_switcher(browser):
                 expect(page.locator(".ts-card")).to_have_count(expected_ssc_series)
             expect(cgl).to_contain_text("100")
             expect(cgl).to_contain_text("60 min")
-            expect(cgl.get_by_role("link",name="Open Series ›")).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
+            expect(cgl.get_by_role("link",name="Open Series ›")).to_have_attribute("href","./ssc/mock-tests/cgl-2026-tier1/")
             expect(page.get_by_role("link",name="Practise SSC questions")).to_have_count(0)
             page.get_by_role("searchbox",name="Search test series").fill("CGL")
             expect(page.locator(".ts-card")).to_have_count(1)
@@ -2320,15 +2320,60 @@ def verify_ssc_v2_network_and_offline(browser):
             page.goto(base+'exams.html?'+route_query+'&attempt='+saved['active'],wait_until='domcontentloaded')
             expect(page.locator('.ssc-mock-exam')).to_have_attribute('data-ssc-mode','flexible',timeout=30000)
             expect(page.get_by_role('button',name='Resume Timer',exact=True)).to_be_visible()
+            assert urlsplit(page.url).path.endswith('/ssc/mock-tests/saved/') and saved['active'] not in page.url
             assert requested(urls)==[],requested(urls)
             unchanged(page,saved['raw'])
             urls.clear()
             page.goto(base+'exams.html?'+route_query+'&attempt='+saved['done'],wait_until='domcontentloaded')
             expect(page.locator('#ssc-mock-result')).to_be_visible(timeout=30000)
             expect(page.locator('#ssc-mock-result')).to_have_attribute('data-score','2')
+            assert urlsplit(page.url).path.endswith('/ssc/mock-tests/saved/') and 'result=1' in page.url and saved['done'] not in page.url
+            assert requested(urls)==[],requested(urls)
+            unchanged(page,saved['raw'])
+            page.reload(wait_until='domcontentloaded')
+            expect(page.locator('#ssc-mock-result')).to_have_attribute('data-score','2',timeout=30000)
             assert requested(urls)==[],requested(urls)
             unchanged(page,saved['raw'])
             assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).map(k=>[k,localStorage.getItem(k)]))""")==nursing_before
+            page.goto(base+'exams.html?'+route_query+'&result=1&attempt='+saved['active'],wait_until='domcontentloaded')
+            expect(page.locator('.ssc-mock-error')).to_contain_text('No matching completed result',timeout=30000)
+            expect(page.locator('.ssc-mock-exam')).to_have_count(0)
+            assert saved['active'] not in page.url
+            unchanged(page,saved['raw'])
+            # An explicit failed selection must stay failed after refresh,
+            # even while a different completed result exists for this paper.
+            page.reload(wait_until='domcontentloaded')
+            expect(page.locator('.ssc-mock-error')).to_contain_text('No matching completed result',timeout=30000)
+            unchanged(page,saved['raw'])
+            malformed=base+'ssc/mock-tests/saved/?'+urlencode({'series':mock['profileId'],'mock':mock['id']})
+            for suffix in ('&result=1&result=1','&result=invalid','&result='):
+                page.goto(malformed+suffix,wait_until='domcontentloaded')
+                expect(page.get_by_text('This test or saved attempt is unavailable.',exact=False)).to_be_visible(timeout=30000)
+                expect(page.locator('.ssc-mock-exam,#ssc-mock-result')).to_have_count(0)
+                unchanged(page,saved['raw'])
+            # A historical, valid snapshot with a paper ID absent from the current
+            # package must remain recoverable after a real reload of the static fallback.
+            unlisted=page.evaluate("""({key,mock})=>{const S=SarkariPeSSCData,rows=S.load(localStorage),old=rows.filter(a=>a.mockId===mock),id=old[0].profileId+'-mock-999';for(const [index,a] of old.entries()){const copy=JSON.parse(JSON.stringify(a));copy.id='synthetic-unlisted-'+index;copy.mockId=id;S.save(localStorage,copy)}return {id,raw:localStorage.getItem(key)}}""",{"key":attempt_key,"mock":mock['id']})
+            assert not any(m['id']==unlisted['id'] for m in data['mocks'])
+            unlisted_route=base+'ssc/mock-tests/saved/?'+urlencode({'series':mock['profileId'],'mock':unlisted['id']})
+            page.goto(unlisted_route,wait_until='domcontentloaded')
+            expect(page.get_by_role('button',name='Resume Timer',exact=True)).to_be_visible(timeout=30000)
+            assert 'synthetic-unlisted-' not in page.url
+            page.reload(wait_until='domcontentloaded')
+            expect(page.get_by_role('button',name='Resume Timer',exact=True)).to_be_visible(timeout=30000)
+            unchanged(page,unlisted['raw'])
+            page.goto(unlisted_route+'&result=1',wait_until='domcontentloaded')
+            expect(page.locator('#ssc-mock-result')).to_have_attribute('data-score','2',timeout=30000)
+            page.reload(wait_until='domcontentloaded')
+            expect(page.locator('#ssc-mock-result')).to_have_attribute('data-score','2',timeout=30000)
+            unchanged(page,unlisted['raw'])
+            assert 'synthetic-unlisted-' not in page.url
+            page.evaluate("([k,v])=>localStorage.setItem(k,v)",[attempt_key,saved['raw']])
+            unchanged(page,saved['raw'])
+            page.goto(base+'ssc/mock-tests/'+mock['id']+'/result/',wait_until='domcontentloaded')
+            expect(page.locator('#ssc-mock-result')).to_have_attribute('data-score','2',timeout=30000)
+            assert not urlsplit(page.url).query and saved['done'] not in page.url
+            unchanged(page,saved['raw'])
             # Shared Saved/Resume never loads the full Nursing inventory or
             # an SSC manifest/shard; the existing snapshot IDs remain usable.
             # Nursing Resume alone reads the small title/hidden-flags projection.
@@ -2356,7 +2401,7 @@ def verify_ssc_v2_network_and_offline(browser):
             expect(page.locator('#resume-page .recent-title').filter(has_text=resource['title'])).to_have_count(1)
             expect(page.locator('#resume-page .recent-title').filter(has_text=summary['resources'][hidden]['title'])).to_have_count(0)
             expect(page.locator('#workspace-startup')).to_have_count(0)
-            assert page.locator('#resume-page .recent-card').evaluate_all("""as=>as.map(a=>new URL(a.href).searchParams.get('attempt')).filter(Boolean).sort()""")==sorted([saved['active'],saved['done']])
+            assert page.locator('#resume-page .recent-card').evaluate_all("""as=>as.map(a=>new URL(a.href)).filter(u=>u.pathname.includes('/ssc/mock-tests/saved/')).map(u=>u.searchParams.get('mock')+':'+u.searchParams.get('result')).sort()""")==sorted([mock['id']+':null',mock['id']+':1'])
             nursing_link=page.locator('#resume-page .recent-card').filter(has_text=resource['title'])
             assert nursing_link.evaluate("""(a,path)=>{const u=new URL(a.href),p=u.searchParams;return !p.has('doc')&&p.has('study')&&!p.get('study').endsWith('.md')&&SarkariPeStudyRoutes.sourceFromURL(u)===path}""",bank['path'])
             # The alias's exact source, not a guessed native URL, is resolved against the built manifest.
@@ -2411,7 +2456,7 @@ def verify_ssc_published_mock(browser):
                 published_series=page.locator(f'.ts-card[data-series-id="{series_id}"]')
                 expect(published_series).to_be_visible()
                 expect(published_series).to_contain_text(representative["seriesTitle"])
-                expect(published_series.get_by_role("link",name="Open Series ›",exact=True)).to_have_attribute("href",representative["seriesHref"])
+                expect(published_series.get_by_role("link",name="Open Series ›",exact=True)).to_have_attribute("href","./ssc/mock-tests/"+representative["seriesId"]+"/")
             nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
             series.get_by_role("link",name="Open Series ›",exact=True).click()
             expect(page.locator('[data-ssc-series="cgl-2026-tier1"]')).to_be_visible(timeout=30000)
@@ -3068,12 +3113,10 @@ def verify_progress_filter_loading(browser):
                     upcoming.click()
                     start=page.get_by_role("button",name="Open Mock Test",exact=True)
                     expect(start).to_be_disabled(timeout=30000)
-                    # Existing explicit exam=ssc landing persists only the family preference.
-                    # No learner data, attempt, or timing key may be changed by opening a locked mock.
-                    expected_ssc=dict(before_ssc)
-                    expected_ssc["sarkaripe-exam-v1"]="ssc"
-                    assert expected_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "Locked mock changed storage beyond the explicit exam preference"
-                    before_ssc=expected_ssc
+                    # Native paper route selects SSC without mutating the saved family preference.
+                    # No learner data, attempt, timing, or preference key may change.
+                    assert urlsplit(page.url).path=="/ssc/mock-tests/cgl-2026-tier1-mock-10/"
+                    assert before_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "Locked native mock changed browser storage"
                     page.go_back(wait_until="domcontentloaded")
                     expect(upcoming.locator(".progress-focus-cta")).to_have_text("View release status →")
                     page.clock.set_fixed_time(datetime(2027,1,2,5,30,tzinfo=timezone.utc))
@@ -3547,7 +3590,7 @@ def verify_centered_route_data_gate(browser):
                     expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
                     expect(page.locator(".progress-chapter-entry").first).to_be_visible()
                 if "ts-open" in ready:
-                    expect(page.locator(ready)).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
+                    expect(page.locator(ready)).to_have_attribute("href","./ssc/mock-tests/cgl-2026-tier1/")
                 if kind in ("metrics","home_metrics"):
                     assert page.evaluate("window.__routeDataRequests")==1, route
                 if kind=="shard":
@@ -5437,6 +5480,7 @@ try:
             expect(nav_page.locator("input[name=answer][value=A]")).to_be_checked(timeout=30000)
             submit_full_mock(nav_page)
             expect(nav_page.locator("#results")).to_be_visible()
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/mock-004/result/" and not urlsplit(nav_page.url).query
             saved_storage=nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")
             nav_page.go_back(wait_until="domcontentloaded")
             expect(nav_card).to_be_visible()
@@ -5446,6 +5490,38 @@ try:
             expect(nav_page.locator("#results")).to_be_visible()
             nav_page.get_by_role("button",name="Back to Mock Series").click()
             expect(nav_card).to_be_visible()
+            assert nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")==saved_storage
+            # On a direct result URL, the latest same-paper score from an
+            # older source is still readable without invented answer review.
+            history_key="nursing-master-series-v1:history:"+nav_rec["path"]
+            old_fixture=nav_page.evaluate("""k=>{const before=localStorage.getItem(k),rows=JSON.parse(before),old={...rows[0],id:'synthetic-older-score',signature:'old-preserved-signature',finishedAt:Math.max(...rows.map(r=>r.finishedAt))+1,outcome:{score:0,total:160,correct:0,wrong:0,skipped:160},answers:{},marked:{}};localStorage.setItem(k,JSON.stringify([...rows,old]));return {before,after:localStorage.getItem(k)}}""",history_key)
+            nav_page.add_init_script("""(()=>{if(!location.pathname.endsWith('/mock-004/result/'))return;const original=fetch.bind(window);window.fetch=(input,opts)=>{if(String(input).includes('/source-cache/')){window.__heldNursingResult=true;return new Promise(resolve=>{window.__releaseNursingResult=()=>resolve(original(input,opts))})}return original(input,opts)}})()""")
+            nav_page.goto(base+"norcet/mock-tests/mock-004/result/",wait_until="domcontentloaded")
+            nav_page.wait_for_function("window.__heldNursingResult===true")
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/mock-004/result/"
+            assert nav_page.evaluate("history.state.justmockMasterView.attemptId")=="synthetic-older-score"
+            # Refresh while the selected paper fetch is still unresolved.
+            nav_page.reload(wait_until="domcontentloaded")
+            nav_page.wait_for_function("window.__heldNursingResult===true")
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/mock-004/result/"
+            assert nav_page.evaluate("history.state.justmockMasterView.attemptId")=="synthetic-older-score"
+            assert nav_page.evaluate("k=>localStorage.getItem(k)",history_key)==old_fixture["after"]
+            nav_page.evaluate("window.__releaseNursingResult()")
+            expect(nav_page.locator("#results")).to_contain_text("Score: 0.00 / 160",timeout=30000)
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/mock-004/result/" and not urlsplit(nav_page.url).query
+            nav_page.reload(wait_until="domcontentloaded")
+            nav_page.wait_for_function("window.__heldNursingResult===true")
+            nav_page.evaluate("window.__releaseNursingResult()")
+            expect(nav_page.locator("#results")).to_contain_text("Score: 0.00 / 160",timeout=30000)
+            assert nav_page.evaluate("k=>localStorage.getItem(k)",history_key)==old_fixture["after"]
+            assert "synthetic-older-score" not in nav_page.url
+            nav_page.evaluate("""()=>history.replaceState({...history.state,justmockMasterView:{...history.state.justmockMasterView,attemptId:'missing-exact-result'}},'',location.href)""")
+            nav_page.reload(wait_until="domcontentloaded")
+            expect(nav_page.get_by_role("heading",name="Saved result unavailable")).to_be_visible(timeout=30000)
+            assert nav_page.evaluate("k=>localStorage.getItem(k)",history_key)==old_fixture["after"]
+            nav_page.evaluate("([k,v])=>localStorage.setItem(k,v)",[history_key,old_fixture["before"]])
+            nav_page.goto(base+"norcet/mock-tests/mock-007/result/",wait_until="domcontentloaded")
+            expect(nav_page.get_by_role("heading",name="Saved result unavailable")).to_be_visible(timeout=30000)
             assert nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")==saved_storage
             nav_page.goto(base+"norcet/mock-tests/mock-004/",wait_until="domcontentloaded")
             expect(nav_card).to_be_visible(timeout=30000)

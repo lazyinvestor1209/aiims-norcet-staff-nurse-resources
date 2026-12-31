@@ -215,7 +215,7 @@ try:
                 expect(primary).to_be_focused()
                 assert primary.evaluate("a=>parseFloat(getComputedStyle(a).outlineWidth)>=2")
                 target=primary.get_attribute("href")
-                assert "mock=" in target and f"series={series_id}" in target
+                assert f"/ssc/mock-tests/{series_id}-mock-" in target and "?" not in target
                 assert primary.get_attribute("aria-describedby")
                 page.keyboard.press("Enter")
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
@@ -251,12 +251,12 @@ try:
                 expect(primary).to_be_visible()
                 assert primary.get_attribute("aria-describedby")
                 target=primary.get_attribute("href")
-                assert "series="+series_id in target
+                assert target.endswith(f"/ssc/mock-tests/{series_id}/")
                 cgl.evaluate("el=>{el.closest('main').tabIndex=-1}")
                 if width<600: cgl.locator("h2").tap()
                 else: cgl.locator("h2").click()
                 expect(page.locator(".ssc-mock-series")).to_be_visible(timeout=30000)
-                assert "series="+series_id in page.url and state_snapshot(page)==snapshot
+                assert page.url.endswith(f"/ssc/mock-tests/{series_id}/") and state_snapshot(page)==snapshot
                 # Secondary official-source link retains its own action, not the card's primary navigation.
                 origin=base.split('/exams.html?',1)[0]
                 page.goto(origin+'/exams.html?exam=all&mocks=1',wait_until="domcontentloaded")

@@ -54,12 +54,19 @@
   const canonical=relative.endsWith('/index.html')?relative.slice(0,-'index.html'.length):relative;
   if(canonical==='/ssc/')return {view:'home',path:canonical};
   if(canonical==='/ssc/mock-tests/')return {view:'mocks',path:canonical};
+  if(canonical==='/ssc/mock-tests/saved/')return {view:'mocks',path:canonical,saved:true};
+  const paper=/^\/ssc\/mock-tests\/(([a-z0-9]+(?:-[a-z0-9]+)*)-mock-[0-9]{2,3})\/(result\/)?$/.exec(canonical);
+  if(paper)return {view:'mocks',path:canonical,paperId:paper[1],series:paper[2],result:Boolean(paper[3])};
+  const series=/^\/ssc\/mock-tests\/([a-z0-9]+(?:-[a-z0-9]+)*)\/$/.exec(canonical);
+  if(series)return {view:'mocks',path:canonical,series:series[1]};
   const match=/^\/ssc\/chapters\/([a-z0-9]+(?:-[a-z0-9]+)*)\/$/.exec(canonical);
   return match?{view:'library',path:canonical,chapter:match[1]}:null;
  }
  function routeParams(url){
   const native=nativeSSC(url.pathname);if(!native)return new URLSearchParams(url.search);
   const p=new URLSearchParams({exam:'ssc'});if(native.view!=='home')p.set(native.view,'1');
+  if(native.saved){p.set('saved-paper','1');for(const key of ['series','mock','result'])for(const value of url.searchParams.getAll(key))p.append(key,value);}
+  if(native.series)p.set('series',native.series);if(native.paperId)p.set('mock',native.paperId);if(native.result)p.set('result','1');
   if(native.chapter){p.set('chapter',native.chapter);const topic=url.searchParams.get('topic');if(url.searchParams.getAll('topic').length===1&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(topic||''))p.set('topic',topic);}
   return p;
  }
@@ -119,8 +126,8 @@
   const relative=path.startsWith(project)?'/'+path.slice(project.length):path;
   const canonical=relative.endsWith('/index.html')?relative.slice(0,-'index.html'.length):relative;
   if(canonical==='/norcet/mock-tests/')return {view:'mocks',path:canonical};
-  const match=/^\/norcet\/mock-tests\/((?:prelims-)?mock-(?:0[0-9][0-9]|100))\/$/.exec(canonical);
-  return match&&Number(match[1].slice(-3))>0?{view:'mocks',path:canonical,paperId:match[1]}:null;
+  const match=/^\/norcet\/mock-tests\/((?:prelims-)?mock-(?:0[0-9][0-9]|100))\/(result\/)?$/.exec(canonical);
+  return match&&Number(match[1].slice(-3))>0?{view:'mocks',path:canonical,paperId:match[1],result:Boolean(match[2])}:null;
  }
  function masterPublicId(record){
   if(!record||record.archived===true||!Number.isSafeInteger(record.number)||record.number<1||record.number>100||typeof record.path!=='string')return null;
@@ -128,7 +135,34 @@
   const match=mains?/^Mock-Tests\/NORCET-Mains-Test-Series-(\d{3})-160(?:-v(?:[2-9]|[1-9]\d))?\.md$/.exec(record.path):prelims?/^Mock-Tests\/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md$/.exec(record.path):null;
   return match&&Number(match[1])===record.number?(mains?'mock-':'prelims-mock-')+String(record.number).padStart(3,'0'):null;
  }
- function masterPublicHref(record){const id=masterPublicId(record);return id?'./norcet/mock-tests/'+id+'/':'./norcet/mock-tests/';}
+ function masterPublicHref(record,result=false){const id=masterPublicId(record);return id?'./norcet/mock-tests/'+id+'/'+(result?'result/':''):'./norcet/mock-tests/';}
+ function sscMockHref(series,mock=null,result=false){
+  if(typeof series!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(series)||series.length>80)return null;
+  if(mock===null)return './ssc/mock-tests/'+series+'/';
+  if(typeof mock!=='string'||!mock.startsWith(series+'-mock-')||!/^[0-9]{2,3}$/.test(mock.slice((series+'-mock-').length)))return null;
+  return './ssc/mock-tests/'+mock+'/'+(result?'result/':'');
+ }
+ // Native shells use depth-relative bases before JS. Freeze that validated
+ // root before a same-document history URL changes depth, preserving assets
+ // and GitHub Pages project-prefix behavior.
+ function writeRoute(relative,state,push=false){
+  try{
+   const d=global.document,target=new URL(relative,d.baseURI);
+   if(target.origin!==global.location.origin)return false;
+   if(target.pathname!==global.location.pathname){const root=d.baseURI,existing=d.querySelector('base');
+    if(existing)existing.href=root;else{const base=d.createElement('base');base.href=root;d.head.prepend(base)}}
+   global.history[push?'pushState':'replaceState'](state,'',target.href);return true;
+  }catch{return false}
+ }
+ const sscAttemptKey='justmockSSCSelection';
+ function sscAttemptSelection(){const s=global.history?.state?.[sscAttemptKey];return s&&typeof s==='object'?s:null}
+ function sscAttemptState(a){return {profileId:a.profileId,mockId:a.mockId,attemptId:a.id,mockVersion:a.mockVersion,completed:a.completedAt!==null}}
+ function writeSSCUnavailable(relative,series,mock,explicit){const state=global.history?.state;return writeRoute(relative,explicit?{...(state&&typeof state==='object'?state:{}),[sscAttemptKey]:{profileId:series,mockId:mock,unavailable:true}}:null)}
+ function sscSavedHref(series,mock,result=false){return './ssc/mock-tests/saved/?'+new URLSearchParams({series,mock,...(result?{result:'1'}:{})}).toString()}
+ function sscAttemptHref(a,known=false){const native=nativeSSC(new URL(global.location.href).pathname);const current=native?.paperId===a.mockId&&native?.series===a.profileId;return (known||current)&&sscMockHref(a.profileId,a.mockId,a.completedAt!==null)||sscSavedHref(a.profileId,a.mockId,a.completedAt!==null)}
+ function writeSSCAttempt(a,push=false,known=false){return writeRoute(sscAttemptHref(a,known),{[sscAttemptKey]:sscAttemptState(a)},push)}
+ function bindSSCAttemptLink(anchor,a,known=false){anchor.href=sscAttemptHref(a,known);anchor.addEventListener('click',event=>{if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;if(writeSSCAttempt(a,true,known)){event.preventDefault();global.location.reload()}});return anchor}
+
  // Version-specific, reversible public aliases. Unlike masterPublicId,
  // these preserve historical source identity even after another revision.
  function masterPathAlias(path){
@@ -168,6 +202,7 @@
   if(id==='nursing'&&view==='library'&&Object.keys(extra).every(k=>k==='q')){const q=typeof extra.q==='string'?extra.q.slice(0,150):'';return './nursing/'+(q?'?q='+encodeURIComponent(q):'')}
   if(id==='ssc'&&view==='home'&&Object.keys(extra).length===0)return './ssc/';
   if(id==='ssc'&&view==='mocks'&&Object.keys(extra).length===0)return './ssc/mock-tests/';
+  if(id==='ssc'&&view==='mocks'&&Object.keys(extra).every(k=>['series','mock','result'].includes(k))&&extra.series){const route=sscMockHref(extra.series,extra.mock??null,extra.result===true);if(route)return route;}
   if(id==='ssc'&&view==='library'&&Object.keys(extra).every(key=>key==='chapter'||key==='topic')&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.chapter||'')&&(!extra.topic||/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.topic))){
    const p=new URLSearchParams();if(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(extra.topic||''))p.set('topic',extra.topic);
    return './ssc/chapters/'+extra.chapter+'/'+(p.size?'?'+p.toString():'');
@@ -187,7 +222,7 @@
   if(selection.native){
    // The generated native SSC/NORCET document owns its exact title, description and canonical.
    // Query variants are not separately indexable; never change preview HTTP guards.
-   if(selection.native.view==='progress'||(selection.native.view==='reader'&&!selection.native.chapterOverview)||selection.native.paperId||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+   if(selection.native.view==='progress'||(selection.native.view==='reader'&&!selection.native.chapterOverview)||selection.native.paperId||selection.native.series||url.search||url.pathname!==selection.native.path){let robots=head.querySelector('meta[name="robots"]');if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
@@ -348,5 +383,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,libraryParams,chapterStudyInventory,progressHref,progressView,progressParams,masterPublicId,masterPublicHref,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,libraryParams,chapterStudyInventory,progressHref,progressView,progressParams,masterPublicId,masterPublicHref,sscMockHref,sscSavedHref,writeRoute,writeSSCUnavailable,sscAttemptSelection,sscAttemptHref,writeSSCAttempt,bindSSCAttemptLink,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

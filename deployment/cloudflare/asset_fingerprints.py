@@ -142,6 +142,18 @@ def native_ssc_entries(root):
         raise ValueError("Invalid SSC cache entry inventory")
     entries = ("ssc/index.html", "ssc/mock-tests/index.html",
                *(f"ssc/chapters/{cid}/index.html" for cid in sorted(ids)))
+    mocks=catalog.get("mocks")
+    if not isinstance(mocks,list):raise ValueError("Missing SSC mock inventory")
+    paper_ids=set();series_ids=set()
+    for mock in mocks:
+        ident,profile=mock.get("id"),mock.get("profileId")
+        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in paper_ids:
+            raise ValueError("Invalid SSC private mock identity")
+        paper_ids.add(ident);series_ids.add(profile)
+    if paper_ids & series_ids:raise ValueError("Overlapping SSC private route identity")
+    entries+=("ssc/mock-tests/saved/index.html",)
+    entries+=tuple(f"ssc/mock-tests/{i}/index.html" for i in sorted(series_ids|paper_ids))
+    entries+=tuple(f"ssc/mock-tests/{i}/result/index.html" for i in sorted(paper_ids))
     actual = {path.relative_to(root).as_posix() for path in (root / "ssc").rglob("*.html")}
     if actual != set(entries):
         raise ValueError("Unexpected or missing SSC cache entry")
@@ -151,7 +163,10 @@ def native_ssc_entries(root):
             raise ValueError("Unsafe SSC cache entry: " + entry)
         # The shared asset references are intentionally rooted through this
         # exact depth-relative base on native SSC documents.
-        if AssetTags(path.read_text(encoding="utf-8")).bases != ["../" * (len(Path(entry).parts)-1)]:
+        html=path.read_text(encoding="utf-8")
+        if entry.startswith("ssc/mock-tests/") and entry!="ssc/mock-tests/index.html" and '<meta name="robots" content="noindex, follow">' not in html:
+            raise ValueError("SSC private mock route must remain noindex")
+        if AssetTags(html).bases != ["../" * (len(Path(entry).parts)-1)]:
             raise ValueError("Unexpected SSC cache entry base: " + entry)
     return entries
 
@@ -169,14 +184,17 @@ def native_norcet_entries(root):
         ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
         if ident in ids:raise ValueError("Duplicate NORCET cache paper identity")
         ids.add(ident)
-    entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)))
+    entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)),*(f"norcet/mock-tests/{ident}/result/index.html" for ident in sorted(ids)))
     actual={p.relative_to(root).as_posix() for p in (root/"norcet").rglob("*.html")}
     if actual!=set(entries):raise ValueError("Unexpected NORCET native cache entries")
     for entry in entries:
         path=root/entry
         if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):
             raise ValueError("Unsafe NORCET native cache entry")
-        if AssetTags(path.read_text(encoding="utf-8")).bases!=["../"*(len(Path(entry).parts)-1)]:
+        html=path.read_text(encoding="utf-8")
+        if entry!="norcet/mock-tests/index.html" and '<meta name="robots" content="noindex, follow">' not in html:
+            raise ValueError("NORCET private mock route must remain noindex")
+        if AssetTags(html).bases!=["../"*(len(Path(entry).parts)-1)]:
             raise ValueError("Unexpected NORCET native cache entry base")
     return entries
 

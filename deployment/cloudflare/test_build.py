@@ -233,7 +233,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=7-chapter-first-progress",
+                for ref in ("exam-registry.js?v=8-chapter-paper-routes",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -440,6 +440,15 @@ for(const root of [origin+'/',project]){
  assert.equal(selected.id,'nursing');assert.equal(selected.view,'mocks');assert.equal(selected.native.path,'/norcet/mock-tests/');
  const paper=E.resolve(new URL('norcet/mock-tests/mock-004/?exam=ssc',root),'ssc');
  assert.equal(paper.id,'nursing');assert.equal(paper.native.paperId,'mock-004');
+ const result=new URL('norcet/mock-tests/mock-004/result/',root),nr=E.resolve(result,'ssc');
+ assert.equal(nr.native.paperId,'mock-004');assert.equal(nr.native.result,true);
+ const sr=new URL('ssc/mock-tests/cgl-2026-tier1-mock-01/result/?attempt=ignored',root);
+ assert.equal(E.routeParams(sr).get('series'),'cgl-2026-tier1');assert.equal(E.routeParams(sr).get('mock'),'cgl-2026-tier1-mock-01');
+ assert.equal(E.routeParams(sr).get('result'),'1');assert.equal(E.routeParams(sr).get('attempt'),null);
+ assert.equal(E.sscMockHref('cgl-2026-tier1','cgl-2026-tier1-mock-01',true),'./ssc/mock-tests/cgl-2026-tier1-mock-01/result/');
+ const recovered=new URL(E.sscSavedHref('cgl-2026-tier1','cgl-2026-tier1-mock-999',true),root);
+ assert.equal(E.routeParams(recovered).get('saved-paper'),'1');assert.equal(E.routeParams(recovered).get('mock'),'cgl-2026-tier1-mock-999');assert.equal(E.routeParams(recovered).get('result'),'1');
+ recovered.searchParams.append('result','1');assert.deepEqual(E.routeParams(recovered).getAll('result'),['1','1']);
  assert.equal(new URL('../../',direct).href,root);
 }
 const active={path:'Mock-Tests/NORCET-Mains-Test-Series-004-160-v2.md',profile:'norcet-mains-practice',number:4};
@@ -501,7 +510,7 @@ class SscLandingTest(unittest.TestCase):
             (site/"nursing/index.html").write_text("<h1>Native library fixture</h1>",encoding="utf-8")
             builder.build(site, guides_path)
             first = {p.relative_to(site).as_posix(): p.read_bytes() for p in (site/"ssc").rglob("*.html")}
-            self.assertEqual(len(first), len(paths))
+            self.assertEqual(len(first), len(paths)+1+2*len(mocks)+len({m['seriesId'] for m in mocks}))
             builder.build(site, guides_path)
             self.assertEqual(first, {p.relative_to(site).as_posix(): p.read_bytes()
                                      for p in (site/"ssc").rglob("*.html")})
@@ -532,7 +541,13 @@ class SscLandingTest(unittest.TestCase):
                     for url, label in builder.reviewed_references(q):
                         self.assertIn(url, unescape(html))
                         self.assertIn(label, unescape(html))
-            self.assertEqual(first["ssc/mock-tests/index.html"].decode().count("mocks=1&amp;series="), len(mocks))
+            for mock in mocks:
+                path=f"ssc/mock-tests/{mock['id']}/"
+                self.assertIn(f'href="./{path}"',first["ssc/mock-tests/index.html"].decode())
+                for suffix in ("index.html","result/index.html"):
+                    private=first[path+suffix].decode()
+                    self.assertIn('<meta name="robots" content="noindex, follow">',private)
+                    self.assertIn('<link rel="canonical" href="https://www.justmockai.com/ssc/mock-tests/">',private)
             mts_mocks = [m for m in mocks if m["profileId"] == "mts-2025-cbe"]
             self.assertTrue(mts_mocks, "Reviewed MTS grouped-session candidate is required")
             mock_html = first["ssc/mock-tests/index.html"].decode()
