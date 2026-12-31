@@ -87,6 +87,16 @@ def check_page(page, width, route, canonical):
         assert page.locator("base").get_attribute("href")=="../../"
         assert page.locator(".master-topbar").count()==1
         assert page.locator("#norcet-native-guide").is_visible()
+    if canonical==ORIGIN+"/nursing/anatomy-and-physiology/":
+        assert page.title()=="Anatomy and Physiology | Nursing MCQs & Revision | JustMockAI"
+        intro=page.locator("#chapter-guide-intro")
+        assert intro.is_visible() and len(intro.inner_text())>50
+        assert page.locator(".study-example").count()==0
+        guide=page.locator("#chapter-source-guide")
+        guide.locator("summary").click()
+        assert guide.get_by_role("link",name="Practise the original question bank",exact=True).is_visible()
+        assert guide.locator('a[href^="https://"]').first.is_visible()
+        guide.locator("summary").click()
     if canonical.startswith(ORIGIN + "/nursing/") or canonical == ORIGIN + "/study-directory":
         links = page.locator("main").get_by_role("link",name="Free NORCET full mock tests",exact=True)
         assert links.count() == 1 and links.is_visible()
@@ -390,12 +400,27 @@ def main():
                 # Same canonical chapter and real reader when opened directly or
                 # through the current chapter library. Exercise only this isolated browser.
                 anatomy = "/nursing/anatomy-and-physiology/"
+                page.goto(base+"/?exam=nursing&library=1",wait_until="domcontentloaded")
+                page.locator('.chapter-card a[href="./nursing/anatomy-and-physiology/"]').first.wait_for(state="visible",timeout=30000)
+                before=page.evaluate("""()=>{
+                  const prior="Chapters/Nursing-Foundations/README.md";
+                  localStorage.setItem("nursing-last",prior);
+                  localStorage.setItem("nursing-recent-v1",JSON.stringify([{path:prior}]));
+                  localStorage.setItem("fixture-keep-original","preserve");
+                  return Object.fromEntries(Object.entries(localStorage));
+                }""")
                 page.goto(base+anatomy, wait_until="domcontentloaded")
                 page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
                 assert page.locator("#reader").get_attribute("data-surface") == "overview"
                 assert page.locator('meta[name="nursing-native-source"]').get_attribute("content") == "Chapters/Anatomy-and-Physiology/README.md"
                 assert page.locator('link[rel="canonical"]').get_attribute("href") == ORIGIN+anatomy
                 assert page.locator('meta[name="robots"][content*=noindex]').count() == 0
+                assert page.title()=="Anatomy and Physiology | Nursing MCQs & Revision | JustMockAI"
+                after=page.evaluate("Object.fromEntries(Object.entries(localStorage))")
+                assert after["nursing-last"]=="Chapters/Anatomy-and-Physiology/README.md"
+                assert json.loads(after["nursing-recent-v1"])==[{"path":"Chapters/Anatomy-and-Physiology/README.md"},{"path":"Chapters/Nursing-Foundations/README.md"}]
+                expected={"nursing-last","nursing-recent-v1"}
+                assert {k:v for k,v in after.items() if k not in expected}=={k:v for k,v in before.items() if k not in expected}
                 title=page.locator("#reader-title").inner_text()
                 assert page.locator("#chapter-source-guide").count()==1
                 assert page.locator(".policy-header").count()==0
@@ -406,6 +431,7 @@ def main():
                 target.click()
                 page.locator("body.reader-ready #reader").wait_for(state="visible",timeout=30000)
                 assert urlsplit(page.url).path==anatomy
+                assert page.title()=="Anatomy and Physiology | Nursing MCQs & Revision | JustMockAI"
                 assert page.locator("#reader-title").inner_text()==title
                 assert page.locator("#chapter-source-guide").count()==1
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")

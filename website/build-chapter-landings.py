@@ -397,8 +397,8 @@ def build(site):
                 reference = ""
                 if item:
                     reference = '<p>Reviewed example source: <a href="'+e(item["url"])+'">'+e(item["source"])+'</a> · '+doc_link(item["path"], "Practise the original question bank")+'.</p><small>Source checked '+e(example_catalog["sourceChecked"])+'; not a clinician certification.</small>'
-                guide = ('<details id="chapter-source-guide" class="study-panel"><summary>Chapter guide and reference links</summary><div class="study-panel-body">'
-                         '<p>'+e(intro)+'</p>'+theory+study+mocks+pyq+'<h2>How to revise this chapter</h2><p>'+e(revision)+'</p>'
+                guide = ('<p id="chapter-guide-intro">'+e(intro)+'</p><details id="chapter-source-guide" class="study-panel"><summary>Chapter guide and reference links</summary><div class="study-panel-body">'
+                         +theory+study+mocks+pyq+'<h2>How to revise this chapter</h2><p>'+e(revision)+'</p>'
                          '<p>Review the explanation after each answer, revisit mistakes and use timed practice.</p>'+reference+
                          '<p>Independent educational study resource, not an official examination or clinical care service.</p></div></details>'
                          '<p><a href="../../norcet/mock-tests/">Free NORCET full mock tests</a></p>')
