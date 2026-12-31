@@ -557,11 +557,11 @@
    const response=await fetch('./study-metrics.json',{cache:'no-cache'});if(!response.ok)throw Error('Mock catalog unavailable.');
    const data=await response.json();series=data.masterSeries||{profiles:{},records:[]};chapterStudyInventory=registryAPI?.chapterStudyInventory?.(data)||null;
    if(nativePaperId){
-    const matches=series.records.filter(r=>registryAPI?.masterPublicId(r)===nativePaperId);
+    const matches=series.records.filter(r=>specialVisible(r)&&registryAPI?.masterPublicId(r)===nativePaperId);
     if(matches.length===1)linkedPaper=matches[0].path;
     else{drawCatalog();say('This full mock is not available. Browse the released papers below.',true);return}
    }else if(alias){
-    const active=series.records.filter(r=>r.path===linkedPaper&&safePath(r.path)),archives=(series.archives||[]).filter(r=>r.archived===true&&r.path===linkedPaper&&safePath(r.path));
+    const active=series.records.filter(r=>specialVisible(r)&&r.path===linkedPaper&&safePath(r.path)),archives=(series.archives||[]).filter(r=>r.archived===true&&r.path===linkedPaper&&safePath(r.path));
     if(active.length===1&&!archives.length&&registryAPI?.masterPublicId(active[0])){
      const target=new URL(registryAPI.masterPublicHref(active[0],initialResult),document.baseURI);
      const current=new URL(location.href);
