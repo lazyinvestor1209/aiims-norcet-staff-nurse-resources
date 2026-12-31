@@ -195,27 +195,27 @@
     "id": "ssc:mts-2025-ny2027-g07",
     "chapterId": "ga-science",
     "topicId": "physics-measurement",
-    "objective": "Distinguish two SI base quantities from derived force and pressure units",
+    "objective": "Derive equivalent energy dimensions from force-distance and pressure-volume products",
     "difficulty": "difficult",
-    "text": "Classify these SI units: I. mole, II. newton, III. kelvin, IV. pascal. Which pair consists only of base units?",
+    "text": "A student checks two calculations: work = force × distance; pressure-related energy = pressure × volume. Using SI base units, which statement is correct?",
     "options": [
-      "I and III",
-      "I and II",
-      "II and IV",
-      "III and IV"
+      "Both products have unit kg·m²/s²",
+      "Work has unit kg·m/s²; pressure × volume has kg·m²/s²",
+      "Work has unit kg·m²/s²; pressure × volume has kg/(m·s²)",
+      "Both products have unit kg·m/s"
     ],
     "answer": 0,
     "optionRationales": [
-      "Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
-      "I and II is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
-      "II and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
-      "III and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure."
+      "Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
+      "Work has unit kg·m/s²; pressure × volume has kg·m²/s² is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
+      "Work has unit kg·m²/s²; pressure × volume has kg/(m·s²) is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
+      "Both products have unit kg·m/s is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule."
     ],
-    "rationale": "A. Correct. Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.\n\nB. Incorrect. I and II is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.\n\nC. Incorrect. II and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.\n\nD. Incorrect. III and IV is inconsistent with the calculation or rule: Mole measures amount of substance and kelvin thermodynamic temperature. Newton and pascal are derived SI units for force and pressure.",
+    "rationale": "A. Correct. Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nB. Incorrect. Work has unit kg·m/s²; pressure × volume has kg·m²/s² is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nC. Incorrect. Work has unit kg·m²/s²; pressure × volume has kg/(m·s²) is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nD. Incorrect. Both products have unit kg·m/s is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NIST SP330 SI Brochure, Table 2 base units: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=22 Independent source, language and answer review REQUIRED before admission. Also Table 4, p31, for newton and pascal: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=31."
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC MTS 2025 Notice §§14.4–14.6 pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. NIST SP330 SI Brochure, Table 2 base units: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=22 Independent source, language and answer review REQUIRED before admission. Also Table 4, p31, for newton and pascal: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=31. NIST Table 4 gives force, pressure and energy derived unit expressions."
     },
     "examProfiles": [
       "mts-2025-cbe"
@@ -247,7 +247,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 SSC MTS practice, not PYQ. SSC MTS 2025 notice pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Fact evidence: NCERT Exploration Grade9 Sound §10.6.4 p15 https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=15. Independent final source/language/key review pending. "
+      "reference": "Original held New Year 2027 SSC MTS practice, not PYQ. SSC MTS 2025 notice pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Fact evidence: NCERT Exploration Grade9 Sound §10.6.4 p15 https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=15. Independent final source/language/key review pending.  NCERT §10.6.1 Eq10.1 frequency–period relationship: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=11; §10.6.3 wave speed: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=13. Perceived loudness: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=16."
     },
     "examProfiles": [
       "mts-2025-cbe"
@@ -259,27 +259,27 @@
     "id": "ssc:mts-2025-ny2027-g09",
     "chapterId": "ga-science",
     "topicId": "physics-optics",
-    "objective": "Apply concave lens image character across varying real-object distance",
+    "objective": "Evaluate three concave-lens claims on screen, orientation and distance",
     "difficulty": "difficult",
-    "text": "A real object is placed in front of a thin concave lens and moved closer to it without crossing the lens. Which statement describes the image throughout?",
+    "text": "A thin concave lens forms an image of a real object. Three claims are made: I. A screen on the opposite side cannot capture the image. II. The image is upright and smaller than the object. III. As the object is brought closer to the lens, the image can become real and inverted without changing the lens. Which claims are correct?",
     "options": [
-      "Always real, inverted and enlarged",
-      "Always virtual and inverted",
-      "Virtual, upright and diminished",
-      "Real, upright and same size"
+      "Only I",
+      "II and III only",
+      "I and II only",
+      "I, II and III"
     ],
     "answer": 2,
     "optionRationales": [
-      "Always real, inverted and enlarged is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
-      "Always virtual and inverted is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
-      "A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
-      "Real, upright and same size is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller."
+      "Only I is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
+      "II and III only is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
+      "A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
+      "I, II and III is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold."
     ],
-    "rationale": "A. Incorrect. Always real, inverted and enlarged is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.\n\nB. Incorrect. Always virtual and inverted is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.\n\nC. Correct. A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.\n\nD. Incorrect. Real, upright and same size is inconsistent with the calculation or rule: A diverging concave lens makes rays appear to originate on the object side. For a real object at any nonzero finite distance its virtual image is upright and smaller.",
+    "rationale": "A. Incorrect. Only I is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nB. Incorrect. II and III only is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nC. Correct. A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nD. Incorrect. I, II and III is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 SSC MTS practice, not PYQ. SSC MTS 2025 notice pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Fact evidence: NCERT Class X Light, diverging lens Fig9.17a p22 https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=22. Independent final source/language/key review pending. "
+      "reference": "Original held New Year 2027 SSC MTS practice, not PYQ. SSC MTS 2025 notice pp19–21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20. Fact evidence: NCERT Class X Light, diverging lens Fig9.17a and b p22 https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=22. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "mts-2025-cbe"
