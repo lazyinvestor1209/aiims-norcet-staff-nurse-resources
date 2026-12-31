@@ -303,6 +303,35 @@
       "trigger": "owner_manual",
       "verified_at": "2026-12-30T01:56:46.990638+00:00",
       "workflow_run": "52658339983"
+    },
+    "2026-12-31-0600": {
+      "asset_sha256": {
+        "cover.jpg": "3ea3369203f6c849dcd0ea85e99482729b10cef24f79ce29d68f2aab08f8e2e0",
+        "reel.mp4": "749373c5fea4583342540365fdf17e7f6007a4a5df064a4f15cf6e419c26a5da"
+      },
+      "kind": "mcq_reel",
+      "questions": [
+        "gk-polity-7",
+        "gk-030"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "General science": [
+          "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ],
+        "Indian polity": [
+          "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/",
+          "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf"
+        ]
+      },
+      "topics": [
+        "Indian polity",
+        "General science"
+      ],
+      "trigger": "owner_recovery"
     }
   },
   "used_ids": [
@@ -330,7 +359,9 @@
     "en-agreement-16",
     "en-grammar-3",
     "reason-blood-2",
-    "reason-code-7"
+    "reason-code-7",
+    "gk-polity-7",
+    "gk-030"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -357,7 +388,9 @@
     "3e5dddc4313d295e4ae9f5abf5c0e0b9c6b4795216f59d66148aeb4dd3cb463f",
     "29cff936ffaa3f940ad277af9674b74411158cb74fb03ab1d04ead30ea4d338a",
     "ad33d43690cc01c55d6e149a5c9cc667c867e3a79a6ea2702462eceb74d7c6b2",
-    "a1d451320570d9fb89cfbc9b78c8d9aea5b8a5d026cdf54bb62495dbdff2aa84"
+    "a1d451320570d9fb89cfbc9b78c8d9aea5b8a5d026cdf54bb62495dbdff2aa84",
+    "169398f2d18aa7308a2997545e7e859a571749e9c063e50ecb865eb839771074",
+    "72195245ea13ce435e7a9c5e8552d328410ebb39ef01c0a6c0017c55ccc906ff"
   ],
   "version": 1
 }
