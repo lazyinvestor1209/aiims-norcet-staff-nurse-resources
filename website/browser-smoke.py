@@ -1705,7 +1705,7 @@ def verify_exam_switcher(browser):
             assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" questions"
             selector=page.get_by_role("combobox",name="Switch exam")
             assert selector.bounding_box()["width"] >= (90 if width<600 else 135),"Exam selector is too narrow"
-            expect(selector.locator("option")).to_have_text(["All exams","SSC","Nursing"])
+            expect(selector.locator("option")).to_have_text(["All exams","SSC","Railway","Nursing"])
             expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2)
             assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
             for name in ("Open Nursing","Open SSC"):
@@ -1715,11 +1715,28 @@ def verify_exam_switcher(browser):
                 assert action.evaluate("a=>getComputedStyle(a,'::before').backgroundColor===getComputedStyle(a).getPropertyValue('--ds-action').trim()||getComputedStyle(a,'::before').backgroundColor!=='rgba(0, 0, 0, 0)'"),"Chooser CTA missing primary accent"
             expect(page.locator(".exam-chooser-grid .chapter[href]")).to_have_count(0)
             expect(page.locator(".exam-overview-stats")).to_have_count(0)
-            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(2)
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
             expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions")
+            # The pending Railway family has its own switcher/card without falsely claiming a bank.
+            railcard=page.get_by_role("link",name="Explore Railway ›",exact=True)
+            expect(railcard).to_be_visible()
+            assert page.locator(".exam-family-count[data-family=railway]").count()==0
+            saved_before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
+            selector.select_option("railway")
+            expect(page.locator("html")).to_have_attribute("data-exam","railway")
+            expect(page.get_by_role("heading",name="Railway Group D (Level 1)",exact=True)).to_be_visible()
+            expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
+            expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/exams?exam=all")
+            page.get_by_role("link",name="View Railway mock series ›",exact=True).click()
+            expect(page.get_by_role("heading",name="Railway test series",exact=True)).to_be_visible()
+            expect(page.locator("[data-upcoming-family=railway]")).to_contain_text("100 questions, 90 minutes")
+            expect(page.locator(".ts-card")).to_have_count(0)
+            assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==dict(saved_before,**{"sarkaripe-exam-v1":"railway"})
+            page.get_by_role("combobox",name="Switch exam").select_option("all")
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
             # The Railway teaser selects the existing all-exam mock catalog, never a new indexable page.
             railway_home=page.get_by_role("link",name="Railway · Group D coming soon ›")
             expect(railway_home).to_be_visible()
@@ -1746,7 +1763,7 @@ def verify_exam_switcher(browser):
             expect(page.locator('[data-upcoming-family="railway"]')).to_contain_text("Coming soon")
             expect(page.locator('[data-upcoming-family="railway"] a,[data-upcoming-family="railway"] button')).to_have_count(0)
             expect(page.locator(".ts-heading")).to_contain_text("2027")
-            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing","Railway"])
+            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Railway","Nursing"])
             # A detached real catalog render exercises partial and completely unavailable inventories without modifying learner state.
             outage=page.evaluate("""()=>{
               const host=document.createElement('div'),api=window.SarkariPeTestCatalog;

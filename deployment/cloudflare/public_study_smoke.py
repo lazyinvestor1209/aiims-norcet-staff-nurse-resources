@@ -408,7 +408,7 @@ def main():
                 assert response and response.status == 200
                 filters = page.get_by_role("group", name="Filter by exam")
                 filters.wait_for(state="visible", timeout=30000)
-                for name in ("All exams", "SSC", "Nursing"):
+                for name in ("All exams", "SSC", "Railway", "Nursing"):
                     control = filters.get_by_role("button", name=name, exact=True)
                     assert control.is_visible() and control.bounding_box()["height"] >= 44
                     assert control.locator('svg[aria-hidden="true"][focusable="false"]').count() == 1
@@ -417,6 +417,14 @@ def main():
                 assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() >= 1
                 assert page.locator('.ts-card a[href="./norcet/mock-tests/"]').count() >= 1
+                railway = filters.get_by_role("button", name="Railway", exact=True)
+                railway.press("Enter")
+                assert railway.get_attribute("aria-pressed") == "true"
+                assert page.locator(".ts-card").count()==0
+                assert page.locator("[data-upcoming-family=railway]").is_visible()
+                assert "100 questions, 90 minutes" in page.locator("[data-upcoming-family=railway]").inner_text()
+                assert page.locator("[data-upcoming-family=railway] a,[data-upcoming-family=railway] button").count()==0
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 ssc = filters.get_by_role("button", name="SSC", exact=True)
                 ssc.press("Enter")
                 assert ssc.get_attribute("aria-pressed") == "true"

@@ -18,10 +18,12 @@
  }
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
-  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'})
+  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'}),
+  Object.freeze({id:'railway',name:'Railway',subtitle:'RRB · Group D (Level 1)',adapter:'pending',available:false,storagePrefix:'justmockai-exam:railway:'})
  ]);
  // Presentation order is independent of learner history and default selection.
- const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>Number(idOf(b)==='ssc')-Number(idOf(a)==='ssc'));
+ const familyPriority=Object.freeze({ssc:0,railway:1,nursing:2});
+ const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>(familyPriority[idOf(a)]??99)-(familyPriority[idOf(b)]??99));
  const family=id=>families.find(f=>f.id===id)||null;
  const valid=id=>id==='all'||Boolean(family(id));
  const getPreference=()=>{try{const id=global.localStorage.getItem(preferenceKey);return valid(id)?id:'all'}catch{return 'all'}};
@@ -226,7 +228,7 @@
    return;
   }
   const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
-  const pending=selection.id==='ssc'&&!family('ssc')?.available;
+  const pending=Boolean(family(selection.id)&&!family(selection.id).available);
   const privateView=privateViews.includes(selection.view);
   let canonical=new URL(selection.id==='nursing'?'/':'/exams',origin);
   const chapterLanding=selection.view==='reader'?overviewCanonical(global.SarkariPeStudyRoutes?.sourceFromParams(p)||p.get('doc')):null;
@@ -239,17 +241,20 @@
    else if(selection.id==='ssc'&&selection.view==='mocks'&&!['series','mock','attempt'].some(key=>p.has(key)))canonical=new URL('/ssc/mock-tests/',origin);
    else {canonical.searchParams.set('exam',selection.id);if(selection.view!=='home'&&pages.includes(selection.view)&&!privateView)canonical.searchParams.set(selection.view,'1');}
   }
+  // An unpublished family is a filter/workspace, not a distinct search landing.
+  if(pending)canonical=new URL('/exams?exam=all',origin);
   let link=head.querySelector('link[rel="canonical"]');if(!link){link=d.createElement('link');link.rel='canonical';head.append(link);}link.href=canonical.href;
   let robots=head.querySelector('meta[name="robots"]');
   if(selection.id==='ssc'||pending||privateView||privateReader||selection.view==='library'||selection.view==='mocks'){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
   const socialUrl=head.querySelector('meta[property="og:url"]');if(socialUrl)socialUrl.content=canonical.href;
   // The static public hub JSON-LD describes only that hub, not personal,
   // reader, test-session or provisional SSC routes sharing the HTML shell.
-  if(selection.view!=='home'||selection.id==='ssc'){
+  if(selection.view!=='home'||selection.id==='ssc'||pending){
    for(const tag of head.querySelectorAll('script[type="application/ld+json"]'))tag.remove();
   }
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
+  else if(desc&&selection.id==='railway')desc.content='Railway RRB Group D 2027 preparation. Reviewed mock tests are coming soon; no Railway tests have been published yet.';
   else if(desc&&selection.id==='all')desc.content='Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
  // Hold the real workspace until its initial asynchronous render is settled.
