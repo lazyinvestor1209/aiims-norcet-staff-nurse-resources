@@ -2,7 +2,7 @@
   {
     "id": "dsssb:70-26:m001:n001",
     "section": "nursing",
-    "topic": "surface-disinfection-contact-time",
+    "topic": "environmental-marking-audit-interpretation",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -10,42 +10,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A nurse disinfects a reusable trolley. The product requires the surface to remain wet for a stated contact time, but it dries early. What is the most appropriate next action?",
+        "text": "An infection-control nurse finds that the marker was completely removed from 19 of 20 predetermined nonporous marked surfaces in an environmental cleaning audit. What can this result support without additional testing?",
         "options": [
-          "Use the trolley since it looks clean",
-          "Wipe it with plain water and use it",
-          "Repeat or restore the wet application according to the product instructions before use",
-          "Mix with a second disinfectant to increase its strength"
+          "19 surfaces are proved free of pathogens",
+          "Every worker followed the correct disinfectant dilution",
+          "95% of marked surfaces showed marker removal, but microbial cleanliness is not established",
+          "The ward's infection incidence fell by 95%"
         ],
         "optionRationales": [
-          "Appearance does not establish adequate disinfection.",
-          "Water alone does not establish that the stated exposure was achieved.",
-          "The disinfectant must be used as directed, including the required wet exposure; follow the approved product and facility protocol.",
-          "Combining chemicals without approved instructions can cause harm or reduce effectiveness."
+          "A removed marker does not establish absence of organisms.",
+          "Marker removal does not establish concentration or all process steps.",
+          "19÷20=95%; marker removal measures whether a marked area was physically wiped, not its microbial burden.",
+          "No infection surveillance outcome is provided."
         ],
-        "rationale": "A. Incorrect: Appearance does not establish adequate disinfection.\n\nB. Incorrect: Water alone does not establish that the stated exposure was achieved.\n\nC. Correct: The disinfectant must be used as directed, including the required wet exposure; follow the approved product and facility protocol.\n\nD. Incorrect: Combining chemicals without approved instructions can cause harm or reduce effectiveness."
+        "rationale": "A. Incorrect: A removed marker does not establish absence of organisms.\n\nB. Incorrect: Marker removal does not establish concentration or all process steps.\n\nC. Correct: 19÷20=95%; marker removal measures whether a marked area was physically wiped, not its microbial burden.\n\nD. Incorrect: No infection surveillance outcome is provided."
       },
       "hi": {
-        "text": "नर्स दोबारा इस्तेमाल होने वाली ट्रॉली को कीटाणुरहित करती है। दवा के निर्देश में सतह कुछ समय तक गीली रखनी है, लेकिन वह जल्दी सूख जाती है। अब सबसे सही कदम क्या है?",
+        "text": "संक्रमण बचाव नर्स की सफाई जाँच में पहले से निशान लगी 20 चिकनी, गैर-छिद्र वाली सतहों में से 19 का निशान पूरी तरह हट गया। बिना दूसरी जाँच कौन-सा निष्कर्ष सही है?",
         "options": [
-          "साफ दिखने पर ट्रॉली इस्तेमाल करें",
-          "सादे पानी से पोंछकर इस्तेमाल करें",
-          "इस्तेमाल से पहले दवा के निर्देश के अनुसार गीला रखने की प्रक्रिया पूरी करें",
-          "असर बढ़ाने के लिए दूसरी दवा मिला दें"
+          "19 सतहों पर कीटाणु नहीं हैं यह साबित है",
+          "हर कर्मचारी ने कीटाणुनाशक सही मात्रा में मिलाया",
+          "95% निशान लगी सतहों से निशान हटा, लेकिन कीटाणु कितने हैं साबित नहीं",
+          "वार्ड का संक्रमण 95% घटा"
         ],
         "optionRationales": [
-          "साफ दिखने से पर्याप्त कीटाणुशोधन की पुष्टि नहीं होती।",
-          "सिर्फ पानी से पोंछने से जरूरी संपर्क समय पूरा होने की पुष्टि नहीं होती।",
-          "दवा तय तरीके से इस्तेमाल करें और जरूरी गीला संपर्क समय पूरा करें; अस्पताल के नियम भी मानें।",
-          "बिना मान्य निर्देश के रसायन मिलाना नुकसान कर सकता है या असर कम कर सकता है।"
+          "निशान हटने से कीटाणु न होने का सबूत नहीं मिलता।",
+          "निशान हटने से दवा की मात्रा या पूरी प्रक्रिया सही होने का पता नहीं चलता।",
+          "19÷20=95%; निशान हटना उस जगह के पोंछे जाने को दिखाता है, कीटाणुओं की मात्रा को नहीं।",
+          "संक्रमण की निगरानी का कोई नतीजा नहीं दिया गया।"
         ],
-        "rationale": "A. गलत। साफ दिखने से पर्याप्त कीटाणुशोधन की पुष्टि नहीं होती।\n\nB. गलत। सिर्फ पानी से पोंछने से जरूरी संपर्क समय पूरा होने की पुष्टि नहीं होती।\n\nC. सही। दवा तय तरीके से इस्तेमाल करें और जरूरी गीला संपर्क समय पूरा करें; अस्पताल के नियम भी मानें।\n\nD. गलत। बिना मान्य निर्देश के रसायन मिलाना नुकसान कर सकता है या असर कम कर सकता है।"
+        "rationale": "A. गलत। निशान हटने से कीटाणु न होने का सबूत नहीं मिलता।\n\nB. गलत। निशान हटने से दवा की मात्रा या पूरी प्रक्रिया सही होने का पता नहीं चलता।\n\nC. सही। 19÷20=95%; निशान हटना उस जगह के पोंछे जाने को दिखाता है, कीटाणुओं की मात्रा को नहीं।\n\nD. गलत। संक्रमण की निगरानी का कोई नतीजा नहीं दिया गया।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.cdc.gov/infection-control/hcp/core-practices/",
-      "locator": "Environmental cleaning and disinfection, manufacturer's contact time",
+      "url": "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html",
+      "locator": "Environmental cleaning assessment methods; fluorescent markers",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -54,50 +54,50 @@
   {
     "id": "dsssb:70-26:m001:n002",
     "section": "nursing",
-    "topic": "sterile-package-integrity",
-    "difficulty": "easy",
+    "topic": "specimen-leak-cluster-investigation",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 0,
     "locales": {
       "en": {
-        "text": "Before an injection, a nurse notices that a new single-use sterile syringe packet has a small tear. What should the nurse do?",
+        "text": "A ward's specimen leakage incidents increase after a new supply batch arrives. The immediate safety response for each specimen is already complete. Which additional information best helps investigate a potential supply defect?",
         "options": [
-          "Discard it using facility procedure and obtain an intact sterile packet",
-          "Use it because it is unopened at the labelled seal",
-          "Clean the syringe exterior with alcohol and use it",
-          "Reserve it for injecting a different patient"
+          "Container lot numbers linked to each incident and comparison with containers that did not leak",
+          "Only the patient's age",
+          "The colour of each transport trolley",
+          "Only the number of completed tests"
         ],
         "optionRationales": [
-          "A damaged barrier can no longer assure sterility; replace the item.",
-          "An intact labelled seal does not compensate for a tear elsewhere.",
-          "Wiping the exterior cannot restore assured sterility.",
-          "Changing the patient does not remove contamination risk."
+          "Linking incidents to product lots and comparing unaffected products supports investigation without assuming an unproved defect.",
+          "Age does not distinguish a faulty container batch.",
+          "Trolley colour cannot identify a manufacturing lot.",
+          "Completed-test count alone does not trace the issue to a product."
         ],
-        "rationale": "A. Correct: A damaged barrier can no longer assure sterility; replace the item.\n\nB. Incorrect: An intact labelled seal does not compensate for a tear elsewhere.\n\nC. Incorrect: Wiping the exterior cannot restore assured sterility.\n\nD. Incorrect: Changing the patient does not remove contamination risk."
+        "rationale": "A. Correct: Linking incidents to product lots and comparing unaffected products supports investigation without assuming an unproved defect.\n\nB. Incorrect: Age does not distinguish a faulty container batch.\n\nC. Incorrect: Trolley colour cannot identify a manufacturing lot.\n\nD. Incorrect: Completed-test count alone does not trace the issue to a product."
       },
       "hi": {
-        "text": "इंजेक्शन से पहले नर्स देखती है कि नई एक बार इस्तेमाल वाली स्टेराइल सिरिंज के पैकेट में छोटा छेद है। क्या करना चाहिए?",
+        "text": "नए सप्लाई बैच आने के बाद वार्ड में सैंपल लीक होने की घटनाएँ बढ़ीं। हर सैंपल के लिए तुरंत सुरक्षा कदम पूरे हो चुके हैं। सप्लाई में खराबी की जाँच के लिए कौन-सी अतिरिक्त जानकारी सबसे उपयोगी है?",
         "options": [
-          "अस्पताल के नियम से उसे हटाकर सही सीलबंद स्टेराइल पैकेट लें",
-          "मुख्य सील बंद है इसलिए इस्तेमाल करें",
-          "सिरिंज के बाहर अल्कोहल लगाकर इस्तेमाल करें",
-          "दूसरे मरीज के लिए रख दें"
+          "हर घटना से जुड़े डिब्बे के लॉट नंबर और बिना लीक वाले डिब्बों से तुलना",
+          "सिर्फ मरीज की उम्र",
+          "हर ट्रॉली का रंग",
+          "सिर्फ पूरी हुई जाँचों की संख्या"
         ],
         "optionRationales": [
-          "फटे पैकेट से स्टेराइल होने का भरोसा नहीं रहता; नया पैकेट लें।",
-          "एक जगह सील ठीक होने से दूसरी जगह का छेद सुरक्षित नहीं हो जाता।",
-          "बाहर पोंछने से स्टेराइल होने की पुष्टि नहीं होती।",
-          "मरीज बदलने से संक्रमण का खतरा नहीं हटता।"
+          "घटना को उत्पाद लॉट से जोड़कर ठीक डिब्बों से तुलना करने से बिना अनुमान लगाए जाँच में मदद मिलती है।",
+          "उम्र से खराब डिब्बे का बैच नहीं पता चलता।",
+          "ट्रॉली के रंग से उत्पाद का लॉट नहीं पता चलता।",
+          "सिर्फ जाँचों की संख्या समस्या को उत्पाद से नहीं जोड़ती।"
         ],
-        "rationale": "A. सही। फटे पैकेट से स्टेराइल होने का भरोसा नहीं रहता; नया पैकेट लें।\n\nB. गलत। एक जगह सील ठीक होने से दूसरी जगह का छेद सुरक्षित नहीं हो जाता।\n\nC. गलत। बाहर पोंछने से स्टेराइल होने की पुष्टि नहीं होती।\n\nD. गलत। मरीज बदलने से संक्रमण का खतरा नहीं हटता।"
+        "rationale": "A. सही। घटना को उत्पाद लॉट से जोड़कर ठीक डिब्बों से तुलना करने से बिना अनुमान लगाए जाँच में मदद मिलती है।\n\nB. गलत। उम्र से खराब डिब्बे का बैच नहीं पता चलता।\n\nC. गलत। ट्रॉली के रंग से उत्पाद का लॉट नहीं पता चलता।\n\nD. गलत। सिर्फ जाँचों की संख्या समस्या को उत्पाद से नहीं जोड़ती।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/09/NGIPC.pdf#page=70",
-      "locator": "Injection safety and equipment integrity",
+      "url": "https://www.cdc.gov/MMWR/preview/mmwrhtml/su6101a1.htm",
+      "locator": "3.1.1 leaking containers; repeated event documentation and container lot review",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -106,50 +106,50 @@
   {
     "id": "dsssb:70-26:m001:n003",
     "section": "nursing",
-    "topic": "patient-identification-discrepancy",
-    "difficulty": "medium",
+    "topic": "pulse-oximeter-paired-measurement-review",
+    "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 3,
     "locales": {
       "en": {
-        "text": "Two patients on a ward have the same name. Before a scheduled nonurgent specimen collection, the date of birth on the printed label conflicts with the patient's wristband. What is the safest response?",
+        "text": "During an equipment quality exercise, three simultaneous oximeter and reference saturation pairs are recorded: 97% vs 94%, 96% vs 93%, and 95% vs 92%. What can be concluded from these three observations alone?",
         "options": [
-          "Proceed using the bed number",
-          "Ask the other patient whether the label is correct",
-          "Use the ward register alone because the names match",
-          "Pause the collection and resolve the mismatch with two approved identifiers and facility procedure"
+          "The reference device always underestimates oxygen in every patient",
+          "The oximeter has no measurement difference",
+          "A fixed correction of −3 points is safe for all future patient readings",
+          "The oximeter read 3 percentage points higher in all three pairs; this small sample does not establish performance in all settings"
         ],
         "optionRationales": [
-          "Bed location may change and is not a reliable identifier.",
-          "Another patient's opinion cannot verify identity.",
-          "Matching one name is inadequate when a discrepancy exists.",
-          "Resolve the conflicting identifiers before collecting or labelling a specimen to prevent wrong-patient errors."
+          "A reference error cannot be inferred from the pairs alone.",
+          "Every pair differs by three points.",
+          "A small exercise cannot validate a universal correction, particularly with multiple sources of oximeter error.",
+          "The observed differences are +3 each; actual device accuracy depends on broader validated testing and clinical context."
         ],
-        "rationale": "A. Incorrect: Bed location may change and is not a reliable identifier.\n\nB. Incorrect: Another patient's opinion cannot verify identity.\n\nC. Incorrect: Matching one name is inadequate when a discrepancy exists.\n\nD. Correct: Resolve the conflicting identifiers before collecting or labelling a specimen to prevent wrong-patient errors."
+        "rationale": "A. Incorrect: A reference error cannot be inferred from the pairs alone.\n\nB. Incorrect: Every pair differs by three points.\n\nC. Incorrect: A small exercise cannot validate a universal correction, particularly with multiple sources of oximeter error.\n\nD. Correct: The observed differences are +3 each; actual device accuracy depends on broader validated testing and clinical context."
       },
       "hi": {
-        "text": "वार्ड में दो मरीजों के नाम एक जैसे हैं। एक गैर-आपात सैंपल लेने से पहले लेबल की जन्मतिथि मरीज के रिस्टबैंड से अलग है। सबसे सुरक्षित कदम क्या है?",
+        "text": "उपकरण की गुणवत्ता के अभ्यास में एक साथ ऑक्सीमीटर और संदर्भ सैचुरेशन की तीन जोड़ियाँ मिलीं: 97% बनाम 94%, 96% बनाम 93%, 95% बनाम 92%। केवल इन तीन रीडिंग से क्या निष्कर्ष निकाल सकते हैं?",
         "options": [
-          "बेड नंबर देखकर आगे बढ़ें",
-          "दूसरे मरीज से लेबल की पुष्टि करवाएँ",
-          "नाम मिल रहा है इसलिए सिर्फ वार्ड रजिस्टर देखें",
-          "सैंपल रोककर दो मान्य पहचान सूचनाओं और अस्पताल के नियम से अंतर सुलझाएँ"
+          "हर मरीज में संदर्भ मशीन हमेशा ऑक्सीजन कम बताती है",
+          "ऑक्सीमीटर की माप में कोई अंतर नहीं",
+          "हर भविष्य की रीडिंग से 3 अंक घटाना सुरक्षित है",
+          "तीनों जोड़ियों में ऑक्सीमीटर 3 प्रतिशत अंक अधिक था; इतना छोटा नमूना हर स्थिति में उसका काम साबित नहीं करता"
         ],
         "optionRationales": [
-          "बेड बदल सकता है और भरोसेमंद पहचान नहीं है।",
-          "दूसरे मरीज की राय पहचान साबित नहीं कर सकती।",
-          "नाम अकेला पर्याप्त नहीं है, खासकर जब जानकारी अलग हो।",
-          "गलत मरीज का सैंपल या लेबल लगने से रोकने के लिए पहले पहचान का अंतर सुलझाएँ।"
+          "सिर्फ इन जोड़ियों से संदर्भ मशीन की गलती साबित नहीं होती।",
+          "हर जोड़ी में तीन अंकों का अंतर है।",
+          "कई वजहों से ऑक्सीमीटर की गलती हो सकती है; छोटा अभ्यास सबके लिए एक जैसा सुधार साबित नहीं करता।",
+          "देखे गए अंतर हर बार +3 हैं; असली मशीन की सटीकता व्यापक मान्य जाँच और मरीज की स्थिति पर निर्भर करती है।"
         ],
-        "rationale": "A. गलत। बेड बदल सकता है और भरोसेमंद पहचान नहीं है।\n\nB. गलत। दूसरे मरीज की राय पहचान साबित नहीं कर सकती।\n\nC. गलत। नाम अकेला पर्याप्त नहीं है, खासकर जब जानकारी अलग हो।\n\nD. सही। गलत मरीज का सैंपल या लेबल लगने से रोकने के लिए पहले पहचान का अंतर सुलझाएँ।"
+        "rationale": "A. गलत। सिर्फ इन जोड़ियों से संदर्भ मशीन की गलती साबित नहीं होती।\n\nB. गलत। हर जोड़ी में तीन अंकों का अंतर है।\n\nC. गलत। कई वजहों से ऑक्सीमीटर की गलती हो सकती है; छोटा अभ्यास सबके लिए एक जैसा सुधार साबित नहीं करता।\n\nD. सही। देखे गए अंतर हर बार +3 हैं; असली मशीन की सटीकता व्यापक मान्य जाँच और मरीज की स्थिति पर निर्भर करती है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf#page=3",
-      "locator": "Patient identifiers",
+      "url": "https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics",
+      "locator": "Pulse oximeter limitations and clinical interpretation",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -158,7 +158,7 @@
   {
     "id": "dsssb:70-26:m001:n004",
     "section": "nursing",
-    "topic": "hand-hygiene-aseptic-transition",
+    "topic": "patient-education-material-actionability",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -166,42 +166,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "After adjusting a patient's bedside table, a nurse is about to prepare a sterile dressing. What hand hygiene decision applies at this transition?",
+        "text": "A patient leaflet uses short simple sentences and gets a good readability score. In user testing, however, patients cannot identify what action to take after a warning sign. Which material assessment finding needs particular improvement?",
         "options": [
-          "No hand hygiene because the patient was not touched",
-          "Perform hand hygiene before the aseptic task, even if gloves will be used",
-          "Wait until the dressing is finished",
-          "Clean only the glove surfaces"
+          "Paper thickness",
+          "Actionability of the material",
+          "Number of staff signatures",
+          "Readability score alone"
         ],
         "optionRationales": [
-          "Surrounding objects may carry organisms even without direct patient touch.",
-          "A clean/aseptic task requires hand hygiene before it begins; gloves do not replace hand hygiene.",
-          "Waiting until after the procedure misses the preventive opportunity.",
-          "Glove cleaning does not replace appropriate hand hygiene and fresh protective equipment."
+          "Paper thickness does not address the missing action.",
+          "Actionability is whether a reader can determine what to do; the warning needs an explicit next step.",
+          "Staff signatures do not make the instruction usable.",
+          "A readable sentence can still omit the action required."
         ],
-        "rationale": "A. Incorrect: Surrounding objects may carry organisms even without direct patient touch.\n\nB. Correct: A clean/aseptic task requires hand hygiene before it begins; gloves do not replace hand hygiene.\n\nC. Incorrect: Waiting until after the procedure misses the preventive opportunity.\n\nD. Incorrect: Glove cleaning does not replace appropriate hand hygiene and fresh protective equipment."
+        "rationale": "A. Incorrect: Paper thickness does not address the missing action.\n\nB. Correct: Actionability is whether a reader can determine what to do; the warning needs an explicit next step.\n\nC. Incorrect: Staff signatures do not make the instruction usable.\n\nD. Incorrect: A readable sentence can still omit the action required."
       },
       "hi": {
-        "text": "मरीज की साइड टेबल ठीक करने के बाद नर्स स्टेराइल ड्रेसिंग तैयार करने वाली है। इस बदलाव पर हाथों की सफाई का सही फैसला क्या है?",
+        "text": "मरीज के पर्चे में छोटे आसान वाक्य हैं और पढ़ने की सरलता का स्कोर अच्छा है। जाँच में मरीज चेतावनी वाले लक्षण के बाद क्या करना है नहीं बता पाते। पर्चे की किस चीज को खास सुधारना चाहिए?",
         "options": [
-          "मरीज को नहीं छुआ इसलिए हाथ साफ न करें",
-          "दस्ताने पहनने हों तब भी स्टेराइल काम से पहले हाथ साफ करें",
-          "ड्रेसिंग खत्म होने तक रुकें",
-          "सिर्फ दस्ताने की सतह साफ करें"
+          "कागज की मोटाई",
+          "पर्चे में क्या करना है इसकी स्पष्टता (actionability)",
+          "स्टाफ के हस्ताक्षरों की संख्या",
+          "सिर्फ पढ़ने की सरलता का स्कोर"
         ],
         "optionRationales": [
-          "मरीज को सीधे न छूने पर भी आसपास की चीजों पर कीटाणु हो सकते हैं।",
-          "साफ और स्टेराइल काम शुरू करने से पहले हाथों की सफाई जरूरी है; दस्ताने उसका विकल्प नहीं हैं।",
-          "बाद में हाथ साफ करने से पहले का बचाव छूट जाता है।",
-          "दस्ताने पोंछना सही हाथ सफाई और नए सुरक्षा उपकरण का विकल्प नहीं है।"
+          "कागज की मोटाई से गायब कदम नहीं जुड़ता।",
+          "Actionability बताता है कि पढ़ने वाला क्या करे समझ पाता है; चेतावनी के साथ अगला स्पष्ट कदम होना चाहिए।",
+          "हस्ताक्षर होने से निर्देश काम में आने लायक नहीं बनता।",
+          "आसान वाक्य में भी जरूरी कदम छूट सकता है।"
         ],
-        "rationale": "A. गलत। मरीज को सीधे न छूने पर भी आसपास की चीजों पर कीटाणु हो सकते हैं।\n\nB. सही। साफ और स्टेराइल काम शुरू करने से पहले हाथों की सफाई जरूरी है; दस्ताने उसका विकल्प नहीं हैं।\n\nC. गलत। बाद में हाथ साफ करने से पहले का बचाव छूट जाता है।\n\nD. गलत। दस्ताने पोंछना सही हाथ सफाई और नए सुरक्षा उपकरण का विकल्प नहीं है।"
+        "rationale": "A. गलत। कागज की मोटाई से गायब कदम नहीं जुड़ता।\n\nB. सही। Actionability बताता है कि पढ़ने वाला क्या करे समझ पाता है; चेतावनी के साथ अगला स्पष्ट कदम होना चाहिए।\n\nC. गलत। हस्ताक्षर होने से निर्देश काम में आने लायक नहीं बनता।\n\nD. गलत। आसान वाक्य में भी जरूरी कदम छूट सकता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/hand-hygiene/d_allmoments_a2_en.pdf#page=1",
-      "locator": "Before clean/aseptic procedure",
+      "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool11.html",
+      "locator": "Tool 11 readability and actionability; PEMAT",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -210,7 +210,7 @@
   {
     "id": "dsssb:70-26:m001:n005",
     "section": "nursing",
-    "topic": "medication-reconciliation",
+    "topic": "incomplete-fluid-balance-record",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -218,42 +218,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "At transfer from ICU to a general ward, the active electronic order list omits a long-term medicine which had been deliberately held on admission. The nurse also sees the medicine on an old home list. The patient's current ward order does not authorize it. What is the appropriate action?",
+        "text": "A fluid chart shows 1600 mL recorded intake and 1000 mL recorded output. The nurse learns that a large episode of vomiting was not measured or included. Which statement is defensible?",
         "options": [
-          "Restart the medicine using the old home list",
-          "Delete it from the home list permanently",
-          "Compare the lists, document the discrepancy, and clarify the intended current treatment with the prescriber",
-          "Assume every medication omitted on transfer was intentionally discontinued"
+          "Actual net balance is definitely +600 mL",
+          "The patient definitely retained 600 g of fluid",
+          "The recorded net is +600 mL, but the incomplete output makes actual balance uncertain",
+          "The missing vomiting can be assumed to be 600 mL"
         ],
         "optionRationales": [
-          "An old list alone is not authority to administer it.",
-          "Removing accurate historical information may obscure a future treatment decision.",
-          "Reconciliation identifies whether an omission or change is intended; confirm and document the authorized plan before administration.",
-          "Assuming intent may miss an accidental omission."
+          "A measured record cannot establish actual balance when a loss was omitted.",
+          "The difference in an incomplete chart is not proof of tissue fluid gain.",
+          "1600−1000=600 mL as recorded; the omitted loss must be documented and assessed, not invented.",
+          "The unknown quantity cannot be derived from the other chart values."
         ],
-        "rationale": "A. Incorrect: An old list alone is not authority to administer it.\n\nB. Incorrect: Removing accurate historical information may obscure a future treatment decision.\n\nC. Correct: Reconciliation identifies whether an omission or change is intended; confirm and document the authorized plan before administration.\n\nD. Incorrect: Assuming intent may miss an accidental omission."
+        "rationale": "A. Incorrect: A measured record cannot establish actual balance when a loss was omitted.\n\nB. Incorrect: The difference in an incomplete chart is not proof of tissue fluid gain.\n\nC. Correct: 1600−1000=600 mL as recorded; the omitted loss must be documented and assessed, not invented.\n\nD. Incorrect: The unknown quantity cannot be derived from the other chart values."
       },
       "hi": {
-        "text": "आईसीयू से सामान्य वार्ड में जाते समय नई दवा सूची में एक पुरानी नियमित दवा नहीं है, जिसे भर्ती पर जानबूझकर रोका गया था। घर की पुरानी सूची में वह अभी भी है। वर्तमान वार्ड आदेश में उसे देने की अनुमति नहीं है। सही कदम क्या है?",
+        "text": "तरल चार्ट में 1600 mL लिया और 1000 mL निकला दर्ज है। नर्स को पता चलता है कि बहुत उल्टी हुई थी जिसकी मात्रा नापी या लिखी नहीं गई। कौन-सी बात सही है?",
         "options": [
-          "पुरानी घरेलू सूची देखकर दवा फिर शुरू करें",
-          "घरेलू सूची से दवा हमेशा के लिए मिटाएँ",
-          "सूचियों की तुलना करें, अंतर दर्ज करें और डॉक्टर से वर्तमान इलाज की पुष्टि करें",
-          "मान लें कि ट्रांसफर में छूटी हर दवा जानबूझकर बंद हुई है"
+          "असली संतुलन पक्का +600 mL है",
+          "मरीज में पक्का 600 ग्राम तरल जमा हुआ",
+          "दर्ज संतुलन +600 mL है, लेकिन बाहर निकली मात्रा अधूरी होने से असली संतुलन पता नहीं",
+          "छूटी उल्टी 600 mL मान सकते हैं"
         ],
         "optionRationales": [
-          "सिर्फ पुरानी सूची दवा देने की अनुमति नहीं है।",
-          "सही पुरानी जानकारी मिटाने से आगे इलाज का फैसला मुश्किल हो सकता है।",
-          "दवा मिलान से पता चलता है कि बदलाव जानबूझकर है या नहीं; दवा देने से पहले डॉक्टर से मान्य योजना की पुष्टि और रिकॉर्ड करें।",
-          "अनुमान से गलती से छूटी दवा का पता नहीं चलेगा।"
+          "निकली मात्रा छूटने पर दर्ज चार्ट असली संतुलन साबित नहीं करता।",
+          "अधूरे चार्ट का अंतर शरीर में तरल जमा होने का सबूत नहीं है।",
+          "1600−1000=600 mL दर्ज संतुलन है; छूटा नुकसान लिखकर जाँचें, मात्रा न गढ़ें।",
+          "दूसरे चार्ट नंबरों से अज्ञात मात्रा नहीं निकाली जा सकती।"
         ],
-        "rationale": "A. गलत। सिर्फ पुरानी सूची दवा देने की अनुमति नहीं है।\n\nB. गलत। सही पुरानी जानकारी मिटाने से आगे इलाज का फैसला मुश्किल हो सकता है।\n\nC. सही। दवा मिलान से पता चलता है कि बदलाव जानबूझकर है या नहीं; दवा देने से पहले डॉक्टर से मान्य योजना की पुष्टि और रिकॉर्ड करें।\n\nD. गलत। अनुमान से गलती से छूटी दवा का पता नहीं चलेगा।"
+        "rationale": "A. गलत। निकली मात्रा छूटने पर दर्ज चार्ट असली संतुलन साबित नहीं करता।\n\nB. गलत। अधूरे चार्ट का अंतर शरीर में तरल जमा होने का सबूत नहीं है।\n\nC. सही। 1600−1000=600 mL दर्ज संतुलन है; छूटा नुकसान लिखकर जाँचें, मात्रा न गढ़ें।\n\nD. गलत। दूसरे चार्ट नंबरों से अज्ञात मात्रा नहीं निकाली जा सकती।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/appendix/app-7.html",
-      "locator": "Transfer reconciliation and prescriber confirmation",
+      "url": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-full-version2#page=67",
+      "locator": "Assessment and imperfect fluid balance records",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -314,50 +314,50 @@
   {
     "id": "dsssb:70-26:m001:n007",
     "section": "nursing",
-    "topic": "heel-pressure-offloading",
-    "difficulty": "easy",
+    "topic": "pressure-ulcer-measurement-volume",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 1,
     "locales": {
       "en": {
-        "text": "An immobile patient has an identified risk of heel pressure injury. Which measure directly addresses the pressure at the heels?",
+        "text": "For an established adult pressure ulcer, a unit uses validated surface-area measurement and estimates depth and undermining. Someone suggests recording a routinely calculated cuboid volume by multiplying length × width × depth. Under the NICE guidance, what is appropriate?",
         "options": [
-          "Massage the heels firmly",
-          "Use an appropriate heel-offloading method in the care plan",
-          "Place more weight on the heels",
-          "Wait until the skin breaks"
+          "Replace the surface-area trend with cuboid volume",
+          "Keep the area, depth and undermining documentation; routine volume measurement is not recommended",
+          "Record depth only if the area increases",
+          "Assume all ulcers have a rectangular shape"
         ],
         "optionRationales": [
-          "Massage can damage vulnerable tissue.",
-          "Offloading reduces sustained pressure on the heels; select a method with the individual care plan.",
-          "More pressure increases exposure to injury.",
-          "Prevention should not wait for skin breakdown."
+          "An irregular wound is not reliably represented by the volume of a rectangular block.",
+          "NICE recommends documenting area, estimating depth and noting undermining, but not routinely measuring wound volume.",
+          "Depth and undermining inform assessment even without increasing area.",
+          "Wounds can have irregular geometry."
         ],
-        "rationale": "A. Incorrect: Massage can damage vulnerable tissue.\n\nB. Correct: Offloading reduces sustained pressure on the heels; select a method with the individual care plan.\n\nC. Incorrect: More pressure increases exposure to injury.\n\nD. Incorrect: Prevention should not wait for skin breakdown."
+        "rationale": "A. Incorrect: An irregular wound is not reliably represented by the volume of a rectangular block.\n\nB. Correct: NICE recommends documenting area, estimating depth and noting undermining, but not routinely measuring wound volume.\n\nC. Incorrect: Depth and undermining inform assessment even without increasing area.\n\nD. Incorrect: Wounds can have irregular geometry."
       },
       "hi": {
-        "text": "बिस्तर पर पड़े मरीज की एड़ियों पर दबाव से घाव का खतरा है। एड़ियों का दबाव कम करने का सीधा तरीका क्या है?",
+        "text": "वयस्क में पहले से हुए दबाव के घाव का सही तकनीक से क्षेत्रफल, अनुमानित गहराई और किनारे के नीचे फैले घाव का रिकॉर्ड रखा जाता है। कोई कहता है हर बार लंबाई × चौड़ाई × गहराई करके डिब्बे जैसी मात्रा लिखें। NICE के अनुसार क्या सही है?",
         "options": [
-          "एड़ियों की जोर से मालिश करें",
-          "देखभाल योजना के अनुसार एड़ियों का दबाव हटाने वाला उपाय करें",
-          "एड़ियों पर ज्यादा वजन रखें",
-          "त्वचा फटने तक रुकें"
+          "क्षेत्रफल की जगह डिब्बे वाली मात्रा रखें",
+          "क्षेत्रफल, गहराई और किनारे के नीचे फैलाव दर्ज रखें; हर बार मात्रा मापने की सलाह नहीं है",
+          "क्षेत्रफल बढ़े तभी गहराई लिखें",
+          "हर घाव को आयताकार मानें"
         ],
         "optionRationales": [
-          "मालिश से कमजोर ऊतक को नुकसान हो सकता है।",
-          "दबाव हटाने से एड़ी पर लगातार दबाव कम होता है; मरीज के अनुसार उपाय चुनें।",
-          "ज्यादा दबाव से चोट का खतरा बढ़ता है।",
-          "बचाव त्वचा खराब होने से पहले होना चाहिए।"
+          "टेढ़े-मेढ़े घाव की मात्रा का सही अनुमान डिब्बे जैसी गणना से नहीं होता।",
+          "NICE क्षेत्रफल, अनुमानित गहराई और किनारे के नीचे फैलाव लिखने को कहता है; नियमित मात्रा मापने को नहीं।",
+          "क्षेत्रफल न बढ़े तब भी गहराई और फैलाव जाँच में मदद करते हैं।",
+          "घाव का आकार अलग-अलग हो सकता है।"
         ],
-        "rationale": "A. गलत। मालिश से कमजोर ऊतक को नुकसान हो सकता है।\n\nB. सही। दबाव हटाने से एड़ी पर लगातार दबाव कम होता है; मरीज के अनुसार उपाय चुनें।\n\nC. गलत। ज्यादा दबाव से चोट का खतरा बढ़ता है।\n\nD. गलत। बचाव त्वचा खराब होने से पहले होना चाहिए।"
+        "rationale": "A. गलत। टेढ़े-मेढ़े घाव की मात्रा का सही अनुमान डिब्बे जैसी गणना से नहीं होता।\n\nB. सही। NICE क्षेत्रफल, अनुमानित गहराई और किनारे के नीचे फैलाव लिखने को कहता है; नियमित मात्रा मापने को नहीं।\n\nC. गलत। क्षेत्रफल न बढ़े तब भी गहराई और फैलाव जाँच में मदद करते हैं।\n\nD. गलत। घाव का आकार अलग-अलग हो सकता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-pdf-35109760631749#page=13",
-      "locator": "Heel pressure redistribution",
+      "url": "https://www.nice.org.uk/guidance/cg179/evidence/full-guideline-management-pdf-547610510#page=46",
+      "locator": "3.3.1 pressure-ulcer measurements in adults",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -366,7 +366,7 @@
   {
     "id": "dsssb:70-26:m001:n008",
     "section": "nursing",
-    "topic": "teach-back-correction",
+    "topic": "visual-analogue-pain-unit-interpretation",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -374,42 +374,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "During discharge teaching, a patient repeats the nurse's instructions accurately but describes a conflicting action when asked how they will use them at home. What should the nurse do?",
+        "text": "Two chart exports refer to the same patient's 100-mm visual analogue pain line, with 0 representing no pain and 100 worst pain. One records a mark 65 mm from zero, the other records 6.5 cm from zero. What can the nurse conclude about these two entries?",
         "options": [
-          "Mark the teaching complete because the words were repeated",
-          "Tell the patient to memorize the instructions",
-          "Ask only whether the patient understands",
-          "Explain the confusing point differently and ask the patient to show or describe the action again"
+          "The second is ten times higher",
+          "The second is ten times lower",
+          "Neither can represent the same position",
+          "They describe the same position on the specified line"
         ],
         "optionRationales": [
-          "Repeating words does not establish practical understanding.",
-          "Memorizing may not correct the misunderstanding.",
-          "A yes/no answer may conceal confusion.",
-          "Teach-back checks understanding and allows re-teaching without blaming the patient."
+          "6.5 cm is 65 mm, not 650 mm.",
+          "The numerical appearances differ because the measurement units differ.",
+          "The positions coincide because both use the same stated line and zero.",
+          "Since 1 cm=10 mm, 6.5 cm=65 mm. This does not imply interchangeability of different pain scales."
         ],
-        "rationale": "A. Incorrect: Repeating words does not establish practical understanding.\n\nB. Incorrect: Memorizing may not correct the misunderstanding.\n\nC. Incorrect: A yes/no answer may conceal confusion.\n\nD. Correct: Teach-back checks understanding and allows re-teaching without blaming the patient."
+        "rationale": "A. Incorrect: 6.5 cm is 65 mm, not 650 mm.\n\nB. Incorrect: The numerical appearances differ because the measurement units differ.\n\nC. Incorrect: The positions coincide because both use the same stated line and zero.\n\nD. Correct: Since 1 cm=10 mm, 6.5 cm=65 mm. This does not imply interchangeability of different pain scales."
       },
       "hi": {
-        "text": "छुट्टी के समय मरीज नर्स के निर्देश ठीक-ठीक दोहराता है, लेकिन घर पर क्या करेगा पूछने पर उलटा तरीका बताता है। नर्स क्या करे?",
+        "text": "दो चार्ट एक ही मरीज की 100-mm दर्द वाली विजुअल एनालॉग लाइन के हैं, जिसमें 0 दर्द नहीं और 100 सबसे बुरा दर्द है। एक में शून्य से 65 mm और दूसरे में 6.5 cm दूरी लिखी है। क्या निष्कर्ष सही है?",
         "options": [
-          "शब्द सही दोहराए हैं इसलिए समझाना पूरा मानें",
-          "निर्देश रटने को कहें",
-          "बस पूछें कि समझ आया या नहीं",
-          "उलझन वाली बात दूसरे तरीके से समझाकर मरीज से फिर करके दिखाने या बताने को कहें"
+          "दूसरी रीडिंग दस गुना ज्यादा है",
+          "दूसरी दस गुना कम है",
+          "दोनों एक जगह नहीं बता सकतीं",
+          "दोनों उसी तय लाइन पर एक ही जगह बताती हैं"
         ],
         "optionRationales": [
-          "शब्द दोहराने से काम की सही समझ की पुष्टि नहीं होती।",
-          "रटने से गलत समझ दूर होना जरूरी नहीं।",
-          "हाँ या नहीं से उलझन छिप सकती है।",
-          "दोबारा अपने शब्दों में बताने से समझ की जाँच और बिना दोष दिए सुधार हो सकता है।"
+          "6.5 cm=65 mm है, 650 mm नहीं।",
+          "माप की इकाई अलग होने से नंबर अलग दिखते हैं।",
+          "दोनों एक ही तय लाइन और शून्य से हैं इसलिए जगह समान है।",
+          "1 cm=10 mm होने से 6.5 cm=65 mm। इसका मतलब अलग-अलग दर्द स्केल बराबर नहीं है।"
         ],
-        "rationale": "A. गलत। शब्द दोहराने से काम की सही समझ की पुष्टि नहीं होती।\n\nB. गलत। रटने से गलत समझ दूर होना जरूरी नहीं।\n\nC. गलत। हाँ या नहीं से उलझन छिप सकती है।\n\nD. सही। दोबारा अपने शब्दों में बताने से समझ की जाँच और बिना दोष दिए सुधार हो सकता है।"
+        "rationale": "A. गलत। 6.5 cm=65 mm है, 650 mm नहीं।\n\nB. गलत। माप की इकाई अलग होने से नंबर अलग दिखते हैं।\n\nC. गलत। दोनों एक ही तय लाइन और शून्य से हैं इसलिए जगह समान है।\n\nD. सही। 1 cm=10 mm होने से 6.5 cm=65 mm। इसका मतलब अलग-अलग दर्द स्केल बराबर नहीं है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
-      "locator": "Teach-back and re-explanation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25271179/",
+      "locator": "Primary comparison study of pain scales; interpret recording scale",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -418,50 +418,50 @@
   {
     "id": "dsssb:70-26:m001:n009",
     "section": "nursing",
-    "topic": "closed-loop-handoff",
-    "difficulty": "difficult",
+    "topic": "clinical-note-copy-forward-verification",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A nurse asks a colleague to contact a clinician for a patient in bed 12. The colleague reads back 'bed 21'. Which response completes safe closed-loop communication?",
+        "text": "A nurse uses yesterday's electronic note as a template. The new assessment has not included wound measurement, but the copied note still says 'wound 2 cm'. What should happen before the new note is signed?",
         "options": [
-          "Say 'yes' because the colleague heard the message",
-          "Correct the bed number and obtain confirmation of the corrected message",
-          "Write it down later after the colleague leaves",
-          "Assume the colleague will check the number independently"
+          "Sign it because yesterday's measurement is recent",
+          "Remove or clearly distinguish the unverified copied finding as historical and document today's actual observations",
+          "Change the number to an estimated smaller size",
+          "Keep the finding as today's result and ask the next shift to correct it"
         ],
         "optionRationales": [
-          "An incorrect read-back identifies a communication mismatch.",
-          "The sender verifies the received message, corrects the mismatch, and obtains accurate confirmation.",
-          "Delayed correction risks the wrong task being performed.",
-          "Assumptions do not close the communication loop."
+          "A recent historical observation is not proof of today's finding.",
+          "Copied clinical text must be verified; record only current observations as current, and label genuinely relevant past information accurately.",
+          "Inventing a measurement makes the record unreliable.",
+          "Signing an unverified current observation propagates a misleading record."
         ],
-        "rationale": "A. Incorrect: An incorrect read-back identifies a communication mismatch.\n\nB. Correct: The sender verifies the received message, corrects the mismatch, and obtains accurate confirmation.\n\nC. Incorrect: Delayed correction risks the wrong task being performed.\n\nD. Incorrect: Assumptions do not close the communication loop."
+        "rationale": "A. Incorrect: A recent historical observation is not proof of today's finding.\n\nB. Correct: Copied clinical text must be verified; record only current observations as current, and label genuinely relevant past information accurately.\n\nC. Incorrect: Inventing a measurement makes the record unreliable.\n\nD. Incorrect: Signing an unverified current observation propagates a misleading record."
       },
       "hi": {
-        "text": "नर्स साथी से बेड 12 के मरीज के लिए डॉक्टर को बुलाने को कहती है। साथी लौटाकर 'बेड 21' कहता है। सुरक्षित बंद-चक्र संवाद कैसे पूरा होगा?",
+        "text": "नर्स कल के इलेक्ट्रॉनिक नोट को टेम्पलेट बनाती है। आज घाव की माप नहीं ली गई, लेकिन कॉपी किए नोट में 'घाव 2 सेमी' लिखा है। नया नोट साइन करने से पहले क्या करें?",
         "options": [
-          "हाँ कहें क्योंकि साथी ने बात सुनी",
-          "बेड नंबर ठीक करें और सही संदेश की फिर पुष्टि लें",
-          "साथी जाने के बाद लिखें",
-          "मान लें साथी खुद नंबर जाँच लेगा"
+          "कल की माप नई है इसलिए साइन करें",
+          "बिना पुष्टि वाली कॉपी की बात हटाएँ या साफ बताएँ कि वह पुरानी है, और आज की असली जाँच लिखें",
+          "अनुमान से छोटा नंबर लिखें",
+          "आज की माप बताकर रखें और अगली शिफ्ट से ठीक करने को कहें"
         ],
         "optionRationales": [
-          "गलत दोहराया गया संदेश संवाद की गलती बताता है।",
-          "भेजने वाला सुना गया संदेश जाँचता है, गलती सुधारता है और सही पुष्टि लेता है।",
-          "देर से सुधार करने पर गलत काम हो सकता है।",
-          "अनुमान लगाने से संवाद की पुष्टि पूरी नहीं होती।"
+          "कल का माप आज के नतीजे का सबूत नहीं है।",
+          "कॉपी हुए इलाज के नोट की पुष्टि जरूरी है; आज की असली जाँच को आज का बताएं और उपयोगी पुरानी बात को सही तरह पुराना लिखें।",
+          "अनुमान से माप लिखने से रिकॉर्ड गलत हो जाता है।",
+          "बिना पुष्टि वाली वर्तमान जाँच साइन करने से गलत जानकारी आगे फैलती है।"
         ],
-        "rationale": "A. गलत। गलत दोहराया गया संदेश संवाद की गलती बताता है।\n\nB. सही। भेजने वाला सुना गया संदेश जाँचता है, गलती सुधारता है और सही पुष्टि लेता है।\n\nC. गलत। देर से सुधार करने पर गलत काम हो सकता है।\n\nD. गलत। अनुमान लगाने से संवाद की पुष्टि पूरी नहीं होती।"
+        "rationale": "A. गलत। कल का माप आज के नतीजे का सबूत नहीं है।\n\nB. सही। कॉपी हुए इलाज के नोट की पुष्टि जरूरी है; आज की असली जाँच को आज का बताएं और उपयोगी पुरानी बात को सही तरह पुराना लिखें।\n\nC. गलत। अनुमान से माप लिखने से रिकॉर्ड गलत हो जाता है।\n\nD. गलत। बिना पुष्टि वाली वर्तमान जाँच साइन करने से गलत जानकारी आगे फैलती है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html",
-      "locator": "Check-back confirmation",
+      "url": "https://psnet.ahrq.gov/web-mm/copy-and-paste-notes-and-autopopulated-text-electronic-health-record",
+      "locator": "Copy-forward and autogenerated clinical text errors",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -470,7 +470,7 @@
   {
     "id": "dsssb:70-26:m001:n010",
     "section": "nursing",
-    "topic": "catheter-culture-collection",
+    "topic": "blood-culture-quality-independent-indicators",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -478,42 +478,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A clinician orders a small fresh urine sample for culture from a patient with a closed indwelling catheter system. Which collection approach is appropriate for a trained nurse?",
+        "text": "In a blood-culture quality review, contamination is low but many collected cultures fail the laboratory's required blood-volume range. Why should the team still address collection quality?",
         "options": [
-          "Use the designated disinfected sampling port with sterile equipment and aseptic technique",
-          "Pour standing urine from the drainage bag into a sterile container",
-          "Disconnect the catheter tubing to collect the sample",
-          "Collect urine from the outside of the drainage tap"
+          "Adequate blood volume and contamination are separate quality indicators, so a good value for one does not establish the other",
+          "Low contamination proves every sample has adequate blood volume",
+          "Collection volume is unrelated to culture quality",
+          "Only positive cultures need quality monitoring"
         ],
         "optionRationales": [
-          "The designated sampling port enables fresh sampling while protecting the drainage system.",
-          "Standing bag urine is not the recommended source for a fresh culture.",
-          "Unnecessary disconnection disrupts the closed system.",
-          "External tap surfaces can contaminate the specimen."
+          "WHO identifies both volume and contamination as monitored aspects of culture collection.",
+          "They assess different collection problems.",
+          "Inadequate volume can affect culture performance, regardless of contamination.",
+          "Quality indicators apply to the collection process, not just positive results."
         ],
-        "rationale": "A. Correct: The designated sampling port enables fresh sampling while protecting the drainage system.\n\nB. Incorrect: Standing bag urine is not the recommended source for a fresh culture.\n\nC. Incorrect: Unnecessary disconnection disrupts the closed system.\n\nD. Incorrect: External tap surfaces can contaminate the specimen."
+        "rationale": "A. Correct: WHO identifies both volume and contamination as monitored aspects of culture collection.\n\nB. Incorrect: They assess different collection problems.\n\nC. Incorrect: Inadequate volume can affect culture performance, regardless of contamination.\n\nD. Incorrect: Quality indicators apply to the collection process, not just positive results."
       },
       "hi": {
-        "text": "बंद कैथेटर सिस्टम वाले मरीज के लिए ताजा पेशाब का थोड़ा सैंपल कल्चर के लिए माँगा गया है। प्रशिक्षित नर्स कौन-सा तरीका अपनाए?",
+        "text": "ब्लड कल्चर की गुणवत्ता जाँच में दूषित सैंपल कम हैं, पर बहुत सारे कल्चर में खून की मात्रा लैब की तय सीमा में नहीं है। फिर भी टीम को सैंपल लेने की गुणवत्ता क्यों सुधारनी चाहिए?",
         "options": [
-          "तय सैंपलिंग पोर्ट साफ करके स्टेराइल उपकरण और संक्रमण-रोधी तकनीक से लें",
-          "बैग में जमा पेशाब स्टेराइल डिब्बे में डालें",
-          "कैथेटर की नली अलग करके लें",
-          "ड्रेनेज टोंटी की बाहर की सतह से लें"
+          "सही खून की मात्रा और दूषण अलग गुणवत्ता संकेतक हैं; एक अच्छा होने से दूसरा सही साबित नहीं",
+          "कम दूषण से हर सैंपल में सही मात्रा साबित होती है",
+          "सैंपल की मात्रा का कल्चर की गुणवत्ता से संबंध नहीं",
+          "सिर्फ पॉजिटिव कल्चर की गुणवत्ता देखनी चाहिए"
         ],
         "optionRationales": [
-          "तय पोर्ट से बंद सिस्टम सुरक्षित रखते हुए ताजा सैंपल लिया जा सकता है।",
-          "बैग में जमा पेशाब ताजा कल्चर का सही स्रोत नहीं है।",
-          "बिना जरूरत नली अलग करने से बंद सिस्टम टूटता है।",
-          "बाहरी टोंटी सैंपल को दूषित कर सकती है।"
+          "WHO कल्चर लेने में खून की मात्रा और दूषण दोनों की निगरानी बताता है।",
+          "दोनों अलग समस्याओं को मापते हैं।",
+          "कम मात्रा से कल्चर के काम पर असर पड़ सकता है, चाहे दूषण कम हो।",
+          "गुणवत्ता संकेतक पूरी सैंपल लेने की प्रक्रिया पर लागू होते हैं, सिर्फ पॉजिटिव नतीजों पर नहीं।"
         ],
-        "rationale": "A. सही। तय पोर्ट से बंद सिस्टम सुरक्षित रखते हुए ताजा सैंपल लिया जा सकता है।\n\nB. गलत। बैग में जमा पेशाब ताजा कल्चर का सही स्रोत नहीं है।\n\nC. गलत। बिना जरूरत नली अलग करने से बंद सिस्टम टूटता है।\n\nD. गलत। बाहरी टोंटी सैंपल को दूषित कर सकती है।"
+        "rationale": "A. सही। WHO कल्चर लेने में खून की मात्रा और दूषण दोनों की निगरानी बताता है।\n\nB. गलत। दोनों अलग समस्याओं को मापते हैं।\n\nC. गलत। कम मात्रा से कल्चर के काम पर असर पड़ सकता है, चाहे दूषण कम हो।\n\nD. गलत। गुणवत्ता संकेतक पूरी सैंपल लेने की प्रक्रिया पर लागू होते हैं, सिर्फ पॉजिटिव नतीजों पर नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
-      "locator": "III.U.1 fresh urine specimen",
+      "url": "https://cdn.who.int/media/docs/default-source/antimicrobial-resistance/hq-amr/toolkit-of-standard-operating-procedures-for-bacteriology--mycology-and-antimicrobial-susceptibility-testing/final-sops/g02---collection-of-blood-for-cultures.pdf#page=6",
+      "locator": "Blood culture collection quality: volume and contamination",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -522,50 +522,50 @@
   {
     "id": "dsssb:70-26:m001:n011",
     "section": "nursing",
-    "topic": "sharps-container-fill-line",
-    "difficulty": "easy",
+    "topic": "medicine-label-total-versus-concentration",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 3,
     "locales": {
       "en": {
-        "text": "At a vaccination station the sharps container has reached its marked maximum fill line. Another empty approved container is available. What should the nurse do before the next injection?",
+        "text": "In a nonclinical label-reading exercise, demonstration vial X says 12 mg in 3 mL and vial Y says 4 mg/mL, with 6 mL total volume. Which comparison is correct?",
         "options": [
-          "Push the used contents down",
-          "Use it until no more needles fit",
-          "Remove some needles by hand",
-          "Close and replace the container according to local waste procedure"
+          "X has triple the concentration of Y",
+          "Y contains only 4 mg of solute in total",
+          "Both vials contain 12 mg in total",
+          "They have equal concentrations, but Y contains twice the total mass"
         ],
         "optionRationales": [
-          "Compressing sharps risks puncture injuries.",
-          "Continuing beyond the fill line increases injury risk.",
-          "Manual removal creates unsafe exposure.",
-          "A container at its fill line must be closed and replaced using the approved disposal process."
+          "X is 12÷3=4 mg/mL, the same concentration as Y.",
+          "Y contains 4 mg per mL, not 4 mg in all 6 mL.",
+          "Y contains 4×6=24 mg, not 12 mg.",
+          "Both are 4 mg/mL; X has 12 mg total and Y has 24 mg. Concentration and amount must not be confused."
         ],
-        "rationale": "A. Incorrect: Compressing sharps risks puncture injuries.\n\nB. Incorrect: Continuing beyond the fill line increases injury risk.\n\nC. Incorrect: Manual removal creates unsafe exposure.\n\nD. Correct: A container at its fill line must be closed and replaced using the approved disposal process."
+        "rationale": "A. Incorrect: X is 12÷3=4 mg/mL, the same concentration as Y.\n\nB. Incorrect: Y contains 4 mg per mL, not 4 mg in all 6 mL.\n\nC. Incorrect: Y contains 4×6=24 mg, not 12 mg.\n\nD. Correct: Both are 4 mg/mL; X has 12 mg total and Y has 24 mg. Concentration and amount must not be confused."
       },
       "hi": {
-        "text": "टीकाकरण केंद्र में नुकीले कचरे का डिब्बा अपनी अधिकतम भरने वाली लाइन तक पहुँच गया है। दूसरा मान्य खाली डिब्बा मौजूद है। अगले इंजेक्शन से पहले नर्स क्या करे?",
+        "text": "दवा लेबल पढ़ने के गैर-क्लिनिकल अभ्यास में डेमो शीशी X में 3 mL में 12 mg और Y पर 4 mg/mL, कुल 6 mL लिखा है। सही तुलना क्या है?",
         "options": [
-          "पुराना कचरा दबाकर नीचे करें",
-          "जब तक सुई और समा सके इस्तेमाल करें",
-          "कुछ सुइयाँ हाथ से निकालें",
-          "स्थानीय कचरा नियम के अनुसार डिब्बा बंद करके नया लगाएँ"
+          "X की सांद्रता Y से तीन गुना है",
+          "Y की कुल मात्रा में केवल 4 mg पदार्थ है",
+          "दोनों शीशियों में कुल 12 mg है",
+          "दोनों की सांद्रता समान है लेकिन Y में कुल पदार्थ दोगुना है"
         ],
         "optionRationales": [
-          "नुकीला कचरा दबाने से चुभने का खतरा है।",
-          "लाइन के ऊपर भरने से चोट का खतरा बढ़ता है।",
-          "हाथ से सुई निकालना खतरनाक है।",
-          "लाइन तक भरने पर मान्य तरीके से डिब्बा बंद और बदलना जरूरी है।"
+          "X=12÷3=4 mg/mL है, Y के समान।",
+          "Y पर 4 mg हर mL का है, पूरे 6 mL का नहीं।",
+          "Y=4×6=24 mg है, 12 mg नहीं।",
+          "दोनों 4 mg/mL हैं; X में कुल 12 mg और Y में 24 mg है। सांद्रता और कुल मात्रा अलग हैं।"
         ],
-        "rationale": "A. गलत। नुकीला कचरा दबाने से चुभने का खतरा है।\n\nB. गलत। लाइन के ऊपर भरने से चोट का खतरा बढ़ता है।\n\nC. गलत। हाथ से सुई निकालना खतरनाक है।\n\nD. सही। लाइन तक भरने पर मान्य तरीके से डिब्बा बंद और बदलना जरूरी है।"
+        "rationale": "A. गलत। X=12÷3=4 mg/mL है, Y के समान।\n\nB. गलत। Y पर 4 mg हर mL का है, पूरे 6 mL का नहीं।\n\nC. गलत। Y=4×6=24 mg है, 12 mg नहीं।\n\nD. सही। दोनों 4 mg/mL हैं; X में कुल 12 mg और Y में 24 mg है। सांद्रता और कुल मात्रा अलग हैं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.cdc.gov/niosh/healthcare/hcp/pandemic/sharps-disposal-mass-vaccination.html",
-      "locator": "Sharps disposal container fill line",
+      "url": "https://psnet.ahrq.gov/sites/default/files/2023-04/april_2023_spotlight_the_dose_makes_the_poison.pdf#page=41",
+      "locator": "Labeling drug concentration and total dose",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -574,7 +574,7 @@
   {
     "id": "dsssb:70-26:m001:n012",
     "section": "nursing",
-    "topic": "individual-falls-prevention",
+    "topic": "mobility-test-comparison-conditions",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -582,42 +582,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "An older inpatient repeatedly gets up without calling because the call button is beyond easy reach. Which intervention addresses the identified factor while supporting safe mobility?",
+        "text": "An older adult completes a Timed Up and Go mobility assessment in 16 seconds with a walker. A second report says 14 seconds, but omits whether the usual aid was used. What is the best interpretation for serial documentation?",
         "options": [
-          "Tell the patient that falls are solely their responsibility",
-          "Prohibit all movement for every older inpatient",
-          "Put the call button within reach, confirm its use and arrange individualized assistance",
-          "Remove the call button to avoid confusion"
+          "The patient certainly improved by 12.5% in mobility capacity",
+          "The walker must now be discontinued",
+          "The timing differs by 2 seconds; check and record the testing conditions and observed mobility before attributing change",
+          "Both results prove there is no fall risk"
         ],
         "optionRationales": [
-          "Blaming the patient does not address the environment.",
-          "Blanket restriction may harm function and does not individualize care.",
-          "Access to help and a tailored support plan address the actual reason for unsafe movement.",
-          "Removing access to help can worsen the risk."
+          "The time difference is numerical; test conditions and observed function affect interpretation.",
+          "A time result alone cannot authorize changing an aid.",
+          "The TUG permits needed walking aids and includes observation; comparable conditions help evaluate a trend.",
+          "Neither time proves zero risk; screening is not a guarantee."
         ],
-        "rationale": "A. Incorrect: Blaming the patient does not address the environment.\n\nB. Incorrect: Blanket restriction may harm function and does not individualize care.\n\nC. Correct: Access to help and a tailored support plan address the actual reason for unsafe movement.\n\nD. Incorrect: Removing access to help can worsen the risk."
+        "rationale": "A. Incorrect: The time difference is numerical; test conditions and observed function affect interpretation.\n\nB. Incorrect: A time result alone cannot authorize changing an aid.\n\nC. Correct: The TUG permits needed walking aids and includes observation; comparable conditions help evaluate a trend.\n\nD. Incorrect: Neither time proves zero risk; screening is not a guarantee."
       },
       "hi": {
-        "text": "बुजुर्ग भर्ती मरीज बार-बार बिना बुलाए उठता है क्योंकि कॉल बटन आसानी से हाथ नहीं आता। सुरक्षित चलने-फिरने में मदद करते हुए इस समस्या का उपाय क्या है?",
+        "text": "बुजुर्ग का Timed Up and Go चलने-उठने का टेस्ट वॉकर के साथ 16 सेकंड में हुआ। दूसरी रिपोर्ट में 14 सेकंड हैं, लेकिन रोज वाला सहारा लिया या नहीं नहीं लिखा। दोनों रिकॉर्ड की तुलना की सही समझ क्या है?",
         "options": [
-          "कहें कि गिरने की पूरी जिम्मेदारी मरीज की है",
-          "सभी बुजुर्ग मरीजों का चलना बंद करें",
-          "कॉल बटन पास रखें, उसका इस्तेमाल समझाएँ और मरीज के हिसाब से सहायता तय करें",
-          "उलझन से बचाने के लिए कॉल बटन हटाएँ"
+          "चलने की क्षमता पक्के 12.5% सुधर गई",
+          "वॉकर अब बंद करना है",
+          "समय में 2 सेकंड का अंतर है; बदलाव बताने से पहले टेस्ट की स्थिति और देखी गई चाल की पुष्टि और रिकॉर्ड करें",
+          "दोनों नतीजे साबित करते हैं गिरने का खतरा नहीं है"
         ],
         "optionRationales": [
-          "मरीज को दोष देने से आसपास की समस्या दूर नहीं होगी।",
-          "सबकी आवाजाही रोकने से क्षमता घट सकती है और व्यक्तिगत देखभाल नहीं होती।",
-          "मदद मिलने की सुविधा और मरीज के हिसाब से योजना असुरक्षित उठने की असली वजह दूर करती है।",
-          "मदद बुलाने की सुविधा हटाने से खतरा बढ़ सकता है।"
+          "समय का अंतर सिर्फ गणना है; टेस्ट की स्थिति और वास्तविक चाल से तुलना पर असर पड़ता है।",
+          "केवल समय से सहारा बदलने की अनुमति नहीं मिलती।",
+          "TUG में जरूरी चलने का सहारा इस्तेमाल किया जा सकता है और चाल भी देखी जाती है; एक जैसी स्थिति से बदलाव समझने में मदद मिलती है।",
+          "कोई समय शून्य खतरा साबित नहीं करता; स्क्रीनिंग गारंटी नहीं है।"
         ],
-        "rationale": "A. गलत। मरीज को दोष देने से आसपास की समस्या दूर नहीं होगी।\n\nB. गलत। सबकी आवाजाही रोकने से क्षमता घट सकती है और व्यक्तिगत देखभाल नहीं होती।\n\nC. सही। मदद मिलने की सुविधा और मरीज के हिसाब से योजना असुरक्षित उठने की असली वजह दूर करती है।\n\nD. गलत। मदद बुलाने की सुविधा हटाने से खतरा बढ़ सकता है।"
+        "rationale": "A. गलत। समय का अंतर सिर्फ गणना है; टेस्ट की स्थिति और वास्तविक चाल से तुलना पर असर पड़ता है।\n\nB. गलत। केवल समय से सहारा बदलने की अनुमति नहीं मिलती।\n\nC. सही। TUG में जरूरी चलने का सहारा इस्तेमाल किया जा सकता है और चाल भी देखी जाती है; एक जैसी स्थिति से बदलाव समझने में मदद मिलती है।\n\nD. गलत। कोई समय शून्य खतरा साबित नहीं करता; स्क्रीनिंग गारंटी नहीं है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng249/resources/falls-assess-ment-and-prevention-in-older-people-and-in-people-50-and-over-at-higher-risk-pdf-66143964997573#page=13",
-      "locator": "Hospital recommendations 1.3.15",
+      "url": "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-TUG-508.pdf#page=1",
+      "locator": "TUG uses regular footwear, optional walking aid and records gait",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -626,50 +626,50 @@
   {
     "id": "dsssb:70-26:m001:n013",
     "section": "nursing",
-    "topic": "standard-precautions-risk-assessment",
-    "difficulty": "easy",
+    "topic": "companion-sensitive-discussion",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A patient has no diagnosed infection. The planned nursing procedure may splash body fluid. Which factor should determine protective equipment under standard precautions?",
+        "text": "A competent adult welcomes a companion during a routine visit. The nurse also needs to ask confidential questions about possible intimate partner violence. Which communication arrangement is most appropriate?",
         "options": [
-          "Whether the patient's diagnosis is already confirmed",
-          "Anticipated exposure from the procedure",
-          "Whether the patient is in a private room",
-          "Whether this is the nurse's first procedure today"
+          "Assume consent to the companion's presence applies to every topic",
+          "Arrange private time with the patient, using routine respectful practice and appropriate safety policy",
+          "Ask the companion to answer the questions on the patient's behalf",
+          "Avoid discussing safety because the patient brought someone"
         ],
         "optionRationales": [
-          "Standard precautions do not depend on a confirmed diagnosis.",
-          "Select protective barriers according to the anticipated contact and splash risk.",
-          "Room type does not remove exposure.",
-          "Procedure sequence is irrelevant to exposure risk."
+          "Agreement to companionship does not mean every sensitive question should be discussed in front of them.",
+          "A separate confidential conversation supports safe disclosure, privacy and patient participation.",
+          "The companion cannot substitute for the patient's own account.",
+          "Potential safety concerns need appropriate assessment, not avoidance."
         ],
-        "rationale": "A. Incorrect: Standard precautions do not depend on a confirmed diagnosis.\n\nB. Correct: Select protective barriers according to the anticipated contact and splash risk.\n\nC. Incorrect: Room type does not remove exposure.\n\nD. Incorrect: Procedure sequence is irrelevant to exposure risk."
+        "rationale": "A. Incorrect: Agreement to companionship does not mean every sensitive question should be discussed in front of them.\n\nB. Correct: A separate confidential conversation supports safe disclosure, privacy and patient participation.\n\nC. Incorrect: The companion cannot substitute for the patient's own account.\n\nD. Incorrect: Potential safety concerns need appropriate assessment, not avoidance."
       },
       "hi": {
-        "text": "मरीज में कोई संक्रमण साबित नहीं है। होने वाली नर्सिंग प्रक्रिया में शरीर के तरल के छींटे पड़ सकते हैं। सामान्य संक्रमण बचाव नियमों में सुरक्षा उपकरण किस आधार पर चुनें?",
+        "text": "समझ-बूझ से फैसला लेने वाला वयस्क सामान्य जाँच में किसी साथी को साथ रखना चाहता है। नर्स को साथी द्वारा संभावित हिंसा के बारे में गोपनीय सवाल भी करने हैं। बात करने का सही तरीका क्या है?",
         "options": [
-          "मरीज का संक्रमण साबित हुआ है या नहीं",
-          "प्रक्रिया में तरल या छींटे पड़ने का अनुमानित खतरा",
-          "मरीज अलग कमरे में है या नहीं",
-          "आज नर्स की पहली प्रक्रिया है या नहीं"
+          "मान लें साथी के सामने हर विषय पर बात करने की अनुमति है",
+          "सामान्य सम्मानजनक तरीके और सुरक्षा नियम से मरीज के साथ अकेले बात करने का समय रखें",
+          "साथी से मरीज की ओर से जवाब माँगें",
+          "मरीज किसी को लाया है इसलिए सुरक्षा की बात छोड़ दें"
         ],
         "optionRationales": [
-          "सामान्य सावधानियाँ पक्के संक्रमण निदान पर निर्भर नहीं करतीं।",
-          "संभावित संपर्क और छींटे के खतरे के अनुसार सुरक्षा उपकरण चुनें।",
-          "कमरे का प्रकार खतरा खत्म नहीं करता।",
-          "दिन की पहली या दूसरी प्रक्रिया होने से खतरे का निर्णय नहीं होता।"
+          "साथी रखने की सहमति का मतलब हर निजी सवाल उसके सामने करना नहीं है।",
+          "अलग गोपनीय बातचीत से सुरक्षित खुलासा, निजता और मरीज की भागीदारी में मदद मिलती है।",
+          "साथी मरीज की अपनी बात की जगह नहीं ले सकता।",
+          "सुरक्षा की चिंता की सही जाँच होनी चाहिए, उसे टालना नहीं चाहिए।"
         ],
-        "rationale": "A. गलत। सामान्य सावधानियाँ पक्के संक्रमण निदान पर निर्भर नहीं करतीं।\n\nB. सही। संभावित संपर्क और छींटे के खतरे के अनुसार सुरक्षा उपकरण चुनें।\n\nC. गलत। कमरे का प्रकार खतरा खत्म नहीं करता।\n\nD. गलत। दिन की पहली या दूसरी प्रक्रिया होने से खतरे का निर्णय नहीं होता।"
+        "rationale": "A. गलत। साथी रखने की सहमति का मतलब हर निजी सवाल उसके सामने करना नहीं है।\n\nB. सही। अलग गोपनीय बातचीत से सुरक्षित खुलासा, निजता और मरीज की भागीदारी में मदद मिलती है।\n\nC. गलत। साथी मरीज की अपनी बात की जगह नहीं ले सकता।\n\nD. गलत। सुरक्षा की चिंता की सही जाँच होनी चाहिए, उसे टालना नहीं चाहिए।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/National-Guidelines-for-IPC-in-HCF-final1.pdf#page=53",
-      "locator": "Standard precautions for all patients",
+      "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool22.html",
+      "locator": "Private time with patients and patient participation",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -678,50 +678,50 @@
   {
     "id": "dsssb:70-26:m001:n014",
     "section": "nursing",
-    "topic": "catheter-drainage-position",
-    "difficulty": "easy",
+    "topic": "bladder-diary-frequency-versus-volume",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 0,
     "locales": {
       "en": {
-        "text": "While preparing a patient with an indwelling catheter for transport, the nurse notices the drainage tubing has become kinked under the wheelchair cushion. What is appropriate?",
+        "text": "Two complete daytime bladder diary logs show 800 mL total measured urine each. Log A has 10 toilet voids and Log B has 5. No leakage was recorded. Which numerical comparison is correct?",
         "options": [
-          "Remove the kink and secure the bag below bladder level without placing it on the floor",
-          "Raise the bag above bladder level",
-          "Leave the kink until transport is complete",
-          "Disconnect the system to improve drainage"
+          "They have the same total recorded volume, but A has twice the frequency and half the average volume per void",
+          "A has twice the total volume",
+          "B has twice the frequency",
+          "The same total volume proves the same bladder function"
         ],
         "optionRationales": [
-          "Maintain an open flow path and suitable bag position while preserving the closed system.",
-          "A high bag may permit urine to flow backward.",
-          "A kink can block urine flow.",
-          "Unnecessary disconnection defeats closed drainage."
+          "A averages 800÷10=80 mL and B 800÷5=160 mL; frequency differs despite equal recorded total.",
+          "Both totals were stated as 800 mL.",
+          "A, not B, has ten voids.",
+          "A diary describes patterns but does not by itself establish identical bladder function or a diagnosis."
         ],
-        "rationale": "A. Correct: Maintain an open flow path and suitable bag position while preserving the closed system.\n\nB. Incorrect: A high bag may permit urine to flow backward.\n\nC. Incorrect: A kink can block urine flow.\n\nD. Incorrect: Unnecessary disconnection defeats closed drainage."
+        "rationale": "A. Correct: A averages 800÷10=80 mL and B 800÷5=160 mL; frequency differs despite equal recorded total.\n\nB. Incorrect: Both totals were stated as 800 mL.\n\nC. Incorrect: A, not B, has ten voids.\n\nD. Incorrect: A diary describes patterns but does not by itself establish identical bladder function or a diagnosis."
       },
       "hi": {
-        "text": "कैथेटर वाले मरीज को व्हीलचेयर में ले जाते समय नर्स देखती है कि तकिए के नीचे ड्रेनेज नली मुड़कर दब गई है। सही कदम क्या है?",
+        "text": "दिन के दो पूरे पेशाब डायरी रिकॉर्ड में कुल 800 mL पेशाब नापा गया है। रिकॉर्ड A में 10 बार टॉयलेट में पेशाब हुआ और B में 5 बार। पेशाब लीक होना दर्ज नहीं है। सही गणना वाली तुलना क्या है?",
         "options": [
-          "नली सीधी करें और बैग मूत्राशय से नीचे सुरक्षित रखें, फर्श पर नहीं",
-          "बैग मूत्राशय से ऊपर रखें",
-          "ले जाने तक नली दबी रहने दें",
-          "ड्रेनेज सुधारने के लिए सिस्टम अलग करें"
+          "कुल दर्ज मात्रा समान है, लेकिन A में बार की संख्या दोगुनी और प्रति बार औसत मात्रा आधी है",
+          "A की कुल मात्रा दोगुनी है",
+          "B में बार की संख्या दोगुनी है",
+          "बराबर कुल मात्रा से मूत्राशय का काम बराबर साबित है"
         ],
         "optionRationales": [
-          "बंद सिस्टम बनाए रखते हुए पेशाब का रास्ता खुला और बैग सही जगह रखें।",
-          "ऊँचा बैग पेशाब वापस बहने का खतरा बढ़ा सकता है।",
-          "दबी नली पेशाब का बहाव रोक सकती है।",
-          "बिना जरूरत अलग करने से बंद ड्रेनेज सिस्टम टूटता है।"
+          "A का औसत 800÷10=80 mL और B का 800÷5=160 mL है; कुल मात्रा बराबर होते हुए भी बार की संख्या अलग है।",
+          "दोनों की कुल मात्रा 800 mL दी गई है।",
+          "B नहीं बल्कि A में दस बार पेशाब हुआ।",
+          "डायरी से पैटर्न पता चलता है लेकिन अकेली डायरी समान मूत्राशय क्रिया या निदान साबित नहीं करती।"
         ],
-        "rationale": "A. सही। बंद सिस्टम बनाए रखते हुए पेशाब का रास्ता खुला और बैग सही जगह रखें।\n\nB. गलत। ऊँचा बैग पेशाब वापस बहने का खतरा बढ़ा सकता है।\n\nC. गलत। दबी नली पेशाब का बहाव रोक सकती है।\n\nD. गलत। बिना जरूरत अलग करने से बंद ड्रेनेज सिस्टम टूटता है।"
+        "rationale": "A. सही। A का औसत 800÷10=80 mL और B का 800÷5=160 mL है; कुल मात्रा बराबर होते हुए भी बार की संख्या अलग है।\n\nB. गलत। दोनों की कुल मात्रा 800 mL दी गई है।\n\nC. गलत। B नहीं बल्कि A में दस बार पेशाब हुआ।\n\nD. गलत। डायरी से पैटर्न पता चलता है लेकिन अकेली डायरी समान मूत्राशय क्रिया या निदान साबित नहीं करती।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html",
-      "locator": "III.B.1–2 unobstructed flow",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis",
+      "locator": "Bladder diary records timing and voided volume separately",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -730,50 +730,50 @@
   {
     "id": "dsssb:70-26:m001:n015",
     "section": "nursing",
-    "topic": "visible-soil-handwashing",
-    "difficulty": "easy",
+    "topic": "sleep-diary-observed-sleep-duration",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 2,
     "locales": {
       "en": {
-        "text": "After removing protective gloves, a nurse sees visible dirt on the hands. What is the appropriate hand hygiene method?",
+        "text": "A patient's sleep diary records attempting sleep at 22:00, sleep onset at 22:40, 35 minutes awake during the night, and final awakening at 06:10. Assuming no other waking periods, what is the estimated total time asleep?",
         "options": [
-          "Put on clean gloves immediately",
-          "Use a dry tissue only",
-          "Wash with soap and water",
-          "Use the next patient's towel"
+          "8 h 10 min",
+          "7 h 30 min",
+          "6 h 55 min",
+          "7 h 35 min"
         ],
         "optionRationales": [
-          "New gloves do not remove visible contamination.",
-          "Dry wiping does not adequately clean visibly dirty hands.",
-          "Soap and water are appropriate when hands are visibly soiled.",
-          "Sharing a patient's towel can spread contamination."
+          "8 h 10 min is elapsed time from entering bed to final waking, not sleep time.",
+          "7 h 30 min subtracts the 40-minute sleep latency but not the 35 minutes awake.",
+          "8 h 10 min−40 min−35 min=6 h 55 min estimated asleep.",
+          "7 h 35 min subtracts only the 35 minutes awake, not initial sleep latency."
         ],
-        "rationale": "A. Incorrect: New gloves do not remove visible contamination.\n\nB. Incorrect: Dry wiping does not adequately clean visibly dirty hands.\n\nC. Correct: Soap and water are appropriate when hands are visibly soiled.\n\nD. Incorrect: Sharing a patient's towel can spread contamination."
+        "rationale": "A. Incorrect: 8 h 10 min is elapsed time from entering bed to final waking, not sleep time.\n\nB. Incorrect: 7 h 30 min subtracts the 40-minute sleep latency but not the 35 minutes awake.\n\nC. Correct: 8 h 10 min−40 min−35 min=6 h 55 min estimated asleep.\n\nD. Incorrect: 7 h 35 min subtracts only the 35 minutes awake, not initial sleep latency."
       },
       "hi": {
-        "text": "सुरक्षा दस्ताने हटाने पर नर्स को हाथों पर दिखने वाली गंदगी नजर आती है। हाथ साफ करने का सही तरीका क्या है?",
+        "text": "मरीज की नींद डायरी में सोने की कोशिश 22:00, नींद 22:40, रात में 35 मिनट जागना और अंतिम बार 06:10 पर जागना लिखा है। और जागने का समय नहीं है तो कुल अनुमानित नींद कितनी है?",
         "options": [
-          "तुरंत नए दस्ताने पहनें",
-          "सिर्फ सूखे टिश्यू से पोंछें",
-          "साबुन और पानी से धोएँ",
-          "अगले मरीज का तौलिया इस्तेमाल करें"
+          "8 घंटे 10 मिनट",
+          "7 घंटे 30 मिनट",
+          "6 घंटे 55 मिनट",
+          "7 घंटे 35 मिनट"
         ],
         "optionRationales": [
-          "नए दस्ताने गंदगी नहीं हटाते।",
-          "सूखे टिश्यू से दिखने वाली गंदगी पर्याप्त साफ नहीं होती।",
-          "हाथ गंदे दिखने पर साबुन और पानी से धोना सही है।",
-          "मरीज का तौलिया साझा करने से संक्रमण फैल सकता है।"
+          "8 घंटे 10 मिनट बिस्तर में जाने से आखिरी बार जागने तक का समय है, नींद नहीं।",
+          "7 घंटे 30 मिनट में शुरू की 40 मिनट की देरी घटाई है लेकिन रात के 35 मिनट नहीं।",
+          "8 घंटे 10 मिनट−40 मिनट−35 मिनट=6 घंटे 55 मिनट अनुमानित नींद।",
+          "7 घंटे 35 मिनट में सिर्फ रात के 35 मिनट घटाए हैं, शुरू की देरी नहीं।"
         ],
-        "rationale": "A. गलत। नए दस्ताने गंदगी नहीं हटाते।\n\nB. गलत। सूखे टिश्यू से दिखने वाली गंदगी पर्याप्त साफ नहीं होती।\n\nC. सही। हाथ गंदे दिखने पर साबुन और पानी से धोना सही है।\n\nD. गलत। मरीज का तौलिया साझा करने से संक्रमण फैल सकता है।"
+        "rationale": "A. गलत। 8 घंटे 10 मिनट बिस्तर में जाने से आखिरी बार जागने तक का समय है, नींद नहीं।\n\nB. गलत। 7 घंटे 30 मिनट में शुरू की 40 मिनट की देरी घटाई है लेकिन रात के 35 मिनट नहीं।\n\nC. सही। 8 घंटे 10 मिनट−40 मिनट−35 मिनट=6 घंटे 55 मिनट अनुमानित नींद।\n\nD. गलत। 7 घंटे 35 मिनट में सिर्फ रात के 35 मिनट घटाए हैं, शुरू की देरी नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.who.int/news/item/02-05-2014-good-hand-hygiene-by-health-workers-protects-patients-from-drug-resistant-infections",
-      "locator": "Hand hygiene when visibly dirty",
+      "url": "https://www.nhlbi.nih.gov/resources/sleep-diary",
+      "locator": "Sleep diary records duration, sleep disruption and timing",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -914,16 +914,16 @@
         "options": [
           "स्ट्रॉ से जूस दें",
           "इसके बजाय बिस्कुट दें",
-          "मुँह से कुछ न दें और अस्पताल के आपात कम शुगर नियम के अनुसार बिना मुँह वाला इलाज करें",
+          "मुँह से कुछ न दें और अस्पताल के आपात कम शुगर प्रोटोकॉल के अनुसार प्रशिक्षित टीम से तुरंत इलाज करवाएँ",
           "अगले भोजन तक इलाज रोकें"
         ],
         "optionRationales": [
           "स्ट्रॉ से निगलने की समस्या सुरक्षित नहीं होती।",
           "ठोस खाना भी साँस की नली में जा सकता है।",
-          "सुरक्षित निगल न सकने पर प्रशिक्षित कर्मचारी नियम के अनुसार तुरंत बिना मुँह से इलाज करता है; मुँह से शुगर सचेत व्यक्ति के लिए है।",
+          "सुरक्षित निगल न सकने पर मुँह से कुछ नहीं देना चाहिए; प्रशिक्षित टीम उचित गैर-मौखिक उपचार करती है।",
           "गंभीर कम शुगर में समय पर इलाज चाहिए।"
         ],
-        "rationale": "A. गलत। स्ट्रॉ से निगलने की समस्या सुरक्षित नहीं होती।\n\nB. गलत। ठोस खाना भी साँस की नली में जा सकता है।\n\nC. सही। सुरक्षित निगल न सकने पर प्रशिक्षित कर्मचारी नियम के अनुसार तुरंत बिना मुँह से इलाज करता है; मुँह से शुगर सचेत व्यक्ति के लिए है।\n\nD. गलत। गंभीर कम शुगर में समय पर इलाज चाहिए।"
+        "rationale": "A. गलत। स्ट्रॉ से निगलने की समस्या सुरक्षित नहीं होती।\n\nB. गलत। ठोस खाना भी साँस की नली में जा सकता है।\n\nC. सही। सुरक्षित निगल न सकने पर मुँह से कुछ नहीं देना चाहिए; प्रशिक्षित टीम उचित गैर-मौखिक उपचार करती है।\n\nD. गलत। गंभीर कम शुगर में समय पर इलाज चाहिए।"
       }
     },
     "source": {
