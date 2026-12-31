@@ -7,4 +7,4 @@ Reviewed 31 December 2026:
 - [SSC examination calendar](https://ssc.gov.in/for-candidates/examination-calendar): label 2027 preparation only. The published profiles retain their 2025/2026 pattern evidence. GD remains coming soon until actual inventory exists.
 - Railway Group D 2027 preparation: coming soon only; no confirmed CEN/date or published test claim.
 
-Countdown uses IST date-only arithmetic, stops after tentative Stage I and does not represent registration or a timer for the exam itself. After Stage II, review AIIMS calendar for the next cycle; never label old practice as new official papers.
+Countdown uses IST date-only arithmetic, refreshes at IST midnight or page return, stops after tentative Stage I and does not represent registration or a timer for the exam itself. After Stage II, review AIIMS calendar for the next cycle; never label old practice as new official papers.

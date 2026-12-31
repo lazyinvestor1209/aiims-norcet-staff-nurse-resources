@@ -188,6 +188,20 @@
   const date=ms=>new Date(ms).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'});
   return {paper:sorted[((week%sorted.length)+sorted.length)%sorted.length],range:date(monday)+' – '+date(monday+6*86400000)};
  }
+ let cycleCountdownTimer=null;
+ function refreshCycleCountdown(){
+  clearTimeout(cycleCountdownTimer);cycleCountdownTimer=null;
+  const el=byId('norcet-cycle-countdown');if(!el)return;
+  const days=registryAPI?.norcetPrelimsDays?.()??null;
+  el.textContent=days===null?'':days===0?' · Prelims today':' · '+days+' days until Prelims';
+  if(days===null||document.visibilityState==='hidden')return;
+  // IST is UTC+05:30 with no seasonal clock adjustment. Refresh just after midnight.
+  const day=86400000,now=Date.now(),delay=day-((now+19800000)%day)+250;
+  cycleCountdownTimer=setTimeout(refreshCycleCountdown,delay);
+ }
+ addEventListener('pageshow',refreshCycleCountdown);
+ document.addEventListener('visibilitychange',refreshCycleCountdown);
+ addEventListener('pagehide',()=>{clearTimeout(cycleCountdownTimer);cycleCountdownTimer=null});
  function drawCatalog(){
   initMockNav();
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
@@ -200,11 +214,11 @@
   const p=mains.length?series.profiles[mains[0].profile]:null;
   if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Exam duration'],[String(p.sections)+' × '+p.sectionQuestions,'Sections'],[Math.abs(p.penalty-1/3)<1e-9?'−⅓':String(-Math.abs(p.penalty)),'Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
   ready.append(metrics);
-  if(mains.length&&registryAPI?.cycleConfig){const c=registryAPI.cycleConfig.norcet,dates=node('p',undefined,'muted');const fmt=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});const remaining=registryAPI.norcetPrelimsDays();dates.append(document.createTextNode('Tentative AIIMS calendar: Prelims '+fmt(c.prelims)+' · Mains '+fmt(c.mains)+(remaining===null?'':remaining===0?' · Prelims today':' · '+remaining+' days until Prelims')+'. '));const official=node('a','Official calendar');official.href=c.calendar;official.target='_blank';official.rel='noopener noreferrer';dates.append(official);ready.append(dates);}
+  if(mains.length&&registryAPI?.cycleConfig){const c=registryAPI.cycleConfig.norcet,dates=node('p',undefined,'muted');const fmt=d=>new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});const countdown=node('span');countdown.id='norcet-cycle-countdown';dates.append(document.createTextNode('Tentative AIIMS calendar: Prelims '+fmt(c.prelims)+' · Mains '+fmt(c.mains)),countdown,document.createTextNode('. '));const official=node('a','Official calendar');official.href=c.calendar;official.target='_blank';official.rel='noopener noreferrer';dates.append(official);ready.append(dates);}
   if(mains.length)ready.append(node('p','Independent practice using the reviewed NORCET-11 pattern; check the NORCET-12 official notice for any changes.','muted'));
   const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Regular practice allows free navigation between all sections. Strict simulation follows the official section limits. '+(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving alone does not pause the timer. In flexible practice, Pause Timer freezes time until you resume. Strict simulation never pauses. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
   if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(node('p','Stage I (Prelims) is a qualifying exam: 100 questions in 90 minutes (80 nursing + 20 general knowledge and aptitude). Stage II (Mains) tests nursing knowledge and clinical application: 160 questions in 180 minutes.','muted'),source)}
-  ready.append(rules);catalog.append(ready);
+  ready.append(rules);catalog.append(ready);refreshCycleCountdown();
   const weekly=featuredWeek(mains.length?mains:list);
   const featured=node('section',undefined,'weekly-feature');featured.setAttribute('aria-label',"This week's practice");
   const weeklyHeading=node('div',undefined,'catalog-heading weekly-heading'),weeklyTitle=node('h2',"This week's mock"),available=node('span',undefined,'weekly-available');

@@ -1619,6 +1619,9 @@ def verify_exam_switcher(browser):
             expect(cgl).to_contain_text("SSC CGL 2027 preparation · Free practice")
             page.get_by_role("searchbox",name="Search test series").fill("2027")
             expect(page.locator(".ts-card")).to_have_count(expected_ssc_series)
+            for term in ("free", "mock", "practice", "mock test"):
+                page.get_by_role("searchbox",name="Search test series").fill(term)
+                expect(page.locator(".ts-card")).to_have_count(expected_ssc_series)
             expect(cgl).to_contain_text("100")
             expect(cgl).to_contain_text("60 min")
             expect(cgl.get_by_role("link",name="Open Series ›")).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")

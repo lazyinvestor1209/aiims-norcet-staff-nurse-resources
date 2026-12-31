@@ -112,7 +112,7 @@
   const upcoming=n('section','','ts-secondary-section');upcoming.dataset.contentStatus='';section.append(upcoming);
   function drawUpcoming(term){
    upcoming.replaceChildren();const plans=[];
-   if(rows.some(x=>x.f.id==='ssc')){const gdPublished=entries.some(x=>x.family==='ssc'&&/^gd-/.test(x.id));plans.push(['ssc',gdPublished?'SSC 2027 preparation':'SSC GD 2027 preparation',gdPublished?'More SSC full mock tests in preparation.':'More SSC full mock tests in preparation, including GD. No GD tests have been published yet.']);}
+   if(rows.some(x=>x.f.id==='ssc')){const sscReady=rows.some(x=>x.f.id==='ssc'&&x.loaded),gdPublished=entries.some(x=>x.family==='ssc'&&/^gd-/.test(x.id));plans.push(['ssc',gdPublished?'SSC 2027 preparation':'SSC GD 2027 preparation',!sscReady?'Published SSC inventory is temporarily unavailable. Try again later.':gdPublished?'More SSC full mock tests in preparation.':'More SSC full mock tests in preparation, including GD. No GD tests have been published yet.']);}
    if(rows.some(x=>x.f.id==='nursing'))plans.push(['nursing',root.SarkariPeExams?.preparationLabel?.('nursing')||'Nursing','More NORCET and Staff Nurse preparation mocks in progress.']);
    if(railwayTeaser)plans.push(['railway','Railway · RRB Group D (Level 1)','RRB Group D 2027 preparation. Free mocks are in preparation; no tests have been published yet.']);
    const visible=plans.filter(([id,title,description])=>(selected==='all'||selected===id)&&[title,description,'coming soon 2027 mock tests'].join(' ').toLowerCase().includes(term));upcoming.hidden=!visible.length;if(!visible.length)return;
@@ -154,7 +154,7 @@
   }
   function draw(){
    const term=search.value.trim().toLowerCase();
-   const shown=entries.filter(x=>(selected==='all'||x.family===selected)&&[x.title,x.stage,x.familyName,x.description||'',root.SarkariPeExams?.preparationLabel?.(x.family,x.id)||'free mock test practice'].join(' ').toLowerCase().includes(term));
+   const shown=entries.filter(x=>(selected==='all'||x.family===selected)&&[x.title,x.stage,x.familyName,x.description||'',root.SarkariPeExams?.preparationLabel?.(x.family,x.id)||'','free 2027 mock test practice'].join(' ').toLowerCase().includes(term));
    result.textContent=shown.length===1?'1 available series':shown.length+' available series';grid.replaceChildren();
    if(!shown.length){const hasPublished=entries.some(x=>selected==='all'||x.family===selected);grid.append(n('p',hasPublished?'No published series match this search.':'No full mock tests are published for this exam yet.','empty-state'));if(!hasPublished&&rows.some(x=>x.f.id==='ssc'&&x.loaded&&x.questions>0)&&(selected==='ssc'||rows.length===1))grid.append(link('Practise SSC questions','./exams?exam=ssc&library=1','ts-open'));}
    else for(const item of shown)grid.append(card(item));
