@@ -9,6 +9,8 @@
   Cache-Control: no-cache
 /nursing-canonical-cache/*
   Cache-Control: no-cache
+/master-json-data/*
+  Cache-Control: no-cache
 /study-metrics.json
   Cache-Control: no-cache
 /study-home-metrics.json
@@ -74,6 +76,9 @@ https://www.justmockai.com/ssc/chapters/:chapter/
 https://www.justmockai.com/source-cache/*
   X-Robots-Tag: noindex
 
+https://www.justmockai.com/master-json-data/*
+  X-Robots-Tag: noindex
+
 # https://justmockai.com
 https://justmockai.com/
   ! X-Robots-Tag
@@ -126,6 +131,9 @@ https://justmockai.com/ssc/chapters/:chapter/
 https://justmockai.com/source-cache/*
   X-Robots-Tag: noindex
 
+https://justmockai.com/master-json-data/*
+  X-Robots-Tag: noindex
+
 # https://sarkaripe.pages.dev
 https://sarkaripe.pages.dev/
   ! X-Robots-Tag
@@ -176,6 +184,9 @@ https://sarkaripe.pages.dev/ssc/chapters/:chapter/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/source-cache/*
+  X-Robots-Tag: noindex
+
+https://sarkaripe.pages.dev/master-json-data/*
   X-Robots-Tag: noindex
 
 # Only final SHA-256-addressed JS and CSS in the generated namespace.

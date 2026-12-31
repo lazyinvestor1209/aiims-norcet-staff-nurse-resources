@@ -78,18 +78,19 @@ def verify_header_config(headers):
         raise ValueError("Default noindex/security boundary is missing or changed")
     # Retain existing cache revalidation and noindex rules, no broad exceptions.
     private = {
-        "/*", "/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
+        "/*", "/source-cache/*", "/nursing-canonical-cache/*", "/master-json-data/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json",
         *(host + "/source-cache/*" for host in PUBLIC_ORIGINS),
+        *(host + "/master-json-data/*" for host in PUBLIC_ORIGINS),
     }
     if set(blocks) != expected | private | {"/_static/*"}:
         raise ValueError("Unexpected header rule outside the reviewed public inventory")
     if blocks["/_static/*"] != ["Cache-Control: public, max-age=31536000, immutable"]:
         raise ValueError("Fingerprint cache rule must only set immutable caching")
-    for rule in ("/source-cache/*", "/nursing-canonical-cache/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
+    for rule in ("/source-cache/*", "/nursing-canonical-cache/*", "/master-json-data/*", "/study-metrics.json", "/study-home-metrics.json", "/site-catalog.json"):
         if blocks[rule] != ["Cache-Control: no-cache"]:
             raise ValueError("Missing existing cache revalidation rule")
     for host in PUBLIC_ORIGINS:
-        if blocks[host + "/source-cache/*"] != ["X-Robots-Tag: noindex"]:
+        if any(blocks[host + route] != ["X-Robots-Tag: noindex"] for route in ("/source-cache/*","/master-json-data/*")):
             raise ValueError("Missing explicit raw-source noindex rule")
 
 
@@ -172,9 +173,12 @@ def validate_public_index_policy(site):
         expected={"index.html"}
         for row in series["records"]:
             mains=row["profile"]=="norcet-mains-practice"
-            if not (mains or row["profile"]=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
-                raise ValueError("Invalid NORCET launch identity")
-            entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
+            if (mains and row.get("format")=="nursing-json-v1" and row.get("number") is None and row.get("paperId")=="norcet-mains-new-year-2027-special" and row.get("path")=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"):
+                entry=row["paperId"]+"/index.html"
+            else:
+                if not (mains or row["profile"]=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                    raise ValueError("Invalid NORCET launch identity")
+                entry=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)+"/index.html"
             if entry in expected:raise ValueError("Duplicate NORCET launch identity")
             expected.add(entry)
             expected.add(entry.removesuffix('index.html')+'result/index.html')

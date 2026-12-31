@@ -29,6 +29,7 @@ ALLOWED = frozenset([
   "learning-insights.css",
   "learning-insights.js",
   "master-entry.js",
+  "master-json-paper.js",
   "master-series.css",
   "master-series.js",
   "practice-compact.css",
@@ -181,9 +182,12 @@ def native_norcet_entries(root):
     for row in series["records"]:
         profile=row["profile"]
         mains=profile=="norcet-mains-practice"
-        if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
-            raise ValueError("Invalid NORCET cache paper identity")
-        ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
+        if (mains and row.get("format")=="nursing-json-v1" and row.get("number") is None and row.get("paperId")=="norcet-mains-new-year-2027-special" and row.get("path")=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"):
+            ident=row["paperId"]
+        else:
+            if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                raise ValueError("Invalid NORCET cache paper identity")
+            ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
         if ident in ids:raise ValueError("Duplicate NORCET cache paper identity")
         ids.add(ident)
     entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)),*(f"norcet/mock-tests/{ident}/result/index.html" for ident in sorted(ids)))

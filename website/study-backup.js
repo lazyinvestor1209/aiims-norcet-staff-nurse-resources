@@ -12,6 +12,8 @@ const StudyBackup=(()=>{
  const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
  const own=(x,k)=>Object.hasOwn(x,k);
  const safePath=p=>typeof p==='string'&&p.length<=512&&/^(Chapters|Mock-Tests)\//.test(p)&&!/[?#%\\\u0000-\u001f]/.test(p)&&!p.split('/').some((x,i,a)=>x==='.'||x==='..'||(!x&&i!==a.length-1));
+ const jsonMasterId=p=>typeof p==='string'?(/^Mock-Tests\/(norcet-mains-(?:00[1-9]|0[1-9]\d|100|new-year-2027-special))-v1\.json$/.exec(p)?.[1]||null):null;
+ const masterPathFromKey=k=>k.replace(/^nursing-master-series-v1:(?:flex:)?(?:active|history):/,'');
  const text=(s,max=2048)=>typeof s==='string'&&s.length>0&&s.length<=max&&!/[\u0000-\u001f]/.test(s);
  const vid=s=>typeof s==='string'&&/^[A-Za-z0-9_-]{11}$/.test(s);
  const date=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&s.slice(0,4)>='1000'&&Number.isFinite(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
@@ -25,7 +27,7 @@ const StudyBackup=(()=>{
   if(k.startsWith(TIMING))return 'timing';
   for(const p of [MASTER,MASTER+'flex:'])for(const type of ['active','history']){
    const prefix=p+type+':',path=k.slice(prefix.length);
-   if(k.startsWith(prefix)&&safePath(path)&&/^Mock-Tests\/[^/]+\.md$/.test(path))return 'master-'+type;
+   if(k.startsWith(prefix)&&safePath(path)&&(/^Mock-Tests\/[^/]+\.md$/.test(path)||jsonMasterId(path)))return 'master-'+type;
   }
   return null;
  }
@@ -53,6 +55,11 @@ const StudyBackup=(()=>{
  // no signature or answer snapshot and the existing reader treats them as
  // historical summaries, never a resumable or per-question result.
  const legacyMaster=(x,k)=>fields(x,'id mode finishedAt outcome timing subjects')&&text(x.id)&&masterMode(x,k)&&nonneg(x.finishedAt)&&x.finishedAt>0&&legacyScore(x.outcome)&&optional(x,'timing',masterTiming)&&optional(x,'subjects',v=>records(v,subject));
+ const typedMaster=(row,k)=>{const paper=jsonMasterId(masterPathFromKey(k));if(!paper)return true;
+  const allowed=new Set(Array.from({length:160},(_,i)=>paper+'-q'+String(i+1).padStart(3,'0')));
+  const mapOk=m=>!m||Object.keys(m).every(id=>allowed.has(id));
+  return /^[a-f0-9]{64}-160$/.test(row.signature||'')&&mapOk(row.answers)&&mapOk(row.marked)&&mapOk(row.answerActivity)&&mapOk(row.timing?.questionMs)&&(!own(row,'current')||row.current<160)&&(!row.outcome||row.outcome.total===160)
+ };
  const distinct=(x,key)=>new Set(x.map(key)).size===x.length;
  const safeId=s=>typeof s==='string'&&/^[a-z0-9][a-z0-9-]{0,95}$/.test(s);
  const sscQuestionId=s=>typeof s==='string'&&/^ssc:[a-z0-9][a-z0-9-]{0,95}$/.test(s);
@@ -81,7 +88,7 @@ const StudyBackup=(()=>{
   if(k==='nursing-last'){if(!safePath(v))throw Error('Invalid recent path.');return v}
   let x;try{x=JSON.parse(v)}catch{throw Error('A study record could not be read.')}clean(x);
   let valid=false;
-  if(kind==='answer')valid=object(x)&&date(x.day)&&safePath(x.path)&&x.path.endsWith('.md')&&Number.isFinite(x.at)&&x.at>=0&&typeof x.fingerprint==='string'&&/^[0-9a-f]+-\d+$/.test(x.fingerprint)&&text(x.attemptId,8192)&&(!own(x,'outcome')||['correct','incorrect'].includes(x.outcome))&&Object.keys(x).every(p=>['day','path','at','fingerprint','attemptId','outcome'].includes(p))&&k===ANSWER+JSON.stringify([x.day,x.path,x.fingerprint]);
+  if(kind==='answer')valid=object(x)&&date(x.day)&&safePath(x.path)&&(x.path.endsWith('.md')||jsonMasterId(x.path))&&Number.isFinite(x.at)&&x.at>=0&&typeof x.fingerprint==='string'&&/^[0-9a-f]+-\d+$/.test(x.fingerprint)&&text(x.attemptId,8192)&&(!own(x,'outcome')||['correct','incorrect'].includes(x.outcome))&&Object.keys(x).every(p=>['day','path','at','fingerprint','attemptId','outcome'].includes(p))&&k===ANSWER+JSON.stringify([x.day,x.path,x.fingerprint]);
   else if(k===SPRACTICE)valid=records(x,sscPracticeRow)&&distinct(x,r=>JSON.stringify([r.day,r.id]));
   else if(k===SATTEMPT)valid=records(x,sscAttemptRow)&&distinct(x,r=>r.id);
   else if(k==='nursing-marks-v1')valid=records(x,row=>fields(row,'path stem')&&safePath(row.path)&&typeof row.stem==='string'&&row.stem.length>0&&row.stem.length<=65536&&!row.stem.includes('\u0000'));
@@ -95,8 +102,8 @@ const StudyBackup=(()=>{
   else if(kind==='attempt')valid=chapterAttempt(x);
   else if(kind==='history')valid=fields(x,'path id mode kind completedAt correct wrong skipped score total answered percentage accuracy penalty elapsedMs')&&optional(x,'kind',v=>['Mock test','PYQ practice','MCQ practice'].includes(v))&&optional(x,'answered',integer)&&Number.isFinite(x.percentage)&&optional(x,'accuracy',v=>v===null||Number.isFinite(v))&&optional(x,'penalty',v=>[0,1/3].includes(v))&&optional(x,'elapsedMs',nonneg)&&(x.completedAt===null||nonneg(x.completedAt))&&safePath(x.path)&&/^Chapters\/[^/]+\/.+\.md$/i.test(x.path)&&text(x.id)&&k===HISTORY+encodeURIComponent(x.path)+':'+x.id&&['timed','learning'].includes(x.mode)&&Number.isFinite(x.score)&&Number.isInteger(x.total)&&x.total>0&&[x.correct,x.wrong,x.skipped].every(n=>Number.isInteger(n)&&n>=0)&&x.correct+x.wrong+x.skipped===x.total;
   else if(kind==='timing')valid=fields(x,'path fingerprint attemptId mode outcome durationMs completedAt questionNumber')&&optional(x,'questionNumber',v=>integer(v)&&v>0&&v<=10000)&&safePath(x.path)&&text(x.fingerprint,256)&&text(x.attemptId,200)&&k===TIMING+encodeURIComponent(x.path)+':'+encodeURIComponent(x.fingerprint)+':'+encodeURIComponent(x.attemptId)&&['timed','learning','quick','review','remaining','mistakes','saved','weak','pyq','master','master-prelims','master-mains'].includes(x.mode)&&['correct','incorrect','skipped'].includes(x.outcome)&&(x.durationMs===null||nonneg(x.durationMs))&&(x.completedAt===null||nonneg(x.completedAt));
-  else if(kind==='master-active')valid=masterCore(x,k);
-  else if(kind==='master-history')valid=records(x,row=>legacyMaster(row,k)||masterCore(row,k,true)&&nonneg(row.finishedAt)&&row.finishedAt>0&&score(row.outcome))&&distinct(x,row=>row.id);
+  else if(kind==='master-active')valid=masterCore(x,k)&&typedMaster(x,k);
+  else if(kind==='master-history')valid=records(x,row=>typedMaster(row,k)&&(!jsonMasterId(masterPathFromKey(k))&&legacyMaster(row,k)||masterCore(row,k,true)&&nonneg(row.finishedAt)&&row.finishedAt>0&&score(row.outcome)))&&distinct(x,row=>row.id);
   if(!valid)throw Error('A study record has an unsupported format: '+k.split(':')[0]);return x;
  }
  function snapshot(store,origin,now=new Date()){const entries=[],ignored=[];for(let i=0;i<store.length;i++){const key=store.key(i);if(typeof key!=='string'||!category(key))continue;const value=store.getItem(key);if(value===null)continue;try{parse(key,value)}catch{
