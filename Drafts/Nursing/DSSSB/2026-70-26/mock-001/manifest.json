@@ -6,7 +6,7 @@
   "title": "DSSSB Nursing Officer 2027 Preparation — Full Mock 001 (incomplete draft)",
   "releaseState": "held",
   "complete": false,
-  "questionsAuthored": 40,
+  "questionsAuthored": 80,
   "questionsRequired": 200,
   "minutes": 120,
   "correctMarks": 1,
@@ -45,14 +45,16 @@
     {
       "id": "hindi-language",
       "required": 20,
-      "authored": 0,
-      "languagePolicy": "hi_only"
+      "authored": 20,
+      "languagePolicy": "hi_only",
+      "file": "hindi-language.json"
     },
     {
       "id": "english-language",
       "required": 20,
-      "authored": 0,
-      "languagePolicy": "en_only"
+      "authored": 20,
+      "languagePolicy": "en_only",
+      "file": "english-language.json"
     },
     {
       "id": "nursing",
@@ -61,8 +63,8 @@
       "languagePolicy": "en_hi"
     }
   ],
-  "review": "Authored and manually checked all 40 numerical/logical answers and bilingual parity; independently reviewed count 0; cross-inventory dedup and separate complete exam profile/runtime pending; no release or official previous-paper claim.",
-  "difficulty": "40 authored items: 16 easy, 16 medium, 8 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
+  "review": "Author solved or checked all 80 items; 40 bilingual items plus 20 Hindi-only and 20 English-only language items. Independent reviewed count 0; cross-inventory dedup and separate complete exam profile/runtime pending; no release or official previous-paper claim.",
+  "difficulty": "80 authored items: 32 easy, 32 medium, 16 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
   "questionIds": [
     "dsssb:70-26:m001:r01",
     "dsssb:70-26:m001:r02",
@@ -103,6 +105,46 @@
     "dsssb:70-26:m001:q17",
     "dsssb:70-26:m001:q18",
     "dsssb:70-26:m001:q19",
-    "dsssb:70-26:m001:q20"
+    "dsssb:70-26:m001:q20",
+    "dsssb:70-26:m001:h01",
+    "dsssb:70-26:m001:h02",
+    "dsssb:70-26:m001:h03",
+    "dsssb:70-26:m001:h04",
+    "dsssb:70-26:m001:h05",
+    "dsssb:70-26:m001:h06",
+    "dsssb:70-26:m001:h07",
+    "dsssb:70-26:m001:h08",
+    "dsssb:70-26:m001:h09",
+    "dsssb:70-26:m001:h10",
+    "dsssb:70-26:m001:h11",
+    "dsssb:70-26:m001:h12",
+    "dsssb:70-26:m001:h13",
+    "dsssb:70-26:m001:h14",
+    "dsssb:70-26:m001:h15",
+    "dsssb:70-26:m001:h16",
+    "dsssb:70-26:m001:h17",
+    "dsssb:70-26:m001:h18",
+    "dsssb:70-26:m001:h19",
+    "dsssb:70-26:m001:h20",
+    "dsssb:70-26:m001:e01",
+    "dsssb:70-26:m001:e02",
+    "dsssb:70-26:m001:e03",
+    "dsssb:70-26:m001:e04",
+    "dsssb:70-26:m001:e05",
+    "dsssb:70-26:m001:e06",
+    "dsssb:70-26:m001:e07",
+    "dsssb:70-26:m001:e08",
+    "dsssb:70-26:m001:e09",
+    "dsssb:70-26:m001:e10",
+    "dsssb:70-26:m001:e11",
+    "dsssb:70-26:m001:e12",
+    "dsssb:70-26:m001:e13",
+    "dsssb:70-26:m001:e14",
+    "dsssb:70-26:m001:e15",
+    "dsssb:70-26:m001:e16",
+    "dsssb:70-26:m001:e17",
+    "dsssb:70-26:m001:e18",
+    "dsssb:70-26:m001:e19",
+    "dsssb:70-26:m001:e20"
   ]
 }

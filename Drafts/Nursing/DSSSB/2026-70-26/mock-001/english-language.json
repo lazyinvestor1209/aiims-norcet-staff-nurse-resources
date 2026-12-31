@@ -1,0 +1,642 @@
+[
+  {
+    "id": "dsssb:70-26:m001:e01",
+    "section": "english-language",
+    "topic": "article",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Choose the correct article: 'The library received ___ useful reference book.'",
+        "options": [
+          "the",
+          "an",
+          "no article",
+          "a"
+        ],
+        "optionRationales": [
+          "No particular previously identified book is indicated.",
+          "'Useful' begins with the consonant sound /y/, despite its written initial vowel.",
+          "A singular countable noun ordinarily needs a determiner here.",
+          "Use 'a' before a consonant sound; 'useful' starts with /y/."
+        ],
+        "rationale": "A. Incorrect: No particular previously identified book is indicated.\n\nB. Incorrect: 'Useful' begins with the consonant sound /y/, despite its written initial vowel.\n\nC. Incorrect: A singular countable noun ordinarily needs a determiner here.\n\nD. Correct: Use 'a' before a consonant sound; 'useful' starts with /y/."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e02",
+    "section": "english-language",
+    "topic": "preposition",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Choose the correct word: 'The notice was pinned ___ the board.'",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "through"
+        ],
+        "optionRationales": [
+          "'On the board' describes its attachment to the surface.",
+          "'At' identifies a location but not attachment to the surface.",
+          "'In the board' would imply inside the board.",
+          "'Through' describes passage from one side to another."
+        ],
+        "rationale": "A. Correct: 'On the board' describes its attachment to the surface.\n\nB. Incorrect: 'At' identifies a location but not attachment to the surface.\n\nC. Incorrect: 'In the board' would imply inside the board.\n\nD. Incorrect: 'Through' describes passage from one side to another."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e03",
+    "section": "english-language",
+    "topic": "synonym",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Which word is closest in meaning to 'brief' in the phrase 'a brief meeting'?",
+        "options": [
+          "Short",
+          "Noisy",
+          "Uncertain",
+          "Expensive"
+        ],
+        "optionRationales": [
+          "Brief here means lasting a short time.",
+          "Noisy means producing loud sound.",
+          "Uncertain means not sure or decided.",
+          "Expensive means costing much money."
+        ],
+        "rationale": "A. Correct: Brief here means lasting a short time.\n\nB. Incorrect: Noisy means producing loud sound.\n\nC. Incorrect: Uncertain means not sure or decided.\n\nD. Incorrect: Expensive means costing much money."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e04",
+    "section": "english-language",
+    "topic": "antonym",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Which word is the opposite of 'scarce'?",
+        "options": [
+          "Insufficient",
+          "Abundant",
+          "Rare",
+          "Limited"
+        ],
+        "optionRationales": [
+          "Insufficient is also related to shortage.",
+          "Abundant means plentiful, the opposite of scarce.",
+          "Rare is close to scarce in meaning.",
+          "Limited describes something not plentiful."
+        ],
+        "rationale": "A. Incorrect: Insufficient is also related to shortage.\n\nB. Correct: Abundant means plentiful, the opposite of scarce.\n\nC. Incorrect: Rare is close to scarce in meaning.\n\nD. Incorrect: Limited describes something not plentiful."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e05",
+    "section": "english-language",
+    "topic": "spelling",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Which spelling is correct?",
+        "options": [
+          "Necassary",
+          "Necesary",
+          "Neccessary",
+          "Necessary"
+        ],
+        "optionRationales": [
+          "This version uses the wrong vowel after c.",
+          "This version has only one s.",
+          "This version incorrectly doubles the c.",
+          "Necessary is spelled with one c and two s letters."
+        ],
+        "rationale": "A. Incorrect: This version uses the wrong vowel after c.\n\nB. Incorrect: This version has only one s.\n\nC. Incorrect: This version incorrectly doubles the c.\n\nD. Correct: Necessary is spelled with one c and two s letters."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e06",
+    "section": "english-language",
+    "topic": "subject-verb-agreement",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Choose the sentence with correct subject–verb agreement.",
+        "options": [
+          "The records are ready.",
+          "The records is ready.",
+          "The records be ready.",
+          "The records has ready."
+        ],
+        "optionRationales": [
+          "'Records' is plural, so 'are' agrees with it.",
+          "The plural subject 'records' does not agree with 'is'.",
+          "The uninflected 'be' is not the correct finite verb here.",
+          "'Has' is singular and does not form this adjective construction."
+        ],
+        "rationale": "A. Correct: 'Records' is plural, so 'are' agrees with it.\n\nB. Incorrect: The plural subject 'records' does not agree with 'is'.\n\nC. Incorrect: The uninflected 'be' is not the correct finite verb here.\n\nD. Incorrect: 'Has' is singular and does not form this adjective construction."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e07",
+    "section": "english-language",
+    "topic": "pronoun",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Choose the correct pronoun: 'This notebook belongs to Neha. It is ___.'",
+        "options": [
+          "herself",
+          "hers",
+          "she",
+          "her"
+        ],
+        "optionRationales": [
+          "'Herself' is a reflexive or emphatic pronoun, not a possessive pronoun.",
+          "'Hers' is a possessive pronoun and can stand alone.",
+          "'She' is a subject pronoun.",
+          "'Her' is an object pronoun or possessive determiner; it needs a following noun in this use."
+        ],
+        "rationale": "A. Incorrect: 'Herself' is a reflexive or emphatic pronoun, not a possessive pronoun.\n\nB. Correct: 'Hers' is a possessive pronoun and can stand alone.\n\nC. Incorrect: 'She' is a subject pronoun.\n\nD. Incorrect: 'Her' is an object pronoun or possessive determiner; it needs a following noun in this use."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e08",
+    "section": "english-language",
+    "topic": "tense",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Choose the correct verb: 'Yesterday, the office ___ at six o'clock.'",
+        "options": [
+          "closes",
+          "closing",
+          "close",
+          "closed"
+        ],
+        "optionRationales": [
+          "'Closes' is simple present, not the stated past.",
+          "'Closing' is not a complete finite verb by itself.",
+          "The base form does not express this completed past event.",
+          "The time word 'yesterday' indicates the completed past event; use 'closed'."
+        ],
+        "rationale": "A. Incorrect: 'Closes' is simple present, not the stated past.\n\nB. Incorrect: 'Closing' is not a complete finite verb by itself.\n\nC. Incorrect: The base form does not express this completed past event.\n\nD. Correct: The time word 'yesterday' indicates the completed past event; use 'closed'."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e09",
+    "section": "english-language",
+    "topic": "voice",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Change to passive voice: 'The clerk will issue the receipt tomorrow.'",
+        "options": [
+          "The clerk will be issued the receipt tomorrow.",
+          "The receipt issued the clerk tomorrow.",
+          "The receipt will be issued by the clerk tomorrow.",
+          "The receipt was issued by the clerk tomorrow."
+        ],
+        "optionRationales": [
+          "This makes the clerk the recipient rather than the original agent.",
+          "This incorrectly makes the receipt the actor.",
+          "Future simple passive uses will be + past participle; the object becomes the subject.",
+          "'Was issued' changes the original future tense to past."
+        ],
+        "rationale": "A. Incorrect: This makes the clerk the recipient rather than the original agent.\n\nB. Incorrect: This incorrectly makes the receipt the actor.\n\nC. Correct: Future simple passive uses will be + past participle; the object becomes the subject.\n\nD. Incorrect: 'Was issued' changes the original future tense to past."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e10",
+    "section": "english-language",
+    "topic": "reported-speech",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Change to indirect speech using conventional backshift: Maya said, 'I am waiting outside.'",
+        "options": [
+          "Maya said that she had waited outside.",
+          "Maya said that she was waiting outside.",
+          "Maya said that she will wait outside.",
+          "Maya said that I was waiting outside."
+        ],
+        "optionRationales": [
+          "Past perfect suggests an earlier completed action rather than the ongoing one.",
+          "The pronoun changes to she and present continuous backshifts to past continuous.",
+          "This replaces the ongoing action with a future action.",
+          "'I' incorrectly points to the reporter, not Maya."
+        ],
+        "rationale": "A. Incorrect: Past perfect suggests an earlier completed action rather than the ongoing one.\n\nB. Correct: The pronoun changes to she and present continuous backshifts to past continuous.\n\nC. Incorrect: This replaces the ongoing action with a future action.\n\nD. Incorrect: 'I' incorrectly points to the reporter, not Maya."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e11",
+    "section": "english-language",
+    "topic": "idiom",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "In the sentence 'The supervisor kept an eye on the stockroom', what does 'kept an eye on' mean?",
+        "options": [
+          "Ignored completely",
+          "Placed a picture inside",
+          "Watched or monitored",
+          "Moved the room"
+        ],
+        "optionRationales": [
+          "Ignoring is the opposite of watching carefully.",
+          "The expression is figurative, not about placing an object.",
+          "The idiom means watched or monitored attentively.",
+          "There is no reference to moving a physical room."
+        ],
+        "rationale": "A. Incorrect: Ignoring is the opposite of watching carefully.\n\nB. Incorrect: The expression is figurative, not about placing an object.\n\nC. Correct: The idiom means watched or monitored attentively.\n\nD. Incorrect: There is no reference to moving a physical room."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e12",
+    "section": "english-language",
+    "topic": "error-detection",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Identify the part containing an error: 'Neither of the two visitors / have signed / the register / yet.'",
+        "options": [
+          "have signed",
+          "Neither of the two visitors",
+          "the register",
+          "yet"
+        ],
+        "optionRationales": [
+          "Formal subject-verb agreement treats 'neither' as singular here: 'has signed'.",
+          "'Neither of the two visitors' is a valid singular subject in formal usage.",
+          "'The register' is the correct object.",
+          "'Yet' is appropriate with the present perfect in this negative-meaning construction."
+        ],
+        "rationale": "A. Correct: Formal subject-verb agreement treats 'neither' as singular here: 'has signed'.\n\nB. Incorrect: 'Neither of the two visitors' is a valid singular subject in formal usage.\n\nC. Incorrect: 'The register' is the correct object.\n\nD. Incorrect: 'Yet' is appropriate with the present perfect in this negative-meaning construction."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e13",
+    "section": "english-language",
+    "topic": "conjunction",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Choose the best conjunction: 'We postponed the outdoor session ___ it began to rain.'",
+        "options": [
+          "although",
+          "where",
+          "because",
+          "unless"
+        ],
+        "optionRationales": [
+          "'Although' marks contrast rather than the reason.",
+          "'Where' introduces a place relationship, which is not intended.",
+          "'Because' supplies the reason for postponement.",
+          "'Unless' introduces an exception or condition, not the stated cause."
+        ],
+        "rationale": "A. Incorrect: 'Although' marks contrast rather than the reason.\n\nB. Incorrect: 'Where' introduces a place relationship, which is not intended.\n\nC. Correct: 'Because' supplies the reason for postponement.\n\nD. Incorrect: 'Unless' introduces an exception or condition, not the stated cause."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e14",
+    "section": "english-language",
+    "topic": "word-formation",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Choose the noun formed from the adjective 'available'.",
+        "options": [
+          "Availability",
+          "Avail",
+          "Availablely",
+          "Availably"
+        ],
+        "optionRationales": [
+          "Availability is the noun referring to the state of being available.",
+          "Avail does not denote the state of being available in this context.",
+          "Availablely is not the standard noun form.",
+          "Availably is an adverbial form, not the requested noun."
+        ],
+        "rationale": "A. Correct: Availability is the noun referring to the state of being available.\n\nB. Incorrect: Avail does not denote the state of being available in this context.\n\nC. Incorrect: Availablely is not the standard noun form.\n\nD. Incorrect: Availably is an adverbial form, not the requested noun."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e15",
+    "section": "english-language",
+    "topic": "parallel-structure",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Choose the grammatically parallel list.",
+        "options": [
+          "She enjoys drawing, read and to cycle.",
+          "She enjoys drawing, reading and cycling.",
+          "She enjoys drawing, to read and cycling.",
+          "She enjoys to draw, reading and cycle."
+        ],
+        "optionRationales": [
+          "The three elements do not share the same grammatical form.",
+          "All three coordinated activities use the same -ing form.",
+          "This mixes gerunds with an infinitive.",
+          "This mixes incompatible verb forms."
+        ],
+        "rationale": "A. Incorrect: The three elements do not share the same grammatical form.\n\nB. Correct: All three coordinated activities use the same -ing form.\n\nC. Incorrect: This mixes gerunds with an infinitive.\n\nD. Incorrect: This mixes incompatible verb forms."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e16",
+    "section": "english-language",
+    "topic": "comparatives",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Choose the sentence that correctly compares the heights of two shelves.",
+        "options": [
+          "This shelf is more taller than that one.",
+          "This shelf is tallest than that one.",
+          "This shelf is tall than that one.",
+          "This shelf is taller than that one."
+        ],
+        "optionRationales": [
+          "'Taller' is already comparative; adding 'more' is unnecessary and ungrammatical.",
+          "'Tallest' is superlative, not the ordinary comparison of two shelves.",
+          "The positive form 'tall' does not fit the comparison with 'than'.",
+          "The comparative form 'taller' correctly works with 'than'."
+        ],
+        "rationale": "A. Incorrect: 'Taller' is already comparative; adding 'more' is unnecessary and ungrammatical.\n\nB. Incorrect: 'Tallest' is superlative, not the ordinary comparison of two shelves.\n\nC. Incorrect: The positive form 'tall' does not fit the comparison with 'than'.\n\nD. Correct: The comparative form 'taller' correctly works with 'than'."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e17",
+    "section": "english-language",
+    "topic": "conditional",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "Choose the sentence that expresses an unreal past condition and its past consequence.",
+        "options": [
+          "If the team arrives earlier, it will complete the check.",
+          "If the team arrived earlier, it would complete the check.",
+          "If the team will arrive earlier, it completed the check.",
+          "If the team had arrived earlier, it would have completed the check."
+        ],
+        "optionRationales": [
+          "This is a real or possible future condition.",
+          "This form normally describes a hypothetical present or future condition.",
+          "This does not use the correct tense pairing for a conditional.",
+          "Third conditional uses past perfect in the if-clause and would have + past participle for a hypothetical past consequence."
+        ],
+        "rationale": "A. Incorrect: This is a real or possible future condition.\n\nB. Incorrect: This form normally describes a hypothetical present or future condition.\n\nC. Incorrect: This does not use the correct tense pairing for a conditional.\n\nD. Correct: Third conditional uses past perfect in the if-clause and would have + past participle for a hypothetical past consequence."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e18",
+    "section": "english-language",
+    "topic": "modifier",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "Choose the revision that removes the dangling modifier in 'After checking the forms, the folder was closed.'",
+        "options": [
+          "After checking the forms, the folder had been closed.",
+          "After checking the forms, the assistant closed the folder.",
+          "After the forms checking, the folder closed.",
+          "The folder, after checking the forms, was closed."
+        ],
+        "optionRationales": [
+          "The folder still seems to be the implied checker.",
+          "The assistant is the subject that performs both actions, removing the dangling modifier.",
+          "This version is awkward and still does not specify the person checking.",
+          "This still implies the folder checked the forms."
+        ],
+        "rationale": "A. Incorrect: The folder still seems to be the implied checker.\n\nB. Correct: The assistant is the subject that performs both actions, removing the dangling modifier.\n\nC. Incorrect: This version is awkward and still does not specify the person checking.\n\nD. Incorrect: This still implies the folder checked the forms."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e19",
+    "section": "english-language",
+    "topic": "reading-comprehension",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Read the passage: 'A training centre began recording how often learners revisited a topic after making mistakes. It discovered that a high number of visits did not always mean better understanding. The instructors therefore added a short follow-up task requiring learners to explain their answers.' What was the purpose of the follow-up task?",
+        "options": [
+          "To prevent all revisits",
+          "To increase the number of visits without regard to learning",
+          "To assess understanding rather than relying only on visit counts",
+          "To replace all explanations with attendance records"
+        ],
+        "optionRationales": [
+          "The passage does not say revisits were prohibited.",
+          "The centre had already found that visit counts alone were unreliable.",
+          "The task asks learners to explain answers, providing evidence of understanding beyond visit frequency.",
+          "The task adds explanations rather than replacing them with records."
+        ],
+        "rationale": "A. Incorrect: The passage does not say revisits were prohibited.\n\nB. Incorrect: The centre had already found that visit counts alone were unreliable.\n\nC. Correct: The task asks learners to explain answers, providing evidence of understanding beyond visit frequency.\n\nD. Incorrect: The task adds explanations rather than replacing them with records."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:e20",
+    "section": "english-language",
+    "topic": "punctuation",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_only",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "Choose the sentence with correctly punctuated independent clauses joined by 'however'.",
+        "options": [
+          "The hall was ready; however the projector was missing.",
+          "The hall was ready however, the projector was missing.",
+          "The hall was ready; however, the projector was missing.",
+          "The hall was ready, however the projector was missing."
+        ],
+        "optionRationales": [
+          "The semicolon is correct, but however requires a following comma in this construction.",
+          "This lacks a separator before the conjunctive adverb.",
+          "A semicolon separates the independent clauses and a comma follows the conjunctive adverb however.",
+          "A comma alone cannot join the two independent clauses here; a stronger separator and a comma after however are needed."
+        ],
+        "rationale": "A. Incorrect: The semicolon is correct, but however requires a following comma in this construction.\n\nB. Incorrect: This lacks a separator before the conjunctive adverb.\n\nC. Correct: A semicolon separates the independent clauses and a comma follows the conjunctive adverb however.\n\nD. Incorrect: A comma alone cannot join the two independent clauses here; a stronger separator and a comma after however are needed."
+      }
+    },
+    "source": {
+      "kind": "independently-authored-language-practice",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  }
+]
