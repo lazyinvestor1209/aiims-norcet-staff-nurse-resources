@@ -256,6 +256,13 @@
       "number": 99,
       "reviewedHead": "037704f0c1db2c453c3454e93d95340f12d585c4",
       "change": "Full replacement after independent overlap with previous irrigation objective. NICE NG125 1.3.1–2 surgical team hand decontamination first versus subsequent list operations, visibly soiled hands; source and rationale pin. Canonical nearby routine hand hygiene and surgical skin prep are distinct."
+    },
+    {
+      "number": 99,
+      "reviewedHead": "26efd9a19a6225315a4f001671e240c3c997cde1",
+      "change": "Independent primary NICE p9 recommendations 1.3.1–2 verified. Canonical source hyperlink corrected only; wording, correct answer and rationales unchanged.",
+      "canonicalSource": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infections-prevention-and-treatment-pdf-66141660564421#page=9",
+      "correctedSectionBlob": "191391c42c3711578c88e2a02ac809a15c781f06"
     }
   ],
   "corpusCurrentBase": "cc30e846a5b4dd5e50cc63979ec44800b060c327",
@@ -816,6 +823,7 @@
     "sha256": "da5e7786f02f2cf548a8b2a56b2cd1a3864262622c6e4c8931cc74843a8341d9",
     "roundTripExact": true,
     "tamperAndSpoofRejected": true,
-    "gate": "held structural proof, not evidence of clinical or release approval"
+    "gate": "Historical structural proof for exact candidateHead only; Q099 canonical URL correction changes payload bytes and digest. Repeat preflight before any admission. No clinical or release approval.",
+    "candidateHead": "26efd9a19a6225315a4f001671e240c3c997cde1"
   }
 }
