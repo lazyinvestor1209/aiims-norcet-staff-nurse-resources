@@ -38,14 +38,14 @@
     "questionCount": "90/100",
     "difficultyTentative": {
       "mts": {
-        "medium": 49,
-        "difficult": 5,
-        "easy": 36
+        "easy": 36,
+        "medium": 36,
+        "difficult": 18
       },
       "cpo": {
-        "medium": 74,
-        "difficult": 18,
-        "easy": 8
+        "easy": 40,
+        "medium": 40,
+        "difficult": 20
       }
     },
     "exactFetchedLanguageParity": {
@@ -69,7 +69,137 @@
         25,
         25
       ]
-    }
+    },
+    "sectionDifficultyReadback": {
+      "M": {
+        "quant": {
+          "easy": 8,
+          "medium": 8,
+          "difficult": 4
+        },
+        "reasoning": {
+          "medium": 8,
+          "easy": 8,
+          "difficult": 4
+        },
+        "general-awareness": {
+          "easy": 10,
+          "medium": 10,
+          "difficult": 5
+        },
+        "english": {
+          "difficult": 5,
+          "easy": 10,
+          "medium": 10
+        }
+      },
+      "C": {
+        "quant": {
+          "medium": 10,
+          "easy": 10,
+          "difficult": 5
+        },
+        "reasoning": {
+          "medium": 10,
+          "difficult": 5,
+          "easy": 10
+        },
+        "general-awareness": {
+          "easy": 10,
+          "difficult": 5,
+          "medium": 10
+        },
+        "english": {
+          "difficult": 5,
+          "medium": 10,
+          "easy": 10
+        }
+      }
+    },
+    "exactFilePins": [
+      {
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/quant.json",
+        "sha256": "c39447b84352fd02a223e87778326efb68527b0d57e10511a1b50d034f3b56a4",
+        "count": 20
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/quant.json",
+        "sha256": "9b51636522127a6e9a855f2fef20c0ab10f6c4f000ad0990ddf26682fc9e1c61",
+        "sourcePath": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/quant.json",
+        "sourceSha256": "c39447b84352fd02a223e87778326efb68527b0d57e10511a1b50d034f3b56a4",
+        "count": 20
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/reasoning.json",
+        "sha256": "45eee7498ec801864bca5b30835e63f4cafc2cf114181ee0e159ea19d8957eab",
+        "count": 20
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/reasoning.json",
+        "sha256": "ecd01eb2717fde88210bd936482af679718f9c50eea8d7353bbff1702f522ad9",
+        "sourcePath": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/reasoning.json",
+        "sourceSha256": "45eee7498ec801864bca5b30835e63f4cafc2cf114181ee0e159ea19d8957eab",
+        "count": 20
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/general-awareness.json",
+        "sha256": "307509a0ac53be3c2bc089f34700954806ecf6fc22281b985c6470371db28b30",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/general-awareness.json",
+        "sha256": "faa83b8f97bddc938107e21d569352a98868a19b845ef5eb4a2682822f866a9d",
+        "sourcePath": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/general-awareness.json",
+        "sourceSha256": "307509a0ac53be3c2bc089f34700954806ecf6fc22281b985c6470371db28b30",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/english.json",
+        "sha256": "d3489b1d395ea40bb8860112799b68cca26bbf5be0021fb036909654d4c00b37",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/quant.json",
+        "sha256": "4e07756074f65ee907dfd3edc10ebd01a317a25bc4b1a79fe8d4fadb4852e3fe",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/quant.json",
+        "sha256": "e9de4a4c1364b5b62725ad3c3ad10a9b673e847abd62addcf426cf9403cf2b54",
+        "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/quant.json",
+        "sourceSha256": "4e07756074f65ee907dfd3edc10ebd01a317a25bc4b1a79fe8d4fadb4852e3fe",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/reasoning.json",
+        "sha256": "b883ce570e5d49856edc8e918069fd854625d93b1a3a3b8094744954d3915e4c",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/reasoning.json",
+        "sha256": "2262647df0b7fcd91c57313aba34070fcfb372072dc3150fd644de895a06b09b",
+        "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/reasoning.json",
+        "sourceSha256": "b883ce570e5d49856edc8e918069fd854625d93b1a3a3b8094744954d3915e4c",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/general-awareness.json",
+        "sha256": "0cb164b439f08e51574732334edb2aeb76236cf8db9e2fef91bf8cced34b031a",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/general-awareness.json",
+        "sha256": "7531fe45bc9c76b2d4321c6874682ec8092673581c3e4c3fd6333e59f451bf5f",
+        "sourcePath": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/general-awareness.json",
+        "sourceSha256": "0cb164b439f08e51574732334edb2aeb76236cf8db9e2fef91bf8cced34b031a",
+        "count": 25
+      },
+      {
+        "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/english.json",
+        "sha256": "a7203da002aac6d5337b2b1f7e296a721dc5b00b2a383397c6aed7556e588ab8",
+        "count": 25
+      }
+    ]
   },
   "blockers": [
     "Exact independent final approval and paper-level L3 classification remain outstanding. No rows marked reviewed.",
@@ -77,10 +207,24 @@
     "Recheck concurrent content and latest main, complete source-index pins, load bilingual sidecars, test strict/flexible native mock flow, exact timing/scoring and accessibility."
   ],
   "publication": "No dates, no mock source-index changes, no production deployment.",
-  "reviewedQuestionContentHead": "8fd2ca7a429e063d79adf525debece53ff69e1c1",
+  "reviewedQuestionContentHead": "868aff77c74de2b966f9f54874637dcfe4980515",
   "independentReview": {
-    "parentPeer": "Independently recalculated 45 quantitative, 45 reasoning and 50 English questions; conditional pass after precise ambiguity/distractor and language corrections. Author applied and read back corrections. Parent should confirm final exact review.",
-    "gaPeer": "Independent GA reviewer verified all 50 EN/HI answer keys, distractor meaning, explanations and underlying source facts at exact 312bc14. Final one-line correction to NIST SP330 Table 2 locator (#page=22, not p26) is included in 8fd2ca7. The peer reported conditional pass of GA scope once that locator corrected. Source-only correction leaves keys/stems/options unchanged. Remaining admission and global approval not implied.",
+    "parentPeer": "Parent independently reviewed prior non-GA content and corrections. Rebalanced new/revised item delta and actual paper-level difficulty must be independently accepted before admission.",
+    "gaPeer": "Final independent GA PASS exact 868aff77c74de2b966f9f54874637dcfe4980515 for all 50 factual answers, source links, Hindi parity and applied revision difficulty. Final MTS g07 force along displacement/pressure×volume derived-unit comparison, g09 three lens statements, CPO g12 mass/radius scaling and force ratio, g21 demand shift new equilibrium. Earlier exact source fact checks remain applicable to unchanged 40 GA items.",
     "globalFlags": "All source and translation rows remain reviewed:false until authorized exact independent review and native admission."
+  },
+  "difficultyDelta": {
+    "M": {
+      "quant": "q01 q04 q08 q10 q12 q13 q15 q20 replaced by one-step quantitative fundamentals; 8/8/4",
+      "reasoning": "r06 r14 r19 expanded to arrangement, inclusion-exclusion and cipher reversal; 8/8/4",
+      "ga": "g07 g08 g09 g13 g20 expanded to applied multi-concept physics; 10/10/5",
+      "english": "e01 e06 e07 e18 e23 expanded to multi-constraint grammar, correction and reading; 10/10/5"
+    },
+    "C": {
+      "quant": "q02 q03 q05 q06 q09 q12 q15 q18 q23 rewritten to one-step fundamentals. q20 direct Pythagorean triple easy; q13 q14 q24 standard two-step medium. 10/10/5",
+      "reasoning": "r09 r10 r12 r16 r17 r18 r19 r21 r22 r24 calibrated easy on directly applicable standard rule, analogy, arithmetic or straightforward observation; no altered correct keys. 10/10/5",
+      "ga": "g01 g15 direct recall easy; g03 g09 g12 g21 g22 applied multi-concept difficult; 10/10/5",
+      "english": "e06 e08 e15–18 e20–22 e24 direct recognition or single-constraint calibrated easy; e01 e07 e13 e19 e25 expanded to multi-constraint and inference hard; 10/10/5"
+    }
   }
 }
