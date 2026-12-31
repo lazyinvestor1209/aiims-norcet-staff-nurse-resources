@@ -323,8 +323,9 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     if kind=="concept_reel":
         from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS,preflight_concept
         from gemini_concept import render_or_fallback
-        lesson=select_concept_reel(root,ledger,day)
         if voice_client is not None:
+            from nursing_hindi import choose_concept
+            lesson=choose_concept(REEL_LESSONS,ledger)
             from nursing_voice import concept_plan,render_verified
             from concept_reel_preview import concept_caption
             used={entry.get(k) for entry in ledger["slots"].values() for k in
@@ -334,9 +335,10 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
             caption,hashes,narration=render_verified(folder,concept_plan(lesson,day),concept_caption(lesson),voice_client)
             return [],caption,hashes,{"content_mode":"concept_reel","concept_id":lesson["id"],
                 "concept_reel_id":lesson["id"],"topic":lesson["topic"],"questions":[],"stems":[],
-                "content_generation":{"origin":"verified-bank","reason":"source-exact narration"},
+                "content_generation":{"origin":"verified-bank","reason":"source-exact English visuals and reviewed Hindi narration"},
                 "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],
                              "duration_seconds":narration["duration_seconds"]}],"narration":narration}
+        lesson=select_concept_reel(root,ledger,day)
         selected,_,origin=render_or_fallback(lesson,"concept_reel",preflight_concept,gemini=gemini,required=require_gemini)
         draft=selected if origin["origin"]=="gemini-reviewed" else None
         render_concept_reel(folder,root=root,ledger=ledger,day=day,lesson=lesson,draft=draft)
@@ -350,6 +352,15 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     case_selected=False
     if requires_pair(day,hour):
         parent_key,parent,selected=paired_parent(ledger,day,bank)
+        if voice_client is not None:
+            from nursing_hindi import fact_body
+            if fact_body(selected) is None:
+                raise RuntimeError("Historical paired question needs exact Hindi review; no substitute.")
+    elif voice_client is not None:
+        from nursing_hindi import choose_first
+        selected,case_selected=choose_first(candidates(root,ledger),day,clinical=(kind=="clinical_mcq_reel"))
+        if kind=="clinical_mcq_reel" and not case_selected:
+            print("NURSING_HINDI_CLINICAL_RESERVE_LOW: no unused reviewed Hindi scenario; using reviewed original MCQ.",flush=True)
     elif kind=="clinical_mcq_reel":
         # Prefer an existing genuinely scenario-worded source-bound Easy
         # fact; no unreviewed clinical scenarios or fabricated case labels.
@@ -367,7 +378,11 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     if selected.difficulty!="Easy" or allowed.get(selected.id)!=selected:
         if not allowed: print("DAILY_REEL_RESERVE_LOW: 0 eligible reviewed facts; no publication.",flush=True)
         raise RuntimeError("Selected Reel question is not explicitly Easy, unreviewed, used, or held for another morning.")
-    second=select_second_question(root,ledger,day,selected)
+    if voice_client is not None:
+        from nursing_hindi import choose_second
+        second=choose_second(candidates(root,ledger,allow_medium=True),selected,day)
+    else:
+        second=select_second_question(root,ledger,day,selected)
     unused={q.id:q for q in eligible_facts(root,ledger,bank,allow_medium=True)}
     if unused.get(second.id)!=second or not distinct_second(selected,second):
         raise RuntimeError("Second Reel question is not independently eligible or distinct.")
@@ -377,9 +392,16 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
         q=selected
         caption,hashes,narration=render_verified(folder,quiz_plan(q,second,day),daily_caption(q,second),voice_client)
         timing=narration["phase_seconds"]; remaining=len(set(unused)-{q.id,second.id})
+        from nursing_hindi import bank as hindi_bank,fact_body
+        approved_hindi=hindi_bank()
+        hindi_remaining=sum(item.difficulty=="Easy" and item.id not in (q.id,second.id)
+                            and fact_body(item,approved_hindi) is not None for item in unused.values())
+        if hindi_remaining<7:
+            print(f"NURSING_HINDI_ANSWER_RESERVE_LOW: {hindi_remaining} unused reviewed answer scripts; replenish.",flush=True)
         metadata={"content_mode":"paired_mcq_reel" if requires_pair(day,hour) else "daily_reel",
                   "clinical_scenario_selected":case_selected,"questions":[q.id,second.id],
                   "stems":[q.stem_hash,second.stem_hash],"eligible_reel_candidates_remaining":remaining,
+                  "eligible_reviewed_hindi_answers_remaining":hindi_remaining,
                   "evidence":[{"path":q.path,"source_blob":source_blob(root),"source_locator":q.id,
                                "links":list(q.evidence),"difficulty":q.difficulty,
                                "answer_reveal_seconds":sum(timing[:2]),"duration_seconds":narration["duration_seconds"]},
@@ -387,7 +409,7 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
                                "difficulty":second.difficulty,"question_start_seconds":sum(timing[:3]),
                                "countdown_start_seconds":sum(timing[:4]),"question_seconds":timing[3]+15,
                                "answer_revealed":False}],
-                  "question_generation":{"origin":"verified-bank","reason":"source-exact narration"},
+                  "question_generation":{"origin":"verified-bank","reason":"source-exact English visuals and reviewed Hindi narration"},
                   "second_question_generation":{"origin":"verified-bank","answer_revealed":False},
                   "narration":narration}
         if parent_key:metadata.update(parent_slot=parent_key,paired_concept_id=parent["concept_id"])
