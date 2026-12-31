@@ -3,7 +3,20 @@
 Target the existing immutable Exams Instagram account only. Its legacy profile is **@sarkaripe.exams**, and the approved rename is **@justmockai.exams**; the new username is accepted only for the same pinned numeric Graph ID. Offline previews intentionally retain the old handle; live posts use the exact username verified by Meta before rendering, and recheck it before reserve and intent. Do not modify Nursing automation, templates, credentials,
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
-## Owner-approved daily schedule (IST)
+## Latest owner-approved common schedule (prospective candidate; not activated)
+
+Exactly three Reels and one carousel, four posts daily per account, at identical IST times:
+
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Narrated reviewed MCQ Reel | 00:30 |
+| 10:00 | Original six-slide concept carousel (+ promo) | 04:30 |
+| 16:00 | Narrated reviewed MCQ Reel | 10:30 |
+| 20:00 | Narrated reviewed concept Reel | 14:30 |
+
+The prospective nominal-date epoch is 2027-01-02 IST; move it forward as a whole day if exact integration/CI/release checks are not ready before 06:00. No 07/13/14/18/22 slots on new-profile dates. Every date before this epoch (including the six-slot middle profile) keep their original nominal format, owner recovery route/key, state history and approved waivers. New nominal keys remain immutable. Every Reel uses the same stock Gemini Flash-Lite TTS Kore Indian female voice and useful source-reviewed explanations. Keep a clear 15-second solving timer, original quiet tick sound only while countdown runs, and never reveal the second challenge answer. Use simple English for Nursing and eligible Hindi/English SSC. Realistic AI audio must be explicitly disclosed using the supported official Meta publishing field at a verified API version plus plain caption disclosure. No voice substitution, silent downgrade or paid API fallback. Preserve same existing verified account IDs, locked owner gates, write-ahead reservation/intent, and deduplication. Free-tier project isolation and hard Pacific-day quota evidence required; no new spend or account access. A durable per-nominal voice attempt reservation prevents duplicate/retry of ambiguous TTS calls; watchdog and owner fallback must hold for reconciliation rather than comment again. The 10:00 carousel remains six static readable swipeable images; owner prefers soft original or rights-cleared music only when a supported, independently verified mechanism exists. Never inject undocumented audio fields or replace carousel with a video. This draft does not activate narration or scheduling; coordinate release, watchdog, all user-approved fallback automations and exact actual verification first.
+
+## Historical 31-Dec schedule (IST)
 The date-bound six-slot plan is effective **31 December 2026 IST or later, only after
 coordinated verified release**. If the release misses this cutover, revise the
 effective date in the schedule, event gates and all fallback registries together
@@ -141,3 +154,13 @@ ledger state manually before enabling more posts. Reverify credential access aft
   question and all options large, strongly contrasting and within mobile-safe zones.
 - Do not change publishing schedule, credentials, owner gates, ledgers, question
   identities, recovery controls, duplicate prevention, approved JustMockAI brand colours or audio source.
+
+For timely, source-verified in-scope news only, a separately reviewed selector may replace the planned MCQ Reel at one nominal slot (never add a post): Nursing only staff nurse/NORCET/state nursing; Exams only SSC/RRB/Banking and eligible related exams. Do not claim viral/trending status without evidence. No live news override until reviewed; current schedule remains unchanged.
+
+## SSC social content quality — permanent editorial requirement (2027-01-01)
+- Prioritize important, officially supported SSC CGL/CHSL/MTS syllabus concepts and source-verified prior-paper *topics*, never claim an independently authored item is a verbatim PYQ or guarantee exam frequency. Aim for aspirants to want to attempt and comment on a genuinely useful challenge.
+- Meaningful Easy/Medium questions only: authentic exam wording and plausible, distinct wrong answers. No raw two-number average, single direct percentage of a number, arbitrary Medium tags, primary-school trivia, answer clues, or generic concept filler. Prefer applied calculations, changed bases, missing quantities, multi-step reasoning, exact constitutional/science/history/geography relationships and contextual English questions.
+- Every selected item, from Gemini or offline fallback and across both Reels and carousels, must pass the editorial gate and have one correct answer, complete plain-language explanation of why/how, and source-specific memory tip. Include exact arithmetic steps and meaningful Hindi explanations where the vetted bilingual question is supported; English section remains English. Keep readable text on mobile, use caption for more detail, never guess a translation. Concept posts teach the particular rule or fact tested, not generic advice. Keep Q2 (or carousel bonus) unanswered and avoid revealing its answer in earlier slides or caption. Keep the reviewed fallbacks authoritative; fail visibly rather than publish weak content.
+- Preserve every existing account, slot, ledger and deduplication/recovery gate; no changes to Nursing or prior published history. Applies to new scheduled nominal dates from Jan 1, 2027 and fresh manual SSC commands.
+
+- Rotate multiple independently checked applied problem families within high-yield topics (e.g., corrected/combined/missing-score average; reverse discount/percentage increase/successive changes; ratio shares/differences; unit work rates; contextual agreement/past perfect). Prefer genuinely different assessed rules within the same-topic MCQ carousel. Never count a cosmetic wording swap as a new concept; preserve exact identifier/stem deduplication and cooldown.

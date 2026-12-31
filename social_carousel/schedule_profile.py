@@ -5,16 +5,28 @@ import re
 # Owner-approved next daily profile; deploy before the first nominal slot.
 # A later release must move this date through a reviewed migration.
 SCHEDULE_CUTOVER=dt.date(2026,12,31)
+# Third profile: both accounts have identical four nominal slots. Keep Dec31 intact.
+THREE_REELS_CUTOVER=dt.date(2027,1,2)
 LEGACY_CAROUSEL_HOURS=(6,13,18)
 CAROUSEL_HOURS=(7,13)
 LEGACY_REEL_HOURS=(7,20,22)
 REEL_HOURS=(6,18,20,22)
+THREE_REEL_CAROUSEL_HOURS=(10,)
+THREE_REEL_HOURS=(6,16,20)
 
 def carousel_hours(day):
+    if day>=THREE_REELS_CUTOVER: return THREE_REEL_CAROUSEL_HOURS
     return LEGACY_CAROUSEL_HOURS if day<SCHEDULE_CUTOVER else CAROUSEL_HOURS
 
 def reel_hours(day):
+    if day>=THREE_REELS_CUTOVER: return THREE_REEL_HOURS
     return LEGACY_REEL_HOURS if day<SCHEDULE_CUTOVER else REEL_HOURS
+
+def reel_kind(day,hour):
+    if hour not in reel_hours(day): raise ValueError("Unknown nominal nursing Reel hour.")
+    if hour==(20 if day>=THREE_REELS_CUTOVER else 22): return "concept_reel"
+    if day>=SCHEDULE_CUTOVER and hour==(16 if day>=THREE_REELS_CUTOVER else 18): return "clinical_mcq_reel"
+    return "mcq_reel"
 
 def requires_pair(day,hour):
     return day<SCHEDULE_CUTOVER and hour==7

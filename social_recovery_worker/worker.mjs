@@ -30,7 +30,7 @@ async function snapshot(github,slot,clock,prior=null,retry=null){
  if(prior&&(main!==prior.main||state!==prior.state))throw new Closed("state-changed");
  const ledger=await github.ledger(slot.route.branch,state),status=slotStatus(ledger,slot);
  if(status!=="missing")throw new Closed(status);
- const [,,ids]=await Promise.all([github.variables(slot.route),github.issue(slot.route.issue),
+ const [,,ids]=await Promise.all([github.variables(slot,clock()),github.issue(slot.route.issue),
    github.assertNoPrimary(slot,main,clock(),prior?.ids??null)]);
  const proof=await github.comments(slot,retry,prior?.proof??null);
  if(proof&&(proof.workflowId!==ids[slot.route.id]||proof.head!==retry?.approvedMain))throw new Closed("retry-workflow-id-mismatch");
@@ -101,7 +101,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
   // have no ledger reservation/intent, no active sibling and exact comments.
   await github.identity();
   const [main,state,,,proof,ids]=await Promise.all([github.ref("main"),github.ref(slot.route.branch),
-   github.variables(slot.route),github.issue(slot.route.issue),github.comments(slot,prior,second.proof),
+   github.variables(slot,clock()),github.issue(slot.route.issue),github.comments(slot,prior,second.proof),
    github.assertNoPrimary(slot,second.main,clock(),second.ids)]);
   if(main!==second.main||state!==second.state)throw new Closed("state-changed");
   if(proof&&proof.workflowId!==ids[slot.route.id])throw new Closed("retry-workflow-id-mismatch");
@@ -130,7 +130,7 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
 // is NEVER an expiry or a completed slot: only verified media removes it.
 // Known no-publication blockers are parked so later independent work can
 // proceed; actual publication uncertainty or active work is an account hold.
-const PARKABLE=Object.freeze({"slot-known-preintent-failure":1440,"paired-parent-missing":15,
+const PARKABLE=Object.freeze({"voice-attempt-pending":1440,"voice-config-pending":60,"slot-known-preintent-failure":1440,"paired-parent-missing":15,
  "retry-backoff":30,"owner-recovery-already-requested":60,"comment-history-incomplete":1440,"owner-comment-edited":1440});
 async function scanAccount({account,github,storage,runSlot,clock=Date.now,armed=false}){
  if(!ACCOUNTS.includes(account))throw new Closed("account-invalid");
