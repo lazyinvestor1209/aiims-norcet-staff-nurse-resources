@@ -81,7 +81,8 @@ def reserve_voice_calls(state,trigger,calls,now=None):
     run=str(trigger.run_id)
     if not run.isdigit() or not isinstance(trigger.slot,str) or not trigger.slot:
         raise VoiceError("NURSING_VOICE_TRIGGER_INVALID")
-    if trigger.slot in attempts or total+calls>CAP or (previous is not None and instant-previous<RESERVATION_GAP):
+    from schedule_profile import nominal_aliases
+    if any(key in attempts for key in nominal_aliases(trigger.slot)) or total+calls>CAP or (previous is not None and instant-previous<RESERVATION_GAP):
         return False
     attempts[trigger.slot]={"model":MODEL,"voice":VOICE,"calls":calls,"provider_day":day,
                             "reserved_at":instant.isoformat(),"workflow_run":run,"status":"reserved"}
@@ -90,11 +91,18 @@ def reserve_voice_calls(state,trigger,calls,now=None):
     state.save("Reserve Nursing voice calls for "+trigger.slot)
     return True
 
-def narration_client(meta,state,trigger,environ=None):
+def narration_client(meta,state,trigger,*,authorize,environ=None):
     env=os.environ if environ is None else environ
     require_voice_evidence(meta,env)
-    return VoiceClient(env.get("GEMINI_API_KEY",""),free_tier_confirmed=True,
-                       reserve_calls=lambda count:reserve_voice_calls(state,trigger,count))
+    if not callable(authorize):
+        raise VoiceError("NURSING_VOICE_AUTHORIZATION_REQUIRED")
+    def reserve(count):
+        # Recheck the exact owner comment, live pause and main checkout
+        # immediately before spending the atomic reservation, not only before
+        # selection/rendering or final Instagram publication.
+        authorize()
+        return reserve_voice_calls(state,trigger,count)
+    return VoiceClient(env.get("GEMINI_API_KEY",""),free_tier_confirmed=True,reserve_calls=reserve)
 
 def disclose(frame):
     # Footer right side is intentionally unused, above device/Reels controls.
@@ -168,7 +176,7 @@ def verify_phase_frames(folder,phases,result):
     """
     def delta(left,right,box):
         return sum(ImageStat.Stat(ImageChops.difference(left.crop(box),right.crop(box))).mean)/3
-    regions=((86,386,994,1455),(86,1330,994,1455),(650,1534,994,1581))
+    regions=((86,386,994,1455),(86,1330,994,1455),(820,1346,972,1439),(650,1534,994,1581))
     expected=[]
     start=0.0
     for phase,length in zip(phases,result.phase_seconds):
