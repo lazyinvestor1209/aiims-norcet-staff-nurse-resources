@@ -99,3 +99,21 @@
 .master-series-page #catalog .overview-heading h2{font-size:17px;line-height:1.3}
 .master-series-page #catalog .overview-heading p{font-size:12px;line-height:1.3}
 @media(max-width:340px){.master-series-page #catalog .overview-heading h2{font-size:16px}}
+
+/* Live first: keep the full primary action above fixed mobile navigation. */
+.master-series-page[data-master-screen=catalog] #main:has(#catalog .series-overview)>p:first-of-type{display:none}
+.master-series-page #catalog>.series-rules{display:block;border:1px solid var(--line);border-radius:var(--panel-radius);padding:0 9px;background:var(--paper)}
+.compact-series-context{grid-template-columns:max-content minmax(0,max-content);justify-content:start}
+.compact-series-context .series-calendar-link{justify-self:start;min-width:0;text-align:center}
+.compact-series-context>.exam-rank-notice{justify-self:start;min-width:0}
+.compact-series-context .exam-rank-label{white-space:normal;overflow-wrap:normal;text-align:center}
+html[data-exam=ssc] .ssc-mock-series [data-schedule-section=live] .exam-series-grid{grid-template-columns:minmax(0,1fr)}
+.master-series-page #catalog>.series-rules summary,.ssc-mock-series>.compact-series-rules summary{width:100%;min-height:44px}
+@media(max-width:700px){
+ .compact-series-context{grid-template-columns:minmax(112px,1fr) minmax(0,1.4fr);justify-content:stretch}
+ .compact-series-context .series-calendar-link{justify-self:stretch;min-height:44px}
+ .compact-series-context>.exam-rank-notice{justify-self:stretch}
+ .compact-series-context .exam-rank-label{width:100%;justify-content:center}
+ .master-series-page #catalog .series-overview .overview-heading>.eyebrow{letter-spacing:.03em}
+ .master-series-page #catalog>.series-rules,.ssc-mock-series>.compact-series-rules{margin:0}
+}

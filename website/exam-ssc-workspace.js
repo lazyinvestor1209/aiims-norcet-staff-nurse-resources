@@ -187,7 +187,7 @@
    const calendarLink=link('Official calendar ↗',E.cycleConfig.ssc.calendar,'series-calendar-link');calendarLink.target='_blank';calendarLink.rel='noopener noreferrer';context.append(calendarLink);
    if(rank){rank.querySelector('.exam-rank-copy')?.remove();context.append(rank)}
    const rules=n('details','','series-rules compact-series-rules');rules.append(n('summary','Exam rules & your progress'),n('p','Independent practice based on the cited exam pattern. Check the latest official SSC notice and tentative calendar. 48-hour windows; past mocks stay open.','muted'),personal);
-   host.append(top,context,rules,chapterStudyActions());
+   host.append(top,context);
    const shared=root.SarkariPeExamInstructions,calendar=root.SarkariPePracticeSchedule;
    const partition=calendar?calendar.partition(tests,m=>[route.series,m.id]):{live:[],upcoming:[],past:tests.map(record=>({record}))};
    const buckets={};
@@ -197,6 +197,7 @@
     const heading=n('div','','practice-section-heading'),count=n('span',String(partition[phase].length),'practice-section-count');heading.append(n('h2',label),count);region.append(heading,grid);host.append(region);region.hidden=phase==='upcoming'&&!partition[phase].length;
     if(!partition[phase].length&&phase!=='upcoming')grid.append(n('p',phase==='live'?'No live practice window right now.':'No past mocks currently available.','muted'));
     buckets[phase]={region,grid,count};
+    if(phase==='live')host.append(rules,chapterStudyActions());
    }
    const mockCards=[];
    for(const phase of ['live','upcoming','past'])for(const {record:m} of partition[phase]){

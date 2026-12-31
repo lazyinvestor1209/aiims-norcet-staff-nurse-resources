@@ -816,10 +816,18 @@ def verify_compact_mock_series(browser):
                 assert abs(chapter.nth(0).bounding_box()["height"]-chapter.nth(1).bounding_box()["height"])<=2
                 assert root.locator(".series-calendar-link").bounding_box()["height"]>=44
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+                action=live.get_by_text("Open Mock Test",exact=True)
+                box=action.bounding_box()
+                visible_bottom=page.evaluate("""()=>{const nav=document.querySelector('.studio-nav');const r=nav?.getBoundingClientRect(),style=nav&&getComputedStyle(nav);return r&&style&&(style.position==='fixed'||style.position==='sticky')&&r.top>innerHeight/2?Math.min(innerHeight,r.top):innerHeight}""")
+                # Bottom navigation can be fixed even when the target itself is technically visible.
+                # Test the actual primary action AND hit-testing for typical widths, and the live title at320.
                 if width>=390:
-                    action=live.get_by_text("Open Mock Test",exact=True)
-                    box=action.bounding_box()
-                    assert box and box["y"]>=0 and box["y"]+box["height"]<=height+1, f"Live test action must be inside viewport: {path}, width={width}, box={box}, card={live.bounding_box()}"
+                    assert box and box["y"]>=0 and box["y"]+box["height"]<=visible_bottom+1, f"Live action obscured: {path}, width={width}, box={box}, bottom={visible_bottom}"
+                    assert action.evaluate("""e=>{const r=e.getBoundingClientRect(),top=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return Boolean(top&&(top===e||e.contains(top)))}"""),f"Live action hit blocked: {path}, width={width}"
+                else:
+                    title_box=live.locator(".exam-series-card-title").bounding_box()
+                    assert title_box and title_box["y"]+title_box["height"]<visible_bottom, f"Live title must be visible before the bottom nav: {path}, {title_box}, {visible_bottom}"
+                assert live.evaluate("""e=>Boolean(e.compareDocumentPosition(document.querySelector('nav.master-chapter-actions'))&Node.DOCUMENT_POSITION_FOLLOWING)"""),"Live card must precede secondary chapter actions"
                 expect(live.locator(".exam-series-card-title")).to_contain_text("2027")
                 before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
                 rules.locator(":scope > summary").click()
