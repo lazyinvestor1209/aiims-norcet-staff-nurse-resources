@@ -14,9 +14,6 @@ from pathlib import Path
 
 from manual_publish_event import (REPOSITORY, REPOSITORY_ID, OWNER_ID, OWNER_LOGIN, TZ,
                                   _API_ROOT, _read_manual_json)
-import nursing_brand as nursing
-import publisher as p
-from dsssb_notice import prepare_notice
 
 COMMAND="dsssb-notice-2026-12-30"
 DAY=dt.date(2026,12,31)
@@ -83,7 +80,15 @@ def authorize(*,initial=True):
     verify_live(event,os.environ)
     return event
 
+def prepare_notice():
+    # Rendering is deliberately unavailable to the standard-library-only
+    # read-only gate. Import the media stack only after authorization.
+    from dsssb_notice import prepare_notice as render
+    return render()
+
 def verify_account(meta,expected=None):
+    import nursing_brand as nursing
+    import publisher as p
     user=p.verify_nursing_account(meta,expected)
     if nursing.current_username()!=nursing.NEW_USERNAME:
         raise RuntimeError("DSSSB notice requires exact current Nursing handle.")
@@ -91,6 +96,7 @@ def verify_account(meta,expected=None):
 
 def publish():
     event=authorize()
+    import publisher as p
     meta=p.connected_meta()
     p.check_carousel_checkout(p.ROOT)
     state=p.State(p.ROOT)
