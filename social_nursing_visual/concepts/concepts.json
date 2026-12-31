@@ -375,7 +375,7 @@
             "Remaining fluid and waste leave",
             "the kidney as urine."
           ],
-          "hi": "बचा पानी और waste urine बनते हैं। Urine, ureter से bladder तक जाता है। याद रखें, Glomerulus filter करता है, Tubule वापस लेने और waste हटाने में मदद करती है।",
+          "hi": "बचा हुआ पानी और waste urine बनते हैं। Urine, ureter से bladder तक जाता है। याद रखें, Glomerulus filter करता है, Tubule वापस लेने और waste हटाने में मदद करती है।",
           "scene": "nephron",
           "mode": "flow",
           "routes": [
@@ -412,7 +412,7 @@
       "scene_sha256": {
         "nephron": "a0adb7229ee64ec09d9b9daacc0865d7b59239c9b6eeca88496139a39aa42ca8"
       },
-      "record_sha256": "5801e16321fc1d3788bd36d09e549dcafe7a9da4d9b0d0192d4ed20c9a2f4c87"
+      "record_sha256": "fc846d2760962c18da0b00bccd079931199760f7e1c2bacfece336a60b3ec5a3"
     },
     {
       "id": "nursing-motion-pressure-prevention-v1",
