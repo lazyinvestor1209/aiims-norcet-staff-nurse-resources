@@ -48,7 +48,7 @@ def variant(topic,rng):
                      f"{rate}% छूट के बाद जैकेट ₹{final} की है। असली कीमत क्या थी?",
                      f"दी गई रकम असली कीमत का {100-rate}% है। पहले 1% फिर 100% निकालें।",
                      steps=[f"Paid fraction = 100% − {rate}% = {100-rate}%",f"₹{final} = marked price × {100-rate}/100",f"Marked price = ₹{final} × 100 ÷ {100-rate}",f"Marked price = ₹{base}"])
-        old=rng.randrange(5,70)*100; rate=rng.choice((10,20,25,30,40,50)); drop=rng.choice((10,20,25,30,40,50))
+        old=rng.randrange(5,70)*400; rate=rng.choice((10,20,25,30,40,50)); drop=rng.choice((10,20,25,30,40,50))
         new=old*(100+rate)//100; final=new*(100-drop)//100
         return q((old,rate,drop),f"A price of ₹{old} rises by {rate}% and then falls by {drop}%. What is the final price?",final,
                  [old*(100+rate-drop)//100,new,old*(100-drop)//100],
@@ -88,17 +88,21 @@ def variant(topic,rng):
                  "बिक्री की कीमत खरीद की कीमत का 100% और लाभ प्रतिशत जोड़कर बनी है।",
                  steps=["Selling price = cost × (100 + profit %)/100",f"₹{sale} = cost × {100+pct}/100",f"Cost = ₹{sale} × 100 ÷ {100+pct}",f"Cost = ₹{cost}"])
     if key=="appliedwork":
-        # Exact combined work rate: distinct speeds, integer or rational duration.
-        a,b=sorted(rng.sample(range(6,121),2))
-        while b-a<3:a,b=sorted(rng.sample(range(6,121),2))
-        units=lcm(a,b);combined=units//a+units//b;ans=_fmt(Fraction(units,combined))
+        # Keep the mental arithmetic realistic: small coprime ratios and
+        # manageable denominators instead of unrelated large prime durations.
+        p,r=sorted(rng.sample(range(1,9),2))
+        while gcd(p,r)>1:p,r=sorted(rng.sample(range(1,9),2))
+        scale=rng.randrange(6,121//r+1)
+        a,b=p*scale,r*scale
+        units=lcm(a,b);combined=units//a+units//b
+        duration=Fraction(units,combined);ans=_fmt(duration)
         return q((a,b),f"A can finish a job in {a} days and B in {b} days. How many days will they take working together?",ans,
                  [a,b,_fmt(Fraction(a+b,2))],
                  f"Take the whole job as {units} units. A does {units//a} units each day and B does {units//b}. Together they do {combined} units per day. Dividing the whole job by their combined daily work gives {ans} days.",
                  "Add daily work rates, not the number of days.",
                  f"A एक काम {a} दिन में और B {b} दिन में करता है। साथ काम करने पर कितने दिन लगेंगे?",
                  f"दोनों का रोज़ का काम जोड़ें, फिर कुल काम को उससे भाग दें।",
-                 steps=[f"Total work = LCM({a}, {b}) = {units} units",f"Daily work: {units//a} + {units//b} = {combined} units",f"Time = {units} ÷ {combined}",f"Together = {ans} days"])
+                 "Easy" if duration.denominator<=3 and units<=360 else "Medium",steps=[f"Total work = LCM({a}, {b}) = {units} units",f"Daily work: {units//a} + {units//b} = {combined} units",f"Time = {units} ÷ {combined}",f"Together = {ans} days"])
     if key=="appliedseries":
         a=rng.randrange(3,75);d=rng.randrange(2,14);step=rng.randrange(2,8);seq=[a]
         for i in range(4):seq.append(seq[-1]+d+i*step)

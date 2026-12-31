@@ -1,6 +1,8 @@
 """SSC-only regression: no provider, account, secret or publication required."""
 import datetime as dt
 import random
+import re
+from fractions import Fraction
 import unittest
 from unittest.mock import Mock
 from dataclasses import replace
@@ -26,7 +28,25 @@ class EditorialQualityTests(unittest.TestCase):
                 self.assertTrue(q.evidence)
                 self.assertGreaterEqual(len(q.explanation),95)
                 self.assertEqual(bool(translated_question(q)),q.subject!="English")
-                if q.calculation:self.assertEqual(4,len(q.calculation))
+                if q.calculation:
+                    self.assertEqual(4,len(q.calculation))
+                    nums=list(map(int,re.findall(r"\d+",q.stem)))
+                    if topic=="Percentage":
+                        if q.stem.startswith("After a discount"):
+                            rate,price=nums
+                            expected=Fraction(price*100,100-rate)
+                        else:
+                            price,rate,drop=nums
+                            expected=Fraction(price*(100+rate)*(100-drop),10000)
+                    elif topic=="Averages":
+                        n,avg,after=nums;expected=(n+1)*after-n*avg
+                    elif topic=="Ratio and proportion":
+                        a,b,diff=nums;expected=Fraction(diff*(a+b),b-a)
+                    elif topic=="Profit and loss":
+                        sale,rate=nums;expected=Fraction(sale*100,100+rate)
+                    else:
+                        a,b=nums;expected=Fraction(a*b,a+b)
+                    self.assertEqual(Fraction(q.correct),Fraction(expected),q.stem)
                 self.assertFalse(q.stem.startswith(("What is the average of ","What is 20% of ")))
     def test_quality_gate_fallback_and_no_provider_weakening(self):
         day=QUALITY_CUTOVER
