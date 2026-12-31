@@ -35,14 +35,14 @@ function trackedJson(root){
 function sourceTreeMatch(root,row,tracked,read,git=execFileSync){
  try{
   const commit=row.review.sourceCommit;
-  if(!sha(commit)||git('git',['cat-file','-t',commit],{cwd:root,encoding:'utf8'}).trim()!=='commit')return false;
-  git('git',['merge-base','--is-ancestor',commit,'HEAD'],{cwd:root,stdio:'ignore'});
+  if(!sha(commit)||git('git',['cat-file','-t',commit],{cwd:root,encoding:'utf8',env:{...process.env,GIT_NO_LAZY_FETCH:'1',GIT_NO_REPLACE_OBJECTS:'1'}}).trim()!=='commit')return false;
+  git('git',['merge-base','--is-ancestor',commit,'HEAD'],{cwd:root,stdio:'ignore',env:{...process.env,GIT_NO_LAZY_FETCH:'1',GIT_NO_REPLACE_OBJECTS:'1'}});
   const draft='content/nursing/full-mocks/drafts/'+row.paperId+'/',prefix='content/nursing/full-mocks/released/'+row.paperId+'/v'+row.version+'/';
   const pinned=[row.manifest.path,...row.sections.map(s=>s.path),...['clinical','semantic','coaching','workflow','difficulty'].map(k=>prefix+'reviews/'+k+'.json')];
   if(pinned.some(p=>!tracked.has(p)))return false;
   // Source commit is the reviewed, reachable authoring snapshot, not the later
   // release wrapper. Compare every exact ordered question including rationales.
-  const fromSource=p=>JSON.parse(git('git',['show',commit+':'+p],{cwd:root,encoding:'utf8',maxBuffer:2_000_000}));
+  const fromSource=p=>JSON.parse(git('git',['show',commit+':'+p],{cwd:root,encoding:'utf8',maxBuffer:2_000_000,env:{...process.env,GIT_NO_LAZY_FETCH:'1',GIT_NO_REPLACE_OBJECTS:'1'}}));
   const manifest=fromSource(draft+'manifest.json');
   if(manifest.paperId!==row.paperId||manifest.state!=='draft-review-required'||manifest.gates?.allSectionsComplete!==true||manifest.sections?.length!==4)return false;
   const runtime=JSON.parse(read(row.manifest.path));

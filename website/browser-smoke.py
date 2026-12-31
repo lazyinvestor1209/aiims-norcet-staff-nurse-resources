@@ -3358,10 +3358,12 @@ def verify_cgl_m08_mock(browser):
             page.goto(base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1',wait_until='domcontentloaded')
             expect(card.locator('.practice-window')).to_have_attribute('data-practice-phase','past')
             expect(card.get_by_role('link',name='Open Mock Test')).to_be_visible()
-            # At the 8 January boundary mocks 01–08 are past, 09 live and 10–12 upcoming.
-            expect(page.locator('[data-schedule-section=past] [data-ssc-mock]')).to_have_count(8)
-            expect(page.locator('[data-schedule-section=live] [data-ssc-mock]')).to_have_count(1)
-            expect(page.locator('[data-schedule-section=upcoming] [data-ssc-mock]')).to_have_count(3)
+            # Exact ordinary allocation remains 01–08 past, 09 live, 10–12 upcoming;
+            # the separately tested New Year paper never changes regular counts.
+            ordinary='[data-ssc-mock]:not([data-ssc-mock="cgl-2026-tier1-mock-14"])'
+            expect(page.locator('[data-schedule-section=past] '+ordinary)).to_have_count(8)
+            expect(page.locator('[data-schedule-section=live] '+ordinary)).to_have_count(1)
+            expect(page.locator('[data-schedule-section=upcoming] '+ordinary)).to_have_count(3)
             assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==saved
             no_overflow(page)
             print(f'CGL M08 requeued lock, active resume, exact options, scoring and saved result {width}x{height} passed.',flush=True)
