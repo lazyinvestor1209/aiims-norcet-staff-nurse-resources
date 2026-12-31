@@ -4,23 +4,24 @@ on:
   pull_request:
     paths:
       - 'social_exams/**'
+      - 'social_voice/**'
       - 'social_carousel/manual_publish_event.py'
       - '.github/workflows/sarkaripe-exams-instagram.yml'
   push:
     branches: [main]
     paths:
       - 'social_exams/**'
+      - 'social_voice/**'
       - 'social_carousel/manual_publish_event.py'
       - '.github/workflows/sarkaripe-exams-instagram.yml'
   schedule:
-    # From 2026-12-31 IST: 06/18/20 MCQ Reels, 22 concept Reel, 10 concept/formula carousel and 14 MCQ carousel.
+    # From 2027-01-01 IST: 06/16 MCQ Reels, 20 concept Reel, 10 concept/formula carousel.
+    # December 31 retains its 14:00 MCQ carousel and 20:00 Reel for delayed recovery.
     # Python nominal-date gate preserves the old schedule before cutover.
     - cron: '30 0 * * *'
     - cron: '30 4 * * *'
-    - cron: '30 8 * * *'
-    - cron: '30 12 * * *'
+    - cron: '30 10 * * *'
     - cron: '30 14 * * *'
-    - cron: '30 16 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -34,7 +35,7 @@ on:
         description: 'Preview format slot (IST hour)'
         type: choice
         default: '6'
-        options: ['6', '10', '14', '18', '20', '22']
+        options: ['6', '10', '16', '20']
 
 permissions:
   contents: read
@@ -59,7 +60,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
             /usr/bin/python3 social_exams/publish.py preview --slot "$EXAMS_PREVIEW_SLOT" --output "exams-preview/$EXAMS_PREVIEW_SLOT"
           else
-            for slot in 6 10 14 18 20 22; do
+            for slot in 6 10 16 20; do
               /usr/bin/python3 social_exams/publish.py preview --slot "$slot" --output "exams-preview/$slot"
             done
           fi
@@ -157,6 +158,8 @@ jobs:
           EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
           EXAMS_IG_CRON: ${{ github.event.schedule }}
           EXAMS_GEMINI_ENABLED: ${{ vars.EXAMS_GEMINI_ENABLED || 'true' }}
+          EXAMS_VOICE_FREE_TIER_VERIFIED: ${{ vars.EXAMS_VOICE_FREE_TIER_VERIFIED }}
+          EXAMS_VOICE_PROJECT_ISOLATED: ${{ vars.EXAMS_VOICE_PROJECT_ISOLATED }}
           EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
           EXAMS_OWNER_MODE: ${{ needs.owner-gate.outputs.mode }}
           RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 886 && startsWith(github.event.comment.body, 'exams-recover ') && github.token || '' }}
