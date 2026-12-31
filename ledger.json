@@ -892,6 +892,41 @@
       ],
       "trigger": "recover"
     },
+    "reel-2026-12-31-22": {
+      "asset_sha256": {
+        "cover.jpg": "05c6d28dcdfbfc5dc2496137816186fd2b02b924e6e5bda56fccdd11c3d67958",
+        "reel.mp4": "09504563ae81b74e26e71ee8bf20749250dd964677315f193cc7915382ac4336"
+      },
+      "caption": "Nursing concept revision | Skeletal muscle layers\n\n1. Start with one muscle fibre: At the cellular level, skeletal muscle is made of individual muscle fibres. Each single muscle fibre is surrounded by a thin layer called the endomysium. Remember: Endomysium is the thin layer wrapping each individual muscle fibre.\n2. Combine fibres into a bundle: Multiple individual muscle fibres group together to form a bundle. In skeletal muscle anatomy, this bundle of fibres is called a fascicle. Remember: A fascicle is a bundle formed by grouping multiple muscle fibres together.\n3. Wrap the group: Each fascicle (bundle of muscle fibres) has its own protective wrap. Perimysium is the connective tissue layer that surrounds and encloses each individual fascicle. Remember: Perimysium is the connective tissue surrounding each fascicle bundle.\n4. Build the whole muscle: When multiple fascicle bundles combine, they build the entire muscle. The epimysium is the outer layer of tissue that wraps and covers the full assembled muscle. Remember: Epimysium covers the full muscle assembled from fascicle bundles.\n5. Connect muscle and bone: A tendon attaches the muscle directly to bone. This connection allows muscle force to pull on bone and create movement in the skeleton. Remember: A tendon attaches muscle to bone so muscle force can move the skeleton.\n\nEducational source: NIH/NCI SEER\nhttps://training.seer.cancer.gov/anatomy/muscular/review.html\n\nComment one key point about Skeletal muscle layers you will remember. Save this for your next revision; follow @justmockai.nursing for free daily nursing practice. Free practice: https://www.justmockai.com/ (link in bio).\n#NORCET #NursingConcepts #StaffNurse #JustMockAINursing",
+      "concept_id": "reel-concept-muscle-wraps-v1",
+      "concept_reel_id": "reel-concept-muscle-wraps-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.8-flash",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.5-flash-lite"
+      },
+      "content_mode": "concept_reel",
+      "evidence": [
+        {
+          "duration_seconds": 50,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/muscular/review.html"
+          ],
+          "source": "NIH/NCI SEER"
+        }
+      ],
+      "github_run_id": "53000318287",
+      "local_date": "2026-12-31",
+      "nominal_ist": "22:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8259692083,
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "Skeletal muscle layers",
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
