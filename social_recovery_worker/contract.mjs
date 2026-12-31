@@ -10,7 +10,7 @@ export const CONTRACTS=Object.freeze({
     markers:['occupied=existing_slot(state.data,slot)','state.data["slots"][slot]=entry',
       'state.save("Reserve "+slot+" before sending media")','entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)',
       'state.save("Record " + slot + " publish intent")','media_id=meta.publish(user,container)'],
-    digest:"b3fceb84fe8d5319505d67d322885bb49ea72fcf2ca16b648112958754174ff1"
+    digest:"2374b16a6d1453e2a9f6a380814b498d269ccd9b7774013d95ae978669a9c5bf"
   },
   "social_carousel/daily_reel_publisher.py": {
     blocks:["reel_bootstrap_confirmed","paired_parent","require_trigger","paused"],
@@ -27,7 +27,7 @@ export const CONTRACTS=Object.freeze({
     markers:['if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):',
       'state.data["slots"][slot]=entry','state.save("Reserve Exams slot "+slot)','entry.update(status="publishing",creation_id=container)',
       'state.save("Record Exams publish intent "+slot)','mid=api.publish(user,container)'],
-    digest:"7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459"
+    digest:"74080608351329f25b6fe188c7feddcdfa36ac109b28ac29ce32a25582e028ff"
   },
   "social_carousel/nursing_brand.py": {
     blocks:["confirmed_username","bind_verified_username"],

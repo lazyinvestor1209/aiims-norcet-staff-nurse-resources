@@ -23,13 +23,13 @@ const make = (id, account, issue, prefix, branch, kind, legacyHours, hours, work
   Object.freeze({id, account, issue, prefix, branch, kind, legacyHours:Object.freeze(legacyHours), hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
 export const ROUTES = Object.freeze([
   make("nursing-carousel", "nursing", 800, "recover", "sarkaripe-social-publisher-state",
-    "carousel", [6,13,18], [7,13], "sarkaripe-instagram-carousels.yml", "74f3025c10dacf935589a43503cf27a19e883d66",
+    "carousel", [6,13,18], [7,13], "sarkaripe-instagram-carousels.yml", "83630fd03331a3107cec94e4e852fccd36453070",
     "social_carousel/recovery_event.py", "3e415faf11ccae08b7d3657daee27b94c18a8c0f"),
   make("nursing-reel", "nursing", 820, "reel-recover", "sarkaripe-social-publisher-state",
-    "reel", [7,20,22], [6,18,20,22], "sarkaripe-instagram-daily-reels.yml", "de1f7830106627ce8f5cb7f921e1c014e8276135",
-    "social_carousel/daily_reel_event.py", "1a13969334a91fea244fc00c2fab752be9a99bd2"),
+    "reel", [7,20,22], [6,18,20,22], "sarkaripe-instagram-daily-reels.yml", "ae82e71aefe711472ec5fd9ba7aa7167cdda9571",
+    "social_carousel/daily_reel_event.py", "3e3dc68bc4086811930502890988fb9f3b984799"),
   make("exams", "exams", 886, "exams-recover", "sarkaripe-exams-publisher-state",
-    "mixed", [6,10,14,18], [6,10,14,18,20,22], "sarkaripe-exams-instagram.yml", "c83032cce6dbd596cd8cccccd806328dde752e8e",
+    "mixed", [6,10,14,18], [6,10,14,18,20,22], "sarkaripe-exams-instagram.yml", "d68b5cbbe2f604be5ae79b5fda27e80707af7d27",
     "social_exams/exams_recovery_event.py", "85be67c571df685707fb515f91c7b6384d32272f"),
 ]);
 const SHA = /^[a-f0-9]{40}$/;

@@ -89,6 +89,13 @@ class TestPublisher(unittest.TestCase):
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,30,7,5,tzinfo=TZ),"30 1 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
+    def test_late_native_carousel_targets_current_day_exactly(self):
+        day=dt.date(2026,12,31)
+        for cron,hour in CRONS.items():
+            late=dt.datetime.combine(day,dt.time(23,59),tzinfo=TZ)
+            self.assertEqual(slot_for(late,cron),(f"{day.isoformat()}-{hour:02d}",hour))
+            with self.assertRaises(ValueError):
+                slot_for(dt.datetime.combine(day+dt.timedelta(days=1),dt.time(0,1),tzinfo=TZ),cron)
     def test_only_regular_crons(self):
         self.assertEqual(SLOTS,[7,13])
         for old in ('30 5 * * *','30 8 * * *','30 16 * * *'):

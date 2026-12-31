@@ -1,5 +1,5 @@
 name: SarkariPe Nursing daily Reels
-run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
+run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.event_name == 'schedule' && format('Native cron {0}', github.event.schedule) || github.workflow }}
 
 # Date-effective 06:00 MCQ, 18:00 clinical-priority MCQ, 20:00 MCQ, 22:00 animated concept Asia/Kolkata.
 # Independent of two carousels; historical recovery preserved; same shared publication lock.

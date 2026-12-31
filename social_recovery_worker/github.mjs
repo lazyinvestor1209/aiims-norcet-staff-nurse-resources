@@ -11,7 +11,13 @@ export const LEGACY_APPROVAL_KEYS=Object.freeze({
   "nursing-reel": "26f20be2dc967ced1488ea504f79ba62ad19465a:eb95b96bfccbc8dc1621c90f9a7f897f3fc1c33a:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:1d8eedc001726a029710d1feecafef399f307fbbf72fe2bdf63254775f15939c:95218988f743b16beb9245e39a12c507aa4dcd1ab55b8d00750f7d4372c8ff20:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799",
   "exams": "b10cfefaf0b3be1dbe800fbd527f04ec584780c0:833b4e5ecbddb92f414170aa094ed088fcd231dc:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:f447d0cf20e1d60c4690b02b16a9b1a5179c3df7207b6358803e9ed39f3416de:74cf870d44b0a946be3e2afb41c1a8e4ec6ed4b7b3c446c465c67fb303343749:05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
 });
-export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
+// Previous exact reviewed contract, before same-day native catch-up.
+export const PRE_LATE_APPROVAL_KEYS=Object.freeze({
+  "nursing-carousel": "74f3025c10dacf935589a43503cf27a19e883d66:3e415faf11ccae08b7d3657daee27b94c18a8c0f:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:b3fceb84fe8d5319505d67d322885bb49ea72fcf2ca16b648112958754174ff1:b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799:ca7ec18da012acce919f28e5c84068eb3d68f66fb56fa65cf3a4ea6f013b23cc",
+  "nursing-reel": "de1f7830106627ce8f5cb7f921e1c014e8276135:1a13969334a91fea244fc00c2fab752be9a99bd2:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:b3fceb84fe8d5319505d67d322885bb49ea72fcf2ca16b648112958754174ff1:b713ba946f1a719154e88ff25ce78565bb14827c83ff1462fc27745d70adc029:01e8ad04f8d6e25681ba5990985b88874b363db38fc6a9ff6539bae9261f0799:ca7ec18da012acce919f28e5c84068eb3d68f66fb56fa65cf3a4ea6f013b23cc",
+  "exams": "c83032cce6dbd596cd8cccccd806328dde752e8e:85be67c571df685707fb515f91c7b6384d32272f:3bca4a1c5655bd4aa0e86257f4f7789ac46c34f6:7245826b234e13f68fb9077ad7c740736ddbde5eadf13cbd57f33af85c88b459:e0e072a2bc6310d584b72b735df9d1cd88e64951ca5613c1e0231f99d89ea429:05a0504b7dac16aafe88156d3354ccd5fce444dcc1631feec42d57712d422f0e"
+});
+export const approvedPriorKey=(slot,key)=>key===approvalKey(slot.route)||key===PRE_LATE_APPROVAL_KEYS[slot.route.id]||(slot.day<SCHEDULE_CUTOVER_DAY&&key===LEGACY_APPROVAL_KEYS[slot.route.id]);
 export class Closed extends Error {
   constructor(code) { super(code); this.code=code; }
 }
@@ -209,9 +215,14 @@ export class GitHub {
     }));
   }
   async runs(route,workflowId,slot){
-    // Only the nominal interval can produce this slot via the unchanged
-    // native cron gate. Active-run checks above are independent of this bound.
-    const range=new Date(slot.nominal-60_000).toISOString()+".."+new Date(slot.nominal+(slot.publishWindow+20)*60_000).toISOString();
+    // Historical slots retain the original narrow window. After cutover a
+    // native cron may wake its exact due hour until midnight IST. Inspect that
+    // whole interval (plus a small boundary allowance) for ambiguous success.
+    const end=slot.day<SCHEDULE_CUTOVER_DAY?slot.nominal+(slot.publishWindow+20)*60_000:
+      slot.nominal+(24-slot.hour)*60*60_000;
+    const range=new Date(slot.nominal-60_000).toISOString()+".."+new Date(end).toISOString();
+    const titleFor=hour=>"Native cron 30 "+((hour+18)%24)+" * * *";
+    const otherTitles=new Set(slot.route.hours.filter(hour=>hour!==slot.hour).map(titleFor));
     const {value,next}=await this.request(repoPath+"/actions/workflows/"+enc(route.workflow)+
        "/runs?branch=main&event=schedule&per_page=100&created="+enc(range));
     if(next||!object(value)||!Array.isArray(value.workflow_runs)||value.total_count!==value.workflow_runs.length||value.workflow_runs.length>=100)
@@ -224,7 +235,11 @@ export class GitHub {
       if(!["success","failure","cancelled","timed_out","skipped","neutral","action_required","stale"].includes(run.conclusion))
         fail("workflow-result-unknown");
       // Fail closed if provider returned a run outside the requested range.
-      if(ts(run.created_at)<slot.nominal-60_000||ts(run.created_at)>slot.nominal+(slot.publishWindow+20)*60_000)fail("workflow-history-invalid");
+      if(ts(run.created_at)<slot.nominal-60_000||ts(run.created_at)>end)fail("workflow-history-invalid");
+      // Only a reviewed exact title identifies an unrelated native cron.
+      // Unknown/legacy titles remain conservative; active runs are never
+      // filtered by title and continue to block recovery independently.
+      if(slot.day>=SCHEDULE_CUTOVER_DAY&&otherTitles.has(run.display_title))continue;
       result.push(run);
     }
     return result;

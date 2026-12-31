@@ -101,7 +101,11 @@ def slot_for(now,cron):
     hour=CRONS[cron]
     target=now.replace(hour=hour,minute=0,second=0,microsecond=0)
     if hour not in slots_for(target.date()):raise RuntimeError("Exams slot not approved on this date.")
-    if not 0<=(now-target).total_seconds()<=90*60:
+    # Native cron wakes the exact approved current-day hour. Preserve the
+    # historical window; late same-day events after cutover may catch up.
+    elapsed=(now-target).total_seconds()
+    if elapsed<0 or (target.date()<SCHEDULE_CUTOVER and elapsed>90*60):
+        print("EXAMS_SCHEDULE_NOT_DUE: native cron outside the permitted nominal-day window.",file=sys.stderr)
         raise RuntimeError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{hour:02d}00",hour
 

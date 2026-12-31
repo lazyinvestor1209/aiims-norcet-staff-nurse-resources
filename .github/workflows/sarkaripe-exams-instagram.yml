@@ -1,5 +1,5 @@
 name: SarkariPe Exams Instagram automation
-run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
+run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.event_name == 'schedule' && format('Native cron {0}', github.event.schedule) || github.workflow }}
 on:
   pull_request:
     paths:

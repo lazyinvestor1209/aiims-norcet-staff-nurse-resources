@@ -45,7 +45,12 @@ def slot_for(now,cron):
     if cron not in crons: raise ValueError("Unexpected schedule; no publishing.")
     h=crons[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-    if not 0<=(now-target).total_seconds()<=delivery_minutes(now.date(),h)*60: raise ValueError("Outside the scheduled delivery window.")
+    # A native cron is a wake-up for its exact approved hour on the current
+    # IST day, not proof of the provider's original queued date. From cutover
+    # accept late same-day delivery; never infer a past day or publish early.
+    elapsed=(now-target).total_seconds()
+    if elapsed<0 or (now.date()<SCHEDULE_CUTOVER and elapsed>delivery_minutes(now.date(),h)*60):
+        raise ValueError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
 
 def existing_slot(data, slot):
@@ -742,6 +747,8 @@ def main():
         if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
+        if os.environ.get("GITHUB_EVENT_NAME")=="schedule":
+            entry.update(trigger="schedule",github_run_id=os.environ.get("GITHUB_RUN_ID",""),nominal_slot=True)
         if manual is not None:
             entry.update(publishing_source="manual_comment",content_type=manual.command,
                          owner_comment_id=manual.comment_id,github_run_id=manual.run_id,

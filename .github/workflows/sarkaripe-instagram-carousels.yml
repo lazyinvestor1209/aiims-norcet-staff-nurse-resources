@@ -1,5 +1,5 @@
 name: SarkariPe Nursing Instagram carousels
-run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.workflow }}
+run-name: ${{ github.event_name == 'issue_comment' && format('Owner comment {0}', github.event.comment.id) || github.event_name == 'schedule' && format('Native cron {0}', github.event.schedule) || github.workflow }}
 
 # Date-effective 07:00 concept and 13:00 reviewed MCQ Asia/Kolkata; historical recovery preserved.
 # Scheduled execution only occurs after this file is merged to the default branch.
