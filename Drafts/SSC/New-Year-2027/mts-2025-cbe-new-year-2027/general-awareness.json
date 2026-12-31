@@ -7,19 +7,19 @@
     "difficulty": "easy",
     "text": "Who normally administers the oath of office to the President of India?",
     "options": [
-      "Prime Minister",
-      "Lok Sabha Speaker",
       "Chief Justice of India",
-      "Vice-President"
+      "Lok Sabha Speaker",
+      "Vice-President",
+      "Prime Minister"
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "'Prime Minister' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
-      "'Lok Sabha Speaker' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
       "Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
-      "'Vice-President' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence."
+      "'Lok Sabha Speaker' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
+      "'Vice-President' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
+      "'Prime Minister' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence."
     ],
-    "rationale": "A. Incorrect. 'Prime Minister' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nB. Incorrect. 'Lok Sabha Speaker' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nC. Correct. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nD. Incorrect. 'Vice-President' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
+    "rationale": "A. Correct. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nB. Incorrect. 'Lok Sabha Speaker' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nC. Incorrect. 'Vice-President' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.\n\nD. Incorrect. 'Prime Minister' does not satisfy the specific condition. Article 60 provides for the oath before the Chief Justice of India, or the senior-most available Supreme Court judge in absence.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -39,19 +39,19 @@
     "difficulty": "medium",
     "text": "Krishnadeva Raya, a noted Vijayanagara ruler, composed Amuktamalyada, a work on governance. In which language did he write it?",
     "options": [
-      "Sanskrit",
       "Kannada",
+      "Sanskrit",
       "Tamil",
       "Telugu"
     ],
     "answer": 3,
     "optionRationales": [
-      "The work named in the question was written in Telugu, not Sanskrit.",
       "Krishnadeva Raya patronised multiple languages, but this title is in Telugu.",
+      "The work named in the question was written in Telugu, not Sanskrit.",
       "The work is not in Tamil.",
       "NCERT identifies Amuktamalyada as Krishnadeva Raya's Telugu composition on governance."
     ],
-    "rationale": "A. Incorrect. The work named in the question was written in Telugu, not Sanskrit.\n\nB. Incorrect. Krishnadeva Raya patronised multiple languages, but this title is in Telugu.\n\nC. Incorrect. The work is not in Tamil.\n\nD. Correct. NCERT identifies Amuktamalyada as Krishnadeva Raya's Telugu composition on governance.",
+    "rationale": "A. Incorrect. Krishnadeva Raya patronised multiple languages, but this title is in Telugu.\n\nB. Incorrect. The work named in the question was written in Telugu, not Sanskrit.\n\nC. Incorrect. The work is not in Tamil.\n\nD. Correct. NCERT identifies Amuktamalyada as Krishnadeva Raya's Telugu composition on governance.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -71,19 +71,19 @@
     "difficulty": "easy",
     "text": "Who elects the Speaker of a State Legislative Assembly?",
     "options": [
-      "Members of that Assembly",
-      "Governor alone",
       "President alone",
-      "Members of Parliament"
+      "Members of Parliament",
+      "Members of that Assembly",
+      "Governor alone"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionRationales": [
-      "Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
-      "'Governor alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
       "'President alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
-      "'Members of Parliament' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker."
+      "'Members of Parliament' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
+      "Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
+      "'Governor alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker."
     ],
-    "rationale": "A. Correct. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nB. Incorrect. 'Governor alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nC. Incorrect. 'President alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nD. Incorrect. 'Members of Parliament' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
+    "rationale": "A. Incorrect. 'President alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nB. Incorrect. 'Members of Parliament' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nC. Correct. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.\n\nD. Incorrect. 'Governor alone' does not satisfy the specific condition. Article 178 requires the Assembly to choose two of its members as Speaker and Deputy Speaker.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -103,19 +103,19 @@
     "difficulty": "easy",
     "text": "Which constitutional provision declares the Supreme Court a court of record?",
     "options": [
+      "Article 280",
       "Article 110",
       "Article 129",
-      "Article 153",
-      "Article 280"
+      "Article 153"
     ],
-    "answer": 1,
+    "answer": 2,
     "optionRationales": [
+      "'Article 280' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
       "'Article 110' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
       "Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
-      "'Article 153' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
-      "'Article 280' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission."
+      "'Article 153' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission."
     ],
-    "rationale": "A. Incorrect. 'Article 110' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nB. Correct. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nC. Incorrect. 'Article 153' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nD. Incorrect. 'Article 280' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
+    "rationale": "A. Incorrect. 'Article 280' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nB. Incorrect. 'Article 110' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nC. Correct. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.\n\nD. Incorrect. 'Article 153' does not satisfy the specific condition. Article 129 makes the Supreme Court a court of record with contempt power; 110 concerns Money Bills, 153 Governors, 280 Finance Commission.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -135,19 +135,19 @@
     "difficulty": "easy",
     "text": "Which Directive Principle specifically asks the State to promote cottage industries on an individual or cooperative basis in rural areas?",
     "options": [
-      "Article 51A",
-      "Article 110",
+      "Article 123",
       "Article 43",
-      "Article 123"
+      "Article 110",
+      "Article 51A"
     ],
-    "answer": 2,
+    "answer": 1,
     "optionRationales": [
-      "'Article 51A' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
-      "'Article 110' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
+      "'Article 123' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
       "Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
-      "'Article 123' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different."
+      "'Article 110' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
+      "'Article 51A' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different."
     ],
-    "rationale": "A. Incorrect. 'Article 51A' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nB. Incorrect. 'Article 110' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nC. Correct. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nD. Incorrect. 'Article 123' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
+    "rationale": "A. Incorrect. 'Article 123' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nB. Correct. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nC. Incorrect. 'Article 110' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.\n\nD. Incorrect. 'Article 51A' does not satisfy the specific condition. Article 43 contains this rural cottage-industry directive; 51A duties, 110 Money Bills and 123 ordinances are different.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -167,19 +167,19 @@
     "difficulty": "medium",
     "text": "An Indian coastal region is broad and has large deltas built by rivers flowing into the Bay of Bengal. Which physiographic region best matches these features?",
     "options": [
-      "Western coastal plains",
+      "Eastern coastal plains",
       "Thar Desert",
       "Northern Himalayan belt",
-      "Eastern coastal plains"
+      "Western coastal plains"
     ],
-    "answer": 3,
+    "answer": 0,
     "optionRationales": [
-      "The western coastal region is generally narrower and has a submerged rather than emergent coast.",
+      "The eastern coastal plain is broad and contains major river deltas such as those of the Mahanadi and Godavari.",
       "The Thar is an arid inland region, not the delta-bearing coast described.",
       "The Himalayan region is mountainous, not the coastal plain described.",
-      "The eastern coastal plain is broad and contains major river deltas such as those of the Mahanadi and Godavari."
+      "The western coastal region is generally narrower and has a submerged rather than emergent coast."
     ],
-    "rationale": "A. Incorrect. The western coastal region is generally narrower and has a submerged rather than emergent coast.\n\nB. Incorrect. The Thar is an arid inland region, not the delta-bearing coast described.\n\nC. Incorrect. The Himalayan region is mountainous, not the coastal plain described.\n\nD. Correct. The eastern coastal plain is broad and contains major river deltas such as those of the Mahanadi and Godavari.",
+    "rationale": "A. Correct. The eastern coastal plain is broad and contains major river deltas such as those of the Mahanadi and Godavari.\n\nB. Incorrect. The Thar is an arid inland region, not the delta-bearing coast described.\n\nC. Incorrect. The Himalayan region is mountainous, not the coastal plain described.\n\nD. Incorrect. The western coastal region is generally narrower and has a submerged rather than emergent coast.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -199,19 +199,19 @@
     "difficulty": "difficult",
     "text": "A student checks two products: work by a constant force along the displacement = force × distance; the second product is pressure × volume. Using SI base units, which statement is correct?",
     "options": [
+      "Both products have unit kg·m/s",
       "Both products have unit kg·m²/s²",
-      "Work has unit kg·m/s²; pressure × volume has kg·m²/s²",
       "Work has unit kg·m²/s²; pressure × volume has kg/(m·s²)",
-      "Both products have unit kg·m/s"
+      "Work has unit kg·m/s²; pressure × volume has kg·m²/s²"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionRationales": [
+      "Both products have unit kg·m/s is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
       "Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
-      "Work has unit kg·m/s²; pressure × volume has kg·m²/s² is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
       "Work has unit kg·m²/s²; pressure × volume has kg/(m·s²) is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
-      "Both products have unit kg·m/s is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule."
+      "Work has unit kg·m/s²; pressure × volume has kg·m²/s² is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule."
     ],
-    "rationale": "A. Correct. Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nB. Incorrect. Work has unit kg·m/s²; pressure × volume has kg·m²/s² is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nC. Incorrect. Work has unit kg·m²/s²; pressure × volume has kg/(m·s²) is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nD. Incorrect. Both products have unit kg·m/s is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
+    "rationale": "A. Incorrect. Both products have unit kg·m/s is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nB. Correct. Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nC. Incorrect. Work has unit kg·m²/s²; pressure × volume has kg/(m·s²) is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.\n\nD. Incorrect. Work has unit kg·m/s²; pressure × volume has kg·m²/s² is inconsistent with the calculation or rule: Force has unit kg·m/s², so multiplying by distance in m gives kg·m²/s². Pressure has unit kg/(m·s²), so multiplying by volume in m³ also gives kg·m²/s², the energy unit joule.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -231,19 +231,19 @@
     "difficulty": "difficult",
     "text": "Two tuning forks sound in the same room. Fork A has twice the frequency but smaller vibration amplitude than fork B. Which conclusion is supported?",
     "options": [
-      "A necessarily sounds louder and lower",
+      "A has lower pitch and longer period",
       "A has higher pitch and smaller period",
-      "A's sound must travel twice as fast",
-      "A has lower pitch and longer period"
+      "A necessarily sounds louder and lower",
+      "A's sound must travel twice as fast"
     ],
     "answer": 1,
     "optionRationales": [
-      "A necessarily sounds louder and lower is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
+      "A has lower pitch and longer period is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
       "Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
-      "A's sound must travel twice as fast is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
-      "A has lower pitch and longer period is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency."
+      "A necessarily sounds louder and lower is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
+      "A's sound must travel twice as fast is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency."
     ],
-    "rationale": "A. Incorrect. A necessarily sounds louder and lower is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nB. Correct. Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nC. Incorrect. A's sound must travel twice as fast is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nD. Incorrect. A has lower pitch and longer period is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
+    "rationale": "A. Incorrect. A has lower pitch and longer period is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nB. Correct. Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nC. Incorrect. A necessarily sounds louder and lower is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.\n\nD. Incorrect. A's sound must travel twice as fast is inconsistent with the calculation or rule: Pitch rises with frequency, while period is the reciprocal of frequency. Smaller amplitude concerns loudness, not pitch. Speed in the same medium is not doubled by frequency.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -263,19 +263,19 @@
     "difficulty": "difficult",
     "text": "A thin concave lens forms an image of a real object. Three claims are made: I. A screen on the opposite side cannot capture the image. II. The image is upright and smaller than the object. III. As the object is brought closer to the lens, the image can become real and inverted without changing the lens. Which claims are correct?",
     "options": [
-      "Only I",
-      "II and III only",
       "I and II only",
-      "I, II and III"
+      "I, II and III",
+      "Only I",
+      "II and III only"
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "Only I is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
-      "II and III only is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
       "A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
-      "I, II and III is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold."
+      "I, II and III is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
+      "Only I is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
+      "II and III only is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold."
     ],
-    "rationale": "A. Incorrect. Only I is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nB. Incorrect. II and III only is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nC. Correct. A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nD. Incorrect. I, II and III is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
+    "rationale": "A. Correct. A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nB. Incorrect. I, II and III is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nC. Incorrect. Only I is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.\n\nD. Incorrect. II and III only is inconsistent with the calculation or rule: A concave lens diverges light from a real object, creating an image by backward extension on the object side, not by actual convergence on a screen. It is upright and diminished for every finite nonzero object distance. Hence changing distance alone cannot produce a real inverted image; only I and II hold.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -296,18 +296,18 @@
     "text": "Which planet's moons are unusually named after characters from Shakespeare and Alexander Pope?",
     "options": [
       "Mercury",
-      "Venus",
       "Earth",
-      "Uranus"
+      "Uranus",
+      "Venus"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
       "'Mercury' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
-      "'Venus' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
       "'Earth' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
-      "NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites."
+      "NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
+      "'Venus' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites."
     ],
-    "rationale": "A. Incorrect. 'Mercury' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nB. Incorrect. 'Venus' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nC. Incorrect. 'Earth' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nD. Correct. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
+    "rationale": "A. Incorrect. 'Mercury' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nB. Incorrect. 'Earth' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nC. Correct. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.\n\nD. Incorrect. 'Venus' does not satisfy the specific condition. NASA notes Uranian satellite names draw from those literary authors; Mercury and Venus have no natural satellites.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -327,19 +327,19 @@
     "difficulty": "medium",
     "text": "If 18 coulombs pass through a wire in 6 seconds, what is average electric current?",
     "options": [
-      "3 A",
-      "6 A",
+      "108 A",
       "12 A",
-      "108 A"
+      "6 A",
+      "3 A"
     ],
-    "answer": 0,
+    "answer": 3,
     "optionRationales": [
-      "Current=charge/time=18/6=3 A.",
-      "'6 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
+      "'108 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
       "'12 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
-      "'108 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A."
+      "'6 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
+      "Current=charge/time=18/6=3 A."
     ],
-    "rationale": "A. Correct. Current=charge/time=18/6=3 A.\n\nB. Incorrect. '6 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.\n\nC. Incorrect. '12 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.\n\nD. Incorrect. '108 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.",
+    "rationale": "A. Incorrect. '108 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.\n\nB. Incorrect. '12 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.\n\nC. Incorrect. '6 A' does not satisfy the specific condition. Current=charge/time=18/6=3 A.\n\nD. Correct. Current=charge/time=18/6=3 A.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -359,19 +359,19 @@
     "difficulty": "medium",
     "text": "Which organelle of a typical green leaf cell houses chlorophyll used in photosynthesis?",
     "options": [
-      "Ribosome",
       "Chloroplast",
       "Golgi apparatus",
-      "Nucleolus"
+      "Nucleolus",
+      "Ribosome"
     ],
-    "answer": 1,
+    "answer": 0,
     "optionRationales": [
-      "'Ribosome' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
       "Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
       "'Golgi apparatus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
-      "'Nucleolus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products."
+      "'Nucleolus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
+      "'Ribosome' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products."
     ],
-    "rationale": "A. Incorrect. 'Ribosome' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nB. Correct. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nC. Incorrect. 'Golgi apparatus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nD. Incorrect. 'Nucleolus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
+    "rationale": "A. Correct. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nB. Incorrect. 'Golgi apparatus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nC. Incorrect. 'Nucleolus' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.\n\nD. Incorrect. 'Ribosome' does not satisfy the specific condition. Chloroplasts house chlorophyll used to capture light; ribosomes make protein and Golgi processes products.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -392,18 +392,18 @@
     "text": "Two masses attract with force F. One mass doubles, the other remains unchanged, and their separation triples. What is the new force?",
     "options": [
       "2F/3",
-      "F/9",
+      "9F/2",
       "2F/9",
-      "9F/2"
+      "F/9"
     ],
     "answer": 2,
     "optionRationales": [
       "2F/3 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
-      "F/9 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
+      "9F/2 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
       "Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
-      "9F/2 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F."
+      "F/9 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F."
     ],
-    "rationale": "A. Incorrect. 2F/3 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nB. Incorrect. F/9 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nC. Correct. Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nD. Incorrect. 9F/2 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
+    "rationale": "A. Incorrect. 2F/3 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nB. Incorrect. 9F/2 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nC. Correct. Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.\n\nD. Incorrect. F/9 is inconsistent with the calculation or rule: Gravitational attraction is proportional to the product of masses and inversely proportional to distance squared, hence 2/(3²) of F.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -456,18 +456,18 @@
     "text": "Airavatesvara temple at Darasuram is part of which UNESCO heritage group?",
     "options": [
       "Great Living Chola Temples",
-      "Khajuraho Group",
       "Ellora Caves",
+      "Khajuraho Group",
       "Pattadakal Group"
     ],
     "answer": 0,
     "optionRationales": [
       "The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
-      "'Khajuraho Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
       "'Ellora Caves' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
+      "'Khajuraho Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
       "'Pattadakal Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II."
     ],
-    "rationale": "A. Correct. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nB. Incorrect. 'Khajuraho Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nC. Incorrect. 'Ellora Caves' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nD. Incorrect. 'Pattadakal Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
+    "rationale": "A. Correct. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nB. Incorrect. 'Ellora Caves' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nC. Incorrect. 'Khajuraho Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.\n\nD. Incorrect. 'Pattadakal Group' does not satisfy the specific condition. The Great Living Chola Temples include Darasuram's temple, associated with Rajaraja II.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -487,19 +487,19 @@
     "difficulty": "easy",
     "text": "Champaner-Pavagadh Archaeological Park preserves remains of a historical capital in which present-day state?",
     "options": [
-      "Madhya Pradesh",
-      "Gujarat",
       "Bihar",
-      "Odisha"
+      "Odisha",
+      "Gujarat",
+      "Madhya Pradesh"
     ],
-    "answer": 1,
+    "answer": 2,
     "optionRationales": [
-      "'Madhya Pradesh' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
-      "UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
       "'Bihar' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
-      "'Odisha' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda."
+      "'Odisha' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
+      "UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
+      "'Madhya Pradesh' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda."
     ],
-    "rationale": "A. Incorrect. 'Madhya Pradesh' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nB. Correct. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nC. Incorrect. 'Bihar' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nD. Incorrect. 'Odisha' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
+    "rationale": "A. Incorrect. 'Bihar' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nB. Incorrect. 'Odisha' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nC. Correct. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.\n\nD. Incorrect. 'Madhya Pradesh' does not satisfy the specific condition. UNESCO identifies it as the former regional capital in Gujarat associated with Mehmud Begda.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -519,19 +519,19 @@
     "difficulty": "easy",
     "text": "Which date is observed by the United Nations as International Day of Peace?",
     "options": [
-      "5 June",
-      "24 October",
       "21 September",
-      "10 December"
+      "10 December",
+      "5 June",
+      "24 October"
     ],
-    "answer": 2,
+    "answer": 0,
     "optionRationales": [
-      "'5 June' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
-      "'24 October' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
       "International Day of Peace falls on 21 September; other dates relate to other observances.",
-      "'10 December' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances."
+      "'10 December' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
+      "'5 June' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
+      "'24 October' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances."
     ],
-    "rationale": "A. Incorrect. '5 June' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nB. Incorrect. '24 October' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nC. Correct. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nD. Incorrect. '10 December' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
+    "rationale": "A. Correct. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nB. Incorrect. '10 December' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nC. Incorrect. '5 June' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.\n\nD. Incorrect. '24 October' does not satisfy the specific condition. International Day of Peace falls on 21 September; other dates relate to other observances.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -551,19 +551,19 @@
     "difficulty": "medium",
     "text": "The Environment Ministry reported a Botswanan cheetah gave birth to four cubs on 4 December 2026 under Project Cheetah. At which national park did this occur?",
     "options": [
-      "Jim Corbett National Park",
       "Periyar National Park",
-      "Kaziranga National Park",
-      "Kuno National Park"
+      "Kuno National Park",
+      "Jim Corbett National Park",
+      "Kaziranga National Park"
     ],
-    "answer": 3,
+    "answer": 1,
     "optionRationales": [
-      "Corbett is not the named site in this announcement.",
       "Periyar is not the site named in this release.",
-      "Kaziranga is not the Project Cheetah litter site described.",
-      "The dated PIB release names Kuno National Park as the site of the four cubs."
+      "The dated PIB release names Kuno National Park as the site of the four cubs.",
+      "Corbett is not the named site in this announcement.",
+      "Kaziranga is not the Project Cheetah litter site described."
     ],
-    "rationale": "A. Incorrect. Corbett is not the named site in this announcement.\n\nB. Incorrect. Periyar is not the site named in this release.\n\nC. Incorrect. Kaziranga is not the Project Cheetah litter site described.\n\nD. Correct. The dated PIB release names Kuno National Park as the site of the four cubs.",
+    "rationale": "A. Incorrect. Periyar is not the site named in this release.\n\nB. Correct. The dated PIB release names Kuno National Park as the site of the four cubs.\n\nC. Incorrect. Corbett is not the named site in this announcement.\n\nD. Incorrect. Kaziranga is not the Project Cheetah litter site described.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -583,19 +583,19 @@
     "difficulty": "easy",
     "text": "A farmer raises cattle and sells raw milk. What sector primarily describes this production?",
     "options": [
-      "Primary",
+      "Only public sector",
       "Secondary",
-      "Tertiary",
-      "Only public sector"
+      "Primary",
+      "Tertiary"
     ],
-    "answer": 0,
+    "answer": 2,
     "optionRationales": [
-      "Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
+      "'Only public sector' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
       "'Secondary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
-      "'Tertiary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
-      "'Only public sector' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary."
+      "Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
+      "'Tertiary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary."
     ],
-    "rationale": "A. Correct. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nB. Incorrect. 'Secondary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nC. Incorrect. 'Tertiary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nD. Incorrect. 'Only public sector' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
+    "rationale": "A. Incorrect. 'Only public sector' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nB. Incorrect. 'Secondary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nC. Correct. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.\n\nD. Incorrect. 'Tertiary' does not satisfy the specific condition. Primary activities directly use natural resources including livestock; manufacturing is secondary, services tertiary.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -615,19 +615,19 @@
     "difficulty": "difficult",
     "text": "A conductor has resistance R and conductance G. Its resistance becomes twice as large. Which pair gives the new conductance and its SI unit?",
     "options": [
-      "2G, ohm",
-      "G/2, siemens",
       "G/2, ohm",
+      "G/2, siemens",
+      "2G, ohm",
       "2G, siemens"
     ],
     "answer": 1,
     "optionRationales": [
-      "2G, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
-      "Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
       "G/2, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
+      "Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
+      "2G, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
       "2G, siemens is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens."
     ],
-    "rationale": "A. Incorrect. 2G, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nB. Correct. Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nC. Incorrect. G/2, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nD. Incorrect. 2G, siemens is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
+    "rationale": "A. Incorrect. G/2, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nB. Correct. Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nC. Incorrect. 2G, ohm is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.\n\nD. Incorrect. 2G, siemens is inconsistent with the calculation or rule: Electrical conductance is reciprocal resistance, so doubling resistance halves conductance; its SI unit is siemens.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -647,19 +647,19 @@
     "difficulty": "medium",
     "text": "Which statement correctly describes Directive Principles of State Policy?",
     "options": [
-      "All enforceable exactly as Fundamental Rights",
       "Only recommendations of Parliament rules",
-      "Not enforceable in court but fundamental in governance",
-      "Automatically override every Fundamental Right"
+      "All enforceable exactly as Fundamental Rights",
+      "Automatically override every Fundamental Right",
+      "Not enforceable in court but fundamental in governance"
     ],
-    "answer": 2,
+    "answer": 3,
     "optionRationales": [
-      "'All enforceable exactly as Fundamental Rights' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
       "'Only recommendations of Parliament rules' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
-      "Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
-      "'Automatically override every Fundamental Right' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them."
+      "'All enforceable exactly as Fundamental Rights' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
+      "'Automatically override every Fundamental Right' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
+      "Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them."
     ],
-    "rationale": "A. Incorrect. 'All enforceable exactly as Fundamental Rights' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nB. Incorrect. 'Only recommendations of Parliament rules' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nC. Correct. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nD. Incorrect. 'Automatically override every Fundamental Right' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
+    "rationale": "A. Incorrect. 'Only recommendations of Parliament rules' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nB. Incorrect. 'All enforceable exactly as Fundamental Rights' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nC. Incorrect. 'Automatically override every Fundamental Right' does not satisfy the specific condition. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.\n\nD. Correct. Article 37 says courts do not enforce the provisions, yet they are fundamental to governance and State should apply them.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -679,19 +679,19 @@
     "difficulty": "medium",
     "text": "Which duty concerns a parent or guardian providing educational opportunity to a child aged six to fourteen?",
     "options": [
-      "Article 17",
       "Article 25",
       "Article 280",
-      "Article 51A(k)"
+      "Article 51A(k)",
+      "Article 17"
     ],
-    "answer": 3,
+    "answer": 2,
     "optionRationales": [
-      "'Article 17' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
       "'Article 25' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
       "'Article 280' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
-      "Article 51A(k) assigns this parent/guardian duty, complementing the right to education."
+      "Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
+      "'Article 17' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education."
     ],
-    "rationale": "A. Incorrect. 'Article 17' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nB. Incorrect. 'Article 25' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nC. Incorrect. 'Article 280' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nD. Correct. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
+    "rationale": "A. Incorrect. 'Article 25' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nB. Incorrect. 'Article 280' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nC. Correct. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.\n\nD. Incorrect. 'Article 17' does not satisfy the specific condition. Article 51A(k) assigns this parent/guardian duty, complementing the right to education.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -711,19 +711,19 @@
     "difficulty": "medium",
     "text": "A map scale is 1:100,000. A road measures 3.6 cm on the map. Ground distance?",
     "options": [
-      "3.6 km",
-      "0.36 km",
       "36 km",
-      "360 km"
+      "3.6 km",
+      "360 km",
+      "0.36 km"
     ],
-    "answer": 0,
+    "answer": 1,
     "optionRationales": [
-      "1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
-      "'0.36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
       "'36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
-      "'360 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km."
+      "1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
+      "'360 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
+      "'0.36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km."
     ],
-    "rationale": "A. Correct. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nB. Incorrect. '0.36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nC. Incorrect. '36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nD. Incorrect. '360 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
+    "rationale": "A. Incorrect. '36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nB. Correct. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nC. Incorrect. '360 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.\n\nD. Incorrect. '0.36 km' does not satisfy the specific condition. 1 cm represents 100,000 cm=1 km; 3.6 cm=3.6 km.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -743,19 +743,19 @@
     "difficulty": "medium",
     "text": "Under RBI's Digital Rupee FAQ, which is a digital form of cash issued by the Reserve Bank itself and a liability of that central bank?",
     "options": [
-      "Private store loyalty points",
-      "e₹ digital rupee",
+      "A commercial bank's fixed deposit",
       "UPI as a payment instruction",
-      "A commercial bank's fixed deposit"
+      "Private store loyalty points",
+      "e₹ digital rupee"
     ],
-    "answer": 1,
+    "answer": 3,
     "optionRationales": [
-      "Private points are a store-specific benefit and not RBI currency.",
-      "RBI issues e₹ as central-bank digital currency; it is an RBI liability.",
+      "A commercial deposit is a claim on that bank, not digital central-bank cash.",
       "UPI transfers money through a payment system; it is not itself a central-bank note.",
-      "A commercial deposit is a claim on that bank, not digital central-bank cash."
+      "Private points are a store-specific benefit and not RBI currency.",
+      "RBI issues e₹ as central-bank digital currency; it is an RBI liability."
     ],
-    "rationale": "A. Incorrect. Private points are a store-specific benefit and not RBI currency.\n\nB. Correct. RBI issues e₹ as central-bank digital currency; it is an RBI liability.\n\nC. Incorrect. UPI transfers money through a payment system; it is not itself a central-bank note.\n\nD. Incorrect. A commercial deposit is a claim on that bank, not digital central-bank cash.",
+    "rationale": "A. Incorrect. A commercial deposit is a claim on that bank, not digital central-bank cash.\n\nB. Incorrect. UPI transfers money through a payment system; it is not itself a central-bank note.\n\nC. Incorrect. Private points are a store-specific benefit and not RBI currency.\n\nD. Correct. RBI issues e₹ as central-bank digital currency; it is an RBI liability.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -775,19 +775,19 @@
     "difficulty": "medium",
     "text": "If a question arises whether an MP is disqualified under Article 102(1), who decides after obtaining the Election Commission's opinion?",
     "options": [
-      "Speaker alone",
       "Attorney General",
-      "President",
-      "Finance Minister"
+      "Finance Minister",
+      "Speaker alone",
+      "President"
     ],
-    "answer": 2,
+    "answer": 3,
     "optionRationales": [
-      "'Speaker alone' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
       "'Attorney General' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
-      "Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
-      "'Finance Minister' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion."
+      "'Finance Minister' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
+      "'Speaker alone' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
+      "Article 103 makes the President the deciding authority and requires the Election Commission's opinion."
     ],
-    "rationale": "A. Incorrect. 'Speaker alone' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nB. Incorrect. 'Attorney General' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nC. Correct. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nD. Incorrect. 'Finance Minister' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
+    "rationale": "A. Incorrect. 'Attorney General' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nB. Incorrect. 'Finance Minister' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nC. Incorrect. 'Speaker alone' does not satisfy the specific condition. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.\n\nD. Correct. Article 103 makes the President the deciding authority and requires the Election Commission's opinion.",
     "reviewed": false,
     "source": {
       "kind": "original",
