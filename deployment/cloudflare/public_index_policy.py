@@ -21,6 +21,7 @@ TOP_LEVEL = (
     "/disclaimer", "/nursing/", "/norcet/mock-tests/", "/robots.txt",
     "/sitemap.xml", "/ssc/", "/ssc/mock-tests/",
 )
+RAILWAY_PUBLIC_ROUTES = ("/railway/", "/railway/mock-tests/")
 CHAPTER_PATTERNS = ("/nursing/:chapter/", "/ssc/chapters/:chapter/")
 PUBLIC_PATTERNS = TOP_LEVEL + CHAPTER_PATTERNS
 CHAPTER_ROUTE = re.compile(r"/(?:nursing|ssc/chapters)/[a-z0-9]+(?:-[a-z0-9]+)*/")
@@ -30,7 +31,10 @@ SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 def public_rule(url):
     """Offline representation of the exact-host header detach rules."""
     u = urlsplit(url)
-    if f"{u.scheme}://{u.netloc}" not in PUBLIC_ORIGINS:
+    origin = f"{u.scheme}://{u.netloc}"
+    if u.path in RAILWAY_PUBLIC_ROUTES:
+        return PRIMARY_ORIGIN + u.path if origin == PRIMARY_ORIGIN else None
+    if origin not in PUBLIC_ORIGINS:
         return None
     for path in PUBLIC_PATTERNS:
         if ":chapter" in path:
@@ -62,7 +66,7 @@ def verify_header_config(headers):
             raise ValueError("Cloudflare header line exceeds limit")
     if len(blocks) > 100:
         raise ValueError("Cloudflare Pages supports at most 100 header rules")
-    expected = {host + path for host in PUBLIC_ORIGINS for path in PUBLIC_PATTERNS}
+    expected = {host + path for host in PUBLIC_ORIGINS for path in PUBLIC_PATTERNS} | {PRIMARY_ORIGIN + path for path in RAILWAY_PUBLIC_ROUTES}
     detached = {rule for rule, directives in blocks.items()
                 if "! X-Robots-Tag" in directives}
     if detached != expected or any(blocks[rule] != ["! X-Robots-Tag"] for rule in expected):
@@ -114,10 +118,10 @@ def validate_public_index_policy(site):
             raise ValueError("Sitemap cannot list itself or robots.txt as study pages")
         if CHAPTER_ROUTE.fullmatch(u.path):
             expected_chapters.add(u.path.lstrip("/") + "index.html")
-        elif u.path not in TOP_LEVEL:
+        elif u.path not in TOP_LEVEL + RAILWAY_PUBLIC_ROUTES:
             raise ValueError("Invalid native public chapter slug: " + u.path)
         routes.add(u.path)
-    if set(TOP_LEVEL) - {"/robots.txt", "/sitemap.xml"} != routes - {
+    if set(TOP_LEVEL + RAILWAY_PUBLIC_ROUTES) - {"/robots.txt", "/sitemap.xml"} != routes - {
             "/" + p.removesuffix("index.html") for p in expected_chapters}:
         raise ValueError("Missing exact native/top-level public sitemap routes")
     actual_chapters = set()
@@ -205,6 +209,8 @@ def validate_public_index_policy(site):
             if head.canonicals!=[PRIMARY_ORIGIN+"/ssc/mock-tests/"] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
                 raise ValueError("SSC private mock route must remain noindex: "+entry)
     railway_dir=site/"railway"
+    if not railway_dir.is_dir():
+        raise ValueError("Missing public Railway guides")
     if railway_dir.exists():
         manifest=json.loads((site/"railway-manifest.json").read_text(encoding="utf-8"))
         ids=[m.get("id") for m in manifest["mocks"]]
@@ -214,10 +220,18 @@ def validate_public_index_policy(site):
         actual={x.relative_to(railway_dir).as_posix() for x in railway_dir.rglob("*") if x.is_file()}
         if actual!=expected:raise ValueError("Railway private route inventory mismatch")
         for entry in expected:
-            head=Head();head.feed((railway_dir/entry).read_text(encoding="utf-8"))
+            html=(railway_dir/entry).read_text(encoding="utf-8")
+            head=Head();head.feed(html)
             route="/railway/"+entry.removesuffix("index.html")
             canonical=PRIMARY_ORIGIN+("/railway/" if entry=="index.html" else "/railway/mock-tests/")
-            if head.canonicals!=[canonical] or "noindex" not in head.meta.get("robots","").lower() or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
+            noindex = "noindex" in head.meta.get("robots","").lower()
+            if route in RAILWAY_PUBLIC_ROUTES:
+                if (head.canonicals != [PRIMARY_ORIGIN + route] or noindex
+                        or public_rule(PRIMARY_ORIGIN + route) != PRIMARY_ORIGIN + route
+                        or any(public_rule(host + route) for host in PUBLIC_ORIGINS if host != PRIMARY_ORIGIN)
+                        or html.count('id="railway-native-guide"') != 1 or not head.h1):
+                    raise ValueError("Railway public guide is not canonical/indexable: "+entry)
+            elif head.canonicals!=[canonical] or not noindex or any(public_rule(host+route) for host in PUBLIC_ORIGINS):
                 raise ValueError("Railway route must remain private to indexing: "+entry)
             match=re.fullmatch(r"mock-tests/(rrb-level1-cen09-2025-cbt-mock-[0-9]{2})/(?:result/)?index.html",entry)
             if match and head.meta.get("railway-native-paper")!=match[1]:raise ValueError("Railway paper identity mismatch")

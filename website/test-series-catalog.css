@@ -48,3 +48,48 @@ html[data-exam=ssc] .ts-fact{padding:5px 7px}
 .ts-secondary-card{display:flex;flex-direction:column;gap:7px;align-items:flex-start;min-width:0;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
 .ts-secondary-card h3{margin:0;font-size:15px;line-height:1.35;overflow-wrap:anywhere}.ts-secondary-card p{margin:0;font-size:12px;line-height:1.45}.ts-secondary-card .ts-open{margin-top:auto;max-width:100%;white-space:normal}.ts-secondary-card .ts-state{background:var(--accent-bg);border-color:var(--ds-action-border,var(--accent));color:var(--link)}
 .ts-secondary-card .ts-open:focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:3px}.ts-home-entry{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.ts-home-entry .ts-railway-teaser{margin:0;font-size:12px;color:var(--muted)}
+
+
+/* Matching premium exam-family directory: original design, no extra assets.
+ * Keep the existing filters, series counts, coming-soon and href semantics. */
+.ts-catalog{--ts-premium-tint:color-mix(in srgb,var(--paper) 93%,var(--ds-action,var(--accent)));--ts-premium-shadow:0 3px 14px color-mix(in srgb,var(--ink) 7%,transparent)}
+.ts-catalog>.ts-heading{padding:17px 18px;margin:0 0 12px;border:1px solid var(--line);border-radius:16px;background-color:var(--paper);background-image:linear-gradient(120deg,var(--ts-premium-tint),var(--paper) 65%);box-shadow:var(--ts-premium-shadow)}
+.ts-catalog>.ts-heading h1{font-size:clamp(27px,3vw,34px);letter-spacing:-.04em;line-height:1.2}
+.ts-catalog>.ts-heading p:last-child{font-size:14px;line-height:1.5;color:var(--muted);max-width:68ch}
+.ts-catalog>.master-chapter-actions{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:8px;gap:6px;margin:0 0 10px;box-shadow:var(--ts-premium-shadow)}
+.ts-catalog>.master-chapter-actions .master-chapter-action{background:var(--ts-premium-tint);border:1px solid transparent;border-radius:10px;box-shadow:none;min-height:60px;padding:9px 12px;gap:5px;font-size:14px}
+.ts-catalog>.master-chapter-actions .master-chapter-action::before{display:none!important;content:none!important}
+.ts-catalog>.master-chapter-actions .master-chapter-action strong{font-size:14px;line-height:1.3}
+.ts-catalog>.master-chapter-actions .master-chapter-action small{font-size:12px;line-height:1.4}
+.ts-catalog>.master-chapter-actions .chapter-action-unavailable{background:color-mix(in srgb,var(--paper) 96%,var(--ink));cursor:default}
+.ts-catalog>.exam-rank-notice{border:0;background:transparent;padding:3px 0 5px;margin:0;gap:7px}
+.ts-catalog>.exam-rank-notice .exam-rank-label{border:1px solid #d3b9f3;border-radius:10px;padding:7px 10px;background:linear-gradient(110deg,#f4eaff,#fff1da);color:#5424a0;font-size:12px;line-height:1.4}
+[data-theme=dark] .ts-catalog>.exam-rank-notice .exam-rank-label{background:linear-gradient(110deg,#3c245c,#4b3821);color:#f5d4ff;border-color:#805bb7}
+.ts-catalog>.ts-controls{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);margin:8px 0;gap:10px}
+.ts-catalog .ts-grid{gap:13px}
+html:is([data-exam=ssc],[data-exam=railway]) .ts-catalog .ts-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:13px}
+html:is([data-exam=ssc],[data-exam=railway]) .ts-catalog .ts-card,.ts-catalog .ts-card{padding:15px;gap:9px;border-radius:16px;background:var(--paper);box-shadow:var(--ts-premium-shadow)}
+html:is([data-exam=ssc],[data-exam=railway]) .ts-catalog .ts-card h2,.ts-catalog .ts-card h2{font-size:19px;line-height:1.25;letter-spacing:-.025em}
+.ts-catalog .ts-card[data-status=available] .ts-state{color:#166534;background:#f0fdf4;border-color:#bbf7d0;border-radius:100px;padding:4px 8px;font-size:12px}
+[data-theme=dark] .ts-catalog .ts-card[data-status=available] .ts-state{color:#bbf7d0;background:#153525;border-color:#346e49}
+.ts-catalog .ts-facts{gap:0;border:1px solid var(--line);border-radius:10px;background:var(--ts-premium-tint);overflow:hidden}
+.ts-catalog .ts-fact{border:0;border-radius:0;background:transparent;padding:8px 10px;gap:2px}
+.ts-catalog .ts-fact:nth-child(odd){border-inline-end:1px solid var(--line)}
+.ts-catalog .ts-fact:nth-child(n+3){border-top:1px solid var(--line)}
+.ts-catalog .ts-fact strong{font-size:17px}
+.ts-catalog .ts-fact span{font-size:12px}
+.ts-catalog .ts-actions{padding-top:5px}
+.ts-catalog .ts-actions .ts-open{min-height:44px;font-size:14px;width:100%;border-radius:10px}
+.ts-catalog .ts-actions .ts-open::before{border-radius:10px;inset:2px 0}
+.ts-catalog .ts-secondary-card{border-radius:15px;box-shadow:var(--ts-premium-shadow)}
+@media(max-width:500px){
+ .ts-catalog>.ts-heading{padding:13px;margin-bottom:9px}
+ html:is([data-exam=ssc],[data-exam=railway]) .ts-catalog .ts-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ .ts-catalog>.master-chapter-actions{padding:6px;gap:5px}
+ .ts-catalog>.master-chapter-actions .master-chapter-action{padding:8px;min-height:70px}
+ html:is([data-exam=ssc],[data-exam=railway]) .ts-catalog .ts-card,.ts-catalog .ts-card{padding:12px}
+ .ts-catalog>.ts-controls{padding:8px}
+}
+
+html.studio-react #exam-main .ts-catalog>nav.master-chapter-actions>.master-chapter-action{background:var(--ts-premium-tint);border:1px solid transparent;border-radius:10px;box-shadow:none;padding:8px 10px}
+html.studio-react #exam-main .ts-catalog>nav.master-chapter-actions>.chapter-action-unavailable{background:color-mix(in srgb,var(--paper) 96%,var(--ink))}

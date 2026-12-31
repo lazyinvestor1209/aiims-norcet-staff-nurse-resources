@@ -174,7 +174,8 @@ try:
                 expect(reviewed.locator("svg")).to_have_attribute("aria-hidden","true")
                 difficulty_filter=page.get_by_label("Mock difficulty",exact=True)
                 expect(page.get_by_role("combobox",name="Mock difficulty",exact=True)).to_have_count(1)
-                assert page.locator(".ssc-mock-series>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return c.right<=s.left+1&&s.width<e.clientWidth&&s.height>=44}")
+                filter_geometry=page.locator(".ssc-mock-series .series-filter-toolbar>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return {aligned:c.right<=s.left+1,compact:s.width<e.clientWidth,touchTarget:s.height>=44,countRight:c.right,selectLeft:s.left,selectWidth:s.width,selectHeight:s.height,controlsWidth:e.clientWidth}}")
+                assert filter_geometry["aligned"] and filter_geometry["compact"] and filter_geometry["touchTarget"],(width,filter_geometry)
                 difficulty_filter.select_option("L3")
                 assert page.locator(".ssc-mock-series-card:visible").count()>=1
                 assert page.locator(".ssc-mock-series-card:visible:not([data-mock-difficulty=L3])").count()==0

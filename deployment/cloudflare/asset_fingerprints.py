@@ -306,9 +306,22 @@ def native_railway_entries(root):
     entries=("railway/index.html","railway/mock-tests/index.html","railway/mock-tests/saved/index.html",*(f"railway/mock-tests/{i}/index.html" for i in sorted(ids)),*(f"railway/mock-tests/{i}/result/index.html" for i in sorted(ids)))
     actual={p.relative_to(root).as_posix() for p in (root/"railway").rglob("*.html")}
     if actual!=set(entries):raise ValueError("Unexpected Railway native entry")
+    # Exactly the two reviewed substantive public guides may be indexable.
+    # Every other native Railway entry retains the existing noindex boundary.
+    from seo import Head
+    public={"railway/index.html":"/railway/","railway/mock-tests/index.html":"/railway/mock-tests/"}
     for entry in entries:
-        html=(root/entry).read_text(encoding="utf-8")
-        if '<meta name="robots" content="noindex, follow">' not in html or AssetTags(html).bases!=["../"*(len(Path(entry).parts)-1)]:
+        path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):
+            raise ValueError("Unsafe Railway native entry: "+entry)
+        html=path.read_text(encoding="utf-8")
+        head=Head();head.feed(html)
+        canonical="https://www.justmockai.com"+public.get(entry,"/railway/mock-tests/")
+        noindex="noindex" in head.meta.get("robots","").lower()
+        if (AssetTags(html).bases!=["../"*(len(Path(entry).parts)-1)] or head.canonicals!=[canonical]
+                or noindex!=(entry not in public)
+                or (entry in public and (html.count('id="railway-native-guide"')!=1 or not head.h1))
+                or (entry not in public and '<meta name="robots" content="noindex, follow">' not in html)):
             raise ValueError("Unsafe Railway native entry: "+entry)
     return entries
 

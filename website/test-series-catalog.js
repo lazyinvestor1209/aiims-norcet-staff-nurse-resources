@@ -36,13 +36,13 @@
   // manifest is deliberately absent, so nothing is promoted as published.
   for(const test of row.catalog?.mocks||[]){
    if(!test||typeof test.id!=='string'||typeof test.title!=='string')continue;
-   const key=typeof test.seriesId==='string'&&test.seriesId?test.seriesId:test.id;
-   if(!groups.has(key))groups.set(key,{id:key,family:row.f.id,familyName:row.f.name,title:typeof test.seriesTitle==='string'?test.seriesTitle:test.title,stage:typeof test.stage==='string'?test.stage:'Full mock',items:new Set(),questions:finite(test.questions),minutes:finite(test.minutes),correctMarks:finite(test.correctMarks),penalty:typeof test.penalty==='number'&&test.penalty>=0?test.penalty:null,groupedMarking:groupedMarking(test),...(row.f.id==='railway'?{mockDifficulty:test.mockDifficulty,description:'Earlier CEN 09/2025 pattern · English, Hindi or bilingual practice'}:{}),href:null});
+   const key=row.f.id==='railway'&&test.profileId==='rrb-level1-cen09-2025-cbt'?test.profileId:typeof test.seriesId==='string'&&test.seriesId?test.seriesId:test.id;
+   if(!groups.has(key))groups.set(key,{id:key,family:row.f.id,familyName:row.f.name,title:row.f.id==='railway'?'RRB Group D (Level 1)':typeof test.seriesTitle==='string'?test.seriesTitle:test.title,stage:typeof test.stage==='string'?test.stage:'Full mock',items:new Set(),questions:finite(test.questions),minutes:finite(test.minutes),correctMarks:finite(test.correctMarks),penalty:typeof test.penalty==='number'&&test.penalty>=0?test.penalty:null,groupedMarking:groupedMarking(test),...(row.f.id==='railway'?{description:'Earlier CEN 09/2025 pattern · English, Hindi or bilingual practice'}:{}),href:null});
    const g=groups.get(key);g.items.add(test.id);
    // Only an explicitly provided local relative path can open a published series.
    // Never accept external, protocol-relative, javascript: or traversal URLs.
    const href=test.seriesHref;
-   if(typeof href==='string'&&/^\.\/[a-z0-9][a-z0-9_./?=&%-]*$/i.test(href)&&!href.includes('..')&&!href.includes('%2e')&&!href.includes('%2E'))g.href=row.f.id==='ssc'&&test.profileId===key&&root.SarkariPeExams?.sscMockHref?root.SarkariPeExams.sscMockHref(key)||href:href;
+   if(typeof href==='string'&&/^\.\/[a-z0-9][a-z0-9_./?=&%-]*$/i.test(href)&&!href.includes('..')&&!href.includes('%2e')&&!href.includes('%2E'))g.href=row.f.id==='railway'&&test.profileId==='rrb-level1-cen09-2025-cbt'?'./railway/mock-tests/':row.f.id==='ssc'&&test.profileId===key&&root.SarkariPeExams?.sscMockHref?root.SarkariPeExams.sscMockHref(key)||href:href;
    for(const field of ['questions','minutes','correctMarks'])if(g[field]!==finite(test[field]))g[field]=null;
    if(g.penalty!==test.penalty)g.penalty=null;
    if(g.groupedMarking!==groupedMarking(test))g.groupedMarking=null;
@@ -143,7 +143,7 @@
   function card(item){
    const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
    const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity,state);
-   const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');title.id='ts-series-title-'+item.id;a.append(top,title);if(item.family==='railway'){const badge=root.SarkariPeExamInstructions?.mockDifficultyBadge?.(item.mockDifficulty??null);if(badge)a.append(badge)}if(item.stage&&!item.title.toLowerCase().includes(item.stage.toLowerCase()))a.append(stage);
+   const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');title.id='ts-series-title-'+item.id;a.append(top,title);if(item.stage&&!item.title.toLowerCase().includes(item.stage.toLowerCase()))a.append(stage);
    if(item.status==='available')a.append(n('p',(root.SarkariPeExams?.preparationLabel?.(item.family,item.id)||'Independent preparation')+' · Free practice','ts-description muted'));
     if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
    const facts=n('div','','ts-facts'),metric=(value,label)=>{const box=n('div','','ts-fact');box.append(n('strong',value),n('span',label));return box};
