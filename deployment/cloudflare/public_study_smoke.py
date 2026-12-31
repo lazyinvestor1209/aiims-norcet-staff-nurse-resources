@@ -517,7 +517,8 @@ def main():
                     record=next(r for r in expected if r["profile"]=="norcet-mains-practice" and r["number"]==4)
                     paper=record["path"]
                     page.goto(native_mock+"mock-004/",wait_until="domcontentloaded")
-                    selected=page.locator("#catalog .card[data-paper]").filter(has=page.get_by_text(record["title"],exact=True))
+                    selected=page.locator(f'#catalog .card[data-paper="{paper}"]')
+                    assert selected.locator(".exam-series-card-title").inner_text(timeout=30000)=="NORCET 12 · 2027 Mains Full Mock 04"
                     selected.wait_for(state="visible",timeout=30000)
                     assert selected.get_attribute("data-paper")==paper
                     assert page.locator("base").get_attribute("href")=="../../../"

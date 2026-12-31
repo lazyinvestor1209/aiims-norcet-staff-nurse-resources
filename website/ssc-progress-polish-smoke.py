@@ -157,7 +157,12 @@ try:
                 visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
                 series,geometry=header(page,mocks[0]["seriesTitle"],kicker_visible)
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
-                compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
+                rules=page.locator(".ssc-mock-series .compact-series-rules")
+                expect(rules).not_to_have_attribute("open","")
+                rules.locator(":scope > summary").click()
+                compact_stats(rules.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
+                rules.locator(":scope > summary").click()
+                expect(rules).not_to_have_attribute("open","")
                 expect(series).to_contain_text("100 questions · 60 min · +2 correct / −0.5 incorrect")
                 rank_notice(page)
                 # Whole-mock labels are distinct from question difficulty.

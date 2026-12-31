@@ -78,6 +78,20 @@
  }
  // Shared, informational catalog-only status. No rank, percentile, backend,
  // interaction, account or estimate is provided by this announcement.
+ // Display only: no source, attempt or route identity is rewritten.
+ function nursingMockTitle(record){
+  const number=record?.number,stage=record?.profile==='norcet-mains-practice'?'Mains':record?.profile==='norcet-prelims-practice'?'Prelims':null;
+  if(!stage||!Number.isSafeInteger(number)||number<1||number>100)return 'Nursing full mock';
+  const title='NORCET 12 · 2027 '+stage+' Full Mock '+String(number).padStart(2,'0');
+  return record.archived===true?title+' · Earlier version':title;
+ }
+ function sscMockTitle(profile,id){
+  const match=/^((cgl|chsl|mts|cpo)-\d{4}-(tier1|cbe|paper1))-mock-(\d{2,3})$/.exec(typeof id==='string'?id:'');
+  const known={cgl:['tier1','Tier I'],chsl:['tier1','Tier I'],mts:['cbe','CBE'],cpo:['paper1','Paper I']};
+  const stage=match&&known[match[2]];
+  if(!stage||profile!==match[1]||stage[0]!==match[3]||Number(match[4])<1)return 'SSC saved full mock';
+  return 'SSC '+match[2].toUpperCase()+' · 2027 '+stage[1]+' Mock '+String(Number(match[4])).padStart(2,'0');
+ }
  function rankNotice(){
   const note=node('aside',undefined,'exam-rank-notice');note.setAttribute('aria-label','All India Rank availability');
   note.append(node('strong','All India Rank · Coming soon','exam-rank-label'),node('p','National ranks and leaderboards are not available yet.','exam-rank-copy'));
@@ -287,5 +301,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
 })();
