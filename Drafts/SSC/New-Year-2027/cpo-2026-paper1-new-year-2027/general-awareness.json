@@ -4,7 +4,7 @@
     "chapterId": "ga-polity",
     "topicId": "supreme-court-jurisdiction",
     "objective": "Apply Supreme Court review power under Article137",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "A party seeks the Supreme Court's review of its own judgment, subject to applicable rules. Which Article provides this power?",
     "options": [
       "Article 143",
@@ -67,23 +67,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-g03",
     "chapterId": "ga-polity",
     "topicId": "parliamentary-procedure",
-    "objective": "Identify permitted spoken mother tongue in Parliament with presiding permission",
-    "difficulty": "medium",
-    "text": "A member cannot adequately express herself in Hindi or English in Parliament. Under Article 120 who may permit her to speak in her mother tongue?",
+    "objective": "Distinguish an individual mother-tongue permission under Article120 from changing all business languages",
+    "difficulty": "difficult",
+    "text": "A member of Parliament cannot adequately express herself in Hindi or English. Assess these propositions under Article 120: I. With permission of the presiding officer she may use her mother tongue. II. Such permission automatically makes that language an official language of Parliament for all business. Which is correct?",
     "options": [
-      "President only",
-      "Chairman or Speaker, as applicable, or person acting in that capacity",
-      "Secretary-General without presiding authority",
-      "Chief Justice alone"
+      "Only II",
+      "Only I",
+      "Both I and II",
+      "Neither I nor II"
     ],
     "answer": 1,
     "optionRationales": [
-      "'President only' does not satisfy the specific condition. Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed.",
-      "Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed.",
-      "'Secretary-General without presiding authority' does not satisfy the specific condition. Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed.",
-      "'Chief Justice alone' does not satisfy the specific condition. Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed."
+      "Only II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
+      "Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
+      "Both I and II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
+      "Neither I nor II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules."
     ],
-    "rationale": "A. Incorrect. 'President only' does not satisfy the specific condition. Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed.\n\nB. Correct. Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed.\n\nC. Incorrect. 'Secretary-General without presiding authority' does not satisfy the specific condition. Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed.\n\nD. Incorrect. 'Chief Justice alone' does not satisfy the specific condition. Article 120 allows the relevant presiding officer or acting presider to permit mother-tongue speech where needed.",
+    "rationale": "A. Incorrect. Only II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nB. Correct. Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nC. Incorrect. Both I and II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.\n\nD. Incorrect. Neither I nor II is inconsistent with the calculation or rule: Article 120 authorises the presiding officer to permit an individual member to speak in her mother tongue in these circumstances. This exception does not alter the general language rules.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -259,23 +259,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-g09",
     "chapterId": "ga-science",
     "topicId": "physics-electricity",
-    "objective": "Apply Ohm law to compare power dissipation at same voltage",
-    "difficulty": "medium",
-    "text": "Two resistors 4Ω and 12Ω are separately connected to same ideal 12V supply. Ratio of powers P4:P12?",
+    "objective": "Compare resistor powers with changed voltage and differing resistance",
+    "difficulty": "difficult",
+    "text": "Two resistors of 4Ω and 12Ω are separately connected across the same ideal 12V source. The connection of the 4Ω resistor is switched to an ideal 6V source. Find the ratio of its new power to the unchanged power in the 12Ω resistor.",
     "options": [
+      "4:3",
+      "3:1",
       "1:3",
-      "1:1",
-      "9:1",
-      "3:1"
+      "3:4"
     ],
     "answer": 3,
     "optionRationales": [
-      "'1:3' does not satisfy the specific condition. P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1.",
-      "'1:1' does not satisfy the specific condition. P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1.",
-      "'9:1' does not satisfy the specific condition. P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1.",
-      "P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1."
+      "4:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
+      "3:1 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
+      "1:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
+      "P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4."
     ],
-    "rationale": "A. Incorrect. '1:3' does not satisfy the specific condition. P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1.\n\nB. Incorrect. '1:1' does not satisfy the specific condition. P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1.\n\nC. Incorrect. '9:1' does not satisfy the specific condition. P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1.\n\nD. Correct. P=V²/R at fixed voltage; ratio=(1/4):(1/12)=3:1.",
+    "rationale": "A. Incorrect. 4:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nB. Incorrect. 3:1 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nC. Incorrect. 1:3 is inconsistent with the calculation or rule: P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.\n\nD. Correct. P=V²/R. Changed resistor power=36/4=9W; unchanged resistor power=144/12=12W. Ratio=3:4.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -355,23 +355,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-g12",
     "chapterId": "ga-science",
     "topicId": "physics-gravitation",
-    "objective": "Relate acceleration and mass under fixed gravity in ideal free fall",
-    "difficulty": "medium",
-    "text": "Two bodies of masses 1 kg and 4 kg fall in an ideal vacuum near Earth's surface. Ratio of their gravitational accelerations?",
+    "objective": "Distinguish gravitational force scaling with mass from identical freefall acceleration",
+    "difficulty": "difficult",
+    "text": "Two objects of mass 1 kg and 4 kg fall freely near Earth's surface in vacuum. Compare the gravitational force on the heavier object with that on the lighter object, and their accelerations.",
     "options": [
-      "1:4",
-      "4:1",
-      "1:1",
-      "1:16"
+      "Force equal, accelerations in ratio 4:1",
+      "Force in ratio 1:4, accelerations equal",
+      "Force in ratio 4:1, accelerations equal",
+      "Force in ratio 4:1, accelerations in ratio 4:1"
     ],
     "answer": 2,
     "optionRationales": [
-      "'1:4' does not satisfy the specific condition. Both experience the same g in the same field; force depends on mass, acceleration F/m does not.",
-      "'4:1' does not satisfy the specific condition. Both experience the same g in the same field; force depends on mass, acceleration F/m does not.",
-      "Both experience the same g in the same field; force depends on mass, acceleration F/m does not.",
-      "'1:16' does not satisfy the specific condition. Both experience the same g in the same field; force depends on mass, acceleration F/m does not."
+      "Force equal, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
+      "Force in ratio 1:4, accelerations equal is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
+      "Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
+      "Force in ratio 4:1, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum."
     ],
-    "rationale": "A. Incorrect. '1:4' does not satisfy the specific condition. Both experience the same g in the same field; force depends on mass, acceleration F/m does not.\n\nB. Incorrect. '4:1' does not satisfy the specific condition. Both experience the same g in the same field; force depends on mass, acceleration F/m does not.\n\nC. Correct. Both experience the same g in the same field; force depends on mass, acceleration F/m does not.\n\nD. Incorrect. '1:16' does not satisfy the specific condition. Both experience the same g in the same field; force depends on mass, acceleration F/m does not.",
+    "rationale": "A. Incorrect. Force equal, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.\n\nB. Incorrect. Force in ratio 1:4, accelerations equal is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.\n\nC. Correct. Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.\n\nD. Incorrect. Force in ratio 4:1, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -452,7 +452,7 @@
     "chapterId": "ga-science",
     "topicId": "astronomy",
     "objective": "Identify dominant gas composition of Saturn as hydrogen and helium",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "text": "Saturn is composed primarily of which two elements?",
     "options": [
       "Nitrogen and oxygen",
@@ -643,27 +643,27 @@
     "id": "ssc:cpo-2026-p1-ny2027-g21",
     "chapterId": "ga-economy",
     "topicId": "demand-supply",
-    "objective": "Find surplus at a stated market price using supplied schedule without identifying price floor",
-    "difficulty": "medium",
-    "text": "At ₹25, sellers offer 130 units and buyers demand 90 units. What is excess supply?",
+    "objective": "Infer market imbalance and direction of price adjustment rather than arithmetic alone",
+    "difficulty": "difficult",
+    "text": "In a competitive market, at ₹25 sellers supply 130 units but buyers demand 90 units. Assume other conditions are unchanged and the price is free to adjust. Which statement describes the imbalance and the expected direction of price adjustment?",
     "options": [
-      "90 units",
-      "130 units",
-      "220 units",
-      "40 units"
+      "Excess demand; upward pressure",
+      "No imbalance; unchanged price",
+      "Excess demand; downward pressure",
+      "Excess supply; downward pressure"
     ],
     "answer": 3,
     "optionRationales": [
-      "'90 units' does not satisfy the specific condition. Excess supply=quantity supplied−quantity demanded=130−90=40.",
-      "'130 units' does not satisfy the specific condition. Excess supply=quantity supplied−quantity demanded=130−90=40.",
-      "'220 units' does not satisfy the specific condition. Excess supply=quantity supplied−quantity demanded=130−90=40.",
-      "Excess supply=quantity supplied−quantity demanded=130−90=40."
+      "Excess demand; upward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
+      "No imbalance; unchanged price is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
+      "Excess demand; downward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
+      "Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium."
     ],
-    "rationale": "A. Incorrect. '90 units' does not satisfy the specific condition. Excess supply=quantity supplied−quantity demanded=130−90=40.\n\nB. Incorrect. '130 units' does not satisfy the specific condition. Excess supply=quantity supplied−quantity demanded=130−90=40.\n\nC. Incorrect. '220 units' does not satisfy the specific condition. Excess supply=quantity supplied−quantity demanded=130−90=40.\n\nD. Correct. Excess supply=quantity supplied−quantity demanded=130−90=40.",
+    "rationale": "A. Incorrect. Excess demand; upward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.\n\nB. Incorrect. No imbalance; unchanged price is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.\n\nC. Incorrect. Excess demand; downward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.\n\nD. Correct. Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Market Equilibrium p2 definition of excess supply https://www.ncert.nic.in/textbook/pdf/leec205.pdf#page=2. Independent final source/language/key review pending. "
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Market Equilibrium p2 definition of excess supply https://www.ncert.nic.in/textbook/pdf/leec205.pdf#page=2. Independent final source/language/key review pending.  NCERT Market Equilibrium excess supply and market adjustment, https://www.ncert.nic.in/textbook/pdf/leec205.pdf#page=15."
     },
     "examProfiles": [
       "cpo-2026-paper1"
@@ -675,23 +675,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-g22",
     "chapterId": "ga-geography",
     "topicId": "longitude-time",
-    "objective": "Infer westward local solar time difference at fixed longitude",
-    "difficulty": "medium",
-    "text": "At the same instant, local mean solar time at 60°E is 12:00. At 45°E what is the local mean solar time?",
+    "objective": "Compute two simultaneous local mean solar times across Greenwich",
+    "difficulty": "difficult",
+    "text": "At the same instant, local mean solar time at 60°E is 14:00. Two observatories at 15°E and 15°W report local mean solar time. Which pair is correct, in that order?",
     "options": [
-      "11:00",
-      "10:00",
-      "12:00",
-      "13:00"
+      "11:00, 09:00",
+      "17:00, 19:00",
+      "13:00, 12:00",
+      "10:00, 08:00"
     ],
     "answer": 0,
     "optionRationales": [
-      "15° longitude difference equals 1 hour. Western location has earlier time: 11:00.",
-      "'10:00' does not satisfy the specific condition. 15° longitude difference equals 1 hour. Western location has earlier time: 11:00.",
-      "'12:00' does not satisfy the specific condition. 15° longitude difference equals 1 hour. Western location has earlier time: 11:00.",
-      "'13:00' does not satisfy the specific condition. 15° longitude difference equals 1 hour. Western location has earlier time: 11:00."
+      "Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
+      "17:00, 19:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
+      "13:00, 12:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
+      "10:00, 08:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00."
     ],
-    "rationale": "A. Correct. 15° longitude difference equals 1 hour. Western location has earlier time: 11:00.\n\nB. Incorrect. '10:00' does not satisfy the specific condition. 15° longitude difference equals 1 hour. Western location has earlier time: 11:00.\n\nC. Incorrect. '12:00' does not satisfy the specific condition. 15° longitude difference equals 1 hour. Western location has earlier time: 11:00.\n\nD. Incorrect. '13:00' does not satisfy the specific condition. 15° longitude difference equals 1 hour. Western location has earlier time: 11:00.",
+    "rationale": "A. Correct. Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nB. Incorrect. 17:00, 19:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nC. Incorrect. 13:00, 12:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.\n\nD. Incorrect. 10:00, 08:00 is inconsistent with the calculation or rule: Going west shifts local solar time earlier by one hour for each 15° longitude. 60°E to 15°E is 45° west (3h), so 11:00. To 15°W is 75° west (5h), so 09:00.",
     "reviewed": false,
     "source": {
       "kind": "original",
