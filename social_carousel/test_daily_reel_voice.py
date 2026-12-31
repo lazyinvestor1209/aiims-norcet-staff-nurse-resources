@@ -60,6 +60,20 @@ class VoiceBudgetTests(unittest.TestCase):
         self.assertFalse(v.reserve_voice_calls(s,trigger("a"),3,NOW+dt.timedelta(days=1)))
         self.assertTrue(v.reserve_voice_calls(s,trigger("d"),3,NOW+dt.timedelta(days=1)))
         self.assertEqual(s.save.call_count,4)
+    def test_nominal_alias_never_reserves_twice(self):
+        s=state()
+        self.assertTrue(v.reserve_voice_calls(s,trigger("reel-2026-12-31-20"),3,NOW))
+        self.assertFalse(v.reserve_voice_calls(s,trigger("2026-12-31-20"),3,NOW+dt.timedelta(days=1)))
+        self.assertEqual(s.save.call_count,1)
+    def test_owner_event_recheck_precedes_reservation(self):
+        s=state();authorize=Mock(side_effect=RuntimeError("authorization changed"))
+        proof={"IG_VOICE_FREE_TIER_VERIFIED":"true","IG_VOICE_PROJECT_ISOLATED":"true","GEMINI_API_KEY":"synthetic-test-key"}
+        with patch.object(v,"VoiceClient") as client:
+            v.narration_client(SimpleNamespace(base=v.META_AI_BASE),s,trigger("a"),authorize=authorize,environ=proof)
+            reserve=client.call_args.kwargs["reserve_calls"]
+            with self.assertRaises(RuntimeError):reserve(3)
+            s.save.assert_not_called()
+        authorize.assert_called_once()
     def test_pacific_day_boundary_and_malformed_state_fail_closed(self):
         s=state()
         with self.assertRaises(v.VoiceError):
