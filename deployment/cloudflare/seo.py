@@ -4,6 +4,7 @@ Single source of truth: existing exact public URL list. Never change private
 query routing, preview HTTP protection, study content or learner storage.
 """
 from html import escape
+from favicon import render_png
 from html.parser import HTMLParser
 from pathlib import Path
 import json
@@ -124,8 +125,12 @@ def add_seo_metadata(site):
     site = Path(site)
     if not (site / "seo-share.png").is_file():
         raise ValueError("Missing public social image")
+    # Standalone offline SEO checks also invoke this decorator without build.py.
+    # Generate the same favicon here so CI and the production build stay aligned.
     if not (site / "favicon.png").is_file():
-        raise ValueError("Missing Google-compatible PNG favicon")
+        render_png(site / "favicon.png")
+    if (site / "favicon.png").read_bytes()[:8] != b"\\x89PNG\\r\\n\\x1a\\n":
+        raise ValueError("Invalid Google-compatible PNG favicon")
     urls = [p.text for p in ET.parse(site / "sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     if not urls or len(urls) != len(set(urls)):
         raise ValueError("Empty or duplicate sitemap")
