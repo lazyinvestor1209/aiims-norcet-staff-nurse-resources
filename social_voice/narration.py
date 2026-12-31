@@ -17,6 +17,7 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 import subprocess
+import struct
 import sys
 import tempfile
 from typing import Callable
@@ -410,10 +411,46 @@ def _countdown_pcm() -> bytes:
     return pcm.tobytes()
 
 
+def _mp4_boxes(reader, start, end):
+    position = start
+    while position + 8 <= end:
+        reader.seek(position)
+        header = reader.read(8)
+        size, kind = struct.unpack(">I4s", header)
+        header_length = 8
+        if size == 1:
+            size, = struct.unpack(">Q", reader.read(8))
+            header_length = 16
+        elif size == 0:
+            size = end - position
+        if size < header_length or position + size > end:
+            raise ValueError
+        yield kind, position + header_length, position + size
+        position += size
+    if position != end:
+        raise ValueError
+
+
+def _check_mp4_layout(path):
+    # Progressive download layout; reject unsupported edit lists in all tracks.
+    with path.open("rb") as reader:
+        boxes = list(_mp4_boxes(reader, 0, path.stat().st_size))
+        kinds = [b[0] for b in boxes]
+        if kinds.count(b"moov") != 1 or b"mdat" not in kinds or kinds.index(b"moov") > kinds.index(b"mdat"):
+            raise ValueError
+        moov = boxes[kinds.index(b"moov")]
+        tracks = [box for box in _mp4_boxes(reader, moov[1], moov[2]) if box[0] == b"trak"]
+        if len(tracks) != 2 or any(
+            box[0] == b"edts" for track in tracks for box in _mp4_boxes(reader, track[1], track[2])
+        ):
+            raise ValueError
+
+
 def _verify_video(path: Path, resolution, seconds):
     try:
         if not path.is_file() or not 0 < path.stat().st_size < 95_000_000:
             raise ValueError
+        _check_mp4_layout(path)
         raw = subprocess.check_output([
             "ffprobe","-v","error","-show_streams","-show_format","-of","json",str(path)
         ], timeout=20)
@@ -425,12 +462,18 @@ def _verify_video(path: Path, resolution, seconds):
             or video[0]["codec_name"] != "h264" or audio[0]["codec_name"] != "aac"
             or (video[0]["width"], video[0]["height"]) != resolution
             or video[0]["r_frame_rate"] != "30/1"
+            or video[0]["avg_frame_rate"] != "30/1"
+            or int(video[0]["nb_frames"]) != round(seconds*FPS)
+            or video[0]["pix_fmt"] != "yuv420p"
+            or video[0].get("field_order") not in ("progressive", "unknown")
+            or int(audio[0]["sample_rate"]) != RATE or audio[0]["channels"] != 2
+            or not 0 < int(audio[0]["bit_rate"]) <= 160000
             or abs(float(info["format"]["duration"])-seconds) > .15
             or abs(float(audio[0]["duration"])-seconds) > .15
             or abs(float(video[0]["duration"])-seconds) > .15
         ):
             raise ValueError
-    except (OSError, ValueError, TypeError, KeyError, subprocess.SubprocessError):
+    except (OSError, ValueError, TypeError, KeyError, struct.error, subprocess.SubprocessError):
         raise VoiceError("VOICE_ENCODE_VERIFICATION_FAILED") from None
 
 
@@ -518,7 +561,7 @@ def assemble_reel(phases, output_path, client: VoiceClient, *,
             "-c:v","libx264","-preset","veryfast","-crf","23","-pix_fmt","yuv420p",
             "-flags","+cgop","-g","60","-maxrate","8M","-bufsize","16M",
             "-c:a","aac","-b:a","128k","-ar",str(RATE),"-ac","2",
-            "-movflags","+faststart","-t",f"{seconds:.9f}","-threads","2",str(candidate),
+            "-movflags","+faststart","-use_editlist","0","-t",f"{seconds:.9f}","-threads","2",str(candidate),
         ], timeout=240)
         _verify_video(candidate, resolution, seconds)
         cover_digest = None
