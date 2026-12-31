@@ -35,11 +35,11 @@
         ],
         "optionRationales": [
           "निशान हटने से कीटाणु न होने का सबूत नहीं मिलता।",
-          "निशान हटने से दवा की मात्रा या पूरी प्रक्रिया सही होने का पता नहीं चलता।",
+          "निशान हटने से कीटाणुनाशक की सही सांद्रता या पूरी प्रक्रिया सही होने का पता नहीं चलता।",
           "19÷20=95%; निशान हटना उस जगह के पोंछे जाने को दिखाता है, कीटाणुओं की मात्रा को नहीं।",
           "संक्रमण की निगरानी का कोई नतीजा नहीं दिया गया।"
         ],
-        "rationale": "A. गलत। निशान हटने से कीटाणु न होने का सबूत नहीं मिलता।\n\nB. गलत। निशान हटने से दवा की मात्रा या पूरी प्रक्रिया सही होने का पता नहीं चलता।\n\nC. सही। 19÷20=95%; निशान हटना उस जगह के पोंछे जाने को दिखाता है, कीटाणुओं की मात्रा को नहीं।\n\nD. गलत। संक्रमण की निगरानी का कोई नतीजा नहीं दिया गया।"
+        "rationale": "A. गलत। निशान हटने से कीटाणु न होने का सबूत नहीं मिलता।\n\nB. गलत। निशान हटने से कीटाणुनाशक की सही सांद्रता या पूरी प्रक्रिया सही होने का पता नहीं चलता।\n\nC. सही। 19÷20=95%; निशान हटना उस जगह के पोंछे जाने को दिखाता है, कीटाणुओं की मात्रा को नहीं।\n\nD. गलत। संक्रमण की निगरानी का कोई नतीजा नहीं दिया गया।"
       }
     },
     "source": {
@@ -252,8 +252,8 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-full-version2#page=67",
-      "locator": "Assessment and imperfect fluid balance records",
+      "url": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-full-version2#page=145",
+      "locator": "Assessment and incomplete loss estimates in fluid balance",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -650,7 +650,7 @@
         "rationale": "A. Incorrect: Agreement to companionship does not mean every sensitive question should be discussed in front of them.\n\nB. Correct: A separate confidential conversation supports safe disclosure, privacy and patient participation.\n\nC. Incorrect: The companion cannot substitute for the patient's own account.\n\nD. Incorrect: Potential safety concerns need appropriate assessment, not avoidance."
       },
       "hi": {
-        "text": "समझ-बूझ से फैसला लेने वाला वयस्क सामान्य जाँच में किसी साथी को साथ रखना चाहता है। नर्स को साथी द्वारा संभावित हिंसा के बारे में गोपनीय सवाल भी करने हैं। बात करने का सही तरीका क्या है?",
+        "text": "समझ-बूझ से फैसला लेने वाला वयस्क सामान्य जाँच में किसी साथी को साथ रखना चाहता है। नर्स को अंतरंग साथी (पति/पत्नी या पार्टनर) द्वारा संभावित हिंसा के बारे में गोपनीय सवाल भी करने हैं। बात करने का सही तरीका क्या है?",
         "options": [
           "मान लें साथी के सामने हर विषय पर बात करने की अनुमति है",
           "सामान्य सम्मानजनक तरीके और सुरक्षा नियम से मरीज के साथ अकेले बात करने का समय रखें",
@@ -670,7 +670,9 @@
       "kind": "independently-authored-source-based",
       "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool22.html",
       "locator": "Private time with patients and patient participation",
-      "additionalSources": [],
+      "additionalSources": [
+        "https://www.who.int/news-room/detail/20-06-2013-violence-against-women-a-global-health-problem-of-epidemic-proportions-"
+      ],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
@@ -686,7 +688,7 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "Two complete daytime bladder diary logs show 800 mL total measured urine each. Log A has 10 toilet voids and Log B has 5. No leakage was recorded. Which numerical comparison is correct?",
+        "text": "Two complete equal-duration daytime bladder diary logs show 800 mL total measured urine each. Log A has 10 toilet voids and Log B has 5. No leakage was recorded. Which numerical comparison is correct?",
         "options": [
           "They have the same total recorded volume, but A has twice the frequency and half the average volume per void",
           "A has twice the total volume",
@@ -702,7 +704,7 @@
         "rationale": "A. Correct: A averages 800÷10=80 mL and B 800÷5=160 mL; frequency differs despite equal recorded total.\n\nB. Incorrect: Both totals were stated as 800 mL.\n\nC. Incorrect: A, not B, has ten voids.\n\nD. Incorrect: A diary describes patterns but does not by itself establish identical bladder function or a diagnosis."
       },
       "hi": {
-        "text": "दिन के दो पूरे पेशाब डायरी रिकॉर्ड में कुल 800 mL पेशाब नापा गया है। रिकॉर्ड A में 10 बार टॉयलेट में पेशाब हुआ और B में 5 बार। पेशाब लीक होना दर्ज नहीं है। सही गणना वाली तुलना क्या है?",
+        "text": "दिन में समान अवधि के दो पूरे पेशाब डायरी रिकॉर्ड में कुल 800 mL पेशाब नापा गया है। रिकॉर्ड A में 10 बार टॉयलेट में पेशाब हुआ और B में 5 बार। पेशाब लीक होना दर्ज नहीं है। सही गणना वाली तुलना क्या है?",
         "options": [
           "कुल दर्ज मात्रा समान है, लेकिन A में बार की संख्या दोगुनी और प्रति बार औसत मात्रा आधी है",
           "A की कुल मात्रा दोगुनी है",
@@ -746,12 +748,12 @@
           "7 h 35 min"
         ],
         "optionRationales": [
-          "8 h 10 min is elapsed time from entering bed to final waking, not sleep time.",
+          "8 h 10 min is elapsed time from attempting sleep to final waking, not actual sleep time.",
           "7 h 30 min subtracts the 40-minute sleep latency but not the 35 minutes awake.",
           "8 h 10 min−40 min−35 min=6 h 55 min estimated asleep.",
           "7 h 35 min subtracts only the 35 minutes awake, not initial sleep latency."
         ],
-        "rationale": "A. Incorrect: 8 h 10 min is elapsed time from entering bed to final waking, not sleep time.\n\nB. Incorrect: 7 h 30 min subtracts the 40-minute sleep latency but not the 35 minutes awake.\n\nC. Correct: 8 h 10 min−40 min−35 min=6 h 55 min estimated asleep.\n\nD. Incorrect: 7 h 35 min subtracts only the 35 minutes awake, not initial sleep latency."
+        "rationale": "A. Incorrect: 8 h 10 min is elapsed time from attempting sleep to final waking, not actual sleep time.\n\nB. Incorrect: 7 h 30 min subtracts the 40-minute sleep latency but not the 35 minutes awake.\n\nC. Correct: 8 h 10 min−40 min−35 min=6 h 55 min estimated asleep.\n\nD. Incorrect: 7 h 35 min subtracts only the 35 minutes awake, not initial sleep latency."
       },
       "hi": {
         "text": "मरीज की नींद डायरी में सोने की कोशिश 22:00, नींद 22:40, रात में 35 मिनट जागना और अंतिम बार 06:10 पर जागना लिखा है। और जागने का समय नहीं है तो कुल अनुमानित नींद कितनी है?",
@@ -762,12 +764,12 @@
           "7 घंटे 35 मिनट"
         ],
         "optionRationales": [
-          "8 घंटे 10 मिनट बिस्तर में जाने से आखिरी बार जागने तक का समय है, नींद नहीं।",
+          "8 घंटे 10 मिनट सोने की कोशिश शुरू होने से आखिरी बार जागने तक का समय है, नींद नहीं।",
           "7 घंटे 30 मिनट में शुरू की 40 मिनट की देरी घटाई है लेकिन रात के 35 मिनट नहीं।",
           "8 घंटे 10 मिनट−40 मिनट−35 मिनट=6 घंटे 55 मिनट अनुमानित नींद।",
           "7 घंटे 35 मिनट में सिर्फ रात के 35 मिनट घटाए हैं, शुरू की देरी नहीं।"
         ],
-        "rationale": "A. गलत। 8 घंटे 10 मिनट बिस्तर में जाने से आखिरी बार जागने तक का समय है, नींद नहीं।\n\nB. गलत। 7 घंटे 30 मिनट में शुरू की 40 मिनट की देरी घटाई है लेकिन रात के 35 मिनट नहीं।\n\nC. सही। 8 घंटे 10 मिनट−40 मिनट−35 मिनट=6 घंटे 55 मिनट अनुमानित नींद।\n\nD. गलत। 7 घंटे 35 मिनट में सिर्फ रात के 35 मिनट घटाए हैं, शुरू की देरी नहीं।"
+        "rationale": "A. गलत। 8 घंटे 10 मिनट सोने की कोशिश शुरू होने से आखिरी बार जागने तक का समय है, नींद नहीं।\n\nB. गलत। 7 घंटे 30 मिनट में शुरू की 40 मिनट की देरी घटाई है लेकिन रात के 35 मिनट नहीं।\n\nC. सही। 8 घंटे 10 मिनट−40 मिनट−35 मिनट=6 घंटे 55 मिनट अनुमानित नींद।\n\nD. गलत। 7 घंटे 35 मिनट में सिर्फ रात के 35 मिनट घटाए हैं, शुरू की देरी नहीं।"
       }
     },
     "source": {
@@ -782,50 +784,50 @@
   {
     "id": "dsssb:70-26:m001:n016",
     "section": "nursing",
-    "topic": "adult-bls-pulse-uncertain",
-    "difficulty": "medium",
+    "topic": "post-arrest-rewarming-rate-review",
+    "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A trained nurse checks an unresponsive adult who has only occasional gasping. Emergency support is activated. After 10 seconds the nurse is still not certain that a pulse is present. What is the next step in this BLS scenario?",
+        "text": "An unresponsive adult after return of spontaneous circulation is being rewarmed after hypothermic temperature control. During a 90-minute interval, core temperature rises from 33.0°C to 34.2°C. Against the AHA 2025 guidance to consider avoiding rewarming faster than 0.5°C/hour in this setting, what should the nurse flag for the clinical team?",
         "options": [
-          "Wait for continuous ECG monitoring",
-          "Check again for another 30 seconds",
-          "Provide breaths only until a pulse is confirmed",
-          "Treat as cardiac arrest and begin CPR with chest compressions"
+          "The rate was 0.2°C/hour, below the reference",
+          "The rate was 0.5°C/hour exactly",
+          "The rate was 1.2°C/hour",
+          "The rate was 0.8°C/hour, above the cited rate; review the protocol and measurements"
         ],
         "optionRationales": [
-          "Monitoring must not postpone urgent resuscitation.",
-          "An extended pulse check delays compressions when circulation is uncertain.",
-          "Breaths alone are the pathway when a pulse is definitely present.",
-          "Gasping is not normal breathing; no definite pulse by 10 seconds means the trained responder starts CPR."
+          "The rise was 1.2°C over 1.5 hours, not 0.3°C.",
+          "The actual arithmetic is 1.2÷1.5, giving 0.8.",
+          "1.2°C is the total rise rather than the hourly rate.",
+          "1.2÷1.5=0.8°C/hour. AHA advises considering avoidance of faster than 0.5°C/hour in this defined situation; the clinical team must review the individual's protocol."
         ],
-        "rationale": "A. Incorrect: Monitoring must not postpone urgent resuscitation.\n\nB. Incorrect: An extended pulse check delays compressions when circulation is uncertain.\n\nC. Incorrect: Breaths alone are the pathway when a pulse is definitely present.\n\nD. Correct: Gasping is not normal breathing; no definite pulse by 10 seconds means the trained responder starts CPR."
+        "rationale": "A. Incorrect: The rise was 1.2°C over 1.5 hours, not 0.3°C.\n\nB. Incorrect: The actual arithmetic is 1.2÷1.5, giving 0.8.\n\nC. Incorrect: 1.2°C is the total rise rather than the hourly rate.\n\nD. Correct: 1.2÷1.5=0.8°C/hour. AHA advises considering avoidance of faster than 0.5°C/hour in this defined situation; the clinical team must review the individual's protocol."
       },
       "hi": {
-        "text": "प्रशिक्षित नर्स बेहोश वयस्क को जाँचती है जिसकी केवल कभी-कभी हाँफने जैसी साँस है। आपात मदद बुला ली गई है। 10 सेकंड बाद भी नाड़ी का भरोसा नहीं है। इस BLS स्थिति में अगला कदम क्या है?",
+        "text": "कार्डियक अरेस्ट के बाद अपने आप रक्तसंचार लौटने पर बेहोश वयस्क को नियंत्रित ठंडा इलाज के बाद गर्म किया जा रहा है। 90 मिनट में शरीर का अंदरूनी तापमान 33.0°C से 34.2°C हो जाता है। AHA 2025 इस स्थिति में 0.5°C/घंटा से ज्यादा तेजी से गर्म करने से बचने पर विचार करने को कहता है। नर्स टीम को क्या बताए?",
         "options": [
-          "लगातार ECG मॉनिटरिंग तक इंतजार करें",
-          "और 30 सेकंड नाड़ी जाँचें",
-          "नाड़ी पक्की होने तक सिर्फ साँस दें",
-          "कार्डियक अरेस्ट मानकर सीने पर दबाव के साथ CPR शुरू करें"
+          "दर 0.2°C/घंटा थी, संदर्भ से कम",
+          "ठीक 0.5°C/घंटा थी",
+          "दर 1.2°C/घंटा थी",
+          "दर 0.8°C/घंटा थी, बताई गई दर से अधिक; इलाज के नियम और माप जाँचें"
         ],
         "optionRationales": [
-          "आपात पुनर्जीवन मॉनिटर के लिए नहीं रोका जाता।",
-          "लंबी नाड़ी जाँच से जरूरी दबाव देने में देर होती है।",
-          "सिर्फ साँस देने का रास्ता तब है जब नाड़ी पक्की हो।",
-          "हाँफना सामान्य साँस नहीं है; 10 सेकंड में पक्की नाड़ी न मिलने पर प्रशिक्षित कर्मचारी CPR शुरू करता है।"
+          "1.5 घंटे में 1.2°C बढ़ा, 0.3°C नहीं।",
+          "गणना 1.2÷1.5=0.8 है।",
+          "1.2°C कुल बढ़ोतरी है, प्रति घंटे की दर नहीं।",
+          "1.2÷1.5=0.8°C/घंटा। इस खास स्थिति में AHA 0.5°C/घंटा से अधिक तेजी से बचने पर विचार कहता है; क्लिनिकल टीम मरीज के इलाज के नियम की जाँच करे।"
         ],
-        "rationale": "A. गलत। आपात पुनर्जीवन मॉनिटर के लिए नहीं रोका जाता।\n\nB. गलत। लंबी नाड़ी जाँच से जरूरी दबाव देने में देर होती है।\n\nC. गलत। सिर्फ साँस देने का रास्ता तब है जब नाड़ी पक्की हो।\n\nD. सही। हाँफना सामान्य साँस नहीं है; 10 सेकंड में पक्की नाड़ी न मिलने पर प्रशिक्षित कर्मचारी CPR शुरू करता है।"
+        "rationale": "A. गलत। 1.5 घंटे में 1.2°C बढ़ा, 0.3°C नहीं।\n\nB. गलत। गणना 1.2÷1.5=0.8 है।\n\nC. गलत। 1.2°C कुल बढ़ोतरी है, प्रति घंटे की दर नहीं।\n\nD. सही। 1.2÷1.5=0.8°C/घंटा। इस खास स्थिति में AHA 0.5°C/घंटा से अधिक तेजी से बचने पर विचार कहता है; क्लिनिकल टीम मरीज के इलाज के नियम की जाँच करे।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://professional.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-BLS-Adult-LngDscrp-250618-Ed.pdf#page=1",
-      "locator": "2025 AHA adult BLS healthcare professional algorithm",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care",
+      "locator": "AHA 2025 Part 11, temperature control recommendation 5",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -834,7 +836,7 @@
   {
     "id": "dsssb:70-26:m001:n017",
     "section": "nursing",
-    "topic": "resolved-focal-neurology",
+    "topic": "stroke-functional-visual-inattention",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -842,42 +844,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A patient's new one-sided arm weakness and slurred speech disappear within 10 minutes. Which interpretation should guide the nurse's response?",
+        "text": "A stroke survivor has confirmed visual inattention. They complete a supported paper-scanning exercise successfully but still overlook their affected arm while dressing. What is the best implication for rehabilitation planning?",
         "options": [
-          "Transient symptoms may indicate TIA and require urgent clinical assessment",
-          "Resolution excludes vascular disease",
-          "Document it as a normal effect of ageing",
-          "Arrange review only if symptoms recur tomorrow"
+          "Assess and practise the actual dressing task, because a paper exercise alone does not establish everyday task performance",
+          "Discharge from neglect rehabilitation based on the paper exercise alone",
+          "Repeat only visual acuity tests, without observing activity",
+          "Assume improved paper scores establish safe wheelchair use as well"
         ],
         "optionRationales": [
-          "A transient focal deficit can be a warning of serious cerebrovascular disease, even after recovery.",
-          "Improvement does not exclude TIA or stroke.",
-          "Sudden unilateral deficits are not normal ageing.",
-          "Waiting for recurrence can delay time-sensitive evaluation."
+          "The impact of visual inattention varies by functional task; training and assessment should address the activity that remains difficult.",
+          "One supported test does not establish independent function.",
+          "Visual acuity does not measure all aspects of attention during tasks.",
+          "Each function should be assessed rather than inferred from paper scanning."
         ],
-        "rationale": "A. Correct: A transient focal deficit can be a warning of serious cerebrovascular disease, even after recovery.\n\nB. Incorrect: Improvement does not exclude TIA or stroke.\n\nC. Incorrect: Sudden unilateral deficits are not normal ageing.\n\nD. Incorrect: Waiting for recurrence can delay time-sensitive evaluation."
+        "rationale": "A. Correct: The impact of visual inattention varies by functional task; training and assessment should address the activity that remains difficult.\n\nB. Incorrect: One supported test does not establish independent function.\n\nC. Incorrect: Visual acuity does not measure all aspects of attention during tasks.\n\nD. Incorrect: Each function should be assessed rather than inferred from paper scanning."
       },
       "hi": {
-        "text": "मरीज की नई एक तरफ हाथ की कमजोरी और बोलने में लड़खड़ाहट 10 मिनट में चली जाती है। नर्स के कदम के लिए सही समझ क्या है?",
+        "text": "स्ट्रोक से उबरे मरीज में एक तरफ की चीजों पर ध्यान न जाने की समस्या पक्की है। मदद के साथ कागज पर स्कैनिंग का अभ्यास ठीक करता है, लेकिन कपड़े पहनते समय प्रभावित हाथ भूल जाता है। पुनर्वास योजना में सही बात क्या है?",
         "options": [
-          "कुछ देर के लक्षण TIA का संकेत हो सकते हैं और तुरंत जाँच चाहिए",
-          "लक्षण ठीक होने से रक्तवाहिका की बीमारी नहीं हो सकती",
-          "इसे उम्र का सामान्य असर लिखें",
-          "कल फिर लक्षण हों तभी जाँच करवाएँ"
+          "कपड़े पहनने के असली काम की जाँच और अभ्यास करें; कागज के अभ्यास से रोज का काम सही साबित नहीं",
+          "सिर्फ कागज के अभ्यास के आधार पर पुनर्वास बंद करें",
+          "काम करते हुए न देखकर सिर्फ नजर की जाँच बार-बार करें",
+          "कागज पर बेहतर स्कोर से व्हीलचेयर चलाना भी सुरक्षित मानें"
         ],
         "optionRationales": [
-          "ठीक होने के बाद भी थोड़े समय के एक तरफ के लक्षण दिमाग की रक्तवाहिका की गंभीर बीमारी की चेतावनी हो सकते हैं।",
-          "सुधार से TIA या स्ट्रोक खारिज नहीं होता।",
-          "अचानक एक तरफ कमजोरी उम्र का सामान्य असर नहीं है।",
-          "दोबारा होने तक रुकने से समय पर जाँच में देर हो सकती है।"
+          "एक तरफ ध्यान न जाने का असर काम के अनुसार बदलता है; कठिन काम की जाँच और अभ्यास करें।",
+          "एक मदद वाले टेस्ट से अकेले काम करने की क्षमता साबित नहीं होती।",
+          "नजर की जाँच से काम करते समय ध्यान के सभी पहलू नहीं मापे जाते।",
+          "कागज देखकर अनुमान लगाने की जगह हर काम की जाँच करें।"
         ],
-        "rationale": "A. सही। ठीक होने के बाद भी थोड़े समय के एक तरफ के लक्षण दिमाग की रक्तवाहिका की गंभीर बीमारी की चेतावनी हो सकते हैं।\n\nB. गलत। सुधार से TIA या स्ट्रोक खारिज नहीं होता।\n\nC. गलत। अचानक एक तरफ कमजोरी उम्र का सामान्य असर नहीं है।\n\nD. गलत। दोबारा होने तक रुकने से समय पर जाँच में देर हो सकती है।"
+        "rationale": "A. सही। एक तरफ ध्यान न जाने का असर काम के अनुसार बदलता है; कठिन काम की जाँच और अभ्यास करें।\n\nB. गलत। एक मदद वाले टेस्ट से अकेले काम करने की क्षमता साबित नहीं होती।\n\nC. गलत। नजर की जाँच से काम करते समय ध्यान के सभी पहलू नहीं मापे जाते।\n\nD. गलत। कागज देखकर अनुमान लगाने की जगह हर काम की जाँच करें।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
-      "locator": "Transient stroke symptoms and urgent assessment",
+      "url": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations",
+      "locator": "NG236 1.5.3–1.5.4 functional visual inattention assessment and interventions",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -938,50 +940,50 @@
   {
     "id": "dsssb:70-26:m001:n019",
     "section": "nursing",
-    "topic": "copd-controlled-oxygen",
-    "difficulty": "difficult",
+    "topic": "copd-smart-inhaler-adherence-versus-technique",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 1,
     "locales": {
       "en": {
-        "text": "Under the NICE acute COPD exacerbation emergency oxygen standard, which prescribed saturation target is generally used while monitoring response and obtaining blood gas assessment where required?",
+        "text": "A patient with COPD has an electronic inhaler monitor that records the date and time of device activation only. The log shows every scheduled activation. Before the clinical team concludes treatment has failed, what should the nurse still assess?",
         "options": [
-          "70–75%",
-          "88–92%",
-          "99–100% for every patient",
-          "Below 80% to avoid carbon dioxide retention"
+          "Nothing, since each activation proves adequate lung delivery",
+          "The patient's actual device-specific inhalation technique; the monitor does not measure it",
+          "Only whether the device clock displays local time",
+          "Whether every COPD patient should use a nebulizer regardless of ability"
         ],
         "optionRationales": [
-          "This is substantially below the guideline target.",
-          "Controlled oxygen in this specified context generally targets 88–92%; blood gases and individual clinical orders inform further adjustment.",
-          "Uncontrolled high oxygen may worsen carbon dioxide retention in some patients.",
-          "Oxygen must not be withheld to maintain dangerous hypoxemia."
+          "Activation records do not prove a correctly performed inhalation maneuver.",
+          "GOLD emphasizes checking technique and adherence before deciding therapy is inadequate; sensors may record different data, and this device logs activation only.",
+          "Clock settings cannot establish effective inhalation.",
+          "Device choice depends on individual ability, access and other clinical factors."
         ],
-        "rationale": "A. Incorrect: This is substantially below the guideline target.\n\nB. Correct: Controlled oxygen in this specified context generally targets 88–92%; blood gases and individual clinical orders inform further adjustment.\n\nC. Incorrect: Uncontrolled high oxygen may worsen carbon dioxide retention in some patients.\n\nD. Incorrect: Oxygen must not be withheld to maintain dangerous hypoxemia."
+        "rationale": "A. Incorrect: Activation records do not prove a correctly performed inhalation maneuver.\n\nB. Correct: GOLD emphasizes checking technique and adherence before deciding therapy is inadequate; sensors may record different data, and this device logs activation only.\n\nC. Incorrect: Clock settings cannot establish effective inhalation.\n\nD. Incorrect: Device choice depends on individual ability, access and other clinical factors."
       },
       "hi": {
-        "text": "NICE के अचानक बिगड़े COPD में आपात ऑक्सीजन के मानक के अनुसार, मरीज की प्रतिक्रिया और जरूरत पर ब्लड गैस जाँच करते हुए आमतौर पर कौन-सा तय सैचुरेशन लक्ष्य रखा जाता है?",
+        "text": "COPD वाले मरीज के इलेक्ट्रॉनिक इनहेलर मॉनिटर में सिर्फ उपकरण चलाने की तारीख और समय दर्ज होता है। सभी तय बार का रिकॉर्ड मौजूद है। टीम इलाज को असर न करने वाला माने उससे पहले नर्स क्या जाँचे?",
         "options": [
-          "70–75%",
-          "88–92%",
-          "हर मरीज में 99–100%",
-          "कार्बन डाइऑक्साइड रुकने से बचाने के लिए 80% से नीचे"
+          "कुछ नहीं, हर बार उपकरण चलाने से दवा फेफड़ों तक पहुँच गई साबित है",
+          "मरीज उस खास उपकरण से साँस सही तरीके से खींचता है या नहीं; मॉनिटर यह नहीं मापता",
+          "सिर्फ घड़ी में स्थानीय समय सही है या नहीं",
+          "क्या हर COPD मरीज को उसकी क्षमता की परवाह बिना नेबुलाइजर देना चाहिए"
         ],
         "optionRationales": [
-          "यह लक्ष्य से काफी नीचे है।",
-          "इस खास स्थिति में नियंत्रित ऑक्सीजन का सामान्य लक्ष्य 88–92% है; आगे ब्लड गैस और मरीज के इलाज के आदेश से बदलाव होता है।",
-          "बिना नियंत्रण ज्यादा ऑक्सीजन कुछ मरीजों में कार्बन डाइऑक्साइड बढ़ा सकती है।",
-          "खतरनाक कम ऑक्सीजन बनाए रखने के लिए ऑक्सीजन नहीं रोकनी चाहिए।"
+          "उपकरण कब चला, इससे सही साँस की तकनीक साबित नहीं होती।",
+          "GOLD इलाज कम असरदार मानने से पहले तकनीक और नियमित इस्तेमाल जाँचने पर जोर देता है; सेंसर अलग जानकारी मापते हैं और यह सिर्फ चलाने का समय दर्ज करता है।",
+          "घड़ी सही होने से साँस की तकनीक सही साबित नहीं।",
+          "उपकरण मरीज की क्षमता, उपलब्धता और अन्य इलाज की जरूरतों के अनुसार चुना जाता है।"
         ],
-        "rationale": "A. गलत। यह लक्ष्य से काफी नीचे है।\n\nB. सही। इस खास स्थिति में नियंत्रित ऑक्सीजन का सामान्य लक्ष्य 88–92% है; आगे ब्लड गैस और मरीज के इलाज के आदेश से बदलाव होता है।\n\nC. गलत। बिना नियंत्रण ज्यादा ऑक्सीजन कुछ मरीजों में कार्बन डाइऑक्साइड बढ़ा सकती है।\n\nD. गलत। खतरनाक कम ऑक्सीजन बनाए रखने के लिए ऑक्सीजन नहीं रोकनी चाहिए।"
+        "rationale": "A. गलत। उपकरण कब चला, इससे सही साँस की तकनीक साबित नहीं होती।\n\nB. सही। GOLD इलाज कम असरदार मानने से पहले तकनीक और नियमित इस्तेमाल जाँचने पर जोर देता है; सेंसर अलग जानकारी मापते हैं और यह सिर्फ चलाने का समय दर्ज करता है।\n\nC. गलत। घड़ी सही होने से साँस की तकनीक सही साबित नहीं।\n\nD. गलत। उपकरण मरीज की क्षमता, उपलब्धता और अन्य इलाज की जरूरतों के अनुसार चुना जाता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adultspdf-2098478592709#page=24",
-      "locator": "NICE QS10 emergency oxygen during acute COPD exacerbation",
+      "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf#page=85",
+      "locator": "GOLD 2027 inhaled drug technique and smart inhaler sensor capabilities",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -990,7 +992,7 @@
   {
     "id": "dsssb:70-26:m001:n020",
     "section": "nursing",
-    "topic": "transfusion-acute-reaction",
+    "topic": "red-cell-single-unit-reassessment",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -998,42 +1000,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "Ten minutes into red-cell transfusion, a patient develops sudden chills and breathing difficulty. While arranging immediate emergency assessment, what should the nurse do with the blood component?",
+        "text": "A stable adult without active bleeding has completed a prescribed single-unit red-cell transfusion. A second unit is available but not yet authorized for administration. Under the NICE single-unit approach, what information should guide whether an additional unit is needed?",
         "options": [
-          "Increase the rate to finish the unit",
-          "Keep it running and observe until the next scheduled check",
-          "Discard the bag before notifying anyone",
-          "Stop the transfusion immediately and follow the reaction protocol"
+          "Availability of the second unit alone",
+          "An automatic rule that all adults require two units",
+          "Only the time elapsed since unit delivery",
+          "Clinical reassessment and a hemoglobin check to guide the authorized decision"
         ],
         "optionRationales": [
-          "Continuing faster could worsen a reaction.",
-          "Breathing difficulty demands prompt action, not routine observation.",
-          "The blood bag may be needed for investigation; follow facility procedure.",
-          "Suspected acute reaction requires stopping the transfusion, prompt assessment and protocol-directed notification."
+          "Availability is not a clinical indication.",
+          "The non-bleeding adult approach considers one unit and reassessment, rather than a fixed two-unit rule.",
+          "Time alone cannot show whether further red cells are needed.",
+          "Reassess the patient's condition and hemoglobin after the unit; further transfusion depends on the clinical decision and order."
         ],
-        "rationale": "A. Incorrect: Continuing faster could worsen a reaction.\n\nB. Incorrect: Breathing difficulty demands prompt action, not routine observation.\n\nC. Incorrect: The blood bag may be needed for investigation; follow facility procedure.\n\nD. Correct: Suspected acute reaction requires stopping the transfusion, prompt assessment and protocol-directed notification."
+        "rationale": "A. Incorrect: Availability is not a clinical indication.\n\nB. Incorrect: The non-bleeding adult approach considers one unit and reassessment, rather than a fixed two-unit rule.\n\nC. Incorrect: Time alone cannot show whether further red cells are needed.\n\nD. Correct: Reassess the patient's condition and hemoglobin after the unit; further transfusion depends on the clinical decision and order."
       },
       "hi": {
-        "text": "रेड सेल चढ़ाने के दस मिनट बाद मरीज को अचानक ठंड लगने और साँस लेने में कठिनाई होती है। तुरंत आपात जाँच करवाते समय नर्स खून चढ़ाने का क्या करे?",
+        "text": "बिना सक्रिय खून बहने वाला स्थिर वयस्क निर्धारित एक यूनिट लाल रक्त कोशिकाएँ चढ़वा चुका है। दूसरी यूनिट मौजूद है लेकिन चढ़ाने का नया आदेश नहीं है। NICE के एक-यूनिट तरीके में आगे यूनिट की जरूरत किससे तय हो?",
         "options": [
-          "यूनिट जल्दी खत्म करने के लिए रफ्तार बढ़ाएँ",
-          "अगली तय जाँच तक चलता रहने दें",
-          "किसी को बताने से पहले बैग फेंक दें",
-          "तुरंत ट्रांसफ्यूजन रोकें और रिएक्शन के नियम मानें"
+          "सिर्फ दूसरी यूनिट उपलब्ध होना",
+          "हर वयस्क को हमेशा दो यूनिट देने का नियम",
+          "सिर्फ यूनिट आने के बाद बीता समय",
+          "मरीज की फिर क्लिनिकल जाँच और हीमोग्लोबिन की जाँच, जिससे मान्य इलाज का फैसला हो"
         ],
         "optionRationales": [
-          "तेजी से चढ़ाने पर रिएक्शन बढ़ सकता है।",
-          "साँस की तकलीफ में तुरंत कदम जरूरी है, सामान्य अगली जाँच नहीं।",
-          "जाँच के लिए बैग जरूरी हो सकता है; अस्पताल का नियम मानें।",
-          "अचानक रिएक्शन के शक में ट्रांसफ्यूजन रोकना, तुरंत जाँच और नियम के अनुसार सूचना देना जरूरी है।"
+          "उपलब्ध होना इलाज की जरूरत नहीं बताता।",
+          "बिना सक्रिय खून बहने वाले वयस्क में एक यूनिट के बाद जाँच का तरीका है, हर बार दो का नियम नहीं।",
+          "सिर्फ समय से आगे खून की जरूरत पता नहीं चलती।",
+          "यूनिट के बाद मरीज की स्थिति और हीमोग्लोबिन की जाँच करें; आगे देना क्लिनिकल फैसले और आदेश पर निर्भर है।"
         ],
-        "rationale": "A. गलत। तेजी से चढ़ाने पर रिएक्शन बढ़ सकता है।\n\nB. गलत। साँस की तकलीफ में तुरंत कदम जरूरी है, सामान्य अगली जाँच नहीं।\n\nC. गलत। जाँच के लिए बैग जरूरी हो सकता है; अस्पताल का नियम मानें।\n\nD. सही। अचानक रिएक्शन के शक में ट्रांसफ्यूजन रोकना, तुरंत जाँच और नियम के अनुसार सूचना देना जरूरी है।"
+        "rationale": "A. गलत। उपलब्ध होना इलाज की जरूरत नहीं बताता।\n\nB. गलत। बिना सक्रिय खून बहने वाले वयस्क में एक यूनिट के बाद जाँच का तरीका है, हर बार दो का नियम नहीं।\n\nC. गलत। सिर्फ समय से आगे खून की जरूरत पता नहीं चलती।\n\nD. सही। यूनिट के बाद मरीज की स्थिति और हीमोग्लोबिन की जाँच करें; आगे देना क्लिनिकल फैसले और आदेश पर निर्भर है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.uhnm.nhs.uk/hospitals-and-services/pathology/departments/blood-transfusion/",
-      "locator": "Acute transfusion reaction",
+      "url": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733#page=20",
+      "locator": "NG24 red-cell transfusion doses in non-bleeding adults",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1042,7 +1044,7 @@
   {
     "id": "dsssb:70-26:m001:n021",
     "section": "nursing",
-    "topic": "acute-kidney-injury-oliguria",
+    "topic": "aki-electronic-decision-support-stale-data",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1050,42 +1052,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A 60-kg adult with an acute illness passes a total of 120 mL urine over five hours. Which interpretation of average output is accurate?",
+        "text": "A patient with acute kidney injury begins renal replacement therapy. A prescribing decision-support system still lists 'no renal replacement therapy' and presents its previous medication advice. What is the safest nursing contribution before administration?",
         "options": [
-          "0.4 mL/kg/h; below the 0.5 mL/kg/h oliguria alert threshold, requiring assessment",
-          "2 mL/kg/h; reassuring",
-          "0.5 mL/kg/h exactly; no further assessment",
-          "24 mL/kg/h; markedly increased"
+          "Flag and reconcile the current renal replacement status with the clinical team and pharmacist; do not rely blindly on outdated system advice",
+          "Follow the automated advice because the system is electronic",
+          "Independently double all prescribed doses",
+          "Remove the renal diagnosis from the chart"
         ],
         "optionRationales": [
-          "120÷5÷60=0.4 mL/kg/h; low output warrants clinical assessment in context, not diagnosis from volume alone.",
-          "2 mL/kg is the total per kilogram over five hours, not hourly rate.",
-          "The calculated rate is 0.4, not 0.5.",
-          "24 mL/h is not 24 mL/kg/h."
+          "Decision support depends on accurate and current clinical characteristics and supports rather than replaces judgment; medication reconciliation is essential.",
+          "Electronic advice based on stale data may be unsuitable.",
+          "Unilateral dose changes are unsafe and outside the authorized plan.",
+          "Removing the diagnosis hides clinically relevant information."
         ],
-        "rationale": "A. Correct: 120÷5÷60=0.4 mL/kg/h; low output warrants clinical assessment in context, not diagnosis from volume alone.\n\nB. Incorrect: 2 mL/kg is the total per kilogram over five hours, not hourly rate.\n\nC. Incorrect: The calculated rate is 0.4, not 0.5.\n\nD. Incorrect: 24 mL/h is not 24 mL/kg/h."
+        "rationale": "A. Correct: Decision support depends on accurate and current clinical characteristics and supports rather than replaces judgment; medication reconciliation is essential.\n\nB. Incorrect: Electronic advice based on stale data may be unsuitable.\n\nC. Incorrect: Unilateral dose changes are unsafe and outside the authorized plan.\n\nD. Incorrect: Removing the diagnosis hides clinically relevant information."
       },
       "hi": {
-        "text": "अचानक बीमार 60 किलो के वयस्क का पाँच घंटे में कुल 120 mL पेशाब हुआ। औसत पेशाब की सही समझ क्या है?",
+        "text": "अचानक किडनी की चोट वाले मरीज में किडनी का काम संभालने वाली थेरेपी शुरू होती है। इलेक्ट्रॉनिक दवा-निर्णय सिस्टम अभी भी 'ऐसी थेरेपी नहीं' दिखाता है और पुरानी दवा सलाह देता है। देने से पहले नर्स का सुरक्षित योगदान क्या है?",
         "options": [
-          "0.4 mL/kg/h; 0.5 mL/kg/h वाली कम पेशाब की चेतावनी सीमा से नीचे, जाँच जरूरी",
-          "2 mL/kg/h; चिंता नहीं",
-          "ठीक 0.5 mL/kg/h; आगे जाँच नहीं",
-          "24 mL/kg/h; बहुत अधिक"
+          "वर्तमान किडनी थेरेपी की जानकारी टीम और फार्मासिस्ट से मिलाकर सही करवाएँ; पुरानी सिस्टम सलाह पर आँख बंद करके भरोसा न करें",
+          "सिस्टम इलेक्ट्रॉनिक है इसलिए उसकी सलाह मानें",
+          "अपने आप सभी दवाओं की मात्रा दोगुनी करें",
+          "चार्ट से किडनी की बीमारी मिटाएँ"
         ],
         "optionRationales": [
-          "120÷5÷60=0.4 mL/kg/h; कम मात्रा पर स्थिति के हिसाब से जाँच जरूरी है, अकेली मात्रा से निदान नहीं।",
-          "2 mL/kg पाँच घंटे की कुल प्रति किलो मात्रा है, प्रति घंटे नहीं।",
-          "गणना 0.4 है, 0.5 नहीं।",
-          "24 mL/h को 24 mL/kg/h नहीं कह सकते।"
+          "निर्णय सिस्टम को सही और वर्तमान जानकारी चाहिए; वह क्लिनिकल समझ का विकल्प नहीं है, दवा की सही पुष्टि जरूरी है।",
+          "पुरानी जानकारी पर इलेक्ट्रॉनिक सलाह गलत हो सकती है।",
+          "अपने आप मात्रा बदलना असुरक्षित है और मान्य योजना के बाहर है।",
+          "बीमारी मिटाने से इलाज की जरूरी जानकारी छिप जाती है।"
         ],
-        "rationale": "A. सही। 120÷5÷60=0.4 mL/kg/h; कम मात्रा पर स्थिति के हिसाब से जाँच जरूरी है, अकेली मात्रा से निदान नहीं।\n\nB. गलत। 2 mL/kg पाँच घंटे की कुल प्रति किलो मात्रा है, प्रति घंटे नहीं।\n\nC. गलत। गणना 0.4 है, 0.5 नहीं।\n\nD. गलत। 24 mL/h को 24 mL/kg/h नहीं कह सकते।"
+        "rationale": "A. सही। निर्णय सिस्टम को सही और वर्तमान जानकारी चाहिए; वह क्लिनिकल समझ का विकल्प नहीं है, दवा की सही पुष्टि जरूरी है।\n\nB. गलत। पुरानी जानकारी पर इलेक्ट्रॉनिक सलाह गलत हो सकती है।\n\nC. गलत। अपने आप मात्रा बदलना असुरक्षित है और मान्य योजना के बाहर है।\n\nD. गलत। बीमारी मिटाने से इलाज की जरूरी जानकारी छिप जाती है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=7",
-      "locator": "Oliguria and AKI risk factors",
+      "url": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621#page=13",
+      "locator": "NG148 1.2.11–1.2.13 electronic support and current renal replacement data",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1094,7 +1096,7 @@
   {
     "id": "dsssb:70-26:m001:n022",
     "section": "nursing",
-    "topic": "stroke-swallowing-medication",
+    "topic": "stroke-dysphagia-mouth-care",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -1102,42 +1104,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A newly admitted stroke patient has not yet had a trained swallowing screen. Scheduled tablets are due. What should the nurse do?",
+        "text": "A stroke survivor with dysphagia receives prescribed tube nutrition. Oral feeding is not currently safe. A trainee suggests stopping mouth care because no food is being eaten. Which explanation is appropriate?",
         "options": [
-          "Crush the tablets into water",
-          "Ask the patient if swallowing feels normal and give them",
-          "Withhold oral administration pending appropriate screening and promptly clarify the medication plan",
-          "Give each tablet without water"
+          "Mouth care is only needed after chewing food",
+          "Tube nutrition sterilizes the mouth",
+          "Continue an effective, individualized mouth-care regimen with trained support because it reduces aspiration pneumonia risk",
+          "Give unrestricted oral water for mouth care regardless of swallowing assessment"
         ],
         "optionRationales": [
-          "Crushing can alter medication properties and does not remove aspiration risk.",
-          "Self-report cannot replace the required assessment.",
-          "Screen swallowing before oral medicines; clarify a safe authorized route or plan with the clinical team.",
-          "Dry tablets still require safe swallowing."
+          "Oral hygiene remains important even when nutrition is delivered by tube.",
+          "Tube nutrition does not sterilize the oral cavity.",
+          "Stroke dysphagia guidance recommends effective mouth care; it reduces aspiration pneumonia risk and should be done safely according to the care plan.",
+          "Unsafe swallowing requires safe care methods, not unrestricted oral fluid."
         ],
-        "rationale": "A. Incorrect: Crushing can alter medication properties and does not remove aspiration risk.\n\nB. Incorrect: Self-report cannot replace the required assessment.\n\nC. Correct: Screen swallowing before oral medicines; clarify a safe authorized route or plan with the clinical team.\n\nD. Incorrect: Dry tablets still require safe swallowing."
+        "rationale": "A. Incorrect: Oral hygiene remains important even when nutrition is delivered by tube.\n\nB. Incorrect: Tube nutrition does not sterilize the oral cavity.\n\nC. Correct: Stroke dysphagia guidance recommends effective mouth care; it reduces aspiration pneumonia risk and should be done safely according to the care plan.\n\nD. Incorrect: Unsafe swallowing requires safe care methods, not unrestricted oral fluid."
       },
       "hi": {
-        "text": "नए भर्ती स्ट्रोक मरीज की प्रशिक्षित निगलने की जाँच अभी नहीं हुई है। तय दवा देने का समय है। नर्स क्या करे?",
+        "text": "स्ट्रोक के बाद निगलने में कठिनाई वाला मरीज तय ट्यूब से पोषण लेता है। अभी मुँह से खाना सुरक्षित नहीं है। प्रशिक्षु कहता है खाना नहीं खा रहा इसलिए मुँह की सफाई रोक दें। सही समझ क्या है?",
         "options": [
-          "गोलियाँ पानी में कुचलकर दें",
-          "मरीज से पूछें कि निगलना ठीक है और दवा दें",
-          "सही जाँच तक मुँह से दवा रोकें और तुरंत दवा की योजना की पुष्टि करें",
-          "हर गोली बिना पानी दें"
+          "मुँह की सफाई सिर्फ खाना चबाने पर चाहिए",
+          "ट्यूब से पोषण मिलने पर मुँह कीटाणुरहित हो जाता है",
+          "प्रशिक्षित मदद से मरीज के हिसाब से मुँह की प्रभावी सफाई जारी रखें, इससे खाना या तरल साँस में जाने से जुड़े निमोनिया का खतरा घटता है",
+          "निगलने की जाँच की परवाह बिना मुँह की सफाई के लिए खुलकर पानी दें"
         ],
         "optionRationales": [
-          "गोली कुचलने से दवा बदल सकती है और साँस की नली में जाने का खतरा नहीं हटता।",
-          "मरीज की अपनी बात जरूरी जाँच का विकल्प नहीं है।",
-          "मुँह से दवा देने से पहले निगलने की जाँच करें; क्लिनिकल टीम से सुरक्षित मान्य रास्ता या योजना पूछें।",
-          "सूखी गोली भी सुरक्षित निगलनी पड़ती है।"
+          "ट्यूब से पोषण मिलने पर भी मुँह की सफाई जरूरी है।",
+          "ट्यूब से पोषण मिलने से मुँह कीटाणुरहित नहीं होता।",
+          "स्ट्रोक में निगलने की समस्या के निर्देश मुँह की प्रभावी सफाई बताते हैं; यह एस्पिरेशन निमोनिया का खतरा घटाता है और देखभाल योजना से सुरक्षित करें।",
+          "सुरक्षित निगल न सकने पर सुरक्षित सफाई का तरीका चाहिए, खुलकर पानी नहीं।"
         ],
-        "rationale": "A. गलत। गोली कुचलने से दवा बदल सकती है और साँस की नली में जाने का खतरा नहीं हटता।\n\nB. गलत। मरीज की अपनी बात जरूरी जाँच का विकल्प नहीं है।\n\nC. सही। मुँह से दवा देने से पहले निगलने की जाँच करें; क्लिनिकल टीम से सुरक्षित मान्य रास्ता या योजना पूछें।\n\nD. गलत। सूखी गोली भी सुरक्षित निगलनी पड़ती है।"
+        "rationale": "A. गलत। ट्यूब से पोषण मिलने पर भी मुँह की सफाई जरूरी है।\n\nB. गलत। ट्यूब से पोषण मिलने से मुँह कीटाणुरहित नहीं होता।\n\nC. सही। स्ट्रोक में निगलने की समस्या के निर्देश मुँह की प्रभावी सफाई बताते हैं; यह एस्पिरेशन निमोनिया का खतरा घटाता है और देखभाल योजना से सुरक्षित करें।\n\nD. गलत। सुरक्षित निगल न सकने पर सुरक्षित सफाई का तरीका चाहिए, खुलकर पानी नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng128/resources/stroke-and-transient-ischaemic-attack-in-over-16s-diagnosis-and-initial-management-pdf-66141665603269#page=29",
-      "locator": "Acute stroke swallow screening and review oral medication route",
+      "url": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations",
+      "locator": "NG236 1.10.1–3 and 1.11.8 mouth care and aspiration pneumonia",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1146,50 +1148,50 @@
   {
     "id": "dsssb:70-26:m001:n023",
     "section": "nursing",
-    "topic": "hypoactive-delirium-recognition",
-    "difficulty": "difficult",
+    "topic": "persistent-delirium-followup",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A previously conversational older postoperative patient now has new fluctuating attention, slow replies and reduced movement. There is no agitation. What is the most appropriate interpretation?",
+        "text": "An older inpatient had delirium during an acute illness. The initial contributing infection has been treated, but attention and thinking remain altered. Which plan fits NICE guidance for delirium that does not resolve?",
         "options": [
-          "Delirium is excluded because the patient is quiet",
-          "Hypoactive delirium is possible and warrants assessment",
-          "The change is necessarily normal sleep",
-          "A lifelong intellectual disability is established"
+          "Diagnose dementia definitively without further assessment",
+          "Re-evaluate underlying causes and arrange follow-up assessment for possible dementia",
+          "Assume all continuing symptoms are permanent ageing",
+          "Stop documenting mental-status changes because initial treatment is complete"
         ],
         "optionRationales": [
-          "Delirium may present without agitation.",
-          "A new fluctuating quiet presentation can be hypoactive delirium; assess rather than dismiss it.",
-          "New impaired attention cannot be attributed to sleep without assessment.",
-          "Acute changes do not establish a lifelong condition."
+          "Persistence alone does not establish dementia.",
+          "Re-evaluate potentially ongoing or new causes, and arrange assessment for possible dementia rather than assuming it.",
+          "Ageing is not an adequate explanation for ongoing acute cognitive changes.",
+          "Continued observations inform reassessment and continuity of care."
         ],
-        "rationale": "A. Incorrect: Delirium may present without agitation.\n\nB. Correct: A new fluctuating quiet presentation can be hypoactive delirium; assess rather than dismiss it.\n\nC. Incorrect: New impaired attention cannot be attributed to sleep without assessment.\n\nD. Incorrect: Acute changes do not establish a lifelong condition."
+        "rationale": "A. Incorrect: Persistence alone does not establish dementia.\n\nB. Correct: Re-evaluate potentially ongoing or new causes, and arrange assessment for possible dementia rather than assuming it.\n\nC. Incorrect: Ageing is not an adequate explanation for ongoing acute cognitive changes.\n\nD. Incorrect: Continued observations inform reassessment and continuity of care."
       },
       "hi": {
-        "text": "पहले बातचीत करने वाला बुजुर्ग ऑपरेशन के बाद अब कभी ध्यान देता है कभी नहीं, जवाब धीमे हैं और हलचल कम है। बेचैनी नहीं है। सही समझ क्या है?",
+        "text": "बुजुर्ग भर्ती मरीज को अचानक बीमारी के दौरान डिलीरियम था। शुरुआती संक्रमण का इलाज हो चुका है लेकिन ध्यान और सोच में बदलाव अभी हैं। ठीक न हुए डिलीरियम पर NICE के अनुसार कौन-सी योजना सही है?",
         "options": [
-          "मरीज शांत है इसलिए डिलीरियम नहीं हो सकता",
-          "कम गतिविधि वाला डिलीरियम संभव है और जाँच चाहिए",
-          "यह पक्के तौर पर सामान्य नींद है",
-          "जीवनभर की बौद्धिक अक्षमता साबित है"
+          "आगे जाँच बिना डिमेंशिया का पक्का निदान लिखें",
+          "अंदरूनी वजहों की फिर जाँच करें और संभव डिमेंशिया की आगे की जाँच तय करें",
+          "सभी बचे लक्षण उम्र का स्थायी असर मानें",
+          "पहला इलाज पूरा है इसलिए मानसिक स्थिति के बदलाव लिखना बंद करें"
         ],
         "optionRationales": [
-          "डिलीरियम बिना बेचैनी के भी हो सकता है।",
-          "नया, बदलता हुआ शांत लक्षण कम गतिविधि वाला डिलीरियम हो सकता है; उसे नजरअंदाज न करें।",
-          "नए ध्यान के बदलाव को जाँच बिना नींद नहीं मान सकते।",
-          "अचानक बदलाव से जीवनभर की बीमारी साबित नहीं होती।"
+          "लक्षण बने रहने से अकेले डिमेंशिया साबित नहीं होता।",
+          "जारी या नई संभावित वजहें फिर जाँचें और डिमेंशिया मान लेने की जगह उसकी आगे जाँच तय करें।",
+          "अचानक दिमागी क्षमता में जारी बदलाव को उम्र कहकर नहीं टाल सकते।",
+          "लगातार रिकॉर्ड से फिर जाँच और इलाज जारी रखने में मदद मिलती है।"
         ],
-        "rationale": "A. गलत। डिलीरियम बिना बेचैनी के भी हो सकता है।\n\nB. सही। नया, बदलता हुआ शांत लक्षण कम गतिविधि वाला डिलीरियम हो सकता है; उसे नजरअंदाज न करें।\n\nC. गलत। नए ध्यान के बदलाव को जाँच बिना नींद नहीं मान सकते।\n\nD. गलत। अचानक बदलाव से जीवनभर की बीमारी साबित नहीं होती।"
+        "rationale": "A. गलत। लक्षण बने रहने से अकेले डिमेंशिया साबित नहीं होता।\n\nB. सही। जारी या नई संभावित वजहें फिर जाँचें और डिमेंशिया मान लेने की जगह उसकी आगे जाँच तय करें।\n\nC. गलत। अचानक दिमागी क्षमता में जारी बदलाव को उम्र कहकर नहीं टाल सकते।\n\nD. गलत। लगातार रिकॉर्ड से फिर जाँच और इलाज जारी रखने में मदद मिलती है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-pdf-35109327290821#page=7",
-      "locator": "Indicators of hypoactive delirium",
+      "url": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-35109327290821#page=12",
+      "locator": "CG103 1.7.5 persistent delirium",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"

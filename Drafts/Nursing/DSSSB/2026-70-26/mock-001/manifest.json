@@ -65,8 +65,8 @@
       "file": "nursing.json"
     }
   ],
-  "review": "123 held items authored: 83 bilingual and 20 Hindi-only plus 20 English-only language items. First 40 general reasoning and quantitative items passed bounded independent corrected review. Foundation duplicate concerns prompted fourteen new objectives, pending exact re-review; seven med-surg near/definite repeat objectives still require replacement. Clinical review, full corpus review, remaining 77 items and complete independent evaluation required; no release or PYQ claim.",
-  "difficulty": "123 authored items: 40 easy, 58 medium, 25 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
+  "review": "123 held items authored: 83 bilingual and 20 Hindi-only plus 20 English-only language items. First 40 reasoning and quantitative items passed bounded independent corrected review. Revised foundations all 15 passed clinical and bounded objective review subject to narrow then-applied clarifications; exact delta re-review pending. Seven med-surg repeat objectives replaced after exact sampled corpus pre-screen; independent review pending. Full corpus, remaining 77 items and final form evaluation required; no release or PYQ claim.",
+  "difficulty": "123 authored items: 40 easy, 59 medium, 24 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
   "questionIds": [
     "dsssb:70-26:m001:g01",
     "dsssb:70-26:m001:g02",
