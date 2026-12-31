@@ -7,7 +7,7 @@
  const paperId=r=>registryAPI?.masterPublicId(r),slotFor=r=>calendar?.state(r.profile,paperId(r));
  const displayMockTitle=r=>window.SarkariPeExamInstructions?.nursingMockTitle?.(r)||'Nursing full mock';
  let stopCalendar=null;
- function allowNew(r){if(!calendar||!paperId(r)){say('Practice calendar unavailable. Refresh to start a new attempt.',true);return false}const slot=slotFor(r);if(slot.phase==='upcoming'){say('New attempts open '+calendar.formatDate(slot.start)+'. Saved attempts and results remain available.',true);return false}return true;}
+ function allowNew(r){if(!calendar||!paperId(r)){say('Practice calendar unavailable. Refresh to start a new attempt.',true);return false}const slot=slotFor(r);if(!calendar.canStart(r.profile,paperId(r))){say(slot.phase==='upcoming'?'New attempts open '+calendar.formatDate(slot.start)+'. Saved attempts and results remain available.':'Release unavailable. Saved attempts and results remain available.',true);return false}return true;}
  const legacyPaper=paperParams.getAll('paper').length===1?paperParams.get('paper'):null,legacyAlias=registryAPI?.masterPathAlias(legacyPaper);
  const requestedAlias=paperParams.getAll('paper-id').length===1?paperParams.get('paper-id'):null;
  const alias=!nativePaperId&&(paperParams.has('paper')?(legacyAlias||'unavailable'):paperParams.has('paper-id')?(registryAPI?.masterAliasSource(requestedAlias)?requestedAlias:'unavailable'):null);
@@ -238,7 +238,8 @@
   }
 
   if(!calendar)catalog.append(node('p','Practice calendar unavailable. Refresh before starting a new test.','muted'));
-  const scheduled=calendar?calendar.partition(list,r=>[r.profile,paperId(r)]):{live:[],upcoming:[],past:list.map(record=>({record}))},past=scheduled.past.map(x=>x.record);
+  const visible=list.filter(r=>calendar?calendar.state(r.profile,paperId(r)).phase!=='held':!registryAPI?.isReservedSpecialMock?.(paperId(r)));
+  const scheduled=calendar?calendar.partition(visible,r=>[r.profile,paperId(r)]):{live:[],upcoming:[],past:visible.map(record=>({record}))},past=scheduled.past.map(x=>x.record);
   const featured=node('section',undefined,'weekly-feature practice-schedule-section');featured.setAttribute('aria-label','Current mock tests');
   const heading=(title,count,extra='')=>{const row=node('div',undefined,'catalog-heading practice-section-heading '+extra),chip=node('span',String(count),'practice-section-count');row.append(node('h2',title),chip);return {row,chip}};
   const liveTitle=heading('Live mock tests',scheduled.live.length,'weekly-heading');featured.append(liveTitle.row);
@@ -257,7 +258,7 @@
    const frame=window.SarkariPeExamInstructions?.seriesCard?.({title:displayMockTitle(r),state:stateLabel,running:stillRunning,meta:allMains?'':format(r),className:'card',actionsClass:'buttons',mockDifficulty:r.mockDifficulty??null});
    const card=frame?.card||node('article',undefined,'card');card.dataset.paper=r.path;if(archived)card.dataset.archived='true';
    if(!frame){const cardHead=node('div',undefined,'card-heading'),state=node('span',stateLabel,stillRunning?'card-state running':'card-state');cardHead.append(node('h3',displayMockTitle(r)),state);card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'))}
-   const locked=!archived&&(!calendar||!paperId(r)||slotFor(r)?.phase==='upcoming');
+   const locked=!archived&&(!calendar||!paperId(r)||!calendar.canStart(r.profile,paperId(r)));
    if(!archived&&calendar)card.append(calendar.badge(document,r.profile,paperId(r)));
     if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=frame?.actions||node('div',undefined,'buttons');let regularPrimary=null;
