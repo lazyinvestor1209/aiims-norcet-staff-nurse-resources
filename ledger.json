@@ -869,7 +869,8 @@
       "nominal_ist": "20:00",
       "nominal_slot": false,
       "owner_comment_id": 8257860298,
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/reel/DhniMnGhWPA/",
+      "permalink_verified": true,
       "question_generation": {
         "draft_model": "gemini-3.5-flash-lite",
         "origin": "gemini-reviewed",
