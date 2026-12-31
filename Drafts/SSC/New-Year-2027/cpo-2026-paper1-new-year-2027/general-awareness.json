@@ -355,23 +355,23 @@
     "id": "ssc:cpo-2026-p1-ny2027-g12",
     "chapterId": "ga-science",
     "topicId": "physics-gravitation",
-    "objective": "Distinguish gravitational force scaling with mass from identical freefall acceleration",
+    "objective": "Combine planetary surface gravity scaling and force ratio on different masses",
     "difficulty": "difficult",
-    "text": "Two objects of mass 1 kg and 4 kg fall freely near Earth's surface in vacuum. Compare the gravitational force on the heavier object with that on the lighter object, and their accelerations.",
+    "text": "Imagine a spherical planet with twice Earth's mass and twice Earth's radius. Two bodies of mass m and 4m fall near its surface in vacuum. Relative to Earth's surface, what is the planet's surface gravitational acceleration, and what is the ratio of gravitational forces on the heavier and lighter bodies there?",
     "options": [
-      "Force equal, accelerations in ratio 4:1",
-      "Force in ratio 1:4, accelerations equal",
-      "Force in ratio 4:1, accelerations equal",
-      "Force in ratio 4:1, accelerations in ratio 4:1"
+      "g, 1:1",
+      "2g, 4:1",
+      "g/2, 4:1",
+      "g/4, 1:4"
     ],
     "answer": 2,
     "optionRationales": [
-      "Force equal, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
-      "Force in ratio 1:4, accelerations equal is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
-      "Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
-      "Force in ratio 4:1, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum."
+      "g, 1:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
+      "2g, 4:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
+      "Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
+      "g/4, 1:4 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1."
     ],
-    "rationale": "A. Incorrect. Force equal, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.\n\nB. Incorrect. Force in ratio 1:4, accelerations equal is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.\n\nC. Correct. Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.\n\nD. Incorrect. Force in ratio 4:1, accelerations in ratio 4:1 is inconsistent with the calculation or rule: Near Earth's surface W=mg. The heavier object has four times the gravitational force, but dividing force by mass gives g for both, in the stated vacuum.",
+    "rationale": "A. Incorrect. g, 1:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nB. Incorrect. 2g, 4:1 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nC. Correct. Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.\n\nD. Incorrect. g/4, 1:4 is inconsistent with the calculation or rule: Surface acceleration GM/R²; doubling both mass and radius gives 2/(2²)=1/2 of Earth's g. Both bodies have this same freefall acceleration, so their weight ratio is their mass ratio 4:1.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -643,27 +643,27 @@
     "id": "ssc:cpo-2026-p1-ny2027-g21",
     "chapterId": "ga-economy",
     "topicId": "demand-supply",
-    "objective": "Infer market imbalance and direction of price adjustment rather than arithmetic alone",
+    "objective": "Infer changed competitive equilibrium and former-price excess demand from supply-demand schedules",
     "difficulty": "difficult",
-    "text": "In a competitive market, at ₹25 sellers supply 130 units but buyers demand 90 units. Assume other conditions are unchanged and the price is free to adjust. Which statement describes the imbalance and the expected direction of price adjustment?",
+    "text": "A competitive market has the following price, supply, demand triples: (₹20, 80, 120), (₹25, 100, 100), (₹30, 120, 80). Suppose demand at each listed price increases by 40 units without any change in supply. Which statement correctly identifies the new equilibrium among these prices and the imbalance at the former equilibrium?",
     "options": [
-      "Excess demand; upward pressure",
-      "No imbalance; unchanged price",
-      "Excess demand; downward pressure",
-      "Excess supply; downward pressure"
+      "₹20; excess supply of 40 units",
+      "₹25; no imbalance",
+      "₹30; excess supply of 40 units",
+      "₹30; excess demand of 40 units"
     ],
     "answer": 3,
     "optionRationales": [
-      "Excess demand; upward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
-      "No imbalance; unchanged price is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
-      "Excess demand; downward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
-      "Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium."
+      "₹20; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
+      "₹25; no imbalance is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
+      "₹30; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
+      "Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium."
     ],
-    "rationale": "A. Incorrect. Excess demand; upward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.\n\nB. Incorrect. No imbalance; unchanged price is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.\n\nC. Incorrect. Excess demand; downward pressure is inconsistent with the calculation or rule: Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.\n\nD. Correct. Supply exceeds demand by 40 units. Unsold supply tends to put downward pressure on price until the market approaches equilibrium.",
+    "rationale": "A. Incorrect. ₹20; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nB. Incorrect. ₹25; no imbalance is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nC. Incorrect. ₹30; excess supply of 40 units is inconsistent with the calculation or rule: Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.\n\nD. Correct. Former equilibrium was ₹25 where supply=demand=100. After the increase, demand is 140 there, exceeding supply by 40. At ₹30 new demand is 80+40=120, exactly equal to supply, so ₹30 is the new listed equilibrium.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Market Equilibrium p2 definition of excess supply https://www.ncert.nic.in/textbook/pdf/leec205.pdf#page=2. Independent final source/language/key review pending.  NCERT Market Equilibrium excess supply and market adjustment, https://www.ncert.nic.in/textbook/pdf/leec205.pdf#page=15."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Market Equilibrium p2 definition of excess supply https://www.ncert.nic.in/textbook/pdf/leec205.pdf#page=2. Independent final source/language/key review pending.  NCERT Market Equilibrium, Fig5.2 & demand shift, printed77 https://ncert.nic.in/textbook/pdf/leec205.pdf#page=7."
     },
     "examProfiles": [
       "cpo-2026-paper1"
