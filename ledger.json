@@ -429,6 +429,29 @@
       ],
       "trigger": "owner_recovery",
       "verified_at": "2026-12-31T15:26:37.096852+00:00"
+    },
+    "2026-12-31-2200": {
+      "asset_sha256": {
+        "cover.jpg": "32449a79cbdcd9ccda1f57b5ab4318e73d96bb7ffd14cf4edb9d3c91a9456e8a",
+        "reel.mp4": "2d3c70c963c8958c41be059f641dfd3dede189a6fe93fbf14b772d627ce878dd"
+      },
+      "kind": "concept_reel",
+      "questions": [
+        "gk-history-8"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Indian history": [
+          "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/",
+          "https://www.indianembassyrome.gov.in/page/know-your-india/"
+        ]
+      },
+      "topics": [
+        "Indian history"
+      ],
+      "trigger": "owner_recovery"
     }
   },
   "used_ids": [
@@ -465,7 +488,8 @@
     "reason-series-42",
     "reason-series-104",
     "reason-blood-1",
-    "reason-code-64"
+    "reason-code-64",
+    "gk-history-8"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -501,7 +525,8 @@
     "3ff2e759116aefe72df51f836eae09146abb721f993f4e60fc643ec2816d0446",
     "b6a41f2e06beb0d8793d7a0e2ecfdfe71550fbd63b9631b5d478daab7b28392b",
     "7fc8eca061051089183604e991b3f0baf6b62b293af82d2f511057bf91285e43",
-    "84faf32870ee6cc6da57497d19af89bbb77cf8236844209ab011b61ff80995d1"
+    "84faf32870ee6cc6da57497d19af89bbb77cf8236844209ab011b61ff80995d1",
+    "39fe03e0829103ec1f1d84c3527e4807214af3f05d0f621700f712b4ae460898"
   ],
   "version": 1
 }
