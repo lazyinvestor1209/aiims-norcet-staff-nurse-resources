@@ -366,6 +366,28 @@
       ],
       "trigger": "owner_recovery",
       "verified_at": "2026-12-31T04:47:19.191316+00:00"
+    },
+    "2026-12-31-1400": {
+      "kind": "carousel",
+      "questions": [
+        "reason-series-40",
+        "reason-series-42",
+        "reason-series-104"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Number series": [
+          "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2813-09-2024%29-shift-1.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Number series",
+        "Number series",
+        "Number series"
+      ],
+      "trigger": "owner_recovery"
     }
   },
   "used_ids": [
@@ -397,7 +419,10 @@
     "gk-polity-7",
     "gk-030",
     "en-oneword-11",
-    "en-oneword-1"
+    "en-oneword-1",
+    "reason-series-40",
+    "reason-series-42",
+    "reason-series-104"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -428,7 +453,10 @@
     "169398f2d18aa7308a2997545e7e859a571749e9c063e50ecb865eb839771074",
     "72195245ea13ce435e7a9c5e8552d328410ebb39ef01c0a6c0017c55ccc906ff",
     "58d33508923913a20f673436628752875493dbc8c12d8c2ae4addf232e513ef5",
-    "45a3b9e896104e25ada78860f4dd01d9f0ba3dd7e101c10827e8d078d8a85061"
+    "45a3b9e896104e25ada78860f4dd01d9f0ba3dd7e101c10827e8d078d8a85061",
+    "184e672aff9c1005ae3cbbe369c8cf16e3e1df879f5cbbdc8e9425fbe97b97fc",
+    "3ff2e759116aefe72df51f836eae09146abb721f993f4e60fc643ec2816d0446",
+    "b6a41f2e06beb0d8793d7a0e2ecfdfe71550fbd63b9631b5d478daab7b28392b"
   ],
   "version": 1
 }
