@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rrb:level1-cbt-m01-s01",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Describe normal incidence at a refractive boundary when propagation speed changes",
+    "difficulty": "easy",
+    "text": "A narrow ray of light reaches a flat air–glass boundary exactly along the normal. Which statement describes its passage into ordinary glass?",
+    "options": [
+      "It bends toward the surface and slows down.",
+      "It moves straight ahead but slows down.",
+      "It moves straight ahead at its original speed.",
+      "It becomes entirely reflected at the boundary."
+    ],
+    "optionRationales": [
+      "Normal incidence has no change in direction; bending toward the surface is not expected.",
+      "The incidence angle is zero, so the refraction angle is zero. Light travels more slowly in ordinary glass than in air.",
+      "Direction is unchanged, but the greater refractive index reduces speed.",
+      "Some reflection may occur, but ordinary air-to-glass normal incidence allows transmitted light."
+    ],
+    "rationale": "A. Incorrect. Normal incidence has no change in direction; bending toward the surface is not expected.\n\nB. Correct. The incidence angle is zero, so the refraction angle is zero. Light travels more slowly in ordinary glass than in air.\n\nC. Incorrect. Direction is unchanged, but the greater refractive index reduces speed.\n\nD. Incorrect. Some reflection may occur, but ordinary air-to-glass normal incidence allows transmitted light.",
+    "answer": 1,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 9, §9.3 refraction and refractive index. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "प्रकाश की एक पतली किरण वायु और काँच की समतल सीमा पर ठीक अभिलंब के अनुदिश पहुँचती है। साधारण काँच में प्रवेश करते समय क्या होगा?",
+        "options": [
+          "वह सतह की ओर मुड़ती है और उसकी गति कम होती है।",
+          "वह सीधी आगे जाती है, लेकिन उसकी गति कम हो जाती है।",
+          "वह अपनी पुरानी गति से सीधी आगे जाती है।",
+          "वह सीमा पर पूरी तरह परावर्तित हो जाती है।"
+        ],
+        "optionRationales": [
+          "अभिलंब के अनुदिश आपतन में दिशा नहीं बदलती; सतह की ओर मुड़ना सही नहीं है।",
+          "आपतन कोण शून्य है, इसलिए अपवर्तन कोण भी शून्य है। साधारण काँच में प्रकाश की चाल वायु से कम होती है।",
+          "दिशा वही रहती है, लेकिन अधिक अपवर्तनांक के कारण चाल कम होती है।",
+          "कुछ प्रकाश परावर्तित हो सकता है, लेकिन इस स्थिति में प्रकाश का एक भाग काँच में प्रवेश करता है।"
+        ],
+        "rationale": "A. गलत। अभिलंब के अनुदिश आपतन में दिशा नहीं बदलती; सतह की ओर मुड़ना सही नहीं है।\n\nB. सही। आपतन कोण शून्य है, इसलिए अपवर्तन कोण भी शून्य है। साधारण काँच में प्रकाश की चाल वायु से कम होती है।\n\nC. गलत। दिशा वही रहती है, लेकिन अधिक अपवर्तनांक के कारण चाल कम होती है।\n\nD. गलत। कुछ प्रकाश परावर्तित हो सकता है, लेकिन इस स्थिति में प्रकाश का एक भाग काँच में प्रवेश करता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s02",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Characterise a diverging lens image for a nearby finite real object",
+    "difficulty": "easy",
+    "text": "A small upright marker is viewed through a thin concave lens. Where and how is its image formed?",
+    "options": [
+      "Real, inverted and larger, on the other side.",
+      "Virtual, upright and larger, on the object's side.",
+      "Real and unchanged in size, on the other side.",
+      "Virtual, upright and smaller, on the object's side."
+    ],
+    "optionRationales": [
+      "A real inverted enlarged image can arise with a converging lens under suitable conditions, not this diverging lens and real object.",
+      "For a real finite object a concave lens produces a reduced image, not a magnified one.",
+      "A concave lens with a real object does not cause transmitted rays to converge at a real image point.",
+      "The diverging rays appear to meet when extended backwards on the object's side, yielding an upright reduced virtual image."
+    ],
+    "rationale": "A. Incorrect. A real inverted enlarged image can arise with a converging lens under suitable conditions, not this diverging lens and real object.\n\nB. Incorrect. For a real finite object a concave lens produces a reduced image, not a magnified one.\n\nC. Incorrect. A concave lens with a real object does not cause transmitted rays to converge at a real image point.\n\nD. Correct. The diverging rays appear to meet when extended backwards on the object's side, yielding an upright reduced virtual image.",
+    "answer": 3,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 9, §9.3.5 image formation by lenses, figure 9.17. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक छोटे सीधे चिह्न को पतले अवतल लेंस से देखा जाता है। उसका प्रतिबिंब कहाँ और कैसा बनता है?",
+        "options": [
+          "वास्तविक, उल्टा और बड़ा, दूसरी ओर।",
+          "आभासी, सीधा और बड़ा, वस्तु की ओर।",
+          "वास्तविक और समान आकार का, दूसरी ओर।",
+          "आभासी, सीधा और छोटा, वस्तु की ओर।"
+        ],
+        "optionRationales": [
+          "उपयुक्त परिस्थितियों में उत्तल लेंस ऐसा प्रतिबिंब बना सकता है; इस अवतल लेंस में ऐसा नहीं होगा।",
+          "वास्तविक वस्तु के लिए अवतल लेंस छोटा प्रतिबिंब बनाता है, बड़ा नहीं।",
+          "वास्तविक वस्तु से आने वाली किरणें अवतल लेंस के बाद वास्तविक प्रतिबिंब बिंदु पर नहीं मिलतीं।",
+          "फैलती हुई किरणों को पीछे बढ़ाने पर वे वस्तु की ओर मिलती हुई प्रतीत होती हैं। उससे सीधा, छोटा आभासी प्रतिबिंब बनता है।"
+        ],
+        "rationale": "A. गलत। उपयुक्त परिस्थितियों में उत्तल लेंस ऐसा प्रतिबिंब बना सकता है; इस अवतल लेंस में ऐसा नहीं होगा।\n\nB. गलत। वास्तविक वस्तु के लिए अवतल लेंस छोटा प्रतिबिंब बनाता है, बड़ा नहीं।\n\nC. गलत। वास्तविक वस्तु से आने वाली किरणें अवतल लेंस के बाद वास्तविक प्रतिबिंब बिंदु पर नहीं मिलतीं।\n\nD. सही। फैलती हुई किरणों को पीछे बढ़ाने पर वे वस्तु की ओर मिलती हुई प्रतीत होती हैं। उससे सीधा, छोटा आभासी प्रतिबिंब बनता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s03",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Relate conventional current direction to electron drift in a metal",
+    "difficulty": "easy",
+    "text": "In a metallic wire, electrons drift from right to left. In which direction is the conventional current?",
+    "options": [
+      "Left to right.",
+      "Right to left.",
+      "Along a circle around the wire.",
+      "There is no current."
+    ],
+    "optionRationales": [
+      "Electrons carry negative charge, so conventional positive-current direction is opposite to their drift.",
+      "This describes the actual electron drift direction, not conventional current.",
+      "The surrounding magnetic field can be circular, but charge travels along the wire.",
+      "A net drift of charged electrons constitutes a current."
+    ],
+    "rationale": "A. Correct. Electrons carry negative charge, so conventional positive-current direction is opposite to their drift.\n\nB. Incorrect. This describes the actual electron drift direction, not conventional current.\n\nC. Incorrect. The surrounding magnetic field can be circular, but charge travels along the wire.\n\nD. Incorrect. A net drift of charged electrons constitutes a current.",
+    "answer": 0,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 11, §11.1 electric current and circuit. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक धातु के तार में इलेक्ट्रॉन दाएँ से बाएँ जाते हैं। परंपरागत विद्युत धारा की दिशा क्या होगी?",
+        "options": [
+          "बाएँ से दाएँ।",
+          "दाएँ से बाएँ।",
+          "तार के चारों ओर वृत्त में।",
+          "कोई विद्युत धारा नहीं है।"
+        ],
+        "optionRationales": [
+          "इलेक्ट्रॉन ऋणात्मक आवेश रखते हैं, इसलिए परंपरागत धारा की दिशा उनकी गति के विपरीत होती है।",
+          "यह इलेक्ट्रॉनों की गति है, परंपरागत धारा की दिशा नहीं।",
+          "आसपास का चुंबकीय क्षेत्र वृत्ताकार हो सकता है, लेकिन आवेश तार के अनुदिश चलता है।",
+          "आवेशित इलेक्ट्रॉनों की कुल दिशात्मक गति विद्युत धारा बनाती है।"
+        ],
+        "rationale": "A. सही। इलेक्ट्रॉन ऋणात्मक आवेश रखते हैं, इसलिए परंपरागत धारा की दिशा उनकी गति के विपरीत होती है।\n\nB. गलत। यह इलेक्ट्रॉनों की गति है, परंपरागत धारा की दिशा नहीं।\n\nC. गलत। आसपास का चुंबकीय क्षेत्र वृत्ताकार हो सकता है, लेकिन आवेश तार के अनुदिश चलता है।\n\nD. गलत। आवेशित इलेक्ट्रॉनों की कुल दिशात्मक गति विद्युत धारा बनाती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s04",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Explain why two magnetic field lines cannot intersect at a point",
+    "difficulty": "easy",
+    "text": "A drawing shows two magnetic field lines crossing at a point. Why is this physically inconsistent for a nonzero magnetic field there?",
+    "options": [
+      "Magnetic field lines must be straight everywhere.",
+      "A magnetic field exists only inside a magnet.",
+      "It assigns two different field directions at the same point.",
+      "Magnetic field strength is always zero at a crossing."
+    ],
+    "optionRationales": [
+      "Field lines can curve.",
+      "A magnet also creates external fields.",
+      "A magnetic field at a point has one resultant direction; the tangents to intersecting lines would assign two directions.",
+      "A crossing in the drawing is not proof of a zero field; the stated field is nonzero."
+    ],
+    "rationale": "A. Incorrect. Field lines can curve.\n\nB. Incorrect. A magnet also creates external fields.\n\nC. Correct. A magnetic field at a point has one resultant direction; the tangents to intersecting lines would assign two directions.\n\nD. Incorrect. A crossing in the drawing is not proof of a zero field; the stated field is nonzero.",
+    "answer": 2,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 12, §12.1 magnetic field and field lines. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक चित्र में दो चुंबकीय क्षेत्र रेखाएँ एक बिंदु पर काटती हैं। उस बिंदु पर अशून्य चुंबकीय क्षेत्र के लिए यह चित्र गलत क्यों है?",
+        "options": [
+          "चुंबकीय क्षेत्र रेखाएँ हर जगह सीधी होनी चाहिए।",
+          "चुंबकीय क्षेत्र केवल चुंबक के अंदर होता है।",
+          "इससे एक ही बिंदु पर क्षेत्र की दो अलग दिशाएँ हो जाएँगी।",
+          "काटने वाले बिंदु पर क्षेत्र की तीव्रता हमेशा शून्य होती है।"
+        ],
+        "optionRationales": [
+          "क्षेत्र रेखाएँ घुमावदार हो सकती हैं।",
+          "चुंबक अपने बाहर भी चुंबकीय क्षेत्र बनाता है।",
+          "एक बिंदु पर परिणामी चुंबकीय क्षेत्र की केवल एक दिशा होती है; काटती रेखाओं की स्पर्शरेखाएँ दो दिशाएँ दिखाएँगी।",
+          "चित्र में रेखाओं का काटना शून्य क्षेत्र का प्रमाण नहीं है; प्रश्न में क्षेत्र अशून्य है।"
+        ],
+        "rationale": "A. गलत। क्षेत्र रेखाएँ घुमावदार हो सकती हैं।\n\nB. गलत। चुंबक अपने बाहर भी चुंबकीय क्षेत्र बनाता है।\n\nC. सही। एक बिंदु पर परिणामी चुंबकीय क्षेत्र की केवल एक दिशा होती है; काटती रेखाओं की स्पर्शरेखाएँ दो दिशाएँ दिखाएँगी।\n\nD. गलत। चित्र में रेखाओं का काटना शून्य क्षेत्र का प्रमाण नहीं है; प्रश्न में क्षेत्र अशून्य है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s05",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Predict emergent ray geometry when a real object is exactly at the focus of a thin converging lens",
+    "difficulty": "medium",
+    "text": "A small object is placed exactly at the principal focus of a thin convex lens. A screen behind the lens is moved farther and farther away. What is expected in the ideal ray model?",
+    "options": [
+      "The image is sharp exactly at the other focus.",
+      "No finite screen position produces a sharply focused real image.",
+      "The image is sharp at twice the focal length.",
+      "The image necessarily forms between the lens and its focus."
+    ],
+    "optionRationales": [
+      "Parallel incoming rays focus there; light from an object at the first focus instead leaves parallel.",
+      "Rays from a given object point emerge parallel. They do not converge at a finite image distance; the ideal image is at infinity.",
+      "A real image at twice the focal length arises when the object is also at twice the focal length.",
+      "At the focus the emerging rays are parallel, so no such finite image forms."
+    ],
+    "rationale": "A. Incorrect. Parallel incoming rays focus there; light from an object at the first focus instead leaves parallel.\n\nB. Correct. Rays from a given object point emerge parallel. They do not converge at a finite image distance; the ideal image is at infinity.\n\nC. Incorrect. A real image at twice the focal length arises when the object is also at twice the focal length.\n\nD. Incorrect. At the focus the emerging rays are parallel, so no such finite image forms.",
+    "answer": 1,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 9, §9.3.5 image formation, figure 9.16. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक छोटी वस्तु पतले उत्तल लेंस के मुख्य फोकस पर ठीक रखी है। लेंस के पीछे पर्दा लगातार दूर ले जाया जाता है। आदर्श किरण मॉडल में क्या होगा?",
+        "options": [
+          "प्रतिबिंब दूसरे फोकस पर ठीक स्पष्ट होगा।",
+          "किसी सीमित दूरी पर पर्दे पर स्पष्ट वास्तविक प्रतिबिंब नहीं बनेगा।",
+          "प्रतिबिंब फोकस दूरी के दोगुने पर स्पष्ट होगा।",
+          "प्रतिबिंब अवश्य लेंस और फोकस के बीच बनेगा।"
+        ],
+        "optionRationales": [
+          "लेंस पर समानांतर आने वाली किरणें वहाँ मिलती हैं; पहले फोकस पर वस्तु होने से बाहर निकलती किरणें समानांतर होती हैं।",
+          "वस्तु के किसी बिंदु से आने वाली किरणें लेंस के बाद समानांतर होती हैं। वे सीमित दूरी पर नहीं मिलतीं; आदर्श प्रतिबिंब अनंत पर है।",
+          "दोगुनी फोकस दूरी पर वास्तविक प्रतिबिंब तब बनता है जब वस्तु भी दोगुनी फोकस दूरी पर हो।",
+          "फोकस पर वस्तु होने से बाहर जाती किरणें समानांतर हैं, इसलिए वहाँ कोई सीमित वास्तविक प्रतिबिंब नहीं बनेगा।"
+        ],
+        "rationale": "A. गलत। लेंस पर समानांतर आने वाली किरणें वहाँ मिलती हैं; पहले फोकस पर वस्तु होने से बाहर निकलती किरणें समानांतर होती हैं।\n\nB. सही। वस्तु के किसी बिंदु से आने वाली किरणें लेंस के बाद समानांतर होती हैं। वे सीमित दूरी पर नहीं मिलतीं; आदर्श प्रतिबिंब अनंत पर है।\n\nC. गलत। दोगुनी फोकस दूरी पर वास्तविक प्रतिबिंब तब बनता है जब वस्तु भी दोगुनी फोकस दूरी पर हो।\n\nD. गलत। फोकस पर वस्तु होने से बाहर जाती किरणें समानांतर हैं, इसलिए वहाँ कोई सीमित वास्तविक प्रतिबिंब नहीं बनेगा।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s06",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Explain near focusing by the change in focal length during eye accommodation",
+    "difficulty": "medium",
+    "text": "A person with normal vision changes focus from a distant wall to a nearby printed label. What happens to the eye lens during this change?",
+    "options": [
+      "The lens becomes thicker and its focal length decreases.",
+      "The lens becomes thinner and its focal length increases.",
+      "The lens changes into a diverging lens.",
+      "The lens focal length stays fixed and the retina moves forward."
+    ],
+    "optionRationales": [
+      "To focus nearby rays on the retina, ciliary muscle action makes the lens more curved and increases its converging power, reducing focal length.",
+      "This change is associated with focusing on a more distant object, not a near object.",
+      "The natural eye lens remains converging; accommodation changes its curvature and power.",
+      "Normal accommodation adjusts lens shape, not the retina's position."
+    ],
+    "rationale": "A. Correct. To focus nearby rays on the retina, ciliary muscle action makes the lens more curved and increases its converging power, reducing focal length.\n\nB. Incorrect. This change is associated with focusing on a more distant object, not a near object.\n\nC. Incorrect. The natural eye lens remains converging; accommodation changes its curvature and power.\n\nD. Incorrect. Normal accommodation adjusts lens shape, not the retina's position.",
+    "answer": 0,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 10, §10.1.1 power of accommodation. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "सामान्य दृष्टि वाला व्यक्ति दूर की दीवार से पास के छपे लेबल पर दृष्टि केंद्रित करता है। इस बदलाव में नेत्र लेंस में क्या होता है?",
+        "options": [
+          "लेंस अधिक मोटा होता है और उसकी फोकस दूरी घटती है।",
+          "लेंस पतला होता है और फोकस दूरी बढ़ती है।",
+          "लेंस अपसारी लेंस बन जाता है।",
+          "लेंस की फोकस दूरी वही रहती है और रेटिना आगे आ जाता है।"
+        ],
+        "optionRationales": [
+          "पास से आने वाली किरणों को रेटिना पर केंद्रित करने के लिए पक्ष्माभी मांसपेशियाँ लेंस को अधिक वक्र बनाती हैं। उसकी अभिसारी क्षमता बढ़ती है और फोकस दूरी घटती है।",
+          "यह बदलाव पास की वस्तु के बजाय दूर की वस्तु पर दृष्टि केंद्रित करने से संबंधित है।",
+          "प्राकृतिक नेत्र लेंस अभिसारी ही रहता है; समंजन में उसकी वक्रता और क्षमता बदलती है।",
+          "सामान्य समंजन में लेंस का आकार बदलता है, रेटिना का स्थान नहीं।"
+        ],
+        "rationale": "A. सही। पास से आने वाली किरणों को रेटिना पर केंद्रित करने के लिए पक्ष्माभी मांसपेशियाँ लेंस को अधिक वक्र बनाती हैं। उसकी अभिसारी क्षमता बढ़ती है और फोकस दूरी घटती है।\n\nB. गलत। यह बदलाव पास की वस्तु के बजाय दूर की वस्तु पर दृष्टि केंद्रित करने से संबंधित है।\n\nC. गलत। प्राकृतिक नेत्र लेंस अभिसारी ही रहता है; समंजन में उसकी वक्रता और क्षमता बदलती है।\n\nD. गलत। सामान्य समंजन में लेंस का आकार बदलता है, रेटिना का स्थान नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s07",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Determine average current from charge flowing during two unequal intervals",
+    "difficulty": "medium",
+    "text": "During the first 20 s, 6 C of charge passes a section of wire. During the next 10 s, 9 C passes in the same direction. What is the average current over the full 30 s?",
+    "options": [
+      "0.3 A",
+      "0.9 A",
+      "0.6 A",
+      "0.5 A"
+    ],
+    "optionRationales": [
+      "6/20=0.3 A is only the first interval's current.",
+      "9/10=0.9 A describes only the second interval.",
+      "The simple mean of 0.3 and 0.9 is 0.6, but the intervals have unequal lengths and must be time-weighted.",
+      "Average current=total charge/total time=(6+9)/(20+10)=15/30=0.5 A."
+    ],
+    "rationale": "A. Incorrect. 6/20=0.3 A is only the first interval's current.\n\nB. Incorrect. 9/10=0.9 A describes only the second interval.\n\nC. Incorrect. The simple mean of 0.3 and 0.9 is 0.6, but the intervals have unequal lengths and must be time-weighted.\n\nD. Correct. Average current=total charge/total time=(6+9)/(20+10)=15/30=0.5 A.",
+    "answer": 3,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 11, §11.1 current as charge per unit time. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "पहले 20 सेकंड में तार के एक अनुप्रस्थ काट से 6 C आवेश गुजरता है। अगले 10 सेकंड में उसी दिशा में 9 C गुजरता है। पूरे 30 सेकंड की औसत धारा कितनी है?",
+        "options": [
+          "0.3 A",
+          "0.9 A",
+          "0.6 A",
+          "0.5 A"
+        ],
+        "optionRationales": [
+          "6/20=0.3 A केवल पहले समयखंड की धारा है।",
+          "9/10=0.9 A केवल दूसरे समयखंड की धारा है।",
+          "0.3 और 0.9 का साधारण औसत 0.6 है, लेकिन दोनों समयखंड असमान हैं; समय के अनुसार भार देना आवश्यक है।",
+          "औसत धारा=कुल आवेश/कुल समय=(6+9)/(20+10)=15/30=0.5 A।"
+        ],
+        "rationale": "A. गलत। 6/20=0.3 A केवल पहले समयखंड की धारा है।\n\nB. गलत। 9/10=0.9 A केवल दूसरे समयखंड की धारा है।\n\nC. गलत। 0.3 और 0.9 का साधारण औसत 0.6 है, लेकिन दोनों समयखंड असमान हैं; समय के अनुसार भार देना आवश्यक है।\n\nD. सही। औसत धारा=कुल आवेश/कुल समय=(6+9)/(20+10)=15/30=0.5 A।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s08",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Predict unchanged current in a remaining parallel branch and reduced total current after opening another branch",
+    "difficulty": "medium",
+    "text": "Two ideal resistive lamps are connected in parallel to a constant-voltage battery. One lamp's branch is disconnected; the other branch remains intact. How do the remaining lamp's current and the battery's total current change?",
+    "options": [
+      "Both currents decrease.",
+      "Both currents increase.",
+      "Remaining lamp current is unchanged; total current decreases.",
+      "The surviving lamp has no current."
+    ],
+    "optionRationales": [
+      "The total falls, but the intact branch has unchanged voltage and resistance.",
+      "Removing a parallel branch cannot increase its contribution to total current.",
+      "The surviving branch keeps the same voltage and resistance, so I=V/R is unchanged there. The disconnected branch no longer draws current, reducing total current.",
+      "This would fit an opened series path. The other parallel branch still has a closed path."
+    ],
+    "rationale": "A. Incorrect. The total falls, but the intact branch has unchanged voltage and resistance.\n\nB. Incorrect. Removing a parallel branch cannot increase its contribution to total current.\n\nC. Correct. The surviving branch keeps the same voltage and resistance, so I=V/R is unchanged there. The disconnected branch no longer draws current, reducing total current.\n\nD. Incorrect. This would fit an opened series path. The other parallel branch still has a closed path.",
+    "answer": 2,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 11, §11.6.2 resistors in parallel. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "दो आदर्श प्रतिरोधी लैंप स्थिर वोल्टेज वाली बैटरी से समानांतर जुड़े हैं। एक लैंप की शाखा अलग हो जाती है, दूसरी बनी रहती है। बचे लैंप की धारा और बैटरी की कुल धारा में क्या बदलाव होगा?",
+        "options": [
+          "दोनों धाराएँ घटती हैं।",
+          "दोनों धाराएँ बढ़ती हैं।",
+          "बचे लैंप की धारा वही रहती है; कुल धारा घटती है।",
+          "बचे लैंप में धारा नहीं रहती।"
+        ],
+        "optionRationales": [
+          "कुल धारा घटती है, लेकिन बची शाखा का वोल्टेज और प्रतिरोध वही हैं।",
+          "एक समानांतर शाखा हटाने से कुल धारा में उसका योगदान बढ़ नहीं सकता।",
+          "बची शाखा में वोल्टेज और प्रतिरोध वही हैं, इसलिए I=V/R नहीं बदलता। अलग हुई शाखा की धारा समाप्त हो जाती है, जिससे कुल धारा घटती है।",
+          "यह स्थिति खुले श्रेणीक्रम परिपथ में हो सकती है। दूसरी समानांतर शाखा का परिपथ अभी बंद है।"
+        ],
+        "rationale": "A. गलत। कुल धारा घटती है, लेकिन बची शाखा का वोल्टेज और प्रतिरोध वही हैं।\n\nB. गलत। एक समानांतर शाखा हटाने से कुल धारा में उसका योगदान बढ़ नहीं सकता।\n\nC. सही। बची शाखा में वोल्टेज और प्रतिरोध वही हैं, इसलिए I=V/R नहीं बदलता। अलग हुई शाखा की धारा समाप्त हो जाती है, जिससे कुल धारा घटती है।\n\nD. गलत। यह स्थिति खुले श्रेणीक्रम परिपथ में हो सकती है। दूसरी समानांतर शाखा का परिपथ अभी बंद है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s09",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Compare total electrical heating for two equal resistors reconfigured in series and parallel",
+    "difficulty": "difficult",
+    "text": "Two identical 6 Ω resistors are connected first in series and then, separately, in parallel to the same ideal 12 V source. They operate for the same duration in each theoretical arrangement. What is the ratio of total heat in the parallel arrangement to total heat in the series arrangement?",
+    "options": [
+      "1:1",
+      "4:1",
+      "2:1",
+      "1:4"
+    ],
+    "optionRationales": [
+      "Equal voltage and time do not give equal heat when equivalent resistance changes.",
+      "Series R=6+6=12 Ω; parallel R=(6×6)/(6+6)=3 Ω. At fixed voltage, P=V²/R. Powers are 144/12=12 W and 144/3=48 W. Equal time gives heat ratio 48:12=4:1.",
+      "The equivalent resistance changes by a factor of four, not two.",
+      "This reverses the parallel-to-series order; parallel has lower resistance and greater heating power at the same voltage."
+    ],
+    "rationale": "A. Incorrect. Equal voltage and time do not give equal heat when equivalent resistance changes.\n\nB. Correct. Series R=6+6=12 Ω; parallel R=(6×6)/(6+6)=3 Ω. At fixed voltage, P=V²/R. Powers are 144/12=12 W and 144/3=48 W. Equal time gives heat ratio 48:12=4:1.\n\nC. Incorrect. The equivalent resistance changes by a factor of four, not two.\n\nD. Incorrect. This reverses the parallel-to-series order; parallel has lower resistance and greater heating power at the same voltage.",
+    "answer": 1,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 11, §11.6 series and parallel; §11.7 Joule heating. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "दो समान 6 Ω प्रतिरोधकों को पहले श्रेणीक्रम में और फिर अलग से समानांतर क्रम में उसी आदर्श 12 V स्रोत से जोड़ने की सैद्धांतिक स्थिति मानें। दोनों व्यवस्थाओं में समय समान है। समानांतर व्यवस्था की कुल ऊष्मा और श्रेणीक्रम की कुल ऊष्मा का अनुपात क्या है?",
+        "options": [
+          "1:1",
+          "4:1",
+          "2:1",
+          "1:4"
+        ],
+        "optionRationales": [
+          "समतुल्य प्रतिरोध बदलने पर समान वोल्टेज और समय से समान ऊष्मा नहीं मिलेगी।",
+          "श्रेणीक्रम R=6+6=12 Ω; समानांतर R=(6×6)/(6+6)=3 Ω। स्थिर वोल्टेज पर P=V²/R। शक्तियाँ 144/12=12 W और 144/3=48 W हैं। समान समय में ऊष्मा अनुपात 48:12=4:1 है।",
+          "समतुल्य प्रतिरोध में चार गुना का अंतर है, दो गुना का नहीं।",
+          "यह समानांतर और श्रेणीक्रम का क्रम उलट देता है; समान वोल्टेज पर समानांतर व्यवस्था का प्रतिरोध कम और शक्ति अधिक होती है।"
+        ],
+        "rationale": "A. गलत। समतुल्य प्रतिरोध बदलने पर समान वोल्टेज और समय से समान ऊष्मा नहीं मिलेगी।\n\nB. सही। श्रेणीक्रम R=6+6=12 Ω; समानांतर R=(6×6)/(6+6)=3 Ω। स्थिर वोल्टेज पर P=V²/R। शक्तियाँ 144/12=12 W और 144/3=48 W हैं। समान समय में ऊष्मा अनुपात 48:12=4:1 है।\n\nC. गलत। समतुल्य प्रतिरोध में चार गुना का अंतर है, दो गुना का नहीं।\n\nD. गलत। यह समानांतर और श्रेणीक्रम का क्रम उलट देता है; समान वोल्टेज पर समानांतर व्यवस्था का प्रतिरोध कम और शक्ति अधिक होती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s10",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Recognise insoluble solid formation by ion exchange as precipitation and double displacement",
+    "difficulty": "easy",
+    "text": "A classroom diagram shows two clear aqueous salt solutions combining to form an insoluble solid and a second dissolved salt. Which classification fits this reaction?",
+    "options": [
+      "Double displacement with precipitation.",
+      "Combination forming a single product.",
+      "Thermal decomposition of one salt.",
+      "Physical melting of a solid."
+    ],
+    "optionRationales": [
+      "The ions exchange partners; an insoluble product separates as a precipitate while another salt remains dissolved.",
+      "Two different products form, not one.",
+      "Two reactants exchange ions; the description is not a single reactant breaking apart upon heating.",
+      "A new insoluble chemical product appears; melting alone merely changes physical state."
+    ],
+    "rationale": "A. Correct. The ions exchange partners; an insoluble product separates as a precipitate while another salt remains dissolved.\n\nB. Incorrect. Two different products form, not one.\n\nC. Incorrect. Two reactants exchange ions; the description is not a single reactant breaking apart upon heating.\n\nD. Incorrect. A new insoluble chemical product appears; melting alone merely changes physical state.",
+    "answer": 0,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 1, §1.2.4 double displacement reactions. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "कक्षा के एक चित्र में दो साफ जलीय लवण विलयन मिलकर अघुलनशील ठोस और दूसरा घुला हुआ लवण बनाते हैं। यह किस प्रकार की अभिक्रिया है?",
+        "options": [
+          "अवक्षेपण वाली द्विविस्थापन अभिक्रिया।",
+          "एक उत्पाद बनाने वाली संयोजन अभिक्रिया।",
+          "एक लवण का ऊष्मीय अपघटन।",
+          "ठोस का भौतिक गलना।"
+        ],
+        "optionRationales": [
+          "आयन अपने साथी बदलते हैं; अघुलनशील उत्पाद अवक्षेप के रूप में अलग होता है और दूसरा लवण घुला रहता है।",
+          "एक नहीं, दो अलग उत्पाद बनते हैं।",
+          "दो अभिकारक आयनों का आदान-प्रदान करते हैं; एक पदार्थ का गर्म करने पर टूटना यहाँ नहीं बताया गया है।",
+          "एक नया अघुलनशील रासायनिक उत्पाद बनता है; गलना केवल भौतिक अवस्था बदलता है।"
+        ],
+        "rationale": "A. सही। आयन अपने साथी बदलते हैं; अघुलनशील उत्पाद अवक्षेप के रूप में अलग होता है और दूसरा लवण घुला रहता है।\n\nB. गलत। एक नहीं, दो अलग उत्पाद बनते हैं।\n\nC. गलत। दो अभिकारक आयनों का आदान-प्रदान करते हैं; एक पदार्थ का गर्म करने पर टूटना यहाँ नहीं बताया गया है।\n\nD. गलत। एक नया अघुलनशील रासायनिक उत्पाद बनता है; गलना केवल भौतिक अवस्था बदलता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s11",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "Classify a nonmetal oxide by its acid-base reaction with a base",
+    "difficulty": "easy",
+    "text": "A nonmetal oxide reacts with a base to produce a salt and water. How is this oxide classified from this evidence?",
+    "options": [
+      "Basic.",
+      "Inert.",
+      "Acidic.",
+      "A neutral salt."
+    ],
+    "optionRationales": [
+      "A basic oxide is typically neutralised by an acid; the stated reaction is with a base.",
+      "The oxide reacts, so it does not demonstrate inert behaviour.",
+      "An oxide behaving as the acid in a salt-and-water reaction with a base shows acidic character.",
+      "The oxide is a reactant that produces a salt, not itself identified as a neutral salt."
+    ],
+    "rationale": "A. Incorrect. A basic oxide is typically neutralised by an acid; the stated reaction is with a base.\n\nB. Incorrect. The oxide reacts, so it does not demonstrate inert behaviour.\n\nC. Correct. An oxide behaving as the acid in a salt-and-water reaction with a base shows acidic character.\n\nD. Incorrect. The oxide is a reactant that produces a salt, not itself identified as a neutral salt.",
+    "answer": 2,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 2, §2.1.6 reaction of non-metallic oxide with base. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक अधातु ऑक्साइड क्षारक से अभिक्रिया करके लवण और जल बनाता है। इस प्रमाण से ऑक्साइड का क्या स्वभाव पता चलता है?",
+        "options": [
+          "क्षारीय।",
+          "निष्क्रिय।",
+          "अम्लीय।",
+          "उदासीन लवण।"
+        ],
+        "optionRationales": [
+          "क्षारीय ऑक्साइड सामान्यतः अम्ल से उदासीन होता है; यहाँ अभिक्रिया क्षारक से है।",
+          "ऑक्साइड अभिक्रिया करता है, इसलिए यह निष्क्रिय व्यवहार नहीं दिखाता।",
+          "क्षारक से लवण और जल बनाने में अम्ल की तरह अभिक्रिया करने वाला ऑक्साइड अम्लीय स्वभाव दिखाता है।",
+          "ऑक्साइड अभिकारक है जिससे लवण बनता है; उसे उदासीन लवण नहीं माना जा सकता।"
+        ],
+        "rationale": "A. गलत। क्षारीय ऑक्साइड सामान्यतः अम्ल से उदासीन होता है; यहाँ अभिक्रिया क्षारक से है।\n\nB. गलत। ऑक्साइड अभिक्रिया करता है, इसलिए यह निष्क्रिय व्यवहार नहीं दिखाता।\n\nC. सही। क्षारक से लवण और जल बनाने में अम्ल की तरह अभिक्रिया करने वाला ऑक्साइड अम्लीय स्वभाव दिखाता है।\n\nD. गलत। ऑक्साइड अभिकारक है जिससे लवण बनता है; उसे उदासीन लवण नहीं माना जा सकता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s12",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-metal-properties",
+    "objective": "Explain contrasting electrical conductivity of a crystalline ionic salt and its molten state",
+    "difficulty": "easy",
+    "text": "A crystalline ionic salt does not conduct electric current as a solid, but it conducts after melting. What changes on melting?",
+    "options": [
+      "The ions lose all their charges.",
+      "The salt necessarily becomes a metal.",
+      "The ions become more tightly fixed in place.",
+      "The ions become free to move and carry charge."
+    ],
+    "optionRationales": [
+      "Charged particles remain; destroying charge would not account for current.",
+      "A molten salt conducts through mobile ions without becoming a metal.",
+      "Fixed ions cannot provide the mobility needed for conduction.",
+      "Solid ions are held in the lattice; in the molten state their movement allows charge transport."
+    ],
+    "rationale": "A. Incorrect. Charged particles remain; destroying charge would not account for current.\n\nB. Incorrect. A molten salt conducts through mobile ions without becoming a metal.\n\nC. Incorrect. Fixed ions cannot provide the mobility needed for conduction.\n\nD. Correct. Solid ions are held in the lattice; in the molten state their movement allows charge transport.",
+    "answer": 3,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 3, Properties of Ionic Compounds. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक क्रिस्टलीय आयनिक लवण ठोस अवस्था में विद्युत धारा नहीं चलाता, लेकिन पिघलने पर चलाता है। पिघलने से क्या बदलता है?",
+        "options": [
+          "आयन अपने सभी आवेश खो देते हैं।",
+          "लवण अनिवार्य रूप से धातु बन जाता है।",
+          "आयन और अधिक कसकर स्थिर हो जाते हैं।",
+          "आयन चलने और आवेश ले जाने के लिए स्वतंत्र हो जाते हैं।"
+        ],
+        "optionRationales": [
+          "आवेशित कण बने रहते हैं; आवेश समाप्त होने से धारा की व्याख्या नहीं होगी।",
+          "पिघला लवण धातु बने बिना चलायमान आयनों से धारा चलाता है।",
+          "स्थिर आयन आवेश वहन के लिए आवश्यक गति नहीं कर सकते।",
+          "ठोस में आयन क्रिस्टल जालक में बँधे होते हैं; पिघली अवस्था में उनकी गति आवेश ले जाती है।"
+        ],
+        "rationale": "A. गलत। आवेशित कण बने रहते हैं; आवेश समाप्त होने से धारा की व्याख्या नहीं होगी।\n\nB. गलत। पिघला लवण धातु बने बिना चलायमान आयनों से धारा चलाता है।\n\nC. गलत। स्थिर आयन आवेश वहन के लिए आवश्यक गति नहीं कर सकते।\n\nD. सही। ठोस में आयन क्रिस्टल जालक में बँधे होते हैं; पिघली अवस्था में उनकी गति आवेश ले जाती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s13",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-carbon",
+    "objective": "Identify the composition increment across adjacent members of an alkane homologous series",
+    "difficulty": "easy",
+    "text": "An alkane has molecular formula C₄H₁₀. What is the formula of the next larger alkane in the same homologous series?",
+    "options": [
+      "C₅H₁₀",
+      "C₅H₁₂",
+      "C₄H₁₂",
+      "C₆H₁₄"
+    ],
+    "optionRationales": [
+      "This lacks two hydrogen atoms required by the saturated acyclic alkane formula.",
+      "Adjacent members differ by CH₂. Adding this increment to C₄H₁₀ gives C₅H₁₂; the formula fits CₙH₂ₙ₊₂.",
+      "The carbon count has not increased by one and it does not satisfy the alkane formula.",
+      "It is an alkane, but it is two CH₂ steps larger, not the immediately next member."
+    ],
+    "rationale": "A. Incorrect. This lacks two hydrogen atoms required by the saturated acyclic alkane formula.\n\nB. Correct. Adjacent members differ by CH₂. Adding this increment to C₄H₁₀ gives C₅H₁₂; the formula fits CₙH₂ₙ₊₂.\n\nC. Incorrect. The carbon count has not increased by one and it does not satisfy the alkane formula.\n\nD. Incorrect. It is an alkane, but it is two CH₂ steps larger, not the immediately next member.",
+    "answer": 1,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 4, Homologous Series. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक ऐल्केन का अणुसूत्र C₄H₁₀ है। उसी समजातीय श्रेणी में अगले बड़े ऐल्केन का सूत्र क्या होगा?",
+        "options": [
+          "C₅H₁₀",
+          "C₅H₁₂",
+          "C₄H₁₂",
+          "C₆H₁₄"
+        ],
+        "optionRationales": [
+          "इसमें संतृप्त अचक्रीय ऐल्केन सूत्र के लिए आवश्यक दो हाइड्रोजन कम हैं।",
+          "दो क्रमागत सदस्यों में CH₂ का अंतर होता है। C₄H₁₀ में यह जोड़ने पर C₅H₁₂ मिलता है, जो CₙH₂ₙ₊₂ से मेल खाता है।",
+          "कार्बन संख्या में एक की वृद्धि नहीं हुई और यह ऐल्केन सूत्र से मेल नहीं खाता।",
+          "यह ऐल्केन है, लेकिन दो CH₂ चरण बड़ा है; अगला क्रमागत सदस्य नहीं।"
+        ],
+        "rationale": "A. गलत। इसमें संतृप्त अचक्रीय ऐल्केन सूत्र के लिए आवश्यक दो हाइड्रोजन कम हैं।\n\nB. सही। दो क्रमागत सदस्यों में CH₂ का अंतर होता है। C₄H₁₀ में यह जोड़ने पर C₅H₁₂ मिलता है, जो CₙH₂ₙ₊₂ से मेल खाता है।\n\nC. गलत। कार्बन संख्या में एक की वृद्धि नहीं हुई और यह ऐल्केन सूत्र से मेल नहीं खाता।\n\nD. गलत। यह ऐल्केन है, लेकिन दो CH₂ चरण बड़ा है; अगला क्रमागत सदस्य नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s14",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "Predict the direction of pH change and remaining acidity under moderate dilution without neutralisation",
+    "difficulty": "medium",
+    "text": "A previously prepared acidic aqueous solution has pH 3. It is moderately diluted with pure water in a theoretical example, without adding a base or causing another reaction. Which of these pH readings is consistent with dilution?",
+    "options": [
+      "pH 4",
+      "pH 2",
+      "pH 10",
+      "pH 12"
+    ],
+    "optionRationales": [
+      "Dilution lowers hydrogen-ion concentration, so pH rises toward 7. pH 4 remains acidic and is consistent with moderate dilution.",
+      "This corresponds to greater hydrogen-ion concentration, opposite to dilution with water.",
+      "This is alkaline; water alone in this situation does not reverse the acidic character into a basic solution.",
+      "This is strongly alkaline, not the result of the stated dilution."
+    ],
+    "rationale": "A. Correct. Dilution lowers hydrogen-ion concentration, so pH rises toward 7. pH 4 remains acidic and is consistent with moderate dilution.\n\nB. Incorrect. This corresponds to greater hydrogen-ion concentration, opposite to dilution with water.\n\nC. Incorrect. This is alkaline; water alone in this situation does not reverse the acidic character into a basic solution.\n\nD. Incorrect. This is strongly alkaline, not the result of the stated dilution.",
+    "answer": 0,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 2, §2.2.1 dilution; §2.3 pH. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "सैद्धांतिक उदाहरण में पहले से तैयार अम्लीय जलीय विलयन का pH 3 है। उसमें बिना क्षारक मिलाए या कोई और अभिक्रिया कराए शुद्ध जल से मध्यम तनुकरण किया जाता है। कौन-सा नया pH तनुकरण के अनुरूप है?",
+        "options": [
+          "pH 4",
+          "pH 2",
+          "pH 10",
+          "pH 12"
+        ],
+        "optionRationales": [
+          "तनुकरण हाइड्रोजन आयन की सांद्रता घटाता है, इसलिए pH 7 की ओर बढ़ता है। pH 4 अभी अम्लीय है और मध्यम तनुकरण के अनुरूप है।",
+          "यह अधिक हाइड्रोजन आयन सांद्रता दिखाता है, जो जल से तनुकरण के विपरीत है।",
+          "यह क्षारीय है; इस स्थिति में केवल जल अम्लीय विलयन को क्षारीय नहीं बनाता।",
+          "यह प्रबल क्षारीय है, बताए गए तनुकरण का परिणाम नहीं।"
+        ],
+        "rationale": "A. सही। तनुकरण हाइड्रोजन आयन की सांद्रता घटाता है, इसलिए pH 7 की ओर बढ़ता है। pH 4 अभी अम्लीय है और मध्यम तनुकरण के अनुरूप है।\n\nB. गलत। यह अधिक हाइड्रोजन आयन सांद्रता दिखाता है, जो जल से तनुकरण के विपरीत है।\n\nC. गलत। यह क्षारीय है; इस स्थिति में केवल जल अम्लीय विलयन को क्षारीय नहीं बनाता।\n\nD. गलत। यह प्रबल क्षारीय है, बताए गए तनुकरण का परिणाम नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s15",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-metal-properties",
+    "objective": "Recognise amphoteric behaviour from the ability of aluminium oxide to react with both acids and bases",
+    "difficulty": "medium",
+    "text": "A reference table records that aluminium oxide reacts with an acid and also with a strong base, producing salts in both cases. Which conclusion is appropriate?",
+    "options": [
+      "It is only acidic.",
+      "It is only basic.",
+      "It is inert to acids and bases.",
+      "It is amphoteric."
+    ],
+    "optionRationales": [
+      "The reaction with acid demonstrates behaviour beyond solely acidic character.",
+      "The reaction with a strong base demonstrates behaviour beyond solely basic character.",
+      "Both reactions are explicitly recorded, which contradicts inertness.",
+      "An amphoteric oxide can react in both acidic and basic environments; aluminium oxide shows this behaviour."
+    ],
+    "rationale": "A. Incorrect. The reaction with acid demonstrates behaviour beyond solely acidic character.\n\nB. Incorrect. The reaction with a strong base demonstrates behaviour beyond solely basic character.\n\nC. Incorrect. Both reactions are explicitly recorded, which contradicts inertness.\n\nD. Correct. An amphoteric oxide can react in both acidic and basic environments; aluminium oxide shows this behaviour.",
+    "answer": 3,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 3, Reaction of Metals with Oxygen; amphoteric oxides. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक संदर्भ तालिका बताती है कि ऐलुमिनियम ऑक्साइड अम्ल और प्रबल क्षारक दोनों से अभिक्रिया करके लवण बनाता है। कौन-सा निष्कर्ष सही है?",
+        "options": [
+          "यह केवल अम्लीय है।",
+          "यह केवल क्षारीय है।",
+          "यह अम्ल और क्षारक दोनों के प्रति निष्क्रिय है।",
+          "यह उभयधर्मी है।"
+        ],
+        "optionRationales": [
+          "अम्ल से इसकी अभिक्रिया बताती है कि इसका स्वभाव केवल अम्लीय नहीं है।",
+          "प्रबल क्षारक से अभिक्रिया बताती है कि इसका स्वभाव केवल क्षारीय नहीं है।",
+          "दोनों अभिक्रियाएँ स्पष्ट रूप से दी गई हैं, इसलिए निष्क्रियता गलत है।",
+          "उभयधर्मी ऑक्साइड अम्ल और क्षारक दोनों से अभिक्रिया कर सकता है; ऐलुमिनियम ऑक्साइड ऐसा व्यवहार करता है।"
+        ],
+        "rationale": "A. गलत। अम्ल से इसकी अभिक्रिया बताती है कि इसका स्वभाव केवल अम्लीय नहीं है।\n\nB. गलत। प्रबल क्षारक से अभिक्रिया बताती है कि इसका स्वभाव केवल क्षारीय नहीं है।\n\nC. गलत। दोनों अभिक्रियाएँ स्पष्ट रूप से दी गई हैं, इसलिए निष्क्रियता गलत है।\n\nD. सही। उभयधर्मी ऑक्साइड अम्ल और क्षारक दोनों से अभिक्रिया कर सकता है; ऐलुमिनियम ऑक्साइड ऐसा व्यवहार करता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s16",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-carbon",
+    "objective": "Explain how soap micelle orientation lifts greasy material into water",
+    "difficulty": "medium",
+    "text": "A schematic shows a grease droplet surrounded by many soap molecules in water. Which orientation helps the grease remain dispersed during washing?",
+    "options": [
+      "Water-attracting heads point into grease and tails face water.",
+      "Both ends repel grease.",
+      "Water-repelling tails point into the grease; water-attracting heads face outward into water.",
+      "Both ends are identical and have no preference."
+    ],
+    "optionRationales": [
+      "This reverses the favourable orientation of the two portions.",
+      "The hydrophobic tail readily associates with oily material; it does not repel it.",
+      "Hydrophobic tails associate with grease and hydrophilic heads interact with water, allowing the greasy droplet to be dispersed.",
+      "Soap has two parts with different affinities, which is why micelles can form."
+    ],
+    "rationale": "A. Incorrect. This reverses the favourable orientation of the two portions.\n\nB. Incorrect. The hydrophobic tail readily associates with oily material; it does not repel it.\n\nC. Correct. Hydrophobic tails associate with grease and hydrophilic heads interact with water, allowing the greasy droplet to be dispersed.\n\nD. Incorrect. Soap has two parts with different affinities, which is why micelles can form.",
+    "answer": 2,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 4, Soaps and Detergents. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक आरेख में जल में चिकनाई की एक बूँद अनेक साबुन अणुओं से घिरी है। धोते समय कौन-सी व्यवस्था चिकनाई को जल में बिखरा रखने में मदद करती है?",
+        "options": [
+          "जल-आकर्षी सिर चिकनाई के अंदर और पूँछ जल की ओर होती हैं।",
+          "दोनों सिरे चिकनाई को दूर करते हैं।",
+          "जल-विकर्षी पूँछ चिकनाई की ओर अंदर और जल-आकर्षी सिर बाहर जल की ओर होते हैं।",
+          "दोनों सिरे समान हैं और किसी की ओर आकर्षण नहीं रखते।"
+        ],
+        "optionRationales": [
+          "यह अणु के दोनों भागों की अनुकूल दिशा उलट देता है।",
+          "जल-विकर्षी पूँछ तैलीय पदार्थ से जुड़ती है, उसे दूर नहीं करती।",
+          "जल-विकर्षी पूँछ चिकनाई से जुड़ती हैं और जल-आकर्षी सिर जल से संपर्क करते हैं; इससे चिकनाई की बूँद बिखरी रहती है।",
+          "साबुन में अलग आकर्षण वाले दो भाग होते हैं, इसीलिए मिसेल बन सकते हैं।"
+        ],
+        "rationale": "A. गलत। यह अणु के दोनों भागों की अनुकूल दिशा उलट देता है।\n\nB. गलत। जल-विकर्षी पूँछ तैलीय पदार्थ से जुड़ती है, उसे दूर नहीं करती।\n\nC. सही। जल-विकर्षी पूँछ चिकनाई से जुड़ती हैं और जल-आकर्षी सिर जल से संपर्क करते हैं; इससे चिकनाई की बूँद बिखरी रहती है।\n\nD. गलत। साबुन में अलग आकर्षण वाले दो भाग होते हैं, इसीलिए मिसेल बन सकते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s17",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-carbon",
+    "objective": "Balance complete propane combustion and derive oxygen molecule requirement and water product from molecular counts",
+    "difficulty": "difficult",
+    "text": "In a purely theoretical balanced equation for complete combustion of propane C₃H₈, three molecules of propane react with oxygen to form carbon dioxide and water. How many O₂ molecules are required and how many H₂O molecules are formed?",
+    "options": [
+      "12 O₂ and 15 H₂O",
+      "15 O₂ and 12 H₂O",
+      "9 O₂ and 12 H₂O",
+      "15 O₂ and 24 H₂O"
+    ],
+    "optionRationales": [
+      "This swaps the two correct counts; 15 water molecules would contain 30 hydrogen atoms, but the reactants supply 24.",
+      "For one propane molecule, preserve 3 carbon atoms as 3CO₂ and 8 hydrogen atoms as 4H₂O. Products contain 6+4=10 oxygen atoms, requiring 5O₂. Multiplying all coefficients by three gives 15O₂ and 12H₂O.",
+      "Water count is correct, but 9CO₂ and 12H₂O together require 30 oxygen atoms, not 18.",
+      "Oxygen count is correct; 24 water molecules would require 48 hydrogen atoms, twice the available amount."
+    ],
+    "rationale": "A. Incorrect. This swaps the two correct counts; 15 water molecules would contain 30 hydrogen atoms, but the reactants supply 24.\n\nB. Correct. For one propane molecule, preserve 3 carbon atoms as 3CO₂ and 8 hydrogen atoms as 4H₂O. Products contain 6+4=10 oxygen atoms, requiring 5O₂. Multiplying all coefficients by three gives 15O₂ and 12H₂O.\n\nC. Incorrect. Water count is correct, but 9CO₂ and 12H₂O together require 30 oxygen atoms, not 18.\n\nD. Incorrect. Oxygen count is correct; 24 water molecules would require 48 hydrogen atoms, twice the available amount.",
+    "answer": 1,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 4, §4.3.1 combustion; chapter 1 balancing equations. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "प्रोपेन C₃H₈ के पूर्ण दहन के केवल सैद्धांतिक संतुलित समीकरण में तीन प्रोपेन अणु ऑक्सीजन से अभिक्रिया करके कार्बन डाइऑक्साइड और जल बनाते हैं। कितने O₂ अणु चाहिए और कितने H₂O अणु बनेंगे?",
+        "options": [
+          "12 O₂ और 15 H₂O",
+          "15 O₂ और 12 H₂O",
+          "9 O₂ और 12 H₂O",
+          "15 O₂ और 24 H₂O"
+        ],
+        "optionRationales": [
+          "यह दोनों सही संख्याएँ उलटता है; 15 जल अणुओं में 30 हाइड्रोजन होंगे, जबकि अभिकारक 24 देते हैं।",
+          "एक प्रोपेन अणु के 3 कार्बन परमाणु 3CO₂ में और 8 हाइड्रोजन परमाणु 4H₂O में जाते हैं। उत्पादों में 6+4=10 ऑक्सीजन परमाणु हैं, इसलिए 5O₂ चाहिए। सभी गुणांक तीन गुना करने पर 15O₂ और 12H₂O मिलते हैं।",
+          "जल की संख्या सही है, लेकिन 9CO₂ और 12H₂O के लिए मिलाकर 30 ऑक्सीजन परमाणु चाहिए, 18 नहीं।",
+          "ऑक्सीजन की संख्या सही है; 24 जल अणुओं को 48 हाइड्रोजन परमाणु चाहिए, जो उपलब्ध मात्रा की दोगुनी है।"
+        ],
+        "rationale": "A. गलत। यह दोनों सही संख्याएँ उलटता है; 15 जल अणुओं में 30 हाइड्रोजन होंगे, जबकि अभिकारक 24 देते हैं।\n\nB. सही। एक प्रोपेन अणु के 3 कार्बन परमाणु 3CO₂ में और 8 हाइड्रोजन परमाणु 4H₂O में जाते हैं। उत्पादों में 6+4=10 ऑक्सीजन परमाणु हैं, इसलिए 5O₂ चाहिए। सभी गुणांक तीन गुना करने पर 15O₂ और 12H₂O मिलते हैं।\n\nC. गलत। जल की संख्या सही है, लेकिन 9CO₂ और 12H₂O के लिए मिलाकर 30 ऑक्सीजन परमाणु चाहिए, 18 नहीं।\n\nD. गलत। ऑक्सीजन की संख्या सही है; 24 जल अणुओं को 48 हाइड्रोजन परमाणु चाहिए, जो उपलब्ध मात्रा की दोगुनी है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s18",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Name directional root growth toward a moisture gradient as hydrotropism",
+    "difficulty": "easy",
+    "text": "A seedling's roots grow preferentially toward a moist region of otherwise similar soil. The moisture gradient is the stimulus. What is this directional growth called?",
+    "options": [
+      "Negative phototropism.",
+      "Positive geotropism.",
+      "Thigmotropism.",
+      "Positive hydrotropism."
+    ],
+    "optionRationales": [
+      "Phototropism responds to light, not a moisture gradient.",
+      "This concerns gravity-directed growth, whereas the stated stimulus is moisture.",
+      "Thigmotropism is directed by touch, not moisture.",
+      "Hydrotropism is growth directed by water or moisture; movement toward the moisture source is positive."
+    ],
+    "rationale": "A. Incorrect. Phototropism responds to light, not a moisture gradient.\n\nB. Incorrect. This concerns gravity-directed growth, whereas the stated stimulus is moisture.\n\nC. Incorrect. Thigmotropism is directed by touch, not moisture.\n\nD. Correct. Hydrotropism is growth directed by water or moisture; movement toward the moisture source is positive.",
+    "answer": 3,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 6, Movement Due to Growth (tropic movement). Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक अंकुर की जड़ें समान प्रकार की मिट्टी के अधिक नम भाग की ओर बढ़ती हैं। नमी का अंतर इसका उद्दीपन है। इस दिशात्मक वृद्धि को क्या कहते हैं?",
+        "options": [
+          "ऋणात्मक प्रकाशानुवर्तन।",
+          "धनात्मक गुरुत्वानुवर्तन।",
+          "स्पर्शानुवर्तन।",
+          "धनात्मक जलानुवर्तन।"
+        ],
+        "optionRationales": [
+          "प्रकाशानुवर्तन में वृद्धि प्रकाश के प्रभाव से होती है, नमी के अंतर से नहीं।",
+          "यह गुरुत्वाकर्षण के अनुसार वृद्धि है, जबकि यहाँ उद्दीपन नमी है।",
+          "स्पर्शानुवर्तन स्पर्श के प्रभाव से होता है, नमी से नहीं।",
+          "जल या नमी की दिशा के प्रभाव से वृद्धि जलानुवर्तन है; नमी के स्रोत की ओर वृद्धि धनात्मक है।"
+        ],
+        "rationale": "A. गलत। प्रकाशानुवर्तन में वृद्धि प्रकाश के प्रभाव से होती है, नमी के अंतर से नहीं।\n\nB. गलत। यह गुरुत्वाकर्षण के अनुसार वृद्धि है, जबकि यहाँ उद्दीपन नमी है।\n\nC. गलत। स्पर्शानुवर्तन स्पर्श के प्रभाव से होता है, नमी से नहीं।\n\nD. सही। जल या नमी की दिशा के प्रभाव से वृद्धि जलानुवर्तन है; नमी के स्रोत की ओर वृद्धि धनात्मक है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s19",
+    "chapterId": "ga-science",
+    "topicId": "cell-physiology",
+    "objective": "Distinguish yeast anaerobic sugar breakdown products from oxygen-rich respiration and muscle anaerobiosis",
+    "difficulty": "easy",
+    "text": "In a model of yeast cells breaking down sugar without oxygen, which two main products are represented along with released energy?",
+    "options": [
+      "Water and oxygen.",
+      "Lactic acid and oxygen.",
+      "Ethanol and carbon dioxide.",
+      "Starch and water."
+    ],
+    "optionRationales": [
+      "Yeast anaerobic breakdown does not generate oxygen as its principal product.",
+      "Muscles may form lactic acid under low oxygen, but oxygen is not a product of that process or yeast fermentation.",
+      "Yeast under anaerobic conditions can convert sugar to ethanol and carbon dioxide while releasing a limited amount of energy.",
+      "Starch is a storage carbohydrate, not the principal product of yeast sugar breakdown."
+    ],
+    "rationale": "A. Incorrect. Yeast anaerobic breakdown does not generate oxygen as its principal product.\n\nB. Incorrect. Muscles may form lactic acid under low oxygen, but oxygen is not a product of that process or yeast fermentation.\n\nC. Correct. Yeast under anaerobic conditions can convert sugar to ethanol and carbon dioxide while releasing a limited amount of energy.\n\nD. Incorrect. Starch is a storage carbohydrate, not the principal product of yeast sugar breakdown.",
+    "answer": 2,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 5, §5.3 respiration, glucose breakdown pathways. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "ऑक्सीजन के बिना यीस्ट कोशिकाओं में शर्करा के विघटन के मॉडल में ऊर्जा के साथ कौन-से दो मुख्य उत्पाद दिखाए जाएँगे?",
+        "options": [
+          "जल और ऑक्सीजन।",
+          "लैक्टिक अम्ल और ऑक्सीजन।",
+          "एथेनॉल और कार्बन डाइऑक्साइड।",
+          "स्टार्च और जल।"
+        ],
+        "optionRationales": [
+          "यीस्ट की अवायवीय प्रक्रिया में ऑक्सीजन मुख्य उत्पाद के रूप में नहीं बनती।",
+          "कम ऑक्सीजन में मांसपेशियाँ लैक्टिक अम्ल बना सकती हैं, लेकिन उस प्रक्रिया या यीस्ट किण्वन का उत्पाद ऑक्सीजन नहीं है।",
+          "अवायवीय स्थिति में यीस्ट शर्करा से एथेनॉल और कार्बन डाइऑक्साइड बना सकता है और थोड़ी ऊर्जा मुक्त होती है।",
+          "स्टार्च भंडारण कार्बोहाइड्रेट है; यीस्ट में शर्करा विघटन का मुख्य उत्पाद नहीं।"
+        ],
+        "rationale": "A. गलत। यीस्ट की अवायवीय प्रक्रिया में ऑक्सीजन मुख्य उत्पाद के रूप में नहीं बनती।\n\nB. गलत। कम ऑक्सीजन में मांसपेशियाँ लैक्टिक अम्ल बना सकती हैं, लेकिन उस प्रक्रिया या यीस्ट किण्वन का उत्पाद ऑक्सीजन नहीं है।\n\nC. सही। अवायवीय स्थिति में यीस्ट शर्करा से एथेनॉल और कार्बन डाइऑक्साइड बना सकता है और थोड़ी ऊर्जा मुक्त होती है।\n\nD. गलत। स्टार्च भंडारण कार्बोहाइड्रेट है; यीस्ट में शर्करा विघटन का मुख्य उत्पाद नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s20",
+    "chapterId": "ga-science",
+    "topicId": "plant-reproduction",
+    "objective": "Recognise fragmentation in a filamentous alga as asexual development from separated body fragments",
+    "difficulty": "easy",
+    "text": "In a drawing of Spirogyra, an algal filament separates into several pieces, each of which develops into a new filament under suitable conditions. Which reproduction method is illustrated?",
+    "options": [
+      "Pollination",
+      "Fragmentation",
+      "Seed germination",
+      "Fusion of gametes"
+    ],
+    "optionRationales": [
+      "Pollination involves pollen transfer in seed plants, not separated algal filaments.",
+      "In fragmentation, separated portions of a simple multicellular organism grow into new individuals. Each piece of the filament can develop further.",
+      "No seed is described; the organism grows from fragments of the parent filament.",
+      "Gamete fusion is sexual reproduction. The described method is asexual and involves pieces of the parent body."
+    ],
+    "rationale": "A. Incorrect. Pollination involves pollen transfer in seed plants, not separated algal filaments.\n\nB. Correct. In fragmentation, separated portions of a simple multicellular organism grow into new individuals. Each piece of the filament can develop further.\n\nC. Incorrect. No seed is described; the organism grows from fragments of the parent filament.\n\nD. Incorrect. Gamete fusion is sexual reproduction. The described method is asexual and involves pieces of the parent body.",
+    "answer": 1,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 7, §7.2.2 fragmentation (PDF p4). Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "स्पाइरोगाइरा के एक चित्र में शैवाल का तंतु कई टुकड़ों में अलग हो जाता है और अनुकूल परिस्थितियों में प्रत्येक टुकड़ा नया तंतु बनाता है। यह कौन-सी जनन विधि है?",
+        "options": [
+          "परागण",
+          "खंडन",
+          "बीज अंकुरण",
+          "युग्मकों का संलयन"
+        ],
+        "optionRationales": [
+          "परागण बीज वाले पौधों में परागकण के स्थानांतरण से जुड़ा है, शैवाल तंतु के टुकड़ों से नहीं।",
+          "खंडन में सरल बहुकोशिकीय जीव के अलग भाग नए जीव बनते हैं। तंतु का प्रत्येक टुकड़ा आगे विकसित हो सकता है।",
+          "यहाँ बीज का उल्लेख नहीं है; जीव मूल तंतु के टुकड़ों से विकसित होता है।",
+          "युग्मकों का संलयन लैंगिक जनन है। यहाँ मूल शरीर के टुकड़ों से अलैंगिक जनन होता है।"
+        ],
+        "rationale": "A. गलत। परागण बीज वाले पौधों में परागकण के स्थानांतरण से जुड़ा है, शैवाल तंतु के टुकड़ों से नहीं।\n\nB. सही। खंडन में सरल बहुकोशिकीय जीव के अलग भाग नए जीव बनते हैं। तंतु का प्रत्येक टुकड़ा आगे विकसित हो सकता है।\n\nC. गलत। यहाँ बीज का उल्लेख नहीं है; जीव मूल तंतु के टुकड़ों से विकसित होता है।\n\nD. गलत। युग्मकों का संलयन लैंगिक जनन है। यहाँ मूल शरीर के टुकड़ों से अलैंगिक जनन होता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s21",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Explain reversible stomatal pore narrowing as guard cell water and turgor decrease",
+    "difficulty": "medium",
+    "text": "A diagram compares two stomata of the same leaf. In the second, the guard cells have lost water and are less turgid. Which change is expected in the stomatal pore?",
+    "options": [
+      "The pore narrows or closes.",
+      "The pore opens wider because turgor decreases.",
+      "The opening remains fixed while only water movement through the roots changes.",
+      "The opening stays unchanged because only guard cell number matters."
+    ],
+    "optionRationales": [
+      "Guard cells that lose water become less turgid; their shape change reduces the opening between them.",
+      "In the normal stomatal mechanism, increased guard-cell turgor produces opening, not decreased turgor.",
+      "Guard-cell changes directly regulate the leaf pore; the effect is not limited to root water transport.",
+      "The same two guard cells can change the pore width through changes in water content and shape; cell number need not change."
+    ],
+    "rationale": "A. Correct. Guard cells that lose water become less turgid; their shape change reduces the opening between them.\n\nB. Incorrect. In the normal stomatal mechanism, increased guard-cell turgor produces opening, not decreased turgor.\n\nC. Incorrect. Guard-cell changes directly regulate the leaf pore; the effect is not limited to root water transport.\n\nD. Incorrect. The same two guard cells can change the pore width through changes in water content and shape; cell number need not change.",
+    "answer": 0,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 5, §5.2.1 autotrophic nutrition; stomatal pore regulation. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक आरेख एक ही पत्ती के दो रंध्रों की तुलना करता है। दूसरे में द्वार कोशिकाओं से जल निकल गया है और उनकी स्फीति कम है। रंध्र में क्या बदलाव अपेक्षित है?",
+        "options": [
+          "रंध्र संकरा होता है या बंद हो जाता है।",
+          "स्फीति घटने के कारण रंध्र और खुल जाता है।",
+          "रंध्र का आकार स्थिर रहता है और केवल जड़ों से जल का आवागमन बदलता है।",
+          "रंध्र का खुलना नहीं बदलता क्योंकि केवल द्वार कोशिकाओं की संख्या मायने रखती है।"
+        ],
+        "optionRationales": [
+          "जल खोने वाली द्वार कोशिकाओं की स्फीति कम होती है; उनके आकार के बदलने से बीच का छिद्र छोटा हो जाता है।",
+          "सामान्य रंध्र क्रिया में द्वार कोशिकाओं की स्फीति बढ़ने पर रंध्र खुलता है, घटने पर नहीं।",
+          "द्वार कोशिकाओं के बदलाव सीधे पत्ती के रंध्र को नियंत्रित करते हैं; इसका प्रभाव केवल जड़ के जल परिवहन तक सीमित नहीं है।",
+          "उन्हीं दो द्वार कोशिकाओं में जल की मात्रा और आकार बदलने से रंध्र की चौड़ाई बदल सकती है; कोशिकाओं की संख्या बदलना आवश्यक नहीं है।"
+        ],
+        "rationale": "A. सही। जल खोने वाली द्वार कोशिकाओं की स्फीति कम होती है; उनके आकार के बदलने से बीच का छिद्र छोटा हो जाता है।\n\nB. गलत। सामान्य रंध्र क्रिया में द्वार कोशिकाओं की स्फीति बढ़ने पर रंध्र खुलता है, घटने पर नहीं।\n\nC. गलत। द्वार कोशिकाओं के बदलाव सीधे पत्ती के रंध्र को नियंत्रित करते हैं; इसका प्रभाव केवल जड़ के जल परिवहन तक सीमित नहीं है।\n\nD. गलत। उन्हीं दो द्वार कोशिकाओं में जल की मात्रा और आकार बदलने से रंध्र की चौड़ाई बदल सकती है; कोशिकाओं की संख्या बदलना आवश्यक नहीं है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s22",
+    "chapterId": "ga-science",
+    "topicId": "human-digestion",
+    "objective": "Distinguish advancing peristaltic wave from simultaneous squeezing and reverse contraction",
+    "difficulty": "medium",
+    "text": "A model of the digestive tube shows a swallowed food bolus moving through a horizontal segment. Which coordinated muscular pattern explains its forward movement by peristalsis?",
+    "options": [
+      "The entire segment remains relaxed.",
+      "The muscles contract equally on both sides of the bolus at the same time.",
+      "Contraction behind the bolus, with relaxation ahead, moves as a wave.",
+      "Contraction ahead of the bolus with relaxation behind moves it forward."
+    ],
+    "optionRationales": [
+      "Relaxation alone supplies no directed muscular propulsion.",
+      "Equal simultaneous compression on both sides is not an advancing, directional wave.",
+      "A coordinated contraction behind the bolus pushes it toward the relaxed segment ahead. Repetition propagates the movement.",
+      "The stated pattern is reversed relative to forward propulsion; squeezing ahead would not push material into the forward relaxed path."
+    ],
+    "rationale": "A. Incorrect. Relaxation alone supplies no directed muscular propulsion.\n\nB. Incorrect. Equal simultaneous compression on both sides is not an advancing, directional wave.\n\nC. Correct. A coordinated contraction behind the bolus pushes it toward the relaxed segment ahead. Repetition propagates the movement.\n\nD. Incorrect. The stated pattern is reversed relative to forward propulsion; squeezing ahead would not push material into the forward relaxed path.",
+    "answer": 2,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 5, Nutrition in Human Beings; peristaltic movements. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "पाचन नली के मॉडल में निगला हुआ भोजन एक क्षैतिज भाग से आगे बढ़ता है। क्रमाकुंचन में मांसपेशियों का कौन-सा समन्वित क्रम भोजन को आगे बढ़ाता है?",
+        "options": [
+          "पूरा भाग शिथिल रहता है।",
+          "भोजन के दोनों ओर की मांसपेशियाँ एक साथ समान रूप से संकुचित होती हैं।",
+          "भोजन के पीछे संकुचन और आगे शिथिलन की लहर आगे बढ़ती है।",
+          "भोजन के आगे संकुचन और पीछे शिथिलन उसे आगे बढ़ाता है।"
+        ],
+        "optionRationales": [
+          "केवल शिथिलन से भोजन को किसी निश्चित दिशा में धकेलने वाला मांसपेशी बल नहीं मिलता।",
+          "दोनों ओर एक साथ समान दबाव आगे बढ़ने वाली दिशात्मक लहर नहीं है।",
+          "भोजन के पीछे संकुचन उसे आगे के शिथिल भाग में धकेलता है। यही क्रम दोहरने से गति आगे बढ़ती है।",
+          "यह आगे धकेलने की क्रिया से उलटा क्रम है; आगे दबाव बनने पर भोजन आगे के शिथिल मार्ग में नहीं धकेला जाएगा।"
+        ],
+        "rationale": "A. गलत। केवल शिथिलन से भोजन को किसी निश्चित दिशा में धकेलने वाला मांसपेशी बल नहीं मिलता।\n\nB. गलत। दोनों ओर एक साथ समान दबाव आगे बढ़ने वाली दिशात्मक लहर नहीं है।\n\nC. सही। भोजन के पीछे संकुचन उसे आगे के शिथिल भाग में धकेलता है। यही क्रम दोहरने से गति आगे बढ़ती है।\n\nD. गलत। यह आगे धकेलने की क्रिया से उलटा क्रम है; आगे दबाव बनने पर भोजन आगे के शिथिल मार्ग में नहीं धकेला जाएगा।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s23",
+    "chapterId": "ga-science",
+    "topicId": "ecology",
+    "objective": "Predict ecological consequence of reduced stratospheric ozone's ultraviolet screening",
+    "difficulty": "medium",
+    "text": "An environmental report compares two locations receiving the same sunlight above the atmosphere. At one location the protective stratospheric ozone column is reduced. Ignoring other atmospheric differences, what change is most likely at ground level?",
+    "options": [
+      "The primary change is an increase in visible light rather than ultraviolet radiation.",
+      "Less harmful ultraviolet reaches ground level because ozone absorbs less.",
+      "All solar wavelengths necessarily increase by the same percentage.",
+      "More harmful ultraviolet radiation reaches the surface."
+    ],
+    "optionRationales": [
+      "Ozone's protective role concerns ultraviolet absorption; a primarily visible-light change does not follow from the stated loss.",
+      "Less absorption allows more, not less, harmful ultraviolet through.",
+      "Ozone absorption is wavelength dependent, so equal changes across all wavelengths are not implied.",
+      "Stratospheric ozone absorbs a substantial part of harmful solar ultraviolet radiation; depletion reduces that filtering protection."
+    ],
+    "rationale": "A. Incorrect. Ozone's protective role concerns ultraviolet absorption; a primarily visible-light change does not follow from the stated loss.\n\nB. Incorrect. Less absorption allows more, not less, harmful ultraviolet through.\n\nC. Incorrect. Ozone absorption is wavelength dependent, so equal changes across all wavelengths are not implied.\n\nD. Correct. Stratospheric ozone absorbs a substantial part of harmful solar ultraviolet radiation; depletion reduces that filtering protection.",
+    "answer": 3,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 13, Ozone Layer and Depletion. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक पर्यावरणीय रिपोर्ट दो स्थानों की तुलना करती है, जहाँ वायुमंडल के ऊपर समान धूप है। एक स्थान पर समतापमंडल की सुरक्षात्मक ओज़ोन परत कम हो गई है। अन्य वायुमंडलीय अंतरों को छोड़ दें तो धरातल पर कौन-सा बदलाव सबसे संभावित है?",
+        "options": [
+          "मुख्य बदलाव पराबैंगनी के बजाय दृश्य प्रकाश की वृद्धि है।",
+          "ओज़ोन कम अवशोषण करती है, इसलिए धरातल पर कम हानिकारक पराबैंगनी पहुँचती है।",
+          "सूर्यप्रकाश की सभी तरंगदैर्ध्य अनिवार्य रूप से समान प्रतिशत बढ़ती हैं।",
+          "अधिक हानिकारक पराबैंगनी विकिरण सतह तक पहुँचता है।"
+        ],
+        "optionRationales": [
+          "ओज़ोन की सुरक्षा भूमिका पराबैंगनी अवशोषण से जुड़ी है; इसकी कमी से मुख्यतः दृश्य प्रकाश बढ़ने का निष्कर्ष नहीं निकलता।",
+          "अवशोषण कम होने से अधिक हानिकारक पराबैंगनी गुजरती है, कम नहीं।",
+          "ओज़ोन का अवशोषण तरंगदैर्ध्य पर निर्भर है, इसलिए सभी तरंगदैर्ध्यों में समान बदलाव नहीं माना जा सकता।",
+          "समतापमंडलीय ओज़ोन सूर्य के हानिकारक पराबैंगनी विकिरण का बड़ा भाग अवशोषित करती है; कमी से यह सुरक्षा घटती है।"
+        ],
+        "rationale": "A. गलत। ओज़ोन की सुरक्षा भूमिका पराबैंगनी अवशोषण से जुड़ी है; इसकी कमी से मुख्यतः दृश्य प्रकाश बढ़ने का निष्कर्ष नहीं निकलता।\n\nB. गलत। अवशोषण कम होने से अधिक हानिकारक पराबैंगनी गुजरती है, कम नहीं।\n\nC. गलत। ओज़ोन का अवशोषण तरंगदैर्ध्य पर निर्भर है, इसलिए सभी तरंगदैर्ध्यों में समान बदलाव नहीं माना जा सकता।\n\nD. सही। समतापमंडलीय ओज़ोन सूर्य के हानिकारक पराबैंगनी विकिरण का बड़ा भाग अवशोषित करती है; कमी से यह सुरक्षा घटती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s24",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Infer why a spinal reflex can begin a muscle response before conscious perception",
+    "difficulty": "medium",
+    "text": "In a harmless lower-limb reflex demonstration, a sudden stimulus triggers rapid involuntary movement before the student consciously describes the sensation. Which neural pathway best explains this early response?",
+    "options": [
+      "Sensory signals must first be consciously interpreted by the cerebral cortex before any motor output.",
+      "A spinal reflex circuit links the sensory input to motor output before conscious interpretation.",
+      "The motor neuron conveys sensory signals from the muscle to the spinal cord without sensory neurons.",
+      "The spinal cord only sends sensory information back to the muscle; no motor pathway is involved."
+    ],
+    "optionRationales": [
+      "Conscious cortical interpretation is not required before the spinal reflex motor response begins.",
+      "A spinal reflex circuit can rapidly generate coordinated motor output; signals may also travel to the brain for conscious perception.",
+      "Sensory neurons carry input toward the central nervous system; motor neurons carry output toward muscles.",
+      "The return pathway to a contracting muscle is motor output, not merely sensory information."
+    ],
+    "rationale": "A. Incorrect. Conscious cortical interpretation is not required before the spinal reflex motor response begins.\n\nB. Correct. A spinal reflex circuit can rapidly generate coordinated motor output; signals may also travel to the brain for conscious perception.\n\nC. Incorrect. Sensory neurons carry input toward the central nervous system; motor neurons carry output toward muscles.\n\nD. Incorrect. The return pathway to a contracting muscle is motor output, not merely sensory information.",
+    "answer": 1,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 6, §6.1.1 reflex actions. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "एक अहानिकारक निचले अंग के प्रतिवर्त प्रदर्शन में अचानक उद्दीपन मिलता है। विद्यार्थी संवेदना का सचेत वर्णन कर पाए, उससे पहले ही तेज अनैच्छिक गति होती है। कौन-सा तंत्रिका मार्ग इस प्रारंभिक प्रतिक्रिया को सबसे अच्छी तरह समझाता है?",
+        "options": [
+          "प्रेरक प्रतिक्रिया से पहले संवेदी संकेतों की मस्तिष्क के सेरिब्रल कॉर्टेक्स में सचेत व्याख्या अनिवार्य है।",
+          "मेरुरज्जु का प्रतिवर्त परिपथ सचेत व्याख्या से पहले संवेदी सूचना को प्रेरक प्रतिक्रिया से जोड़ता है।",
+          "प्रेरक तंत्रिका कोशिका बिना संवेदी तंत्रिका कोशिका के मांसपेशी से मेरुरज्जु तक संवेदी संकेत ले जाती है।",
+          "मेरुरज्जु केवल संवेदी सूचना मांसपेशी को वापस भेजती है; कोई प्रेरक मार्ग नहीं होता।"
+        ],
+        "optionRationales": [
+          "मेरुरज्जु की प्रतिवर्त प्रेरक प्रतिक्रिया शुरू होने से पहले कॉर्टेक्स में सचेत व्याख्या आवश्यक नहीं होती।",
+          "मेरुरज्जु का प्रतिवर्त परिपथ प्रेरक प्रतिक्रिया जल्दी शुरू कर सकता है; सचेत अनुभव के लिए संकेत मस्तिष्क तक भी जा सकते हैं।",
+          "संवेदी तंत्रिका कोशिकाएँ केंद्रीय तंत्रिका तंत्र की ओर सूचना ले जाती हैं; प्रेरक तंत्रिका कोशिकाएँ मांसपेशियों की ओर संकेत ले जाती हैं।",
+          "संकुचित होती मांसपेशी तक लौटने वाला मार्ग प्रेरक संकेत का है, केवल संवेदी सूचना का नहीं।"
+        ],
+        "rationale": "A. गलत। मेरुरज्जु की प्रतिवर्त प्रेरक प्रतिक्रिया शुरू होने से पहले कॉर्टेक्स में सचेत व्याख्या आवश्यक नहीं होती।\n\nB. सही। मेरुरज्जु का प्रतिवर्त परिपथ प्रेरक प्रतिक्रिया जल्दी शुरू कर सकता है; सचेत अनुभव के लिए संकेत मस्तिष्क तक भी जा सकते हैं।\n\nC. गलत। संवेदी तंत्रिका कोशिकाएँ केंद्रीय तंत्रिका तंत्र की ओर सूचना ले जाती हैं; प्रेरक तंत्रिका कोशिकाएँ मांसपेशियों की ओर संकेत ले जाती हैं।\n\nD. गलत। संकुचित होती मांसपेशी तक लौटने वाला मार्ग प्रेरक संकेत का है, केवल संवेदी सूचना का नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m01-s25",
+    "chapterId": "ga-science",
+    "topicId": "genetics",
+    "objective": "Calculate conditional genotype proportion among dominant phenotype offspring from a monohybrid cross",
+    "difficulty": "difficult",
+    "text": "In a simple pea-plant model, allele T for tallness is completely dominant over t for shortness. Two Tt parents are crossed. Among only the tall offspring, what fraction is expected to have genotype Tt?",
+    "options": [
+      "2/3",
+      "1/2",
+      "1/4",
+      "3/4"
+    ],
+    "optionRationales": [
+      "Each parent makes T or t gametes with equal probability. The four equally likely combinations are TT, Tt, tT and tt. The first three are tall; Tt and tT are heterozygous. Restricting to tall offspring gives 2/3.",
+      "This is the fraction of all offspring that are heterozygous, not the fraction among tall offspring only.",
+      "One quarter is the probability of the TT genotype or the tt genotype in all offspring, not heterozygosity among tall ones.",
+      "This is the proportion of all offspring that are tall, rather than the requested conditional proportion of Tt among tall offspring."
+    ],
+    "rationale": "A. Correct. Each parent makes T or t gametes with equal probability. The four equally likely combinations are TT, Tt, tT and tt. The first three are tall; Tt and tT are heterozygous. Restricting to tall offspring gives 2/3.\n\nB. Incorrect. This is the fraction of all offspring that are heterozygous, not the fraction among tall offspring only.\n\nC. Incorrect. One quarter is the probability of the TT genotype or the tt genotype in all offspring, not heterozygosity among tall ones.\n\nD. Incorrect. This is the proportion of all offspring that are tall, rather than the requested conditional proportion of Tt among tall offspring.",
+    "answer": 0,
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original RRB Level 1 CBT practice, not a previous-year question. CEN 09/2025 §14.1 p28, Class 10 Science. NCERT Science Class X, Chapter 8, Rules for Inheritance of Traits — Mendel. Independently authored question/solution; independent bilingual content review passed; publication pending."
+    },
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-01",
+    "section": "science",
+    "translations": {
+      "hi": {
+        "text": "मटर के सरल आनुवंशिक मॉडल में लंबे पौधे का एलील T छोटे पौधे के एलील t पर पूर्ण प्रभावी है। दो Tt जनकों का संकरण कराया जाता है। केवल लंबे पौधों वाली संतति में Tt जीनोटाइप होने की अपेक्षित भिन्न कितनी है?",
+        "options": [
+          "2/3",
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "optionRationales": [
+          "प्रत्येक जनक समान संभावना से T या t युग्मक बनाता है। चार समान संभावित संयोजन TT, Tt, tT और tt हैं। पहले तीन लंबे हैं; Tt तथा tT विषमयुग्मजी हैं। केवल लंबे पौधों वाली संतति में अनुपात 2/3 है।",
+          "यह पूरी संतति में विषमयुग्मजी की भिन्न है, केवल लंबे पौधों वाली संतति में नहीं।",
+          "एक चौथाई पूरी संतति में TT या tt जीनोटाइप की संभावना है; लंबे पौधों वाली संतति में विषमयुग्मजी होने की नहीं।",
+          "यह पूरी संतति में लंबे होने की भिन्न है, केवल लंबे पौधों वाली संतति में Tt की अपेक्षित भिन्न नहीं।"
+        ],
+        "rationale": "A. सही। प्रत्येक जनक समान संभावना से T या t युग्मक बनाता है। चार समान संभावित संयोजन TT, Tt, tT और tt हैं। पहले तीन लंबे हैं; Tt तथा tT विषमयुग्मजी हैं। केवल लंबे पौधों वाली संतति में अनुपात 2/3 है।\n\nB. गलत। यह पूरी संतति में विषमयुग्मजी की भिन्न है, केवल लंबे पौधों वाली संतति में नहीं।\n\nC. गलत। एक चौथाई पूरी संतति में TT या tt जीनोटाइप की संभावना है; लंबे पौधों वाली संतति में विषमयुग्मजी होने की नहीं।\n\nD. गलत। यह पूरी संतति में लंबे होने की भिन्न है, केवल लंबे पौधों वाली संतति में Tt की अपेक्षित भिन्न नहीं।"
+      }
+    }
+  }
+]
