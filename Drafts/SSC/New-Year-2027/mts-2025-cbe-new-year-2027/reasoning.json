@@ -14,12 +14,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 70, not the value or relation established by the data. Alternate +7 and ×2, so 66+7=73.",
+      "70 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.",
       "Alternate +7 and ×2, so 66+7=73.",
-      "This gives 79, not the value or relation established by the data. Alternate +7 and ×2, so 66+7=73.",
-      "This gives 132, not the value or relation established by the data. Alternate +7 and ×2, so 66+7=73."
+      "79 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.",
+      "132 does not match the derived 73. Alternate +7 and ×2, so 66+7=73."
     ],
-    "rationale": "A. Incorrect. This gives 70, not the value or relation established by the data. Alternate +7 and ×2, so 66+7=73.\n\nB. Correct. Alternate +7 and ×2, so 66+7=73.\n\nC. Incorrect. This gives 79, not the value or relation established by the data. Alternate +7 and ×2, so 66+7=73.\n\nD. Incorrect. This gives 132, not the value or relation established by the data. Alternate +7 and ×2, so 66+7=73.",
+    "rationale": "A. Incorrect. 70 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.\n\nB. Correct. Alternate +7 and ×2, so 66+7=73.\n\nC. Incorrect. 79 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.\n\nD. Incorrect. 132 does not match the derived 73. Alternate +7 and ×2, so 66+7=73.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -29,25 +29,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "अगली संख्या: 6, 13, 26, 33, 66, ?",
-        "options": [
-          "70",
-          "73",
-          "79",
-          "132"
-        ],
-        "optionRationales": [
-          "'70' दी गई शर्त पूरी नहीं करता। क्रमशः +7 और ×2; अगला 66+7=73।",
-          "क्रमशः +7 और ×2; अगला 66+7=73।",
-          "'79' दी गई शर्त पूरी नहीं करता। क्रमशः +7 और ×2; अगला 66+7=73।",
-          "'132' दी गई शर्त पूरी नहीं करता। क्रमशः +7 और ×2; अगला 66+7=73।"
-        ],
-        "rationale": "A. गलत। '70' दी गई शर्त पूरी नहीं करता। क्रमशः +7 और ×2; अगला 66+7=73।\n\nB. सही। क्रमशः +7 और ×2; अगला 66+7=73।\n\nC. गलत। '79' दी गई शर्त पूरी नहीं करता। क्रमशः +7 और ×2; अगला 66+7=73।\n\nD. गलत। '132' दी गई शर्त पूरी नहीं करता। क्रमशः +7 और ×2; अगला 66+7=73।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r02",
@@ -64,12 +46,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives M, not the value or relation established by the data. Letter jumps alternate +3,+2, so L+3=O.",
-      "This gives N, not the value or relation established by the data. Letter jumps alternate +3,+2, so L+3=O.",
+      "M does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.",
+      "N does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.",
       "Letter jumps alternate +3,+2, so L+3=O.",
-      "This gives P, not the value or relation established by the data. Letter jumps alternate +3,+2, so L+3=O."
+      "P does not match the derived O. Letter jumps alternate +3,+2, so L+3=O."
     ],
-    "rationale": "A. Incorrect. This gives M, not the value or relation established by the data. Letter jumps alternate +3,+2, so L+3=O.\n\nB. Incorrect. This gives N, not the value or relation established by the data. Letter jumps alternate +3,+2, so L+3=O.\n\nC. Correct. Letter jumps alternate +3,+2, so L+3=O.\n\nD. Incorrect. This gives P, not the value or relation established by the data. Letter jumps alternate +3,+2, so L+3=O.",
+    "rationale": "A. Incorrect. M does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.\n\nB. Incorrect. N does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.\n\nC. Correct. Letter jumps alternate +3,+2, so L+3=O.\n\nD. Incorrect. P does not match the derived O. Letter jumps alternate +3,+2, so L+3=O.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -79,25 +61,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "अगला अक्षर: B, E, G, J, L, ?",
-        "options": [
-          "M",
-          "N",
-          "O",
-          "P"
-        ],
-        "optionRationales": [
-          "'M' दी गई शर्त पूरी नहीं करता। अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।",
-          "'N' दी गई शर्त पूरी नहीं करता। अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।",
-          "अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।",
-          "'P' दी गई शर्त पूरी नहीं करता। अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।"
-        ],
-        "rationale": "A. गलत। 'M' दी गई शर्त पूरी नहीं करता। अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।\n\nB. गलत। 'N' दी गई शर्त पूरी नहीं करता। अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।\n\nC. सही। अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।\n\nD. गलत। 'P' दी गई शर्त पूरी नहीं करता। अक्षर क्रमशः +3,+2 बढ़ते हैं; L+3=O।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r03",
@@ -114,12 +78,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives AMRKET, not the value or relation established by the data. MA→AM, RK→KR, ET→TE.",
-      "This gives MAKRTE, not the value or relation established by the data. MA→AM, RK→KR, ET→TE.",
-      "This gives TEKRAM, not the value or relation established by the data. MA→AM, RK→KR, ET→TE.",
+      "AMRKET does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.",
+      "MAKRTE does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.",
+      "TEKRAM does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.",
       "MA→AM, RK→KR, ET→TE."
     ],
-    "rationale": "A. Incorrect. This gives AMRKET, not the value or relation established by the data. MA→AM, RK→KR, ET→TE.\n\nB. Incorrect. This gives MAKRTE, not the value or relation established by the data. MA→AM, RK→KR, ET→TE.\n\nC. Incorrect. This gives TEKRAM, not the value or relation established by the data. MA→AM, RK→KR, ET→TE.\n\nD. Correct. MA→AM, RK→KR, ET→TE.",
+    "rationale": "A. Incorrect. AMRKET does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.\n\nB. Incorrect. MAKRTE does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.\n\nC. Incorrect. TEKRAM does not match the derived AMKRTE. MA→AM, RK→KR, ET→TE.\n\nD. Correct. MA→AM, RK→KR, ET→TE.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -129,25 +93,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कोड में हर पास के दो अक्षर बदलने से GARDEN, AGDRNE बनता है। MARKET का कोड?",
-        "options": [
-          "AMRKET",
-          "MAKRTE",
-          "TEKRAM",
-          "AMKRTE"
-        ],
-        "optionRationales": [
-          "'AMRKET' दी गई शर्त पूरी नहीं करता। MA→AM, RK→KR, ET→TE।",
-          "'MAKRTE' दी गई शर्त पूरी नहीं करता। MA→AM, RK→KR, ET→TE।",
-          "'TEKRAM' दी गई शर्त पूरी नहीं करता। MA→AM, RK→KR, ET→TE।",
-          "MA→AM, RK→KR, ET→TE।"
-        ],
-        "rationale": "A. गलत। 'AMRKET' दी गई शर्त पूरी नहीं करता। MA→AM, RK→KR, ET→TE।\n\nB. गलत। 'MAKRTE' दी गई शर्त पूरी नहीं करता। MA→AM, RK→KR, ET→TE।\n\nC. गलत। 'TEKRAM' दी गई शर्त पूरी नहीं करता। MA→AM, RK→KR, ET→TE।\n\nD. सही। MA→AM, RK→KR, ET→TE।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r04",
@@ -165,11 +111,11 @@
     "answer": 0,
     "optionRationales": [
       "North/south cancel, east 3−2=1.",
-      "This gives 1 km west, not the value or relation established by the data. North/south cancel, east 3−2=1.",
-      "This gives 2 km east, not the value or relation established by the data. North/south cancel, east 3−2=1.",
-      "This gives 3 km west, not the value or relation established by the data. North/south cancel, east 3−2=1."
+      "1 km west does not match the derived 1 km east. North/south cancel, east 3−2=1.",
+      "2 km east does not match the derived 1 km east. North/south cancel, east 3−2=1.",
+      "3 km west does not match the derived 1 km east. North/south cancel, east 3−2=1."
     ],
-    "rationale": "A. Correct. North/south cancel, east 3−2=1.\n\nB. Incorrect. This gives 1 km west, not the value or relation established by the data. North/south cancel, east 3−2=1.\n\nC. Incorrect. This gives 2 km east, not the value or relation established by the data. North/south cancel, east 3−2=1.\n\nD. Incorrect. This gives 3 km west, not the value or relation established by the data. North/south cancel, east 3−2=1.",
+    "rationale": "A. Correct. North/south cancel, east 3−2=1.\n\nB. Incorrect. 1 km west does not match the derived 1 km east. North/south cancel, east 3−2=1.\n\nC. Incorrect. 2 km east does not match the derived 1 km east. North/south cancel, east 3−2=1.\n\nD. Incorrect. 3 km west does not match the derived 1 km east. North/south cancel, east 3−2=1.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -179,25 +125,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक व्यक्ति 5 किमी उत्तर, 3 पूर्व, 5 दक्षिण, 2 पश्चिम चलता है। शुरुआत से कहाँ है?",
-        "options": [
-          "1 किमी पूर्व",
-          "1 किमी पश्चिम",
-          "2 किमी पूर्व",
-          "3 किमी पश्चिम"
-        ],
-        "optionRationales": [
-          "उत्तर-दक्षिण रद्द, पूर्व 3−2=1।",
-          "'1 किमी पश्चिम' दी गई शर्त पूरी नहीं करता। उत्तर-दक्षिण रद्द, पूर्व 3−2=1।",
-          "'2 किमी पूर्व' दी गई शर्त पूरी नहीं करता। उत्तर-दक्षिण रद्द, पूर्व 3−2=1।",
-          "'3 किमी पश्चिम' दी गई शर्त पूरी नहीं करता। उत्तर-दक्षिण रद्द, पूर्व 3−2=1।"
-        ],
-        "rationale": "A. सही। उत्तर-दक्षिण रद्द, पूर्व 3−2=1।\n\nB. गलत। '1 किमी पश्चिम' दी गई शर्त पूरी नहीं करता। उत्तर-दक्षिण रद्द, पूर्व 3−2=1।\n\nC. गलत। '2 किमी पूर्व' दी गई शर्त पूरी नहीं करता। उत्तर-दक्षिण रद्द, पूर्व 3−2=1।\n\nD. गलत। '3 किमी पश्चिम' दी गई शर्त पूरी नहीं करता। उत्तर-दक्षिण रद्द, पूर्व 3−2=1।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r05",
@@ -214,12 +142,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "'Daughter' does not satisfy the data. Arun's father is P's paternal grandfather; P is his granddaughter.",
+      "Daughter does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.",
       "Arun's father is P's paternal grandfather; P is his granddaughter.",
-      "'Niece' does not satisfy the data. Arun's father is P's paternal grandfather; P is his granddaughter.",
-      "'Sister' does not satisfy the data. Arun's father is P's paternal grandfather; P is his granddaughter."
+      "Niece does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.",
+      "Sister does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter."
     ],
-    "rationale": "A. Incorrect. 'Daughter' does not satisfy the data. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nB. Correct. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nC. Incorrect. 'Niece' does not satisfy the data. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nD. Incorrect. 'Sister' does not satisfy the data. Arun's father is P's paternal grandfather; P is his granddaughter.",
+    "rationale": "A. Incorrect. Daughter does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nB. Correct. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nC. Incorrect. Niece does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.\n\nD. Incorrect. Sister does not match the derived Granddaughter. Arun's father is P's paternal grandfather; P is his granddaughter.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -229,25 +157,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "रितु के मामा का बेटा अरुण है। अरुण की बेटी P है। P का अरुण के पिता से संबंध?",
-        "options": [
-          "बेटी",
-          "पोती",
-          "भांजी",
-          "बहन"
-        ],
-        "optionRationales": [
-          "'बेटी' दी गई जानकारी से मेल नहीं खाता। अरुण के पिता P के दादा हैं; P उनकी पोती है।",
-          "अरुण के पिता P के दादा हैं; P उनकी पोती है।",
-          "'भांजी' दी गई जानकारी से मेल नहीं खाता। अरुण के पिता P के दादा हैं; P उनकी पोती है।",
-          "'बहन' दी गई जानकारी से मेल नहीं खाता। अरुण के पिता P के दादा हैं; P उनकी पोती है।"
-        ],
-        "rationale": "A. गलत। 'बेटी' दी गई जानकारी से मेल नहीं खाता। अरुण के पिता P के दादा हैं; P उनकी पोती है।\n\nB. सही। अरुण के पिता P के दादा हैं; P उनकी पोती है।\n\nC. गलत। 'भांजी' दी गई जानकारी से मेल नहीं खाता। अरुण के पिता P के दादा हैं; P उनकी पोती है।\n\nD. गलत। 'बहन' दी गई जानकारी से मेल नहीं खाता। अरुण के पिता P के दादा हैं; P उनकी पोती है।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r06",
@@ -264,12 +174,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "'A C D B' does not satisfy the data. First change gives A C D B; then C moves before A giving C A D B.",
-      "'C B A D' does not satisfy the data. First change gives A C D B; then C moves before A giving C A D B.",
+      "A C D B does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.",
+      "C B A D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.",
       "First change gives A C D B; then C moves before A giving C A D B.",
-      "'B A C D' does not satisfy the data. First change gives A C D B; then C moves before A giving C A D B."
+      "B A C D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B."
     ],
-    "rationale": "A. Incorrect. 'A C D B' does not satisfy the data. First change gives A C D B; then C moves before A giving C A D B.\n\nB. Incorrect. 'C B A D' does not satisfy the data. First change gives A C D B; then C moves before A giving C A D B.\n\nC. Correct. First change gives A C D B; then C moves before A giving C A D B.\n\nD. Incorrect. 'B A C D' does not satisfy the data. First change gives A C D B; then C moves before A giving C A D B.",
+    "rationale": "A. Incorrect. A C D B does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.\n\nB. Incorrect. C B A D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.\n\nC. Correct. First change gives A C D B; then C moves before A giving C A D B.\n\nD. Incorrect. B A C D does not match the derived C A D B. First change gives A C D B; then C moves before A giving C A D B.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -279,25 +189,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "चार व्यक्ति A,B,C,D बाएँ से दाएँ हैं। B, D के बाद जाता है; फिर C, A से पहले। अंतिम क्रम?",
-        "options": [
-          "A C D B",
-          "C B A D",
-          "C A D B",
-          "B A C D"
-        ],
-        "optionRationales": [
-          "'A C D B' दी गई जानकारी से मेल नहीं खाता। पहला बदलाव A C D B; C को A से पहले करने पर C A D B।",
-          "'C B A D' दी गई जानकारी से मेल नहीं खाता। पहला बदलाव A C D B; C को A से पहले करने पर C A D B।",
-          "पहला बदलाव A C D B; C को A से पहले करने पर C A D B।",
-          "'B A C D' दी गई जानकारी से मेल नहीं खाता। पहला बदलाव A C D B; C को A से पहले करने पर C A D B।"
-        ],
-        "rationale": "A. गलत। 'A C D B' दी गई जानकारी से मेल नहीं खाता। पहला बदलाव A C D B; C को A से पहले करने पर C A D B।\n\nB. गलत। 'C B A D' दी गई जानकारी से मेल नहीं खाता। पहला बदलाव A C D B; C को A से पहले करने पर C A D B।\n\nC. सही। पहला बदलाव A C D B; C को A से पहले करने पर C A D B।\n\nD. गलत। 'B A C D' दी गई जानकारी से मेल नहीं खाता। पहला बदलाव A C D B; C को A से पहले करने पर C A D B।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r07",
@@ -314,12 +206,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "'4' does not satisfy the data. (24−8)÷4×3=16÷4×3=12.",
-      "'16' does not satisfy the data. (24−8)÷4×3=16÷4×3=12.",
-      "'18' does not satisfy the data. (24−8)÷4×3=16÷4×3=12.",
+      "4 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.",
+      "16 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.",
+      "18 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.",
       "(24−8)÷4×3=16÷4×3=12."
     ],
-    "rationale": "A. Incorrect. '4' does not satisfy the data. (24−8)÷4×3=16÷4×3=12.\n\nB. Incorrect. '16' does not satisfy the data. (24−8)÷4×3=16÷4×3=12.\n\nC. Incorrect. '18' does not satisfy the data. (24−8)÷4×3=16÷4×3=12.\n\nD. Correct. (24−8)÷4×3=16÷4×3=12.",
+    "rationale": "A. Incorrect. 4 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.\n\nB. Incorrect. 16 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.\n\nC. Incorrect. 18 does not match the derived 12. (24−8)÷4×3=16÷4×3=12.\n\nD. Correct. (24−8)÷4×3=16÷4×3=12.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -329,25 +221,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "यदि P=×, Q=−, R=÷ तो (24 Q 8) R 4 P 3 का मान?",
-        "options": [
-          "4",
-          "16",
-          "18",
-          "12"
-        ],
-        "optionRationales": [
-          "'4' दी गई जानकारी से मेल नहीं खाता। (24−8)÷4×3=16÷4×3=12।",
-          "'16' दी गई जानकारी से मेल नहीं खाता। (24−8)÷4×3=16÷4×3=12।",
-          "'18' दी गई जानकारी से मेल नहीं खाता। (24−8)÷4×3=16÷4×3=12।",
-          "(24−8)÷4×3=16÷4×3=12।"
-        ],
-        "rationale": "A. गलत। '4' दी गई जानकारी से मेल नहीं खाता। (24−8)÷4×3=16÷4×3=12।\n\nB. गलत। '16' दी गई जानकारी से मेल नहीं खाता। (24−8)÷4×3=16÷4×3=12।\n\nC. गलत। '18' दी गई जानकारी से मेल नहीं खाता। (24−8)÷4×3=16÷4×3=12।\n\nD. सही। (24−8)÷4×3=16÷4×3=12।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r08",
@@ -365,11 +239,11 @@
     "answer": 0,
     "optionRationales": [
       "TABLET requires two T's but CELEBRATE has only one.",
-      "This gives LATER, not the value or relation established by the data. TABLET requires two T's but CELEBRATE has only one.",
-      "This gives CLEAR, not the value or relation established by the data. TABLET requires two T's but CELEBRATE has only one.",
-      "This gives BEAT, not the value or relation established by the data. TABLET requires two T's but CELEBRATE has only one."
+      "LATER does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.",
+      "CLEAR does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.",
+      "BEAT does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one."
     ],
-    "rationale": "A. Correct. TABLET requires two T's but CELEBRATE has only one.\n\nB. Incorrect. This gives LATER, not the value or relation established by the data. TABLET requires two T's but CELEBRATE has only one.\n\nC. Incorrect. This gives CLEAR, not the value or relation established by the data. TABLET requires two T's but CELEBRATE has only one.\n\nD. Incorrect. This gives BEAT, not the value or relation established by the data. TABLET requires two T's but CELEBRATE has only one.",
+    "rationale": "A. Correct. TABLET requires two T's but CELEBRATE has only one.\n\nB. Incorrect. LATER does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.\n\nC. Incorrect. CLEAR does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.\n\nD. Incorrect. BEAT does not match the derived TABLET. TABLET requires two T's but CELEBRATE has only one.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -379,33 +253,15 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "CELEBRATE के उपलब्ध अक्षरों से कौन सा शब्द नहीं बन सकता?",
-        "options": [
-          "TABLET",
-          "LATER",
-          "CLEAR",
-          "BEAT"
-        ],
-        "optionRationales": [
-          "TABLET में दो T चाहिए; CELEBRATE में एक ही T है।",
-          "'LATER' दी गई शर्त पूरी नहीं करता। TABLET में दो T चाहिए; CELEBRATE में एक ही T है।",
-          "'CLEAR' दी गई शर्त पूरी नहीं करता। TABLET में दो T चाहिए; CELEBRATE में एक ही T है।",
-          "'BEAT' दी गई शर्त पूरी नहीं करता। TABLET में दो T चाहिए; CELEBRATE में एक ही T है।"
-        ],
-        "rationale": "A. सही। TABLET में दो T चाहिए; CELEBRATE में एक ही T है।\n\nB. गलत। 'LATER' दी गई शर्त पूरी नहीं करता। TABLET में दो T चाहिए; CELEBRATE में एक ही T है।\n\nC. गलत। 'CLEAR' दी गई शर्त पूरी नहीं करता। TABLET में दो T चाहिए; CELEBRATE में एक ही T है।\n\nD. गलत। 'BEAT' दी गई शर्त पूरी नहीं करता। TABLET में दो T चाहिए; CELEBRATE में एक ही T है।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r09",
     "chapterId": "reasoning-logical",
     "topicId": "number-classification",
-    "objective": "Recognize odd member by divisibility by seven",
+    "objective": "Identify the sole listed integer not divisible by seven",
     "difficulty": "easy",
-    "text": "Which number is unlike the others: 63, 84, 98, 108?",
+    "text": "Which of 63, 84, 98 and 108 is not divisible by 7?",
     "options": [
       "63",
       "108",
@@ -414,12 +270,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "This gives 63, not the value or relation established by the data. 63,84,98 are multiples of 7; 108 is not.",
+      "63=7×9, so it is divisible by 7.",
       "63,84,98 are multiples of 7; 108 is not.",
-      "This gives 84, not the value or relation established by the data. 63,84,98 are multiples of 7; 108 is not.",
-      "This gives 98, not the value or relation established by the data. 63,84,98 are multiples of 7; 108 is not."
+      "84=7×12, so it is divisible by 7.",
+      "98=7×14, so it is divisible by 7."
     ],
-    "rationale": "A. Incorrect. This gives 63, not the value or relation established by the data. 63,84,98 are multiples of 7; 108 is not.\n\nB. Correct. 63,84,98 are multiples of 7; 108 is not.\n\nC. Incorrect. This gives 84, not the value or relation established by the data. 63,84,98 are multiples of 7; 108 is not.\n\nD. Incorrect. This gives 98, not the value or relation established by the data. 63,84,98 are multiples of 7; 108 is not.",
+    "rationale": "A. Incorrect. 63=7×9, so it is divisible by 7.\n\nB. Correct. 63,84,98 are multiples of 7; 108 is not.\n\nC. Incorrect. 84=7×12, so it is divisible by 7.\n\nD. Incorrect. 98=7×14, so it is divisible by 7.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -429,25 +285,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कौन सी संख्या अन्य से अलग है: 63, 84, 98, 108?",
-        "options": [
-          "63",
-          "108",
-          "84",
-          "98"
-        ],
-        "optionRationales": [
-          "'63' दी गई शर्त पूरी नहीं करता। 63,84,98 सात के गुणज हैं, 108 नहीं।",
-          "63,84,98 सात के गुणज हैं, 108 नहीं।",
-          "'84' दी गई शर्त पूरी नहीं करता। 63,84,98 सात के गुणज हैं, 108 नहीं।",
-          "'98' दी गई शर्त पूरी नहीं करता। 63,84,98 सात के गुणज हैं, 108 नहीं।"
-        ],
-        "rationale": "A. गलत। '63' दी गई शर्त पूरी नहीं करता। 63,84,98 सात के गुणज हैं, 108 नहीं।\n\nB. सही। 63,84,98 सात के गुणज हैं, 108 नहीं।\n\nC. गलत। '84' दी गई शर्त पूरी नहीं करता। 63,84,98 सात के गुणज हैं, 108 नहीं।\n\nD. गलत। '98' दी गई शर्त पूरी नहीं करता। 63,84,98 सात के गुणज हैं, 108 नहीं।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r10",
@@ -464,12 +302,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "'Tuesday' does not satisfy the data. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
-      "'Wednesday' does not satisfy the data. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
+      "Tuesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
+      "Wednesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
       "17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
-      "'Friday' does not satisfy the data. 17 days earlier =2 weeks+3 days; Thursday−3=Monday."
+      "Friday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday."
     ],
-    "rationale": "A. Incorrect. 'Tuesday' does not satisfy the data. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nB. Incorrect. 'Wednesday' does not satisfy the data. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nC. Correct. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nD. Incorrect. 'Friday' does not satisfy the data. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
+    "rationale": "A. Incorrect. Tuesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nB. Incorrect. Wednesday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nC. Correct. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.\n\nD. Incorrect. Friday does not match the derived Monday. 17 days earlier =2 weeks+3 days; Thursday−3=Monday.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -479,25 +317,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "यदि22 अप्रैल गुरुवार है, उसी वर्ष5 अप्रैल कौन सा दिन था?",
-        "options": [
-          "मंगलवार",
-          "बुधवार",
-          "सोमवार",
-          "शुक्रवार"
-        ],
-        "optionRationales": [
-          "'मंगलवार' दी गई जानकारी से मेल नहीं खाता। 17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।",
-          "'बुधवार' दी गई जानकारी से मेल नहीं खाता। 17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।",
-          "17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।",
-          "'शुक्रवार' दी गई जानकारी से मेल नहीं खाता। 17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।"
-        ],
-        "rationale": "A. गलत। 'मंगलवार' दी गई जानकारी से मेल नहीं खाता। 17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।\n\nB. गलत। 'बुधवार' दी गई जानकारी से मेल नहीं खाता। 17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।\n\nC. सही। 17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।\n\nD. गलत। 'शुक्रवार' दी गई जानकारी से मेल नहीं खाता। 17 दिन पहले=2 सप्ताह+3 दिन; गुरुवार−3=सोमवार।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r11",
@@ -505,7 +325,7 @@
     "topicId": "number-analogy",
     "objective": "Apply square minus one relation to analogy",
     "difficulty": "easy",
-    "text": "5 : 24 :: 8 : ?",
+    "text": "The same rule maps 5 to 24, and 7 to 48, by squaring the input then subtracting one. To what does it map 8?",
     "options": [
       "56",
       "64",
@@ -514,12 +334,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives 56, not the value or relation established by the data. 5²−1=24; 8²−1=63.",
-      "This gives 64, not the value or relation established by the data. 5²−1=24; 8²−1=63.",
-      "This gives 72, not the value or relation established by the data. 5²−1=24; 8²−1=63.",
+      "56 does not match the derived 63. 5²−1=24; 8²−1=63.",
+      "64 does not match the derived 63. 5²−1=24; 8²−1=63.",
+      "72 does not match the derived 63. 5²−1=24; 8²−1=63.",
       "5²−1=24; 8²−1=63."
     ],
-    "rationale": "A. Incorrect. This gives 56, not the value or relation established by the data. 5²−1=24; 8²−1=63.\n\nB. Incorrect. This gives 64, not the value or relation established by the data. 5²−1=24; 8²−1=63.\n\nC. Incorrect. This gives 72, not the value or relation established by the data. 5²−1=24; 8²−1=63.\n\nD. Correct. 5²−1=24; 8²−1=63.",
+    "rationale": "A. Incorrect. 56 does not match the derived 63. 5²−1=24; 8²−1=63.\n\nB. Incorrect. 64 does not match the derived 63. 5²−1=24; 8²−1=63.\n\nC. Incorrect. 72 does not match the derived 63. 5²−1=24; 8²−1=63.\n\nD. Correct. 5²−1=24; 8²−1=63.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -529,25 +349,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "5 : 24 :: 8 : ?",
-        "options": [
-          "56",
-          "64",
-          "72",
-          "63"
-        ],
-        "optionRationales": [
-          "'56' दी गई शर्त पूरी नहीं करता। 5²−1=24; 8²−1=63।",
-          "'64' दी गई शर्त पूरी नहीं करता। 5²−1=24; 8²−1=63।",
-          "'72' दी गई शर्त पूरी नहीं करता। 5²−1=24; 8²−1=63।",
-          "5²−1=24; 8²−1=63।"
-        ],
-        "rationale": "A. गलत। '56' दी गई शर्त पूरी नहीं करता। 5²−1=24; 8²−1=63।\n\nB. गलत। '64' दी गई शर्त पूरी नहीं करता। 5²−1=24; 8²−1=63।\n\nC. गलत। '72' दी गई शर्त पूरी नहीं करता। 5²−1=24; 8²−1=63।\n\nD. सही। 5²−1=24; 8²−1=63।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r12",
@@ -565,11 +367,11 @@
     "answer": 0,
     "optionRationales": [
       "Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
-      "This gives All instruments are violins, not the value or relation established by the data. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
-      "This gives Some fruits are violins, not the value or relation established by the data. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
-      "This gives All fruits are instruments, not the value or relation established by the data. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint."
+      "All instruments are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
+      "Some fruits are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
+      "All fruits are instruments does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint."
     ],
-    "rationale": "A. Correct. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nB. Incorrect. This gives All instruments are violins, not the value or relation established by the data. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nC. Incorrect. This gives Some fruits are violins, not the value or relation established by the data. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nD. Incorrect. This gives All fruits are instruments, not the value or relation established by the data. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
+    "rationale": "A. Correct. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nB. Incorrect. All instruments are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nC. Incorrect. Some fruits are violins does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.\n\nD. Incorrect. All fruits are instruments does not match the derived No violin is a fruit. Violins are within instruments; instruments exclude fruits, so violins and fruits are disjoint.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -579,25 +381,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "सभी वायलिन वाद्य हैं। कोई वाद्य फल नहीं है। कौन सा निष्कर्ष आवश्यक है?",
-        "options": [
-          "कोई वायलिन फल नहीं है",
-          "सभी वाद्य वायलिन हैं",
-          "कुछ फल वायलिन हैं",
-          "सभी फल वाद्य हैं"
-        ],
-        "optionRationales": [
-          "वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।",
-          "'सभी वाद्य वायलिन हैं' दी गई शर्त पूरी नहीं करता। वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।",
-          "'कुछ फल वायलिन हैं' दी गई शर्त पूरी नहीं करता। वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।",
-          "'सभी फल वाद्य हैं' दी गई शर्त पूरी नहीं करता। वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।"
-        ],
-        "rationale": "A. सही। वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।\n\nB. गलत। 'सभी वाद्य वायलिन हैं' दी गई शर्त पूरी नहीं करता। वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।\n\nC. गलत। 'कुछ फल वायलिन हैं' दी गई शर्त पूरी नहीं करता। वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।\n\nD. गलत। 'सभी फल वाद्य हैं' दी गई शर्त पूरी नहीं करता। वायलिन वाद्य के अंदर हैं; वाद्य फल से अलग हैं।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r13",
@@ -614,12 +398,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "'3' does not satisfy the data. Three packets can contain at most27; four can be 9+9+6+6=30.",
+      "3 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.",
       "Three packets can contain at most27; four can be 9+9+6+6=30.",
-      "'5' does not satisfy the data. Three packets can contain at most27; four can be 9+9+6+6=30.",
-      "'6' does not satisfy the data. Three packets can contain at most27; four can be 9+9+6+6=30."
+      "5 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.",
+      "6 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30."
     ],
-    "rationale": "A. Incorrect. '3' does not satisfy the data. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nB. Correct. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nC. Incorrect. '5' does not satisfy the data. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nD. Incorrect. '6' does not satisfy the data. Three packets can contain at most27; four can be 9+9+6+6=30.",
+    "rationale": "A. Incorrect. 3 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nB. Correct. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nC. Incorrect. 5 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.\n\nD. Incorrect. 6 does not match the derived 4. Three packets can contain at most27; four can be 9+9+6+6=30.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -629,25 +413,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "दुकान में 6 और 9 मोमबत्ती के बंद पैक हैं। ठीक 30 मोमबत्ती कम से कम पैक में लेने हैं। कितने पैक?",
-        "options": [
-          "3",
-          "4",
-          "5",
-          "6"
-        ],
-        "optionRationales": [
-          "'3' दी गई जानकारी से मेल नहीं खाता। तीन पैक में अधिकतम27; चार में 9+9+6+6=30।",
-          "तीन पैक में अधिकतम27; चार में 9+9+6+6=30।",
-          "'5' दी गई जानकारी से मेल नहीं खाता। तीन पैक में अधिकतम27; चार में 9+9+6+6=30।",
-          "'6' दी गई जानकारी से मेल नहीं खाता। तीन पैक में अधिकतम27; चार में 9+9+6+6=30।"
-        ],
-        "rationale": "A. गलत। '3' दी गई जानकारी से मेल नहीं खाता। तीन पैक में अधिकतम27; चार में 9+9+6+6=30।\n\nB. सही। तीन पैक में अधिकतम27; चार में 9+9+6+6=30।\n\nC. गलत। '5' दी गई जानकारी से मेल नहीं खाता। तीन पैक में अधिकतम27; चार में 9+9+6+6=30।\n\nD. गलत। '6' दी गई जानकारी से मेल नहीं खाता। तीन पैक में अधिकतम27; चार में 9+9+6+6=30।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r14",
@@ -664,12 +430,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 8, not the value or relation established by the data. At least one=23+17−8=32; neither=42−32=10.",
-      "This gives 12, not the value or relation established by the data. At least one=23+17−8=32; neither=42−32=10.",
+      "8 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.",
+      "12 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.",
       "At least one=23+17−8=32; neither=42−32=10.",
-      "This gives 18, not the value or relation established by the data. At least one=23+17−8=32; neither=42−32=10."
+      "18 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10."
     ],
-    "rationale": "A. Incorrect. This gives 8, not the value or relation established by the data. At least one=23+17−8=32; neither=42−32=10.\n\nB. Incorrect. This gives 12, not the value or relation established by the data. At least one=23+17−8=32; neither=42−32=10.\n\nC. Correct. At least one=23+17−8=32; neither=42−32=10.\n\nD. Incorrect. This gives 18, not the value or relation established by the data. At least one=23+17−8=32; neither=42−32=10.",
+    "rationale": "A. Incorrect. 8 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.\n\nB. Incorrect. 12 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.\n\nC. Correct. At least one=23+17−8=32; neither=42−32=10.\n\nD. Incorrect. 18 does not match the derived 10. At least one=23+17−8=32; neither=42−32=10.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -679,25 +445,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "42 प्रतिभागियों में 23 शतरंज, 17 कैरम और 8 दोनों खेलते हैं। कोई नहीं खेलने वाले कितने?",
-        "options": [
-          "8",
-          "12",
-          "10",
-          "18"
-        ],
-        "optionRationales": [
-          "'8' दी गई शर्त पूरी नहीं करता। कम से कम एक=23+17−8=32; कोई नहीं=10।",
-          "'12' दी गई शर्त पूरी नहीं करता। कम से कम एक=23+17−8=32; कोई नहीं=10।",
-          "कम से कम एक=23+17−8=32; कोई नहीं=10।",
-          "'18' दी गई शर्त पूरी नहीं करता। कम से कम एक=23+17−8=32; कोई नहीं=10।"
-        ],
-        "rationale": "A. गलत। '8' दी गई शर्त पूरी नहीं करता। कम से कम एक=23+17−8=32; कोई नहीं=10।\n\nB. गलत। '12' दी गई शर्त पूरी नहीं करता। कम से कम एक=23+17−8=32; कोई नहीं=10।\n\nC. सही। कम से कम एक=23+17−8=32; कोई नहीं=10।\n\nD. गलत। '18' दी गई शर्त पूरी नहीं करता। कम से कम एक=23+17−8=32; कोई नहीं=10।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r15",
@@ -714,12 +462,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "'JMAI' does not satisfy the data. L→J, O→P, C→A, K→L gives JPAL.",
-      "'MQDL' does not satisfy the data. L→J, O→P, C→A, K→L gives JPAL.",
-      "'JPAI' does not satisfy the data. L→J, O→P, C→A, K→L gives JPAL.",
+      "JMAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.",
+      "MQDL does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.",
+      "JPAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.",
       "L→J, O→P, C→A, K→L gives JPAL."
     ],
-    "rationale": "A. Incorrect. 'JMAI' does not satisfy the data. L→J, O→P, C→A, K→L gives JPAL.\n\nB. Incorrect. 'MQDL' does not satisfy the data. L→J, O→P, C→A, K→L gives JPAL.\n\nC. Incorrect. 'JPAI' does not satisfy the data. L→J, O→P, C→A, K→L gives JPAL.\n\nD. Correct. L→J, O→P, C→A, K→L gives JPAL.",
+    "rationale": "A. Incorrect. JMAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.\n\nB. Incorrect. MQDL does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.\n\nC. Incorrect. JPAI does not match the derived JPAL. L→J, O→P, C→A, K→L gives JPAL.\n\nD. Correct. L→J, O→P, C→A, K→L gives JPAL.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -729,25 +477,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "विषम स्थान के अक्षर दो पीछे और सम स्थान के एक आगे करें। LOCK कोड?",
-        "options": [
-          "JMAI",
-          "MQDL",
-          "JPAI",
-          "JPAL"
-        ],
-        "optionRationales": [
-          "'JMAI' दी गई जानकारी से मेल नहीं खाता। L→J, O→P, C→A, K→L से JPAL।",
-          "'MQDL' दी गई जानकारी से मेल नहीं खाता। L→J, O→P, C→A, K→L से JPAL।",
-          "'JPAI' दी गई जानकारी से मेल नहीं खाता। L→J, O→P, C→A, K→L से JPAL।",
-          "L→J, O→P, C→A, K→L से JPAL।"
-        ],
-        "rationale": "A. गलत। 'JMAI' दी गई जानकारी से मेल नहीं खाता। L→J, O→P, C→A, K→L से JPAL।\n\nB. गलत। 'MQDL' दी गई जानकारी से मेल नहीं खाता। L→J, O→P, C→A, K→L से JPAL।\n\nC. गलत। 'JPAI' दी गई जानकारी से मेल नहीं खाता। L→J, O→P, C→A, K→L से JPAL।\n\nD. सही। L→J, O→P, C→A, K→L से JPAL।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r16",
@@ -765,11 +495,11 @@
     "answer": 0,
     "optionRationales": [
       "Compass is an instrument; others are measurement units.",
-      "This gives Metre, not the value or relation established by the data. Compass is an instrument; others are measurement units.",
-      "This gives Litre, not the value or relation established by the data. Compass is an instrument; others are measurement units.",
-      "This gives Kilogram, not the value or relation established by the data. Compass is an instrument; others are measurement units."
+      "Metre does not match the derived Compass. Compass is an instrument; others are measurement units.",
+      "Litre does not match the derived Compass. Compass is an instrument; others are measurement units.",
+      "Kilogram does not match the derived Compass. Compass is an instrument; others are measurement units."
     ],
-    "rationale": "A. Correct. Compass is an instrument; others are measurement units.\n\nB. Incorrect. This gives Metre, not the value or relation established by the data. Compass is an instrument; others are measurement units.\n\nC. Incorrect. This gives Litre, not the value or relation established by the data. Compass is an instrument; others are measurement units.\n\nD. Incorrect. This gives Kilogram, not the value or relation established by the data. Compass is an instrument; others are measurement units.",
+    "rationale": "A. Correct. Compass is an instrument; others are measurement units.\n\nB. Incorrect. Metre does not match the derived Compass. Compass is an instrument; others are measurement units.\n\nC. Incorrect. Litre does not match the derived Compass. Compass is an instrument; others are measurement units.\n\nD. Incorrect. Kilogram does not match the derived Compass. Compass is an instrument; others are measurement units.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -779,25 +509,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "अलग चुनें: मीटर, लीटर, किलोग्राम, कंपास।",
-        "options": [
-          "कंपास",
-          "मीटर",
-          "लीटर",
-          "किलोग्राम"
-        ],
-        "optionRationales": [
-          "कंपास उपकरण है; बाकी मापन की इकाइयाँ।",
-          "'मीटर' दी गई शर्त पूरी नहीं करता। कंपास उपकरण है; बाकी मापन की इकाइयाँ।",
-          "'लीटर' दी गई शर्त पूरी नहीं करता। कंपास उपकरण है; बाकी मापन की इकाइयाँ।",
-          "'किलोग्राम' दी गई शर्त पूरी नहीं करता। कंपास उपकरण है; बाकी मापन की इकाइयाँ।"
-        ],
-        "rationale": "A. सही। कंपास उपकरण है; बाकी मापन की इकाइयाँ।\n\nB. गलत। 'मीटर' दी गई शर्त पूरी नहीं करता। कंपास उपकरण है; बाकी मापन की इकाइयाँ।\n\nC. गलत। 'लीटर' दी गई शर्त पूरी नहीं करता। कंपास उपकरण है; बाकी मापन की इकाइयाँ।\n\nD. गलत। 'किलोग्राम' दी गई शर्त पूरी नहीं करता। कंपास उपकरण है; बाकी मापन की इकाइयाँ।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r17",
@@ -814,12 +526,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "'R must be eligible' does not satisfy the data. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
+      "R must be eligible does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
       "Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
-      "'R definitely owes money' does not satisfy the data. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
-      "'R cannot ever borrow' does not satisfy the data. Membership is necessary but not sufficient; unknown dues status prevents a conclusion."
+      "R definitely owes money does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
+      "R cannot ever borrow does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion."
     ],
-    "rationale": "A. Incorrect. 'R must be eligible' does not satisfy the data. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nB. Correct. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nC. Incorrect. 'R definitely owes money' does not satisfy the data. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nD. Incorrect. 'R cannot ever borrow' does not satisfy the data. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
+    "rationale": "A. Incorrect. R must be eligible does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nB. Correct. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nC. Incorrect. R definitely owes money does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.\n\nD. Incorrect. R cannot ever borrow does not match the derived Eligibility cannot yet be concluded. Membership is necessary but not sufficient; unknown dues status prevents a conclusion.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -829,25 +541,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "पुस्तक उधार लेने के लिए सदस्यता और बकाया न होना दोनों जरूरी हैं। R सदस्य है, बकाया स्थिति अज्ञात। निष्कर्ष?",
-        "options": [
-          "R निश्चित पात्र",
-          "अभी पात्रता का निष्कर्ष नहीं",
-          "R पर निश्चित बकाया",
-          "R कभी उधार नहीं ले सकता"
-        ],
-        "optionRationales": [
-          "'R निश्चित पात्र' दी गई जानकारी से मेल नहीं खाता। सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।",
-          "सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।",
-          "'R पर निश्चित बकाया' दी गई जानकारी से मेल नहीं खाता। सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।",
-          "'R कभी उधार नहीं ले सकता' दी गई जानकारी से मेल नहीं खाता। सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।"
-        ],
-        "rationale": "A. गलत। 'R निश्चित पात्र' दी गई जानकारी से मेल नहीं खाता। सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।\n\nB. सही। सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।\n\nC. गलत। 'R पर निश्चित बकाया' दी गई जानकारी से मेल नहीं खाता। सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।\n\nD. गलत। 'R कभी उधार नहीं ले सकता' दी गई जानकारी से मेल नहीं खाता। सदस्यता जरूरी पर पर्याप्त नहीं; बकाया स्थिति अज्ञात, निष्कर्ष नहीं।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r18",
@@ -864,12 +558,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "This gives 44, not the value or relation established by the data. Differences 5,7,9,11,13; 35+11=46.",
-      "This gives 45, not the value or relation established by the data. Differences 5,7,9,11,13; 35+11=46.",
+      "44 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.",
+      "45 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.",
       "Differences 5,7,9,11,13; 35+11=46.",
-      "This gives 48, not the value or relation established by the data. Differences 5,7,9,11,13; 35+11=46."
+      "48 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46."
     ],
-    "rationale": "A. Incorrect. This gives 44, not the value or relation established by the data. Differences 5,7,9,11,13; 35+11=46.\n\nB. Incorrect. This gives 45, not the value or relation established by the data. Differences 5,7,9,11,13; 35+11=46.\n\nC. Correct. Differences 5,7,9,11,13; 35+11=46.\n\nD. Incorrect. This gives 48, not the value or relation established by the data. Differences 5,7,9,11,13; 35+11=46.",
+    "rationale": "A. Incorrect. 44 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.\n\nB. Incorrect. 45 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.\n\nC. Correct. Differences 5,7,9,11,13; 35+11=46.\n\nD. Incorrect. 48 does not match the derived 46. Differences 5,7,9,11,13; 35+11=46.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -879,25 +573,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "रिक्त स्थान: 14, 19, 26, 35, ?, 59।",
-        "options": [
-          "44",
-          "45",
-          "46",
-          "48"
-        ],
-        "optionRationales": [
-          "'44' दी गई शर्त पूरी नहीं करता। अंतर 5,7,9,11,13; 35+11=46।",
-          "'45' दी गई शर्त पूरी नहीं करता। अंतर 5,7,9,11,13; 35+11=46।",
-          "अंतर 5,7,9,11,13; 35+11=46।",
-          "'48' दी गई शर्त पूरी नहीं करता। अंतर 5,7,9,11,13; 35+11=46।"
-        ],
-        "rationale": "A. गलत। '44' दी गई शर्त पूरी नहीं करता। अंतर 5,7,9,11,13; 35+11=46।\n\nB. गलत। '45' दी गई शर्त पूरी नहीं करता। अंतर 5,7,9,11,13; 35+11=46।\n\nC. सही। अंतर 5,7,9,11,13; 35+11=46।\n\nD. गलत। '48' दी गई शर्त पूरी नहीं करता। अंतर 5,7,9,11,13; 35+11=46।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r19",
@@ -914,12 +590,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This gives BL-5087-QP-31, not the value or relation established by the data. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
-      "This gives BL-5078-PQ-31, not the value or relation established by the data. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
-      "This gives BL-5078-QP-13, not the value or relation established by the data. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
+      "BL-5087-QP-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
+      "BL-5078-PQ-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
+      "BL-5078-QP-13 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
       "Only the exact sequence matches all letters and digits; alternatives transpose a pair."
     ],
-    "rationale": "A. Incorrect. This gives BL-5087-QP-31, not the value or relation established by the data. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nB. Incorrect. This gives BL-5078-PQ-31, not the value or relation established by the data. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nC. Incorrect. This gives BL-5078-QP-13, not the value or relation established by the data. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nD. Correct. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
+    "rationale": "A. Incorrect. BL-5087-QP-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nB. Incorrect. BL-5078-PQ-31 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nC. Incorrect. BL-5078-QP-13 does not match the derived BL-5078-QP-31. Only the exact sequence matches all letters and digits; alternatives transpose a pair.\n\nD. Correct. Only the exact sequence matches all letters and digits; alternatives transpose a pair.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -929,25 +605,7 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "सटीक मिलान चुनें: BL-5078-QP-31।",
-        "options": [
-          "BL-5087-QP-31",
-          "BL-5078-PQ-31",
-          "BL-5078-QP-13",
-          "BL-5078-QP-31"
-        ],
-        "optionRationales": [
-          "'BL-5087-QP-31' दी गई शर्त पूरी नहीं करता। केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।",
-          "'BL-5078-PQ-31' दी गई शर्त पूरी नहीं करता। केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।",
-          "'BL-5078-QP-13' दी गई शर्त पूरी नहीं करता। केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।",
-          "केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।"
-        ],
-        "rationale": "A. गलत। 'BL-5087-QP-31' दी गई शर्त पूरी नहीं करता। केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।\n\nB. गलत। 'BL-5078-PQ-31' दी गई शर्त पूरी नहीं करता। केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।\n\nC. गलत। 'BL-5078-QP-13' दी गई शर्त पूरी नहीं करता। केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।\n\nD. सही। केवल यही सभी अक्षर और अंक क्रम में मिलाता है; अन्य में जोड़ी उलटी है।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   },
   {
     "id": "ssc:mts-2025-ny2027-r20",
@@ -965,11 +623,11 @@
     "answer": 0,
     "optionRationales": [
       "Start−16+28=53; start=53−12=41.",
-      "This gives 25, not the value or relation established by the data. Start−16+28=53; start=53−12=41.",
-      "This gives 37, not the value or relation established by the data. Start−16+28=53; start=53−12=41.",
-      "This gives 65, not the value or relation established by the data. Start−16+28=53; start=53−12=41."
+      "25 does not match the derived 41. Start−16+28=53; start=53−12=41.",
+      "37 does not match the derived 41. Start−16+28=53; start=53−12=41.",
+      "65 does not match the derived 41. Start−16+28=53; start=53−12=41."
     ],
-    "rationale": "A. Correct. Start−16+28=53; start=53−12=41.\n\nB. Incorrect. This gives 25, not the value or relation established by the data. Start−16+28=53; start=53−12=41.\n\nC. Incorrect. This gives 37, not the value or relation established by the data. Start−16+28=53; start=53−12=41.\n\nD. Incorrect. This gives 65, not the value or relation established by the data. Start−16+28=53; start=53−12=41.",
+    "rationale": "A. Correct. Start−16+28=53; start=53−12=41.\n\nB. Incorrect. 25 does not match the derived 41. Start−16+28=53; start=53−12=41.\n\nC. Incorrect. 37 does not match the derived 41. Start−16+28=53; start=53−12=41.\n\nD. Incorrect. 65 does not match the derived 41. Start−16+28=53; start=53−12=41.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -979,24 +637,6 @@
       "mts-2025-cbe"
     ],
     "purpose": "mock",
-    "mockId": "mts-2025-cbe-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक स्टॉल ने 16 कॉपियाँ बेचीं, 28 और प्राप्त कीं, अंत में 53 रहीं। शुरुआत में कितनी थीं?",
-        "options": [
-          "41",
-          "25",
-          "37",
-          "65"
-        ],
-        "optionRationales": [
-          "आरंभ−16+28=53; आरंभ=41।",
-          "'25' दी गई शर्त पूरी नहीं करता। आरंभ−16+28=53; आरंभ=41।",
-          "'37' दी गई शर्त पूरी नहीं करता। आरंभ−16+28=53; आरंभ=41।",
-          "'65' दी गई शर्त पूरी नहीं करता। आरंभ−16+28=53; आरंभ=41।"
-        ],
-        "rationale": "A. सही। आरंभ−16+28=53; आरंभ=41।\n\nB. गलत। '25' दी गई शर्त पूरी नहीं करता। आरंभ−16+28=53; आरंभ=41।\n\nC. गलत। '37' दी गई शर्त पूरी नहीं करता। आरंभ−16+28=53; आरंभ=41।\n\nD. गलत। '65' दी गई शर्त पूरी नहीं करता। आरंभ−16+28=53; आरंभ=41।"
-      }
-    }
+    "mockId": "mts-2025-cbe-new-year-2027"
   }
 ]
