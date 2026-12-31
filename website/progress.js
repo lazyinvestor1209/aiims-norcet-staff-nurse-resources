@@ -463,6 +463,11 @@ async function showProgress(){
   else{back.textContent=chosen?'← '+chosen.name:'← My progress';back.href=focusHref('');}
  }syncBack();
  const opened=new Set(),openedGroups=new Set(),openedVideos=new Set();
+ let embeddedPyq=null,embeddedChapter='',pyqMatchingPaths=new Set();
+ function isEmbeddedPyq(){return focusedType==='pyq'&&Boolean(chapter.value)}
+ function pyqMatchPaths(snapshot){const {marks,routine}=snapshot,search=query.value.trim().toLowerCase(),show=filter.value,chosen=data.chapters.find(c=>c.id===chapter.value);return new Set(scope('pyq').filter(r=>{const state=completionState(r,marks,routine);return (!search||(r.title+' '+r.path+' '+chosen?.name).toLowerCase().includes(search))&&(!show||progressTagInfo(state)[1]===(show==='not-started'?'neutral':show))}).map(r=>r.path))}
+ let pyqFilterQueued=false;
+ function refreshPyqMembership(){if(pyqFilterQueued)return;pyqFilterQueued=true;queueMicrotask(()=>{pyqFilterQueued=false;if(load!==progressPageLoad||!page.isConnected||page.hidden||!isEmbeddedPyq()||!filter.value||!embeddedPyq?.isConnected)return;const next=pyqMatchPaths(readProgressSnapshot());if(next.size===pyqMatchingPaths.size&&[...next].every(path=>pyqMatchingPaths.has(path)))return;pyqMatchingPaths=next;embeddedPyq.refreshProgressFilter?.()})}
  const writtenOptions=[...filter.options].map(o=>[o.value,o.textContent]);let writtenFilter=writtenOptions.some(([value])=>value===params.get('status'))?params.get('status'):'',videoFilter=normalizeVideoStatus(params.get('videoStatus'));
  function syncVideoFilter(){
   const video=kind.value==='videos',mode=video?'video':'written';if(filter.dataset.mode===mode)return;
@@ -519,6 +524,17 @@ const snapshot=readProgressSnapshot(),{marks,routine}=snapshot,scoped=scope(focu
   summary.replaceChildren();if(focusedType==='videos'){const videoPane=node('section',undefined,'completion-stat'),vids=data.chapters.filter(c=>!chapter.value||c.id===chapter.value).flatMap(c=>data.videoCatalog?.[c.id]||[]),meter=completionMeter(0,'Video completion');videoPane.append(node('strong','Video progress'),bindVideoProgress(node('small'),vids,undefined,meter),meter);summary.append(videoPane)}else summary.append(summaryBox(focused?heading.textContent:'Overall completion',s,aggregateProgress(scoped,marks,routine),snapshot));
   if(dashboard){list.replaceChildren();if(chapter.value){dashboardCards(snapshot);message.textContent='Choose a study category for this chapter.'}else{const shown=chapterLandingCards(snapshot);message.textContent=countPhrase(shown,'chapter')+' shown · choose a chapter'}$('clear-progress').hidden=!chapter.value&&!query.value&&!filter.value;syncBack();return;}
   if(focusedType==='mock'&&!chapterInventory){list.replaceChildren(node('p','Chapter mock inventory is temporarily unavailable. Your saved progress is unchanged.','empty-state'));message.textContent='Inventory unavailable';return;}
+  if(isEmbeddedPyq()){
+   const all=scope('pyq');pyqMatchingPaths=pyqMatchPaths(snapshot);
+   message.textContent='Chapter previous-year practice';$('clear-progress').hidden=!chapter.value&&!query.value&&!filter.value;syncBack();
+   if(embeddedPyq&&embeddedChapter===chapter.value&&embeddedPyq.isConnected){embeddedPyq.refreshProgressFilter?.();return}
+   list.replaceChildren();const host=node('div',undefined,'progress-pyq-host');host.setAttribute('aria-busy','true');host.append(node('p','Loading chapter questions…','muted'));list.append(host);embeddedPyq=host;embeddedChapter=chapter.value;
+   const folder='Chapters/'+chapter.value+'/Previous-Year-Questions/',files=catalog?.directories?.[folder.slice(0,-1)]||[];
+   learnerLinkCatalog=catalog;
+   host.replaceChildren();
+   Promise.resolve(unifiedPyqDirectory(folder,host,files,{progressRows:all,sourceFilter:path=>pyqMatchingPaths.has(path),initialSnapshot:snapshot})).then(ok=>{if(!host.isConnected)return;if(!ok)throw Error('Chapter practice unavailable');host.setAttribute('aria-busy','false')}).catch(()=>{if(!host.isConnected)return;host.replaceChildren(node('p','Chapter questions could not load. Your progress is unchanged.','muted'));const retry=node('button','Try again','studio-action');retry.type='button';retry.onclick=()=>{embeddedPyq=null;draw(true)};host.append(retry);host.setAttribute('aria-busy','false')});
+   return;
+  }
   if(focused&&!chapter.value){list.replaceChildren();const shown=categoryChapterCards(snapshot);message.textContent=countPhrase(shown,'chapter')+' shown';$('clear-progress').hidden=!filter.value&&!query.value;syncBack();return;}
   if(!focused){const inv=node('section',undefined,'completion-stat progress-inventory');
   inv.setAttribute('aria-label','Chapter question inventory');
@@ -603,8 +619,8 @@ const snapshot=readProgressSnapshot(),{marks,routine}=snapshot,scoped=scope(focu
  }
  chapter.onchange=()=>{syncProgressUrl();draw(true)};
  kind.onchange=()=>{if(nativeFocus||dashboard){location.assign(new URL(focusHref(kind.value==='revision'?'other':kind.value),document.baseURI).href);return}syncVideoFilter();syncProgressUrl();draw(true)};query.oninput=()=>{if(nativeFocus||dashboard)syncProgressUrl();draw(true)};filter.onchange=()=>{syncProgressUrl();draw(true)};$('clear-progress').onclick=()=>{chapter.value='';kind.value=focused?focusedType:'';syncVideoFilter();writtenFilter='';videoFilter='';filter.value='';query.value='';chapter.onchange();query.focus()};
- const resetAll=$('reset-progress'),resetScope=$('reset-progress-scope');function syncResetScope(){resetAll.textContent=focused?'Reset '+heading.textContent.toLowerCase():chapter.value?'Reset chapter progress':'Reset all progress';resetScope.textContent=(chapter.value?'Selected: '+chapter.options[chapter.selectedIndex].textContent:'All chapters selected.')+(focused?' · '+heading.textContent:'');resetAll.closest('details').hidden=focusedType==='videos'}syncResetScope();chapter.addEventListener('change',syncResetScope);resetAll.onclick=()=>{if(focusedType==='videos')return;resetCompletionScope(scope(focusedType),(focused?heading.textContent.toLowerCase()+' for ':'')+(chapter.value?'this chapter':'all tracked chapters'))};
- message.tabIndex=-1;document.addEventListener('video-progress-change',()=>{if(load===progressPageLoad&&page.isConnected&&!page.hidden&&kind.value==='videos'&&filter.value)draw()});document.addEventListener('study-progress-change',()=>{if(load===progressPageLoad&&page.isConnected&&!page.hidden&&kind.value!=='videos'&&filter.value)draw()});draw(true);
+ const resetAll=$('reset-progress'),resetScope=$('reset-progress-scope');function syncResetScope(){resetAll.textContent=focused?'Reset '+heading.textContent.toLowerCase():chapter.value?'Reset chapter progress':'Reset all progress';resetScope.textContent=(chapter.value?'Selected: '+chapter.options[chapter.selectedIndex].textContent:'All chapters selected.')+(focused?' · '+heading.textContent:'');resetAll.closest('details').hidden=focusedType==='videos'}syncResetScope();chapter.addEventListener('change',syncResetScope);resetAll.onclick=()=>{if(focusedType==='videos')return;const inline=isEmbeddedPyq();if(resetCompletionScope(scope(focusedType),(focused?heading.textContent.toLowerCase()+' for ':'')+(chapter.value?'this chapter':'all tracked chapters'))&&inline){embeddedPyq=null;draw(true)}};
+ message.tabIndex=-1;document.addEventListener('video-progress-change',()=>{if(load===progressPageLoad&&page.isConnected&&!page.hidden&&kind.value==='videos'&&filter.value)draw()});document.addEventListener('study-progress-change',()=>{if(load===progressPageLoad&&page.isConnected&&!page.hidden&&kind.value!=='videos'&&filter.value){if(isEmbeddedPyq())refreshPyqMembership();else draw()}});draw(true);
  controls.forEach(control=>control.disabled=false);
  }finally{if(load===progressPageLoad)list.setAttribute('aria-busy','false')}
 }

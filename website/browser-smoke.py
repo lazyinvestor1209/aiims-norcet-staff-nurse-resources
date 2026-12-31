@@ -3068,9 +3068,31 @@ def verify_progress_filter_loading(browser):
                 page.locator(f'.progress-focus-card[data-progress-focus="{kind}"]').click()
                 assert "/nursing-progress/"+slug+"/" in page.url
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
-                expect(page.locator(".completion-category .completion-resource").first).to_be_visible(timeout=30000)
                 assert "chapter=" in page.url
-                assert page.locator(".completion-resource-link").evaluate_all("els=>els.every(a=>!a.href.includes('.md')&&!a.href.includes('doc='))")
+                if kind=="pyq":
+                    unified=page.locator("#unified-pyq.progress-pyq-reader")
+                    expect(page.locator(".progress-pyq-host")).to_have_attribute("aria-busy","false",timeout=30000)
+                    expect(unified).to_be_visible()
+                    expect(page.locator(".completion-resource")).to_have_count(0)
+                    expected=page.evaluate("""()=>{const rows=progressCatalog.filter(r=>r.chapter==='Anatomy-and-Physiology'&&r.kind==='pyq');return {slots:rows.reduce((s,r)=>s+r.slots,0),scoreable:rows.reduce((s,r)=>s+r.scoreable,0),paths:rows.map(r=>r.path).sort()}}""")
+                    expect(unified).to_have_attribute("data-source-slots",str(expected["slots"]))
+                    expect(unified).to_have_attribute("data-scoreable",str(expected["scoreable"]))
+                    expect(unified).to_have_attribute("data-interactive",str(expected["scoreable"]))
+                    expect(unified.locator('[data-pyq-count=reading] strong')).to_have_text(str(expected["slots"]-expected["scoreable"]))
+                    expect(unified.locator(".progress-pyq-notes")).not_to_have_attribute("open","")
+                    expect(unified.locator(".unified-pyq-resources")).not_to_have_attribute("open","")
+                    expect(unified.locator(".unified-pyq-list .unified-pyq-card[data-mode=interactive]")).to_have_count(min(12,expected["scoreable"]))
+                    for _ in range((max(0,expected["scoreable"]-12)+11)//12):unified.locator(".unified-pyq-more").click()
+                    expect(unified.locator(".unified-pyq-list .unified-pyq-card[data-mode=interactive]")).to_have_count(expected["scoreable"])
+                    assert unified.locator(".unified-pyq-list .unified-pyq-source-link").evaluate_all("els=>els.every(a=>!a.href.includes('.md')&&!a.href.includes('doc='))")
+                    unified.locator(".unified-pyq-resources > summary").click()
+                    assert sorted(unified.locator("input[data-progress-path]").evaluate_all("els=>els.map(e=>e.dataset.progressPath)"))==expected["paths"]
+                    unified.locator(".progress-pyq-notes > summary").click()
+                    expect(unified.locator(".progress-pyq-note-list .unified-pyq-check")).to_have_count(0)
+                    no_overflow(page)
+                else:
+                    expect(page.locator(".completion-category .completion-resource").first).to_be_visible(timeout=30000)
+                    assert page.locator(".completion-resource-link").evaluate_all("els=>els.every(a=>!a.href.includes('.md')&&!a.href.includes('doc='))")
                 page.locator(".progress-dashboard-back").click()
                 expect(page.locator(".progress-focus-card")).to_have_count(3,timeout=30000)
                 assert "/nursing-progress/chapters/anatomy-and-physiology/" in page.url
@@ -3135,6 +3157,62 @@ def verify_progress_filter_loading(browser):
                     page.locator(".progress-dashboard-back").click()
                 expect(page.locator(".progress-chapter-entry")).to_have_count(ssc_count,timeout=30000)
             assert before_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "SSC progress navigation must not write learner storage"
+
+    # The exact lowercase legacy chapter alias opens the same inline reader. Answering
+    # one real question must update only the original bank identity, not a synthetic collection bank.
+    with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce") as ctx:
+        page=ctx.new_page()
+        page.goto(base+"nursing-progress/previous-year/?chapter=anatomy-and-physiology",wait_until="domcontentloaded")
+        unified=page.locator("#unified-pyq.progress-pyq-reader")
+        expect(page.locator(".progress-pyq-host")).to_have_attribute("aria-busy","false",timeout=30000)
+        card=unified.locator(".unified-pyq-list .unified-pyq-card[data-mode=interactive]").first
+        expect(card).to_be_visible()
+        path=card.get_attribute("data-source-path")
+        key=card.get_attribute("data-question-key")
+        expected=page.evaluate("""async([path,key])=>{const metrics=await getMetrics(),record=metrics.chapters.flatMap(c=>c.records).find(r=>r.path===path),rows=await loadPyqSourceItems(record),row=rows.find(r=>r.mode==='interactive'&&practiceKey(r.q)===key);return {answer:row.q.key,bankSize:row.bank.length}}""",[path,key])
+        card.locator('input[value="'+expected["answer"]+'"]').check()
+        card.get_by_role("button",name="Check answer").click()
+        expect(card.locator(".unified-pyq-feedback")).to_contain_text("Correct!")
+        assert page.evaluate("""([path,key])=>{const banks=loadRoutine().banks;return Object.keys(banks).length===1&&banks[path]?.questions?.[key]?.right===true}""",[path,key])
+        page.reload(wait_until="domcontentloaded")
+        expect(page.locator(".progress-pyq-host")).to_have_attribute("aria-busy","false",timeout=30000)
+        checked_card=unified.locator(".unified-pyq-list .unified-pyq-card[data-question-key="+json.dumps(key)+"]").first
+        expect(checked_card).to_have_attribute("data-previously-checked","true")
+        # Manual source completion must immediately respect the outer progress filter.
+        original_note=page.evaluate("""()=>progressCatalog.find(r=>r.chapter==='Anatomy-and-Physiology'&&r.kind==='pyq'&&r.scoreable===0)?.path""")
+        assert original_note
+        unified.locator(".unified-pyq-resources > summary").click()
+        source_row=unified.locator(".progress-pyq-source-row").filter(has=page.locator("input[data-progress-path="+json.dumps(original_note)+"]"))
+        checkbox=source_row.locator("input[data-progress-path]")
+        checkbox.check()
+        page.locator("#progress-filter-toggle").click()
+        page.locator("#progress-filter").select_option("done")
+        expect(source_row).to_be_visible()
+        checkbox.uncheck()
+        expect(source_row).to_be_hidden(timeout=10000)
+        page.locator("#progress-filter").select_option("")
+        expect(source_row).to_be_visible()
+        # Recheck on this page, then cancel and confirm a scoped reset. The same
+        # original bank key is cleared, the cached disabled answer is remounted.
+        checked_card.locator('input[value="'+expected["answer"]+'"]').check()
+        checked_card.get_by_role("button",name="Check answer").click()
+        expect(checked_card.get_by_role("button",name="Check answer")).to_be_disabled()
+        checked_card.get_by_role("button",name="Bookmark",exact=True).click()
+        preserved=page.evaluate("""()=>{const routine=loadRoutine();delete routine.banks;return {routine,other:Object.fromEntries(Object.entries(localStorage).filter(([k])=>!['nursing-routine-v1','nursing-completion-v1'].includes(k)))}}""")
+        page.locator(".reset-progress-panel > summary").click()
+        page.once("dialog",lambda dialog:dialog.dismiss())
+        page.locator("#reset-progress").click()
+        assert page.evaluate("""([path,key])=>loadRoutine().banks[path]?.questions?.[key]?.right===true""",[path,key])
+        expect(checked_card.get_by_role("button",name="Check answer")).to_be_disabled()
+        page.once("dialog",lambda dialog:dialog.accept())
+        page.locator("#reset-progress").click()
+        expect(page.locator(".progress-pyq-host")).to_have_attribute("aria-busy","false",timeout=30000)
+        expect(checked_card).to_have_attribute("data-previously-checked","false")
+        expect(checked_card.locator('input[value="'+expected["answer"]+'"]')).to_be_enabled()
+        expect(checked_card.get_by_role("button",name="Remove bookmark",exact=True)).to_be_visible()
+        assert page.evaluate("""([path,key])=>!loadRoutine().banks[path]?.questions?.[key]""",[path,key])
+        assert page.evaluate("""()=>{const routine=loadRoutine();delete routine.banks;return {routine,other:Object.fromEntries(Object.entries(localStorage).filter(([k])=>!['nursing-routine-v1','nursing-completion-v1'].includes(k)))}}""")==preserved
+        no_overflow(page)
 
     # Hold the inventory fetch explicitly. No timing/sleep assumptions or shared learner state.
     gate = """(() => {

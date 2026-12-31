@@ -107,7 +107,7 @@
   const view=progressView(url);if(!view)return null;
   const p=new URLSearchParams({progress:'1'});if(view.kind&&view.kind!=='all')p.set('kind',view.kind);
   if(view.chapter)p.set('chapter',view.chapter);
-  for(const name of ['chapter','q','status','videoStatus'])if(url.searchParams.getAll(name).length===1&&!(name==='chapter'&&view.chapter)){const v=url.searchParams.get(name);if(name==='chapter'&&validProgressChapter(view.family,v)||name==='q'&&v.length<=150||name==='status'&&['not-started','active','done'].includes(v)||name==='videoStatus'&&['all','pending','done'].includes(v))p.set(name,v);}
+  for(const name of ['chapter','q','status','videoStatus'])if(url.searchParams.getAll(name).length===1&&!(name==='chapter'&&view.chapter)){const raw=url.searchParams.get(name),v=name==='chapter'&&view.family==='nursing'?[...publicChapters].find(id=>id.toLowerCase()===raw.toLowerCase())||raw:raw;if(name==='chapter'&&validProgressChapter(view.family,v)||name==='q'&&v.length<=150||name==='status'&&['not-started','active','done'].includes(v)||name==='videoStatus'&&['all','pending','done'].includes(v))p.set(name,v);}
   return p;
  }
  function nativeNursingLibrary(path){

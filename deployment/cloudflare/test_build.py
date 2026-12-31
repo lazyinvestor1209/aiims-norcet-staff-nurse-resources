@@ -233,7 +233,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=8-chapter-paper-routes",
+                for ref in ("exam-registry.js?v=9-paper-routes-pyq-alias",
                             "studio.css?v=18.10-centered-ready-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -382,6 +382,7 @@ for(const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.d
  assert.equal(E.progressParams(new URL(serving+'/nursing-progress/chapters/nursing-foundations/?chapter=Respiratory-System')).get('chapter'),'Nursing-Foundations');
  assert.equal(E.progressParams(new URL(serving+'/ssc-progress/chapters/ga-history/?chapter=ga-polity')).get('chapter'),'ga-history');
  assert.equal(E.progressParams(new URL(serving+'/nursing-progress/chapters/not-real/')),null);
+ assert.equal(E.progressParams(new URL(serving+'/nursing-progress/previous-year/?chapter=anatomy-and-physiology')).get('chapter'),'Anatomy-and-Physiology');
 }
 for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
   const u=new URL(serving+'/nursing/?q=Respiratory&doc=private&progress=1');

@@ -48,3 +48,21 @@ html.studio-react :is(#catalog,#progress-page,#exam-main) nav.master-chapter-act
 .progress-focus-card[data-unavailable=true] .progress-focus-cta{color:var(--muted,#667085)}
 @media(max-width:960px){.progress-chapter-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:530px){.progress-chapter-directory{grid-template-columns:1fr}.progress-chapter-entry{min-height:140px;padding:12px}.progress-chapter-count{padding:7px 8px}.progress-chapter-entry>strong{font-size:1rem}}
+
+/* One chapter PYQ reader; preserve verified question cards and source controls. */
+.progress-pyq-host,.progress-pyq-reader,.progress-pyq-reader .unified-pyq-list{min-width:0;max-width:100%}
+.progress-pyq-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-block:8px}
+.progress-pyq-counts>div{min-width:0;display:grid;gap:3px;border:1px solid var(--line,#dce0e9);border-radius:10px;padding:10px;background:var(--paper,#fff)}
+.progress-pyq-counts strong{font-size:1.1rem;color:var(--accent,#6554c0)}
+.progress-pyq-counts small{font-size:.76rem;overflow-wrap:anywhere;color:var(--muted,#667085)}
+.progress-pyq-notes,.progress-pyq-reader .unified-pyq-resources{margin-block:12px;border:1px solid var(--line,#dce0e9);border-radius:12px;padding:10px;background:var(--paper,#fff);min-width:0}
+.progress-pyq-notes>summary,.progress-pyq-reader .unified-pyq-resources>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650;gap:8px;overflow-wrap:anywhere}
+.progress-pyq-note-list,.progress-pyq-reader .unified-pyq-resources-list{display:grid;gap:4px}
+.progress-pyq-note-source,.progress-pyq-source-row{border-bottom:1px solid var(--line,#dce0e9);min-width:0;padding:7px 2px}
+.progress-pyq-note-source>summary{cursor:pointer;font-weight:600;overflow-wrap:anywhere}
+.progress-pyq-source-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.progress-pyq-source-row .unified-pyq-source{flex:1;min-width:0;overflow-wrap:anywhere}
+.progress-pyq-source-row .completion-control{flex-shrink:0;max-width:100%}
+.progress-pyq-reader [hidden]{display:none!important}
+@media(max-width:530px){.progress-pyq-counts>div{padding:8px 6px}.progress-pyq-counts small{font-size:.7rem}.progress-pyq-source-row{gap:6px}.progress-pyq-source-row .unified-pyq-source{flex-basis:100%}}
+.progress-pyq-notes>summary::after,.progress-pyq-reader .unified-pyq-resources>summary::after{content:'▾';margin-inline-start:auto}.progress-pyq-notes[open]>summary::after,.progress-pyq-reader .unified-pyq-resources[open]>summary::after{content:'▴'}
