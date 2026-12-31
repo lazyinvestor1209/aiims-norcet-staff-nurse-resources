@@ -435,6 +435,7 @@
         "cover.jpg": "32449a79cbdcd9ccda1f57b5ab4318e73d96bb7ffd14cf4edb9d3c91a9456e8a",
         "reel.mp4": "2d3c70c963c8958c41be059f641dfd3dede189a6fe93fbf14b772d627ce878dd"
       },
+      "creation_id": "17891695782533697",
       "kind": "concept_reel",
       "media_commit": "2484f5c9780cf76f7f4b43d634e2a4fcbcfe9ae5",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-2200",
@@ -442,7 +443,7 @@
         "gk-history-8"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Indian history": [
           "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
