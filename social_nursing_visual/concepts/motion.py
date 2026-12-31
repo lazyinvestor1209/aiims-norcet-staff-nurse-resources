@@ -19,9 +19,9 @@ MIN_TOTAL=50
 MAX_TOTAL=60
 MAX_SPOKEN=55
 PINS={
-    "nursing-motion-heart-conduction-v1": "e322444df3ae5be35073b494bb73ee57784d30751264eed169d8e5d7a504b0d0",
-    "nursing-motion-nephron-filtration-v1": "a05560f700468d65a8eafefc86b871c18a7c53b1de62b9b3a7c5b066d2efe52e",
-    "nursing-motion-pressure-prevention-v1": "8372c6671d6635cf1a487b69abe3d21e2484a35f2222218f0be3dc9bf4e705ff"
+    "nursing-motion-heart-conduction-v1": "79d20764761f310d7c4796a4a46131a26e903ded25521b516793474dd5b5d706",
+    "nursing-motion-nephron-filtration-v1": "5801e16321fc1d3788bd36d09e549dcafe7a9da4d9b0d0192d4ed20c9a2f4c87",
+    "nursing-motion-pressure-prevention-v1": "12644d55c0ebd32a72523e15eb2b5d41a54730247ec23daf5c52739eb3974557"
 }
 ALLOWED_HOSTS={"www.nhlbi.nih.gov","training.seer.cancer.gov","www.ncbi.nlm.nih.gov",
                "www.niddk.nih.gov","medlineplus.gov","www.internationalguideline.com"}
@@ -71,7 +71,7 @@ def validate(manifest,scenes):
                 raise ValueError("Reviewed diagram geometry changed.")
             verify_scene(scenes[key]);seen_scenes.add(key)
             if (step["mode"] not in ("flow","pulse") or not step["hi"] or len(step["caption"])!=2
-                    or len(step["heading"])>44 or any(len(line)>55 for line in step["caption"])
+                    or len(step["heading"])>44 or len(step["cue"])>65 or any(len(line)>55 for line in step["caption"])
                     or not 1<=len(step["routes"])<=4 or not any("\u0900"<=c<="\u097f" for c in step["hi"])):
                 raise ValueError("Invalid reviewed concept step.")
             for path in step["routes"]:
@@ -161,7 +161,7 @@ def render_svg(record,scenes,step_index,progress,*,narrated=False):
     title1,title2=map(escape,record["title_lines"])
     line1,line2=map(escape,step["caption"])
     heading=escape(step["heading"])
-    cue=escape(record["memory_cue"]) if step_index==len(record["steps"])-1 else "Notice the highlighted pathway"
+    cue=escape(step["cue"])
     disclosure="AI-generated narration" if narrated else "Silent offline motion pilot"
     bar=180*(step_index+1)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
