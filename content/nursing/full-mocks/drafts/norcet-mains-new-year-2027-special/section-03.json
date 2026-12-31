@@ -587,31 +587,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q099",
       "chapter": "Perioperative-Nursing",
-      "topic": "Wound irrigation not routine solely for SSI prevention",
+      "topic": "Surgical hand decontamination across an operating list",
       "difficulty": "Medium",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "During a surgical infection prevention review, a team proposes mandating wound irrigation solely to reduce surgical site infections in every procedure. They are not discussing drainage, removal of visible contamination or a separate clinical indication. Which response reflects NICE NG125?",
+      "stem": "An operating team uses NICE NG125 for surgical hand decontamination. F is preparing for the first operation on the list, S for a subsequent operation with visibly clean hands, and T for a subsequent operation with visibly soiled hands. Which distinction should the circulating nurse expect under the cited guideline?",
       "options": {
-        "A": "Mandate wound irrigation for all procedures regardless of indication",
-        "B": "Routine wound irrigation solely for that preventive purpose is not recommended",
-        "C": "Consider wound irrigation a replacement for sterile technique",
-        "D": "Irrigation means prophylactic antimicrobial policy is no longer needed"
+        "A": "F, S and T may all use alcohol hand rub alone regardless of soiling",
+        "B": "F uses aqueous antiseptic solution; S may use alcohol rub or antiseptic solution; T uses antiseptic solution",
+        "C": "F and T may use alcohol rub alone; S requires aqueous antiseptic solution",
+        "D": "F uses ordinary water only; S and T need no hand decontamination if gloves are sterile"
       },
       "answer": "B",
       "rationales": {
-        "A": "It does not recommend universal irrigation for this reason.",
-        "B": "The guideline advises against wound irrigation for the specific purpose of reducing surgical site infection.",
-        "C": "A wound irrigation policy cannot replace asepsis.",
-        "D": "Other evidence-based infection prevention measures remain relevant."
+        "A": "The cited method differs for the first operation and when hands are soiled.",
+        "B": "NICE specifies aqueous antiseptic surgical washing before the first procedure, including nail cleaning and visibly clean hands. For subsequent operations it permits either alcohol hand rub or antiseptic surgical solution, but soiled hands require washing again with antiseptic surgical solution. Follow the facility's approved procedure and product instructions.",
+        "C": "This reverses the conditions for alcohol hand rub under the cited guidance.",
+        "D": "Sterile gloves do not replace appropriate hand decontamination."
       },
       "references": [
         {
-          "sourceId": "s3-99",
-          "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=12",
-          "title": "NICE NG125 Surgical site infections",
+          "sourceId": "ng125-surgical-hand",
+          "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=9",
+          "title": "NICE NG125 Surgical site infections: prevention and treatment",
           "date": "2019, updated 2020",
-          "scope": "Recommendation 1.3.16",
+          "scope": "Recommendations 1.3.1 and 1.3.2: first/subsequent operation and visibly soiled hands",
           "checked": "2026-12-31"
         }
       ]

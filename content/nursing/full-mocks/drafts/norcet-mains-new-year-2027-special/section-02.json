@@ -947,31 +947,31 @@
     {
       "id": "norcet-mains-new-year-2027-special-q070",
       "chapter": "Nutrition-and-Dietetics",
-      "topic": "Calculate BMI and weight loss to classify refeeding risk",
+      "topic": "Quantitative 24-hour dietary diversity assessment for women",
       "difficulty": "Difficult",
       "scenario": true,
       "origin": "original-practice",
-      "stem": "Two adults are assessed for refeeding risk under NICE CG32. X: height 1.70 m, weight 51 kg, usual weight 58 kg three months ago, negligible intake for seven days. Y: height 1.70 m, weight 61 kg, usual weight 63 kg three months ago, little intake for four days. Both weight losses were unintentional. Both have normal electrolytes and no other risk criteria. Which interpretation follows the listed risk criteria?",
+      "stem": "A community nutrition survey uses the FAO/WHO GIFT quantitative minimum dietary diversity indicator for non-pregnant women aged 15–49. A food group counts if its combined recorded intake is at least 15 g; at least five of ten groups are required. All four respondents are eligible. P has four qualifying groups plus two foods (8 g each) in the same fifth group. Q has four qualifying groups plus foods of 7 g and 7 g in one other group and 12 g in another. R has three qualifying groups plus 15 g and 18 g in two distinct other groups. S has four qualifying groups plus one 16 g food in another group. All data refer to the preceding 24 hours. What sample proportion meets the indicator?",
       "options": {
-        "A": "X only: two or more moderate-risk criteria are present",
-        "B": "Both: any unintentional reduction in weight satisfies the criteria",
-        "C": "Neither: both have BMI over 16 and normal baseline electrolytes",
-        "D": "Y only: greater present weight implies greater refeeding risk"
+        "A": "75%: P, R and S qualify",
+        "B": "100%: P, Q, R and S qualify",
+        "C": "50%: only R and S qualify",
+        "D": "25%: only S qualifies"
       },
       "answer": "A",
       "rationales": {
-        "A": "X: BMI 51/2.89≈17.6; unintentional weight loss 7/58≈12.1%; intake seven days. At least two moderate criteria qualify. Y has BMI≈21.1, unintentional weight loss≈3.2%, and four days poor intake, with no other criterion.",
-        "B": "A small unintentional weight loss alone is insufficient under the listed criteria.",
-        "C": "There is an alternative route using two moderate criteria even when severe single criteria and electrolyte abnormalities are absent.",
-        "D": "The stated measurements and durations do not support that conclusion."
+        "A": "P's fifth group's combined intake is 16 g, R has five qualifying groups including one at exactly 15 g, and S has five. Q's additional groups contain only 14 g and 12 g. Three out of four is 75%; this population-level indicator is a proxy, not a diagnosis of individual nutritional adequacy.",
+        "B": "Q's intakes in different food groups cannot be combined to reach 15 g for one group.",
+        "C": "P's two separate foods in the same group total 16 g, which counts.",
+        "D": "P and R also qualify. The threshold is inclusive, and items within a group can be summed."
       },
       "references": [
         {
-          "sourceId": "s2-70",
-          "url": "https://www.nice.org.uk/guidance/cg32/resources/nutrition-supportfor-adults-oral-nutrition-support-enteral-tube-feeding-and-parenteralnutrition-pdf-975383198917#page=14",
-          "title": "NICE CG32 Nutrition support for adults",
-          "date": "2006, updated 2017",
-          "scope": "Box 1 refeeding risk criteria",
+          "sourceId": "fao-who-gift-mddw",
+          "url": "https://www.fao.org/gift-individual-food-consumption/methodology/indicators-and-summary-statistics/dietary-diversity/",
+          "title": "FAO/WHO GIFT: Dietary Diversity",
+          "date": "undated",
+          "scope": "MDD-W quantitative method: age, non-pregnant subgroup, 24-hour period, ≥5 of 10 groups, 15 g aggregated threshold",
           "checked": "2026-12-31"
         }
       ]

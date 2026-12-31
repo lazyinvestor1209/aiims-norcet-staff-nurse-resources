@@ -36,10 +36,12 @@
     59,
     61,
     62,
+    70,
     75,
     82,
     90,
     98,
+    99,
     101,
     104,
     111,
@@ -210,7 +212,7 @@
     "64": "80/170=47.06%; 400/450=88.89%; sensitivity and specificity unchanged",
     "65": "DE=1+(20-1)*0.05=1.95, ceil(195/20)=10 clinics",
     "66": "SV 70/80 mL, both 5.6 L/min, EF 50%/66.67%",
-    "70": "BMI 51/1.7²=17.65; weight loss 7/58=12.07%; Y BMI 21.11 and loss 2/63=3.17%",
+    "70": "P=5, Q=4, R=5, S=5 group counts; 3/4=75%",
     "79": "Series sensitivity 0.9*0.8=.72; specificity 1-(.1*.2)=.98",
     "90": "(15×5+10×7)×2=290 L; 340−290=50 L",
     "113": "166−154=12;165−152=13",
@@ -244,6 +246,16 @@
     {
       "number": 29,
       "change": "Replaced nonclinical distractors with alternative trauma findings absent in stem; correct oesophageal-suspicion cue retained."
+    },
+    {
+      "number": 70,
+      "reviewedHead": "037704f0c1db2c453c3454e93d95340f12d585c4",
+      "change": "Full replacement after independent unresolved same refeeding-risk objective. FAO/WHO GIFT MDD-W quant intake group aggregation, eligibility, inclusive 15g threshold and population percentage. Existing child MDD is a different age group, method and objective."
+    },
+    {
+      "number": 99,
+      "reviewedHead": "037704f0c1db2c453c3454e93d95340f12d585c4",
+      "change": "Full replacement after independent overlap with previous irrigation objective. NICE NG125 1.3.1–2 surgical team hand decontamination first versus subsequent list operations, visibly soiled hands; source and rationale pin. Canonical nearby routine hand hygiene and surgical skin prep are distinct."
     }
   ],
   "corpusCurrentBase": "cc30e846a5b4dd5e50cc63979ec44800b060c327",
@@ -779,5 +791,31 @@
         }
       }
     ]
+  },
+  "heldReaderPreflight": {
+    "base": "55b8d532",
+    "test": "Exact typed reader, in-memory only, no source admission or registry writes. Original host guard rejects q008. Candidate-shaped payload succeeds with minimal exact authoritative host list supplied only in memory. New FAO host requires exact independent source review; no wildcard or URL-policy relaxation.",
+    "requiredHostAliases": [
+      "archive.cdc.gov",
+      "cdc.gov",
+      "dailymed.nlm.nih.gov",
+      "doclibrary-rcht.cornwall.nhs.uk",
+      "ncdc.mohfw.gov.in",
+      "tbcindia.mohfw.gov.in",
+      "trauma.reach.vic.gov.au",
+      "www.fao.org",
+      "www.heart.org",
+      "www.icn.ch",
+      "www.ipc.gov.in",
+      "www.niddk.nih.gov",
+      "www2.cdc.gov"
+    ],
+    "items": 160,
+    "scopes": 35,
+    "bytes": 233868,
+    "sha256": "da5e7786f02f2cf548a8b2a56b2cd1a3864262622c6e4c8931cc74843a8341d9",
+    "roundTripExact": true,
+    "tamperAndSpoofRejected": true,
+    "gate": "held structural proof, not evidence of clinical or release approval"
   }
 }
