@@ -1806,32 +1806,43 @@ def verify_railway_native_mock(browser):
     questions={q["id"]:q for q in data["questions"]}
     q1,q2=(questions[i] for i in mock["questionIds"][:2])
     route=base+"railway/mock-tests/"+mock["id"]+"/"
-    for width,height in [(1440,900),(390,844),(320,720)]:
+    for width,height in [(1440,900),(430,932),(390,844),(320,720)]:
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
             p=context.new_page()
             p.goto(route+"result/",wait_until="domcontentloaded")
             expect(p.get_by_text("No matching completed result is saved on this device.",exact=False)).to_be_visible(timeout=30000)
             assert p.evaluate("localStorage.getItem('justmockai-exam:railway:attempts:v1')") is None
             p.goto(base+"exams.html?exam=railway&mocks=1",wait_until="domcontentloaded")
-            expect(p.get_by_role("heading",name="Railway test series",exact=True)).to_be_visible(timeout=30000)
+            expect(p.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible(timeout=30000)
             assert p.url==base+"railway/mock-tests/"
-            rail_directory=p.locator(".ts-catalog")
-            expect(rail_directory.locator(".ts-card[data-status=available]")).to_have_count(1)
-            rail_card=rail_directory.locator(".ts-card[data-status=available]")
-            expect(rail_card.locator(".ts-state")).to_have_text("Free · Available")
+            rail_series=p.locator(".railway-mock-series.mock-series-premium")
+            expect(rail_series.locator("[data-schedule-section=available] .exam-series-card")).to_have_count(1)
+            rail_card=rail_series.locator(".exam-series-card")
             expect(rail_card.locator(".mock-difficulty-badge")).to_have_count(1)
-            expect(rail_card.locator(".ts-facts .ts-fact")).to_have_count(4)
-            open_series=rail_card.get_by_role("link",name="Open Series ›",exact=True)
+            expect(rail_card.locator(".exam-series-card-meta")).to_contain_text("90 min")
+            expect(rail_series.locator("[data-schedule-section=live],[data-schedule-section=upcoming],.practice-window-countdown")).to_have_count(0)
+            open_series=rail_card.get_by_role("link",name="Open Mock Test",exact=True)
             expect(open_series).to_be_visible()
             assert open_series.bounding_box()["height"]>=44
-            assert rail_card.evaluate("e=>parseFloat(getComputedStyle(e).borderRadius)>=16")
+            assert rail_card.evaluate("e=>parseFloat(getComputedStyle(e).borderRadius)>=14")
             assert open_series.evaluate("e=>e.href")==route
+            if width<701:
+                assert open_series.bounding_box()["y"]+open_series.bounding_box()["height"] <= p.locator("#exam-navigation").bounding_box()["y"]+1
+            expect(rail_series.locator(".series-study-tools")).to_be_visible()
+            expect(rail_series.get_by_role("link",name="My Progress",exact=False)).to_be_visible()
+            expect(rail_series.get_by_role("link",name="Resume study",exact=False)).to_be_visible()
+            difficulty=rail_series.get_by_role("combobox",name="Mock difficulty")
+            difficulty.select_option("L6")
+            expect(rail_card).to_be_hidden()
+            expect(rail_series.get_by_text("No mock tests match this difficulty.")).to_be_visible()
+            difficulty.select_option("all")
+            expect(rail_card).to_be_visible()
             no_overflow(p)
             import os
             screenshot_dir=os.environ.get("MOCK_SERIES_SCREENSHOTS")
             if screenshot_dir:
                 Path(screenshot_dir).mkdir(parents=True,exist_ok=True)
-                p.screenshot(path=str(Path(screenshot_dir)/f"railway-directory-{width}.png"),animations="disabled")
+                p.screenshot(path=str(Path(screenshot_dir)/f"railway-full-series-{width}.png"),animations="disabled")
             assert p.evaluate("localStorage.getItem('justmockai-exam:railway:attempts:v1')") is None
             p.goto(route,wait_until="domcontentloaded")
             p.evaluate("""()=>{localStorage.setItem('nursing-last','fixture nursing');localStorage.setItem('sarkaripe-exam:ssc:attempts:v1','fixture ssc')}""")
@@ -1938,9 +1949,9 @@ def verify_exam_switcher(browser):
             expect(page.locator("meta[name=robots]")).to_have_attribute("content","noindex, follow")
             expect(page.locator("link[rel=canonical]")).to_have_attribute("href","https://www.justmockai.com/railway/")
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Mock series",exact=True).click()
-            expect(page.get_by_role("heading",name="Railway test series",exact=True)).to_be_visible()
-            expect(page.locator(".ts-card")).to_have_count(1)
-            expect(page.locator(".ts-card")).to_contain_text("90 min")
+            expect(page.get_by_role("heading",name="RRB Group D · Level 1",exact=True)).to_be_visible()
+            expect(page.locator(".railway-mock-series .exam-series-card")).to_have_count(1)
+            expect(page.locator(".railway-mock-series .exam-series-card")).to_contain_text("90 min")
             assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==dict(saved_before,**{"sarkaripe-exam-v1":"railway"})
             page.get_by_role("combobox",name="Switch exam").select_option("all")
             expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(3)
