@@ -268,7 +268,7 @@
     },
     {
       "path": "quant.json",
-      "sha256": "f556f18fbb223c4ca4b07e0d67ad39ed6a8e4ad0db527a28daea9014a3f6cebf"
+      "sha256": "6c49c007ccc6b06c09b6582ffe3ce65e00cdaade43ffabceff100940d0cb7bb8"
     },
     {
       "path": "english.json",
@@ -303,17 +303,12 @@
     "hindiEligibleSectionCount": 3,
     "hindiCandidateQuestionCount": 75,
     "hindiReviewedQuestionCount": 0,
-    "translationStatus": "draft-complete; not reviewed or published",
+    "translationStatus": "draft-complete; q06 rewritten in both languages; independent review pending",
     "englishComprehension": "English only; no Hindi translation",
     "candidateFiles": [
       "locales/hi/reasoning.json",
       "locales/hi/general-awareness.json",
       "locales/hi/quant.json"
-    ],
-    "candidateBlobShas": [
-      "12f48013e54d9d1b2a75d2b3d9832672b45013ca",
-      "9a27cc237a6d66513ae86c6e05b453dc9fb6bb6e",
-      "696d40739396b09b4644e74d680123b9286a72e7"
     ],
     "runtimeLanguageSelectorEnabled": false
   }

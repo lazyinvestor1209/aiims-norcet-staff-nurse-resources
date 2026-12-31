@@ -258,23 +258,23 @@
   {
     "id": "ssc:cgl-t1-m14-q06",
     "chapterId": "quant-trigonometry",
-    "topicId": "standard-ratios",
-    "objective": "Evaluate a tangent product of complementary standard angles",
+    "topicId": "trigonometric-expressions",
+    "objective": "Compute triangular area using the included angle between two specified sides and the sine-area formula",
     "difficulty": "easy",
-    "text": "What is (tan 30°)(tan 60°)?",
+    "text": "A triangular glass pane has two sides of lengths 8 cm and 6 cm enclosing an angle of 30°. What is its area?",
     "options": [
-      "√3",
-      "1/3",
-      "3",
-      "1"
+      "24 cm²",
+      "6 cm²",
+      "48 cm²",
+      "12 cm²"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. √3 is only tan 60°.\n\nB. Incorrect. 1/3 is tan²30°, not the product.\n\nC. Incorrect. 3 is tan²60°.\n\nD. Correct. tan 30°=1/√3 and tan 60°=√3. Their product is 1.",
+    "rationale": "A. Incorrect. 24 cm² is half the product of the sides, but the sine of their included angle has been omitted.\n\nB. Incorrect. 6 cm² results from multiplying by sin 30° twice rather than once.\n\nC. Incorrect. 48 cm² is simply 8×6, omitting the required factor 1/2 and the sine of the included angle.\n\nD. Correct. The area from two sides and their included angle is 1/2×8×6×sin 30°=24×1/2=12 cm².",
     "optionRationales": [
-      "√3 is only tan 60°.",
-      "1/3 is tan²30°, not the product.",
-      "3 is tan²60°.",
-      "tan 30°=1/√3 and tan 60°=√3. Their product is 1."
+      "24 cm² is half the product of the sides, but the sine of their included angle has been omitted.",
+      "6 cm² results from multiplying by sin 30° twice rather than once.",
+      "48 cm² is simply 8×6, omitting the required factor 1/2 and the sine of the included angle.",
+      "The area from two sides and their included angle is 1/2×8×6×sin 30°=24×1/2=12 cm²."
     ],
     "reviewed": false,
     "source": {

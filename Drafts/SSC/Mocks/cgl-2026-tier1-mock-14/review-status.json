@@ -39,14 +39,29 @@
     ],
     "comparedRecordsIncludingPriorAndRefreshedMock13": 4619,
     "exactNormalizedStemOrObjectiveCollisions": 0,
-    "method": "Fetched indexed 104 shards plus draft and staged import records. Normalized stems and objectives; char-ngram lexical similarity screening and author replacements of close matches. Not a semantic guarantee."
+    "method": "Fetched indexed 104 shards plus draft and staged import records. Normalized stems and objectives; char-ngram lexical similarity screening and author replacements of close matches. Not a semantic guarantee.",
+    "freshActiveScan": {
+      "sourceIndexSHA256Blob": "45367ef50dd418dc585e816c4d634af2cbe5be08",
+      "sourceFiles": 104,
+      "sourceQuestionRecords": 2510,
+      "lexicalTrigramThreshold": 0.83,
+      "originalMatchesFoundBeforeFix": 2,
+      "overlappingCandidate": "ssc:cgl-t1-m14-q06",
+      "overlapsWith": [
+        "ssc:cgl-t1-m02-q10",
+        "ssc:chsl-t1-m06-q10"
+      ],
+      "action": "q06 replaced in both languages with a triangular-area problem testing a distinct skill",
+      "remainingPriorHighSimilarityCandidates": 0,
+      "methodLimit": "High-similarity lexical + objective screening, not complete conceptual/semantic proof. Scan pending concurrent PR material separately."
+    }
   },
   "remaining": [
     "Independent human/second-pass editorial QA for all 100 answers and all four option rationales, including high-demand General Awareness and reasoning.",
     "Review all 75 Hindi item translations for terminology, mathematical equivalence, and accuracy. Current files have reviewed:false.",
-    "Recheck true semantic uniqueness including concurrent PRs before activating.",
     "Calibrate and approve six-level L3 whole-mock assessment using actual item and timing evidence.",
-    "Confirm exact-head existing GitHub CI after translations and final source-index integration. Only then safely merge and verify deployed mock counts."
+    "Confirm exact-head existing GitHub CI after translations and final source-index integration. Only then safely merge and verify deployed mock counts.",
+    "Finish semantic overlap checks against pending concurrent PR #969/#958 and held imports; active index checked at pinned SHA."
   ],
   "publishedPapersAdded": 0,
   "publishedQuestionSlotsAdded": 0,
@@ -126,6 +141,14 @@
       "run": 52923252733,
       "conclusion": "success"
     },
-    "difficultyAuditFlag": "Item labels mechanically match a 10/10/5 split in every section. Provisional whole-mock L3; requires content-based calibration before publishing."
+    "difficultyAuditFlag": "Item labels mechanically match a 10/10/5 split in every section. Provisional whole-mock L3; requires content-based calibration before publishing.",
+    "semanticReplacementQ06": {
+      "id": "ssc:cgl-t1-m14-q06",
+      "previous": "tan30×tan60",
+      "replacement": "triangle area from two sides and included angle",
+      "originalAnswerIndexPreserved": true,
+      "hindiAnswerIndexPreserved": true,
+      "sourceHash": "6c49c007ccc6b06c09b6582ffe3ce65e00cdaade43ffabceff100940d0cb7bb8"
+    }
   }
 }
