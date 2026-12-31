@@ -157,6 +157,9 @@ jobs:
           EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
           EXAMS_IG_CRON: ${{ github.event.schedule }}
           EXAMS_GEMINI_ENABLED: ${{ vars.EXAMS_GEMINI_ENABLED || 'true' }}
+          EXAMS_VOICE_ENABLED: ${{ vars.EXAMS_VOICE_ENABLED }}
+          EXAMS_VOICE_FREE_TIER_VERIFIED: ${{ vars.EXAMS_VOICE_FREE_TIER_VERIFIED }}
+          EXAMS_VOICE_PROJECT_ISOLATED: ${{ vars.EXAMS_VOICE_PROJECT_ISOLATED }}
           EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
           EXAMS_OWNER_MODE: ${{ needs.owner-gate.outputs.mode }}
           RECOVERY_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 886 && startsWith(github.event.comment.body, 'exams-recover ') && github.token || '' }}

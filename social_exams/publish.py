@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"social_carousel"))
+sys.path.insert(0,str(ROOT))
 import argparse
 import datetime as dt
 import json
@@ -20,6 +21,8 @@ from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
+from voice_reels import (validate_voice_attempts, voice_enabled, reserve_voice_attempt,
+                         voice_plan, render_voice, DISCLOSURE)
 from render import render,caption,formula_carousel,mcq_carousel
 from branding import EXACT_EXAMS_ID, permitted_username, verified_profile
 from manual_publish_event import manual_event,verify_live_manual
@@ -167,6 +170,7 @@ def known_manual_failure(slot,entry):
             and entry.get("permalink_verified",False) is False)
 
 def validate_state(data):
+    validate_voice_attempts(data)
     if (data.get("version")!=1 or data.get("account")!=ACCOUNT
         or not isinstance(data.get("slots"),dict) or not isinstance(data.get("used_ids"),list)
         or not isinstance(data.get("used_stems"),list)):
@@ -273,8 +277,13 @@ def validate_public_reel(urls,folder,hashes):
                 if attempt==5:raise RuntimeError("Exams public Reel assets unavailable.") from None
                 time.sleep(5)
 
-def build_reel(api,user,urls,cap):
-    result=api.call(user+"/media",{"media_type":"REELS","video_url":urls["reel.mp4"],"cover_url":urls["cover.jpg"],"caption":cap,"share_to_feed":"true"},True)
+def build_reel(api,user,urls,cap,*,narrated=False):
+    params={"media_type":"REELS","video_url":urls["reel.mp4"],"cover_url":urls["cover.jpg"],"caption":cap,"share_to_feed":"true"}
+    if narrated:
+        if getattr(api,"base",None)!="https://graph.facebook.com/v27.0/" or DISCLOSURE not in cap:
+            raise RuntimeError("Narrated Reel disclosure required.")
+        params["is_ai_generated"]="true"
+    result=api.call(user+"/media",params,True)
     container=str(result.get("id",""))
     if not container.isdigit():raise RuntimeError("Invalid Exams Reel container.")
     for _ in range(60):
@@ -310,6 +319,7 @@ def caption_for(questions,hour,day):
     return reel_caption(questions,fmt)
 
 def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None):
+    from quality import QUALITY_CUTOVER, accepted
     try: originals=choose(hour,date,used,prior_stems,history)
     except RuntimeError:
         print("EXAMS_INVENTORY_NO_ELIGIBLE_QUESTIONS: check source coverage and cooldown.")
@@ -326,10 +336,13 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
     if mode=="reviewed_bank":
         if any(q.revision_of for q in questions): mode="reviewed_revision"
         elif any(q.id.startswith("renew-") for q in questions): mode="validated_generator"
+    if date>=QUALITY_CUTOVER and not all(accepted(q) for q in questions):
+        raise RuntimeError("SSC editorial quality gate rejected scheduled content.")
     print("Content source: "+mode,flush=True)
     return questions,images,caption_for(questions,hour,date),mode
 
 def build_manual(event,used,prior_stems=()):
+    from quality import accepted
     command=event.command
     originals=manual_content.select(command,event.key,used,prior_stems)
     renderer=manual_content.renderer(command)
@@ -343,6 +356,7 @@ def build_manual(event,used,prior_stems=()):
         raise RuntimeError("Manual Exams content must be fresh.")
     if mode=="reviewed_bank" and any(q.id.startswith("renew-") for q in questions):
         mode="validated_generator"
+    if not all(accepted(q) for q in questions):raise RuntimeError("SSC editorial quality gate rejected manual content.")
     return questions,images,manual_content.manual_caption(questions,command),mode
 
 def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
@@ -366,6 +380,12 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
             print("One-time Exams launch gate not yet eligible; no publication.");return
         api=meta(); user=verify_account(api)
         username=api.verified_username
+        nominal_day=dt.date.fromisoformat(slot[:10])
+        planned_kind=manual_content.KINDS[event.command] if event else slots_for(nominal_day)[hour]
+        narrated=planned_kind!="carousel" and voice_enabled(state.data,api)
+        if narrated and (slot in state.data.get("voice_attempts",{}) or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data.get("voice_attempts",{}))):
+            raise RuntimeError("Voice slot already reserved; reconcile.")
+        narration=None
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
         with verified_profile(user,username):
             if event:
@@ -375,16 +395,32 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
                 nominal_day=dt.date.fromisoformat(slot[:10])
                 questions,images,cap,mode=build(hour,nominal_day,state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
                 kind=slots_for(nominal_day)[hour]
+            if kind!=planned_kind:raise RuntimeError("Unexpected content format.")
+            if narrated:
+                cap=cap+"\n\n"+DISCLOSURE
+                if len(cap)>2200:raise RuntimeError("Narrated caption exceeds platform limit.")
+                phases=voice_plan(kind,questions)
         if kind!="carousel":
             folder=Path(reel_tmp.name)
-            hashes=encode(images,folder)
+            if narrated:
+                def reserve_calls(calls):
+                    verify_account(api,user,username)
+                    if not same_authorization():raise RuntimeError("Slot window closed.")
+                    if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("Launch gate closed.")
+                    current_main(root)
+                    reserve_voice_attempt(state.data,slot,os.environ.get("GITHUB_RUN_ID",""),dt.datetime.now(dt.timezone.utc),calls)
+                    state.save("Reserve Exams voice quota "+slot)
+                    return True
+                hashes,narration=render_voice(phases,folder,reserve_calls,os.environ["EXAMS_GEMINI_API_KEY"])
+            else:hashes=encode(images,folder)
         verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
-        entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
+        entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(dict.fromkeys([*TOPICS[q.topic][2],*(x.evidence for x in questions if x.topic==q.topic and x.evidence)])) for q in questions}}
         if event:entry.update(content_type=event.command,comment_id=event.comment_id,workflow_run=event.run_id,publishing_source="owner_manual")
         if kind!="carousel":entry["asset_sha256"]=hashes
+        if narration is not None:entry["narration"]=narration
         state.data["slots"][slot]=entry
         state.data["used_ids"].extend(q.id for q in questions)
         state.data["used_stems"].extend(q.fingerprint for q in questions)
@@ -397,7 +433,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         if kind=="carousel":
             validate_public_images(urls);container=api.build(user,urls,cap)
         else:
-            validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap)
+            validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap,narrated=True) if narrated else build_reel(api,user,urls,cap)
         verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
@@ -445,7 +481,8 @@ def main():
                 if "[exams-gemini-check]" not in payload.get("head_commit",{}).get("message",""):
                     raise RuntimeError("Gemini verification push marker missing.")
                 current_main(ROOT)
-        preview_day=max(dt.datetime.now(TZ).date(),SCHEDULE_CUTOVER)
+        from quality import QUALITY_CUTOVER
+        preview_day=max(dt.datetime.now(TZ).date(),SCHEDULE_CUTOVER,QUALITY_CUTOVER)
         q,images,cap,mode=build(args.slot,preview_day,[],require=require,preview=not require)
         if slots_for(preview_day)[args.slot]=="carousel":write_media(images,args.output)
         else:encode(images,args.output)
