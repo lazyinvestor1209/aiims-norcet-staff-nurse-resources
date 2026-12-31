@@ -2968,7 +2968,7 @@
   {
     "id": "dsssb:70-26:m001:n058",
     "section": "nursing",
-    "topic": "Child health — stool investigation in prolonged diarrhoea",
+    "topic": "Child health — unexplained bone swelling",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -2976,42 +2976,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A 3-year-old with suspected gastroenteritis remains clinically stable, but diarrhoea has not improved by the seventh day despite appropriate supportive care. There is no blood in the stool. Which investigation should the nurse discuss with the clinical team under NICE CG84?",
+        "text": "A 10-year-old has unexplained swelling over a bone without a history of injury. The finding persists and the team is concerned about a possible bone tumour. Which next step should the nurse discuss with the clinician under NICE NG12?",
         "options": [
-          "No evaluation is needed until symptoms last a month",
-          "Consider stool microbiological testing",
-          "Order a routine chest radiograph to identify the cause",
-          "Use urine glucose testing as the primary test for the diarrhoea"
+          "Wait for the swelling to resolve over several months",
+          "Consider a very urgent direct-access X-ray",
+          "Arrange routine eye testing instead",
+          "Assume this is growth-related without assessment"
         ],
         "optionRationales": [
-          "Persisting symptoms deserve review earlier than a month.",
-          "Lack of improvement by day seven is one reason stool microbiological testing may be appropriate.",
-          "Chest imaging does not identify the usual intestinal pathogens in this setting.",
-          "Urine glucose testing does not identify infectious causes of diarrhoea."
+          "Waiting may delay investigation of a potentially serious cause.",
+          "Unexplained bone swelling in a child is an indication to consider a very urgent direct-access X-ray to assess possible bone sarcoma.",
+          "Eye testing does not investigate focal bone swelling.",
+          "The cause should be assessed rather than assumed to be part of growth."
         ],
-        "rationale": "A. Incorrect: Persisting symptoms deserve review earlier than a month.\n\nB. Correct: Lack of improvement by day seven is one reason stool microbiological testing may be appropriate.\n\nC. Incorrect: Chest imaging does not identify the usual intestinal pathogens in this setting.\n\nD. Incorrect: Urine glucose testing does not identify infectious causes of diarrhoea."
+        "rationale": "A. Incorrect: Waiting may delay investigation of a potentially serious cause.\n\nB. Correct: Unexplained bone swelling in a child is an indication to consider a very urgent direct-access X-ray to assess possible bone sarcoma.\n\nC. Incorrect: Eye testing does not investigate focal bone swelling.\n\nD. Incorrect: The cause should be assessed rather than assumed to be part of growth."
       },
       "hi": {
-        "text": "तीन साल के बच्चे में गैस्ट्रोएंटेराइटिस का संदेह है। उचित सहायक देखभाल के बाद भी सातवें दिन तक दस्त में सुधार नहीं है, हालांकि बच्चे की हालत स्थिर है। मल में खून नहीं है। NICE CG84 के अनुसार नर्स इलाज करने वाले दल से किस जाँच पर चर्चा करे?",
+        "text": "दस साल के बच्चे की हड्डी के ऊपर बिना चोट के सूजन है। सूजन बनी हुई है और टीम को हड्डी की गांठ या ट्यूमर का संदेह है। NICE NG12 के अनुसार नर्स डॉक्टर से किस अगले कदम पर चर्चा करे?",
         "options": [
-          "एक महीने तक दस्त रहने से पहले किसी जाँच की जरूरत नहीं",
-          "मल की सूक्ष्मजीव संबंधी जाँच पर विचार",
-          "कारण के लिए नियमित छाती का एक्स-रे",
-          "दस्त के कारण की मुख्य जाँच के रूप में पेशाब की शर्करा जाँचना"
+          "कई महीने तक सूजन अपने आप घटने की प्रतीक्षा",
+          "बहुत जरूरी आधार पर सीधे एक्स-रे जाँच पर विचार",
+          "इसके बजाय आंखों की सामान्य जाँच करवाना",
+          "बिना जाँच इसे सामान्य वृद्धि का हिस्सा मानना"
         ],
         "optionRationales": [
-          "सुधार न होने पर एक महीने से पहले स्थिति की समीक्षा जरूरी है।",
-          "सातवें दिन तक दस्त में सुधार न होना मल में सूक्ष्मजीवों की जाँच पर विचार करने का एक कारण है।",
-          "इस स्थिति में छाती का एक्स-रे आंत के सामान्य रोगजनकों की पहचान नहीं करता।",
-          "पेशाब की शर्करा से दस्त के संक्रामक कारणों की पहचान नहीं होती।"
+          "प्रतीक्षा से गंभीर कारण की जाँच में देरी हो सकती है।",
+          "बच्चे में बिना कारण हड्डी की सूजन होने पर संभावित बोन सारकोमा की जाँच के लिए बहुत जल्दी एक्स-रे पर विचार उचित है।",
+          "आंखों की जाँच हड्डी की स्थानीय सूजन की वजह नहीं बताती।",
+          "कारण की जाँच करनी चाहिए, इसे सामान्य वृद्धि मानना उचित नहीं।"
         ],
-        "rationale": "A. गलत। सुधार न होने पर एक महीने से पहले स्थिति की समीक्षा जरूरी है।\n\nB. सही। सातवें दिन तक दस्त में सुधार न होना मल में सूक्ष्मजीवों की जाँच पर विचार करने का एक कारण है।\n\nC. गलत। इस स्थिति में छाती का एक्स-रे आंत के सामान्य रोगजनकों की पहचान नहीं करता।\n\nD. गलत। पेशाब की शर्करा से दस्त के संक्रामक कारणों की पहचान नहीं होती।"
+        "rationale": "A. गलत। प्रतीक्षा से गंभीर कारण की जाँच में देरी हो सकती है।\n\nB. सही। बच्चे में बिना कारण हड्डी की सूजन होने पर संभावित बोन सारकोमा की जाँच के लिए बहुत जल्दी एक्स-रे पर विचार उचित है।\n\nC. गलत। आंखों की जाँच हड्डी की स्थानीय सूजन की वजह नहीं बताती।\n\nD. गलत। कारण की जाँच करनी चाहिए, इसे सामान्य वृद्धि मानना उचित नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/cg84/resources/diarrhoea-and-vomiting-caused-by-gastroenteritis-in-under-5s-diagnosis-and-management-975688889029#page=12",
-      "locator": "CG84 1.1.1.5",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "locator": "NG12 1.11.3",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -4218,7 +4218,7 @@
   {
     "id": "dsssb:70-26:m001:n082",
     "section": "nursing",
-    "topic": "nitroglycerin-transdermal-nitrate-free-tolerance",
+    "topic": "Pharmacology — latanoprost and contact lenses",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -4226,42 +4226,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "An adult prescribed a daily nitroglycerin patch for angina prevention asks why the prescribed schedule includes hours when no patch is worn. What explanation matches the cited transdermal product label?",
+        "text": "An adult using soft contact lenses has been prescribed latanoprost eye drops containing benzalkonium chloride. What should the nurse teach about lens use?",
         "options": [
-          "The patch-free interval has no pharmacological purpose",
-          "An intermittent schedule with about 10–12 hours off reduces the development of nitrate tolerance",
-          "Wearing two patches continuously always prevents tolerance",
-          "The patch is intended to replace urgent assessment of new chest pain"
+          "Apply the drops over the lenses",
+          "Remove the lenses before instilling the drops and wait at least 15 minutes before reinserting them",
+          "Reinsert lenses immediately after instilling the drops",
+          "Skip the medicine on days when lenses are worn"
         ],
         "optionRationales": [
-          "Continuous nitrate exposure commonly reduces effectiveness over time.",
-          "A daily nitrate-free interval is used to limit tolerance; follow the prescribed schedule.",
-          "Increasing continuous exposure does not reliably restore or preserve efficacy.",
-          "A preventive patch is not a substitute for assessment or acute chest-pain management."
+          "The preservative may be absorbed by the lenses.",
+          "Removing the lenses and waiting 15 minutes before reinsertion follows the product instructions.",
+          "Immediate replacement does not allow the recommended interval.",
+          "Lens use does not justify missing prescribed doses."
         ],
-        "rationale": "A. Incorrect: Continuous nitrate exposure commonly reduces effectiveness over time.\n\nB. Correct: A daily nitrate-free interval is used to limit tolerance; follow the prescribed schedule.\n\nC. Incorrect: Increasing continuous exposure does not reliably restore or preserve efficacy.\n\nD. Incorrect: A preventive patch is not a substitute for assessment or acute chest-pain management."
+        "rationale": "A. Incorrect: The preservative may be absorbed by the lenses.\n\nB. Correct: Removing the lenses and waiting 15 minutes before reinsertion follows the product instructions.\n\nC. Incorrect: Immediate replacement does not allow the recommended interval.\n\nD. Incorrect: Lens use does not justify missing prescribed doses."
       },
       "hi": {
-        "text": "एंजाइना से बचाव के लिए रोज तय नाइट्रोग्लिसरीन पैच लेने वाला वयस्क पूछता है कि उसके तय समय में कुछ घंटे पैच क्यों नहीं लगाना है। बताए गए पैच लेबल के अनुसार सही समझ क्या है?",
+        "text": "सॉफ्ट कॉन्टैक्ट लेंस पहनने वाले वयस्क को बेंजाल्कोनियम क्लोराइड युक्त लैटानोप्रोस्ट आई ड्रॉप दी गई है। नर्स लेंस के उपयोग के बारे में क्या बताए?",
         "options": [
-          "पैच न लगाने के समय का दवा से कोई संबंध नहीं",
-          "लगभग 10–12 घंटे पैच हटाकर रखने के समय से नाइट्रेट का असर कम होते जाने (टॉलरेंस) का खतरा घटता है",
-          "लगातार दो पैच पहनने से हमेशा टॉलरेंस नहीं होता",
-          "नए छाती दर्द की आपात जाँच की जगह पैच है"
+          "लेंस पहने हुए ही ड्रॉप डालें",
+          "पहले लेंस निकालें, ड्रॉप डालें और कम से कम 15 मिनट बाद लेंस दोबारा लगाएं",
+          "ड्रॉप डालते ही लेंस लगा लें",
+          "जिस दिन लेंस पहनें उस दिन दवा छोड़ दें"
         ],
         "optionRationales": [
-          "लगातार नाइट्रेट मिलने से समय के साथ असर कम हो सकता है।",
-          "रोज कुछ समय नाइट्रेट बिना रखा जाता है ताकि असर कम न हो; डॉक्टर के तय समय का पालन करें।",
-          "लगातार ज्यादा दवा से असर वापस आना या बना रहना जरूरी नहीं।",
-          "बचाव का पैच नई छाती दर्द की जाँच या आपात इलाज की जगह नहीं है।"
+          "दवा का प्रिजर्वेटिव लेंस में समा सकता है।",
+          "लेंस निकालकर दवा डालना और 15 मिनट इंतजार करना उत्पाद के निर्देशों के अनुसार है।",
+          "तुरंत लेंस लगाने पर जरूरी समय नहीं मिलता।",
+          "लेंस पहनने के कारण तय दवा छोड़ना सही नहीं।"
         ],
-        "rationale": "A. गलत। लगातार नाइट्रेट मिलने से समय के साथ असर कम हो सकता है।\n\nB. सही। रोज कुछ समय नाइट्रेट बिना रखा जाता है ताकि असर कम न हो; डॉक्टर के तय समय का पालन करें।\n\nC. गलत। लगातार ज्यादा दवा से असर वापस आना या बना रहना जरूरी नहीं।\n\nD. गलत। बचाव का पैच नई छाती दर्द की जाँच या आपात इलाज की जगह नहीं है।"
+        "rationale": "A. गलत। दवा का प्रिजर्वेटिव लेंस में समा सकता है।\n\nB. सही। लेंस निकालकर दवा डालना और 15 मिनट इंतजार करना उत्पाद के निर्देशों के अनुसार है।\n\nC. गलत। तुरंत लेंस लगाने पर जरूरी समय नहीं मिलता।\n\nD. गलत। लेंस पहनने के कारण तय दवा छोड़ना सही नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fcd4cf8a-e3e6-7da9-6355-c60b7400291a",
-      "locator": "Nitroglycerin transdermal delivery system dosage administration",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=298fc762-f4d4-47cb-a7a2-b5dc7f965c7f",
+      "locator": "DailyMed latanoprost ophthalmic solution §5.7",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -4374,7 +4374,7 @@
   {
     "id": "dsssb:70-26:m001:n085",
     "section": "nursing",
-    "topic": "potassium-chloride-oral-concentrate-dilution",
+    "topic": "Pharmacology — missed pancreatic enzyme dose",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -4382,42 +4382,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A stable adult has a verified prescription for the cited concentrated potassium chloride oral solution. The patient says the measured liquid will be easier to swallow undiluted. Which administration instruction is appropriate according to this label?",
+        "text": "An adult prescribed delayed-release pancreatic enzymes (PANCREAZE) forgot the dose with breakfast and remembers well after the meal. What instruction matches the product label?",
         "options": [
-          "Dilute the measured dose with at least four fluid ounces of cold water as directed",
-          "Drink the concentrated solution straight from the measuring cup",
-          "Use the oral solution as an intravenous injection instead",
-          "Add extra concentrated medicine until the water tastes salty"
+          "Take the next prescribed dose with the next meal or snack, without doubling",
+          "Take twice the usual dose with lunch",
+          "Take all remaining daily doses together at bedtime",
+          "Crush the capsules to make up the missed dose"
         ],
         "optionRationales": [
-          "Dilution reduces local gastrointestinal irritation and follows this product's directions.",
-          "Undiluted concentrated potassium solution may cause irritation.",
-          "This product is for oral use, not intravenous administration.",
-          "The prescribed dose must be measured; taste cannot determine a safe dose."
+          "Pancreatic enzymes are taken with food; the label advises taking the next dose with the next eating occasion.",
+          "Doubling is not the prescribed missed-dose instruction.",
+          "Taking meal doses together at bedtime does not match their intended use with food.",
+          "The delayed-release particles should not be crushed."
         ],
-        "rationale": "A. Correct: Dilution reduces local gastrointestinal irritation and follows this product's directions.\n\nB. Incorrect: Undiluted concentrated potassium solution may cause irritation.\n\nC. Incorrect: This product is for oral use, not intravenous administration.\n\nD. Incorrect: The prescribed dose must be measured; taste cannot determine a safe dose."
+        "rationale": "A. Correct: Pancreatic enzymes are taken with food; the label advises taking the next dose with the next eating occasion.\n\nB. Incorrect: Doubling is not the prescribed missed-dose instruction.\n\nC. Incorrect: Taking meal doses together at bedtime does not match their intended use with food.\n\nD. Incorrect: The delayed-release particles should not be crushed."
       },
       "hi": {
-        "text": "एक स्थिर वयस्क के लिए बताए गए गाढ़े पोटैशियम क्लोराइड पीने वाले घोल की जाँची हुई पर्ची है। मरीज कहता है मापी हुई दवा बिना मिलाए पीना आसान रहेगा। इस लेबल के अनुसार सही तरीका क्या है?",
+        "text": "देरी से दवा छोड़ने वाली पैंक्रियाटिक एंजाइम कैप्सूल (PANCREAZE) लेने वाला वयस्क नाश्ते के साथ खुराक लेना भूल गया और भोजन के काफी बाद याद आया। उत्पाद के निर्देशों के अनुसार क्या करें?",
         "options": [
-          "मापी हुई दवा में निर्देश के अनुसार कम से कम चार फ्लूइड आउंस (लगभग 120 mL) ठंडा पानी मिलाएँ",
-          "मापने वाले कप से गाढ़ा घोल सीधे पी लें",
-          "पीने वाले घोल को नस में इंजेक्शन की तरह दें",
-          "पानी नमकीन लगने तक और गाढ़ी दवा डालें"
+          "अगले भोजन या नाश्ते के साथ अगली तय खुराक लें, दोगुनी न लें",
+          "दोपहर में सामान्य से दोगुनी खुराक लें",
+          "दिन की बाकी सभी खुराकें सोते समय एक साथ लें",
+          "छूटी खुराक की भरपाई के लिए कैप्सूल कुचलें"
         ],
         "optionRationales": [
-          "पानी मिलाने से पेट और आँत में जलन का खतरा घटता है और उत्पाद का निर्देश पूरा होता है।",
-          "बिना पानी मिलाए गाढ़ा पोटैशियम घोल जलन कर सकता है।",
-          "यह उत्पाद पीने के लिए है, नस में देने के लिए नहीं।",
-          "तय खुराक मापनी चाहिए; स्वाद से सुरक्षित खुराक तय नहीं होती।"
+          "एंजाइम भोजन के साथ लेने हैं; निर्देश के अनुसार अगली खुराक अगले भोजन के समय लें।",
+          "छूटी खुराक के लिए दोगुनी दवा लेना निर्देश में नहीं है।",
+          "भोजन की खुराकें सोते समय एक साथ लेना भोजन के साथ दवा के उपयोग के अनुरूप नहीं है।",
+          "देरी से दवा छोड़ने वाले कणों को कुचलना नहीं चाहिए।"
         ],
-        "rationale": "A. सही। पानी मिलाने से पेट और आँत में जलन का खतरा घटता है और उत्पाद का निर्देश पूरा होता है।\n\nB. गलत। बिना पानी मिलाए गाढ़ा पोटैशियम घोल जलन कर सकता है।\n\nC. गलत। यह उत्पाद पीने के लिए है, नस में देने के लिए नहीं।\n\nD. गलत। तय खुराक मापनी चाहिए; स्वाद से सुरक्षित खुराक तय नहीं होती।"
+        "rationale": "A. सही। एंजाइम भोजन के साथ लेने हैं; निर्देश के अनुसार अगली खुराक अगले भोजन के समय लें।\n\nB. गलत। छूटी खुराक के लिए दोगुनी दवा लेना निर्देश में नहीं है।\n\nC. गलत। भोजन की खुराकें सोते समय एक साथ लेना भोजन के साथ दवा के उपयोग के अनुरूप नहीं है।\n\nD. गलत। देरी से दवा छोड़ने वाले कणों को कुचलना नहीं चाहिए।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fea3ae21-3395-437e-b773-b180e1c98801",
-      "locator": "Potassium chloride oral solution instructions dilute with at least 4 oz cold water",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e8f5d2fe-728d-42af-99a6-83dddc6539c5&type=display",
+      "locator": "PANCREAZE §2.3, administration in adults and children older than 12 months",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -4686,7 +4686,7 @@
   {
     "id": "dsssb:70-26:m001:n091",
     "section": "nursing",
-    "topic": "lymphatic-cisterna-chyli-collector",
+    "topic": "Cardiac anatomy — coronary sinus drainage",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -4694,42 +4694,42 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "On an anatomy model a student traces lymph from the intestinal trunk and both lumbar trunks toward the thoracic duct. Which dilated collecting structure do these trunks enter at the origin of the duct?",
+        "text": "A student traces venous blood from the heart muscle through the coronary sinus. Into which chamber does this vessel open directly?",
         "options": [
-          "Right lymphatic duct",
-          "Coronary sinus",
-          "Cisterna chyli",
-          "Carotid sinus"
+          "Left atrium",
+          "Left ventricle",
+          "Right atrium",
+          "Right ventricle"
         ],
         "optionRationales": [
-          "The right lymphatic duct drains the upper right body, not this abdominal collection.",
-          "The coronary sinus drains venous blood from the heart.",
-          "The cisterna chyli collects intestinal and lumbar lymph at the beginning of the thoracic duct.",
-          "The carotid sinus is an arterial pressure-sensing area."
+          "The left atrium receives pulmonary venous blood.",
+          "The left ventricle pumps blood into the aorta.",
+          "The coronary sinus empties into the right atrium.",
+          "The right ventricle receives blood from the right atrium across the tricuspid valve."
         ],
-        "rationale": "A. Incorrect: The right lymphatic duct drains the upper right body, not this abdominal collection.\n\nB. Incorrect: The coronary sinus drains venous blood from the heart.\n\nC. Correct: The cisterna chyli collects intestinal and lumbar lymph at the beginning of the thoracic duct.\n\nD. Incorrect: The carotid sinus is an arterial pressure-sensing area."
+        "rationale": "A. Incorrect: The left atrium receives pulmonary venous blood.\n\nB. Incorrect: The left ventricle pumps blood into the aorta.\n\nC. Correct: The coronary sinus empties into the right atrium.\n\nD. Incorrect: The right ventricle receives blood from the right atrium across the tricuspid valve."
       },
       "hi": {
-        "text": "शरीर रचना के मॉडल में छात्र आंत और दोनों लंबर लसीका ट्रंक से थोरैसिक डक्ट तक लसीका का रास्ता देखता है। डक्ट की शुरुआत में ये ट्रंक किस फैली हुई संग्रह संरचना में जाते हैं?",
+        "text": "विद्यार्थी हृदय की मांसपेशी से निकलने वाले शिराओं के रक्त का रास्ता कोरोनरी साइनस तक देखता है। यह सीधे हृदय के किस कक्ष में खुलता है?",
         "options": [
-          "राइट लिम्फेटिक डक्ट",
-          "कोरोनरी साइनस",
-          "सिस्टर्ना काइली",
-          "कैरोटिड साइनस"
+          "बायां आलिंद",
+          "बायां निलय",
+          "दायां आलिंद",
+          "दायां निलय"
         ],
         "optionRationales": [
-          "राइट लिम्फेटिक डक्ट शरीर के ऊपर दाएँ भाग की लसीका लेती है, इस पेट वाले संग्रह की नहीं।",
-          "कोरोनरी साइनस हृदय से शिरा का खून निकालता है।",
-          "सिस्टर्ना काइली थोरैसिक डक्ट की शुरुआत में आंत और लंबर लसीका इकट्ठी करती है।",
-          "कैरोटिड साइनस धमनी का दबाव महसूस करने वाला क्षेत्र है।"
+          "बायां आलिंद फेफड़ों की शिराओं से रक्त लेता है।",
+          "बायां निलय महाधमनी में रक्त भेजता है।",
+          "कोरोनरी साइनस दाएं आलिंद में खुलता है।",
+          "दाएं निलय में दाएं आलिंद से त्रिकपर्दी वाल्व के जरिए रक्त आता है।"
         ],
-        "rationale": "A. गलत। राइट लिम्फेटिक डक्ट शरीर के ऊपर दाएँ भाग की लसीका लेती है, इस पेट वाले संग्रह की नहीं।\n\nB. गलत। कोरोनरी साइनस हृदय से शिरा का खून निकालता है।\n\nC. सही। सिस्टर्ना काइली थोरैसिक डक्ट की शुरुआत में आंत और लंबर लसीका इकट्ठी करती है।\n\nD. गलत। कैरोटिड साइनस धमनी का दबाव महसूस करने वाला क्षेत्र है।"
+        "rationale": "A. गलत। बायां आलिंद फेफड़ों की शिराओं से रक्त लेता है।\n\nB. गलत। बायां निलय महाधमनी में रक्त भेजता है।\n\nC. सही। कोरोनरी साइनस दाएं आलिंद में खुलता है।\n\nD. गलत। दाएं निलय में दाएं आलिंद से त्रिकपर्दी वाल्व के जरिए रक्त आता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
-      "locator": "OpenStax A&P 2e 21.1 major trunks and ducts",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "locator": "19.1 Coronary Circulation",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -4738,7 +4738,7 @@
   {
     "id": "dsssb:70-26:m001:n092",
     "section": "nursing",
-    "topic": "vestibulo-ocular-reflex-purpose",
+    "topic": "Special senses — otolith organs and linear acceleration",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -4746,42 +4746,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A person keeps looking at an object while turning the head slowly to the right. The eyes move in the opposite direction so the object's image stays stable. Which reflex accounts for this head-eye coordination?",
+        "text": "A person with eyes closed senses an elevator starting to move upward. Which inner ear structures detect this change in straight-line motion?",
         "options": [
-          "Stretch reflex",
-          "Pupillary light reflex",
-          "Withdrawal reflex",
-          "Vestibulo-ocular reflex"
+          "Cochlear hair cells for hearing",
+          "The auditory ossicles",
+          "The tympanic membrane",
+          "Otolith organs (utricle and saccule)"
         ],
         "optionRationales": [
-          "This controls muscle length in response to stretch.",
-          "This alters pupil size in response to light.",
-          "This moves a body part away from a harmful stimulus.",
-          "Vestibular signals coordinate compensatory eye movements to stabilise vision during head movement."
+          "The cochlea transduces sound, rather than this acceleration.",
+          "The ossicles transmit sound vibration.",
+          "The eardrum vibrates in response to sound pressure.",
+          "The otolith organs detect linear acceleration and head orientation relative to gravity."
         ],
-        "rationale": "A. Incorrect: This controls muscle length in response to stretch.\n\nB. Incorrect: This alters pupil size in response to light.\n\nC. Incorrect: This moves a body part away from a harmful stimulus.\n\nD. Correct: Vestibular signals coordinate compensatory eye movements to stabilise vision during head movement."
+        "rationale": "A. Incorrect: The cochlea transduces sound, rather than this acceleration.\n\nB. Incorrect: The ossicles transmit sound vibration.\n\nC. Incorrect: The eardrum vibrates in response to sound pressure.\n\nD. Correct: The otolith organs detect linear acceleration and head orientation relative to gravity."
       },
       "hi": {
-        "text": "व्यक्ति किसी वस्तु को देखते हुए धीरे सिर दाईं ओर घुमाता है। आँखें विपरीत दिशा में चलती हैं ताकि वस्तु का चित्र स्थिर रहे। सिर और आँख के इस तालमेल का कौन-सा रिफ्लेक्स है?",
+        "text": "आंखें बंद रखने पर भी व्यक्ति को लिफ्ट ऊपर चलना शुरू करने का अनुभव होता है। सीधी दिशा में गति के इस बदलाव को अंदरूनी कान का कौन-सा भाग पहचानता है?",
         "options": [
-          "स्ट्रेच रिफ्लेक्स",
-          "पुतली का लाइट रिफ्लेक्स",
-          "विदड्रॉल रिफ्लेक्स",
-          "वेस्टिबुलो-ऑक्यूलर रिफ्लेक्स"
+          "सुनने के लिए कॉक्लिया की हेयर कोशिकाएं",
+          "मध्य कान की छोटी हड्डियां",
+          "कान का पर्दा",
+          "ओटोलिथ अंग (यूट्रिकल और सैक्यूल)"
         ],
         "optionRationales": [
-          "यह खिंचाव के जवाब में मांसपेशी की लंबाई संभालता है।",
-          "यह रोशनी के जवाब में पुतली का आकार बदलता है।",
-          "यह हानिकारक चीज से शरीर का भाग दूर करता है।",
-          "वेस्टिबुलर संकेत सिर हिलने पर आँख की विपरीत चाल से देखने का चित्र स्थिर रखते हैं।"
+          "कॉक्लिया ध्वनि को पहचानता है, यह त्वरण उसका काम नहीं।",
+          "छोटी हड्डियां ध्वनि के कंपन आगे पहुंचाती हैं।",
+          "कान का पर्दा ध्वनि के दबाव से कंपन करता है।",
+          "ओटोलिथ अंग सीधी दिशा में त्वरण तथा गुरुत्व के सापेक्ष सिर की स्थिति पहचानते हैं।"
         ],
-        "rationale": "A. गलत। यह खिंचाव के जवाब में मांसपेशी की लंबाई संभालता है।\n\nB. गलत। यह रोशनी के जवाब में पुतली का आकार बदलता है।\n\nC. गलत। यह हानिकारक चीज से शरीर का भाग दूर करता है।\n\nD. सही। वेस्टिबुलर संकेत सिर हिलने पर आँख की विपरीत चाल से देखने का चित्र स्थिर रखते हैं।"
+        "rationale": "A. गलत। कॉक्लिया ध्वनि को पहचानता है, यह त्वरण उसका काम नहीं।\n\nB. गलत। छोटी हड्डियां ध्वनि के कंपन आगे पहुंचाती हैं।\n\nC. गलत। कान का पर्दा ध्वनि के दबाव से कंपन करता है।\n\nD. सही। ओटोलिथ अंग सीधी दिशा में त्वरण तथा गुरुत्व के सापेक्ष सिर की स्थिति पहचानते हैं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
-      "locator": "OpenStax A&P 2e 14.2 vestibulo-ocular reflex",
+      "url": "https://openstax.org/books/biology/pages/36-4-hearing-and-vestibular-sensation",
+      "locator": "36.4 Vestibular Sensation",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -4842,7 +4842,7 @@
   {
     "id": "dsssb:70-26:m001:n094",
     "section": "nursing",
-    "topic": "food-bound-b12-gastric-release",
+    "topic": "Nutrition — avidin and biotin absorption",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -4850,42 +4850,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "In normal vitamin B12 absorption, the vitamin in ordinary foods is bound to proteins. Before the later intrinsic-factor binding step in the intestine, which stomach process helps free it from the food matrix?",
+        "text": "A person regularly consumes large amounts of raw egg whites. A nurse explains that their avidin content can interfere with absorption of which vitamin?",
         "options": [
-          "Bile pigment secretion alone",
-          "Gastric hydrochloric acid and protease activity",
-          "Insulin release from pancreatic islets",
-          "Aldosterone-mediated sodium retention"
+          "Vitamin B12",
+          "Biotin (vitamin B7)",
+          "Vitamin D",
+          "Vitamin K"
         ],
         "optionRationales": [
-          "Bile pigment does not release food-bound B12 in the stomach.",
-          "Acid and digestive protease help separate B12 from the food proteins.",
-          "Insulin regulates glucose metabolism rather than this digestive step.",
-          "Aldosterone affects sodium handling rather than protein digestion."
+          "Avidin does not specifically bind vitamin B12.",
+          "Avidin binds biotin in the gut and reduces its absorption; cooking denatures avidin.",
+          "Vitamin D absorption is not the specific mechanism involved.",
+          "Vitamin K is not the vitamin specifically bound by avidin."
         ],
-        "rationale": "A. Incorrect: Bile pigment does not release food-bound B12 in the stomach.\n\nB. Correct: Acid and digestive protease help separate B12 from the food proteins.\n\nC. Incorrect: Insulin regulates glucose metabolism rather than this digestive step.\n\nD. Incorrect: Aldosterone affects sodium handling rather than protein digestion."
+        "rationale": "A. Incorrect: Avidin does not specifically bind vitamin B12.\n\nB. Correct: Avidin binds biotin in the gut and reduces its absorption; cooking denatures avidin.\n\nC. Incorrect: Vitamin D absorption is not the specific mechanism involved.\n\nD. Incorrect: Vitamin K is not the vitamin specifically bound by avidin."
       },
       "hi": {
-        "text": "सामान्य विटामिन B12 सोखने की प्रक्रिया में खाने का विटामिन प्रोटीन से जुड़ा होता है। आंत में इंट्रिंसिक फैक्टर से बाद में जुड़ने के पहले पेट की कौन-सी प्रक्रिया उसे खाने के प्रोटीन से छुड़ाने में मदद करती है?",
+        "text": "एक व्यक्ति नियमित रूप से बहुत अधिक कच्चे अंडे की सफेदी खाता है। नर्स समझाती है कि उसमें मौजूद एविडिन किस विटामिन के अवशोषण में बाधा डाल सकता है?",
         "options": [
-          "सिर्फ पित्त का रंग देने वाला पदार्थ निकलना",
-          "पेट का हाइड्रोक्लोरिक एसिड और प्रोटीन पचाने वाले एंजाइम की क्रिया",
-          "अग्न्याशय से इंसुलिन निकलना",
-          "एल्डोस्टेरोन से सोडियम बचना"
+          "विटामिन B12",
+          "बायोटिन (विटामिन B7)",
+          "विटामिन D",
+          "विटामिन K"
         ],
         "optionRationales": [
-          "पित्त का रंग देने वाला पदार्थ पेट में खाने से जुड़े B12 को नहीं छुड़ाता।",
-          "एसिड और प्रोटीन पचाने वाली एंजाइम B12 को खाने के प्रोटीन से अलग करने में मदद करते हैं।",
-          "इंसुलिन शुगर के उपयोग को संभालता है, यह पाचन का चरण नहीं।",
-          "एल्डोस्टेरोन सोडियम संभालता है, प्रोटीन पाचन नहीं।"
+          "एविडिन खास तौर पर विटामिन B12 से नहीं जुड़ता।",
+          "एविडिन आंत में बायोटिन से जुड़कर उसके अवशोषण को कम करता है; पकाने से एविडिन का कार्य बिगड़ता है।",
+          "यह विटामिन D के अवशोषण का खास तरीका नहीं है।",
+          "विटामिन K से एविडिन का यह खास जुड़ाव नहीं होता।"
         ],
-        "rationale": "A. गलत। पित्त का रंग देने वाला पदार्थ पेट में खाने से जुड़े B12 को नहीं छुड़ाता।\n\nB. सही। एसिड और प्रोटीन पचाने वाली एंजाइम B12 को खाने के प्रोटीन से अलग करने में मदद करते हैं।\n\nC. गलत। इंसुलिन शुगर के उपयोग को संभालता है, यह पाचन का चरण नहीं।\n\nD. गलत। एल्डोस्टेरोन सोडियम संभालता है, प्रोटीन पाचन नहीं।"
+        "rationale": "A. गलत। एविडिन खास तौर पर विटामिन B12 से नहीं जुड़ता।\n\nB. सही। एविडिन आंत में बायोटिन से जुड़कर उसके अवशोषण को कम करता है; पकाने से एविडिन का कार्य बिगड़ता है।\n\nC. गलत। यह विटामिन D के अवशोषण का खास तरीका नहीं है।\n\nD. गलत। विटामिन K से एविडिन का यह खास जुड़ाव नहीं होता।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
-      "locator": "NIH ODS Vitamin B12 absorption overview food matrix",
+      "url": "https://ods.od.nih.gov/factsheets/Biotin-healthprofessional/",
+      "locator": "Biotin sources and absorption",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -4998,7 +4998,7 @@
   {
     "id": "dsssb:70-26:m001:n097",
     "section": "nursing",
-    "topic": "circulating-iron-transport-transferrin",
+    "topic": "Pathology — haptoglobin and free haemoglobin",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -5006,42 +5006,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "Iron recovered from red blood cells is available for use by the bone marrow. Which protein normally binds ferric iron in plasma and transports it between tissues?",
+        "text": "When red blood cells break down within the circulation, haemoglobin is released into plasma. Which protein binds the free haemoglobin to help remove it?",
         "options": [
-          "Transferrin",
-          "Ferritin",
+          "Haptoglobin",
           "Fibrinogen",
-          "Myoglobin"
+          "Albumin as the specific haemoglobin-scavenging protein",
+          "Immunoglobulin E"
         ],
         "optionRationales": [
-          "Transferrin is the principal circulating iron transport protein.",
-          "Ferritin mainly stores iron within cells.",
+          "Haptoglobin binds free haemoglobin and is consumed during haemolysis.",
           "Fibrinogen is a clotting protein.",
-          "Myoglobin stores and carries oxygen in muscle rather than transporting plasma iron."
+          "Albumin has other transport functions, but haptoglobin is the specific protein asked about.",
+          "IgE is an antibody associated with allergic responses and some parasitic infections."
         ],
-        "rationale": "A. Correct: Transferrin is the principal circulating iron transport protein.\n\nB. Incorrect: Ferritin mainly stores iron within cells.\n\nC. Incorrect: Fibrinogen is a clotting protein.\n\nD. Incorrect: Myoglobin stores and carries oxygen in muscle rather than transporting plasma iron."
+        "rationale": "A. Correct: Haptoglobin binds free haemoglobin and is consumed during haemolysis.\n\nB. Incorrect: Fibrinogen is a clotting protein.\n\nC. Incorrect: Albumin has other transport functions, but haptoglobin is the specific protein asked about.\n\nD. Incorrect: IgE is an antibody associated with allergic responses and some parasitic infections."
       },
       "hi": {
-        "text": "लाल रक्त कोशिकाओं से मिला उपयोगी आयरन अस्थि मज्जा के काम आ सकता है। कौन-सा प्रोटीन सामान्यतः प्लाज्मा में फेरिक आयरन से जुड़कर ऊतकों के बीच ले जाता है?",
+        "text": "रक्त वाहिकाओं के भीतर लाल रक्त कोशिकाएं टूटने पर हीमोग्लोबिन प्लाज्मा में निकलता है। कौन-सा प्रोटीन मुक्त हीमोग्लोबिन से जुड़कर उसे हटाने में मदद करता है?",
         "options": [
-          "ट्रांसफेरिन",
-          "फेरिटिन",
+          "हैप्टोग्लोबिन",
           "फाइब्रिनोजन",
-          "मायोग्लोबिन"
+          "मुक्त हीमोग्लोबिन हटाने वाला खास प्रोटीन एल्ब्यूमिन",
+          "इम्यूनोग्लोबुलिन E"
         ],
         "optionRationales": [
-          "ट्रांसफेरिन खून में आयरन ले जाने वाला मुख्य प्रोटीन है।",
-          "फेरिटिन मुख्यतः कोशिका के अंदर आयरन जमा करता है।",
-          "फाइब्रिनोजन खून जमने वाला प्रोटीन है।",
-          "मायोग्लोबिन मांसपेशी में ऑक्सीजन का भंडारण और ले जाना करता है, प्लाज्मा आयरन का नहीं।"
+          "हैप्टोग्लोबिन मुक्त हीमोग्लोबिन से जुड़ता है और रक्त कोशिकाएं टूटने पर इसकी खपत होती है।",
+          "फाइब्रिनोजन रक्त जमने में मदद करता है।",
+          "एल्ब्यूमिन अन्य पदार्थों के परिवहन में मदद करता है, लेकिन यहां पूछा गया खास प्रोटीन हैप्टोग्लोबिन है।",
+          "IgE एलर्जी और कुछ परजीवी संक्रमणों से जुड़ी एंटीबॉडी है।"
         ],
-        "rationale": "A. सही। ट्रांसफेरिन खून में आयरन ले जाने वाला मुख्य प्रोटीन है।\n\nB. गलत। फेरिटिन मुख्यतः कोशिका के अंदर आयरन जमा करता है।\n\nC. गलत। फाइब्रिनोजन खून जमने वाला प्रोटीन है।\n\nD. गलत। मायोग्लोबिन मांसपेशी में ऑक्सीजन का भंडारण और ले जाना करता है, प्लाज्मा आयरन का नहीं।"
+        "rationale": "A. सही। हैप्टोग्लोबिन मुक्त हीमोग्लोबिन से जुड़ता है और रक्त कोशिकाएं टूटने पर इसकी खपत होती है।\n\nB. गलत। फाइब्रिनोजन रक्त जमने में मदद करता है।\n\nC. गलत। एल्ब्यूमिन अन्य पदार्थों के परिवहन में मदद करता है, लेकिन यहां पूछा गया खास प्रोटीन हैप्टोग्लोबिन है।\n\nD. गलत। IgE एलर्जी और कुछ परजीवी संक्रमणों से जुड़ी एंटीबॉडी है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
-      "locator": "OpenStax A&P 2e 18.3 iron transport protein",
+      "url": "https://medlineplus.gov/lab-tests/haptoglobin-hp-test/",
+      "locator": "What is a haptoglobin test?",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"

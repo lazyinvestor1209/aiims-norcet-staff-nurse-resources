@@ -65,7 +65,7 @@
       "file": "nursing.json"
     }
   ],
-  "review": "200 authored held items (160 bilingual, 20 Hindi-only, 20 English-only), matching all six official section counts. Foundation, med-surg and maternity bounded independent review with corrections performed; pediatric 056–058 further replaced with new learning objectives and require independent exact corpus review. Independent exact review required on recent rows, GA/languages and final whole-paper dedup/evaluation. No release or PYQ claim.",
+  "review": "200 authored held items (160 bilingual, 20 Hindi-only, 20 English-only). Foundation, med-surg and maternity bounded independent review with corrections performed; clinical duplicates flagged in extended review replaced except n096, awaiting independent exact review. GA/English flagged objectives require replacement; whole-paper dedup/evaluation pending. No release or PYQ claim.",
   "difficulty": "200 authored items: 53 easy, 112 medium, 35 difficult; overall L1–L6 pending independent expert review.",
   "questionIds": [
     "dsssb:70-26:m001:g01",
