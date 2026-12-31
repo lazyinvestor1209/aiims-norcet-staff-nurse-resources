@@ -3,23 +3,23 @@
     "id": "ssc:mts-2025-ny2027-e01",
     "chapterId": "english-grammar",
     "topicId": "subject-verb-agreement",
-    "objective": "Choose verb matching intervening phrase singular subject",
-    "difficulty": "easy",
-    "text": "The box of old receipts ___ on the shelf.",
+    "objective": "Check formal subject–verb agreement across two coordinated clauses",
+    "difficulty": "difficult",
+    "text": "Choose the sentence with correct agreement in both clauses.",
     "options": [
-      "are",
-      "were",
-      "have",
-      "is"
+      "Neither of the two boxes contain the files, and the list are missing.",
+      "Neither of the two boxes contains the files, and the list are missing.",
+      "Neither of the two boxes contain the files, and the list is missing.",
+      "Neither of the two boxes contains the files, and the list is missing."
     ],
     "answer": 3,
     "optionRationales": [
-      "'are' does not satisfy the specific condition. The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject.",
-      "'were' does not satisfy the specific condition. The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject.",
-      "'have' does not satisfy the specific condition. The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject.",
-      "The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject."
+      "Both verbs are wrong: formal neither needs contains, and singular list needs is.",
+      "Contains is right, but list must take is, not are.",
+      "List is right, but formal neither must take contains.",
+      "Both singular subjects take singular verbs: neither of the boxes contains, and the list is."
     ],
-    "rationale": "A. Incorrect. 'are' does not satisfy the specific condition. The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject.\n\nB. Incorrect. 'were' does not satisfy the specific condition. The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject.\n\nC. Incorrect. 'have' does not satisfy the specific condition. The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject.\n\nD. Correct. The head noun 'box' is singular; the phrase 'of old receipts' does not change the subject.",
+    "rationale": "A. Incorrect. Both verbs are wrong: formal neither needs contains, and singular list needs is.\n\nB. Incorrect. Contains is right, but list must take is, not are.\n\nC. Incorrect. List is right, but formal neither must take contains.\n\nD. Correct. Both singular subjects take singular verbs: neither of the boxes contains, and the list is.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -163,23 +163,23 @@
     "id": "ssc:mts-2025-ny2027-e06",
     "chapterId": "english-grammar",
     "topicId": "pronouns",
-    "objective": "Choose reflexive pronoun for action directed back to plural subject",
-    "difficulty": "easy",
-    "text": "The twins introduced ___ to their new neighbours.",
+    "objective": "Edit redundant reflexive versus reciprocal pronoun in coordinated purpose clause",
+    "difficulty": "difficult",
+    "text": "Choose the most concise correction: 'The two cousins helped each other themselves so that both could finish their work.'",
     "options": [
-      "themselves",
-      "herself",
-      "itself",
-      "ourselves"
+      "The two cousins helped each other so that both could finish their work.",
+      "The two cousins helped themselves each other so both finish their work.",
+      "The two cousins helped each others so both could finish their work.",
+      "The two cousins helped them each other so both could finish their work."
     ],
     "answer": 0,
     "optionRationales": [
-      "The subject 'the twins' is third-person plural; the reflexive is themselves.",
-      "'herself' does not satisfy the specific condition. The subject 'the twins' is third-person plural; the reflexive is themselves.",
-      "'itself' does not satisfy the specific condition. The subject 'the twins' is third-person plural; the reflexive is themselves.",
-      "'ourselves' does not satisfy the specific condition. The subject 'the twins' is third-person plural; the reflexive is themselves."
+      "Each other conveys mutual help without redundant themselves; all other tense and meaning remain.",
+      "Themselves each other combines incompatible reflexive and reciprocal constructions.",
+      "Each others is not the conventional reciprocal pronoun.",
+      "Them and each other cannot both act as the same object here."
     ],
-    "rationale": "A. Correct. The subject 'the twins' is third-person plural; the reflexive is themselves.\n\nB. Incorrect. 'herself' does not satisfy the specific condition. The subject 'the twins' is third-person plural; the reflexive is themselves.\n\nC. Incorrect. 'itself' does not satisfy the specific condition. The subject 'the twins' is third-person plural; the reflexive is themselves.\n\nD. Incorrect. 'ourselves' does not satisfy the specific condition. The subject 'the twins' is third-person plural; the reflexive is themselves.",
+    "rationale": "A. Correct. Each other conveys mutual help without redundant themselves; all other tense and meaning remain.\n\nB. Incorrect. Themselves each other combines incompatible reflexive and reciprocal constructions.\n\nC. Incorrect. Each others is not the conventional reciprocal pronoun.\n\nD. Incorrect. Them and each other cannot both act as the same object here.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -195,23 +195,23 @@
     "id": "ssc:mts-2025-ny2027-e07",
     "chapterId": "english-grammar",
     "topicId": "conjunctions",
-    "objective": "Choose contrast connector between clauses",
-    "difficulty": "easy",
-    "text": "The road was narrow, ___ the driver managed to pass.",
+    "objective": "Edit redundant concessive conjunction and proper infinitive complement",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that keeps the contrast and uses parallel verb forms.",
     "options": [
-      "because",
-      "yet",
-      "unless",
-      "so that"
+      "Although the road was narrow, the driver slowed down and managed passing.",
+      "Although the road was narrow, the driver slowed down and managed to pass.",
+      "Although the road was narrow, but the driver slowed down and managed to pass.",
+      "Despite the road was narrow, the driver slowed down and managed to pass."
     ],
     "answer": 1,
     "optionRationales": [
-      "'because' does not satisfy the specific condition. 'Yet' introduces the unexpected contrast between difficulty and successful passage.",
-      "'Yet' introduces the unexpected contrast between difficulty and successful passage.",
-      "'unless' does not satisfy the specific condition. 'Yet' introduces the unexpected contrast between difficulty and successful passage.",
-      "'so that' does not satisfy the specific condition. 'Yet' introduces the unexpected contrast between difficulty and successful passage."
+      "Manage normally takes a to-infinitive, not passing in this intended meaning.",
+      "Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass.",
+      "Although and but redundantly introduce the same clause contrast.",
+      "Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone."
     ],
-    "rationale": "A. Incorrect. 'because' does not satisfy the specific condition. 'Yet' introduces the unexpected contrast between difficulty and successful passage.\n\nB. Correct. 'Yet' introduces the unexpected contrast between difficulty and successful passage.\n\nC. Incorrect. 'unless' does not satisfy the specific condition. 'Yet' introduces the unexpected contrast between difficulty and successful passage.\n\nD. Incorrect. 'so that' does not satisfy the specific condition. 'Yet' introduces the unexpected contrast between difficulty and successful passage.",
+    "rationale": "A. Incorrect. Manage normally takes a to-infinitive, not passing in this intended meaning.\n\nB. Correct. Although introduces a contrast; slowed and managed are parallel past verbs, and manage takes to pass.\n\nC. Incorrect. Although and but redundantly introduce the same clause contrast.\n\nD. Incorrect. Despite takes a noun phrase or gerund, or despite the fact that, not a finite clause alone.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -547,23 +547,23 @@
     "id": "ssc:mts-2025-ny2027-e18",
     "chapterId": "english-vocabulary",
     "topicId": "spelling",
-    "objective": "Identify standard spelling of maintenance in equipment upkeep context",
-    "difficulty": "easy",
-    "text": "Complete with the correctly spelled noun: 'Routine ___ keeps the equipment working.'",
+    "objective": "Correct spelling and agreement with intervening plural prepositional phrase",
+    "difficulty": "difficult",
+    "text": "Which revision corrects both spelling and subject-verb agreement in 'Routine maintenence of these machines prevent breakdowns'?",
     "options": [
-      "maintenance",
-      "maintainance",
-      "maintenence",
-      "maintennance"
+      "Routine maintenance of these machines prevents breakdowns.",
+      "Routine maintainance of these machines prevents breakdowns.",
+      "Routine maintenance of these machines prevent breakdowns.",
+      "Routine maintenence of these machines prevent breakdowns."
     ],
     "answer": 0,
     "optionRationales": [
-      "The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e.",
-      "'maintainance' does not satisfy the specific condition. The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e.",
-      "'maintenence' does not satisfy the specific condition. The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e.",
-      "'maintennance' does not satisfy the specific condition. The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e."
+      "Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.",
+      "Maintainance is a misspelling.",
+      "Spelling is corrected but the verb prevent disagrees with singular maintenance.",
+      "Neither the spelling nor the singular-subject verb agreement is corrected."
     ],
-    "rationale": "A. Correct. The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e.\n\nB. Incorrect. 'maintainance' does not satisfy the specific condition. The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e.\n\nC. Incorrect. 'maintenence' does not satisfy the specific condition. The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e.\n\nD. Incorrect. 'maintennance' does not satisfy the specific condition. The standard spelling is maintenance: m-a-i-n-t-e-n-a-n-c-e.",
+    "rationale": "A. Correct. Maintenance is spelled correctly, and singular maintenance takes prevents despite plural machines.\n\nB. Incorrect. Maintainance is a misspelling.\n\nC. Incorrect. Spelling is corrected but the verb prevent disagrees with singular maintenance.\n\nD. Incorrect. Neither the spelling nor the singular-subject verb agreement is corrected.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -707,23 +707,23 @@
     "id": "ssc:mts-2025-ny2027-e23",
     "chapterId": "english-comprehension",
     "topicId": "word-reference",
-    "objective": "Resolve pronoun reference in short original passage",
-    "difficulty": "easy",
-    "text": "'Nina found the umbrella by the door. She took it outside.' What does 'it' refer to?",
+    "objective": "Infer temporal sequence and pronoun referent from short passage",
+    "difficulty": "difficult",
+    "text": "Read: 'Nina left a dry umbrella in the hallway. She returned to collect it after noticing dark clouds. By then, her brother had carried it outside.' Which conclusion is supported?",
     "options": [
-      "Nina",
-      "the umbrella",
-      "the door",
-      "outside"
+      "The umbrella was wet when Nina first left it.",
+      "Nina intended to take the umbrella, but it was no longer in the hallway when she returned.",
+      "Nina's brother left the umbrella in the hallway after returning.",
+      "Nina knew that her brother would collect the umbrella before leaving."
     ],
     "answer": 1,
     "optionRationales": [
-      "'Nina' does not satisfy the specific condition. It refers to the thing taken outside: the umbrella.",
-      "It refers to the thing taken outside: the umbrella.",
-      "'the door' does not satisfy the specific condition. It refers to the thing taken outside: the umbrella.",
-      "'outside' does not satisfy the specific condition. It refers to the thing taken outside: the umbrella."
+      "The passage says the umbrella was dry, not wet.",
+      "Nina returned intending to collect the umbrella, but by that time her brother had already carried it outside.",
+      "The passage says the brother carried it outside, not that he brought it into the hallway.",
+      "The passage says nothing about Nina knowing her brother's plan beforehand."
     ],
-    "rationale": "A. Incorrect. 'Nina' does not satisfy the specific condition. It refers to the thing taken outside: the umbrella.\n\nB. Correct. It refers to the thing taken outside: the umbrella.\n\nC. Incorrect. 'the door' does not satisfy the specific condition. It refers to the thing taken outside: the umbrella.\n\nD. Incorrect. 'outside' does not satisfy the specific condition. It refers to the thing taken outside: the umbrella.",
+    "rationale": "A. Incorrect. The passage says the umbrella was dry, not wet.\n\nB. Correct. Nina returned intending to collect the umbrella, but by that time her brother had already carried it outside.\n\nC. Incorrect. The passage says the brother carried it outside, not that he brought it into the hallway.\n\nD. Incorrect. The passage says nothing about Nina knowing her brother's plan beforehand.",
     "reviewed": false,
     "source": {
       "kind": "original",
