@@ -1,0 +1,459 @@
+{
+  "schema": 1,
+  "kind": "new-year-special-held-admission-plan",
+  "state": "held-not-released",
+  "reviewedSourceAnchors": "deployment/holiday-special/reviewed-sources.json",
+  "retiredSourceAllocation": "deployment/holiday-special/retired-nursing-014.json",
+  "sourceDraftPins": [
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/english.json",
+      "sha256": "878e4af6deb812d64cdb4e6d7b1c977681a8f579dc4e9a6ce66e443b813f182f",
+      "gitBlob": "f2a7dd2390493c088711b652e01454ff362961c5"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/general-awareness.json",
+      "sha256": "de8cc31e516fa6c299cd87485df6af35d113b5522ffcfea9a9b621abf65838d1",
+      "gitBlob": "06a2257e3db6dc15378ee4d237f31baa2fec8b61"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/locales/hi/general-awareness.json",
+      "sha256": "3f58fd777e4194ab1d8746b40f4b84fd864ae6ee697db4115636ab60bdc36139",
+      "gitBlob": "13a59bf9feabd971f409e890d1fa69369acf575b"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/locales/hi/quant.json",
+      "sha256": "3fea88599facd84bd4ad620b26e2bf76c2b1cc74f244782c3126b593c076c0a0",
+      "gitBlob": "593a0ec6b6ce4fa2915eac530e27ff88fa5bb91d"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/locales/hi/reasoning.json",
+      "sha256": "ed94653f9e8c2dc0975509719e9e435bb5506301221dd0dfa408bba521aefb6a",
+      "gitBlob": "60456ed370bbcefa9a095cad828c25e950f192a5"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/manifest.json",
+      "sha256": "af4a4dd7f5a481cc0a60f51eda849508992099ffd22c3e42fb81a12140bd9636",
+      "gitBlob": "f22fd429cec7fe914057cb29cbd50aa339f1c4c6"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/quant.json",
+      "sha256": "6c49c007ccc6b06c09b6582ffe3ce65e00cdaade43ffabceff100940d0cb7bb8",
+      "gitBlob": "541cbedb63cfa15cd3659f5a2377e3b26751ece5"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cgl-2026-tier1-mock-14/reasoning.json",
+      "sha256": "651ee047488e783fe2ae71bc3ef35e73df97c66c8c918abc944f157d3c61ec07",
+      "gitBlob": "df1546d4460de2165523e9c8ad817f822aed63a3"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/english.json",
+      "sha256": "a6d82d26a53711d0e77a9a3d9a28b070c5a4361320f5b82cd9ffe99298d7bc88",
+      "gitBlob": "2c6e636633dc85cba24f4377075e69fedc065d01"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/general-awareness.json",
+      "sha256": "78bd4abc16f2cd009ed8dfe77599e359dca5410b7d1e1c0bbf5b9ad93531976e",
+      "gitBlob": "74e04ecf9ed86f163526b88979016b79f2050783"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/locales/hi/general-awareness.json",
+      "sha256": "0b629bb4437aa8a0d74614d0d4b9657b0f62bf553043f7b99aba803b888119f0",
+      "gitBlob": "aea6ab33432867cd2fe84856087f49ff0f721d8b"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/locales/hi/quant.json",
+      "sha256": "016182a163620704f369e24df6e2ef078d3a07a184ebb98dc04adbb4e2016526",
+      "gitBlob": "346fb39c28febe71c6d2c6d976264a168509d4c3"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/locales/hi/reasoning.json",
+      "sha256": "95c0f63005dd7c55d5e5c4c1265d6206706b54705d6aca77e10d7b9868b43c64",
+      "gitBlob": "7afd5fed9d633a774e1d1629ac43a8fee38bc4b7"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/manifest.json",
+      "sha256": "1833139018d0124ec540b177c99a24ccd959c52189d9582ee0d70ffd51ccc1b5",
+      "gitBlob": "bdbba315da422d78d76a20d51a570aef668eedea"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/quant.json",
+      "sha256": "4887d41be63c0d1826510fe05a2c71f16e7837cfd21f5393f20d4d7d3f45fe52",
+      "gitBlob": "b8b78daf7be45ee8e5b482e010f50201f3163ec3"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/chsl-2026-tier1-mock-08/reasoning.json",
+      "sha256": "83b0a3d3da695eb420992566352a836ab7568292e5d90aeabce712a55e588cb0",
+      "gitBlob": "4aec6dddefbb3e5961a4534efcaa8eea5f3a458f"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/english.json",
+      "sha256": "72a843121e9035e6d7b821cfc425cc18ecd545c0433a53462b1bfc4168d4e3a0",
+      "gitBlob": "1da20b90902686dba2fe7aed3027c5d5ceead5b7"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/general-awareness.json",
+      "sha256": "933914b14af0045ee1f99b460b091cc28aca8a40f82d1d9b876f73dccdb213f9",
+      "gitBlob": "ca29146876f9f41a1bb5c547d7d6c5cbbdf2bce1"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/general-awareness.json",
+      "sha256": "1ded2d67014d44240696d171f0f2ef9b5885c4cf0795cf20e26af62174a84fe4",
+      "gitBlob": "066b4e02e5353f69f679a3cdaaab1ff69a63992b"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/quant.json",
+      "sha256": "93d084121839421845780240b07017c6c359fc2feba9d4d118a435fc2d6d1db4",
+      "gitBlob": "4a8de5dceeb035424aa053292c3b5eb0e4ae9dea"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/locales/hi/reasoning.json",
+      "sha256": "91aa21a17a8f6b7573842d53d6124d2f9a426c2090b70da5e9d155b490bb193e",
+      "gitBlob": "838190c1c29fab4662e68dd7c79c94287f6b3894"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/manifest.json",
+      "sha256": "e5d66de6d2db2dfe3804000501eeafa65308accc1fc8a6f5a69f4e0d03039903",
+      "gitBlob": "3b94415b03e7f2c3f0a5abde92b31cb99dbcd835"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/quant.json",
+      "sha256": "a3eef8b50e6db72715069b1788442690d4cd23ae9979537ec1889ee79f235ed1",
+      "gitBlob": "ea1e8fdaa76c6e49139884916dc3c3d4a033c929"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/cpo-2026-paper1-new-year-2027/reasoning.json",
+      "sha256": "a2213732c4564a1a48079d7f84075726d1914ba5c69ee169431d5ad8e058ff86",
+      "gitBlob": "3de504d903ab655d78d640a27e2482f2f781319f"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/english.json",
+      "sha256": "16e06bc5dadae9bd82e0611f5508deabcbf7a4677edd86e4555512f36464c931",
+      "gitBlob": "3cd20673a5d62ee9e0b57fbce45a4fe3c6a7a814"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/general-awareness.json",
+      "sha256": "7d7deacf64a097573317a00e4906e6f3ad66411ba05d08382e5feb6f531d4b54",
+      "gitBlob": "6e590a52bcd1a45a550e1ccbcc765a1f5202a618"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/general-awareness.json",
+      "sha256": "91bfe106bb6f146a00f872134a290e99ba79c677027b59bead9c7266cf8521e6",
+      "gitBlob": "b37880700d87f819d85eb679ac9b6ca70d60d5c8"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/quant.json",
+      "sha256": "4b520f9d475d13b9270f76e7902411eed8af3e4b63c8ab05de79b5cdd257f04c",
+      "gitBlob": "cc88b00b824437d3d8d07828ad788cddf4fc08e2"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/locales/hi/reasoning.json",
+      "sha256": "64c7dcf4463c6f79e2f8d8ddba13438e5984c56092adb293576bb3a926bf4d83",
+      "gitBlob": "03ade453bb25734290a789d39289ca9e294f5bf1"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/manifest.json",
+      "sha256": "89f8a413d0a56aa1f1fc88dbb2ac5347486c0945a0af466289431a5b2f6fa298",
+      "gitBlob": "af01db8a1ebb86550f98f799a88d0ce401cee42f"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/quant.json",
+      "sha256": "4d8b4f8b5cbd1906f9af83704517d598a148532301f44f2715a3f80f87896f9d",
+      "gitBlob": "36a18c02f67b7e00b67e49949c9d9fa2a4088b47"
+    },
+    {
+      "path": "Drafts/SSC/New-Year-2027/mts-2025-cbe-new-year-2027/reasoning.json",
+      "sha256": "f255e889736e43fee7c585e7501447246cc507f722e1be721200dcb94fa8ff9a",
+      "gitBlob": "cfb6b1da882f70d8b59515f901843f716ce96786"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-new-year-2027-special/manifest.json",
+      "sha256": "f983e1b4d7a958754eb90b78fc2b48f8b2f27a074171001744b31974438bd3c3",
+      "gitBlob": "32c70382ea8be98295af954534309a88bfaa2968"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-new-year-2027-special/review-status.json",
+      "sha256": "213ec22eb4bbe24b151fd8710b9cc190fec4cefedf7ab3ffddbbcd12c7285dc1",
+      "gitBlob": "d2d4174fab4e26157f35c20476945d8667324d65"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-new-year-2027-special/section-01.json",
+      "sha256": "6cba98c6e43d05de7e6635052457a1c49104060de451b74c33430548b6d1238f",
+      "gitBlob": "c16b91e0194a04292981a008b2bfa78e9e9615ee"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-new-year-2027-special/section-02.json",
+      "sha256": "2354757385564dfdbb64535a658c77228201ceb0234499c524dff37c16e642f2",
+      "gitBlob": "38d514c1c2cb875282ec84b8d0dcd66055202584"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-new-year-2027-special/section-03.json",
+      "sha256": "3e3fd686dbdf3b399da8c1712b286d462c751056dea2f646f09d871cd69dddb7",
+      "gitBlob": "191391c42c3711578c88e2a02ac809a15c781f06"
+    },
+    {
+      "path": "content/nursing/full-mocks/drafts/norcet-mains-new-year-2027-special/section-04.json",
+      "sha256": "b5b11c4bac119e44e44f51b07dc18094a1abbe27d8b6897acb6b22bb3adbe46e",
+      "gitBlob": "bbcae28838c2f5956b9c15844a3bbda10aab1037"
+    }
+  ],
+  "plannedCanonicalFilePins": [
+    {
+      "path": "content/mock-difficulty/evidence/cohort10.json",
+      "sha256": "544546a4a420dd8aaa82e60467eda818c36c38860a877128b41e575eeb9ee57d"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort11.json",
+      "sha256": "d8bb1a8e838144270610648729cc9ac21afa6475352ba469b1fed94dc6c597f2"
+    },
+    {
+      "path": "content/mock-difficulty/reviewed-index.json",
+      "sha256": "fcdd926fea6965e4c83a32de24e991f65ef9d36500ed94ce07b628751237610d"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/manifest.json",
+      "sha256": "8755443d7ce41b7000ccb3584349084bc9012ed19062b4a0ef63403e0593c6f4"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/reviews/clinical.json",
+      "sha256": "e54d308377b4b6dc65dc27c46a0c5346c9fdf3e2ed7005bbd75db3702f46704d"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/reviews/coaching.json",
+      "sha256": "6cc03df4661331026cccbbd30c28a6fae7bf9ce17c551391335876088e5e3fe1"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/reviews/difficulty.json",
+      "sha256": "d21b0b0b0923ee48cba5ffcba21055c40a1e56d4a9d2ff52d15b5e5610b319d6"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/reviews/semantic.json",
+      "sha256": "07f36a64641c2cd549b91f002bd17151a0ad375bee10664ecb142dc2106b17f3"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/reviews/workflow.json",
+      "sha256": "5eccd09a7b4bdd9c93b7011a6c29b0fc67be97c3d519c9544dcd25fffab3b843"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-01.json",
+      "sha256": "1c656589d8ff5db5e14a2fd0d055f7188bb140c35d64a0914f4f2771a4aba277"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-02.json",
+      "sha256": "285d44132d095d3563a5b149ca1bfdcb2df4b2765b3031183d1de1183658083c"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-03.json",
+      "sha256": "34fc2385fec7b32bcf2fe895bb6bec2020593532dc18110cdfd2369981e13755"
+    },
+    {
+      "path": "content/nursing/full-mocks/released/norcet-mains-new-year-2027-special/v1/section-04.json",
+      "sha256": "ad9263ef3d9371a429a13cf09c1996eeaccf15829f1043c09b8ef2786a7a6643"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/english.json",
+      "sha256": "12b01dcf02cd959d2c1f06f25768a60a3e632f25f1983f756907267c4ff1a025"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/general-awareness.json",
+      "sha256": "0bc89263f64bb849fc20fb398580bc7f0fde95b84b3913d32716fa7ddad75683"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/locales/hi/general-awareness.json",
+      "sha256": "4037fba126119412009bbcba34ddecf9cab71301714f5a821e5f0daf2188302e"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/locales/hi/quant.json",
+      "sha256": "18b9449dc7d219333dbf57e7e4d6225da980e6b51a2f787efb0eaad36aea144a"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/locales/hi/reasoning.json",
+      "sha256": "771c1b456df28e633a808e8519d7e29c82fb2c28b3f8770440554baa42ec7a6f"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/manifest.json",
+      "sha256": "d71518df1adbe13373da93fd544a948df921a699296d83f2549c12bbcc059041"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/quant.json",
+      "sha256": "d78b0e929d2f0b637ae66dc63469b6b89a5b2e26b6144d26f53608ca5218cbaf"
+    },
+    {
+      "path": "content/ssc/mocks/cgl-2026-tier1-mock-14/reasoning.json",
+      "sha256": "3df1a402a9b7103aad2b0e5482071071533be17f6a355aaefa242d06c54000a3"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/english.json",
+      "sha256": "a6d82d26a53711d0e77a9a3d9a28b070c5a4361320f5b82cd9ffe99298d7bc88"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/general-awareness.json",
+      "sha256": "78bd4abc16f2cd009ed8dfe77599e359dca5410b7d1e1c0bbf5b9ad93531976e"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/locales/hi/general-awareness.json",
+      "sha256": "f47821f00da8e7e7d03c8a5358795198e6f6646452bab4b3642b63832e2b7be9"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/locales/hi/quant.json",
+      "sha256": "d1c4d6276c7e73ccbc1686d71f10b05051b3d817e0678057c85eca6133421148"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/locales/hi/reasoning.json",
+      "sha256": "ba2eaa7b4ac2382ce9878a3fe0e5bc4c47798d46bb56bacf6508fdccdfcf3333"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/manifest.json",
+      "sha256": "c0cc05497a8b1229a86bbdd707a16f528158f048aa69a77131a71a2c988a2650"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/quant.json",
+      "sha256": "4887d41be63c0d1826510fe05a2c71f16e7837cfd21f5393f20d4d7d3f45fe52"
+    },
+    {
+      "path": "content/ssc/mocks/chsl-2026-tier1-mock-08/reasoning.json",
+      "sha256": "83b0a3d3da695eb420992566352a836ab7568292e5d90aeabce712a55e588cb0"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/english.json",
+      "sha256": "575dbc4cb16b96e85c6390a0998dd59ad84ab52d8c72f254e849f9363b4d49d1"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/general-awareness.json",
+      "sha256": "97c0b2686d469a4f4ed2244c4ec522e6347b92c4fdfb0d1f64ffc154f1953ac7"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/locales/hi/general-awareness.json",
+      "sha256": "72f8dddd66991cf32e57595e9ce088e5341dbfb0b4ab69f01e4553ec0c16e728"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/locales/hi/quant.json",
+      "sha256": "e8821a6c274e46eafe933df20c05ae0294c26cd1f061a3a1e8eb45eeabf713e4"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/locales/hi/reasoning.json",
+      "sha256": "ce56aa5f066203fe94c74bdffdd0daf2fe7ce4d288c7e50cc0bd78f1d7effaef"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/manifest.json",
+      "sha256": "6ce0c6d002537ef290576497f654ec4afd868c3e772ffed5b0c303918da02007"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/quant.json",
+      "sha256": "ebef70eb00734fe945fc650524b9f9cfa11b0b8a9bdc572513c719927f0c83f9"
+    },
+    {
+      "path": "content/ssc/mocks/cpo-2026-paper1-new-year-2027/reasoning.json",
+      "sha256": "ddf7b2e6b6d03a6db4c3bd461c9e225211ef68edad95698d9261b9f8350a8982"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/english.json",
+      "sha256": "a3f80df84d9d7ab0889b0c0f31906103985969680e3be1f54418ff9bac64a027"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/general-awareness.json",
+      "sha256": "eb9076da721a78d1832e0a1fce28fd1eb0d7cd110b12343418014a306e265684"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/locales/hi/general-awareness.json",
+      "sha256": "1da8e47dffdc5ca9aa6ac30d12930e784fed7f8380bc14c87f0dcd3fa2ec8708"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/locales/hi/quant.json",
+      "sha256": "bbed520307443e0562430236944aa3d577ca8adcc4c8f56c85727a65df1bf9ef"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/locales/hi/reasoning.json",
+      "sha256": "78c1a5aa5a25ebbe20420f68506f81f9af2143b5dabe1cd90da0a62339be9dc1"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/manifest.json",
+      "sha256": "f4b31825b4c86725b44cdde8387cd261ed3fc3a5b3b758db17c477aad801d9d2"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/quant.json",
+      "sha256": "d37a9f565da708a48f7aeaf6d792e840759885c34102eeb35d62a7e343b74f0f"
+    },
+    {
+      "path": "content/ssc/mocks/mts-2025-cbe-new-year-2027/reasoning.json",
+      "sha256": "726f6e889b30cfffb2f95242d3f8e3da1e39e86542b8cec39c9323f5b62b81b6"
+    },
+    {
+      "path": "content/ssc/source-index.json",
+      "sha256": "1dbc292f5f5a7f97d11387de07dce287407063a716e83fa8d10deb8ee51a7feb"
+    },
+    {
+      "path": "deployment/nursing/json-master-releases.json",
+      "sha256": "611c7b227e1e95a091c3637ef74a72393bc530fe86cac54791ead780326f7814"
+    }
+  ],
+  "papers": [
+    {
+      "group": "norcet-mains-practice",
+      "id": "norcet-mains-new-year-2027-special",
+      "route": "/norcet/mock-tests/norcet-mains-new-year-2027-special/",
+      "resultRoute": "/norcet/mock-tests/norcet-mains-new-year-2027-special/result/",
+      "questions": 160,
+      "minutes": 180,
+      "marks": 160,
+      "manifestSha256": "8755443d7ce41b7000ccb3584349084bc9012ed19062b4a0ef63403e0593c6f4",
+      "paperSha256": "f660c4339c3e023a28935999e8f60931356b0acda33cdd1cf4634a99d96069cf",
+      "reviewCommit": "8df2c2c3327ef16ee9b3023283098e0ff9bd18cf"
+    },
+    {
+      "group": "cgl-2026-tier1",
+      "id": "cgl-2026-tier1-mock-14",
+      "route": "/ssc/mock-tests/cgl-2026-tier1-mock-14/",
+      "resultRoute": "/ssc/mock-tests/cgl-2026-tier1-mock-14/result/",
+      "questions": 100,
+      "minutes": 60,
+      "marks": 200,
+      "manifestSha256": "d71518df1adbe13373da93fd544a948df921a699296d83f2549c12bbcc059041",
+      "paperSha256": "8c18a3793695e07534e13097fc5cfa629a9347bfeab08de8afdd08b43838c34e",
+      "reviewCommit": "1646ad36950ee38597b24f24a3427bdbbe747e4f"
+    },
+    {
+      "group": "chsl-2026-tier1",
+      "id": "chsl-2026-tier1-mock-08",
+      "route": "/ssc/mock-tests/chsl-2026-tier1-mock-08/",
+      "resultRoute": "/ssc/mock-tests/chsl-2026-tier1-mock-08/result/",
+      "questions": 100,
+      "minutes": 60,
+      "marks": 200,
+      "manifestSha256": "c0cc05497a8b1229a86bbdd707a16f528158f048aa69a77131a71a2c988a2650",
+      "paperSha256": "dc8e604a6043dae0f31d03fc58f2d2e14ce53de31af3d52dbc9e8f1aee15a5f4",
+      "reviewCommit": "1646ad36950ee38597b24f24a3427bdbbe747e4f"
+    },
+    {
+      "group": "mts-2025-cbe",
+      "id": "mts-2025-cbe-new-year-2027",
+      "route": "/ssc/mock-tests/mts-2025-cbe-new-year-2027/",
+      "resultRoute": "/ssc/mock-tests/mts-2025-cbe-new-year-2027/result/",
+      "questions": 90,
+      "minutes": 90,
+      "marks": 270,
+      "manifestSha256": "f4b31825b4c86725b44cdde8387cd261ed3fc3a5b3b758db17c477aad801d9d2",
+      "paperSha256": "cbe07e751b4d399520d457579fbc414ad215530354aec5de2313292df7263611",
+      "reviewCommit": "d9f815380578477a5bcd6d89a9553b913b0c33fe"
+    },
+    {
+      "group": "cpo-2026-paper1",
+      "id": "cpo-2026-paper1-new-year-2027",
+      "route": "/ssc/mock-tests/cpo-2026-paper1-new-year-2027/",
+      "resultRoute": "/ssc/mock-tests/cpo-2026-paper1-new-year-2027/result/",
+      "questions": 100,
+      "minutes": 60,
+      "marks": 100,
+      "manifestSha256": "6ce0c6d002537ef290576497f654ec4afd868c3e772ffed5b0c303918da02007",
+      "paperSha256": "c8488937333f99d520da7f51790133b7d566369e57b97e2c2286a780be0bc82b",
+      "reviewCommit": "d9f815380578477a5bcd6d89a9553b913b0c33fe"
+    }
+  ],
+  "windowPolicy": "Prospective owner-approved 120-hour January 2027 IST special. No dates, active index records, verified flags or release pointer supplied by this plan. Never treat as activation.",
+  "requiredGates": [
+    "Exact held union reviewed and CI green",
+    "Recompose latest deployed main preserving source DAG",
+    "Review canonical admission file pins and exact published locale/scoring evidence",
+    "Genuine approval/verification timestamps and future owner window",
+    "Exact final CI and deployment preview; only root may activate"
+  ]
+}
