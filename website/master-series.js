@@ -238,7 +238,7 @@
   }
 
   if(!calendar)catalog.append(node('p','Practice calendar unavailable. Refresh before starting a new test.','muted'));
-  const visible=list.filter(r=>calendar?calendar.state(r.profile,paperId(r)).phase!=='held':!registryAPI?.isReservedSpecialMock?.(paperId(r)));
+  const visible=list.filter(r=>{const native=paperId(r),reserved=registryAPI?.isReservedSpecialMock?.(native||r.paperId||r.id);if(reserved&&!native)return false;return calendar?calendar.state(r.profile,native).phase!=='held':!reserved;});
   const scheduled=calendar?calendar.partition(visible,r=>[r.profile,paperId(r)]):{live:[],upcoming:[],past:visible.map(record=>({record}))},past=scheduled.past.map(x=>x.record);
   const featured=node('section',undefined,'weekly-feature practice-schedule-section');featured.setAttribute('aria-label','Current mock tests');
   const heading=(title,count,extra='')=>{const row=node('div',undefined,'catalog-heading practice-section-heading '+extra),chip=node('span',String(count),'practice-section-count');row.append(node('h2',title),chip);return {row,chip}};
