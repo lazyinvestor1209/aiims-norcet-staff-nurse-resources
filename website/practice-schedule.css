@@ -290,3 +290,9 @@ html.studio-react :is(#catalog.mock-series-premium,#exam-main .mock-series-premi
 @media(min-width:701px){.mock-series-premium .series-tools-links .series-tool-art{align-self:center}}
 
 @media(max-width:700px){.mock-series-premium .mock-difficulty-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(56%,10.8rem));width:100%;gap:8px;align-items:center}.mock-series-premium .mock-difficulty-count{min-width:0;overflow-wrap:anywhere;line-height:1.3}.mock-series-premium .mock-difficulty-filter{width:100%;max-width:100%;min-width:0}.mock-series-premium .mock-difficulty-filter select{width:100%;min-width:0;max-width:100%;box-sizing:border-box;min-height:44px}}
+
+/* Unwindowed reviewed Railway tests use the same full mock frame without an artificial live window. */
+@media(min-width:701px){
+ .railway-mock-series [data-schedule-section=available] .exam-series-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
+ .railway-mock-series [data-schedule-section=available] .exam-series-card-heading{align-items:center}
+}
