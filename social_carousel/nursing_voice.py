@@ -11,7 +11,9 @@ from pathlib import Path
 import sys
 from zoneinfo import ZoneInfo
 
-from PIL import ImageDraw
+from PIL import Image,ImageChops,ImageStat,ImageDraw
+from io import BytesIO
+import subprocess
 
 # Running social_carousel/daily_reel_publisher.py directly places this directory,
 # not necessarily the repository root, on sys.path.
@@ -24,9 +26,9 @@ from social_voice.narration import (MODEL,VOICE,VoiceClient,VoiceError,SpeechPha
 PACIFIC=ZoneInfo("America/Los_Angeles")
 IST=ZoneInfo("Asia/Kolkata")
 CAP=7
-# Three 100-second provider timeouts plus margin. Deny overlapping reservation
-# windows and avoid spending a previous provider day's reservation after reset.
-RESERVATION_GAP=dt.timedelta(minutes=6)
+# Conservative full-workflow bound, including slow response streaming. Deny
+# overlapping reservations and any provider-day reset inside that window.
+RESERVATION_GAP=dt.timedelta(minutes=21)
 DISCLOSURE="AI-generated narration"
 META_AI_BASE="https://graph.facebook.com/v27.0/"
 
@@ -158,6 +160,40 @@ def concept_plan(lesson,day):
         HoldPhase((disclose(daily_promo(base,day)),),seconds=3),
     )
 
+def verify_phase_frames(folder,phases,result):
+    """Decode representative timing boundaries and exact branded cover.
+    
+    Compare the source-exact visual content, timer region and AI disclosure;
+    especially the second question before/following its countdown.
+    """
+    def delta(left,right,box):
+        return sum(ImageStat.Stat(ImageChops.difference(left.crop(box),right.crop(box))).mean)/3
+    regions=((86,386,994,1455),(86,1330,994,1455),(650,1534,994,1581))
+    expected=[]
+    start=0.0
+    for phase,length in zip(phases,result.phase_seconds):
+        if isinstance(phase,CountdownPhase):
+            for i in (0,7,14):
+                expected.append((start+i+.5,phase.visual_frames[i]))
+        else:
+            expected.append((start+.35,phase.visual_frames[0]))
+            expected.append((start+length-.35,phase.visual_frames[-1]))
+        start+=length
+    with Image.open(folder/"cover.jpg") as cover:
+        if any(delta(cover.convert("RGB"),phases[0].visual_frames[0],r)>10 for r in regions):
+            raise VoiceError("NURSING_VOICE_COVER_MISMATCH")
+    for at,frame in expected:
+        try:
+            result=subprocess.run(["ffmpeg","-v","error","-ss",f"{at:.6f}","-i",str(folder/"reel.mp4"),
+                "-frames:v","1","-f","image2pipe","-vcodec","png","-"],check=True,
+                stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,timeout=30)
+            with Image.open(BytesIO(result.stdout)) as im:
+                actual=im.convert("RGB")
+        except (OSError,ValueError,subprocess.SubprocessError):
+            raise VoiceError("NURSING_VOICE_FRAME_DECODE_FAILED") from None
+        if actual.size!=frame.size or any(delta(actual,frame,r)>10 for r in regions):
+            raise VoiceError("NURSING_VOICE_FRAME_MISMATCH")
+
 def render_verified(folder,phases,caption,client):
     from daily_reel_publisher import verify_daily_assets
     caption=caption.strip()+"\n\n"+DISCLOSURE+"."
@@ -175,6 +211,7 @@ def render_verified(folder,phases,caption,client):
     hashes=verify_daily_assets(folder,seconds=result.seconds)
     if hashes.get("reel.mp4")!=result.video_sha256 or hashes.get("cover.jpg")!=result.cover_sha256:
         raise VoiceError("NURSING_VOICE_ASSET_HASH_MISMATCH")
+    verify_phase_frames(folder,phases,result)
     metadata={"model":result.model,"voice":result.voice,"speech_requests":result.speech_requests,
               "duration_seconds":result.seconds,"phase_seconds":list(result.phase_seconds),
               "speech_receipts":[asdict(r) for r in result.speech_receipts],
