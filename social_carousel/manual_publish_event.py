@@ -22,6 +22,9 @@ REPOSITORY_ID = 1471139370
 OWNER_ID = 360935507
 OWNER_LOGIN = "lazyinvestor1209"
 TZ = ZoneInfo("Asia/Kolkata")
+DSSSB_NOTICE_COMMAND = "dsssb-notice-2026-12-30"
+DSSSB_NOTICE_DAY = dt.date(2026, 12, 31)
+DSSSB_NOTICE_KEY = "2026-12-31-manual-nursing-dsssb-70-26"
 COMMANDS = {"mcq": "carousel", "concept": "carousel", "visual": "carousel",
             "quiz": "reel", "reel": "reel"}
 # Each additional account must have its own fixed issue and explicit workflow.
@@ -54,13 +57,21 @@ def _object(value):
     return value if isinstance(value, dict) else {}
 
 
+def command_kind(account, command):
+    if not isinstance(command, str):
+        return None
+    if command == DSSSB_NOTICE_COMMAND:
+        return "carousel" if account == "nursing" else None
+    return COMMANDS.get(command)
+
+
 def manual_candidate(account, payload):
     """Untrusted shape/route check only. Never sufficient authorization."""
     issue_number, _ = ROUTES[account]
     event = _object(payload)
     body = _object(event.get("comment")).get("body")
     return (_object(event.get("issue")).get("number") == issue_number
-            and isinstance(body, str) and body in COMMANDS)
+            and command_kind(account, body) is not None)
 
 
 def validate_manual(account, payload, now, environ, initial=True):
@@ -74,7 +85,7 @@ def validate_manual(account, payload, now, environ, initial=True):
     user = _object(comment.get("user"))
     sender = _object(payload.get("sender"))
     command = comment["body"]
-    kind = COMMANDS[command]
+    kind = command_kind(account, command)
     workflow_ref = f"{REPOSITORY}/.github/workflows/{workflows[kind]}@refs/heads/main"
     run_id = environ.get("GITHUB_RUN_ID", "")
     if (environ.get("GITHUB_EVENT_NAME") != "issue_comment"
@@ -117,6 +128,12 @@ def validate_manual(account, payload, now, environ, initial=True):
     # Stable across workflow runs and across midnight in the runner.
     # Include the immutable creation day for existing ledger date parsers.
     key = f"{stamp.astimezone(TZ).date().isoformat()}-manual-{account}-{comment['id']}"
+    if command == DSSSB_NOTICE_COMMAND:
+        # Single authorized recruitment feed post, regardless of repeat
+        # comment ID. Never convert it into a recurring or nominal slot.
+        if stamp.astimezone(TZ).date() != DSSSB_NOTICE_DAY or now.astimezone(TZ).date() != DSSSB_NOTICE_DAY:
+            raise ValueError("One-off DSSSB notice authorization expired.")
+        key = DSSSB_NOTICE_KEY
     if account == "nursing" and kind == "reel":
         key = "reel-" + key
     return ManualEvent(account, command, kind, key, comment["id"], run_id, stamp)
@@ -179,7 +196,8 @@ def verify_live_manual(event, environ=None):
     if (not isinstance(token, str) or not token or any(c.isspace() for c in token)):
         raise ValueError("Manual command live verification requires a read token.")
     if (not isinstance(event, ManualEvent) or event.account not in ROUTES
-            or event.command not in COMMANDS or COMMANDS[event.command] != event.kind
+            or command_kind(event.account, event.command) != event.kind
+            or (event.command == DSSSB_NOTICE_COMMAND and event.key != DSSSB_NOTICE_KEY)
             or type(event.comment_id) is not int or event.comment_id <= 0):
         raise ValueError("Manual command live verification rejected.")
     issue_number, _ = ROUTES[event.account]
