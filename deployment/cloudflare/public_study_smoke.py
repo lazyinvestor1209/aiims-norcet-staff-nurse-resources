@@ -67,8 +67,8 @@ def check_page(page, width, route, canonical):
         active = metrics["masterSeries"]["records"]
         mains = [r for r in active if r["profile"] == "norcet-mains-practice"]
         assert mains
-        assert page.locator("h1").inner_text() == "Free NORCET Full Mock Tests"
-        assert page.title() == "Free NORCET Mock Tests for 2027 Preparation | JustMockAI"
+        assert page.locator("h1").inner_text() == "Free NORCET 12 Mains Mock Tests"
+        assert page.title() == "Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
         main = page.locator("main")
         summary = f'{len(mains)} full NORCET Mains mock tests are available, with {sum(r["scoreable"] for r in mains):,} scored practice question slots.'
         assert summary in main.inner_text()
@@ -459,8 +459,8 @@ def main():
                 actual.first.wait_for(state="visible",timeout=30000)
                 expected=json.loads((ROOT/"study-metrics.json").read_text())["masterSeries"]["records"]
                 assert sorted(actual.evaluate_all("els=>els.map(e=>e.dataset.paper)"))==sorted(r["path"] for r in expected)
-                assert page.url==native_mock and page.title()=="Free NORCET Mock Tests for 2027 Preparation | JustMockAI"
-                assert page.locator("main h1").inner_text()=="Free NORCET Full Mock Tests"
+                assert page.url==native_mock and page.title()=="Free NORCET 12 Mains Mock Tests (2027) | JustMockAI"
+                assert page.locator("main h1").inner_text()=="Free NORCET 12 Mains Mock Tests"
                 assert page.locator(".master-topbar").is_visible() and page.locator("#norcet-native-guide").is_visible()
                 assert page.locator("#catalog .public-study-card").count()==0
                 assert page.locator("#workspace-startup").count()==0

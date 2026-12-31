@@ -1577,7 +1577,7 @@ def verify_exam_switcher(browser):
             expected_mains=page.evaluate("""async()=>{const data=await (await fetch('./study-metrics.json')).json();return new Set(data.masterSeries.records.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160).map(r=>r.path)).size}""")
             mains=page.locator(".ts-card[data-series-id=norcet-mains-practice]")
             expect(mains).to_be_visible()
-            expect(mains).to_contain_text("Free 2027 practice")
+            expect(mains).to_contain_text("NORCET 12 2027 preparation · Free practice")
             chapter_mocks=page.locator('[data-chapter-mock-family="nursing"]')
             published_chapter_mocks=page.evaluate("""async()=>{const d=await (await fetch('./study-metrics.json')).json();return new Set(d.chapters.flatMap(c=>c.records.filter(r=>/^Chapters\\/[^/]+\\/Mock-Tests\\//.test(r.path)&&r.category==='mock'&&r.slots>0&&d.resources[r.path]?.type==='Mock test'&&!d.resources[r.path].draft).map(r=>r.path))).size}""")
             assert published_chapter_mocks>0
@@ -1590,6 +1590,22 @@ def verify_exam_switcher(browser):
             expect(page.locator('[data-upcoming-family="railway"] a,[data-upcoming-family="railway"] button')).to_have_count(0)
             expect(page.locator(".ts-heading")).to_contain_text("2027")
             expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing","Railway"])
+            # A detached real catalog render exercises partial and completely unavailable inventories without modifying learner state.
+            outage=page.evaluate("""()=>{
+              const host=document.createElement('div'),api=window.SarkariPeTestCatalog;
+              const missing={f:{id:'ssc',name:'SSC',adapter:'manifest'},loaded:false},
+                    known={f:{id:'nursing',name:'Nursing',adapter:'legacy-nursing'},loaded:true,data:{masterSeries:{records:[{profile:'norcet-mains-practice',scoreable:160,path:'fixture'}]}}};
+              api.render(host,[missing,known]);
+              const partial={status:host.querySelector('.ts-result').textContent,cards:host.querySelectorAll('.ts-card').length};
+              host.querySelector('[data-family=ssc]').click();
+              const selected={status:host.querySelector('.ts-result').textContent,message:host.querySelector('.empty-state').textContent,cards:host.querySelectorAll('.ts-card').length};
+              api.render(host,[missing]);
+              return {partial,selected,single:host.querySelector('.ts-result').textContent};
+            }""")
+            assert outage["partial"]["cards"]==1 and "from loaded exams" in outage["partial"]["status"] and "temporarily unavailable" in outage["partial"]["status"],outage
+            assert outage["selected"]["cards"]==0 and outage["selected"]["status"]=="Mock test inventory temporarily unavailable" and "temporarily unavailable" in outage["selected"]["message"],outage
+            assert outage["single"]=="Mock test inventory temporarily unavailable",outage
+
             families=page.locator(".ts-card .ts-family").all_text_contents()
             assert families and families[0]=="SSC" and families[-1]=="Nursing" and families==sorted(families,key=lambda x:x!="SSC"), families
             expect(mains.locator("img.ts-family-image")).to_have_count(1)
@@ -1616,9 +1632,12 @@ def verify_exam_switcher(browser):
             cgl=page.locator(".ts-card[data-series-id=cgl-2026-tier1]")
             expect(cgl).to_be_visible()
             expect(cgl).to_contain_text("SSC CGL Tier I")
-            expect(cgl).to_contain_text("Free 2027 practice")
+            expect(cgl).to_contain_text("SSC CGL 2027 preparation · Free practice")
             page.get_by_role("searchbox",name="Search test series").fill("2027")
             expect(page.locator(".ts-card")).to_have_count(expected_ssc_series)
+            for term in ("free", "mock", "practice", "mock test"):
+                page.get_by_role("searchbox",name="Search test series").fill(term)
+                expect(page.locator(".ts-card")).to_have_count(expected_ssc_series)
             expect(cgl).to_contain_text("100")
             expect(cgl).to_contain_text("60 min")
             expect(cgl.get_by_role("link",name="Open Series ›")).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
@@ -2306,7 +2325,7 @@ def verify_ssc_published_mock(browser):
             series.get_by_role("link",name="Open Series ›",exact=True).click()
             expect(page.locator('[data-ssc-series="cgl-2026-tier1"]')).to_be_visible(timeout=30000)
             expect(page.locator("[data-ssc-mock]")).to_have_count(len(cgl_mocks))
-            expect(page.locator("[data-ssc-mock] .exam-series-card-meta").filter(has_text="Free 2027 practice")).to_have_count(len(cgl_mocks))
+            expect(page.locator("[data-ssc-mock] .exam-series-card-meta").filter(has_text="SSC CGL 2027 preparation · Free practice")).to_have_count(len(cgl_mocks))
             expect(page.locator('[data-upcoming-family="ssc"]')).to_contain_text("More SSC mock tests in preparation")
             for published in cgl_mocks:
                 expect(page.locator(f'[data-ssc-mock="{published["id"]}"]')).to_contain_text(published["title"])
@@ -4934,9 +4953,12 @@ try:
             expect(native_page.locator(".study-example")).to_have_count(0)
             no_overflow(native_page)
             native_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
-            expect(native_page.locator("main h1")).to_have_text("Free NORCET Full Mock Tests")
+            expect(native_page.locator("main h1")).to_have_text("Free NORCET 12 Mains Mock Tests")
+            expect(native_page.locator(".series-overview")).to_contain_text("Tentative AIIMS calendar")
+            expect(native_page.locator(".series-overview")).to_contain_text("10 Apr 2027")
+            expect(native_page.locator(".series-overview")).to_contain_text("30 Apr 2027")
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
-            expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="Free 2027 practice")).to_have_count(native_inventory["masterSeries"]["banks"])
+            expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="NORCET 12 2027 preparation · Free practice")).to_have_count(native_inventory["masterSeries"]["banks"])
             expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")
             assert native_page.evaluate("""()=>{const featured=document.querySelector(".weekly-feature"),upcoming=document.querySelector("[data-upcoming-family=nursing]"),past=[...document.querySelectorAll(".catalog-heading")].find(e=>e.textContent.includes("Past mocks"));return Boolean(featured&&upcoming&&past&&(featured.compareDocumentPosition(upcoming)&Node.DOCUMENT_POSITION_FOLLOWING)&&(upcoming.compareDocumentPosition(past)&Node.DOCUMENT_POSITION_FOLLOWING))}"""),"Current mock, upcoming, then past mocks expected"
             expect(native_page.locator("#norcet-native-guide")).to_be_visible()

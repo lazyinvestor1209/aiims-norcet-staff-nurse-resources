@@ -152,3 +152,14 @@ for(const file of ['app.js','routine.js','study-ui.js','quiz.js','learning-insig
   assert.doesNotMatch(source,/\broute\([^,;\n]*?\)\s*\+\s*['"`][?&]/,file);
   assert.doesNotMatch(source,/\broute\([^,;\n]*?\)\s*\+\s*\([^;\n]*?['"`][?&]/,file);
 }
+
+// Preparation labels never determine profile identity or availability.
+require('./exam-registry.js');
+const cycles=globalThis.SarkariPeExams;
+assert.equal(cycles.preparationLabel('nursing'),'NORCET 12 2027 preparation');
+for (const exam of ['cgl','chsl','gd','mts','cpo']) assert.equal(cycles.preparationLabel('ssc',exam+'-2026-tier1'),'SSC '+exam.toUpperCase()+' 2027 preparation');
+assert.equal(cycles.preparationLabel('railway'),'RRB Group D 2027 preparation');
+assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-09T18:29:59Z')),1);
+assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-09T18:30:00Z')),0);
+assert.equal(cycles.norcetPrelimsDays(new Date('2027-04-10T18:30:00Z')),null);
+assert.equal(cycles.norcetPrelimsDays(new Date(NaN)),null);

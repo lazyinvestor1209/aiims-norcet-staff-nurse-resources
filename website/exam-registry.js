@@ -2,6 +2,20 @@
 (function(global){
  'use strict';
  const preferenceKey='sarkaripe-exam-v1';
+ // Preparation labels only; no changes to exam profiles, IDs, question data or history.
+ const cycleConfig=Object.freeze({"year":2027,"norcet":{"name":"NORCET 12","prelims":"2027-04-10","mains":"2027-04-30","calendar":"https://www.aiimsexams.ac.in/landingpage/key-dates","pattern":"NORCET-11 Stage II (2026)"},"ssc":{"names":{"cgl":"SSC CGL","chsl":"SSC CHSL","gd":"SSC GD","mts":"SSC MTS","cpo":"SSC CPO"},"calendar":"https://ssc.gov.in/for-candidates/examination-calendar"},"railway":{"name":"RRB Group D","availability":"coming-soon"},"reviewed":"2026-12-31"});
+ function preparationLabel(family,series=''){
+  if(family==='nursing')return cycleConfig.norcet.name+' '+cycleConfig.year+' preparation';
+  if(family==='railway')return cycleConfig.railway.name+' '+cycleConfig.year+' preparation';
+  if(family==='ssc'){const prefix=String(series).toLowerCase().split('-')[0];return (cycleConfig.ssc.names[prefix]||'SSC')+' '+cycleConfig.year+' preparation'}
+  return 'Independent exam preparation';
+ }
+ function norcetPrelimsDays(now=new Date()){
+  if(!Number.isFinite(now.getTime()))return null;
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now).map(x=>[x.type,x.value]));
+  const days=(Date.parse(cycleConfig.norcet.prelims)-Date.parse(p.year+'-'+p.month+'-'+p.day))/86400000;
+  return Number.isInteger(days)&&days>=0?days:null;
+ }
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
   Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'})
@@ -277,5 +291,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,displayOrder,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,masterPublicId,masterPublicHref,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,cycleConfig,preparationLabel,norcetPrelimsDays,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,masterPublicId,masterPublicHref,masterPathAlias,masterAliasSource,routeParams,boot,earlyHomeInventory:()=>earlyHomeInventory,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

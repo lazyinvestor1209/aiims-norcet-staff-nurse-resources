@@ -170,16 +170,16 @@
    const host=n('section','','ssc-mock-series');host.dataset.sscSeries=route.series;
    const tests=route.seriesMocks||[],first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
    const title=first?.seriesTitle||'SSC mock series';
-   const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' min · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:'FREE MOCK TESTS · 2027 PREPARATION',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
+   const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' min · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:'FREE MOCK TESTS · '+(root.SarkariPeExams?.preparationLabel?.('ssc',route.series)||'SSC preparation').toUpperCase(),action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
    top.classList.add('exam-page-heading','ssc-mock-series-heading');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
    top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
-   host.append(top);const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)host.append(rank);
+   host.append(top,n('p','Independent practice using the cited exam pattern. Check the latest official SSC notice for any changes.','muted'));const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)host.append(rank);
     const upcoming=n('p','Coming soon · More SSC mock tests in preparation.','muted');upcoming.dataset.upcomingFamily='ssc';host.append(upcoming);
    const shared=root.SarkariPeExamInstructions,grid=shared?.seriesGrid?.('ssc-mock-series-grid')||n('div','','ssc-mock-series-grid');
    const mockCards=[];
    for(const m of tests){
-    const meta='Free 2027 practice · '+m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
+    const meta=(root.SarkariPeExams?.preparationLabel?.('ssc',route.series)||'SSC preparation')+' · Free practice · '+m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
     const frame=shared?.seriesCard?.({title:m.title,meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:m.mockDifficulty??null});
     const item=frame?.card||n('article','','ssc-mock-series-card');item.dataset.sscMock=m.id;
     const open=link('Open Mock Test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action');
