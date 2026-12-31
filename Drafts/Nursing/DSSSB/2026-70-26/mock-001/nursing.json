@@ -2316,7 +2316,7 @@
         "rationale": "A. Incorrect: Different screening components can be chosen separately.\n\nB. Correct: Informed acceptance or refusal applies to individual components; routine antenatal support should continue.\n\nC. Incorrect: Testing without agreement violates informed choice.\n\nD. Incorrect: A capable woman makes her own screening decision."
       },
       "hi": {
-        "text": "पहली गर्भावस्था मुलाकात में महिला संक्रमण की खून जाँच स्वीकार करती है लेकिन समझने के बाद गुणसूत्र की स्थितियों की स्क्रीनिंग नहीं चाहती। सही कदम क्या है?",
+        "text": "पहली गर्भावस्था मुलाकात में महिला संक्रमण की खून जाँच स्वीकार करती है लेकिन समझने के बाद गुणसूत्र से जुड़ी स्थितियों की जाँच नहीं चाहती। सही कदम क्या है?",
         "options": [
           "सारी स्क्रीनिंग रद्द करें क्योंकि सहमति सब या कुछ नहीं है",
           "उसकी पसंद लिखें और मानें, स्वीकार की जाँच दें और सामान्य गर्भावस्था देखभाल जारी रखें",
@@ -2406,7 +2406,7 @@
       "en": {
         "text": "A patient with a pregnancy of unknown location is awaiting follow-up ultrasound. Although the previous serum hCG trend looked reassuring, she now telephones the unit with worsening abdominal pain. What is the safest response under NICE NG126?",
         "options": [
-          "Arrange prompt clinical reassessment; symptoms may outweigh the previous hCG trend, and advise emergency care as appropriate",
+          "Arrange urgent clinical reassessment now; symptoms may outweigh the previous hCG trend, and advise emergency care as appropriate",
           "Keep only the planned scan date because the earlier trend excluded ectopic pregnancy",
           "Tell her to stop attending until a home pregnancy test becomes negative",
           "Use the earlier hCG result to decide the exact location of the pregnancy"
@@ -2422,7 +2422,7 @@
       "hi": {
         "text": "एक महिला की गर्भावस्था की जगह अभी निश्चित नहीं हुई है और अगली अल्ट्रासाउंड जाँच बाकी है। पिछली सीरम hCG की बढ़त ठीक लग रही थी, लेकिन अब वह फोन पर बढ़ते पेट दर्द की शिकायत करती है। NICE NG126 के अनुसार सबसे सुरक्षित जवाब क्या है?",
         "options": [
-          "जल्द चिकित्सकीय जाँच करवाएँ; बदलते लक्षण पुरानी hCG बढ़त से अधिक महत्वपूर्ण हो सकते हैं और जरूरत पर आपात देखभाल की सलाह दें",
+          "अभी तुरंत चिकित्सकीय जाँच करवाएँ; बदलते लक्षण पुरानी hCG बढ़त से अधिक महत्वपूर्ण हो सकते हैं और जरूरत पर आपात देखभाल की सलाह दें",
           "सिर्फ तय अल्ट्रासाउंड तारीख रखें क्योंकि पिछली बढ़त से एक्टोपिक गर्भावस्था नहीं रही",
           "घर की गर्भावस्था जाँच नेगेटिव होने तक अस्पताल आने से मना करें",
           "पुरानी hCG जाँच से गर्भावस्था की सही जगह तय करें"
@@ -2594,7 +2594,7 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=8",
+      "url": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-1837333576645#page=8",
       "locator": "NG25 1.2.5 documented plan for prophylactic cerclage removal",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
@@ -2856,6 +2856,266 @@
       "kind": "independently-authored-source-based",
       "url": "https://www.nice.org.uk/guidance/ng192/resources/caesarean-birth-pdf-66142078788805#page=34",
       "locator": "NG192 §1.7.3 standard not negative-pressure dressings; infection risk 6 versus 24 hours",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n056",
+    "section": "nursing",
+    "topic": "pediatric-uti-ultrasound-pre-post-void",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A toilet-trained six-year-old has been scheduled for a urinary tract ultrasound after UTI. The nurse checks the preparation plan. What specific approach is described in NICE NG224?",
+        "options": [
+          "Ask the child to empty the bladder before arrival and assess kidneys only",
+          "Require a fasting scan without any bladder evaluation",
+          "Measure urine output at home instead of attending ultrasound",
+          "Arrange a full-bladder scan with estimated bladder volume before and after urination"
+        ],
+        "optionRationales": [
+          "An empty bladder on arrival can prevent the specified functional assessment.",
+          "The guidance concerns bladder evaluation; fasting alone does not provide it.",
+          "Home measurements cannot substitute for the planned imaging assessment.",
+          "The paired estimates help evaluate bladder filling and residual volume in toilet-trained children."
+        ],
+        "rationale": "A. Incorrect: An empty bladder on arrival can prevent the specified functional assessment.\n\nB. Incorrect: The guidance concerns bladder evaluation; fasting alone does not provide it.\n\nC. Incorrect: Home measurements cannot substitute for the planned imaging assessment.\n\nD. Correct: The paired estimates help evaluate bladder filling and residual volume in toilet-trained children."
+      },
+      "hi": {
+        "text": "शौचालय का इस्तेमाल करने में समर्थ छह साल के बच्चे को UTI के बाद मूत्र मार्ग का अल्ट्रासाउंड कराया जाना है। नर्स तैयारी की योजना जाँचती है। NICE NG224 के अनुसार कौन-सा तरीका सही है?",
+        "options": [
+          "आने से पहले मूत्राशय खाली करवाएँ और सिर्फ गुर्दे देखें",
+          "मूत्राशय देखे बिना खाली पेट की जाँच ही जरूरी मानें",
+          "अल्ट्रासाउंड के बदले घर पर पेशाब की मात्रा मापें",
+          "भरे मूत्राशय में अल्ट्रासाउंड और पेशाब से पहले व बाद उसकी मात्रा का अनुमान लगाएँ"
+        ],
+        "optionRationales": [
+          "खाली मूत्राशय होने से बताई गई काम की जाँच नहीं हो सकती।",
+          "यह मार्गदर्शन मूत्राशय की जाँच के बारे में है; केवल खाली पेट रहना यह जानकारी नहीं देता।",
+          "घर की मात्रा तय इमेजिंग की जगह नहीं ले सकती।",
+          "दोनों माप से मूत्राशय के भरने और पेशाब के बाद बची मात्रा की जानकारी मिलती है।"
+        ],
+        "rationale": "A. गलत। खाली मूत्राशय होने से बताई गई काम की जाँच नहीं हो सकती।\n\nB. गलत। यह मार्गदर्शन मूत्राशय की जाँच के बारे में है; केवल खाली पेट रहना यह जानकारी नहीं देता।\n\nC. गलत। घर की मात्रा तय इमेजिंग की जगह नहीं ले सकती।\n\nD. सही। दोनों माप से मूत्राशय के भरने और पेशाब के बाद बची मात्रा की जानकारी मिलती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng224/resources/urinary-tract-infection-in-under-16s-diagnosis-and-management-pdf-66143835667141#page=19",
+      "locator": "NG224 p19 ultrasound in toilet-trained children",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n057",
+    "section": "nursing",
+    "topic": "pediatric-fever-reassessment-after-antipyretic",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "A three-year-old in hospital has fever and amber features under the NICE traffic-light assessment. The temperature falls an hour after prescribed paracetamol. What should the nurse do about the planned reassessment?",
+        "options": [
+          "Continue the planned reassessment at 1–2 hours; lower temperature alone does not establish that the illness is mild",
+          "Cancel reassessment because a fall in temperature proves a viral infection",
+          "Wait until the next day unless fever returns",
+          "Use the temperature response alone to change the child to the green group"
+        ],
+        "optionRationales": [
+          "Reassessment remains important for detecting deterioration regardless of the temperature response.",
+          "Response to medicine does not distinguish viral from serious bacterial illness reliably.",
+          "Delay can miss progression of concerning signs.",
+          "Risk assessment includes the child's clinical findings, not only the thermometer reading."
+        ],
+        "rationale": "A. Correct: Reassessment remains important for detecting deterioration regardless of the temperature response.\n\nB. Incorrect: Response to medicine does not distinguish viral from serious bacterial illness reliably.\n\nC. Incorrect: Delay can miss progression of concerning signs.\n\nD. Incorrect: Risk assessment includes the child's clinical findings, not only the thermometer reading."
+      },
+      "hi": {
+        "text": "अस्पताल में तीन साल के बच्चे को बुखार है और NICE ट्रैफिक-लाइट आकलन में एम्बर संकेत हैं। तय पैरासिटामोल देने के एक घंटे बाद तापमान कम होता है। नर्स पहले से तय दोबारा जाँच के बारे में क्या करे?",
+        "options": [
+          "1–2 घंटे में तय दोबारा जाँच जारी रखें; केवल तापमान कम होना हल्की बीमारी साबित नहीं करता",
+          "दोबारा जाँच रद्द करें क्योंकि तापमान गिरने से वायरल संक्रमण पक्का है",
+          "बुखार फिर न आए तो अगले दिन तक इंतजार करें",
+          "सिर्फ तापमान के जवाब से बच्चे को ग्रीन समूह में डालें"
+        ],
+        "optionRationales": [
+          "तापमान का जवाब जो भी हो, बिगड़ती हालत पहचानने के लिए दोबारा जाँच जरूरी है।",
+          "दवा का जवाब वायरल और गंभीर बैक्टीरिया बीमारी को भरोसेमंद ढंग से अलग नहीं करता।",
+          "देर से चिंताजनक लक्षण बढ़ने का पता नहीं चल सकता।",
+          "जोखिम आकलन में बच्चे की पूरी स्थिति आती है, केवल थर्मामीटर का मान नहीं।"
+        ],
+        "rationale": "A. सही। तापमान का जवाब जो भी हो, बिगड़ती हालत पहचानने के लिए दोबारा जाँच जरूरी है।\n\nB. गलत। दवा का जवाब वायरल और गंभीर बैक्टीरिया बीमारी को भरोसेमंद ढंग से अलग नहीं करता।\n\nC. गलत। देर से चिंताजनक लक्षण बढ़ने का पता नहीं चल सकता।\n\nD. गलत। जोखिम आकलन में बच्चे की पूरी स्थिति आती है, केवल थर्मामीटर का मान नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng143/resources/fever-inunder-%205s-assessment-and-initial-management-pdf-66141778137541#page=24",
+      "locator": "NG143 1.5.15 hospital reassessment",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n058",
+    "section": "nursing",
+    "topic": "bronchiolitis-apnoea-suction-exception",
+    "difficulty": "difficult",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "An infant with bronchiolitis presents with episodes of apnoea. The emergency team is providing airway and breathing support, but no upper airway secretions are visible. Under NICE NG9, which additional intervention is specifically supported in this situation?",
+        "options": [
+          "Avoid all suction because routine suction is not recommended for uncomplicated bronchiolitis",
+          "Perform upper airway suctioning despite the lack of visible secretions, as part of emergency care",
+          "Wait for visible mucus before escalating recurrent apnoea",
+          "Replace ventilatory support by suctioning alone"
+        ],
+        "optionRationales": [
+          "The guideline makes a specific exception to non-routine suction for apnoea.",
+          "Apnoea is the named exception even without visible secretions; airway management and urgent care continue.",
+          "Apnoea needs emergency assessment regardless of visible mucus.",
+          "Suction does not replace essential breathing support or escalation."
+        ],
+        "rationale": "A. Incorrect: The guideline makes a specific exception to non-routine suction for apnoea.\n\nB. Correct: Apnoea is the named exception even without visible secretions; airway management and urgent care continue.\n\nC. Incorrect: Apnoea needs emergency assessment regardless of visible mucus.\n\nD. Incorrect: Suction does not replace essential breathing support or escalation."
+      },
+      "hi": {
+        "text": "ब्रोंकियोलाइटिस वाले शिशु में साँस रुकने (एपनिया) के एपिसोड हैं। आपात टीम साँस और वायुमार्ग की मदद दे रही है, लेकिन ऊपर के वायुमार्ग में कफ दिखाई नहीं देता। NICE NG9 के अनुसार इस स्थिति में कौन-सा अतिरिक्त कदम बताया गया है?",
+        "options": [
+          "सारी सक्शन छोड़ दें क्योंकि सामान्य ब्रोंकियोलाइटिस में नियमित सक्शन नहीं होता",
+          "कफ न दिखने पर भी आपात देखभाल के हिस्से के रूप में ऊपर के वायुमार्ग की सक्शन करें",
+          "बार-बार साँस रुकने पर कफ दिखने तक आगे की मदद रोकें",
+          "साँस की मदद के बदले सिर्फ सक्शन करें"
+        ],
+        "optionRationales": [
+          "एपनिया में नियमित सक्शन न करने के नियम का विशेष अपवाद है।",
+          "कफ न दिखे तब भी एपनिया में यह कदम बताया गया है; वायुमार्ग और आपात मदद जारी रहती है।",
+          "कफ दिखाई दे या नहीं, साँस रुकने में आपात जाँच चाहिए।",
+          "सक्शन जरूरी साँस की मदद या आगे के इलाज की जगह नहीं लेती।"
+        ],
+        "rationale": "A. गलत। एपनिया में नियमित सक्शन न करने के नियम का विशेष अपवाद है।\n\nB. सही। कफ न दिखे तब भी एपनिया में यह कदम बताया गया है; वायुमार्ग और आपात मदद जारी रहती है।\n\nC. गलत। कफ दिखाई दे या नहीं, साँस रुकने में आपात जाँच चाहिए।\n\nD. गलत। सक्शन जरूरी साँस की मदद या आगे के इलाज की जगह नहीं लेती।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng9/resources/bronchiolitis-inchildren-diagnosis-and-management-pdf-51048523717#page=12",
+      "locator": "NG9 1.4.6–1.4.8 upper airway suction exception in apnoea",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n059",
+    "section": "nursing",
+    "topic": "preterm-development-questionnaire-inappropriate-language",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "At the enhanced two-year corrected-age developmental assessment of a child born preterm, the standard PARCA-R parent questionnaire is unsuitable because the family cannot understand its English wording. Under NICE NG72, which plan is appropriate?",
+        "options": [
+          "Record a score of zero for unanswered items",
+          "Omit the entire developmental assessment",
+          "Use a suitable alternative parent questionnaire and continue the planned assessment",
+          "Ask an unrelated parent to complete the questionnaire from memory"
+        ],
+        "optionRationales": [
+          "Non-completion because of language does not establish developmental problems.",
+          "The planned assessment remains clinically important.",
+          "A suitable alternative preserves the opportunity to obtain meaningful parent-reported information.",
+          "Another parent cannot accurately report this child's development."
+        ],
+        "rationale": "A. Incorrect: Non-completion because of language does not establish developmental problems.\n\nB. Incorrect: The planned assessment remains clinically important.\n\nC. Correct: A suitable alternative preserves the opportunity to obtain meaningful parent-reported information.\n\nD. Incorrect: Another parent cannot accurately report this child's development."
+      },
+      "hi": {
+        "text": "समय से पहले जन्मे बच्चे की दो साल सही की गई उम्र पर विशेष विकास जाँच है। परिवार अंग्रेजी नहीं समझ पाता इसलिए सामान्य PARCA-R अभिभावक प्रश्नावली उपयुक्त नहीं है। NICE NG72 के अनुसार कौन-सी योजना सही है?",
+        "options": [
+          "छूटे सभी जवाब का स्कोर शून्य लिखें",
+          "पूरी विकास जाँच छोड़ दें",
+          "अभिभावक की उपयुक्त दूसरी प्रश्नावली इस्तेमाल करें और तय जाँच जारी रखें",
+          "किसी दूसरे बच्चे के अभिभावक से याद के आधार पर प्रश्न भरवाएँ"
+        ],
+        "optionRationales": [
+          "भाषा की वजह से छूटा जवाब विकास की समस्या साबित नहीं करता।",
+          "तय विकास जाँच अभी भी जरूरी है।",
+          "उपयुक्त दूसरा तरीका अभिभावक से अर्थपूर्ण जानकारी लेने में मदद करता है।",
+          "दूसरे बच्चे का अभिभावक इस बच्चे के विकास की सही जानकारी नहीं दे सकता।"
+        ],
+        "rationale": "A. गलत। भाषा की वजह से छूटा जवाब विकास की समस्या साबित नहीं करता।\n\nB. गलत। तय विकास जाँच अभी भी जरूरी है।\n\nC. सही। उपयुक्त दूसरा तरीका अभिभावक से अर्थपूर्ण जानकारी लेने में मदद करता है।\n\nD. गलत। दूसरे बच्चे का अभिभावक इस बच्चे के विकास की सही जानकारी नहीं दे सकता।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng72/resources/developmental-followup-of-children-and-young-people-born-preterm-pdf-1837630868677#page=19",
+      "locator": "NG72 1.3.11 appropriate alternative parent questionnaire",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n060",
+    "section": "nursing",
+    "topic": "faltering-growth-food-and-mealtime-diary",
+    "difficulty": "easy",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A growing child's weight gain has slowed. At home the family reports that meals are difficult, but the nurse cannot tell what the child actually eats or what happens at mealtimes. What diary should be suggested under NICE NG75?",
+        "options": [
+          "Only the family's grocery expenditure",
+          "Only the child's morning weight several times a day",
+          "Only photographs of empty plates, without food quantities or context",
+          "Types and amounts of food consumed, together with mealtime setting and behaviour"
+        ],
+        "optionRationales": [
+          "Expenditure does not quantify the child's intake or explain feeding difficulties.",
+          "Frequent weights do not supply this missing feeding information.",
+          "An empty plate alone cannot show the amount offered or the circumstances.",
+          "Recording intake and mealtime issues helps the team plan care and assess change."
+        ],
+        "rationale": "A. Incorrect: Expenditure does not quantify the child's intake or explain feeding difficulties.\n\nB. Incorrect: Frequent weights do not supply this missing feeding information.\n\nC. Incorrect: An empty plate alone cannot show the amount offered or the circumstances.\n\nD. Correct: Recording intake and mealtime issues helps the team plan care and assess change."
+      },
+      "hi": {
+        "text": "एक बढ़ते बच्चे का वजन धीरे बढ़ रहा है। घर वाले कहते हैं कि खाना खिलाना मुश्किल है, लेकिन नर्स को पता नहीं बच्चा कितना और क्या खाता है, और भोजन के समय क्या होता है। NICE NG75 के अनुसार कौन-सी डायरी सुझाई जाए?",
+        "options": [
+          "केवल परिवार का किराने का खर्च",
+          "दिन में कई बार सिर्फ बच्चे का सुबह वाला वजन",
+          "सिर्फ खाली प्लेटों की फोटो, बिना मात्रा या परिस्थिति",
+          "खाए गए भोजन के प्रकार और मात्रा के साथ भोजन का माहौल और बच्चे का व्यवहार"
+        ],
+        "optionRationales": [
+          "खर्च से बच्चे ने कितना खाया या कठिनाई क्यों हुई नहीं पता चलता।",
+          "बार-बार वजन लेने से भोजन की छूटी जानकारी नहीं मिलती।",
+          "खाली प्लेट से परोसी मात्रा या माहौल पता नहीं चलता।",
+          "भोजन और भोजन के समय की कठिनाई लिखने से देखभाल योजना और सुधार की जाँच में मदद मिलती है।"
+        ],
+        "rationale": "A. गलत। खर्च से बच्चे ने कितना खाया या कठिनाई क्यों हुई नहीं पता चलता।\n\nB. गलत। बार-बार वजन लेने से भोजन की छूटी जानकारी नहीं मिलती।\n\nC. गलत। खाली प्लेट से परोसी मात्रा या माहौल पता नहीं चलता।\n\nD. सही। भोजन और भोजन के समय की कठिनाई लिखने से देखभाल योजना और सुधार की जाँच में मदद मिलती है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=10",
+      "locator": "NG75 1.2.12 food and mealtime diary",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
