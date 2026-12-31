@@ -70,7 +70,7 @@ def slug(chapter):
 
 
 def doc_href(path):
-    return ROUTE_PREFIX + native_routes.native_path(path).lstrip('/')
+    return ROUTE_PREFIX + native_routes.preferred_path(path).lstrip('/')
 
 
 class OverviewParser(HTMLParser):

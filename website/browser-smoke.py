@@ -5042,6 +5042,54 @@ try:
             assert page.locator(".reader-head").bounding_box()["height"]<265
             assert page.locator("#resource-subtitle").evaluate("e=>!e.textContent.includes('Resource collection')")
             no_overflow(page)
+        # Readable chapter mock paths are launch aliases, not new banks.
+        with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce") as short_ctx:
+            short_page=short_ctx.new_page()
+            short_manifest=json.loads((site/"native-nursing-study-routes.json").read_text(encoding="utf-8"))["routes"]
+            short_source="Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md"
+            original_source=short_source.replace("-v2.md",".md")
+            short_route="/nursing/anatomy-and-physiology/mock-tests/mock-01/"
+            old_hash=next(r for r,p in short_manifest.items() if p==short_source and "/study/" in r)
+            archive_hash=next(r for r,p in short_manifest.items() if p==original_source and "/study/" in r)
+            folder_route=next(r for r,p in short_manifest.items() if p=="Chapters/Anatomy-and-Physiology/Mock-Tests/")
+            assert short_manifest[short_route]==short_source and old_hash!=archive_hash
+            short_page.goto(base+folder_route.lstrip("/"),wait_until="domcontentloaded")
+            ready(short_page)
+            href=short_page.locator("a[href='./"+short_route.lstrip("/")+"']:visible").first
+            expect(href).to_be_visible(timeout=30000)
+            before=short_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>/attempt|answer|completion|routine|history|bookmark/i.test(k)))")
+            href.click()
+            expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+            assert short_page.url.endswith(short_route)
+            assert short_page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")==short_source
+            short_page.reload(wait_until="domcontentloaded")
+            expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+            assert short_page.url.endswith(short_route)
+            short_page.go_back(wait_until="domcontentloaded")
+            ready(short_page)
+            assert short_page.url.endswith(folder_route)
+            short_page.goto(base+old_hash.lstrip("/"),wait_until="domcontentloaded")
+            expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+            assert short_page.url.endswith(short_route),short_page.url
+            # A stale/missing current manifest is not permission to redirect a
+            # retained hash. The old exact reader must still be usable.
+            alias_mask="**/native-nursing-study-routes.json"
+            for bad_manifest in (None,{"schema":1,"routes":{old_hash:short_source,short_route:original_source}}):
+                def reject_alias(route):
+                    if bad_manifest is None: route.fulfill(status=404,body="Missing")
+                    else: route.fulfill(status=200,content_type="application/json",body=json.dumps(bad_manifest))
+                short_page.route(alias_mask,reject_alias)
+                short_page.goto(base+old_hash.lstrip("/")+"?section=1#old-link",wait_until="domcontentloaded")
+                expect(short_page.locator(".practice-start-actions button").first).to_be_visible(timeout=30000)
+                assert short_page.url.endswith(old_hash+"?section=1#old-link"),short_page.url
+                assert short_page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")==short_source
+                short_page.unroute(alias_mask,reject_alias)
+            short_page.goto(base+archive_hash.lstrip("/"),wait_until="domcontentloaded")
+            ready(short_page)
+            assert short_page.url.endswith(archive_hash) and short_page.evaluate("()=>SarkariPeStudyRoutes.nativeSourceFromDocument(new URL(location.href),document)")==original_source
+            after=short_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>/attempt|answer|completion|routine|history|bookmark/i.test(k)))")
+            assert before==after,(before,after)
+            print("Readable chapter mock aliases, refresh/Back, old archive and no attempt mutation passed.",flush=True)
         page.goto(base+"?"+urlencode({"doc":"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-01-120-v2.md"}))
         ready(page)
         expect(page.locator(".practice-start-actions button").first).to_be_visible()

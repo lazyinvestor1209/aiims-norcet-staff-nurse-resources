@@ -146,7 +146,9 @@ def validate_public_index_policy(site):
         if manifest.get('schema')!=1 or not isinstance(manifest.get('routes'),dict):
             raise ValueError('Invalid native reader inventory')
         for route,source in manifest['routes'].items():
-            if not re.fullmatch(r'/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/',route) or not isinstance(source,str) or not source.startswith('Chapters/'):
+            short = re.fullmatch(r'/nursing/anatomy-and-physiology/mock-tests/mock-(0[1-5])/', route)
+            short_binding = bool(short and source == f"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-{short.group(1)}-120-v2.md")
+            if not isinstance(source,str) or not source.startswith('Chapters/') or not (re.fullmatch(r'/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/',route) or short_binding):
                 raise ValueError('Invalid native reader identity')
             path=site/(route.lstrip('/')+'index.html'); head=Head();head.feed(path.read_text(encoding='utf-8'))
             chapter=route.split('/')[2]; guide='/nursing/'+chapter+'/'

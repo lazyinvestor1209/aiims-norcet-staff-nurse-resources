@@ -201,6 +201,11 @@ def native_norcet_entries(root):
     return entries
 
 
+def short_anatomy_mock_binding(route, source):
+    match = re.fullmatch(r"/nursing/anatomy-and-physiology/mock-tests/mock-(0[1-5])/", route)
+    return bool(match and source == f"Chapters/Anatomy-and-Physiology/Mock-Tests/Anatomy-and-Physiology-Mock-{match.group(1)}-120-v2.md")
+
+
 def native_nursing_reader_entries(root):
     manifest=root/"native-nursing-study-routes.json"
     if not manifest.exists():
@@ -210,7 +215,7 @@ def native_nursing_reader_entries(root):
         raise ValueError("Invalid Nursing reader cache inventory")
     entries=[]
     for route,source in sorted(doc["routes"].items()):
-        if not re.fullmatch(r"/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/",route) or not isinstance(source,str) or not source.startswith("Chapters/"):
+        if not isinstance(source,str) or not source.startswith("Chapters/") or not (re.fullmatch(r"/nursing/[a-z0-9-]+/study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/",route) or short_anatomy_mock_binding(route, source)):
             raise ValueError("Invalid Nursing reader cache identity")
         entry=route.lstrip("/")+"index.html"
         path=root/entry
@@ -220,6 +225,7 @@ def native_nursing_reader_entries(root):
             raise ValueError("Unexpected Nursing reader cache entry base")
         entries.append(entry)
     actual={p.relative_to(root).as_posix() for p in (root/"nursing").glob("*/study/*/*/index.html")}
+    actual.update(p.relative_to(root).as_posix() for p in (root/"nursing").glob("*/mock-tests/*/index.html"))
     if actual!=set(entries):
         raise ValueError("Unexpected Nursing reader cache entries")
     return tuple(entries)
