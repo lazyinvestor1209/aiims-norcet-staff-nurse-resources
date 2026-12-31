@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "kind": "held-original-exam-practice",
+  "profileId": "dsssb-2026-70-26",
+  "id": "dsssb-2026-70-26-mock-001",
+  "title": "DSSSB Nursing Officer 2027 Preparation — Full Mock 001 (incomplete draft)",
+  "releaseState": "held",
+  "complete": false,
+  "questionsAuthored": 40,
+  "questionsRequired": 200,
+  "minutes": 120,
+  "correctMarks": 1,
+  "penalty": 0.25,
+  "blankMarks": 0,
+  "languageModes": [
+    "en",
+    "hi",
+    "bilingual_en_hi"
+  ],
+  "patternReference": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24",
+  "patternReferenceContinuation": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=25",
+  "languageAndMarkingReference": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=30",
+  "planCandidate": "https://github.com/lazyinvestor1209/aiims-norcet-staff-nurse-resources/pull/1041",
+  "sections": [
+    {
+      "id": "general-awareness",
+      "required": 20,
+      "authored": 0,
+      "languagePolicy": "en_hi"
+    },
+    {
+      "id": "reasoning",
+      "required": 20,
+      "authored": 20,
+      "languagePolicy": "en_hi",
+      "file": "reasoning.json"
+    },
+    {
+      "id": "quant",
+      "required": 20,
+      "authored": 20,
+      "languagePolicy": "en_hi",
+      "file": "quant.json"
+    },
+    {
+      "id": "hindi-language",
+      "required": 20,
+      "authored": 0,
+      "languagePolicy": "hi_only"
+    },
+    {
+      "id": "english-language",
+      "required": 20,
+      "authored": 0,
+      "languagePolicy": "en_only"
+    },
+    {
+      "id": "nursing",
+      "required": 100,
+      "authored": 0,
+      "languagePolicy": "en_hi"
+    }
+  ],
+  "review": "Authored and manually checked all 40 numerical/logical answers and bilingual parity; independently reviewed count 0; cross-inventory dedup and separate complete exam profile/runtime pending; no release or official previous-paper claim.",
+  "difficulty": "40 authored items: 16 easy, 16 medium, 8 difficult; no paper-level L1–L6 rating until complete 200 items reviewed.",
+  "questionIds": [
+    "dsssb:70-26:m001:r01",
+    "dsssb:70-26:m001:r02",
+    "dsssb:70-26:m001:r03",
+    "dsssb:70-26:m001:r04",
+    "dsssb:70-26:m001:r05",
+    "dsssb:70-26:m001:r06",
+    "dsssb:70-26:m001:r07",
+    "dsssb:70-26:m001:r08",
+    "dsssb:70-26:m001:r09",
+    "dsssb:70-26:m001:r10",
+    "dsssb:70-26:m001:r11",
+    "dsssb:70-26:m001:r12",
+    "dsssb:70-26:m001:r13",
+    "dsssb:70-26:m001:r14",
+    "dsssb:70-26:m001:r15",
+    "dsssb:70-26:m001:r16",
+    "dsssb:70-26:m001:r17",
+    "dsssb:70-26:m001:r18",
+    "dsssb:70-26:m001:r19",
+    "dsssb:70-26:m001:r20",
+    "dsssb:70-26:m001:q01",
+    "dsssb:70-26:m001:q02",
+    "dsssb:70-26:m001:q03",
+    "dsssb:70-26:m001:q04",
+    "dsssb:70-26:m001:q05",
+    "dsssb:70-26:m001:q06",
+    "dsssb:70-26:m001:q07",
+    "dsssb:70-26:m001:q08",
+    "dsssb:70-26:m001:q09",
+    "dsssb:70-26:m001:q10",
+    "dsssb:70-26:m001:q11",
+    "dsssb:70-26:m001:q12",
+    "dsssb:70-26:m001:q13",
+    "dsssb:70-26:m001:q14",
+    "dsssb:70-26:m001:q15",
+    "dsssb:70-26:m001:q16",
+    "dsssb:70-26:m001:q17",
+    "dsssb:70-26:m001:q18",
+    "dsssb:70-26:m001:q19",
+    "dsssb:70-26:m001:q20"
+  ]
+}
