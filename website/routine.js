@@ -206,7 +206,7 @@ function quickItems(d,p,items,mode,day=localDay()){
 function currentRevisionCount(record,d,day=localDay()){const saved=d.banks[record.path]?.questions||{};return Array.isArray(record.questionKeys)?[...new Set(record.questionKeys)].filter(k=>saved[k]?.due&&saved[k].due<=day).length:bankProgress(d,record.path,day).due}
 function topicLabel(p){const s=bankProgress(loadRoutine(),p);if(!s.checked)return '';return s.due?s.due+' due for revision':s.checked+' / '+s.total+' practised'}
 function studyLabel(p){const label=topicLabel(p);if(!label)return null;return node('span',label,'personal-topic-label')}
-function drawRoutine(data){
+function drawRoutine(data,recommendationState='ready',retry=null){
  const panel=document.getElementById('daily-study');if(!panel)return;const weeklyWasOpen=panel.querySelector('.daily-week-details')?.open??true;panel.replaceChildren();
  const d=loadRoutine(),marks=currentStudyMarks(),today=localDay(),daily=dailyStudyStats(d,marks,today),count=daily.total,goal=DAILY_MCQ_GOAL,completed=count>=goal,feedback=dailyGoalFeedback(count);
  const header=node('div',undefined,'daily-header'),heading=node('div');heading.append(node('p','YOUR DAILY STUDY','kicker'),node('h2',feedback.title),node('p',new Date(today+'T12:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}),'daily-calendar-date'),node('p',feedback.message,'muted daily-encouragement'));
@@ -243,6 +243,11 @@ function drawRoutine(data){
  }
  weekly.append(node('h3','Day-by-day activity','week-breakdown-title'),week,node('p','Accuracy uses answers with saved results. Unanswered means questions left blank in submitted tests. Studied also includes questions you marked done.','study-week-note'));
 
+ if(recommendationState!=='ready'){
+  const notice=node('div',undefined,'daily-actions'),message=node('p',recommendationState==='loading'?'Loading your personal practice recommendations…':'Personal recommendations could not load. Your saved progress is unchanged.','muted');message.setAttribute('role','status');notice.append(message);
+  if(recommendationState==='unavailable'&&typeof retry==='function'){const button=node('button','Retry recommendations','quiet-action');button.type='button';button.onclick=retry;notice.append(button)}
+  const progressLink=node('a','View my chapter and topic progress →','daily-progress-link');progressLink.href='./?progress=1';panel.append(notice,weekly,progressLink);return
+ }
  const records=(data?.chapters||[]).flatMap(c=>c.records).filter(f=>f.scoreable>0&&!data.resources?.[f.path]?.draft);
  const allowed=new Map(records.map(f=>[f.path,f]));const recent=getRecent().find(x=>allowed.has(x.path)&&allowed.get(x.path).category!=='mock');
  const unfinished=f=>f.category!=='mock'&&(!marks[f.path]||marks[f.path].mode==='pending')&&(!f.questionKeys?.length||f.questionKeys.some(k=>!Object.hasOwn(d.banks[f.path]?.questions||{},k)));const recentBank=recent&&allowed.get(recent.path);const next=(recentBank&&unfinished(recentBank)?recentBank.path:null)||records.find(f=>f.path.includes('/Nursing-Foundations/MCQs/')&&unfinished(f))?.path||records.find(unfinished)?.path||recent?.path||records[0]?.path;
@@ -250,11 +255,11 @@ function drawRoutine(data){
  const due=reviewRecords.map(f=>({path:f.path,n:currentRevisionCount(f,d,today)})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);
  const actions=node('div',undefined,'daily-actions');
  const partial=records.find(f=>f.path===recent?.path&&f.questionKeys?.some(k=>Object.hasOwn(d.banks[f.path]?.questions||{},k))&&f.questionKeys.some(k=>!Object.hasOwn(d.banks[f.path]?.questions||{},k)));
- if(partial){const remaining=partial.questionKeys.filter(k=>!Object.hasOwn(d.banks[partial.path]?.questions||{},k)).length,card=node('a',undefined,'daily-action');card.dataset.actionKind='continue';card.href=route(partial.path)+'&session=remaining';card.append(node('strong','Continue where you stopped'),node('span',knownTitle(partial.path)),node('small',remaining+' questions left →'));actions.append(card)}
- if(next){const card=node('a',undefined,'daily-action primary-daily');card.dataset.actionKind='quick';card.href=route(next)+'&session=quick';card.append(node('strong','Quick 5-question practice'),node('span',knownTitle(next)),node('small','No timer · See explanations →'));actions.append(card)}
- if(due.length){const p=due[0].path,card=node('a',undefined,'daily-action');card.dataset.actionKind='revision';card.href=route(p)+'&session=review';card.append(node('strong','Revise questions due'),node('span',knownTitle(p)),node('small',due.reduce((n,x)=>n+x.n,0)+' questions ready to revise across '+due.length+' topics →'));actions.append(card)}
+ if(partial){const remaining=partial.questionKeys.filter(k=>!Object.hasOwn(d.banks[partial.path]?.questions||{},k)).length,card=node('a',undefined,'daily-action');card.dataset.actionKind='continue';card.href=route(partial.path,'&session=remaining');card.append(node('strong','Continue where you stopped'),node('span',knownTitle(partial.path)),node('small',remaining+' questions left →'));actions.append(card)}
+ if(next){const card=node('a',undefined,'daily-action primary-daily');card.dataset.actionKind='quick';card.href=route(next,'&session=quick');card.append(node('strong','Quick 5-question practice'),node('span',knownTitle(next)),node('small','No timer · See explanations →'));actions.append(card)}
+ if(due.length){const p=due[0].path,card=node('a',undefined,'daily-action');card.dataset.actionKind='revision';card.href=route(p,'&session=review');card.append(node('strong','Revise questions due'),node('span',knownTitle(p)),node('small',due.reduce((n,x)=>n+x.n,0)+' questions ready to revise across '+due.length+' topics →'));actions.append(card)}
  else{const card=node('a',undefined,'daily-action');card.dataset.actionKind='revision';card.href='./?saved=1';card.append(node('strong','Review saved questions'),node('small','No revision due today'));actions.append(card)}
- const mistakes=reviewRecords.map(f=>({f,n:(f.questionKeys||[]).filter(k=>d.banks[f.path]?.questions?.[k]?.right===false).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);if(mistakes.length){const card=node('a',undefined,'daily-action mistakes-action');card.dataset.actionKind='mistakes';card.href=route(mistakes[0].f.path)+'&session=mistakes';card.append(node('strong','Learn from your mistakes'),node('span',knownTitle(mistakes[0].f.path)),node('small',mistakes[0].n+' questions to try again →'));actions.append(card)}
+ const mistakes=reviewRecords.map(f=>({f,n:(f.questionKeys||[]).filter(k=>d.banks[f.path]?.questions?.[k]?.right===false).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);if(mistakes.length){const card=node('a',undefined,'daily-action mistakes-action');card.dataset.actionKind='mistakes';card.href=route(mistakes[0].f.path,'&session=mistakes');card.append(node('strong','Learn from your mistakes'),node('span',knownTitle(mistakes[0].f.path)),node('small',mistakes[0].n+' questions to try again →'));actions.append(card)}
  const progressLink=node('a','View my chapter and topic progress →','daily-progress-link');progressLink.href='./?progress=1';panel.append(actions,weekly,progressLink);
 }
 if(typeof window!=='undefined'&&typeof document!=='undefined'){

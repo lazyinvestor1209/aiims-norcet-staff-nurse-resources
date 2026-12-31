@@ -41,7 +41,10 @@ SOURCE_LABELS = {
     "ccrtindia.gov.in": "Centre for Cultural Resources and Training",
 }
 HOME_DESCRIPTION = "Prepare for SSC exams in 2027 with free chapter-wise MCQs, step-by-step answers and full CGL, CHSL, MTS and CPO practice tests on independent JustMockAI."
-MOCK_DESCRIPTION = "Practise free SSC CGL Tier I, CHSL Tier I, MTS and CPO Paper I mock tests for 2027 preparation, with timed sections, scoring and detailed explanations."
+def mock_description(gd_published):
+    if gd_published:
+        return "Free SSC CGL, CHSL, MTS, CPO and GD mock tests for 2027 preparation, using reviewed exam patterns, timed sections and detailed answer explanations."
+    return "Free SSC CGL, CHSL, MTS and CPO mock tests for 2027 preparation, using reviewed exam patterns. GD mock tests are coming soon; check official notices."
 
 
 def e(value):
@@ -181,7 +184,7 @@ class PageParser(HTMLParser):
             self.scripts += 1
 
 
-def render_page(prefix, route, title, description, heading, body, shell):
+def render_page(prefix, route, title, description, heading, body, shell, private=False):
     """Reuse the actual SSC workspace shell, with visible, useful HTML before JS.
 
     The base points at the deployment root; the native route stays in the
@@ -204,7 +207,9 @@ def render_page(prefix, route, title, description, heading, body, shell):
     html = re.sub(r"<title>[^<]*</title>", lambda _: "<title>"+e(title)+"</title>", shell, count=1)
     html = re.sub(r'<meta name="description" content="[^"]*">',
                   lambda _: '<meta name="description" content="'+e(description)+'">', html, count=1)
-    html = html.replace('</head>', f'<link rel="canonical" href="{e(canonical)}"><link rel="stylesheet" href="./public-study.css?v=3-compact-native-ssc-guide"></head>', 1)
+    index_canonical=ORIGIN+"/ssc/mock-tests/" if private else canonical
+    robots='<meta name="robots" content="noindex, follow">' if private else ''
+    html = html.replace('</head>', f'{robots}<link rel="canonical" href="{e(index_canonical)}"><link rel="stylesheet" href="./public-study.css?v=3-compact-native-ssc-guide"></head>', 1)
     html = html.replace('<head>', f'<head><base href="{prefix}">', 1)
     html = html.replace('class="exam-workspace-page"', 'class="exam-workspace-page public-study-page ssc-native-page"', 1)
     html = html.replace('href="#exam-main"', 'href="./'+route.lstrip('/')+'#exam-main"', 1)
@@ -228,7 +233,7 @@ def render_page(prefix, route, title, description, heading, body, shell):
     parser.feed(html)
     template_parser = PageParser()
     template_parser.feed(shell)
-    need(parser.headings == parser.titles == 1 and parser.canonicals == [canonical]
+    need(parser.headings == parser.titles == 1 and parser.canonicals == [index_canonical]
          and parser.descriptions == [description] and 130 <= len(description) <= 160
          and parser.scripts == template_parser.scripts and parser.scripts > 0,
          "Invalid public page metadata or shared script parity: " + route)
@@ -253,6 +258,8 @@ def build(site, guides_path=None):
     by_id = {q["id"]: q for q in questions}
     practice = [q for q in questions if q.get("purpose", "practice") == "practice"]
     mocks = data["mocks"]
+    gd_published = any(m["seriesId"].startswith("gd-") for m in mocks)
+    mock_desc = mock_description(gd_published)
     need(len(by_id) == len(questions) == data["questionCount"]
          and len(practice) == data["practiceQuestionCount"]
          and len(questions) - len(practice) == data["mockQuestionCount"]
@@ -294,12 +301,12 @@ def build(site, guides_path=None):
             + '<h2>How to use the study guides</h2><p>Start by recalling the topic rule without looking at the answer. '
             'Try a question, read its explanation after checking your answer, and work through another in the practice library. '
             'Use full mock tests when ready to practise multiple sections together. Review the official exam notice for current eligibility, syllabus and exam rules.</p>'
-            f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../study-directory.html", "Nursing chapter guides")}</p>')
+            f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../nursing/", "Nursing study library")}</p>')
     pages["index.html"] = render_page("../", "/ssc/", "SSC 2027 Preparation: Free MCQs & Mock Tests | JustMockAI",
                                       HOME_DESCRIPTION, "SSC exam preparation for 2027", home, shell)
 
     titles = set()
-    descriptions = {HOME_DESCRIPTION, MOCK_DESCRIPTION}
+    descriptions = {HOME_DESCRIPTION, mock_desc}
     sample_seen = set()
     for ch in chapters:
         cid, name = ch["id"], ch["name"]
@@ -346,10 +353,30 @@ def build(site, guides_path=None):
         pages[path] = render_page(prefix, f"/ssc/chapters/{cid}/", title, description, name, body, shell)
 
     rows = []
+    saved_route='/ssc/mock-tests/saved/'
+    private_paths={saved_route}
+    saved_description='Open an existing mock test attempt or completed result saved on this device. No new exam starts from this local recovery route when no attempt is found.'
+    pages['mock-tests/saved/index.html']=render_page('../../../',saved_route,'Saved SSC mock | JustMockAI',saved_description,'Saved SSC mock','<p>Enable JavaScript to open the existing saved test from this device.</p><p>'+link('/ssc/mock-tests/','Back to Mock Series')+'</p>',shell,private=True)
+    series_rows={}
     for mock in mocks:
         need(safe_id(mock["id"]) and safe_id(mock["seriesId"]) and safe_id(mock["profileId"]),
              "Invalid published SSC mock route")
-        href = workspace("../../", mocks=1, series=mock["seriesId"], mock=mock["id"])
+        profile_id=mock["seriesId"]
+        need(mock["profileId"]==profile_id and re.fullmatch(re.escape(profile_id)+r"-mock-[0-9]{2,3}",mock["id"]), "Stable mock identifier mismatch")
+        href = mock["id"]+"/"
+        series_rows.setdefault(profile_id,[]).append(mock)
+        paper_route="/ssc/mock-tests/"+mock["id"]+"/"
+        for result in (False,True):
+            route=paper_route+("result/" if result else "")
+            need(route not in private_paths,"Duplicate SSC private mock identity")
+            private_paths.add(route)
+            body=(f'<p>{e(mock["title"])} · {mock["questions"]} questions · {mock["minutes"]} minutes.</p>'
+                  + ('<p>Enable JavaScript to view a completed result saved on this device. No new test starts here.</p>' if result else
+                     '<p>Enable JavaScript to see practice availability, read the instructions and open an eligible paper or resume a saved attempt.</p>')
+                  + f'<p>{link("/ssc/mock-tests/"+profile_id+"/","Back to Mock Series")} · {link("/ssc/mock-tests/","Browse all SSC series")}</p>')
+            heading=mock["title"]+(" result" if result else "")
+            desc="Open this independent SSC practice paper using the reviewed exam format. Completed test results and saved attempts are available only on your device."
+            pages[route.removeprefix("/ssc/")+"index.html"]=render_page("../"*len(route.strip("/").split("/")),route,heading+" | JustMockAI",desc,heading,body,shell,private=True)
         if mock.get("timedWindows"):
             labels, offset = [], 0
             penalties = mock["subjectPenalties"]
@@ -369,20 +396,31 @@ def build(site, guides_path=None):
             marking = f'−{mock["penalty"]} incorrect'
         rows.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(mock["title"])}</strong><span>{mock["questions"]} questions · {mock["minutes"]} minutes · '
                     f'+{e(mock["correctMarks"])} correct, {e(marking)}</span></a></li>')
+    for profile_id,series_mocks in series_rows.items():
+        route="/ssc/mock-tests/"+profile_id+"/"
+        need(route not in private_paths,"Duplicate SSC private series identity")
+        private_paths.add(route)
+        title=series_mocks[0]["seriesTitle"]
+        body='<p>Enable JavaScript to see the current practice release windows and existing attempts.</p><ul class="public-study-grid">'+''.join(
+            f'<li>{link("/ssc/mock-tests/"+m["id"]+"/",m["title"])}</li>' for m in series_mocks)+'</ul><p>'+link("/ssc/mock-tests/","All SSC mock series")+'</p>'
+        desc="Choose a published independent SSC exam-pattern mock test. View current practice availability, review the instructions, and revisit previously saved results."
+        pages[route.removeprefix("/ssc/")+"index.html"]=render_page("../../../",route,title+" | JustMockAI",desc,title,body,shell,private=True)
     mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
                  f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
-                 'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'
-                 '<p>Use these published 2025/2026 exam-pattern practice papers for your 2027 preparation. Check the newest official notice for any pattern changes before your exam.</p>'
+                 'Each test displays its applicable profile, duration and marking scheme. Some published tests have scheduled 48-hour practice windows; upcoming papers unlock at the listed IST start time, while past papers remain open. These tests are independent practice papers, not official previous-year examinations.</p>'
+                 '<p>Use these published 2025/2026 exam-pattern practice papers for your SSC CGL, CHSL, MTS and CPO 2027 preparation. '
+                  + ('SSC GD 2027 preparation mocks are available. ' if gd_published else 'SSC GD 2027 mocks are coming soon. ')
+                  + 'Check the newest official notice for any pattern changes before your exam.</p>'
                  + published_mock_overview(mocks)
-                 + f'<div data-ssc-fallback><h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
+                 + f'<div data-ssc-fallback><h2>Published full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul></div>'
                  '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '
                  'Review unanswered or marked questions using the question navigation, subject to the selected mode. '
                  'Strict mode follows the listed sectional timing rules; flexible practice allows you to practise at your own pace. '
                  'Check your score, answer explanations and mistakes after submitting a test, then revise the weaker topics separately.</p>'
                  f'<p>{link(workspace("../../", mocks=1), "Open the mock test workspace")} · {link("../", "Revise SSC chapter practice")}</p>')
     pages["mock-tests/index.html"] = render_page("../../", "/ssc/mock-tests/", "Free SSC Mock Tests for 2027 Preparation | JustMockAI",
-                                                 MOCK_DESCRIPTION, "Free SSC mock tests for 2027 preparation", mock_body, shell)
-    need(len(pages) == len(paths) and len(sample_seen) == 3 * len(ids), "Incomplete SSC static inventory")
+                                                 mock_desc, "Free SSC mock tests for 2027 preparation", mock_body, shell)
+    need(len(pages) == len(paths)+len(private_paths) and len(sample_seen) == 3 * len(ids), "Incomplete SSC static inventory")
     # Verify every generated internal link against an exact landing or existing
     # static workspace/trust file; external links have already been validated.
     for path, html in pages.items():
@@ -394,11 +432,11 @@ def build(site, guides_path=None):
             if target.netloc != urlsplit(ORIGIN).netloc:
                 continue
             if target.path.startswith("/ssc/"):
-                need(target.path in paths and (not target.query or (target.path.startswith("/ssc/chapters/") and re.fullmatch(r"topic=[a-z0-9]+(?:-[a-z0-9]+)*", target.query))), "Broken SSC canonical link: " + href)
+                need(target.path in set(paths)|private_paths and (not target.query or (target.path.startswith("/ssc/chapters/") and re.fullmatch(r"topic=[a-z0-9]+(?:-[a-z0-9]+)*", target.query))), "Broken SSC canonical link: " + href)
             else:
-                need(target.path in {"/exams.html", "/editorial.html", "/contact.html",
-                                     "/about.html", "/privacy.html", "/terms.html", "/study-directory.html", "/disclaimer"}
-                     and ((site/target.path.lstrip("/")).is_file() or (site/(target.path.lstrip("/")+".html")).is_file()), "Broken shared-site link: " + href)
+                need(target.path in {"/", "/nursing/", "/exams.html", "/editorial.html", "/contact.html",
+                                     "/about.html", "/privacy.html", "/terms.html", "/disclaimer"}
+                     and ((target.path == "/nursing/" and not target.query and (site/"nursing/index.html").is_file()) or (site/target.path.lstrip("/")).is_file() or (site/(target.path.lstrip("/")+".html")).is_file()), "Broken shared-site link: " + href)
     destination = site/"ssc"
     need(not destination.is_symlink() and (not destination.exists() or
          ((destination/MARKER).is_file() and not (destination/MARKER).is_symlink())),

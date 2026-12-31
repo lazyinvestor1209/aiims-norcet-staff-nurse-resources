@@ -4,12 +4,15 @@ import re
 
 TOP_LEVEL = frozenset((
     "index.html", "exams.html", "master-series.html", "weekly-competition.html",
-    "study-backup.html", "study-directory.html", "about.html", "contact.html",
+    "study-backup.html", "study-directory.html", "nursing/index.html", "about.html", "contact.html",
     "editorial.html", "privacy.html", "terms.html", "disclaimer.html", "404.html",
+    "nursing-progress/index.html","ssc-progress/index.html",
+    *("ssc-progress/"+slug+"/index.html" for slug in ("mocks","practice","previous-year")),
+    *("nursing-progress/"+slug+"/index.html" for slug in ("mocks","practice","previous-year","theory","videos","other","all-resources")),
 ))
 # Only packaged, already validated learner HTML, never raw source/cache, reports,
 # arbitrary files or previews. Future generated Nursing aliases use this pattern.
-NATIVE = re.compile(r"(?:ssc/(?:index\.html|mock-tests/index\.html|chapters/[a-z0-9-]+/index\.html)|nursing/[a-z0-9-]+/(?:index\.html|study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/index\.html)|norcet/mock-tests/(?:index\.html|(?:prelims-)?mock-[0-9]{3}/index\.html))")
+NATIVE = re.compile(r"(?:ssc/(?:index\.html|mock-tests/(?:index\.html|[a-z0-9-]+/(?:result/)?index\.html)|chapters/[a-z0-9-]+/index\.html)|nursing/[a-z0-9-]+/(?:index\.html|study/[a-z0-9-]+/[a-z0-9-]+-[0-9a-f]{16}/index\.html)|norcet/mock-tests/(?:index\.html|(?:prelims-)?mock-[0-9]{3}/(?:result/)?index\.html)|(?:nursing|ssc)-progress/chapters/[a-z0-9]+(?:-[a-z0-9]+)*/index\.html)")
 SCRIPT = r"""<script id="legacy-site-move-script">
 (function () {
   'use strict';

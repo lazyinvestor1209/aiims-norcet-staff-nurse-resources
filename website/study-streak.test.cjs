@@ -239,3 +239,77 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
  assert.equal(getStudyStreak({store:clockStore,now:at('2026-12-29')}).todayDone,true);
  console.log('Actual answer contribution: incomplete timed, wrong/correct after submit, date retention, legacy unknown, dedup, learning overlap and theory check-in passed.');
  }
+
+ // Exact old/new merge parity, including a realistic multi-bank answer ledger.
+ {
+ const {ANSWER_PREFIX,readRecordedAnswers,mergeRecordedAnswers}=require('./study-streak.js');
+ // Frozen reference of the pre-optimization reducer. Keep this test-specific,
+ // never a runtime fallback or an additional storage path.
+ function referenceMerge(routine={},store){
+  const rows=readRecordedAnswers(store);if(!rows.length)return routine;
+  const merged={...routine,days:{...routine.days},outcomes:{...routine.outcomes},streakDeferred:{...routine.streakDeferred}};
+  for(const row of rows){const {day,path,fingerprint,outcome}=row;
+   const dayRows=merged.days[day]={...merged.days[day]};dayRows[path]=[...new Set([...(Array.isArray(dayRows[path])?dayRows[path]:[]),fingerprint])];
+   if(outcome){const dayOut=merged.outcomes[day]={...merged.outcomes[day]},bank=dayOut[path]={...dayOut[path]};
+    if(path.startsWith('Mock-Tests/')||!bank[fingerprint]||bank[fingerprint]==='skipped')bank[fingerprint]=outcome}
+   if(Array.isArray(merged.streakDeferred[day]?.[path])){const deferred=merged.streakDeferred[day]={...merged.streakDeferred[day]};deferred[path]=deferred[path].filter(k=>k!==fingerprint)}
+  }
+  return merged;
+ }
+ const d1='2026-12-25',d2='2026-12-26',chapter='Chapters/A/MCQs/Bank.md',master='Mock-Tests/NORCET-Mains-Test-Series-001-160.md',other='Chapters/B/MCQs/Other.md';
+ const row=(day,path,fingerprint,outcome,at=1)=>({day,path,fingerprint,attemptId:'fixture-'+at,at,...(outcome===undefined?{}:{outcome})});
+ const key=r=>ANSWER_PREFIX+JSON.stringify([r.day,r.path,r.fingerprint]);
+ function readOnlyStore(records){
+  const entries=records.map(r=>[key(r),JSON.stringify(r)]);
+  entries.push(['unrelated-unknown-key','retain'],[ANSWER_PREFIX+'malformed','{broken'],[ANSWER_PREFIX+'["2026-02-31","Chapters/A/MCQs/Bank.md","ff-1"]',JSON.stringify(row('2026-02-31',chapter,'ff-1','correct'))]);
+  const keys=entries.map(([k])=>k),values=new Map(entries);
+  return {length:keys.length,key:i=>keys[i]??null,getItem:k=>values.get(k)??null,setItem(){throw Error('Merge must be read-only')},removeItem(){throw Error('Merge must be read-only')},entries};
+ }
+ function deepFreeze(v){if(v&&typeof v==='object'&&!Object.isFrozen(v)){Object.freeze(v);for(const x of Object.values(v))deepFreeze(x)}return v}
+ const legacy=deepFreeze({
+  days:{[d1]:{[chapter]:['a-1','a-1','legacy-extra',null,'b-1'],[master]:['a-1'],[other]:['keep','keep'],unknown:'retain'},[d2]:['preserve-array-field'],unknown:'retain-day'},
+  outcomes:{[d1]:{[chapter]:{'a-1':'correct','b-1':'skipped','c-1':'unrecognized-old-value',unknown:'retain'},[master]:{'a-1':'correct'},[other]:{unknown:'retain'}},[d2]:{[chapter]:['legacy-numeric-field']},unknown:'retain-outcome-day'},
+  streakDeferred:{[d1]:{[chapter]:['a-1','a-1','b-1','c-1','untouched',null],[master]:['a-1'],[other]:['keep','keep'],unknown:'retain'},[d2]:{[chapter]:'not-an-array'},unknown:'retain-deferred-day'},
+  banks:{keep:{opaque:'retain'}},opaque:{nested:['keep']}
+ });
+ const interleaved=readOnlyStore([
+  row(d1,chapter,'a-1','incorrect',1),row(d2,chapter,'d-1','correct',2),row(d1,master,'a-1','incorrect',3),
+  row(d1,chapter,'b-1','correct',4),row(d2,other,'e-1',undefined,5),row(d1,chapter,'c-1','incorrect',6),
+  row(d1,chapter,'f-1',undefined,7),row(d2,chapter,'a-1','correct',8)
+ ]);
+ const before=JSON.stringify(legacy),rawBefore=JSON.stringify(interleaved.entries);
+ const next=mergeRecordedAnswers(legacy,interleaved);
+ assert.deepEqual(next,referenceMerge(legacy,interleaved));
+ assert.equal(JSON.stringify(next),JSON.stringify(referenceMerge(legacy,interleaved)));
+ assert.equal(JSON.stringify(legacy),before);assert.equal(JSON.stringify(interleaved.entries),rawBefore);
+ assert.deepEqual(next.days[d1][chapter],['a-1','legacy-extra',null,'b-1','c-1','f-1']);
+ assert.deepEqual(next.days[d1][other],['keep','keep']);assert.equal(next.outcomes[d1][chapter]['a-1'],'correct');
+ assert.equal(next.outcomes[d1][chapter]['b-1'],'correct');assert.equal(next.outcomes[d1][chapter]['c-1'],'unrecognized-old-value');
+ assert.equal(next.outcomes[d1][chapter]['f-1'],undefined);assert.equal(next.outcomes[d1][master]['a-1'],'incorrect');
+ assert.deepEqual(next.streakDeferred[d1][chapter],['untouched',null]);assert.deepEqual(next.streakDeferred[d1][other],['keep','keep']);
+ assert.equal(next.streakDeferred[d2][chapter],'not-an-array');
+ assert.strictEqual(mergeRecordedAnswers(legacy,new Store()),legacy);
+ assert.equal(JSON.stringify(mergeRecordedAnswers(next,interleaved)),JSON.stringify(next));
+ // A second invocation sees current store contents immediately; nothing is
+ // globally cached or written, including cross-tab additions.
+ const newer=readOnlyStore([...interleaved.entries.slice(0,8).map(([,v])=>JSON.parse(v)),row(d2,chapter,'10-1','incorrect',9)]);
+ assert.equal(mergeRecordedAnswers(legacy,newer).outcomes[d2][chapter]['10-1'],'incorrect');
+ const largeRows=[],large={days:{},banks:{metadata:{unchecked:'retain'}},outcomes:{},streakDeferred:{},unknown:'preserve'};
+ for(let i=0;i<3200;i++){
+  const day=ordinalDay(dayOrdinal('2026-01-01')+i%20),group=Math.floor(i/20),p=group%2?chapter:master,fingerprint=(i+1).toString(16)+'-123';
+  const outcome=i%4===0?undefined:i%2?'correct':'incorrect';
+  largeRows.push(row(day,p,fingerprint,outcome,i+1));
+  if(i%3===0){
+   const ids=((large.days[day]||={})[p]||=[]);ids.push(fingerprint);if(i%9===0)ids.push(fingerprint);
+   ((large.outcomes[day]||={})[p]||={})[fingerprint]=i%2?'incorrect':'skipped';
+   ((large.streakDeferred[day]||={})[p]||=[]).push(fingerprint);
+  }
+ }
+ deepFreeze(large);const largeBefore=JSON.stringify(large),largeStore=readOnlyStore(largeRows);
+ const expected=referenceMerge(large,largeStore),actual=mergeRecordedAnswers(large,largeStore);
+ assert.equal(JSON.stringify(actual),JSON.stringify(expected));assert.equal(JSON.stringify(large),largeBefore);
+ assert.equal(readRecordedAnswers(largeStore).length,3200);
+ assert.deepEqual(getStudyStreak({routine:actual,store:largeStore,now:at('2026-01-20')}),getStudyStreak({routine:expected,store:largeStore,now:at('2026-01-20')}));
+ assert.deepEqual(getStudyActivityYear({routine:actual,store:largeStore,now:at('2026-01-20')}),getStudyActivityYear({routine:expected,store:largeStore,now:at('2026-01-20')}));
+ console.log('Grouped answer merge parity: exact legacy precedence/order/unknown fields, deferred shapes, fresh read-only storage, 3,200-row interleaved ledger and streak/calendar passed.');
+ }

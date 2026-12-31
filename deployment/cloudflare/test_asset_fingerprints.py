@@ -57,21 +57,28 @@ class AssetTests(unittest.TestCase):
     def test_native_ssc_shell_reuses_exact_content_addressed_assets(self):
         with TemporaryDirectory() as temp:
             root=self.fixture(temp)
-            (root/"ssc-catalog.json").write_text('{"schema":1,"exam":"ssc","chapters":[{"id":"quant-geometry"}]}')
+            (root/"ssc-catalog.json").write_text('{"schema":1,"exam":"ssc","chapters":[{"id":"quant-geometry"}],"mocks":[{"id":"cgl-2026-tier1-mock-01","profileId":"cgl-2026-tier1","seriesId":"cgl-2026-tier1"}]}')
             (root/"public-study.css").write_text("article { color: inherit }")
             shell=(root/"exams.html").read_text()
-            entries=("ssc/index.html","ssc/mock-tests/index.html","ssc/chapters/quant-geometry/index.html")
+            entries=("ssc/index.html","ssc/mock-tests/index.html","ssc/mock-tests/saved/index.html","ssc/mock-tests/cgl-2026-tier1/index.html","ssc/mock-tests/cgl-2026-tier1-mock-01/index.html","ssc/mock-tests/cgl-2026-tier1-mock-01/result/index.html","ssc/chapters/quant-geometry/index.html")
             for entry in entries:
                 dest=root/entry
                 dest.parent.mkdir(parents=True,exist_ok=True)
                 base="../"*(len(Path(entry).parts)-1)
-                dest.write_text(shell.replace("<head>",f'<head><base href="{base}">').replace("</head>",'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+                robots='<meta name="robots" content="noindex, follow">' if entry.startswith('ssc/mock-tests/') and entry!='ssc/mock-tests/index.html' else ''
+                dest.write_text(shell.replace("<head>",f'<head><base href="{base}">').replace("</head>",robots+'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
             (root/"study-metrics.json").write_text('{"masterSeries":{"records":[{"profile":"norcet-mains-practice","number":4}]}}')
-            norcet_entries=("norcet/mock-tests/index.html","norcet/mock-tests/mock-004/index.html")
+            norcet_entries=("norcet/mock-tests/index.html","norcet/mock-tests/mock-004/index.html","norcet/mock-tests/mock-004/result/index.html")
             master=(root/"master-series.html").read_text()
             for entry in norcet_entries:
                 dest=root/entry;dest.parent.mkdir(parents=True,exist_ok=True)
-                dest.write_text(master.replace("<head>",'<head><base href="'+"../"*(len(Path(entry).parts)-1)+'">').replace("</head>",'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+                robots='<meta name="robots" content="noindex, follow">' if entry!='norcet/mock-tests/index.html' else ''
+                dest.write_text(master.replace("<head>",'<head><base href="'+"../"*(len(Path(entry).parts)-1)+'">').replace("</head>",robots+'<link rel="stylesheet" href="./public-study.css?v=2"></head>'))
+            native_route="/nursing/example/study/mcqs/bank-0123456789abcdef/"
+            reader_entry=native_route.lstrip("/")+"index.html"
+            reader=root/reader_entry;reader.parent.mkdir(parents=True)
+            reader.write_text((root/"index.html").read_text().replace("<head>",'<head><base href="../../../../../"><meta name="nursing-native-source" content="Chapters/Example/MCQs/Bank.md"><meta name="robots" content="noindex, follow">'))
+            (root/"native-nursing-study-routes.json").write_text('{"schema":1,"routes":{"'+native_route+'":"Chapters/Example/MCQs/Bank.md"}}')
             result=fingerprint_assets(root,frozenset({"a.css","a.js"}))
             self.assertEqual(len(result),3)
             shared=[v for _,_,v in AssetTags((root/"exams.html").read_text()).refs[:2]]
@@ -83,7 +90,17 @@ class AssetTests(unittest.TestCase):
                 parsed=AssetTags((root/entry).read_text())
                 self.assertEqual([v for _,_,v in parsed.refs[:2]],shared)
                 self.assertTrue(parsed.refs[-1][2].startswith("./_static/"))
+            rendered_reader=AssetTags(reader.read_text())
+            self.assertEqual(rendered_reader.bases,["../../../../../"])
+            self.assertEqual([value for _,_,value in rendered_reader.refs[:2]],shared)
+            self.assertIn('name="nursing-native-source"',reader.read_text())
+            self.assertIn('content="noindex, follow"',reader.read_text())
             self.assertEqual(fingerprint_assets(root,frozenset({"a.css","a.js"})),result)
+            unowned=reader.parent.parent/"unowned-0123456789abcdef"/"index.html"
+            unowned.parent.mkdir();unowned.write_text(reader.read_text())
+            with self.assertRaisesRegex(ValueError,"Unexpected Nursing reader cache entries"):
+                fingerprint_assets(root,frozenset({"a.css","a.js"}))
+            unowned.unlink()
             broken=root/entries[-1]
             broken.write_text(broken.read_text().replace('<base href="../../../">','<base href="../">'))
             with self.assertRaisesRegex(ValueError,"Unexpected SSC cache entry base"):

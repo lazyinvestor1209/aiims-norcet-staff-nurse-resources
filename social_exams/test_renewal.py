@@ -60,8 +60,13 @@ class RenewalTests(unittest.TestCase):
         self.assertIn("UNKNOWN_DIAGNOSTIC",out.getvalue())
 
     def test_new_variants_all_topics_render(self):
+        from carousel_lessons import safe_carousel_group
+        from render import formula_mode
         for topic in TOPIC_KEYS:
-            qs=candidates(topic,self.day,6)[:3]
+            pool=candidates(topic,self.day,6)
+            qs=pool[:3]
+            if not formula_mode(qs):qs=safe_carousel_group(pool)
+            self.assertIsNotNone(qs)
             self.assertEqual(len(qs),3)
             self.assertEqual(len({q.id for q in qs}),3)
             self.assertTrue(all(eligible(q) and q.difficulty=="Easy" and len(set(q.options))==4 for q in qs))

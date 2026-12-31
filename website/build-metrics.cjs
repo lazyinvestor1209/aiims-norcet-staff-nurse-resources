@@ -277,6 +277,11 @@ const sourceLookup=row=>{
  return {q,category:'mcq',reviewable:true,blob,digest:createHash('sha256').update(raw).digest('hex'),active:true};
 };
 const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex'),sourceLookup,chapterMockStems},[...missionStems],masterArchiveManifest,masterComposites.papers);
+// Exact reviewed whole-mock difficulty is additive metadata only. Existing
+// item difficulty histograms, grading identities and question counts stay intact.
+const difficultyRecords=[...chapters.flatMap(c=>c.records),...historicalRecords,...masterSeries.records,...masterSeries.archives];
+const reviewedMockCount=require('../deployment/mock-difficulty.cjs').applyNursingReviews(root,difficultyRecords,{parseBank,bankSignature,questionDifficulty,countSlots},{activeDigests:reviewedDigests,archiveManifest:masterArchiveManifest,profiles:masterSeries.profiles});
+console.log('NURSING WHOLE-MOCK DIFFICULTY:',reviewedMockCount,'reviewed;',difficultyRecords.filter(r=>r.category==='mock').length-reviewedMockCount,'pending');
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
  const file=masterFiles.find(f=>f.path===record.path);
@@ -301,9 +306,6 @@ assert(chapters.some(c=>c.records.some(r=>r.path==='Chapters/Eye-and-ENT-Nursing
 assert(heldSummary.uniqueStemsExcluded<=heldSummary.scoreable);
 console.log('PUBLICATION HOLD:',JSON.stringify(heldSummary));
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
-// Home needs only workstream headings and the first chapter link in each row.
-// Keep the canonical Markdown and complete Library route intact; this projection
-// removes a separate source-cache download from the Home startup dependency chain.
 const homeLibraryIndex=fs.readFileSync(path.join(root,'Chapters','NORCET-Full-Chapter-Index.md'),'utf8').split(/\r?\n/).map(line=>line.match(/^## Workstream\s+\d+\s+[—–-]\s+(.+)$/)?.[0]||line.match(/^\| \[([^\]]+)\]\(([A-Za-z0-9-]+)\/README\.md\)/)?.[0]||'').filter(Boolean).join('\n');
 assert(homeLibraryIndex.includes('## Workstream')&&homeLibraryIndex.includes('/README.md)'),'Home library index projection is empty');
 const output={schema:1,homeLibraryIndex,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
