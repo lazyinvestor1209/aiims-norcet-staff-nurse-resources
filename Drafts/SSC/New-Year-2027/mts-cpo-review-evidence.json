@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "status": "held-unreviewed-no-publication",
+  "sourceBase": "b025b24418c6ef5cc964632afe489e6b78548abe",
+  "expected": {
+    "mts": {
+      "questions": 90,
+      "eligibleHindi": 65,
+      "EnglishOnly": 25
+    },
+    "cpo": {
+      "questions": 100,
+      "eligibleHindi": 75,
+      "EnglishOnly": 25
+    }
+  },
+  "officialPattern": {
+    "mts": "SSC 2025 MTS notice pp19–20, two 45-minute sessions 20/20 + 25/25, +3, no negative Session I, −1 in Session II: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf?mode=light#page=20",
+    "cpo": "SSC 2026 CPO notice §12.1–12.2 p16, 4 ×25/15-minute, +1/−0.25, English-only part IV: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16"
+  },
+  "authorChecks": {
+    "totalOriginal": 190,
+    "eligibleHindi": 140,
+    "englishOnly": 50,
+    "uniqueIds": 190,
+    "uniqueNormalizedStems": 190,
+    "uniqueNormalizedObjectives": 190,
+    "liveCompared": 2510,
+    "heldCompared": 300,
+    "heldPullRequests": [
+      969,
+      979,
+      1002,
+      1064
+    ],
+    "exactNormalizedCollisions": 0,
+    "nearMatchReview": "Identified and replaced repeated compounded-interest differential, reciprocal-square algebra, exact half-hour clock-angle paradigms and curator-archivist analogy; remaining source/topic overlap requires independent review.",
+    "questionCount": "90/100",
+    "difficultyTentative": {
+      "mts": {
+        "easy": 38,
+        "medium": 47,
+        "difficult": 5
+      },
+      "cpo": {
+        "easy": 12,
+        "medium": 70,
+        "difficult": 18
+      }
+    }
+  },
+  "blockers": [
+    "Author original draft; independent full content/Hindi/answer choice rationale verification has not been performed. No question is marked reviewed.",
+    "Several GA references still require exact source locator and fact readback; broad official textbook landing references must not be accepted as verified.",
+    "MTS draft needs independent exam-relative difficulty evaluation and possible stronger items; L3 whole-paper review not assigned yet.",
+    "Native special suffix should be supported by exact released scheduler/route/index/difficulty validation. No source-index admission, calendar, website or account change.",
+    "Before admission, compare with concurrent final special candidates and latest main, verify complete source-index pins, test strict and flexible + Hindi presentation, exact timing and scores, accessibility and recovery."
+  ],
+  "publication": "No dates, no mock source-index changes, no production deployment."
+}
