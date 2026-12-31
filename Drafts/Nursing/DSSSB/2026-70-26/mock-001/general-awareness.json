@@ -366,51 +366,53 @@
   {
     "id": "dsssb:70-26:m001:g08",
     "section": "general-awareness",
-    "topic": "environment",
-    "difficulty": "easy",
+    "topic": "migratory-species-conservation",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A policy workshop is focused specifically on conserving and sustainably using wetlands. Which international treaty is most directly relevant?",
+        "text": "A wildlife conservation plan requires several countries along an animal's migration route to coordinate habitat protection. Which UN environmental treaty is specifically focused on migratory wild animals and their habitats?",
         "options": [
-          "The Convention on Wetlands (Ramsar)",
-          "A treaty on commercial aviation",
-          "A treaty on international postal services",
-          "A treaty on international patent filing"
+          "Convention on Migratory Species (CMS)",
+          "Montreal Protocol",
+          "Basel Convention",
+          "Paris Agreement"
         ],
         "optionRationales": [
-          "The Convention on Wetlands provides the intergovernmental framework for conservation and wise use.",
-          "Commercial aviation treaties address air transport.",
-          "Postal agreements do not have wetlands as their primary subject.",
-          "Patent filing concerns intellectual property, not wetland conservation."
+          "CMS specifically focuses on conserving migratory animals across habitats and routes.",
+          "Montreal Protocol deals with ozone-layer protection, not migratory animals.",
+          "Basel Convention focuses on transboundary hazardous wastes.",
+          "Paris Agreement addresses climate change, not this specific wildlife mandate."
         ],
-        "rationale": "A. Correct: The Convention on Wetlands provides the intergovernmental framework for conservation and wise use.\n\nB. Incorrect: Commercial aviation treaties address air transport.\n\nC. Incorrect: Postal agreements do not have wetlands as their primary subject.\n\nD. Incorrect: Patent filing concerns intellectual property, not wetland conservation."
+        "rationale": "A. Correct: CMS specifically focuses on conserving migratory animals across habitats and routes.\n\nB. Incorrect: Montreal Protocol deals with ozone-layer protection, not migratory animals.\n\nC. Incorrect: Basel Convention focuses on transboundary hazardous wastes.\n\nD. Incorrect: Paris Agreement addresses climate change, not this specific wildlife mandate."
       },
       "hi": {
-        "text": "एक नीति कार्यशाला खास तौर पर आर्द्रभूमियों के संरक्षण और टिकाऊ उपयोग पर केंद्रित है। कौन-सी अंतरराष्ट्रीय संधि सबसे सीधे संबंधित है?",
+        "text": "वन्यजीवों के संरक्षण की एक योजना में प्रवास के रास्ते में पड़ने वाले कई देशों को उनके आवास बचाने के लिए साथ काम करना है। संयुक्त राष्ट्र की कौन-सी पर्यावरण संधि खास तौर पर प्रवासी वन्यजीवों और उनके आवासों से जुड़ी है?",
         "options": [
-          "आर्द्रभूमि संधि (रामसर)",
-          "वाणिज्यिक विमानन की संधि",
-          "अंतरराष्ट्रीय डाक सेवाओं की संधि",
-          "अंतरराष्ट्रीय पेटेंट आवेदन की संधि"
+          "प्रवासी प्रजातियों का सम्मेलन (CMS)",
+          "मॉन्ट्रियल प्रोटोकॉल",
+          "बेसल संधि",
+          "पेरिस समझौता"
         ],
         "optionRationales": [
-          "आर्द्रभूमि संधि संरक्षण और समझदारी से उपयोग के लिए देशों को साझा व्यवस्था देती है।",
-          "विमानन संधियाँ हवाई परिवहन से संबंधित होती हैं।",
-          "डाक समझौतों का मुख्य विषय आर्द्रभूमि नहीं है।",
-          "पेटेंट आवेदन बौद्धिक संपदा से जुड़ा है, आर्द्रभूमि संरक्षण से नहीं।"
+          "CMS प्रवासी वन्यजीवों, उनके आवासों और प्रवास मार्गों के संरक्षण पर केंद्रित है।",
+          "मॉन्ट्रियल प्रोटोकॉल ओजोन परत की सुरक्षा से जुड़ा है, प्रवासी वन्यजीवों से नहीं।",
+          "बेसल संधि सीमा पार खतरनाक कचरे से जुड़ी है।",
+          "पेरिस समझौता जलवायु परिवर्तन से जुड़ा है, इस विशेष वन्यजीव जिम्मेदारी से नहीं।"
         ],
-        "rationale": "A. सही। आर्द्रभूमि संधि संरक्षण और समझदारी से उपयोग के लिए देशों को साझा व्यवस्था देती है।\n\nB. गलत। विमानन संधियाँ हवाई परिवहन से संबंधित होती हैं।\n\nC. गलत। डाक समझौतों का मुख्य विषय आर्द्रभूमि नहीं है।\n\nD. गलत। पेटेंट आवेदन बौद्धिक संपदा से जुड़ा है, आर्द्रभूमि संरक्षण से नहीं।"
+        "rationale": "A. सही। CMS प्रवासी वन्यजीवों, उनके आवासों और प्रवास मार्गों के संरक्षण पर केंद्रित है।\n\nB. गलत। मॉन्ट्रियल प्रोटोकॉल ओजोन परत की सुरक्षा से जुड़ा है, प्रवासी वन्यजीवों से नहीं।\n\nC. गलत। बेसल संधि सीमा पार खतरनाक कचरे से जुड़ी है।\n\nD. गलत। पेरिस समझौता जलवायु परिवर्तन से जुड़ा है, इस विशेष वन्यजीव जिम्मेदारी से नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ramsar.org/about-convention-wetlands",
-      "locator": "Convention purpose explicitly stated.",
-      "additionalSources": [],
+      "url": "https://www.cms.int/convention-text",
+      "locator": "Arts I/II",
+      "additionalSources": [
+        "https://www.cms.int/page/introduction-0"
+      ],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
@@ -460,8 +462,8 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://udd.delhi.gov.in/sites/default/files/2022-12/dsr2021_compressed_1.pdf#page=60",
-      "locator": "Physical Setting section 2.5 Delhi Ridge and Aravalli.",
+      "url": "https://forest.delhi.gov.in/sites/default/files/generic_multiple_files/plants_of_the_northern_aravalli_range_in_delhi.pdf#page=11",
+      "locator": "Delhi Forest Department, Northern Aravalli range",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -522,7 +524,7 @@
   {
     "id": "dsssb:70-26:m001:g11",
     "section": "general-awareness",
-    "topic": "biology",
+    "topic": "biology-potato-vegetative-propagation",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -530,43 +532,45 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "In the usual stomatal mechanism, water enters the guard cells of a leaf and they swell. What happens to the pore between them?",
+        "text": "A gardener plants equal-size pieces of a potato tuber in the same moist soil. One piece has an intact 'eye' but the other has no bud. Why is the first piece more likely to grow a new plant by vegetative propagation?",
         "options": [
-          "It closes because the cells lose water.",
-          "It opens.",
-          "It becomes a root hair.",
-          "It turns into a vascular tube."
+          "The eye is a seed formed after fertilisation.",
+          "The eye contains a bud that can develop into a shoot.",
+          "The eye is a flower that has already produced pollen.",
+          "The eye is a root hair that cannot form a shoot."
         ],
         "optionRationales": [
-          "The question describes water entering the cells, not leaving them.",
-          "Water entry makes the guard cells swell in a way that opens the stomatal pore.",
-          "A root hair is a different structure and does not form from a stomatal pore.",
-          "A stomatal pore does not transform into a vascular tube."
+          "A potato eye is a vegetative bud, not a fertilised seed.",
+          "Its bud can grow into a shoot and form a new plant.",
+          "The eye is not a flower or pollen source.",
+          "It is a bud on the stem tuber, not a root hair."
         ],
-        "rationale": "A. Incorrect: The question describes water entering the cells, not leaving them.\n\nB. Correct: Water entry makes the guard cells swell in a way that opens the stomatal pore.\n\nC. Incorrect: A root hair is a different structure and does not form from a stomatal pore.\n\nD. Incorrect: A stomatal pore does not transform into a vascular tube."
+        "rationale": "A. Incorrect: A potato eye is a vegetative bud, not a fertilised seed.\n\nB. Correct: Its bud can grow into a shoot and form a new plant.\n\nC. Incorrect: The eye is not a flower or pollen source.\n\nD. Incorrect: It is a bud on the stem tuber, not a root hair."
       },
       "hi": {
-        "text": "रंध्र की सामान्य प्रक्रिया में पत्ती की रक्षक कोशिकाओं में पानी जाता है और वे फूलती हैं। उनके बीच का छिद्र क्या करता है?",
+        "text": "माली आलू के कंद के बराबर आकार वाले दो टुकड़े एक जैसी नम मिट्टी में लगाता है। एक टुकड़े में साबुत 'आँख' है लेकिन दूसरे में कोई कली नहीं है। पहले टुकड़े से वानस्पतिक प्रजनन द्वारा नया पौधा बनने की संभावना अधिक क्यों है?",
         "options": [
-          "पानी की कमी से बंद हो जाता है।",
-          "वह खुल जाता है।",
-          "वह मूल रोम बन जाता है।",
-          "वह संवहन नली बन जाता है।"
+          "आँख निषेचन के बाद बना बीज है।",
+          "आँख में कली होती है, जिससे नया तना निकल सकता है।",
+          "आँख ऐसा फूल है जिसमें पराग पहले ही बन चुका है।",
+          "आँख जड़ का रोम है जिससे नया तना नहीं बन सकता।"
         ],
         "optionRationales": [
-          "सवाल में पानी कोशिकाओं के अंदर जा रहा है, बाहर नहीं।",
-          "पानी अंदर आने पर रक्षक कोशिकाएँ फूलती हैं और रंध्र खुलता है।",
-          "मूल रोम अलग संरचना है और रंध्र से नहीं बनता।",
-          "रंध्र संवहन नली में नहीं बदलता।"
+          "आलू की आँख वानस्पतिक कली है, निषेचित बीज नहीं।",
+          "कली से नया तना निकल सकता है और नया पौधा बन सकता है।",
+          "आँख फूल या पराग का स्रोत नहीं है।",
+          "यह तने के कंद की कली है, जड़ का रोम नहीं।"
         ],
-        "rationale": "A. गलत। सवाल में पानी कोशिकाओं के अंदर जा रहा है, बाहर नहीं।\n\nB. सही। पानी अंदर आने पर रक्षक कोशिकाएँ फूलती हैं और रंध्र खुलता है।\n\nC. गलत। मूल रोम अलग संरचना है और रंध्र से नहीं बनता।\n\nD. गलत। रंध्र संवहन नली में नहीं बदलता।"
+        "rationale": "A. गलत। आलू की आँख वानस्पतिक कली है, निषेचित बीज नहीं।\n\nB. सही। कली से नया तना निकल सकता है और नया पौधा बन सकता है।\n\nC. गलत। आँख फूल या पराग का स्रोत नहीं है।\n\nD. गलत। यह तने के कंद की कली है, जड़ का रोम नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=5",
-      "locator": "NCERT Life Processes explains swelling guard cells opens the pore.",
-      "additionalSources": [],
+      "url": "https://ncert.nic.in/textbook/pdf/gesc108.pdf#page=2",
+      "locator": "Vegetative propagation",
+      "additionalSources": [
+        "https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classVItoVIII/science/fhelm204.pdf#page=22"
+      ],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
@@ -626,7 +630,7 @@
   {
     "id": "dsssb:70-26:m001:g13",
     "section": "general-awareness",
-    "topic": "constitution-finance",
+    "topic": "constitution-public-account",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -634,42 +638,42 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "Which constitutional body recommends how the net proceeds of shareable Union taxes are distributed between the Union and the States?",
+        "text": "Under Article 266(2) of India's Constitution, public money received by or on behalf of the Union Government, other than the categories assigned to its Consolidated Fund by Article 266(1), must be credited to which account?",
         "options": [
-          "National Green Tribunal",
-          "Finance Commission",
-          "Election Commission",
-          "Union Public Service Commission"
+          "Contingency Fund of India",
+          "Public Account of India",
+          "Consolidated Fund of a State",
+          "Reserve Bank's own capital account"
         ],
         "optionRationales": [
-          "The Tribunal adjudicates specified environmental matters, not this constitutional tax distribution.",
-          "Article 280 assigns this recommendation to the Finance Commission.",
-          "Election Commission administers specified elections, rather than tax distribution.",
-          "UPSC is concerned with public service recruitment and related matters, not this recommendation."
+          "Article 267 concerns an imprest for unforeseen expenditure, not this receipt category.",
+          "Article 266(2) assigns these other public moneys to the Public Account of India.",
+          "These are Union receipts, not a State's Consolidated Fund.",
+          "It is a constitutional government account, not RBI's own capital."
         ],
-        "rationale": "A. Incorrect: The Tribunal adjudicates specified environmental matters, not this constitutional tax distribution.\n\nB. Correct: Article 280 assigns this recommendation to the Finance Commission.\n\nC. Incorrect: Election Commission administers specified elections, rather than tax distribution.\n\nD. Incorrect: UPSC is concerned with public service recruitment and related matters, not this recommendation."
+        "rationale": "A. Incorrect: Article 267 concerns an imprest for unforeseen expenditure, not this receipt category.\n\nB. Correct: Article 266(2) assigns these other public moneys to the Public Account of India.\n\nC. Incorrect: These are Union receipts, not a State's Consolidated Fund.\n\nD. Incorrect: It is a constitutional government account, not RBI's own capital."
       },
       "hi": {
-        "text": "साझा किए जाने वाले संघीय करों की शुद्ध आय केंद्र और राज्यों में कैसे बाँटी जाए, इसकी सिफारिश कौन-सी संवैधानिक संस्था करती है?",
+        "text": "भारतीय संविधान के अनुच्छेद 266(2) के तहत केंद्र सरकार को या उसकी ओर से प्राप्त वह सार्वजनिक धन, जो अनुच्छेद 266(1) के तहत उसकी संचित निधि में जाने वाली श्रेणियों में नहीं आता, किस खाते में जमा किया जाता है?",
         "options": [
-          "राष्ट्रीय हरित अधिकरण",
-          "वित्त आयोग",
-          "निर्वाचन आयोग",
-          "संघ लोक सेवा आयोग"
+          "भारत की आकस्मिकता निधि",
+          "भारत का लोक लेखा (Public Account of India)",
+          "किसी राज्य की संचित निधि",
+          "RBI का अपना पूँजी खाता"
         ],
         "optionRationales": [
-          "अधिकरण पर्यावरण के तय मामलों का निर्णय करता है, यह संवैधानिक कर वितरण नहीं।",
-          "अनुच्छेद 280 यह सिफारिश वित्त आयोग को सौंपता है।",
-          "निर्वाचन आयोग तय चुनावों का संचालन करता है, करों का बँटवारा नहीं।",
-          "UPSC लोक सेवा भर्ती और संबंधित मामलों से जुड़ा है, इस सिफारिश से नहीं।"
+          "अनुच्छेद 267 अप्रत्याशित खर्च के लिए अग्रिम निधि से जुड़ा है, इस प्रकार की प्राप्ति से नहीं।",
+          "अनुच्छेद 266(2) इस अन्य सार्वजनिक धन को भारत के लोक लेखे में जमा करने की व्यवस्था करता है।",
+          "यहाँ केंद्र सरकार की प्राप्तियाँ हैं, राज्य की संचित निधि नहीं।",
+          "यह संविधान के तहत सरकारी खाता है, RBI का अपना पूँजी खाता नहीं।"
         ],
-        "rationale": "A. गलत। अधिकरण पर्यावरण के तय मामलों का निर्णय करता है, यह संवैधानिक कर वितरण नहीं।\n\nB. सही। अनुच्छेद 280 यह सिफारिश वित्त आयोग को सौंपता है।\n\nC. गलत। निर्वाचन आयोग तय चुनावों का संचालन करता है, करों का बँटवारा नहीं।\n\nD. गलत। UPSC लोक सेवा भर्ती और संबंधित मामलों से जुड़ा है, इस सिफारिश से नहीं।"
+        "rationale": "A. गलत। अनुच्छेद 267 अप्रत्याशित खर्च के लिए अग्रिम निधि से जुड़ा है, इस प्रकार की प्राप्ति से नहीं।\n\nB. सही। अनुच्छेद 266(2) इस अन्य सार्वजनिक धन को भारत के लोक लेखे में जमा करने की व्यवस्था करता है।\n\nC. गलत। यहाँ केंद्र सरकार की प्राप्तियाँ हैं, राज्य की संचित निधि नहीं।\n\nD. गलत। यह संविधान के तहत सरकारी खाता है, RBI का अपना पूँजी खाता नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=192",
-      "locator": "Article 280(3)(a).",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=359",
+      "locator": "Articles 266(1)–(2), 267(1)",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -835,7 +839,7 @@
     "id": "dsssb:70-26:m001:g17",
     "section": "general-awareness",
     "topic": "constitution-elections",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_hi",
@@ -930,8 +934,8 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://mospi.gov.in/uploads/documents/documents/1770882257889-Expert_Group_Report_CPI.pdf#page=59",
-      "locator": "Fixed-weight price-relative formula",
+      "url": "https://mospi.gov.in/sites/default/files/publication_reports/manual_cpi_2010.pdf#page=27",
+      "locator": "MoSPI CPI manual, base-weighted price relatives",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"

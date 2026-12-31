@@ -3,7 +3,7 @@
   "kind": "held-original-exam-practice",
   "profileId": "dsssb-2026-70-26",
   "id": "dsssb-2026-70-26-mock-001",
-  "title": "DSSSB Nursing Officer 2027 Preparation — Full Mock 001 (incomplete draft)",
+  "title": "DSSSB Nursing Officer 2027 Preparation — Full Mock 001 (held review draft)",
   "releaseState": "held",
   "complete": false,
   "questionsAuthored": 200,
@@ -65,8 +65,8 @@
       "file": "nursing.json"
     }
   ],
-  "review": "200 authored held items (160 bilingual, 20 Hindi-only, 20 English-only). Extended independent review flagged clinical and common duplicates; all known flagged row objectives now replaced, subject to exact independent re-review and held-import screen. Whole-paper dedup and L1–L6 calibration pending. No release or PYQ claim.",
-  "difficulty": "200 authored items: 53 easy, 112 medium, 35 difficult; overall L1–L6 pending independent expert review.",
+  "review": "200 authored held items (160 bilingual, 20 Hindi-only, 20 English-only). Assigned clinical independent review passed corrected objectives; GA/English second peer further flagged g07, g10, g15 pending distinct replacements; other common corrections integrated. Whole-paper independent review and final L1–L6 calibration pending. No release or PYQ claim.",
+  "difficulty": "200 authored items: 52 easy, 130 medium, 18 difficult; provisional overall L3 Moderate (DSSSB-relative, 200 items in 120 minutes); independent final calibration pending.",
   "questionIds": [
     "dsssb:70-26:m001:g01",
     "dsssb:70-26:m001:g02",

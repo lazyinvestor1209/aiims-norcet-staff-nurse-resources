@@ -362,7 +362,7 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "Identify the part containing an error: 'Neither of the two visitors / have signed / the register / yet.'",
+        "text": "In formal written English, identify the part containing an error: 'Neither of the two visitors / have signed / the register / yet.'",
         "options": [
           "have signed",
           "Neither of the two visitors",
@@ -547,7 +547,7 @@
     "id": "dsssb:70-26:m001:e18",
     "section": "english-language",
     "topic": "modifier",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_only",
@@ -579,7 +579,7 @@
     "id": "dsssb:70-26:m001:e19",
     "section": "english-language",
     "topic": "reading-comprehension",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_only",
@@ -611,14 +611,14 @@
     "id": "dsssb:70-26:m001:e20",
     "section": "english-language",
     "topic": "punctuation-complex-list",
-    "difficulty": "difficult",
+    "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
     "languagePolicy": "en_only",
     "answer": 2,
     "locales": {
       "en": {
-        "text": "Which sentence clearly separates the three city-and-state pairs using semicolons?",
+        "text": "Which sentence correctly punctuates a list of three city-and-state pairs?",
         "options": [
           "The centres are Jaipur; Rajasthan, Kochi; Kerala, and Pune; Maharashtra.",
           "The centres are Jaipur Rajasthan; Kochi Kerala; and Pune Maharashtra.",
