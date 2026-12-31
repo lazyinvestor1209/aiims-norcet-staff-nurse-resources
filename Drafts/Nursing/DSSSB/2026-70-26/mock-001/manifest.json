@@ -65,8 +65,8 @@
       "file": "nursing.json"
     }
   ],
-  "review": "200 authored held items (160 bilingual, 20 Hindi-only, 20 English-only). Assigned clinical and GA exact independent review corrections passed; full language re-review flagged five more English learning objectives now replaced with distinct candidates, awaiting final exact peer. Whole-paper final calibration pending. No release or PYQ claim.",
-  "difficulty": "200 authored items: 52 easy, 130 medium, 18 difficult; provisional overall L3 Moderate (DSSSB-relative, 200 items in 120 minutes); independent final calibration pending.",
+  "review": "200 original held items, 160 bilingual plus 20 English-only and 20 Hindi-only. Prior clinical and GA editorial reviews retained for unchanged items. The January 1 follow-up replaced source/learning-objective overlaps, checked changed items independently in both languages, and verified the complete nursing option permutation and printed bilingual numerals. See review-2027-01-01.json for exact scope and limitations. Whole-paper admission, full release CI, and distinct native DSSSB runtime remain pending; no publication or PYQ claim.",
+  "difficulty": "200 authored items: 52 easy, 130 medium, 18 difficult; provisional L3 Moderate (DSSSB-relative, 200 items in 120 minutes). Editorial difficulty strengthened in language replacements; final calibration and runtime verification pending.",
   "questionIds": [
     "dsssb:70-26:m001:g01",
     "dsssb:70-26:m001:g02",
@@ -269,5 +269,6 @@
     "dsssb:70-26:m001:n099",
     "dsssb:70-26:m001:n100"
   ],
-  "qualifyingNote": "Official notice page 25 requires minimum qualifying criteria for domain Section B and cumulative Sections A+B; no standalone Section A cutoff. This independent mock does not certify official eligibility, rank, cutoff or normalization."
+  "qualifyingNote": "Official notice page 25 requires minimum qualifying criteria for domain Section B and cumulative Sections A+B; no standalone Section A cutoff. This independent mock does not certify official eligibility, rank, cutoff or normalization.",
+  "reviewEvidence": "review-2027-01-01.json"
 }

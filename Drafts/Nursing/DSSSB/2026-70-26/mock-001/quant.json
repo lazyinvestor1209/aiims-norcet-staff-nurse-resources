@@ -242,7 +242,7 @@
   {
     "id": "dsssb:70-26:m001:q06",
     "section": "quant",
-    "topic": "simple-interest",
+    "topic": "simple-interest-withdrawn-versus-account-balance",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -250,36 +250,36 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "At 6% simple annual interest, what is the interest on ₹3,000 for one year?",
+        "text": "₹5,000 earns simple interest at 4% per year. At the end of the first year, all interest earned is withdrawn, leaving the original principal in the account. After the second year's interest is credited, no further withdrawal is made. What is the account balance then?",
         "options": [
-          "₹180",
-          "₹300",
-          "₹3,180",
-          "₹60"
+          "₹5,200",
+          "₹5,400",
+          "₹5,408",
+          "₹200"
         ],
         "optionRationales": [
-          "Interest=3,000×6×1/100=₹180.",
-          "₹300 would be 10% of the principal.",
-          "₹3,180 is principal plus interest, not interest alone.",
-          "₹60 is not 6% of ₹3,000."
+          "Each year earns ₹5,000×4/100=₹200. The first year's interest was withdrawn, so only the second year's ₹200 remains with the ₹5,000 principal.",
+          "This adds both years' interest even though the first was withdrawn.",
+          "This incorrectly capitalizes the first year's interest before calculating compound interest, contrary to the stated simple-interest arrangement.",
+          "₹200 is the second year's interest only, not the balance including principal."
         ],
-        "rationale": "A. Correct: Interest=3,000×6×1/100=₹180.\n\nB. Incorrect: ₹300 would be 10% of the principal.\n\nC. Incorrect: ₹3,180 is principal plus interest, not interest alone.\n\nD. Incorrect: ₹60 is not 6% of ₹3,000."
+        "rationale": "A. Correct: Each year earns ₹5,000×4/100=₹200. The first year's interest was withdrawn, so only the second year's ₹200 remains with the ₹5,000 principal.\n\nB. Incorrect: This adds both years' interest even though the first was withdrawn.\n\nC. Incorrect: This incorrectly capitalizes the first year's interest before calculating compound interest, contrary to the stated simple-interest arrangement.\n\nD. Incorrect: ₹200 is the second year's interest only, not the balance including principal."
       },
       "hi": {
-        "text": "6% वार्षिक साधारण ब्याज की दर पर ₹3,000 का एक वर्ष का ब्याज कितना होगा?",
+        "text": "₹5,000 पर 4% वार्षिक साधारण ब्याज मिलता है। पहले वर्ष के अंत में पूरा ब्याज निकाल लिया जाता है और मूलधन खाते में रहता है। दूसरे वर्ष का ब्याज जुड़ने के बाद कोई और निकासी नहीं होती। तब खाते में कितनी राशि होगी?",
         "options": [
-          "₹180",
-          "₹300",
-          "₹3,180",
-          "₹60"
+          "₹5,200",
+          "₹5,400",
+          "₹5,408",
+          "₹200"
         ],
         "optionRationales": [
-          "ब्याज=3,000×6×1/100=₹180।",
-          "₹300 मूलधन का 10% होगा।",
-          "₹3,180 मूलधन और ब्याज का कुल है, केवल ब्याज नहीं।",
-          "₹60, ₹3,000 का 6% नहीं है।"
+          "हर वर्ष ब्याज ₹5,000×4/100=₹200 है। पहले वर्ष का ब्याज निकाल लिया गया था, इसलिए मूलधन ₹5,000 के साथ केवल दूसरे वर्ष का ₹200 बचा है।",
+          "यह दोनों वर्षों का ब्याज जोड़ता है, जबकि पहले वर्ष का ब्याज निकाला जा चुका है।",
+          "यह पहले वर्ष के ब्याज को मूलधन में जोड़कर चक्रवृद्धि ब्याज लगाता है, जबकि सवाल में साधारण ब्याज है।",
+          "₹200 केवल दूसरे वर्ष का ब्याज है, मूलधन सहित खाते की राशि नहीं।"
         ],
-        "rationale": "A. सही। ब्याज=3,000×6×1/100=₹180।\n\nB. गलत। ₹300 मूलधन का 10% होगा।\n\nC. गलत। ₹3,180 मूलधन और ब्याज का कुल है, केवल ब्याज नहीं।\n\nD. गलत। ₹60, ₹3,000 का 6% नहीं है।"
+        "rationale": "A. सही। हर वर्ष ब्याज ₹5,000×4/100=₹200 है। पहले वर्ष का ब्याज निकाल लिया गया था, इसलिए मूलधन ₹5,000 के साथ केवल दूसरे वर्ष का ₹200 बचा है।\n\nB. गलत। यह दोनों वर्षों का ब्याज जोड़ता है, जबकि पहले वर्ष का ब्याज निकाला जा चुका है।\n\nC. गलत। यह पहले वर्ष के ब्याज को मूलधन में जोड़कर चक्रवृद्धि ब्याज लगाता है, जबकि सवाल में साधारण ब्याज है।\n\nD. गलत। ₹200 केवल दूसरे वर्ष का ब्याज है, मूलधन सहित खाते की राशि नहीं।"
       }
     },
     "source": {
@@ -778,7 +778,7 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A container holds 24 L of a mixture containing 25% juice. Eight litres of the uniform mixture are removed and replaced with 8 L of pure juice. What is the new juice concentration by volume?",
+        "text": "A container holds 24 L of a mixture containing 25% juice. 8 litres of the uniform mixture are removed and replaced with 8 L of pure juice. What is the new juice concentration by volume?",
         "options": [
           "50%",
           "33⅓%",
@@ -818,7 +818,7 @@
   {
     "id": "dsssb:70-26:m001:q18",
     "section": "quant",
-    "topic": "cyclic-units-digit",
+    "topic": "last-two-digits-symmetric-cubes",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -826,36 +826,36 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "What is the units digit of 7²³+3¹⁸?",
+        "text": "What are the last two digits of 19³ + 21³?",
         "options": [
-          "0",
-          "4",
-          "8",
-          "2"
+          "00",
+          "40",
+          "80",
+          "20"
         ],
         "optionRationales": [
-          "The two powers end in 3 and 9, so their sum ends in 2, not 0.",
-          "4 is not the units digit of 3+9.",
-          "8 is not the units digit of 3+9.",
-          "Powers of 7 have units digits 7,9,3,1 in a cycle of 4. Since 23 leaves remainder 3, 7²³ ends in 3. Powers of 3 cycle 3,9,7,1; 18 leaves remainder 2, so 3¹⁸ ends in 9. The sum ends in 3+9=12, whose units digit is 2."
+          "The last two digits of 19³ and 21³ are 59 and 61; their sum ends in 20, not 00.",
+          "Computing the cube sum gives 16,120; it does not end in 40.",
+          "The sum of the cubes is 16,120, not a number ending in 80.",
+          "Use (20−1)³+(20+1)³=2×20³+6×20=16,120. Equivalently add 6,859 and 9,261. The last two digits are 20."
         ],
-        "rationale": "A. Incorrect: The two powers end in 3 and 9, so their sum ends in 2, not 0.\n\nB. Incorrect: 4 is not the units digit of 3+9.\n\nC. Incorrect: 8 is not the units digit of 3+9.\n\nD. Correct: Powers of 7 have units digits 7,9,3,1 in a cycle of 4. Since 23 leaves remainder 3, 7²³ ends in 3. Powers of 3 cycle 3,9,7,1; 18 leaves remainder 2, so 3¹⁸ ends in 9. The sum ends in 3+9=12, whose units digit is 2."
+        "rationale": "A. Incorrect: The last two digits of 19³ and 21³ are 59 and 61; their sum ends in 20, not 00.\n\nB. Incorrect: Computing the cube sum gives 16,120; it does not end in 40.\n\nC. Incorrect: The sum of the cubes is 16,120, not a number ending in 80.\n\nD. Correct: Use (20−1)³+(20+1)³=2×20³+6×20=16,120. Equivalently add 6,859 and 9,261. The last two digits are 20."
       },
       "hi": {
-        "text": "7²³+3¹⁸ का इकाई अंक क्या है?",
+        "text": "19³ + 21³ के अंतिम दो अंक क्या हैं?",
         "options": [
-          "0",
-          "4",
-          "8",
-          "2"
+          "00",
+          "40",
+          "80",
+          "20"
         ],
         "optionRationales": [
-          "दोनों घातों के इकाई अंक 3 और 9 हैं; योग का इकाई अंक 2 है, 0 नहीं।",
-          "4, 3+9 का इकाई अंक नहीं है।",
-          "8, 3+9 का इकाई अंक नहीं है।",
-          "7 की घातों के इकाई अंक 7,9,3,1 चार के चक्र में हैं। 23 का शेष 3 है, इसलिए 7²³ का इकाई अंक 3। 3 का चक्र 3,9,7,1 है; 18 का शेष 2, इसलिए 3¹⁸ का इकाई अंक 9। योग 3+9=12, इकाई अंक 2 है।"
+          "19³ और 21³ के अंतिम दो अंक 59 और 61 हैं। उनका योग 120 है, इसलिए अंतिम दो अंक 20 हैं, 00 नहीं।",
+          "दोनों घनों का योग 16,120 है, जिसके अंत में 40 नहीं है।",
+          "दोनों घनों का योग 16,120 है, जिसके अंत में 80 नहीं है।",
+          "(20−1)³+(20+1)³=2×20³+6×20=16,120। या 6,859 और 9,261 जोड़ें। अंतिम दो अंक 20 हैं।"
         ],
-        "rationale": "A. गलत। दोनों घातों के इकाई अंक 3 और 9 हैं; योग का इकाई अंक 2 है, 0 नहीं।\n\nB. गलत। 4, 3+9 का इकाई अंक नहीं है।\n\nC. गलत। 8, 3+9 का इकाई अंक नहीं है।\n\nD. सही। 7 की घातों के इकाई अंक 7,9,3,1 चार के चक्र में हैं। 23 का शेष 3 है, इसलिए 7²³ का इकाई अंक 3। 3 का चक्र 3,9,7,1 है; 18 का शेष 2, इसलिए 3¹⁸ का इकाई अंक 9। योग 3+9=12, इकाई अंक 2 है।"
+        "rationale": "A. गलत। 19³ और 21³ के अंतिम दो अंक 59 और 61 हैं। उनका योग 120 है, इसलिए अंतिम दो अंक 20 हैं, 00 नहीं।\n\nB. गलत। दोनों घनों का योग 16,120 है, जिसके अंत में 40 नहीं है।\n\nC. गलत। दोनों घनों का योग 16,120 है, जिसके अंत में 80 नहीं है।\n\nD. सही। (20−1)³+(20+1)³=2×20³+6×20=16,120। या 6,859 और 9,261 जोड़ें। अंतिम दो अंक 20 हैं।"
       }
     },
     "source": {
@@ -866,7 +866,7 @@
   {
     "id": "dsssb:70-26:m001:q19",
     "section": "quant",
-    "topic": "simultaneous-equations",
+    "topic": "coin-count-three-denominations",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -874,36 +874,36 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "At a stationery shop, 3 identical notebooks and 2 identical pens cost ₹112. Two of the same notebooks and 5 of the same pens cost ₹115. What is the price of one notebook and one pen together?",
+        "text": "A cash drawer contains 32 coins, all worth ₹2, ₹5 or ₹10 each. Their total value is ₹154. The number of ₹2 coins is twice the number of ₹10 coins. How many ₹5 coins are there?",
         "options": [
-          "₹41",
-          "₹39",
-          "₹37",
-          "₹43"
+          "14",
+          "6",
+          "12",
+          "18"
         ],
         "optionRationales": [
-          "Let notebook=n and pen=p. 3n+2p=112 and 2n+5p=115. Multiply the first by 5 and the second by 2: 15n+10p=560, 4n+10p=230. Hence 11n=330, n=30; substitution gives p=11. Sum=₹41.",
-          "39 does not satisfy the combined prices; the exact total is 41.",
-          "37 underestimates the sum of the two individual prices obtained by solving both equations.",
-          "43 is higher than the exact total."
+          "Let the ₹10 count be x. Then the ₹2 count is 2x and ₹5 count is 32−3x. Total value is 10x+4x+5(32−3x)=160−x=154, so x=6; the ₹5 count is 14.",
+          "6 is the count of ₹10 coins, not the ₹5 coins.",
+          "12 is the count of ₹2 coins, not the ₹5 coins.",
+          "18 would imply 32−18=14 coins divided into a 2:1 count ratio; this cannot give whole-number counts."
         ],
-        "rationale": "A. Correct: Let notebook=n and pen=p. 3n+2p=112 and 2n+5p=115. Multiply the first by 5 and the second by 2: 15n+10p=560, 4n+10p=230. Hence 11n=330, n=30; substitution gives p=11. Sum=₹41.\n\nB. Incorrect: 39 does not satisfy the combined prices; the exact total is 41.\n\nC. Incorrect: 37 underestimates the sum of the two individual prices obtained by solving both equations.\n\nD. Incorrect: 43 is higher than the exact total."
+        "rationale": "A. Correct: Let the ₹10 count be x. Then the ₹2 count is 2x and ₹5 count is 32−3x. Total value is 10x+4x+5(32−3x)=160−x=154, so x=6; the ₹5 count is 14.\n\nB. Incorrect: 6 is the count of ₹10 coins, not the ₹5 coins.\n\nC. Incorrect: 12 is the count of ₹2 coins, not the ₹5 coins.\n\nD. Incorrect: 18 would imply 32−18=14 coins divided into a 2:1 count ratio; this cannot give whole-number counts."
       },
       "hi": {
-        "text": "एक दुकान में 3 एक जैसी कॉपियाँ और 2 एक जैसे पेन ₹112 के हैं। उन्हीं में से 2 कॉपियाँ और 5 पेन ₹115 के हैं। एक कॉपी और एक पेन का कुल मूल्य कितना है?",
+        "text": "एक नकद पेटी में कुल 32 सिक्के हैं, जिनमें हर सिक्का ₹2, ₹5 या ₹10 का है। कुल मूल्य ₹154 है। ₹2 के सिक्कों की संख्या ₹10 के सिक्कों से दोगुनी है। ₹5 के कितने सिक्के हैं?",
         "options": [
-          "₹41",
-          "₹39",
-          "₹37",
-          "₹43"
+          "14",
+          "6",
+          "12",
+          "18"
         ],
         "optionRationales": [
-          "कॉपी=n और पेन=p मानें। 3n+2p=112 और 2n+5p=115। पहले को 5 और दूसरे को 2 से गुणा करें: 15n+10p=560, 4n+10p=230। इसलिए 11n=330, n=30; रखने पर p=11। योग=₹41।",
-          "39 दोनों समूहों के मूल्य से नहीं मिलता; ठीक योग 41 है।",
-          "37 दोनों समीकरणों से निकली अलग-अलग कीमतों के योग से कम है।",
-          "43 ठीक योग से अधिक है।"
+          "₹10 के सिक्के x मानें। ₹2 के 2x और ₹5 के 32−3x होंगे। कुल मूल्य 10x+4x+5(32−3x)=160−x=154 है। x=6, इसलिए ₹5 के सिक्के 14 हैं।",
+          "6 ₹10 के सिक्कों की संख्या है, ₹5 की नहीं।",
+          "12 ₹2 के सिक्कों की संख्या है, ₹5 की नहीं।",
+          "18 होने पर बचे 14 सिक्के 2:1 के अनुपात में बाँटने होंगे, जो पूर्ण संख्याओं में संभव नहीं है।"
         ],
-        "rationale": "A. सही। कॉपी=n और पेन=p मानें। 3n+2p=112 और 2n+5p=115। पहले को 5 और दूसरे को 2 से गुणा करें: 15n+10p=560, 4n+10p=230। इसलिए 11n=330, n=30; रखने पर p=11। योग=₹41।\n\nB. गलत। 39 दोनों समूहों के मूल्य से नहीं मिलता; ठीक योग 41 है।\n\nC. गलत। 37 दोनों समीकरणों से निकली अलग-अलग कीमतों के योग से कम है।\n\nD. गलत। 43 ठीक योग से अधिक है।"
+        "rationale": "A. सही। ₹10 के सिक्के x मानें। ₹2 के 2x और ₹5 के 32−3x होंगे। कुल मूल्य 10x+4x+5(32−3x)=160−x=154 है। x=6, इसलिए ₹5 के सिक्के 14 हैं।\n\nB. गलत। 6 ₹10 के सिक्कों की संख्या है, ₹5 की नहीं।\n\nC. गलत। 12 ₹2 के सिक्कों की संख्या है, ₹5 की नहीं।\n\nD. गलत। 18 होने पर बचे 14 सिक्के 2:1 के अनुपात में बाँटने होंगे, जो पूर्ण संख्याओं में संभव नहीं है।"
       }
     },
     "source": {

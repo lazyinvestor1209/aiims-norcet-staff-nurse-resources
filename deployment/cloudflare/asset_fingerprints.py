@@ -29,6 +29,7 @@ ALLOWED = frozenset([
   "learning-insights.css",
   "learning-insights.js",
   "master-entry.js",
+  "master-json-paper.js",
   "master-series.css",
   "master-series.js",
   "practice-compact.css",
@@ -42,6 +43,9 @@ ALLOWED = frozenset([
   "routine.js",
   "ssc-catalog.js",
   "ssc-reader.js",
+  "railway-catalog.js",
+  "railway-source.js",
+  "railway-routes.js",
   "ssc-source-v2.js",
   "studio.css",
   "studio.js",
@@ -149,7 +153,7 @@ def native_ssc_entries(root):
     paper_ids=set();series_ids=set()
     for mock in mocks:
         ident,profile=mock.get("id"),mock.get("profileId")
-        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or mock.get("seriesId")!=profile or ident in paper_ids:
+        if not isinstance(profile,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",profile) or not isinstance(ident,str) or not (re.fullmatch(re.escape(profile)+r"-mock-[0-9]{2,3}",ident) or {"mts-2025-cbe-new-year-2027":"mts-2025-cbe","cpo-2026-paper1-new-year-2027":"cpo-2026-paper1"}.get(ident)==profile) or mock.get("seriesId")!=profile or ident in paper_ids:
             raise ValueError("Invalid SSC private mock identity")
         paper_ids.add(ident);series_ids.add(profile)
     if paper_ids & series_ids:raise ValueError("Overlapping SSC private route identity")
@@ -181,9 +185,12 @@ def native_norcet_entries(root):
     for row in series["records"]:
         profile=row["profile"]
         mains=profile=="norcet-mains-practice"
-        if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
-            raise ValueError("Invalid NORCET cache paper identity")
-        ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
+        if (mains and row.get("format")=="nursing-json-v1" and row.get("number") is None and row.get("paperId")=="norcet-mains-new-year-2027-special" and row.get("path")=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"):
+            ident=row["paperId"]
+        else:
+            if not (mains or profile=="norcet-prelims-practice") or type(row["number"]) is not int or not 1<=row["number"]<=100:
+                raise ValueError("Invalid NORCET cache paper identity")
+            ident=("mock-" if mains else "prelims-mock-")+str(row["number"]).zfill(3)
         if ident in ids:raise ValueError("Duplicate NORCET cache paper identity")
         ids.add(ident)
     entries=("norcet/mock-tests/index.html",*(f"norcet/mock-tests/{ident}/index.html" for ident in sorted(ids)),*(f"norcet/mock-tests/{ident}/result/index.html" for ident in sorted(ids)))
@@ -293,9 +300,38 @@ def native_private_progress_entries(root):
     return tuple(all_entries)
 
 
+def native_railway_entries(root):
+    if not (root / "railway").exists():
+        return ()
+    manifest=json.loads((root/"railway-manifest.json").read_text(encoding="utf-8"))
+    ids=[m.get("id") for m in manifest["mocks"]]
+    if manifest.get("exam")!="railway" or not ids or len(set(ids))!=len(ids) or not all(isinstance(i,str) and re.fullmatch(r"rrb-level1-cen09-2025-cbt-mock-(0[1-9]|[1-9][0-9])",i) for i in ids):
+        raise ValueError("Invalid Railway cache entry inventory")
+    entries=("railway/index.html","railway/mock-tests/index.html","railway/mock-tests/saved/index.html",*(f"railway/mock-tests/{i}/index.html" for i in sorted(ids)),*(f"railway/mock-tests/{i}/result/index.html" for i in sorted(ids)))
+    actual={p.relative_to(root).as_posix() for p in (root/"railway").rglob("*.html")}
+    if actual!=set(entries):raise ValueError("Unexpected Railway native entry")
+    # Exactly the two reviewed substantive public guides may be indexable.
+    # Every other native Railway entry retains the existing noindex boundary.
+    from seo import Head
+    public={"railway/index.html":"/railway/","railway/mock-tests/index.html":"/railway/mock-tests/"}
+    for entry in entries:
+        path=root/entry
+        if not path.is_file() or path.is_symlink() or any(p.is_symlink() for p in path.parents if p!=root.parent):
+            raise ValueError("Unsafe Railway native entry: "+entry)
+        html=path.read_text(encoding="utf-8")
+        head=Head();head.feed(html)
+        canonical="https://www.justmockai.com"+public.get(entry,"/railway/mock-tests/")
+        noindex="noindex" in head.meta.get("robots","").lower()
+        if (AssetTags(html).bases!=["../"*(len(Path(entry).parts)-1)] or head.canonicals!=[canonical]
+                or noindex!=(entry not in public)
+                or (entry in public and (html.count('id="railway-native-guide"')!=1 or not head.h1))
+                or (entry not in public and '<meta name="robots" content="noindex, follow">' not in html)):
+            raise ValueError("Unsafe Railway native entry: "+entry)
+    return entries
+
 def fingerprint_assets(root, allowed=ALLOWED):
     root = Path(root)
-    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root) + native_private_progress_entries(root)
+    native = native_ssc_entries(root) + native_norcet_entries(root) + native_nursing_reader_entries(root) + native_nursing_chapter_entries(root) + native_private_progress_entries(root) + native_railway_entries(root)
     if native:
         allowed = allowed | {"public-study.css"}
     planned = {}

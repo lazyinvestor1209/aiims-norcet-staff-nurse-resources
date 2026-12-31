@@ -9,7 +9,7 @@ from threading import Thread
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree as ET
 from playwright.sync_api import sync_playwright
-from public_index_policy import PUBLIC_ORIGINS, public_rule, validate_public_index_policy
+from public_index_policy import PUBLIC_ORIGINS, RAILWAY_PUBLIC_ROUTES, public_rule, validate_public_index_policy
 
 ROOT = Path(__file__).resolve().parent / "public"
 ORIGIN = "https://www.justmockai.com"
@@ -88,6 +88,10 @@ def check_page(page, width, route, canonical):
         cards = main.locator(".public-study-card>a")
         assert cards.count() == len(active)
         def stable(r):
+            if r.get("paperId")=="norcet-mains-new-year-2027-special":
+                assert r["profile"]=="norcet-mains-practice" and r["format"]=="nursing-json-v1" and r["number"] is None and r["path"]=="Mock-Tests/norcet-mains-new-year-2027-special-v1.json"
+                return "./norcet/mock-tests/norcet-mains-new-year-2027-special/"
+            assert isinstance(r["number"],int)
             return "./norcet/mock-tests/" + ("mock-" if r["profile"]=="norcet-mains-practice" else "prelims-mock-") + f'{r["number"]:03d}/'
         paths = cards.evaluate_all("els=>els.map(e=>e.getAttribute('href'))")
         assert paths == [stable(r) for r in active]
@@ -137,6 +141,23 @@ def check_page(page, width, route, canonical):
         assert guide.locator(".study-example").count()==0
         assert "Available practice topics" in guide.inner_text() and "Reviewed references:" in guide.inner_text()
         assert guide.locator('a[href^="https://"]').count()>0
+    if urlsplit(canonical).path in RAILWAY_PUBLIC_ROUTES:
+        guide=page.locator("#railway-native-guide")
+        assert guide.is_visible() and guide.locator("h1").count()==1
+        assert guide.locator('a[href*="092025-CEN.pdf#page=28"]').count()==1
+        for phrase in ("100 questions in 90 minutes", "General Science: 25", "Mathematics: 25", "Reasoning: 30",
+                       "Current Affairs: 20", "one-third mark", "CEN 09/2025"):
+            assert phrase in guide.inner_text(), (canonical, phrase)
+        assert "not a claim about the next recruitment notice" in guide.inner_text()
+        assert page.locator('meta[name="railway-native-paper"]').count()==0
+        if urlsplit(canonical).path=="/railway/mock-tests/":
+            manifest=json.loads((ROOT/"railway-manifest.json").read_text())
+            assert guide.locator("ul[data-ssc-fallback] a").count()==len(manifest["mocks"])
+            assert guide.locator("ul[data-ssc-fallback] a").evaluate_all("els=>els.map(e=>e.getAttribute('href'))")==[
+                "./railway/mock-tests/"+m["id"]+"/" for m in manifest["mocks"]]
+            assert "English or Hindi" in guide.inner_text()
+        else:
+            assert guide.get_by_role("link",name="Open free Railway Group D mock tests",exact=True).is_visible()
     detail = page.locator(".study-example details").first
     if detail.count():
         assert not detail.get_attribute("open"), route
@@ -348,8 +369,9 @@ def main():
     locs = [node.text for node in ET.parse(ROOT/"sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     ss = [url for url in locs if url.startswith(ORIGIN + "/ssc/")]
     assert len(ss) == 21
+    assert {url for url in locs if url.startswith(ORIGIN + "/railway/")} == {ORIGIN + p for p in RAILWAY_PUBLIC_ROUTES}
     # Verify existing native Nursing and legal pages along with every new SSC route.
-    routes = ss + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
+    routes = ss + [url for url in locs if urlsplit(url).path in RAILWAY_PUBLIC_ROUTES] + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
                    or urlsplit(url).path in ("/norcet/mock-tests/", "/about",
                                              "/contact", "/editorial", "/privacy", "/terms", "/disclaimer")]
     headers = (ROOT/"_headers").read_text()
@@ -358,7 +380,10 @@ def main():
     for url in routes:
         for origin in PUBLIC_ORIGINS:
             rule = public_rule(origin + urlsplit(url).path)
-            assert rule and rule + "\n  ! X-Robots-Tag" in headers, url
+            if urlsplit(url).path in RAILWAY_PUBLIC_ROUTES and origin != ORIGIN:
+                assert rule is None, (origin, url)
+            else:
+                assert rule and rule + "\n  ! X-Robots-Tag" in headers, url
     assert "/ssc/*\n  ! X-Robots-Tag" not in headers
     server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=ROOT))
     Thread(target=server.serve_forever, daemon=True).start()
@@ -408,7 +433,7 @@ def main():
                 assert response and response.status == 200
                 filters = page.get_by_role("group", name="Filter by exam")
                 filters.wait_for(state="visible", timeout=30000)
-                for name in ("All exams", "SSC", "Nursing"):
+                for name in ("All exams", "SSC", "Railway", "Nursing"):
                     control = filters.get_by_role("button", name=name, exact=True)
                     assert control.is_visible() and control.bounding_box()["height"] >= 44
                     assert control.locator('svg[aria-hidden="true"][focusable="false"]').count() == 1
@@ -417,6 +442,14 @@ def main():
                 assert page.locator('.ts-card img[src^="./exam-icon-ssc.svg"]').count() == 0
                 assert page.locator('.ts-card img[src^="./exam-icon-nursing.svg"]').count() >= 1
                 assert page.locator('.ts-card a[href="./norcet/mock-tests/"]').count() >= 1
+                railway = filters.get_by_role("button", name="Railway", exact=True)
+                railway.press("Enter")
+                assert railway.get_attribute("aria-pressed") == "true"
+                assert page.locator(".ts-card").count()==1
+                assert page.locator(".ts-card").get_by_role("link",name="Open Series ›").get_attribute("href")=="./railway/mock-tests/"
+                assert page.locator("[data-upcoming-family=railway]").is_visible()
+                assert page.locator("[data-upcoming-family=railway] a,[data-upcoming-family=railway] button").count()==0
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 ssc = filters.get_by_role("button", name="SSC", exact=True)
                 ssc.press("Enter")
                 assert ssc.get_attribute("aria-pressed") == "true"
@@ -517,7 +550,8 @@ def main():
                     record=next(r for r in expected if r["profile"]=="norcet-mains-practice" and r["number"]==4)
                     paper=record["path"]
                     page.goto(native_mock+"mock-004/",wait_until="domcontentloaded")
-                    selected=page.locator("#catalog .card[data-paper]").filter(has=page.get_by_text(record["title"],exact=True))
+                    selected=page.locator(f'#catalog .card[data-paper="{paper}"]')
+                    assert selected.locator(".exam-series-card-title").inner_text(timeout=30000)=="NORCET 12 · 2027 Mains Full Mock 04"
                     selected.wait_for(state="visible",timeout=30000)
                     assert selected.get_attribute("data-paper")==paper
                     assert page.locator("base").get_attribute("href")=="../../../"
@@ -607,6 +641,23 @@ def main():
                         page.locator(".ssc-native-guide-disclosure").wait_for(state="visible",timeout=30000)
                         assert not page.locator("#ssc-native-guide").is_visible()
                         assert page.locator("h1:visible").count()==1
+                    for guide_route in RAILWAY_PUBLIC_ROUTES:
+                        page.goto(base+guide_route,wait_until="domcontentloaded")
+                        disclosure=page.locator(".ssc-native-guide-disclosure")
+                        disclosure.wait_for(state="visible",timeout=30000)
+                        assert page.locator("#railway-native-guide").count()==1
+                        assert not page.locator("#railway-native-guide").is_visible()
+                        assert page.locator("h1:visible").count()==1
+                        assert page.locator("link[rel=canonical]").get_attribute("href")==ORIGIN+guide_route
+                        assert page.locator("meta[name=robots][content*=noindex]").count()==0
+                        if guide_route=="/railway/mock-tests/":
+                            assert page.locator(".railway-mock-series .exam-series-card").count()==1
+                            assert page.locator(".railway-mock-series .exam-series-card").get_by_role("link",name="Open Mock Test",exact=True).get_attribute("href")=="./railway/mock-tests/rrb-level1-cen09-2025-cbt-mock-01/"
+                            assert page.locator(".railway-mock-series .practice-window-countdown").count()==0
+                        disclosure.locator("summary").click()
+                        assert page.locator("#railway-native-guide").is_visible()
+                        assert page.locator('#railway-native-guide a[href*="092025-CEN.pdf#page=28"]').is_visible()
+                        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                     # A failed verified question shard must not hide the static
                     # revision/reference fallback, and Retry must restore one UI.
                     shards="**/ssc-data/v2/*.json"

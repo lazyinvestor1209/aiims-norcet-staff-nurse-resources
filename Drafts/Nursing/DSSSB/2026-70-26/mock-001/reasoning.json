@@ -482,7 +482,7 @@
   {
     "id": "dsssb:70-26:m001:r11",
     "section": "reasoning",
-    "topic": "calendar",
+    "topic": "calendar-closure-count",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -490,36 +490,36 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "If 1 March of a non-leap year is a Tuesday, what weekday is 15 March of that year?",
+        "text": "A 31-day month starts on Wednesday. An office closes every Sunday and on the third Saturday of the month, but on no other days. On how many days is the office open that month?",
         "options": [
-          "Tuesday",
-          "Monday",
-          "Wednesday",
-          "Thursday"
+          "26",
+          "25",
+          "27",
+          "24"
         ],
         "optionRationales": [
-          "The dates are 14 days apart, exactly two weeks, so the weekday is unchanged.",
-          "A 14-day difference does not move one day backward.",
-          "A 14-day difference does not move one day forward.",
-          "The difference is not 16 days; both dates have the same weekday."
+          "Sundays are the 5th, 12th, 19th and 26th; the third Saturday is the 18th. There are five distinct closure days, so 31−5=26 open days.",
+          "25 would require six closure days, but there are only five.",
+          "27 subtracts the four Sundays but misses the separate Saturday closure.",
+          "24 would require seven closure days, which the schedule does not specify."
         ],
-        "rationale": "A. Correct: The dates are 14 days apart, exactly two weeks, so the weekday is unchanged.\n\nB. Incorrect: A 14-day difference does not move one day backward.\n\nC. Incorrect: A 14-day difference does not move one day forward.\n\nD. Incorrect: The difference is not 16 days; both dates have the same weekday."
+        "rationale": "A. Correct: Sundays are the 5th, 12th, 19th and 26th; the third Saturday is the 18th. There are five distinct closure days, so 31−5=26 open days.\n\nB. Incorrect: 25 would require six closure days, but there are only five.\n\nC. Incorrect: 27 subtracts the four Sundays but misses the separate Saturday closure.\n\nD. Incorrect: 24 would require seven closure days, which the schedule does not specify."
       },
       "hi": {
-        "text": "यदि एक गैर-लीप वर्ष में 1 मार्च मंगलवार है, तो उसी वर्ष 15 मार्च कौन-सा दिन होगा?",
+        "text": "31 दिनों का एक महीना बुधवार से शुरू होता है। एक कार्यालय हर रविवार और महीने के तीसरे शनिवार को बंद रहता है। किसी अन्य दिन बंद नहीं रहता। उस महीने कार्यालय कितने दिन खुला रहता है?",
         "options": [
-          "मंगलवार",
-          "सोमवार",
-          "बुधवार",
-          "गुरुवार"
+          "26",
+          "25",
+          "27",
+          "24"
         ],
         "optionRationales": [
-          "दोनों तिथियों में 14 दिन यानी ठीक दो सप्ताह का अंतर है, इसलिए दिन वही रहेगा।",
-          "14 दिन के अंतर से दिन एक दिन पीछे नहीं जाता।",
-          "14 दिन के अंतर से दिन एक दिन आगे नहीं जाता।",
-          "अंतर 16 दिन नहीं है; दोनों तिथियों का दिन समान है।"
+          "रविवार 5, 12, 19 और 26 तारीख को हैं। तीसरा शनिवार 18 तारीख को है। बंद रहने के 5 अलग दिन हैं, इसलिए 31−5=26 दिन कार्यालय खुला है।",
+          "25 दिन होने के लिए 6 दिन बंद होना चाहिए, जबकि केवल 5 दिन बंद है।",
+          "27 में चार रविवार घटाए गए हैं, लेकिन तीसरा शनिवार नहीं घटाया गया।",
+          "24 के लिए 7 दिन बंद होना चाहिए, जो नियम में नहीं हैं।"
         ],
-        "rationale": "A. सही। दोनों तिथियों में 14 दिन यानी ठीक दो सप्ताह का अंतर है, इसलिए दिन वही रहेगा।\n\nB. गलत। 14 दिन के अंतर से दिन एक दिन पीछे नहीं जाता।\n\nC. गलत। 14 दिन के अंतर से दिन एक दिन आगे नहीं जाता।\n\nD. गलत। अंतर 16 दिन नहीं है; दोनों तिथियों का दिन समान है।"
+        "rationale": "A. सही। रविवार 5, 12, 19 और 26 तारीख को हैं। तीसरा शनिवार 18 तारीख को है। बंद रहने के 5 अलग दिन हैं, इसलिए 31−5=26 दिन कार्यालय खुला है।\n\nB. गलत। 25 दिन होने के लिए 6 दिन बंद होना चाहिए, जबकि केवल 5 दिन बंद है।\n\nC. गलत। 27 में चार रविवार घटाए गए हैं, लेकिन तीसरा शनिवार नहीं घटाया गया।\n\nD. गलत। 24 के लिए 7 दिन बंद होना चाहिए, जो नियम में नहीं हैं।"
       }
     },
     "source": {
@@ -818,7 +818,7 @@
   {
     "id": "dsssb:70-26:m001:r18",
     "section": "reasoning",
-    "topic": "data-sufficiency",
+    "topic": "data-sufficiency-right-triangle",
     "difficulty": "difficult",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -826,7 +826,7 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A two-digit positive integer has a tens digit greater than its units digit. I: Its digits sum to 9. II: The tens digit exceeds the units digit by 3. Which statements determine the number uniquely?",
+        "text": "A triangle has positive integer side lengths. Is it right-angled? I: Two sides are 6 and 8 units long. II: Its perimeter is 24 units. Which information is sufficient to decide?",
         "options": [
           "I alone",
           "II alone",
@@ -834,28 +834,28 @@
           "Even both are insufficient"
         ],
         "optionRationales": [
-          "I alone permits 54,63,72,81 and 90.",
-          "II alone permits 30,41,52,63,74,85 and 96.",
-          "Let digits be t,u. t+u=9 and t−u=3 give t=6,u=3. Hence 63 uniquely.",
-          "The two independent equations have the unique solution (6,3)."
+          "With sides 6 and 8, the third side could be 10 (right-angled) or 9 (not right-angled). Statement I alone cannot decide.",
+          "A perimeter of 24 permits a 6-8-10 right triangle or an 8-8-8 non-right triangle. Statement II alone cannot decide.",
+          "Together the third side must be 24−6−8=10. Because 6²+8²=10², the triangle is right-angled. Neither statement alone settles it.",
+          "Both statements together fix all three side lengths and allow the Pythagorean test."
         ],
-        "rationale": "A. Incorrect: I alone permits 54,63,72,81 and 90.\n\nB. Incorrect: II alone permits 30,41,52,63,74,85 and 96.\n\nC. Correct: Let digits be t,u. t+u=9 and t−u=3 give t=6,u=3. Hence 63 uniquely.\n\nD. Incorrect: The two independent equations have the unique solution (6,3)."
+        "rationale": "A. Incorrect: With sides 6 and 8, the third side could be 10 (right-angled) or 9 (not right-angled). Statement I alone cannot decide.\n\nB. Incorrect: A perimeter of 24 permits a 6-8-10 right triangle or an 8-8-8 non-right triangle. Statement II alone cannot decide.\n\nC. Correct: Together the third side must be 24−6−8=10. Because 6²+8²=10², the triangle is right-angled. Neither statement alone settles it.\n\nD. Incorrect: Both statements together fix all three side lengths and allow the Pythagorean test."
       },
       "hi": {
-        "text": "दो अंकों की धनात्मक संख्या में दहाई का अंक इकाई से बड़ा है। I: अंकों का योग 9 है। II: दहाई का अंक इकाई से 3 अधिक है। कौन-से कथन संख्या को निश्चित रूप से निर्धारित करते हैं?",
+        "text": "एक त्रिभुज की भुजाओं की लंबाई धनात्मक पूर्ण संख्याओं में है। क्या यह समकोण त्रिभुज है? I: दो भुजाएँ 6 और 8 इकाई लंबी हैं। II: उसका परिमाप 24 इकाई है। कौन-सी जानकारी निर्णय के लिए पर्याप्त है?",
         "options": [
           "केवल I",
           "केवल II",
-          "दोनों साथ, अकेले कोई नहीं",
-          "दोनों साथ भी पर्याप्त नहीं"
+          "दोनों मिलकर, कोई अकेला नहीं",
+          "दोनों मिलकर भी पर्याप्त नहीं"
         ],
         "optionRationales": [
-          "केवल I से 54,63,72,81 और 90 संभव हैं।",
-          "केवल II से 30,41,52,63,74,85 और 96 संभव हैं।",
-          "अंक t,u मानें। t+u=9 और t−u=3 से t=6,u=3। इसलिए केवल 63 संभव है।",
-          "दो स्वतंत्र समीकरणों का एकमात्र हल (6,3) है।"
+          "6 और 8 के साथ तीसरी भुजा 10 (समकोण) या 9 (समकोण नहीं) हो सकती है। केवल I से निर्णय नहीं होता।",
+          "24 परिमाप वाला त्रिभुज 6-8-10 (समकोण) या 8-8-8 (समकोण नहीं) हो सकता है। केवल II पर्याप्त नहीं है।",
+          "दोनों मिलकर तीसरी भुजा 24−6−8=10 तय करते हैं। 6²+8²=10² होने से यह समकोण है। कोई कथन अकेले पर्याप्त नहीं है।",
+          "दोनों कथनों से तीनों भुजाएँ तय होती हैं, इसलिए पाइथागोरस नियम से निर्णय लिया जा सकता है।"
         ],
-        "rationale": "A. गलत। केवल I से 54,63,72,81 और 90 संभव हैं।\n\nB. गलत। केवल II से 30,41,52,63,74,85 और 96 संभव हैं।\n\nC. सही। अंक t,u मानें। t+u=9 और t−u=3 से t=6,u=3। इसलिए केवल 63 संभव है।\n\nD. गलत। दो स्वतंत्र समीकरणों का एकमात्र हल (6,3) है।"
+        "rationale": "A. गलत। 6 और 8 के साथ तीसरी भुजा 10 (समकोण) या 9 (समकोण नहीं) हो सकती है। केवल I से निर्णय नहीं होता।\n\nB. गलत। 24 परिमाप वाला त्रिभुज 6-8-10 (समकोण) या 8-8-8 (समकोण नहीं) हो सकता है। केवल II पर्याप्त नहीं है।\n\nC. सही। दोनों मिलकर तीसरी भुजा 24−6−8=10 तय करते हैं। 6²+8²=10² होने से यह समकोण है। कोई कथन अकेले पर्याप्त नहीं है।\n\nD. गलत। दोनों कथनों से तीनों भुजाएँ तय होती हैं, इसलिए पाइथागोरस नियम से निर्णय लिया जा सकता है।"
       }
     },
     "source": {
