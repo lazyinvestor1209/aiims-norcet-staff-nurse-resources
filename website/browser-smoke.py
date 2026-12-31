@@ -4890,6 +4890,38 @@ try:
             expect(native_page.locator("#catalog .public-study-card")).to_have_count(0)
             expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")
             no_overflow(native_page)
+            # Old mock bookmarks follow the exact current version to its
+            # native route; archived versions retain a clean, exact alias.
+            masters=native_inventory["masterSeries"]
+            active=next(r for r in masters["records"] if r["profile"]=="norcet-mains-practice" and r["number"]==4)
+            held_mock=[]
+            def hold_mock(route):
+                if route.request.is_navigation_request():held_mock.append(route)
+                else:route.continue_()
+            mock_destination="**/norcet/mock-tests/mock-004/**"
+            native_page.route(mock_destination,hold_mock)
+            with native_page.expect_request(lambda r:urlsplit(r.url).path=="/norcet/mock-tests/mock-004/" and r.is_navigation_request(),timeout=30000):
+                native_page.goto(base+"master-series.html?"+urlencode([("paper",active["path"]),("extra","first"),("extra","second")])+"#main",wait_until="domcontentloaded")
+            expect(native_page.locator("#workspace-startup")).to_be_visible()
+            assert native_page.locator("html").get_attribute("data-workspace-boot")=="pending"
+            assert native_page.evaluate("location.pathname.endsWith('/master-series.html') && new URL(location.href).searchParams.get('paper-id')==='mains-004-v2'")
+            assert len(held_mock)==1
+            held_mock.pop().continue_()
+            native_page.unroute(mock_destination,hold_mock)
+            native_page.wait_for_url("**/norcet/mock-tests/mock-004/**",timeout=30000)
+            expect(native_page.locator('#catalog [data-paper="'+active["path"]+'"]')).to_be_visible()
+            expect(native_page.locator("#workspace-startup")).to_have_count(0)
+            assert ".md" not in native_page.url and "paper=" not in native_page.url
+            assert urlsplit(native_page.url).fragment=="main" and "extra=first&extra=second" in native_page.url
+            archived=next(r for r in masters["archives"] if r["archived"] and r["number"]==4)
+            native_page.goto(base+"master-series.html?"+urlencode({"paper":archived["path"]}),wait_until="domcontentloaded")
+            archived_card=native_page.locator('#catalog [data-paper="'+archived["path"]+'"][data-archived]')
+            expect(archived_card).to_be_visible(timeout=30000)
+            assert ".md" not in native_page.url and "paper-id=" in native_page.url
+            assert native_page.evaluate("p=>SarkariPeExams.masterAliasSource(new URL(location.href).searchParams.get('paper-id'))===p",archived["path"])
+            native_page.reload(wait_until="domcontentloaded")
+            expect(archived_card).to_be_visible(timeout=30000)
+            assert native_page.evaluate("Object.keys(localStorage).every(k=>!k.startsWith('nursing-master-series-v1:'))")
             native_page.goto(base+"master-series.html",wait_until="domcontentloaded")
             expect(native_page.locator(".rank-preview")).to_have_count(0)
             native_ctx.close()

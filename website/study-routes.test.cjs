@@ -76,6 +76,20 @@ assert.equal(routes.sourceFromURL(new URL('https://www.justmockai.com/nursing/nu
 assert.throws(()=>routes.nativeHref(sample,'&doc=other'),TypeError);
 assert.throws(()=>routes.nativeHref(sample,'&study=other'),TypeError);
 assert.equal(routes.sourceFromURL(old),sample);
+const manifest={schema:1,routes:{[pathFor]:sample}};
+const published=routes.publishedLegacyDestination(old,manifest,'https://sarkaripe.pages.dev/');
+assert.equal(published.pathname,pathFor);assert.equal(published.hash,old.hash);
+assert.equal(published.searchParams.has('doc'),false);assert.equal(published.searchParams.has('study'),false);
+for(const key of ['question','session','build','extra'])assert.deepEqual(published.searchParams.getAll(key),old.searchParams.getAll(key),key);
+assert.equal(routes.publishedLegacyDestination(clean,manifest,'https://sarkaripe.pages.dev/').href,published.href);
+assert.equal(routes.publishedLegacyDestination(old,{schema:1,routes:{}},old.origin+'/'),null);
+assert.equal(routes.publishedLegacyDestination(old,{schema:1,routes:{[pathFor]:'Chapters/Other/README.md'}},old.origin+'/'),null);
+assert.equal(routes.publishedLegacyDestination(old,manifest,'https://unrelated.example/'),null);
+assert.equal(routes.publishedLegacyDestination(published,manifest,old.origin+'/'),null);
+const ambiguous=new URL(old);ambiguous.searchParams.append('doc',sample);
+assert.equal(routes.publishedLegacyDestination(ambiguous,manifest,old.origin+'/'),null);
+const project=new URL('https://lazyinvestor1209.github.io/aiims-norcet-staff-nurse-resources/');const legacyProject=new URL(project);legacyProject.search=old.search;legacyProject.hash=old.hash;
+assert.equal(routes.publishedLegacyDestination(legacyProject,manifest,project).pathname,project.pathname.replace(/\/$/,'')+pathFor);
 const nativeSet=new Map();
 function nativeRoundtrip(dir){
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
