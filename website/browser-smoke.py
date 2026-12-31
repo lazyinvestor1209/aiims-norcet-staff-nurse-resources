@@ -848,7 +848,7 @@ def verify_master_series(page, inventory):
     assert profile["sectionQuestions"]==40 and profile["sectionMinutes"]==45 and abs(profile["penalty"]-1/3)<1e-9
     ctx=page.context.browser.new_context(viewport=page.viewport_size, is_mobile=page.viewport_size["width"]<600, has_touch=page.viewport_size["width"]<600)
     try:
-        if all(any(r['number']==n for r in records) for n in (10,11,12,13)):
+        if all(any(r['number']==n for r in records) for n in range(5,14)):
             from datetime import datetime, timezone
 
             week_ctx=page.context.browser.new_context(viewport=page.viewport_size)
@@ -859,9 +859,9 @@ def verify_master_series(page, inventory):
                 week_page.goto(base+"norcet/mock-tests/")
                 live=week_page.locator(".weekly-card-grid [data-paper]")
                 upcoming=week_page.locator("[data-scheduled-upcoming] [data-paper]")
-                expect(live).to_have_attribute("data-paper",expected[10])
+                expect(live).to_have_attribute("data-paper",expected[5])
                 expect(upcoming).to_have_count(8)
-                assert upcoming.evaluate_all("els=>els.map(e=>e.dataset.paper)")==[expected[n] for n in (11,12,13,5,6,7,8,9)]
+                assert upcoming.evaluate_all("els=>els.map(e=>e.dataset.paper)")==[expected[n] for n in (6,7,8,9,10,11,12,13)]
                 retained=week_page.locator('#catalog > .cards [data-paper]:not([data-archived])')
                 expect(retained).to_have_count(4)
                 assert set(retained.evaluate_all('els=>els.map(e=>e.dataset.paper)'))=={expected[n] for n in (1,2,3,4)}
@@ -905,16 +905,16 @@ def verify_master_series(page, inventory):
                 expect(upcoming.first.get_by_role("button",name="Open Mock Test")).to_have_count(0)
                 expect(upcoming.first.get_by_role("button",name="Start Strict Simulation")).to_have_count(0)
                 before=week_page.evaluate("()=>Object.entries(localStorage).filter(([k])=>k.startsWith('nursing-master-series-v1:'))")
-                week_page.goto(base+"norcet/mock-tests/mock-011/")
+                week_page.goto(base+"norcet/mock-tests/mock-006/")
                 locked=week_page.locator("[data-scheduled-upcoming] [data-paper]").first
-                expect(locked).to_have_attribute("data-paper",expected[11])
+                expect(locked).to_have_attribute("data-paper",expected[6])
                 expect(locked.get_by_role("button",name="Open Mock Test")).to_have_count(0)
-                week_page.goto(base+"master-series.html?paper="+quote(expected[11],safe=""))
-                expect(week_page.locator("[data-scheduled-upcoming] [data-paper]").first).to_have_attribute("data-paper",expected[11])
+                week_page.goto(base+"master-series.html?paper="+quote(expected[6],safe=""))
+                expect(week_page.locator("[data-scheduled-upcoming] [data-paper]").first).to_have_attribute("data-paper",expected[6])
                 assert week_page.evaluate("()=>Object.entries(localStorage).filter(([k])=>k.startsWith('nursing-master-series-v1:'))")==before
                 # Same mounted catalogue updates at the exact 48-hour boundary.
                 week_page.clock.set_fixed_time(datetime(2027,1,2,5,30,tzinfo=timezone.utc))
-                expect(live).to_have_attribute("data-paper",expected[11],timeout=10000)
+                expect(live).to_have_attribute("data-paper",expected[6],timeout=10000)
                 expect(live.get_by_role("button",name="Open Mock Test")).to_be_visible()
                 expect(upcoming).to_have_count(7)
                 expect(retained).to_have_count(5)
@@ -923,11 +923,11 @@ def verify_master_series(page, inventory):
                 live.get_by_role("button",name="Start Strict Simulation").click()
                 acknowledge_exam_instructions(week_page,expected_mode="Strict exam simulation")
                 expect(week_page.locator("#exam")).to_be_visible(timeout=30000)
-                active_key="nursing-master-series-v1:active:"+expected[11]
-                history_key="nursing-master-series-v1:history:"+expected[11]
+                active_key="nursing-master-series-v1:active:"+expected[6]
+                history_key="nursing-master-series-v1:history:"+expected[6]
                 saved=week_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",active_key)
                 week_page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
-                week_page.goto(base+"norcet/mock-tests/mock-011/")
+                week_page.goto(base+"norcet/mock-tests/mock-006/")
                 locked=week_page.locator("[data-scheduled-upcoming] [data-paper]").first
                 expect(locked.get_by_role("button",name="Open Mock Test")).to_have_count(0)
                 locked.get_by_role("button",name="Resume timed attempt").click()
@@ -938,29 +938,29 @@ def verify_master_series(page, inventory):
                 finished=week_page.evaluate("k=>localStorage.getItem(k)",history_key)
                 assert json.loads(finished)[0]['id']==saved['id']
                 week_page.clock.set_fixed_time(datetime(2027,1,4,5,30,tzinfo=timezone.utc))
-                week_page.goto(base+"norcet/mock-tests/mock-011/")
-                past=week_page.locator(f'#catalog [data-paper="{expected[11]}"]')
-                expect(past.locator(".exam-series-card-title")).to_have_text("NORCET 12 · 2027 Mains Full Mock 11")
+                week_page.goto(base+"norcet/mock-tests/mock-006/")
+                past=week_page.locator(f'#catalog [data-paper="{expected[6]}"]')
+                expect(past.locator(".exam-series-card-title")).to_have_text("NORCET 12 · 2027 Mains Full Mock 06")
                 expect(past.locator(".practice-window")).to_have_attribute("data-practice-phase","past")
                 past.get_by_role("button",name="Start Strict Simulation").click()
                 acknowledge_exam_instructions(week_page,expected_mode="Strict exam simulation")
                 expect(week_page.locator("#exam")).to_be_visible(timeout=30000)
                 assert week_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).id",active_key)!=saved['id']
                 assert week_page.evaluate("k=>localStorage.getItem(k)",history_key)==finished
-                # A requeued paper retains real local history/resume even while new starts are locked.
-                week_page.clock.set_fixed_time(datetime(2027,1,8,5,30,tzinfo=timezone.utc))
-                week_page.goto(base+"norcet/mock-tests/mock-005/")
-                requeued=week_page.locator(f'[data-paper="{expected[5]}"]')
-                expect(requeued.locator(".exam-series-card-title")).to_have_text("NORCET 12 · 2027 Mains Full Mock 05")
+                # A previously displayed live paper retains real local history/resume even while new starts are locked.
+                week_page.clock.set_fixed_time(datetime(2027,1,10,5,30,tzinfo=timezone.utc))
+                week_page.goto(base+"norcet/mock-tests/mock-010/")
+                requeued=week_page.locator(f'[data-paper="{expected[10]}"]')
+                expect(requeued.locator(".exam-series-card-title")).to_have_text("NORCET 12 · 2027 Mains Full Mock 10")
                 expect(requeued.locator(".practice-window")).to_have_attribute("data-practice-phase","live")
                 requeued.get_by_role("button",name="Start Strict Simulation").click()
                 acknowledge_exam_instructions(week_page,expected_mode="Strict exam simulation")
                 expect(week_page.locator("#exam")).to_be_visible(timeout=30000)
-                requeued_active="nursing-master-series-v1:active:"+expected[5]
-                requeued_history="nursing-master-series-v1:history:"+expected[5]
+                requeued_active="nursing-master-series-v1:active:"+expected[10]
+                requeued_history="nursing-master-series-v1:history:"+expected[10]
                 old_id=week_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).id",requeued_active)
                 week_page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
-                week_page.goto(base+"norcet/mock-tests/mock-005/")
+                week_page.goto(base+"norcet/mock-tests/mock-010/")
                 expect(requeued.locator(".practice-window-status")).to_have_text("Locked")
                 expect(requeued.get_by_role("button",name="Open Mock Test")).to_have_count(0)
                 requeued.get_by_role("button",name="Resume timed attempt").click()
@@ -970,7 +970,7 @@ def verify_master_series(page, inventory):
                 expect(week_page.locator("#results")).to_be_visible(timeout=30000)
                 stored=week_page.evaluate("k=>localStorage.getItem(k)",requeued_history)
                 assert json.loads(stored)[0]['id']==old_id
-                week_page.goto(base+"norcet/mock-tests/mock-005/")
+                week_page.goto(base+"norcet/mock-tests/mock-010/")
                 expect(requeued.locator(".practice-window-status")).to_have_text("Locked")
                 expect(requeued.get_by_role("button",name="Open Mock Test")).to_have_count(0)
                 requeued.locator("details.history summary").first.click()
@@ -3106,12 +3106,12 @@ def verify_cgl_m08_mock(browser):
         with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
             page=context.new_page()
             from datetime import datetime, timezone
-            page.clock.set_fixed_time(datetime(2027,1,14,5,29,59,tzinfo=timezone.utc))
+            page.clock.set_fixed_time(datetime(2027,1,6,5,29,59,tzinfo=timezone.utc))
             page.goto(base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1&mock='+mock['id'],wait_until='domcontentloaded')
             expect(page.get_by_role('button',name='Open Mock Test',exact=True)).to_be_disabled(timeout=30000)
             expect(page.locator('.practice-window-status')).to_have_text('Locked')
             assert page.evaluate('k=>localStorage.getItem(k)',attempt_key) is None
-            page.clock.set_fixed_time(datetime(2027,1,14,5,30,tzinfo=timezone.utc))
+            page.clock.set_fixed_time(datetime(2027,1,6,5,30,tzinfo=timezone.utc))
             expect(page.get_by_role('button',name='Open Mock Test',exact=True)).to_be_enabled(timeout=10000)
             page.goto(base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1',wait_until='domcontentloaded')
             card=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-08"]')
@@ -3164,11 +3164,14 @@ def verify_cgl_m08_mock(browser):
             review.click()
             expect(result).to_have_attribute('data-score','1.5',timeout=30000)
             assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==saved
-            page.clock.set_fixed_time(datetime(2027,1,16,5,30,tzinfo=timezone.utc))
+            page.clock.set_fixed_time(datetime(2027,1,8,5,30,tzinfo=timezone.utc))
             page.goto(base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1',wait_until='domcontentloaded')
             expect(card.locator('.practice-window')).to_have_attribute('data-practice-phase','past')
             expect(card.get_by_role('link',name='Open Mock Test')).to_be_visible()
-            expect(page.locator('[data-schedule-section=past] [data-ssc-mock]')).to_have_count(12)
+            # At the 8 January boundary mocks 01–08 are past, 09 live and 10–12 upcoming.
+            expect(page.locator('[data-schedule-section=past] [data-ssc-mock]')).to_have_count(8)
+            expect(page.locator('[data-schedule-section=live] [data-ssc-mock]')).to_have_count(1)
+            expect(page.locator('[data-schedule-section=upcoming] [data-ssc-mock]')).to_have_count(3)
             assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==saved
             no_overflow(page)
             print(f'CGL M08 requeued lock, active resume, exact options, scoring and saved result {width}x{height} passed.',flush=True)
@@ -3234,7 +3237,7 @@ def verify_progress_filter_loading(browser):
                 assert "/ssc-progress/"+slug+"/" in page.url
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
                 if kind=="mock":
-                    upcoming=page.locator('[data-progress-mock="cgl-2026-tier1-mock-10"]')
+                    upcoming=page.locator('[data-progress-mock="cgl-2026-tier1-mock-06"]')
                     expect(upcoming.locator(".practice-window")).to_have_attribute("data-practice-phase","upcoming")
                     expect(upcoming.locator(".practice-window")).to_contain_text("Starts in 2d")
                     expect(upcoming.locator(".progress-focus-cta")).to_have_text("View release status →")
@@ -3247,7 +3250,7 @@ def verify_progress_filter_loading(browser):
                     expect(start).to_be_disabled(timeout=30000)
                     # Native paper route selects SSC without mutating the saved family preference.
                     # No learner data, attempt, timing, or preference key may change.
-                    assert urlsplit(page.url).path=="/ssc/mock-tests/cgl-2026-tier1-mock-10/"
+                    assert urlsplit(page.url).path=="/ssc/mock-tests/cgl-2026-tier1-mock-06/"
                     assert before_ssc==page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))"), "Locked native mock changed browser storage"
                     page.go_back(wait_until="domcontentloaded")
                     expect(upcoming.locator(".progress-focus-cta")).to_have_text("View release status →")
@@ -3423,9 +3426,9 @@ def verify_held_ssc_mocks(browser):
         page.goto(route,wait_until='domcontentloaded')
         live=page.locator('[data-schedule-section=live] [data-ssc-mock]')
         future=page.locator('[data-schedule-section=upcoming] [data-ssc-mock]')
-        expect(live).to_have_attribute('data-ssc-mock','cgl-2026-tier1-mock-09')
+        expect(live).to_have_attribute('data-ssc-mock','cgl-2026-tier1-mock-05')
         expect(future).to_have_count(7)
-        assert future.evaluate_all('els=>els.map(e=>e.dataset.sscMock)')==['cgl-2026-tier1-mock-%02d'%n for n in (10,11,12,5,6,7,8)]
+        assert future.evaluate_all('els=>els.map(e=>e.dataset.sscMock)')==['cgl-2026-tier1-mock-%02d'%n for n in (6,7,8,9,10,11,12)]
         past=page.locator('[data-schedule-section=past] [data-ssc-mock]')
         expect(past).to_have_count(4)
         assert set(past.evaluate_all('els=>els.map(e=>e.dataset.sscMock)'))=={'cgl-2026-tier1-mock-%02d'%n for n in (1,2,3,4)}
@@ -3449,7 +3452,7 @@ def verify_held_ssc_mocks(browser):
         assert page.evaluate("()=>window.__sscClockCard===document.querySelector('[data-schedule-section=live] [data-ssc-mock]')&&window.__sscClockStatus===window.__sscClockCard.querySelector('.practice-window-status')")
         assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         assert page.evaluate('k=>localStorage.getItem(k)',attempt_key) is None
-        page.goto(route+'&mock=cgl-2026-tier1-mock-10',wait_until='domcontentloaded')
+        page.goto(route+'&mock=cgl-2026-tier1-mock-06',wait_until='domcontentloaded')
         start=page.get_by_role('button',name='Open Mock Test',exact=True)
         expect(start).to_be_disabled(timeout=30000)
         expect(page.locator('.practice-window[data-practice-phase=upcoming]')).to_be_visible()
@@ -3483,7 +3486,7 @@ def verify_held_ssc_mocks(browser):
         dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
         expect(page.locator('.ssc-mock-exam')).to_be_visible(timeout=30000)
         saved=page.evaluate('k=>JSON.parse(localStorage.getItem(k))',attempt_key)
-        assert len(saved)==1 and saved[0]['mockId']=='cgl-2026-tier1-mock-10'
+        assert len(saved)==1 and saved[0]['mockId']=='cgl-2026-tier1-mock-06'
         attempt_url=page.url
         page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
         page.goto(attempt_url,wait_until='domcontentloaded')
@@ -3494,7 +3497,7 @@ def verify_held_ssc_mocks(browser):
         finished=page.evaluate('k=>JSON.parse(localStorage.getItem(k))[0]',attempt_key)
         assert finished['id']==saved[0]['id'] and finished['completedAt'] is not None
         page.clock.set_fixed_time(datetime(2027,1,4,5,30,tzinfo=timezone.utc))
-        page.goto(route+'&mock=cgl-2026-tier1-mock-10',wait_until='domcontentloaded')
+        page.goto(route+'&mock=cgl-2026-tier1-mock-06',wait_until='domcontentloaded')
         expect(page.locator('.practice-window[data-practice-phase=past]')).to_be_visible(timeout=30000)
         expect(start).to_be_enabled()
         start.click()
@@ -3508,6 +3511,24 @@ def verify_held_ssc_mocks(browser):
         assert len(attempts)==2 and next(a for a in attempts if a['id']==finished['id'])==finished
         assert any(a['id']!=finished['id'] and a['mockId']==finished['mockId'] for a in attempts)
         no_overflow(page)
+    # The previously displayed live CGL 09 is now upcoming. Exact old
+    # snapshots remain readable/resumable under the new start lock.
+    with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,service_workers="block") as context:
+        page=context.new_page()
+        page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
+        page.goto(base+"ssc/mock-tests/",wait_until="domcontentloaded")
+        expect(page.locator(".ts-card[data-series-id=cgl-2026-tier1]")).to_be_visible(timeout=30000)
+        old=page.evaluate("""({data,key})=>{const S=SarkariPeSSCData,now=Date.parse('2026-12-31T11:00:00+05:30'),id='cgl-2026-tier1-mock-09';const active=S.makeAttempt(data,id,now,'flexible');S.pause(active,now);S.save(localStorage,active);const done=S.makeAttempt(data,id,now,'strict');S.choose(done,0,done.questionOrder[0].answer,now);S.finish(done,now);S.save(localStorage,done);return {active:active.id,done:done.id,bytes:localStorage.getItem(key)}}""",{"data":data,"key":attempt_key})
+        page.goto(base+"ssc/mock-tests/cgl-2026-tier1-mock-09/",wait_until="domcontentloaded")
+        expect(page.get_by_role('button',name='Open Mock Test',exact=True)).to_be_disabled(timeout=30000)
+        expect(page.locator(".practice-window-status")).to_have_text("Locked")
+        assert page.evaluate("k=>localStorage.getItem(k)",attempt_key)==old["bytes"]
+        page.get_by_role("link",name="Resume Saved Test",exact=True).click()
+        expect(page.get_by_role("button",name="Resume Timer",exact=True)).to_be_visible(timeout=30000)
+        assert page.evaluate("k=>localStorage.getItem(k)",attempt_key)==old["bytes"]
+        page.goto(base+"ssc/mock-tests/cgl-2026-tier1-mock-09/result/",wait_until="domcontentloaded")
+        expect(page.locator("#ssc-mock-result")).to_have_attribute("data-score","2",timeout=30000)
+        assert page.evaluate("k=>localStorage.getItem(k)",attempt_key)==old["bytes"]
     for mock_id in ('mts-2025-cbe-mock-03','cgl-2026-tier1-mock-09','chsl-2026-tier1-mock-05','cgl-2026-tier1-mock-10','chsl-2026-tier1-mock-06','cgl-2026-tier1-mock-11','chsl-2026-tier1-mock-07','cgl-2026-tier1-mock-12'):
         mock=next(m for m in data['mocks'] if m['id']==mock_id)
         grouped=mock['profileId']=='mts-2025-cbe'
@@ -3517,7 +3538,7 @@ def verify_held_ssc_mocks(browser):
             with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
                 page=context.new_page()
                 from datetime import datetime, timezone
-                page.clock.set_fixed_time(datetime(2027,1,10,5,30,tzinfo=timezone.utc))
+                page.clock.set_fixed_time(datetime(2027,1,18,5,30,tzinfo=timezone.utc))
                 page.goto(base+'exams.html?exam=ssc&mocks=1&series='+mock['seriesId'],wait_until='domcontentloaded')
                 card=page.locator('[data-ssc-mock="'+mock_id+'"]')
                 expect(card).to_be_visible(timeout=30000)
