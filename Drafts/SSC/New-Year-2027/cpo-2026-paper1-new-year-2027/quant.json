@@ -33,8 +33,8 @@
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q02",
-    "chapterId": "quant-arithmetic",
-    "topicId": "percentages",
+    "chapterId": "quant-mensuration",
+    "topicId": "regular-polygons",
     "objective": "Compute square plot perimeter",
     "difficulty": "easy",
     "text": "A square plot has side 14 m. What is its perimeter in metres?",
@@ -258,7 +258,7 @@
   {
     "id": "ssc:cpo-2026-p1-ny2027-q09",
     "chapterId": "quant-arithmetic",
-    "topicId": "compound-interest",
+    "topicId": "percentages",
     "objective": "Compute total after single increase",
     "difficulty": "easy",
     "text": "A sum of ₹7,200 increases by 15%. What is the increased amount?",
@@ -449,8 +449,8 @@
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q15",
-    "chapterId": "quant-geometry",
-    "topicId": "similar-triangles",
+    "chapterId": "quant-mensuration",
+    "topicId": "regular-polygons",
     "objective": "Find perimeter of equilateral triangle",
     "difficulty": "easy",
     "text": "The side of an equilateral triangle is 18 cm. Its perimeter is:",
@@ -705,8 +705,8 @@
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-q23",
-    "chapterId": "quant-data-interpretation",
-    "topicId": "bar-diagrams",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
     "objective": "Compute percentage of red marbles directly",
     "difficulty": "easy",
     "text": "A bag contains 120 marbles. What percent of the total are 18 red marbles?",
