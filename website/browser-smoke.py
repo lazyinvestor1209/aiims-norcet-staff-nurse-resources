@@ -2007,6 +2007,7 @@ def verify_exam_switcher(browser):
             page.get_by_role("button",name="Railway",exact=True).click()
             expect(page.locator(".ts-card")).to_have_count(1)
             expect(page.locator(".ts-result")).to_have_text("1 available series")
+            expect(page.locator(".ts-card[data-series-id=rrb-level1-cen09-2025-cbt] .ts-open")).to_have_attribute("href","./railway/mock-tests/")
             expect(page.locator('[data-upcoming-family="railway"]')).to_be_visible()
             expect(page.locator('[data-chapter-mocks]')).to_be_hidden()
             expect(page.locator("[data-upcoming-family]")).to_have_count(1)
