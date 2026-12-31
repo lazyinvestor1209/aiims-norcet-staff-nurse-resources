@@ -34,6 +34,8 @@ jobs:
           node deployment/nursing/verify-reuse-source-history.test.cjs
           node deployment/nursing/verify-reuse-source-history.cjs
           node website/master-mocks.test.cjs
+          node --test deployment/nursing/master-json-mocks.test.cjs
+          node website/weekly-challenge.test.cjs
       - name: Generate and validate reviewed SSC catalog
         run: |
           node deployment/ssc/build-catalog.cjs
@@ -90,5 +92,7 @@ jobs:
         run: python website/study-backup-smoke.py
       - name: Bounded Nursing JSON-first native and legacy reader parity
         run: python website/nursing-canonical-reader-smoke.py
+      - name: Typed JSON Mains synthetic isolated browser parity
+        run: python deployment/nursing/json-master-browser-smoke.py
       - name: Browser integration at desktop and mobile widths
         run: python website/browser-smoke.py

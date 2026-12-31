@@ -313,3 +313,15 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
  assert.deepEqual(getStudyActivityYear({routine:actual,store:largeStore,now:at('2026-01-20')}),getStudyActivityYear({routine:expected,store:largeStore,now:at('2026-01-20')}));
  console.log('Grouped answer merge parity: exact legacy precedence/order/unknown fields, deferred shapes, fresh read-only storage, 3,200-row interleaved ledger and streak/calendar passed.');
  }
+
+// A typed Mains answer earns only its actual civil day; invalid path/version/ID cannot write.
+{
+ const api=require('./study-streak.js'),store=new Store(),p='Mock-Tests/norcet-mains-014-v1.json';
+ const q={id:'norcet-mains-014-q001',stem:'Synthetic JSON fixture',options:['a','b','c','d'],key:'A'},event={day:'2026-12-27',at:at('2026-12-27').getTime()};
+ assert.equal(api.saveAnswerEvent(p,q,event,'typed-attempt',{store,outcome:'correct'}),true);
+ assert.equal(api.readRecordedAnswers(store).length,1);
+ assert.equal(api.getStudyStreak({store,now:at('2026-12-27')}).solvedToday,1);
+ const writes=store.writes;assert.equal(api.saveAnswerEvent(p,q,event,'typed-other',{store,outcome:'correct'}),true);assert.equal(store.writes,writes);
+ for(const invalid of ['Mock-Tests/arbitrary.json',p.replace('-v1','-v2'),p.replace('014','101')])assert.equal(api.saveAnswerEvent(invalid,q,event,'invalid',{store}),false);
+ assert.equal(api.saveAnswerEvent(p,{...q,id:'norcet-mains-015-q001'},event,'invalid',{store}),false);assert.equal(store.writes,writes);
+}

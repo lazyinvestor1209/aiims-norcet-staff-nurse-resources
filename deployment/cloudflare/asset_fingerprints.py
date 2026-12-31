@@ -29,6 +29,7 @@ ALLOWED = frozenset([
   "learning-insights.css",
   "learning-insights.js",
   "master-entry.js",
+  "master-json-paper.js",
   "master-series.css",
   "master-series.js",
   "practice-compact.css",

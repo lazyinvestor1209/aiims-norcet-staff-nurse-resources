@@ -152,7 +152,7 @@
  function modePrefix(mode){return prefix+(mode==='flexible'?'flex:':'')}
  function liveKey(r,mode='strict'){return modePrefix(mode)+'active:'+r.path}
  function historyKey(r,mode='strict'){return modePrefix(mode)+'history:'+r.path}
- function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
+ function safePath(p){return !!window.JustMockNursingJsonMaster?.parseIdentity(p)||/^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
  function validPauseClock(a){if(modeOf(a)!=='flexible')return true;const total=a.pausedMs??0,revision=a.clockRevision??0,at=a.pausedAt;return Number.isFinite(total)&&total>=0&&total<=a.lastSeen-a.start&&Number.isSafeInteger(revision)&&revision>=0&&(at===undefined||Number.isFinite(at)&&at>=a.start+total&&at<=a.lastSeen)}
  function validState(a,r,mode='strict'){return a&&modeOf(a)===mode&&a.signature===r.signature&&typeof a.id==='string'&&Number.isFinite(a.start)&&Number.isFinite(a.lastSeen)&&a.lastSeen>=a.start&&a.answers&&typeof a.answers==='object'&&a.marked&&typeof a.marked==='object'&&validPauseClock(a)}
  function wallNow(a){return Math.max(Date.now(),a.lastSeen,a.start)}
@@ -177,7 +177,7 @@
  function sectionElapsed(duration,p,index){return Math.max(0,Math.min(p.sectionMinutes*60000,duration-index*p.sectionMinutes*60000))}
  function subjectResults(items,a){
   const totals=new Map(),times=a.timing?.questionMs;
-  for(const q of items){const chapter=q.extra?.match(/^\s*(?:\*\*)?Chapter(?:\*\*)?\s*:\s*(?:\*\*)?\s*([A-Za-z0-9-]+)\s*$/m)?.[1]||'Unmapped-subject';
+  for(const q of items){const chapter=q.chapter||q.extra?.match(/^\s*(?:\*\*)?Chapter(?:\*\*)?\s*:\s*(?:\*\*)?\s*([A-Za-z0-9-]+)\s*$/m)?.[1]||'Unmapped-subject';
    if(!totals.has(chapter))totals.set(chapter,{chapter,attempted:0,correct:0,wrong:0,skipped:0,activeMs:times&&!a.timing.partial?0:null,activeMsPartial:!!a.timing?.partial});
    const r=totals.get(chapter),answer=a.answers?.[q.id];if(!answer)r.skipped++;else{r.attempted++;if(answer===q.key)r.correct++;else r.wrong++}
    if(Number.isFinite(times?.[q.id]))r.activeMs=(r.activeMs||0)+times[q.id]
@@ -189,6 +189,11 @@
  function archivedHistory(r,mode='strict'){const p=series.profiles[r.profile];const matches=a=>validState(a,r,mode)&&Number.isFinite(a.finishedAt)&&!!a.outcome&&Number.isFinite(a.outcome.score)&&a.outcome.total===p?.questions;const rows=getHistory(r,mode).filter(matches),saved=get(liveKey(r,mode),null);if(matches(saved)&&!rows.some(a=>a.id===saved.id))rows.push(saved);return rows}
  function hasArchivedAttempt(r){return ['strict','flexible'].some(mode=>{const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt||archivedHistory(r,mode).length>0})}
  async function loadPaper(r){if(!safePath(r.path))throw Error('Invalid catalog path');const p=series.profiles[r.profile];if(!p||p.questions!==r.scoreable||p.questions!==p.sections*p.sectionQuestions||p.minutes!==p.sections*p.sectionMinutes)throw Error('Invalid exam profile');
+  if(r.format==='nursing-json-v1'){
+   const typed=window.JustMockNursingJsonMaster;if(!typed||!typed.recordIdentity(r))throw Error('The approved JSON paper could not be loaded.');
+   const items=await typed.load(r);return {record:r,profile:p,bank:items,paperImages:new Map()}
+  }
+  if(window.JustMockNursingJsonMaster?.parseIdentity(r.path))throw Error('The approved catalog format is unavailable.');
   const resp=await fetch('./source-cache/'+r.path.split('/').map(encodeURIComponent).join('/'),{cache:'no-cache'});if(!resp.ok)throw Error('The approved paper could not be loaded.');
   const parsed=parseBank(await resp.text());if(parsed.items.length!==p.questions||parsed.rejected.length||bankSignature(parsed.items)!==r.signature)throw Error('The approved source does not match the catalog. Please try again after refreshing.');
   const images=await loadPromptImages(parsed.items);return {record:r,profile:p,bank:parsed.items,paperImages:images}
@@ -459,7 +464,14 @@
   }catch{}return null
  }
  function drawRationale(q){
-  const box=node('section',undefined,'rationale');box.append(node('h4','Explanation'));const lines=String(q.explanation||'').split(/\r?\n/),refs=new Map();
+  const box=node('section',undefined,'rationale');box.append(node('h4','Explanation'));
+  if(q.rationales&&Array.isArray(q.references)){
+   for(const label of labels){const row=node('div',undefined,'rationale-option');row.append(node('strong',label+'.'),node('span',q.rationales[label]));box.append(row)}
+   const refs=node('div',undefined,'result-references');refs.append(node('span','Clinical reference','muted'));
+   for(const ref of q.references){const href=window.JustMockNursingJsonMaster?.referenceURL(ref.url);if(!href)continue;const link=node('a',ref.title);link.href=href;link.target='_blank';link.rel='noopener noreferrer';refs.append(link)}
+   box.append(refs);return box
+  }
+  const lines=String(q.explanation||'').split(/\r?\n/),refs=new Map();
   for(const raw of lines){const line=raw.trim();if(!line)continue;
    // The accepted key is already displayed above. Preserve every other rationale line.
    if(/^(?:\*\*)?(?:Correct answer|Answer)(?:\*\*)?\s*:\s*(?:\*\*)?[A-D](?:\*\*)?\.?$/i.test(line))continue;
