@@ -396,6 +396,32 @@
       "trigger": "owner_recovery",
       "verified_at": "2026-12-31T08:42:39.555216+00:00"
     },
+    "2026-12-31-1800": {
+      "asset_sha256": {
+        "cover.jpg": "fcf756322669a185d2b02d4d3bed083b5e24a67ba6351ecf6e116ea08e2b8f31",
+        "reel.mp4": "07879a3fc4a1189e604256dd136ab1dc970413c9f58635d48c1b9a25a707b4fe"
+      },
+      "kind": "mcq_reel",
+      "questions": [
+        "math-average-30",
+        "math-percent-51"
+      ],
+      "source": "reviewed_bank",
+      "status": "reserved",
+      "topic_evidence": {
+        "Averages": [
+          "https://www.nextgenpsc.com/ssc/cgl/previous-year-papers/cgl-2024-09-25-s1"
+        ],
+        "Percentage": [
+          "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2825-09-2024%29-shift-2.pdf"
+        ]
+      },
+      "topics": [
+        "Averages",
+        "Percentage"
+      ],
+      "trigger": "owner_recovery"
+    },
     "2026-12-31-2000": {
       "asset_sha256": {
         "cover.jpg": "1b4c5628da242637eed09210f6fcb6d8d3147551f8c94ee1f41eb59c1dace9a2",
@@ -496,7 +522,9 @@
     "reason-series-104",
     "reason-blood-1",
     "reason-code-64",
-    "gk-history-8"
+    "gk-history-8",
+    "math-average-30",
+    "math-percent-51"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -533,7 +561,9 @@
     "b6a41f2e06beb0d8793d7a0e2ecfdfe71550fbd63b9631b5d478daab7b28392b",
     "7fc8eca061051089183604e991b3f0baf6b62b293af82d2f511057bf91285e43",
     "84faf32870ee6cc6da57497d19af89bbb77cf8236844209ab011b61ff80995d1",
-    "39fe03e0829103ec1f1d84c3527e4807214af3f05d0f621700f712b4ae460898"
+    "39fe03e0829103ec1f1d84c3527e4807214af3f05d0f621700f712b4ae460898",
+    "7bdd1a5b8006dc531a224893ac5ac880627d936ddf244257b2dde4df6b4b2f45",
+    "f7b7bc48b44c576f048b8a483025fad9f371a94f7cdd9713d97a86ba6c1c14f3"
   ],
   "version": 1
 }
