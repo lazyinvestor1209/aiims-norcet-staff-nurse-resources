@@ -404,13 +404,15 @@
       "creation_id": "17891669667533697",
       "kind": "mcq_reel",
       "media_commit": "53d6dbdc36121d78edbe641664a8956d88406f4f",
+      "media_id": "18119732992866429",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-31-2000",
+      "permalink_verified": false,
       "questions": [
         "reason-blood-1",
         "reason-code-64"
       ],
       "source": "gemini",
-      "status": "publishing",
+      "status": "published",
       "topic_evidence": {
         "Blood relations": [
           "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
