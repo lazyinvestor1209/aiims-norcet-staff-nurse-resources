@@ -318,6 +318,40 @@
   copy.append(n('p',id==='all'?'JUSTMOCKAI EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Choose a workspace and pick up where you left off.':selected.subtitle+(selected.id==='railway'?' · Free 2027 preparation using the prior CEN 09/2025 pattern.':' · Study resources coming soon.')));
   hero.append(copy);return hero
  }
+ function railwayMockSeries(surface,row,R,D){
+  const shared=window.SarkariPeExamInstructions,tests=row.catalog.mocks,p=D.profile;
+  const host=n('section','','ssc-mock-series mock-series-premium railway-mock-series');host.dataset.railwaySeries=p.id;
+  const top=heading('RRB Group D · Level 1',p.questions+' questions · '+p.minutes+' min · +1 correct / −⅓ incorrect',{kicker:'Railway · 2027 preparation · Free mock tests',action:link('← All exam test series',E.href('all','mocks'),'panel-text-link ssc-mock-back')});
+  top.classList.add('exam-page-heading','ssc-mock-series-heading','series-premium-hero');
+  const context=n('div','','practice-series-context compact-series-context'),notice=link('Official notice ↗','https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28','series-calendar-link');
+  notice.target='_blank';notice.rel='noopener noreferrer';context.append(notice);
+  const rank=shared.rankNotice();rank.querySelector('.exam-rank-copy')?.remove();context.append(rank);top.append(context);host.append(top);
+  const region=n('section','','practice-schedule-section'),grid=shared.seriesGrid('ssc-mock-series-grid');
+  region.dataset.scheduleSection='available';
+  const title=n('div','','practice-section-heading'),total=n('span',String(tests.length),'practice-section-count');
+  title.append(n('h2','Available mock tests'),total);region.append(title,grid);host.append(region);
+  const cards=[];
+  const saved=D.load(localStorage),readable=D.historyStatus(localStorage);
+  for(const mock of tests){
+   const href=R.paper(mock.profileId,mock.id);if(!href)continue;
+   const serial=mock.id.match(/-mock-([0-9]{2})$/)?.[1];
+   const frame=shared.seriesCard({title:serial?'RRB Group D · 2027 Full Mock '+serial:mock.title,meta:mock.questions+' questions · '+mock.minutes+' min · '+mock.questions*mock.correctMarks+' marks',state:'Available',headingTag:'h3',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions',mockDifficulty:mock.mockDifficulty??null});
+   const item=frame.card;item.dataset.railwayMock=mock.id;
+   const open=link('Open Mock Test',href,'studio-action ssc-mock-entry-action'),heading=item.querySelector('h3');
+   heading.id='railway-mock-card-title-'+mock.id;open.setAttribute('aria-describedby',heading.id);
+   frame.actions.append(open);item.append(frame.actions);shared.linkCard(item,open);grid.append(item);cards.push({mock,item});
+  }
+  total.textContent=String(cards.length);
+  const none=n('p','No mock tests match this difficulty.','muted');none.hidden=true;
+  const toolbar=n('div','','series-filter-toolbar');toolbar.append(shared.mockDifficultyFilter(tests,level=>{let shown=0;for(const {mock,item} of cards){item.hidden=!shared.mockDifficultyMatches(mock,level);if(!item.hidden)shown++}total.textContent=String(shown);none.hidden=shown!==0}));host.append(toolbar,none);
+  const study=n('nav','','master-chapter-actions');study.setAttribute('aria-label','Your Railway study tools');
+  const progress=link('',E.href('railway','progress'),'master-chapter-action series-tool-practice'),resume=link('',E.href('railway','resume'),'master-chapter-action');
+  const complete=new Set(saved.filter(a=>a.completedAt!==null&&tests.some(m=>m.id===a.mockId)).map(a=>a.mockId)).size;
+  progress.append(n('strong','My Progress'),n('small',readable.parseError?'History unavailable':complete+' of '+tests.length+' full mocks completed'));resume.append(n('strong','Resume study'),n('small','Your saved attempts'));study.append(progress,resume);
+  const rules=n('details','','series-rules compact-series-rules');rules.append(n('summary','Exam rules & your progress'),n('p','Practice follows the earlier CEN 09/2025 CBT pattern, not a confirmed 2027 exam notice. 100 questions in 90 minutes; +1 correct, −⅓ incorrect, zero for unanswered. One overall timer. The published subject distribution is indicative. English and Hindi practice; check the official notice for accommodations and the latest rules.','muted'),stats([['Published full mocks',number(tests.length)],[readable.unreadable>0?'Readable attempts':'Tests attempted',readable.parseError?'Unavailable':number(saved.length)],['Completed mocks',readable.parseError?'Unavailable':number(complete)]]));
+  host.append(shared.seriesTools(rules,study),panel('Mock test history',historyList([row],'resume',10)));
+  surface.replaceChildren(host);
+ }
  async function render(){
   const home=view==='home',surface=n('section');
   surface.id=home?'home':view==='progress'?'progress-page':view==='metrics'?'metrics':view==='saved'?'saved-page':view==='resume'?'resume-page':'';
@@ -349,6 +383,7 @@
     return;
    }
    if(native&&!route?.series){surface.append(empty('This test or saved attempt is unavailable.'),link('Back to Railway mock series',E.href('railway','mocks')));return;}
+   if(rows[0]?.loaded&&rows[0]?.catalog?.mocks?.length&&window.SarkariPeExamInstructions?.seriesTools){railwayMockSeries(surface,rows[0],R,D);compactNativeGuide(surface);return;}
    if(window.SarkariPeTestCatalog?.render(surface,rows))return;
   }
   if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
