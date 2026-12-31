@@ -1,0 +1,62 @@
+name: One-off Gemini TTS voice preview
+on:
+  push:
+    branches: [preview/gemini-flash-lite-voice-20261231]
+    paths: [.github/workflows/gemini-tts-voice-preview-20261231.yml]
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/preview/gemini-flash-lite-voice-20261231' && github.actor == 'lazyinvestor1209'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate two bounded voice draft clips; no Meta access
+        env:
+          PREVIEW_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error, pathlib, wave, io
+          key=os.environ.get("PREVIEW_GEMINI_KEY")
+          if not key:
+              raise SystemExit("Existing Exams Gemini key unavailable")
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          out=pathlib.Path("voice-preview")
+          out.mkdir()
+          scripts={
+            "question":"SSC की तैयारी कर रहे हो? ये सवाल करके देखो। एक दुकानदार आठ सौ रुपये की चीज़ का दाम पच्चीस प्रतिशत बढ़ाता है। फिर उस बढ़े हुए दाम पर बारह प्रतिशत की छूट देता है। उसका लाभ कितना प्रतिशत होगा? विकल्प ए, आठ प्रतिशत। बी, दस प्रतिशत। सी, बारह प्रतिशत। डी, तेरह प्रतिशत।",
+            "answer":"सही जवाब है, विकल्प बी, दस प्रतिशत। आठ सौ का पच्चीस प्रतिशत, दो सौ होता है। नया दाम हुआ एक हज़ार। अब एक हज़ार का बारह प्रतिशत, एक सौ बीस घटाओ। बेचने का दाम हुआ आठ सौ अस्सी। अस्सी का लाभ, आठ सौ रुपये पर हुआ। अस्सी को आठ सौ से भाग देकर सौ से गुणा करो। जवाब आया दस प्रतिशत। याद रखो, छूट बढ़े हुए दाम पर लगती है, लेकिन लाभ हमेशा लागत पर निकालते हैं।"
+          }
+          model="gemini-3.8-flash-lite-tts"
+          receipts={}
+          for label,script in scripts.items():
+              payload={"model":model,"input":[{"type":"user_input","content":[{"type":"text","text":script,"annotations":[{"type":"speech_metadata","style":"Natural Indian female teacher, upbeat but clear, conversational everyday Hindi, steady medium pace, pronounce all numbers distinctly; read only the transcript."}]}]}],"response_format":{"type":"audio"},"generation_config":{"speech_config":[{"voice":"Kore"}]}}
+              req=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","x-goog-api-key":key},method="POST")
+              try:
+                  with opener.open(req,timeout=100) as resp:
+                      raw=resp.read(16_000_001)
+                  if len(raw)>16_000_000: raise ValueError("oversize")
+                  result=json.loads(raw)
+                  blocks=[c for s in result.get("steps",[]) if s.get("type")=="model_output" for c in s.get("content",[]) if c.get("type")=="audio"]
+                  data=base64.b64decode(blocks[-1]["data"],validate=True)
+                  with wave.open(io.BytesIO(data),"rb") as wav:
+                      duration=wav.getnframes()/wav.getframerate()
+                      if not 4<duration<55 or wav.getnchannels() not in (1,2): raise ValueError("invalid duration")
+                  (out/(label+".wav")).write_bytes(data)
+                  receipts[label]={"seconds":round(duration,2),"bytes":len(data)}
+                  print(label,"audio generated",round(duration,2),"seconds")
+              except urllib.error.HTTPError as e:
+                  raise SystemExit("Gemini TTS HTTP "+str(e.code)) from None
+              except (ValueError,KeyError,IndexError,wave.Error,TimeoutError,OSError):
+                  raise SystemExit("Gemini TTS output or connection failed safely") from None
+          (out/"receipt.json").write_text(json.dumps({"model":model,"voice":"Kore","clips":receipts,"transcripts":scripts},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gemini-flash-lite-voice-draft
+          path: voice-preview/
+          retention-days: 1
+          if-no-files-found: error
