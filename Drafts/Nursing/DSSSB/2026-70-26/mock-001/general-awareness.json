@@ -314,7 +314,7 @@
   {
     "id": "dsssb:70-26:m001:g07",
     "section": "general-awareness",
-    "topic": "history-lahore-purna-swaraj",
+    "topic": "history-hunter-education-commission",
     "difficulty": "easy",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -322,43 +322,45 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "At the December 1929 Congress session in Lahore, which demand was formally adopted?",
+        "text": "Which commission, appointed in 1882 under Lord Ripon during British rule, was asked to review progress in education?",
         "options": [
-          "Separate provincial currencies",
-          "Complete independence (Purna Swaraj)",
-          "Abolition of elected assemblies",
-          "Restoration of princely rule throughout India"
+          "Simon Commission",
+          "Indian Education Commission (Hunter Commission)",
+          "Radcliffe Commission",
+          "Cabinet Mission"
         ],
         "optionRationales": [
-          "Separate currencies were not the resolution's demand.",
-          "The Lahore session made complete independence the formal objective.",
-          "Ending elected assemblies was not the demand.",
-          "The objective was national independence, not universal princely rule."
+          "Simon Commission dealt with constitutional reforms much later.",
+          "The 1882 Hunter Commission was an education commission appointed under Lord Ripon.",
+          "Radcliffe Commission dealt with boundary demarcation in 1947.",
+          "Cabinet Mission dealt with constitutional arrangements in 1946."
         ],
-        "rationale": "A. Incorrect: Separate currencies were not the resolution's demand.\n\nB. Correct: The Lahore session made complete independence the formal objective.\n\nC. Incorrect: Ending elected assemblies was not the demand.\n\nD. Incorrect: The objective was national independence, not universal princely rule."
+        "rationale": "A. Incorrect: Simon Commission dealt with constitutional reforms much later.\n\nB. Correct: The 1882 Hunter Commission was an education commission appointed under Lord Ripon.\n\nC. Incorrect: Radcliffe Commission dealt with boundary demarcation in 1947.\n\nD. Incorrect: Cabinet Mission dealt with constitutional arrangements in 1946."
       },
       "hi": {
-        "text": "दिसंबर 1929 के लाहौर कांग्रेस अधिवेशन में कौन-सी मांग औपचारिक रूप से अपनाई गई?",
+        "text": "ब्रिटिश शासन के दौरान लॉर्ड रिपन के समय 1882 में किस आयोग को शिक्षा की प्रगति की समीक्षा का काम सौंपा गया?",
         "options": [
-          "अलग प्रांतीय मुद्राएँ",
-          "पूर्ण स्वतंत्रता (पूर्ण स्वराज)",
-          "निर्वाचित सभाओं को खत्म करना",
-          "पूरे भारत में रियासती शासन फिर से लागू करना"
+          "साइमन आयोग",
+          "भारतीय शिक्षा आयोग (हंटर आयोग)",
+          "रेडक्लिफ आयोग",
+          "कैबिनेट मिशन"
         ],
         "optionRationales": [
-          "अलग मुद्राएँ उस प्रस्ताव की मांग नहीं थीं।",
-          "लाहौर अधिवेशन ने पूर्ण स्वतंत्रता को औपचारिक लक्ष्य बनाया।",
-          "निर्वाचित सभाएँ खत्म करना मांग नहीं थी।",
-          "लक्ष्य राष्ट्रीय स्वतंत्रता था, पूरे देश में रियासती शासन नहीं।"
+          "साइमन आयोग बहुत बाद में संवैधानिक सुधारों से जुड़ा था।",
+          "लॉर्ड रिपन के समय 1882 में हंटर शिक्षा आयोग बनाया गया।",
+          "रेडक्लिफ आयोग 1947 में सीमाओं के निर्धारण से जुड़ा था।",
+          "कैबिनेट मिशन 1946 में संवैधानिक व्यवस्था से जुड़ा था।"
         ],
-        "rationale": "A. गलत। अलग मुद्राएँ उस प्रस्ताव की मांग नहीं थीं।\n\nB. सही। लाहौर अधिवेशन ने पूर्ण स्वतंत्रता को औपचारिक लक्ष्य बनाया।\n\nC. गलत। निर्वाचित सभाएँ खत्म करना मांग नहीं थी।\n\nD. गलत। लक्ष्य राष्ट्रीय स्वतंत्रता था, पूरे देश में रियासती शासन नहीं।"
+        "rationale": "A. गलत। साइमन आयोग बहुत बाद में संवैधानिक सुधारों से जुड़ा था।\n\nB. सही। लॉर्ड रिपन के समय 1882 में हंटर शिक्षा आयोग बनाया गया।\n\nC. गलत। रेडक्लिफ आयोग 1947 में सीमाओं के निर्धारण से जुड़ा था।\n\nD. गलत। कैबिनेट मिशन 1946 में संवैधानिक व्यवस्था से जुड़ा था।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=11",
-      "locator": "December 1929 Congress session",
-      "additionalSources": [],
+      "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=23880",
+      "locator": "Historical account of 1882 education commission",
+      "additionalSources": [
+        "https://ignca.gov.in/Asi_data/7714.pdf#page=22"
+      ],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
@@ -392,7 +394,7 @@
       "hi": {
         "text": "वन्यजीवों के संरक्षण की एक योजना में प्रवास के रास्ते में पड़ने वाले कई देशों को उनके आवास बचाने के लिए साथ काम करना है। संयुक्त राष्ट्र की कौन-सी पर्यावरण संधि खास तौर पर प्रवासी वन्यजीवों और उनके आवासों से जुड़ी है?",
         "options": [
-          "प्रवासी प्रजातियों का सम्मेलन (CMS)",
+          "प्रवासी प्रजातियों की संधि (CMS)",
           "मॉन्ट्रियल प्रोटोकॉल",
           "बेसल संधि",
           "पेरिस समझौता"
@@ -438,10 +440,10 @@
         "optionRationales": [
           "Delhi's Ridge is not a Himalayan extension.",
           "The Eastern Ghats are a different peninsular range.",
-          "Satpura is not the range identified in the NCT physical setting.",
-          "The NCT subregional plan identifies the Ridge as remnants of the Aravalli range."
+          "Satpura is a different mountain range.",
+          "The Delhi Forest Department describes the Ridge as a rocky outcrop of the Aravalli hills."
         ],
-        "rationale": "A. Incorrect: Delhi's Ridge is not a Himalayan extension.\n\nB. Incorrect: The Eastern Ghats are a different peninsular range.\n\nC. Incorrect: Satpura is not the range identified in the NCT physical setting.\n\nD. Correct: The NCT subregional plan identifies the Ridge as remnants of the Aravalli range."
+        "rationale": "A. Incorrect: Delhi's Ridge is not a Himalayan extension.\n\nB. Incorrect: The Eastern Ghats are a different peninsular range.\n\nC. Incorrect: Satpura is a different mountain range.\n\nD. Correct: The Delhi Forest Department describes the Ridge as a rocky outcrop of the Aravalli hills."
       },
       "hi": {
         "text": "एक विद्यार्थी चट्टानी दिल्ली रिज का नक्शा बनाता है। रिज किस बड़ी पर्वत प्रणाली का विस्तार है?",
@@ -454,16 +456,16 @@
         "optionRationales": [
           "दिल्ली रिज हिमालय का विस्तार नहीं है।",
           "पूर्वी घाट एक अलग प्रायद्वीपीय पर्वतमाला है।",
-          "दिल्ली के भौतिक क्षेत्र में सतपुड़ा का विस्तार नहीं बताया गया है।",
-          "NCT उपक्षेत्रीय योजना रिज को अरावली पर्वतमाला के अवशेष बताती है।"
+          "सतपुड़ा एक अलग पर्वतमाला है।",
+          "दिल्ली का वन विभाग रिज को अरावली पहाड़ियों का चट्टानी हिस्सा बताता है।"
         ],
-        "rationale": "A. गलत। दिल्ली रिज हिमालय का विस्तार नहीं है।\n\nB. गलत। पूर्वी घाट एक अलग प्रायद्वीपीय पर्वतमाला है।\n\nC. गलत। दिल्ली के भौतिक क्षेत्र में सतपुड़ा का विस्तार नहीं बताया गया है।\n\nD. सही। NCT उपक्षेत्रीय योजना रिज को अरावली पर्वतमाला के अवशेष बताती है।"
+        "rationale": "A. गलत। दिल्ली रिज हिमालय का विस्तार नहीं है।\n\nB. गलत। पूर्वी घाट एक अलग प्रायद्वीपीय पर्वतमाला है।\n\nC. गलत। सतपुड़ा एक अलग पर्वतमाला है।\n\nD. सही। दिल्ली का वन विभाग रिज को अरावली पहाड़ियों का चट्टानी हिस्सा बताता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://forest.delhi.gov.in/sites/default/files/generic_multiple_files/plants_of_the_northern_aravalli_range_in_delhi.pdf#page=11",
-      "locator": "Delhi Forest Department, Northern Aravalli range",
+      "url": "https://forest.delhi.gov.in/forest/recorded-forest",
+      "locator": "Delhi Forest Department — recorded forest, Delhi Ridge rocky outcrop of the Aravali hills",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -472,7 +474,7 @@
   {
     "id": "dsssb:70-26:m001:g10",
     "section": "general-awareness",
-    "topic": "geography-luni-desert",
+    "topic": "geography-lonar-impact-crater",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -480,42 +482,42 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "A physical map highlights a river in the southern part of India's desert region, where many smaller streams disappear into inland basins. Which named river is characteristic of that area?",
+        "text": "A geographer studies a near-circular closed basin in Maharashtra's Deccan basalt, created by a meteorite impact. Which lake is this?",
         "options": [
-          "Teesta",
-          "Periyar",
-          "Subarnarekha",
-          "Luni"
+          "Wular",
+          "Loktak",
+          "Chilika",
+          "Lonar"
         ],
         "optionRationales": [
-          "Teesta drains the eastern Himalayan region.",
-          "Periyar flows in Kerala.",
-          "Subarnarekha is an eastern river, not the desert river.",
-          "NCERT identifies the Luni as a significant river of the southern Indian desert."
+          "Wular is a Kashmir Valley freshwater lake.",
+          "Loktak is in Manipur and known for floating vegetation.",
+          "Chilika is a brackish coastal lagoon in Odisha.",
+          "Lonar occupies a meteorite-impact crater in Maharashtra's basaltic Deccan region."
         ],
-        "rationale": "A. Incorrect: Teesta drains the eastern Himalayan region.\n\nB. Incorrect: Periyar flows in Kerala.\n\nC. Incorrect: Subarnarekha is an eastern river, not the desert river.\n\nD. Correct: NCERT identifies the Luni as a significant river of the southern Indian desert."
+        "rationale": "A. Incorrect: Wular is a Kashmir Valley freshwater lake.\n\nB. Incorrect: Loktak is in Manipur and known for floating vegetation.\n\nC. Incorrect: Chilika is a brackish coastal lagoon in Odisha.\n\nD. Correct: Lonar occupies a meteorite-impact crater in Maharashtra's basaltic Deccan region."
       },
       "hi": {
-        "text": "भौतिक मानचित्र में भारत के रेगिस्तानी क्षेत्र के दक्षिणी भाग की एक नदी दिखाई गई है, जहाँ कई छोटी धाराएँ अंदरूनी जल निकास क्षेत्रों में समाप्त हो जाती हैं। इस क्षेत्र की प्रमुख नदी कौन-सी है?",
+        "text": "एक भूगोलविद् महाराष्ट्र के दक्कन के बेसाल्ट क्षेत्र में लगभग गोल बंद जल क्षेत्र का अध्ययन कर रहा है, जो उल्कापिंड के टकराव से बना था। यह कौन-सी झील है?",
         "options": [
-          "तीस्ता",
-          "पेरियार",
-          "सुवर्णरेखा",
-          "लूनी"
+          "वुलर",
+          "लोकटक",
+          "चिलिका",
+          "लोनार"
         ],
         "optionRationales": [
-          "तीस्ता पूर्वी हिमालय क्षेत्र की नदी है।",
-          "पेरियार केरल में बहती है।",
-          "सुवर्णरेखा पूर्वी भारत की नदी है, रेगिस्तान की नहीं।",
-          "NCERT दक्षिणी भारतीय रेगिस्तान की प्रमुख नदी के रूप में लूनी का उल्लेख करता है।"
+          "वुलर कश्मीर घाटी की मीठे पानी की झील है।",
+          "लोकटक मणिपुर में है और तैरती वनस्पति के लिए जानी जाती है।",
+          "चिलिका ओडिशा की खारे-मीठे पानी वाली तटीय झील है।",
+          "लोनार महाराष्ट्र के दक्कन बेसाल्ट में उल्कापिंड से बने गड्ढे में स्थित है।"
         ],
-        "rationale": "A. गलत। तीस्ता पूर्वी हिमालय क्षेत्र की नदी है।\n\nB. गलत। पेरियार केरल में बहती है।\n\nC. गलत। सुवर्णरेखा पूर्वी भारत की नदी है, रेगिस्तान की नहीं।\n\nD. सही। NCERT दक्षिणी भारतीय रेगिस्तान की प्रमुख नदी के रूप में लूनी का उल्लेख करता है।"
+        "rationale": "A. गलत। वुलर कश्मीर घाटी की मीठे पानी की झील है।\n\nB. गलत। लोकटक मणिपुर में है और तैरती वनस्पति के लिए जानी जाती है।\n\nC. गलत। चिलिका ओडिशा की खारे-मीठे पानी वाली तटीय झील है।\n\nD. सही। लोनार महाराष्ट्र के दक्कन बेसाल्ट में उल्कापिंड से बने गड्ढे में स्थित है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=8",
-      "locator": "Indian Desert",
+      "url": "https://rsis.ramsar.org/RISapp/files/RISrep/IN2441RIS_2011_en.pdf#page=2",
+      "locator": "Lonar Lake Ramsar information sheet",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -524,7 +526,7 @@
   {
     "id": "dsssb:70-26:m001:g11",
     "section": "general-awareness",
-    "topic": "biology-potato-vegetative-propagation",
+    "topic": "biology-tendril-contact-growth",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -532,45 +534,43 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A gardener plants equal-size pieces of a potato tuber in the same moist soil. One piece has an intact 'eye' but the other has no bud. Why is the first piece more likely to grow a new plant by vegetative propagation?",
+        "text": "A pea plant tendril touches a support and gradually coils around it. Which growth difference explains the coiling?",
         "options": [
-          "The eye is a seed formed after fertilisation.",
-          "The eye contains a bud that can develop into a shoot.",
-          "The eye is a flower that has already produced pollen.",
-          "The eye is a root hair that cannot form a shoot."
+          "The contact side grows faster than the opposite side.",
+          "The contact side grows more slowly than the opposite side.",
+          "Both sides grow at the same rate throughout.",
+          "The tendril coils because both sides stop growing completely."
         ],
         "optionRationales": [
-          "A potato eye is a vegetative bud, not a fertilised seed.",
-          "Its bud can grow into a shoot and form a new plant.",
-          "The eye is not a flower or pollen source.",
-          "It is a bud on the stem tuber, not a root hair."
+          "Faster growth on the contact side would bend the tendril in the wrong direction.",
+          "The contact side grows more slowly, while the opposite side elongates more, bending the tendril around the support.",
+          "Equal growth does not explain directional bending.",
+          "Coiling here is a differential growth response, not complete arrest."
         ],
-        "rationale": "A. Incorrect: A potato eye is a vegetative bud, not a fertilised seed.\n\nB. Correct: Its bud can grow into a shoot and form a new plant.\n\nC. Incorrect: The eye is not a flower or pollen source.\n\nD. Incorrect: It is a bud on the stem tuber, not a root hair."
+        "rationale": "A. Incorrect: Faster growth on the contact side would bend the tendril in the wrong direction.\n\nB. Correct: The contact side grows more slowly, while the opposite side elongates more, bending the tendril around the support.\n\nC. Incorrect: Equal growth does not explain directional bending.\n\nD. Incorrect: Coiling here is a differential growth response, not complete arrest."
       },
       "hi": {
-        "text": "माली आलू के कंद के बराबर आकार वाले दो टुकड़े एक जैसी नम मिट्टी में लगाता है। एक टुकड़े में साबुत 'आँख' है लेकिन दूसरे में कोई कली नहीं है। पहले टुकड़े से वानस्पतिक प्रजनन द्वारा नया पौधा बनने की संभावना अधिक क्यों है?",
+        "text": "मटर के पौधे का प्रतान (tendril) किसी सहारे को छूकर धीरे-धीरे उसके चारों ओर लिपटता है। वृद्धि का कौन-सा अंतर इसका कारण है?",
         "options": [
-          "आँख निषेचन के बाद बना बीज है।",
-          "आँख में कली होती है, जिससे नया तना निकल सकता है।",
-          "आँख ऐसा फूल है जिसमें पराग पहले ही बन चुका है।",
-          "आँख जड़ का रोम है जिससे नया तना नहीं बन सकता।"
+          "छूने वाला हिस्सा दूसरी ओर से तेजी से बढ़ता है।",
+          "छूने वाला हिस्सा दूसरी ओर से धीमा बढ़ता है।",
+          "दोनों ओर समान दर से वृद्धि होती रहती है।",
+          "दोनों ओर वृद्धि पूरी तरह रुकने से प्रतान लिपटता है।"
         ],
         "optionRationales": [
-          "आलू की आँख वानस्पतिक कली है, निषेचित बीज नहीं।",
-          "कली से नया तना निकल सकता है और नया पौधा बन सकता है।",
-          "आँख फूल या पराग का स्रोत नहीं है।",
-          "यह तने के कंद की कली है, जड़ का रोम नहीं।"
+          "छूने वाली ओर तेजी से वृद्धि होने पर प्रतान उलटी दिशा में मुड़ेगा।",
+          "छूने वाली ओर धीमी वृद्धि और दूसरी ओर अधिक बढ़त से प्रतान सहारे की ओर मुड़कर लिपटता है।",
+          "दोनों ओर समान वृद्धि दिशात्मक मोड़ का कारण नहीं बनती।",
+          "यह असमान वृद्धि से होने वाली प्रतिक्रिया है, वृद्धि पूरी तरह रुकने से नहीं।"
         ],
-        "rationale": "A. गलत। आलू की आँख वानस्पतिक कली है, निषेचित बीज नहीं।\n\nB. सही। कली से नया तना निकल सकता है और नया पौधा बन सकता है।\n\nC. गलत। आँख फूल या पराग का स्रोत नहीं है।\n\nD. गलत। यह तने के कंद की कली है, जड़ का रोम नहीं।"
+        "rationale": "A. गलत। छूने वाली ओर तेजी से वृद्धि होने पर प्रतान उलटी दिशा में मुड़ेगा।\n\nB. सही। छूने वाली ओर धीमी वृद्धि और दूसरी ओर अधिक बढ़त से प्रतान सहारे की ओर मुड़कर लिपटता है।\n\nC. गलत। दोनों ओर समान वृद्धि दिशात्मक मोड़ का कारण नहीं बनती।\n\nD. गलत। यह असमान वृद्धि से होने वाली प्रतिक्रिया है, वृद्धि पूरी तरह रुकने से नहीं।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://ncert.nic.in/textbook/pdf/gesc108.pdf#page=2",
-      "locator": "Vegetative propagation",
-      "additionalSources": [
-        "https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classVItoVIII/science/fhelm204.pdf#page=22"
-      ],
+      "url": "https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=7",
+      "locator": "NCERT §6.2.2 directional growth",
+      "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
     }
@@ -734,7 +734,7 @@
   {
     "id": "dsssb:70-26:m001:g15",
     "section": "general-awareness",
-    "topic": "economics-bank-msf",
+    "topic": "economics-dicgc-deposit-insurance",
     "difficulty": "medium",
     "origin": "original",
     "reviewStatus": "held-independent-review-pending",
@@ -742,42 +742,42 @@
     "answer": 0,
     "locales": {
       "en": {
-        "text": "A scheduled commercial bank faces overnight liquidity pressure and borrows from RBI against eligible government securities under its standing emergency lending facility. Which facility is this?",
+        "text": "Under the current DICGC ₹5 lakh limit per depositor per insured bank in the same right and capacity, a person holds ₹4 lakh at one branch and ₹2.5 lakh at another branch of Bank X, and ₹3 lakh at a different insured Bank Y. All amounts include accrued interest and are in the same ownership capacity. Assuming qualifying insurance claims at both banks and no deductions, what total is insured?",
         "options": [
-          "Marginal Standing Facility (MSF)",
-          "Cash Reserve Ratio (CRR)",
-          "Standing Deposit Facility (SDF)",
-          "Consumer Price Index"
+          "₹8 lakh",
+          "₹9.5 lakh",
+          "₹5 lakh",
+          "₹6.5 lakh"
         ],
         "optionRationales": [
-          "MSF provides eligible banks overnight RBI funds against eligible securities.",
-          "CRR is a cash reserve requirement, not a lending facility.",
-          "SDF absorbs surplus liquidity from banks rather than lending to them.",
-          "CPI measures prices, not bank liquidity."
+          "Bank X balances combine to ₹6.5 lakh, capped at ₹5 lakh; Bank Y's ₹3 lakh is separately covered; total ₹8 lakh.",
+          "This incorrectly ignores the cap at Bank X.",
+          "This incorrectly applies a single cap across both banks.",
+          "This is only Bank X's uncapped total and omits Bank Y."
         ],
-        "rationale": "A. Correct: MSF provides eligible banks overnight RBI funds against eligible securities.\n\nB. Incorrect: CRR is a cash reserve requirement, not a lending facility.\n\nC. Incorrect: SDF absorbs surplus liquidity from banks rather than lending to them.\n\nD. Incorrect: CPI measures prices, not bank liquidity."
+        "rationale": "A. Correct: Bank X balances combine to ₹6.5 lakh, capped at ₹5 lakh; Bank Y's ₹3 lakh is separately covered; total ₹8 lakh.\n\nB. Incorrect: This incorrectly ignores the cap at Bank X.\n\nC. Incorrect: This incorrectly applies a single cap across both banks.\n\nD. Incorrect: This is only Bank X's uncapped total and omits Bank Y."
       },
       "hi": {
-        "text": "एक अनुसूचित वाणिज्यिक बैंक को तुरंत एक रात के लिए नकदी की जरूरत है। वह पात्र सरकारी प्रतिभूतियों के बदले RBI की तय आपातकालीन उधार सुविधा से राशि लेता है। यह कौन-सी सुविधा है?",
+        "text": "DICGC की वर्तमान ₹5 लाख सीमा एक जमाकर्ता के एक बीमित बैंक में समान अधिकार और हैसियत वाले खातों पर लागू होती है। एक व्यक्ति के बैंक X की एक शाखा में ₹4 लाख और दूसरी शाखा में ₹2.5 लाख, तथा अलग बीमित बैंक Y में ₹3 लाख हैं। सभी राशियों में जमा ब्याज शामिल है और स्वामित्व की हैसियत समान है। यदि दोनों बैंकों में बीमा दावा पात्र है और कोई कटौती नहीं है, कुल कितनी राशि बीमित है?",
         "options": [
-          "सीमांत स्थायी सुविधा (MSF)",
-          "नकद आरक्षित अनुपात (CRR)",
-          "स्थायी जमा सुविधा (SDF)",
-          "उपभोक्ता मूल्य सूचकांक"
+          "₹8 लाख",
+          "₹9.5 लाख",
+          "₹5 लाख",
+          "₹6.5 लाख"
         ],
         "optionRationales": [
-          "MSF में पात्र बैंक पात्र प्रतिभूतियों के बदले RBI से एक रात के लिए उधार ले सकते हैं।",
-          "CRR नकद आरक्षित रखने की शर्त है, उधार सुविधा नहीं।",
-          "SDF बैंकों से अतिरिक्त नकदी जमा लेती है, उधार नहीं देती।",
-          "CPI कीमतें मापता है, बैंक की नकदी नहीं।"
+          "बैंक X के दोनों खातों का कुल ₹6.5 लाख है, जिसकी सीमा ₹5 लाख है। बैंक Y के ₹3 लाख अलग से बीमित हैं; कुल ₹8 लाख।",
+          "इसमें बैंक X की सीमा नहीं लगाई गई।",
+          "इसमें दोनों अलग बैंकों पर एक ही सीमा लगा दी गई।",
+          "यह सिर्फ बैंक X का बिना सीमा वाला कुल है और बैंक Y छोड़ देता है।"
         ],
-        "rationale": "A. सही। MSF में पात्र बैंक पात्र प्रतिभूतियों के बदले RBI से एक रात के लिए उधार ले सकते हैं।\n\nB. गलत। CRR नकद आरक्षित रखने की शर्त है, उधार सुविधा नहीं।\n\nC. गलत। SDF बैंकों से अतिरिक्त नकदी जमा लेती है, उधार नहीं देती।\n\nD. गलत। CPI कीमतें मापता है, बैंक की नकदी नहीं।"
+        "rationale": "A. सही। बैंक X के दोनों खातों का कुल ₹6.5 लाख है, जिसकी सीमा ₹5 लाख है। बैंक Y के ₹3 लाख अलग से बीमित हैं; कुल ₹8 लाख।\n\nB. गलत। इसमें बैंक X की सीमा नहीं लगाई गई।\n\nC. गलत। इसमें दोनों अलग बैंकों पर एक ही सीमा लगा दी गई।\n\nD. गलत। यह सिर्फ बैंक X का बिना सीमा वाला कुल है और बैंक Y छोड़ देता है।"
       }
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://rbi.org.in/scripts/PublicationsView.aspx?Id=24095",
-      "locator": "RBI §9.4",
+      "url": "https://www.dicgc.org.in/FAQs",
+      "locator": "Current maximum, aggregation of branches and separate-bank limits",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
