@@ -4887,6 +4887,8 @@ try:
             expect(native_page.locator("main h1")).to_have_text("Free NORCET Full Mock Tests")
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
             expect(native_page.locator("#norcet-native-guide")).to_be_visible()
+            expect(native_page.locator('#norcet-native-guide a[href="./?library=1"]')).to_have_count(1)
+            expect(native_page.locator('#norcet-native-guide a[href*="study-directory"]')).to_have_count(0)
             expect(native_page.locator("#catalog .public-study-card")).to_have_count(0)
             expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")
             no_overflow(native_page)
@@ -4952,6 +4954,86 @@ try:
             expect(native_page.locator(".rank-preview")).to_have_count(0)
             native_ctx.close()
             print(f"Native source-checked examples: {len(native_samples)} chapters and full mock catalog at {width}x{height}.",flush=True)
+        # Browser history must keep the correct native mock list, even with a
+        # pending paper fetch, a real synthetic attempt or completed result.
+        nav_ctx=browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
+        try:
+            nav_page=nav_ctx.new_page()
+            nav_page.goto(base+"?exam=nursing",wait_until="domcontentloaded")
+            ready(nav_page)
+            nav_page.locator("#master-series-nav").click()
+            nav_page.wait_for_url("**/norcet/mock-tests/")
+            nav_rec=next(r for r in native_inventory["masterSeries"]["records"] if r["profile"]=="norcet-mains-practice" and r["number"]==4)
+            nav_card=nav_page.locator('#catalog [data-paper="'+nav_rec["path"]+'"]')
+            expect(nav_card).to_be_visible(timeout=30000)
+            nav_card.get_by_role("button",name="Open Mock Test").click()
+            expect(nav_page.locator("dialog.exam-instructions[open]")).to_be_visible()
+            nav_page.go_back(wait_until="domcontentloaded")
+            expect(nav_page.locator("dialog.exam-instructions[open]")).to_have_count(0)
+            expect(nav_card).to_be_visible()
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/"
+            nav_page.go_forward(wait_until="domcontentloaded")
+            expect(nav_card).to_be_visible()
+            expect(nav_page.locator("dialog.exam-instructions[open],#exam:visible")).to_have_count(0)
+            assert nav_page.evaluate("Object.keys(localStorage).every(k=>!k.startsWith('nursing-master-series-v1:'))")
+            # A cancelled opening must not save a late attempt after its fetch resolves.
+            nav_page.evaluate("""p=>{let release;const gate=new Promise(r=>release=r),original=fetch.bind(window);
+              window.__navRelease=release;window.__navRequests=0;window.__navDone=0;
+              window.fetch=(input,init)=>{const path=decodeURIComponent(new URL(typeof input==='string'?input:input.url||String(input),document.baseURI).pathname);
+                if(!path.endsWith('/source-cache/'+p))return original(input,init);
+                window.__navRequests++;return gate.then(()=>original(input,init)).finally(()=>window.__navDone++)};
+            }""",nav_rec["path"])
+            nav_card.get_by_role("button",name="Start Strict Simulation").click()
+            acknowledge_exam_instructions(nav_page,expected_mode="Strict exam simulation")
+            nav_page.wait_for_function("window.__navRequests===1",timeout=10000)
+            expect(nav_page.locator("#workspace-startup")).to_be_visible()
+            nav_page.go_back(wait_until="domcontentloaded")
+            expect(nav_card).to_be_visible()
+            expect(nav_page.locator("#workspace-startup")).to_have_count(0)
+            nav_page.evaluate("window.__navRelease()")
+            nav_page.wait_for_function("window.__navDone===1",timeout=10000)
+            nav_page.wait_for_timeout(500)
+            expect(nav_page.locator("#exam")).to_be_hidden()
+            assert nav_page.evaluate("Object.keys(localStorage).every(k=>!k.startsWith('nursing-master-series-v1:'))")
+            nav_card.get_by_role("button",name="Start Strict Simulation").click()
+            acknowledge_exam_instructions(nav_page,expected_mode="Strict exam simulation")
+            expect(nav_page.locator("#exam .question")).to_be_visible(timeout=30000)
+            nav_page.locator("input[name=answer][value=A]").check()
+            nav_page.get_by_role("button",name="Mark for Review").click()
+            saved=nav_page.evaluate("p=>JSON.parse(localStorage.getItem('nursing-master-series-v1:active:'+p))",nav_rec["path"])
+            nav_page.go_back(wait_until="domcontentloaded")
+            expect(nav_card).to_be_visible()
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/"
+            after=nav_page.evaluate("p=>JSON.parse(localStorage.getItem('nursing-master-series-v1:active:'+p))",nav_rec["path"])
+            for field in ("id","signature","start","answers","marked"):
+                assert after.get(field)==saved.get(field),(field,after.get(field),saved.get(field))
+            nav_card.get_by_role("button",name="Resume timed attempt",exact=True).click()
+            expect(nav_page.locator("input[name=answer][value=A]")).to_be_checked(timeout=30000)
+            expect(nav_page.get_by_role("button",name="Remove Review Mark")).to_be_visible()
+            submit_full_mock(nav_page)
+            expect(nav_page.locator("#results")).to_be_visible()
+            saved_storage=nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            nav_page.go_back(wait_until="domcontentloaded")
+            expect(nav_card).to_be_visible()
+            assert urlsplit(nav_page.url).path=="/norcet/mock-tests/"
+            nav_card.locator(".history summary").click()
+            nav_card.locator(".history button").first.click()
+            expect(nav_page.locator("#results")).to_be_visible()
+            nav_page.get_by_role("button",name="Back to Mock Series").click()
+            expect(nav_card).to_be_visible()
+            assert nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")==saved_storage
+            nav_page.goto(base+"norcet/mock-tests/mock-004/",wait_until="domcontentloaded")
+            expect(nav_card).to_be_visible(timeout=30000)
+            nav_card.locator(".history summary").click()
+            nav_card.locator(".history button").first.click()
+            expect(nav_page.locator("#results")).to_be_visible()
+            nav_page.get_by_role("button",name="Back to Mock Series").click()
+            nav_page.wait_for_url("**/norcet/mock-tests/")
+            expect(nav_card).to_be_visible(timeout=30000)
+            assert nav_page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")==saved_storage
+        finally:
+            nav_ctx.close()
+        print("Native NORCET mock list history, cancelled loading, saved attempt and result return verified.",flush=True)
         # Audit each chapter landing page from the checked-out candidate, not moving main.
         inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
         for width,height in [(1440,900),(390,844)]:

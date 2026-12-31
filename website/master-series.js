@@ -27,6 +27,88 @@
  }
  function seriesLabel(){return series?.records?.length&&series.records.every(r=>String(r.profile).startsWith('norcet-'))?'NORCET':'Exam practice'}
  function view(target){if(target!==exam)window.SarkariPeExamInstructions?.dismissAction?.(exam);if(target===exam)window.SarkariPeExamInstructions?.beginSession?.();else window.SarkariPeExamInstructions?.endSession?.();const name=seriesLabel();document.querySelector('main h1').textContent=target===exam?(activeMode==='flexible'?'Flexible practice':name+' timed mock'):target===results?(activeMode==='flexible'?'Flexible practice result':'Mock test result'):name==='NORCET'?(nativeGuide?'Free NORCET Full Mock Tests':'NORCET mock test series'):'Full mock test series';if(nativeGuide)nativeGuide.hidden=target!==catalog;catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;document.body.dataset.masterScreen=target.id;const more=document.querySelector('.master-mobile-nav');if(more)more.open=false;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
+ // The master workspace swaps its screens in one document. Give an opened
+ // preview/paper one same-document history entry so browser Back returns to
+ // the actual mock catalog instead of skipping it to the previous Home page.
+ // The marker is navigation-only; it stores no question, answer or attempt ID.
+ const mockNavKey='justmockMasterView',mockNavOwner=String(Date.now())+'-'+Math.random();
+ let mockNavReady=false,mockNavBackPending=false,mockNavCanonicalReturn=false,mockNavCallback=null,mockNavTimer=null,mockPreview=null,mockNavClosing=false,openEpoch=0,openCoverRelease=null;
+ function mockNavState(){return history.state?.[mockNavKey]}
+ function mockNavWrite(view,push=false){
+  try{const state=history.state&&typeof history.state==='object'?history.state:{};history[push?'pushState':'replaceState']({...state,[mockNavKey]:{owner:mockNavOwner,view}},'',location.href);return true}catch{return false}
+ }
+ function initMockNav(){if(!mockNavReady){mockNavReady=true;mockNavWrite('catalog')}}
+ function reserveMockNav(){
+  initMockNav();if(mockNavBackPending)return false;
+  const state=mockNavState();if(state?.owner!==mockNavOwner||state.view!=='detail')mockNavWrite('detail',true);
+  return true;
+ }
+ function nativeCatalogReturn(){
+  const current=new URL(location.href),target=new URL('./norcet/mock-tests/',document.baseURI);
+  if(target.origin!==current.origin)return false;
+  const detailURL=current.searchParams.has('paper-id')||current.searchParams.has('paper')||current.pathname.startsWith(target.pathname)&&current.pathname!==target.pathname;
+  if(!detailURL)return false;
+  const release=registryAPI?.beginStartupWork?.(true);
+  try{location.replace(target.href);return true}catch{release?.();return false}
+ }
+ function settleMockNav(){
+  const canonical=mockNavCanonicalReturn,callback=mockNavCallback;
+  mockNavBackPending=false;mockNavCanonicalReturn=false;mockNavCallback=null;
+  if(mockNavTimer!==null)clearTimeout(mockNavTimer);mockNavTimer=null;
+  catalog.inert=exam.inert=results.inert=false;
+  if(canonical&&nativeCatalogReturn())return;
+  callback?.();
+ }
+ function consumeMockNav(canonical=true,callback=null){
+  const state=mockNavState();
+  if(state?.owner===mockNavOwner&&state.view==='detail'){
+   if(mockNavBackPending)return;
+   mockNavBackPending=true;mockNavCanonicalReturn=canonical;mockNavCallback=callback;
+   catalog.inert=exam.inert=results.inert=true;
+   // Back is asynchronous. Keep controls inert until the list entry is
+   // reached so a rapid second click cannot create another navigation entry.
+   mockNavTimer=setTimeout(()=>{if(mockNavBackPending){mockNavWrite('catalog');settleMockNav()}},1200);
+   try{history.back();return}catch{mockNavWrite('catalog');settleMockNav();return}
+  }
+  if(canonical&&nativeCatalogReturn())return;
+  callback?.();
+ }
+ function cancelOpening(){
+  if(!opening)return;
+  openEpoch++;opening=false;const release=openCoverRelease;openCoverRelease=null;release?.();
+  window.SarkariPeExamInstructions?.dismissAction?.(catalog);
+ }
+ function saveForCatalog(){
+  if(exam.hidden||!attempt||attempt.finishedAt)return true;
+  if(!sync())return true; // A changed or completed attempt must not be overwritten.
+  if(isPaused(attempt))return true;
+  endVisit(elapsed(attempt),true);
+  if(updateAttempt())return true;
+  const s=sectionAt(attempt,profile);if(s)startVisit(s);return false;
+ }
+ function returnToList({save=true,fromHistory=false,canonical=true,redraw=true}={}){
+  if(save&&!saveForCatalog()){if(fromHistory)reserveMockNav();return}
+  cancelOpening();mockNavClosing=true;
+  if(mockPreview?.open)mockPreview.close();
+  mockPreview=null;mockNavClosing=false;
+  const needsDraw=redraw||!exam.hidden||!results.hidden||catalog.hidden;
+  if(needsDraw&&timer){clearInterval(timer);timer=null;visit=null}
+  if(fromHistory){if(needsDraw)drawCatalog();if(canonical)nativeCatalogReturn()}
+  else consumeMockNav(canonical,needsDraw?drawCatalog:null);
+ }
+ addEventListener('popstate',event=>{
+  const state=event.state?.[mockNavKey];
+  if(!mockNavReady||state?.owner!==mockNavOwner)return;
+  if(state.view==='catalog'){
+   if(mockNavBackPending){settleMockNav();return}
+   // Back during instructions/loading/result or a running/paused exam
+   // is a catalog return, never a new attempt or implicit timer reset.
+   returnToList({fromHistory:true,redraw:!exam.hidden||!results.hidden||opening||catalog.hidden});
+  }else if(state.view==='detail'&&!catalog.hidden&&exam.hidden&&results.hidden&&!opening){
+   // Forward never restarts a test. Existing attempts remain on the list.
+   mockNavWrite('catalog');
+  }
+ });
  function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';const fallback=byId('theme');if(fallback)fallback.textContent=dark?'Light mode':'Dark mode'}
  const themeSlot=byId('theme-slot'),sharedThemes=window.SarkariPeThemes;
  if(themeSlot&&typeof sharedThemes?.mount==='function'){
@@ -88,7 +170,7 @@
  async function loadPaper(r){if(!safePath(r.path))throw Error('Invalid catalog path');const p=series.profiles[r.profile];if(!p||p.questions!==r.scoreable||p.questions!==p.sections*p.sectionQuestions||p.minutes!==p.sections*p.sectionMinutes)throw Error('Invalid exam profile');
   const resp=await fetch('./source-cache/'+r.path.split('/').map(encodeURIComponent).join('/'),{cache:'no-cache'});if(!resp.ok)throw Error('The approved paper could not be loaded.');
   const parsed=parseBank(await resp.text());if(parsed.items.length!==p.questions||parsed.rejected.length||bankSignature(parsed.items)!==r.signature)throw Error('The approved source does not match the catalog. Please try again after refreshing.');
-  const images=await loadPromptImages(parsed.items);record=r;profile=p;bank=parsed.items;paperImages=images
+  const images=await loadPromptImages(parsed.items);return {record:r,profile:p,bank:parsed.items,paperImages:images}
  }
  // Only approved same-origin image prompts listed in generated site-catalog.json. No HTML, remote URLs, percent-encoding or arbitrary traversal.
  function promptImageRefs(q){const refs=[];for(const line of String(q.extra||'').split(/\r?\n/)){if(/<\s*img\b/i.test(line))throw Error('This paper contains an unsupported image prompt.');if(!line.includes('!['))continue;const match=/^\s*!\[([^\]\r\n]{1,300})\]\(\.\.\/(Chapters\/[A-Za-z0-9-]+\/Assets\/ibq-[A-Za-z0-9-]+\.(?:svg|png|jpg|jpeg|webp))\)\s*$/.exec(line);if(!match||!match[1].trim())throw Error('This paper contains an unsupported image prompt.');refs.push({alt:match[1].trim(),path:match[2]})}return refs}
@@ -107,6 +189,7 @@
   return {paper:sorted[((week%sorted.length)+sorted.length)%sorted.length],range:date(monday)+' – '+date(monday+6*86400000)};
  }
  function drawCatalog(){
+  initMockNav();
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
   const rank=window.SarkariPeExamInstructions?.rankNotice?.();if(rank)catalog.append(rank);
   const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NURSING':'EXAM PRACTICE';if(!nativeGuide)document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · JustMockAI';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
@@ -161,28 +244,32 @@
   if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More Mains mocks in preparation.'));catalog.append(upcoming)}
  }
  function previewTest(r,initialMode){
-  if(opening||r.archived===true)return;
+  if(opening||mockNavBackPending||mockPreview?.open||r.archived===true)return;
   const instructions=window.SarkariPeExamInstructions,p=series.profiles[r.profile];
   if(!instructions||!p){say('Test instructions could not load. Refresh this page and try again.',true);return}
   const flexibleRules=flexibleRecord(r)?instructions.masterRules(p,'flexible'):null;if(flexibleRules)flexibleRules.rules=flexibleRules.rules.map(rule=>rule.startsWith('Saving and leaving')?'Use Pause Timer to freeze flexible practice. Questions are hidden until you resume. Saving and leaving without pausing keeps the timer running.':rule);
   const modeOptions=flexibleRules?{flexible:flexibleRules,strict:instructions.masterRules(p,'strict')}:null;
+  let started=false;
   const config={...instructions.masterRules(p,initialMode),title:r.title,preview:'Independent nursing mock · '+p.questions+' questions · '+p.minutes+' minutes. Read the official-pattern reference and practice controls before starting.',master:true,modeOptions,initialMode,
    savedNotice(mode){const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt&&!saved.convertedToFlexible?'A saved unfinished attempt exists in this mode. Starting a replacement requires confirmation. Your completed results are retained.':'Your completed results are retained. The timer starts only when the approved paper opens after you are ready.'},
-   onStart(mode){open(r,'new',null,mode)}
+   onStart(mode){started=true;open(r,'new',null,mode)}
   };
-  instructions.open(config)
+  instructions.open(config);
+  const dialog=document.querySelector('dialog.exam-instructions[open]');
+  if(dialog){mockPreview=dialog;reserveMockNav();dialog.addEventListener('close',()=>{if(mockPreview===dialog)mockPreview=null;if(!started&&!mockNavClosing&&mockNavState()?.view==='detail')consumeMockNav()},{once:true})}
  }
  async function open(r,mode,row,practiceMode='strict'){
-  if(opening)return;
+  if(opening||mockNavBackPending)return;
   if(practiceMode==='flexible'&&!flexibleRecord(r)){say('Flexible practice is available for Mains papers only.',true);return}
   if(r.archived===true&&mode!=='resume'&&(mode!=='history'||!row||!archivedHistory(r,practiceMode).some(a=>a.id===row.id&&a.signature===r.signature))){say('This earlier paper is kept only for your saved results and existing attempts.',true);return}
-  opening=true;activeMode=practiceMode;say('Loading test…');
+  if(!reserveMockNav())return;
+  const epoch=++openEpoch;opening=true;activeMode=practiceMode;say('Loading test…');
   // The instruction dialog has just closed. Acquire the existing centered
   // startup cover synchronously, before awaiting the approved paper or images.
   // A new timed attempt is still created only after that load (and consent).
-  const trigger=document.activeElement,releaseLoading=window.SarkariPeExams?.beginStartupWork?.(true);
+  const trigger=document.activeElement,releaseLoading=window.SarkariPeExams?.beginStartupWork?.(true);openCoverRelease=releaseLoading;
   let confirmationView=null,focusAfterLoad=false;
-  try{await loadPaper(r);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
+  try{const loaded=await loadPaper(r);if(epoch!==openEpoch)return;({record,profile,bank,paperImages}=loaded);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
    const saved=get(liveKey(r,practiceMode),null);
    if(mode==='resume'){if(!validState(saved,r,practiceMode)||saved.finishedAt||saved.convertedToFlexible){drawCatalog();return}attempt=saved;attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(saved.answerActivity,bank,saved.answers)||{};initTiming(attempt,true)}
    else{if(validState(saved,r,practiceMode)&&!saved.finishedAt&&!saved.convertedToFlexible){if(!remaining(saved,profile)){attempt=saved;finish();return}const id=saved.id;
@@ -190,9 +277,11 @@
     // Keep catalogue cards out of view during the explicit replacement prompt.
     confirmationView={catalog:catalog.hidden,guide:nativeGuide?.hidden};catalog.hidden=true;if(nativeGuide)nativeGuide.hidden=true;
     const decision=window.SarkariPeExamInstructions?.confirmAction?.({owner:catalog,title:'Replace Unfinished Attempt?',message:'Your completed results are retained, but your current unfinished attempt will be replaced.',confirmLabel:'Replace Attempt'});
-    releaseLoading?.();const confirmed=await decision;if(!confirmed)return;const latest=get(liveKey(r,practiceMode),null);if(!validState(latest,r,practiceMode)||latest.id!==id||latest.finishedAt||latest.convertedToFlexible){say('The saved attempt changed. Reopen the mock before starting again.',true);return}}const now=Date.now();current=0;attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},answerActivity:{},marked:{},...(practiceMode==='flexible'?{mode:'flexible'}:{})};initTiming(attempt);updateAttempt()}
+    releaseLoading?.();const confirmed=await decision;if(epoch!==openEpoch||!confirmed)return;const latest=get(liveKey(r,practiceMode),null);if(!validState(latest,r,practiceMode)||latest.id!==id||latest.finishedAt||latest.convertedToFlexible){say('The saved attempt changed. Reopen the mock before starting again.',true);return}}const now=Date.now();current=0;attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},answerActivity:{},marked:{},...(practiceMode==='flexible'?{mode:'flexible'}:{})};initTiming(attempt);updateAttempt()}
    shownSection=-1;shownQuestion=-1;const sect=sectionAt(attempt,profile);if(!sect){finish();return}const savedPosition=Number.isInteger(attempt.current)&&attempt.current>=sect.first&&attempt.current<=sect.last;current=savedPosition?attempt.current:sect.first;view(exam);drawQuestion();focusAfterLoad=!exam.hidden;if(mode==='resume'&&!savedPosition&&!exam.hidden){say('Section '+(shownSection+1)+' is open.'+(activeMode==='strict'?' Earlier sections are locked.':''));focusQuestion()}timer=exam.hidden?null:setInterval(tick,500)
-  }catch(e){say(e.message||'Unable to open mock test.',true)}finally{
+  }catch(e){if(epoch===openEpoch)say(e.message||'Unable to open mock test.',true)}finally{
+   if(epoch!==openEpoch){releaseLoading?.();return}
+   openCoverRelease=null;
    if(confirmationView&&exam.hidden&&results.hidden){catalog.hidden=confirmationView.catalog;if(nativeGuide)nativeGuide.hidden=confirmationView.guide}
    releaseLoading?.();opening=false;
    // The existing view focus ran while the cover was visible. Restore focus
@@ -201,6 +290,7 @@
     if(exam.dataset.paused==='true')(exam.querySelector('h2')||exam).focus({preventScroll:true});
     else if(byId('master-question-heading'))focusQuestion();else exam.focus({preventScroll:true});
    }else if(!results.hidden)results.focus({preventScroll:true});else if(!catalog.hidden&&trigger?.isConnected)trigger.focus({preventScroll:true});
+   if(exam.hidden&&results.hidden&&!catalog.hidden)consumeMockNav(false);
   }
  }
  function sync(){
@@ -246,7 +336,7 @@
   const panel=node('section',undefined,'result-card'),heading=node('h2','Practice paused');panel.style.gridColumn='1 / -1';heading.tabIndex=-1;
   const time=node('p','Time remaining · '+clock(remaining(attempt,profile)),'timer');time.setAttribute('aria-label','Paused time remaining');time.setAttribute('role','timer');
   const note=node('p','Your answers and remaining time are saved. Questions are hidden until you resume. You can leave this page while paused.','muted'),actions=node('div',undefined,'buttons');
-  actions.append(btn('Resume Timer',resumeFlexible,'primary'),btn('Save and Leave',()=>{if(!sync())return;drawCatalog()}));panel.append(heading,time,note,actions);const focusControls=window.SarkariPeExamInstructions?.focusControls?.();if(focusControls)panel.append(focusControls);exam.append(panel);
+  actions.append(btn('Resume Timer',resumeFlexible,'primary'),btn('Save and Leave',()=>returnToList()));panel.append(heading,time,note,actions);const focusControls=window.SarkariPeExamInstructions?.focusControls?.();if(focusControls)panel.append(focusControls);exam.append(panel);
   say('');if(document.visibilityState!=='hidden')heading.focus({preventScroll:true})
  }
  function tick(){if(completionPending)return;
@@ -277,7 +367,7 @@
   if(current<s.first||current>s.last)current=s.first;shownQuestion=current;
   startVisit(s);exam.replaceChildren();const header=node('div',undefined,'exam-header'),section=node('strong','Section '+(s.index+1)+' of '+profile.sections);
   const clocks=node('div',undefined,'clock-group'),ring=node('div',undefined,'countdown-ring'),face=node('div',undefined,'countdown-face'),st=node('span',undefined,'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');ring.id='section-ring';ring.setAttribute('role','timer');ring.setAttribute('aria-label',flexible?'Overall practice time remaining':'Section time remaining');st.id='section-clock';tt.id='total-clock';face.append(st);ring.append(face);updateRing(ring,st,s.deadline-elapsed(attempt),profile,flexible);const sectionTimer=node('div',undefined,'section-countdown');sectionTimer.append(ring,node('span',flexible?'Overall time':'Section time','clock-caption'));clocks.append(sectionTimer);if(!flexible){const total=node('div',undefined,'total-countdown');total.setAttribute('role','timer');total.setAttribute('aria-label','Total exam time remaining');total.append(node('span','Total exam time','clock-caption'),tt);clocks.append(total)}else clocks.append(node('span','Flexible practice · not official format','flex-timer-label'));
-  const leave=node('div',undefined,'save-leave');const save=btn('Save and Leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small',flexible?'Overall timer keeps running.':'Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);if(flexible)leave.append(btn('Pause Timer',pauseFlexible));if(!flexible&&flexibleRecord(record))leave.append(btn('Switch to Flexible Practice',convertToFlexible));header.append(section,clocks,leave);const focusControls=window.SarkariPeExamInstructions?.focusControls?.();if(focusControls)header.append(focusControls);exam.append(header);
+  const leave=node('div',undefined,'save-leave');const save=btn('Save and Leave',()=>returnToList());save.setAttribute('aria-describedby','leave-note');const note=node('small',flexible?'Overall timer keeps running.':'Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);if(flexible)leave.append(btn('Pause Timer',pauseFlexible));if(!flexible&&flexibleRecord(record))leave.append(btn('Switch to Flexible Practice',convertToFlexible));header.append(section,clocks,leave);const focusControls=window.SarkariPeExamInstructions?.focusControls?.();if(focusControls)header.append(focusControls);exam.append(header);
   const questionIndex=current,q=bank[questionIndex],box=node('article',undefined,'question'),questionHeading=node('h3',q.stem);questionHeading.id='master-question-heading';questionHeading.tabIndex=-1;box.append(node('p','Question '+(current+1)+' of '+profile.questions,'muted'),questionHeading);appendPromptImages(box,q);const choices=node('fieldset',undefined,'choices');choices.append(node('legend','Select one answer'));
   for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>{if(input.checked)edit(q=>attempt.answers[q.id]=input.value,'answer',s.index,questionIndex)};lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
   const controls=node('div',undefined,'buttons');const prev=btn('Previous Question',()=>navigate(questionIndex-1,s.index));prev.disabled=flexible?current===0:current===s.first;const atSectionEnd=current===s.last;const reviewAtEnd=(!flexible&&atSectionEnd)||(flexible&&current===profile.questions-1);const next=btn(reviewAtEnd?'Review Section':'Next Question',()=>reviewAtEnd?reviewSection(s.index):navigate(questionIndex+1,s.index),'primary exam-action-accent');if(atSectionEnd&&!flexible)next.setAttribute('aria-describedby','section-end-note');const clear=btn('Clear Answer',()=>edit(q=>delete attempt.answers[q.id],undefined,s.index,questionIndex));clear.id='clear-answer';clear.disabled=!attempt.answers[q.id];const review=btn(attempt.marked[q.id]?'Remove Review Mark':'Mark for Review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true},undefined,s.index,questionIndex));review.id='mark-review';review.setAttribute('aria-pressed',String(!!attempt.marked[q.id]));controls.append(prev,next,clear,review);box.append(controls);
@@ -358,7 +448,7 @@
   if(timer)clearInterval(timer);timer=null;visit=null;activeMode=modeOf(row);results.replaceChildren();results.classList.add('exam-result-surface');view(results);say('');
   const score=row.outcome,attempted=score.correct+score.wrong,accuracy=attempted?Math.round(score.correct*100/attempted)+'%':'No answers';results.append(node('p','Test Completed','exam-result-kicker'),node('h2',record.title,'result-title'),node('p',new Date(row.finishedAt).toLocaleString(),'muted result-date'));
   if(activeMode==='flexible')results.append(node('p','Flexible practice · same marking, free section navigation, not official simulation or weekly ranking.','muted flex-result-note'));
-  const top=node('section',undefined,'result-card result-summary'),scoreHead=node('div',undefined,'result-score-heading');scoreHead.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),btn('Back to Mock Series',drawCatalog,'primary exam-action-accent exam-result-back'));top.append(scoreHead);
+  const top=node('section',undefined,'result-card result-summary'),scoreHead=node('div',undefined,'result-score-heading');scoreHead.append(node('h3','Score: '+score.score.toFixed(2)+' / '+score.total),btn('Back to Mock Series',()=>returnToList({save:false}),'primary exam-action-accent exam-result-back'));top.append(scoreHead);
   const stats=node('div',undefined,'result-stats');for(const [count,label,kind] of [[score.correct,'Correct','correct'],[score.wrong,'Incorrect','incorrect'],[score.skipped,'Unanswered','unanswered']]){const stat=node('div',undefined,'result-stat '+kind);stat.append(node('strong',String(count)),node('span',label));stats.append(stat)}top.append(stats);
   const timeLine=node('div',undefined,'result-totals');timeLine.append(node('span','Accuracy: '+accuracy));if(row.timing&&Number.isFinite(row.timing.durationMs))timeLine.append(node('span',(activeMode==='flexible'?'Practice duration: ':'Exam duration: ')+durationLabel(row.timing.durationMs)));else timeLine.append(node('span',activeMode==='flexible'?'Practice duration: Not recorded':'Exam duration: Not recorded'));top.append(timeLine);results.append(top);
   if(row.timing&&Number.isFinite(row.timing.durationMs)){

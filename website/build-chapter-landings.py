@@ -237,7 +237,7 @@ def build(site):
            '<li>Strict practice mode follows the timed section sequence; previous sections close once their time is up. Flexible practice mode is available for revision and is not the official exam format.</li></ul>'
            '<h2>How to use the free mock test series</h2>'
            '<p>Choose an available full test and read the instructions. Set aside three hours for strict Mains practice. After submitting, review your wrong and skipped questions with the answer explanations, revise weak chapters, then try another full paper. Results and study progress are saved on your browser; no login is required.</p>'
-           '<p><a href="./?library=1">Open the interactive chapter library</a> · <a href="./study-directory.html">Nursing chapter guides</a></p>'
+           '<p><a href="./?library=1">Open the interactive chapter library</a></p>'
            '<p>JustMockAI is an independent educational practice resource, not AIIMS or an official examination. Check the applicable official AIIMS exam notice for eligibility and current examination rules. '
            '<a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="./editorial.html">Editorial policy</a> · <a href="./contact.html">Report a correction</a></p></article>')
     def replace_shell(html,before,after):
