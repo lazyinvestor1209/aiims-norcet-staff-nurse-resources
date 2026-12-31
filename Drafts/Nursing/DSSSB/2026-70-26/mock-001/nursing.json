@@ -1104,7 +1104,7 @@
     "answer": 2,
     "locales": {
       "en": {
-        "text": "A patient recovering from community-acquired pneumonia reports that the fever and cough have steadily settled. At an otherwise reassuring three-month review, they still feel tired and ask whether fatigue alone proves the infection has returned. What should the nurse explain?",
+        "text": "An adult recovering from community-acquired pneumonia reports that the fever and cough have steadily settled. At an otherwise reassuring three-month review, they still feel tired and ask whether fatigue alone proves the infection has returned. What should the nurse explain?",
         "options": [
           "All symptoms should resolve immediately when antibiotics finish",
           "Fatigue at three months proves antibiotic resistance",
@@ -1120,7 +1120,7 @@
         "rationale": "A. Incorrect: Different symptoms improve at different rates.\n\nB. Incorrect: Fatigue alone does not establish relapse or resistance.\n\nC. Correct: NICE recognizes residual fatigue in some adults at around three months; review persistent or worsening symptoms in their clinical context.\n\nD. Incorrect: Recovery time varies with severity and individual circumstances."
       },
       "hi": {
-        "text": "समुदाय में हुए निमोनिया से उबर रहे मरीज का बुखार और खाँसी धीरे-धीरे ठीक हो गए। तीन महीने की बाकी जाँच ठीक है लेकिन थकान है। मरीज पूछता है क्या सिर्फ थकान से संक्रमण वापस आना साबित है। नर्स क्या बताए?",
+        "text": "समुदाय में हुए निमोनिया से उबर रहे वयस्क मरीज का बुखार और खाँसी धीरे-धीरे ठीक हो गए। तीन महीने की बाकी जाँच ठीक है लेकिन थकान है। मरीज पूछता है क्या सिर्फ थकान से संक्रमण वापस आना साबित है। नर्स क्या बताए?",
         "options": [
           "एंटीबायोटिक खत्म होते ही सभी लक्षण मिट जाते हैं",
           "तीन महीने की थकान दवा का असर न होने का सबूत है",
@@ -1364,7 +1364,7 @@
     "answer": 3,
     "locales": {
       "en": {
-        "text": "Two valid continuous glucose monitoring reports show the same mean glucose of 145 mg/dL. Report A has a coefficient of variation (CV) of 28%, and B has 42%. Under the ADA 2027 table that gives a CV goal of 36% or below for most adults, which interpretation is accurate?",
+        "text": "Two valid continuous glucose monitoring reports from nonpregnant adults with type 1 or type 2 diabetes show the same mean glucose of 145 mg/dL. Report A has a coefficient of variation (CV) of 28%, and B has 42%. Under the ADA 2027 table that gives a CV goal of 36% or below for most adults, which interpretation is accurate?",
         "options": [
           "Equal mean glucose establishes identical day-to-day stability",
           "A has higher relative variability than B",
@@ -1380,7 +1380,7 @@
         "rationale": "A. Incorrect: A mean can be identical while the distribution of glucose readings differs.\n\nB. Incorrect: 28% is lower, not higher, than 42%.\n\nC. Incorrect: B's 42% exceeds the stated 36% goal.\n\nD. Correct: CV reflects spread relative to the mean. B has greater variability; review the actual high and low patterns and individualized goals."
       },
       "hi": {
-        "text": "दो सही लगातार शुगर मॉनिटरिंग रिपोर्ट में औसत ग्लूकोज 145 mg/dL है। रिपोर्ट A का coefficient of variation (CV) 28% और B का 42% है। ADA 2027 में ज्यादातर वयस्कों के लिए CV लक्ष्य 36% या कम है। सही समझ क्या है?",
+        "text": "गर्भवती न होने वाले टाइप 1 या टाइप 2 मधुमेह के दो वयस्कों की सही लगातार शुगर मॉनिटरिंग रिपोर्ट में औसत ग्लूकोज 145 mg/dL है। रिपोर्ट A का coefficient of variation (CV) 28% और B का 42% है। ADA 2027 में ज्यादातर वयस्कों के लिए CV लक्ष्य 36% या कम है। सही समझ क्या है?",
         "options": [
           "बराबर औसत से रोज की स्थिरता बिल्कुल बराबर साबित है",
           "A में B से ज्यादा बदलाव है",
@@ -1416,7 +1416,7 @@
     "answer": 1,
     "locales": {
       "en": {
-        "text": "A previously obtained swab from a stable chronic leg ulcer reports bacterial growth. The wound team finds no spreading redness, warmth, increased pain or systemic infection signs. What should the nurse explain when a patient asks for antibiotic treatment simply to make the ulcer heal?",
+        "text": "A previously obtained swab from an adult with a stable chronic leg ulcer reports bacterial growth. The wound team finds no spreading redness, warmth, increased pain or systemic infection signs. What should the nurse explain when a patient asks for antibiotic treatment simply to make the ulcer heal?",
         "options": [
           "Any bacterial growth proves invasive infection",
           "Most leg ulcers may be colonized; without clinical infection antibiotics do not promote healing, and management should address wound and underlying factors",
@@ -1432,7 +1432,7 @@
         "rationale": "A. Incorrect: Surface bacterial growth alone does not establish clinical infection.\n\nB. Correct: Colonization can occur without infection, and antibiotics are not an ulcer-healing treatment absent clinical infection; follow the clinical plan and reassess new signs.\n\nC. Incorrect: A swab result alone does not determine every other aspect of wound care.\n\nD. Incorrect: Growth does not establish healing."
       },
       "hi": {
-        "text": "पुराने स्थिर पैर के घाव से पहले लिया सैंपल बैक्टीरिया दिखाता है। घाव की टीम को फैलती लालिमा, गर्माहट, बढ़ा दर्द या शरीर में संक्रमण के लक्षण नहीं मिले। मरीज सिर्फ घाव भरने के लिए एंटीबायोटिक माँगता है। नर्स क्या समझाए?",
+        "text": "वयस्क के पुराने स्थिर पैर के घाव से पहले लिया सैंपल बैक्टीरिया दिखाता है। घाव की टीम को फैलती लालिमा, गर्माहट, बढ़ा दर्द या शरीर में संक्रमण के लक्षण नहीं मिले। मरीज सिर्फ घाव भरने के लिए एंटीबायोटिक माँगता है। नर्स क्या समझाए?",
         "options": [
           "कोई भी बैक्टीरिया मिलना पक्का अंदरूनी संक्रमण है",
           "ज्यादातर पैर के घाव पर बैक्टीरिया रह सकते हैं; क्लिनिकल संक्रमण बिना एंटीबायोटिक घाव भरने में मदद नहीं करता, घाव और उसकी असली वजह का इलाज करें",
@@ -1484,7 +1484,7 @@
         "rationale": "A. Incorrect: Fluid restrictions depend on clinical circumstances; not everyone requires an indefinite limit.\n\nB. Incorrect: Changing an existing prescribed restriction without review can be unsafe.\n\nC. Incorrect: Independent arbitrary restriction is inappropriate.\n\nD. Correct: NICE says to review the need for salt or fluid restriction; current individualized advice should be clarified."
       },
       "hi": {
-        "text": "हार्ट फेलियर वाले मरीज का खून पतला होने से सोडियम कम होने पर भर्ती में कुछ समय तरल सीमित किया गया था। महीनों बाद स्थिति स्थिर है और बिना दर्ज नई जाँच के मरीज पुरानी सीमा मान रहा है। नर्स की आगे की सही कार्रवाई क्या है?",
+        "text": "हार्ट फेलियर वाले मरीज का शरीर में अतिरिक्त पानी के कारण खून में सोडियम का स्तर कम होने पर भर्ती में कुछ समय तरल सीमित किया गया था। महीनों बाद स्थिति स्थिर है और बिना दर्ज नई जाँच के मरीज पुरानी सीमा मान रहा है। नर्स की आगे की सही कार्रवाई क्या है?",
         "options": [
           "कहें हर तरल सीमा जीवनभर के लिए है",
           "कहें तुरंत तरल की सारी सलाह छोड़ दें",
@@ -1554,8 +1554,8 @@
     },
     "source": {
       "kind": "independently-authored-source-based",
-      "url": "https://www.nice.org.uk/guidance/cg179/evidence/full-guideline-management-pdf-547610510#page=128",
-      "locator": "CG179 management adult nutritional assessment and supplementation",
+      "url": "https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-pdf-35109760631749#page=20",
+      "locator": "CG179 1.4.4–1.4.7 adult nutritional assessment and supplementation",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
@@ -1712,6 +1712,370 @@
       "kind": "independently-authored-source-based",
       "url": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173%20#page=43",
       "locator": "NG203 1.7.3 sample processing limitation of hypochromic RBC percentage",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n034",
+    "section": "nursing",
+    "topic": "upper-gi-bleed-risk-score-stage",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A stable adult is being assessed for acute upper gastrointestinal bleeding. The nurse checks a risk-score form before endoscopy and a different form after endoscopy. Which pairing reflects the NICE pathway?",
+        "options": [
+          "Full Rockall first, then Blatchford after endoscopy",
+          "Blatchford at first assessment, full Rockall after endoscopy",
+          "Both scores only after discharge",
+          "Neither formal score can be used before diagnosis is confirmed"
+        ],
+        "optionRationales": [
+          "The specified sequence is reversed.",
+          "Blatchford is used at initial assessment and the full Rockall score incorporates endoscopic findings.",
+          "Risk assessment guides care during the admission rather than starting after discharge.",
+          "The initial score is intended for the first assessment; urgent care should not be delayed for scoring."
+        ],
+        "rationale": "A. Incorrect: The specified sequence is reversed.\n\nB. Correct: Blatchford is used at initial assessment and the full Rockall score incorporates endoscopic findings.\n\nC. Incorrect: Risk assessment guides care during the admission rather than starting after discharge.\n\nD. Incorrect: The initial score is intended for the first assessment; urgent care should not be delayed for scoring."
+      },
+      "hi": {
+        "text": "ऊपरी पाचन तंत्र से अचानक खून बहने वाले स्थिर वयस्क की जाँच हो रही है। नर्स एंडोस्कोपी से पहले एक और बाद में दूसरी जोखिम स्कोर फॉर्म देखती है। NICE के अनुसार सही जोड़ी क्या है?",
+        "options": [
+          "पहले पूरा Rockall, एंडोस्कोपी बाद Blatchford",
+          "पहली जाँच में Blatchford, एंडोस्कोपी बाद पूरा Rockall",
+          "दोनों स्कोर सिर्फ छुट्टी के बाद",
+          "पक्का निदान होने से पहले कोई स्कोर नहीं"
+        ],
+        "optionRationales": [
+          "तय क्रम उलटा बताया है।",
+          "शुरू की जाँच में Blatchford और बाद में एंडोस्कोपी के नतीजे शामिल करने वाला पूरा Rockall है।",
+          "भर्ती के समय जोखिम जाँच इलाज में मदद करती है, छुट्टी के बाद ही नहीं।",
+          "पहला स्कोर पहली जाँच के लिए है; स्कोर की वजह से जरूरी इलाज में देर नहीं करनी चाहिए।"
+        ],
+        "rationale": "A. गलत। तय क्रम उलटा बताया है।\n\nB. सही। शुरू की जाँच में Blatchford और बाद में एंडोस्कोपी के नतीजे शामिल करने वाला पूरा Rockall है।\n\nC. गलत। भर्ती के समय जोखिम जाँच इलाज में मदद करती है, छुट्टी के बाद ही नहीं।\n\nD. गलत। पहला स्कोर पहली जाँच के लिए है; स्कोर की वजह से जरूरी इलाज में देर नहीं करनी चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg141/resources/acute-upper-gastrointestinal-bleeding-in-over-16s-management-35109565796293#page=5",
+      "locator": "CG141 1.1.1 formal risk scores before and after endoscopy",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n035",
+    "section": "nursing",
+    "topic": "negative-fit-persistent-cancer-concern",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "An adult has continuing unexplained bowel symptoms and an abdominal mass. The faecal immunochemical test (FIT) is below the usual referral threshold, but the clinician remains strongly concerned about colorectal cancer. What does the NICE pathway support?",
+        "options": [
+          "Close the assessment because a low FIT excludes colorectal cancer",
+          "Repeat the same test indefinitely instead of clinical review",
+          "Do not delay appropriate referral solely because FIT is low; use safety-netting and clinical judgment",
+          "Tell the patient every abdominal mass is cancer without further assessment"
+        ],
+        "optionRationales": [
+          "A low test result cannot exclude cancer in every clinical setting.",
+          "Persistent serious concern needs timely assessment, not indefinite testing.",
+          "NICE explicitly supports appropriate referral without delay when ongoing unexplained symptoms create strong concern despite a low FIT.",
+          "The result and symptoms require assessment, not a definitive unsupported diagnosis."
+        ],
+        "rationale": "A. Incorrect: A low test result cannot exclude cancer in every clinical setting.\n\nB. Incorrect: Persistent serious concern needs timely assessment, not indefinite testing.\n\nC. Correct: NICE explicitly supports appropriate referral without delay when ongoing unexplained symptoms create strong concern despite a low FIT.\n\nD. Incorrect: The result and symptoms require assessment, not a definitive unsupported diagnosis."
+      },
+      "hi": {
+        "text": "वयस्क को बिना स्पष्ट वजह जारी आँतों के लक्षण और पेट में गाँठ है। मल की FIT जाँच का मान सामान्य रेफरल सीमा से नीचे है लेकिन डॉक्टर को कोलोरेक्टल कैंसर की काफी आशंका है। NICE का सही रास्ता क्या है?",
+        "options": [
+          "कम FIT से कैंसर खारिज है इसलिए जाँच बंद करें",
+          "क्लिनिकल जाँच की जगह हमेशा वही टेस्ट दोहराते रहें",
+          "सिर्फ कम FIT की वजह से सही रेफरल में देर न करें; समय पर दोबारा जाँच की योजना और क्लिनिकल समझ इस्तेमाल करें",
+          "बिना जाँच मरीज से कहें हर गाँठ कैंसर है"
+        ],
+        "optionRationales": [
+          "कम टेस्ट मान हर स्थिति में कैंसर खारिज नहीं करता।",
+          "गंभीर चिंता बनी रहे तो समय पर जाँच चाहिए, हमेशा वही टेस्ट नहीं।",
+          "NICE लगातार बिना वजह लक्षण से गंभीर शक में कम FIT के बावजूद उचित रेफरल में देर न करने को कहता है।",
+          "लक्षणों की जाँच चाहिए, बिना सबूत पक्का निदान नहीं।"
+        ],
+        "rationale": "A. गलत। कम टेस्ट मान हर स्थिति में कैंसर खारिज नहीं करता।\n\nB. गलत। गंभीर चिंता बनी रहे तो समय पर जाँच चाहिए, हमेशा वही टेस्ट नहीं।\n\nC. सही। NICE लगातार बिना वजह लक्षण से गंभीर शक में कम FIT के बावजूद उचित रेफरल में देर न करने को कहता है।\n\nD. गलत। लक्षणों की जाँच चाहिए, बिना सबूत पक्का निदान नहीं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+      "locator": "NG12 1.3.3 negative FIT and continuing serious clinical concern",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n036",
+    "section": "nursing",
+    "topic": "postoperative-wound-cleansing-timing",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "A ward is following the NICE postoperative cleansing recommendations. One patient requires wound cleansing 24 hours after surgery; another has a surgically opened wound for drainage on day five and the team has an approved potable-water cleansing plan. Which distinction is consistent with the specified recommendations?",
+        "options": [
+          "Tap water for the immediate postoperative wound in every case",
+          "Use a household antiseptic routinely for both wounds",
+          "Never use tap water on a separated surgical wound even after the stated interval",
+          "Sterile saline for cleansing within the first 48 hours; potable tap water may be used after 48 hours for a separated or surgically opened wound as indicated"
+        ],
+        "optionRationales": [
+          "The guideline recommends sterile saline for cleansing in the early period.",
+          "Household antiseptics are not the specified approved wound-cleansing regimen.",
+          "The guideline permits the stated later-wound context.",
+          "The timing and wound condition distinguish the two recommendations; follow local approved infection-control and wound plans."
+        ],
+        "rationale": "A. Incorrect: The guideline recommends sterile saline for cleansing in the early period.\n\nB. Incorrect: Household antiseptics are not the specified approved wound-cleansing regimen.\n\nC. Incorrect: The guideline permits the stated later-wound context.\n\nD. Correct: The timing and wound condition distinguish the two recommendations; follow local approved infection-control and wound plans."
+      },
+      "hi": {
+        "text": "वार्ड NICE के ऑपरेशन बाद घाव साफ करने के नियम मानता है। एक मरीज का घाव ऑपरेशन के 24 घंटे बाद साफ करना है; दूसरे का घाव पाँचवें दिन मवाद निकालने के लिए खोला गया है और पीने योग्य पानी से साफ करने की मान्य योजना है। कौन-सा फर्क सही है?",
+        "options": [
+          "शुरू में हर घाव पर नल का पानी",
+          "दोनों पर हमेशा घर वाला एंटीसेप्टिक",
+          "तय समय बाद अलग हुए घाव में भी कभी नल का पानी न लें",
+          "पहले 48 घंटे स्टेराइल सलाइन; 48 घंटे बाद अलग हुए या मवाद के लिए खोले घाव में जरूरत के अनुसार पीने योग्य नल का पानी इस्तेमाल हो सकता है"
+        ],
+        "optionRationales": [
+          "शुरू के समय घाव साफ करने के लिए निर्देश स्टेराइल सलाइन बताते हैं।",
+          "घर के एंटीसेप्टिक बताई मान्य घाव सफाई योजना नहीं हैं।",
+          "बताई गई बाद की स्थिति में निर्देश इसकी अनुमति देते हैं।",
+          "समय और घाव की स्थिति दोनों सलाह में फर्क करते हैं; अस्पताल के मान्य संक्रमण बचाव और घाव देखभाल नियम मानें।"
+        ],
+        "rationale": "A. गलत। शुरू के समय घाव साफ करने के लिए निर्देश स्टेराइल सलाइन बताते हैं।\n\nB. गलत। घर के एंटीसेप्टिक बताई मान्य घाव सफाई योजना नहीं हैं।\n\nC. गलत। बताई गई बाद की स्थिति में निर्देश इसकी अनुमति देते हैं।\n\nD. सही। समय और घाव की स्थिति दोनों सलाह में फर्क करते हैं; अस्पताल के मान्य संक्रमण बचाव और घाव देखभाल नियम मानें।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=13",
+      "locator": "NG125 1.4.2–1.4.4 postoperative cleansing",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n037",
+    "section": "nursing",
+    "topic": "diabetic-foot-combined-risk-factors",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 0,
+    "locales": {
+      "en": {
+        "text": "Under NICE diabetic-foot risk categories, a patient previously had neuropathy alone and no active foot problem. At reassessment, examination also confirms peripheral arterial disease, still without an active ulcer or infection. Which change in risk category is supported?",
+        "options": [
+          "Moderate risk becomes high risk because neuropathy and peripheral arterial disease coexist",
+          "Risk remains low because skin is intact",
+          "The patient automatically has an active foot ulcer",
+          "The patient no longer requires foot assessment"
+        ],
+        "optionRationales": [
+          "Neuropathy alone is moderate risk; the combination with peripheral arterial disease is high risk in this named framework.",
+          "Intact skin does not remove established neuropathy or vascular risk.",
+          "Risk classification is not proof of an active ulcer.",
+          "Higher risk requires an appropriate prevention and monitoring plan."
+        ],
+        "rationale": "A. Correct: Neuropathy alone is moderate risk; the combination with peripheral arterial disease is high risk in this named framework.\n\nB. Incorrect: Intact skin does not remove established neuropathy or vascular risk.\n\nC. Incorrect: Risk classification is not proof of an active ulcer.\n\nD. Incorrect: Higher risk requires an appropriate prevention and monitoring plan."
+      },
+      "hi": {
+        "text": "NICE मधुमेह वाले पैर की जोखिम श्रेणी में मरीज को पहले सिर्फ नसों की कमजोरी थी और सक्रिय घाव नहीं था। फिर जाँच में पैर की रक्तवाहिका की बीमारी भी पक्की हुई, अभी भी घाव या संक्रमण नहीं। कौन-सा जोखिम बदलाव सही है?",
+        "options": [
+          "मध्यम खतरे से ज्यादा खतरा क्योंकि नसों और पैर की रक्तवाहिका की बीमारी दोनों हैं",
+          "त्वचा सही है इसलिए कम खतरा बना रहता है",
+          "अपने आप सक्रिय पैर का घाव साबित है",
+          "अब पैर की जाँच की जरूरत नहीं"
+        ],
+        "optionRationales": [
+          "सिर्फ नसों की कमजोरी मध्यम खतरा है; पैर की रक्तवाहिका की बीमारी साथ होने पर इस तय सिस्टम में ज्यादा खतरा है।",
+          "त्वचा सही होने से नस या रक्तवाहिका का खतरा खत्म नहीं होता।",
+          "जोखिम श्रेणी से सक्रिय घाव साबित नहीं होता।",
+          "ज्यादा खतरे में सही बचाव और निगरानी की योजना चाहिए।"
+        ],
+        "rationale": "A. सही। सिर्फ नसों की कमजोरी मध्यम खतरा है; पैर की रक्तवाहिका की बीमारी साथ होने पर इस तय सिस्टम में ज्यादा खतरा है।\n\nB. गलत। त्वचा सही होने से नस या रक्तवाहिका का खतरा खत्म नहीं होता।\n\nC. गलत। जोखिम श्रेणी से सक्रिय घाव साबित नहीं होता।\n\nD. गलत। ज्यादा खतरे में सही बचाव और निगरानी की योजना चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng19/resources/diabetic-foot-problems-prevention-and-management-pdf-1837279828933#page=9",
+      "locator": "NG19 1.3.6 risk stratification",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n038",
+    "section": "nursing",
+    "topic": "diabetes-normal-abpi-limit",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 2,
+    "locales": {
+      "en": {
+        "text": "A person with diabetes has exertional calf pain and weak pedal pulses. The ankle-brachial pressure index is reported within the usual normal range. What should the nurse understand about this combination?",
+        "options": [
+          "A normal index alone excludes peripheral arterial disease in diabetes",
+          "A normal oxygen saturation proves adequate limb blood flow",
+          "Continue appropriate clinical vascular assessment; a normal or raised index alone cannot exclude peripheral arterial disease in diabetes",
+          "Weak pedal pulses establish a specific obstruction site without further assessment"
+        ],
+        "optionRationales": [
+          "In diabetes, the index can be misleading and does not independently exclude disease.",
+          "Pulse oximetry is not a substitute for vascular assessment.",
+          "NICE explicitly advises against excluding PAD in diabetes from a normal or high index alone; correlate with signs and specialist assessment.",
+          "Pulse findings need clinical interpretation and further evaluation."
+        ],
+        "rationale": "A. Incorrect: In diabetes, the index can be misleading and does not independently exclude disease.\n\nB. Incorrect: Pulse oximetry is not a substitute for vascular assessment.\n\nC. Correct: NICE explicitly advises against excluding PAD in diabetes from a normal or high index alone; correlate with signs and specialist assessment.\n\nD. Incorrect: Pulse findings need clinical interpretation and further evaluation."
+      },
+      "hi": {
+        "text": "मधुमेह वाले व्यक्ति को चलने पर पिंडली में दर्द और पैर की कमजोर नाड़ी है। टखना-बाँह दबाव अनुपात सामान्य सीमा में बताया गया है। नर्स क्या समझे?",
+        "options": [
+          "मधुमेह में सामान्य अनुपात से पैर की रक्तवाहिका की बीमारी पूरी तरह खारिज है",
+          "सामान्य ऑक्सीजन सैचुरेशन से पैर में खून सही पहुँचता साबित है",
+          "सही क्लिनिकल रक्तवाहिका जाँच जारी रखें; मधुमेह में सामान्य या ज्यादा अनुपात अकेले बीमारी खारिज नहीं करता",
+          "कमजोर पैर की नाड़ी से रुकावट की जगह बिना जाँच पक्की है"
+        ],
+        "optionRationales": [
+          "मधुमेह में अनुपात भ्रामक हो सकता है और अकेले बीमारी खारिज नहीं करता।",
+          "पल्स ऑक्सीमीटर रक्तवाहिका जाँच का विकल्प नहीं है।",
+          "NICE मधुमेह में सामान्य या ऊँचे अनुपात से अकेले PAD खारिज न करने को कहता है; संकेत और विशेषज्ञ जाँच से मिलाएँ।",
+          "नाड़ी के संकेत को क्लिनिकल स्थिति और आगे जाँच से समझना चाहिए।"
+        ],
+        "rationale": "A. गलत। मधुमेह में अनुपात भ्रामक हो सकता है और अकेले बीमारी खारिज नहीं करता।\n\nB. गलत। पल्स ऑक्सीमीटर रक्तवाहिका जाँच का विकल्प नहीं है।\n\nC. सही। NICE मधुमेह में सामान्य या ऊँचे अनुपात से अकेले PAD खारिज न करने को कहता है; संकेत और विशेषज्ञ जाँच से मिलाएँ।\n\nD. गलत। नाड़ी के संकेत को क्लिनिकल स्थिति और आगे जाँच से समझना चाहिए।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/cg147/resources/peripheral-arterial-disease-diagnosis-and-managementpdf-35109575873989#page=8",
+      "locator": "CG147 1.3.4 normal or raised ABPI alone does not exclude PAD in diabetes",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n039",
+    "section": "nursing",
+    "topic": "copd-short-burst-oxygen-nonhypoxemic",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 1,
+    "locales": {
+      "en": {
+        "text": "A clinically stable COPD patient has breathlessness on everyday activities but no clinically important resting hypoxemia. They request routine short bursts of home oxygen solely for symptom relief. Under NICE NG115 what should the nurse discuss?",
+        "options": [
+          "Short-burst oxygen must be prescribed for everyone who feels breathless",
+          "Routine short-burst oxygen is not advised for breathlessness in people with mild or no resting hypoxemia; review appropriate symptom management",
+          "A normal resting saturation means breathlessness is imaginary",
+          "Prescribe continuous high-flow oxygen without medical assessment"
+        ],
+        "optionRationales": [
+          "Breathlessness alone is not the specified indication for this therapy.",
+          "The guideline advises against this particular routine treatment in mild or absent resting hypoxemia; clinically assess symptoms and appropriate treatment.",
+          "Breathlessness can be genuine despite an acceptable resting saturation.",
+          "Oxygen use requires appropriate assessment and authorization."
+        ],
+        "rationale": "A. Incorrect: Breathlessness alone is not the specified indication for this therapy.\n\nB. Correct: The guideline advises against this particular routine treatment in mild or absent resting hypoxemia; clinically assess symptoms and appropriate treatment.\n\nC. Incorrect: Breathlessness can be genuine despite an acceptable resting saturation.\n\nD. Incorrect: Oxygen use requires appropriate assessment and authorization."
+      },
+      "hi": {
+        "text": "स्थिर COPD मरीज को रोज के काम में साँस फूलती है लेकिन आराम के समय खून में ऑक्सीजन की खास कमी नहीं है। मरीज सिर्फ राहत के लिए घर पर नियमित थोड़ी देर ऑक्सीजन चाहता है। NICE NG115 के अनुसार नर्स क्या समझाए?",
+        "options": [
+          "जिसे साँस फूले हर किसी को थोड़ी देर की ऑक्सीजन जरूर दें",
+          "आराम में ऑक्सीजन कम नहीं या मामूली कम हो तो सिर्फ साँस फूलने के लिए नियमित छोटी अवधि ऑक्सीजन की सलाह नहीं है; सही लक्षण इलाज की जाँच करें",
+          "सामान्य आराम सैचुरेशन से साँस फूलना कल्पना साबित है",
+          "बिना चिकित्सा जाँच लगातार तेज ऑक्सीजन दें"
+        ],
+        "optionRationales": [
+          "सिर्फ साँस फूलना इस इलाज का तय कारण नहीं है।",
+          "निर्देश आराम में ऑक्सीजन की मामूली या कोई कमी न होने पर इस नियमित इलाज के खिलाफ है; लक्षणों की जाँच और उपयुक्त इलाज करें।",
+          "आराम में सही सैचुरेशन के बावजूद साँस फूलना असली हो सकता है।",
+          "ऑक्सीजन देने में सही जाँच और आदेश जरूरी हैं।"
+        ],
+        "rationale": "A. गलत। सिर्फ साँस फूलना इस इलाज का तय कारण नहीं है।\n\nB. सही। निर्देश आराम में ऑक्सीजन की मामूली या कोई कमी न होने पर इस नियमित इलाज के खिलाफ है; लक्षणों की जाँच और उपयुक्त इलाज करें।\n\nC. गलत। आराम में सही सैचुरेशन के बावजूद साँस फूलना असली हो सकता है।\n\nD. गलत। ऑक्सीजन देने में सही जाँच और आदेश जरूरी हैं।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=41",
+      "locator": "NG115 1.2.74 stable COPD short-burst oxygen",
+      "additionalSources": [],
+      "reviewedDate": "2026-12-31",
+      "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
+    }
+  },
+  {
+    "id": "dsssb:70-26:m001:n040",
+    "section": "nursing",
+    "topic": "home-inr-monitor-quality-control",
+    "difficulty": "medium",
+    "origin": "original",
+    "reviewStatus": "held-independent-review-pending",
+    "languagePolicy": "en_hi",
+    "answer": 3,
+    "locales": {
+      "en": {
+        "text": "An adult with atrial fibrillation on long-term vitamin K antagonist therapy has an approved home INR monitoring plan. They reliably record results, but the device has never been checked against a quality-assured professional coagulometer. Which addition is appropriate under NICE HTG353?",
+        "options": [
+          "Assume accurate recording guarantees device accuracy",
+          "Replace clinical follow-up with a home readings notebook alone",
+          "Allow unsupervised drug-dose changes whenever readings vary",
+          "Arrange regular device quality-control checks and comparison with the quality-assured professional equipment"
+        ],
+        "optionRationales": [
+          "Good recording does not establish instrument accuracy.",
+          "Home testing still requires clinical support and accurate shared records.",
+          "Medication decisions must follow the authorized management plan.",
+          "The named guidance includes dependable quality checks and comparison with a professional coagulometer under external quality assurance."
+        ],
+        "rationale": "A. Incorrect: Good recording does not establish instrument accuracy.\n\nB. Incorrect: Home testing still requires clinical support and accurate shared records.\n\nC. Incorrect: Medication decisions must follow the authorized management plan.\n\nD. Correct: The named guidance includes dependable quality checks and comparison with a professional coagulometer under external quality assurance."
+      },
+      "hi": {
+        "text": "एट्रियल फिब्रिलेशन वाले वयस्क को लंबे समय विटामिन K विरोधी दवा दी जा रही है और घर पर INR जाँच की मान्य योजना है। मरीज नतीजे ठीक लिखता है लेकिन मशीन को कभी गुणवत्ता जाँची हुई क्लिनिक की मशीन से नहीं मिलाया गया। NICE HTG353 के अनुसार क्या जोड़ना चाहिए?",
+        "options": [
+          "सही रिकॉर्ड से मशीन भी सही साबित मानें",
+          "क्लिनिकल फॉलो-अप की जगह सिर्फ घर की नोटबुक रखें",
+          "रीडिंग बदलते ही बिना निगरानी दवा की मात्रा बदलने दें",
+          "नियमित मशीन गुणवत्ता जाँच और गुणवत्ता जाँचे हुए स्वास्थ्यकर्मी के उपकरण से तुलना तय करें"
+        ],
+        "optionRationales": [
+          "सही लिखने से उपकरण की माप सही साबित नहीं होती।",
+          "घर की जाँच में भी क्लिनिकल मदद और सही साझा रिकॉर्ड चाहिए।",
+          "दवा का फैसला मान्य इलाज योजना से होना चाहिए।",
+          "बताए नियम में भरोसेमंद गुणवत्ता जाँच और बाहरी गुणवत्ता जाँच वाले स्वास्थ्यकर्मी के उपकरण से तुलना शामिल है।"
+        ],
+        "rationale": "A. गलत। सही लिखने से उपकरण की माप सही साबित नहीं होती।\n\nB. गलत। घर की जाँच में भी क्लिनिकल मदद और सही साझा रिकॉर्ड चाहिए।\n\nC. गलत। दवा का फैसला मान्य इलाज योजना से होना चाहिए।\n\nD. सही। बताए नियम में भरोसेमंद गुणवत्ता जाँच और बाहरी गुणवत्ता जाँच वाले स्वास्थ्यकर्मी के उपकरण से तुलना शामिल है।"
+      }
+    },
+    "source": {
+      "kind": "independently-authored-source-based",
+      "url": "https://www.nice.org.uk/guidance/htg353/resources/atrial-fibrillation-and-heart-valve-disease-selfmonitoring-coagulation-status-using-pointofcare-coagulometers-the-coaguchek-xs-system-pdf-1809592114976197#page=4",
+      "locator": "HTG353 1.4 INR monitor quality control in AF/valve disease",
       "additionalSources": [],
       "reviewedDate": "2026-12-31",
       "examPattern": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf#page=24"
