@@ -53,7 +53,7 @@ quiz Reels and one concept Reel, plus one non-narrated carousel: 7 TTS requests
 per account per day (3 + 3 + 1). Each separately authorized preview or retry
 must count against the same project's allowance. The owner reported one project
 on Free with 10 daily TTS requests; the other project's current free quota and
-whether accounts share a project must still be verified. Keep at least the
+whether accounts share a project must still be verified. Stay within the
 owner-confirmed provider cap; do not combine spoken phases or split speech at
 estimated timestamps just to reduce calls. If accounts share a Google project, reserve combined
 usage, not independent limits. Keep a conservative owner-approved local daily
