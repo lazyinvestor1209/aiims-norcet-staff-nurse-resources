@@ -122,6 +122,30 @@
   return true;
  }
  function seriesGrid(className=''){return node('div',undefined,(className+' exam-series-grid').trim())}
+ // Catalog-only presentation helpers. Reuse native controls and engine-owned
+ // elements; no attempt, calendar, filter or route state is duplicated.
+ function seriesToolIcon(kind){
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.7');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('class','series-tool-icon');
+  const paths={rules:['M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z','M9 8h6M9 12h6M9 16h4'],chapter:['M4 6h6a2 2 0 0 1 2 2v12a4 4 0 0 0-3-1H4z','M20 6h-6a2 2 0 0 0-2 2v12a4 4 0 0 1 3-1h5z','M7 10h2M15 10h2'],practice:['M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z','m7 12 3 3 6-6']};
+  for(const d of paths[kind]||paths.rules){const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);svg.append(p)}return svg;
+ }
+ function seriesTools(rules,studyNav){
+  const dock=node('section',undefined,'series-study-tools');dock.setAttribute('aria-label','Study tools');
+  const header=node('div',undefined,'series-tools-heading');header.append(node('h3','Study tools'),node('span','Keep practising','series-tools-subtitle'));dock.append(header);
+  studyNav.classList.add('series-tools-links');
+  for(const item of studyNav.children){const kind=item.classList.contains('series-tool-practice')?'practice':'chapter';const icon=node('span',undefined,'series-tool-art');icon.append(seriesToolIcon(kind));item.prepend(icon)}
+  rules.classList.add('series-tools-rules');const summary=rules.querySelector('summary');if(summary){const icon=node('span',undefined,'series-tool-art');icon.append(seriesToolIcon('rules'));summary.prepend(icon)}
+  dock.append(studyNav,rules);return dock;
+ }
+ function seriesSectionNav(buckets){
+  const nav=node('nav',undefined,'series-jump-nav');nav.setAttribute('aria-label','Jump to mock test sections');
+  const update=()=>{for(const button of nav.children){const part=buckets[button.dataset.phase];button.hidden=part.region.hidden;button.querySelector('.series-jump-count').textContent=part.count.textContent}};
+  for(const [phase,label] of [['live','Live'],['upcoming','Upcoming'],['past','Past']]){
+   const part=buckets[phase],button=node('button',undefined,'series-jump-button');button.type='button';button.dataset.phase=phase;button.append(node('span',label),node('span',part.count.textContent,'series-jump-count'));
+   button.addEventListener('click',()=>{if(part.region.hidden)return;const heading=part.region.querySelector('h2');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}part.region.scrollIntoView({block:'start',behavior:'auto'})});nav.append(button);
+  }
+  update();return {nav,update};
+ }
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner
  // state. The caller retains its original DOM IDs, ordering and event handlers.
@@ -301,5 +325,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,seriesTools,seriesSectionNav,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
 })();

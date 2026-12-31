@@ -819,23 +819,33 @@ def verify_compact_mock_series(browser):
                 ("norcet/mock-tests/","#catalog",".weekly-card-grid [data-paper]","https://www.aiimsexams.ac.in/landingpage/key-dates"),
                 ("ssc/mock-tests/cgl-2026-tier1/",".ssc-mock-series","[data-schedule-section=live] [data-ssc-mock]","https://ssc.gov.in/for-candidates/examination-calendar"),
             ):
+                import time
+                started=time.monotonic()
                 page.goto(base+path,wait_until="domcontentloaded")
                 root=page.locator(selector)
                 live=root.locator(live_selector)
                 expect(live).to_have_count(1,timeout=30000)
                 expect(live).to_be_visible()
                 page.wait_for_function("!document.documentElement.dataset.workspaceBoot")
+                print(f'PREMIUM_MOCK_RENDER {path} width={width} elapsed_ms={round((time.monotonic()-started)*1000)}',flush=True)
                 if screenshot_dir: page.screenshot(path=str(Path(screenshot_dir)/f"{'norcet' if path.startswith('norcet') else 'ssc'}-{width}.png"),animations="disabled")
                 expect(root.locator(".series-calendar-link")).to_have_attribute("href",calendar_url)
                 expect(root.locator(".series-calendar-link")).to_have_attribute("target","_blank")
                 expect(root.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
-                rules=root.locator(".series-rules")
+                dock=root.locator(".series-study-tools")
+                expect(dock).to_have_count(1)
+                expect(dock.locator(".series-tools-heading h3")).to_have_text("Study tools")
+                rules=dock.locator(".series-tools-rules")
                 expect(rules).not_to_have_attribute("open","")
-                chapter=root.locator(".master-chapter-action")
+                chapter=dock.locator(".master-chapter-action")
                 expect(chapter).to_have_count(2)
                 assert abs(chapter.nth(0).bounding_box()["height"]-chapter.nth(1).bounding_box()["height"])<=2
                 assert root.locator(".series-calendar-link").bounding_box()["height"]>=44
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+                nav=root.locator(".series-jump-nav")
+                expect(nav).to_have_count(1)
+                expect(nav.locator("[data-phase=live] .series-jump-count")).to_have_text("1")
+                assert nav.locator("button:visible").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().height>=44)")
                 action=live.get_by_text("Open Mock Test",exact=True)
                 box=action.bounding_box()
                 visible_bottom=page.evaluate("""()=>{const nav=document.querySelector('.studio-nav');const r=nav?.getBoundingClientRect(),style=nav&&getComputedStyle(nav);return r&&style&&(style.position==='fixed'||style.position==='sticky')&&r.top>innerHeight/2?Math.min(innerHeight,r.top):innerHeight}""")
@@ -850,11 +860,44 @@ def verify_compact_mock_series(browser):
                 assert live.evaluate("""e=>Boolean(e.compareDocumentPosition(document.querySelector('nav.master-chapter-actions'))&Node.DOCUMENT_POSITION_FOLLOWING)"""),"Live card must precede secondary chapter actions"
                 expect(live.locator(".exam-series-card-title")).to_contain_text("2027")
                 before=page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
-                rules.locator(":scope > summary").click()
+                nav.get_by_role("button",name="Past",exact=False).press("Enter")
+                expect(root.locator("[data-schedule-section=past] h2")).to_be_focused()
+                nav.get_by_role("button",name="Live",exact=False).press("Enter")
+                expect(root.locator("[data-schedule-section=live] h2")).to_be_focused()
+                rules.locator(":scope > summary").press("Enter")
                 expect(rules).to_have_attribute("open","")
-                rules.locator(":scope > summary").click()
+                rules.locator(":scope > summary").press("Enter")
                 expect(rules).not_to_have_attribute("open","")
                 assert page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")==before
+
+
+    # Every available SSC family uses the same discovery surface; navigate the
+    # actual published directory links instead of manufacturing future routes.
+    with browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce",service_workers="block") as context:
+        page=context.new_page()
+        page.clock.set_fixed_time(datetime(2026,12,31,5,30,tzinfo=timezone.utc))
+        page.goto(base+"ssc/mock-tests/",wait_until="domcontentloaded")
+        directory=page.locator(".ts-catalog")
+        expect(directory).to_be_visible(timeout=30000)
+        page.wait_for_function("!document.documentElement.dataset.workspaceBoot")
+        series_links=directory.locator('.ts-card[data-status=available] a.ts-open').evaluate_all("els=>els.map(a=>a.href)")
+        assert series_links,"Expected currently published SSC series"
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+        if screenshot_dir:page.screenshot(path=str(Path(screenshot_dir)/"ssc-directory-390.png"),animations="disabled")
+        for url in series_links:
+            page.goto(url,wait_until="domcontentloaded")
+            series=page.locator(".ssc-mock-series.mock-series-premium")
+            expect(series).to_be_visible(timeout=30000)
+            page.wait_for_function("!document.documentElement.dataset.workspaceBoot")
+            expect(series.locator(".series-study-tools")).to_have_count(1)
+            expect(series.locator(".series-jump-nav")).to_have_count(1)
+            assert series.locator("[data-ssc-mock]").count()>0
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+            for locked in series.locator('[data-schedule-section=upcoming] [data-ssc-mock]').all():
+                expect(locked.get_by_text("Open Mock Test",exact=True)).to_have_count(0)
+            if screenshot_dir:
+                phase=series.get_attribute("data-ssc-series")
+                page.screenshot(path=str(Path(screenshot_dir)/f"ssc-{phase}-390.png"),animations="disabled")
 
 
 def verify_master_series(page, inventory):
@@ -882,7 +925,7 @@ def verify_master_series(page, inventory):
                 expect(live).to_have_attribute("data-paper",expected[5])
                 expect(upcoming).to_have_count(8)
                 assert upcoming.evaluate_all("els=>els.map(e=>e.dataset.paper)")==[expected[n] for n in (6,7,8,9,10,11,12,13)]
-                retained=week_page.locator('#catalog > .cards [data-paper]:not([data-archived])')
+                retained=week_page.locator('#catalog [data-schedule-section=past] .cards [data-paper]:not([data-archived])')
                 expect(retained).to_have_count(4)
                 assert set(retained.evaluate_all('els=>els.map(e=>e.dataset.paper)'))=={expected[n] for n in (1,2,3,4)}
                 assert set(week_page.locator('#catalog [data-paper]:not([data-archived])').evaluate_all('els=>els.map(e=>e.dataset.paper)'))==set(expected.values())
@@ -904,7 +947,7 @@ def verify_master_series(page, inventory):
                 # Tick updates only the clock text; the catalog/lock/status nodes stay mounted.
                 week_page.evaluate("()=>{window.__clockCard=document.querySelector('.weekly-card-grid [data-paper]');window.__clockStatus=window.__clockCard.querySelector('.practice-window-status')}")
                 difficulty=week_page.get_by_label("Mock difficulty",exact=True)
-                assert week_page.locator("#catalog>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return c.right<=s.left+1&&s.width<e.clientWidth&&s.height>=44}")
+                assert week_page.locator("#catalog .series-filter-toolbar>.mock-difficulty-controls").evaluate("e=>{const c=e.querySelector('.mock-difficulty-count').getBoundingClientRect(),s=e.querySelector('select').getBoundingClientRect();return c.right<=s.left+1&&s.width<e.clientWidth&&s.height>=44}")
                 difficulty.focus()
                 week_page.clock.set_fixed_time(datetime(2026,12,31,5,30,1,tzinfo=timezone.utc))
                 expect(live.locator("[data-practice-countdown]")).to_have_text("Ends in 1d 23h 59m 59s",timeout=5000)
