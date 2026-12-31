@@ -7,7 +7,7 @@ from dataclasses import asdict
 from PIL import ImageDraw
 import approved_template as t
 from reels import question_frame, answer_frame, concept_plan, promo_frame, NAVY, WHITE
-from carousel_lessons import translated_question, hindi_answer, answer_detail
+from carousel_lessons import translated_question, hindi_answer
 from bank import quiz_pair_distinct
 from quality import accepted
 from render import does_not_disclose
@@ -68,7 +68,7 @@ def voice_enabled(data,api,env=os.environ):
     return True
 
 def spoken(value,language):
-    text=str(value)
+    text=re.sub(r"_{2,}", "खाली जगह" if language=="hi" else "blank", str(value))
     if language=="hi":
         pairs={"×":" गुणा ","÷":" भाग ","−":" घटा ","+":" जोड़ ","=":" बराबर ","/":" बटा ","%":" प्रतिशत","<":" से कम ",">":" से अधिक "}
         text=re.sub(r"₹\s*(\d+(?:[,.]\d+)*)",r"\1 रुपये",text)
@@ -138,9 +138,15 @@ def voice_plan(kind,questions):
                 HoldPhase((labeled(promo_frame(save_tip=True)),),seconds=2))
     if kind!="concept_reel" or len(questions)!=1:raise RuntimeError("Invalid voice concept.")
     q=questions[0];lang=language_for(q)
-    script=spoken(q.topic,lang)+". "+spoken(q.stem,lang)+" "+answer_script(q)[0]
+    # Frame cues track the matching checked lesson sections, with source text retained.
+    segments=(spoken(q.topic,lang)+". "+spoken(q.tip,lang)+".",
+              spoken(q.explanation,lang)+".",
+              spoken(q.stem,lang)+" "+answer_script(q)[0],
+              spoken(q.tip,lang)+".")
+    script=" ".join(segments)
     plan=concept_plan(questions)
-    return (SpeechPhase(script,tuple(labeled(f) for f in plan.frames[:-1]),language=lang),
+    return (SpeechPhase(script,tuple(labeled(f) for f in plan.frames[:-1]),language=lang,
+                        weights=tuple(max(1,len(x.split())) for x in segments)),
             HoldPhase((labeled(plan.frames[-1]),),seconds=2))
 
 def render_voice(phases,folder,reserve_calls,key):
