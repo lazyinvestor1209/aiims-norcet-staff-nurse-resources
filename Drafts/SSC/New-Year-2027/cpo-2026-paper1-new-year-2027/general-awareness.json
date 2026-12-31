@@ -29,25 +29,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कोई पक्ष सर्वोच्च न्यायालय के अपने निर्णय की समीक्षा चाहता है। नियमों के अधीन यह शक्ति किस अनुच्छेद में है?",
-        "options": [
-          "अनुच्छेद 143",
-          "अनुच्छेद 226",
-          "अनुच्छेद 280",
-          "अनुच्छेद 137"
-        ],
-        "optionRationales": [
-          "'अनुच्छेद 143' दी गई शर्त पूरी नहीं करता। अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।",
-          "'अनुच्छेद 226' दी गई शर्त पूरी नहीं करता। अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।",
-          "'अनुच्छेद 280' दी गई शर्त पूरी नहीं करता। अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।",
-          "अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।"
-        ],
-        "rationale": "A. गलत। 'अनुच्छेद 143' दी गई शर्त पूरी नहीं करता। अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।\n\nB. गलत। 'अनुच्छेद 226' दी गई शर्त पूरी नहीं करता। अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।\n\nC. गलत। 'अनुच्छेद 280' दी गई शर्त पूरी नहीं करता। अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।\n\nD. सही। अनुच्छेद 137 सर्वोच्च न्यायालय को अपने निर्णय/आदेश की समीक्षा की शक्ति देता है; 143 सलाह, 226 उच्च न्यायालय रिट, 280 वित्त आयोग।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g02",
@@ -79,25 +61,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "संविधान भारत के सभी दीवानी और न्यायिक प्राधिकारों को किस संस्था की सहायता में कार्य करने को कहता है?",
-        "options": [
-          "सर्वोच्च न्यायालय",
-          "वित्त आयोग",
-          "राज्यसभा सचिवालय",
-          "राज्य निर्वाचन आयोग"
-        ],
-        "optionRationales": [
-          "अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।",
-          "'वित्त आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।",
-          "'राज्यसभा सचिवालय' दी गई शर्त पूरी नहीं करता। अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।",
-          "'राज्य निर्वाचन आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।"
-        ],
-        "rationale": "A. सही। अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।\n\nB. गलत। 'वित्त आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।\n\nC. गलत। 'राज्यसभा सचिवालय' दी गई शर्त पूरी नहीं करता। अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।\n\nD. गलत। 'राज्य निर्वाचन आयोग' दी गई शर्त पूरी नहीं करता। अनुच्छेद 144 सभी दीवानी और न्यायिक प्राधिकारों को सर्वोच्च न्यायालय की सहायता में कार्य करने को कहता है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g03",
@@ -129,25 +93,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "कोई सदस्य संसद में हिन्दी या अंग्रेजी में पर्याप्त अभिव्यक्ति नहीं कर पाती। अनुच्छेद 120 के अनुसार मातृभाषा में बोलने की अनुमति कौन दे सकता है?",
-        "options": [
-          "केवल राष्ट्रपति",
-          "सभापति/अध्यक्ष या कार्यवाहक पीठासीन अधिकारी",
-          "बिना पीठासीन अधिकार के महासचिव",
-          "केवल मुख्य न्यायाधीश"
-        ],
-        "optionRationales": [
-          "'केवल राष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।",
-          "अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।",
-          "'बिना पीठासीन अधिकार के महासचिव' दी गई शर्त पूरी नहीं करता। अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।",
-          "'केवल मुख्य न्यायाधीश' दी गई शर्त पूरी नहीं करता। अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।"
-        ],
-        "rationale": "A. गलत। 'केवल राष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।\n\nB. सही। अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।\n\nC. गलत। 'बिना पीठासीन अधिकार के महासचिव' दी गई शर्त पूरी नहीं करता। अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।\n\nD. गलत। 'केवल मुख्य न्यायाधीश' दी गई शर्त पूरी नहीं करता। अनुच्छेद 120 संबंधित पीठासीन अधिकारी या उस क्षमता में कार्यरत व्यक्ति को ऐसी अनुमति देता है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g04",
@@ -179,25 +125,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "संसद की कार्यवाही को केवल प्रक्रिया की कथित अनियमितता के आधार पर चुनौती दी गई। अनुच्छेद 122 क्या कहता है?",
-        "options": [
-          "हर अनियमितता पर कानून रद्द",
-          "वित्त आयोग निर्णय करता है",
-          "इस आधार पर वैधता पर प्रश्न नहीं",
-          "हर असंवैधानिक कार्य को भी छूट"
-        ],
-        "optionRationales": [
-          "'हर अनियमितता पर कानून रद्द' दी गई शर्त पूरी नहीं करता। अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।",
-          "'वित्त आयोग निर्णय करता है' दी गई शर्त पूरी नहीं करता। अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।",
-          "अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।",
-          "'हर असंवैधानिक कार्य को भी छूट' दी गई शर्त पूरी नहीं करता। अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।"
-        ],
-        "rationale": "A. गलत। 'हर अनियमितता पर कानून रद्द' दी गई शर्त पूरी नहीं करता। अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।\n\nB. गलत। 'वित्त आयोग निर्णय करता है' दी गई शर्त पूरी नहीं करता। अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।\n\nC. सही। अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।\n\nD. गलत। 'हर असंवैधानिक कार्य को भी छूट' दी गई शर्त पूरी नहीं करता। अनुच्छेद 122 केवल प्रक्रिया की कथित अनियमितता के आधार पर वैधता पर प्रश्न का निषेध करता है; हर असंवैधानिक कार्य को छूट नहीं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g05",
@@ -229,25 +157,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "राज्यपाल को पद की शपथ सामान्यतः कौन दिलाता है?",
-        "options": [
-          "हर मामले में व्यक्तिगत रूप से राष्ट्रपति",
-          "मुख्यमंत्री",
-          "विधानसभा अध्यक्ष",
-          "संबंधित उच्च न्यायालय के मुख्य न्यायाधीश"
-        ],
-        "optionRationales": [
-          "'हर मामले में व्यक्तिगत रूप से राष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।",
-          "'मुख्यमंत्री' दी गई शर्त पूरी नहीं करता। अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।",
-          "'विधानसभा अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।",
-          "अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।"
-        ],
-        "rationale": "A. गलत। 'हर मामले में व्यक्तिगत रूप से राष्ट्रपति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।\n\nB. गलत। 'मुख्यमंत्री' दी गई शर्त पूरी नहीं करता। अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।\n\nC. गलत। 'विधानसभा अध्यक्ष' दी गई शर्त पूरी नहीं करता। अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।\n\nD. सही। अनुच्छेद 159 संबंधित उच्च न्यायालय के मुख्य न्यायाधीश या अनुपस्थिति में उपलब्ध वरिष्ठतम न्यायाधीश को निर्दिष्ट करता है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g06",
@@ -279,25 +189,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "राज्य विधानसभा में 240 सदस्य हैं। अनुच्छेद 171 के अनुसार विधान परिषद की सामान्य अधिकतम सदस्य संख्या?",
-        "options": [
-          "80",
-          "60",
-          "100",
-          "120"
-        ],
-        "optionRationales": [
-          "परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।",
-          "'60' दी गई शर्त पूरी नहीं करता। परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।",
-          "'100' दी गई शर्त पूरी नहीं करता। परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।",
-          "'120' दी गई शर्त पूरी नहीं करता। परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।"
-        ],
-        "rationale": "A. सही। परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।\n\nB. गलत। '60' दी गई शर्त पूरी नहीं करता। परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।\n\nC. गलत। '100' दी गई शर्त पूरी नहीं करता। परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।\n\nD. गलत। '120' दी गई शर्त पूरी नहीं करता। परिषद सामान्यतः विधानसभा के एक-तिहाई से अधिक नहीं और 40 से कम नहीं; 240/3=80।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g07",
@@ -329,25 +221,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "संयुक्त राज्य लोक सेवा आयोग के अध्यक्ष व सदस्यों को कौन नियुक्त करता है?",
-        "options": [
-          "सभी भागीदार मुख्यमंत्री संयुक्त रूप से",
-          "राष्ट्रपति",
-          "सबसे बड़े भागीदार राज्य के राज्यपाल",
-          "मुख्य न्यायाधीश"
-        ],
-        "optionRationales": [
-          "'सभी भागीदार मुख्यमंत्री संयुक्त रूप से' दी गई शर्त पूरी नहीं करता। अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।",
-          "अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।",
-          "'सबसे बड़े भागीदार राज्य के राज्यपाल' दी गई शर्त पूरी नहीं करता। अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।",
-          "'मुख्य न्यायाधीश' दी गई शर्त पूरी नहीं करता। अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।"
-        ],
-        "rationale": "A. गलत। 'सभी भागीदार मुख्यमंत्री संयुक्त रूप से' दी गई शर्त पूरी नहीं करता। अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।\n\nB. सही। अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।\n\nC. गलत। 'सबसे बड़े भागीदार राज्य के राज्यपाल' दी गई शर्त पूरी नहीं करता। अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।\n\nD. गलत। 'मुख्य न्यायाधीश' दी गई शर्त पूरी नहीं करता। अनुच्छेद 316 संघ या संयुक्त आयोग की नियुक्ति राष्ट्रपति से कराता है; राज्य आयोग की राज्यपाल से।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g08",
@@ -373,31 +247,13 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Light, plane mirror reflection: https://www.ncert.nic.in/textbook/pdf/jesc109.pdf Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT official plane mirror image p4 https://ncert.nic.in/textbook/pdf/gesc111.pdf#page=4. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एक वस्तु समतल दर्पण से 2.2 मीटर आगे है। वस्तु और प्रतिबिंब की दूरी?",
-        "options": [
-          "1.1 मी",
-          "2.2 मी",
-          "4.4 मी",
-          "6.6 मी"
-        ],
-        "optionRationales": [
-          "'1.1 मी' दी गई शर्त पूरी नहीं करता। समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।",
-          "'2.2 मी' दी गई शर्त पूरी नहीं करता। समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।",
-          "समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।",
-          "'6.6 मी' दी गई शर्त पूरी नहीं करता। समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।"
-        ],
-        "rationale": "A. गलत। '1.1 मी' दी गई शर्त पूरी नहीं करता। समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।\n\nB. गलत। '2.2 मी' दी गई शर्त पूरी नहीं करता। समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।\n\nC. सही। समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।\n\nD. गलत। '6.6 मी' दी गई शर्त पूरी नहीं करता। समतल दर्पण में प्रतिबिंब समान दूरी पीछे; कुल दूरी=2.2+2.2=4.4 मी।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g09",
@@ -423,81 +279,45 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Current Electricity, Ohm's law and electric power: https://www.ncert.nic.in/textbook/pdf/leph103.pdf Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Current Electricity Eq3.33 p13 https://www.ncert.nic.in/textbook/pdf/leph103.pdf#page=13. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "4Ω और 12Ω प्रतिरोध अलग-अलग समान आदर्श 12V स्रोत से जुड़े हैं। शक्ति P4:P12 का अनुपात?",
-        "options": [
-          "1:3",
-          "1:1",
-          "9:1",
-          "3:1"
-        ],
-        "optionRationales": [
-          "'1:3' दी गई शर्त पूरी नहीं करता। समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।",
-          "'1:1' दी गई शर्त पूरी नहीं करता। समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।",
-          "'9:1' दी गई शर्त पूरी नहीं करता। समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।",
-          "समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।"
-        ],
-        "rationale": "A. गलत। '1:3' दी गई शर्त पूरी नहीं करता। समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।\n\nB. गलत। '1:1' दी गई शर्त पूरी नहीं करता। समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।\n\nC. गलत। '9:1' दी गई शर्त पूरी नहीं करता। समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।\n\nD. सही। समान वोल्टेज पर P=V²/R; अनुपात (1/4):(1/12)=3:1।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g10",
-    "chapterId": "ga-science",
-    "topicId": "physics-sound",
-    "objective": "Calculate wavelength from measured speed and fixed frequency in air",
+    "chapterId": "ga-static",
+    "topicId": "national-institutions",
+    "objective": "Identify agency coordinating pan-India disaster early warning architecture with DoT and C-DOT in Dec2026 review",
     "difficulty": "medium",
-    "text": "A sound wave has frequency 680 Hz and speed 340 m/s. What is its wavelength?",
+    "text": "The Government's December 2026 disaster management review describes a unified pan-India early-warning architecture implemented in collaboration with DoT and C-DOT. Which disaster management authority leads this work?",
     "options": [
-      "0.5 m",
-      "2 m",
-      "23 m",
-      "1020 m"
+      "NDMA",
+      "NITI Aayog",
+      "University Grants Commission",
+      "Food Corporation of India"
     ],
     "answer": 0,
     "optionRationales": [
-      "Wave speed=fλ; λ=340/680=0.5 m.",
-      "'2 m' does not satisfy the specific condition. Wave speed=fλ; λ=340/680=0.5 m.",
-      "'23 m' does not satisfy the specific condition. Wave speed=fλ; λ=340/680=0.5 m.",
-      "'1020 m' does not satisfy the specific condition. Wave speed=fλ; λ=340/680=0.5 m."
+      "The review explicitly identifies the National Disaster Management Authority working with DoT and C-DOT.",
+      "NITI Aayog is a policy institution, not the named disaster authority.",
+      "UGC concerns higher education, not the named alerting framework.",
+      "FCI concerns food management, not the named disaster authority."
     ],
-    "rationale": "A. Correct. Wave speed=fλ; λ=340/680=0.5 m.\n\nB. Incorrect. '2 m' does not satisfy the specific condition. Wave speed=fλ; λ=340/680=0.5 m.\n\nC. Incorrect. '23 m' does not satisfy the specific condition. Wave speed=fλ; λ=340/680=0.5 m.\n\nD. Incorrect. '1020 m' does not satisfy the specific condition. Wave speed=fλ; λ=340/680=0.5 m.",
+    "rationale": "A. Correct. The review explicitly identifies the National Disaster Management Authority working with DoT and C-DOT.\n\nB. Incorrect. NITI Aayog is a policy institution, not the named disaster authority.\n\nC. Incorrect. UGC concerns higher education, not the named alerting framework.\n\nD. Incorrect. FCI concerns food management, not the named disaster authority.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Grade 9 Sound, wavelength and wave speed: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: PIB December 2026 disaster management review PRID 2357067 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357067&lang=2&reg=48. Independent fact and translation review pending."
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "ध्वनि तरंग की आवृत्ति 680 Hz और चाल 340 मी/से है। तरंगदैर्घ्य?",
-        "options": [
-          "0.5 मी",
-          "2 मी",
-          "23 मी",
-          "1020 मी"
-        ],
-        "optionRationales": [
-          "तरंग चाल=fλ; λ=340/680=0.5 मी।",
-          "'2 मी' दी गई शर्त पूरी नहीं करता। तरंग चाल=fλ; λ=340/680=0.5 मी।",
-          "'23 मी' दी गई शर्त पूरी नहीं करता। तरंग चाल=fλ; λ=340/680=0.5 मी।",
-          "'1020 मी' दी गई शर्त पूरी नहीं करता। तरंग चाल=fλ; λ=340/680=0.5 मी।"
-        ],
-        "rationale": "A. सही। तरंग चाल=fλ; λ=340/680=0.5 मी।\n\nB. गलत। '2 मी' दी गई शर्त पूरी नहीं करता। तरंग चाल=fλ; λ=340/680=0.5 मी।\n\nC. गलत। '23 मी' दी गई शर्त पूरी नहीं करता। तरंग चाल=fλ; λ=340/680=0.5 मी।\n\nD. गलत। '1020 मी' दी गई शर्त पूरी नहीं करता। तरंग चाल=fλ; λ=340/680=0.5 मी।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g11",
@@ -529,25 +349,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "प्रति इकाई द्रव्यमान अवशोषित आयनकारी विकिरण मात्रा की SI इकाई क्या है?",
-        "options": [
-          "बेकरेल",
-          "ग्रे",
-          "कूलॉम",
-          "टेस्ला"
-        ],
-        "optionRationales": [
-          "'बेकरेल' दी गई शर्त पूरी नहीं करता। ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।",
-          "ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।",
-          "'कूलॉम' दी गई शर्त पूरी नहीं करता। ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।",
-          "'टेस्ला' दी गई शर्त पूरी नहीं करता। ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।"
-        ],
-        "rationale": "A. गलत। 'बेकरेल' दी गई शर्त पूरी नहीं करता। ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।\n\nB. सही। ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।\n\nC. गलत। 'कूलॉम' दी गई शर्त पूरी नहीं करता। ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।\n\nD. गलत। 'टेस्ला' दी गई शर्त पूरी नहीं करता। ग्रे जूल प्रति किलोग्राम अवशोषित मात्रा; बेकरेल सक्रियता, कूलॉम आवेश, टेस्ला चुंबकीय फ्लक्स घनत्व।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g12",
@@ -573,31 +375,13 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Gravitation, acceleration due to gravity: https://www.ncert.nic.in/textbook/pdf/iesc109.pdf Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Gravitation Eq9.9 p4, vacuum example https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=4. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "पृथ्वी के पास आदर्श निर्वात में 1 और 4 किग्रा पिंड गिरते हैं। गुरुत्वीय त्वरण का अनुपात?",
-        "options": [
-          "1:4",
-          "4:1",
-          "1:1",
-          "1:16"
-        ],
-        "optionRationales": [
-          "'1:4' दी गई शर्त पूरी नहीं करता। समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।",
-          "'4:1' दी गई शर्त पूरी नहीं करता। समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।",
-          "समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।",
-          "'1:16' दी गई शर्त पूरी नहीं करता। समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।"
-        ],
-        "rationale": "A. गलत। '1:4' दी गई शर्त पूरी नहीं करता। समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।\n\nB. गलत। '4:1' दी गई शर्त पूरी नहीं करता। समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।\n\nC. सही। समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।\n\nD. गलत। '1:16' दी गई शर्त पूरी नहीं करता। समान क्षेत्र में दोनों का g समान; बल द्रव्यमान पर निर्भर, F/m नहीं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g13",
@@ -623,31 +407,13 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Grade 9 Atoms and molecules/atomic structure reference: https://www.ncert.nic.in/textbook.php Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Atomic structure §8.6 p11 https://www.ncert.nic.in/textbook/pdf/iesc108.pdf#page=11. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "उदासीन परमाणु की परमाणु संख्या 19 और द्रव्यमान संख्या 41 है। न्यूट्रॉन कितने?",
-        "options": [
-          "19",
-          "41",
-          "60",
-          "22"
-        ],
-        "optionRationales": [
-          "'19' दी गई शर्त पूरी नहीं करता। परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।",
-          "'41' दी गई शर्त पूरी नहीं करता। परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।",
-          "'60' दी गई शर्त पूरी नहीं करता। परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।",
-          "परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।"
-        ],
-        "rationale": "A. गलत। '19' दी गई शर्त पूरी नहीं करता। परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।\n\nB. गलत। '41' दी गई शर्त पूरी नहीं करता। परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।\n\nC. गलत। '60' दी गई शर्त पूरी नहीं करता। परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।\n\nD. सही। परमाणु संख्या प्रोटॉन; द्रव्यमान संख्या प्रोटॉन+न्यूट्रॉन; 41−19=22।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g14",
@@ -679,25 +445,7 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "एम्पियर-सेकंड के बराबर कौन सी SI व्युत्पन्न इकाई है?",
-        "options": [
-          "कूलॉम",
-          "ओम",
-          "वोल्ट",
-          "वाट"
-        ],
-        "optionRationales": [
-          "Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।",
-          "'ओम' दी गई शर्त पूरी नहीं करता। Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।",
-          "'वोल्ट' दी गई शर्त पूरी नहीं करता। Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।",
-          "'वाट' दी गई शर्त पूरी नहीं करता। Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।"
-        ],
-        "rationale": "A. सही। Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।\n\nB. गलत। 'ओम' दी गई शर्त पूरी नहीं करता। Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।\n\nC. गलत। 'वोल्ट' दी गई शर्त पूरी नहीं करता। Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।\n\nD. गलत। 'वाट' दी गई शर्त पूरी नहीं करता। Q=It, इसलिए A·s कूलॉम; ओम प्रतिरोध, वोल्ट विभव, वाट शक्ति।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g15",
@@ -723,231 +471,141 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NASA Saturn facts, composition: https://science.nasa.gov/saturn/facts/ Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NASA Saturn Facts, composition property https://science.nasa.gov/saturn/facts/. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "शनि मुख्यतः किन दो तत्वों से बना है?",
-        "options": [
-          "नाइट्रोजन व ऑक्सीजन",
-          "हाइड्रोजन व हीलियम",
-          "लौह व निकेल",
-          "कार्बन व सिलिकॉन"
-        ],
-        "optionRationales": [
-          "'नाइट्रोजन व ऑक्सीजन' दी गई शर्त पूरी नहीं करता। NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।",
-          "NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।",
-          "'लौह व निकेल' दी गई शर्त पूरी नहीं करता। NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।",
-          "'कार्बन व सिलिकॉन' दी गई शर्त पूरी नहीं करता। NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।"
-        ],
-        "rationale": "A. गलत। 'नाइट्रोजन व ऑक्सीजन' दी गई शर्त पूरी नहीं करता। NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।\n\nB. सही। NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।\n\nC. गलत। 'लौह व निकेल' दी गई शर्त पूरी नहीं करता। NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।\n\nD. गलत। 'कार्बन व सिलिकॉन' दी गई शर्त पूरी नहीं करता। NASA के अनुसार शनि मुख्यतः हाइड्रोजन और हीलियम से बना है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g16",
-    "chapterId": "ga-culture",
-    "topicId": "architecture",
-    "objective": "Recognize documented street-grid pattern of Jaipur historic city",
-    "difficulty": "easy",
-    "text": "Which planning feature is characteristic of UNESCO-listed historic Jaipur City?",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Recognize Sanda and Taolu as disciplines of inter-university Wushu championship late 2026",
+    "difficulty": "medium",
+    "text": "Rashtriya Raksha University hosted an inter-university championship in December 2026 featuring Sanda and Taolu. These are disciplines of which sport?",
     "options": [
-      "Unplanned circular timber village only",
-      "A fortified offshore fishing port",
-      "Grid layout with defined market streets and squares",
-      "Mountain cave dwellings without streets"
+      "Badminton",
+      "Fencing",
+      "Wushu",
+      "Kabaddi"
     ],
     "answer": 2,
     "optionRationales": [
-      "'Unplanned circular timber village only' does not satisfy the specific condition. The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms.",
-      "'A fortified offshore fishing port' does not satisfy the specific condition. The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms.",
-      "The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms.",
-      "'Mountain cave dwellings without streets' does not satisfy the specific condition. The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms."
+      "Badminton has singles and doubles, not the named Wushu disciplines.",
+      "Fencing categories are based on weapon disciplines; this event was Wushu.",
+      "PIB's 26 December RRU release identifies the championships as Wushu with Sanda and Taolu disciplines.",
+      "Kabaddi is a different team sport, not the event described."
     ],
-    "rationale": "A. Incorrect. 'Unplanned circular timber village only' does not satisfy the specific condition. The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms.\n\nB. Incorrect. 'A fortified offshore fishing port' does not satisfy the specific condition. The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms.\n\nC. Correct. The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms.\n\nD. Incorrect. 'Mountain cave dwellings without streets' does not satisfy the specific condition. The walled city has ordered street grid, market streets and public squares, not the other listed settlement forms.",
+    "rationale": "A. Incorrect. Badminton has singles and doubles, not the named Wushu disciplines.\n\nB. Incorrect. Fencing categories are based on weapon disciplines; this event was Wushu.\n\nC. Correct. PIB's 26 December RRU release identifies the championships as Wushu with Sanda and Taolu disciplines.\n\nD. Incorrect. Kabaddi is a different team sport, not the event described.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. UNESCO Jaipur City: https://whc.unesco.org/en/list/1605/ Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: PIB RRU Wushu 26 December 2026 PRID 2355513 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355513&lang=2&reg=48. Independent fact and translation review pending."
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "UNESCO सूचीबद्ध ऐतिहासिक जयपुर की योजना का कौन सा गुण प्रसिद्ध है?",
-        "options": [
-          "केवल अव्यवस्थित गोल लकड़ी गांव",
-          "समुद्र का किलाबंद मछली बंदरगाह",
-          "ग्रिड योजना, बाजार मार्ग और चौक",
-          "बिना सड़कों के पहाड़ी गुफाएँ"
-        ],
-        "optionRationales": [
-          "'केवल अव्यवस्थित गोल लकड़ी गांव' दी गई शर्त पूरी नहीं करता। दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।",
-          "'समुद्र का किलाबंद मछली बंदरगाह' दी गई शर्त पूरी नहीं करता। दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।",
-          "दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।",
-          "'बिना सड़कों के पहाड़ी गुफाएँ' दी गई शर्त पूरी नहीं करता। दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।"
-        ],
-        "rationale": "A. गलत। 'केवल अव्यवस्थित गोल लकड़ी गांव' दी गई शर्त पूरी नहीं करता। दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।\n\nB. गलत। 'समुद्र का किलाबंद मछली बंदरगाह' दी गई शर्त पूरी नहीं करता। दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।\n\nC. सही। दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।\n\nD. गलत। 'बिना सड़कों के पहाड़ी गुफाएँ' दी गई शर्त पूरी नहीं करता। दीवारबंद जयपुर में व्यवस्थित ग्रिड, बाजार मार्ग और चौक हैं; अन्य बसावटें अलग हैं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g17",
     "chapterId": "ga-culture",
-    "topicId": "temple-architecture",
-    "objective": "Associate Darasuram temple architectural patron Rajaraja II with separate temple for Devi development",
-    "difficulty": "easy",
-    "text": "Which ruler is connected with building the Airavatesvara temple complex at Darasuram?",
+    "topicId": "intangible-heritage",
+    "objective": "Identify henna as December 2026 UNESCO multinational intangible inscription extension including India",
+    "difficulty": "medium",
+    "text": "India joined an extended multinational inscription on UNESCO's Intangible Cultural Heritage list on 3 December 2026. Which living practice was recognised?",
     "options": [
-      "Alauddin Khalji",
-      "Ashoka",
-      "Harshavardhana",
-      "Rajaraja II"
+      "Stone carving only",
+      "Glass blowing",
+      "Silk weaving only",
+      "Henna practices"
     ],
     "answer": 3,
     "optionRationales": [
-      "'Alauddin Khalji' does not satisfy the specific condition. UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states.",
-      "'Ashoka' does not satisfy the specific condition. UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states.",
-      "'Harshavardhana' does not satisfy the specific condition. UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states.",
-      "UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states."
+      "Stone carving alone is not the named living tradition.",
+      "Glass blowing is not the practice named in this decision.",
+      "Silk weaving alone is not the subject of this December inscription.",
+      "The Ministry of Culture confirms the multinational extension for henna on 3 December 2026, including its rituals and social practices."
     ],
-    "rationale": "A. Incorrect. 'Alauddin Khalji' does not satisfy the specific condition. UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states.\n\nB. Incorrect. 'Ashoka' does not satisfy the specific condition. UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states.\n\nC. Incorrect. 'Harshavardhana' does not satisfy the specific condition. UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states.\n\nD. Correct. UNESCO attributes Airavatesvara to Chola king Rajaraja II; other rulers belong to different ages and states.",
+    "rationale": "A. Incorrect. Stone carving alone is not the named living tradition.\n\nB. Incorrect. Glass blowing is not the practice named in this decision.\n\nC. Incorrect. Silk weaving alone is not the subject of this December inscription.\n\nD. Correct. The Ministry of Culture confirms the multinational extension for henna on 3 December 2026, including its rituals and social practices.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. UNESCO Great Living Chola Temples: https://whc.unesco.org/en/list/250/ Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: PIB Ministry of Culture, PRID 2345493, 3 December 2026 inscription description https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345493&lang=1&reg=3. Independent source/language/key review pending."
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "दारासुरम के ऐरावतेश्वर मंदिर परिसर के निर्माण से कौन शासक जुड़ा है?",
-        "options": [
-          "अलाउद्दीन खिलजी",
-          "अशोक",
-          "हर्षवर्धन",
-          "राजराज द्वितीय"
-        ],
-        "optionRationales": [
-          "'अलाउद्दीन खिलजी' दी गई शर्त पूरी नहीं करता। UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।",
-          "'अशोक' दी गई शर्त पूरी नहीं करता। UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।",
-          "'हर्षवर्धन' दी गई शर्त पूरी नहीं करता। UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।",
-          "UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।"
-        ],
-        "rationale": "A. गलत। 'अलाउद्दीन खिलजी' दी गई शर्त पूरी नहीं करता। UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।\n\nB. गलत। 'अशोक' दी गई शर्त पूरी नहीं करता। UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।\n\nC. गलत। 'हर्षवर्धन' दी गई शर्त पूरी नहीं करता। UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।\n\nD. सही। UNESCO ऐरावतेश्वर को चोल राजा राजराज द्वितीय से जोड़ता है; अन्य भिन्न युग/राज्य।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g18",
-    "chapterId": "ga-history",
-    "topicId": "medieval-india",
-    "objective": "Identify Mehmud Begda construction of sixteenth-century Champaner regional capital",
-    "difficulty": "easy",
-    "text": "The historical city associated with the Champaner-Pavagadh site was developed as a regional capital under which ruler?",
+    "chapterId": "ga-geography",
+    "topicId": "indian-wetlands",
+    "objective": "Identify first Ramsar designated wetland of Arunachal Pradesh in August 2026",
+    "difficulty": "medium",
+    "text": "On 3 August 2026, Glaw Lake was announced as India's 101st Ramsar site and the first such site in its state. Which state?",
     "options": [
-      "Mehmud Begda",
-      "Sher Shah Suri",
-      "Rana Sanga",
-      "Muhammad bin Tughlaq"
+      "Arunachal Pradesh",
+      "Sikkim",
+      "Assam",
+      "Tripura"
     ],
     "answer": 0,
     "optionRationales": [
-      "UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital.",
-      "'Sher Shah Suri' does not satisfy the specific condition. UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital.",
-      "'Rana Sanga' does not satisfy the specific condition. UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital.",
-      "'Muhammad bin Tughlaq' does not satisfy the specific condition. UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital."
+      "PIB's dated Environment Ministry announcement identifies Glaw Lake as Arunachal Pradesh's first Ramsar site.",
+      "Sikkim is not the state identified for Glaw Lake in this notice.",
+      "Assam has other Ramsar sites, but this announcement names Arunachal Pradesh.",
+      "Tripura is not the state named in the announcement."
     ],
-    "rationale": "A. Correct. UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital.\n\nB. Incorrect. 'Sher Shah Suri' does not satisfy the specific condition. UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital.\n\nC. Incorrect. 'Rana Sanga' does not satisfy the specific condition. UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital.\n\nD. Incorrect. 'Muhammad bin Tughlaq' does not satisfy the specific condition. UNESCO records capital construction under Mehmud Begda; the other rulers were not patrons of this capital.",
+    "rationale": "A. Correct. PIB's dated Environment Ministry announcement identifies Glaw Lake as Arunachal Pradesh's first Ramsar site.\n\nB. Incorrect. Sikkim is not the state identified for Glaw Lake in this notice.\n\nC. Incorrect. Assam has other Ramsar sites, but this announcement names Arunachal Pradesh.\n\nD. Incorrect. Tripura is not the state named in the announcement.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. UNESCO Champaner-Pavagadh: https://whc.unesco.org/en/list/1101 Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC official pattern p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: PIB Environment Ministry release 3 Aug 2026 PRID 2294036 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294036&lang=15&reg=24. Independent review pending."
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "चंपानेर-पावागढ़ से जुड़े ऐतिहासिक नगर को किस शासक ने क्षेत्रीय राजधानी बनाया?",
-        "options": [
-          "महमूद बेगड़ा",
-          "शेर शाह सूरी",
-          "राणा सांगा",
-          "मुहम्मद बिन तुगलक"
-        ],
-        "optionRationales": [
-          "UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।",
-          "'शेर शाह सूरी' दी गई शर्त पूरी नहीं करता। UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।",
-          "'राणा सांगा' दी गई शर्त पूरी नहीं करता। UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।",
-          "'मुहम्मद बिन तुगलक' दी गई शर्त पूरी नहीं करता। UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।"
-        ],
-        "rationale": "A. सही। UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।\n\nB. गलत। 'शेर शाह सूरी' दी गई शर्त पूरी नहीं करता। UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।\n\nC. गलत। 'राणा सांगा' दी गई शर्त पूरी नहीं करता। UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।\n\nD. गलत। 'मुहम्मद बिन तुगलक' दी गई शर्त पूरी नहीं करता। UNESCO महमूद बेगड़ा को इस राजधानी के निर्माण से जोड़ता है; बाकी शासक इसके संरक्षक नहीं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g19",
-    "chapterId": "ga-static",
-    "topicId": "international-observances",
-    "objective": "Identify annual UN day commemorating UN Charter entry into force",
-    "difficulty": "easy",
-    "text": "Which annual observance falls on 24 October and marks the UN Charter coming into force?",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Identify conservation responsibility retained by government in December2026 heritage PPP policy",
+    "difficulty": "medium",
+    "text": "Under the National Policy for Heritage Public-Private Partnerships approved on 9 December 2026, which responsibility remains with government?",
     "options": [
-      "World Health Day",
-      "United Nations Day",
-      "World Water Day",
-      "Human Rights Day"
+      "All conservation moves exclusively to private investors",
+      "Conservation, preservation and regulatory functions",
+      "All monuments lose protected status",
+      "Ownership transfers automatically to tourism firms"
     ],
     "answer": 1,
     "optionRationales": [
-      "'World Health Day' does not satisfy the specific condition. 24 October is United Nations Day; the others have different dates and purposes.",
-      "24 October is United Nations Day; the others have different dates and purposes.",
-      "'World Water Day' does not satisfy the specific condition. 24 October is United Nations Day; the others have different dates and purposes.",
-      "'Human Rights Day' does not satisfy the specific condition. 24 October is United Nations Day; the others have different dates and purposes."
+      "The policy does not transfer all conservation exclusively to investors.",
+      "PIB's factsheet explicitly states these government functions remain, while partnerships improve visitor infrastructure.",
+      "No such removal of protected status is stated.",
+      "No automatic ownership transfer is stated."
     ],
-    "rationale": "A. Incorrect. 'World Health Day' does not satisfy the specific condition. 24 October is United Nations Day; the others have different dates and purposes.\n\nB. Correct. 24 October is United Nations Day; the others have different dates and purposes.\n\nC. Incorrect. 'World Water Day' does not satisfy the specific condition. 24 October is United Nations Day; the others have different dates and purposes.\n\nD. Incorrect. 'Human Rights Day' does not satisfy the specific condition. 24 October is United Nations Day; the others have different dates and purposes.",
+    "rationale": "A. Incorrect. The policy does not transfer all conservation exclusively to investors.\n\nB. Correct. PIB's factsheet explicitly states these government functions remain, while partnerships improve visitor infrastructure.\n\nC. Incorrect. No such removal of protected status is stated.\n\nD. Incorrect. No automatic ownership transfer is stated.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. UN United Nations Day: https://www.un.org/en/observances/un-day Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC official pattern §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: PIB factsheet ID 151276 https://www.pib.gov.in/FactsheetDetails.aspx?Id=151276&lang=1&reg=3. Independent fact and translation review pending."
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "24 अक्टूबर को कौन सा वार्षिक दिवस संयुक्त राष्ट्र चार्टर के प्रभावी होने की याद में मनाया जाता है?",
-        "options": [
-          "विश्व स्वास्थ्य दिवस",
-          "संयुक्त राष्ट्र दिवस",
-          "विश्व जल दिवस",
-          "मानवाधिकार दिवस"
-        ],
-        "optionRationales": [
-          "'विश्व स्वास्थ्य दिवस' दी गई शर्त पूरी नहीं करता। 24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।",
-          "24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।",
-          "'विश्व जल दिवस' दी गई शर्त पूरी नहीं करता। 24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।",
-          "'मानवाधिकार दिवस' दी गई शर्त पूरी नहीं करता। 24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।"
-        ],
-        "rationale": "A. गलत। 'विश्व स्वास्थ्य दिवस' दी गई शर्त पूरी नहीं करता। 24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।\n\nB. सही। 24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।\n\nC. गलत। 'विश्व जल दिवस' दी गई शर्त पूरी नहीं करता। 24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।\n\nD. गलत। 'मानवाधिकार दिवस' दी गई शर्त पूरी नहीं करता। 24 अक्टूबर संयुक्त राष्ट्र दिवस है; अन्य के अलग दिन व उद्देश्य हैं।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g20",
@@ -973,31 +631,13 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Introductory Macroeconomics, Government Budget and Economy: https://www.ncert.nic.in/textbook.php Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Government Budget and Economy p3 printed68, interest receipts as non-tax revenue https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=3. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "सरकार को अपने पहले दिए ऋण पर ब्याज मिलता है। यह ब्याज किस बजट प्राप्ति का प्रकार है?",
-        "options": [
-          "नया उधार",
-          "मूलधन वापसी पूँजीगत प्राप्ति",
-          "राजस्व प्राप्ति",
-          "पूँजीगत व्यय"
-        ],
-        "optionRationales": [
-          "'नया उधार' दी गई शर्त पूरी नहीं करता। अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।",
-          "'मूलधन वापसी पूँजीगत प्राप्ति' दी गई शर्त पूरी नहीं करता। अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।",
-          "अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।",
-          "'पूँजीगत व्यय' दी गई शर्त पूरी नहीं करता। अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।"
-        ],
-        "rationale": "A. गलत। 'नया उधार' दी गई शर्त पूरी नहीं करता। अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।\n\nB. गलत। 'मूलधन वापसी पूँजीगत प्राप्ति' दी गई शर्त पूरी नहीं करता। अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।\n\nC. सही। अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।\n\nD. गलत। 'पूँजीगत व्यय' दी गई शर्त पूरी नहीं करता। अर्जित ब्याज राजस्व प्राप्ति; ऋण के मूलधन की वापसी पूँजीगत प्राप्ति है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g21",
@@ -1023,31 +663,13 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Introductory Microeconomics, Market Equilibrium p15: https://ncert.nic.in/textbook/pdf/leec205.pdf#page=15 Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT Market Equilibrium p2 definition of excess supply https://www.ncert.nic.in/textbook/pdf/leec205.pdf#page=2. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "₹25 कीमत पर विक्रेता 130 और खरीदार 90 इकाइयाँ चाहते हैं। अतिरिक्त आपूर्ति कितनी?",
-        "options": [
-          "90 इकाई",
-          "130 इकाई",
-          "220 इकाई",
-          "40 इकाई"
-        ],
-        "optionRationales": [
-          "'90 इकाई' दी गई शर्त पूरी नहीं करता। अतिरिक्त आपूर्ति=130−90=40 इकाई।",
-          "'130 इकाई' दी गई शर्त पूरी नहीं करता। अतिरिक्त आपूर्ति=130−90=40 इकाई।",
-          "'220 इकाई' दी गई शर्त पूरी नहीं करता। अतिरिक्त आपूर्ति=130−90=40 इकाई।",
-          "अतिरिक्त आपूर्ति=130−90=40 इकाई।"
-        ],
-        "rationale": "A. गलत। '90 इकाई' दी गई शर्त पूरी नहीं करता। अतिरिक्त आपूर्ति=130−90=40 इकाई।\n\nB. गलत। '130 इकाई' दी गई शर्त पूरी नहीं करता। अतिरिक्त आपूर्ति=130−90=40 इकाई।\n\nC. गलत। '220 इकाई' दी गई शर्त पूरी नहीं करता। अतिरिक्त आपूर्ति=130−90=40 इकाई।\n\nD. सही। अतिरिक्त आपूर्ति=130−90=40 इकाई।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g22",
@@ -1055,7 +677,7 @@
     "topicId": "longitude-time",
     "objective": "Infer westward local solar time difference at fixed longitude",
     "difficulty": "medium",
-    "text": "At a location 60°E, local mean solar time is 12:00. At a location 45°E on same date, local mean solar time?",
+    "text": "At the same instant, local mean solar time at 60°E is 12:00. At 45°E what is the local mean solar time?",
     "options": [
       "11:00",
       "10:00",
@@ -1073,131 +695,77 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT Fundamentals of Physical Geography, Earth movements/longitude and time: https://www.ncert.nic.in/textbook.php Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC CPO 2026 §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: NCERT official Hindi geographic longitude-time Fig1.7 p19 https://ncert.nic.in/textbook/pdf/fhes101.pdf#page=19. Independent final source/language/key review pending. "
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "60°E पर स्थानीय माध्य सौर समय 12:00 है। उसी तारीख 45°E का स्थानीय माध्य सौर समय?",
-        "options": [
-          "11:00",
-          "10:00",
-          "12:00",
-          "13:00"
-        ],
-        "optionRationales": [
-          "15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।",
-          "'10:00' दी गई शर्त पूरी नहीं करता। 15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।",
-          "'12:00' दी गई शर्त पूरी नहीं करता। 15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।",
-          "'13:00' दी गई शर्त पूरी नहीं करता। 15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।"
-        ],
-        "rationale": "A. सही। 15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।\n\nB. गलत। '10:00' दी गई शर्त पूरी नहीं करता। 15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।\n\nC. गलत। '12:00' दी गई शर्त पूरी नहीं करता। 15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।\n\nD. गलत। '13:00' दी गई शर्त पूरी नहीं करता। 15° अंतर=1 घंटा; पश्चिमी स्थान का समय पहले, 11:00।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g23",
-    "chapterId": "ga-geography",
-    "topicId": "population",
-    "objective": "Calculate population growth rate based on final and initial population measured across census period",
+    "chapterId": "ga-science",
+    "topicId": "space-research",
+    "objective": "Identify Gaganyaan G1 as ISRO mission whose orbital module passed environmental tests on 27 Dec 2026",
     "difficulty": "medium",
-    "text": "A municipality's population rises from 48,000 to 54,000 over a period. Percentage rise?",
+    "text": "ISRO reported that on 27 December 2026 the orbital module for which mission completed environmental tests at UR Rao Satellite Centre, Bengaluru?",
     "options": [
-      "10%",
-      "12.5%",
-      "11.1%",
-      "15%"
+      "Chandrayaan-3",
+      "Gaganyaan G1",
+      "Aditya-L1",
+      "Mars Orbiter Mission"
     ],
     "answer": 1,
     "optionRationales": [
-      "'10%' does not satisfy the specific condition. Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%.",
-      "Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%.",
-      "'11.1%' does not satisfy the specific condition. Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%.",
-      "'15%' does not satisfy the specific condition. Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%."
+      "Chandrayaan-3 is a different lunar mission, not the module named by the notice.",
+      "ISRO's dated announcement names the Gaganyaan G1 orbital module; it reports a testing milestone, not a completed launch.",
+      "Aditya-L1 is a different Sun-observation mission, not this module.",
+      "Mars Orbiter Mission is a different planetary mission."
     ],
-    "rationale": "A. Incorrect. '10%' does not satisfy the specific condition. Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%.\n\nB. Correct. Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%.\n\nC. Incorrect. '11.1%' does not satisfy the specific condition. Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%.\n\nD. Incorrect. '15%' does not satisfy the specific condition. Rise=6,000; initial 48,000; growth=6000/48000×100=12.5%.",
+    "rationale": "A. Incorrect. Chandrayaan-3 is a different lunar mission, not the module named by the notice.\n\nB. Correct. ISRO's dated announcement names the Gaganyaan G1 orbital module; it reports a testing milestone, not a completed launch.\n\nC. Incorrect. Aditya-L1 is a different Sun-observation mission, not this module.\n\nD. Incorrect. Mars Orbiter Mission is a different planetary mission.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. NCERT India People and Economy population chapter: https://ncert.nic.in/textbook/pdf/legy201.pdf Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC official pattern p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: ISRO, Orbital Module for G1 milestone 27 Dec 2026 https://www.isro.gov.in/ISRO_EN/OrbitalModuleforG1.html. Independent review pending."
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "नगरपालिका की आबादी एक अवधि में 48,000 से 54,000 हो जाती है। प्रतिशत वृद्धि?",
-        "options": [
-          "10%",
-          "12.5%",
-          "11.1%",
-          "15%"
-        ],
-        "optionRationales": [
-          "'10%' दी गई शर्त पूरी नहीं करता। वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।",
-          "वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।",
-          "'11.1%' दी गई शर्त पूरी नहीं करता। वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।",
-          "'15%' दी गई शर्त पूरी नहीं करता। वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।"
-        ],
-        "rationale": "A. गलत। '10%' दी गई शर्त पूरी नहीं करता। वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।\n\nB. सही। वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।\n\nC. गलत। '11.1%' दी गई शर्त पूरी नहीं करता। वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।\n\nD. गलत। '15%' दी गई शर्त पूरी नहीं करता। वृद्धि=6,000; मूल 48,000; 6000/48000×100=12.5%।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g24",
-    "chapterId": "ga-static",
-    "topicId": "international-observances",
-    "objective": "Identify date of Human Rights Day associated with UDHR adoption",
+    "chapterId": "ga-economy",
+    "topicId": "monetary-policy",
+    "objective": "Recognize target and upper/lower tolerance of India's inflation targeting framework renewed for April2026-March2031",
     "difficulty": "medium",
-    "text": "Which date marks Human Rights Day, commemorating adoption of the Universal Declaration of Human Rights?",
+    "text": "RBI's Monetary Policy overview records the central government's March 2026 renewal of India's CPI inflation target through March 2031. Which target and tolerance band were retained?",
     "options": [
-      "24 October",
-      "8 March",
-      "10 December",
-      "5 June"
+      "6%, with 4%–8% band",
+      "2%, with 0%–4% band",
+      "4%, with 2%–6% tolerance band",
+      "8%, with 6%–10% band"
     ],
     "answer": 2,
     "optionRationales": [
-      "'24 October' does not satisfy the specific condition. The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date.",
-      "'8 March' does not satisfy the specific condition. The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date.",
-      "The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date.",
-      "'5 June' does not satisfy the specific condition. The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date."
+      "A 6% target confuses the actual upper tolerance with the midpoint.",
+      "2% is the lower tolerance threshold rather than target.",
+      "RBI records retention of 4% target with lower tolerance 2% and upper tolerance 6%, April 2026–March 2031.",
+      "8% is neither the notified target nor upper tolerance."
     ],
-    "rationale": "A. Incorrect. '24 October' does not satisfy the specific condition. The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date.\n\nB. Incorrect. '8 March' does not satisfy the specific condition. The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date.\n\nC. Correct. The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date.\n\nD. Incorrect. '5 June' does not satisfy the specific condition. The Universal Declaration was adopted on 10 December 1948, commemorated annually on that date.",
+    "rationale": "A. Incorrect. A 6% target confuses the actual upper tolerance with the midpoint.\n\nB. Incorrect. 2% is the lower tolerance threshold rather than target.\n\nC. Correct. RBI records retention of 4% target with lower tolerance 2% and upper tolerance 6%, April 2026–March 2031.\n\nD. Incorrect. 8% is neither the notified target nor upper tolerance.",
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original held New Year 2027 mock-exclusive practice, not PYQ. SSC CPO 2026 Notice §§12.1–12.2 p16, syllabus §12.9, https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. UN Human Rights Day: https://www.un.org/en/observances/human-rights-day Independent source, language and answer review REQUIRED before admission."
+      "reference": "Original held New Year 2027 SSC CPO practice, not PYQ. SSC official pattern §12.1–12.2 p16 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16. Fact evidence: RBI Monetary Policy overview https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752. Independent fact and translation review pending."
     },
     "examProfiles": [
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "मानवाधिकारों की सार्वभौम घोषणा अंगीकार होने की याद में मानवाधिकार दिवस किस तारीख है?",
-        "options": [
-          "24 अक्टूबर",
-          "8 मार्च",
-          "10 दिसंबर",
-          "5 जून"
-        ],
-        "optionRationales": [
-          "'24 अक्टूबर' दी गई शर्त पूरी नहीं करता। सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।",
-          "'8 मार्च' दी गई शर्त पूरी नहीं करता। सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।",
-          "सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।",
-          "'5 जून' दी गई शर्त पूरी नहीं करता। सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।"
-        ],
-        "rationale": "A. गलत। '24 अक्टूबर' दी गई शर्त पूरी नहीं करता। सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।\n\nB. गलत। '8 मार्च' दी गई शर्त पूरी नहीं करता। सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।\n\nC. सही। सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।\n\nD. गलत। '5 जून' दी गई शर्त पूरी नहीं करता। सार्वभौम घोषणा 10 दिसंबर 1948 को अंगीकार हुई; उसी तारीख दिवस है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   },
   {
     "id": "ssc:cpo-2026-p1-ny2027-g25",
@@ -1229,24 +797,6 @@
       "cpo-2026-paper1"
     ],
     "purpose": "mock",
-    "mockId": "cpo-2026-paper1-new-year-2027",
-    "translations": {
-      "hi": {
-        "text": "अनुच्छेद 121 सामान्यतः सर्वोच्च/उच्च न्यायालय न्यायाधीश के कर्तव्य संबंधी आचरण की संसद में चर्चा रोकता है। अपवाद?",
-        "options": [
-          "कर का कोई निजी विधेयक",
-          "वार्षिक बजट चर्चा",
-          "राज्य सरकार की नियुक्ति",
-          "न्यायाधीश हटाने के लिए राष्ट्रपति को अभिभाषण के प्रस्ताव पर"
-        ],
-        "optionRationales": [
-          "'कर का कोई निजी विधेयक' दी गई शर्त पूरी नहीं करता। अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।",
-          "'वार्षिक बजट चर्चा' दी गई शर्त पूरी नहीं करता। अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।",
-          "'राज्य सरकार की नियुक्ति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।",
-          "अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।"
-        ],
-        "rationale": "A. गलत। 'कर का कोई निजी विधेयक' दी गई शर्त पूरी नहीं करता। अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।\n\nB. गलत। 'वार्षिक बजट चर्चा' दी गई शर्त पूरी नहीं करता। अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।\n\nC. गलत। 'राज्य सरकार की नियुक्ति' दी गई शर्त पूरी नहीं करता। अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।\n\nD. सही। अनुच्छेद 121 में संवैधानिक हटाने के लिए राष्ट्रपति को अभिभाषण प्रस्तुत करने के प्रस्ताव पर चर्चा का अपवाद है।"
-      }
-    }
+    "mockId": "cpo-2026-paper1-new-year-2027"
   }
 ]
