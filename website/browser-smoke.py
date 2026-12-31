@@ -1563,6 +1563,14 @@ def verify_exam_switcher(browser):
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
             expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions")
+            # The Railway teaser selects the existing all-exam mock catalog, never a new indexable page.
+            railway_home=page.get_by_role("link",name="Railway · Group D coming soon ›")
+            expect(railway_home).to_be_visible()
+            railway_home.click()
+            expect(page.locator('.ts-filter[data-family="railway"]')).to_have_attribute("aria-pressed","true")
+            expect(page.locator('[data-upcoming-family="railway"]')).to_be_visible()
+            expect(page.locator(".ts-card")).to_have_count(0)
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1574,9 +1582,14 @@ def verify_exam_switcher(browser):
             published_chapter_mocks=page.evaluate("""async()=>{const d=await (await fetch('./study-metrics.json')).json();return new Set(d.chapters.flatMap(c=>c.records.filter(r=>/^Chapters\\/[^/]+\\/Mock-Tests\\//.test(r.path)&&r.category==='mock'&&r.slots>0&&d.resources[r.path]?.type==='Mock test'&&!d.resources[r.path].draft).map(r=>r.path))).size}""")
             assert published_chapter_mocks>0
             expect(chapter_mocks).to_contain_text(str(published_chapter_mocks)+" published chapter-wise mock")
+            expect(chapter_mocks.get_by_role("link",name="Explore Nursing chapters ›")).to_be_visible()
             expect(chapter_mocks.get_by_role("link",name="Explore Nursing chapters ›")).to_have_attribute("href","./?library=1")
+            expect(page.locator("[data-upcoming-family]")).to_have_count(3)
+            expect(page.locator('[data-upcoming-family="railway"]')).to_contain_text("RRB Group D (Level 1)")
+            expect(page.locator('[data-upcoming-family="railway"]')).to_contain_text("Coming soon")
+            expect(page.locator('[data-upcoming-family="railway"] a,[data-upcoming-family="railway"] button')).to_have_count(0)
             expect(page.locator(".ts-heading")).to_contain_text("2027")
-            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing"])
+            expect(page.locator(".ts-filter")).to_have_text(["All exams","SSC","Nursing","Railway"])
             families=page.locator(".ts-card .ts-family").all_text_contents()
             assert families and families[0]=="SSC" and families[-1]=="Nursing" and families==sorted(families,key=lambda x:x!="SSC"), families
             expect(mains.locator("img.ts-family-image")).to_have_count(1)
@@ -1589,6 +1602,12 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-result")).to_have_text(str(expected_series+expected_ssc_series)+" available series")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Test-series catalog overflow"
             if width<600: assert mains.locator(".ts-open").bounding_box()["height"]>=44,"Catalog CTA target too small"
+            page.get_by_role("button",name="Railway",exact=True).click()
+            expect(page.locator(".ts-card")).to_have_count(0)
+            expect(page.locator(".ts-result")).to_have_text("0 available series")
+            expect(page.locator('[data-upcoming-family="railway"]')).to_be_visible()
+            expect(page.locator('[data-chapter-mocks]')).to_be_hidden()
+            expect(page.locator("[data-upcoming-family]")).to_have_count(1)
             page.get_by_role("button",name="SSC",exact=True).click()
             expect(page.locator(".ts-card[data-series-id=norcet-mains-practice]")).to_have_count(0)
             expect(page.locator(".ts-result")).to_have_text(f"{expected_ssc_series} available series")
@@ -2275,6 +2294,7 @@ def verify_ssc_published_mock(browser):
             expect(page.locator('[data-ssc-series="cgl-2026-tier1"]')).to_be_visible(timeout=30000)
             expect(page.locator("[data-ssc-mock]")).to_have_count(len(cgl_mocks))
             expect(page.locator("[data-ssc-mock] .exam-series-card-meta").filter(has_text="Free 2027 practice")).to_have_count(len(cgl_mocks))
+            expect(page.locator('[data-upcoming-family="ssc"]')).to_contain_text("More SSC mock tests in preparation")
             for published in cgl_mocks:
                 expect(page.locator(f'[data-ssc-mock="{published["id"]}"]')).to_contain_text(published["title"])
             expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-04"]')).to_contain_text(mock04["title"])
@@ -4900,6 +4920,7 @@ try:
             expect(native_page.locator("main h1")).to_have_text("Free NORCET Full Mock Tests")
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived])")).to_have_count(native_inventory["masterSeries"]["banks"],timeout=30000)
             expect(native_page.locator("#catalog .card[data-paper]:not([data-archived]) .card-meta").filter(has_text="Free 2027 practice")).to_have_count(native_inventory["masterSeries"]["banks"])
+            expect(native_page.locator('[data-upcoming-family="nursing"]')).to_contain_text("More NORCET Mains mock tests in preparation")
             expect(native_page.locator("#norcet-native-guide")).to_be_visible()
             expect(native_page.locator("#catalog .public-study-card")).to_have_count(0)
             expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://www.justmockai.com/norcet/mock-tests/")
