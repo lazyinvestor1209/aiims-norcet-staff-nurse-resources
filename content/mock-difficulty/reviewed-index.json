@@ -29,6 +29,14 @@
     {
       "path": "content/mock-difficulty/evidence/cohort07.json",
       "sha256": "3889dde030b9e190b9f25fb238a1da351920d734f2a90166cccb6371cf7f9386"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort08.json",
+      "sha256": "10ca9d3ef4da13518470cd0ccdc743e0630d04944353f47aa8d47b6c65498cd0"
+    },
+    {
+      "path": "content/mock-difficulty/evidence/cohort09.json",
+      "sha256": "789de11b6232982a433c97e78c64591235e0b958f9bda205887ee6cb88ec5d71"
     }
   ]
 }

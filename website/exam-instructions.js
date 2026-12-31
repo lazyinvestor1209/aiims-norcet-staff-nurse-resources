@@ -54,6 +54,8 @@
  function mockDifficultyMatches(record,level){return level==='all'||mockDifficultyLevel(record?.mockDifficulty)===level}
  function mockDifficultyFilter(records,onChange){
   const controls=node('div',undefined,'mock-difficulty-controls'),label=node('label','Mock difficulty','mock-difficulty-filter'),select=node('select');
+  // Name the native control explicitly: option text must not become its label.
+  select.setAttribute('aria-label','Mock difficulty');
   const status=node('span',undefined,'mock-difficulty-count');status.setAttribute('role','status');
   const levels=['all',...Object.keys(MOCK_LEVELS),'pending'];
   for(const level of levels){const count=records.filter(r=>mockDifficultyMatches(r,level)).length,option=node('option',(level==='all'?'All difficulties':mockDifficultyLabel(level))+' ('+count+')');option.value=level;select.append(option)}

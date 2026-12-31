@@ -127,7 +127,7 @@ test('six independent mock difficulty levels use six accessible ascending bars; 
  assert.equal(api.seriesCard({title:'Non-mock series'}).card.dataset.mockDifficulty,undefined);
  const rows=[{mockDifficulty:{reviewed:true,level:'L3',confidence:'high'}},{mockDifficulty:{reviewed:true,level:'L3',confidence:'medium'}},{}];
  let selected;const control=api.mockDifficultyFilter(rows,value=>selected=value),select=control.children[0].children[0],status=control.children[1];
- assert.equal(select.children.length,8);assert.equal(status.textContent,'3 of 3 mock tests');
+ assert.equal(select.attrs['aria-label'],'Mock difficulty');assert.equal(select.children.length,8);assert.equal(status.textContent,'3 of 3 mock tests');
  select.value='L3';select.listeners.change();assert.equal(selected,'L3');assert.equal(status.textContent,'2 of 3 mock tests');
  select.value='pending';select.listeners.change();assert.equal(status.textContent,'1 of 3 mock tests');assert.equal(rows.filter(r=>api.mockDifficultyMatches(r,'pending')).length,1);
 });
