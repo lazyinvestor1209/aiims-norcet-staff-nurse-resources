@@ -76,6 +76,13 @@
   if(id!=='nursing'&&id!=='ssc')return null;
   const img=doc.createElement('img');img.className='ts-family-image';img.src='./exam-icon-'+id+'.svg'+(id==='ssc'?'?v=2-violet-book-check':'');img.alt='';img.width=44;img.height=44;img.decoding='async';return img;
  }
+ // Chapter mock counts use only published Nursing mock documents, never MCQ banks or full papers.
+ function chapterMockCount(row){
+  const data=row?.data;if(row?.f?.id!=='nursing'||!row.loaded||!Array.isArray(data?.chapters)||!data.resources)return null;
+  if(data.chapters.some(c=>!Array.isArray(c.records)))return null;
+  const active=new Set();for(const chapter of data.chapters)for(const r of chapter.records){const m=data.resources[r.path];if(typeof r.path==='string'&&/^Chapters\/[^/]+\/Mock-Tests\//.test(r.path)&&r.category==='mock'&&Number.isSafeInteger(r.slots)&&r.slots>0&&m?.type==='Mock test'&&!m.draft)active.add(r.path)}
+  return active.size;
+ }
  const formatPenalty=value=>Math.abs(value-1/3)<1e-9?'⅓':String(value);
  function render(surface,rows){
   const tracks=root.SarkariPeSSC?.EXAM_TYPES||[],entries=model(rows,tracks).filter(item=>item.status==='available'&&item.href),doc=surface.ownerDocument;
@@ -101,11 +108,23 @@
   }
   section.append(controls);
   const result=n('p','','ts-result muted');result.setAttribute('role','status');const grid=n('div','','ts-grid');section.append(result,grid);
+  const chapterMocks=n('section','','ts-heading');chapterMocks.dataset.chapterMocks='';section.append(chapterMocks);
+  function drawChapterMocks(term){
+   chapterMocks.replaceChildren();const shown=rows.filter(row=>row?.f&&(selected==='all'||row.f.id===selected)&&[row.f.name,'chapter-wise mock tests free 2027 practice'].join(' ').toLowerCase().includes(term));chapterMocks.hidden=!shown.length;if(!shown.length)return;
+   chapterMocks.append(n('h2','Chapter-wise mock tests'));
+   for(const row of shown){const box=n('article','','study-panel'),count=chapterMockCount(row);box.dataset.chapterMockFamily=row.f.id;box.append(n('h3',row.f.name));
+    if(count!==null&&count>0){box.append(n('p',count+' published chapter-wise mock '+(count===1?'test':'tests')+'. Focus on one chapter rather than a full exam.','muted'),link('Explore Nursing chapters ›','./?library=1','ts-open'));}
+    else if(row.f.id==='ssc'&&row.loaded){box.append(n('p','Separate chapter-wise mock tests are not published yet. The chapter library has practice MCQs, not timed chapter mocks.','muted'));if(row.questions>0)box.append(link('Practise SSC chapters ›','./exams?exam=ssc&library=1','ts-open'));}
+    else if(count===0||row.upcoming)box.append(n('p','No separate chapter-wise mock tests are published yet.','muted'));
+    else box.append(n('p','Verified chapter-wise mock inventory is not available.','muted'));
+    chapterMocks.append(box);
+   }
+  }
   function card(item){
    const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
    const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity,state);
    const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');title.id='ts-series-title-'+item.id;a.append(top,title);if(item.stage&&!item.title.toLowerCase().includes(item.stage.toLowerCase()))a.append(stage);
-   if(item.status==='available')a.append(n('p','Free 2027 practice','ts-description muted'));
+   if(item.status==='available')a.append(n('p','Full-length mock test series · Free 2027 practice','ts-description muted'));
     if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
    const facts=n('div','','ts-facts'),metric=(value,label)=>{const box=n('div','','ts-fact');box.append(n('strong',value),n('span',label));return box};
    facts.append(metric(item.count===null?'—':String(item.count),item.count===1?'Published Test':'Published Tests'));
@@ -128,9 +147,10 @@
    result.textContent=shown.length===1?'1 available series':shown.length+' available series';grid.replaceChildren();
    if(!shown.length){const hasPublished=entries.some(x=>selected==='all'||x.family===selected);grid.append(n('p',hasPublished?'No published series match this search.':'No full mock tests are published for this exam yet.','empty-state'));if(!hasPublished&&rows.some(x=>x.f.id==='ssc'&&x.loaded&&x.questions>0)&&(selected==='ssc'||rows.length===1))grid.append(link('Practise SSC questions','./exams?exam=ssc&library=1','ts-open'));}
    else for(const item of shown)grid.append(card(item));
+   drawChapterMocks(term);
   }
   search.addEventListener('input',draw);surface.replaceChildren(section);draw();return true;
  }
- const api=Object.freeze({model,render,familyIcon});
+ const api=Object.freeze({model,render,familyIcon,chapterMockCount});
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SarkariPeTestCatalog=api;
 })(typeof window==='undefined'?globalThis:window);
