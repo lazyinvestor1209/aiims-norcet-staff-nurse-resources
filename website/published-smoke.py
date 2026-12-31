@@ -1225,7 +1225,7 @@ with sync_playwright() as p:
         expect(page.locator(".studio-search-box input")).to_be_focused()
         assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
         page.locator(".studio-search-box input").fill("respiratory")
-        expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/overview/readme-']")).to_be_visible()
+        expect(page.locator(".studio-search-results a[href='./nursing/respiratory-system/']")).to_be_visible()
         expect(page.locator(".studio-search-results a[href*='/nursing/respiratory-system/study/folders/mcqs-']")).to_be_visible()
         page.keyboard.press("Escape")
         expect(page.locator(".studio-search-dialog")).to_be_hidden()
